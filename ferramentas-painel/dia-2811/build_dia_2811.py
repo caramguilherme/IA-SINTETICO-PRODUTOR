@@ -3,6 +3,9 @@
 #   e vira a base dos 3 vídeos do Insta; o "free" no CTA do Insta vai nos 3 (PENDENCIAS, item 5). Cada um com outra roupa e outro cômodo (a regra de 24/11).
 # 28/11 17h30 (o aluno chegou em casa e começou a produzir os 3): o teste do dia passa a ser o MULTI-ÂNGULO no nora86 (a ideia dele: "muda a cada 2 takes"),
 #   com o nora84 e o nora85 como controle (1 imagem só); os horários correm: nora84 ~18h45, nora85 ~22h15, nora86 ~01h45 (3h30 entre eles, REGRAS 7.4).
+# 28/11 ~19h10 (o aluno postou o nora84 e saiu: "quando eu chegar eu faço o nora85 e posto, provavelmente o nora86 vai ficar pra amanha"): o nora85 vai
+#   quando ele voltar, nunca antes de ~22h20 (3h30 depois do nora84), e leva o story antes da 01h35; o nora86 (o multi-ângulo) passa para 29/11 e vira
+#   o teste de 29/11; o CTA mais cedo passa para 30/11 (1 teste por dia, REGRAS 13.3b). A data da fala segue certa em 29/11 (domingo nos EUA).
 # Usa o gerador do build_dia_2711.py (o mesmo pacote, a mesma fala do nora84, com a data "before Monday, November thirtieth" e o "free").
 # Uso (raiz do repositório): python3 -I ferramentas-painel/dia-2811/build_dia_2811.py
 import pathlib, importlib.util
@@ -15,8 +18,8 @@ SEGURA = ('one hand holds one tarot card upright at collarbone height, below her
           'patterned back the whole time; her other hand rests ')
 STATUE = ('a colorful statue of Saint Michael the Archangel about 30 centimeters tall, standing at her left side at about the height of her waist, fully '
           'visible in the frame (never cut off and never hidden behind her)')
-CONTROLE = ('ESTE VÍDEO É O CONTROLE do teste do dia: o mesmo pacote do nora81, com 1 imagem só (o ângulo parado). O teste, o multi-ângulo, vai no nora86. '
-            'O “free” no CTA do Insta (o T13) vai nos 3 vídeos de hoje e se mede pelo clique, o checkout e a venda por clique no Tracker. A medida deste vídeo, '
+CONTROLE = ('ESTE VÍDEO É O CONTROLE do teste do dia: o mesmo pacote do nora81, com 1 imagem só (o ângulo parado). O teste, o multi-ângulo, vai no nora86 (passou para 29/11). '
+            'O “free” no CTA do Insta (o T13) vai no nora84, no nora85 e no nora86 e se mede pelo clique, o checkout e a venda por clique no Tracker. A medida deste vídeo, '
             'com ~3 h: os compartilhamentos e os salvos, a curva (quantos chegam aos 30, 60 e 78 s) e a fatia dos EUA.')
 TESTE_MULTI = ('O QUE ESTE VÍDEO TESTA: o MULTI-ÂNGULO, a sua ideia: 7 imagens do mesmo cantinho e da mesma roupa, um ângulo novo a cada 2 takes, para a tela não '
                'ficar parada. As fontes: o Robert (“Re-hook every few seconds”, v10, para a curva que cai sem parar no meio, que é a nossa); o Iorhan, 27/11 '
@@ -24,12 +27,14 @@ TESTE_MULTI = ('O QUE ESTE VÍDEO TESTA: o MULTI-ÂNGULO, a sua ideia: 7 imagens
                '1 imagem só) e o nora83 (01h35, 505 com ~9 h). A medida: a curva (quantos chegam aos 30, 60 e 78 s), os compartilhamentos e os salvos com ~3 h e '
                'o tempo médio. O “free” no CTA do Insta vai nos 3. O cuidado do nora79 (os olhos e a voz mudaram entre as imagens): depois dos 4 primeiros clipes, '
                'me mande o T01 e o T03 para eu medir.')
+STORY_85 = ('ANTES DA 01h35 (o story de 28/11 vence ~01h35 de 29/11): reposte o story no Insta e no Face, com o adesivo de link de sempre (STORYIG no '
+            'Insta, FACE no Face), junto com o nora85 ou antes, se ele atrasar. Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')
 STORY_OK = ('O story no ar é o de 01h35 de 28/11 (Insta e Face): vence ~01h35 de 29/11. Não precisa postar story agora. Antes de abrir o Insta, '
             'confira o IP e os EUA no mylocation.org.')
 
 NOVOS = {
     'nora85': dict(
-        dia='d2811', hora='~22h15 de 28/11 (era 20h30; 3h30 depois do nora84)', prazo='até ~21h45 de 28/11', pref='cozinha', img='d2811-cozinha-IMG',
+        dia='d2811', hora='quando você voltar, hoje, 28/11, assim que ficar pronto, nunca antes de ~22h20 (3h30 depois do nora84)', prazo='assim que você voltar', pref='cozinha', img='d2811-cozinha-IMG',
         roupa_pt='suéter rosa antigo de tricô', obj_pt='uma carta (o verso dourado) na mão',
         lugar_pt='à mesa redonda da cozinha, à noite, com a estátua de São Miguel em cima dela',
         roupa='her plain dusty-rose knit sweater with no logo',
@@ -45,9 +50,9 @@ NOVOS = {
                         'on the table, ' + STATUE + ', a white ceramic mug and a small potted plant',
                         'on the kitchen table', 'in the evening'),
         copia='o pacote do nora81 (as letras, a carta na mão, a estátua de São Miguel, as 2 frases de reinício), à mesa da cozinha',
-        fix_muse=True, data='Monday, November thirtieth', free=True, teste_txt=CONTROLE, story=STORY_OK),
+        fix_muse=True, data='Monday, November thirtieth', free=True, teste_txt=CONTROLE, story=STORY_85),
     'nora86': dict(
-        dia='d2811', hora='~01h45 de 29/11 (era 0h00; 3h30 depois do nora85)', prazo='até ~01h15 de 29/11', pref='leitura', img='d2811-leitura-IMG-A',
+        dia='d2811', hora='29/11 (domingo), num dos horários da grade do Insta (17h, 20h30 ou 0h00), 3h30 ou mais depois do nora85; passou de 28/11 por decisão do aluno', prazo='~30 min antes do horário escolhido', pref='leitura', img='d2811-leitura-IMG-A',
         roupa_pt='cardigã mostarda sobre uma blusa branca lisa', obj_pt='uma carta (o verso dourado) na mão',
         lugar_pt='na poltrona do cantinho de leitura, tarde da noite, com a estante de livros atrás e a estátua de São Miguel na mesinha',
         roupa='her plain mustard-yellow knit cardigan over a plain white top, with no logo',
@@ -67,8 +72,8 @@ NOVOS = {
                         'on the armrest of the armchair', 'late at night'),
         copia='o pacote do nora81 (as letras, a carta na mão, a estátua de São Miguel, as 2 frases de reinício), no cantinho de leitura, em 7 ângulos',
         fix_muse=True, data='Monday, November thirtieth', free=True, teste_txt=TESTE_MULTI, multi=True,
-        story=('ANTES DA 01h35 (o story de 28/11 vence ~01h35 de 29/11): reposte o story no Insta e no Face, com o adesivo de link de sempre (STORYIG no Insta, '
-               'FACE no Face), mesmo que o nora86 ainda não esteja pronto. Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')),
+        story=('O story que você repostar hoje à noite (antes da 01h35) vence 24 h depois: se ele vencer antes do nora86, reposte no Insta e no Face, com o '
+               'adesivo de link de sempre (STORYIG no Insta, FACE no Face). Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')),
 }
 for k, v in NOVOS.items():
     for w in ('chest', 'skin', 'body', 'breast', 'underwear', 'wine', 'powder', 'paint', 'shining', 'glowing', 'sparkling'):
@@ -84,11 +89,11 @@ TEXTOS = {
         fix_insta='The doors are opening for you 🍀 tap my profile picture above, your reading is in my story',
         fix_face='Your next step is waiting right here 🍀 👉 '),
     'nora86': dict(
-        insta=("If you're still awake and this found you, it's not by chance 🌙 Your private reading is waiting in my story 🔮\n"
+        insta=("If this found you this Sunday, it's not by chance 🌙 Your private reading is waiting in my story 🔮\n"
                'Comment ✨ if you felt this message\n#manifestation #angelnumbers #2027 #lawofattraction #archangelmichael'),
-        face=("If you're still awake and this found you, it's not by chance 🌙 Your reading is waiting in the first comment 🔮\n"
+        face=("If this found you this Sunday, it's not by chance 🌙 Your reading is waiting in the first comment 🔮\n"
               '#manifestation #2027 #archangelmichael'),
-        fix_insta="If you're still awake, this was meant for you 🌙 tap my profile picture above and check my story",
+        fix_insta='If this found you this Sunday, it was meant for you 🌙 tap my profile picture above and check my story',
         fix_face='Read this before the weekend ends ✨ 👉 '),
 }
 usados = {t['fix_face'] for t in B27.TEXTOS.values()}
@@ -211,8 +216,8 @@ def multi(P, n):
 
 
 if __name__ == '__main__':
-    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free”, na cozinha · 28/11 ~22h15'),
-                    ('nora86', 'Painel nora86 · o MULTI-ÂNGULO: o pacote do nora81 em 7 ângulos, no cantinho de leitura · 29/11 ~01h45')):
+    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free”, na cozinha · 28/11, quando você voltar'),
+                    ('nora86', 'Painel nora86 · o MULTI-ÂNGULO: o pacote do nora81 em 7 ângulos, no cantinho de leitura · 29/11 (domingo)')):
         P, n, pal = B27.montar(nn)
         if B27.V[nn].get('multi'):
             P = multi(P, n)
