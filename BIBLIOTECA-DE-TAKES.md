@@ -485,6 +485,14 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **O teste:** é a variação só de edição de um vencedor. Já travou 4 vezes em 6 na Página (21/11), inclusive a do nora69-FACE, com 4 views. Postada por decisão do aluno ("pra postar 12h30"). **Medida:** as views com ~3 h e ~24 h, contra o nora69-VAR2111-FACE (4) e o nora76-FACE (4.520).
 - **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora76-VAR2711*`.
 
+## nora84 (28/11/2026, editado às ~18h45): o pacote do nora81 à escrivaninha, suéter azul-marinho, a carta e a estátua, com o "free" no CTA do Insta
+- **Montado:** `nora84-montado` (1:58, 16 takes; o T15 e o T16 do Face no fim), sem borda preta dos lados. Todos os takes com as palavras certas e sem repetição do Muse: a data "before Monday, November thirtieth" no T04 e "a quick, free reading" no T13.
+- **Insta** (`nora84-final`, 1:34): do T01 ao T14 (cortado de 103,07 ao fim). O 1º dia do teste do "free" (a medida: o checkout e a venda por clique).
+- **Face** (`nora84-final-FACE`, 1:00): o T15 + T02, T03, T04, T05 (sem o "and money,"), T07, T08, T12 + T16. O "and money," saiu de 27,86 a 28,44 do montado do Face, conferido transcrevendo a emenda ("faith, prosperity and someone").
+- **O T15 e o T16 do Face** mostram a frente da carta (uma figura com o "II", sem texto legível), enquanto os outros takes mostram o verso dourado. Ficou assim.
+- **Whisper:** no final, o T03 saiu transcrito como "this part mattered", mas o montado diz "matters" (o áudio é o mesmo).
+- **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora84*`.
+
 ## nora83 (27/11/2026, editado às ~19h35): o pacote do nora81 na sala, blusa vinho, a poltrona, a carta e a estátua na mesinha
 - **Montado:** `nora83-montado` (2:00, 16 takes; o T15 e o T16 do Face no fim). O 1º gerado com o T11 numa frase só e a regra contra palavra a mais (`fix_muse`).
 - **Insta** (`nora83-final`, 1:33): do T01 ao T14.

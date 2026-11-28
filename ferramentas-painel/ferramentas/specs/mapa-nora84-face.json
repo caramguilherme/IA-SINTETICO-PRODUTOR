@@ -1,0 +1,248 @@
+{
+ "keep": [
+  [
+   0.0,
+   8.489999999999998
+  ],
+  [
+   8.809999999999999,
+   15.409999999999998
+  ],
+  [
+   16.393,
+   25.27
+  ],
+  [
+   25.858,
+   27.86
+  ],
+  [
+   28.44,
+   34.14
+  ],
+  [
+   34.775,
+   42.48
+  ],
+  [
+   42.858,
+   58.75
+  ],
+  [
+   59.442,
+   64.502
+  ]
+ ],
+ "cortes": [
+  [
+   8.489999999999998,
+   8.809999999999999
+  ],
+  [
+   15.409999999999998,
+   16.393
+  ],
+  [
+   25.27,
+   25.858
+  ],
+  [
+   27.86,
+   28.44
+  ],
+  [
+   34.14,
+   34.775
+  ],
+  [
+   42.48,
+   42.858
+  ],
+  [
+   58.75,
+   59.442
+  ]
+ ],
+ "legenda": [
+  [
+   "If your name starts with the",
+   0.15,
+   1.23
+  ],
+  [
+   "letter A, J,",
+   1.23,
+   2.7600000000000002
+  ],
+  [
+   "M, K, C,",
+   2.79,
+   4.619999999999999
+  ],
+  [
+   "E, S, L,",
+   4.77,
+   6.03
+  ],
+  [
+   "R, T or H,",
+   6.03,
+   7.39
+  ],
+  [
+   "be very careful",
+   7.39,
+   8.549999999999999
+  ],
+  [
+   "There's a woman lying down with",
+   8.549999999999999,
+   10.51
+  ],
+  [
+   "her phone in her hand right now",
+   10.51,
+   12.29
+  ],
+  [
+   "Archangel Michael asked me to bring",
+   12.29,
+   13.91
+  ],
+  [
+   "her this message",
+   13.91,
+   15.149999999999997
+  ],
+  [
+   "Now this part matters",
+   15.149999999999997,
+   17.489999999999995
+  ],
+  [
+   "I don't know your name or",
+   17.489999999999995,
+   18.71
+  ],
+  [
+   "what you did",
+   18.71,
+   19.689999999999998
+  ],
+  [
+   "but if this video found you",
+   19.689999999999998,
+   21.11
+  ],
+  [
+   "before Monday November 30th",
+   21.11,
+   23.269999999999996
+  ],
+  [
+   "get ready",
+   23.269999999999996,
+   24.026999999999997
+  ],
+  [
+   "The universe saw your faith and",
+   24.026999999999997,
+   25.968999999999998
+  ],
+  [
+   "prosperity and someone incredibly wonderful are",
+   25.968999999999998,
+   28.966999999999995
+  ],
+  [
+   "about to appear in your life unexpectedly",
+   28.966999999999995,
+   31.729
+  ],
+  [
+   "St",
+   31.729,
+   31.969
+  ],
+  [
+   "Michael the Archangel sent a warning",
+   31.969,
+   34.079
+  ],
+  [
+   "a season of victory and prosperity",
+   34.129,
+   35.809
+  ],
+  [
+   "is approaching your life",
+   35.809,
+   37.509
+  ],
+  [
+   "The worst is finally over",
+   37.509,
+   39.434
+  ],
+  [
+   "I can already see the chains",
+   39.434,
+   41.553999999999995
+  ],
+  [
+   "that kept you trapped in scarcity breaking",
+   41.553999999999995,
+   44.304
+  ],
+  [
+   "The doors that wouldn't open will",
+   44.354,
+   46.114
+  ],
+  [
+   "finally open",
+   46.114,
+   47.666
+  ],
+  [
+   "But the universe is warning me",
+   47.726,
+   49.986
+  ],
+  [
+   "This change only happens for women",
+   49.986,
+   52.245999999999995
+  ],
+  [
+   "whose energy is aligned with abundance",
+   52.245999999999995,
+   55.326
+  ],
+  [
+   "That's why I left you a",
+   55.326,
+   56.766
+  ],
+  [
+   "quick reading",
+   56.766,
+   57.286
+  ],
+  [
+   "Check the first comment below to",
+   57.286,
+   59.046
+  ],
+  [
+   "get your reading",
+   59.046,
+   60.076
+  ]
+ ],
+ "t_tap": 57.286,
+ "t_gancho": 8.37,
+ "hook_dur": 0.0,
+ "dur_final": 60.369,
+ "video": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/n84/out-face/nora84-legenda.mp4"
+}
