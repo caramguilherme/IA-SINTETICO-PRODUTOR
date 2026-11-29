@@ -13,6 +13,7 @@ Decisão do aluno em 18/10/2026: **antes de TODO roteiro novo e antes de TODO pr
 ## A lista (todos, toda vez)
 **Regras e projeto**
 - **`REGRAS-DA-NORA.md`: o único documento de regras, aprovado pelo aluno em 26/11 09h** (era o rascunho de 24/11 18h37, pedido do aluno: "é pra ter um documento de regra, nao varios"). Leitura fixa antes de todo roteiro e painel. As seções 15 e 16 (as decisões de 25 e 26/11) valem sobre o corpo até eu integrá-las.
+- **`ROTEIRO-DIA-2911-NORA86-88.md` (29/11):** o plano aprovado dos 3 vídeos de 29/11 (nora86 a canela, nora87 a loteria no carro, nora88 o teste do corpo da sorte) e o registro da leitura obrigatória.
 - **`HISTORICO-REGRAS.md` (criado em 29/11):** as linhas que saíram do `REGRAS-DA-NORA.md`, com a data e o motivo. Não é leitura obrigatória; a regra em vigor está só nas REGRAS.
 - **`PENDENCIAS-DO-ALUNO.md` (25/11 15h20, pedido do aluno: "me manda tudo que eu tô pendente"): a lista numerada do que espera o aluno (hoje com hora, decisões, o quadro de testes proposto e o que ele tem para fazer); posta em dia a cada resposta dele.**
 - `ROTEIRO-DIA-2511-FACE-16H.md` (25/11: o post extra do Face das 16h, nora75-VAR2511-FACE; o roteiro e o registro da leitura)

@@ -244,8 +244,9 @@ def multi(P, n):
 
 
 if __name__ == '__main__':
-    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free” e o TESTE da 2ª frase como pico, numa cozinha verde-sálvia, com 2 velas · 29/11, assim que ficar pronto'),
-                    ('nora86', 'Painel nora86 · o MULTI-ÂNGULO: o pacote do nora81 em 7 ângulos, no cantinho de leitura · 29/11 (domingo)')):
+    # 29/11 ~12h20: o nome nora86 passou para o vídeo das 17h de 29/11 (build_dia_2911.py, o mesmo link); o multi-ângulo espera outro dia e, quando voltar,
+    # sai com o número do dia em que for postado (não rodar este arquivo para o nora86, que apagaria o painel novo).
+    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free” e o TESTE da 2ª frase como pico, numa cozinha verde-sálvia, com 2 velas · 29/11, assim que ficar pronto'),):
         P, n, pal = B27.montar(nn)
         if B27.V[nn].get('multi'):
             P = multi(P, n)
