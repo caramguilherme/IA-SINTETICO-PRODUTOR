@@ -157,7 +157,7 @@ def conferir(v, fala, gestos):
             if w == 'free' and v.get('free'):
                 continue
             assert w not in re.findall(r"[a-z']+", f.lower()), (i + 1, w)
-        if 0 <= i < len(fala) - 1:
+        if 0 <= i < len(fala) - 1 and fala[i + 1] != REINICIO1:   # 29/11: a frase de reinício fica num take só (o pacote do nora81), mesmo depois do pico, mais curto
             prox = re.split(r'(?<=[.!?])\s+', fala[i + 1])[0]
             assert len(f.split()) + len(prox.split()) > 22, (i + 1, 'a 1ª frase do take seguinte cabe neste')
 
@@ -243,7 +243,7 @@ assert len({t['fix_face'] for t in TEXTOS.values()}) == 3
 
 def montar(nn):
     v = V[nn]
-    teste = False   # 27/11: sem teste (o de hoje foi o nora81)
+    teste = bool(v.get('pico'))   # 27/11: sem teste (o de hoje foi o nora81); 29/11 ~01h: o nora85 leva o teste da 2ª frase como pico (pedido do aluno)
     fala = list(FALA_TESTE if teste else FALA_CONTROLE)
     gestos = list(GESTO_TESTE if teste else GESTO_CONTROLE)
     sufs = SUF_TESTE if teste else SUF

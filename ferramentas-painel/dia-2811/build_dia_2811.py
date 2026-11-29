@@ -27,6 +27,11 @@ TESTE_MULTI = ('O QUE ESTE VÍDEO TESTA: o MULTI-ÂNGULO, a sua ideia: 7 imagens
                '1 imagem só) e o nora83 (01h35, 505 com ~9 h). A medida: a curva (quantos chegam aos 30, 60 e 78 s), os compartilhamentos e os salvos com ~3 h e '
                'o tempo médio. O “free” no CTA do Insta vai nos 3. O cuidado do nora79 (os olhos e a voz mudaram entre as imagens): depois dos 4 primeiros clipes, '
                'me mande o T01 e o T03 para eu medir.')
+TESTE_PICO = ('O QUE ESTE VÍDEO TESTA: a 2ª frase como pico (aprovado por você em 26/11; estava marcado para 02/12). No T02, sai a mulher deitada (“There\'s a '
+              'woman lying down…”) e entra a frase do m11 da mineração de 26/11, palavra por palavra: “You\'re about to experience the luckiest days of your entire life. '
+              'Are you ready?”, que termina numa pergunta (o 1º conserto do Robert para a curva que cai cedo). É onde a curva mais cai depois do gancho: no nora84, '
+              '52% aos 3 s, 38% aos 8 s e 19% aos 15 s. O resto é o pacote do nora81, igual, com o “free” no CTA do Insta; no Face, o T02 também muda. A medida: '
+              'a % aos 8 e aos 15 s contra o nora84 (38 e 19), o nora83 (41 e 29) e o nora81 (37 e 21); o skip; os compartilhamentos e os salvos com ~3 h.')
 STORY_85 = ('ANTES DA 01h35 (o story de 28/11 vence ~01h35 de 29/11): reposte o story no Insta e no Face, com o adesivo de link de sempre (STORYIG no '
             'Insta, FACE no Face), junto com o nora85 ou antes, se ele atrasar. Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')
 STORY_OK = ('O story no ar é o de 01h35 de 28/11 (Insta e Face): vence ~01h35 de 29/11. Não precisa postar story agora. Antes de abrir o Insta, '
@@ -34,23 +39,29 @@ STORY_OK = ('O story no ar é o de 01h35 de 28/11 (Insta e Face): vence ~01h35 d
 
 NOVOS = {
     'nora85': dict(
-        dia='d2811', hora='assim que ficar pronto, na madrugada de 29/11 (o aluno voltou às ~00h20; o nora84 foi às ~18h45)', prazo='assim que você voltar', pref='cozinha', img='d2811-cozinha-IMG',
-        roupa_pt='suéter rosa antigo de tricô', obj_pt='uma carta (o verso dourado) na mão',
-        lugar_pt='à mesa redonda da cozinha, à noite, com a estátua de São Miguel em cima dela',
-        roupa='her plain dusty-rose knit sweater with no logo',
-        cena=('Casual real video in the evening in a cozy American kitchen, she sits at a round wooden kitchen table; on the table a colorful statue of Saint '
-              'Michael the Archangel, a white ceramic mug and a small potted plant (the statue at her left side, fully visible in the frame); ' + FP + ', filmed '
-              'from a static camera about one meter in front of her at collarbone height, looking exactly like a real phone video, warm kitchen light. '),
+        # 29/11 ~01h (o aluno: "queria mudar cenario e roupa no nora85… e testar algo no corpo"; "da pra por umas duas vela branca tb"; "só atualizar o painel do nora85"):
+        # o quarto à noite e a blusa preta de gola alta sem manga, da conta 1 da mineração de 26/11 (m01, m07, m08, m10: "blusa preta sem manga de gola alta, quarto
+        # escuro"; a roupa preta em 9 de 13); as 2 velas brancas (a pesquisa oficial: "vela, cristais e cartas na mesa"); e o teste da 2ª frase como pico (o m11).
+        dia='d2811', hora='assim que ficar pronto, na madrugada de 29/11 (o aluno voltou às ~00h20; o nora84 foi às 18h51)', prazo='assim que você voltar',
+        pref='quarto', img='d2811-quarto-IMG', pico=True,
+        roupa_pt='blusa preta de gola alta, sem manga', obj_pt='uma carta (o verso dourado) na mão',
+        lugar_pt='no quarto, à noite, sentada na beira da cama, com a estátua de São Miguel e 2 velas brancas acesas no criado-mudo',
+        roupa='her plain black sleeveless high-neck knit top, with no logo',
+        cena=('Casual real video late at night in a dimly lit cozy American bedroom, she sits on the edge of her neatly made bed; on the wooden nightstand beside her '
+              'a colorful statue of Saint Michael the Archangel and two lit white pillar candles with small real flames (the statue at her left side, fully visible in '
+              'the frame); ' + FP + ', filmed from a static camera about one meter in front of her at collarbone height, looking exactly like a real phone video, warm '
+              'dim bedside lamp light and candlelight. '),
         cam='the camera stays static about one meter in front of her at collarbone height with an unchanged framing',
-        segura=SEGURA + 'on the kitchen table',
-        objeto='the tarot card with its plain gold back in her hand, the kitchen table with the statue, the mug and the plant, and the framed flag',
-        som='quiet kitchen sound', lugar_en='at the round table in her kitchen', luz='warm kitchen light in the evening',
-        prompt_img=_img('she sits at a round wooden kitchen table in a cozy real American kitchen in the evening, warm kitchen light',
-                        'a plain dusty-rose knit sweater with no logo',
-                        'on the table, ' + STATUE + ', a white ceramic mug and a small potted plant',
-                        'on the kitchen table', 'in the evening'),
-        copia='o pacote do nora81 (as letras, a carta na mão, a estátua de São Miguel, as 2 frases de reinício), à mesa da cozinha',
-        fix_muse=True, data='Monday, November thirtieth', free=True, teste_txt=CONTROLE, story=STORY_85),
+        segura=SEGURA + 'on her lap',
+        objeto='the tarot card with its plain gold back in her hand, the bed, the nightstand with the statue and the two lit white candles, and the framed flag',
+        som='quiet bedroom sound at night', lugar_en='sitting on the edge of her bed', luz='warm dim bedside lamp light and candlelight at night',
+        prompt_img=_img('she sits on the edge of her neatly made bed in a dimly lit cozy real American bedroom late at night, warm dim bedside lamp light',
+                        'a plain black sleeveless high-neck knit top with no logo',
+                        'on the wooden nightstand beside her, ' + STATUE + ', and two lit white pillar candles with small real flames',
+                        'on her lap', 'late at night'),
+        copia=('o pacote do nora81 (as letras, a carta na mão, a estátua de São Miguel, as 2 frases de reinício), no quarto escuro e de blusa preta de gola alta '
+               'sem manga, como a conta 1 da mineração de 26/11, com 2 velas brancas'),
+        fix_muse=True, data='Monday, November thirtieth', free=True, teste_txt=TESTE_PICO, story=STORY_85),
     'nora86': dict(
         dia='d2811', hora='29/11 (domingo), num dos horários da grade do Insta (17h, 20h30 ou 0h00), 3h30 ou mais depois do nora85; passou de 28/11 por decisão do aluno', prazo='~30 min antes do horário escolhido', pref='leitura', img='d2811-leitura-IMG-A',
         roupa_pt='cardigã mostarda sobre uma blusa branca lisa', obj_pt='uma carta (o verso dourado) na mão',
@@ -216,7 +227,7 @@ def multi(P, n):
 
 
 if __name__ == '__main__':
-    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free”, na cozinha · 29/11, assim que ficar pronto'),
+    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free” e o TESTE da 2ª frase como pico, no quarto com 2 velas · 29/11, assim que ficar pronto'),
                     ('nora86', 'Painel nora86 · o MULTI-ÂNGULO: o pacote do nora81 em 7 ângulos, no cantinho de leitura · 29/11 (domingo)')):
         P, n, pal = B27.montar(nn)
         if B27.V[nn].get('multi'):
