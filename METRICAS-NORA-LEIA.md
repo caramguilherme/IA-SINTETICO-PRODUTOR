@@ -1633,3 +1633,10 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 - **O horário sozinho não explica:** o nora76, o nora78 e o nora79, de madrugada, também ficaram em ~130.
 - **O nora83 (sala, 01h35) é a 3ª ponta da comparação.**
 
+
+
+## 29/11/2026 ~11h45: o nora85-FACE com ~9h40 (o teste da 2ª frase como pico, no Face) e o Tracker
+- **nora85-FACE:** 201 views, distribuição 0,0x, tempo médio 9 s, **20 s: 9,8%** (a maioria sai aos 0:01), 1 clique no link, 2 seguidores, 98,5% de não seguidores, 70% com 45+.
+- **Contra os outros do mesmo pacote no Face, aos 20 s:** nora83 21,1%, nora80 19,4%, nora81 18,9%, nora84 13,7%, nora82 10,2%. **O pico não segurou mais no Face** (no Face ele entra depois das letras, ~5 a 10 s); é 1 caso. A leitura do teste fica com a curva do Insta (a % aos 8 e aos 15 s), que ainda não veio.
+- **O Face segue na faixa de 190 a 340 desde 25/11** (Biblioteca de 29/11 ~11h40; o único fora: o nora76-VAR2711-FACE, 653).
+- **Tracker:** 28/11 fechado: 5 cliques (Face 4, Insta 1), 2 quizzes começados e terminados, 0 checkout (igual à leitura de 00h55). 29/11 até 11h40: 2 cliques (Face), 1 quiz começado e terminado, 0 checkout.
