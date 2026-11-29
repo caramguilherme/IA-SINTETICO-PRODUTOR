@@ -11,6 +11,7 @@
 | Perfil | Seguidores | Posts | Reels nos últimos 3 dias | O normal da conta | Corte | Para baixar |
 |---|---|---|---|---|---|---|
 | @soyalma_navarro (espanhol; prints em `perfis/`) | 1,8 milhão | 607 | ~14 (o de 120 mil tem 4 dias, pelo aluno) | ~100 mil (a mediana dos 14 Reels com número nos 2 prints, sem o mais novo, de 2.261, que ainda sobe) | ~300 mil (3x) | o de **1,5 mi** (a carta The World + a estátua de São Miguel + a vela, "no es una coincidencia") e o de **999 mil** ("Si el agua se pone negra, mantén esto en secreto…", os dentes de alho no copo d'água) |
+| @claire_mayaus (inglês; a dona do corpo A que a maioria copia, minerada em 17/11; prints em `perfis/`) | 157 mil | 195 | 11 (o de 82,6 mil tem 4 dias, pelo aluno) | ~21 mil (a mediana dos 11 de até 3 dias) | 5x = 785 mil: nenhum passa; ~3x o normal = ~65 mil | o de **459 mil** (no carro, apontando: "the portal of abundance just opened for you"), o de **87,3 mil** (no banheiro, o pano vermelho na mão: "if this video showed up for you on November 28th or 29th") e o de **79,1 mil** (2 cartas e a ametista: "a massive financial turnaround is coming into your life"); o de 82,6 mil (o trio de signos num cartão, 4 dias) passa do corte e está dentro dos 7 dias: entra se o aluno quiser |
 
 **Quem é a conta (corrigido em 29/11 ~10h30, pelo aluno):** o "roubou minha avatar" do Felps (chat-appyon, 28/11 19h27) foi sobre a **Página do Face** "soyalma navarro" (774 mil seguidores, o print do Jemeson Da Silva, 18h46). **Se este Insta é do Felps, os arquivos não dizem:** o aluno acha que é (o rosto é o da avatar dele e a conta é enorme); contra, o nome é o mesmo da Página, e o Alessandro [MVM] disse que "o link essa pessoa so esta colocando no insta", o que liga a Página a um Insta com link. Ou a Página copiou o nome e o rosto do Insta do Felps, ou as 2 são de quem pegou a mesma foto do Pinterest ("Sim peguei de lá mesmo", o Felps). O Lucas Mascarenhas: é da Appyon e "vende muito"; o Wall Estevam: "se pá é dos top 5 da appyon". Para a mineração não muda nada. Por vender Appyon, vale o aviso de 22/09: modelar a estrutura e reescrever a fala.
 
@@ -18,3 +19,8 @@
 - ~14 Reels em 3 dias, ~4 a 5 por dia;
 - depois do de 999 mil, mais 5 com a mesma abertura escrita ("Si el agua se pone negra / la sal se pone negra, no digas nada…"), cada um com outro objeto ou outra ação (o sal grosso no copo, a linha de sal no chão, o alho): 87 mil a 129 mil, perto do normal dela e longe do pico;
 - o trio de signos num papel escrito à mão (Capricornio, Virgo, Escorpio), 2 vezes: 147 mil e 120 mil (o mesmo formato da conta 1 da mineração de 26/11).
+
+**@claire_mayaus, o que a grade mostra (sem os vídeos):**
+- 11 Reels em 3 dias, ~3 a 4 por dia;
+- **cada post abre diferente:** o carro com as letras num papel (56,4 mil), o carro com o trio de signos (7,4 mil), o carro apontando (459 mil), a mesa com 2 cartas (79,1 mil), o pote de canela (16,2 mil), o banheiro com o pano vermelho e a data (87,3 mil), a mesa com a estátua de São Miguel (8,4 mil e 21,1 mil);
+- as letras do nome e o trio de signos também aparecem aqui, com números perto ou abaixo do normal dela, e o maior (459 mil) é o mais simples: ela no carro, apontando, sem objeto.
