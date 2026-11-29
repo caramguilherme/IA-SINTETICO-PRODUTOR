@@ -16,7 +16,29 @@ R = pathlib.Path(__file__).resolve().parents[2]
 s = importlib.util.spec_from_file_location('b2711', R / 'ferramentas-painel/dia-2711/build_dia_2711.py')
 B27 = importlib.util.module_from_spec(s); s.loader.exec_module(B27)
 B23, B24 = B27.B23, B27.B24
-FB, FOLHA, FIM, FP = B27.FB, B27.FOLHA, B27.FIM, B27.FLAG_PAREDE
+FB, FIM, FP = B27.FB, B27.FIM, B27.FLAG_PAREDE
+# 29/11 ~12h20 (o aluno: "JA VOU USAR ELA NO NORA86 EM DIANTE"): a avatar nova, a folha `MATERIAIS-NORA-V4/nora-v4-blueprint.png` (do FaceBlend, 4 retratos;
+# o texto dos olhos da paleta corrigido para "Hazel brown"). Troca o rosto em tudo: a trava das imagens, a do vídeo e as conferências.
+FOLHA = 'nora-v4-blueprint'
+B27.ROSTO = ('her face with natural fair skin and light freckles across her nose and cheeks, her warm hazel-brown eyes (exactly the same eye color in every clip, '
+             'never blue, gray or green), her long golden blonde wavy hair with natural highlights and slightly darker roots, worn loose, small gold hoop earrings '
+             'and a thin gold pendant necklace')
+DESC_V4 = ('her face, her warm hazel-brown eyes (never blue, gray or green), her fair complexion with natural light freckles, her long golden blonde wavy hair with '
+           'natural highlights worn loose, her small gold hoop earrings and her thin gold pendant necklace')
+TRAVA_V4 = ('There is no pet in this project: no animal appears in any scene. MAP OF THE ATTACHED REFERENCE (one character consistency sheet that shows the SAME '
+            'woman): a large front portrait; front, 3/4 left, 3/4 right, left profile, right profile, back and looking-left and looking-right views; full-body views '
+            '(3/4, side, back and front); close-ups of the eye, the lips, the hair and the accessories; a colour palette. The face in the final image must be the same '
+            'person as in the large front portrait and the other face views: same face shape, warm hazel-brown eyes, eyebrows, nose, lips, freckles and golden blonde '
+            'wavy hair. Copy the face from the sheet; do not invent a new face. IDENTITY ANCHOR: Use the supplied character consistency reference sheet as the strict '
+            'identity reference. Preserve the exact same adult woman shown in it: apparent age early 30s, fair skin with a warm neutral undertone and natural light '
+            'freckles across her nose and cheeks, a soft oval face, warm hazel-brown eyes (never blue, gray or green), soft natural light-brown eyebrows, a straight '
+            'nose, natural rosy lips and a warm natural smile. Preserve her long golden blonde wavy hair with natural highlights and slightly darker roots, worn loose '
+            'past her shoulders. She wears small gold hoop earrings and a thin gold pendant necklace; keep her slim-to-average build and average height; small script '
+            'tattoos on her forearms appear only when her forearms are visible. Do not redesign, beautify, de-age, age, recolor, lighten or darken her face, hair, eyes '
+            'or skin. The woman must remain recognizably the exact same living person in every image and every video frame. Avoid CGI, 3D render, illustration, '
+            'plastic or airbrushed skin, beauty-filter appearance, removing her freckles, a different skin tone, a different eye colour, blue or gray eyes, platinum or '
+            'dark hair, straight hair, short or shoulder-length hair, heavy makeup, enlarged lips, de-aged or aged face, sexualized pose, theatrical fortune-teller '
+            'costume, heavy jewelry, luxury-editorial polish and cinematic commercial lighting.')
 CTA_FACE, G_CTA_FACE = B27.CTA_FACE, B27.GESTO_CTA_FACE
 DIA = 'd2911'
 B27.EXTRA = B27.EXTRA | {('until', 'the')}   # "until the clip ends" é do texto fixo da movimentação; o nora88 diz "watch until the end"
@@ -24,18 +46,14 @@ PROIBIDAS = ('chest', 'skin', 'body', 'breast', 'underwear', 'wine', 'powder', '
 
 
 def pmuse(cena):
-    p = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached image is the character sheet of the woman: keep exactly her face, her warm '
-         'medium-brown eyes, her complexion, her long black wavy hair worn loose, her small plain gold stud earrings and her thin gold chain necklace, the same '
-         'woman as in every panel of the sheet; no paint, no moon, no stars and no marks on her face; do not copy the sheet layout, the labels or the white '
+    p = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached image is the character sheet of the woman: keep exactly ' + DESC_V4 + ', the same woman as in every panel of the sheet; do not copy the sheet layout, the labels or the white '
          'background. ' + cena + ' ' + FIM)
     _ok(p); return p
 
 
 def pedit(img_a, mudanca):
     p = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached images are: first, the approved photo of this woman in this scene (' + img_a +
-         '); second, her character sheet. Keep exactly her face, her warm medium-brown eyes (never green, hazel, gray, blue, amber or black), her complexion, her '
-         'long black wavy hair worn loose, her small plain gold stud earrings and her thin gold chain necklace; no paint, no moon, no stars and no marks on her '
-         'face. Same woman, same clothes, same place and same light. Change only this: ' + mudanca + ' ' + FIM)
+         '); second, her character sheet. Keep exactly ' + DESC_V4 + '. Same woman, same clothes, same place and same light. Change only this: ' + mudanca + ' ' + FIM)
     _ok(p); return p
 
 
@@ -343,28 +361,29 @@ def montar(nn):
     v_img = dict(v, img=' e a '.join(imgs.values()))
     B23.ROUPA = v['roupa']
     P = B23.base(nn)
+    P['trava_referencia'] = TRAVA_V4
     P['figurino'] = v['roupa']
     # ---- as imagens ----
     et = []
-    conf = (f'Confira primeiro o rosto (a mesma Nora do blueprint, SEM a lua e SEM as estrelinhas, os olhos CASTANHOS, o cabelo solto), depois: {v["roupa_pt"]}; '
+    conf = (f'Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4-blueprint: loira, com sardas, os olhos castanho-esverdeados, o cabelo solto), depois: {v["roupa_pt"]}; '
             '5 dedos em cada mão; nada escrito em lugar nenhum.')
     if nn == 'nora86':
         et.append({'titulo': 'Imagem A (o T01 e o T15 do Face): despejando a canela no copo; no Muse, só com o blueprint', 'nome': imgs['A'], 'tipo': 'img',
-                   'anexar': f'só a {FOLHA} (a folha da Nora v3, em 1K)',
+                   'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
                    'quadros': f'1 imagem por vez. {conf} O copo de pé com água numa mão e o pote de canela (tampa vermelha) inclinado sobre ele na outra, o rótulo virado para trás. Salve como {imgs["A"]}.',
                    'prompt': PROMPT_IMG['nora86']['A']})
         et.append({'titulo': 'Imagem B (o T02 ao T14 e o T16 do Face): o copo de água de canela na mão; no Muse, a A + o blueprint', 'nome': imgs['B'], 'tipo': 'img',
                    'anexar': f'a {imgs["A"]} (a imagem A) + a {FOLHA} (em 1K)',
-                   'quadros': f'Confira contra a A: o mesmo rosto, os olhos castanhos, a mesma roupa e a mesma sala; o pote sumiu; o copo agora com água de canela (marrom-clara); a outra mão na mesa. Salve como {imgs["B"]}.',
+                   'quadros': f'Confira contra a A: o mesmo rosto, os olhos castanho-esverdeados, a mesma roupa e a mesma sala; o pote sumiu; o copo agora com água de canela (marrom-clara); a outra mão na mesa. Salve como {imgs["B"]}.',
                    'prompt': PROMPT_IMG['nora86']['B']})
     elif nn == 'nora87':
         et.append({'titulo': 'Imagem A (só o gancho H01): agachada na porta aberta do carro, com o pote de canela; no Muse, só com o blueprint', 'nome': imgs['A'], 'tipo': 'img',
-                   'anexar': f'só a {FOLHA} (a folha da Nora v3, em 1K)',
+                   'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
                    'quadros': f'1 imagem por vez. {conf} Ela inteira agachada, a porta aberta, o tapete do carro, o pote de vidro de canela nas mãos, o broche da bandeira e a bandeira na varanda ao fundo. Salve como {imgs["A"]}.',
                    'prompt': PROMPT_IMG['nora87']['A']})
         et.append({'titulo': 'Imagem B (todas as falas, T01 ao T16): no banco do motorista; no Muse, a A + o blueprint', 'nome': imgs['B'], 'tipo': 'img',
                    'anexar': f'a {imgs["A"]} (a imagem A) + a {FOLHA} (em 1K)',
-                   'quadros': f'Confira contra a A: o mesmo rosto, os olhos castanhos, a mesma blusa cinza com o broche; agora sentada ao volante, de cinto, da cintura para cima; sem o pote. Salve como {imgs["B"]}.',
+                   'quadros': f'Confira contra a A: o mesmo rosto, os olhos castanho-esverdeados, a mesma blusa cinza com o broche; agora sentada ao volante, de cinto, da cintura para cima; sem o pote. Salve como {imgs["B"]}.',
                    'prompt': PROMPT_IMG['nora87']['B']})
         et.append({'titulo': 'O gancho H01 (sem fala, ~6 s, só no Insta): no Muse, com a imagem A, FORA da Central', 'nome': H01_NOME, 'tipo': 'vid', 'duracao': 6,
                    'anexar': f'a {imgs["A"]}',
@@ -373,14 +392,14 @@ def montar(nn):
                    'prompt': H01_PROMPT})
     else:
         et.append({'titulo': 'A imagem de todos os takes: à mesa, com a carta, a estátua e a vela; no Muse, só com o blueprint', 'nome': imgs['A'], 'tipo': 'img',
-                   'anexar': f'só a {FOLHA} (a folha da Nora v3, em 1K)',
+                   'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
                    'quadros': (f'1 imagem por vez. {conf} A carta erguida ao lado do ombro com a figura do Mundo (uma figura dançando com uma faixa roxa, dentro de uma coroa '
                                f'verde) e NENHUM texto na carta; a estátua de São Miguel inteira à esquerda dela; a vela acesa no pote de vidro; a bandeira no quadro. '
                                f'Se a carta vier com letras, gere de novo. Salve como {imgs["A"]}.'),
                    'prompt': PROMPT_IMG['nora88']['A']})
     P['pre_gancho'] = {'titulo_secao': 'As imagens (no Muse, antes dos takes)' if len(et) > 1 else 'A imagem (no Muse, antes dos takes)',
-                       'conceito': f'A cópia de {v["copia"]}. A Nora v3 (sem a pintura, olhos castanhos) {v["lugar_pt"]}, de {v["roupa_pt"]}, com a bandeira dos EUA.',
-                       'modo': 'Muse, na conversa da Nora, 1 imagem por vez: a 1ª só com a nora-v3-blueprint; a 2ª (se houver) com a 1ª + o blueprint.',
+                       'conceito': f'A cópia de {v["copia"]}. A avatar nova (a nora-v4-blueprint: loira, sardas, olhos castanho-esverdeados) {v["lugar_pt"]}, de {v["roupa_pt"]}, com a bandeira dos EUA.',
+                       'modo': 'Muse, na conversa da Nora, 1 imagem por vez: a 1ª só com a nora-v4-blueprint (a folha nova); a 2ª (se houver) com a 1ª + a folha.',
                        'etapas': et}
     P['imagens_titulo'] = 'As imagens das falas'
     P['refs'] = [f'{imgs[k]}: ' + ', '.join(f'T{i + 1:02d}' for i, x in enumerate(todas_imgs) if x == k) for k in imgs]
@@ -416,7 +435,7 @@ def montar(nn):
                 campo['valor'] = (f'colar o texto abaixo (as imagens: {", ".join(imgs.values())}; a Nora {v["lugar_pt"]}, de {v["roupa_pt"]})')
     ct['colagens'] = [{'titulo': f'{nn}: a colagem do T01 ao T{n + nf:02d} (os {nf} últimos são só do Face)', 'fala': ' '.join(todas_falas),
                        'movimentacao': movs, 'takes': list(range(n + nf))}]
-    ct['conferir'] = (f'Conferir em cada take: a Nora SEM a lua e SEM as estrelinhas, os olhos castanhos, de {v["roupa_pt"]}, {v["lugar_pt"]}; ela fala uma vez só e diz '
+    ct['conferir'] = (f'Conferir em cada take: o rosto da folha nova (loira, sardas), os olhos castanho-esverdeados, de {v["roupa_pt"]}, {v["lugar_pt"]}; ela fala uma vez só e diz '
                       'as datas e os números por extenso.')
     ag = copy.deepcopy(ct['agente'])
     ag['imagem'] = ' / '.join(imgs.values())
@@ -464,7 +483,7 @@ def montar(nn):
         intro = (f'No Muse, na mesma conversa da Nora (a voz). São {n + nf} clipes de fala, todos com a {img_fala}, pela Central, numa colagem só: os {n} do Insta '
                  f'e, no fim, os {nf} só do Face.' + (' E o gancho H01, sem fala, com a imagem A, à parte.' if nn == 'nora87' else ''))
     passos += [f'Confira os nomes ao baixar (o site põe “media-generation-” na frente e um código no fim; pode deixar). Se algum vier com nome aleatório, ouça o começo e renomeie: {lista}.',
-               f'Confira cada take: sem a lua e sem as estrelinhas; os olhos castanhos (iguais em todos); {v["roupa_pt"]}; ela fala uma vez só e fecha a boca no fim. '
+               f'Confira cada take: o rosto da folha nova (loira, sardas); os olhos castanho-esverdeados (iguais em todos); {v["roupa_pt"]}; ela fala uma vez só e fecha a boca no fim. '
                'Se o Muse recusar: “Generate prompt X again, exactly as written.”',
                'Se a voz de algum take sair diferente das outras, gere aquele de novo na mesma conversa, pedindo “exactly the same voice as the other clips of this video”. '
                'Se aparecer o erro de limite do dia, me avise com quantos saíram.']
