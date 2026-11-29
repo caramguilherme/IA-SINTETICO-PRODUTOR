@@ -102,3 +102,11 @@ A proposta da seção 3 (o carro com o pau de canela) misturava peças de vídeo
   - **o papel com 3 signos escrito à mão** (1 conta, 4 vídeos com o mesmo corpo).
 - **Ficou mais longo:** a mediana foi de 1:47 para 2:20.
 - **O vídeo que mais se repete hoje é o m11 = o m06** (as letras + o corpo da "sorte" + a virada da frequência, em 2 contas). É o candidato da próxima cópia.
+
+## 29/11/2026 ~11h30: o lote de hoje (19 vídeos, 18 diferentes, 10 contas; `referencias-virais/2026-11-29-mineracao/LEIA.md`)
+- **A receita se mantém:** a fala desde o 1º quadro ou uma ação curta antes dela, a data, o objeto do nicho na mão, o 222, os selos, a mediana de ~1:48.
+- **O maior vídeo é o corpo da sorte + a virada da frequência** (o m18 do @soyalma_navarro, 1,5 mi), o mesmo do m11 = m06 de 26/11: 2 minerações seguidas, 3 contas. **É a cópia proposta para o teste de hoje.**
+- **Cresceu a prova na tela antes da fala** (a água que fica preta, 999 mil; o dinheiro escondido debaixo da banheira, 584 mil) e, com ela, o riser. **Cresceu o parente no céu** (5 vídeos, 4 contas): fora pela regra 2.4.
+- **A variante do portal** (feche a mão direita, o bloqueio do amor, a inveja, "the second part of this sign") é a mais repetida em número de vídeos (7, 3 contas).
+- **O repost espelhado do vídeo que foi bem** aparece em 2 contas (102 mil e 85,5 mil no mesmo vídeo espelhado, na olivia).
+- **O signo sem ameaça, no formato podcast** (a takeda): 65 mil a 68 mil, contra ~1,8 mil da mesma avatar sem o microfone.

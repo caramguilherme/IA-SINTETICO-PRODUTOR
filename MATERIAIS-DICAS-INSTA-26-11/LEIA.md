@@ -420,3 +420,15 @@ A transcrição está no mesmo arquivo, no "2º lote". Os 15 vieram com som. 4 f
 
 Embaixo, 3 vídeos: "What limits reach", "Checking Account Status" e "Third-party watermarks". O Account Status foi conferido em 23/11 (tudo verde).
 
+
+
+# 7º lote (4 vídeos novos, mandados pelo aluno em 29/11 ~10h50, na mesma pasta do Drive)
+**O que li:** os 4 inteiros, pela transcrição (no fim de `TRANSCRICOES/2026-11-26-dicas-insta-17-videos-kallaway-viewcci-outros.md`, t01 a t04) e por uma folha de 10 quadros de cada um (`lote7-folha-t01.jpg` a `t04`). Registro: `lote7-processados.tsv`.
+**O que não deu:** no t02, o 3º item da lista dos 500 mil views (só "buena luz" e "buen micro" aparecem inteiros; a imagem mostra o plano mais aberto, sentado, com a sala arrumada).
+
+1. **t01 (@trafegando.co, pt, 22 s): as 4 curvas de retenção** (gancho bom e meio fraco; gancho ruim; meio bom e fim chato; acertou tudo). **Já é regra** (a 16.6 das REGRAS, a leitura da curva do Robert, v10). Nada novo.
+2. **t02 (@alexboissetgrowth, es, 24 s): 300 views (sem luz, sem microfone, câmera suja) → 4 mil (boa luz, microfone, câmera limpa) → 500 mil (boa luz, bom microfone e o 3º item, que não deu para ler; na imagem, ele sentado num plano mais aberto, com a sala arrumada).** Na Nora, a luz e o som saem da IA; o que serve é o plano mais aberto com o cenário arrumado, que já está na `FILA` (aula 36, o enquadramento mais aberto). O "comenta CONTENIDO" do fim é o CTA de palavra no direct: fora (directs parados; 5.7).
+3. **t03 (@ofelixmachado, pt, 64 s): quem assiste está sempre sozinho**; o vídeo é uma conversa com uma pessoa, e ela tem que pensar "isso é comigo". **Confirma** a persona de uma pessoa só (Kobata, aula 4) e o "falando com uma pessoa só" da pesquisa oficial. A Nora já fala no "you" singular. Nada novo.
+4. **t04 (@lagenerationf, fr, 97 s): os 4 passos que viciam** (de 300 para 600 mil views, palavra dele): (1) **a experiência**, uma situação vivida em vez de um assunto; (2) **o custo**, o que o problema custa a ela ("perco 15 minutos toda manhã"); (3) **o clique** ("déclic"), quebrar o que ela achava que sabia ("eu achava que tinha pouca roupa; o problema era combinar"); (4) **a solução** que dá para usar. "As pessoas não ficam viciadas nos teus conselhos, ficam nos cliques que você causa."
+   - **Na Nora:** o passo 3 é a virada da frequência ("the money is already coming your way, but your frequency is still vibrating at scarcity… You don't need to work harder"), o fim do corpo da sorte, que é a cópia proposta para hoje (o ângulo A7). Os passos 1 e 2 são a 2ª frase com o momento de uma persona (aulas 4 e 7 do Kobata; a P3 do mapa: "o app do banco antes de dormir"), já na `FILA`.
+   - O "commente go" do fim: fora (o mesmo motivo do t02).

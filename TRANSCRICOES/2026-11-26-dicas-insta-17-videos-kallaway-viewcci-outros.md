@@ -248,3 +248,22 @@ Na tela: o gráfico de retenção caindo no começo ("bad hook"), o "Boring Hook
 
 Na tela: o caminho no app (perfil → "Seu painel" → "Boas práticas" → "Alcance", com "Criação", "Engajamento", "Alcance" e "Monetização"), e a página "Alcance", com "Seus reels mais recentes tiveram X visualizações", "Entenda como as pessoas veem seu conteúdo", "Tente postar conteúdo quando seus seguidores estiverem ativos" e "Acompanhe o aumento do número de seguidores no longo prazo".
 
+
+
+# 7º lote (4 vídeos novos, mandados pelo aluno em 29/11 ~10h50, na mesma pasta do Drive)
+
+## t01 · @trafegando.co (pt) · 22 s · 956320767a534de1b7e654f75cef54e1.mp4
+
+Isso aqui significa que o seu gancho foi bom, mas a continuidade do vídeo não foi tão interessante assim. Isso aqui significa que o seu gancho foi bem ruim. Já esse aqui significa que o gancho foi bom, a continuidade foi boa, mas o final ficou bem tediante. E isso aqui significa que você acertou do começo ao fim.
+
+## t02 · @alexboissetgrowth (es) · 24 s · c79c47749b3c446bba1de1a724fdd68d.mp4
+
+Si te grabas así, no vas a tener visitas. Si grabas así, conseguirás un poco más de visitas. Pero si te grabas así, todo el mundo se va a parar a ver tu vídeo. Hemos hecho un PDF con 100 ideas de contenido totalmente gratuito que te puedes llevar a tu nicho. Si quieres tenerlo, comenta contenido y te lo enviamos.
+
+## t03 · @ofelixmachado (pt) · 64 s · cb204184485e485583061a1f71093b59.mp4
+
+Todo mundo que ganha dinheiro na internet já entendeu essa parada. Abre a caixa e põe para dentro. Ninguém assiste o seu conteúdo como parte de uma plateia. Desse lado é como o criador enxerga. O número de seguidores só cresce. Mas desse outro lado, cara, é quem assiste enxerga. Isso nunca vai mudar. Quem te assiste está sempre sozinho olhando o seu vídeo pela lente própria. Por isso eu não gosto da palavra audiência. A audiência dá a ideia de que você está fazendo uma apresentação. Mas se você quer construir um negócio, você não pode estar ali para se apresentar. Você tem que estar ali para a pessoa pensar assim, isso é comigo. Eu não acho mais que eu tenha uma plateia de seguidores. Eu tenho várias pessoas, uma por uma, que me deram acesso, me deram permissão para continuar uma conversa com eles. Que por mim nunca vai acabar. Cria o seu conteúdo pensando nisso, cara. Me segue e deixe o like.
+
+## t04 · @lagenerationf (fr; a marca d'água está cortada no último quadro) · 97 s · d7140817943e4155add587b4752fb019.mp4
+
+Je vais te montrer comment rendre les gens accros à ton contenu grâce à un mécanisme psychologique que j'ai moi-même utilisé pour passer de 300 à 600 000 vues. Et pour comprendre comment ça marche, tu vas suivre ce schéma en 4 étapes. La première étape, ça va être l'expérience. Tu vas commencer ta vidéo par une situation vécue plutôt que par un sujet. Exemple avec ce sujet hyper bateau, par exemple comment ranger ton dressing. Au lieu de dire 3 astuces pour ranger ton dressing qui est vu et revue, tu vas dire j'ai des centaines de vêtements dans mes placards et pourtant le matin j'ai rien à me mettre. Deuxième étape, ça tout le monde l'oublie, tu vas me faire réaliser ce que ce problème me coûte. Exemple, je perds 15 minutes tous les matins à choisir ma tenue pour me retrouver avec le même vieux jean que je porte tout le temps. Là tu viens de me donner une vraie raison de rester parce que j'en ai marre de perdre ces 15 minutes tous les matins. Troisième étape, la compréhension. Et c'est là que tout se joue parce que tu vas me créer un déclic en remettant en question ce que je pensais savoir. J'ai toujours cru que je n'avais pas assez de vêtements, mais pas du tout. Le problème c'est que je ne savais pas du tout comment les assembler. Et là forcément j'ai envie de rester pour savoir comment tu as fait et seulement maintenant tu vas me donner la solution. Mais attention pas n'importe laquelle, là ce qu'on veut c'est que ce soit actionnable. Exemple, et depuis que je connais cette règle toute simple pour assembler les vêtements, j'ai arrêté de perdre 15 minutes tous les matins. Et c'est là toute la différence. Les gens ne sont pas accros à tes conseils, ils sont accros aux déclics que tu leur provoques. Et toi, t'as juste à commenter go pour que je t'envoie le recap.
