@@ -1640,3 +1640,10 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 - **Contra os outros do mesmo pacote no Face, aos 20 s:** nora83 21,1%, nora80 19,4%, nora81 18,9%, nora84 13,7%, nora82 10,2%. **O pico não segurou mais no Face** (no Face ele entra depois das letras, ~5 a 10 s); é 1 caso. A leitura do teste fica com a curva do Insta (a % aos 8 e aos 15 s), que ainda não veio.
 - **O Face segue na faixa de 190 a 340 desde 25/11** (Biblioteca de 29/11 ~11h40; o único fora: o nora76-VAR2711-FACE, 653).
 - **Tracker:** 28/11 fechado: 5 cliques (Face 4, Insta 1), 2 quizzes começados e terminados, 0 checkout (igual à leitura de 00h55). 29/11 até 11h40: 2 cliques (Face), 1 quiz começado e terminado, 0 checkout.
+
+
+## 29/11/2026 ~12h: o nora85 no Insta com ~10 h (o teste da 2ª frase como pico): fechado sem ganho
+- **109 views** (o menor do pacote do nora81 no Insta: nora81 1.401, nora83 611, nora84 272 com ~6 h, nora82 141), 8 s, **skip 60,7%**, 0 visita ao perfil, 1 compartilhamento e 1 salvo, **EUA 62,4%** (a maior fatia desde o nora69), 99,1% de não seguidores, 65% entre 35 e 54 anos.
+- **A curva, contra o mesmo pacote sem o pico:** 41% aos 3 s, **26% aos 8 s e 12% aos 15 s**, contra 52/38/19 do nora84 e 41 e 29 do nora83 aos 8 e 15 s (nora81: 37 e 21). **O pico não segurou mais: ficou abaixo nos 2 pontos.** No Face, 9,8% aos 20 s, contra 10,2% a 21,1% do mesmo pacote. Mudaram junto o cômodo (a cozinha verde-sálvia) e a roupa; é 1 caso.
+- **A curva pelo Robert (regra 16.6):** a queda é no gancho (59% saem nos primeiros 3 s, skip 60,7%). Foi a 6ª abertura seguida com as letras no Insta. O conserto é o da decisão 8 (a abertura nova a cada post), que entra hoje: a canela (nora86), a loteria no carro (nora87) e as letras só no teste do corpo (nora88).
+- **A plateia não foi o problema:** 62% dos EUA e a idade certa. O que faltou foi segurar.

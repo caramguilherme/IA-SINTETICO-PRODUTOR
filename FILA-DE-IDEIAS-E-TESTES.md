@@ -191,6 +191,7 @@
 ### Fechados (o que já rodou desde 15/11 e o que deu)
 | Teste | Resultado | Ficou |
 |---|---|---|
+| **A 2ª frase como pico (nora85, 29/11 02h05)** | Insta 109, skip 60,7%, 41/26/12% aos 3/8/15 s contra 52/38/19 do nora84; Face 9,8% aos 20 s contra 10,2% a 21,1% do pacote; 0 visita, EUA 62% | não segurou: a 2ª frase da mulher deitada fica; a queda é no gancho (a 6ª abertura seguida com as letras) |
 | **A confirmação da variação só de edição do arquivo campeão no Face (nora77-VAR2811-FACE, 28/11 10h08)** | 255, −0,1x, 8 s, 3 seguidores com ~14 h, contra 651 do nora76-VAR2711-FACE | não confirmou: não vira base (regra 13.3c) |
 | **O desafio de pausar (noracurto2611, 26/11)** | Insta 148, skip 83%, 2 s de 4,25 s, 0 visita, Índia + Paquistão 34%; Face 3 | fora (o ini1811 segue sendo o único curto que levou gente ao perfil) |
 | **A abertura que pergunta no Face (nora77-VAR2511-FACE)** | 231, −0,8x, 5 s | as letras seguram mais |
