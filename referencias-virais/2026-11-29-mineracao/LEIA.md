@@ -24,3 +24,5 @@
 - 11 Reels em 3 dias, ~3 a 4 por dia;
 - **cada post abre diferente:** o carro com as letras num papel (56,4 mil), o carro com o trio de signos (7,4 mil), o carro apontando (459 mil), a mesa com 2 cartas (79,1 mil), o pote de canela (16,2 mil), o banheiro com o pano vermelho e a data (87,3 mil), a mesa com a estátua de São Miguel (8,4 mil e 21,1 mil);
 - as letras do nome e o trio de signos também aparecem aqui, com números perto ou abaixo do normal dela, e o maior (459 mil) é o mais simples: ela no carro, apontando, sem objeto.
+
+**O riser (o aluno, 29/11 ~10h25):** nas contas que ele está olhando, o riser aparece nos primeiros segundos quando há um gancho de ação antes da fala (um movimento, um objeto), e não aparece quando a avatar fala desde o 1º quadro. É a nossa regra de 12/11 (riser + impact só com o pré-gancho), que saiu junto com o pré-gancho em 17/11: do nora69 ao nora85, nenhum vídeo levou som (as specs têm `"sons": []`). **A conferir nos vídeos baixados:** quais têm riser, onde ele termina (no corte para a fala?) e se há impact. O riser nunca rodou num A/B na Nora (entrou em todos de uma vez em 12/11), então não há número dele.
