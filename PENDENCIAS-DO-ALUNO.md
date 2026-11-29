@@ -1,16 +1,15 @@
-# O que espera você (27/11/2026 01h10; posto em dia em 28/11 09h43)
+# O que espera você (27/11/2026 01h10; posto em dia em 29/11 ~11h)
 
 A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda está aberto, numerado, para você responder pelo número (ex.: "1- sim / 2- não").
 
 ---
 
-## Hoje, sábado 28/11, com hora (posto em dia às 19h20)
-- **Feito, 18h51:** o nora84 (à escrivaninha, suéter azul-marinho), Insta e Face.
-- **Feito, 02h05 de 29/11:** o nora85, Insta e Face (o TESTE de 29/11, a 2ª frase como pico no T02), na cozinha verde-sálvia. O story foi repostado por volta da 01h: vence ~01h de 30/11. Painel: https://claude.ai/artifact/1apysnnfzvvHcUhKWcoAMJ
-- **ANTES DA 01h35:** repostar o story nas 2 redes, junto com o nora85 ou antes, se ele atrasar. É a mesma hora da régua do nora83.
-- **0h00 de 30/11 (proposta):** o nora86, o multi-ângulo (7 imagens, um ângulo a cada 2 takes), no cantinho de leitura, cardigã mostarda. É o teste de 30/11, e o CTA mais cedo passa para 01/12. Depois dos 4 primeiros clipes, me mande o T01 e o T03. Painel: https://claude.ai/artifact/UiNuWbCCY33QfEddshsDPW
+## Hoje, domingo 29/11 (posto em dia às 11h)
+- **Feito, 02h05:** o nora85, Insta e Face (o teste da 2ª frase como pico). Você disse que foi fraco nas 2 redes; os prints (views, skip e a % aos 3, 8 e 15 s) leem o teste.
+- **Agora:** os perfis para a mineração nova (seguidores, total de posts e posts dos últimos 3 dias); eu devolvo o corte de views de cada um.
+- **Depois da mineração:** a decisão 8 (abaixo) e o "pode montar" dos vídeos de hoje.
+- **ANTES DA ~01h de 30/11:** repostar o story nas 2 redes.
 - **Hoje ou amanhã:** os minutos do GeeLark (item 10).
-- **~17h50:** a régua do nora82 com ~24 h (os prints, quando puder).
 
 ---
 
@@ -71,6 +70,14 @@ Aprova a ordem? Pode trocar qualquer dia.
 ### 6. O CLAUDE.md mais curto (nova, 27/11)
 O diário de decisões do `CLAUDE.md` tem hoje de 17 a 27/11, e o arquivo vai inteiro em toda mensagem. No Discord, o gabrielbfrota disse que é isso que faz o Claude "se perder". **A proposta:** mover o diário de 17 a 24/11 para o `HISTORICO-CLAUDE-MD.md`. Nada se perde, e o `buscar.py` continua achando tudo.
 
+
+### 8. A abertura que repete no Insta (nova, 29/11 ~11h; as regras brigam)
+- **A 16.3** (aprovada em 25/11): no Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior.
+- **A 13.3b** (26/11 16h00): o resto dos vídeos vai com as letras + o corpo da maioria, mudando só a roupa e o cenário.
+- **O que aconteceu:** eu apliquei a 13.3b, e as letras abriram os 6 vídeos do Insta do nora80 ao nora85 e todas as versões do Face. No Face, o pacote parou entre 190 e 340 desde 25/11; no Insta, os da madrugada caíram de 1.401 (nora81) para 611 (nora83) e para o nora85.
+- **As fontes:** o Iorhan (27/11, 0:09:03 a 0:09:24): com um corpo validado, "testar várias variações diferentes de gancho a partir daquele script"; o Gustavo (aula 32, 1:29:26 a 1:29:43): "hoje eu vou postar seis vídeos, vai ser tudo com essa cópia. Não, não vai dar certo"; a aula 31 (0:10:48 a 0:10:54): "Todo dia a mesma cópia. Só muda o cenário…".
+- **A minha recomendação:** vale a 16.3. O corpo do nora81 continua no Insta, com um Take 1 diferente em cada post, tirado da Matriz (a skill `variacoes-copy` sobre a copy do nora81, proposta em 28/11 e ainda não rodada). No Face, o corpo novo (o m11 = m06, o ângulo A7 do mapa).
+- (a) vale a 16.3; (b) segue a 13.3b.
 
 ### ~~7. Como um vencedor vira a base~~ **DECIDIDO em 28/11: "sim". Virou a regra 13.3c do `REGRAS-DA-NORA.md`.**
 O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variável ganha, vai para 50/50 e só depois para 100% (2:08:16).
