@@ -6,7 +6,7 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 
 ## Hoje, sábado 28/11, com hora (posto em dia às 19h20)
 - **Feito, 18h51:** o nora84 (à escrivaninha, suéter azul-marinho), Insta e Face.
-- **Madrugada de 29/11 (você voltou às ~00h20):** o nora85, Insta e Face, assim que ficar pronto: no quarto, blusa preta de gola alta sem manga, 2 velas brancas, com o TESTE de 29/11 (a 2ª frase como pico no T02). Painel: https://claude.ai/artifact/1apysnnfzvvHcUhKWcoAMJ
+- **Feito, 02h05 de 29/11:** o nora85, Insta e Face (o TESTE de 29/11, a 2ª frase como pico no T02), na cozinha verde-sálvia. O story foi repostado por volta da 01h: vence ~01h de 30/11. Painel: https://claude.ai/artifact/1apysnnfzvvHcUhKWcoAMJ
 - **ANTES DA 01h35:** repostar o story nas 2 redes, junto com o nora85 ou antes, se ele atrasar. É a mesma hora da régua do nora83.
 - **0h00 de 30/11 (proposta):** o nora86, o multi-ângulo (7 imagens, um ângulo a cada 2 takes), no cantinho de leitura, cardigã mostarda. É o teste de 30/11, e o CTA mais cedo passa para 01/12. Depois dos 4 primeiros clipes, me mande o T01 e o T03. Painel: https://claude.ai/artifact/UiNuWbCCY33QfEddshsDPW
 - **Hoje ou amanhã:** os minutos do GeeLark (item 10).
