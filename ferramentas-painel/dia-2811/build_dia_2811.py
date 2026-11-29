@@ -34,7 +34,7 @@ STORY_OK = ('O story no ar é o de 01h35 de 28/11 (Insta e Face): vence ~01h35 d
 
 NOVOS = {
     'nora85': dict(
-        dia='d2811', hora='quando você voltar, hoje, 28/11, assim que ficar pronto, nunca antes de ~22h20 (3h30 depois do nora84)', prazo='assim que você voltar', pref='cozinha', img='d2811-cozinha-IMG',
+        dia='d2811', hora='assim que ficar pronto, na madrugada de 29/11 (o aluno voltou às ~00h20; o nora84 foi às ~18h45)', prazo='assim que você voltar', pref='cozinha', img='d2811-cozinha-IMG',
         roupa_pt='suéter rosa antigo de tricô', obj_pt='uma carta (o verso dourado) na mão',
         lugar_pt='à mesa redonda da cozinha, à noite, com a estátua de São Miguel em cima dela',
         roupa='her plain dusty-rose knit sweater with no logo',
@@ -216,7 +216,7 @@ def multi(P, n):
 
 
 if __name__ == '__main__':
-    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free”, na cozinha · 28/11, quando você voltar'),
+    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free”, na cozinha · 29/11, assim que ficar pronto'),
                     ('nora86', 'Painel nora86 · o MULTI-ÂNGULO: o pacote do nora81 em 7 ângulos, no cantinho de leitura · 29/11 (domingo)')):
         P, n, pal = B27.montar(nn)
         if B27.V[nn].get('multi'):
