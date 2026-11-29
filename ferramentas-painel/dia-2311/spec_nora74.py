@@ -19,6 +19,6 @@ itens = [
 ]
 if VER == 'insta':
     itens.append({'tipo': 'seta', 'ini': round(m['t_tap'], 3), 'fim': fim, 'x': -300, 'y': -400, 'tamanho': 14})
-json.dump({'entrada': m['video'], 'saida': SAIDA, 'crf': 21, 'preset': 'medium', 'estilo': 'alto-contraste', 'itens': itens},
+json.dump({'entrada': m['video'], 'saida': SAIDA, 'crf': 17, 'preset': 'medium', 'estilo': 'alto-contraste', 'itens': itens},
           open(SPEC, 'w'), ensure_ascii=False, indent=1)
 print('ok', SPEC)

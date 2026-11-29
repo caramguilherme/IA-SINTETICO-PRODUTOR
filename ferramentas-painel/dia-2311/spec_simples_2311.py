@@ -12,6 +12,6 @@ m = json.load(open(MAPA))
 fim = m['dur_final']
 itens = [{'tipo': 'seta', 'ini': round(m['t_tap'], 3), 'fim': fim, 'x': -250 if REDE == 'face' else -285, 'y': -400, 'tamanho': 44}]
 # preset veryfast: o vídeo tem ~1:40 e o post é às 19h30 (o medium leva ~12 min nesse tamanho)
-json.dump({'entrada': m['video'], 'saida': SAIDA, 'crf': 21, 'preset': 'veryfast', 'estilo': 'alto-contraste', 'itens': itens},
+json.dump({'entrada': m['video'], 'saida': SAIDA, 'crf': 17, 'preset': 'medium', 'estilo': 'alto-contraste', 'itens': itens},
           open(SPEC, 'w'), ensure_ascii=False, indent=1)
 print('ok', SPEC, 'seta de', itens[0]['ini'], 'a', fim)

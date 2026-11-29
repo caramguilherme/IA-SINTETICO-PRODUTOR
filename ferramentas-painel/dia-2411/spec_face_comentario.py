@@ -11,6 +11,6 @@ m = json.load(open(MAPA))
 cx = {"fundo": [255, 255, 255, 255], "texto": "#000000", "destaque": "#E53935", "fonte": "bold", "destaque_fonte": "bold", "raio": 14, "sombra": None}
 itens = [{'tipo': 'caixa', 'ini': round(m['t_tap'], 3), 'fim': m['dur_final'], 'x': 0, 'y': Y, 'tamanho': 10,
           'linhas': ['Your 2027 reading:', '[link in the comments]'], 'caixa': cx}]
-json.dump({'entrada': m['video'], 'saida': SAIDA, 'crf': 21, 'preset': 'veryfast', 'estilo': 'alto-contraste', 'itens': itens},
+json.dump({'entrada': m['video'], 'saida': SAIDA, 'crf': 17, 'preset': 'medium', 'estilo': 'alto-contraste', 'itens': itens},
           open(SPEC, 'w'), ensure_ascii=False, indent=1)
 print('ok', SPEC, 'faixa do comentário de', itens[0]['ini'], 'a', m['dur_final'])
