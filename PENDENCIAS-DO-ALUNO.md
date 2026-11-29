@@ -1,10 +1,10 @@
-# O que espera você (27/11/2026 01h10; posto em dia em 29/11 ~11h)
+# O que espera você (27/11/2026 01h10; posto em dia em 29/11 10h10)
 
 A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda está aberto, numerado, para você responder pelo número (ex.: "1- sim / 2- não").
 
 ---
 
-## Hoje, domingo 29/11 (posto em dia às 11h)
+## Hoje, domingo 29/11 (posto em dia às 10h10)
 - **Feito, 02h05:** o nora85, Insta e Face (o teste da 2ª frase como pico). Você disse que foi fraco nas 2 redes; os prints (views, skip e a % aos 3, 8 e 15 s) leem o teste.
 - **Agora:** os perfis para a mineração nova (seguidores, total de posts e posts dos últimos 3 dias); eu devolvo o corte de views de cada um.
 - **Depois da mineração:** a decisão 8 (abaixo) e o "pode montar" dos vídeos de hoje.
@@ -71,7 +71,7 @@ Aprova a ordem? Pode trocar qualquer dia.
 O diário de decisões do `CLAUDE.md` tem hoje de 17 a 27/11, e o arquivo vai inteiro em toda mensagem. No Discord, o gabrielbfrota disse que é isso que faz o Claude "se perder". **A proposta:** mover o diário de 17 a 24/11 para o `HISTORICO-CLAUDE-MD.md`. Nada se perde, e o `buscar.py` continua achando tudo.
 
 
-### 8. A abertura que repete no Insta (nova, 29/11 ~11h; as regras brigam)
+### 8. A abertura que repete no Insta (nova, 29/11 10h10; as regras brigam)
 - **A 16.3** (aprovada em 25/11): no Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior.
 - **A 13.3b** (26/11 16h00): o resto dos vídeos vai com as letras + o corpo da maioria, mudando só a roupa e o cenário.
 - **O que aconteceu:** eu apliquei a 13.3b, e as letras abriram os 6 vídeos do Insta do nora80 ao nora85 e todas as versões do Face. No Face, o pacote parou entre 190 e 340 desde 25/11; no Insta, os da madrugada caíram de 1.401 (nora81) para 611 (nora83) e para o nora85.
