@@ -1162,6 +1162,41 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - o teste de amanhã (proposta): o CTA mais cedo (`FILA`, 28/11 ~10h40);
 - a medida de cada post do Insta passa a ser os compartilhamentos e os salvos com ~3 h, além das views.
 
+## 29/11/2026 ~00h55: o lote da madrugada e a leitura (o aluno: "terminei")
+**Os números crus** (o detalhe de cada post está no CSV):
+- **Face, Biblioteca (~00h30) e Insights:** nora84-FACE (~5h40) 193 views, −1,1x, 9 s, 29,5% aos 3 s, 0 seguidor; nora77-VAR2811-FACE (~14h20) 255, −0,1x, 8 s, 3 seguidores; nora83-FACE (~23 h) 260, +1,0x, 23 s, 2 seguidores; nora82-FACE 287; nora81-FACE 332; nora76-VAR2711-FACE 651 (+1,3x); o story do Face de 28/11 01h33, 5 views.
+- **Insta, grade (~00h45):** nora84 270, nora83 611, nora82 141, nora81 1.401, noracurto2611 156, nora80 155, nora79 135, nora78 126, nora77 127.
+- **Insights do nora83 (~23 h):** 611 views, 15 s, skip 46,6%, 2 compartilhamentos, 5 salvos, 1 visita ao perfil, 2 follows; EUA 37,5%, Austrália 8,6%, Canadá 5,4%, Reino Unido 4,9%, Alemanha 3,5%.
+- **Insights do nora84 (~6 h):** 272 views, 16 s, skip 53,3%, 1 compartilhamento, 1 repost, 3 salvos, 1 visita ao perfil, 0 follow; a curva: 3 s 52%, 8 s 38%, 15 s 19%, 30 s 9%, 60 s 3%, 82 s (o começo do CTA com o "free") 2%, 90 s 2%; Reino Unido 19,2%, EUA 14,3%, Alemanha 4,9%, Canadá 4,5%, Austrália 4,1%.
+- **O story do Insta de 28/11 01h35 (~23 h):** 25 views, 22 visualizadores, 92% seguidores, 1 clique no link, 0 interações, navegação 19 (10 avançaram, 6 foram para o próximo story, 3 saíram), 0 visitas ao perfil.
+- **Tracker de 28/11 (fechado, atualizado em 29/11 00h43):** 5 cliques (Face 4, Insta 1), 5 viram o quiz, 2 começaram (1 de cada rede), 2 terminaram, 0 checkout, 0 venda. **29/11 até 00h43:** 0.
+
+**1. O horário decide a plateia do Insta.** Os 17 posts do Insta desde 17/11:
+| horário de Brasília | posts | EUA no top 5 | views |
+|---|---|---|---|
+| 17h50 a 20h00 | ini1811, nora71, nora73, nora75, nora77, nora80, nora82, nora84 | 6,3% a 25,2% (o Reino Unido de 7% a 21%) | 126 a 1.705 |
+| 00h20 a 02h43 | nora70, nora72, nora76, nora78, nora79, noracurto2611, nora81, nora83 | 24,0% a 54,0% | 126 a 1.401 |
+- No começo da noite de Brasília é a noite da Europa e a tarde dos EUA, e a 1ª leva sai para o Reino Unido, a Alemanha, o Irã e o Líbano. De madrugada, os EUA viram a maior fatia.
+- **Isso corrige a leitura antiga** ("postar perto das 19h30 dobrou a fatia dos EUA contra a 01h", do começo de novembro): com os posts desde 17/11, é o contrário.
+- **As views não dependem só do horário** (o nora75, às 19h, fez 695; o ini1811, às 19h20, 1.705). **Mas no pacote do nora81, que é o mesmo corpo nos 4 vídeos,** os 2 da madrugada (o nora81, 1.401, e o nora83, 611) foram melhor que os 2 do começo da noite (o nora82, 141, e o nora84, 272 com ~6 h). São 4 casos e mudam também o cenário e a roupa.
+
+**2. O nora84 (~6 h) fica no meio:** 272, ~2x o típico e subindo devagar, com 1 compartilhamento, 1 repost e 3 salvos (não zerou, como a hipótese dos compartilhamentos pede), mas longe do nora83 na mesma idade (505 com ~9 h). Só ~2% chegam aos 82 s, onde começa o CTA com o "free": ~5 pessoas ouviram. **O teste do "free" não tem leitura ainda:** 1 clique do Insta em 28/11, que não dá para ligar a um post (o story teve 1 clique).
+
+**3. O nora83 com ~23 h: 611**, o 3º falado desde o nora50, atrás do nora81 (1.401) e do nora75 (695); 2 follows e 1 visita ao perfil. O pacote do nora81 segue como a base do Insta (regra 13.3c).
+
+**4. O Face continua parado:**
+- **As versões do Face com as letras ficaram entre 190 e 340 nas 7 vezes desde 25/11** (nora78 279, nora79 336, nora80 328, nora81 332, nora82 287, nora83 260 e nora84 193 com ~6 h e −1,1x).
+- **O nora77-VAR2811-FACE (255, −0,1x) não confirmou o nora76-VAR2711-FACE (651):** a variação só de edição do arquivo campeão não vira base (regra 13.3c).
+- **O nora83-FACE tem 23 s de tempo médio**, ainda o maior da Página com 100+ views (`recordes.py`); a retenção não é o problema no Face, a distribuição é.
+- **Os cliques do Face:** 16 em 25/11, 1 em 26/11, 1 em 27/11 e 4 em 28/11. Eles seguem o post que cresce, e nenhum cresce desde 25/11.
+- **A hipótese de 27/11 (o corpo da maioria cansou na Página, 9 vezes em 6 dias; aulas 31 e 32: 7 a 10 dias) ganha peso.**
+
+**5. O story:** 25 views, 92% de seguidores, 1 clique. Quem vê o vídeo não chega ao perfil (1 visita no nora84, 1 no nora83). É o mesmo gargalo do CTA, que o teste de 30/11 ataca.
+
+**Decisão e propostas:**
+- **O nora86 (o multi-ângulo, o teste de 29/11) vai à 0h00 de 30/11**, para cair na madrugada, como o nora83 e o nora85 (os controles), e não às 17h ou às 20h30, quando a plateia muda.
+- **No Face, o próximo passo é um corpo que ainda não rodou na Página.** A mineração mais nova é de 26/11 (3 dias): **pedir ao aluno uma mineração nova**, de vídeos de até 3 dias, e montar a proposta a partir dela.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
