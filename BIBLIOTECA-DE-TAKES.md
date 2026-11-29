@@ -575,3 +575,14 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Legenda:** "A little sugar on your doorstep tonight, and the season changes 🍯 Your reading is waiting in the first comment 🔮 / #manifestation #2027 #newseason". **Comentário da Página:** "The doors are starting to open for you 🗝️ 👉" + o link FACE.
 - **A medida:** as views com ~3 h e ~24 h, contra o nora79-FACE (336), o nora76-VAR2711-FACE (653) e o nora77-VAR2811-FACE (289).
 - **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora79-VAR2911*`.
+
+## nora86 (29/11/2026, editado às ~15h45; vai às 17h, Insta e Face): a canela no copo (a McCormick) + o pacote do nora81, no hall de tijolo, a 1ª com a avatar nova (a `nora-v4-blueprint`)
+- **O montado:** 16 takes (14 do Insta + o T15 e o T16 do Face), 2:02, todas as palavras certas.
+- **O que eu cortei:**
+  - **no Face**, o "and money," do T05 (pela energia: 28,07 a 28,80 s do montado). A 1ª tentativa, a 27,97 s, comeu o "th" do "faith", que virou "fate".
+  - **no Face**, o T15 repetiu "But you'll thank me forever." (113,72 a 114,80 s): o take termina em 113,55 s (`FIM_ABS`).
+  - **no Face**, o Muse falou "Brief pause." no meio do T16 (117,82 a 118,30 s): o trecho de 117,72 a 118,55 s sai (`CORTE_DENTRO`).
+  - **No Face**, a varredura parou cedo no "unexpectedly" (um vale de energia no meio do "-ly"): o fim foi posto à mão em +0,90 s do começo, como no Insta. A 1ª versão saiu "Unexpected.".
+- **Tela:** o 11:11✨ no alto à direita (X1111=0.82), a legenda simples a 77,5%, a seta grande do CTA ao fim (Insta) e a faixa "Your 2027 reading: [link in the comments]" no fim (Face).
+- **Duração:** `nora86-final` 1:34 e `nora86-final-FACE` 0:56.
+- **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora86*`; a separação em `ferramentas-painel/dia-2611/separar_takes_2611.py` (o `nora86`).

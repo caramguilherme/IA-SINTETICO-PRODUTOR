@@ -1,0 +1,392 @@
+{
+ "keep": [
+  [
+   0.0,
+   6.48
+  ],
+  [
+   7.46,
+   13.6
+  ],
+  [
+   15.16,
+   17.36
+  ],
+  [
+   18.860000000000003,
+   34.04
+  ],
+  [
+   34.96,
+   39.8
+  ],
+  [
+   40.12,
+   41.519999999999996
+  ],
+  [
+   42.22,
+   56.8
+  ],
+  [
+   58.019999999999996,
+   65.96000000000001
+  ],
+  [
+   66.42,
+   74.06
+  ],
+  [
+   74.64,
+   81.74000000000001
+  ],
+  [
+   82.28,
+   89.32000000000001
+  ],
+  [
+   90.86,
+   97.46000000000001
+  ],
+  [
+   100.25999999999999,
+   107.22
+  ]
+ ],
+ "cortes": [
+  [
+   6.48,
+   7.46
+  ],
+  [
+   13.6,
+   15.16
+  ],
+  [
+   17.36,
+   18.860000000000003
+  ],
+  [
+   34.04,
+   34.96
+  ],
+  [
+   39.8,
+   40.12
+  ],
+  [
+   41.519999999999996,
+   42.22
+  ],
+  [
+   56.8,
+   58.019999999999996
+  ],
+  [
+   65.96000000000001,
+   66.42
+  ],
+  [
+   74.06,
+   74.64
+  ],
+  [
+   81.74000000000001,
+   82.28
+  ],
+  [
+   89.32000000000001,
+   90.86
+  ],
+  [
+   97.46000000000001,
+   100.25999999999999
+  ],
+  [
+   107.22,
+   121.965
+  ]
+ ],
+ "legenda": [
+  [
+   "Put cinnamon in a glass of",
+   0.0,
+   1.74
+  ],
+  [
+   "water before you leave the house",
+   1.74,
+   3.44
+  ],
+  [
+   "I know it sounds ridiculous",
+   3.44,
+   4.58
+  ],
+  [
+   "but you'll thank me forever",
+   4.58,
+   6.54
+  ],
+  [
+   "There's a woman lying down with",
+   6.54,
+   8.559999999999999
+  ],
+  [
+   "her phone in her hand right now",
+   8.559999999999999,
+   10.059999999999999
+  ],
+  [
+   "Archangel Michael asked me to bring",
+   10.059999999999999,
+   11.580000000000002
+  ],
+  [
+   "her this message",
+   11.580000000000002,
+   12.680000000000001
+  ],
+  [
+   "Now this part matters",
+   12.680000000000001,
+   14.879999999999999
+  ],
+  [
+   "I don't know your name or",
+   14.879999999999999,
+   16.56
+  ],
+  [
+   "what you did",
+   16.56,
+   17.4
+  ],
+  [
+   "but if this video found you",
+   17.4,
+   18.919999999999998
+  ],
+  [
+   "before Tuesday December 1st",
+   18.919999999999998,
+   21.4
+  ],
+  [
+   "get ready",
+   21.4,
+   21.819999999999997
+  ],
+  [
+   "The universe saw your faith and money",
+   21.819999999999997,
+   24.819999999999997
+  ],
+  [
+   "prosperity and someone incredibly wonderful are",
+   24.819999999999997,
+   27.639999999999997
+  ],
+  [
+   "about to appear in your life unexpectedly",
+   27.639999999999997,
+   30.06
+  ],
+  [
+   "But if you turn your back",
+   30.06,
+   31.06
+  ],
+  [
+   "on this message",
+   31.06,
+   32.129999999999995
+  ],
+  [
+   "the blessings will turn their backs",
+   32.16,
+   33.94
+  ],
+  [
+   "on you too",
+   33.94,
+   34.89999999999999
+  ],
+  [
+   "So take this seriously",
+   34.89999999999999,
+   36.29999999999999
+  ],
+  [
+   "Saint Michael the Archangel sent a warning",
+   36.29999999999999,
+   38.48999999999999
+  ],
+  [
+   "A season of victory and prosperity",
+   38.51999999999999,
+   40.05999999999999
+  ],
+  [
+   "is approaching your life",
+   40.05999999999999,
+   41.55999999999999
+  ],
+  [
+   "The worst is finally over",
+   41.55999999999999,
+   42.83999999999999
+  ],
+  [
+   "I can already see the chains",
+   42.83999999999999,
+   45.09999999999999
+  ],
+  [
+   "that kept you trapped in scarcity",
+   45.09999999999999,
+   47.12999999999999
+  ],
+  [
+   "breaking",
+   47.23999999999999,
+   47.90999999999999
+  ],
+  [
+   "The doors that wouldn't open will",
+   47.93999999999999,
+   49.65999999999999
+  ],
+  [
+   "finally open",
+   49.65999999999999,
+   50.87999999999999
+  ],
+  [
+   "In seven minutes",
+   50.87999999999999,
+   52.65999999999999
+  ],
+  [
+   "an energy of abundance will surround you",
+   52.65999999999999,
+   55.15999999999999
+  ],
+  [
+   "So send this video to yourself",
+   55.15999999999999,
+   56.839999999999996
+  ],
+  [
+   "and come back to feel it",
+   56.839999999999996,
+   58.82
+  ],
+  [
+   "Now save this video",
+   58.82,
+   60.46
+  ],
+  [
+   "That's your first seal",
+   60.46,
+   61.629999999999995
+  ],
+  [
+   "Quickly tap the screen twice",
+   61.68,
+   63.39
+  ],
+  [
+   "That's your second seal",
+   63.46,
+   64.82
+  ],
+  [
+   "Write amen in the comments",
+   64.82,
+   66.46000000000001
+  ],
+  [
+   "But it gets better",
+   66.46000000000001,
+   68.27
+  ],
+  [
+   "If you did everything right",
+   68.30000000000001,
+   69.82000000000001
+  ],
+  [
+   "tomorrow at 10 in the morning",
+   69.82000000000001,
+   71.46000000000001
+  ],
+  [
+   "you'll get incredibly good news",
+   71.46000000000001,
+   73.56000000000002
+  ],
+  [
+   "But the universe is warning me",
+   73.56000000000002,
+   75.76000000000002
+  ],
+  [
+   "This change only happens for women",
+   75.76000000000002,
+   77.74000000000001
+  ],
+  [
+   "whose energy is aligned with abundance",
+   77.74000000000001,
+   80.60000000000002
+  ],
+  [
+   "That's why I left a quick",
+   80.60000000000002,
+   82.42000000000002
+  ],
+  [
+   "free reading in my stories that",
+   82.42000000000002,
+   84.90000000000002
+  ],
+  [
+   "will reveal whether you're one of",
+   84.90000000000002,
+   86.42000000000002
+  ],
+  [
+   "those women",
+   86.42000000000002,
+   87.20000000000003
+  ],
+  [
+   "So tap my profile picture and",
+   87.20000000000003,
+   89.56000000000004
+  ],
+  [
+   "check it out right now",
+   89.56000000000004,
+   91.16000000000004
+  ],
+  [
+   "You could be one step away",
+   91.16000000000004,
+   92.34000000000003
+  ],
+  [
+   "from everything you've dreamed of",
+   92.34000000000003,
+   94.33000000000003
+  ]
+ ],
+ "t_tap": 87.68000000000004,
+ "t_gancho": 3.12,
+ "hook_dur": 0.0,
+ "dur_final": 94.342692,
+ "video": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/n86/out-insta/nora86-legenda.mp4"
+}
