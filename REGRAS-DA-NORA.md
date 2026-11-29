@@ -128,7 +128,7 @@
 1. Você: sobe todos os takes de uma vez na FusionZ (−30 dB, 0,40 s, margem 90 ms, "Juntar tudo" ligado, corte seco), põe só a música no CapCut (a de sempre, −18 dB) e exporta sem texto como `noraNN-montado`. Acima de 30 MB, pelo Drive. (P27, P45)
 2. Eu: transcrevo, corto palavra repetida, separo a versão do Insta e a do Face, ponho os textos e os sons e devolvo `noraNN-final` e `noraNN-final-FACE`. (P45)
 3. Estilo "simples": caixa do topo branca com letra preta e a palavra-chave em vermelho, só no gancho (3 a 5 s); legenda simples (Inter branca, contorno fino, até ~6 palavras, 2 linhas no máximo); 222 e 11:11 brancos nos cantos de cima; seta vermelha grande embaixo à esquerda (tamanho 44, X −285 no Insta e −250 no Face, Y −400). (18/11 23h30; 24/11 11h33)
-4. Riser e impact postos por mim, alternando os sons entre posts seguidos. (12/11)
+4. **Riser e impact só quando houver um gancho de ação antes da fala** (o riser termina no corte para a fala e o impact bate no 1º quadro dela), postos por mim, alternando os sons entre posts seguidos. **Com a Nora falando desde o 1º quadro, sem riser.** (12/11; posta em dia em 29/11 10h26, aprovada pelo aluno: "pode ser". O aluno viu nas contas do nicho o riser só quando há algo antes da fala.)
 5. Confiro um quadro de cada trecho antes de mandar; tiro a borda preta do Muse com um zoom leve. (P45; 23/11)
 6. **Reels sempre abaixo de 3 min, e sem marca d'água de outra ferramenta** (o "Guidelines" do próprio Insta: acima de 3 min e com marca d'água de terceiros, o vídeo não é recomendado para quem não segue). **[trava: duração do final < 3:00]** (27/11)
 
