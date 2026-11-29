@@ -27,6 +27,8 @@ TESTE_MULTI = ('O QUE ESTE VÍDEO TESTA: o MULTI-ÂNGULO, a sua ideia: 7 imagens
                '1 imagem só) e o nora83 (01h35, 505 com ~9 h). A medida: a curva (quantos chegam aos 30, 60 e 78 s), os compartilhamentos e os salvos com ~3 h e '
                'o tempo médio. O “free” no CTA do Insta vai nos 3. O cuidado do nora79 (os olhos e a voz mudaram entre as imagens): depois dos 4 primeiros clipes, '
                'me mande o T01 e o T03 para eu medir.')
+FLAG_V = ('a larger real American cloth flag hanging vertically from two small nails at its top corners on the short wall at the left end of the cabinets '
+          'behind her, with the blue field of stars at the top left and soft natural fabric folds, never covering her head or her face')
 TESTE_PICO = ('O QUE ESTE VÍDEO TESTA: a 2ª frase como pico (aprovado por você em 26/11; estava marcado para 02/12). No T02, sai a mulher deitada (“There\'s a '
               'woman lying down…”) e entra a frase do m11 da mineração de 26/11, palavra por palavra: “You\'re about to experience the luckiest days of your entire life. '
               'Are you ready?”, que termina numa pergunta (o 1º conserto do Robert para a curva que cai cedo). É onde a curva mais cai depois do gancho: no nora84, '
@@ -40,27 +42,31 @@ STORY_OK = ('O story no ar é o de 01h35 de 28/11 (Insta e Face): vence ~01h35 d
 NOVOS = {
     'nora85': dict(
         # 29/11 ~01h (o aluno: "queria mudar cenario e roupa no nora85… e testar algo no corpo"; "da pra por umas duas vela branca tb"; "só atualizar o painel do nora85"):
-        # o quarto à noite e a blusa preta de gola alta sem manga, da conta 1 da mineração de 26/11 (m01, m07, m08, m10: "blusa preta sem manga de gola alta, quarto
-        # escuro"; a roupa preta em 9 de 13); as 2 velas brancas (a pesquisa oficial: "vela, cristais e cartas na mesa"); e o teste da 2ª frase como pico (o m11).
+        # a blusa preta de gola alta sem manga, da conta 1 da mineração de 26/11 (a roupa preta em 9 de 13); as 2 velas brancas (a pesquisa oficial: "vela, cristais
+        # e cartas na mesa"); e o teste da 2ª frase como pico (o m11).
+        # 29/11 ~01h15 (o aluno, sobre a imagem do quarto: "o cenario parece o mesmo dos anteriores. tem que mudar o comodo, por ela na cozinha… parece que ela ta no
+        # mesmo comodo sempre"): a cozinha clara, em pé atrás da ilha branca, com a luz dos pendentes e a bandeira pendurada na vertical (do nora81 ao nora84 era
+        # sempre a parede clara, a bandeira no quadro no alto à esquerda, um móvel de madeira e a luz de abajur).
         dia='d2811', hora='assim que ficar pronto, na madrugada de 29/11 (o aluno voltou às ~00h20; o nora84 foi às 18h51)', prazo='assim que você voltar',
-        pref='quarto', img='d2811-quarto-IMG', pico=True,
+        pref='cozinha2', img='d2811-cozinha2-IMG', pico=True,
         roupa_pt='blusa preta de gola alta, sem manga', obj_pt='uma carta (o verso dourado) na mão',
-        lugar_pt='no quarto, à noite, sentada na beira da cama, com a estátua de São Miguel e 2 velas brancas acesas no criado-mudo',
+        lugar_pt='na cozinha clara, à noite, em pé atrás da ilha de bancada branca, com a estátua de São Miguel e 2 velas brancas acesas na bancada',
         roupa='her plain black sleeveless high-neck knit top, with no logo',
-        cena=('Casual real video late at night in a dimly lit cozy American bedroom, she sits on the edge of her neatly made bed; on the wooden nightstand beside her '
-              'a colorful statue of Saint Michael the Archangel and two lit white pillar candles with small real flames (the statue at her left side, fully visible in '
-              'the frame); ' + FP + ', filmed from a static camera about one meter in front of her at collarbone height, looking exactly like a real phone video, warm '
-              'dim bedside lamp light and candlelight. '),
+        cena=('Casual real video at night in a bright, modern American kitchen, she stands behind a kitchen island with a white quartz countertop; behind her white '
+              'shaker cabinets, a white subway tile backsplash and a stainless steel range hood; on the countertop at her left side a colorful statue of Saint Michael '
+              'the Archangel, fully visible in the frame, and two lit white pillar candles with small real flames; ' + FLAG_V + ', filmed from a static camera about '
+              'one meter in front of her at collarbone height, looking exactly like a real phone video, bright warm-white light from the pendant lamps above the island. '),
         cam='the camera stays static about one meter in front of her at collarbone height with an unchanged framing',
-        segura=SEGURA + 'on her lap',
-        objeto='the tarot card with its plain gold back in her hand, the bed, the nightstand with the statue and the two lit white candles, and the framed flag',
-        som='quiet bedroom sound at night', lugar_en='sitting on the edge of her bed', luz='warm dim bedside lamp light and candlelight at night',
-        prompt_img=_img('she sits on the edge of her neatly made bed in a dimly lit cozy real American bedroom late at night, warm dim bedside lamp light',
+        segura=SEGURA + 'flat on the white countertop',
+        objeto='the tarot card with its plain gold back in her hand, the white kitchen island with the statue and the two lit white candles, the white cabinets and the hanging flag',
+        som='quiet kitchen sound at night', lugar_en='standing behind her kitchen island', luz='bright warm-white light from the pendant lamps above the kitchen island at night',
+        prompt_img=_img('she stands behind a kitchen island with a white quartz countertop in a bright, modern real American kitchen at night, white shaker cabinets, '
+                        'a white subway tile backsplash and a stainless steel range hood behind her, bright warm-white light from two pendant lamps above the island',
                         'a plain black sleeveless high-neck knit top with no logo',
-                        'on the wooden nightstand beside her, ' + STATUE + ', and two lit white pillar candles with small real flames',
-                        'on her lap', 'late at night'),
-        copia=('o pacote do nora81 (as letras, a carta na mão, a estátua de São Miguel, as 2 frases de reinício), no quarto escuro e de blusa preta de gola alta '
-               'sem manga, como a conta 1 da mineração de 26/11, com 2 velas brancas'),
+                        'on the countertop, ' + STATUE + ', and two lit white pillar candles with small real flames',
+                        'flat on the white countertop', 'at night').replace(FP, FLAG_V),
+        copia=('o pacote do nora81 (as letras, a carta na mão, a estátua de São Miguel, as 2 frases de reinício), na cozinha clara, em pé atrás da ilha branca, de '
+               'blusa preta de gola alta sem manga, com 2 velas brancas e a bandeira pendurada na vertical (para não parecer o mesmo cômodo dos anteriores)'),
         fix_muse=True, data='Monday, November thirtieth', free=True, teste_txt=TESTE_PICO, story=STORY_85),
     'nora86': dict(
         dia='d2811', hora='29/11 (domingo), num dos horários da grade do Insta (17h, 20h30 ou 0h00), 3h30 ou mais depois do nora85; passou de 28/11 por decisão do aluno', prazo='~30 min antes do horário escolhido', pref='leitura', img='d2811-leitura-IMG-A',
@@ -227,7 +233,7 @@ def multi(P, n):
 
 
 if __name__ == '__main__':
-    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free” e o TESTE da 2ª frase como pico, no quarto com 2 velas · 29/11, assim que ficar pronto'),
+    for nn, rot in (('nora85', 'Painel nora85 · o pacote do nora81 com o “free” e o TESTE da 2ª frase como pico, na cozinha com 2 velas · 29/11, assim que ficar pronto'),
                     ('nora86', 'Painel nora86 · o MULTI-ÂNGULO: o pacote do nora81 em 7 ângulos, no cantinho de leitura · 29/11 (domingo)')):
         P, n, pal = B27.montar(nn)
         if B27.V[nn].get('multi'):
