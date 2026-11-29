@@ -86,10 +86,12 @@
 6. Eu lembro você perto de cada horário do Face, com a peça e onde ela está. (17/11)
 
 ## 8. Avatar, roupa, cenário e bandeira
-1. A personagem desta conta não troca (avatar nova só em conta nova, ou depois de ~3 semanas de flop, por decisão sua). Sem a pintura no rosto pode. (R19, R21, R79; call de 18/11)
+1. **Desde o nora86 (29/11), a avatar é a nova, a da `MATERIAIS-NORA-V4/nora-v4-blueprint.png`** (decisão do aluno: "JA VOU USAR ELA NO NORA86 EM DIANTE"; o rosto saiu do FaceBlend). Antes: a personagem desta conta não troca (avatar nova só em conta nova, ou depois de ~3 semanas de flop, por decisão sua). Sem a pintura no rosto pode. (R19, R21, R79; call de 18/11)
 2. Roupa lisa de casa, sem estampa, diferente da do post anterior do Insta. **[trava]** (receita da maioria; 24/11)
 3. A bandeira dos EUA em toda cena nova: num quadro com moldura ou pendurada na vertical, maior, nunca colada chapada na parede; sem tapar rosto nem mãos. (16/11; 24/11 17h54) Na peça só do Face, nenhuma bandeira posta na edição: a restrição de país da Página já filtra; no vídeo que vai ao Insta também, a bandeira vai junto para o Face (decisão sua, 25/11 16h35 e 16h36).
 4. Um cenário por vídeo, o mesmo em todos os takes. (pesquisa oficial; receita)
+5. **Cada vídeo num lugar que a Nora nunca usou: outra parede, outra luz e outro jeito de mostrar a bandeira** (no quadro, pendurada na vertical, no mastro, na varanda, no broche). Nada de repetir a parede bege ou creme com a bandeira no quadro, que foi a cena do nora77 ao nora85. A cópia de um vídeo da mineração copia a ação, o objeto e a fala; o cenário muda sempre. (o aluno, 29/11 ~12h30: "vc viu os videos de mineraçao fazendo 5 videos iguais, no mesmo lugar? nao viu, eles mudam o cenario todo")
+6. Produto de marca (a canela, o sal, o café) sempre com o rótulo real de frente e legível, com a foto do produto de `ferramentas-painel/referencias-produtos/` anexada na imagem. (13/11; o aluno, 29/11 ~12h30: "faltou a marca no pote de canela")
 
 ## 9. Imagens (no Muse, só com o blueprint da Nora v3; antes, Flow, Nano Banana Pro, x4, 0 crédito)
 0. **As imagens saem no Muse**, na conversa da Nora, só com o blueprint anexado, 1 por vez. O aluno gostou depois de ~2 dias e tirou a reserva no Flow dos painéis. (o Flow bateu o limite em 26/11; decisão do aluno, 27/11 ~18h50: "to gerando as imagens no muse, ja faz uns 2 dias, e to gostando muito")

@@ -1,8 +1,8 @@
 # Painéis do dia 29/11/2026 (domingo): nora86 (17h), nora87 (20h30) e nora88 (0h00 de 30/11, o TESTE), Insta e Face.
 # O plano aprovado pelo aluno em 29/11 ~11h45 ("aprovado"), depois da mineração de 29/11 (`referencias-virais/2026-11-29-mineracao/LEIA.md`):
 # - nora86 (17h): a base (o corpo do pacote do nora81, que fez 1.401 e 611), aberta pela canela no copo d'água (a abertura do m14 do
-#   @soymercedes.rodriguez, 116 mil, e do nosso nora75, 695), na sala de jantar à noite, camisa chambray lisa sobre regata preta;
-# - nora87 (20h30): a base, aberta pela loteria no carro (o m15 da @claire_mayaus, 459 mil): ~3 s de ação sem fala na porta do SUV
+#   @soymercedes.rodriguez, 116 mil, e do nosso nora75, 695), no hall de entrada com a parede de tijolo, de dia, camisa chambray lisa sobre regata preta;
+# - nora87 (20h30): a base, aberta pela loteria no carro (o m15 da @claire_mayaus, 459 mil): ~3 s de ação sem fala na porta da picape
 #   (o H01, com o riser, regra 12.4) e a fala no banco do motorista, blusa de tricô cinza-clara transpassada;
 # - nora88 (0h00): o TESTE (o ângulo A7 do mapa): a cópia do m18 do @soyalma_navarro (1,5 mi) = o m06 do @itsadrian.reed de 26/11:
 #   as letras + o corpo da sorte + a virada da frequência + o "frequency activator… limited time" e o "portal is about to close"
@@ -190,35 +190,44 @@ FACE88_CTA = "All you need is a frequency activator, so I left you a quick readi
 G_FACE88_CTA = 'she glances down toward the lower left corner of the frame with a warm smile, then back at the lens'
 
 # ---------------- as cenas ----------------
+# 29/11 ~12h35 (o aluno, sobre a imagem A do nora86: "nao ia mudar o cenario? a parede, a luz, o quadro, é tudo o mesmo dos videos anteriores…
+# eles mudam o cenario todo"; "faltou a marca no pote de canela"): cada vídeo num lugar que a Nora nunca usou, com outra parede, outra luz e
+# outro jeito de mostrar a bandeira; a parede bege ou creme e a bandeira no quadro saem. O pote da canela é o da McCormick, pela foto do produto.
+FP86 = ('on the red brick wall behind her, on the left, a real full-size American cloth flag hanging vertically from two small hooks, in natural folds, '
+        'never touching her head')
+FP88 = ('in the corner behind her, on the right, a real full-size American cloth flag on a wooden indoor flagpole with a gold top, standing in a floor stand '
+        'and hanging down in natural folds, never touching her head')
+MCC = 'mccormick-ground-cinnamon-frente.jpg'
 SEG86_A = ('one hand holds a clear stemmed glass of water at collarbone height, a hand\'s width in front of her face, and her other hand holds the red-capped '
-           'cinnamon jar tilted above the glass, its label turned away from the camera')
+           'cinnamon jar tilted above the glass, its real red-and-white McCormick label facing the camera')
 SEG86_B = ('one hand holds the clear stemmed glass of cloudy light-brown cinnamon water at collarbone height the whole time, a hand\'s width in front of her face; '
-           'her other hand rests on the table, except for small gestures')
+           'her other hand rests on her lap, except for small gestures')
 SEG87 = 'one hand rests on the steering wheel and her other hand rests on her lap, with small natural gestures'
 SEG88 = ('one hand holds the tarot card upright beside her shoulder, showing its front picture (a dancing figure wrapped in a flowing purple sash inside a green '
          'laurel wreath, with no text), a hand\'s width in front of her face and never touching or covering it; her other hand rests on the table')
 
 IMG = {
-    'nora86': {'A': f'{DIA}-jantar-IMG-A', 'B': f'{DIA}-jantar-IMG-B'},
+    'nora86': {'A': f'{DIA}-entrada-IMG-A', 'B': f'{DIA}-entrada-IMG-B'},
     'nora87': {'A': f'{DIA}-carro-IMG-A', 'B': f'{DIA}-carro-IMG-B'},
-    'nora88': {'A': f'{DIA}-mesa-IMG'},
+    'nora88': {'A': f'{DIA}-escritorio-IMG'},
 }
 
 V = {
     'nora86': dict(
-        hora='17h00 de 29/11 (domingo)', prazo='até ~16h30', pref='jantar',
+        hora='17h00 de 29/11 (domingo)', prazo='até ~16h30', pref='entrada',
         roupa_pt='camisa chambray lisa (azul-acinzentada) aberta sobre uma regata preta', obj_pt='o copo de pé com água e o pote de canela',
-        lugar_pt='à mesa da sala de jantar, à noite, com a luz de teto redonda acesa e a parede bege',
+        lugar_pt='no hall de entrada, de dia, sentada no banco de madeira ao lado da porta, com a parede de tijolo aparente, os ganchos de casaco e a bandeira pendurada na vertical no tijolo',
         roupa='her plain blue-gray chambray button-up shirt worn open over a plain black tank top, with no logo',
-        cena=('Casual real video in the evening in a real lived-in American dining room, she sits at a simple wooden dining table, a round frosted ceiling light '
-              'turned on above her, a plain beige wall behind her; ' + FP + ', filmed from a static camera about one meter in front of her at collarbone height, '
-              'looking exactly like a real phone video. '),
+        cena=('Casual real video in the afternoon in natural daylight in the front entryway of a real lived-in American house, she sits on a simple wooden '
+              'entry bench next to the front door; behind her an exposed red brick wall with black metal coat hooks holding a tan coat and a canvas tote bag; '
+              + FP86 + '; soft daylight comes in through the glass panel of the front door at her side; filmed from a static camera about one meter in front '
+              'of her at collarbone height, looking exactly like a real phone video. '),
         cam='the camera stays static about one meter in front of her at collarbone height with an unchanged framing',
         segura=('in the first take one hand holds a clear stemmed glass of water and her other hand tilts the red-capped cinnamon jar above it; in every other take '
-                'one hand holds the clear stemmed glass of cloudy light-brown cinnamon water at collarbone height and her other hand rests on the table; always '
+                'one hand holds the clear stemmed glass of cloudy light-brown cinnamon water at collarbone height and her other hand rests on her lap; always '
                 'exactly as in the reference image of each take'),
-        objeto='the clear stemmed glass (and, only in the first take, the red-capped cinnamon jar), the wooden dining table, the round ceiling light and the framed flag',
-        som='quiet dining room sound in the evening', lugar_en='at the wooden table of her dining room', luz='warm round ceiling light in the evening',
+        objeto='the clear stemmed glass (and, only in the first take, the red-capped McCormick cinnamon jar), the wooden entry bench, the red brick wall with the coat hooks and the hanging flag',
+        som='quiet house entryway sound in the afternoon', lugar_en='on the wooden bench in her front entryway', luz='soft natural daylight through the glass panel of the front door',
         free=True, fix_muse=True,
         copia=('a abertura do m14 do @soymercedes.rodriguez (116 mil) e do nosso nora75 (695): a canela despejada no copo d’água, falando desde o 1º quadro; '
                'depois, o copo de água de canela na mão o vídeo todo'),
@@ -226,9 +235,9 @@ V = {
     'nora87': dict(
         hora='20h30 de 29/11 (domingo)', prazo='até ~20h00', pref='carro',
         roupa_pt='blusa de tricô cinza-clara transpassada, calça preta e tênis branco, com o broche da bandeira', obj_pt='o pote de vidro de canela (só no gancho)',
-        lugar_pt='no carro (um SUV cinza), de dia: no gancho, agachada na porta aberta; nas falas, no banco do motorista',
+        lugar_pt='na picape cinza-escura de cabine dupla (a do m15), de dia, na entrada da garagem de uma casa do subúrbio: no gancho, agachada na porta aberta; nas falas, no banco do motorista, com o interior preto',
         roupa='her plain light-gray knit wrap top with no logo, with a small enamel American flag pin on it',
-        cena=('Casual real video in the afternoon in daylight, she sits in the driver\'s seat of a gray SUV with the seat belt on, filmed from a static camera on '
+        cena=('Casual real video in the afternoon in daylight, she sits in the driver\'s seat of a dark gray pickup truck with the seat belt on, filmed from a static camera on '
               'the passenger side at her collarbone height, looking exactly like a real phone video. '),
         cam='the camera stays static on the passenger side at her collarbone height with an unchanged framing',
         segura=SEG87,
@@ -239,18 +248,19 @@ V = {
                'tell anyone what you’ve done 😬”, e depois a fala no banco do motorista'),
     ),
     'nora88': dict(
-        hora='0h00 de 30/11 (domingo à noite nos EUA)', prazo='até ~23h30 de 29/11', pref='mesa',
+        hora='0h00 de 30/11 (domingo à noite nos EUA)', prazo='até ~23h30 de 29/11', pref='escritorio',
         roupa_pt='blusa de cetim champanhe de botão', obj_pt='a carta (a figura do Mundo, sem texto) na mão, a estátua de São Miguel e a vela',
-        lugar_pt='à mesa, à noite, com a parede creme e a cortina de linho clara atrás, o abajur aceso',
+        lugar_pt='à mesinha redonda de madeira escura, à noite, no escritório de casa com a parede azul-marinho, a estante branca cheia de livros, o abajur de pé de latão aceso e a bandeira no mastro de madeira no canto',
         roupa='her plain champagne-colored satin button-up blouse with no logo',
-        cena=('Casual real video at night in a cozy room with a plain cream wall and a light linen curtain behind her, she sits at a small wooden table; on the '
-              'table at her left side a colorful statue of Saint Michael the Archangel, fully visible, and a lit candle in a clear glass jar; ' + FP + ', filmed '
+        cena=('Casual real video at night in a cozy home study with a dark navy-blue wall and a white built-in bookshelf full of books behind her, a '
+              'brass floor lamp turned on, she sits at a small round dark-wood table; on the table at her left side a colorful statue of Saint Michael the '
+              'Archangel, fully visible, and a lit candle in a clear glass jar; ' + FP88 + ', filmed '
               'from a static camera about one meter in front of her at collarbone height, looking exactly like a real phone video, warm table lamp light. '),
         cam='the camera stays static about one meter in front of her at collarbone height with an unchanged framing',
         segura=SEG88,
         objeto=('the tarot card with its front picture in her hand, the table with the colorful statue of Saint Michael the Archangel and the lit candle in a '
-                'clear glass jar, the linen curtain and the framed flag'),
-        som='quiet room sound at night', lugar_en='at the small wooden table in her room', luz='warm table lamp light at night',
+                'clear glass jar, the white bookshelf and the flag on the wooden flagpole'),
+        som='quiet home study sound at night', lugar_en='at the small round table in her study', luz='warm brass floor lamp light at night',
         fix_muse=True,
         copia=('o m18 do @soyalma_navarro (1,5 mi) = o m06 do @itsadrian.reed de 26/11, item por item: a carta, a estátua de São Miguel, a vela, a blusa de cetim '
                'champanhe, a fala desde o 1º quadro (as letras + o corpo da sorte + a virada da frequência + o ativador)'),
@@ -259,31 +269,34 @@ V = {
 
 PROMPT_IMG = {
     'nora86': {
-        'A': pmuse('RAW photo taken in the evening from about one meter in front of her at collarbone height (no phone, phone stand or tripod visible): she sits at a '
-                   'simple wooden dining table in a real lived-in American dining room in the evening, a round frosted ceiling light turned on above her, a plain beige '
-                   'wall behind her; ' + FP + '; she wears a plain blue-gray chambray button-up shirt worn open over a plain black tank top, with no logo; framed from '
+        'A': pmuse('RAW photo taken in the afternoon in natural daylight from about one meter in front of her at collarbone height (no phone, phone stand or '
+                   'tripod visible): she sits on a simple wooden entry bench in the front entryway of a real lived-in American house, next to the front door; behind '
+                   'her an exposed red brick wall with black metal coat hooks holding a tan coat and a canvas tote bag; ' + FP86 + '; soft daylight comes in through '
+                   'the glass panel of the front door at her side, and there is no ceiling lamp in the frame; she wears a plain blue-gray chambray button-up shirt worn open over a plain black tank top, with no logo; framed from '
                    'the waist up, her face in the upper middle of the image, looking straight into the camera with a calm, knowing look and her lips closed; in one '
                    'hand she holds a clear stemmed glass of water at collarbone height, a hand\'s width in front of her face; in her other hand she holds a small jar '
-                   'of ground cinnamon with a red cap flipped open, tilted right above the glass, its label turned away from the camera;'),
+                   'of ground cinnamon: the exact McCormick Ground Cinnamon jar from the attached product photo (the red cap flipped open, the clear jar with the cinnamon '
+                   'visible inside and the real McCormick label facing the camera and clearly legible, exactly as in that photo), tilted right above the glass;'),
         'B': pedit(IMG['nora86']['A'], 'the cinnamon jar is gone; with one hand she holds the same clear stemmed glass at collarbone height, a hand\'s width away '
-                   'from her face, now filled with cloudy light-brown cinnamon water; her other hand rests flat on the table; she looks straight into the camera '
+                   'from her face, now filled with cloudy light-brown cinnamon water; her other hand rests on her lap; she looks straight into the camera '
                    'with a calm, knowing look and her lips closed.'),
     },
     'nora87': {
-        'A': pmuse('RAW photo taken in the afternoon in daylight (no phone, phone stand or tripod visible): she crouches at the open driver\'s door of a gray SUV '
+        'A': pmuse('RAW photo taken in the afternoon in daylight (no phone, phone stand or tripod visible): she crouches at the open driver\'s door of a dark gray pickup truck '
                    'parked in the driveway of a real American suburban house, the car floor mat visible next to her; she holds a clear glass jar with a metal clip '
                    'lid, filled with ground cinnamon, in both hands at the height of her knees; she wears a plain light-gray knit wrap top with no logo, plain black '
                    'pants and white sneakers, and a small enamel American flag pin on her top; in the background, on the front porch of the house, a real American '
                    'flag on a short pole; her whole crouching figure, the open car door and the floor mat are in the frame; she looks down at the jar with a calm, '
                    'focused look;'),
-        'B': pedit(IMG['nora87']['A'], 'she now sits in the driver\'s seat of the same gray SUV with the seat belt on, filmed from the passenger side at her '
+        'B': pedit(IMG['nora87']['A'], 'she now sits in the driver\'s seat of the same dark gray pickup truck, with its black cloth interior, with the seat belt on, filmed from the passenger side at her '
                    'collarbone height, framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a calm, serious '
                    'look and her lips closed; one hand rests on the steering wheel and her other hand on her lap; the glass jar is gone; the small enamel American '
                    'flag pin stays on her top; soft daylight through the car windows.'),
     },
     'nora88': {
         'A': pmuse('RAW photo taken at night from about one meter in front of her at collarbone height (no phone, phone stand or tripod visible): she sits at a '
-                   'small wooden table in a cozy room with a plain cream wall and a light linen curtain behind her, a warm table lamp on; ' + FP + '; she wears a '
+                   'small round dark-wood table in a cozy home study with a dark navy-blue wall and a white built-in bookshelf full of books behind her, a brass '
+                   'floor lamp turned on; ' + FP88 + '; she wears a '
                    'plain champagne-colored satin button-up blouse with no logo; framed from the waist up, her face in the upper middle of the image, looking '
                    'straight into the camera with a calm, serious look and her lips closed; with one hand she holds one tarot card upright beside her shoulder, a '
                    'hand\'s width away from her face, showing its front: a classic illustrated picture of a dancing figure wrapped in a flowing purple sash inside a '
@@ -295,7 +308,7 @@ PROMPT_IMG = {
 
 H01_NOME = f'{DIA}-carro-H01-gancho-sem-fala'
 H01_PROMPT = ('Generate exactly ONE video clip, only one version, about 6 seconds long, using the attached image as the first frame. She does not speak in this '
-              'clip. ACTION: crouching at the open driver\'s door of the gray SUV, she opens the glass jar, takes a small pinch of ground cinnamon with two fingers and '
+              'clip. ACTION: crouching at the open driver\'s door of the dark gray pickup truck, she opens the glass jar, takes a small pinch of ground cinnamon with two fingers and '
               'sprinkles it on the car floor mat, then looks up at the camera with a small knowing smile. AUDIO: only the quiet outdoor sound of a suburban street and '
               'the soft click of the jar lid; no music, no voice. CAMERA: static, no zoom, no cuts. Each hand has exactly five fingers; no text anywhere; no glow and no '
               f'sparkles. Name this clip exactly {H01_NOME}.')
@@ -368,18 +381,18 @@ def montar(nn):
     conf = (f'Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4-blueprint: loira, com sardas, os olhos castanho-esverdeados, o cabelo solto), depois: {v["roupa_pt"]}; '
             '5 dedos em cada mão; nada escrito em lugar nenhum.')
     if nn == 'nora86':
-        et.append({'titulo': 'Imagem A (o T01 e o T15 do Face): despejando a canela no copo; no Muse, só com o blueprint', 'nome': imgs['A'], 'tipo': 'img',
-                   'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
-                   'quadros': f'1 imagem por vez. {conf} O copo de pé com água numa mão e o pote de canela (tampa vermelha) inclinado sobre ele na outra, o rótulo virado para trás. Salve como {imgs["A"]}.',
+        et.append({'titulo': 'Imagem A (o T01 e o T15 do Face): despejando a canela no copo; no Muse, com o blueprint + a foto do pote da McCormick', 'nome': imgs['A'], 'tipo': 'img',
+                   'anexar': f'a {FOLHA} (a folha da avatar nova, em 1K) + a {MCC} (a foto do pote da McCormick, que eu mandei)',
+                   'quadros': f'1 imagem por vez. {conf} O hall de entrada com a parede de TIJOLO, de dia (nada de parede bege, luz de teto ou quadro). O copo de pé com água numa mão e o pote da McCormick (tampa vermelha) inclinado sobre ele na outra, com o rótulo de FRENTE, legível, igual à foto. Se o rótulo vier errado ou de costas, gere de novo. Salve como {imgs["A"]}.',
                    'prompt': PROMPT_IMG['nora86']['A']})
         et.append({'titulo': 'Imagem B (o T02 ao T14 e o T16 do Face): o copo de água de canela na mão; no Muse, a A + o blueprint', 'nome': imgs['B'], 'tipo': 'img',
                    'anexar': f'a {imgs["A"]} (a imagem A) + a {FOLHA} (em 1K)',
-                   'quadros': f'Confira contra a A: o mesmo rosto, os olhos castanho-esverdeados, a mesma roupa e a mesma sala; o pote sumiu; o copo agora com água de canela (marrom-clara); a outra mão na mesa. Salve como {imgs["B"]}.',
+                   'quadros': f'Confira contra a A: o mesmo rosto, os olhos castanho-esverdeados, a mesma roupa e o mesmo hall de tijolo; o pote sumiu; o copo agora com água de canela (marrom-clara); a outra mão no colo. Salve como {imgs["B"]}.',
                    'prompt': PROMPT_IMG['nora86']['B']})
     elif nn == 'nora87':
         et.append({'titulo': 'Imagem A (só o gancho H01): agachada na porta aberta do carro, com o pote de canela; no Muse, só com o blueprint', 'nome': imgs['A'], 'tipo': 'img',
                    'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
-                   'quadros': f'1 imagem por vez. {conf} Ela inteira agachada, a porta aberta, o tapete do carro, o pote de vidro de canela nas mãos, o broche da bandeira e a bandeira na varanda ao fundo. Salve como {imgs["A"]}.',
+                   'quadros': f'1 imagem por vez. {conf} Ela inteira agachada na entrada da garagem, a porta da picape cinza-escura aberta, o tapete, o pote de vidro de canela nas mãos, o broche da bandeira e a bandeira na varanda ao fundo. Salve como {imgs["A"]}.',
                    'prompt': PROMPT_IMG['nora87']['A']})
         et.append({'titulo': 'Imagem B (todas as falas, T01 ao T16): no banco do motorista; no Muse, a A + o blueprint', 'nome': imgs['B'], 'tipo': 'img',
                    'anexar': f'a {imgs["A"]} (a imagem A) + a {FOLHA} (em 1K)',
@@ -391,10 +404,10 @@ def montar(nn):
                                'da Nora, com a imagem A, depois dos takes. Confira: ela abre o pote, pega uma pitada de canela e joga no tapete do carro; 5 dedos em cada mão.'),
                    'prompt': H01_PROMPT})
     else:
-        et.append({'titulo': 'A imagem de todos os takes: à mesa, com a carta, a estátua e a vela; no Muse, só com o blueprint', 'nome': imgs['A'], 'tipo': 'img',
+        et.append({'titulo': 'A imagem de todos os takes: no escritório azul-marinho, com a carta, a estátua e a vela; no Muse, só com o blueprint', 'nome': imgs['A'], 'tipo': 'img',
                    'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
                    'quadros': (f'1 imagem por vez. {conf} A carta erguida ao lado do ombro com a figura do Mundo (uma figura dançando com uma faixa roxa, dentro de uma coroa '
-                               f'verde) e NENHUM texto na carta; a estátua de São Miguel inteira à esquerda dela; a vela acesa no pote de vidro; a bandeira no quadro. '
+                               f'verde) e NENHUM texto na carta; a estátua de São Miguel inteira à esquerda dela; a vela acesa no pote de vidro; a parede azul-marinho com a estante branca; a bandeira no mastro, no canto. '
                                f'Se a carta vier com letras, gere de novo. Salve como {imgs["A"]}.'),
                    'prompt': PROMPT_IMG['nora88']['A']})
     P['pre_gancho'] = {'titulo_secao': 'As imagens (no Muse, antes dos takes)' if len(et) > 1 else 'A imagem (no Muse, antes dos takes)',
@@ -563,7 +576,7 @@ if __name__ == '__main__':
     # os textos do comentário da Página não repetem os de antes (regra 16.1: um texto só volta depois de 2 semanas)
     usados = {t['fix_face'] for t in B27.TEXTOS.values()}
     assert not usados & {t['fix_face'] for t in TEXTOS.values()}
-    for nn, rot in (('nora86', 'Painel nora86 · a canela no copo d’água + o corpo do pacote, na sala de jantar · 29/11 17h'),
+    for nn, rot in (('nora86', 'Painel nora86 · a canela no copo d’água + o corpo do pacote, no hall de tijolo · 29/11 17h'),
                     ('nora87', 'Painel nora87 · a loteria no carro + o corpo do pacote · 29/11 20h30'),
                     ('nora88', 'Painel nora88 · o TESTE: o corpo da sorte + a frequência (a cópia do vídeo de 1,5 mi) · 30/11 0h00')):
         P, n, pal = montar(nn)

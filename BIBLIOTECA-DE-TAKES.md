@@ -567,3 +567,11 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Duração:** 50,5 s.
 - **A medida:** as views com ~3 h e ~24 h, contra o nora76-VAR2711-FACE (647) e o nora77-FACE (3.642).
 - **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora77-VAR2811*`.
+
+## nora79-VAR2911-FACE (29/11/2026, editado às ~12h25; o Face das 12h, pedido do aluno: "pegar um ja postado, e mexer nele, nas ediçoes, igual fizemos ontem e ante ontem")
+- **Por quê este:** o nora79-FACE (o açúcar na soleira, 336 views, +1,0x, 10 s) tem uma abertura que não volta hoje no Face (às 17h abre a canela, à 0h00 as letras) e tem 3,5 dias.
+- **A fonte:** o `nora79-montado` (26/11), com os cortes do Face de antes e mais 1: a data que já passou ("before Friday, November 27th"). A fala ficou "…but if this video found you, get ready." (conferida pela transcrição do final).
+- **A variação:** sem o espelho (a bandeira no quadro), o matiz −3,6°, a saturação 0,971, aproximada 3% com o recorte fora do centro (28,36), 1,1x, sem os metadados (seed 291129); a caixa do gancho ("It works so fast, it's almost scary...") e a faixa "Your 2027 reading: [link in the comments]" refeitas. 44,9 s.
+- **Legenda:** "A little sugar on your doorstep tonight, and the season changes 🍯 Your reading is waiting in the first comment 🔮 / #manifestation #2027 #newseason". **Comentário da Página:** "The doors are starting to open for you 🗝️ 👉" + o link FACE.
+- **A medida:** as views com ~3 h e ~24 h, contra o nora79-FACE (336), o nora76-VAR2711-FACE (653) e o nora77-VAR2811-FACE (289).
+- **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora79-VAR2911*`.
