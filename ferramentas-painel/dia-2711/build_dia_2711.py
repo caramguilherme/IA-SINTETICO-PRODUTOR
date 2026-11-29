@@ -259,13 +259,20 @@ def montar(nn):
             # a frase de reinício vai colada na seguinte, numa frase só, sem o ponto que parece fazer o Muse recomeçar.
             fala[9] = fala[9].replace('But it gets better. If you did', 'But it gets better: if you did')
             assert fala[9].startswith('But it gets better: if you did'), fala[9]
-        fala.insert(2, REINICIO1); gestos.insert(2, G_REINICIO1); sufs = list(sufs[:2]) + ['reinicio'] + list(sufs[2:])
+        if teste:
+            # 29/11 ~01h15 (o aluno: "a central gerou 15 takes"): com o pico (14 palavras), a Central junta o "Now, this part matters." no mesmo take;
+            # o painel segue a Central: o T02 leva as 2 frases, e são 13 takes no Insta + 2 do Face.
+            fala[1] = fala[1] + ' ' + REINICIO1
+            gestos[1] = ('her eyebrows lift with a bright, excited look and a small smile grows, she tilts her head slightly as if waiting for an answer, then '
+                         'she leans in a little closer to the lens with a curious, serious look')
+        else:
+            fala.insert(2, REINICIO1); gestos.insert(2, G_REINICIO1); sufs = list(sufs[:2]) + ['reinicio'] + list(sufs[2:])
     if v.get('data'):
-        assert 'Saturday, November twenty-eighth' in fala[3]
-        fala[3] = fala[3].replace('Saturday, November twenty-eighth', v['data'])
+        k = next(i for i, f in enumerate(fala) if 'Saturday, November twenty-eighth' in f)   # 29/11: pelo texto (com o pico, o T02 e o T03 viram 1 take)
+        fala[k] = fala[k].replace('Saturday, November twenty-eighth', v['data'])
     if v.get('free'):
-        assert fala[12].startswith("That's why I left a quick reading in my stories")
-        fala[12] = fala[12].replace('a quick reading in my stories', 'a quick, free reading in my stories')
+        k = next(i for i, f in enumerate(fala) if f.startswith("That's why I left a quick reading in my stories"))
+        fala[k] = fala[k].replace('a quick reading in my stories', 'a quick, free reading in my stories')
     conferir(v, fala, gestos)
     # 26/11 ~17h10 (o aluno): os 2 takes do Face vão no fim da mesma colagem da Central, e os 15 saem do Muse de uma vez.
     conferir(v, fala + [LETRAS, CTA_FACE], gestos + [G_LETRAS, GESTO_CTA_FACE])
@@ -362,7 +369,7 @@ def montar(nn):
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + 2} takes. Os 2 vídeos (Insta e Face) eu separo aqui.',
          'como': ((f'INSTA ({nn}-final): T01 ao T14, na ordem. FACE ({nn}-final-FACE): T15 (as letras) + T02, T03 (a frase de reinício), T04, T05 (eu tiro o “money”), T07, T08, T12 + T16 (o comentário). '
                    'Ficam fora do Face: o T01 (o Face abre com o T15), o T06 (a ameaça), o T09 (os 7 minutos e o “send to yourself”), o T10 (os selos e o amen), '
-                   'o T11 (“amanhã às 10”), o T13 e o T14 (o CTA do story).') if True else
+                   'o T11 (“amanhã às 10”), o T13 e o T14 (o CTA do story).') if n == 14 else
                   (f'INSTA ({nn}-final): T01 ao T13, na ordem. FACE ({nn}-final-FACE): T14 (as letras) + T02, T03, T04 (eu tiro o “money”), T06, T07, T11 + T15 (o comentário). '
                    'Ficam fora do Face: o T01 (o Face abre com o T14), o T05 (a ameaça), o T08 (os 7 minutos e o “send to yourself”), o T09 (os selos e o amen), '
                    'o T10 (“amanhã às 10”), o T12 e o T13 (o CTA do story).'))},
