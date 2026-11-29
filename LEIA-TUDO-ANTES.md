@@ -112,3 +112,5 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - **`AULA-13-25-05-ESTRATEGIAS-AVANCADAS-LIDA-26-11.md` (26/11 09h35):** a aula 13 (25/05, Gustavo), lida inteira. Confirma o story (o 1º com o link, o lote de 7, o cotidiano) e diz que as contas novas começam indo para a Índia e normalizam. Fora: a mesma avatar em várias contas (revisto na aula 28) e a pergunta e o depoimento inventados (HONESTIDADE). A transcrição está em `TRANSCRICOES/`.
 - **`MATERIAIS-PRINTS-METRICAS-26-11/` (26/11 09h31):** os prints da Central MVM (a venda de 25/11 no Face, o funil contra os 10% melhores) e os números que o aluno mandar em 26/11.
 - **`ferramentas-painel/prompts/foto-perfil-nora-v3.md` (26/11 23h58):** o prompt do Muse para a foto de perfil nova da Nora v3 (sem a pintura, olhos castanhos), no Insta e no Face, e o passo a passo da troca.
+
+- `MATERIAIS-REFERENCIAS-CENARIO/` (29/11): as fotos de cenário que o aluno manda como modelo (a 1ª: 9 cozinhas americanas bem cuidadas, verde-sálvia, azul-marinho e brancas, com ilha de quartzo e piso de madeira clara; o que ele quer quando diz "cozinha de verdade").
