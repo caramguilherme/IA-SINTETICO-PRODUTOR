@@ -586,3 +586,13 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Tela:** o 11:11✨ no alto à direita (X1111=0.82), a legenda simples a 77,5%, a seta grande do CTA ao fim (Insta) e a faixa "Your 2027 reading: [link in the comments]" no fim (Face).
 - **Duração:** `nora86-final` 1:34 e `nora86-final-FACE` 0:56.
 - **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora86*`; a separação em `ferramentas-painel/dia-2611/separar_takes_2611.py` (o `nora86`).
+
+## story-2911-trancado (29/11/2026 ~16h05): o story dos campos trancados com a avatar nova
+- **A foto:** gerada pelo aluno no Muse com o prompt de `ferramentas-painel/prompts/perfil-e-story-nora-v4.md`: a calçada do subúrbio no outono, o suéter ferrugem e a bandeira na varanda (`ferramentas-painel/dia-2911/story-2911-trancado-foto.jpg`).
+- **O texto:** o mesmo do `story-2611-trancado`, em 3 caixas brancas e 1 coral, de 53,5% a 74,1% da altura (`texto_story_nativo.py --topo 0.535`):
+  - "Your 2027 reading ✨";
+  - "What 2027 is holding for you: 🔒🔒🔒";
+  - "What's been holding you back: 🔒🔒🔒";
+  - "Your next step: 🔒🔒🔒".
+- **O adesivo:** "TAP TO UNLOCK 🔓", a ~76% da altura, com o STORYIG no Insta e o FACE no Face.
+- **Quando:** junto com o nora88 (0h00), antes de o story atual vencer (~01h de 30/11).
