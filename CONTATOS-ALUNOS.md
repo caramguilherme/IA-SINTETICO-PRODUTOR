@@ -124,6 +124,10 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 | Diego Brito | Pergunta no chat-appyon (23/11 00h11): pôr o link em todo comentário dá spam? E automatizar? Comprou Páginas para monetizar (2 vídeos com 136 mil e 151 mil sem link) | | | **Resposta pública enviada em 23/11** (31ª leitura: a aula 16 e o nosso comentário fixado) | |
 | Diego Lima | Pergunta no chat-appyon (23/11 13h45): o adesivo do story recusa o link de afiliado ("Please enter a valid link") | | | **Resposta pública enviada em 24/11** (32ª leitura: o link inteiro, sem encurtador; conferir espaço e o https://) | |
 | Helta Almeida | Pergunta no chat-geral (23/11 20h12): tem aula de como desflopar a conta? | | | **Resposta pública enviada em 24/11** (32ª leitura: a call de 18/11, 0:07:13 a 0:08:13, e o nosso dado do skip da abertura repetida) | |
+| Thawam [MVM] | 1 a 2 vendas por dia com 2 contas (Insta e Face) e 3 posts por dia (chat 28/11 08h24); já tinha dado a dica da bandeira e da camiseta dos EUA (35ª leitura) | | A grade de 3 por dia da Nora | **Parabéns com 1 pergunta enviado em 29/11** (37ª leitura: as vendas vêm mais do Insta ou do Face). Se responder, anotar: é a pergunta que mais importa para a Nora (o Insta dela não vende) | Se ajudar |
+| Manu & Isa | 8 vendas em ~2 dias (#vitórias 28/11 21h08), "desde agosto postando com constância todos os dias" | | | **Parabéns enviado no #vitórias em 29/11** (37ª leitura), com 1 pergunta (quantos posts por dia). Se responder, só reagir | |
+| Diogo | Pergunta no chat (28/11 09h25): alguém performa no Manifestation sem o formato de cartas? Explicou como criar uma skill no Claude (fórum, 28/11 09h51) | | | **Resposta pública enviada em 29/11** (37ª leitura: a 1ª venda da Nora veio de um vídeo sem carta, as letras do nome + a mensagem do Arcanjo) | |
+| ASAF | Pergunta no chat (28/11 00h01): dá para baixar as aulas do Loom? | | | **Resposta pública enviada em 29/11** (37ª leitura: o yt-dlp, como fazemos aqui) | |
 | Verix | Dica no chat-appyon (23/11 19h09): dar "Check" no clipe do Muse que acertou e salvar como padrão | Muse acerta mais com o modelo salvo (relato dele) | A tentar no próximo clipe que acertar, se o aluno achar o botão | **Agradecimento com 1 pergunta enviado em 24/11** (32ª leitura: onde fica o "Check"). Se responder, anotar e só reagir | Se ajudar |
 
 ## (Histórico) Rascunhos de 04/11/2026 (todos enviados ou descartados; ver as marcas em cada um)
@@ -1497,4 +1501,34 @@ valeu caio! e em conta gringa vc ja testou sem aquecer ou sempre aquece antes?
 - A do sonic responde com certeza, pelos números da planilha (o nora76: 4.520 no Face e 140 no Insta; o nora81: 1.352 no Insta e 282 no Face).
 
 **Ficam sem resposta nossa:** a Luana (páginas de pé por mais tempo), o Cleber Pereira e a Raissa Cedro (já respondidos pelo gabrielbfrota e pelo Thawam), o erick civinelli (já recebeu 2 respostas nossas sem retorno) e a Marcela Simmer (BM, já respondida).
+
+## SUGERIDO (29/11/2026 ~01h50; 37ª leitura; uma mensagem para cada um; contam como enviadas)
+**O que já tinha ido (visto no canal):** a resposta ao sonic (#chat-appyon, 27/11 16h27, igual à sugerida) e o parabéns ao gabriel (#vitórias, 16h28, só "monstro demais gabriel, parabens!!", sem a pergunta das Páginas; ele respondeu "valeu mano"). A do Pedro⚡ e a do Caio1094 (36ª) não aparecem no chat: ou ficaram para a DM ou não foram.
+
+**Ao Diogo (#chat-appyon, responder à pergunta dele de 28/11 09h25, "performando no funil de manifestação sem ser no formato de cartas?"):**
+```
+aqui a 1a venda veio de um video sem carta nenhuma
+a avatar falando desde o 1o segundo, com as letras do nome + a mensagem do arcanjo, no face
+no insta o maior foi o mesmo formato, a carta so fica na mao dela, sem pick a card
+```
+**Ao ASAF (#chat-appyon, responder à pergunta dele de 28/11 00h01, "tem como baixar alguma aula do loom?"):**
+```
+da sim, eu baixo com o yt-dlp (programa gratis, roda no terminal)
+é so rodar: yt-dlp + o link da aula do loom
+```
+**Ao Thawam (#chat-appyon, responder à mensagem dele de 28/11 08h24, "1 a 2 vendas por dia com 2 contas"):**
+```
+parabens mano, top demais!
+as vendas tao vindo mais do face ou do insta?
+```
+**Às Manu & Isa (#vitórias-dólar, responder ao post delas de 28/11 21h08):**
+```
+parabens meninas!! 🔥 constancia é tudo
+quantos posts por dia vcs fazem?
+```
+**Por quê:**
+- A do Diogo e a do ASAF respondem com certeza, pelo que temos: a venda de 25/11 veio do Face, o mais provável do nora76-FACE (as letras + o corpo do nora75, sem carta; `METRICAS-NORA-LEIA.md`, 26/11 10h05), e o nora81 (1.401 no Insta) é o mesmo pacote com a carta só na mão; o Loom baixa com o yt-dlp (`CLAUDE.md`, seção 1).
+- A do Thawam e a das Manu & Isa são de quem está uma fase à frente da Nora; a do Thawam é a pergunta que mais importa (o Insta da Nora quase não leva clique).
+
+**Ficam sem resposta nossa:** a Marcela Simmer (o mapa de contingência, que não temos), o Kleber (a DM no Face, que a Nora não usa), a Renata Ribeiro (a recorrência do Risely, que não sabemos), o Zagui (o story; o gabrielbfrota já respondeu) e o Chefinho (a verificação do perfil comprado, que não temos como responder com certeza).
 
