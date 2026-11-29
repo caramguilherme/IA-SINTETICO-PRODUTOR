@@ -485,6 +485,16 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **O teste:** é a variação só de edição de um vencedor. Já travou 4 vezes em 6 na Página (21/11), inclusive a do nora69-FACE, com 4 views. Postada por decisão do aluno ("pra postar 12h30"). **Medida:** as views com ~3 h e ~24 h, contra o nora69-VAR2111-FACE (4) e o nora76-FACE (4.520).
 - **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora76-VAR2711*`.
 
+## nora85 (29/11/2026, editado às ~02h20): o pacote do nora81 com o TESTE da 2ª frase como pico, na cozinha verde-sálvia, blusa preta de gola alta sem manga, 2 velas brancas
+- **Montado:** `nora85-montado` (1:55, 15 takes: a Central juntou o pico e o "Now, this part matters." no T02; o T14 e o T15 do Face no fim), sem borda dos lados. As palavras certas: "You're about to experience the luckiest days of your entire life. Are you ready? Now, this part matters.", "before Monday, November thirtieth" e "a quick, free reading".
+- **Insta** (`nora85-final`, 1:36): do T01 ao T13 (cortado de 98,91 ao fim).
+- **Face** (`nora85-final-FACE`, 0:57): o T14 (as letras) + T02, T03, T04 (sem o "and money,", cortado de 24,18 a 25,06 do montado do Face: "faith, prosperity, and someone"), T06, T07, T11 + T15.
+- **3 consertos no Face:**
+  - **O fim do T11:** no `palavras.json`, o "That's" do T12 aparecia colado no fim do "abundance" (83,06 s), e o separador cortava o T11 em 82,91 s, comendo o "-dance" ("aligned with a button"). Pela energia, o "abundance" vai até 83,18 s e o "That's" começa às 83,90 s: o T11 termina em 83,45 s (`FIM_ABS` no `separar_takes_2611.py`). O "That's" que entrou na lista de palavras do trecho esticado (a legenda saía "That's That's why") foi tirado.
+  - **O T15 com um resmungo do Muse** ("pav of about low", de 111,04 a 111,98 s do montado), entre o "reading." e o "Check": cortado de 110,92 a 112,20 s (`CORTE_DENTRO`). O "Check" e o "the", que o Whisper tinha marcado dentro do resmungo, foram recolocados pela energia (o "Check" às 112,34 s).
+  - Conferido transcrevendo o Face inteiro e com os quadros da emenda.
+- **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora85*`.
+
 ## nora84 (28/11/2026, editado às ~18h45): o pacote do nora81 à escrivaninha, suéter azul-marinho, a carta e a estátua, com o "free" no CTA do Insta
 - **Montado:** `nora84-montado` (1:58, 16 takes; o T15 e o T16 do Face no fim), sem borda preta dos lados. Todos os takes com as palavras certas e sem repetição do Muse: a data "before Monday, November thirtieth" no T04 e "a quick, free reading" no T13.
 - **Insta** (`nora84-final`, 1:34): do T01 ao T14 (cortado de 103,07 ao fim). O 1º dia do teste do "free" (a medida: o checkout e a venda por clique).

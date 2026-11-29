@@ -35,6 +35,11 @@ TIRAR_FACE = {'nora77': [(4, 'money,')], 'nora78': [], 'nora80': [], 'nora81': [
 N_INSTA = {'nora77': 13, 'nora78': 9, 'nora80': 13, 'nora81': 14, 'nora82': 14, 'nora83': 14, 'nora84': 14, 'nora85': 13}[NN]
 # take que o Muse gerou com uma frase a mais no fim: o take termina antes dela (27/11: o T15 do nora81 saiu com "Check the first comment below." depois do "be very careful.")
 CORTA_FIM = {'nora81': {15: 'check the first comment'}}.get(NN, {})
+# 29/11 (nora85): o fim de um take medido pela energia, quando a 1ª palavra do take seguinte vem colada na última deste no palavras.json
+# (o "That's" do T12 marcado em 83,06 s cortava o "-dance" do "abundance" do T11 no Face)
+FIM_ABS = {'nora85': {11: 83.45}}.get(NN, {})
+# trecho tirado de dentro de um take do Face, em segundos do montado (o T15 do nora85 veio com um resmungo do Muse entre o "reading." e o "Check")
+CORTE_DENTRO = {'nora85': {15: [(110.92, 112.20)]}}.get(NN, {})
 
 
 def norm(t):
@@ -68,6 +73,7 @@ def faixa(n):
     a = max(0.0, ini[n - 1] - 0.15)
     b = (ini[n] - 0.15) if n < len(ini) else dur
     b = min(b, fim_take.get(n, b))
+    b = FIM_ABS.get(n, b)
     return a, b
 
 
@@ -80,8 +86,14 @@ tmp = os.path.join(OUT, 'face-trechos'); os.makedirs(tmp, exist_ok=True)
 ENC = ['-c:v', 'libx264', '-crf', '14', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', '24',
        '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2']
 partes, novas, extra_face, acc = [], [], [], 0.0
-for j, n in enumerate(ORDEM_FACE):
+pedacos = []
+for n in ORDEM_FACE:
     a, b = faixa(n)
+    cortes = sorted(CORTE_DENTRO.get(n, []))
+    for c1, c2 in cortes:
+        pedacos.append((n, a, c1)); a = c2
+    pedacos.append((n, a, b))
+for j, (n, a, b) in enumerate(pedacos):
     p = os.path.join(tmp, f't{j:02d}-T{n:02d}.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-i', MONT, '-t', f'{b - a:.3f}',
                     '-vf', 'scale=1080:1920,setsar=1,fps=24', '-af', f'afade=t=in:d=0.012,afade=t=out:st={max(0, b - a - 0.012):.3f}:d=0.012',
