@@ -20,7 +20,10 @@ FOLHA = B29.FOLHA
 # o CTA dela no portal 12/12 vira o CTA do story, com o 12/12. Sem dois-pontos na fala: o Muse leu ":" como "brief pause" no nora87 (LICOES, 30/11).
 # Os exemplos de dinheiro ficam em frases separadas, para o corte do Face sair limpo.
 FRASES_88 = [
-    "Let's write the last magic letter of twenty twenty-six.",
+    # 30/11 ~17h10 (o aluno: "quero que a caneta caia… no chão e ela agache e pegue… mostrando, ela baixando, pegando e voltando a falar. Tudo no take 1"):
+    # ela começa a frase, a caneta cai, ela diz "oops", abaixa, pega e recomeça; o T01 tem imagem própria, com o chão de madeira aparecendo.
+    "Let's write the last, oops.",
+    "Okay, let's write the last magic letter of twenty twenty-six.",
     "It's the letter that makes so many things come true, and at the end, I'll give you the exact words to use.",   # 30/11 16h33: re-gancho (nora87: 35% aos 3 s, 13% aos 8 s)
     "December just started, so there's still time to put so much into it and start twenty twenty-seven strong.",
     "Grab a piece of paper, or like I always say, your little manifestation notebook.",
@@ -59,7 +62,7 @@ FRASES_88 = [
 FALA_88 = B29.empacotar(FRASES_88)
 GESTOS_88 = [
     # 30/11 ~16h37, a ideia do aluno (um vídeo de uma tarologa: ela derruba uma piranha de cabelo, pega e segue falando): a caneta cai no T01
-    'she holds up the starry notebook beside her face with a bright, excited smile; about one second in, the pen slips from her other hand and falls off the bed to the floor; she quickly leans over the edge of the bed to pick it up, sits back up with a small embarrassed laugh and keeps talking, the camera staying still',
+    'she holds up the starry notebook beside her face with a bright smile; after her first few words the pen slips out of her other hand and falls, clearly visible as it drops and lands on the light wooden floor by her feet; she laughs, bends down, picks the pen up from the floor, sits back up and says the rest of her line with an embarrassed smile',
     'she taps the cover of the notebook with the pen and gives a small knowing smile',
     'she lowers the notebook to her lap and gestures with the pen hand at collarbone height with an encouraging look',
     'she opens the notebook on her lap, looks down and writes a short line on the first page, then looks back up at the lens',
@@ -88,7 +91,7 @@ SUF_88 = ['ultima-carta', 'a-carta-que-realiza', 'dezembro-comecou', 'papel-titu
           'gratidao-2026', 'encerro-o-capitulo', 'visualizar', 'proximo-passo', 'vespera-de-ano-novo', 'cta-story', 'leitura-free']
 assert len(SUF_88) == len(FALA_88)
 # os 2 só do Face (regras 4.1 a 4.3): a abertura gerada de novo (outro arquivo) e o fim no 1º comentário, com o portal 12/12 dela
-FACE88_ABRE = FRASES_88[0]
+FACE88_ABRE = "Let's write the very last magic letter, oops. Okay, let's write the last magic letter of twenty twenty-six."   # a 1ª frase com 8 palavras: a Central não junta com o T01 (15 + 8 > 22)
 G_FACE88_ABRE = GESTOS_88[0]
 FACE88_CTA = "And before December twelfth, the last portal of the year, check the first comment below. I left you a quick reading there."
 G_FACE88_CTA = 'she glances down toward the bottom of the frame with a warm, encouraging smile, then back at the lens'
@@ -102,13 +105,13 @@ V88 = dict(
     roupa_pt='regata verde-sálvia canelada e calça creme, com uma pulseira fina de fio vermelho', obj_pt='o caderno azul-escuro com estrelas e luas e uma caneta azul, desde o 1º quadro',
     lugar_pt='sentada de pernas cruzadas sobre uma manta florida rosa, na frente de uma janela com cortina branca fina, com a parede pêssego-clara e um filtro dos sonhos branco nela, de dia, com uma bandeira dos EUA pequena num quadro, discreta, no canto da parede',
     roupa='her plain sage-green ribbed sleeveless tank top and plain cream pants, with no logo, and a thin red string bracelet on one wrist',
-    cena=('Casual real video in natural daylight: she sits cross-legged on a bed covered with a pink floral quilt; behind her a big window with sheer white '
+    cena=('Casual real video in natural daylight: she sits on a bed covered with a pink floral quilt; behind her a big window with sheer white '
           'curtains and soft daylight coming through; a small white dreamcatcher hangs on the soft light peach wall beside the window; a small framed American flag, about the size of a sheet of paper, hangs low on the same wall at the edge of the frame; a warm wooden slatted ceiling at the '
           "top; filmed from a static camera about an arm's length in front of her at eye level, slightly above, looking exactly like a real phone video. "),
     cam="the camera stays static about an arm's length in front of her at eye level, slightly above, with an unchanged framing",
     segura=SEG88,
     objeto='the starry notebook and the blue pen',
-    som='quiet bedroom sound in the daytime', lugar_en='cross-legged on her bed with the pink floral quilt', luz='soft natural daylight through sheer white curtains',
+    som='quiet bedroom sound in the daytime', lugar_en='on her bed with the pink floral quilt', luz='soft natural daylight through sheer white curtains',
     free=True, fix_muse=True,
     copia=('o v3 da @raissazan (postado por ela em 30/11): a selfie sentada na manta florida, com a roupa dela em outra cor (para não repetir o nora87), com o caderno de estrelas e a caneta '
            'na mão desde o 1º quadro, o tutorial da última carta do ano, na ordem dos blocos dela'),
@@ -129,6 +132,17 @@ EDIT_ROUPA88 = ('Generate exactly ONE photorealistic vertical 9:16 image. The at
                 'her clothes: she now wears a plain sage-green ribbed sleeveless tank top and plain cream pants, with no logo; the thin red string bracelet stays on '
                 'her wrist. ' + B29.FIM)
 B29._ok(EDIT_ROUPA88)
+
+# 30/11 ~17h10: a imagem do T01 e do T23 (a caneta caindo no chão): a mesma foto, mais aberta, ela sentada na beirada da cama, o chão de madeira aparecendo.
+IMG88_T01 = f'{DIA}-florida-IMG-T01-chao'
+EDIT_T01_88 = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached images are: first, the approved photo of this woman in this scene; second, '
+               'her character sheet. Keep exactly ' + B29.DESC_V4 + '. Keep the same woman, the same clothes (the sage-green ribbed tank top, the cream pants and the '
+               'thin red string bracelet), the same starry notebook and blue pen, and the same room: the bed with the pink floral quilt, the window with sheer white '
+               'curtains, the peach wall, the dreamcatcher, the small framed flag and the same daylight. Change only this: she now sits on the front edge of the bed with '
+               'her bare feet flat on a light wooden floor, and the camera is a little farther back and a little lower, so she is framed from the top of her head down to '
+               'her feet and the wooden floor in front of the bed is clearly visible in the bottom part of the image; she holds the notebook beside her face with one hand '
+               'and the blue pen in the other hand, looking straight into the camera with a warm, excited look and her lips closed. ' + B29.FIM)
+B29._ok(EDIT_T01_88)
 
 # A legenda do post: a do v3 não veio (o post tinha ~2 h); vai no mesmo jeito da do nora87, com o fechamento da carta, que é o motivo para salvar.
 # O pedido de comentário muda a cada post (o nora87 pediu ✍️): aqui, 💌. No Face, sem pedido.
@@ -154,7 +168,10 @@ def montar88():
     n, nf = len(fala), len(face)
     todas_falas = fala + [f for f, _, _ in face]
     todos_gestos = gestos + [g for _, g, _ in face]
-    B27.conferir(v, todas_falas, todos_gestos)
+    col_a = list(range(1, n)) + [n + 1]   # o corpo, na imagem de sempre
+    col_b = [0, n]                        # o T01 e a abertura do Face, na imagem do chão
+    for col in (col_a, col_b):
+        B27.conferir(v, [todas_falas[i] for i in col], [todos_gestos[i] for i in col])
     for i in range(n + nf):
         fw = re.findall(r"[a-z']+", todas_falas[i].lower()); mw = re.findall(r"[a-z']+", B27.mov(v, todos_gestos[i]).lower())
         sobra = (set(zip(fw, fw[1:])) & set(zip(mw, mw[1:]))) - B27.COMUNS - B27.EXTRA
@@ -179,14 +196,21 @@ def montar88():
            'anexar': f'1º a imagem que você gerou; 2º a {FOLHA}',
            'quadros': ('Confira: o rosto, o cabelo, a pose, as mãos, o caderno, a caneta, a manta, a janela, o filtro dos sonhos e a bandeira pequena iguais; só a roupa mudou '
                        f'(regata verde-sálvia e calça creme; a pulseira vermelha continua). Salve como {IMG88}.'),
-           'prompt': EDIT_ROUPA88}]
+           'prompt': EDIT_ROUPA88},
+          {'titulo': 'A imagem do T01 e do T23 (a caneta caindo no chão): a mesma foto, mais aberta, ela sentada na beirada da cama, com o chão de madeira aparecendo', 'nome': IMG88_T01, 'tipo': 'img',
+           'anexar': f'1º a {IMG88} (a aprovada); 2º a {FOLHA}',
+           'quadros': ('Confira: a mesma mulher, a mesma roupa, o caderno e a caneta, o mesmo quarto; ela sentada na BEIRADA da cama, com os pés no chão, e o chão de madeira '
+                       f'aparecendo embaixo (é ali que a caneta vai cair). Salve como {IMG88_T01}.'),
+           'prompt': EDIT_T01_88}]
     P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
                        'conceito': f'A cópia de {v["copia"]}. A avatar nova (a nora-v4-blueprint: loira, sardas, olhos castanho-esverdeados) {v["lugar_pt"]}, de {v["roupa_pt"]}.',
                        'modo': 'Muse, na conversa da Nora, 1 imagem por vez, só com a nora-v4-blueprint (a folha nova).',
                        'etapas': et}
     P['imagens_titulo'] = 'A imagem das falas'
-    P['refs'] = [f'{IMG88}: T01 a T{n + nf:02d}']
-    P['imagens'] = [{'rotulo': f'IMAGEM 1 · {IMG88}', 'cena': 'gerada no Muse (seção da imagem)', 'anexar': f'a {IMG88}'}]
+    P['refs'] = [f'{IMG88}: T02 a T{n:02d} e T{n + 2:02d}', f'{IMG88_T01}: T01 e T{n + 1:02d}']
+    # o PAINEL-MODELO exige que o T01 use a IMAGEM 1: a do chão é a 1, a de sempre é a 2
+    P['imagens'] = [{'rotulo': f'IMAGEM 1 · {IMG88_T01}', 'cena': 'a beirada da cama, com o chão (seção da imagem)', 'anexar': f'a {IMG88_T01}'},
+                    {'rotulo': f'IMAGEM 2 · {IMG88}', 'cena': 'gerada no Muse (seção da imagem)', 'anexar': f'a {IMG88}'}]
     T = TEXTOS88
     P['roteiro'] = {
         'id': f'{nn}-{v["pref"].upper()}-{DIA[1:]}',
@@ -195,7 +219,7 @@ def montar88():
         'descricao_instagram': T['insta'], 'descricao_face': T['face'],
     }
     P['videos'] = [{'rotulo': (f'T{i + 1:02d}' if i < n else f'T{i + 1:02d} (só Face)'), 'cena': (sufs[i] if i < n else face[i - n][2]), 'duracao': 10,
-                    'primeiro_quadro': 'IMAGEM 1 (' + IMG88 + ')', 'acao': '', 'b_roll': '', 'fala': todas_falas[i], 'movimentacao': movs[i], 'arquivo': nomes[i]}
+                    'primeiro_quadro': ('IMAGEM 1 (' + IMG88_T01 + ')' if i in col_b else 'IMAGEM 2 (' + IMG88 + ')'), 'acao': '', 'b_roll': '', 'fala': todas_falas[i], 'movimentacao': movs[i], 'arquivo': nomes[i]}
                    for i in range(n + nf)]
     P['texto_tela'] = {'hook': HOOK88, 'hook_comeca': '0,0 s', 'hook_termina': 'fim da 1ª frase', 'hook_alt': '', 'extras': []}
     B24.mapa(P)
@@ -219,8 +243,10 @@ def montar88():
                 campo['valor'] = f'colar o texto abaixo (a imagem: {IMG88}; a Nora {v["lugar_pt"]}, de {v["roupa_pt"]})'
             elif campo['campo'] == 'Atmosfera / mood':
                 campo['valor'] = 'Caloroso e acolhedor'   # LICOES-ATIVAS 4.4: fala de amiga (o v1 é uma conversa animada, não um segredo)
-    ct['colagens'] = [{'titulo': f'{nn}: a colagem do T01 ao T{n + nf:02d} (os {nf} últimos são só do Face)', 'fala': ' '.join(todas_falas),
-                       'movimentacao': movs, 'takes': list(range(n + nf))}]
+    ct['colagens'] = [{'titulo': f'{nn}: colagem A, o corpo (T02 a T{n:02d} e o T{n + 2:02d} só do Face), na {IMG88}', 'fala': ' '.join(todas_falas[i] for i in col_a),
+                       'movimentacao': [movs[i] for i in col_a], 'takes': col_a},
+                      {'titulo': f'{nn}: colagem B, a caneta caindo (o T01 e o T{n + 1:02d} só do Face), na {IMG88_T01}', 'fala': ' '.join(todas_falas[i] for i in col_b),
+                       'movimentacao': [movs[i] for i in col_b], 'takes': col_b}]
     ct['conferir'] = (f'Conferir em cada take: o rosto da folha nova (loira, sardas), os olhos castanho-esverdeados, de {v["roupa_pt"]}, {v["lugar_pt"]}; ela fala uma vez só, '
                       'com o caderno de estrelas e a caneta na mão, e diz os números por extenso.')
     ag = copy.deepcopy(ct['agente'])
@@ -228,31 +254,39 @@ def montar88():
     velho = 'Name each clip with its prompt number (01, 02, 03 and so on).'
     assert velho in ag['aviso']
     ag['aviso'] = ag['aviso'].replace(velho, 'Name each clip with exactly this file name, so the downloaded file already has it: '
-                                      + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(n + nf)) + '.')
+                                      + ', '.join(f'Prompt {k + 1} = {nomes[i]}' for k, i in enumerate(col_a)) + '.')
     ag['aviso'] += (' Each clip says only the words of its own Prompt, once: never words from the previous or the next Prompt, never a sentence twice; '
                     'if the words end before the clip ends, she stays silent.')
     lista = ' · '.join(f'T{i + 1:02d} começa em “{" ".join(f.split()[:5])}…” → {nomes[i]}' for i, f in enumerate(todas_falas))
     msg = ('“Now generate the remaining prompts from my previous message, exactly as written, in the same order, using the attached image as the first '
-           'frame of every clip, and name each clip with exactly this file name: ' + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(6, n + nf)) + '.”')
+           'frame of every clip, and name each clip with exactly this file name: ' + ', '.join(f'Prompt {k + 1} = {nomes[i]}' for k, i in enumerate(col_a) if k >= 6) + '.”')
+    msg_b = ('“Same rules as my first message. Now generate the 2 prompts below, exactly as written, in this order, ONE clip each, using the attached image as the first '
+             'frame of both clips. In each clip the pen must visibly fall and land on the wooden floor, and she must bend down, pick it up from the floor and sit back '
+             f'up before saying the rest of her line. Name them exactly: Prompt 1 = {nomes[0]}, Prompt 2 = {nomes[n]}.”')
     ag['passos'] = [
-        (f'Na Central: preencha como na seção da Central (o LIVRE, a voz, o prompt de consistência de voz, a atmosfera “Caloroso e acolhedor” e as {n + nf} linhas de '
-         f'movimentação do {nn}) e cole a fala inteira, do T01 ao T{n + nf:02d}. Confira: {n + nf} takes (o T{n + 1:02d} começa em “{" ".join(face[0][0].split()[:4])}…”).'),
-        (f'O vídeo inteiro (T01 a T{n + nf:02d}, {n + nf} clipes): no Muse, anexe a {IMG88} + o aviso do Muse + o “COPIAR TUDO JUNTO”. O Muse gera 5 ou 6 por vez: '
-         f'depois dos primeiros, mande na mesma conversa, com a mesma imagem: {msg} Repita a mesma mensagem até sair o T{n + nf:02d}.'),
+        (f'SE VOCÊ JÁ GEROU OS TAKES DO T02 EM DIANTE, eles valem (a fala deles não mudou): pule para a colagem B. O T01 e o T{n + 1:02d} que saíram antes (a mão some, a caneta não cai) não servem.'),
+        (f'Colagem A, na Central: preencha como na seção da Central (o LIVRE, a voz, o prompt de consistência de voz, a atmosfera “Caloroso e acolhedor” e as {len(col_a)} linhas de '
+         f'movimentação da colagem A) e cole a fala da colagem A. Confira: {len(col_a)} takes (começa no T02, “{" ".join(todas_falas[1].split()[:4])}…”, e o último é o T{n + 2:02d}).'),
+        (f'Colagem A, no Muse: anexe a {IMG88} + o aviso do Muse + o “COPIAR TUDO JUNTO”. O Muse gera 5 ou 6 por vez: '
+         f'depois dos primeiros, mande na mesma conversa, com a mesma imagem: {msg} Repita a mesma mensagem até sair o T{n + 2:02d}.'),
+        (f'Colagem B, na Central: os mesmos campos; cole só a fala da colagem B e as 2 linhas de movimentação dela. Confira: 2 takes (o T01 e o T{n + 1:02d}).'),
+        (f'Colagem B, no Muse: na mesma conversa, anexe a {IMG88_T01} (a da beirada da cama) + o “COPIAR TUDO JUNTO” da colagem B e mande: {msg_b} '
+         'Confira quadro a quadro: a caneta CAI e aparece no chão, ela abaixa e pega, e só depois termina a frase. Se a mão sumir sem mostrar a queda, gere de novo: '
+         '“Generate prompt 1 again, exactly as written: the pen must visibly fall to the floor and she must visibly pick it up.” Se errar 2 vezes, me avise.'),
         f'Confira os nomes ao baixar (o site põe “media-generation-” na frente e um código no fim; pode deixar). Se algum vier com nome aleatório, ouça o começo e renomeie: {lista}.',
         (f'Confira cada take: o rosto da folha nova (loira, sardas); os olhos castanho-esverdeados (iguais em todos); {v["roupa_pt"]}; o caderno de estrelas e a caneta na mão; '
          'ela fala uma vez só e fecha a boca no fim. Se o Muse recusar: “Generate prompt X again, exactly as written.”'),
         ('Se a voz de algum take sair diferente das outras, gere aquele de novo na mesma conversa, pedindo “exactly the same voice as the other clips of this video”. '
          'Se aparecer o erro de limite do dia, me avise com quantos saíram.'),
     ]
-    ag['intro'] = (f'No Muse, na mesma conversa da Nora (a voz). São {n + nf} clipes de fala, todos com a {IMG88}, pela Central, numa colagem só: os {n} do Insta e, '
-                   f'no fim, os {nf} só do Face.')
+    ag['intro'] = (f'No Muse, na mesma conversa da Nora (a voz). São {n + nf} clipes de fala em 2 colagens da Central: a A, o corpo, com a {IMG88} ({len(col_a)} clipes); '
+                   f'a B, o T01 e o T{n + 1:02d} (a caneta caindo no chão), com a {IMG88_T01} (2 clipes).')
     ct['agente'] = ag
     P['silencio'] = {
         'intro': (f'Arraste na “M2M FusionZ” todos os takes MENOS o T01 e o T{n + 1:02d} (os 2 em que a caneta cai: a FusionZ cortaria a queda, porque ela é silêncio). Ela junta pela ordem do nome, então o T{n + 2:02d} (só do Face) '
                   f'fica no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO. O T01 e o T{n + 1:02d} você me manda como saíram do Muse, junto com o montado.'),
         'nome': f'{nn}-cortado', 'juntar': 'LIGADO', 'transicao': 'Corte seco', 'ordem': f'T01 a T{n + nf:02d} (os {nf} últimos são os do Face)',
-        'depois': [f'Suba os {n + nf} takes e espere a Prévia.', f'Confira a primeira palavra do T02 e a última do T{n + nf:02d}.',
+        'depois': [f'Suba os {n + nf - 2} takes (todos menos o T01 e o T{n + 1:02d}) e espere a Prévia.', f'Confira a primeira palavra do T02 e a última do T{n + nf:02d}.',
                    'Se um corte comeu o fim de uma palavra, arraste a borda dele ou suba a margem de respiro.', f'Clique em Cortar e baixar e salve como {nn}-cortado.'],
     }
 
@@ -293,7 +327,7 @@ def montar88():
             (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(n)} (outro arquivo) e termina no 1º comentário; sem o dinheiro e sem o CTA do story (regra 4.1). '
              'A TELA E O SOM IGUAIS AOS DO V3: o título rosa sobre faixas creme só nos primeiros segundos, a legenda amarela com contorno preto o vídeo todo, sem o 222 e '
              'o 11:11, sem música (medi o áudio dela: só o som do quarto); a seta grande só no CTA do fim.'),
-            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo; Face: 2,5% aos 20 s): a Nora já abre com o caderno de estrelas junto do rosto (no nora87 ela não tinha nada nas mãos), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, pega e segue falando): no T01, a caneta cai da cama no chão, ela se inclina pela beirada, pega rindo e continua (o aluno, 30/11 ~16h40: no chão, não na manta); quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
+            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo; Face: 2,5% aos 20 s): a Nora já abre com o caderno de estrelas junto do rosto (no nora87 ela não tinha nada nas mãos), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, pega e segue falando): no T01 (com imagem própria: sentada na beirada da cama, o chão de madeira aparecendo), ela começa a frase, a caneta cai no chão, ela diz “oops”, abaixa, pega e recomeça (o aluno, 30/11 ~17h10: “mostrando… ela baixando, pegando e voltando a falar. Tudo no take 1”); quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
              'o gancho visual, escrito e falado juntos (o caderno de estrelas na mão desde o 1º quadro, a caixa “The LAST magic letter of the year to make EVERYTHING come true” '
              'e a fala); formato que já viralizou: o v1 da @raissazan (431 mil views, 27,6 mil salvos), do mesmo tutorial.'),
         ],
