@@ -1,13 +1,15 @@
 // Abre os painéis no Chromium e diz se o pacote carregou (o conferir-painel.js não pega o erro de validação do PAINEL-MODELO).
 // Uso (raiz do repositório): node ferramentas-painel/abrir-painel.js 85 86   ->   'falha: false' e 'tela de colar: false' = o painel abriu.
 const { chromium } = require('playwright');
+const path = require('path');
+const RAIZ = path.resolve(__dirname, '..'); // a raiz do repositório, em qualquer conta (era /workspace/... fixo)
 (async () => {
   const b = await chromium.launch();
   for (const n of process.argv.slice(2)) {
     const p = await b.newPage({ viewport: { width: 900, height: 1400 } });
     const erros = [];
     p.on('pageerror', e => erros.push(String(e)));
-    await p.goto('file:///workspace/IA-SINTETICO-PRODUTOR/PAINEL-NORA' + n + '.html');
+    await p.goto('file://' + path.join(RAIZ, 'PAINEL-NORA' + n + '.html'));
     await p.waitForTimeout(1200);
     const txt = await p.evaluate(() => document.body.innerText);
     const falha = /Não consegui ler/.test(txt);
