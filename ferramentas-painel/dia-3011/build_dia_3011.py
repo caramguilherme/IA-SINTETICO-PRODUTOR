@@ -1,0 +1,281 @@
+# Painéis do dia 30/11/2026 (segunda): as 2 cópias da astróloga brasileira (@raissazan; `referencias-virais/2026-11-30-astrologa/LEIA.md`).
+# - nora87: a cópia do v1 ("Carta mágica do mês que REALIZA!!!!", 2:53, mais de 400 mil views): o tutorial da carta escrita "como se já tivesse
+#   acontecido", em 1ª pessoa, selfie sentada na cama, regata bege e calça marrom (a roupa e o quarto dela, decisão do aluno de 30/11 ~00h50).
+# - nora88: a cópia do v2 (o caderno com o círculo dos 5 mil), depois.
+# As decisões do aluno (30/11 ~00h50): o v1 é o nora87 e o v2 o nora88; a roupa e o cômodo iguais aos dela (exceção à regra 8.5 só nestas 2);
+# a fala reescrita em inglês; "precisa seguir a mesma linhagem" (o tamanho, o tom em 1ª pessoa, os blocos e as imagens concretas ficam; o resultado
+# pessoal dela e o print do banco viram o que a mulher escreve na carta, pela HONESTIDADE). O "pode montar" veio às ~00h55.
+# Usa os ajudantes do build_dia_2911.py (a avatar nova, a nora-v4-blueprint). Uso (raiz): python3 -I ferramentas-painel/dia-3011/build_dia_3011.py
+import json, copy, re, pathlib, importlib.util
+
+R = pathlib.Path(__file__).resolve().parents[2]
+s = importlib.util.spec_from_file_location('b2911', R / 'ferramentas-painel/dia-2911/build_dia_2911.py')
+B29 = importlib.util.module_from_spec(s); s.loader.exec_module(B29)
+B27, B23, B24 = B29.B27, B29.B23, B29.B24
+DIA = 'd3011'
+FOLHA = B29.FOLHA
+
+# ---------------- a fala do nora87 (os blocos do v1, na mesma ordem) ----------------
+# v1, 0 a 12 s: o gancho e o "agora que tá chegando outubro" → dezembro; 12 a 64 s: a origem (a Verônica, fora: nome real) e os resultados dela
+# (viram as frases da carta, mais abaixo); 64 a 75 s: o papel e a caneta; 75 a 108 s: o título e o "como se já tivesse acontecido", com o exemplo
+# dela; 108 a 138 s: o que não acontece, o que surpreende, conferir no fim do mês; 138 a 156 s: a frase do salto quântico e "não fica ansiosa";
+# 156 a 169 s: "manda pra quem precisa" e a frase do próximo vídeo. O CTA do story entra cedo (~15 s, o teste do CTA mais cedo da FILA) e no fim.
+FRASES_87 = [
+    "This is the magic letter that makes almost everything you write in it actually happen.",
+    "December starts tomorrow, so write yours tonight.",
+    "Because when you do it right, things happen that you can't even imagine yet.",
+    "Your reading is already waiting in my story, but first, grab a pen and a piece of paper.",
+    "I like to keep a little manifestation notebook and write everything in it.",
+    "But a simple sheet of paper works too.",
+    "Keep it somewhere safe, so you can read it again at the end of the month.",
+    "At the top, write the title: December, the month everything happened.",
+    "Now here's the secret.",
+    "You're not going to write it like you're asking for something.",
+    "You're going to write it like you're telling the universe how it all already happened.",
+    "For example: Universe, thank you, I'm so happy, because I finally took the trip I dreamed about.",
+    "He asked me to marry him when I least expected it.",
+    "The problem I carried all year was solved in two days.",
+    "And the money I needed came in, right on time.",
+    "Write it as if it already happened, and feel it while you write.",
+    "That feeling is what matters most.",
+    "And here's what happens.",
+    "Some things on your list won't happen, and when you read it again, you'll see they don't make sense for you anymore.",
+    "Others will surprise you.",
+    "Things you didn't even plan will show up out of nowhere.",
+    "This letter is about putting action in your life, but also writing as if it's already happening.",
+    "Then, at the end of December, you go back, read it, and check off everything that came true.",
+    "And you'll feel that emotion, because so much happens.",
+    "There's one more line I always write in my letter.",
+    "This month, I had a quantum leap.",
+    "My whole life expanded, every problem was solved, and now I'm light, happy and prosperous.",
+    "That line shifts your energy.",
+    "And don't get anxious, wondering if it's going to happen.",
+    "It's a magic letter.",
+    "Trust the universe.",
+    "Use this for yourself, and send it to someone who needs it right now.",
+    "Soon, I'll teach you the one phrase I say whenever I want something unexpected.",
+    "Now pay attention: tap my profile picture and check my story.",
+    "There's a quick, free reading there that shows what twenty twenty-seven is already holding for you.",
+]
+FALA_87 = B29.empacotar(FRASES_87)
+GESTOS_87 = [
+    'she talks with a warm, animated look, both hands open in a small gesture at collarbone height',
+    'she raises one hand at shoulder height with a bright, excited smile',
+    'she tilts her head slightly with a knowing smile, one hand moving in a small circle at collarbone height',
+    'she leans in slightly toward the lens with an eager look, both hands together at collarbone height',
+    'she smiles warmly and gestures gently with one open hand at collarbone height',
+    'she nods twice with a calm look, both hands moving in small natural gestures at collarbone height',
+    'she raises her eyebrows with a curious look, one finger lifted beside her shoulder for a moment, then the hand opens',
+    'she shakes her head gently with a playful look, both hands open at collarbone height',
+    'her face lights up with a happy smile, both hands open wide at shoulder height',
+    'she presses one hand softly to her collarbone with a grateful look',
+    'she nods slowly with a serious, sincere look, both hands still at collarbone height',
+    'she smiles softly and gestures with both hands in a small wave at collarbone height',
+    'she gives a small knowing nod, one hand turning palm up at collarbone height',
+    'she looks surprised and happy, both hands opening outward at shoulder height',
+    'she nods with a sincere look, one hand moving slowly at collarbone height',
+    'she leans in with a confident look, both hands making a small framing gesture at collarbone height',
+    'she smiles with a calm, peaceful look, both hands resting together at collarbone height',
+    'she gives a soft, reassuring smile and a small shake of her head',
+    'she smiles warmly with a caring look, both hands open at collarbone height',
+    'she looks into the lens with a calm, serious look and gives one slow nod',
+    'she smiles brightly and lifts both open hands slightly at shoulder height',
+    'she holds a gentle, encouraging look, one hand pointing softly toward the lens for a moment, then it opens',
+    'she leans in slightly with a warm, inviting smile, both hands together at collarbone height',
+    'she gives one warm nod with a hopeful, bright look, both hands open at collarbone height',
+]
+assert len(FALA_87) == len(GESTOS_87), (len(FALA_87), FALA_87)
+SUF_87 = ['carta-magica', 'imaginar', 'cta-story-cedo', 'caderno', 'guardar', 'titulo-segredo', 'nao-pedido', 'como-se-ja', 'exemplo-viagem',
+          'casamento-pendencia', 'dinheiro', 'sentir', 'o-que-acontece', 'nao-acontece', 'surpresa', 'acao', 'conferir', 'emocao-frase', 'salto-quantico',
+          'confie', 'mande', 'proxima-frase', 'cta-story', 'leitura-free']
+assert len(SUF_87) == len(FALA_87)
+# os 2 só do Face (regras 4.1 a 4.3): a abertura gerada de novo (outro arquivo) e o fim no 1º comentário
+FACE87_ABRE = FRASES_87[0]
+G_FACE87_ABRE = GESTOS_87[0]
+FACE87_CTA = "I left you a quick reading too, so check the first comment below to get it."
+G_FACE87_CTA = 'she glances down toward the bottom of the frame with a warm, encouraging smile, then back at the lens'
+
+# ---------------- a cena: o quarto e a roupa do v1 (decisão do aluno), com a bandeira (regra 8.3) ----------------
+FP87 = ('on the white wall at the left of the wardrobe, a real full-size American cloth flag hanging vertically from two small hooks, in natural folds, '
+        'never touching her head')
+SEG87 = ('both hands move freely in small natural talking gestures at collarbone or shoulder height, never covering her face and never dropping below her waist')
+IMG87 = f'{DIA}-quarto-IMG'
+V87 = dict(
+    hora='assim que ficar pronto, depois das 02h de 30/11 (a fala diz “December starts tomorrow”: antes das 02h de Brasília ainda é 29/11 em Nova York)', prazo='assim que puder', pref='quarto',
+    roupa_pt='regata bege canelada e calça marrom, com uma pulseira fina de fio vermelho', obj_pt='nada nas mãos (ela fala gesticulando, como no v1)',
+    lugar_pt='sentada de pernas cruzadas na cama de roupa de cama branca, de dia, no quarto claro de paredes brancas, com o armário branco alto atrás e a bandeira pendurada na vertical na parede',
+    roupa='her plain beige ribbed sleeveless tank top and plain brown pants, with no logo, and a thin red string bracelet on one wrist',
+    cena=('Casual real video in natural daylight in a bright bedroom with white walls, she sits cross-legged on her bed with white bedding; behind her a tall '
+          'white built-in wardrobe with closed doors; ' + FP87 + '; soft daylight from a window at her side; filmed from a static camera about an arm\'s length '
+          'in front of her at eye level, slightly above, looking exactly like a real phone video. '),
+    cam='the camera stays static about an arm\'s length in front of her at eye level, slightly above, with an unchanged framing',
+    segura=SEG87,
+    objeto='the white bed, the white wardrobe and the hanging flag',
+    som='quiet bedroom sound in the daytime', lugar_en='cross-legged on her bed in her bright bedroom', luz='soft natural daylight from a window',
+    free=True, fix_muse=True,
+    copia=('o v1 da @raissazan (mais de 400 mil views): a selfie na cama, de regata bege e calça marrom, falando com as mãos desde o 1º quadro, o tutorial da '
+           'carta escrita “como se já tivesse acontecido”, na ordem dos blocos dela'),
+)
+PROMPT_IMG87 = B29.pmuse(
+    'RAW photo taken in natural daylight from about an arm\'s length in front of her at eye level, slightly above (no phone, phone stand or tripod visible): '
+    'she sits cross-legged on her bed with white bedding in a bright bedroom with white walls; behind her a tall white built-in wardrobe with closed doors; '
+    + FP87 + '; soft daylight comes from a window at her side; she wears a plain beige ribbed sleeveless tank top and plain brown pants, with no logo, and a thin '
+    'red string bracelet on one wrist; framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a warm, '
+    'animated look and her lips closed; both hands raised at collarbone height in a natural talking gesture, palms slightly open, never covering her face;')
+
+TEXTOS87 = dict(
+    insta=("The magic letter that makes almost everything you write in it happen ✍️ Write yours tonight, before December starts. Your private reading is waiting in my story 🔮\n"
+           "Comment ✍️ when your letter is done\n#manifestation #scripting #lawofattraction #2027 #december"),
+    face=('The magic letter that makes almost everything you write in it happen ✍️ Your reading is waiting in the first comment 🔮\n#manifestation #2027 #scripting'),
+    fix_insta='Write it like it already happened ✍️ then tap my profile picture above, your reading is in my story',
+    fix_face='Your 2027 reading is right here ✍️ 👉 ',
+)
+HOOK87 = 'Magic letter of the month that [COMES TRUE]!!!!'
+
+
+def montar87():
+    nn, v = 'nora87', V87
+    fala, gestos, sufs = list(FALA_87), list(GESTOS_87), list(SUF_87)
+    face = [(FACE87_ABRE, G_FACE87_ABRE, 'FACE-carta-magica'), (FACE87_CTA, G_FACE87_CTA, 'FACE-cta-comentario')]
+    n, nf = len(fala), len(face)
+    todas_falas = fala + [f for f, _, _ in face]
+    todos_gestos = gestos + [g for _, g, _ in face]
+    B27.conferir(v, todas_falas, todos_gestos)
+    for i in range(n + nf):
+        fw = re.findall(r"[a-z']+", todas_falas[i].lower()); mw = re.findall(r"[a-z']+", B27.mov(v, todos_gestos[i]).lower())
+        sobra = (set(zip(fw, fw[1:])) & set(zip(mw, mw[1:]))) - B27.COMUNS - B27.EXTRA
+        assert not sobra, (i + 1, sobra)
+    nomes = [f'{DIA}-{v["pref"]}-T{i + 1:02d}-{sufs[i]}' for i in range(n)] + [f'{DIA}-{v["pref"]}-T{n + j + 1:02d}-{face[j][2]}' for j in range(nf)]
+    movs = [B27.mov(v, g) for g in todos_gestos]
+    palavras = sum(len(f.split()) for f in fala)
+    v_img = dict(v, img=IMG87)
+    B23.ROUPA = v['roupa']
+    P = B23.base(nn)
+    P['trava_referencia'] = B29.TRAVA_V4
+    P['figurino'] = v['roupa']
+    conf = (f'Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4-blueprint: loira, com sardas, os olhos castanho-esverdeados, o cabelo solto), depois: {v["roupa_pt"]}; '
+            '5 dedos em cada mão; nada escrito em lugar nenhum.')
+    et = [{'titulo': 'A imagem de todos os takes: sentada na cama, no quarto branco, de regata bege; no Muse, só com o blueprint', 'nome': IMG87, 'tipo': 'img',
+           'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
+           'quadros': (f'1 imagem por vez. {conf} Como no vídeo da astróloga: sentada de pernas cruzadas na cama de roupa de cama branca, o armário branco alto atrás, '
+                       'a luz do dia, as mãos na altura do peito como quem está falando, as tatuagens pequenas nos antebraços; a bandeira pendurada na vertical na parede, '
+                       f'ao lado do armário, sem encostar na cabeça. Se as mãos vierem paradas no colo, gere de novo. Salve como {IMG87}.'),
+           'prompt': PROMPT_IMG87}]
+    P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
+                       'conceito': f'A cópia de {v["copia"]}. A avatar nova (a nora-v4-blueprint: loira, sardas, olhos castanho-esverdeados) {v["lugar_pt"]}, de {v["roupa_pt"]}.',
+                       'modo': 'Muse, na conversa da Nora, 1 imagem por vez, só com a nora-v4-blueprint (a folha nova).',
+                       'etapas': et}
+    P['imagens_titulo'] = 'A imagem das falas'
+    P['refs'] = [f'{IMG87}: T01 a T{n + nf:02d}']
+    P['imagens'] = [{'rotulo': f'IMAGEM 1 · {IMG87}', 'cena': 'gerada no Muse (seção da imagem)', 'anexar': f'a {IMG87}'}]
+    T = TEXTOS87
+    P['roteiro'] = {
+        'id': f'{nn}-{v["pref"].upper()}-{DIA[1:]}',
+        'titulo': f'{nn} · Insta e Face {v["hora"]} · O TESTE DO DIA: a cópia da astróloga, a carta mágica (v1, 400 mil+) · {v["lugar_pt"]}, de {v["roupa_pt"]}',
+        'duracao_total': 140,
+        'descricao_instagram': T['insta'], 'descricao_face': T['face'],
+    }
+    P['videos'] = [{'rotulo': (f'T{i + 1:02d}' if i < n else f'T{i + 1:02d} (só Face)'), 'cena': (sufs[i] if i < n else face[i - n][2]), 'duracao': 10,
+                    'primeiro_quadro': 'IMAGEM 1 (' + IMG87 + ')', 'acao': '', 'b_roll': '', 'fala': todas_falas[i], 'movimentacao': movs[i], 'arquivo': nomes[i]}
+                   for i in range(n + nf)]
+    P['texto_tela'] = {'hook': HOOK87, 'hook_comeca': '0,0 s', 'hook_termina': 'fim da 1ª frase', 'hook_alt': '', 'extras': []}
+    B24.mapa(P)
+    m = P['mapa_tela']
+    m['estilos'][0] = {'nome': 'Texto no topo (eu ponho)', 'fonte': 'como no v1', 'cor': 'caixa branca, letra preta, “COMES TRUE” em vermelho', 'tamanho': '2 linhas',
+                       'contorno': '—', 'obs': 'Só na 1ª frase, como no v1 (“Carta mágica do mês que REALIZA!!!!”).'}
+    m['regras'][0] = 'A caixa do topo só na 1ª frase (como no v1); depois, só a legenda simples, o 222 e o 11:11 nos cantos e a seta grande nos 2 CTAs.'
+    P['comentario_fixado'] = {'insta': T['fix_insta'], 'face': T['fix_face'] + B29.FB}
+    ct = P['central']
+    ct['config'] = B27.config(v_img, n + nf)
+    for sc in ct['config']:
+        for campo in sc['campos']:
+            if campo['campo'].startswith('LIVRE'):
+                campo['valor'] = f'colar o texto abaixo (a imagem: {IMG87}; a Nora {v["lugar_pt"]}, de {v["roupa_pt"]})'
+            elif campo['campo'] == 'Atmosfera / mood':
+                campo['valor'] = 'Caloroso e acolhedor'   # LICOES-ATIVAS 4.4: fala de amiga (o v1 é uma conversa animada, não um segredo)
+    ct['colagens'] = [{'titulo': f'{nn}: a colagem do T01 ao T{n + nf:02d} (os {nf} últimos são só do Face)', 'fala': ' '.join(todas_falas),
+                       'movimentacao': movs, 'takes': list(range(n + nf))}]
+    ct['conferir'] = (f'Conferir em cada take: o rosto da folha nova (loira, sardas), os olhos castanho-esverdeados, de {v["roupa_pt"]}, {v["lugar_pt"]}; ela fala uma vez só, '
+                      'com as mãos na altura do peito, e diz os números por extenso.')
+    ag = copy.deepcopy(ct['agente'])
+    ag['imagem'] = IMG87
+    velho = 'Name each clip with its prompt number (01, 02, 03 and so on).'
+    assert velho in ag['aviso']
+    ag['aviso'] = ag['aviso'].replace(velho, 'Name each clip with exactly this file name, so the downloaded file already has it: '
+                                      + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(n + nf)) + '.')
+    ag['aviso'] += (' Each clip says only the words of its own Prompt, once: never words from the previous or the next Prompt, never a sentence twice; '
+                    'if the words end before the clip ends, she stays silent.')
+    lista = ' · '.join(f'T{i + 1:02d} começa em “{" ".join(f.split()[:5])}…” → {nomes[i]}' for i, f in enumerate(todas_falas))
+    msg = ('“Now generate the remaining prompts from my previous message, exactly as written, in the same order, using the attached image as the first '
+           'frame of every clip, and name each clip with exactly this file name: ' + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(6, n + nf)) + '.”')
+    ag['passos'] = [
+        (f'Na Central: preencha como na seção da Central (o LIVRE, a voz, o prompt de consistência de voz, a atmosfera “Caloroso e acolhedor” e as {n + nf} linhas de '
+         f'movimentação do {nn}) e cole a fala inteira, do T01 ao T{n + nf:02d}. Confira: {n + nf} takes (o T{n + 1:02d} começa em “{" ".join(face[0][0].split()[:4])}…”).'),
+        (f'O vídeo inteiro (T01 a T{n + nf:02d}, {n + nf} clipes): no Muse, anexe a {IMG87} + o aviso do Muse + o “COPIAR TUDO JUNTO”. O Muse gera 5 ou 6 por vez: '
+         f'depois dos primeiros, mande na mesma conversa, com a mesma imagem: {msg} Repita a mesma mensagem até sair o T{n + nf:02d}.'),
+        f'Confira os nomes ao baixar (o site põe “media-generation-” na frente e um código no fim; pode deixar). Se algum vier com nome aleatório, ouça o começo e renomeie: {lista}.',
+        (f'Confira cada take: o rosto da folha nova (loira, sardas); os olhos castanho-esverdeados (iguais em todos); {v["roupa_pt"]}; as mãos falando na altura do peito; '
+         'ela fala uma vez só e fecha a boca no fim. Se o Muse recusar: “Generate prompt X again, exactly as written.”'),
+        ('Se a voz de algum take sair diferente das outras, gere aquele de novo na mesma conversa, pedindo “exactly the same voice as the other clips of this video”. '
+         'Se aparecer o erro de limite do dia, me avise com quantos saíram.'),
+    ]
+    ag['intro'] = (f'No Muse, na mesma conversa da Nora (a voz). São {n + nf} clipes de fala, todos com a {IMG87}, pela Central, numa colagem só: os {n} do Insta e, '
+                   f'no fim, os {nf} só do Face.')
+    ct['agente'] = ag
+    P['silencio'] = {
+        'intro': (f'Arraste na “M2M FusionZ” os {n + nf} takes de uma vez (T01 a T{n + nf:02d}), sem separar nada. Ela junta pela ordem do nome, então os {nf} só do Face '
+                  'ficam no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO.'),
+        'nome': f'{nn}-cortado', 'juntar': 'LIGADO', 'transicao': 'Corte seco', 'ordem': f'T01 a T{n + nf:02d} (os {nf} últimos são os do Face)',
+        'depois': [f'Suba os {n + nf} takes e espere a Prévia.', f'Confira a primeira palavra do T01 e a última do T{n + nf:02d}.',
+                   'Se um corte comeu o fim de uma palavra, arraste a borda dele ou suba a margem de respiro.', f'Clique em Cortar e baixar e salve como {nn}-cortado.'],
+    }
+
+    def tk(i):
+        return f'T{i + 1:02d}'
+
+    def onde(frase):
+        return next(i for i, t in enumerate(fala) if frase in t)
+    i_cta1 = onde("Your reading is already waiting"); i_din = onde('And the money I needed'); i_send = onde('send it to someone'); i_cta2 = onde('tap my profile picture')
+    como = (f'INSTA ({nn}-final): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE): {tk(n)} (a abertura de novo, outro arquivo) + {tk(1)} ao {tk(i_cta2 - 1)} + {tk(n + 1)} '
+            f'(o comentário). Eu tiro na edição: a frase do story do {tk(i_cta1)} (“Your reading is already waiting in my story, but first,”: fica só '
+            f'“grab a pen and a piece of paper”), o dinheiro do {tk(i_din)} (“And the money I needed came in, right on time.”), o pedido de mandar para alguém do {tk(i_send)} '
+            f'e o CTA do story do fim ({tk(i_cta2)} e {tk(i_cta2 + 1)}). Fica fora do Face o T01 (o Face abre com o {tk(n)}).')
+    P['edicao_linha'] = [
+        {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes. Os 2 vídeos (Insta e Face) eu separo aqui.', 'como': como},
+        {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado',
+         'como': 'Começa direto no T01, sem gancho. Os takes só do Face ficam no fim, como vieram da FusionZ.'},
+        {'quando': '1. Do começo ao fim', 'texto': 'Música de sempre (“Ambient Mystical Drone”), −18 dB, o vídeo todo', 'como': 'Começa no 1º quadro. Sem riser (ela fala desde o 1º quadro; regra 12.4).'},
+        {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': 'Exporte SEM nenhum texto e mande aqui no chat do Code',
+         'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). Eu devolvo em ~20 min os 2 prontos: o {nn}-final (Insta) e o {nn}-final-FACE.'},
+    ]
+    P['story'] = {'ja_postado': True, 'nota': B29.STORY}
+    P['pecas'] = {
+        'titulo_decisao': 'Resumo',
+        'lista': ([{'nome': IMG87, 'tipo': 'imagem das falas', 'status': 'gerar', 'onde': 'No Muse (seção da imagem).', 'descricao': 'a cama, o armário branco, a regata bege'}]
+                  + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(n + nf)]),
+        'decisao': [
+            ('O QUE ESTE VÍDEO TESTA (o teste do dia): o formato da astróloga, a cópia do v1 da @raissazan (mais de 400 mil views): o tutorial da carta escrita '
+             '“como se já tivesse acontecido”, longo, em 1ª pessoa, com a roupa e o quarto dela. O CTA do story vai cedo (~15 s, no T0' + str(i_cta1 + 1) + ') e de novo no fim, '
+             'porque com ~2:15 quase ninguém chega ao fim (no nora84 ao nora86, 0,9% a 2% chegaram aos 81 s). A medida: os salvos e os compartilhamentos (o que tira um '
+             'vídeo dos ~125), a % aos 3, 8, 15, 30 e 60 s, as visitas ao perfil, os viewers do story e os cliques do Insta no Tracker, contra o nora84 ao nora86.'),
+            (f'{n} takes no Insta ({palavras} palavras, ~2:15) + {nf} só do Face = {n + nf} clipes no Muse, 1 imagem só. Os resultados dela (a viagem, o pedido de '
+             'casamento, a pendência resolvida) viraram as frases que a mulher escreve na carta; o print do banco não entra (HONESTIDADE). Os nomes da Verônica e do '
+             'Joe Dispenza saem (pessoas reais).'),
+            (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(n)} (outro arquivo) e termina mandando para o 1º comentário; sem dinheiro, pedido de mandar e o CTA do '
+             'story (regra 4.1). A caixa do topo só na 1ª frase, como no v1; legenda simples; 222 e 11:11 nos cantos; seta grande nos 2 CTAs.'),
+            ('A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa?”); o gancho visual, escrito e falado juntos (ela falando com as mãos desde o '
+             '1º quadro, a caixa “Magic letter of the month that COMES TRUE!!!!” e a fala); formato que já viralizou: o v1 da @raissazan (mais de 400 mil views).'),
+        ],
+    }
+    P['ordem'] = ['pecas', 'prehook', 'central', 'cenas', 'agente', 'silencio', 'textotela', 'story', 'descricao', 'comentario', 'respostasface']
+    return P, n, palavras
+
+
+if __name__ == '__main__':
+    usados = {t['fix_face'] for t in B27.TEXTOS.values()} | {t['fix_face'] for t in B29.TEXTOS.values()}
+    assert TEXTOS87['fix_face'] not in usados
+    P, n, pal = montar87()
+    print('nora87', n, 'takes,', pal, 'palavras')
+    for i, f in enumerate(FALA_87):
+        print(f'  T{i + 1:02d} ({len(f.split())}) {f}')
+    B27.salvar(P, 'nora87', 'Painel nora87 · a carta mágica (a cópia da astróloga) · 30/11')
