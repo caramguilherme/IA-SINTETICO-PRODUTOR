@@ -80,3 +80,53 @@ Transcrição automática (faster-whisper "small", em português), com o tempo d
 (128) uma carta que eu usei e ela realmente tem me surpreendido. E aí eu estou estudando bastante
 (132) sobre isso. Então, nas próximas, eu vou trazer mais coisas para ensinar vocês a materializar com
 (137) uma carta que eu fiz em agosto e realizou praticamente tudo.
+
+## v3: a última carta mágica de 2026 (2:50; postado por ela em 30/11 ~11h, mandado pelo aluno às ~13h14; Drive id `1vzhxPoB8qu4OGlHnfpsDhfnz8UP19b2I`, `5f8feffa397b471bae28ac73a106ee5f.mp4`)
+
+(0) Vamos fazer a última carta mágica de 2026, a última carta do ano que literalmente é aquela
+(8) carta que eu conto pra vocês, que realiza, que materializa muitas coisas.
+(12) Ainda tá começando e assim, dá tempo de você ainda colocar muitas coisas pra materializar
+(18) na sua vida pra começar um 2027 muito melhor.
+(21) Você vai pegar um papel, ou como eu falo pra vocês, sempre um caderninho que
+(25) você tem de manifestações.
+(27) No título, você vai colocar dezembro de 2026.
+(30) E aí você já vai começar a carta, agradecendo pelo ano maravilhoso que você teve, não só pelo mês.
+(36) Você vai agradecer pelo ano que foi incrível.
+(40) Conta na sua carta que o dinheiro chegou, que as conquistas, que as oportunidades apareceram,
+(45) que tudo se conectou, que tudo expandiu, do quanto você evoluiu,
+(49) e aí depois você começa a colocar como se você tivesse materializado em dezembro muitas coisas.
+(54) Então você vai colocar gratidão, universo.
+(56) Em dezembro eu tive a maior venda, em dezembro eu bati valores históricos.
+(61) Você pode colocar o quanto de valor.
+(64) Eu tive tantas vendas, eu recebi tantas oportunidades.
+(67) Eu materializei o carro que eu tanto queria no ano.
+(70) Você vai colocando e detalhando.
+(72) Segundo o Joe Dispens, aqui eu sempre falo pra vocês, quando a gente vai materializar algo
+(76) a gente precisa por a emoção junto.
+(79) Então a gente precisa sentir, experienciar aquilo emocionalmente.
+(82) Ontem eu até reposto, tenho um negócio aqui que fala.
+(84) Se a gente soubesse a capacidade, né?
+(86) Que a nossa mente fica materializando o negativo, a gente teria mais delicadezas
+(91) com a nossa mente pra pensar positivo, pra materializar.
+(94) Porque tudo o que vai acontecendo com a gente, nós somos 100% responsáveis.
+(98) Você pode escrever a sua carta como você sentiu,
+(100) da forma como ressoar melhor pra você, de como você quer ver
+(104) o seu último mês do ano se realizando.
+(107) E no final você vai escrever, universo.
+(110) Gratidão por todas as bênçãos recebidas em 2026.
+(114) Encerro este ciclo com gratidão, prosperidade e amor.
+(118) E me permito possibilidades ainda maiores.
+(121) Com amor e o seu nome completo.
+(124) E aí depois que você terminar essa carta, você mentaliza, você fica feliz,
+(128) você sente que seu ano assim vai se finalizar de uma maneira maravilhosa.
+(132) E aí reflete o que você precisa estar fazendo agora
+(134) pra chegar perto dessa versão que você tanto deseja.
+(137) E aí no dia 31 pega pra ler essa carta.
+(140) Você vai ver quantas coisas se realizaram.
+(142) Eu amo acompanhar todas as cartas e ver quantos pedidos foram abençoados.
+(146) No dia 12 do 12, o último portal do ano, eu vou abrir um ritual coletivo queima de cama.
+(150) Se você tá precisando liberar tudo pra entrar num novo ano.
+(154) Muito melhor, acompanha aqui porque eu vou abrir inscrições amanhã.
+(157) Tem novidade de dois rituais pra finalizar 2026.
+(160) Os últimos rituais coletivos muito famosos por aqui.
+(163) Então fica atenta que as inscrições vão estar no link da abril.

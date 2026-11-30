@@ -41,3 +41,34 @@ O aluno: "vou te mandar dois videos agr, da astrologa brasileira que eu me inspi
 - A roupa e o cômodo iguais aos dela (o aluno: "eu rodo o video nos eua, ela é brasileira… nao tem como ela ver o video"): exceção à regra 8.5 só nestas 2 cópias.
 - A fala reescrita em inglês: ok.
 - "Precisa seguir a mesma linhagem, pq foi um video longo, que deu views, comentarios, compartilhamentos": fica o tamanho (~2:30), o tom em 1ª pessoa, a ordem dos blocos e as imagens concretas (a viagem, o pedido, a pendência resolvida, o valor no círculo); o resultado pessoal e o print do banco viram o que a mulher escreve na carta e a previsão (HONESTIDADE).
+
+## v3: "ÚLTIMA Carta mágica do ano para realizar TUDO" (2:50; postado por ela em 30/11 ~11h; mandado pelo aluno às ~13h14 de 30/11)
+**Lido inteiro** (transcrição em `TRANSCRICOES/2026-11-30-astrologa-raissazan-2-videos.md`, seção v3; folha a cada 6 s em `folhas/v3-ultima-carta-de-2026-a-cada-6s.jpg`). **Não deu para ver:** os números (o post tinha ~2 h) e a legenda do post.
+- **Cena e câmera:** a mesma regata bege e calça marrom, outro cômodo: sentada numa cama ou no chão com uma manta florida rosa, a janela com cortina branca atrás, um filtro dos sonhos na parede e o teto de madeira; selfie de perto. **Na mão, desde o 1º quadro, um caderno azul-escuro com estrelas e uma caneta azul;** ela escreve e mostra a página em vários momentos (0:24, 0:48 a 1:12, 1:42 a 2:00). O título rosa sobre faixa creme ("ÚLTIMA Carta mágica do ano para realizar TUDO") só no começo, a legenda amarela o vídeo todo, como no v1.
+- **Os blocos:**
+  - **0 a 12 s, o gancho:** "Vamos fazer a última carta mágica de 2026, a última carta do ano que literalmente é aquela carta… que realiza, que materializa muitas coisas."
+  - **12 a 21 s, a janela de tempo:** "Ainda tá começando… dá tempo de você ainda colocar muitas coisas… pra começar um 2027 muito melhor."
+  - **21 a 30 s:** o papel ou o caderninho de manifestações; o título: "dezembro de 2026".
+  - **30 a 49 s:** começar agradecendo pelo ano inteiro, não só pelo mês: contar que o dinheiro chegou, as conquistas, as oportunidades, que tudo se conectou, expandiu, o quanto você evoluiu.
+  - **49 a 72 s, os exemplos do que escrever:** "gratidão, universo. Em dezembro eu tive a maior venda, bati valores históricos… o quanto de valor… tantas vendas… recebi tantas oportunidades… materializei o carro que eu tanto queria"; "você vai colocando e detalhando". **São exemplos do que a pessoa escreve, não resultados dela.**
+  - **72 a 98 s:** a emoção junto (o Joe Dispenza, citado de novo); a mente materializa o negativo; "somos 100% responsáveis".
+  - **98 a 107 s:** escrever do jeito que ressoar.
+  - **107 a 124 s, a frase de fechamento da carta:** "Universo, gratidão por todas as bênçãos recebidas em 2026. Encerro este ciclo com gratidão, prosperidade e amor. E me permito possibilidades ainda maiores. Com amor, [o seu nome completo]."
+  - **124 a 137 s:** depois, mentalizar, sentir, e refletir o que fazer agora para chegar perto dessa versão.
+  - **137 a 146 s:** "no dia 31 pega pra ler essa carta… você vai ver quantas coisas se realizaram"; "eu amo acompanhar todas as cartas e ver quantos pedidos foram abençoados".
+  - **146 a 170 s, o CTA:** o "ritual coletivo" dela no portal 12/12, "o último portal do ano", com inscrições "amanhã", "no link da bio".
+
+### O que serve (e por quê)
+- **É o v1 sem o problema do v1:** o mesmo tutorial da carta, e os exemplos são do que a pessoa escreve, não resultados pessoais dela. Na Nora, a fala pode seguir quase frase por frase sem ferir a HONESTIDADE (fica de fora só o "eu amo acompanhar… quantos pedidos foram abençoados", que vira vago ou sai).
+- **O tempo bate com o nosso:** dezembro começa em 01/12, e o "ainda tá começando… pra começar um 2027 muito melhor" casa com a promessa do Manifestation (2027).
+- **A frase de fechamento é o que se salva:** uma fórmula pronta para copiar na carta, o motivo para salvar o vídeo (o que tira um vídeo dos ~125: os salvos e os compartilhamentos).
+- **O CTA dela aponta para o portal 12/12**, que já está no nosso calendário ("12/12: kit do portal 12:12"): na Nora vira "antes do último portal do ano, em 12 de dezembro, veja a sua leitura no meu story".
+- **O caderno com estrelas e a caneta na mão desde o 1º quadro** (a ação nas mãos, regra de 26/11) e o close da página escrita.
+
+### O que não dá para copiar como está
+- **O Joe Dispenza** (pessoa real): sai o nome, fica a ideia ("a emoção tem que ir junto").
+- **O "eu amo acompanhar todas as cartas e ver quantos pedidos foram abençoados":** sugere resultado de clientes; sai ou fica vago.
+- **O ritual coletivo dela (o produto dela):** vira o CTA do story.
+- **No Face:** os exemplos de dinheiro ("a maior venda", "valores históricos", "o quanto de valor", "tantas vendas", "o carro", "o dinheiro chegou") saem na versão do Face (regras 4.1 a 4.3); ficam as conquistas, as oportunidades e o "tudo se conectou". Para o corte sair limpo, os exemplos de dinheiro vão em frases separadas na fala.
+- **A roupa e o cômodo:** decisão do aluno, como no nora87 (no v1 ele quis iguais aos dela).
+
