@@ -154,3 +154,5 @@
 4. **Prints salvos em JPEG**, qualidade 85, no tamanho original. (10/11)
 5. **Pergunta ao Clone com até ~4.000 caracteres.** (15/11)
 6. **Antes de afirmar como um vídeo saiu** (zoom, música, corte), conferir o arquivo; nunca supor pelo painel. (19/11 01h25; 25/11, a música do nora76)
+- **Sem dois-pontos na fala dos takes do Muse:** a Central marca uma pausa nos dois-pontos e o Muse lê "brief pause" em voz alta (nora86 T16; nora87 T09 e T10). Ponto ou vírgula no lugar. (30/11)
+
