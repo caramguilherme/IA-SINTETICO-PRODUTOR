@@ -206,11 +206,11 @@ def montar87():
     m = P['mapa_tela']
     # a tela igual à do v1 (folha de quadros e print do aluno de 30/11 01h17): o título rosa sobre faixas creme, em 3 linhas, no alto, só nos
     # primeiros segundos; a legenda amarela, em negrito, com contorno preto, na altura do peito, o vídeo todo; sem o 222 e o 11:11 (ela não usa)
-    m['estilos'][0] = {'nome': 'Texto no topo (eu ponho)', 'fonte': 'a do texto do Insta, como no v1', 'cor': 'letra rosa sobre faixas creme (o fundo do texto do Insta)',
+    m['estilos'][0] = {'nome': 'Texto no topo (eu ponho)', 'fonte': 'Instrument Sans SemiBold (a mais parecida com a dela entre 9 letras livres; a do Insta, Instagram Sans, não tem download oficial)', 'cor': 'letra rosa #FF78A8 sobre faixas creme #FFF2B1 (medidas no vídeo dela)',
                        'tamanho': '3 linhas: “Magic letter of the month / that / COMES TRUE!!!!”', 'contorno': '—',
-                       'obs': 'No alto, só nos primeiros segundos, como no v1 (“Carta mágica do mês / que / REALIZA!!!!”).'}
-    m['estilos'][1] = {'nome': 'Legenda (eu ponho)', 'fonte': 'negrito', 'cor': 'amarela', 'tamanho': '1 a 2 linhas', 'contorno': 'preto',
-                       'obs': 'Na altura do peito (~72% da altura), o vídeo todo, como no v1.'}
+                       'obs': 'No alto, só nos primeiros segundos, como no v1 (“Carta mágica do mês / que / REALIZA!!!!”): o texto se digita letra por letra de 0 a ~2,5 s e some aos ~4 s.'}
+    m['estilos'][1] = {'nome': 'Legenda (eu ponho)', 'fonte': 'Instrument Sans Medium', 'cor': 'amarela #F0F02C (medida no vídeo dela), em minúsculas', 'tamanho': '1 a 2 linhas', 'contorno': 'preto fino',
+                       'obs': 'Na altura do peito (~77% da altura), o vídeo todo, como no v1.'}
     m['numeros'] = []
     m['regras'][0] = ('A tela igual à do v1: o título rosa sobre faixas creme só nos primeiros segundos, a legenda amarela com contorno preto o vídeo todo, '
                       'sem o 222 e o 11:11 (ela não usa); a seta grande só no CTA do story do fim (o nosso acréscimo).')
