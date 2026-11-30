@@ -1546,3 +1546,11 @@ me conta como vai essa conta nova sem aquecer, to querendo testar isso nas próx
 
 - **De onde vem cada dica:** o protocolo de conta nova do `PLANO-MVM-LEGACY-APPYON.md` ("### Aquecimento", item 0: o Gmail pelo YouTube, a Lorena Nunes na 30ª leitura, o "Try Again Later" → antidetect da 28ª leitura, a IPRoyal pelo Tron, o Adonias e o Bruno).
 
+## RECEBIDO e SUGERIDO (30/11/2026 ~12h45; DM do th [MVM], de 25/11 a 29/11, colada de novo pelo aluno)
+- **O que é novo:** em 29/11 10h38 o th agradeceu ("irmão muito obrigado / salvou demais / meu mano / Deus abençoe chefe"), sem resposta ainda. O resto (o rateio de ~R$ 149 com 3 contas do Muse e 2 do Flow, as perguntas de onde vêm as copies e de como o aluno usa o Muse, e as respostas de 26/11) já estava aqui e no `FATOS`. O telefone que ele passou não vai para os arquivos.
+- **O aluno, junto:** "eu tenho uns gp no telegram, mas é vendendo conta de 1b e 31b de tokens, porem sem garantia" (os grupos já eram conhecidos desde 18/11, `FATOS`).
+- **A resposta sugerida (uma mensagem só; conta como enviada, P44):**
+
+tmj mano, precisando é só chamar
+e o rateio, ta valendo a pena msm? as contas não caem? to pensando em pegar ou comprar conta no telegram, mas lá é sem garantia
+
