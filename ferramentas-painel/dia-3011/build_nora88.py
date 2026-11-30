@@ -1,5 +1,5 @@
 # Painel do nora88 (30/11/2026): a cópia do v3 da astróloga brasileira (@raissazan), "ÚLTIMA Carta mágica do ano para realizar TUDO" (2:50),
-# postado por ela em 30/11 ~11h (`referencias-virais/2026-11-30-astrologa/LEIA.md`, seção v3). O "pode montar" e a roupa e o cômodo iguais aos dela:
+# postado por ela em 30/11 ~11h (`referencias-virais/2026-11-30-astrologa/LEIA.md`, seção v3). O "pode montar" e a roupa e o cômodo iguais aos dela (30/11 ~16h15: a roupa em outra cor e a parede pêssego-clara, para não repetir as cores do nora87):
 # o aluno, 30/11 ~13h45 ("1- pode / 2- sim, iguais"). O v3 entra no lugar do v2 (o caderno dos 5 mil). Feito a partir do build_dia_3011.py (o nora87).
 # Uso (raiz): python3 -I ferramentas-painel/dia-3011/build_nora88.py
 import json, copy, re, pathlib, importlib.util
@@ -96,25 +96,25 @@ SEG88 = ('she holds a dark navy notebook covered with tiny gold stars and moons,
 IMG88 = f'{DIA}-manta-florida-IMG'
 V88 = dict(
     hora='à 0h00 de 01/12 (ou até a tarde de 01/12; a fala diz “December is starting”)', prazo='até ~23h30 de 30/11', pref='florida',
-    roupa_pt='regata bege canelada e calça marrom, com uma pulseira fina de fio vermelho', obj_pt='o caderno azul-escuro com estrelas e luas e uma caneta azul, desde o 1º quadro',
-    lugar_pt='sentada de pernas cruzadas sobre uma manta florida rosa, na frente de uma janela com cortina branca fina, com um filtro dos sonhos branco na parede, de dia (sem bandeira, como no v3)',
-    roupa='her plain beige ribbed sleeveless tank top and plain brown pants, with no logo, and a thin red string bracelet on one wrist',
+    roupa_pt='regata azul-acinzentada canelada e calça cinza-clara, com uma pulseira fina de fio vermelho', obj_pt='o caderno azul-escuro com estrelas e luas e uma caneta azul, desde o 1º quadro',
+    lugar_pt='sentada de pernas cruzadas sobre uma manta florida rosa, na frente de uma janela com cortina branca fina, com a parede pêssego-clara e um filtro dos sonhos branco nela, de dia (sem bandeira, como no v3)',
+    roupa='her plain dusty-blue ribbed sleeveless tank top and plain light gray pants, with no logo, and a thin red string bracelet on one wrist',
     cena=('Casual real video in natural daylight: she sits cross-legged on a bed covered with a pink floral quilt; behind her a big window with sheer white '
-          'curtains and soft daylight coming through; a small white dreamcatcher hangs on the light wall beside the window; a warm wooden slatted ceiling at the '
+          'curtains and soft daylight coming through; a small white dreamcatcher hangs on the soft light peach wall beside the window; a warm wooden slatted ceiling at the '
           "top; no flag anywhere; filmed from a static camera about an arm's length in front of her at eye level, slightly above, looking exactly like a real phone video. "),
     cam="the camera stays static about an arm's length in front of her at eye level, slightly above, with an unchanged framing",
     segura=SEG88,
     objeto='the starry notebook and the blue pen',
     som='quiet bedroom sound in the daytime', lugar_en='cross-legged on her bed with the pink floral quilt', luz='soft natural daylight through sheer white curtains',
     free=True, fix_muse=True,
-    copia=('o v3 da @raissazan (postado por ela em 30/11): a selfie sentada na manta florida, de regata bege e calça marrom, com o caderno de estrelas e a caneta '
+    copia=('o v3 da @raissazan (postado por ela em 30/11): a selfie sentada na manta florida, com a roupa dela em outra cor (para não repetir o nora87), com o caderno de estrelas e a caneta '
            'na mão desde o 1º quadro, o tutorial da última carta do ano, na ordem dos blocos dela'),
 )
 PROMPT_IMG88 = B29.pmuse(
     "RAW photo taken in natural daylight from about an arm's length in front of her at eye level, slightly above (no phone, phone stand or tripod visible): "
     'she sits cross-legged on a bed covered with a pink floral quilt; behind her a big window with sheer white curtains and soft daylight coming through; '
-    'a small white dreamcatcher hangs on the light wall beside the window; a warm wooden slatted ceiling at the top of the frame; no flag; she wears a plain beige '
-    'ribbed sleeveless tank top and plain brown pants, with no logo, and a thin red string bracelet on one wrist; she holds a dark navy notebook covered with tiny '
+    'a small white dreamcatcher hangs on the soft light peach wall beside the window; a warm wooden slatted ceiling at the top of the frame; no flag; she wears a plain dusty-blue '
+    'ribbed sleeveless tank top and plain light gray pants, with no logo, and a thin red string bracelet on one wrist; she holds a dark navy notebook covered with tiny '
     'gold stars and moons (no text, no logo) close to her collarbone in one hand and a blue pen in the other; framed from the waist up, her face in the upper middle of '
     'the image, looking straight into the camera with a warm, excited look and her lips closed; never covering her face;')
 
@@ -157,9 +157,9 @@ def montar88():
     P['figurino'] = v['roupa']
     conf = (f'Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4-blueprint: loira, com sardas, os olhos castanho-esverdeados, o cabelo solto), depois: {v["roupa_pt"]}; '
             '5 dedos em cada mão; nada escrito em lugar nenhum.')
-    et = [{'titulo': 'A imagem de todos os takes: sentada na manta florida rosa, na frente da janela de cortina branca, de regata bege, com o caderno de estrelas; no Muse, só com o blueprint', 'nome': IMG88, 'tipo': 'img',
+    et = [{'titulo': 'A imagem de todos os takes: sentada na manta florida rosa, na frente da janela de cortina branca, de regata azul-acinzentada, com o caderno de estrelas; no Muse, só com o blueprint', 'nome': IMG88, 'tipo': 'img',
            'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
-           'quadros': (f'1 imagem por vez. {conf} Como no v3 da astróloga: sentada de pernas cruzadas na manta florida rosa, a janela de cortina branca atrás, o filtro dos sonhos na parede, '
+           'quadros': (f'1 imagem por vez. {conf} Como no v3 da astróloga: sentada de pernas cruzadas na manta florida rosa, a janela de cortina branca atrás, a parede pêssego-clara com o filtro dos sonhos, '
                        'a luz do dia, o caderno azul de estrelas e a caneta azul nas mãos; SEM bandeira (como no v3). '
                        f'Se o caderno vier com texto escrito na capa, gere de novo. Salve como {IMG88}.'),
            'prompt': PROMPT_IMG88}]
@@ -266,7 +266,7 @@ def montar88():
                   + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(n + nf)]),
         'decisao': [
             ('O QUE ESTE VÍDEO TESTA: a 2ª rodada do formato da astróloga (o tutorial da carta; o nora87, postado às ~03h de 30/11, foi a 1ª), agora com a cópia do v3, '
-             'o vídeo dela de hoje, frase por frase e na mesma ordem, com a roupa e o cômodo dela e SEM a bandeira (decisões do aluno). Aqui não tem resultado pessoal na fala: '
+             'o vídeo dela de hoje, frase por frase e na mesma ordem, com o cômodo dela, a parede pêssego-clara e a roupa dela em outra cor (regata azul-acinzentada e calça cinza-clara, para não repetir as cores do nora87; o aluno, 30/11 ~16h15) e SEM a bandeira (decisões do aluno). Aqui não tem resultado pessoal na fala: '
              'os exemplos são do que ela escreve. O motivo para salvar é a frase de fechamento da carta (T17 e T18). Como no v3, nenhum CTA no meio; o fim dela (o portal 12/12) '
              f'vira o CTA do story ({tk(i_cta)} e {tk(i_cta + 1)}). A medida: os salvos e os compartilhamentos, a % aos 3, 8, 15, 30 e 60 s, as visitas ao perfil, os '
              'viewers do story e os cliques, contra o nora87 e o nora84 a 86.'),
