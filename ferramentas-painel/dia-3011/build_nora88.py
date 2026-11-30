@@ -59,7 +59,7 @@ FRASES_88 = [
 FALA_88 = B29.empacotar(FRASES_88)
 GESTOS_88 = [
     # 30/11 ~16h37, a ideia do aluno (um vídeo de uma tarologa: ela derruba uma piranha de cabelo, pega e segue falando): a caneta cai no T01
-    'she holds up the starry notebook beside her face with a bright, excited smile; about one second in, the pen slips from her other hand onto the quilt, she glances down, picks it up quickly with a small embarrassed laugh and keeps talking, her face never leaving the frame',
+    'she holds up the starry notebook beside her face with a bright, excited smile; about one second in, the pen slips from her other hand and falls off the bed to the floor; she quickly leans over the edge of the bed to pick it up, sits back up with a small embarrassed laugh and keeps talking, the camera staying still',
     'she taps the cover of the notebook with the pen and gives a small knowing smile',
     'she lowers the notebook to her lap and gestures with the pen hand at collarbone height with an encouraging look',
     'she opens the notebook on her lap, looks down and writes a short line on the first page, then looks back up at the lens',
@@ -279,7 +279,7 @@ def montar88():
             (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(n)} (outro arquivo) e termina no 1º comentário; sem o dinheiro e sem o CTA do story (regra 4.1). '
              'A TELA E O SOM IGUAIS AOS DO V3: o título rosa sobre faixas creme só nos primeiros segundos, a legenda amarela com contorno preto o vídeo todo, sem o 222 e '
              'o 11:11, sem música (medi o áudio dela: só o som do quarto); a seta grande só no CTA do fim.'),
-            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo; Face: 2,5% aos 20 s): a Nora já abre com o caderno de estrelas junto do rosto (no nora87 ela não tinha nada nas mãos), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, pega e segue falando): no T01, a caneta escorrega para a manta, ela pega rindo e continua; quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
+            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo; Face: 2,5% aos 20 s): a Nora já abre com o caderno de estrelas junto do rosto (no nora87 ela não tinha nada nas mãos), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, pega e segue falando): no T01, a caneta cai da cama no chão, ela se inclina pela beirada, pega rindo e continua (o aluno, 30/11 ~16h40: no chão, não na manta); quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
              'o gancho visual, escrito e falado juntos (o caderno de estrelas na mão desde o 1º quadro, a caixa “The LAST magic letter of the year to make EVERYTHING come true” '
              'e a fala); formato que já viralizou: o v1 da @raissazan (431 mil views, 27,6 mil salvos), do mesmo tutorial.'),
         ],
