@@ -260,9 +260,12 @@ def montar88():
     lista = ' · '.join(f'T{i + 1:02d} começa em “{" ".join(f.split()[:5])}…” → {nomes[i]}' for i, f in enumerate(todas_falas))
     msg = ('“Now generate the remaining prompts from my previous message, exactly as written, in the same order, using the attached image as the first '
            'frame of every clip, and name each clip with exactly this file name: ' + ', '.join(f'Prompt {k + 1} = {nomes[i]}' for k, i in enumerate(col_a) if k >= 6) + '.”')
-    msg_b = ('“Same rules as my first message. Now generate the 2 prompts below, exactly as written, in this order, ONE clip each, using the attached image as the first '
-             'frame of both clips. In each clip the pen must visibly fall and land on the wooden floor, and she must bend down, pick it up from the floor and sit back '
-             f'up before saying the rest of her line. Name them exactly: Prompt 1 = {nomes[0]}, Prompt 2 = {nomes[n]}.”')
+    # 30/11 ~17h29: o Muse estranhou os nomes do aviso (os da colagem A) junto com os prompts da colagem B; e o texto da Central diz "from the waist up"
+    msg_b = ('“These 2 prompts are a separate batch: ignore the file names of the other list (T02 onwards). Generate the 2 prompts below, exactly as written, in this '
+             'order, ONE clip each, using the NEW attached image (the wide one, with her whole body and the wooden floor visible) as the first frame of both clips. '
+             'For these 2 clips only, keep the wide framing of the attached image and ignore the words "from the waist up" and "cross-legged" in the text. In each '
+             'clip the pen must visibly fall and land on the wooden floor, and she must bend down, pick it up from the floor and sit back up before saying the rest '
+             f'of her line. Name them exactly: Prompt 1 = {nomes[0]}, Prompt 2 = {nomes[n]}.”')
     ag['passos'] = [
         (f'SE VOCÊ JÁ GEROU OS TAKES DO T02 EM DIANTE, eles valem (a fala deles não mudou): pule para a colagem B. O T01 e o T{n + 1:02d} que saíram antes (a mão some, a caneta não cai) não servem.'),
         (f'Colagem A, na Central: preencha como na seção da Central (o LIVRE, a voz, o prompt de consistência de voz, a atmosfera “Caloroso e acolhedor” e as {len(col_a)} linhas de '
@@ -270,7 +273,7 @@ def montar88():
         (f'Colagem A, no Muse: anexe a {IMG88} + o aviso do Muse + o “COPIAR TUDO JUNTO”. O Muse gera 5 ou 6 por vez: '
          f'depois dos primeiros, mande na mesma conversa, com a mesma imagem: {msg} Repita a mesma mensagem até sair o T{n + 2:02d}.'),
         (f'Colagem B, na Central: os mesmos campos; cole só a fala da colagem B e as 2 linhas de movimentação dela. Confira: 2 takes (o T01 e o T{n + 1:02d}).'),
-        (f'Colagem B, no Muse: na mesma conversa, anexe a {IMG88_T01} (a da beirada da cama) + o “COPIAR TUDO JUNTO” da colagem B e mande: {msg_b} '
+        (f'Colagem B, no Muse: na mesma conversa, anexe a {IMG88_T01} (a da beirada da cama) + o “COPIAR TUDO JUNTO” da colagem B (SEM o aviso do Muse, que tem os nomes da colagem A) e mande: {msg_b} '
          'Confira quadro a quadro: a caneta CAI e aparece no chão, ela abaixa e pega, e só depois termina a frase. Se a mão sumir sem mostrar a queda, gere de novo: '
          '“Generate prompt 1 again, exactly as written: the pen must visibly fall to the floor and she must visibly pick it up.” Se errar 2 vezes, me avise.'),
         f'Confira os nomes ao baixar (o site põe “media-generation-” na frente e um código no fim; pode deixar). Se algum vier com nome aleatório, ouça o começo e renomeie: {lista}.',
