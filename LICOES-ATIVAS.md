@@ -157,4 +157,4 @@
 - **Sem dois-pontos na fala dos takes do Muse:** a Central marca uma pausa nos dois-pontos e o Muse lê "brief pause" em voz alta (nora86 T16; nora87 T09 e T10). Ponto ou vírgula no lugar. (30/11)
 
 
-- **Ação física no Muse (30/11):** o lugar da ação tem de estar no quadro da imagem (o chão para algo cair); senão o Muse esconde a ação. Take com ação física se confere de 0,1 em 0,1 s no trecho da ação. (`LICOES`, 30/11 ~17h05)
+- **Ação física no Muse (30/11):** o lugar da ação tem de estar no quadro da imagem (o chão para algo cair); senão o Muse esconde a ação. Take com ação física se confere de 0,1 em 0,1 s no trecho da ação. (`LICOES`, 30/11 ~17h00)

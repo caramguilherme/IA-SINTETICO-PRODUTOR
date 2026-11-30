@@ -20,7 +20,7 @@ FOLHA = B29.FOLHA
 # o CTA dela no portal 12/12 vira o CTA do story, com o 12/12. Sem dois-pontos na fala: o Muse leu ":" como "brief pause" no nora87 (LICOES, 30/11).
 # Os exemplos de dinheiro ficam em frases separadas, para o corte do Face sair limpo.
 FRASES_88 = [
-    # 30/11 ~17h10 (o aluno: "quero que a caneta caia… no chão e ela agache e pegue… mostrando, ela baixando, pegando e voltando a falar. Tudo no take 1"):
+    # 30/11 ~17h00 (o aluno: "quero que a caneta caia… no chão e ela agache e pegue… mostrando, ela baixando, pegando e voltando a falar. Tudo no take 1"):
     # ela começa a frase, a caneta cai, ela diz "oops", abaixa, pega e recomeça; o T01 tem imagem própria, com o chão de madeira aparecendo.
     "Let's write the last, oops.",
     "Okay, let's write the last magic letter of twenty twenty-six.",
@@ -133,7 +133,7 @@ EDIT_ROUPA88 = ('Generate exactly ONE photorealistic vertical 9:16 image. The at
                 'her wrist. ' + B29.FIM)
 B29._ok(EDIT_ROUPA88)
 
-# 30/11 ~17h10: a imagem do T01 e do T23 (a caneta caindo no chão): a mesma foto, mais aberta, ela sentada na beirada da cama, o chão de madeira aparecendo.
+# 30/11 ~17h00: a imagem do T01 e do T23 (a caneta caindo no chão): a mesma foto, mais aberta, ela sentada na beirada da cama, o chão de madeira aparecendo.
 IMG88_T01 = f'{DIA}-florida-IMG-T01-chao'
 EDIT_T01_88 = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached images are: first, the approved photo of this woman in this scene; second, '
                'her character sheet. Keep exactly ' + B29.DESC_V4 + '. Keep the same woman, the same clothes (the sage-green ribbed tank top, the cream pants and the '
@@ -327,7 +327,7 @@ def montar88():
             (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(n)} (outro arquivo) e termina no 1º comentário; sem o dinheiro e sem o CTA do story (regra 4.1). '
              'A TELA E O SOM IGUAIS AOS DO V3: o título rosa sobre faixas creme só nos primeiros segundos, a legenda amarela com contorno preto o vídeo todo, sem o 222 e '
              'o 11:11, sem música (medi o áudio dela: só o som do quarto); a seta grande só no CTA do fim.'),
-            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo; Face: 2,5% aos 20 s): a Nora já abre com o caderno de estrelas junto do rosto (no nora87 ela não tinha nada nas mãos), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, pega e segue falando): no T01 (com imagem própria: sentada na beirada da cama, o chão de madeira aparecendo), ela começa a frase, a caneta cai no chão, ela diz “oops”, abaixa, pega e recomeça (o aluno, 30/11 ~17h10: “mostrando… ela baixando, pegando e voltando a falar. Tudo no take 1”); quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
+            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo; Face: 2,5% aos 20 s): a Nora já abre com o caderno de estrelas junto do rosto (no nora87 ela não tinha nada nas mãos), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, pega e segue falando): no T01 (com imagem própria: sentada na beirada da cama, o chão de madeira aparecendo), ela começa a frase, a caneta cai no chão, ela diz “oops”, abaixa, pega e recomeça (o aluno, 30/11 ~17h00: “mostrando… ela baixando, pegando e voltando a falar. Tudo no take 1”); quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
              'o gancho visual, escrito e falado juntos (o caderno de estrelas na mão desde o 1º quadro, a caixa “The LAST magic letter of the year to make EVERYTHING come true” '
              'e a fala); formato que já viralizou: o v1 da @raissazan (431 mil views, 27,6 mil salvos), do mesmo tutorial.'),
         ],

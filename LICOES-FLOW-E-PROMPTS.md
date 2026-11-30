@@ -909,7 +909,7 @@ O Flow bateu o limite de geração de imagens, e o aluno gerou a imagem do nora8
 
 
 
-## 30/11/2026 ~17h05, a caneta que "cai" no Muse e a conferência quadro a quadro
+## 30/11/2026 ~17h00, a caneta que "cai" no Muse e a conferência quadro a quadro
 - **O erro:** no T01 do nora88, o prompt pedia a caneta caindo da cama no chão, mas a imagem mostrava a Nora só até o colo, sem chão no quadro. O Muse resolveu escondendo: ela abaixou a mão com a caneta para fora do quadro e voltou com ela. A caneta nunca caiu.
 - **O meu erro:** aprovei o take olhando 1 quadro a cada 0,5 s (vi a caneta borrada e achei que caía). O aluno viu quadro a quadro.
 - **Regra:** (1) ação física que precisa aparecer (cair, pegar do chão, abrir, derramar) pede uma imagem em que o lugar da ação esteja no quadro (o chão, a mesa, o copo); se o lugar não aparece, o Muse esconde a ação; (2) take com ação física se confere de 0,1 em 0,1 s no trecho da ação, nunca só pela folha de 0,5 s; (3) para a fala parar no meio da ação, a fala tem o tropeço escrito ("Let's write the last, oops. Okay, let's write…") e a movimentação diz a ordem (as primeiras palavras, a queda, pegar, e só depois o resto).

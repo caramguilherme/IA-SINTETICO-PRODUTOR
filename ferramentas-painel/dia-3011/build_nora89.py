@@ -22,7 +22,7 @@ FOLHA = B29.FOLHA
 # a próxima (a carta que realizou quase tudo), que já está no perfil (o nora87). Os valores em dólar ficam em takes separados, para o corte do Face sair limpo.
 # Sem dois-pontos na fala (o Muse leu ":" como "brief pause" no nora87).
 FALA_89 = [
-    # 30/11 ~17h10 (o aluno: a caneta tem que cair no chão, ela abaixa, pega e volta a falar, tudo no T01): ela começa, a caneta cai, "oops", pega e recomeça
+    # 30/11 ~17h00 (o aluno: a caneta tem que cair no chão, ela abaixa, pega e volta a falar, tudo no T01): ela começa, a caneta cai, "oops", pega e recomeça
     "How to manifest five thousand, oops. Okay, how to manifest five thousand dollars in just one day, using only this technique.",
     "It's a simple technique from an author I love, and I'll show you exactly how to do it, step by step.",   # 30/11 16h33: re-gancho (nora87: 35% aos 3 s, 13% aos 8 s)
     "One day, I was digging into more of his stuff, and I came across a woman's video teaching this exact technique.",
@@ -143,7 +143,7 @@ def muse_clip(nome, img, texto):
             'No one speaks in this clip and there is no music. Name it ' + nome + '. Follow the prompt exactly as written. Prompt: ' + texto)
 
 
-# 30/11 ~17h10: a imagem do T01 e do T17 (a caneta caindo no chão): a mesma foto, mais aberta, com o chão de madeira aparecendo na frente do banco.
+# 30/11 ~17h00: a imagem do T01 e do T17 (a caneta caindo no chão): a mesma foto, mais aberta, com o chão de madeira aparecendo na frente do banco.
 IMG89_T01 = f'{DIA}-janela-IMG-T01-chao'
 EDIT_T01_89 = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached images are: first, the approved photo of this woman in this scene; second, '
                'her character sheet. Keep exactly ' + B29.DESC_V4 + '. Keep the same woman, the same clothes (the black crochet cardigan with small white flowers, the '
@@ -364,7 +364,7 @@ def montar89():
             (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(f_ab)} (sem os dólares) e termina no 1º comentário; sem os valores e sem o CTA do story (regra 4.1). '
              'A TELA E O SOM IGUAIS AOS DO V2: o título branco com brilho amarelo nos primeiros ~4,5 s, a legenda amarela com contorno preto o vídeo todo, sem o 222 e o 11:11, '
              'sem música; a seta grande só no CTA do story.'),
-            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo, a maior taxa dos falados desde o nora78; Face: 2,5% aos 20 s): a Nora abre já segurando o caderno vermelho junto do rosto (no nora87 ela não tinha nada nas mãos), a 1ª frase começa direto no assunto (“How to manifest…”), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, abaixa, pega e segue falando): no T01 (com imagem própria, mais aberta, com o chão de madeira aparecendo), ela começa a frase, a caneta cai no chão, ela diz “oops”, abaixa, pega e recomeça (o aluno, 30/11 ~17h10: “mostrando… ela baixando, pegando e voltando a falar. Tudo no take 1”); quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que técnica é essa?”), como no dela; o gancho visual, escrito e falado juntos (o caderno vermelho, '
+            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo, a maior taxa dos falados desde o nora78; Face: 2,5% aos 20 s): a Nora abre já segurando o caderno vermelho junto do rosto (no nora87 ela não tinha nada nas mãos), a 1ª frase começa direto no assunto (“How to manifest…”), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, abaixa, pega e segue falando): no T01 (com imagem própria, mais aberta, com o chão de madeira aparecendo), ela começa a frase, a caneta cai no chão, ela diz “oops”, abaixa, pega e recomeça (o aluno, 30/11 ~17h00: “mostrando… ela baixando, pegando e voltando a falar. Tudo no take 1”); quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que técnica é essa?”), como no dela; o gancho visual, escrito e falado juntos (o caderno vermelho, '
              'o título “IT CAN HAPPEN IN JUST 1 DAY!” e a fala); formato que já viralizou: o v2 da @raissazan (mais de 400 mil views), do mesmo tutorial do v1 (431 mil).'),
         ],
     }
