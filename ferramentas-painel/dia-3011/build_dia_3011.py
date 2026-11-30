@@ -134,14 +134,26 @@ PROMPT_IMG87 = B29.pmuse(
     'red string bracelet on one wrist; framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a warm, '
     'animated look and her lips closed; both hands raised at collarbone height in a natural talking gesture, palms slightly open, never covering her face;')
 
+# A legenda do post: a dela (print do aluno, 30/11 01h17), em inglês e na mesma ordem. Trocas: "@veronicadnr (tá na rede vizinha)" vira
+# "another woman's video" (pessoa real); "me pede o LINK que eu envio" vira o story + o pedido de comentário (no Insta, nunca direct com link);
+# "em agosto… meses atrás" vira "this month" (igual à fala). O "salva a data. Depois volta para ler" fica (só no Insta; no Face, sem pedido).
 TEXTOS87 = dict(
-    insta=("How I wrote the magic letter that made almost everything I put in it come true ✍️ Make yours before December starts. Your private reading is waiting in my story 🔮\n"
-           "Comment ✍️ when your letter is done\n#manifestation #scripting #lawofattraction #2027 #december"),
-    face=('How I wrote the magic letter that made almost everything I put in it come true ✍️ Your reading is waiting in the first comment 🔮\n#manifestation #2027 #scripting'),
+    insta=("I wrote a “magic letter” this month… and when I read it again, I realized almost EVERYTHING I had put in it was already moving.\n\n"
+           "So many things written in that letter started to happen.\n\n"
+           "I learned this technique from another woman's video and decided to try it exactly the way she taught.\n\n"
+           "And that's when I understood something: sometimes we don't even notice how much has changed until we go back to what we wrote.\n\n"
+           "Now I'm writing a new one for December, and I'll watch what happens in the next months.\n\n"
+           "Comment ✍️ when yours is done. Your private reading is waiting in my story 🔮\n\n"
+           "And if you write your letter, save the date. Then come back and read it. You might be surprised by what changed.\n\n"
+           "#manifestation #scripting #lawofattraction #2027 #december"),
+    face=("I wrote a “magic letter” this month… and when I read it again, I realized almost EVERYTHING I had put in it was already moving.\n\n"
+          "I learned this technique from another woman's video and decided to try it exactly the way she taught.\n\n"
+          "Sometimes we don't even notice how much has changed until we go back to what we wrote.\n\n"
+          "Your reading is waiting in the first comment 🔮\n#manifestation #2027 #scripting"),
     fix_insta='Write it like it already happened ✍️ then tap my profile picture above, your reading is in my story',
     fix_face='Your 2027 reading is right here ✍️ 👉 ',
 )
-HOOK87 = 'Magic letter of the month that [COMES TRUE]!!!!'
+HOOK87 = 'Magic letter of the month that COMES TRUE!!!!'
 
 
 def montar87():
@@ -192,9 +204,16 @@ def montar87():
     P['texto_tela'] = {'hook': HOOK87, 'hook_comeca': '0,0 s', 'hook_termina': 'fim da 1ª frase', 'hook_alt': '', 'extras': []}
     B24.mapa(P)
     m = P['mapa_tela']
-    m['estilos'][0] = {'nome': 'Texto no topo (eu ponho)', 'fonte': 'como no v1', 'cor': 'caixa branca, letra preta, “COMES TRUE” em vermelho', 'tamanho': '2 linhas',
-                       'contorno': '—', 'obs': 'Só na 1ª frase, como no v1 (“Carta mágica do mês que REALIZA!!!!”).'}
-    m['regras'][0] = 'A caixa do topo só na 1ª frase (como no v1); depois, só a legenda simples, o 222 e o 11:11 nos cantos e a seta grande no CTA do story (só no fim, como o CTA dela).'
+    # a tela igual à do v1 (folha de quadros e print do aluno de 30/11 01h17): o título rosa sobre faixas creme, em 3 linhas, no alto, só nos
+    # primeiros segundos; a legenda amarela, em negrito, com contorno preto, na altura do peito, o vídeo todo; sem o 222 e o 11:11 (ela não usa)
+    m['estilos'][0] = {'nome': 'Texto no topo (eu ponho)', 'fonte': 'a do texto do Insta, como no v1', 'cor': 'letra rosa sobre faixas creme (o fundo do texto do Insta)',
+                       'tamanho': '3 linhas: “Magic letter of the month / that / COMES TRUE!!!!”', 'contorno': '—',
+                       'obs': 'No alto, só nos primeiros segundos, como no v1 (“Carta mágica do mês / que / REALIZA!!!!”).'}
+    m['estilos'][1] = {'nome': 'Legenda (eu ponho)', 'fonte': 'negrito', 'cor': 'amarela', 'tamanho': '1 a 2 linhas', 'contorno': 'preto',
+                       'obs': 'Na altura do peito (~72% da altura), o vídeo todo, como no v1.'}
+    m['numeros'] = []
+    m['regras'][0] = ('A tela igual à do v1: o título rosa sobre faixas creme só nos primeiros segundos, a legenda amarela com contorno preto o vídeo todo, '
+                      'sem o 222 e o 11:11 (ela não usa); a seta grande só no CTA do story do fim (o nosso acréscimo).')
     P['comentario_fixado'] = {'insta': T['fix_insta'], 'face': T['fix_face'] + B29.FB}
     ct = P['central']
     ct['config'] = B27.config(v_img, n + nf)
@@ -255,7 +274,7 @@ def montar87():
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes. Os 2 vídeos (Insta e Face) eu separo aqui.', 'como': como},
         {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado',
          'como': 'Começa direto no T01, sem gancho. Os takes só do Face ficam no fim, como vieram da FusionZ.'},
-        {'quando': '1. Do começo ao fim', 'texto': 'Música de sempre (“Ambient Mystical Drone”), −18 dB, o vídeo todo', 'como': 'Começa no 1º quadro. Sem riser (ela fala desde o 1º quadro; regra 12.4).'},
+        {'quando': '1. Do começo ao fim', 'texto': 'SEM música (como no v1)', 'como': 'Eu medi o áudio do vídeo dela: nas pausas só tem o som do quarto, sem música. Deixe só o som dos takes. Sem riser (regra 12.4).'},
         {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': 'Exporte SEM nenhum texto e mande aqui no chat do Code',
          'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). Eu devolvo em ~20 min os 2 prontos: o {nn}-final (Insta) e o {nn}-final-FACE.'},
     ]
@@ -276,7 +295,8 @@ def montar87():
              'número nem em quantos dias (HONESTIDADE: resultado de pessoa apresentado como real); o print do banco não entra. Os nomes da Verônica e do Joe Dispenza saem '
              '(pessoas reais): fica “a woman’s video”.'),
             (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(n)} (outro arquivo) e termina mandando para o 1º comentário; sem o pedido de mandar e sem o CTA do '
-             'story (regra 4.1). A caixa do topo só na 1ª frase, como no v1; legenda simples; 222 e 11:11 nos cantos; a seta grande só no CTA do fim.'),
+             'story (regra 4.1). A TELA E O SOM IGUAIS AOS DO V1 (decisão do aluno: “tudo”): o título rosa sobre faixas creme só nos primeiros segundos, a legenda amarela com contorno '
+             'preto o vídeo todo, sem o 222 e o 11:11, sem música; a seta grande só no CTA do fim. A legenda do post é a dela, em inglês (o “salva a data” só no Insta).'),
             ('A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que aconteceu?”), como no dela (“Como eu fiz a carta mágica em agosto que '
              'praticamente materializou tudo que eu coloquei nela”); o gancho visual, escrito e falado juntos (ela falando com as mãos desde o 1º quadro, a caixa “Magic letter '
              'of the month that COMES TRUE!!!!” e a fala); formato que já viralizou: o v1 da @raissazan (mais de 400 mil views).'),
