@@ -53,7 +53,7 @@ FRASES_88 = [
     "And before December twelfth, the last portal of the year, tap my profile picture and check my story.",
     "There's a quick, free reading there that shows what twenty twenty-seven is already holding for you.",
 ]
-# 30/11 ~16h35: o texto passado para o inglês dos EUA (o aluno: "as palavras, são de americanas mesmo?"; a dica do Caio1094 de 16/11: cash,
+# 30/11 ~16h30: o texto passado para o inglês dos EUA (o aluno: "as palavras, são de americanas mesmo?"; a dica do Caio1094 de 16/11: cash,
 # bills, rent, paycheck e as datas dos EUA): "cash" no lugar de "money", "New Year's Eve" no lugar de "the thirty-first", "Love," para assinar,
 # "closing this chapter", "get specific", "play out", e as frases que soavam traduzidas.
 FALA_88 = B29.empacotar(FRASES_88)
@@ -92,7 +92,7 @@ G_FACE88_ABRE = GESTOS_88[0]
 FACE88_CTA = "And before December twelfth, the last portal of the year, check the first comment below. I left you a quick reading there."
 G_FACE88_CTA = 'she glances down toward the bottom of the frame with a warm, encouraging smile, then back at the lens'
 
-# ---------------- a cena: o cômodo do v3, a roupa dela em outra cor e a bandeira pequena (30/11 ~16h35: "pode voltar a bandeira, mas pequena, sem chamar tanto a atençao") ----------------
+# ---------------- a cena: o cômodo do v3, a roupa dela em outra cor e a bandeira pequena (30/11 ~16h30: "pode voltar a bandeira, mas pequena, sem chamar tanto a atençao") ----------------
 SEG88 = ('she holds a dark navy notebook covered with tiny gold stars and moons, with no text and no logo, and a blue pen, at collarbone height or on her lap, '
          'never covering her face; the pages show only faint, blurred handwriting lines, never readable text')
 IMG88 = f'{DIA}-manta-florida-IMG'
@@ -162,7 +162,7 @@ def montar88():
     et = [{'titulo': 'A imagem de todos os takes: sentada na manta florida rosa, na frente da janela de cortina branca, de regata azul-acinzentada, com o caderno de estrelas; no Muse, só com o blueprint', 'nome': IMG88, 'tipo': 'img',
            'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
            'quadros': (f'1 imagem por vez. {conf} Como no v3 da astróloga: sentada de pernas cruzadas na manta florida rosa, a janela de cortina branca atrás, a parede pêssego-clara com o filtro dos sonhos, '
-                       'a luz do dia, o caderno azul de estrelas e a caneta azul nas mãos; a bandeira dos EUA pequena, num quadro no canto da parede, sem chamar atenção (o aluno, 30/11 ~16h35). '
+                       'a luz do dia, o caderno azul de estrelas e a caneta azul nas mãos; a bandeira dos EUA pequena, num quadro no canto da parede, sem chamar atenção (o aluno, 30/11 ~16h30). '
                        f'Se o caderno vier com texto escrito na capa, gere de novo. Salve como {IMG88}.'),
            'prompt': PROMPT_IMG88}]
     P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
@@ -268,7 +268,7 @@ def montar88():
                   + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(n + nf)]),
         'decisao': [
             ('O QUE ESTE VÍDEO TESTA: a 2ª rodada do formato da astróloga (o tutorial da carta; o nora87, postado às ~03h de 30/11, foi a 1ª), agora com a cópia do v3, '
-             'o vídeo dela de hoje, frase por frase e na mesma ordem, com o cômodo dela, a parede pêssego-clara e a roupa dela em outra cor (regata azul-acinzentada e calça cinza-clara, para não repetir as cores do nora87; o aluno, 30/11 ~16h15) e a bandeira dos EUA pequena, num quadro no canto da parede (voltou em 30/11 ~16h35, decisão do aluno: no nora87, sem ela, a Índia foi a 2ª com 18,5%). Aqui não tem resultado pessoal na fala: '
+             'o vídeo dela de hoje, frase por frase e na mesma ordem, com o cômodo dela, a parede pêssego-clara e a roupa dela em outra cor (regata azul-acinzentada e calça cinza-clara, para não repetir as cores do nora87; o aluno, 30/11 ~16h15) e a bandeira dos EUA pequena, num quadro no canto da parede (voltou em 30/11 ~16h30, decisão do aluno: no nora87, sem ela, a Índia foi a 2ª com 18,5%). Aqui não tem resultado pessoal na fala: '
              'os exemplos são do que ela escreve. O motivo para salvar é a frase de fechamento da carta (T16 e T17). Como no v3, nenhum CTA no meio; o fim dela (o portal 12/12) '
              f'vira o CTA do story ({tk(i_cta)} e {tk(i_cta + 1)}). A medida: os salvos e os compartilhamentos, a % aos 3, 8, 15, 30 e 60 s, as visitas ao perfil, os '
              'viewers do story e os cliques, contra o nora87 e o nora84 a 86.'),

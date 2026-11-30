@@ -72,8 +72,8 @@ FACE89 = [
      'she glances down toward the bottom of the frame with a warm, encouraging smile, then back at the lens', 'FACE-cta-comentario'),
 ]
 
-# ---------------- a cena: o cômodo e a roupa do v2, com a bandeira pequena (30/11 ~16h35: "pode voltar a bandeira, mas pequena") ----------------
-# 30/11 ~16h35, o texto passado para o inglês dos EUA ("digging into", "come across", "write down", "one more thing", "honestly").
+# ---------------- a cena: o cômodo e a roupa do v2, com a bandeira pequena (30/11 ~16h30: "pode voltar a bandeira, mas pequena") ----------------
+# 30/11 ~16h30, o texto passado para o inglês dos EUA ("digging into", "come across", "write down", "one more thing", "honestly").
 SEG89 = ('she holds a closed red notebook in one hand at collarbone height or rests it on her lap; her hands move freely in small natural talking gestures at collarbone or shoulder height, '
          'never covering her face; the notebook never shows readable writing')
 IMG89 = f'{DIA}-janela-mar-IMG'
@@ -195,7 +195,7 @@ def montar89():
         {'titulo': 'Imagem 1, a das falas: sentada na sala, na frente da janela com o mar, de cardigã preto de crochê, com o caderno vermelho; no Muse, só com o blueprint',
          'nome': IMG89, 'tipo': 'img', 'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
          'quadros': (f'1 imagem por vez. {conf} Como no v2 da astróloga: a janela grande atrás com os morros verdes e o mar, a cortina cinza fina, o mensageiro de conchas '
-                     'na parede, o teto de madeira, a luz do dia, o caderno vermelho fechado na mão, na altura do colo; a bandeira dos EUA pequena num quadro, na parede da esquerda, sem chamar atenção (o aluno, 30/11 ~16h35). '
+                     'na parede, o teto de madeira, a luz do dia, o caderno vermelho fechado na mão, na altura do colo; a bandeira dos EUA pequena num quadro, na parede da esquerda, sem chamar atenção (o aluno, 30/11 ~16h30). '
                      f'Se o caderno vier com texto na capa, gere de novo. Salve como {IMG89}.'),
          'prompt': PROMPT_IMG89},
         {'titulo': 'Imagem 2, as mãos (o close do passo a passo, como no v2 de 0:30 a 1:25): o caderno vermelho aberto na mesa, a mão com a caneta; SEM a folha da Nora',
