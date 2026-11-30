@@ -1563,3 +1563,14 @@ boa, faz sentido
 a minha tb ta no meu pessoal
 vc tem outro adm nas paginas ou 2fa ligado? to com medo de cair o perfil e perder a pagina que ta vendendo
 
+## RECEBIDO e SUGERIDO (30/11/2026 ~13h05; DM do Lito.Miguelito; print em `MATERIAIS-PRINTS-METRICAS-30-11/dm-lito-27-11-1408.jpg`)
+- **O aluno mandou em 27/11 12h35** a resposta sugerida (o Take 1 novo sobre um vídeo que já rodou no Face, as letras do nome com 4,5 mil, o nora81 com 1,3 mil em 9 h, e a pergunta de quantos vídeos por dia).
+- **A resposta dele (27/11 14h08):** "Muda o q fala e usa o mesmo visual pra aproveitar, massa! Vou fazer tbm"; posta **2 por perfil por dia**, "o q consigo fazer deixando com qualidade"; **os vídeos que combinam com o perfil da avatar viralizam mais**: na avatar dele, ritual "não funciona mto", "é mais tarot mesmo"; **dos 2 do dia, 1 é sempre tarot (o que ele sabe que funciona) e o outro é um teste**. Pergunta: "Cê tá produzindo quantos por perfil?"
+- **A resposta sugerida (uma mensagem só; conta como enviada, P44; o volume real pelo CSV: a grade de 26/11 é 3 no Insta e 4 no Face, e de 28 a 30/11 saíram ~2 vídeos novos por dia):**
+
+a meta é 3 no insta e 4 no face, mas na real ta saindo uns 2 por dia, pq gero tudo do zero no muse e demora
+faço igual vc, 1 teste por dia e o resto no que ja ta funcionando
+e nos de tarot, vc fala das cartas na fala ou só mostra elas na mão? aqui a gnt tirou as cartas da fala pq o gustavo falou pra não citar antes do quiz
+
+- **Por quê:** a pergunta das cartas serve ao teste "as cartas na fala e no CTA" da `FILA` (a pesquisa oficial manda falar delas; o DM do Gustavo de 03/11, não). **Fato do contato:** o Lito também roda 1 teste por dia, como a regra 13.3b da Nora, e acha que o conteúdo que combina com a persona da avatar (tarô, na dele) viraliza mais.
+
