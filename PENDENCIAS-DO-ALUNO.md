@@ -8,8 +8,8 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 - **Feito, 02h05:** o nora85, Insta e Face (o teste da 2ª frase como pico). Você disse que foi fraco nas 2 redes; os prints (views, skip e a % aos 3, 8 e 15 s) leem o teste.
 - **Agora:** os perfis para a mineração nova (seguidores, total de posts e posts dos últimos 3 dias); eu devolvo o corte de views de cada um.
 - **Depois da mineração:** a decisão 8 (abaixo) e o "pode montar" dos vídeos de hoje.
-- **ANTES DA ~01h de 30/11:** repostar o story nas 2 redes.
-- **Hoje ou amanhã:** os minutos do GeeLark (item 10).
+- **Feito, tarde de 29/11:** o story novo, com a foto da avatar nova (vence na tarde de 30/11: repostar antes, nas 2 redes).
+- **Feito, 28 ou 29/11:** os minutos do GeeLark (item 10: 2.000 minutos comprados).
 
 ---
 
@@ -89,7 +89,7 @@ O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variá
 ---
 
 ## Para você fazer
-- **10. Os minutos do GeeLark:** comprar outro pacote antes de acabar. Em 25/11 às 17h20 eram 234 min; com ~40 min por dia (estimativa), devem sobrar ~100 em 28/11 de manhã e acabar por volta de 30/11. Sem minutos, o celular do GeeLark para e não dá para postar no Insta. O número certo está na tela do GeeLark.
+- **10. [FEITO em 28 ou 29/11: o aluno comprou 2.000 minutos ("faz 1 ou 2 dias", 29/11 ~23h50).] Os minutos do GeeLark:** comprar outro pacote antes de acabar. Em 25/11 às 17h20 eram 234 min; com ~40 min por dia (estimativa), devem sobrar ~100 em 28/11 de manhã e acabar por volta de 30/11. Sem minutos, o celular do GeeLark para e não dá para postar no Insta. O número certo está na tela do GeeLark.
 - **11. A foto de perfil nova:**
   1. gerar no Muse com o prompt de `ferramentas-painel/prompts/foto-perfil-nora-v3.md`;
   2. me mandar, e eu confiro;

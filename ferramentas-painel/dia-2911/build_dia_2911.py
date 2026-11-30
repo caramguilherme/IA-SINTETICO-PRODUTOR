@@ -334,7 +334,7 @@ TEXTOS = {
         fix_face='Your frequency reading is right here ✨ 👉 '),
 }
 
-STORY = ('O story no ar foi repostado por volta da 01h de 29/11 (Insta e Face): vence ~01h de 30/11. Reposte junto com o nora88 (0h00), no Insta e no Face, '
+STORY = ('O story novo, com a foto da avatar nova, foi postado na tarde de 29/11: vence na tarde de 30/11. Reposte antes de vencer, no Insta e no Face, '
          'com o adesivo de link de sempre (STORYIG no Insta, FACE no Face). Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')
 
 
