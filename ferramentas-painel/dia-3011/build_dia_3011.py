@@ -95,7 +95,7 @@ G_FACE87_ABRE = GESTOS_87[0]
 FACE87_CTA = "I left you a quick reading too, so check the first comment below to get it."
 G_FACE87_CTA = 'she glances down toward the bottom of the frame with a warm, encouraging smile, then back at the lens'
 
-# ---------------- a cena: o quarto e a roupa do v1 (decisão do aluno), com a bandeira (regra 8.3) ----------------
+# ---------------- a cena: o quarto e a roupa do v1, SEM a bandeira (decisões do aluno, 30/11 ~00h50 e ~01h05: "queria testar o 87 e o 88 sem bandeira dos eua, exatamente igual aos dois videos da tarologa") ----------------
 FP87 = ('on the white wall at the left of the wardrobe, a real full-size American cloth flag hanging vertically from two small hooks, in natural folds, '
         'never touching her head')
 SEG87 = ('both hands move freely in small natural talking gestures at collarbone or shoulder height, never covering her face and never dropping below her waist')
@@ -103,14 +103,14 @@ IMG87 = f'{DIA}-quarto-IMG'
 V87 = dict(
     hora='assim que ficar pronto, depois das 02h de 30/11 (a fala diz “December starts tomorrow”: antes das 02h de Brasília ainda é 29/11 em Nova York)', prazo='assim que puder', pref='quarto',
     roupa_pt='regata bege canelada e calça marrom, com uma pulseira fina de fio vermelho', obj_pt='nada nas mãos (ela fala gesticulando, como no v1)',
-    lugar_pt='sentada de pernas cruzadas na cama de roupa de cama branca, de dia, no quarto claro de paredes brancas, com o armário branco alto atrás e a bandeira pendurada na vertical na parede',
+    lugar_pt='sentada de pernas cruzadas na cama de roupa de cama branca, de dia, no quarto claro de paredes brancas, com o armário branco alto atrás (sem bandeira, como no v1)',
     roupa='her plain beige ribbed sleeveless tank top and plain brown pants, with no logo, and a thin red string bracelet on one wrist',
     cena=('Casual real video in natural daylight in a bright bedroom with white walls, she sits cross-legged on her bed with white bedding; behind her a tall '
-          'white built-in wardrobe with closed doors; ' + FP87 + '; soft daylight from a window at her side; filmed from a static camera about an arm\'s length '
+          'white built-in wardrobe with closed doors; no flag anywhere; soft daylight from a window at her side; filmed from a static camera about an arm\'s length '
           'in front of her at eye level, slightly above, looking exactly like a real phone video. '),
     cam='the camera stays static about an arm\'s length in front of her at eye level, slightly above, with an unchanged framing',
     segura=SEG87,
-    objeto='the white bed, the white wardrobe and the hanging flag',
+    objeto='the white bed and the white wardrobe',
     som='quiet bedroom sound in the daytime', lugar_en='cross-legged on her bed in her bright bedroom', luz='soft natural daylight from a window',
     free=True, fix_muse=True,
     copia=('o v1 da @raissazan (mais de 400 mil views): a selfie na cama, de regata bege e calça marrom, falando com as mãos desde o 1º quadro, o tutorial da '
@@ -119,7 +119,7 @@ V87 = dict(
 PROMPT_IMG87 = B29.pmuse(
     'RAW photo taken in natural daylight from about an arm\'s length in front of her at eye level, slightly above (no phone, phone stand or tripod visible): '
     'she sits cross-legged on her bed with white bedding in a bright bedroom with white walls; behind her a tall white built-in wardrobe with closed doors; '
-    + FP87 + '; soft daylight comes from a window at her side; she wears a plain beige ribbed sleeveless tank top and plain brown pants, with no logo, and a thin '
+    'no flag and no decoration on the walls; soft daylight comes from a window at her side; she wears a plain beige ribbed sleeveless tank top and plain brown pants, with no logo, and a thin '
     'red string bracelet on one wrist; framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a warm, '
     'animated look and her lips closed; both hands raised at collarbone height in a natural talking gesture, palms slightly open, never covering her face;')
 
@@ -158,8 +158,8 @@ def montar87():
     et = [{'titulo': 'A imagem de todos os takes: sentada na cama, no quarto branco, de regata bege; no Muse, só com o blueprint', 'nome': IMG87, 'tipo': 'img',
            'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
            'quadros': (f'1 imagem por vez. {conf} Como no vídeo da astróloga: sentada de pernas cruzadas na cama de roupa de cama branca, o armário branco alto atrás, '
-                       'a luz do dia, as mãos na altura do peito como quem está falando, as tatuagens pequenas nos antebraços; a bandeira pendurada na vertical na parede, '
-                       f'ao lado do armário, sem encostar na cabeça. Se as mãos vierem paradas no colo, gere de novo. Salve como {IMG87}.'),
+                       'a luz do dia, as mãos na altura do peito como quem está falando, as tatuagens pequenas nos antebraços; SEM bandeira (como no v1). '
+                       f'Se as mãos vierem paradas no colo, gere de novo. Salve como {IMG87}.'),
            'prompt': PROMPT_IMG87}]
     P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
                        'conceito': f'A cópia de {v["copia"]}. A avatar nova (a nora-v4-blueprint: loira, sardas, olhos castanho-esverdeados) {v["lugar_pt"]}, de {v["roupa_pt"]}.',
@@ -255,7 +255,7 @@ def montar87():
                   + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(n + nf)]),
         'decisao': [
             ('O QUE ESTE VÍDEO TESTA (o teste do dia): o formato da astróloga, a cópia do v1 da @raissazan (mais de 400 mil views): o tutorial da carta escrita '
-             '“como se já tivesse acontecido”, longo, em 1ª pessoa, com a roupa e o quarto dela. O CTA do story vai cedo (~15 s, no T0' + str(i_cta1 + 1) + ') e de novo no fim, '
+             '“como se já tivesse acontecido”, longo, em 1ª pessoa, com a roupa e o quarto dela e SEM a bandeira dos EUA (decisão do aluno: igual aos vídeos dela; olhar a fatia da Índia na leitura). O CTA do story vai cedo (~15 s, no T0' + str(i_cta1 + 1) + ') e de novo no fim, '
              'porque com ~2:15 quase ninguém chega ao fim (no nora84 ao nora86, 0,9% a 2% chegaram aos 81 s). A medida: os salvos e os compartilhamentos (o que tira um '
              'vídeo dos ~125), a % aos 3, 8, 15, 30 e 60 s, as visitas ao perfil, os viewers do story e os cliques do Insta no Tracker, contra o nora84 ao nora86.'),
             (f'{n} takes no Insta ({palavras} palavras, ~2:15) + {nf} só do Face = {n + nf} clipes no Muse, 1 imagem só. Os resultados dela (a viagem, o pedido de '
