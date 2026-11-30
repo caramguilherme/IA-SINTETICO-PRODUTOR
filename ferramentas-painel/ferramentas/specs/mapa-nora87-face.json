@@ -1,0 +1,557 @@
+{
+ "keep": [
+  [
+   0.0,
+   7.51
+  ],
+  [
+   8.382,
+   15.52
+  ],
+  [
+   16.382,
+   23.94
+  ],
+  [
+   25.173000000000002,
+   39.4
+  ],
+  [
+   40.839999999999996,
+   56.207
+  ],
+  [
+   56.714999999999996,
+   63.86
+  ],
+  [
+   64.13499999999999,
+   69.31
+  ],
+  [
+   69.968,
+   84.15
+  ],
+  [
+   85.02499999999999,
+   93.10000000000001
+  ],
+  [
+   94.192,
+   99.01
+  ],
+  [
+   101.858,
+   128.6
+  ],
+  [
+   129.012,
+   142.51
+  ],
+  [
+   143.978,
+   160.87
+  ],
+  [
+   161.52,
+   170.24
+  ],
+  [
+   170.603,
+   181.21
+  ],
+  [
+   182.228,
+   192.09
+  ]
+ ],
+ "cortes": [
+  [
+   7.51,
+   8.382
+  ],
+  [
+   15.52,
+   16.382
+  ],
+  [
+   23.94,
+   25.173000000000002
+  ],
+  [
+   39.4,
+   40.839999999999996
+  ],
+  [
+   56.207,
+   56.714999999999996
+  ],
+  [
+   63.86,
+   64.13499999999999
+  ],
+  [
+   69.31,
+   69.968
+  ],
+  [
+   84.15,
+   85.02499999999999
+  ],
+  [
+   93.10000000000001,
+   94.192
+  ],
+  [
+   99.01,
+   101.858
+  ],
+  [
+   128.6,
+   129.012
+  ],
+  [
+   142.51,
+   143.978
+  ],
+  [
+   160.87,
+   161.52
+  ],
+  [
+   170.24,
+   170.603
+  ],
+  [
+   181.21,
+   182.228
+  ]
+ ],
+ "legenda": [
+  [
+   "This is how I wrote my",
+   0.15,
+   2.29
+  ],
+  [
+   "magic letter this month",
+   2.29,
+   3.87
+  ],
+  [
+   "and almost everything I put in",
+   3.87,
+   6.51
+  ],
+  [
+   "it came true",
+   6.51,
+   7.57
+  ],
+  [
+   "Now that December is coming",
+   7.57,
+   9.78
+  ],
+  [
+   "make yours too",
+   9.85,
+   10.870000000000001
+  ],
+  [
+   "because things happened that I honestly",
+   10.870000000000001,
+   13.35
+  ],
+  [
+   "couldn't even imagine",
+   13.35,
+   14.707999999999998
+  ],
+  [
+   "I was searching for ways to manifest",
+   14.707999999999998,
+   18.518
+  ],
+  [
+   "and I came across a woman's video",
+   18.708,
+   22.266
+  ],
+  [
+   "She was teaching a letter that",
+   22.266,
+   24.766
+  ],
+  [
+   "changed her life",
+   24.766,
+   25.945999999999998
+  ],
+  [
+   "and she said the unexpected things",
+   25.945999999999998,
+   28.246
+  ],
+  [
+   "she wrote in it happened",
+   28.246,
+   30.313
+  ],
+  [
+   "And it was the same with me",
+   30.390999999999995,
+   32.111000000000004
+  ],
+  [
+   "I wrote about a trip I",
+   32.111000000000004,
+   33.791
+  ],
+  [
+   "wanted with nothing planned at all",
+   33.791,
+   36.492999999999995
+  ],
+  [
+   "I wrote about my relationship growing",
+   36.492999999999995,
+   39.352999999999994
+  ],
+  [
+   "in a beautiful way",
+   39.352999999999994,
+   40.793
+  ],
+  [
+   "I asked for something pending in",
+   40.793,
+   43.113
+  ],
+  [
+   "my life to be solved",
+   43.113,
+   44.66
+  ],
+  [
+   "And I asked for my videos",
+   44.66,
+   47.339999999999996
+  ],
+  [
+   "to reach the right people",
+   47.339999999999996,
+   49.239999999999995
+  ],
+  [
+   "and it all started moving so fast",
+   49.239999999999995,
+   51.86
+  ],
+  [
+   "So grab your paper and your pen",
+   51.86,
+   53.94
+  ],
+  [
+   "I like my little manifestation notebook",
+   53.94,
+   56.24
+  ],
+  [
+   "because I write everything in it",
+   56.24,
+   59.005
+  ],
+  [
+   "But a simple sheet of paper",
+   59.005,
+   60.60500000000001
+  ],
+  [
+   "works too",
+   60.60500000000001,
+   61.56000000000001
+  ],
+  [
+   "Keep it to check everything at",
+   61.56000000000001,
+   63.160000000000004
+  ],
+  [
+   "the end of the month",
+   63.160000000000004,
+   64.18
+  ],
+  [
+   "She also teaches that the title",
+   64.18,
+   66.54
+  ],
+  [
+   "is important",
+   66.54,
+   67.82000000000001
+  ],
+  [
+   "So for example",
+   67.82000000000001,
+   68.76
+  ],
+  [
+   "December the month",
+   68.76,
+   70.1
+  ],
+  [
+   "everything happened",
+   70.1,
+   71.32000000000001
+  ],
+  [
+   "You won't write it like you're",
+   71.32000000000001,
+   72.86
+  ],
+  [
+   "asking for something",
+   72.86,
+   74.2
+  ],
+  [
+   "You'll write it like you're telling",
+   74.2,
+   75.84
+  ],
+  [
+   "the universe how everything happened",
+   75.84,
+   78.36200000000001
+  ],
+  [
+   "For example universe",
+   78.36200000000001,
+   80.42200000000001
+  ],
+  [
+   "I'm so grateful",
+   80.42200000000001,
+   81.83200000000001
+  ],
+  [
+   "so happy because I took that",
+   82.00200000000001,
+   83.96200000000002
+  ],
+  [
+   "trip and had amazing days",
+   83.96200000000002,
+   86.43700000000003
+  ],
+  [
+   "Universe thank you",
+   86.43700000000003,
+   88.21700000000003
+  ],
+  [
+   "because at work I got that promotion",
+   88.21700000000003,
+   91.25500000000004
+  ],
+  [
+   "Write it as if it already",
+   91.25500000000004,
+   93.07500000000003
+  ],
+  [
+   "happened and feel it while you write",
+   93.07500000000003,
+   96.17500000000003
+  ],
+  [
+   "And then what happens",
+   96.17500000000003,
+   98.44700000000003
+  ],
+  [
+   "Sometimes you'll read your letter and",
+   98.47500000000004,
+   100.31500000000003
+  ],
+  [
+   "see that something didn't happen because",
+   100.31500000000003,
+   102.71500000000003
+  ],
+  [
+   "it didn't make sense for you anymore",
+   102.71500000000003,
+   105.31500000000003
+  ],
+  [
+   "She says she asked for unexpected things",
+   105.31500000000003,
+   109.33500000000004
+  ],
+  [
+   "work she never imagined",
+   109.33500000000004,
+   111.57500000000003
+  ],
+  [
+   "She even wrote that she got",
+   111.57500000000003,
+   113.57500000000003
+  ],
+  [
+   "flowers and flowers showed up out",
+   113.57500000000003,
+   116.77500000000003
+  ],
+  [
+   "of nowhere",
+   116.77500000000003,
+   117.99700000000003
+  ],
+  [
+   "The letter puts action in your",
+   117.99700000000003,
+   120.53700000000002
+  ],
+  [
+   "life and motivation too",
+   120.53700000000002,
+   122.25700000000002
+  ],
+  [
+   "as if it's all already happening",
+   122.25700000000002,
+   125.02500000000002
+  ],
+  [
+   "Then at the end of December",
+   125.04700000000004,
+   127.27700000000003
+  ],
+  [
+   "you just go back and check",
+   127.27700000000003,
+   129.59700000000004
+  ],
+  [
+   "everything that happened",
+   129.59700000000004,
+   131.495
+  ],
+  [
+   "And you feel that emotion because",
+   131.495,
+   134.635
+  ],
+  [
+   "so much happens",
+   134.635,
+   136.195
+  ],
+  [
+   "There's one line she teaches that",
+   136.195,
+   137.855
+  ],
+  [
+   "I even put in my letter",
+   137.855,
+   139.704
+  ],
+  [
+   "This month I had a quantum leap",
+   139.704,
+   142.374
+  ],
+  [
+   "Everything expanded everything was solved",
+   142.464,
+   145.214
+  ],
+  [
+   "and now I'm light",
+   145.32399999999998,
+   146.89399999999998
+  ],
+  [
+   "happy and prosperous",
+   146.904,
+   148.387
+  ],
+  [
+   "That is so good for shifting",
+   148.387,
+   151.367
+  ],
+  [
+   "your energy field",
+   151.367,
+   153.237
+  ],
+  [
+   "Don't get anxious",
+   153.24699999999999,
+   154.29699999999997
+  ],
+  [
+   "wondering if it's really going to happen",
+   154.387,
+   157.107
+  ],
+  [
+   "It's a magic letter",
+   157.107,
+   158.69699999999997
+  ],
+  [
+   "It's the universe",
+   158.72699999999998,
+   159.816
+  ],
+  [
+   "I just found a phrase I",
+   159.816,
+   162.236
+  ],
+  [
+   "say for my life that helps",
+   162.236,
+   163.856
+  ],
+  [
+   "so much with everything unexpected I want",
+   163.856,
+   167.714
+  ],
+  [
+   "And I'm going to make a",
+   167.714,
+   169.594
+  ],
+  [
+   "video teaching that phrase too",
+   169.594,
+   171.756
+  ],
+  [
+   "Until then check the first comment below",
+   171.756,
+   175.05599999999998
+  ],
+  [
+   "I left you a quick reading there",
+   175.05599999999998,
+   177.266
+  ]
+ ],
+ "t_tap": 173.09599999999998,
+ "t_gancho": 7.39,
+ "hook_dur": 0.0,
+ "dur_final": 177.641357,
+ "video": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/n87/out-face/nora87-legenda.mp4"
+}

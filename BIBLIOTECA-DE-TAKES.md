@@ -596,3 +596,11 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
   - "Your next step: 🔒🔒🔒".
 - **O adesivo:** "TAP TO UNLOCK 🔓", a ~76% da altura, com o STORYIG no Insta e o FACE no Face.
 - **Quando:** junto com o nora88 (0h00), antes de o story atual vencer (~01h de 30/11).
+
+## nora87 (30/11/2026, editado às ~03h na caram.guilherme; a edição tinha parado na contatocaram): a carta mágica, a cópia do v1 da astróloga
+- **O montado:** 28 takes (26 do Insta + o T27 e o T28 do Face), 3:38 com as pausas, sem música (como o v1), a FusionZ sem zoom.
+- **Os erros do Muse, cortados pela energia do áudio (nas 2 versões):** o "Brief pause." falado no T09 (66,02 a 66,88 s do montado) e no T10 (73,70 a 74,62 s); o "universe" fora do lugar no T11 ("asking for universe something", 80,38 a 80,80 s), que ficou "asking for something". A transcrição marcava o "So" do T10 em 74,2 s; o certo é 74,78 s (acertado no `palavras.json`).
+- **Só no Face:** abre com o T27; o T23 termina em "It's the universe." (sai o "So use this for yourself and send it to whoever you feel needs it."); o T25 termina em "…that phrase too." (sai o CTA do story); sem o T26; termina no T28 ("Until then, check the first comment below. I left you a quick reading there.").
+- **Tela (a do v1, `ferramentas-painel/dia-3011/editar_astro_3011.py`):** o título "Magic letter of the month / that / COMES TRUE!!!!" em rosa #FF78A8 sobre faixas creme #FFF2B1 (Instrument Sans SemiBold), digitado letra por letra de 0 a 2,5 s e sumindo aos 4 s; a legenda amarela #F0F02C em minúsculas (Instrument Sans Medium, contorno preto de 3 px) a 77% da altura; sem o 222 e o 11:11; a seta grande do "tap my profile picture" ao fim (Insta) e a faixa "Your 2027 reading: [link in the comments]" no T28 (Face).
+- **Duração:** `nora87-final` 2:58 (abaixo dos 3 min da regra 12.6) e `nora87-final-FACE` 2:58; crf 17 medium (~3,7 Mbps).
+- **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora87*`; a separação no `separar_takes_2611.py` (o `nora87`) e o `ferramentas-painel/dia-3011/rodar_3011.sh`.

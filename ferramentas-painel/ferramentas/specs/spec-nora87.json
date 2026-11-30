@@ -1,0 +1,17 @@
+{
+ "entrada": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/n87/out-insta/nora87-legenda.mp4",
+ "saida": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/n87/out-insta/nora87-final.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "itens": [
+  {
+   "tipo": "seta",
+   "ini": 168.51,
+   "fim": 178.279297,
+   "x": -285,
+   "y": -400,
+   "tamanho": 44
+  }
+ ]
+}
