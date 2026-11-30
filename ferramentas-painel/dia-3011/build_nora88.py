@@ -99,9 +99,9 @@ SEG88 = ('she holds a dark navy notebook covered with tiny gold stars and moons,
 IMG88 = f'{DIA}-manta-florida-IMG'
 V88 = dict(
     hora='à 0h00 de 01/12 (ou até a tarde de 01/12; a fala diz “December just started”)', prazo='até ~23h30 de 30/11', pref='florida',
-    roupa_pt='regata azul-acinzentada canelada e calça cinza-clara, com uma pulseira fina de fio vermelho', obj_pt='o caderno azul-escuro com estrelas e luas e uma caneta azul, desde o 1º quadro',
+    roupa_pt='regata verde-sálvia canelada e calça creme, com uma pulseira fina de fio vermelho', obj_pt='o caderno azul-escuro com estrelas e luas e uma caneta azul, desde o 1º quadro',
     lugar_pt='sentada de pernas cruzadas sobre uma manta florida rosa, na frente de uma janela com cortina branca fina, com a parede pêssego-clara e um filtro dos sonhos branco nela, de dia, com uma bandeira dos EUA pequena num quadro, discreta, no canto da parede',
-    roupa='her plain dusty-blue ribbed sleeveless tank top and plain light gray pants, with no logo, and a thin red string bracelet on one wrist',
+    roupa='her plain sage-green ribbed sleeveless tank top and plain cream pants, with no logo, and a thin red string bracelet on one wrist',
     cena=('Casual real video in natural daylight: she sits cross-legged on a bed covered with a pink floral quilt; behind her a big window with sheer white '
           'curtains and soft daylight coming through; a small white dreamcatcher hangs on the soft light peach wall beside the window; a small framed American flag, about the size of a sheet of paper, hangs low on the same wall at the edge of the frame; a warm wooden slatted ceiling at the '
           "top; filmed from a static camera about an arm's length in front of her at eye level, slightly above, looking exactly like a real phone video. "),
@@ -116,10 +116,19 @@ V88 = dict(
 PROMPT_IMG88 = B29.pmuse(
     "RAW photo taken in natural daylight from about an arm's length in front of her at eye level, slightly above (no phone, phone stand or tripod visible): "
     'she sits cross-legged on a bed covered with a pink floral quilt; behind her a big window with sheer white curtains and soft daylight coming through; '
-    'a small white dreamcatcher hangs on the soft light peach wall beside the window; a small framed American flag, about the size of a sheet of paper, hangs low on the same wall at the edge of the frame, never behind her head; a warm wooden slatted ceiling at the top of the frame; she wears a plain dusty-blue '
-    'ribbed sleeveless tank top and plain light gray pants, with no logo, and a thin red string bracelet on one wrist; she holds a dark navy notebook covered with tiny '
+    'a small white dreamcatcher hangs on the soft light peach wall beside the window; a small framed American flag, about the size of a sheet of paper, hangs low on the same wall at the edge of the frame, never behind her head; a warm wooden slatted ceiling at the top of the frame; she wears a plain sage-green '
+    'ribbed sleeveless tank top and plain cream pants, with no logo, and a thin red string bracelet on one wrist; she holds a dark navy notebook covered with tiny '
     'gold stars and moons (no text, no logo) close to her collarbone in one hand and a blue pen in the other; framed from the waist up, her face in the upper middle of '
     'the image, looking straight into the camera with a warm, excited look and her lips closed; never covering her face;')
+
+# 30/11 ~16h45 (o aluno, com a imagem gerada: "nao gostei da combinação de cores da roupa, com o cenario"): a roupa vira verde-sálvia e creme; para quem já
+# gerou a imagem, a edição troca só a roupa.
+EDIT_ROUPA88 = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached images are: first, the approved photo of this woman in this scene; second, '
+                'her character sheet. Keep exactly ' + B29.DESC_V4 + '. Keep everything else exactly the same as in the first image: her face, hair, pose, hands, the '
+                'starry notebook, the pen, the bed, the pink floral quilt, the window, the peach wall, the dreamcatcher, the small framed flag and the light. Change only '
+                'her clothes: she now wears a plain sage-green ribbed sleeveless tank top and plain cream pants, with no logo; the thin red string bracelet stays on '
+                'her wrist. ' + B29.FIM)
+B29._ok(EDIT_ROUPA88)
 
 # A legenda do post: a do v3 não veio (o post tinha ~2 h); vai no mesmo jeito da do nora87, com o fechamento da carta, que é o motivo para salvar.
 # O pedido de comentário muda a cada post (o nora87 pediu ✍️): aqui, 💌. No Face, sem pedido.
@@ -160,12 +169,17 @@ def montar88():
     P['figurino'] = v['roupa']
     conf = (f'Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4-blueprint: loira, com sardas, os olhos castanho-esverdeados, o cabelo solto), depois: {v["roupa_pt"]}; '
             '5 dedos em cada mão; nada escrito em lugar nenhum.')
-    et = [{'titulo': 'A imagem de todos os takes: sentada na manta florida rosa, na frente da janela de cortina branca, de regata azul-acinzentada, com o caderno de estrelas; no Muse, só com o blueprint', 'nome': IMG88, 'tipo': 'img',
+    et = [{'titulo': 'A imagem de todos os takes: sentada na manta florida rosa, na frente da janela de cortina branca, de regata verde-sálvia, com o caderno de estrelas; no Muse, só com o blueprint', 'nome': IMG88, 'tipo': 'img',
            'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
            'quadros': (f'1 imagem por vez. {conf} Como no v3 da astróloga: sentada de pernas cruzadas na manta florida rosa, a janela de cortina branca atrás, a parede pêssego-clara com o filtro dos sonhos, '
                        'a luz do dia, o caderno azul de estrelas e a caneta azul nas mãos; a bandeira dos EUA pequena, num quadro no canto da parede, sem chamar atenção (o aluno, 30/11 ~16h30). '
                        f'Se o caderno vier com texto escrito na capa, gere de novo. Salve como {IMG88}.'),
-           'prompt': PROMPT_IMG88}]
+           'prompt': PROMPT_IMG88},
+          {'titulo': 'SÓ SE VOCÊ JÁ GEROU A IMAGEM com a regata azul: troque só a roupa (o resto da foto fica igual)', 'nome': IMG88, 'tipo': 'img',
+           'anexar': f'1º a imagem que você gerou; 2º a {FOLHA}',
+           'quadros': ('Confira: o rosto, o cabelo, a pose, as mãos, o caderno, a caneta, a manta, a janela, o filtro dos sonhos e a bandeira pequena iguais; só a roupa mudou '
+                       f'(regata verde-sálvia e calça creme; a pulseira vermelha continua). Salve como {IMG88}.'),
+           'prompt': EDIT_ROUPA88}]
     P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
                        'conceito': f'A cópia de {v["copia"]}. A avatar nova (a nora-v4-blueprint: loira, sardas, olhos castanho-esverdeados) {v["lugar_pt"]}, de {v["roupa_pt"]}.',
                        'modo': 'Muse, na conversa da Nora, 1 imagem por vez, só com a nora-v4-blueprint (a folha nova).',
@@ -269,7 +283,7 @@ def montar88():
                   + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(n + nf)]),
         'decisao': [
             ('O QUE ESTE VÍDEO TESTA: a 2ª rodada do formato da astróloga (o tutorial da carta; o nora87, postado às ~03h de 30/11, foi a 1ª), agora com a cópia do v3, '
-             'o vídeo dela de hoje, frase por frase e na mesma ordem, com o cômodo dela, a parede pêssego-clara e a roupa dela em outra cor (regata azul-acinzentada e calça cinza-clara, para não repetir as cores do nora87; o aluno, 30/11 ~16h15) e a bandeira dos EUA pequena, num quadro no canto da parede (voltou em 30/11 ~16h30, decisão do aluno: no nora87, sem ela, a Índia foi a 2ª com 18,5%). Aqui não tem resultado pessoal na fala: '
+             'o vídeo dela de hoje, frase por frase e na mesma ordem, com o cômodo dela, a parede pêssego-clara e a roupa dela em outra cor (regata verde-sálvia e calça creme, para não repetir as cores do nora87 e combinar com o rosa e o verde da manta; o aluno, 30/11 ~16h15 e ~16h45) e a bandeira dos EUA pequena, num quadro no canto da parede (voltou em 30/11 ~16h30, decisão do aluno: no nora87, sem ela, a Índia foi a 2ª com 18,5%). Aqui não tem resultado pessoal na fala: '
              'os exemplos são do que ela escreve. O motivo para salvar é a frase de fechamento da carta (T16 e T17). Como no v3, nenhum CTA no meio; o fim dela (o portal 12/12) '
              f'vira o CTA do story ({tk(i_cta)} e {tk(i_cta + 1)}). A medida: os salvos e os compartilhamentos, a % aos 3, 8, 15, 30 e 60 s, as visitas ao perfil, os '
              'viewers do story e os cliques, contra o nora87 e o nora84 a 86.'),
