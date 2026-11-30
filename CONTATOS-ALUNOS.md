@@ -1585,3 +1585,12 @@ e o teu de 60k, qual era o gancho? se quiser a gnt troca os links dos que mais r
 
 - **De onde vem:** o nora76-FACE (as letras do nome + o corpo do nora75, 4.516 views, o mais provável da venda de 25/11; `METRICAS-NORA-LEIA.md`, 26/11 10h05) e a regra do Face de 24/11 (o Take 1 gerado novo). **Fato do contato:** o Marcus tem 1 venda só, como o aluno, e está aberto a trocar ideia ("bora trocar mais ideia, se ajudar").
 
+## ENVIADO, RECEBIDO e SUGERIDO (30/11/2026 ~13h20; DM do Marcus [MVM]; print em `MATERIAIS-PRINTS-METRICAS-30-11/dm-marcus-30-11-1306.jpg`)
+- **O aluno mandou** a resposta sugerida das ~13h05, igual (o Take 1 novo no Face, o de 4,5 mil e a venda, a pergunta do gancho do de 60 mil e a troca de links).
+- **A resposta dele (13h06):** "ja fiz isso tbm"; **o de 63 mil views: 40 s, "hook so no texto": "Skip this and your blessing go to someone else", copy de ameaça; 4 mil curtidas, 3,3 mil comentários, 404 compartilhamentos** (a tela é a do Reels do Face, pelo ícone de curtir); é a modelagem de "um cara q bateu mais de 100k"; **as 2 contas que ele modelava "fazem videos simples mesmo, basicamente so o video do heygen com legenda"** e devem estar ganhando dinheiro, porque seguem no ar desde que ele começou. **Esse de 63 mil não vendeu** (ele, às 11h24: "fiz um 60k… e o q vendeu foi 1k").
+- **A resposta sugerida (uma mensagem só; conta como enviada, P44):**
+
+caraca, 63k com 40s é brabo
+3,3k de comentario é mt, vc pediu pra comentar alguma coisa na copy?
+e vc ta usando heygen tb? aqui to demorando mt gerando take por take no muse, to pensando em algo mais simples
+
