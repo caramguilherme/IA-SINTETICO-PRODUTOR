@@ -111,7 +111,7 @@
 4. **Se algum campo ou botão da Central não bater com o painel**, o aluno manda print antes de gerar. (09/11)
 
 ## 7. FusionZ e CapCut (o montado do aluno)
-1. **FusionZ:** arrastar todos os takes de uma vez; "Juntar tudo" LIGADO; **Corte seco**; "Zoom nos cortes" DESLIGADO (o padrão dos painéis do nora71 em diante). Ela junta pela **ordem do nome**: números com 2 dígitos (T01…T15), e o take só do Face leva o número depois do último (T14, "FACE" no nome). (26/10; 10/11; 24/11 18h30)
+1. **FusionZ:** arrastar todos os takes de uma vez; "Juntar tudo" LIGADO; **Corte seco**; "Zoom nos cortes" DESLIGADO (o padrão dos painéis do nora71 em diante; a caixa fixa do `PAINEL-MODELO.html` dizia "Alternado" até 30/11 ~01h45, corrigida). Ela junta pela **ordem do nome**: números com 2 dígitos (T01…T15), e o take só do Face leva o número depois do último (T14, "FACE" no nome). (26/10; 10/11; 24/11 18h30)
 2. **CapCut:** só a música ("Ambient Mystical Drone", −18 dB), do 1º ao último quadro, sem nenhum texto. O aluno manda o `noraNN-montado` (acima de 30 MB, pelo Drive). (P45)
 3. **O aluno monta 1 arquivo só** com os takes do Insta e do Face; eu separo as 2 versões. O painel diz "O que vai em cada vídeo". (24/11 18h30)
 
