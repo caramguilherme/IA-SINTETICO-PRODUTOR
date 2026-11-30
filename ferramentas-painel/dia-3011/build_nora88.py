@@ -187,7 +187,7 @@ def montar88():
     # primeiros segundos; a legenda amarela, em negrito, com contorno preto, na altura do peito, o vídeo todo; sem o 222 e o 11:11 (ela não usa)
     m['estilos'][0] = {'nome': 'Texto no topo (eu ponho)', 'fonte': 'Instrument Sans SemiBold (a mais parecida com a dela entre 9 letras livres; a do Insta, Instagram Sans, não tem download oficial)', 'cor': 'letra rosa #FF78A8 sobre faixas creme #FFF2B1 (medidas no vídeo dela)',
                        'tamanho': '3 linhas: “The LAST magic letter / of the year to make / EVERYTHING come true”', 'contorno': '—',
-                       'obs': 'No alto, só nos primeiros segundos, como no v3 (“ÚLTIMA Carta mágica do ano para / realizar TUDO”): o texto se digita letra por letra de 0 a ~2,5 s e some aos ~4 s.'}
+                       'obs': 'No alto, só nos primeiros segundos, como no v3 (“ÚLTIMA Carta mágica do ano para / realizar TUDO”): aparece inteiro já no 1º quadro (sem digitar letra por letra: no nora87 a digitação deixou o título ilegível nos 2 primeiros segundos, e 68,3% pularam) e some aos ~4 s.'}
     m['estilos'][1] = {'nome': 'Legenda (eu ponho)', 'fonte': 'Instrument Sans Medium', 'cor': 'amarela #F0F02C (medida no vídeo dela), em minúsculas', 'tamanho': '1 a 2 linhas', 'contorno': 'preto fino',
                        'obs': 'Na altura do peito (~77% da altura), o vídeo todo, como no v1 e no v3.'}
     m['numeros'] = []
@@ -249,7 +249,7 @@ def montar88():
     como = (f'INSTA ({nn}-final): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE): {tk(n)} (a abertura de novo, outro arquivo) + {tk(1)} ao {tk(i_cta - 1)} + {tk(n + 1)} '
             f'(o comentário, com o portal 12/12). Eu tiro na edição o dinheiro: o {tk(i_din)} inteiro (“Tell it that the money came in, and the wins came too.”), o {tk(i_venda)} '
             f'inteiro (a maior venda, os números e o valor) e, no {tk(i_carro)}, só “I finally got the car I wanted so much this year.”; e o CTA do story ({tk(i_cta)} e '
-            f'{tk(i_cta + 1)}). Fica fora do Face o T01 (o Face abre com o {tk(n)}).')
+            f'{tk(i_cta + 1)}). Fica fora do Face o T01 (o Face abre com o {tk(n)}). Nos 2, eu acelero o vídeo para ~1,15x sem mudar o tom da voz (no nora87 a Nora falou ~150 palavras por minuto; a astróloga fala ~190 a 216).')
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes. Os 2 vídeos (Insta e Face) eu separo aqui.', 'como': como},
         {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado',
@@ -270,13 +270,13 @@ def montar88():
              'os exemplos são do que ela escreve. O motivo para salvar é a frase de fechamento da carta (T17 e T18). Como no v3, nenhum CTA no meio; o fim dela (o portal 12/12) '
              f'vira o CTA do story ({tk(i_cta)} e {tk(i_cta + 1)}). A medida: os salvos e os compartilhamentos, a % aos 3, 8, 15, 30 e 60 s, as visitas ao perfil, os '
              'viewers do story e os cliques, contra o nora87 e o nora84 a 86.'),
-            (f'{n} takes no Insta ({palavras} palavras, ~2:35, abaixo dos 3 min; o dela tem 2:50) + {nf} só do Face = {n + nf} clipes no Muse, 1 imagem só. Saem o nome '
+            (f'{n} takes no Insta ({palavras} palavras, ~2:35, ~2:15 depois de acelerar para ~1,15x; o dela tem 2:50) + {nf} só do Face = {n + nf} clipes no Muse, 1 imagem só. Saem o nome '
              'do Joe Dispenza (pessoa real) e o “eu amo acompanhar… quantos pedidos foram abençoados” (soa como resultado de clientes). Sem dois-pontos na fala (o Muse leu como '
              '“brief pause” no nora87).'),
             (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(n)} (outro arquivo) e termina no 1º comentário; sem o dinheiro e sem o CTA do story (regra 4.1). '
              'A TELA E O SOM IGUAIS AOS DO V3: o título rosa sobre faixas creme só nos primeiros segundos, a legenda amarela com contorno preto o vídeo todo, sem o 222 e '
              'o 11:11, sem música (medi o áudio dela: só o som do quarto); a seta grande só no CTA do fim.'),
-            ('A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
+            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo; Face: 2,5% aos 20 s): a Nora já abre com o caderno de estrelas junto do rosto (no nora87 ela não tinha nada nas mãos), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
              'o gancho visual, escrito e falado juntos (o caderno de estrelas na mão desde o 1º quadro, a caixa “The LAST magic letter of the year to make EVERYTHING come true” '
              'e a fala); formato que já viralizou: o v1 da @raissazan (431 mil views, 27,6 mil salvos), do mesmo tutorial.'),
         ],

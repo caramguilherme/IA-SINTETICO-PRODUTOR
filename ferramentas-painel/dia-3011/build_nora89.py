@@ -22,7 +22,7 @@ FOLHA = B29.FOLHA
 # a próxima (a carta que realizou quase tudo), que já está no perfil (o nora87). Os valores em dólar ficam em takes separados, para o corte do Face sair limpo.
 # Sem dois-pontos na fala (o Muse leu ":" como "brief pause" no nora87).
 FALA_89 = [
-    "This is how to manifest five thousand dollars in just one day, using only this technique.",
+    "How to manifest five thousand dollars in just one day, using only this technique.",
     "It's a simple technique from an author whose books I absolutely love.",
     "One day, looking for more of his content to study deeper, I found a woman's video teaching this exact technique.",
     "And I thought, okay, let me try it. And you guys, things started moving so fast.",
@@ -40,7 +40,7 @@ FALA_89 = [
     "Next, I'll bring you more, and the magic letter where almost everything came true is already on my profile.",
 ]
 GESTOS_89 = [
-    'she brings her fingertips together at collarbone height and leans in slightly with an excited, knowing look',
+    'she holds the red notebook up beside her face with an excited, knowing look, her other hand open at collarbone height',
     'she presses one hand softly over her heart with a fond smile',
     'she gestures to the side with one open hand while recalling, then looks back at the lens',
     'she gives a small shrug with a playful look, then her eyes widen with a delighted smile',
@@ -64,7 +64,7 @@ assert len(SUF_89) == len(FALA_89)
 # os 4 só do Face (regras 4.1 a 4.3): a abertura sem os dólares (gerada de novo), os raios + o que ela quer (sem o valor), os outros pedidos (sem os
 # valores e sem os 100 mil) e o fim no 1º comentário
 FACE89 = [
-    ("This is how to make what you ask for start moving in just one day, using only this technique.", GESTOS_89[0], 'FACE-abertura'),
+    ("How to make what you ask for start moving in just one day, using only this technique.", GESTOS_89[0], 'FACE-abertura'),
     ("Then pull out five rays, like a little sun. Then write what you want right away.", GESTOS_89[5], 'FACE-raios-o-que-quer'),
     ("Right after that, write the other things you feel you need to receive too.",
      'she opens both hands at collarbone height with a gentle, encouraging look', 'FACE-outras-coisas'),
@@ -73,7 +73,7 @@ FACE89 = [
 ]
 
 # ---------------- a cena: o cômodo e a roupa do v2, SEM a bandeira ----------------
-SEG89 = ('a closed red notebook rests on her lap or in one hand; her hands move freely in small natural talking gestures at collarbone or shoulder height, '
+SEG89 = ('she holds a closed red notebook in one hand at collarbone height or rests it on her lap; her hands move freely in small natural talking gestures at collarbone or shoulder height, '
          'never covering her face; the notebook never shows readable writing')
 IMG89 = f'{DIA}-janela-mar-IMG'
 IMG_MAOS = f'{DIA}-maos-caderno-IMG'
@@ -103,9 +103,9 @@ PROMPT_IMG89 = B29.pmuse(
     'she sits on a low cushioned bench in a bright living room; behind her, on the right, a big glass window looking out at green tropical hills and a strip of '
     'blue sea under a clear sky, with a sheer gray curtain at its edge; a long wind chime made of small seashells and white beads hangs on the light beige wall at '
     'the left; a warm wooden slatted ceiling at the top of the frame; no flag; she wears a loose black crochet cardigan made of granny squares with small white '
-    'flowers, over a plain black top, and a cream crochet skirt, with no logo, small gold hoop earrings and a thin red string bracelet on one wrist; a closed red '
-    'notebook rests on her lap; framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a warm, excited look and '
-    'her lips closed; both hands raised at collarbone height in a natural talking gesture, palms slightly open, never covering her face;')
+    'flowers, over a plain black top, and a cream crochet skirt, with no logo, small gold hoop earrings and a thin red string bracelet on one wrist; she holds a '
+    'closed red notebook in one hand at collarbone height, never covering her face; framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a warm, excited look and '
+    'her lips closed; her other hand raised at collarbone height in a natural talking gesture, palm slightly open;')
 
 # As mãos (o close de 0:30 a 1:25 do v2): imagem SEM a Nora, sem a folha e sem a trava (LICOES-ATIVAS 13), sem nenhuma letra na página (o texto feito por
 # IA sai torto e denuncia: o sol vai desenhado, e a palavra, o valor e as frases ficam na fala e na legenda).
@@ -194,7 +194,7 @@ def montar89():
         {'titulo': 'Imagem 1, a das falas: sentada na sala, na frente da janela com o mar, de cardigã preto de crochê, com o caderno vermelho; no Muse, só com o blueprint',
          'nome': IMG89, 'tipo': 'img', 'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
          'quadros': (f'1 imagem por vez. {conf} Como no v2 da astróloga: a janela grande atrás com os morros verdes e o mar, a cortina cinza fina, o mensageiro de conchas '
-                     'na parede, o teto de madeira, a luz do dia, o caderno vermelho fechado no colo; SEM bandeira (como no v2). '
+                     'na parede, o teto de madeira, a luz do dia, o caderno vermelho fechado na mão, na altura do colo; SEM bandeira (como no v2). '
                      f'Se o caderno vier com texto na capa, gere de novo. Salve como {IMG89}.'),
          'prompt': PROMPT_IMG89},
         {'titulo': 'Imagem 2, as mãos (o close do passo a passo, como no v2 de 0:30 a 1:25): o caderno vermelho aberto na mesa, a mão com a caneta; SEM a folha da Nora',
@@ -302,7 +302,7 @@ def montar89():
     como = (f'INSTA ({nn}-final): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE): {tk(f_ab)} (a abertura sem os dólares) + {tk(1)} ao {tk(i_circ)} + {tk(f_val)} '
             f'(os raios e o que ela quer, sem o valor) + {tk(i_ativo)} + {tk(f_out)} (os outros pedidos, sem os valores) + {tk(i_par)} ao {tk(i_cta - 1)} + {tk(i_perfil - 1)} + '
             f'{tk(f_cta)} (o comentário). Ficam fora do Face: o T01, o {tk(i_valor)} e o {tk(i_outros)} (os dólares; regra 4.1), o CTA do story ({tk(i_cta)} e '
-            f'{tk(i_cta + 1)}) e o {tk(i_perfil)} (“on my profile”). Nos 2: do {tk(i_circ)} ao {tk(i_par)}, eu ponho o close das mãos (B1, B2 e B3) por cima, com a voz dos takes por baixo.')
+            f'{tk(i_cta + 1)}) e o {tk(i_perfil)} (“on my profile”). Nos 2: do {tk(i_circ)} ao {tk(i_par)}, eu ponho o close das mãos (B1, B2 e B3) por cima, com a voz dos takes por baixo, e acelero o vídeo para ~1,15x sem mudar o tom da voz (no nora87 a Nora falou ~150 palavras por minuto; a astróloga fala ~190 a 216).')
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes de fala. Os 2 vídeos (Insta e Face) e o close das mãos eu faço aqui.', 'como': como},
         {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado',
@@ -323,14 +323,14 @@ def montar89():
             ('O QUE ESTE VÍDEO TESTA: a 3ª rodada do formato da astróloga (o nora87 foi a 1ª, o nora88 a 2ª), agora com a cópia do v2: o close das mãos fazendo o passo a '
              f'passo ({tk(i_circ)} ao {tk(i_par)}, ~30 s), que o nora87 e o nora88 não têm, e um vídeo mais curto (~1:50; o dela tem 2:23). A medida: os salvos e os '
              'compartilhamentos, a % aos 30 e aos 60 s (o trecho das mãos), as visitas ao perfil e os cliques, contra o nora87 e o nora88.'),
-            (f'{n} takes no Insta ({palavras} palavras, ~1:50) + {nf} só do Face = {n + nf} clipes de fala no Muse, 3 imagens e 3 clipes das mãos sem fala. '
+            (f'{n} takes no Insta ({palavras} palavras, ~1:50, ~1:36 depois de acelerar para ~1,15x) + {nf} só do Face = {n + nf} clipes de fala no Muse, 3 imagens e 3 clipes das mãos sem fala. '
              'Saem: o resultado dela e o print do banco (os 5 mil no mesmo dia; regra 2.1: na boca da Nora vira prova inventada), o Joe Dispenza e a Camila Azambuja (pessoas reais) '
              'e o ritual coletivo dela (vira o CTA do story). O título “ACONTECEU EM 1 DIA APENAS!” vira “IT CAN HAPPEN IN JUST 1 DAY!”. O fim dela (a próxima carta) aponta para o nora87, '
              'que já está no perfil. Nenhuma letra na página do caderno (o texto feito por IA sai torto): a palavra, os valores e as frases ficam na fala e na legenda.'),
             (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(f_ab)} (sem os dólares) e termina no 1º comentário; sem os valores e sem o CTA do story (regra 4.1). '
              'A TELA E O SOM IGUAIS AOS DO V2: o título branco com brilho amarelo nos primeiros ~4,5 s, a legenda amarela com contorno preto o vídeo todo, sem o 222 e o 11:11, '
              'sem música; a seta grande só no CTA do story.'),
-            ('A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que técnica é essa?”), como no dela; o gancho visual, escrito e falado juntos (o caderno vermelho, '
+            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo, a maior taxa dos falados desde o nora78; Face: 2,5% aos 20 s): a Nora abre já segurando o caderno vermelho junto do rosto (no nora87 ela não tinha nada nas mãos), a 1ª frase começa direto no assunto (“How to manifest…”), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que técnica é essa?”), como no dela; o gancho visual, escrito e falado juntos (o caderno vermelho, '
              'o título “IT CAN HAPPEN IN JUST 1 DAY!” e a fala); formato que já viralizou: o v2 da @raissazan (mais de 400 mil views), do mesmo tutorial do v1 (431 mil).'),
         ],
     }
