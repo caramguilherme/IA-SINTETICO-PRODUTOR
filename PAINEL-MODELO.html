@@ -337,10 +337,12 @@ function montarCentral(){
     const ag=c.agente||{};
     $('agente').querySelector('h2').textContent=ag.titulo||'No agente do Flow (uma conversa só)';
     $('agente').querySelector('p').textContent=ag.intro||'Uma imagem e uma mensagem: anexe a imagem e cole o bloco “COPIAR TUDO JUNTO” da Central, que já traz as orientações ao agente (o seu aviso é opcional).';
-    $('agenteBox').innerHTML='<div class="item"><button class="cp" id="cpAviso">Copiar aviso</button><h3>Seu aviso para o agente <span class="tag">'+esc(ag.aviso_tag||'opcional: o prompt da Central já traz as orientações ao agente')+'</span><span class="tag">anexar: '+esc(ag.imagem||'')+'</span></h3><div class="box m">'+esc(ag.aviso||'')+'</div></div>'
+    // 30/11/2026: um aviso por colagem (ag.avisos = [{titulo, tag, imagem, texto}]); sem ag.avisos, o aviso único de sempre
+    const avs=(ag.avisos&&ag.avisos.length)?ag.avisos:[{titulo:'Seu aviso para o agente',tag:ag.aviso_tag||'opcional: o prompt da Central já traz as orientações ao agente',imagem:ag.imagem||'',texto:ag.aviso||''}];
+    $('agenteBox').innerHTML=avs.map((a,j)=>'<div class="item"><button class="cp cpAv" data-j="'+j+'">Copiar aviso</button><h3>'+esc(a.titulo||'')+' <span class="tag">'+esc(a.tag||'')+'</span><span class="tag">anexar: '+esc(a.imagem||'')+'</span></h3><div class="box m">'+esc(a.texto||'')+'</div></div>').join('')
       +(ag.aviso_en?'<div class="item"><button class="cp" id="cpAvisoEn">Copiar aviso em inglês</button><h3>Aviso em inglês <span class="tag">opcional: mesma mensagem, em inglês</span></h3><div class="box m">'+esc(ag.aviso_en)+'</div></div>':'')
       +'<div class="item"><h3>Passo a passo</h3><ol class="steps">'+(ag.passos||[]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></div>';
-    $('cpAviso').onclick=e=>copiar(ag.aviso||'',e.currentTarget);
+    $('agenteBox').querySelectorAll('.cpAv').forEach(bt=>{bt.onclick=e=>copiar(avs[+bt.dataset.j].texto||'',e.currentTarget)});
     if(ag.aviso_en)$('cpAvisoEn').onclick=e=>copiar(ag.aviso_en,e.currentTarget);
   }
   if(pk.story&&pk.story.ja_postado){

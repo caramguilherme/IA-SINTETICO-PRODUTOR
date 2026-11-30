@@ -240,7 +240,7 @@ def montar88():
            'quadros': ('No Muse, na mesma conversa: anexe a imagem e cole o bloco. Confira de 0,1 em 0,1 s: a caneta CAI de cima, bate no chão e quica; nenhuma mão aparece; '
                        f'ninguém fala. Se sair errado, gere de novo. Salve como {CLIP_CAI_88}.'),
            'prompt': VID_CAI_88}]
-    P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
+    P['pre_gancho'] = {'titulo_secao': 'As imagens e o clipe da caneta (no Muse)',
                        'conceito': f'A cópia de {v["copia"]}. A avatar nova (a nora-v4-blueprint: loira, sardas, olhos castanho-esverdeados) {v["lugar_pt"]}, de {v["roupa_pt"]}.',
                        'modo': 'Muse, na conversa da Nora, 1 imagem por vez, só com a nora-v4-blueprint (a folha nova).',
                        'etapas': et}
@@ -281,9 +281,9 @@ def montar88():
                 campo['valor'] = f'colar o texto abaixo (a imagem: {IMG88}; a Nora {v["lugar_pt"]}, de {v["roupa_pt"]})'
             elif campo['campo'] == 'Atmosfera / mood':
                 campo['valor'] = 'Caloroso e acolhedor'   # LICOES-ATIVAS 4.4: fala de amiga (o v1 é uma conversa animada, não um segredo)
-    ct['colagens'] = [{'titulo': f'{nn}: colagem A, o corpo (T02 a T{n:02d} e o T{n + 2:02d} só do Face), na {IMG88}', 'fala': ' '.join(todas_falas[i] for i in col_a),
+    ct['colagens'] = [{'titulo': f'{nn}: colagem 1, o corpo (T02 a T{n:02d} e o T{n + 2:02d} só do Face), na {IMG88}', 'fala': ' '.join(todas_falas[i] for i in col_a),
                        'movimentacao': [movs[i] for i in col_a], 'takes': col_a},
-                      {'titulo': f'{nn}: colagem B, o pedaço 3 (pega a caneta e recomeça), 1 take só, gerado 2 vezes (o T01 e o T{n + 1:02d}), na {IMG88_PEGA}', 'fala': ' '.join(todas_falas[i] for i in col_b),
+                      {'titulo': f'{nn}: colagem 2, ela pega a caneta e recomeça, 1 take só, gerado 2 vezes (o T01 e o T{n + 1:02d}), na {IMG88_PEGA}', 'fala': ' '.join(todas_falas[i] for i in col_b),
                        'movimentacao': [movs[i] for i in col_b], 'takes': col_b}]
     ct['conferir'] = (f'Conferir em cada take: o rosto da folha nova (loira, sardas), os olhos castanho-esverdeados, de {v["roupa_pt"]}, {v["lugar_pt"]}; ela fala uma vez só, '
                       'com o caderno de estrelas e a caneta na mão, e diz os números por extenso.')
@@ -291,39 +291,47 @@ def montar88():
     ag['imagem'] = IMG88
     velho = 'Name each clip with its prompt number (01, 02, 03 and so on).'
     assert velho in ag['aviso']
-    ag['aviso'] = ag['aviso'].replace(velho, 'Name each clip with exactly this file name, so the downloaded file already has it: '
-                                      + ', '.join(f'Prompt {k + 1} = {nomes[i]}' for k, i in enumerate(col_a)) + '.')
-    ag['aviso'] += (' Each clip says only the words of its own Prompt, once: never words from the previous or the next Prompt, never a sentence twice; '
-                    'if the words end before the clip ends, she stays silent.')
-    lista = ' · '.join(f'T{i + 1:02d} começa em “{" ".join(f.split()[:5])}…” → {nomes[i]}' for i, f in enumerate(todas_falas))
+    base = ag['aviso']
+    fim_regra = (' Each clip says only the words of its own Prompt, once: never words from the previous or the next Prompt, never a sentence twice; '
+                 'if the words end before the clip ends, she stays silent.')
+    # 30/11 ~17h45 (o aluno: "se eu vou usar a central duas vezes, eu preciso de dois avisos no Muse. Um para colagem 1 e um para colagem 2… e que os vídeos
+    # sejam salvos com os nomes certinhos"): um aviso por colagem, cada um com os nomes dos arquivos dela
+    aviso_1 = base.replace(velho, 'Name each clip with exactly this file name, so the downloaded file already has it: '
+                           + ', '.join(f'Prompt {k + 1} = {nomes[i]}' for k, i in enumerate(col_a)) + '.') + fim_regra
+    aviso_2 = base.replace(velho, 'This batch has only ONE prompt: generate Prompt 1 TWICE, as two separate clips (two different generations), and name them '
+                           f'exactly: first clip = {nomes[0]}, second clip = {nomes[n]}.') + fim_regra + (
+        ' In these 2 clips the pen is already lying on the floor at the start: she does not drop or throw anything. Keep the wide framing of the attached '
+        'image (her whole body and the wooden floor visible) and ignore the words "from the waist up" and "cross-legged" in the text; no zoom and no cut. '
+        'She says "Oops" while she bends down and picks up the pen, and says the rest of her line only after she sits back up.')
+    ag['aviso'] = aviso_1
+    ag['avisos'] = [
+        {'titulo': 'AVISO DA COLAGEM 1 (o corpo: T02 a T22 e o T24)', 'tag': 'cole antes do bloco da Central da colagem 1', 'imagem': IMG88, 'texto': aviso_1},
+        {'titulo': 'AVISO DA COLAGEM 2 (a caneta: o T01 e o T23)', 'tag': 'cole antes do bloco da Central da colagem 2', 'imagem': IMG88_PEGA, 'texto': aviso_2},
+    ]
+    lista = ' · '.join(f'T{i + 1:02d} começa em “{" ".join(f.split()[:5])}…” → {nomes[i]}' for i, f in enumerate(todas_falas) if i != n)
     msg = ('“Now generate the remaining prompts from my previous message, exactly as written, in the same order, using the attached image as the first '
            'frame of every clip, and name each clip with exactly this file name: ' + ', '.join(f'Prompt {k + 1} = {nomes[i]}' for k, i in enumerate(col_a) if k >= 6) + '.”')
-    # 30/11 ~17h29: o Muse estranhou os nomes do aviso (os da colagem A) junto com os prompts da colagem B; e o texto da Central diz "from the waist up"
-    # 30/11 ~17h40: 1 take só, gerado 2 vezes; a caneta já está no chão (o Muse não fez cair sem querer em 3 tentativas)
-    msg_b = ('“This is a separate batch: ignore the file names of the other list (T02 onwards). Generate the prompt below TWICE, as two separate clips (two '
-             'different generations), using the NEW attached image as the first frame of both: the pen is already lying on the floor; she does not drop or throw '
-             'anything. Keep the wide framing of the attached image (her whole body and the wooden floor visible) and ignore the words "from the waist up" and '
-             '"cross-legged" in the text; no zoom and no cut. She says "Oops" while she bends down and picks up the pen, and says the rest of her line only after '
-             f'she sits back up. Name them exactly: first clip = {nomes[0]}, second clip = {nomes[n]}.”')
     ag['passos'] = [
-        (f'SE VOCÊ JÁ GEROU OS TAKES DO T02 EM DIANTE, eles valem (a fala deles não mudou): pule para a colagem B. Do T01 e do T{n + 1:02d} que saíram às 17h20 (a caneta não caiu), '
-         'eu uso só o começo (até “Let’s write the last”): guarde os 2 e mande junto com o montado.'),
-        (f'Colagem A, na Central: preencha como na seção da Central (o LIVRE, a voz, o prompt de consistência de voz, a atmosfera “Caloroso e acolhedor” e as {len(col_a)} linhas de '
-         f'movimentação da colagem A) e cole a fala da colagem A. Confira: {len(col_a)} takes (começa no T02, “{" ".join(todas_falas[1].split()[:4])}…”, e o último é o T{n + 2:02d}).'),
-        (f'Colagem A, no Muse: anexe a {IMG88} + o aviso do Muse + o “COPIAR TUDO JUNTO”. O Muse gera 5 ou 6 por vez: '
-         f'depois dos primeiros, mande na mesma conversa, com a mesma imagem: {msg} Repita a mesma mensagem até sair o T{n + 2:02d}.'),
-        (f'A queda, antes da colagem B: as 2 imagens novas (a caneta no chão e o close do chão) e o clipe da caneta caindo, na seção das imagens, nessa ordem.'),
-        (f'Colagem B, na Central: os mesmos campos; cole só a fala da colagem B e a 1 linha de movimentação dela. Confira: 1 take.'),
-        (f'Colagem B, no Muse: na mesma conversa, anexe a {IMG88_PEGA} (a da caneta no chão) + o “COPIAR TUDO JUNTO” da colagem B (SEM o aviso do Muse, que tem os nomes da colagem A) e mande: {msg_b} '
-         'Confira: ela olha a caneta no chão, diz “oops”, abaixa, pega, senta de novo e só então fala a frase; sem pulo de enquadramento. Se errar, gere de novo; se errar 2 vezes, me avise.'),
+        (f'COLAGEM 1 (o corpo, {len(col_a)} takes: T02 a T22 e o T24). Se você já gerou esses takes, eles valem: pule para o passo 3.'),
+        (f'Na Central: preencha os campos como na seção da Central e cole a fala e a movimentação da “Colagem 1 de 2”. Confira: {len(col_a)} takes. '
+         f'No Muse: anexe a {IMG88} + o AVISO DA COLAGEM 1 + o “COPIAR TUDO JUNTO”. O Muse gera 5 ou 6 por vez; depois dos primeiros, mande na mesma conversa, '
+         f'com a mesma imagem: {msg} Repita até sair o T24.'),
+        (f'A QUEDA (sem a Central), na seção “As imagens e o clipe da caneta”, lá em cima, nas etapas 4, 5 e 6, cada uma com o prompt dela e o que anexar: '
+         f'(4) a imagem da caneta no chão → salve como {IMG88_PEGA}; (5) a imagem do chão de perto → salve como {IMG88_CHAO}; (6) o clipe da caneta caindo → salve como {CLIP_CAI_88}.'),
+        (f'COLAGEM 2 (a caneta, 1 take). Na Central: os mesmos campos; cole a fala e a 1 linha de movimentação da “Colagem 2 de 2”. Confira: 1 take. '
+         f'No Muse: anexe a {IMG88_PEGA} (a da caneta no chão) + o AVISO DA COLAGEM 2 + o “COPIAR TUDO JUNTO” da colagem 2. O Muse gera o mesmo take 2 vezes: '
+         f'{nomes[0]} (Insta) e {nomes[n]} (Face).'),
+        (f'Confira de 0,1 em 0,1 s o clipe da caneta caindo (a caneta cai de cima e quica, sem mão) e os 2 takes da colagem 2 (ela vê a caneta no chão, diz “oops”, '
+         'abaixa, pega, senta e só então fala a frase, sem pulo de enquadramento). Se errar, gere de novo; se errar 2 vezes, me avise.'),
         f'Confira os nomes ao baixar (o site põe “media-generation-” na frente e um código no fim; pode deixar). Se algum vier com nome aleatório, ouça o começo e renomeie: {lista}.',
-        (f'Confira cada take: o rosto da folha nova (loira, sardas); os olhos castanho-esverdeados (iguais em todos); {v["roupa_pt"]}; o caderno de estrelas e a caneta na mão; '
-         'ela fala uma vez só e fecha a boca no fim. Se o Muse recusar: “Generate prompt X again, exactly as written.”'),
-        ('Se a voz de algum take sair diferente das outras, gere aquele de novo na mesma conversa, pedindo “exactly the same voice as the other clips of this video”. '
-         'Se aparecer o erro de limite do dia, me avise com quantos saíram.'),
+        (f'Confira cada take: o rosto da folha nova (loira, sardas); os olhos castanho-esverdeados (iguais em todos); {v["roupa_pt"]}; o caderno de estrelas; '
+         'ela fala uma vez só e fecha a boca no fim. Se o Muse recusar: “Generate prompt X again, exactly as written.” Se a voz de algum take sair diferente, '
+         'gere aquele de novo pedindo “exactly the same voice as the other clips of this video”.'),
+        (f'Guarde também o T01 e o T23 de 17h20 (os em que a caneta não caiu): eu uso só o começo deles, até “Let’s write the last”.'),
     ]
-    ag['intro'] = (f'No Muse, na mesma conversa da Nora (a voz). A colagem A, o corpo, com a {IMG88} ({len(col_a)} clipes). A queda em 3 pedaços: o começo do T01 que você já gerou '
-                   f'(eu corto em “Let’s write the last”), o close da caneta caindo (1 clipe sem fala) e a colagem B, ela pegando a caneta e recomeçando (1 take, gerado 2 vezes: o T01 e o T{n + 1:02d}).')
+    ag['titulo'] = 'No Muse: 2 colagens, cada uma com o seu aviso'
+    ag['intro'] = (f'No Muse, na mesma conversa da Nora (a voz). 2 colagens da Central, cada uma com o seu aviso: a colagem 1, o corpo, com a {IMG88} ({len(col_a)} clipes); '
+                   f'a colagem 2, ela pegando a caneta e recomeçando, com a {IMG88_PEGA} (1 take, gerado 2 vezes). A queda (2 imagens e 1 clipe sem fala) fica na seção das imagens.')
     ct['agente'] = ag
     P['silencio'] = {
         'intro': (f'Arraste na “M2M FusionZ” todos os takes MENOS o T01 e o T{n + 1:02d} (os da caneta: a FusionZ cortaria a queda e o pegar, porque são silêncio). Ela junta pela ordem do nome, então o T{n + 2:02d} (só do Face) '
