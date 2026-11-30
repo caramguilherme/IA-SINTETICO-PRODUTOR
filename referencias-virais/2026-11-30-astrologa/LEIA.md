@@ -31,3 +31,9 @@ O aluno: "vou te mandar dois videos agr, da astrologa brasileira que eu me inspi
 
 ## O que vai para a `FILA`
 - **O tutorial da carta, na cópia do v1 e do v2 (formato, ângulos, câmera, caixa, ordem dos blocos), com as 4 trocas acima:** candidato ao teste do CTA mais cedo (aprovado para 01/12) ou a um formato novo do mapa dos 3 eixos (o "tutorial"). Decisão do aluno.
+
+## As decisões do aluno (30/11 ~00h55)
+- O v1 vira o nora87 e o v2 vira o nora88.
+- A roupa e o cômodo iguais aos dela (o aluno: "eu rodo o video nos eua, ela é brasileira… nao tem como ela ver o video"): exceção à regra 8.5 só nestas 2 cópias.
+- A fala reescrita em inglês: ok.
+- "Precisa seguir a mesma linhagem, pq foi um video longo, que deu views, comentarios, compartilhamentos": fica o tamanho (~2:30), o tom em 1ª pessoa, a ordem dos blocos e as imagens concretas (a viagem, o pedido, a pendência resolvida, o valor no círculo); o resultado pessoal e o print do banco viram o que a mulher escreve na carta e a previsão (HONESTIDADE).
