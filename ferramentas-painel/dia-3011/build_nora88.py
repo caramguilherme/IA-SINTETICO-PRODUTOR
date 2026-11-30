@@ -197,6 +197,11 @@ def montar88():
         assert not sobra, (i + 1, sobra)
     nomes = [f'{DIA}-{v["pref"]}-T{i + 1:02d}-{sufs[i]}' for i in range(n)] + [f'{DIA}-{v["pref"]}-T{n + j + 1:02d}-{face[j][2]}' for j in range(nf)]
     movs = [B27.mov(v, g) for g in todos_gestos]
+    # 30/11 ~17h45: no pedaço 3 a caneta já está no chão; a linha não pode dizer que ela segura a caneta
+    v_sem_caneta = dict(v, segura=v['segura'].replace(', and a blue pen,', ','))
+    assert v_sem_caneta['segura'] != v['segura']
+    for i in (0, n):
+        movs[i] = B27.mov(v_sem_caneta, todos_gestos[i])
     palavras = sum(len(f.split()) for f in fala)
     v_img = dict(v, img=IMG88)
     B23.ROUPA = v['roupa']
