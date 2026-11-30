@@ -58,7 +58,8 @@ FRASES_88 = [
 # "closing this chapter", "get specific", "play out", e as frases que soavam traduzidas.
 FALA_88 = B29.empacotar(FRASES_88)
 GESTOS_88 = [
-    'she holds up the starry notebook beside her face with a bright, excited smile, the pen in her other hand',
+    # 30/11 ~16h37, a ideia do aluno (um vídeo de uma tarologa: ela derruba uma piranha de cabelo, pega e segue falando): a caneta cai no T01
+    'she holds up the starry notebook beside her face with a bright, excited smile; about one second in, the pen slips from her other hand onto the quilt, she glances down, picks it up quickly with a small embarrassed laugh and keeps talking, her face never leaving the frame',
     'she taps the cover of the notebook with the pen and gives a small knowing smile',
     'she lowers the notebook to her lap and gestures with the pen hand at collarbone height with an encouraging look',
     'she opens the notebook on her lap, looks down and writes a short line on the first page, then looks back up at the lens',
@@ -234,10 +235,10 @@ def montar88():
                    f'no fim, os {nf} só do Face.')
     ct['agente'] = ag
     P['silencio'] = {
-        'intro': (f'Arraste na “M2M FusionZ” os {n + nf} takes de uma vez (T01 a T{n + nf:02d}), sem separar nada. Ela junta pela ordem do nome, então os {nf} só do Face '
-                  'ficam no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO.'),
+        'intro': (f'Arraste na “M2M FusionZ” todos os takes MENOS o T01 e o T{n + 1:02d} (os 2 em que a caneta cai: a FusionZ cortaria a queda, porque ela é silêncio). Ela junta pela ordem do nome, então o T{n + 2:02d} (só do Face) '
+                  f'fica no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO. O T01 e o T{n + 1:02d} você me manda como saíram do Muse, junto com o montado.'),
         'nome': f'{nn}-cortado', 'juntar': 'LIGADO', 'transicao': 'Corte seco', 'ordem': f'T01 a T{n + nf:02d} (os {nf} últimos são os do Face)',
-        'depois': [f'Suba os {n + nf} takes e espere a Prévia.', f'Confira a primeira palavra do T01 e a última do T{n + nf:02d}.',
+        'depois': [f'Suba os {n + nf} takes e espere a Prévia.', f'Confira a primeira palavra do T02 e a última do T{n + nf:02d}.',
                    'Se um corte comeu o fim de uma palavra, arraste a borda dele ou suba a margem de respiro.', f'Clique em Cortar e baixar e salve como {nn}-cortado.'],
     }
 
@@ -251,14 +252,14 @@ def montar88():
     como = (f'INSTA ({nn}-final): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE): {tk(n)} (a abertura de novo, outro arquivo) + {tk(1)} ao {tk(i_cta - 1)} + {tk(n + 1)} '
             f'(o comentário, com o portal 12/12). Eu tiro na edição o dinheiro: o {tk(i_din)} inteiro (“Write that the cash came in, and so did the wins.”), o {tk(i_venda)} '
             f'inteiro (a maior venda, os números e o valor) e, no {tk(i_carro)}, só “I finally got the car I’ve wanted all year.”; e o CTA do story ({tk(i_cta)} e '
-            f'{tk(i_cta + 1)}). Fica fora do Face o T01 (o Face abre com o {tk(n)}). Nos 2, eu acelero o vídeo para ~1,15x sem mudar o tom da voz (no nora87 a Nora falou ~150 palavras por minuto; a astróloga fala ~190 a 216).')
+            f'{tk(i_cta + 1)}). Fica fora do Face o T01 (o Face abre com o {tk(n)}). Nos 2, eu acelero o vídeo para ~1,15x sem mudar o tom da voz (no nora87 a Nora falou ~150 palavras por minuto; a astróloga fala ~190 a 216), e o T01 e o {tk(n)} (a caneta caindo) entram inteiros, sem cortar a queda.')
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes. Os 2 vídeos (Insta e Face) eu separo aqui.', 'como': como},
         {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado',
-         'como': 'Começa direto no T01, sem gancho. Os takes só do Face ficam no fim, como vieram da FusionZ.'},
+         'como': 'Começa no T02 (o T01, com a caneta caindo, eu ponho na frente), sem gancho. O take só do Face fica no fim, como veio da FusionZ.'},
         {'quando': '1. Do começo ao fim', 'texto': 'SEM música (como no v1 e no v3)', 'como': 'Eu medi o áudio do vídeo dela: nas pausas só tem o som do quarto, sem música. Deixe só o som dos takes. Sem riser (regra 12.4).'},
-        {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': 'Exporte SEM nenhum texto e mande aqui no chat do Code',
-         'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). Eu devolvo em ~20 min os 2 prontos: o {nn}-final (Insta) e o {nn}-final-FACE.'},
+        {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': f'Exporte SEM nenhum texto e mande aqui no chat do Code, junto com o T01 e o T{n + 1:02d} como saíram do Muse',
+         'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive; o T01 e o T{n + 1:02d} na mesma pasta). Eu devolvo em ~20 min os 2 prontos: o {nn}-final (Insta) e o {nn}-final-FACE.'},
     ]
     P['story'] = {'ja_postado': True, 'nota': ('Antes de postar: o story no ar no Insta e no Face (se o último tiver mais de ~22 h, reposte antes), com o adesivo de link de sempre '
                                                '(STORYIG no Insta, FACE no Face). Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')}
@@ -278,7 +279,7 @@ def montar88():
             (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(n)} (outro arquivo) e termina no 1º comentário; sem o dinheiro e sem o CTA do story (regra 4.1). '
              'A TELA E O SOM IGUAIS AOS DO V3: o título rosa sobre faixas creme só nos primeiros segundos, a legenda amarela com contorno preto o vídeo todo, sem o 222 e '
              'o 11:11, sem música (medi o áudio dela: só o som do quarto); a seta grande só no CTA do fim.'),
-            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo; Face: 2,5% aos 20 s): a Nora já abre com o caderno de estrelas junto do rosto (no nora87 ela não tinha nada nas mãos), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
+            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo; Face: 2,5% aos 20 s): a Nora já abre com o caderno de estrelas junto do rosto (no nora87 ela não tinha nada nas mãos), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, pega e segue falando): no T01, a caneta escorrega para a manta, ela pega rindo e continua; quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que ela faz?”), como no dela (“Vamos fazer a última carta mágica de 2026”); '
              'o gancho visual, escrito e falado juntos (o caderno de estrelas na mão desde o 1º quadro, a caixa “The LAST magic letter of the year to make EVERYTHING come true” '
              'e a fala); formato que já viralizou: o v1 da @raissazan (431 mil views, 27,6 mil salvos), do mesmo tutorial.'),
         ],

@@ -40,7 +40,8 @@ FALA_89 = [
     "I'll bring you more soon, and the letter where almost everything came true is already on my profile.",
 ]
 GESTOS_89 = [
-    'she holds the red notebook up beside her face with an excited, knowing look, her other hand open at collarbone height',
+    # 30/11 ~16h37, a ideia do aluno (um vídeo de uma tarologa: ela derruba uma piranha de cabelo, abaixa, pega e segue falando): a caneta cai no chão no T01
+    'she holds the red notebook up beside her face with an excited, knowing look; about one second in, the turquoise pen slips from her fingers to the floor, she quickly bends down to pick it up, sits back up with a small laugh and keeps talking, the camera staying still',
     'she presses one hand softly over her heart with a fond smile',
     'she gestures to the side with one open hand while recalling, then looks back at the lens',
     'she gives a small shrug with a playful look, then her eyes widen with a delighted smile',
@@ -74,7 +75,7 @@ FACE89 = [
 
 # ---------------- a cena: o cômodo e a roupa do v2, com a bandeira pequena (30/11 ~16h30: "pode voltar a bandeira, mas pequena") ----------------
 # 30/11 ~16h30, o texto passado para o inglês dos EUA ("digging into", "come across", "write down", "one more thing", "honestly").
-SEG89 = ('she holds a closed red notebook in one hand at collarbone height or rests it on her lap; her hands move freely in small natural talking gestures at collarbone or shoulder height, '
+SEG89 = ('she holds a closed red notebook and a turquoise ballpoint pen in one hand at collarbone height or rests them on her lap; her hands move freely in small natural talking gestures at collarbone or shoulder height, '
          'never covering her face; the notebook never shows readable writing')
 IMG89 = f'{DIA}-janela-mar-IMG'
 IMG_MAOS = f'{DIA}-maos-caderno-IMG'
@@ -93,7 +94,7 @@ V89 = dict(
           "arm's length in front of her at eye level, slightly above, looking exactly like a real phone video. "),
     cam="the camera stays static about an arm's length in front of her at eye level, slightly above, with an unchanged framing",
     segura=SEG89,
-    objeto='the red notebook',
+    objeto='the red notebook and the turquoise pen',
     som='quiet living room sound in the daytime', lugar_en='on the low bench in her bright living room by the big window', luz='soft natural daylight from the big window',
     free=True, fix_muse=True,
     copia=('o v2 da @raissazan: a selfie na sala, na frente da janela grande com o mar, de cardigã preto de crochê, com o caderno vermelho, o passo a passo do '
@@ -105,7 +106,7 @@ PROMPT_IMG89 = B29.pmuse(
     'blue sea under a clear sky, with a sheer gray curtain at its edge; a long wind chime made of small seashells and white beads hangs on the light beige wall at '
     'the left, with a small framed American flag, about the size of a sheet of paper, hanging low on the same wall, never behind her head; a warm wooden slatted ceiling at the top of the frame; she wears a loose black crochet cardigan made of granny squares with small white '
     'flowers, over a plain black top, and a cream crochet skirt, with no logo, small gold hoop earrings and a thin red string bracelet on one wrist; she holds a '
-    'closed red notebook in one hand at collarbone height, never covering her face; framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a warm, excited look and '
+    'closed red notebook and a turquoise ballpoint pen in one hand at collarbone height, never covering her face; framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a warm, excited look and '
     'her lips closed; her other hand raised at collarbone height in a natural talking gesture, palm slightly open;')
 
 # As mãos (o close de 0:30 a 1:25 do v2): imagem SEM a Nora, sem a folha e sem a trava (LICOES-ATIVAS 13), sem nenhuma letra na página (o texto feito por
@@ -195,7 +196,7 @@ def montar89():
         {'titulo': 'Imagem 1, a das falas: sentada na sala, na frente da janela com o mar, de cardigã preto de crochê, com o caderno vermelho; no Muse, só com o blueprint',
          'nome': IMG89, 'tipo': 'img', 'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
          'quadros': (f'1 imagem por vez. {conf} Como no v2 da astróloga: a janela grande atrás com os morros verdes e o mar, a cortina cinza fina, o mensageiro de conchas '
-                     'na parede, o teto de madeira, a luz do dia, o caderno vermelho fechado na mão, na altura do colo; a bandeira dos EUA pequena num quadro, na parede da esquerda, sem chamar atenção (o aluno, 30/11 ~16h30). '
+                     'na parede, o teto de madeira, a luz do dia, o caderno vermelho fechado e a caneta azul-turquesa na mão, na altura do colo; a bandeira dos EUA pequena num quadro, na parede da esquerda, sem chamar atenção (o aluno, 30/11 ~16h30). '
                      f'Se o caderno vier com texto na capa, gere de novo. Salve como {IMG89}.'),
          'prompt': PROMPT_IMG89},
         {'titulo': 'Imagem 2, as mãos (o close do passo a passo, como no v2 de 0:30 a 1:25): o caderno vermelho aberto na mesa, a mão com a caneta; SEM a folha da Nora',
@@ -293,24 +294,24 @@ def montar89():
                    f'no fim, os {nf} só do Face. Depois, os 3 clipes das mãos, sem fala.')
     ct['agente'] = ag
     P['silencio'] = {
-        'intro': (f'Arraste na “M2M FusionZ” só os {n + nf} takes de fala (T01 a T{n + nf:02d}), sem separar nada. Ela junta pela ordem do nome, então os {nf} só do Face '
-                  'ficam no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO. Os 3 clipes das mãos NÃO entram na FusionZ.'),
+        'intro': (f'Arraste na “M2M FusionZ” os takes de fala MENOS o T01 e o T{n + 1:02d} (os 2 em que a caneta cai: a FusionZ cortaria a queda, porque ela é silêncio). Ela junta pela ordem do nome, então os outros 3 só do Face '
+                  f'ficam no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO. Os 3 clipes das mãos, o T01 e o T{n + 1:02d} NÃO entram na FusionZ: você me manda como saíram do Muse.'),
         'nome': f'{nn}-cortado', 'juntar': 'LIGADO', 'transicao': 'Corte seco', 'ordem': f'T01 a T{n + nf:02d} (os {nf} últimos são os do Face)',
-        'depois': [f'Suba os {n + nf} takes e espere a Prévia.', f'Confira a primeira palavra do T01 e a última do T{n + nf:02d}.',
+        'depois': [f'Suba os {n + nf} takes e espere a Prévia.', f'Confira a primeira palavra do T02 e a última do T{n + nf:02d}.',
                    'Se um corte comeu o fim de uma palavra, arraste a borda dele ou suba a margem de respiro.', f'Clique em Cortar e baixar e salve como {nn}-cortado.'],
     }
     f_ab, f_val, f_out, f_cta = n, n + 1, n + 2, n + 3
     como = (f'INSTA ({nn}-final): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE): {tk(f_ab)} (a abertura sem os dólares) + {tk(1)} ao {tk(i_circ)} + {tk(f_val)} '
             f'(os raios e o que ela quer, sem o valor) + {tk(i_ativo)} + {tk(f_out)} (os outros pedidos, sem os valores) + {tk(i_par)} ao {tk(i_cta - 1)} + {tk(i_perfil - 1)} + '
             f'{tk(f_cta)} (o comentário). Ficam fora do Face: o T01, o {tk(i_valor)} e o {tk(i_outros)} (os dólares; regra 4.1), o CTA do story ({tk(i_cta)} e '
-            f'{tk(i_cta + 1)}) e o {tk(i_perfil)} (“on my profile”). Nos 2: do {tk(i_circ)} ao {tk(i_par)}, eu ponho o close das mãos (B1, B2 e B3) por cima, com a voz dos takes por baixo, e acelero o vídeo para ~1,15x sem mudar o tom da voz (no nora87 a Nora falou ~150 palavras por minuto; a astróloga fala ~190 a 216).')
+            f'{tk(i_cta + 1)}) e o {tk(i_perfil)} (“on my profile”). Nos 2: do {tk(i_circ)} ao {tk(i_par)}, eu ponho o close das mãos (B1, B2 e B3) por cima, com a voz dos takes por baixo, e acelero o vídeo para ~1,15x sem mudar o tom da voz (no nora87 a Nora falou ~150 palavras por minuto; a astróloga fala ~190 a 216); o T01 e o {tk(f_ab)} (a caneta caindo) entram inteiros, sem cortar a queda.')
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes de fala. Os 2 vídeos (Insta e Face) e o close das mãos eu faço aqui.', 'como': como},
         {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado',
-         'como': 'Começa direto no T01, sem gancho. Os takes só do Face ficam no fim, como vieram da FusionZ.'},
+         'como': 'Começa no T02 (o T01, com a caneta caindo, eu ponho na frente), sem gancho. Os takes só do Face ficam no fim, como vieram da FusionZ.'},
         {'quando': '1. Do começo ao fim', 'texto': 'SEM música (como no v2)', 'como': 'Medi o áudio do vídeo dela: nas pausas só tem o ruído grave da sala, sem música. Deixe só o som dos takes. Sem riser (regra 12.4).'},
-        {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': f'Exporte SEM nenhum texto e mande aqui no chat do Code, junto com os 3 clipes das mãos ({B1}, {B2} e {B3}) como saíram do Muse',
-         'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive; os 3 clipes na mesma pasta). Eu devolvo em ~20 min os 2 prontos: o {nn}-final (Insta) e o {nn}-final-FACE.'},
+        {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': f'Exporte SEM nenhum texto e mande aqui no chat do Code, junto com os 3 clipes das mãos ({B1}, {B2} e {B3}), o T01 e o T{n + 1:02d} como saíram do Muse',
+         'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive; os 3 clipes, o T01 e o T{n + 1:02d} na mesma pasta). Eu devolvo em ~20 min os 2 prontos: o {nn}-final (Insta) e o {nn}-final-FACE.'},
     ]
     P['story'] = {'ja_postado': True, 'nota': STORY_0112}
     P['pecas'] = {
@@ -331,7 +332,7 @@ def montar89():
             (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(f_ab)} (sem os dólares) e termina no 1º comentário; sem os valores e sem o CTA do story (regra 4.1). '
              'A TELA E O SOM IGUAIS AOS DO V2: o título branco com brilho amarelo nos primeiros ~4,5 s, a legenda amarela com contorno preto o vídeo todo, sem o 222 e o 11:11, '
              'sem música; a seta grande só no CTA do story.'),
-            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo, a maior taxa dos falados desde o nora78; Face: 2,5% aos 20 s): a Nora abre já segurando o caderno vermelho junto do rosto (no nora87 ela não tinha nada nas mãos), a 1ª frase começa direto no assunto (“How to manifest…”), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que técnica é essa?”), como no dela; o gancho visual, escrito e falado juntos (o caderno vermelho, '
+            ('O QUE MUDOU PELO NORA87 (Insta: 68,3% pularam no começo, a maior taxa dos falados desde o nora78; Face: 2,5% aos 20 s): a Nora abre já segurando o caderno vermelho junto do rosto (no nora87 ela não tinha nada nas mãos), a 1ª frase começa direto no assunto (“How to manifest…”), o título aparece inteiro no 1º quadro e eu acelero para ~1,15x. E A IDEIA SUA (de uma tarologa que derruba a piranha do cabelo, abaixa, pega e segue falando): no T01, a caneta cai no chão, ela abaixa, pega rindo e continua; quebra o padrão nos primeiros segundos sem parar a fala. Se o Muse estragar o rosto ou repetir palavra, gere o T01 de novo; se errar 2 vezes, me avise que eu tiro a queda. A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que técnica é essa?”), como no dela; o gancho visual, escrito e falado juntos (o caderno vermelho, '
              'o título “IT CAN HAPPEN IN JUST 1 DAY!” e a fala); formato que já viralizou: o v2 da @raissazan (mais de 400 mil views), do mesmo tutorial do v1 (431 mil).'),
         ],
     }
