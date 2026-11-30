@@ -21,7 +21,7 @@ FOLHA = B29.FOLHA
 # Os exemplos de dinheiro ficam em frases separadas, para o corte do Face sair limpo.
 FRASES_88 = [
     "Let's write the last magic letter of twenty twenty-six.",
-    "It's the letter I always tell you guys about, the one that makes so many things come true.",
+    "It's the letter that makes so many things come true, and at the end, I'll give you the exact words to use.",   # 30/11 16h33: re-gancho (nora87: 35% aos 3 s, 13% aos 8 s)
     "December just started, so there's still time to put so much into it and start twenty twenty-seven strong.",
     "Grab a piece of paper, or like I always say, your little manifestation notebook.",
     "At the top, write December twenty twenty-six.",

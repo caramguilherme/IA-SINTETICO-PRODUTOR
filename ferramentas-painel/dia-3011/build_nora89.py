@@ -23,7 +23,7 @@ FOLHA = B29.FOLHA
 # Sem dois-pontos na fala (o Muse leu ":" como "brief pause" no nora87).
 FALA_89 = [
     "How to manifest five thousand dollars in just one day, using only this technique.",
-    "It's a simple technique from an author whose books I absolutely love.",
+    "It's a simple technique from an author I love, and I'll show you exactly how to do it, step by step.",   # 30/11 16h33: re-gancho (nora87: 35% aos 3 s, 13% aos 8 s)
     "One day, I was digging into more of his stuff, and I came across a woman's video teaching this exact technique.",
     "And I thought, okay, let me try it. And you guys, things started moving so fast.",
     "So, in the middle of the page, write the word now, and draw a circle around it.",
