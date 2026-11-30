@@ -20,79 +20,90 @@ FOLHA = B29.FOLHA
 # (viram as frases da carta, mais abaixo); 64 a 75 s: o papel e a caneta; 75 a 108 s: o título e o "como se já tivesse acontecido", com o exemplo
 # dela; 108 a 138 s: o que não acontece, o que surpreende, conferir no fim do mês; 138 a 156 s: a frase do salto quântico e "não fica ansiosa";
 # 156 a 169 s: "manda pra quem precisa" e a frase do próximo vídeo. O CTA do story entra cedo (~15 s, o teste do CTA mais cedo da FILA) e no fim.
+# Refeito em 30/11 ~01h15 (o aluno: "deixe igual ao dela… o mesmo gancho, o mesmo corpo, o mesmo cta, formato, angulo, persona, tudo"): a mesma ordem do v1,
+# frase por frase: o gancho em 1ª pessoa no passado, "agora que tá chegando outubro" → dezembro, a origem (a mulher do vídeo; a Verônica sai, nome real),
+# o que ela pôs na carta, o papel e a caneta, o título, o "como se já tivesse acontecido" com o exemplo dela, o que não acontece, as flores, conferir
+# no fim do mês, o salto quântico, "não fica ansiosa", o "manda pra quem precisa" e a frase do próximo vídeo. Sem o CTA cedo (o v1 não tem). O único
+# acréscimo é o CTA do story no fim, depois do dela. Os resultados dela (Itacaré um mês depois, o pedido de casamento, a pendência em 2 dias, os 500 mil)
+# viram o que a Nora ESCREVEU na carta + "and it all started moving so fast", sem dizer o que aconteceu (HONESTIDADE: resultado de pessoa apresentado como real).
 FRASES_87 = [
-    "This is the magic letter that makes almost everything you write in it actually happen.",
-    "December starts tomorrow, so write yours tonight.",
-    "Because when you do it right, things happen that you can't even imagine yet.",
-    "Your reading is already waiting in my story, but first, grab a pen and a piece of paper.",
-    "I like to keep a little manifestation notebook and write everything in it.",
-    "But a simple sheet of paper works too.",
-    "Keep it somewhere safe, so you can read it again at the end of the month.",
-    "At the top, write the title: December, the month everything happened.",
-    "Now here's the secret.",
-    "You're not going to write it like you're asking for something.",
-    "You're going to write it like you're telling the universe how it all already happened.",
-    "For example: Universe, thank you, I'm so happy, because I finally took the trip I dreamed about.",
-    "He asked me to marry him when I least expected it.",
-    "The problem I carried all year was solved in two days.",
-    "And the money I needed came in, right on time.",
+    "This is how I wrote my magic letter this month, and almost everything I put in it came true.",
+    "Now that December is coming, make yours too.",
+    "Because things happened that I honestly couldn't even imagine.",
+    "I was searching for ways to manifest, and I came across a woman's video.",
+    "She was teaching a letter that changed her life, and she said the unexpected things she wrote in it happened.",
+    "And it was the same with me.",
+    "I wrote about a trip I wanted, with nothing planned at all.",
+    "I wrote about my relationship growing in a beautiful way.",
+    "I asked for something pending in my life to be solved.",
+    "And I asked for my videos to reach the right people.",
+    "And it all started moving so fast.",
+    "So grab your paper and your pen.",
+    "I like my little manifestation notebook, because I write everything in it.",
+    "But a simple sheet of paper works too: keep it, to check everything at the end of the month.",
+    "She also teaches that the title is important.",
+    "So for example: December, the month everything happened.",
+    "You won't write it like you're asking for something.",
+    "You'll write it like you're telling the universe how everything happened.",
+    "For example: Universe, I'm so grateful, so happy, because I took that trip and had amazing days.",
+    "Universe, thank you, because at work I got that promotion.",
     "Write it as if it already happened, and feel it while you write.",
-    "That feeling is what matters most.",
-    "And here's what happens.",
-    "Some things on your list won't happen, and when you read it again, you'll see they don't make sense for you anymore.",
-    "Others will surprise you.",
-    "Things you didn't even plan will show up out of nowhere.",
-    "This letter is about putting action in your life, but also writing as if it's already happening.",
-    "Then, at the end of December, you go back, read it, and check off everything that came true.",
-    "And you'll feel that emotion, because so much happens.",
-    "There's one more line I always write in my letter.",
-    "This month, I had a quantum leap.",
-    "My whole life expanded, every problem was solved, and now I'm light, happy and prosperous.",
-    "That line shifts your energy.",
-    "And don't get anxious, wondering if it's going to happen.",
-    "It's a magic letter.",
-    "Trust the universe.",
-    "Use this for yourself, and send it to someone who needs it right now.",
-    "Soon, I'll teach you the one phrase I say whenever I want something unexpected.",
-    "Now pay attention: tap my profile picture and check my story.",
+    "And then what happens?",
+    "Sometimes you'll read your letter and see that something didn't happen, because it didn't make sense for you anymore.",
+    "She says she asked for unexpected things, work she never imagined.",
+    "She even wrote that she got flowers, and flowers showed up out of nowhere.",
+    "The letter puts action in your life, and motivation too, as if it's all already happening.",
+    "Then, at the end of December, you just go back and check everything that happened.",
+    "And you feel that emotion, because so much happens.",
+    "There's one line she teaches that I even put in my letter.",
+    "This month, I had a quantum leap: everything expanded, everything was solved, and now I'm light, happy and prosperous.",
+    "That is so good for shifting your energy field.",
+    "Don't get anxious, wondering if it's really going to happen.",
+    "It's a magic letter. It's the universe.",
+    "So use this for yourself, and send it to whoever you feel needs it.",
+    "I just found a phrase I say for my life that helps so much with everything unexpected I want.",
+    "And I'm going to make a video teaching that phrase too.",
+    "Until then, tap my profile picture and check my story.",
     "There's a quick, free reading there that shows what twenty twenty-seven is already holding for you.",
 ]
 FALA_87 = B29.empacotar(FRASES_87)
 GESTOS_87 = [
     'she talks with a warm, animated look, both hands open in a small gesture at collarbone height',
     'she raises one hand at shoulder height with a bright, excited smile',
-    'she tilts her head slightly with a knowing smile, one hand moving in a small circle at collarbone height',
-    'she leans in slightly toward the lens with an eager look, both hands together at collarbone height',
-    'she smiles warmly and gestures gently with one open hand at collarbone height',
-    'she nods twice with a calm look, both hands moving in small natural gestures at collarbone height',
-    'she raises her eyebrows with a curious look, one finger lifted beside her shoulder for a moment, then the hand opens',
-    'she shakes her head gently with a playful look, both hands open at collarbone height',
+    'she tilts her head slightly with a remembering look, one hand moving in a small circle at collarbone height',
+    'she nods with an impressed look, both hands together at collarbone height',
+    'she smiles widely and presses one hand lightly to her collarbone, then the hand opens',
+    'she smiles softly, both hands moving in small natural gestures at collarbone height',
+    'she looks excited, both hands opening outward at shoulder height',
+    'she gives a playful look, both hands making a small framing gesture at collarbone height',
+    'she shrugs lightly with a relaxed smile, one hand turning palm up at collarbone height',
+    'she raises one finger beside her shoulder for a moment with a curious look, then the hand opens',
+    'she shakes her head gently, then nods, both hands open at collarbone height',
     'her face lights up with a happy smile, both hands open wide at shoulder height',
     'she presses one hand softly to her collarbone with a grateful look',
-    'she nods slowly with a serious, sincere look, both hands still at collarbone height',
-    'she smiles softly and gestures with both hands in a small wave at collarbone height',
-    'she gives a small knowing nod, one hand turning palm up at collarbone height',
-    'she looks surprised and happy, both hands opening outward at shoulder height',
-    'she nods with a sincere look, one hand moving slowly at collarbone height',
-    'she leans in with a confident look, both hands making a small framing gesture at collarbone height',
-    'she smiles with a calm, peaceful look, both hands resting together at collarbone height',
+    'she holds a sincere look with both hands still at collarbone height, then raises her eyebrows with a curious look',
+    'she gives a calm, understanding look, one hand moving slowly at collarbone height',
+    'she raises her eyebrows, impressed, and gives a small knowing nod',
+    'she looks surprised and delighted, both hands opening outward at shoulder height',
+    'she leans in with a confident look, both hands moving in small firm gestures at collarbone height',
+    'she smiles warmly, one hand making a small ticking motion in the air at collarbone height',
+    'she gives a soft, emotional smile, both hands resting together at collarbone height, then leans in slightly',
+    'she holds a calm, peaceful look, both hands opening slowly at shoulder height',
     'she gives a soft, reassuring smile and a small shake of her head',
     'she smiles warmly with a caring look, both hands open at collarbone height',
-    'she looks into the lens with a calm, serious look and gives one slow nod',
-    'she smiles brightly and lifts both open hands slightly at shoulder height',
-    'she holds a gentle, encouraging look, one hand pointing softly toward the lens for a moment, then it opens',
-    'she leans in slightly with a warm, inviting smile, both hands together at collarbone height',
-    'she gives one warm nod with a hopeful, bright look, both hands open at collarbone height',
+    'she leans in slightly toward the lens with an eager look, one finger lifted beside her shoulder',
+    'she gives one warm nod with a bright look, one hand pointing softly toward the lens for a moment, then it opens',
+    'she holds a hopeful look and a warm, inviting smile, both hands together at collarbone height',
 ]
 assert len(FALA_87) == len(GESTOS_87), (len(FALA_87), FALA_87)
-SUF_87 = ['carta-magica', 'imaginar', 'cta-story-cedo', 'caderno', 'guardar', 'titulo-segredo', 'nao-pedido', 'como-se-ja', 'exemplo-viagem',
-          'casamento-pendencia', 'dinheiro', 'sentir', 'o-que-acontece', 'nao-acontece', 'surpresa', 'acao', 'conferir', 'emocao-frase', 'salto-quantico',
-          'confie', 'mande', 'proxima-frase', 'cta-story', 'leitura-free']
+SUF_87 = ['carta-magica', 'dezembro', 'a-busca', 'a-mulher', 'a-viagem', 'relacionamento', 'os-videos', 'papel-caderno', 'a-folha', 'o-titulo',
+          'como-se-ja', 'exemplo-viagem', 'exemplo-promocao', 'sentir', 'nao-acontece', 'inesperado', 'as-flores', 'acao', 'conferir', 'emocao-frase',
+          'salto-quantico', 'nao-ansiosa', 'mande', 'a-frase', 'cta-story', 'leitura-free']
 assert len(SUF_87) == len(FALA_87)
 # os 2 só do Face (regras 4.1 a 4.3): a abertura gerada de novo (outro arquivo) e o fim no 1º comentário
 FACE87_ABRE = FRASES_87[0]
 G_FACE87_ABRE = GESTOS_87[0]
-FACE87_CTA = "I left you a quick reading too, so check the first comment below to get it."
+FACE87_CTA = "Until then, check the first comment below: I left you a quick reading there."
 G_FACE87_CTA = 'she glances down toward the bottom of the frame with a warm, encouraging smile, then back at the lens'
 
 # ---------------- a cena: o quarto e a roupa do v1, SEM a bandeira (decisões do aluno, 30/11 ~00h50 e ~01h05: "queria testar o 87 e o 88 sem bandeira dos eua, exatamente igual aos dois videos da tarologa") ----------------
@@ -101,7 +112,7 @@ FP87 = ('on the white wall at the left of the wardrobe, a real full-size America
 SEG87 = ('both hands move freely in small natural talking gestures at collarbone or shoulder height, never covering her face and never dropping below her waist')
 IMG87 = f'{DIA}-quarto-IMG'
 V87 = dict(
-    hora='assim que ficar pronto, depois das 02h de 30/11 (a fala diz “December starts tomorrow”: antes das 02h de Brasília ainda é 29/11 em Nova York)', prazo='assim que puder', pref='quarto',
+    hora='assim que ficar pronto, em 30/11 (a fala diz “Now that December is coming” e “this month”: vale até ~01h de 01/12 de Brasília, quando ainda é 30/11 em Nova York)', prazo='assim que puder', pref='quarto',
     roupa_pt='regata bege canelada e calça marrom, com uma pulseira fina de fio vermelho', obj_pt='nada nas mãos (ela fala gesticulando, como no v1)',
     lugar_pt='sentada de pernas cruzadas na cama de roupa de cama branca, de dia, no quarto claro de paredes brancas, com o armário branco alto atrás (sem bandeira, como no v1)',
     roupa='her plain beige ribbed sleeveless tank top and plain brown pants, with no logo, and a thin red string bracelet on one wrist',
@@ -124,9 +135,9 @@ PROMPT_IMG87 = B29.pmuse(
     'animated look and her lips closed; both hands raised at collarbone height in a natural talking gesture, palms slightly open, never covering her face;')
 
 TEXTOS87 = dict(
-    insta=("The magic letter that makes almost everything you write in it happen ✍️ Write yours tonight, before December starts. Your private reading is waiting in my story 🔮\n"
+    insta=("How I wrote the magic letter that made almost everything I put in it come true ✍️ Make yours before December starts. Your private reading is waiting in my story 🔮\n"
            "Comment ✍️ when your letter is done\n#manifestation #scripting #lawofattraction #2027 #december"),
-    face=('The magic letter that makes almost everything you write in it happen ✍️ Your reading is waiting in the first comment 🔮\n#manifestation #2027 #scripting'),
+    face=('How I wrote the magic letter that made almost everything I put in it come true ✍️ Your reading is waiting in the first comment 🔮\n#manifestation #2027 #scripting'),
     fix_insta='Write it like it already happened ✍️ then tap my profile picture above, your reading is in my story',
     fix_face='Your 2027 reading is right here ✍️ 👉 ',
 )
@@ -172,7 +183,7 @@ def montar87():
     P['roteiro'] = {
         'id': f'{nn}-{v["pref"].upper()}-{DIA[1:]}',
         'titulo': f'{nn} · Insta e Face {v["hora"]} · O TESTE DO DIA: a cópia da astróloga, a carta mágica (v1, 400 mil+) · {v["lugar_pt"]}, de {v["roupa_pt"]}',
-        'duracao_total': 140,
+        'duracao_total': 166,
         'descricao_instagram': T['insta'], 'descricao_face': T['face'],
     }
     P['videos'] = [{'rotulo': (f'T{i + 1:02d}' if i < n else f'T{i + 1:02d} (só Face)'), 'cena': (sufs[i] if i < n else face[i - n][2]), 'duracao': 10,
@@ -183,7 +194,7 @@ def montar87():
     m = P['mapa_tela']
     m['estilos'][0] = {'nome': 'Texto no topo (eu ponho)', 'fonte': 'como no v1', 'cor': 'caixa branca, letra preta, “COMES TRUE” em vermelho', 'tamanho': '2 linhas',
                        'contorno': '—', 'obs': 'Só na 1ª frase, como no v1 (“Carta mágica do mês que REALIZA!!!!”).'}
-    m['regras'][0] = 'A caixa do topo só na 1ª frase (como no v1); depois, só a legenda simples, o 222 e o 11:11 nos cantos e a seta grande nos 2 CTAs.'
+    m['regras'][0] = 'A caixa do topo só na 1ª frase (como no v1); depois, só a legenda simples, o 222 e o 11:11 nos cantos e a seta grande no CTA do story (só no fim, como o CTA dela).'
     P['comentario_fixado'] = {'insta': T['fix_insta'], 'face': T['fix_face'] + B29.FB}
     ct = P['central']
     ct['config'] = B27.config(v_img, n + nf)
@@ -235,11 +246,11 @@ def montar87():
 
     def onde(frase):
         return next(i for i, t in enumerate(fala) if frase in t)
-    i_cta1 = onde("Your reading is already waiting"); i_din = onde('And the money I needed'); i_send = onde('send it to someone'); i_cta2 = onde('tap my profile picture')
-    como = (f'INSTA ({nn}-final): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE): {tk(n)} (a abertura de novo, outro arquivo) + {tk(1)} ao {tk(i_cta2 - 1)} + {tk(n + 1)} '
-            f'(o comentário). Eu tiro na edição: a frase do story do {tk(i_cta1)} (“Your reading is already waiting in my story, but first,”: fica só '
-            f'“grab a pen and a piece of paper”), o dinheiro do {tk(i_din)} (“And the money I needed came in, right on time.”), o pedido de mandar para alguém do {tk(i_send)} '
-            f'e o CTA do story do fim ({tk(i_cta2)} e {tk(i_cta2 + 1)}). Fica fora do Face o T01 (o Face abre com o {tk(n)}).')
+    i_send = onde('send it to whoever'); i_cta2 = onde('tap my profile picture')
+    como = (f'INSTA ({nn}-final): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE): {tk(n)} (a abertura de novo, outro arquivo) + {tk(1)} ao {tk(i_cta2)} + {tk(n + 1)} '
+            f'(o comentário). Eu tiro na edição: o pedido de mandar para alguém do {tk(i_send)} (“So use this for yourself, and send it to whoever you feel needs it.”: '
+            f'fica “It’s a magic letter. It’s the universe.”), o CTA do story do {tk(i_cta2)} (“Until then, tap my profile picture and check my story.”: fica “And I’m going '
+            f'to make a video teaching that phrase too.”) e o {tk(i_cta2 + 1)} inteiro. Fica fora do Face o T01 (o Face abre com o {tk(n)}).')
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes. Os 2 vídeos (Insta e Face) eu separo aqui.', 'como': como},
         {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado',
@@ -254,17 +265,21 @@ def montar87():
         'lista': ([{'nome': IMG87, 'tipo': 'imagem das falas', 'status': 'gerar', 'onde': 'No Muse (seção da imagem).', 'descricao': 'a cama, o armário branco, a regata bege'}]
                   + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(n + nf)]),
         'decisao': [
-            ('O QUE ESTE VÍDEO TESTA (o teste do dia): o formato da astróloga, a cópia do v1 da @raissazan (mais de 400 mil views): o tutorial da carta escrita '
-             '“como se já tivesse acontecido”, longo, em 1ª pessoa, com a roupa e o quarto dela e SEM a bandeira dos EUA (decisão do aluno: igual aos vídeos dela; olhar a fatia da Índia na leitura). O CTA do story vai cedo (~15 s, no T0' + str(i_cta1 + 1) + ') e de novo no fim, '
-             'porque com ~2:15 quase ninguém chega ao fim (no nora84 ao nora86, 0,9% a 2% chegaram aos 81 s). A medida: os salvos e os compartilhamentos (o que tira um '
-             'vídeo dos ~125), a % aos 3, 8, 15, 30 e 60 s, as visitas ao perfil, os viewers do story e os cliques do Insta no Tracker, contra o nora84 ao nora86.'),
-            (f'{n} takes no Insta ({palavras} palavras, ~2:15) + {nf} só do Face = {n + nf} clipes no Muse, 1 imagem só. Os resultados dela (a viagem, o pedido de '
-             'casamento, a pendência resolvida) viraram as frases que a mulher escreve na carta; o print do banco não entra (HONESTIDADE). Os nomes da Verônica e do '
-             'Joe Dispenza saem (pessoas reais).'),
-            (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(n)} (outro arquivo) e termina mandando para o 1º comentário; sem dinheiro, pedido de mandar e o CTA do '
-             'story (regra 4.1). A caixa do topo só na 1ª frase, como no v1; legenda simples; 222 e 11:11 nos cantos; seta grande nos 2 CTAs.'),
-            ('A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa?”); o gancho visual, escrito e falado juntos (ela falando com as mãos desde o '
-             '1º quadro, a caixa “Magic letter of the month that COMES TRUE!!!!” e a fala); formato que já viralizou: o v1 da @raissazan (mais de 400 mil views).'),
+            ('O QUE ESTE VÍDEO TESTA (o teste do dia): o formato da astróloga, a cópia do v1 da @raissazan (mais de 400 mil views), igual ao dela, frase por frase e na '
+             'mesma ordem (decisão do aluno: “o mesmo gancho, o mesmo corpo, o mesmo cta, formato, angulo, persona, tudo”), com a roupa e o quarto dela e SEM a bandeira dos EUA '
+             '(olhar a fatia da Índia na leitura). Como no v1, nenhum CTA no meio: o fim é o dela (“manda pra quem precisa” + a frase que ela vai ensinar no próximo vídeo), '
+             f'e o único acréscimo é o CTA do story logo depois ({tk(i_cta2)} e {tk(i_cta2 + 1)}). A medida: os salvos e os compartilhamentos (o que tira um vídeo dos ~125), '
+             'a % aos 3, 8, 15, 30 e 60 s, as visitas ao perfil, os viewers do story e os cliques do Insta no Tracker, contra o nora84 ao nora86.'),
+            (f'{n} takes no Insta ({palavras} palavras, ~2:46, abaixo dos 3 min da regra 12.6; o dela tem 2:53) + {nf} só do Face = {n + nf} clipes no Muse, 1 imagem só. '
+             'Os resultados dela (Itacaré um mês depois, o pedido de casamento, a pendência em 2 dias, os 500 mil views) viraram o que a Nora escreveu na carta (a viagem sem '
+             'nada marcado, o relacionamento, a pendência, os vídeos chegando às pessoas certas) + “And it all started moving so fast”, sem dizer o que aconteceu, com que '
+             'número nem em quantos dias (HONESTIDADE: resultado de pessoa apresentado como real); o print do banco não entra. Os nomes da Verônica e do Joe Dispenza saem '
+             '(pessoas reais): fica “a woman’s video”.'),
+            (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(n)} (outro arquivo) e termina mandando para o 1º comentário; sem o pedido de mandar e sem o CTA do '
+             'story (regra 4.1). A caixa do topo só na 1ª frase, como no v1; legenda simples; 222 e 11:11 nos cantos; a seta grande só no CTA do fim.'),
+            ('A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que carta é essa, e o que aconteceu?”), como no dela (“Como eu fiz a carta mágica em agosto que '
+             'praticamente materializou tudo que eu coloquei nela”); o gancho visual, escrito e falado juntos (ela falando com as mãos desde o 1º quadro, a caixa “Magic letter '
+             'of the month that COMES TRUE!!!!” e a fala); formato que já viralizou: o v1 da @raissazan (mais de 400 mil views).'),
         ],
     }
     P['ordem'] = ['pecas', 'prehook', 'central', 'cenas', 'agente', 'silencio', 'textotela', 'story', 'descricao', 'comentario', 'respostasface']
