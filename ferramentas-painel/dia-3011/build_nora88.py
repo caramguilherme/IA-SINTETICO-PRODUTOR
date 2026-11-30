@@ -21,47 +21,49 @@ FOLHA = B29.FOLHA
 # Os exemplos de dinheiro ficam em frases separadas, para o corte do Face sair limpo.
 FRASES_88 = [
     "Let's write the last magic letter of twenty twenty-six.",
-    "It's the letter I always tell you about, the one that makes so many things come true.",
-    "December is starting, so there's still time to put so many things in it, and start twenty twenty-seven so much better.",
-    "Grab a piece of paper, or like I always tell you, your little manifestation notebook.",
-    "As the title, write December twenty twenty-six.",
+    "It's the letter I always tell you guys about, the one that makes so many things come true.",
+    "December just started, so there's still time to put so much into it and start twenty twenty-seven strong.",
+    "Grab a piece of paper, or like I always say, your little manifestation notebook.",
+    "At the top, write December twenty twenty-six.",
     "And start the letter by thanking the universe for the amazing year you had, not just the month.",
-    "Thank it for a year that was incredible.",
-    "Tell your letter that the opportunities showed up, that everything connected and expanded, and how much you grew.",
-    "Tell it that the money came in, and the wins came too.",
-    "Then start writing as if you already manifested so many things in December.",
+    "Thank it for an incredible year.",
+    "Write that the opportunities showed up, that everything fell into place, and how much you grew.",
+    "Write that the cash came in, and so did the wins.",
+    "Then start writing as if you already manifested so much in December.",
     "So you write, thank you, Universe.",
-    "In December, I made my biggest sale ever, and I hit record numbers.",
-    "You can even write the amount.",
-    "I received so many opportunities.",
-    "I finally got the car I wanted so much this year.",
-    "Keep adding, and keep detailing.",
+    "In December, I closed my biggest sale ever, and I hit record numbers.",
+    "You can even write the exact amount.",
+    "So many opportunities came my way.",
+    "I finally got the car I've wanted all year.",
+    "Keep going, and get specific.",
     "When we manifest something, we need to put emotion into it.",
-    "We need to feel it, and live it emotionally.",
-    "If we knew how much our mind keeps manifesting the negative, we'd be so much gentler with it, and think positive.",
-    "Because everything that happens to us, we're one hundred percent responsible for it.",
+    "We have to feel it, like it's already happening.",
+    "If we knew how often our minds manifest the negative, we'd be so much gentler with ourselves, and think positive.",
+    "Because we're one hundred percent responsible for everything that happens to us.",
     "Write your letter the way you feel it, the way it resonates with you.",
-    "The way you want to see the last month of the year come true.",
+    "The way you want the last month of the year to play out.",
     "And at the end, you write this.",
     "Universe, thank you for all the blessings I received in twenty twenty-six.",
-    "I close this cycle with gratitude, prosperity and love, and I allow myself even bigger possibilities.",
-    "With love, and your full name.",
-    "When you finish your letter, picture it, feel happy, and feel your year ending in the most beautiful way.",
-    "Then think about what you need to do now to get closer to the version of you that you want so much.",
-    "And on the thirty-first, read this letter again.",
-    "You'll see how many things came true.",
+    "I'm closing this chapter with gratitude, prosperity and love, and I'm open to even bigger possibilities.",
+    "Love, and then your full name.",
+    "When you're done, visualize it, let yourself feel happy, and feel your year wrapping up in the most beautiful way.",
+    "Then think about what you can do right now to get closer to the version of you that you've been dreaming of.",
+    "And on New Year's Eve, read this letter again.",
+    "You'll see how much came true.",
     "And before December twelfth, the last portal of the year, tap my profile picture and check my story.",
     "There's a quick, free reading there that shows what twenty twenty-seven is already holding for you.",
 ]
+# 30/11 ~16h35: o texto passado para o inglês dos EUA (o aluno: "as palavras, são de americanas mesmo?"; a dica do Caio1094 de 16/11: cash,
+# bills, rent, paycheck e as datas dos EUA): "cash" no lugar de "money", "New Year's Eve" no lugar de "the thirty-first", "Love," para assinar,
+# "closing this chapter", "get specific", "play out", e as frases que soavam traduzidas.
 FALA_88 = B29.empacotar(FRASES_88)
 GESTOS_88 = [
     'she holds up the starry notebook beside her face with a bright, excited smile, the pen in her other hand',
     'she taps the cover of the notebook with the pen and gives a small knowing smile',
     'she lowers the notebook to her lap and gestures with the pen hand at collarbone height with an encouraging look',
-    'she opens the notebook on her lap, looks down and writes a short line at the top of the page, then looks back up at the lens',
+    'she opens the notebook on her lap, looks down and writes a short line on the first page, then looks back up at the lens',
     'she looks into the lens with a warm, grateful look, one hand pressed softly over her heart',
-    'she nods slowly with a soft smile, the pen hand resting on the open notebook',
-    'she gestures with her open hand at collarbone height, counting softly on her fingers',
+    'she nods slowly with a soft smile, then gestures with her open hand at collarbone height, counting softly on her fingers',
     'she smiles widely and gives a small, excited shrug',
     'she looks down and writes on the open page, then looks up at the lens with a soft smile',
     'she points the pen at the page with an eager look, then looks back at the lens',
@@ -80,9 +82,9 @@ GESTOS_88 = [
     'she gives one warm nod with a hopeful, bright look, the notebook resting on her lap',
 ]
 assert len(FALA_88) == len(GESTOS_88), (len(FALA_88), FALA_88)
-SUF_88 = ['ultima-carta', 'a-carta-que-realiza', 'dezembro-comecando', 'papel-titulo', 'agradecer-o-ano', 'ano-incrivel', 'oportunidades',
+SUF_88 = ['ultima-carta', 'a-carta-que-realiza', 'dezembro-comecou', 'papel-titulo', 'agradecer-o-ano', 'ano-incrivel-oportunidades',
           'dinheiro', 'como-se-ja', 'exemplo-venda', 'oportunidades-carro', 'emocao', 'mente-negativo', 'responsavel', 'do-seu-jeito', 'fim-do-ano',
-          'gratidao-2026', 'encerro-o-ciclo', 'mentalizar', 'proximo-passo', 'dia-31', 'cta-story', 'leitura-free']
+          'gratidao-2026', 'encerro-o-capitulo', 'visualizar', 'proximo-passo', 'vespera-de-ano-novo', 'cta-story', 'leitura-free']
 assert len(SUF_88) == len(FALA_88)
 # os 2 só do Face (regras 4.1 a 4.3): a abertura gerada de novo (outro arquivo) e o fim no 1º comentário, com o portal 12/12 dela
 FACE88_ABRE = FRASES_88[0]
@@ -90,18 +92,18 @@ G_FACE88_ABRE = GESTOS_88[0]
 FACE88_CTA = "And before December twelfth, the last portal of the year, check the first comment below. I left you a quick reading there."
 G_FACE88_CTA = 'she glances down toward the bottom of the frame with a warm, encouraging smile, then back at the lens'
 
-# ---------------- a cena: o cômodo e a roupa do v3, SEM a bandeira (o aluno, 30/11 ~13h45: "sim, iguais"; sem bandeira no 87 e no 88, 30/11 ~01h05) ----------------
+# ---------------- a cena: o cômodo do v3, a roupa dela em outra cor e a bandeira pequena (30/11 ~16h35: "pode voltar a bandeira, mas pequena, sem chamar tanto a atençao") ----------------
 SEG88 = ('she holds a dark navy notebook covered with tiny gold stars and moons, with no text and no logo, and a blue pen, at collarbone height or on her lap, '
          'never covering her face; the pages show only faint, blurred handwriting lines, never readable text')
 IMG88 = f'{DIA}-manta-florida-IMG'
 V88 = dict(
-    hora='à 0h00 de 01/12 (ou até a tarde de 01/12; a fala diz “December is starting”)', prazo='até ~23h30 de 30/11', pref='florida',
+    hora='à 0h00 de 01/12 (ou até a tarde de 01/12; a fala diz “December just started”)', prazo='até ~23h30 de 30/11', pref='florida',
     roupa_pt='regata azul-acinzentada canelada e calça cinza-clara, com uma pulseira fina de fio vermelho', obj_pt='o caderno azul-escuro com estrelas e luas e uma caneta azul, desde o 1º quadro',
-    lugar_pt='sentada de pernas cruzadas sobre uma manta florida rosa, na frente de uma janela com cortina branca fina, com a parede pêssego-clara e um filtro dos sonhos branco nela, de dia (sem bandeira, como no v3)',
+    lugar_pt='sentada de pernas cruzadas sobre uma manta florida rosa, na frente de uma janela com cortina branca fina, com a parede pêssego-clara e um filtro dos sonhos branco nela, de dia, com uma bandeira dos EUA pequena num quadro, discreta, no canto da parede',
     roupa='her plain dusty-blue ribbed sleeveless tank top and plain light gray pants, with no logo, and a thin red string bracelet on one wrist',
     cena=('Casual real video in natural daylight: she sits cross-legged on a bed covered with a pink floral quilt; behind her a big window with sheer white '
-          'curtains and soft daylight coming through; a small white dreamcatcher hangs on the soft light peach wall beside the window; a warm wooden slatted ceiling at the '
-          "top; no flag anywhere; filmed from a static camera about an arm's length in front of her at eye level, slightly above, looking exactly like a real phone video. "),
+          'curtains and soft daylight coming through; a small white dreamcatcher hangs on the soft light peach wall beside the window; a small framed American flag, about the size of a sheet of paper, hangs low on the same wall at the edge of the frame; a warm wooden slatted ceiling at the '
+          "top; filmed from a static camera about an arm's length in front of her at eye level, slightly above, looking exactly like a real phone video. "),
     cam="the camera stays static about an arm's length in front of her at eye level, slightly above, with an unchanged framing",
     segura=SEG88,
     objeto='the starry notebook and the blue pen',
@@ -113,7 +115,7 @@ V88 = dict(
 PROMPT_IMG88 = B29.pmuse(
     "RAW photo taken in natural daylight from about an arm's length in front of her at eye level, slightly above (no phone, phone stand or tripod visible): "
     'she sits cross-legged on a bed covered with a pink floral quilt; behind her a big window with sheer white curtains and soft daylight coming through; '
-    'a small white dreamcatcher hangs on the soft light peach wall beside the window; a warm wooden slatted ceiling at the top of the frame; no flag; she wears a plain dusty-blue '
+    'a small white dreamcatcher hangs on the soft light peach wall beside the window; a small framed American flag, about the size of a sheet of paper, hangs low on the same wall at the edge of the frame, never behind her head; a warm wooden slatted ceiling at the top of the frame; she wears a plain dusty-blue '
     'ribbed sleeveless tank top and plain light gray pants, with no logo, and a thin red string bracelet on one wrist; she holds a dark navy notebook covered with tiny '
     'gold stars and moons (no text, no logo) close to her collarbone in one hand and a blue pen in the other; framed from the waist up, her face in the upper middle of '
     'the image, looking straight into the camera with a warm, excited look and her lips closed; never covering her face;')
@@ -121,15 +123,15 @@ PROMPT_IMG88 = B29.pmuse(
 # A legenda do post: a do v3 não veio (o post tinha ~2 h); vai no mesmo jeito da do nora87, com o fechamento da carta, que é o motivo para salvar.
 # O pedido de comentário muda a cada post (o nora87 pediu ✍️): aqui, 💌. No Face, sem pedido.
 TEXTOS88 = dict(
-    insta=("The last magic letter of 2026 ✍️ December is starting, and there's still time to write yours tonight.\n\n"
+    insta=("The last magic letter of 2026 ✍️ December just started, and there's still time to write yours tonight.\n\n"
            "Start by thanking the universe for the whole year, then write December as if it already happened. Close it with this: "
-           "“Universe, thank you for all the blessings I received in 2026. I close this cycle with gratitude, prosperity and love, and I allow myself even bigger possibilities.”\n\n"
-           "Read it again on December 31st. You'll see how many things came true.\n\n"
+           "“Universe, thank you for all the blessings I received in 2026. I'm closing this chapter with gratitude, prosperity and love, and I'm open to even bigger possibilities.”\n\n"
+           "Read it again on New Year's Eve. You'll see how much came true.\n\n"
            "Comment 💌 when your letter is done. Your private reading is waiting in my story 🔮\n\n"
            "#manifestation #scripting #lawofattraction #2027 #newyear"),
     face=("The last magic letter of 2026 ✍️ Start by thanking the universe for the whole year, then write December as if it already happened. "
-          "Read it again on December 31st.\n\nYour reading is waiting in the first comment 🔮\n#manifestation #2027 #scripting"),
-    fix_insta='Read it again on the 31st ✍️ and tap my profile picture above, your 2027 reading is in my story',
+          "Read it again on New Year's Eve.\n\nYour reading is waiting in the first comment 🔮\n#manifestation #2027 #scripting"),
+    fix_insta='Read it again on New Year’s Eve ✍️ and tap my profile picture above, your 2027 reading is in my story',
     fix_face='Before the last portal of the year, your 2027 reading is right here 🔮 👉 ',
 )
 HOOK88 = 'The LAST magic letter of the year to make EVERYTHING come true'
@@ -160,7 +162,7 @@ def montar88():
     et = [{'titulo': 'A imagem de todos os takes: sentada na manta florida rosa, na frente da janela de cortina branca, de regata azul-acinzentada, com o caderno de estrelas; no Muse, só com o blueprint', 'nome': IMG88, 'tipo': 'img',
            'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
            'quadros': (f'1 imagem por vez. {conf} Como no v3 da astróloga: sentada de pernas cruzadas na manta florida rosa, a janela de cortina branca atrás, a parede pêssego-clara com o filtro dos sonhos, '
-                       'a luz do dia, o caderno azul de estrelas e a caneta azul nas mãos; SEM bandeira (como no v3). '
+                       'a luz do dia, o caderno azul de estrelas e a caneta azul nas mãos; a bandeira dos EUA pequena, num quadro no canto da parede, sem chamar atenção (o aluno, 30/11 ~16h35). '
                        f'Se o caderno vier com texto escrito na capa, gere de novo. Salve como {IMG88}.'),
            'prompt': PROMPT_IMG88}]
     P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
@@ -244,11 +246,11 @@ def montar88():
 
     def onde(frase):
         return next(i for i, t in enumerate(fala) if frase in t)
-    i_din = onde('Tell it that the money came in'); i_venda = onde('In December, I made my biggest sale'); i_carro = onde('I finally got the car')
+    i_din = onde('Write that the cash came in'); i_venda = onde('In December, I closed my biggest sale'); i_carro = onde('I finally got the car')
     i_cta = onde('tap my profile picture')
     como = (f'INSTA ({nn}-final): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE): {tk(n)} (a abertura de novo, outro arquivo) + {tk(1)} ao {tk(i_cta - 1)} + {tk(n + 1)} '
-            f'(o comentário, com o portal 12/12). Eu tiro na edição o dinheiro: o {tk(i_din)} inteiro (“Tell it that the money came in, and the wins came too.”), o {tk(i_venda)} '
-            f'inteiro (a maior venda, os números e o valor) e, no {tk(i_carro)}, só “I finally got the car I wanted so much this year.”; e o CTA do story ({tk(i_cta)} e '
+            f'(o comentário, com o portal 12/12). Eu tiro na edição o dinheiro: o {tk(i_din)} inteiro (“Write that the cash came in, and so did the wins.”), o {tk(i_venda)} '
+            f'inteiro (a maior venda, os números e o valor) e, no {tk(i_carro)}, só “I finally got the car I’ve wanted all year.”; e o CTA do story ({tk(i_cta)} e '
             f'{tk(i_cta + 1)}). Fica fora do Face o T01 (o Face abre com o {tk(n)}). Nos 2, eu acelero o vídeo para ~1,15x sem mudar o tom da voz (no nora87 a Nora falou ~150 palavras por minuto; a astróloga fala ~190 a 216).')
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes. Os 2 vídeos (Insta e Face) eu separo aqui.', 'como': como},
@@ -266,8 +268,8 @@ def montar88():
                   + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(n + nf)]),
         'decisao': [
             ('O QUE ESTE VÍDEO TESTA: a 2ª rodada do formato da astróloga (o tutorial da carta; o nora87, postado às ~03h de 30/11, foi a 1ª), agora com a cópia do v3, '
-             'o vídeo dela de hoje, frase por frase e na mesma ordem, com o cômodo dela, a parede pêssego-clara e a roupa dela em outra cor (regata azul-acinzentada e calça cinza-clara, para não repetir as cores do nora87; o aluno, 30/11 ~16h15) e SEM a bandeira (decisões do aluno). Aqui não tem resultado pessoal na fala: '
-             'os exemplos são do que ela escreve. O motivo para salvar é a frase de fechamento da carta (T17 e T18). Como no v3, nenhum CTA no meio; o fim dela (o portal 12/12) '
+             'o vídeo dela de hoje, frase por frase e na mesma ordem, com o cômodo dela, a parede pêssego-clara e a roupa dela em outra cor (regata azul-acinzentada e calça cinza-clara, para não repetir as cores do nora87; o aluno, 30/11 ~16h15) e a bandeira dos EUA pequena, num quadro no canto da parede (voltou em 30/11 ~16h35, decisão do aluno: no nora87, sem ela, a Índia foi a 2ª com 18,5%). Aqui não tem resultado pessoal na fala: '
+             'os exemplos são do que ela escreve. O motivo para salvar é a frase de fechamento da carta (T16 e T17). Como no v3, nenhum CTA no meio; o fim dela (o portal 12/12) '
              f'vira o CTA do story ({tk(i_cta)} e {tk(i_cta + 1)}). A medida: os salvos e os compartilhamentos, a % aos 3, 8, 15, 30 e 60 s, as visitas ao perfil, os '
              'viewers do story e os cliques, contra o nora87 e o nora84 a 86.'),
             (f'{n} takes no Insta ({palavras} palavras, ~2:35, ~2:15 depois de acelerar para ~1,15x; o dela tem 2:50) + {nf} só do Face = {n + nf} clipes no Muse, 1 imagem só. Saem o nome '

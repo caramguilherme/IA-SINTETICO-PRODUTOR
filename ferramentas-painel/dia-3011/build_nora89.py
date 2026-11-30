@@ -24,20 +24,20 @@ FOLHA = B29.FOLHA
 FALA_89 = [
     "How to manifest five thousand dollars in just one day, using only this technique.",
     "It's a simple technique from an author whose books I absolutely love.",
-    "One day, looking for more of his content to study deeper, I found a woman's video teaching this exact technique.",
+    "One day, I was digging into more of his stuff, and I came across a woman's video teaching this exact technique.",
     "And I thought, okay, let me try it. And you guys, things started moving so fast.",
     "So, in the middle of the page, write the word now, and draw a circle around it.",
-    "Then pull out five rays, like a little sun. Then write the amount you want right away.",
-    "Grab a highlighter, mark around it, and write, I activate this reality.",
-    "Right after that, write the other amounts you feel you need to receive too. So here, I'm writing one hundred thousand dollars.",
+    "Then draw five rays coming out of it, like a little sun. Then write down the amount you need right now.",
+    "Grab a highlighter, trace around it, and write, I activate this reality.",
+    "Right after that, write down any other amounts you need to come in too. So here, I'm writing one hundred thousand dollars.",
     "Underneath, write parallel reality, because the parallel reality already exists right now.",
-    "One more detail, when you finish, picture how you feel with all of it coming in.",
-    "See yourself already there, feel it, and think about what you're going to do.",
+    "One more thing, when you're done, picture how it feels when all of it comes in.",
+    "See yourself already there, feel it, and think about what you'll do with it.",
     "Because to transform a reality, to have something limitless, we need elevated emotions. Not survival emotions, like anger, guilt or shame.",
     "And to see what's already on its way to you, tap my profile picture and check my story.",
     "There's a quick, free reading there that shows what twenty twenty-seven is already holding for you.",
-    "This is a technique I've used, and it really keeps surprising me. And I've been studying this so much.",
-    "Next, I'll bring you more, and the magic letter where almost everything came true is already on my profile.",
+    "This is a technique I've used, and honestly, it keeps surprising me. And I've been studying this a lot.",
+    "I'll bring you more soon, and the letter where almost everything came true is already on my profile.",
 ]
 GESTOS_89 = [
     'she holds the red notebook up beside her face with an excited, knowing look, her other hand open at collarbone height',
@@ -65,14 +65,15 @@ assert len(SUF_89) == len(FALA_89)
 # valores e sem os 100 mil) e o fim no 1º comentário
 FACE89 = [
     ("How to make what you ask for start moving in just one day, using only this technique.", GESTOS_89[0], 'FACE-abertura'),
-    ("Then pull out five rays, like a little sun. Then write what you want right away.", GESTOS_89[5], 'FACE-raios-o-que-quer'),
-    ("Right after that, write the other things you feel you need to receive too.",
+    ("Then draw five rays coming out of it, like a little sun. Then write down what you want right now.", GESTOS_89[5], 'FACE-raios-o-que-quer'),
+    ("Right after that, write down anything else you need to come in too.",
      'she opens both hands at collarbone height with a gentle, encouraging look', 'FACE-outras-coisas'),
     ("And to see what's already on its way to you, check the first comment below. I left you a quick reading there.",
      'she glances down toward the bottom of the frame with a warm, encouraging smile, then back at the lens', 'FACE-cta-comentario'),
 ]
 
-# ---------------- a cena: o cômodo e a roupa do v2, SEM a bandeira ----------------
+# ---------------- a cena: o cômodo e a roupa do v2, com a bandeira pequena (30/11 ~16h35: "pode voltar a bandeira, mas pequena") ----------------
+# 30/11 ~16h35, o texto passado para o inglês dos EUA ("digging into", "come across", "write down", "one more thing", "honestly").
 SEG89 = ('she holds a closed red notebook in one hand at collarbone height or rests it on her lap; her hands move freely in small natural talking gestures at collarbone or shoulder height, '
          'never covering her face; the notebook never shows readable writing')
 IMG89 = f'{DIA}-janela-mar-IMG'
@@ -83,12 +84,12 @@ V89 = dict(
     hora='em 01/12, no horário da grade seguinte ao nora88 (17h ou 20h30), no mínimo 3h30 depois dele', prazo='até ~1 h antes do horário', pref='janela',
     roupa_pt='cardigã preto de crochê com quadrados de florzinhas brancas, blusa preta por baixo e saia creme de crochê, argolas douradas pequenas e a pulseira de fio vermelho',
     obj_pt='o caderno vermelho no colo ou na mão',
-    lugar_pt='sentada na sala clara, com a janela grande atrás à direita (morros verdes e uma faixa de mar), a cortina cinza fina, o mensageiro de conchas na parede da esquerda e o teto de madeira, de dia (sem bandeira, como no v2)',
+    lugar_pt='sentada na sala clara, com a janela grande atrás à direita (morros verdes e uma faixa de mar), a cortina cinza fina, o mensageiro de conchas na parede da esquerda e o teto de madeira, de dia, com uma bandeira dos EUA pequena num quadro, discreta, na parede da esquerda',
     roupa=('her loose black crochet cardigan made of granny squares with small white flowers, over a plain black top, and a cream crochet skirt, with no logo, '
            'small gold hoop earrings and a thin red string bracelet on one wrist'),
     cena=('Casual real video in natural daylight: she sits on a low cushioned bench in a bright living room; behind her, on the right, a big glass window looking '
           'out at green tropical hills and a strip of blue sea under a clear sky, with a sheer gray curtain at its edge; a long wind chime made of small seashells '
-          'and white beads hangs on the light beige wall at the left; a warm wooden slatted ceiling at the top; no flag anywhere; filmed from a static camera about an '
+          'and white beads hangs on the light beige wall at the left, with a small framed American flag, about the size of a sheet of paper, hanging low on the same wall; a warm wooden slatted ceiling at the top; filmed from a static camera about an '
           "arm's length in front of her at eye level, slightly above, looking exactly like a real phone video. "),
     cam="the camera stays static about an arm's length in front of her at eye level, slightly above, with an unchanged framing",
     segura=SEG89,
@@ -102,7 +103,7 @@ PROMPT_IMG89 = B29.pmuse(
     "RAW photo taken in natural daylight from about an arm's length in front of her at eye level, slightly above (no phone, phone stand or tripod visible): "
     'she sits on a low cushioned bench in a bright living room; behind her, on the right, a big glass window looking out at green tropical hills and a strip of '
     'blue sea under a clear sky, with a sheer gray curtain at its edge; a long wind chime made of small seashells and white beads hangs on the light beige wall at '
-    'the left; a warm wooden slatted ceiling at the top of the frame; no flag; she wears a loose black crochet cardigan made of granny squares with small white '
+    'the left, with a small framed American flag, about the size of a sheet of paper, hanging low on the same wall, never behind her head; a warm wooden slatted ceiling at the top of the frame; she wears a loose black crochet cardigan made of granny squares with small white '
     'flowers, over a plain black top, and a cream crochet skirt, with no logo, small gold hoop earrings and a thin red string bracelet on one wrist; she holds a '
     'closed red notebook in one hand at collarbone height, never covering her face; framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a warm, excited look and '
     'her lips closed; her other hand raised at collarbone height in a natural talking gesture, palm slightly open;')
@@ -143,12 +144,12 @@ def muse_clip(nome, img, texto):
 # A legenda do post: a do v2 não veio. O pedido de comentário muda a cada post (nora87 ✍️, nora88 💌): aqui, ☀️. No Face, sem pedido e sem dinheiro.
 TEXTOS89 = dict(
     insta=("The 1-day technique ☀️ Write NOW in the middle of the page, draw a circle around it, and pull out five rays, like a little sun.\n\n"
-           "Write the amount you want right away, highlight it, and write “I activate this reality.” Add the other amounts you need. "
+           "Write down the amount you need right now, highlight it, and write “I activate this reality.” Add the other amounts you need. "
            "Underneath, write “parallel reality.” Then feel it coming in.\n\n"
            "Comment ☀️ when your sun is drawn. Your private reading is waiting in my story 🔮\n\n"
            "#manifestation #scripting #lawofattraction #moneymanifestation #2027"),
     face=("The 1-day technique ☀️ Write NOW in the middle of the page, draw a circle around it, and pull out five rays, like a little sun. "
-          "Write what you want right away and “I activate this reality.” Underneath, “parallel reality.”\n\n"
+          "Write down what you want right now and “I activate this reality.” Underneath, “parallel reality.”\n\n"
           "Your reading is waiting in the first comment 🔮\n#manifestation #2027 #scripting"),
     fix_insta='Draw your little sun today ☀️ and tap my profile picture above, your 2027 reading is in my story',
     fix_face='Your sun is drawn? Now see what 2027 is bringing you ☀️ 👉 ',
@@ -187,14 +188,14 @@ def montar89():
 
     def onde(frase):
         return next(i for i, t in enumerate(fala) if frase in t)
-    i_circ = onde('in the middle of the page'); i_raios = onde('five rays'); i_valor = onde('the amount you want'); i_ativo = onde('I activate')
-    i_outros = onde('the other amounts'); i_100 = onde('one hundred thousand'); i_par = onde('parallel reality'); i_cta = onde('tap my profile picture')
+    i_circ = onde('in the middle of the page'); i_raios = onde('five rays'); i_valor = onde('the amount you need'); i_ativo = onde('I activate')
+    i_outros = onde('other amounts'); i_100 = onde('one hundred thousand'); i_par = onde('parallel reality'); i_cta = onde('tap my profile picture')
     i_perfil = onde('already on my profile')
     et = [
         {'titulo': 'Imagem 1, a das falas: sentada na sala, na frente da janela com o mar, de cardigã preto de crochê, com o caderno vermelho; no Muse, só com o blueprint',
          'nome': IMG89, 'tipo': 'img', 'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
          'quadros': (f'1 imagem por vez. {conf} Como no v2 da astróloga: a janela grande atrás com os morros verdes e o mar, a cortina cinza fina, o mensageiro de conchas '
-                     'na parede, o teto de madeira, a luz do dia, o caderno vermelho fechado na mão, na altura do colo; SEM bandeira (como no v2). '
+                     'na parede, o teto de madeira, a luz do dia, o caderno vermelho fechado na mão, na altura do colo; a bandeira dos EUA pequena num quadro, na parede da esquerda, sem chamar atenção (o aluno, 30/11 ~16h35). '
                      f'Se o caderno vier com texto na capa, gere de novo. Salve como {IMG89}.'),
          'prompt': PROMPT_IMG89},
         {'titulo': 'Imagem 2, as mãos (o close do passo a passo, como no v2 de 0:30 a 1:25): o caderno vermelho aberto na mesa, a mão com a caneta; SEM a folha da Nora',
