@@ -158,3 +158,4 @@
 
 
 - **Ação física no Muse (30/11):** o lugar da ação tem de estar no quadro da imagem (o chão para algo cair); senão o Muse esconde a ação. Take com ação física se confere de 0,1 em 0,1 s no trecho da ação. (`LICOES`, 30/11 ~17h00)
+- **Acidente no Muse (30/11):** o Muse não faz algo cair "sem querer"; monta-se em pedaços (a fala até o acidente, o close do objeto caindo, a reação com o objeto já no chão). (`LICOES`, 30/11 ~17h37)
