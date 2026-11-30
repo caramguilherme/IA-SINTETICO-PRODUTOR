@@ -1,0 +1,354 @@
+# Painel do nora89 (30/11/2026): a cópia do v2 da astróloga brasileira (@raissazan), "ACONTECEU EM 1 DIA APENAS!" (2:23, o caderno dos 5 mil),
+# mandado pelo aluno em 30/11 ~00h35 (`referencias-virais/2026-11-30-astrologa/LEIA.md`, seção v2). O "pode montar": o aluno, 30/11 ~16h05 ("Pode montar o
+# nora89, que aí vai ser o vídeo de ontem"). A roupa e o cômodo iguais aos dela e sem bandeira (decisões de 30/11 00h50 e 01h05, como no nora87 e no nora88).
+# Feito a partir do build_nora88.py.
+# Uso (raiz): python3 -I ferramentas-painel/dia-3011/build_nora89.py
+import copy, re, pathlib, importlib.util
+
+R = pathlib.Path(__file__).resolve().parents[2]
+s = importlib.util.spec_from_file_location('b2911', R / 'ferramentas-painel/dia-2911/build_dia_2911.py')
+B29 = importlib.util.module_from_spec(s); s.loader.exec_module(B29)
+B27, B23, B24 = B29.B27, B29.B23, B29.B24
+DIA = 'd3011'
+FOLHA = B29.FOLHA
+
+# ---------------- a fala do nora89 (os blocos do v2, na mesma ordem) ----------------
+# v2, 0 a 8 s: o gancho ("o que eu fiz para materializar 5 mil reais em um dia usando apenas essa técnica" + "ACONTECEU EM 1 DIA APENAS!"); 8 a 21 s: a técnica
+# de um autor de quem ela ama os livros (o Joe Dispenza sai: pessoa real), vista no vídeo de uma mulher (a Camila Azambuja sai), "ah, vou ver"; 21 a 30 s:
+# "e gente, acontece" + o print do banco e os 5 mil no mesmo dia (SAEM: resultado pessoal e prova inventados na boca da Nora, regra 2.1; fica o "things
+# started moving so fast", como no nora87); 30 a 88 s, o close das mãos no caderno: AGORA no meio, o círculo, os 5 raios, o valor de imediato, o marca-texto,
+# "Eu ativo essa realidade", os outros valores, o exemplo dos 100 mil, "realidade paralela"; 88 a 114 s: mentalizar o que chega, as emoções elevadas, não as
+# de sobrevivência; 114 a 128 s: o ritual coletivo dela (o produto) vira o CTA do story; 128 a 137 s: "essa carta tem me surpreendido", "estou estudando", e
+# a próxima (a carta que realizou quase tudo), que já está no perfil (o nora87). Os valores em dólar ficam em takes separados, para o corte do Face sair limpo.
+# Sem dois-pontos na fala (o Muse leu ":" como "brief pause" no nora87).
+FALA_89 = [
+    "This is how to manifest five thousand dollars in just one day, using only this technique.",
+    "It's a simple technique from an author whose books I absolutely love.",
+    "One day, looking for more of his content to study deeper, I found a woman's video teaching this exact technique.",
+    "And I thought, okay, let me try it. And you guys, things started moving so fast.",
+    "So, in the middle of the page, write the word now, and draw a circle around it.",
+    "Then pull out five rays, like a little sun. Then write the amount you want right away.",
+    "Grab a highlighter, mark around it, and write, I activate this reality.",
+    "Right after that, write the other amounts you feel you need to receive too. So here, I'm writing one hundred thousand dollars.",
+    "Underneath, write parallel reality, because the parallel reality already exists right now.",
+    "One more detail, when you finish, picture how you feel with all of it coming in.",
+    "See yourself already there, feel it, and think about what you're going to do.",
+    "Because to transform a reality, to have something limitless, we need elevated emotions. Not survival emotions, like anger, guilt or shame.",
+    "And to see what's already on its way to you, tap my profile picture and check my story.",
+    "There's a quick, free reading there that shows what twenty twenty-seven is already holding for you.",
+    "This is a technique I've used, and it really keeps surprising me. And I've been studying this so much.",
+    "Next, I'll bring you more, and the magic letter where almost everything came true is already on my profile.",
+]
+GESTOS_89 = [
+    'she brings her fingertips together at collarbone height and leans in slightly with an excited, knowing look',
+    'she presses one hand softly over her heart with a fond smile',
+    'she gestures to the side with one open hand while recalling, then looks back at the lens',
+    'she gives a small shrug with a playful look, then her eyes widen with a delighted smile',
+    'she lifts the red notebook from her lap and traces a small round shape in the air above it with one finger',
+    'she draws a few short lines outward in the air with one finger, then taps the red notebook twice with a confident look',
+    'she holds up one finger with a firm, serious look, then nods once',
+    'she opens both hands at collarbone height with a gentle, encouraging look, then raises her eyebrows with a bold, playful smile',
+    'she points down at the notebook, then looks up at the lens with a calm, certain look',
+    'she raises one finger, then closes her eyes briefly with a soft, peaceful smile',
+    'she places one hand over her heart and nods slowly with a dreamy look',
+    'she lifts both open hands upward at shoulder height with an inspired look, then shakes her head gently with a caring look',
+    'she leans in slightly toward the lens with an inviting look, pointing down toward the lower left corner of the frame for a moment',
+    'she gives one warm nod with a hopeful, bright look',
+    'she holds up the red notebook beside her face with a happy, amazed smile',
+    'she smiles warmly and gives a small, friendly wave toward the lens',
+]
+assert len(FALA_89) == len(GESTOS_89)
+SUF_89 = ['5-mil-em-1-dia', 'a-tecnica', 'o-video-dela', 'deixa-eu-tentar', 'agora-circulo', 'raios-e-valor', 'eu-ativo', 'outros-valores-100-mil',
+          'realidade-paralela', 'mentalizar', 'se-ver-la', 'emocoes', 'cta-story', 'leitura-free', 'tem-me-surpreendido', 'a-carta-no-perfil']
+assert len(SUF_89) == len(FALA_89)
+# os 4 só do Face (regras 4.1 a 4.3): a abertura sem os dólares (gerada de novo), os raios + o que ela quer (sem o valor), os outros pedidos (sem os
+# valores e sem os 100 mil) e o fim no 1º comentário
+FACE89 = [
+    ("This is how to make what you ask for start moving in just one day, using only this technique.", GESTOS_89[0], 'FACE-abertura'),
+    ("Then pull out five rays, like a little sun. Then write what you want right away.", GESTOS_89[5], 'FACE-raios-o-que-quer'),
+    ("Right after that, write the other things you feel you need to receive too.",
+     'she opens both hands at collarbone height with a gentle, encouraging look', 'FACE-outras-coisas'),
+    ("And to see what's already on its way to you, check the first comment below. I left you a quick reading there.",
+     'she glances down toward the bottom of the frame with a warm, encouraging smile, then back at the lens', 'FACE-cta-comentario'),
+]
+
+# ---------------- a cena: o cômodo e a roupa do v2, SEM a bandeira ----------------
+SEG89 = ('a closed red notebook rests on her lap or in one hand; her hands move freely in small natural talking gestures at collarbone or shoulder height, '
+         'never covering her face; the notebook never shows readable writing')
+IMG89 = f'{DIA}-janela-mar-IMG'
+IMG_MAOS = f'{DIA}-maos-caderno-IMG'
+IMG_SOL = f'{DIA}-maos-sol-IMG'
+B1, B2, B3 = f'{DIA}-maos-B1-circulo-raios', f'{DIA}-maos-B2-marca-texto', f'{DIA}-maos-B3-embaixo'
+V89 = dict(
+    hora='em 01/12, no horário da grade seguinte ao nora88 (17h ou 20h30), no mínimo 3h30 depois dele', prazo='até ~1 h antes do horário', pref='janela',
+    roupa_pt='cardigã preto de crochê com quadrados de florzinhas brancas, blusa preta por baixo e saia creme de crochê, argolas douradas pequenas e a pulseira de fio vermelho',
+    obj_pt='o caderno vermelho no colo ou na mão',
+    lugar_pt='sentada na sala clara, com a janela grande atrás à direita (morros verdes e uma faixa de mar), a cortina cinza fina, o mensageiro de conchas na parede da esquerda e o teto de madeira, de dia (sem bandeira, como no v2)',
+    roupa=('her loose black crochet cardigan made of granny squares with small white flowers, over a plain black top, and a cream crochet skirt, with no logo, '
+           'small gold hoop earrings and a thin red string bracelet on one wrist'),
+    cena=('Casual real video in natural daylight: she sits on a low cushioned bench in a bright living room; behind her, on the right, a big glass window looking '
+          'out at green tropical hills and a strip of blue sea under a clear sky, with a sheer gray curtain at its edge; a long wind chime made of small seashells '
+          'and white beads hangs on the light beige wall at the left; a warm wooden slatted ceiling at the top; no flag anywhere; filmed from a static camera about an '
+          "arm's length in front of her at eye level, slightly above, looking exactly like a real phone video. "),
+    cam="the camera stays static about an arm's length in front of her at eye level, slightly above, with an unchanged framing",
+    segura=SEG89,
+    objeto='the red notebook',
+    som='quiet living room sound in the daytime', lugar_en='on the low bench in her bright living room by the big window', luz='soft natural daylight from the big window',
+    free=True, fix_muse=True,
+    copia=('o v2 da @raissazan: a selfie na sala, na frente da janela grande com o mar, de cardigã preto de crochê, com o caderno vermelho, o passo a passo do '
+           'sol no caderno com o close das mãos, na ordem dos blocos dela'),
+)
+PROMPT_IMG89 = B29.pmuse(
+    "RAW photo taken in natural daylight from about an arm's length in front of her at eye level, slightly above (no phone, phone stand or tripod visible): "
+    'she sits on a low cushioned bench in a bright living room; behind her, on the right, a big glass window looking out at green tropical hills and a strip of '
+    'blue sea under a clear sky, with a sheer gray curtain at its edge; a long wind chime made of small seashells and white beads hangs on the light beige wall at '
+    'the left; a warm wooden slatted ceiling at the top of the frame; no flag; she wears a loose black crochet cardigan made of granny squares with small white '
+    'flowers, over a plain black top, and a cream crochet skirt, with no logo, small gold hoop earrings and a thin red string bracelet on one wrist; a closed red '
+    'notebook rests on her lap; framed from the waist up, her face in the upper middle of the image, looking straight into the camera with a warm, excited look and '
+    'her lips closed; both hands raised at collarbone height in a natural talking gesture, palms slightly open, never covering her face;')
+
+# As mãos (o close de 0:30 a 1:25 do v2): imagem SEM a Nora, sem a folha e sem a trava (LICOES-ATIVAS 13), sem nenhuma letra na página (o texto feito por
+# IA sai torto e denuncia: o sol vai desenhado, e a palavra, o valor e as frases ficam na fala e na legenda).
+PROIB = B29.PROIBIDAS + ('paint',)
+PROMPT_MAOS = ('Generate exactly ONE photorealistic vertical 9:16 image. RAW photo taken in natural daylight from just above a wooden table, looking down at it: '
+               'an open spiral notebook with a red cover lies on a round white crochet lace doily; the open page is plain white with faint blue lines and nothing '
+               "written on it; a woman's slim right hand with short natural nails rests on the page holding a turquoise ballpoint pen, ready to write; the sleeve of a "
+               'black crochet cardigan with small white flower squares shows at her wrist, with a thin red string bracelet on that wrist; a yellow highlighter lies '
+               'next to the notebook; no face in the image; soft daylight from a window at the side; no text, no letters, no numbers and no logo anywhere; it looks '
+               'exactly like a real phone photo.')
+PROMPT_SOL = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached image is the approved photo of this notebook and this hand. Keep everything '
+              'exactly the same: the same hand, the same sleeve and bracelet, the same notebook, doily, pen, highlighter and light. Change only this: in the middle '
+              'of the page there is now a small hand-drawn circle in turquoise ink with five short straight lines coming out of it, like a little sun, with nothing '
+              'written inside or around it. No text, no letters and no numbers anywhere.')
+VID_B = {
+    B1: ('Close-up from above, the camera still: her hand draws a small neat circle in the middle of the blank page with the turquoise pen, then draws five '
+         'short straight lines coming out of it, like a little sun. No letters are written. No one speaks; no music. Sound: quiet room in the daytime and the soft '
+         'scratch of the pen on paper.'),
+    B2: ('Close-up from above, the camera still: her hand puts down the pen, picks up the yellow highlighter and slowly traces a loop beside the end of one of the '
+         "sun's lines, then makes a few tiny pen marks next to the other lines, too small to read. No one speaks; no music. Sound: quiet room in the daytime and the "
+         'soft squeak of the highlighter.'),
+    B3: ('Close-up from above, the camera still: her hand draws one short wavy line under the little sun with the turquoise pen, then lifts the pen and rests '
+         'it on the page. Nothing readable is written. No one speaks; no music. Sound: quiet room in the daytime and the soft scratch of the pen.'),
+}
+for t in [PROMPT_MAOS, PROMPT_SOL] + list(VID_B.values()):
+    for w in PROIB:
+        assert w not in t.lower(), w
+
+
+def muse_clip(nome, img, texto):
+    return ('Generate exactly ONE video clip, only one version, vertical 9:16, about 10 seconds, using the attached image (' + img + ') as the first frame. '
+            'No one speaks in this clip and there is no music. Name it ' + nome + '. Follow the prompt exactly as written. Prompt: ' + texto)
+
+
+# A legenda do post: a do v2 não veio. O pedido de comentário muda a cada post (nora87 ✍️, nora88 💌): aqui, ☀️. No Face, sem pedido e sem dinheiro.
+TEXTOS89 = dict(
+    insta=("The 1-day technique ☀️ Write NOW in the middle of the page, draw a circle around it, and pull out five rays, like a little sun.\n\n"
+           "Write the amount you want right away, highlight it, and write “I activate this reality.” Add the other amounts you need. "
+           "Underneath, write “parallel reality.” Then feel it coming in.\n\n"
+           "Comment ☀️ when your sun is drawn. Your private reading is waiting in my story 🔮\n\n"
+           "#manifestation #scripting #lawofattraction #moneymanifestation #2027"),
+    face=("The 1-day technique ☀️ Write NOW in the middle of the page, draw a circle around it, and pull out five rays, like a little sun. "
+          "Write what you want right away and “I activate this reality.” Underneath, “parallel reality.”\n\n"
+          "Your reading is waiting in the first comment 🔮\n#manifestation #2027 #scripting"),
+    fix_insta='Draw your little sun today ☀️ and tap my profile picture above, your 2027 reading is in my story',
+    fix_face='Your sun is drawn? Now see what 2027 is bringing you ☀️ 👉 ',
+)
+HOOK89 = 'IT CAN HAPPEN IN JUST 1 DAY!'
+STORY_0112 = ('Antes de postar: o story no ar no Insta e no Face (se o último tiver mais de ~22 h, reposte antes), com o adesivo de link de sempre '
+              '(STORYIG no Insta, FACE no Face). Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')
+
+
+def montar89():
+    nn, v = 'nora89', V89
+    fala, gestos, sufs = list(FALA_89), list(GESTOS_89), list(SUF_89)
+    face = FACE89
+    n, nf = len(fala), len(face)
+    todas_falas = fala + [f for f, _, _ in face]
+    todos_gestos = gestos + [g for _, g, _ in face]
+    B27.conferir(v, todas_falas, todos_gestos)
+    for i in range(n + nf):
+        assert ':' not in todas_falas[i], (i + 1, 'dois-pontos na fala')
+        fw = re.findall(r"[a-z']+", todas_falas[i].lower()); mw = re.findall(r"[a-z']+", B27.mov(v, todos_gestos[i]).lower())
+        sobra = (set(zip(fw, fw[1:])) & set(zip(mw, mw[1:]))) - B27.COMUNS - B27.EXTRA
+        assert not sobra, (i + 1, sobra)
+    nomes = [f'{DIA}-{v["pref"]}-T{i + 1:02d}-{sufs[i]}' for i in range(n)] + [f'{DIA}-{v["pref"]}-T{n + j + 1:02d}-{face[j][2]}' for j in range(nf)]
+    movs = [B27.mov(v, g) for g in todos_gestos]
+    palavras = sum(len(f.split()) for f in fala)
+    v_img = dict(v, img=IMG89)
+    B23.ROUPA = v['roupa']
+    P = B23.base(nn)
+    P['trava_referencia'] = B29.TRAVA_V4
+    P['figurino'] = v['roupa']
+    conf = (f'Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4-blueprint: loira, com sardas, os olhos castanho-esverdeados, o cabelo solto), depois: {v["roupa_pt"]}; '
+            '5 dedos em cada mão; nada escrito em lugar nenhum.')
+
+    def tk(i):
+        return f'T{i + 1:02d}'
+
+    def onde(frase):
+        return next(i for i, t in enumerate(fala) if frase in t)
+    i_circ = onde('in the middle of the page'); i_raios = onde('five rays'); i_valor = onde('the amount you want'); i_ativo = onde('I activate')
+    i_outros = onde('the other amounts'); i_100 = onde('one hundred thousand'); i_par = onde('parallel reality'); i_cta = onde('tap my profile picture')
+    i_perfil = onde('already on my profile')
+    et = [
+        {'titulo': 'Imagem 1, a das falas: sentada na sala, na frente da janela com o mar, de cardigã preto de crochê, com o caderno vermelho; no Muse, só com o blueprint',
+         'nome': IMG89, 'tipo': 'img', 'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
+         'quadros': (f'1 imagem por vez. {conf} Como no v2 da astróloga: a janela grande atrás com os morros verdes e o mar, a cortina cinza fina, o mensageiro de conchas '
+                     'na parede, o teto de madeira, a luz do dia, o caderno vermelho fechado no colo; SEM bandeira (como no v2). '
+                     f'Se o caderno vier com texto na capa, gere de novo. Salve como {IMG89}.'),
+         'prompt': PROMPT_IMG89},
+        {'titulo': 'Imagem 2, as mãos (o close do passo a passo, como no v2 de 0:30 a 1:25): o caderno vermelho aberto na mesa, a mão com a caneta; SEM a folha da Nora',
+         'nome': IMG_MAOS, 'tipo': 'img', 'anexar': 'NADA (é só a mão; sem a folha e sem a imagem 1)',
+         'quadros': ('1 imagem. Confira: a página em branco, só com as linhas (nenhuma letra), a manga preta de crochê com as florzinhas e a pulseira vermelha no pulso, '
+                     f'o marca-texto amarelo ao lado, 5 dedos, nenhum rosto. Salve como {IMG_MAOS}.'),
+         'prompt': PROMPT_MAOS},
+        {'titulo': 'Imagem 3, o sol já desenhado (a mesma foto, com o círculo e os 5 raios na página)',
+         'nome': IMG_SOL, 'tipo': 'img', 'anexar': f'só a {IMG_MAOS}',
+         'quadros': (f'1 imagem. Confira: igual à {IMG_MAOS}, só com o solzinho azul no meio da página, sem nenhuma letra dentro nem em volta. Salve como {IMG_SOL}.'),
+         'prompt': PROMPT_SOL},
+        {'titulo': f'Clipe B1 das mãos (sem fala): ela desenha o círculo e os 5 raios; fica por cima do {tk(i_circ)} e do {tk(i_raios)}',
+         'nome': B1, 'tipo': 'vid', 'duracao': 10, 'anexar': f'a {IMG_MAOS}',
+         'quadros': ('No Muse, na mesma conversa, depois dos takes de fala: anexe a imagem e cole o bloco. Confira: nenhuma letra na página, a mão igual, ninguém fala. '
+                     f'Se aparecer letra torta, gere de novo. Salve como {B1}.'),
+         'prompt': muse_clip(B1, IMG_MAOS, VID_B[B1])},
+        {'titulo': f'Clipe B2 das mãos (sem fala): o marca-texto em volta da ponta de um raio; por cima do {tk(i_ativo)} e do {tk(i_outros)}',
+         'nome': B2, 'tipo': 'vid', 'duracao': 10, 'anexar': f'a {IMG_SOL}',
+         'quadros': f'Anexe a {IMG_SOL} e cole o bloco. Confira: o sol igual ao da imagem, nada legível, ninguém fala. Salve como {B2}.',
+         'prompt': muse_clip(B2, IMG_SOL, VID_B[B2])},
+        {'titulo': f'Clipe B3 das mãos (sem fala): o risco embaixo do sol; por cima do {tk(i_par)}',
+         'nome': B3, 'tipo': 'vid', 'duracao': 10, 'anexar': f'a {IMG_SOL}',
+         'quadros': f'Anexe a {IMG_SOL} e cole o bloco. Confira: nada legível, ninguém fala. Salve como {B3}.',
+         'prompt': muse_clip(B3, IMG_SOL, VID_B[B3])},
+    ]
+    P['pre_gancho'] = {'titulo_secao': 'As 3 imagens e os 3 clipes das mãos (no Muse)',
+                       'conceito': (f'A cópia de {v["copia"]}. A avatar nova (a nora-v4-blueprint: loira, sardas, olhos castanho-esverdeados) {v["lugar_pt"]}, de {v["roupa_pt"]}. '
+                                    f'O passo a passo ({tk(i_circ)} ao {tk(i_par)}) aparece como no dela: o close das mãos no caderno, com a voz da Nora por cima (eu monto).'),
+                       'modo': ('Muse, na conversa da Nora. A imagem 1 só com a nora-v4-blueprint; as imagens 2 e 3 e os 3 clipes das mãos sem a folha (é só a mão). '
+                                'Ordem: as 3 imagens, depois os takes de fala pela Central, e por último os 3 clipes das mãos.'),
+                       'etapas': et}
+    P['imagens_titulo'] = 'A imagem das falas'
+    P['refs'] = [f'{IMG89}: T01 a T{n + nf:02d}', f'{IMG_MAOS}: o clipe B1', f'{IMG_SOL}: os clipes B2 e B3']
+    P['imagens'] = [{'rotulo': f'IMAGEM 1 · {IMG89}', 'cena': 'gerada no Muse (seção das imagens)', 'anexar': f'a {IMG89}'}]
+    T = TEXTOS89
+    P['roteiro'] = {
+        'id': f'{nn}-{v["pref"].upper()}-{DIA[1:]}',
+        'titulo': f'{nn} · Insta e Face {v["hora"]} · a 3ª rodada do formato da astróloga, o sol no caderno (o v2, os 5 mil em 1 dia) · {v["lugar_pt"]}, de {v["roupa_pt"]}',
+        'duracao_total': 112,
+        'descricao_instagram': T['insta'], 'descricao_face': T['face'],
+    }
+    P['videos'] = [{'rotulo': (f'T{i + 1:02d}' if i < n else f'T{i + 1:02d} (só Face)'), 'cena': (sufs[i] if i < n else face[i - n][2]), 'duracao': 10,
+                    'primeiro_quadro': 'IMAGEM 1 (' + IMG89 + ')', 'acao': '', 'b_roll': '', 'fala': todas_falas[i], 'movimentacao': movs[i], 'arquivo': nomes[i]}
+                   for i in range(n + nf)]
+    P['texto_tela'] = {'hook': HOOK89, 'hook_comeca': '0,0 s', 'hook_termina': '~4,5 s', 'hook_alt': '', 'extras': []}
+    B24.mapa(P)
+    m = P['mapa_tela']
+    # a tela do v2 (medida no vídeo dela, 30/11 ~16h): o título em 1 linha, branco em negrito com sombra preta e brilho amarelo, no alto, de 0 a ~4,5 s; a legenda
+    # amarela (#E3F332) com contorno preto, na altura do peito, o vídeo todo; sem o 222 e o 11:11; sem música (as pausas dela só têm o ruído grave da sala)
+    m['estilos'][0] = {'nome': 'Texto no topo (eu ponho)', 'fonte': 'Poppins Bold, em maiúsculas', 'cor': 'branco com sombra preta e brilho amarelo #E9D513 em volta (medidos no vídeo dela)',
+                       'tamanho': '1 linha: “IT CAN HAPPEN IN JUST 1 DAY!”', 'contorno': 'sombra preta + brilho amarelo',
+                       'obs': 'No alto, de 0 a ~4,5 s, como no v2 (“ACONTECEU EM 1 DIA APENAS!”). O “aconteceu” vira “pode acontecer”: a Nora não conta resultado (regra 2.1).'}
+    m['estilos'][1] = {'nome': 'Legenda (eu ponho)', 'fonte': 'Instrument Sans Medium', 'cor': 'amarela #E3F332 (medida no vídeo dela), em minúsculas', 'tamanho': '1 a 3 linhas', 'contorno': 'preto fino',
+                       'obs': 'Na altura do peito (~77% da altura), o vídeo todo, também sobre o close das mãos, como no v2.'}
+    m['numeros'] = []
+    m['regras'][0] = ('A tela igual à do v2: o título branco com brilho amarelo só nos primeiros ~4,5 s, a legenda amarela com contorno preto o vídeo todo, sem o 222 e o 11:11; '
+                      f'do {tk(i_circ)} ao {tk(i_par)}, o close das mãos (os clipes B1 a B3) com a voz por baixo; a seta grande só no CTA do story (o nosso acréscimo).')
+    P['comentario_fixado'] = {'insta': T['fix_insta'], 'face': T['fix_face'] + B29.FB}
+    ct = P['central']
+    ct['config'] = B27.config(v_img, n + nf)
+    for sc in ct['config']:
+        for campo in sc['campos']:
+            if campo['campo'].startswith('LIVRE'):
+                campo['valor'] = f'colar o texto abaixo (a imagem: {IMG89}; a Nora {v["lugar_pt"]}, de {v["roupa_pt"]})'
+            elif campo['campo'] == 'Atmosfera / mood':
+                campo['valor'] = 'Caloroso e acolhedor'
+    ct['colagens'] = [{'titulo': f'{nn}: a colagem do T01 ao T{n + nf:02d} (os {nf} últimos são só do Face)', 'fala': ' '.join(todas_falas),
+                       'movimentacao': movs, 'takes': list(range(n + nf))}]
+    ct['conferir'] = (f'Conferir em cada take: o rosto da folha nova (loira, sardas), os olhos castanho-esverdeados, de {v["roupa_pt"]}, {v["lugar_pt"]}; ela fala uma vez só, '
+                      'com o caderno vermelho, e diz os números por extenso.')
+    ag = copy.deepcopy(ct['agente'])
+    ag['imagem'] = IMG89
+    velho = 'Name each clip with its prompt number (01, 02, 03 and so on).'
+    assert velho in ag['aviso']
+    ag['aviso'] = ag['aviso'].replace(velho, 'Name each clip with exactly this file name, so the downloaded file already has it: '
+                                      + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(n + nf)) + '.')
+    ag['aviso'] += (' Each clip says only the words of its own Prompt, once: never words from the previous or the next Prompt, never a sentence twice; '
+                    'if the words end before the clip ends, she stays silent.')
+    lista = ' · '.join(f'T{i + 1:02d} começa em “{" ".join(f.split()[:5])}…” → {nomes[i]}' for i, f in enumerate(todas_falas))
+    msg = ('“Now generate the remaining prompts from my previous message, exactly as written, in the same order, using the attached image as the first '
+           'frame of every clip, and name each clip with exactly this file name: ' + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(6, n + nf)) + '.”')
+    ag['passos'] = [
+        (f'Na Central: preencha como na seção da Central (o LIVRE, a voz, o prompt de consistência de voz, a atmosfera “Caloroso e acolhedor” e as {n + nf} linhas de '
+         f'movimentação do {nn}) e cole a fala inteira, do T01 ao T{n + nf:02d}. Confira: {n + nf} takes (o T{n + 1:02d} começa em “{" ".join(face[0][0].split()[:4])}…”).'),
+        (f'O vídeo inteiro (T01 a T{n + nf:02d}, {n + nf} clipes): no Muse, anexe a {IMG89} + o aviso do Muse + o “COPIAR TUDO JUNTO”. O Muse gera 5 ou 6 por vez: '
+         f'depois dos primeiros, mande na mesma conversa, com a mesma imagem: {msg} Repita a mesma mensagem até sair o T{n + nf:02d}.'),
+        f'Confira os nomes ao baixar (o site põe “media-generation-” na frente e um código no fim; pode deixar). Se algum vier com nome aleatório, ouça o começo e renomeie: {lista}.',
+        (f'Confira cada take: o rosto da folha nova (loira, sardas); os olhos castanho-esverdeados (iguais em todos); {v["roupa_pt"]}; o caderno vermelho; '
+         'ela fala uma vez só e fecha a boca no fim. Se o Muse recusar: “Generate prompt X again, exactly as written.”'),
+        ('Se a voz de algum take sair diferente das outras, gere aquele de novo na mesma conversa, pedindo “exactly the same voice as the other clips of this video”. '
+         'Se aparecer o erro de limite do dia, me avise com quantos saíram.'),
+        f'Por último, os 3 clipes das mãos (B1, B2 e B3), na seção das imagens e dos clipes, um por vez, cada um com a imagem que a etapa diz.',
+    ]
+    ag['intro'] = (f'No Muse, na mesma conversa da Nora (a voz). São {n + nf} clipes de fala, todos com a {IMG89}, pela Central, numa colagem só: os {n} do Insta e, '
+                   f'no fim, os {nf} só do Face. Depois, os 3 clipes das mãos, sem fala.')
+    ct['agente'] = ag
+    P['silencio'] = {
+        'intro': (f'Arraste na “M2M FusionZ” só os {n + nf} takes de fala (T01 a T{n + nf:02d}), sem separar nada. Ela junta pela ordem do nome, então os {nf} só do Face '
+                  'ficam no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO. Os 3 clipes das mãos NÃO entram na FusionZ.'),
+        'nome': f'{nn}-cortado', 'juntar': 'LIGADO', 'transicao': 'Corte seco', 'ordem': f'T01 a T{n + nf:02d} (os {nf} últimos são os do Face)',
+        'depois': [f'Suba os {n + nf} takes e espere a Prévia.', f'Confira a primeira palavra do T01 e a última do T{n + nf:02d}.',
+                   'Se um corte comeu o fim de uma palavra, arraste a borda dele ou suba a margem de respiro.', f'Clique em Cortar e baixar e salve como {nn}-cortado.'],
+    }
+    f_ab, f_val, f_out, f_cta = n, n + 1, n + 2, n + 3
+    como = (f'INSTA ({nn}-final): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE): {tk(f_ab)} (a abertura sem os dólares) + {tk(1)} ao {tk(i_circ)} + {tk(f_val)} '
+            f'(os raios e o que ela quer, sem o valor) + {tk(i_ativo)} + {tk(f_out)} (os outros pedidos, sem os valores) + {tk(i_par)} ao {tk(i_cta - 1)} + {tk(i_perfil - 1)} + '
+            f'{tk(f_cta)} (o comentário). Ficam fora do Face: o T01, o {tk(i_valor)} e o {tk(i_outros)} (os dólares; regra 4.1), o CTA do story ({tk(i_cta)} e '
+            f'{tk(i_cta + 1)}) e o {tk(i_perfil)} (“on my profile”). Nos 2: do {tk(i_circ)} ao {tk(i_par)}, eu ponho o close das mãos (B1, B2 e B3) por cima, com a voz dos takes por baixo.')
+    P['edicao_linha'] = [
+        {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes de fala. Os 2 vídeos (Insta e Face) e o close das mãos eu faço aqui.', 'como': como},
+        {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado',
+         'como': 'Começa direto no T01, sem gancho. Os takes só do Face ficam no fim, como vieram da FusionZ.'},
+        {'quando': '1. Do começo ao fim', 'texto': 'SEM música (como no v2)', 'como': 'Medi o áudio do vídeo dela: nas pausas só tem o ruído grave da sala, sem música. Deixe só o som dos takes. Sem riser (regra 12.4).'},
+        {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': f'Exporte SEM nenhum texto e mande aqui no chat do Code, junto com os 3 clipes das mãos ({B1}, {B2} e {B3}) como saíram do Muse',
+         'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive; os 3 clipes na mesma pasta). Eu devolvo em ~20 min os 2 prontos: o {nn}-final (Insta) e o {nn}-final-FACE.'},
+    ]
+    P['story'] = {'ja_postado': True, 'nota': STORY_0112}
+    P['pecas'] = {
+        'titulo_decisao': 'Resumo',
+        'lista': ([{'nome': IMG89, 'tipo': 'imagem das falas', 'status': 'gerar', 'onde': 'No Muse (seção das imagens).', 'descricao': 'a sala com a janela e o mar, o cardigã preto de crochê, o caderno vermelho'},
+                   {'nome': IMG_MAOS, 'tipo': 'imagem das mãos', 'status': 'gerar', 'onde': 'No Muse, sem a folha.', 'descricao': 'o caderno vermelho aberto na toalhinha de renda, a mão com a caneta'},
+                   {'nome': IMG_SOL, 'tipo': 'imagem das mãos', 'status': 'gerar', 'onde': 'No Muse, só com a imagem 2.', 'descricao': 'a mesma, com o solzinho desenhado'}]
+                  + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(n + nf)]
+                  + [{'nome': b, 'tipo': 'clipe sem fala', 'status': 'gerar', 'descricao': VID_B[b].split(': ', 1)[1].split(' No one')[0]} for b in (B1, B2, B3)]),
+        'decisao': [
+            ('O QUE ESTE VÍDEO TESTA: a 3ª rodada do formato da astróloga (o nora87 foi a 1ª, o nora88 a 2ª), agora com a cópia do v2: o close das mãos fazendo o passo a '
+             f'passo ({tk(i_circ)} ao {tk(i_par)}, ~30 s), que o nora87 e o nora88 não têm, e um vídeo mais curto (~1:50; o dela tem 2:23). A medida: os salvos e os '
+             'compartilhamentos, a % aos 30 e aos 60 s (o trecho das mãos), as visitas ao perfil e os cliques, contra o nora87 e o nora88.'),
+            (f'{n} takes no Insta ({palavras} palavras, ~1:50) + {nf} só do Face = {n + nf} clipes de fala no Muse, 3 imagens e 3 clipes das mãos sem fala. '
+             'Saem: o resultado dela e o print do banco (os 5 mil no mesmo dia; regra 2.1: na boca da Nora vira prova inventada), o Joe Dispenza e a Camila Azambuja (pessoas reais) '
+             'e o ritual coletivo dela (vira o CTA do story). O título “ACONTECEU EM 1 DIA APENAS!” vira “IT CAN HAPPEN IN JUST 1 DAY!”. O fim dela (a próxima carta) aponta para o nora87, '
+             'que já está no perfil. Nenhuma letra na página do caderno (o texto feito por IA sai torto): a palavra, os valores e as frases ficam na fala e na legenda.'),
+            (f'Insta e Face {v["hora"]}. No Face: abre com o {tk(f_ab)} (sem os dólares) e termina no 1º comentário; sem os valores e sem o CTA do story (regra 4.1). '
+             'A TELA E O SOM IGUAIS AOS DO V2: o título branco com brilho amarelo nos primeiros ~4,5 s, a legenda amarela com contorno preto o vídeo todo, sem o 222 e o 11:11, '
+             'sem música; a seta grande só no CTA do story.'),
+            ('A CHECAGEM DO TAKE 1: a pergunta fica na cabeça de quem vê (“que técnica é essa?”), como no dela; o gancho visual, escrito e falado juntos (o caderno vermelho, '
+             'o título “IT CAN HAPPEN IN JUST 1 DAY!” e a fala); formato que já viralizou: o v2 da @raissazan (mais de 400 mil views), do mesmo tutorial do v1 (431 mil).'),
+        ],
+    }
+    P['ordem'] = ['pecas', 'prehook', 'central', 'cenas', 'agente', 'silencio', 'textotela', 'story', 'descricao', 'comentario', 'respostasface']
+    return P, n, palavras
+
+
+if __name__ == '__main__':
+    s3 = importlib.util.spec_from_file_location('b3011', R / 'ferramentas-painel/dia-3011/build_dia_3011.py')
+    B30 = importlib.util.module_from_spec(s3); s3.loader.exec_module(B30)
+    s4 = importlib.util.spec_from_file_location('b88', R / 'ferramentas-painel/dia-3011/build_nora88.py')
+    B88 = importlib.util.module_from_spec(s4); s4.loader.exec_module(B88)
+    usados = ({t['fix_face'] for t in B27.TEXTOS.values()} | {t['fix_face'] for t in B29.TEXTOS.values()} | {B30.TEXTOS87['fix_face'], B88.TEXTOS88['fix_face']})
+    assert TEXTOS89['fix_face'] not in usados
+    P, n, pal = montar89()
+    print('nora89', n, 'takes,', pal, 'palavras')
+    for i, f in enumerate(FALA_89):
+        print(f'  T{i + 1:02d} ({len(f.split())}) {f}')
+    for j, (f, _, s_) in enumerate(FACE89):
+        print(f'  T{n + j + 1:02d} FACE ({len(f.split())}) {f}')
+    B27.salvar(P, 'nora89', 'Painel nora89 · o sol no caderno (a cópia do v2 da astróloga) · 30/11')

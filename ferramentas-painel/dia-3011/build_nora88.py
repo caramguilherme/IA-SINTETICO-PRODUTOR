@@ -258,7 +258,8 @@ def montar88():
         {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': 'Exporte SEM nenhum texto e mande aqui no chat do Code',
          'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). Eu devolvo em ~20 min os 2 prontos: o {nn}-final (Insta) e o {nn}-final-FACE.'},
     ]
-    P['story'] = {'ja_postado': True, 'nota': B29.STORY}
+    P['story'] = {'ja_postado': True, 'nota': ('Antes de postar: o story no ar no Insta e no Face (se o último tiver mais de ~22 h, reposte antes), com o adesivo de link de sempre '
+                                               '(STORYIG no Insta, FACE no Face). Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')}
     P['pecas'] = {
         'titulo_decisao': 'Resumo',
         'lista': ([{'nome': IMG88, 'tipo': 'imagem das falas', 'status': 'gerar', 'onde': 'No Muse (seção da imagem).', 'descricao': 'a manta florida, a janela de cortina branca, o caderno de estrelas'}]
