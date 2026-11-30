@@ -1574,3 +1574,14 @@ e nos de tarot, vc fala das cartas na fala ou só mostra elas na mão? aqui a gn
 
 - **Por quê:** a pergunta das cartas serve ao teste "as cartas na fala e no CTA" da `FILA` (a pesquisa oficial manda falar delas; o DM do Gustavo de 03/11, não). **Fato do contato:** o Lito também roda 1 teste por dia, como a regra 13.3b da Nora, e acha que o conteúdo que combina com a persona da avatar (tarô, na dele) viraliza mais.
 
+## ENVIADO, RECEBIDO e SUGERIDO (30/11/2026 ~13h05; DM do Marcus [MVM]; print em `MATERIAIS-PRINTS-METRICAS-30-11/dm-marcus-30-11-1259.jpg`)
+- **O que o aluno mandou (12h58, a versão dele, sem as dicas do Insta e com uma pergunta nova):** "pse mano, faz mt sentido oq vc falou da contingência kkk / me conta como vai essa conta nova sem aquecer, to querendo testar isso nas próximas avatares tb / vc fez quantas vendas já? aqui no legacy com a appyon".
+- **A resposta dele (12h59):** "blz meu mano / fiz so uma msm.. ta foda / c vc animar mano / bora trocar mais ideia / se ajudar / to vendo q tamo no mesmo barco / mesmo padrão / Os cara do suporte caga tbm.. pelo preço q foi essa porra".
+- **A resposta sugerida (uma mensagem só; conta como enviada, P44):**
+
+bora mano, tamo junto
+uma coisa que funcionou aqui no face: pegar um video que ja rodou e gerar de novo só o take 1, com outra fala, e deixar o resto igual. foi assim que saiu o de 4,5k e a venda
+e o teu de 60k, qual era o gancho? se quiser a gnt troca os links dos que mais rodaram, te mando os meus
+
+- **De onde vem:** o nora76-FACE (as letras do nome + o corpo do nora75, 4.516 views, o mais provável da venda de 25/11; `METRICAS-NORA-LEIA.md`, 26/11 10h05) e a regra do Face de 24/11 (o Take 1 gerado novo). **Fato do contato:** o Marcus tem 1 venda só, como o aluno, e está aberto a trocar ideia ("bora trocar mais ideia, se ajudar").
+
