@@ -1554,3 +1554,12 @@ me conta como vai essa conta nova sem aquecer, to querendo testar isso nas próx
 tmj mano, precisando é só chamar
 e o rateio, ta valendo a pena msm? as contas não caem? to pensando em pegar ou comprar conta no telegram, mas lá é sem garantia
 
+## RECEBIDO e SUGERIDO (30/11/2026 ~13h05; DM do Cardoso.eth; print em `MATERIAIS-PRINTS-METRICAS-30-11/dm-cardoso-28-11-1545.jpg`)
+- **O aluno mandou em 26/11 16h33** a resposta sugerida (o "face ta salvando", "4 contas ja é brabo" e a pergunta: as 4 Páginas no perfil pessoal ou em perfis separados?).
+- **A resposta dele (28/11 15h45):** "Está todos no meu perfil pessoal / Caso caiu e mais fácil de recuperar". É o contrário do conselho do gabrielbfrota (cada Página numa BM separada; "o cenário ideal seria 1 página por perfil") e do Eric Veiga (tirar a Página do perfil pessoal), anotados no item 4 do `PENDENCIAS-DO-ALUNO.md`.
+- **A resposta sugerida (uma mensagem só; conta como enviada, P44):**
+
+boa, faz sentido
+a minha tb ta no meu pessoal
+vc tem outro adm nas paginas ou 2fa ligado? to com medo de cair o perfil e perder a pagina que ta vendendo
+

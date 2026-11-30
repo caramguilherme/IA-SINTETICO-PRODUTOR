@@ -56,6 +56,7 @@ Aprova a ordem? Pode trocar qualquer dia.
   - A Página "que mais vende" do Pedro⚡ foi suspensa (27/11 11h58), e a Luana perdeu as melhores dela.
   - A saída que o gabrielbfrota deu: cada Página numa BM separada, dentro do Business Suite, para poder movê-la para outro perfil se der problema. "O cenário ideal seria 1 página por perfil."
   - O fornecedor de perfis que o Gustavo indicou: https://araujoed.online/araujocontingencia-mvm
+- **Novo (28/11, DM do Cardoso.eth, 4 Páginas só no Face, 2 do Manifestation e 2 do Risely):** "Está todos no meu perfil pessoal / Caso caiu e mais fácil de recuperar": o contrário do gabrielbfrota (1 Página por BM ou por perfil). A pergunta seguinte a ele (outro administrador ou 2FA?) está no `CONTATOS-ALUNOS.md`, 30/11.
 - A decisão é sua.
 
 ### 5. O "free" e a série dos signos nos mesmos dias (nova, 27/11 ~15h45; você: "depois vejo")
