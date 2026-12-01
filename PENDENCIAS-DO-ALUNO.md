@@ -7,10 +7,10 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 ## Hoje, terça 01/12 (posto em dia no pente fino, ~06h)
 - **Quando acordar:** as views do nora89 e do nora88 no Insta. O nora88 estava com 0 com ~3h20, e o nora89 é o teste: se ele ganhar views, o problema foi só o envio do nora88.
 - **Até ~16h10:** repostar o story, no Insta e no Face.
-- **Até 19h:** a tarefa 01 do sprint no #sprint-legacy (o texto foi dado em 01/12 ~00h45).
+- **Até 19h:** a tarefa 01 do sprint no #sprint-legacy (o rascunho está no `MATERIAIS-SPRINT-1-30-11/LEIA.md`, logo abaixo da tarefa; percorrer o funil como cliente antes de postar).
 - **20h:** a aula 2 do sprint (a gravação, quando sair, vem para cá).
 - **Quando der:** os Insights do Insta do nora87 (~24 h) e do nora89, e o Tracker de 30/11 e de hoje.
-- **A vaga na Appyon:** a combinação era não cobrar o Marcelo antes de 01/12; a partir de hoje, pode (o texto está no `FATOS`).
+- **A vaga na Appyon:** você já mandou o acompanhamento ao Marcelo em 30/11, até ~11h35; agora é esperar a resposta dele, sem mandar outra (corrigido em 01/12 ~10h30: eu tinha escrito que a cobrança era a partir de hoje).
 
 ## Para você decidir
 

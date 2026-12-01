@@ -106,6 +106,13 @@ Mandado pelo aluno em 01/12/2026 ~00h05 (o Loom, postado por Wendi Shintani "abo
   - o que o funil promete na 1ª tela;
   - em que tela você sairia, e por quê;
   - que gancho você escreveria para essa promessa.
+- **O rascunho da resposta do aluno** (dado no chat na madrugada de 01/12 e guardado aqui no pente fino; o prazo é 01/12 às 19h, pelo #sprint-legacy; ele percorre o funil como cliente antes e ajusta):
+  ```
+  oferta: manifestação 2027
+  o que o funil promete na 1ª tela: que algo poderoso quer falar comigo sobre 2027, e que as 3 cartas vão revelar a verdade sobre o meu ano
+  em qual tela eu sairia e por quê: no vídeo (tela 8). o botão só aparece aos 16 min, e quem tá no celular com pressa fecha antes de ver a oferta
+  gancho que eu escreveria: "if you keep seeing 11:11, something powerful wants to speak to you about 2027. pick your 3 cards before you scroll"
+  ```
 - **Das perguntas, o que vale para a Nora:**
   - **o vídeo que viralizou e não vendeu** (1:09:01 a 1:09:19): "não reposto… refaço ele aproveitando o gancho e mudando o body. Refaço ele mudando o gancho, aproveitando o body… uso ele como matriz";
   - **não há duração ideal** (1:11:53 a 1:12:01): "tem gente vendendo com vídeo de 30 segundos e… de 3 a 5 minutos… o que importa é a sua copy";
