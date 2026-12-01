@@ -122,13 +122,16 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 | Kailane | Pergunta no chat-geral (22/11 15h28): no Muse, o vídeo começa com a avatar da imagem e termina com outra | | | **Resposta pública enviada em 23/11** (30ª leitura: a mesma imagem como 1º quadro em todo take; o rosto só mudou num clipe sem fala, depois de ~4,5 s) | |
 | Vinicius | Pergunta no chat-appyon (21/11 18h19): boas hashtags de manifestação | | | **Resposta pública enviada em 23/11** (30ª leitura: as 3 a 5 do nicho que a Nora usa) | |
 | Diego Brito | Pergunta no chat-appyon (23/11 00h11): pôr o link em todo comentário dá spam? E automatizar? Comprou Páginas para monetizar (2 vídeos com 136 mil e 151 mil sem link) | | | **Resposta pública enviada em 23/11** (31ª leitura: a aula 16 e o nosso comentário fixado) | |
-| Diego Lima | Pergunta no chat-appyon (23/11 13h45): o adesivo do story recusa o link de afiliado ("Please enter a valid link") | | | **Resposta pública enviada em 24/11** (32ª leitura: o link inteiro, sem encurtador; conferir espaço e o https://) | |
+| Diego Lima | Pergunta no chat-appyon (23/11 13h45): o adesivo do story recusa o link de afiliado ("Please enter a valid link") | | | **Resposta pública enviada em 24/11** (32ª leitura: o link inteiro, sem encurtador; conferir espaço e o https://). **2ª pergunta (30/11 09h39): separar as variações por rede quando o Face e o Insta respondem diferente? Resposta pública enviada em 01/12** (38ª leitura: o nosso Face × Insta) | |
 | Helta Almeida | Pergunta no chat-geral (23/11 20h12): tem aula de como desflopar a conta? | | | **Resposta pública enviada em 24/11** (32ª leitura: a call de 18/11, 0:07:13 a 0:08:13, e o nosso dado do skip da abertura repetida) | |
-| Thawam [MVM] | 1 a 2 vendas por dia com 2 contas (Insta e Face) e 3 posts por dia (chat 28/11 08h24); já tinha dado a dica da bandeira e da camiseta dos EUA (35ª leitura) | | A grade de 3 por dia da Nora | **Parabéns com 1 pergunta enviado em 29/11** (37ª leitura: as vendas vêm mais do Insta ou do Face). Se responder, anotar: é a pergunta que mais importa para a Nora (o Insta dela não vende) | Se ajudar |
+| Thawam [MVM] | (38ª leitura: perdeu o perfil do Face com as Páginas e o Insta pessoal em 29/11 09h13, apelação pedida; não respondeu a pergunta da 37ª no chat) 1 a 2 vendas por dia com 2 contas (Insta e Face) e 3 posts por dia (chat 28/11 08h24); já tinha dado a dica da bandeira e da camiseta dos EUA (35ª leitura) | | A grade de 3 por dia da Nora | **Parabéns com 1 pergunta enviado em 29/11** (37ª leitura: as vendas vêm mais do Insta ou do Face). Se responder, anotar: é a pergunta que mais importa para a Nora (o Insta dela não vende) | Se ajudar |
 | Manu & Isa | 8 vendas em ~2 dias (#vitórias 28/11 21h08), "desde agosto postando com constância todos os dias" | | | **Parabéns enviado no #vitórias em 29/11** (37ª leitura), com 1 pergunta (quantos posts por dia). Se responder, só reagir | |
 | Diogo | Pergunta no chat (28/11 09h25): alguém performa no Manifestation sem o formato de cartas? Explicou como criar uma skill no Claude (fórum, 28/11 09h51) | | | **Resposta pública enviada em 29/11** (37ª leitura: a 1ª venda da Nora veio de um vídeo sem carta, as letras do nome + a mensagem do Arcanjo) | |
 | ASAF | Pergunta no chat (28/11 00h01): dá para baixar as aulas do Loom? | | | **Resposta pública enviada em 29/11** (37ª leitura: o yt-dlp, como fazemos aqui) | |
 | Verix | Dica no chat-appyon (23/11 19h09): dar "Check" no clipe do Muse que acertou e salvar como padrão | Muse acerta mais com o modelo salvo (relato dele) | A tentar no próximo clipe que acertar, se o aluno achar o botão | **Agradecimento com 1 pergunta enviado em 24/11** (32ª leitura: onde fica o "Check"). Se responder, anotar e só reagir | Se ajudar |
+| Raissa Cedro | Pergunta no chat-appyon (30/11 23h04): 25 cliques e poucos checkouts, o que pode ser? | | | **Resposta pública enviada em 01/12** (38ª leitura: o Tracker por etapa da aula 1 do sprint e a régua dos 10% melhores) | |
+| Gabriel Moreno | Meta dos AirPods (US$ 5.487,80 de GMV) "escalando fofo com uma conta" (#vitórias 30/11 21h39) | | | **Parabéns enviado no #vitórias em 01/12** (38ª leitura), com 1 pergunta (Insta ou Face). Se responder, só reagir: é a fase da Nora (1 conta) | Se ajudar |
+| Filipe Barbosa [MVM] | 29/11: 1.441 cliques, 79 checkouts, 10 vendas (R$ 718,17; 0,69% clique → venda) (#vitórias 30/11 15h11) | | | **Parabéns enviado no #vitórias em 01/12** (38ª leitura), com 1 pergunta (de onde vieram os cliques). Se responder, só reagir | Se ajudar |
 
 ## (Histórico) Rascunhos de 04/11/2026 (todos enviados ou descartados; ver as marcas em cada um)
 - **Kaike de Lima (DM; ENVIADA pelo aluno em 04/11 de manhã):** "valeu demais kaike, ajudou muito / faz sentido, a nora tem uns 47 vídeos só e ainda parei uns dias essa semana, vou focar na constância / to testando exatamente isso agora: mesmo corpo e pré-hook novo (um tsunami kkk) / uma dúvida rápida: esses pré-hooks diferentes que vc fez eram mais bizarros, fora do nicho, ou coisa do nicho mesmo (cristal, vela, carta etc)?"
@@ -1593,4 +1596,34 @@ e o teu de 60k, qual era o gancho? se quiser a gnt troca os links dos que mais r
 caraca, 63k com 40s é brabo
 3,3k de comentario é mt, vc pediu pra comentar alguma coisa na copy?
 e vc ta usando heygen tb? aqui to demorando mt gerando take por take no muse, to pensando em algo mais simples
+
+## SUGERIDO (01/12/2026 ~02h15; 38ª leitura; uma mensagem para cada um; contam como enviadas)
+**1. Diego Lima, no #chat-appyon** (responder a mensagem dele de 30/11 09h39, "vocês separam as variações fazendo os vídeos exclusivos pro facebook e outros… pro instagram?"):
+
+aqui acontece direto, o mesmo video foi 4,5k no face e ficou em 130 no insta
+no face, o que pegou eu reaproveito o corpo e gero só um take 1 novo (acho que foi assim que saiu minha 1ª venda)
+no insta cada post eu gero do zero, mesma copy mas outra roupa e outro cenario, pq o reaproveitado travou la
+entao na pratica cada rede fica com as suas variações
+
+- **De onde vem:** o nora76-FACE (4.516 views) e o nora76 no Insta (~135), o mesmo corpo do nora75 com as letras do nome na frente (`METRICAS-NORA-LEIA.md`, 24/11 e 26/11 10h05); a venda de 25/11, a mais provável do nora76-FACE; a regra do Insta de 24/11 11h10 (tudo novo) e a do Face de 24/11 10h59 (o Take 1 novo).
+
+**2. Raissa Cedro, no #chat-appyon** (responder a mensagem dela de 30/11 23h04, "quando ta tendo tipo 25 cliques e poucos checkouts oq pode ser?"):
+
+olha no tracker por etapa: clique > view quiz > start > end quiz > checkout. onde cair mais é onde tem que mexer (o gustavo mostrou isso na aula de ontem)
+mas 25 cliques ainda é pouco pra concluir: pela régua dos 10% melhores do painel do mvm, uns 58% começam o quiz e só uns 7% de quem começa chega no checkout, dá mais ou menos 1 checkout a cada 25 cliques
+aqui foi igual, num dia de 16 cliques saiu 1 checkout
+
+- **De onde vem:** a aula 1 do sprint ("onde cai mais, é lá que mexe"; `MATERIAIS-SPRINT-1-30-11/LEIA.md`); o Dashboard do MVM de 20/11 (58,4% começam o quiz, 6,8% de quem começa chega ao checkout; 25 × 0,584 × 0,068 ≈ 1); o Tracker da Nora de 25/11 (16 cliques, 1 checkout, 1 venda).
+
+**3. Gabriel Moreno, no #vitórias** (responder a mensagem dele de 30/11 21h39, os AirPods):
+
+parabens gabriel!! airpods com uma conta só é brabo
+essa conta é insta ou face?
+
+**4. Filipe Barbosa, no #vitórias** (responder a mensagem dele de 30/11 15h11, "ontem foi o meu melhor dia"):
+
+parabens filipe!! 79 checkouts num dia é mt
+os cliques vieram mais do insta ou do face?
+
+- **Fora desta leitura:** o Tomas (o link na legenda do Reels): não sabemos com certeza; o Pedro⚡ (o "acesso limitado" no Face): não temos a solução.
 

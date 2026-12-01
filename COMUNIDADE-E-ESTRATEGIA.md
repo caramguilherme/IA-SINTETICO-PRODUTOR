@@ -1561,3 +1561,43 @@ Arquivos: `HISTORICO-DISCORD/chat-appyon_12-11-madrugada.md`, `vitorias-dolar_12
 ## 01/12/2026 ~00h45 - Sprint #1 do Gustavo (30/11): o funil e cada etapa até a compra
 Loom (1:33:08) e slides lidos inteiros (`MATERIAIS-SPRINT-1-30-11/LEIA.md`; `TRANSCRICOES/2026-11-30-sprint1-funil-gustavo.md`). **O que muda para a Nora:** a leitura do Tracker por etapa ("onde cai mais, é lá que mexe"): em 25/11, 15 abriram o quiz e 8 começaram (53%), o caso "a página não é o que o Reel prometeu"; vai à `FILA` como teste a estrutura "o reel promete o que o quiz entrega" (S1), as cartas do funil no vídeo (S2, contra a regra 3.5, decisão do aluno), a estética da página (S3), no máximo 2 CTAs (S4), o 444 e o 777 (S5); o link na legenda do Face perde peso (S6). **Confirma:** a bandeira e a proxy dos EUA, o story todo dia, o link conferido, Face e Insta sem vincular, 1 mudança por vez, refazer o viral como matriz, sem duração fixa, não falar do produto. **Fora:** o "Comment [PALAVRA]" com o link na DM automática (adiada pelo aluno em 06/11; a aula mesma diz que a Meta limita as DMs), o Love Reading e a prova social da página (sem fonte). A tarefa do sprint vai no #sprint-legacy (texto pronto na resposta ao aluno).
 
+
+## 01/12/2026 ~02h15 - Discord, 38ª leitura (28/11 21h41 a 01/12 00h01)
+- **Arquivos:** `HISTORICO-DISCORD/*_29-11_a_01-12.md` (pela skill em 01/12 00h15; a pasta do Drive mandada pelo aluno) e o `resumo-leitura_29-11_a_01-12.md`; 42 imagens em `HISTORICO-DISCORD/imagens/01-12/` (13 que já estavam salvas de leituras anteriores ficaram fora). chat-appyon 232 mensagens; chat-geral 40; vitórias-dólar 13; apresente-se 3; anúncios 3; avisos-appyon 2 novas; **#sprint-legacy, canal novo, 42**; fórum: a Fábrica de Vídeos e MUSE???? com mensagens novas, os outros posts sem nada novo. Sem buraco desde o marcador.
+- **Vitórias com número:**
+  - **Filipe Barbosa (vitórias, 30/11 15h11):** 29/11, o melhor dia dele: 1.441 cliques, 79 checkouts, 10 vendas (R$ 718,17): 5,5% dos cliques no checkout e 0,69% clique → venda, mais que o dobro da régua oficial (0,30%).
+  - **Gabriel Moreno (30/11 21h39):** a meta dos AirPods (US$ 5.487,80 de GMV) "escalando fofo com uma conta".
+  - **Vítor Franke (29/11 07h31):** a 1ª venda (US$ 13,61).
+  - Prêmios: o joao (AirPods e Apple Watch) e o Bruno Avelino (iPhone).
+  - **As metas da campanha, pela tela:** AirPods 4 = US$ 5 mil, Apple Watch 11 = US$ 10 mil, iPhone 17 Pro = US$ 20 mil. Eu tinha escrito US$ 30 mil para o iPhone no registro do sprint, e corrigi no `PLANO-MVM`.
+- **Avisos oficiais:**
+  - **O sprint** (Kobata, 30/11 01h14): 5 aulas às 20h até 04/12, com a tarefa no #sprint-legacy depois de cada aula, e o pedido de postar toda venda no #vitórias.
+  - **O dashboard novo** (Gustavo, 30/11 22h38): GMV, a próxima premiação, a comissão do dia e as abas Vendas e Tracker. O matheusgnatkowski diz que falta o funil do quiz; o print da Eduarda Kelly mostra Clicks, View Quiz, Starquiz, Endquiz, Checkout e Vendas.
+  - A Ju Santos (chat-geral, 13h06): o sprint é do Auraly.
+- **Face:**
+  - O **Thawam** (o de 1 a 2 vendas por dia, da 37ª) perdeu o perfil do Face com as Páginas e o Insta pessoal junto (29/11 09h13).
+  - O **Pedro⚡** ficou com "acesso limitado… durante alguns dias" para postar (30/11 17h24).
+  - **Páginas por perfil:** "no máximo 2 ou 3 páginas… se 1 pagina cair, pode derrubar todas" (Eric Veiga).
+  - **Confirmação de identidade:** o documento é do dono do perfil e o nome tem de bater (Juliana Kli). Quando o celular não mostra a confirmação, ela aparece no **app do Messenger** (Kleber e outros).
+  - O fornecedor de perfis do Gustavo voltou a responder (Raiane).
+- **Face × Insta:**
+  - O mesmo vídeo deu 5 a 6 mil no Face e cento e poucos no Insta (Ari & Lu). "Cada conta é um público diferente… focar no estilo desse publico" (briza).
+  - O Caio1094 vendeu primeiro no Face, "o insta tá performando melhor agora".
+  - O Diego Lima perguntou se separam as variações por rede e ficou sem resposta.
+- **Não descartar:**
+  - O Baran só descartou as contas com 90% de Índia; uma conta ficou ~30 vídeos com 0 a 5 views e destravou. Ele "troco o avatar, o estilo do video mas não descarto".
+  - O Caio1094: "60 vídeos é pouco… 100 vídeos são 3 por dia por 30 dias". Ele só abriu outro avatar depois de acertar um vídeo e vender.
+  - No aquecimento: "posta 10 e refaz a análise" (gabrielbfrota).
+- **Quem compra** (um slide da pesquisa pós-compra, postado pelo Wendel sem dizer de qual app; n = 105, 16 a 22/09): 55+ = 61%, 35 a 54 = 32%, mulheres 77%; "what they ask about is love and loneliness".
+- **Flow:** "Notamos uma atividade incomum" é de extensão no navegador (briza: o Claude in Chrome no navegador da conta do Flow; tirou e trocou de navegador).
+- **O briefing oficial do Manifestation** ("Tarot Manifestation · Briefing para Creators · Auraly.html", 16/11, 92 KB) está no espaço da Appyon. No notebook dá "api.appyoncreators.com foi recusada", e a Ju Santos mandou abrir em aba anônima (no celular abre).
+- **A tarefa 01 do sprint** (42 respostas): a maioria sairia na VSL (longa, sem adiantar nem acelerar), alguns na 1ª pergunta do quiz, e um achou a 1ª tela do Manifestation "artificial".
+- **Fora:** as contas de HeyGen, Gemini e Flow vendidas por bot do Telegram ("essas contas ai de 1k começaram a cair", Wall Estevam); a validação de estudante SheerID; a troca da voz pelo ElevenLabs com automação (Alessandro); a avatar parecida com a Soma ("não me arriscaria", Leocimar); o link na legenda do Reels (o Tomas perguntou, "nunca vi e acho q n dá boa", briza; não sabemos com certeza).
+- **Para a Nora (decisão minha):**
+  1. **Nada muda nas regras nem no nora89.** O Face × Insta é o caso da Nora, e a regra já cobre: no Face, o Take 1 novo sobre o corpo que pegou; no Insta, tudo gerado de novo.
+  2. **O risco da Página no perfil pessoal subiu** com mais 2 casos (o Thawam e o Pedro⚡). Segue decisão do aluno (o 2º administrador, o 2FA, a BM própria; `PENDENCIAS-DO-ALUNO.md`, item 4). **Se o Face pedir identidade:** o documento do aluno, que é o dono do perfil, pelo app do Messenger.
+  3. **O caminho do aluno se confirma:** 1 conta só até acertar, sem descartar, trocando a avatar e o estilo (o Baran e o Caio1094). É o que ele fez com a avatar nova em 29/11.
+  4. **Pedido ao aluno:** copiar e colar aqui o "Briefing para Creators" do Manifestation (pelo celular ou em aba anônima). É o briefing oficial que falta desde 17/11, diferente da "Pesquisa" de 05/11, que já temos.
+  5. **Se o Flow der "atividade incomum"** nas imagens da Nora: tirar as extensões do navegador ou usar outro (`LICOES`).
+  6. **O público comprador** (61% com 55+, 77% mulheres) confirma a Nora falando com mulheres de 45+. O slide não diz o app: não muda a copy.
+- **Respostas (P44):** ao Diego Lima (o Face × Insta), à Raissa Cedro (os 25 cliques), ao Gabriel Moreno e ao Filipe Barbosa (#vitórias) (`CONTATOS-ALUNOS.md`).
