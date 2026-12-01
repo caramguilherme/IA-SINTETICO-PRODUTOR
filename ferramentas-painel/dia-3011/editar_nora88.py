@@ -155,20 +155,29 @@ TITULO = ['The LAST magic letter', 'of the year to make', 'EVERYTHING come true'
 T_SOME = 4.0 * VEL   # ~4 s no vídeo final
 
 
+# 30/11 ~23h45 (o aluno: "o texto no inicio dos dois videos nora88 ta cobrindo o rosto da nora"): nos takes abertos da abertura a cabeça dela
+# começa a ~18,4% da altura; o título (3 linhas a 15,5%, até ~29%) cobria o rosto. Agora ele cabe inteiro na faixa da parede acima da cabeça,
+# entre 7,2% (abaixo do topo do app) e 17,8%, com a letra do tamanho que couber.
+TIT_TOPO, TIT_BASE = 0.072, 0.178
+
+
 def tam_titulo():
     dr = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
-    for s in range(84, 30, -2):
+    for s in range(84, 30, -1):
         f = ImageFont.truetype(FONTE_TIT, s)
-        if max(dr.textlength(l, font=f) for l in TITULO) <= W * 0.80: return f, s
-    return ImageFont.truetype(FONTE_TIT, 32), 32
+        asc, desc = f.getmetrics(); py = s * 0.14
+        alt = 2 * s * 1.32 + asc * 1.24 + desc * 0.35 + 2 * py
+        if max(dr.textlength(l, font=f) for l in TITULO) <= W * 0.80 and alt <= H * (TIT_BASE - TIT_TOPO): return f, s, alt
+    f = ImageFont.truetype(FONTE_TIT, 32); return f, 32, 0
 
 
-f_tit, s_tit = tam_titulo()
+f_tit, s_tit, alt_tit = tam_titulo()
 
 
 def png_titulo():
     def d(im):
-        dr = ImageDraw.Draw(im); y = H * 0.155; passo = s_tit * 1.32
+        asc0, _ = f_tit.getmetrics()
+        dr = ImageDraw.Draw(im); y = H * TIT_TOPO + (H * (TIT_BASE - TIT_TOPO) - alt_tit) / 2 + asc0 * 0.62 + s_tit * 0.14; passo = s_tit * 1.32
         for ln in TITULO:
             larg = dr.textlength(ln, font=f_tit); px, py = s_tit * 0.28, s_tit * 0.14
             asc, desc = f_tit.getmetrics()
