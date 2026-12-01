@@ -114,6 +114,11 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 - **Dashboard:** para atualizar, editar o CSV, rodar `ferramentas-painel/dashboard/preparar_csv.py`, subir a cópia sem o BOM como asset e dar `update` em `datasets/metricas` (`source.url`, `source.name`, `updated`) com `if_version`; receita completa em `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
 
 ## 4. Diário de decisões (as novas entram aqui, datadas; as anteriores a 17/11 estão em `HISTORICO-CLAUDE-MD.md`)
+- **01/12/2026 ~03h15, o nora88 e o nora89 com 0 views no Insta** (prints do aluno, ~03h13):
+  - **O que os prints mostram:** o nora88 tem ~3h20 e o nora89 foi postado há pouco. Os 2 publicaram e tocam no perfil. O Status da conta está todo verde, a "Recommendation eligibility" inclusive. O nora87, logo ao lado na grade, tem 131, e o nora88-FACE tem 108.
+  - **A causa não aparece em nenhum lugar.** Os 2 têm em comum a abertura montada com a caneta, a 1,15x e a tela da astróloga, e o nora87 não tem nenhuma das 3. Isso é hipótese.
+  - **Combinado com o aluno:** não apagar nem repostar, olhar de novo em 2 a 3 h, e conferir se a proxy estava nos EUA na hora de postar.
+  - **Também do aluno:** arrumar os destaques do perfil depois ("precisa arrumar os destaques dela, mas dps fazemos isso"). Hoje são só o "Part 2" e o "Reviews".
 - **01/12/2026 ~03h, a tarefa 01 do sprint contada e a fase do gancho** (o aluno: "os testes precisam começar no gancho… o take 1, o take 2… depois o corpo, o CTA… por partes"; o nora88 no Face com menos de 100 views em ~3 h):
   - **As 39 respostas** (`MATERIAIS-SPRINT-1-30-11/LEIA.md`): 21 sairiam do funil na VSL, 8 no quiz e 3 na 1ª tela. É o funil da Appyon, não o Reel. Os ganchos mais citados são a revelação (8) e os números repetidos (7; no Manifestation, os números lideram com 4 de 14). São opiniões de alunos, não números de compradoras.
   - **A fase do gancho** entrou no topo da `FILA` como proposta: o corpo e o CTA do pacote do nora81 fixos, 1 Take 1 por post, medido pela % aos 3 s e aos 8 s. **Espera o ok do aluno**, porque muda a regra 13.3b e a troca de cenário a cada post.
