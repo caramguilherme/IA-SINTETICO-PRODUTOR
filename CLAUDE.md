@@ -115,8 +115,8 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 
 ## 4. Diário de decisões (as novas entram aqui, datadas; as anteriores a 17/11 estão em `HISTORICO-CLAUDE-MD.md`)
 - **01/12/2026 ~03h15, o nora88 e o nora89 com 0 views no Insta** (prints do aluno, ~03h13):
-  - **O que os prints mostram:** o nora88 tem ~3h20 e o nora89 foi postado há pouco. Os 2 publicaram e tocam no perfil. O Status da conta está todo verde, a "Recommendation eligibility" inclusive. O nora87, logo ao lado na grade, tem 131, e o nora88-FACE tem 108.
-  - **A causa não aparece em nenhum lugar.** Os 2 têm em comum a abertura montada com a caneta, a 1,15x e a tela da astróloga, e o nora87 não tem nenhuma das 3. Isso é hipótese.
+  - **O que os prints mostram:** o nora88 tem ~3h20; o nora89 foi postado às ~03h10 (Insta e Face), então o 0 dele, com ~3 min, é normal. Os 2 publicaram e tocam no perfil. O Status da conta está todo verde, a "Recommendation eligibility" inclusive. O nora87, logo ao lado na grade, tem 131, e o nora88-FACE tem 108.
+  - **A causa não aparece em nenhum lugar.** O nora89 tem as mesmas 3 coisas que o nora88 tem e o nora87 não: a abertura montada com a caneta, a 1,15x e a tela da astróloga. **Se o nora89 entregar normal, essas 3 não são a causa** e o problema é só do envio do nora88.
   - **Combinado com o aluno:** não apagar nem repostar, olhar de novo em 2 a 3 h, e conferir se a proxy estava nos EUA na hora de postar.
   - **Também do aluno:** arrumar os destaques do perfil depois ("precisa arrumar os destaques dela, mas dps fazemos isso"). Hoje são só o "Part 2" e o "Reviews".
 - **01/12/2026 ~03h, a tarefa 01 do sprint contada e a fase do gancho** (o aluno: "os testes precisam começar no gancho… o take 1, o take 2… depois o corpo, o CTA… por partes"; o nora88 no Face com menos de 100 views em ~3 h):
