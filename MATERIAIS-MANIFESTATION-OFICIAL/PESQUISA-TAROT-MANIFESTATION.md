@@ -1,6 +1,6 @@
 # Pesquisa oficial do nicho do Manifestation ("Tarot Manifestation · Pesquisa", Appyon Creators, "números conferidos em 5/11/2026"), texto inteiro
 
-**O que é:** o texto que o aluno copiou da página do Drive da Appyon (app.appyoncreators.com/drive, arquivo 7faf7384…, que só abre com o login dele) e colou em 17/11/2026 ~01h20. Está como veio, com os links das âncoras e dos vídeos. É material interno dos afiliados. O que serve, o que contradiz as nossas regras e o que não deu para ler está em `MATERIAIS-MANIFESTATION-OFICIAL/LEIA.md`.
+**O que é:** o texto que o aluno copiou da página do Drive da Appyon (app.appyoncreators.com/drive, o arquivo "Tarot Manifestation · Briefing para Creators · Auraly.html", 92 KB, de 16/11/2026, código 7faf7384-59fd-4511-b7e3-1be8ed99a3ba, que só abre com o login dele) e colou em 17/11/2026 ~01h20. Está como veio, com os links das âncoras e dos vídeos. É material interno dos afiliados. O que serve, o que contradiz as nossas regras e o que não deu para ler está em `MATERIAIS-MANIFESTATION-OFICIAL/LEIA.md`.
 
 ---
 

@@ -130,7 +130,7 @@ O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variá
 - ~~As aulas de copy do Kobata~~ (as 12 lidas em 27/11; `AULAS-COPY-KOBATA-MISSAO-3.md`).
 - A missão 08 ("Dúvidas frequentes") da área de membros.
 - As gravações do sprint (a aula 1 chegou em 01/12 ~00h05 e foi lida; faltam as aulas 2 a 5, de 01 a 04/12).
-- **O "Briefing para Creators" do Manifestation** (no espaço da Appyon, pelo celular ou numa aba anônima no notebook): o briefing oficial que falta desde 17/11.
+- ~~O "Briefing para Creators" do Manifestation~~ **Não precisa (01/12 ~10h45):** é a pesquisa oficial que você colou em 17/11 e eu leio inteira antes de todo roteiro, o mesmo arquivo. Erro meu ter pedido.
 - A aula de Muse do Gustavo e o `.md` com que ele treinou o Muse, quando saírem.
 - **A próxima mineração:** a de 29/11 vale até ~02/12. Mande os vídeos de quem vende Appyon com até 3 dias, com 5x mais views que os seguidores.
 
