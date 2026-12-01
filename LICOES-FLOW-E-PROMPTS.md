@@ -943,3 +943,13 @@ O Flow bateu o limite de geração de imagens, e o aluno gerou a imagem do nora8
      - no fim, a mão parada.
   4. Quando errar: **gerar de novo do zero com a imagem, nunca pedir ao Muse para "arrumar"**. No máximo 2 tentativas por clipe.
   5. Se os raios não saírem, o plano B é o círculo + o corte para o B2 (que já começa com o sol pronto): um corte de tutorial, sem traço surgindo do nada.
+- **01/12 ~02h30, mais 2 coisas do mesmo B-roll:**
+  - **A imagem de partida tem de vir do clipe anterior.** A `d3011-maos-sol-IMG`, gerada à parte, saiu com o sol pequeno e no alto da página. No B1 o círculo é grande e no meio. O B2 e o B3 feitos com ela trocariam de sol no corte. **Regra: em close de passo a passo, cada clipe começa do último quadro do anterior**, que eu tiro do arquivo e devolvo ao aluno. Nunca de uma imagem gerada à parte.
+  - **Os raios (1ª tentativa), erros com os tempos:**
+    - de 3,3 a 3,9 s, o raio de cima sai da caneta, certo;
+    - de 4,0 a 4,3 s, a mão sai do quadro, contra o prompt;
+    - de 4,7 a 5,0 s, o 2º raio cresce longe da ponta da caneta;
+    - aos 6,5 s, aparece um círculo dentro do círculo;
+    - de 7,5 a 9,9 s, surgem mais raios sozinhos, e o sol termina com 8.
+
+    O prompt da 2ª tentativa pede a mão sempre dentro do quadro, cada raio começando encostado no círculo e nada dentro dele.

@@ -99,6 +99,10 @@ IMG_SOL = f'{DIA}-maos-sol-IMG'
 # quadro do B1 (eu tiro do arquivo e devolvo ao aluno, IMG_CIRC_FIM) e desenha os 5 raios, 1 por vez. O B2 ficou só com o marca-texto (os risquinhos de caneta saíram).
 B1, B1R, B2, B3 = f'{DIA}-maos-B1-circulo', f'{DIA}-maos-B1-raios', f'{DIA}-maos-B2-marca-texto', f'{DIA}-maos-B3-embaixo'
 IMG_CIRC_FIM = f'{DIA}-maos-B1-circulo-fim'
+# 01/12 ~02h30: a IMG_SOL (gerada à parte) saiu com o sol pequeno e no alto da página, diferente do círculo grande e no meio do B1: o B2 e o B3 com ela
+# pulariam de sol no corte. Daqui em diante cada clipe das mãos começa do último quadro do anterior (eu tiro do arquivo e devolvo): o B2 do fim dos raios
+# e o B3 do fim do B2. A IMG_SOL ficou sem uso.
+IMG_B2_INI, IMG_B3_INI = f'{DIA}-maos-B2-inicio', f'{DIA}-maos-B3-inicio'
 V89 = dict(
     hora='em 01/12 às ~02h30, pelo menos 2h30 depois do nora88 (postado às 23h54 de 30/11; decisão do aluno, 30/11 ~23h58)', prazo='até ~01h45 de 01/12', pref='janela',
     roupa_pt='cardigã preto de crochê com quadrados de florzinhas brancas, blusa preta por baixo e saia creme de crochê, argolas douradas pequenas e a pulseira de fio vermelho',
@@ -149,15 +153,17 @@ VID_B = {
          'seconds, draws one small round circle in the middle of the page, the pen tip never leaving the paper, until the line meets its own starting point and the '
          'circle is closed. Then she lifts the pen a few millimeters, holds it still just to the right of the circle and draws nothing else for the rest of the clip. '
          'Only one circle on the page: no rays, no letters, no numbers.' + SOM_PENA),
-    B1R: ('Close-up from above. ' + TRAVA_TRACO + 'One at a time, she draws five short straight rays around the circle, like a little sun: for each ray she puts the '
-          'pen tip on the paper just outside the circle and pulls one short straight line outward, taking about one second per ray, then lifts the pen and moves to '
-          'the next one. The order is: top, upper right, lower right, lower left, upper left. After the fifth ray she lifts the pen and holds her hand still; nothing '
+    B1R: ('Close-up from above. ' + TRAVA_TRACO + 'Her hand never leaves the frame and between rays it moves only a few centimeters around the circle. One at a time, '
+          'she draws five short straight rays around the circle, like a little sun: for each ray she puts the pen tip on the paper touching the outer edge of the '
+          'circle and pulls one short straight line outward, about as long as half the width of the circle, taking about one second per ray, then lifts the pen and '
+          'moves to the next one. Nothing is drawn inside the circle. The order is: top, upper right, lower right, lower left, upper left. After the fifth ray she lifts the pen and holds her hand still; nothing '
           'else is drawn. Exactly five rays, no letters, no numbers.' + SOM_PENA),
-    B2: ('Close-up from above. ' + TRAVA_TRACO + 'She puts the pen down next to the notebook, picks up the yellow highlighter, presses its tip on the paper beside the '
-         "end of the top ray of the little sun and, in one slow continuous motion of about three seconds, traces one small closed yellow loop there, the tip never leaving "
+    B2: ('Close-up from above. ' + TRAVA_TRACO + 'The sun already drawn on the page stays exactly as it is, and no dots or marks appear by themselves. She puts the '
+         'pen down next to the notebook, picks up the yellow highlighter, presses its tip on the paper right at the outer end of the top ray of the sun and, in one '
+         'slow continuous motion of about three seconds, traces one small closed yellow loop, about the size of a coin, around that end of the ray, the tip never leaving '
          'the paper. Then she lifts the highlighter and holds her hand still for the rest of the clip; nothing else is drawn. No letters, no numbers. No one speaks; '
          'no music. Sound: quiet room in the daytime and the soft squeak of the highlighter.'),
-    B3: ('Close-up from above. ' + TRAVA_TRACO + 'She presses the tip of the turquoise pen on the paper a little below the little sun and, in one slow continuous motion '
+    B3: ('Close-up from above. ' + TRAVA_TRACO + 'The sun and the yellow loop already on the page stay exactly as they are. She presses the tip of the turquoise pen on the paper a little below the little sun and, in one slow continuous motion '
          'of about two seconds, draws one short wavy line from left to right, the tip never leaving the paper. Then she lifts the pen, rests it on the page and holds '
          'her hand still for the rest of the clip; nothing else is drawn. No letters, no numbers.' + SOM_PENA),
 }
@@ -314,7 +320,7 @@ def montar89():
          'quadros': ('1 imagem. Confira: a página em branco, só com as linhas (nenhuma letra), a manga preta de crochê com as florzinhas e a pulseira vermelha no pulso, '
                      f'o marca-texto amarelo ao lado, 5 dedos, nenhum rosto. Salve como {IMG_MAOS}.'),
          'prompt': PROMPT_MAOS},
-        {'titulo': 'O sol já desenhado (a mesma foto das mãos, com o círculo e os 5 raios na página)',
+        {'titulo': 'NÃO USE MAIS (01/12 ~02h30): o sol dela saiu pequeno e no alto da página, diferente do círculo do B1; o B2 e o B3 agora começam da imagem que eu devolvo',
          'nome': IMG_SOL, 'tipo': 'img', 'anexar': f'só a {IMG_MAOS}',
          'quadros': (f'1 imagem. Confira: igual à {IMG_MAOS}, só com o solzinho azul no meio da página, sem nenhuma letra dentro nem em volta. Salve como {IMG_SOL}.'),
          'prompt': PROMPT_SOL},
@@ -328,14 +334,15 @@ def montar89():
          'quadros': ('No Muse, na mesma conversa: anexe a imagem que eu devolvi e cole o bloco. ' + CONF_TRACO + f' Salve como {B1R}. Se errar 2 vezes, pule esta etapa: '
                      'eu corto do círculo direto para o B2, que já começa com o sol pronto (um corte normal de tutorial).'),
          'prompt': muse_clip(B1R, IMG_CIRC_FIM, VID_B[B1R])},
-        {'titulo': f'Clipe B2 das mãos (sem fala): o marca-texto em volta da ponta de um raio; por cima do {tk(i_ativo)} e do {tk(i_outros)}',
-         'nome': B2, 'tipo': 'vid', 'duracao': 10, 'anexar': f'a {IMG_SOL}',
-         'quadros': f'Anexe a {IMG_SOL} e cole o bloco. ' + CONF_TRACO + f' O sol igual ao da imagem do começo ao fim. Salve como {B2}.',
-         'prompt': muse_clip(B2, IMG_SOL, VID_B[B2])},
+        {'titulo': f'Clipe B2 das mãos (sem fala): o marca-texto em volta da ponta do raio de cima; por cima do {tk(i_ativo)} e do {tk(i_outros)}',
+         'nome': B2, 'tipo': 'vid', 'duracao': 10, 'anexar': f'a {IMG_B2_INI} (a imagem que eu devolvo depois dos raios: o último quadro deles)',
+         'quadros': (f'Anexe a {IMG_B2_INI} (eu devolvo) e cole o bloco. ' + CONF_TRACO + f' O sol igual ao da imagem do começo ao fim. Salve como {B2} e MANDE PARA MIM: '
+                     f'eu devolvo a {IMG_B3_INI} (o último quadro dele), a imagem do B3.'),
+         'prompt': muse_clip(B2, IMG_B2_INI, VID_B[B2])},
         {'titulo': f'Clipe B3 das mãos (sem fala): o risco embaixo do sol; por cima do {tk(i_par)}',
-         'nome': B3, 'tipo': 'vid', 'duracao': 10, 'anexar': f'a {IMG_SOL}',
-         'quadros': f'Anexe a {IMG_SOL} e cole o bloco. ' + CONF_TRACO + f' Salve como {B3}.',
-         'prompt': muse_clip(B3, IMG_SOL, VID_B[B3])},
+         'nome': B3, 'tipo': 'vid', 'duracao': 10, 'anexar': f'a {IMG_B3_INI} (a imagem que eu devolvo depois do B2: o último quadro dele)',
+         'quadros': f'Anexe a {IMG_B3_INI} (eu devolvo) e cole o bloco. ' + CONF_TRACO + f' O sol e o contorno amarelo iguais do começo ao fim. Salve como {B3}.',
+         'prompt': muse_clip(B3, IMG_B3_INI, VID_B[B3])},
     ]
     P['pre_gancho'] = {'titulo_secao': 'As imagens e os clipes sem fala (no Muse)',
                        'conceito': (f'A cópia de {v["copia"]}. A avatar nova (a nora-v4-blueprint: loira, sardas, olhos castanho-esverdeados) {v["lugar_pt"]}, de {v["roupa_pt"]}. '
@@ -346,7 +353,7 @@ def montar89():
                        'etapas': et}
     P['imagens_titulo'] = 'As imagens das falas'
     P['refs'] = [f'{IMG89_PEGA}: o T01 e o {t_fab} (ela pega a caneta)', f'{IMG89}: os outros takes de fala (T02 a T{n:02d}, {t_fval} a {t_fcta}, {t_ci} e {t_cf})',
-                 f'{IMG89_CHAO}: o clipe da caneta caindo', f'{IMG_MAOS}: o clipe B1 (o círculo)', f'{IMG_CIRC_FIM} (eu devolvo): o clipe dos raios', f'{IMG_SOL}: os clipes B2 e B3']
+                 f'{IMG89_CHAO}: o clipe da caneta caindo', f'{IMG_MAOS}: o clipe B1 (o círculo)', f'{IMG_CIRC_FIM} (eu devolvo): o clipe dos raios', f'{IMG_B2_INI} (eu devolvo): o B2', f'{IMG_B3_INI} (eu devolvo): o B3']
     # o PAINEL-MODELO exige que o T01 use a IMAGEM 1: a da caneta no chão é a 1, a de sempre é a 2
     P['imagens'] = [{'rotulo': f'IMAGEM 1 · {IMG89_PEGA}', 'cena': 'a foto aberta com a caneta no chão (etapa 3)', 'anexar': f'a {IMG89_PEGA}'},
                     {'rotulo': f'IMAGEM 2 · {IMG89}', 'cena': 'a de sempre (etapa 1)', 'anexar': f'a {IMG89}'}]
@@ -435,8 +442,9 @@ def montar89():
         (f'Confira de 0,1 em 0,1 s o clipe da caneta caindo (a caneta cai de cima e quica, sem mão) e os 2 takes da colagem 2 (ela vê a caneta no chão, diz “oops”, '
          'abaixa, pega, senta e só então fala a frase, sem pulo de enquadramento). Se errar, gere de novo; se errar 2 vezes, me avise.'),
         (f'AS MÃOS (por último, sem a Central), na seção das imagens e dos clipes, nas etapas 6 a 11, uma por vez, cada uma com a imagem que ela diz: '
-         f'(6) {IMG_MAOS}; (7) {IMG_SOL}; (8) {B1}, só o círculo: mande para mim e espere a {IMG_CIRC_FIM}; (9) {B1R}, com a imagem que eu devolvi; '
-         f'(10) {B2}; (11) {B3}. O 10 e o 11 não dependem do 8 e do 9: dá para gerar enquanto eu confiro o B1. Em todos: todo traço tem de sair da ponta da caneta; '
+         f'(6) {IMG_MAOS}; (7) não use mais; (8) {B1}, só o círculo: mande para mim e espere a {IMG_CIRC_FIM}; (9) {B1R}, com a imagem que eu devolvi: mande para mim '
+         f'e espere a {IMG_B2_INI}; (10) {B2}, com ela: mande para mim e espere a {IMG_B3_INI}; (11) {B3}, com ela. Cada um começa do último quadro do anterior, '
+         'para o sol não mudar entre um corte e outro. Em todos: todo traço tem de sair da ponta da caneta; '
          'se algum aparecer sozinho, gere de novo do zero (nunca peça para “arrumar”).'),
         f'Confira os nomes ao baixar (o site põe “media-generation-” na frente e um código no fim; pode deixar). Se algum vier com nome aleatório, ouça o começo e renomeie: {lista}.',
         (f'Confira cada take: o rosto da folha nova (loira, sardas); os olhos castanho-esverdeados (iguais em todos); {v["roupa_pt"]}; o caderno vermelho; '
@@ -480,7 +488,7 @@ def montar89():
                    {'nome': IMG89_PEGA, 'tipo': 'imagem da queda', 'status': 'gerar', 'onde': 'No Muse (etapa 3).', 'descricao': 'a aberta, com a caneta no chão'},
                    {'nome': IMG89_CHAO, 'tipo': 'imagem da queda', 'status': 'gerar', 'onde': 'No Muse (etapa 4).', 'descricao': 'o chão de perto, sem caneta'},
                    {'nome': IMG_MAOS, 'tipo': 'imagem das mãos', 'status': 'gerar', 'onde': 'No Muse (etapa 6), sem a folha.', 'descricao': 'o caderno vermelho aberto na toalhinha de renda, a mão com a caneta'},
-                   {'nome': IMG_SOL, 'tipo': 'imagem das mãos', 'status': 'gerar', 'onde': 'No Muse (etapa 7), só com a das mãos.', 'descricao': 'a mesma, com o solzinho desenhado'}]
+                   {'nome': IMG_SOL, 'tipo': 'imagem das mãos', 'status': 'gerar', 'onde': 'Não use mais (etapa 7).', 'descricao': 'saiu com o sol diferente do círculo do B1'}]
                   + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face' if i < n + nf else 'take do começo'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(total)]
                   + [{'nome': CLIP_CAI_89, 'tipo': 'clipe sem fala', 'status': 'gerar', 'descricao': 'a caneta cai do alto, quica no chão e para'}]
                   + [{'nome': b, 'tipo': 'clipe sem fala', 'status': 'gerar', 'descricao': DESC_B[b]} for b in (B1, B1R, B2, B3)]),
