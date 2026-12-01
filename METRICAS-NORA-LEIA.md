@@ -1673,3 +1673,11 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 - **O que mudou no nora88 e no nora89 (republicados, 16h25):** a Nora abre segurando o caderno junto do rosto; o título aparece inteiro no 1º quadro; a 1ª frase do nora89 começa direto no assunto ("How to manifest five thousand dollars in just one day…"); e eu acelero o final para ~1,15x, sem mudar o tom da voz. **A bandeira:** volta ou não, decisão do aluno.
 
 - **16h33, a 2ª frase do nora88 e do nora89 vira re-gancho:** nora88 T02 "It's the letter that makes so many things come true, and at the end, I'll give you the exact words to use." (promete a frase de fechamento, o motivo para salvar); nora89 T02 "It's a simple technique from an author I love, and I'll show you exactly how to do it, step by step." (o resto do vídeo é o passo a passo).
+
+## 01/12/2026 ~17h05, os números em texto do aluno (sem print; a leitura espera o "terminei")
+- **Insta:** o nora88 com 2 views (às ~03h13 eram 0, com ~3h20) e o nora89 com ~100 a 115 (postado ~03h10).
+- **Face:** o nora88-FACE e o nora89-FACE passaram de 200 ("200 e pouquinho").
+- **A dúvida do aluno:** se a troca da avatar no Insta (a v4, do nora86 em diante, 29/11) deu algum problema. Fica para a leitura.
+- **O que ele está pensando (ideias, sem decisão):** vídeos mais curtos e vídeos de engajamento, para puxar comentários ("o vídeo só bate view se tiver comentário", o que outros alunos disseram a ele; ele manda depois). Estão na `FILA` (01/12 ~17h05).
+- **Os prints vêm em seguida.** O CSV e o dashboard esperam os prints, com os números exatos, e a leitura só sai depois do "terminei" (o aluno: "por enquanto não faz nenhuma análise… só vai registrando até eu te avisar que eu terminei").
+- As leituras de 01/12 ~03h (os prints do Face e o 0 do nora88 no Insta) estão no CSV e no diário do `CLAUDE.md` (01/12 ~03h15).

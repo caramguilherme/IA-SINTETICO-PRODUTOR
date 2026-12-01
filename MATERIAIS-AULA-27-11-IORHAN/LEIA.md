@@ -60,3 +60,5 @@ O motivo: os dois enganam quem compra sobre o que o produto faz. O resto eu faç
 - uma vertente por perfil, com o link próprio, como ele disse (intestino, metabólico e hormonal, treino);
 - o swipe file por vertente;
 - os 3 VIRAL de exemplo, com cuidado: o VIRAL-1 diz "in over 30 years of practice", uma credencial inventada que fica fora, e o VIRAL-3 diz "kill parasites and torch belly fat", promessa de saúde exagerada, que fica fora pelas Guidelines.
+
+**01/12/2026 ~17h05, o uso:** o aluno perguntou se os prompts estão em uso ("eu acho interessante da gente usar"). Não estavam: depois de 23/11 nenhum rodou, e a matriz de variações nunca rodou. A próxima copy nova passa pelos 3 antes do painel (`CLAUDE.md`, diário de 01/12 ~17h05).
