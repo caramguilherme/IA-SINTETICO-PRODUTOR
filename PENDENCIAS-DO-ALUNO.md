@@ -79,7 +79,7 @@ O diário de decisões do `CLAUDE.md` tem hoje de 17 a 27/11, e o arquivo vai in
 - **A minha recomendação:** vale a 16.3. O corpo do nora81 continua no Insta, com um Take 1 diferente em cada post, tirado da Matriz (a skill `variacoes-copy` sobre a copy do nora81, proposta em 28/11 e ainda não rodada). No Face, o corpo novo (o m11 = m06, o ângulo A7 do mapa).
 - (a) vale a 16.3; (b) segue a 13.3b.
 
-### 9. A fase do gancho (nova, 01/12 ~03h; a sua ideia: "os testes precisam começar no gancho… por partes")
+### 9. A fase do gancho (nova, 01/12 ~03h; a sua ideia: "os testes precisam começar no gancho… por partes") **[(a) DECIDIDO em 01/12 ~17h55: 8 ganchos, do nora90 ao nora97, com 3 reels de teste por vídeo no Insta. Abertos: (b) o cenário e as perguntas da resposta de ~18h05.]**
 - **(a)** um gancho diferente por post (o T01 e o T02), com o corpo e o CTA do pacote do nora81 fixos. Isso troca a regra 13.3b ("1 teste por dia") enquanto a fase durar, e continua sendo 1 variável por post;
 - **(b)** o mesmo cenário durante a fase, para a leitura dos 3 primeiros segundos sair limpa (a regra de 24/11 manda trocar a cada post);
 - **(c)** a ordem dos ganchos: o evento visual novo, os números ("If you keep seeing 11:11…"), a revelação de 2027, a pergunta. O detalhe está no topo da `FILA`.

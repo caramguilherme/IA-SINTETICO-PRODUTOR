@@ -14,7 +14,7 @@
 3. **Quando um item vira vídeo:** marcar "feito (noraNN)" com o resultado. **Quando sai:** "fora", com o motivo.
 4. **Uma variável por vez:** a ordem do "Próximos testes" vale; o resto espera a vez.
 
-## A FASE DO GANCHO (01/12/2026 ~03h; a ideia do aluno: "os testes precisam começar no gancho… o take 1, o take 2… quando a gente acertar, aí a gente vai testando a continuação do vídeo… o corpo… o CTA… por partes"; espera o ok dele)
+## A FASE DO GANCHO (DECIDIDA pelo aluno em 01/12 ~17h55: o nora90 ao nora97, 2 em 01/12 e 3 em 02 e 03/12, cada um com um gancho novo sobre o corpo e o CTA do pacote do nora81; no Insta, 3 reels de teste por vídeo, mudando só o texto na tela; no Face, 1 versão; os 3 prompts em `copy-ia/2026-12-01-nora81/`, com os 20 ganchos e a proposta dos 8) (01/12/2026 ~03h; a ideia do aluno: "os testes precisam começar no gancho… o take 1, o take 2… quando a gente acertar, aí a gente vai testando a continuação do vídeo… o corpo… o CTA… por partes"; espera o ok dele)
 - **Por quê:** a nossa curva cai no começo. O nora87 ficou com 35% aos 3 s, 13% aos 8 s e 7% aos 15 s (skip de 68,3%); o pacote do nora81, com 54/40/20 no nora84; os campeões de 06 a 10/11 (o tsunami), com ~70% aos 3 s.
 - **Como:**
   - **O corpo e o CTA ficam fixos.** Proposta: o pacote do nora81, o melhor falado do Insta em 3 semanas (1.398 views, 17 compartilhamentos, 54/40/20).
