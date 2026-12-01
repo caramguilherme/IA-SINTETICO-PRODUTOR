@@ -24,6 +24,17 @@ Só ficam aqui as ferramentas em uso. Os scripts antigos (painéis de 22/10 a 10
 - `editar_video.py` (render), `previa_edicao.py` (prévia antes do render), `transcrever_palavras.py` (tempo de cada palavra, faster-whisper "small"), `transcrever.py` (transcrição simples de vídeos de referência), `variacao_face.py` (o `-FACE`: espelho, mais claro, 1,1x, com a mesma spec), `screenshot-pagina.js` (o `capa_face.py` e o `miro-ler-quadro.js` foram para `arquivo/ferramentas-antigas/` em 14/11); fontes em `ferramentas/fontes/`; guia em `ferramentas/LEIA.md`.
 - `ferramentas/specs/`: as specs e as transcrições das edições (nora47 = corpo B; nora48 a nora50 = corpo A; nora51, nora53 e nora54 = curtos do kit; nora52 = longo do kit, com o corte das repetições do Flow em `corte-repeticoes-nora52.txt`; nora54 também com `corte-repeticoes-nora54.txt`); cada edição nova salva a sua aqui.
 
+## As ferramentas de 27/11 a 01/12 (anotadas no pente fino de 01/12)
+- `ferramentas/varrer_cortes.py` (27/11): anda com o fim de cada palavra antes de um corte enquanto houver voz (janelas de 20 ms, acima de −27 dB), para o corte não comer o fim da palavra. Roda antes da edição.
+- `ferramentas/variacao_sem_espelho.py` (28/11): a variação do Face sem o espelho, para cena com bandeira, texto ou número.
+- `dia-3011/editar_astro_3011.py` (nora87), `editar_nora88.py` e `editar_nora89.py` (30/11 e 01/12): as edições das cópias da astróloga, na tela dela.
+  - **A abertura montada** em 3 pedaços (o começo da frase, o close da caneta caindo e o take em que ela pega a caneta), sem corte de silêncio.
+  - **O título e a legenda:** o título acima da cabeça, medido nos enquadramentos abertos, e a legenda amarela.
+  - **A aceleração:** 1,15x pelo `atempo`.
+  - **Só no nora89:** os blocos do Face numa ordem própria, os cortes de palavras trocadas pelo Muse (medidos pela energia e conferidos transcrevendo a emenda) e o clipe do círculo por cima do T05.
+  - **A seta** vai depois, pelo `editar_video.py` com a spec que o script grava (`ferramentas/specs/spec-nora8N*.json`).
+- `conferir-painel.js` (30/11): além dos erros da página, barra o painel com 2 ou mais colagens fora da regra 11.9 (1 aviso do Muse por colagem, com a imagem e os nomes dos takes dela).
+
 ## Métricas: `dashboard/`
 - `preparar_csv.py`, `conferir-dados.js`, `index.html`, `store/` e a receita `COMO-RECRIAR.md`.
 - **`METRICAS-NORA.csv`:** BOM e CRLF; ler e gravar com `newline=''`, `encoding='utf-8-sig'` e `csv.DictWriter(..., lineterminator='\r\n')` (com `\n` o git mostra o arquivo inteiro mudado).
