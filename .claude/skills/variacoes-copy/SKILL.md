@@ -1,6 +1,6 @@
 ---
 name: variacoes-copy
-description: Matriz Multiplicadora de Copy (o PROMPT 3 do Copy Hub, aula do Iorhan de 27/11/2026). A partir da copy original, da estrutura invisível e da modelagem feitas antes, gera 20 ganchos (10 portas de entrada), 5 corpos (história, mecanismo, inimigo comum, lista, objeções) e 2 CTAs, todos encaixáveis, para peneirar e escolher os melhores. Use quando o creator pedir variações, mais ganchos, mais corpos, multiplicar uma copy ou montar a matriz de vídeos. Terceiro passo depois de estrutura-invisivel-copy e modelar-copy-vencedora.
+description: Matriz Multiplicadora de Copy (o PROMPT 3 do Copy Hub, aula do Iorhan de 27/11/2026). A partir da copy original, da estrutura invisível e da modelagem feitas antes, gera 20 ganchos (10 portas de entrada), 5 corpos (história, mecanismo, inimigo comum, lista, objeções) e 2 CTAs, todos encaixáveis, para peneirar e escolher os melhores. Use quando o creator pedir variações, mais ganchos, mais corpos, multiplicar uma copy ou montar a matriz de vídeos. Terceiro passo depois de estrutura-invisivel-copy e modelar-copy-vencedora. No projeto da Nora, é o 3º passo obrigatório de toda copy nova antes do painel, mesmo sem pedido (regra 4b do REGRAS-DA-NORA.md).
 ---
 
 Origem: o doc "Prompts: Estrutura Invisível + Modelagem [Appyon]" (PROMPT 3.1), guardado em `MATERIAIS-AULA-27-11-IORHAN/prompts-estrutura-invisivel-modelagem-variacoes-doc.txt`; exemplo completo (a receita de chia) em `MATERIAIS-AULA-27-11-IORHAN/Variacoes-Viral-2.txt`. **"O objetivo não é produzir e publicar todas as 200 versões. A matriz funciona como uma ferramenta de geração e seleção de ideias"** (o doc; a aula, 1:19:12: "é uma peneira").
@@ -91,6 +91,8 @@ INFORMAÇÕES EXTRAS (opcional: para onde vai o CTA, palavra-chave para comentar
 
 
 ## NO PROJETO DA NORA (acrescentado em 28/11/2026; o resto é o original do Copy Hub)
+
+**Obrigatória em toda copy nova da Nora, antes do painel, mesmo sem o aluno pedir** (regra 4b do `REGRAS-DA-NORA.md`, 01/12): o resultado vai para `copy-ia/<data>-<base>/3-VARIACOES.md`, com os 20 ganchos numa tabela, os 5 corpos com "CORPO 1" a "CORPO 5" e os 2 CTAs com "CTA 1" e "CTA 2"; do nora90 em diante, o `conferir-painel.js` barra o painel sem ele. No fim do arquivo, anote os ganchos que o aluno escolheu e os vídeos que saíram dele.
 
 Antes de virar roteiro, cada gancho, corpo e CTA passa pelas regras do `REGRAS-DA-NORA.md` e do `CLAUDE.md` (seção 2):
 - **No Insta, a receita da maioria** (`RECEITA-DA-MAIORIA.md`) é o controle; a matriz gera os testes, **1 por dia** (13.3b), mudando uma peça por vez a partir do que acertou (o nora81).

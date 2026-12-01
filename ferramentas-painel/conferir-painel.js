@@ -3,14 +3,23 @@
 // 30/11/2026 (regra 11.9 do REGRAS-DA-NORA.md, decisão do aluno: "o painel virou regra agora… quando tiver mais de uma colagem… separado por partes,
 // com prompts de aviso separados"): painel com 2 ou mais colagens só passa com 1 aviso do Muse por colagem (com a imagem e os nomes dos arquivos dela)
 // e sem "1 colagem só" nos campos da Central.
+// 01/12/2026 (regra 4b do REGRAS-DA-NORA.md, decisão do aluno: "eu acho interessante da gente usar… isso ta registrado nas regras? vc nao vai esquecer
+// novamente ne?"): do nora90 em diante, o pacote aponta para a pasta copy-ia/<data>-<base>/ (campo copyIA) com os 3 prompts da aula de copy com IA
+// rodados: 1-ESTRUTURA-INVISIVEL.md, 2-MODELAGEM.md (com o Gancho A e o B) e 3-VARIACOES.md (20 ganchos, 5 corpos e 2 CTAs). Sem isso, o painel não passa.
 const fs=require('fs');
+const path=require('path');
 const {chromium}=require('playwright');
+const RAIZ=path.resolve(__dirname,'..');
 
-function regraColagens(f){
-  const errs=[];
+function lerPacote(f){
   const lin=fs.readFileSync(f,'utf8').split('\n').find(l=>l.startsWith('const PACOTE = '));
-  if(!lin||lin.trim()==='const PACOTE = null;')return errs;
-  let P;try{P=JSON.parse(lin.slice('const PACOTE = '.length).trim().replace(/;$/,''));}catch(e){return ['PACOTE ilegível: '+e.message];}
+  if(!lin||lin.trim()==='const PACOTE = null;')return {P:null};
+  try{return {P:JSON.parse(lin.slice('const PACOTE = '.length).trim().replace(/;$/,''))};}catch(e){return {erro:'PACOTE ilegível: '+e.message};}
+}
+
+function regraColagens(P){
+  const errs=[];
+  if(!P)return errs;
   const ct=P.central||{};const cols=ct.colagens||[];
   if(cols.length<2)return errs;
   const ag=ct.agente||{};const avs=ag.avisos||[];
@@ -26,7 +35,25 @@ function regraColagens(f){
   return errs;
 }
 
+function regraCopyIA(f,P){
+  const errs=[];
+  const m=path.basename(f).match(/^PAINEL-NORA(\d+)/i);
+  if(!m||Number(m[1])<90||!P)return errs;
+  if(!P.copyIA){errs.push('regra 4b: o pacote não aponta para a pasta copy-ia/ (campo copyIA): rode os 3 prompts da aula de copy com IA antes do painel');return errs;}
+  const pasta=path.resolve(RAIZ,P.copyIA);
+  const ler=n=>{const p=path.join(pasta,n);return fs.existsSync(p)?fs.readFileSync(p,'utf8'):null;};
+  const a=ler('1-ESTRUTURA-INVISIVEL.md'),b=ler('2-MODELAGEM.md'),c=ler('3-VARIACOES.md');
+  if(!a||a.length<1500)errs.push(`regra 4b: falta ou está curto o ${P.copyIA}/1-ESTRUTURA-INVISIVEL.md`);
+  if(!b||b.length<1500||!/gancho a/i.test(b)||!/gancho b/i.test(b))errs.push(`regra 4b: falta, está curto ou não tem o Gancho A e o B o ${P.copyIA}/2-MODELAGEM.md`);
+  if(!c){errs.push(`regra 4b: falta o ${P.copyIA}/3-VARIACOES.md`);return errs;}
+  const ganchos=c.split('\n').filter(l=>/^\s*\|/.test(l)&&!/^\s*\|\s*:?-{2,}/.test(l)&&!/c[óo]digo/i.test(l)).length;
+  const corpos=[1,2,3,4,5].filter(n=>new RegExp('CORPO '+n,'i').test(c)).length;
+  if(ganchos<20||corpos<5||!/CTA 1/i.test(c)||!/CTA 2/i.test(c))errs.push(`regra 4b: o ${P.copyIA}/3-VARIACOES.md não tem os 20 ganchos, os 5 corpos e os 2 CTAs (achei ${ganchos} linhas de gancho e ${corpos} corpos)`);
+  return errs;
+}
+
 (async()=>{const b=await chromium.launch();
-for(const f of process.argv.slice(2)){const pg=await b.newPage();const errs=regraColagens(f);pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P)];
+pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
 await pg.goto('file://'+process.cwd()+'/'+f);await pg.waitForTimeout(200);console.log(f,'ERR:',errs.join('|')||'nenhum');await pg.close();}
 await b.close();})();

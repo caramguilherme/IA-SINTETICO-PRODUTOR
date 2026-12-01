@@ -33,7 +33,7 @@ Só ficam aqui as ferramentas em uso. Os scripts antigos (painéis de 22/10 a 10
   - **A aceleração:** 1,15x pelo `atempo`.
   - **Só no nora89:** os blocos do Face numa ordem própria, os cortes de palavras trocadas pelo Muse (medidos pela energia e conferidos transcrevendo a emenda) e o clipe do círculo por cima do T05.
   - **A seta** vai depois, pelo `editar_video.py` com a spec que o script grava (`ferramentas/specs/spec-nora8N*.json`).
-- `conferir-painel.js` (30/11): além dos erros da página, barra o painel com 2 ou mais colagens fora da regra 11.9 (1 aviso do Muse por colagem, com a imagem e os nomes dos takes dela).
+- `conferir-painel.js` (30/11): além dos erros da página, barra o painel com 2 ou mais colagens fora da regra 11.9 (1 aviso do Muse por colagem, com a imagem e os nomes dos takes dela). **Desde 01/12 (regra 4b):** do nora90 em diante, barra também o painel cujo pacote não aponta (campo `copyIA`) para a pasta `copy-ia/<data>-<base>/` com os 3 prompts da aula de copy com IA (`1-ESTRUTURA-INVISIVEL.md`, `2-MODELAGEM.md` com o Gancho A e o B, `3-VARIACOES.md` com 20 ganchos, 5 corpos e 2 CTAs).
 
 ## Métricas: `dashboard/`
 - `preparar_csv.py`, `conferir-dados.js`, `index.html`, `store/` e a receita `COMO-RECRIAR.md`.

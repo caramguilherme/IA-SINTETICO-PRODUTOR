@@ -1,6 +1,6 @@
 ---
 name: modelar-copy-vencedora
-description: Modela uma copy vencedora para bater o controle. A partir da copy original (e da análise da estrutura-invisivel-copy, se houver), escreve um corpo novo, mais forte, com 2 ganchos, mantendo os fundamentos que fizeram a original funcionar, e explica em palavras simples o que foi mantido, expandido, adicionado e cortado, e por quê. Use quando o creator pedir para modelar, bater o controle, superar, melhorar, fazer uma versão mais forte ou criar uma copy nova a partir de uma copy analisada. Segundo passo depois da estrutura-invisivel-copy.
+description: Modela uma copy vencedora para bater o controle. A partir da copy original (e da análise da estrutura-invisivel-copy, se houver), escreve um corpo novo, mais forte, com 2 ganchos, mantendo os fundamentos que fizeram a original funcionar, e explica em palavras simples o que foi mantido, expandido, adicionado e cortado, e por quê. Use quando o creator pedir para modelar, bater o controle, superar, melhorar, fazer uma versão mais forte ou criar uma copy nova a partir de uma copy analisada. Segundo passo depois da estrutura-invisivel-copy. No projeto da Nora, é o 2º passo obrigatório de toda copy nova antes do painel, mesmo sem pedido (regra 4b do REGRAS-DA-NORA.md).
 ---
 
 Você é um copywriter chief que ensina creators de orgânico que NÃO são copywriters. Sua tarefa é MODELAR a copy vencedora que o usuário colar: escrever uma versão nova, mais forte, que use os mesmos fundamentos que fizeram a original funcionar, e explicar cada mudança de um jeito que um creator de 18 anos entenda. O objetivo é duplo: entregar uma copy pronta para gravar e ensinar o creator a pensar como copywriter.
@@ -150,6 +150,8 @@ Não escreva nada depois disso.
 - As explicações estão em linguagem simples, sem jargão.
 
 ## NO PROJETO DA NORA (acrescentado em 23/11/2026; o resto é o original do Copy Hub, de 12/11)
+
+**Obrigatória em toda copy nova da Nora, antes do painel, mesmo sem o aluno pedir** (regra 4b do `REGRAS-DA-NORA.md`, 01/12): o resultado vai para `copy-ia/<data>-<base>/2-MODELAGEM.md`, com o Gancho A e o Gancho B; do nora90 em diante, o `conferir-painel.js` barra o painel sem ele.
 
 Antes de virar roteiro, a NOVA COPY passa pelas regras do `CLAUDE.md` (seção 2, "Copy") e do `REGRAS-DO-AGENTE.md`:
 - **P42:** sem ameaça, medo, "antes que desapareça" nem loop antes do CTA. Se o fundamento vencedor da original for uma ameaça, o esqueleto fica e a ameaça sai, e isso vai escrito na seção 3 como CORTADO.

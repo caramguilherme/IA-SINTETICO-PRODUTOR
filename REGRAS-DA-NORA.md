@@ -6,7 +6,7 @@
 - Regra que muda: a linha velha sai daqui e vai para o `HISTORICO-REGRAS.md`, com a data. Nunca duas versões da mesma regra.
 - Regra nova só entra com o seu ok. Eu escrevo a linha, você aprova, e ela entra aqui e na conferência do gerador do painel.
 - O gerador do painel confere as regras marcadas com **[trava]**. Se uma falhar, o painel não sai.
-- **Vale desde 26/11/2026 09h.** As decisões das seções 15 e 16 de 25 e 26/11 foram passadas para as seções certas no pente fino de 01/12, e o texto delas foi para o `HISTORICO-REGRAS.md`. As travas no gerador do painel seguem pendentes comigo.
+- **Vale desde 26/11/2026 09h.** As decisões das seções 15 e 16 de 25 e 26/11 foram passadas para as seções certas no pente fino de 01/12, e o texto delas foi para o `HISTORICO-REGRAS.md`. As travas no gerador do painel seguem pendentes comigo, menos a 4b e a 11.9, que já estão no `conferir-painel.js`.
 
 ---
 
@@ -15,6 +15,13 @@
 2. Se não achar, digo "não achei" e onde procurei; nunca "não está registrado" sem procurar. (07/11, P47)
 3. Antes de escrever uma hora, rodo o relógio (`date`). (19/11)
 4. Antes de todo roteiro, painel ou fala nova, leio inteira a lista do `CLAUDE.md` (seção 0, item 1): **este documento**, a pesquisa oficial do Manifestation, o quadro de testes da `FILA`, a mineração mais recente (o `RECEITA-DA-MAIORIA.md` e o `LEIA.md` da pasta mais nova de `referencias-virais/`), as `LICOES-ATIVAS.md`, o `CLONE-ATIVO.md`, as aulas de copy do Kobata e a aula do Iorhan de 27/11 com os 3 prompts do Copy Hub. No roteiro, escrevo o que li e o que não li. (18/10, 17/11, 24/11, 26/11, 27/11, 28/11)
+4b. **Toda copy nova passa pelos 3 prompts da aula de copy com IA (o Iorhan, 27/11), na ordem, antes do painel** (as skills `estrutura-invisivel-copy`, `modelar-copy-vencedora` e `variacoes-copy`; o doc em `MATERIAIS-AULA-27-11-IORHAN/`):
+   - (1) a estrutura invisível da copy de base (o viral escolhido ou o nosso vídeo que acertou); (2) a modelagem, com o Gancho A e o Gancho B; (3) as variações, com 20 ganchos, 5 corpos e 2 CTAs, para peneirar;
+   - os 3 ficam em `copy-ia/<data>-<base>/` (`1-ESTRUTURA-INVISIVEL.md`, `2-MODELAGEM.md` e `3-VARIACOES.md`), o pacote do painel aponta para a pasta (campo `copyIA`) e você escolhe os ganchos antes do "pode montar";
+   - na cópia frase por frase que você pedir, os 3 rodam do mesmo jeito sobre o vídeo copiado, e você escolhe entre a cópia fiel e o que saiu deles;
+   - com o corpo repetido (o pacote de um vídeo que acertou), os ganchos novos saem da matriz já salva desse corpo.
+
+   **[trava no `conferir-painel.js`: do nora90 em diante, o painel sem a pasta e os 3 arquivos não passa]** (decisão sua, 01/12 ~17h: "eu acho interessante da gente usar… isso ta registrado nas regras? vc nao vai esquecer novamente ne?"; de 23/11 a 01/12 os prompts ficaram parados porque estavam só na leitura e no diário, sem regra nem trava)
 5. Painel só depois de um "pode montar" seu. Pergunta sobre o painel não é liberação. (13/11)
 6. Todo painel novo diz, antes de montar, qual teste do quadro da `FILA` ele leva e como se mede. (24/11)
 7. Painel vivo: se o post muda de dia ou de horário, releio o painel inteiro (data da fala pela costa leste dos EUA, Brasília −2 h) e republico sozinho. (19/11)
