@@ -278,9 +278,17 @@ def montar88():
     for sc in ct['config']:
         for campo in sc['campos']:
             if campo['campo'].startswith('LIVRE'):
-                campo['valor'] = f'colar o texto abaixo (a imagem: {IMG88}; a Nora {v["lugar_pt"]}, de {v["roupa_pt"]})'
+                campo['valor'] = f'colar o texto abaixo (a Nora {v["lugar_pt"]}, de {v["roupa_pt"]}); o mesmo nas 2 colagens'
             elif campo['campo'] == 'Atmosfera / mood':
                 campo['valor'] = 'Caloroso e acolhedor'   # LICOES-ATIVAS 4.4: fala de amiga (o v1 é uma conversa animada, não um segredo)
+            # 30/11 ~23h10: com 2 colagens, os campos não podem dizer "1 colagem só, com 24 takes"
+            elif campo['campo'] == 'COLE SUA COPY AQUI':
+                campo['valor'] = (f'a fala da colagem que você está fazendo (seção “A fala e a movimentação”): a colagem 1 tem {len(col_a)} takes ({IMG88}); '
+                                  f'a colagem 2, {len(col_b)} ({IMG88_PEGA}). Uma colagem por vez.')
+            elif campo['campo'] == 'Movimentação':
+                campo['valor'] = f'as linhas da mesma colagem, uma por take: {len(col_a)} na colagem 1, {len(col_b)} na colagem 2'
+            elif campo['campo'] == 'Conferir':
+                campo['valor'] = f'colagem 1: {len(col_a)} takes; colagem 2: {len(col_b)} (8 ou 10 s cada)'
     ct['colagens'] = [{'titulo': f'{nn}: colagem 1, o corpo (T02 a T{n:02d} e o T{n + 2:02d} só do Face), na {IMG88}', 'fala': ' '.join(todas_falas[i] for i in col_a),
                        'movimentacao': [movs[i] for i in col_a], 'takes': col_a},
                       {'titulo': f'{nn}: colagem 2, ela pega a caneta e recomeça, 1 take só, gerado 2 vezes (o T01 e o T{n + 1:02d}), na {IMG88_PEGA}', 'fala': ' '.join(todas_falas[i] for i in col_b),
