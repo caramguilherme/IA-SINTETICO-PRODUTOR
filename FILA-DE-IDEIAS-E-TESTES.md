@@ -219,6 +219,8 @@
 ### Fechados (o que já rodou desde 15/11 e o que deu)
 | Teste | Resultado | Ficou |
 |---|---|---|
+| **O formato da astróloga, copiado frase por frase (nora87 a nora89, 30/11 e 01/12)** | Insta: 34% aos 3 s, skip 67,6 a 68,3%, 131 e 80 views, 0 salvo (o pacote: 42 a 54% e 111 a 1.410); Face: 169 a 210, 31 a 39% aos 3 s (01/12 ~17h45) | sai; o Insta volta ao pacote do nora81 |
+| **A caneta que cai na abertura (nora88 e nora89)** | nora88: 3 views no Insta (o envio, conta verde); nora89: 34% aos 3 s, igual ao nora87 sem a caneta | não segurou os 3 s; sai com o formato |
 | **A frase de reinício (nora81, 27/11 02h43)** | Insta 1.409 com ~31 h, 17 compartilhamentos e 17 salvos (o maior falado desde o nora50), mas mudaram 4 coisas juntas | o pacote do nora81 virou a base (28/11) |
 | **O story com os campos trancados (27/11 00h10)** | 1 clique em 17 viewers (27/11 12h25) | sem ganho claro; o story de 29/11 voltou aos campos trancados com a avatar nova |
 | **O mesmo corpo pela 3ª vez no Face (nora75-VAR2511-FACE, 25/11)** | 270 views, +0,5x, 28% aos 3 s, 6 s (01/12, ~5,5 dias) | não travou, mas o Take 1 do 11:11 segurou pouco nos 3 s |
