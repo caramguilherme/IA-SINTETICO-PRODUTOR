@@ -92,6 +92,16 @@ O Gustavo, na aula 1 do sprint, manda usar as cartas do funil (o Louco, a Torre,
 2. A revisão do inglês dos EUA em toda fala traduzida do português.
 3. A conferência das cores contra o post anterior, na cópia com a roupa e o cômodo do vídeo de referência.
 
+### 12. O `CLAUDE.md` ainda mais curto (nova, 01/12 ~10h30, do pente fino)
+Ele vai junto em toda mensagem e tem 93 KB, dos quais 71 são o diário de 25/11 a 01/12. **A proposta:** deixar no diário só os últimos 3 dias e levar o resto para o `HISTORICO-CLAUDE-MD.md`, sem perder nada: fica com ~54 KB e gasta menos do limite semanal.
+
+### 13. Uma versão curta dos contatos (nova, 01/12 ~10h30, do pente fino)
+O `CONTATOS-ALUNOS.md` tem 168 KB e é lido inteiro em toda leitura do Discord. **A proposta:** um `CONTATOS-ATIVO.md` só com as conversas abertas, como as `LICOES-ATIVAS` e o `CLONE-ATIVO`; o arquivo inteiro fica como histórico.
+
+### 14. A limpeza técnica (nova, 01/12 ~10h30, do pente fino; não muda nada no seu dia)
+- mover para `arquivo/` as ferramentas antigas (`dia-1411`, `dia-1611`, `dia-2011`, `kit-portal` e `conferir_signos.py`), que não rodam mais porque os painéis que elas leem já estão em `arquivo/paineis/`;
+- juntar os 3 editores de vídeo, um por vídeo (`editar_astro_3011.py`, `editar_nora88.py` e `editar_nora89.py`), num só, com os cortes de cada vídeo num arquivo de dados.
+
 ### ~~7. Como um vencedor vira a base~~ **DECIDIDO em 28/11: "sim". Virou a regra 13.3c do `REGRAS-DA-NORA.md`.**
 O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variável ganha, vai para 50/50 e só depois para 100% (2:08:16).
 **O que aconteceu com a gente:** o nora81 acertou 1 vez (1.352 views), e o pacote dele foi para os 3 vídeos do dia seguinte. O nora82 fez 116 com o mesmo pacote.
