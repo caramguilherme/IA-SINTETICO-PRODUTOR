@@ -959,3 +959,16 @@ O Flow bateu o limite de geração de imagens, e o aluno gerou a imagem do nora8
   3. não previ que o Muse faz o traço aparecer sozinho.
 
   Daqui em diante, **nenhum painel traz clipe de mão desenhando ou escrevendo**, salvo pedido dele. O nora89 vai com os takes de fala e o B1 do círculo, que já estava aprovado e não pede mais nada do aluno. Os raios, o B2 e o B3 saem do vídeo.
+
+### 01/12/2026 ~03h - Muse: palavras trocadas dentro do mesmo take (nora89)
+- **O que aconteceu:** o aviso e o SPEECH RULE de todo take já diziam "word for word", "each word exactly once and in order, with no repeated word, no extra word" e "never a sentence twice". Mesmo assim, o Muse trocou palavras entre as 2 frases do mesmo take:
+  - **T08:** "Right after that, write down any other amounts… So here, I'm writing one hundred thousand dollars." saiu "Right **here** after that, I write down any other **thousand** amounts…". O "here" e o "thousand" vieram da 2ª frase.
+  - **T10:** "One more thing, when you're done, picture how it feels…" saiu "One more **how it feels**. When you're done, picture how it feels…". O "thing" sumiu e o "how it feels" foi puxado do fim da frase.
+
+  Os 2 se consertaram na edição cortando as palavras: os pontos foram medidos pela energia do áudio e conferidos transcrevendo o resultado. O aluno não precisou gerar de novo.
+- **Cobrança do aluno:** "ja nao falei que os prompts pro muse tinham que ser especificos pra ele nao ficar inventando palavra?"
+- **Regra, a partir do próximo painel:**
+  1. **Nenhum take com 2 frases que repetem palavras ou números entre si** ("write… / I'm writing…", "here… / here"). Se repetirem, viram 2 takes, ou eu troco uma das palavras.
+  2. **Frase de abertura curta ("One more thing,") não fica sozinha antes de uma vírgula longa.** Vai junto com a frase seguinte, sem pausa.
+  3. **O aviso do Muse dá a contagem de palavras de cada Prompt** ("Prompt 7 has exactly 22 words; say exactly those 22, no more, no less").
+  4. **Eu confiro cada take na transcrição antes da edição**, como agora, e corto quando dá.

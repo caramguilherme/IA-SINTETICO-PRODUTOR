@@ -611,3 +611,16 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 ### 01/12/2026 ~02h20 - nora89: o B1 (o círculo), conferido quadro a quadro
 - **`d3011-maos-B1-circulo` aprovado.** O círculo sai da ponta da caneta em 2 traços: a metade de baixo de 1,0 a 2,5 s e a de cima de 2,75 a 4,1 s. De 3,6 a 3,9 s o fim do traço se curva um pouco para a ponta da caneta e depois se alinha ao círculo: é pequeno e não aparece na velocidade normal. Depois disso o círculo não muda. De 5,75 s em diante a mão sai pela direita e some aos 9,5 s.
 - **Na edição: usar de 0,0 a 5,50 s** (quadro 132). O clipe dos raios (`d3011-maos-B1-raios`) começa nesse mesmo quadro, então a emenda não pula. A imagem `d3011-maos-B1-circulo-fim` é o quadro 132, entregue ao aluno para a etapa 9.
+
+### 01/12/2026 ~03h - nora89 editado (`editar_nora89.py`)
+- **`nora89-final` (Insta) com 1:31 e `nora89-final-FACE` com 1:18, a 1,15x, crf 17 medium (~6,9 Mbps).**
+- **A abertura:** o começo do T21 até "five thousand" (0 a 2,61 s), a caneta caindo (0,15 a 1,25 s) e o T01, em que ela diz "oops", pega a caneta e recomeça. No Face: o T22 até "How to make", a queda e o T17.
+- **Consertos de fala:**
+  - T08: "Right here after that, I write down any other thousand amounts" saiu sem o "here" (cortado de 42,05 a 42,37 s do cortado) e sem o "thousand" (de 44,09 a 44,40 s);
+  - T10: tirei o "One more how it feels" (de 55,90 a 57,32 s).
+
+  Os 2 foram conferidos transcrevendo o resultado.
+- **O B1 (o círculo)** vai por cima do T05 inteiro, a ~0,9x, e volta para o rosto no "then draw five rays". Os raios, o B2 e o B3 saíram (decisão do aluno).
+- **Tela e som:** a tela do v2 (o título "IT CAN HAPPEN IN JUST 1 DAY!" branco com brilho amarelo até ~4,5 s, a legenda amarela #E3F332) e sem música. A seta vai do "tap my profile picture" ao fim do "free reading" no Insta, e do "check the first comment" ao fim no Face.
+- **Os blocos do Face:** T02 a T05, T18, T07, T19, T09 a T12, T15 e T20.
+- **As specs e os mapas** estão em `ferramentas-painel/ferramentas/specs/`, nos arquivos `*nora89*`.
