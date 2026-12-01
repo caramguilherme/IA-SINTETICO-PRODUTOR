@@ -9,3 +9,31 @@ Quando uma regra muda, a linha velha vem para cá, com a data e o motivo. A regr
 ## 29/11/2026 ~11h40
 - **2.4 (era):** "Nada de saúde ou cura, nem falar em nome de parente falecido. (P15)"
 - **Por que mudou:** na mineração de 29/11, o parente no céu apareceu em 5 vídeos de 4 contas (em 23/11 era 1, em 26/11 eram 2). O aluno: "pode tirar essa regra. se tiver que usar, vamos usar". A parte de saúde e cura continua.
+
+
+---
+
+## Pente fino de 01/12/2026: as seções 15 e 16 do `REGRAS-DA-NORA.md`, como estavam (as decisões foram passadas para as seções certas)
+
+## 15. Pontos em que as regras de hoje brigam (preciso que você escolha)
+1. **[DECIDIDO 25/11 17h20: (a) fica no Face, porque rodou no nora75, no nora76 e no nora77 ("mantem no face, pq deu certo").]** **O Arcanjo Miguel no Face:** a `FILA` põe o "Arcanjo Miguel (religião como autoridade)" na lista do "Fora" (R58, 16/11), mas o nora75-FACE, o nora76-FACE e o nora77-FACE levam "Saint Michael sent a warning". **Opções:** (a) pode no Face, como hoje; (b) sai do Face, como a `FILA` dizia.
+2. **[DECIDIDO: a regra de 17/11 vai para o histórico; vale a receita ("se for o caso, usamos depois").]** **A abertura:** a regra de 17/11 (a Nora de frente com uma ação de carta no Take 1, na "leitora mística") ainda está no `CLAUDE.md`, mas desde 23/11 o Insta copia a maioria (a canela, sem carta, no sofá). **Proposta:** a de 17/11 vai para o histórico; vale a receita.
+3. **[VIROU TESTE: o aluno não sabe o que trava no Insta; o nora75 (694) não tinha caixa. Teste no quadro da `FILA`: a caixa do gancho × sem caixa, no Insta; o nora79 roda com a caixa.]** **A caixa do topo:** a regra de 18/11 manda a caixa branca com vermelho no gancho, mas o m30, que o nora75 e o nora77 copiam, não tem texto no topo (só o 11:11✨). **Proposta:** na cópia de um vídeo real, vale o que o vídeo tem; nos outros, a caixa de 18/11.
+4. **[DECIDIDO 26/11 09h ("insta receita da maioria; face sem ameaça, dinheiro, selos e isca"): a P15 e a P20 vão para o histórico; no Insta vale a receita da maioria; no Face, sem ameaça, dinheiro, selos e isca.]** **A copy liberada (P15 e P20, 18 e 19/10) × a P42 (30/10):** hoje convivem. **Proposta:** a P15 e a P20 vão para o histórico; no Insta vale a receita da maioria e no Face vale a P42.
+5. **[DECIDIDO: vão para o histórico. Hoje: Flow para imagem, Muse para vídeo e a Central de animação para a animação; na Central dá para gerar a Nora com a trava do Blueprint e mudar a roupa e os outros campos liberados com a trava.]** **As regras do Flow para vídeo** (Central com agente, Frames, créditos por segundo, Omni 1.1/1.2): o Flow pago caiu em 18/11. **Proposta:** vão para o histórico; se o Flow pago voltar, a gente traz de volta.
+6. **[DECIDIDO: vão para o histórico.]** **As P1 a P47 que já não valem** (Dana, Soulmate, Love Chart, pré-gancho mudo, estilo de alto contraste, Poppins, 3 números coloridos, directs com link): **proposta:** vão para o histórico, fora deste documento.
+7. **[DECIDIDO: não troca nada ("o face ta indo, o negocio é destravar o insta").]** **A troca da avatar depois de ~3 semanas de flop (~02/12):** a regra veio da call de 18/11 (0:07:20) e está na 8.1, mas a 1ª venda veio do Face com esta avatar (25/11), e o Face entrega (nora76-FACE 4,5 mil, nora77-FACE 3,4 mil). O flop é só no Insta. **Proposta:** a troca sai; o que trava no Insta se resolve pela abertura e pelo volume (os testes do quadro).
+
+## 16. Regras novas que eu proponho (25/11; só entram com o seu ok)
+1. **[APROVADO: cada vídeo do Face com um comentário diferente; um texto só pode voltar depois de 2 semanas do último uso.]** **O comentário da Página muda a frase da frente a cada post**; o link FACE inteiro fica igual. Entraria na 5.5. (33ª leitura do Discord: a Zahzinha perdeu a conta e as 4 Páginas, e o comentário fixado sempre igual foi lido como spam.)
+2. **[VIROU TESTE, não regra (o aluno: os que foram bem no Face tinham essas palavras; se tirar e continuar entregando, ok; se cair, pode ser isso).]** **No Face, além de "money", sem "prosperity", "abundance" e "scarcity"** (e sem a #abundance). Entraria na 4.1, com **[trava]**. (33ª leitura: 3 Páginas de manifestação derrubadas com promessa de abundância; o corpo A do nora77-FACE tem as 3 palavras.)
+3. **[APROVADO.]** **No Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior** **[trava]**. Entraria na 3.2. (A canela no copo d'água foi 3 vezes e o skip subiu a cada uma: 55,9%, 64,0% e 67,8%; o tsunami do nora74 voltou com 84,6%.)
+4. **[APROVADO ("temos que abusar das dicas… do Robert").]** **A checagem do Take 1** (Robert McKeaveney, vídeo 10): antes do painel, o Take 1 responde a 3 perguntas: faz uma pergunta? tem gancho visual, falado e escrito ao mesmo tempo? é um formato de gancho que já viralizou? A resposta vai no Resumo do painel. Entraria na seção 11. (A curva da Nora no Insta é a do "problema no gancho": ~50% saem em 2 s.)
+5. **[APROVADO.]** **(O meu jeito de procurar) Número se procura também com vírgula, com espaço e por extenso** ("30 a 40%", "30, 40%", "trinta"). Entraria na 1.1. (25/11: na R94 eu disse que um número não tinha fonte porque procurei de um jeito só.)
+6. **[APROVADO.]** **A leitura da curva de retenção pelo Robert** (vídeo 10): em toda leitura de Insights, eu digo se a queda é no gancho (os primeiros segundos), no meio (a construção) ou no fim (a recompensa) e qual conserto vale (gancho: fazer uma pergunta, juntar gancho visual, falado e escrito, copiar formato que já viralizou; meio: reforçar a pergunta, não enrolar, gancho novo a cada poucos segundos; fim: responder a pergunta e estar no fim). Entraria na seção 13.
+
+
+
+## 01/12/2026 (pente fino)
+- **10.10 (era, substituída pela 10.11 em 26/11):** **[SUBSTITUÍDA pela 10.11 em 26/11.]** **[APROVADO, "desde que saia certo: movimentação, voz, tudo".]** Take avulso (1 a 3 clipes: um Take 1 novo, uma data nova, um CTA do Face) vai só no Muse, com o prompt completo do take (voz travada, consistência de voz, movimentação, continuidade, regra da fala) e a imagem anexada; a Central só entra no corpo inteiro. O painel desses não mostra a seção da Central. (25/11, depois da dúvida do extra das 16h)
+- **Por que saiu do corpo:** a regra substituída ficava no `REGRAS-DA-NORA.md` com a marca "[SUBSTITUÍDA]", contra a linha 6 dele (a linha velha vai para o histórico).

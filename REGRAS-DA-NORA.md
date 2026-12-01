@@ -6,15 +6,15 @@
 - Regra que muda: a linha velha sai daqui e vai para o `HISTORICO-REGRAS.md`, com a data. Nunca duas versões da mesma regra.
 - Regra nova só entra com o seu ok. Eu escrevo a linha, você aprova, e ela entra aqui e na conferência do gerador do painel.
 - O gerador do painel confere as regras marcadas com **[trava]**. Se uma falhar, o painel não sai.
-- **Vale desde 26/11/2026 09h.** As decisões das seções 15 e 16 (no fim) valem sobre o texto do corpo onde os dois brigarem, até eu passá-las para as seções certas (pendente comigo, junto com as travas no gerador do painel).
+- **Vale desde 26/11/2026 09h.** As decisões das seções 15 e 16 de 25 e 26/11 foram passadas para as seções certas no pente fino de 01/12, e o texto delas foi para o `HISTORICO-REGRAS.md`. As travas no gerador do painel seguem pendentes comigo.
 
 ---
 
 ## 1. Como eu trabalho (antes de responder e antes de qualquer painel)
-1. Antes de afirmar um fato ou de pedir algo, procuro com o `buscar.py` (3 ou mais termos) e leio a parte do `FATOS` sobre o assunto. O que você já mandou, eu não peço de novo. (07/11, P38 e P47)
+1. Antes de afirmar um fato ou de pedir algo, procuro com o `buscar.py` (3 ou mais termos) e leio a parte do `FATOS` sobre o assunto. O que você já mandou, eu não peço de novo. Número se procura também com vírgula, com espaço e por extenso ("30 a 40%", "30, 40%", "trinta"). (07/11, P38 e P47; 25/11)
 2. Se não achar, digo "não achei" e onde procurei; nunca "não está registrado" sem procurar. (07/11, P47)
 3. Antes de escrever uma hora, rodo o relógio (`date`). (19/11)
-4. Antes de todo roteiro, painel ou fala nova, leio inteiros: **este documento**, a pesquisa oficial do Manifestation, a `FILA` e a receita da maioria. No roteiro, escrevo o que li e o que não li. (18/10, 17/11, 24/11)
+4. Antes de todo roteiro, painel ou fala nova, leio inteira a lista do `CLAUDE.md` (seção 0, item 1): **este documento**, a pesquisa oficial do Manifestation, o quadro de testes da `FILA`, a mineração mais recente (o `RECEITA-DA-MAIORIA.md` e o `LEIA.md` da pasta mais nova de `referencias-virais/`), as `LICOES-ATIVAS.md`, o `CLONE-ATIVO.md`, as aulas de copy do Kobata e a aula do Iorhan de 27/11 com os 3 prompts do Copy Hub. No roteiro, escrevo o que li e o que não li. (18/10, 17/11, 24/11, 26/11, 27/11, 28/11)
 5. Painel só depois de um "pode montar" seu. Pergunta sobre o painel não é liberação. (13/11)
 6. Todo painel novo diz, antes de montar, qual teste do quadro da `FILA` ele leva e como se mede. (24/11)
 7. Painel vivo: se o post muda de dia ou de horário, releio o painel inteiro (data da fala pela costa leste dos EUA, Brasília −2 h) e republico sozinho. (19/11)
@@ -47,6 +47,7 @@
 ## 3. Copy no Insta
 1. **Fazer igual à maioria das contas da Auraly** (`RECEITA-DA-MAIORIA.md`): no Insta, a receita passa na frente das regras de copy da P42. (decisão sua, 23/11 15h34)
 2. A mesma copy pode voltar, mas cada post do Insta é **gerado de novo do 1º ao último take**, com outra roupa ou outro cenário. Nunca reaproveitar o arquivo de outro post. **[trava: roupa diferente do post anterior]** (decisão sua, 24/11 11h10; nora76 parado em ~135)
+2b. **No Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior.** **[trava]** (aprovada em 25/11; a canela no copo d'água foi 3 vezes e o skip subiu a cada uma: 55,9%, 64,0% e 67,8%)
 3. Até 22 palavras por take, inglês dos EUA. **[trava]** (P6, P41)
 4. Na fala gerada, nunca a palavra "link" (o filtro barra; a fala diz "check my story" ou "the first comment"). **[trava]** (13/11)
 5. Sem cartas na fala antes do quiz; o nome da leitura é "your private reading", igual ao funil. (Gustavo, 03/11)
@@ -61,13 +62,15 @@
 4. Variação só de edição (espelho, filtro, 1,1x, recorte) não entra no Face: toda peça leva uma parte gerada nova. (21/11: 4 de 6 travaram)
 5. Post só de texto fica fora do Face. (R54)
 6. Texto e números entre 8% e 92% da largura (o Face corta as laterais no iPhone). **[trava na edição]** (P43)
+7. O Arcanjo Miguel pode no Face. (decisão do aluno, 25/11 17h20: "mantem no face, pq deu certo"; o nora75-FACE ao nora77-FACE)
+8. **Em teste, não regra:** sem "prosperity", "abundance" e "scarcity" no Face (e sem a #abundance). (25/11; 33ª leitura: Páginas de manifestação derrubadas; o aluno: os que foram bem no Face tinham essas palavras)
 
 ## 5. CTA, legenda, comentário fixado e respostas
 1. CTA falado padrão: "Now pay attention: tap my profile picture and check my story. Three quick questions, and your private reading is ready." (o da maioria é a exceção, no braço que copia a maioria). (R78 a R80, 19/11)
 2. Legenda do Insta: o gancho + "Your private reading is waiting in my story." + o pedido de comentário do dia + 3 a 5 hashtags do nicho, em inglês. (R17, R20; 11/11)
 3. Legenda do Face: sem pedido de comentário; aponta para o 1º comentário. (24/11)
 4. Comentário fixado do Insta: sem link. (P41)
-5. Comentário da Página no Face: com o link FACE **inteiro**, terminando em `&aff=dl7zx6ks`, sem a prévia, fixado pelo app no celular. **[trava: o link confere letra por letra com o do `FATOS`]** (14/11, 17/11)
+5. Comentário da Página no Face: com o link FACE **inteiro**, terminando em `&aff=dl7zx6ks`, sem a prévia, fixado pelo app no celular. **[trava: o link confere letra por letra com o do `FATOS`]** O texto da frente muda a cada vídeo, e um texto só volta 2 semanas depois do último uso. (14/11, 17/11; 25/11, depois da Zahzinha na 33ª leitura)
 6. Respostas aos comentários: em público, à mão, nunca o mesmo texto duas vezes seguidas, apontando para o story (Insta) ou para o comentário da Página (Face). "Scam" e ataque: ocultar. (03/11)
 7. Directs parados desde 13/11; se voltarem, em 2 passos (a 1ª sem link). (12/11, 13/11)
 
@@ -93,7 +96,7 @@
 5. **Cada vídeo num lugar que a Nora nunca usou: outra parede, outra luz e outro jeito de mostrar a bandeira** (no quadro, pendurada na vertical, no mastro, na varanda, no broche). Nada de repetir a parede bege ou creme com a bandeira no quadro, que foi a cena do nora77 ao nora85. A cópia de um vídeo da mineração copia a ação, o objeto e a fala; o cenário muda sempre. (o aluno, 29/11 ~12h30: "vc viu os videos de mineraçao fazendo 5 videos iguais, no mesmo lugar? nao viu, eles mudam o cenario todo")
 6. Produto de marca (a canela, o sal, o café) sempre com o rótulo real de frente e legível, com a foto do produto de `ferramentas-painel/referencias-produtos/` anexada na imagem. (13/11; o aluno, 29/11 ~12h30: "faltou a marca no pote de canela")
 
-## 9. Imagens (no Muse, só com o blueprint da Nora v3; antes, Flow, Nano Banana Pro, x4, 0 crédito)
+## 9. Imagens (no Muse, só com a folha da avatar: desde o nora86, a `nora-v4-blueprint`; antes, Flow, Nano Banana Pro, x4, 0 crédito)
 0. **As imagens saem no Muse**, na conversa da Nora, só com o blueprint anexado, 1 por vez. O aluno gostou depois de ~2 dias e tirou a reserva no Flow dos painéis. (o Flow bateu o limite em 26/11; decisão do aluno, 27/11 ~18h50: "to gerando as imagens no muse, ja faz uns 2 dias, e to gostando muito")
 1. Prompt em inglês, detalhado: enquadramento, cada mão com o lado da imagem, o objeto em cm, o que NÃO aparece. (P16, P32)
 2. Imagem nova da Nora = EDIÇÃO de uma imagem dela já aprovada + a folha, pedindo "same woman, same face". (14/11)
@@ -113,8 +116,9 @@
 7. Se recusar: "Generate prompt X again, exactly as written"; nunca deixar o Muse reescrever a fala; a troca é a reserva do painel. (18/11)
 8. Sem limite por dia conhecido; se aparecer o erro de limite, você avisa e eu ajusto o horário. (23/11)
 9. Nunca perguntar o saldo de créditos ou de tokens: você avisa quando acabar. (16/11)
-10. **[SUBSTITUÍDA pela 10.11 em 26/11.]** **[APROVADO, "desde que saia certo: movimentação, voz, tudo".]** Take avulso (1 a 3 clipes: um Take 1 novo, uma data nova, um CTA do Face) vai só no Muse, com o prompt completo do take (voz travada, consistência de voz, movimentação, continuidade, regra da fala) e a imagem anexada; a Central só entra no corpo inteiro. O painel desses não mostra a seção da Central. (25/11, depois da dúvida do extra das 16h)
 11. **[VALE DESDE 26/11 ~18h35: deu certo no nora80 (a Central dividiu os 15 takes certo e o Muse gerou os 15 com a fala certa, conferida palavra por palavra); substitui a 10.10.]** **Todo take passa pela Central de animação, com todos os campos preenchidos** (o LIVRE, a voz, o prompt de consistência de voz, a movimentação de cada take), inclusive os só do Face e os avulsos: os do Face vão no fim da mesma colagem, e o Muse gera tudo de uma vez. Nada de prompt de take escrito à mão. (decisão do aluno, 26/11 ~17h15: "se der certo, isso vira regra… pra parar de gerar manual. sempre passando pela central de animação, preenchendo todos os campos")
+
+12. **Nada de clipe de mão desenhando ou escrevendo** (o B-roll do passo a passo), salvo pedido seu. O Muse faz o traço aparecer sozinho. (decisão sua, 01/12 ~02h20: "eu nao vou fazer mais esses hook visuais nao… fica me dando prompt porco, sem detalhes, e dps eu tenho que ficar refazendo video 2h20 da manha")
 
 ## 11. Painel
 1. Sempre do `PAINEL-MODELO.html`, enxuto, conferido com o `conferir-painel.js` e com a conferência das regras. **[trava]** (11/11; 24/11)
@@ -131,11 +135,12 @@
    - os campos da Central ("Cole sua copy aqui", "Movimentação" e "Conferir") dizem quantos takes tem cada colagem, nunca "1 colagem só";
    - o passo a passo numa ordem só, por partes: a imagem → a colagem 1 (Central + Muse com o aviso 1) → as peças sem fala (as etapas da seção das imagens, pelo número e pelo nome) → a colagem 2 (Central + Muse com o aviso 2) → a conferência de 0,1 em 0,1 s → os nomes; cada passo diz a seção, a imagem, o aviso e os nomes dos arquivos, nunca "item N" de outro lugar;
    - numa colagem com 2 takes de falas diferentes, a 1ª frase do 2º não pode caber no 1º (a Central junta): escrever com vírgula ("Oops, okay, …").
+10. **A checagem do Take 1, antes do painel, com a resposta no Resumo** (Robert McKeaveney, vídeo 10; aprovada em 25/11; os acréscimos de 26/11 ~11h20 a ~14h, aprovados): faz uma pergunta? tem gancho visual, falado e escrito juntos? é um formato de gancho que já viralizou? o escrito não repete o falado e não entrega a resposta? a 1ª frase diz de que se trata (o assunto, nunca a resposta), dentro de um conflito, nunca "today I'm going to talk about…"? a Nora faz algo com as mãos desde o 1º quadro? E a 2ª frase (3 a 10 s) re-engancha, porque é onde mais gente sai.
 
 ## 12. Montagem e edição
 1. Você: sobe todos os takes de uma vez na FusionZ (−30 dB, 0,40 s, margem 90 ms, "Juntar tudo" ligado, corte seco), põe só a música no CapCut (a de sempre, −18 dB) e exporta sem texto como `noraNN-montado`. Acima de 30 MB, pelo Drive. (P27, P45)
 2. Eu: transcrevo, corto palavra repetida, separo a versão do Insta e a do Face, ponho os textos e os sons e devolvo `noraNN-final` e `noraNN-final-FACE`. (P45)
-3. Estilo "simples": caixa do topo branca com letra preta e a palavra-chave em vermelho, só no gancho (3 a 5 s); legenda simples (Inter branca, contorno fino, até ~6 palavras, 2 linhas no máximo); 222 e 11:11 brancos nos cantos de cima; seta vermelha grande embaixo à esquerda (tamanho 44, X −285 no Insta e −250 no Face, Y −400). (18/11 23h30; 24/11 11h33)
+3. Estilo "simples" (a caixa do topo × sem caixa está em teste no Insta, decisão de 25/11; na cópia de um vídeo real, vale a tela do vídeo copiado, como no nora87 a nora89): caixa do topo branca com letra preta e a palavra-chave em vermelho, só no gancho (3 a 5 s); legenda simples (Inter branca, contorno fino, até ~6 palavras, 2 linhas no máximo); 222 e 11:11 brancos nos cantos de cima; seta vermelha grande embaixo à esquerda (tamanho 44, X −285 no Insta e −250 no Face, Y −400). (18/11 23h30; 24/11 11h33)
 4. **Riser e impact só quando houver um gancho de ação antes da fala** (o riser termina no corte para a fala e o impact bate no 1º quadro dela), postos por mim, alternando os sons entre posts seguidos. **Com a Nora falando desde o 1º quadro, sem riser.** (12/11; posta em dia em 29/11 10h26, aprovada pelo aluno: "pode ser". O aluno viu nas contas do nicho o riser só quando há algo antes da fala.)
 5. Confiro um quadro de cada trecho antes de mandar; tiro a borda preta do Muse com um zoom leve. (P45; 23/11)
 6. **Reels sempre abaixo de 3 min, e sem marca d'água de outra ferramenta** (o "Guidelines" do próprio Insta: acima de 3 min e com marca d'água de terceiros, o vídeo não é recomendado para quem não segue). **[trava: duração do final < 3:00]** (27/11)
@@ -147,25 +152,16 @@
 3b. **O teste é 1 por dia; o resto dos vídeos usa o que vem dando certo**, modelando e mantendo, sem parar o que funciona para testar. Hoje o que vem dando certo é **as letras do nome + o corpo da maioria** (nora76-FACE 4.516, nora77-FACE 3.625), mudando só a roupa e o cenário. Mudança na copy só com uma palavra ou frase, pelas dicas do Robert e da maioria, para segurar os 3 primeiros segundos e despertar curiosidade. **[trava: no Resumo, só 1 vídeo do dia diz "o que este vídeo testa"]** (decisão do aluno, 26/11 ~16h00: "o teste é 1 por dia, o resto é usar o que vem dando certo (letra + corpo da maioria)")
 3c. **Um vencedor só vira a base depois de ganhar 2 vezes.** O teste que ganha vai para 2 dos 3 posts do Insta do dia seguinte, e o 3º vai com a base anterior. Se ganhar de novo, vira a base dos 3; se perder, o acerto foi sorte e a base anterior volta. Esse dia de confirmação é o teste do dia. (O 70/30 do Bifi, 2:08:16; aprovado em 28/11: "sim". O caso: o nora81 fez 1.352 e foi direto para os 3 vídeos de 27/11, e o nora82 fez 116.)
 4. Quando duas fontes discordam, vira teste A/B na `FILA`, salvo segurança e honestidade. (17/11)
+5. **Toda leitura de Insights diz onde a curva cai e o conserto** (Robert, vídeo 10; aprovada em 25/11): no gancho (os primeiros segundos: fazer uma pergunta, juntar o gancho visual, o falado e o escrito, copiar um formato que já viralizou), no meio (reforçar a pergunta, não enrolar, gancho novo a cada poucos segundos) ou no fim (responder a pergunta e estar no fim).
 
 ## 14. Clone, Discord e contatos
 1. Toda leitura do Discord termina com "quem responder" e os textos prontos; o marcador "Discord lido até" fica no `CLAUDE.md`. (P44)
 2. Mensagens a outros alunos no seu jeito de escrever, uma por vez, nunca duas sem resposta. (P44)
 
-## 15. Pontos em que as regras de hoje brigam (preciso que você escolha)
-1. **[DECIDIDO 25/11 17h20: (a) fica no Face, porque rodou no nora75, no nora76 e no nora77 ("mantem no face, pq deu certo").]** **O Arcanjo Miguel no Face:** a `FILA` põe o "Arcanjo Miguel (religião como autoridade)" na lista do "Fora" (R58, 16/11), mas o nora75-FACE, o nora76-FACE e o nora77-FACE levam "Saint Michael sent a warning". **Opções:** (a) pode no Face, como hoje; (b) sai do Face, como a `FILA` dizia.
-2. **[DECIDIDO: a regra de 17/11 vai para o histórico; vale a receita ("se for o caso, usamos depois").]** **A abertura:** a regra de 17/11 (a Nora de frente com uma ação de carta no Take 1, na "leitora mística") ainda está no `CLAUDE.md`, mas desde 23/11 o Insta copia a maioria (a canela, sem carta, no sofá). **Proposta:** a de 17/11 vai para o histórico; vale a receita.
-3. **[VIROU TESTE: o aluno não sabe o que trava no Insta; o nora75 (694) não tinha caixa. Teste no quadro da `FILA`: a caixa do gancho × sem caixa, no Insta; o nora79 roda com a caixa.]** **A caixa do topo:** a regra de 18/11 manda a caixa branca com vermelho no gancho, mas o m30, que o nora75 e o nora77 copiam, não tem texto no topo (só o 11:11✨). **Proposta:** na cópia de um vídeo real, vale o que o vídeo tem; nos outros, a caixa de 18/11.
-4. **[DECIDIDO 26/11 09h ("insta receita da maioria; face sem ameaça, dinheiro, selos e isca"): a P15 e a P20 vão para o histórico; no Insta vale a receita da maioria; no Face, sem ameaça, dinheiro, selos e isca.]** **A copy liberada (P15 e P20, 18 e 19/10) × a P42 (30/10):** hoje convivem. **Proposta:** a P15 e a P20 vão para o histórico; no Insta vale a receita da maioria e no Face vale a P42.
-5. **[DECIDIDO: vão para o histórico. Hoje: Flow para imagem, Muse para vídeo e a Central de animação para a animação; na Central dá para gerar a Nora com a trava do Blueprint e mudar a roupa e os outros campos liberados com a trava.]** **As regras do Flow para vídeo** (Central com agente, Frames, créditos por segundo, Omni 1.1/1.2): o Flow pago caiu em 18/11. **Proposta:** vão para o histórico; se o Flow pago voltar, a gente traz de volta.
-6. **[DECIDIDO: vão para o histórico.]** **As P1 a P47 que já não valem** (Dana, Soulmate, Love Chart, pré-gancho mudo, estilo de alto contraste, Poppins, 3 números coloridos, directs com link): **proposta:** vão para o histórico, fora deste documento.
-7. **[DECIDIDO: não troca nada ("o face ta indo, o negocio é destravar o insta").]** **A troca da avatar depois de ~3 semanas de flop (~02/12):** a regra veio da call de 18/11 (0:07:20) e está na 8.1, mas a 1ª venda veio do Face com esta avatar (25/11), e o Face entrega (nora76-FACE 4,5 mil, nora77-FACE 3,4 mil). O flop é só no Insta. **Proposta:** a troca sai; o que trava no Insta se resolve pela abertura e pelo volume (os testes do quadro).
+## 15. Decisões de 25 e 26/11 (já passadas para as seções certas em 01/12)
+- O texto das escolhas está no `HISTORICO-REGRAS.md` (pente fino de 01/12). Foram para as seções: a 4.7 (o Arcanjo no Face), a 4.8 (as palavras de abundância, em teste), a 5.5 (o comentário que muda), a 3.2b (a abertura que não repete), a 11.10 (a checagem do Take 1), a 13.5 (a leitura da curva), a 1.1 (a busca de número) e a 12.3 (a caixa do topo em teste). Foram para o histórico: a abertura de 17/11 com a carta, a P15 e a P20, as regras do Flow para vídeo, as P que já não valem e a troca da avatar por flop (substituída pela 8.1, a avatar nova de 29/11).
 
-## 16. Regras novas que eu proponho (25/11; só entram com o seu ok)
-1. **[APROVADO: cada vídeo do Face com um comentário diferente; um texto só pode voltar depois de 2 semanas do último uso.]** **O comentário da Página muda a frase da frente a cada post**; o link FACE inteiro fica igual. Entraria na 5.5. (33ª leitura do Discord: a Zahzinha perdeu a conta e as 4 Páginas, e o comentário fixado sempre igual foi lido como spam.)
-2. **[VIROU TESTE, não regra (o aluno: os que foram bem no Face tinham essas palavras; se tirar e continuar entregando, ok; se cair, pode ser isso).]** **No Face, além de "money", sem "prosperity", "abundance" e "scarcity"** (e sem a #abundance). Entraria na 4.1, com **[trava]**. (33ª leitura: 3 Páginas de manifestação derrubadas com promessa de abundância; o corpo A do nora77-FACE tem as 3 palavras.)
-3. **[APROVADO.]** **No Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior** **[trava]**. Entraria na 3.2. (A canela no copo d'água foi 3 vezes e o skip subiu a cada uma: 55,9%, 64,0% e 67,8%; o tsunami do nora74 voltou com 84,6%.)
-4. **[APROVADO ("temos que abusar das dicas… do Robert").]** **A checagem do Take 1** (Robert McKeaveney, vídeo 10): antes do painel, o Take 1 responde a 3 perguntas: faz uma pergunta? tem gancho visual, falado e escrito ao mesmo tempo? é um formato de gancho que já viralizou? A resposta vai no Resumo do painel. Entraria na seção 11. (A curva da Nora no Insta é a do "problema no gancho": ~50% saem em 2 s.)
-5. **[APROVADO.]** **(O meu jeito de procurar) Número se procura também com vírgula, com espaço e por extenso** ("30 a 40%", "30, 40%", "trinta"). Entraria na 1.1. (25/11: na R94 eu disse que um número não tinha fonte porque procurei de um jeito só.)
-6. **[APROVADO.]** **A leitura da curva de retenção pelo Robert** (vídeo 10): em toda leitura de Insights, eu digo se a queda é no gancho (os primeiros segundos), no meio (a construção) ou no fim (a recompensa) e qual conserto vale (gancho: fazer uma pergunta, juntar gancho visual, falado e escrito, copiar formato que já viralizou; meio: reforçar a pergunta, não enrolar, gancho novo a cada poucos segundos; fim: responder a pergunta e estar no fim). Entraria na seção 13.
-
+## 16. Regras novas que eu proponho (01/12; só entram com o seu ok)
+1. **A fala do Muse sem palavras que se repitam dentro do mesmo take:** 2 frases que repetem palavras ou números ("write down… / I'm writing…", "here… / here") viram 2 takes, ou eu troco uma das palavras; o aviso do Muse dá a contagem de palavras de cada prompt ("Prompt 7 has exactly 22 words"). Entraria na 10.6. (01/12: o nora89 saiu com "Right here after that, I write down any other thousand amounts" e "One more how it feels"; consertado no corte)
+2. **Fala traduzida de um vídeo em português passa pela revisão do inglês dos EUA antes do painel** ("cash", "New Year's Eve", "get specific" e as frases que soam traduzidas). Entraria na 3.3. (30/11 ~16h30, a sua pergunta sobre o sotaque e as palavras da Nora)
+3. **Na cópia com a roupa e o cômodo iguais aos do vídeo de referência, eu confiro as cores contra o post anterior da Nora antes de montar.** Entraria na 8.2. (30/11 ~16h15: o nora88 repetia as cores do nora87)
