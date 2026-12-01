@@ -152,3 +152,35 @@ Mandado pelo aluno em 01/12/2026 ~00h05 (o Loom, postado por Wendi Shintani "abo
 - **0:20:30 a 0:20:55:** o Whisper embaralhou o trecho sobre responder comentário no Face ("não respondam comentário no vídeo… a sua conta vai cair…"). Não dá para afirmar o que ele disse. A nossa regra (responder à mão, apontando para o comentário da Página) não muda por um trecho ilegível.
 - **1:21:51:** "Instagram sempre conta nova, cria, conta e joga" também ficou embaralhado.
 - **A apresentação do Love Reading** ("Apresentação – Love Rea…", a outra aba dele): não procurei, porque está fora por agora.
+
+## As respostas da tarefa 01 no #sprint-legacy (contadas em 01/12 ~03h, a pedido do aluno; `HISTORICO-DISCORD/sprint-legacy_29-11_a_01-12.md`)
+São 39 respostas de alunos, de 30/11 21h48 a 01/12 00h01: 21 escolheram o Love Reading, 14 o Manifestation e 4 o Risely. **São opiniões de alunos, não números de compradoras** (pelo slide pós-compra que o Wendel postou, quem compra é mulher de 55+).
+- **A 1ª tela, nas palavras deles:** no Manifestation, 3 cartas que revelam a verdade sobre o próximo ano (2027) em 11 de 14; no Love Reading, o caminho no amor (passado, presente e futuro).
+- **Onde sairiam do funil** (é o funil, não o Reel):
+
+  | Onde sairiam | Todos (39) | Só o Manifestation (14) |
+  |---|---|---|
+  | **Na VSL** (longa, sem adiantar nem acelerar, demora para chegar ao preço, falhas de IA na boca e no áudio, avatar fora do público) | **21** | 6 |
+  | No quiz (a 1ª pergunta "desconexa", longo, a escolha do signo) | 8 | 3 |
+  | Na 1ª tela ou logo depois das cartas ("artificial", "manifestação é mentalidade, não tarô") | 3 | 3 |
+  | Não sairiam | 5 | 2 |
+  | Respostas vagas | 2 | 0 |
+
+- **Os ganchos que eles escreveram** (cada resposta pode ter mais de um tipo):
+
+  | Tipo de gancho | Todos | Só o Manifestation |
+  |---|---|---|
+  | **A revelação** (o que as cartas mostram: quem é ele, se ele ainda te ama, o que vem em 2027, "a roda da fortuna começou a girar") | **8** | 2 |
+  | **Os números repetidos** (11:11, 20:20, 222, 333, 3:33) | **7** | **4** (o mais citado no Manifestation) |
+  | A pergunta ("Já parou pra pensar…", "Are you suffering…") | 6 | 0 |
+  | "Este vídeo é pra você / não é coincidência / não pule" | 6 | 3 |
+  | A cena de dor (mensagem apagada de noite, bloqueada por ele, dívidas em 2027, a barriga inchada) | 6 | 1 |
+  | A crença ("você atrai o que acredita que merece", "ser pobre é um hábito") | 3 | 3 |
+  | A letra do nome | 1 | 1 |
+  | Os signos | 1 | 0 |
+  | O visual bizarro (a mulher rasgando o banco do carro e tirando notas de US$ 100) | 1 | 1 |
+  | "Interrupção de padrão" (sem exemplo) | 1 | 1 |
+
+- **Para a Nora:**
+  - A VSL é da Appyon: o que dá para mexer do nosso lado é o Reel, e o Reel prometer o que a 1ª tela entrega (2027 e as 3 cartas; o S1 da `FILA`).
+  - O gancho mais citado, os números repetidos, já rodou no Insta como o ângulo A4 (nora46, nora71, nora72: 137 a 152), mas junto com um corpo diferente. Como Take 1 em cima do corpo-base, só rodou no Face (o nora75-VAR2511-FACE).

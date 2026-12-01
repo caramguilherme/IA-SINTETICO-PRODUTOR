@@ -14,6 +14,25 @@
 3. **Quando um item vira vídeo:** marcar "feito (noraNN)" com o resultado. **Quando sai:** "fora", com o motivo.
 4. **Uma variável por vez:** a ordem do "Próximos testes" vale; o resto espera a vez.
 
+## A FASE DO GANCHO (01/12/2026 ~03h; a ideia do aluno: "os testes precisam começar no gancho… o take 1, o take 2… quando a gente acertar, aí a gente vai testando a continuação do vídeo… o corpo… o CTA… por partes"; espera o ok dele)
+- **Por quê:** a nossa curva cai no começo. O nora87 ficou com 35% aos 3 s, 13% aos 8 s e 7% aos 15 s (skip de 68,3%); o pacote do nora81, com 54/40/20 no nora84; os campeões de 06 a 10/11 (o tsunami), com ~70% aos 3 s.
+- **Como:**
+  - **O corpo e o CTA ficam fixos.** Proposta: o pacote do nora81, o melhor falado do Insta em 3 semanas (1.398 views, 17 compartilhamentos, 54/40/20).
+  - **Muda só o T01 e o T02, 1 gancho por post.** A medida é o skip e a % aos 3 s e aos 8 s nos Insights. A % da curva já se lê com ~100 views, sem esperar 24 h.
+  - **Todos na mesma janela de horário**, a madrugada, a de mais EUA desde 17/11.
+  - **O que ganhar vira o T01 base.** Depois vêm o T02, o corpo e o CTA, nessa ordem.
+- **Os ganchos candidatos, na ordem:**
+  1. O evento visual novo, com arquivo novo a cada vez (o F3: ~70% aos 3 s em 06 a 10/11);
+  2. Os números repetidos, "If you keep seeing 11:11, this is for you" (o mais citado pelos alunos do Manifestation na tarefa 01 do sprint; o roteiro 2 da pesquisa oficial). No Insta, só rodou com outro corpo;
+  3. A revelação do que vem em 2027 (o mais citado no geral; casa com a 1ª tela do funil, o S1);
+  4. A pergunta (Robert; 6 alunos);
+  5. A ação física no 1º quadro (a caneta que cai, no ar no nora88 e no nora89).
+
+  A base atual é as letras do nome, o T01 do pacote.
+- **Pede decisão do aluno:**
+  - a fase muda a regra 13.3b (1 teste por dia) para 1 gancho por post, ainda 1 variável por post;
+  - o cenário e a roupa mudam a cada post (a regra de 24/11), e isso pesa no 1º quadro: manter o mesmo cenário nesta fase deixa a leitura limpa.
+
 ## O MAPA DOS 3 EIXOS: formato × ângulo × persona (27/11/2026 ~15h40, pedido do aluno; aulas 4, 10 e 11 do Kobata)
 **Como usar:** a base é o que acertou. O teste do dia troca só 1 eixo a partir da base (1 teste por dia; o resto replica a base), e o que ganhar vira a nova base. Não se testam todas as combinações: com 4 de cada, seriam 64 dias. Os números são da planilha (`METRICAS-NORA.csv`) e contam views; a medida final de cada teste é a visita ao perfil e o clique.
 
