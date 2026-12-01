@@ -125,6 +125,12 @@
 6. O Resumo diz o que o vídeo testa e como se mede. (24/11)
 7. Tudo pelo painel: prompts, imagens, montagem, legendas, story. No chat, só o link e o que mudou. Prompt sempre inteiro, nunca "troque a linha X". (30/10, 10/11)
 8. Antes de dizer que está pronto: varrer o pacote por palavras de outros vídeos (cena antiga, nomes de arquivo, horários vencidos). (23/11)
+9. **Painel com mais de uma colagem (a Central usada mais de uma vez) segue o formato do nora88 e do nora89. [trava no `conferir-painel.js`]** (decisão do aluno, 30/11 ~23h35: "o painel virou regra agora… quando tiver mais de uma colagem… separado por partes, com prompts de aviso separados, e por ai vai")
+   - uma colagem por imagem de 1º quadro: cada "Colagem N de M" tem só os takes que começam na mesma imagem, e o título diz quais takes e qual imagem;
+   - **um aviso do Muse por colagem** (`agente.avisos`), cada um com a imagem a anexar e os nomes dos arquivos só dos takes dela, colado antes do bloco da Central daquela colagem; nunca o aviso de uma colagem com os prompts de outra;
+   - os campos da Central ("Cole sua copy aqui", "Movimentação" e "Conferir") dizem quantos takes tem cada colagem, nunca "1 colagem só";
+   - o passo a passo numa ordem só, por partes: a imagem → a colagem 1 (Central + Muse com o aviso 1) → as peças sem fala (as etapas da seção das imagens, pelo número e pelo nome) → a colagem 2 (Central + Muse com o aviso 2) → a conferência de 0,1 em 0,1 s → os nomes; cada passo diz a seção, a imagem, o aviso e os nomes dos arquivos, nunca "item N" de outro lugar;
+   - numa colagem com 2 takes de falas diferentes, a 1ª frase do 2º não pode caber no 1º (a Central junta): escrever com vírgula ("Oops, okay, …").
 
 ## 12. Montagem e edição
 1. Você: sobe todos os takes de uma vez na FusionZ (−30 dB, 0,40 s, margem 90 ms, "Juntar tudo" ligado, corte seco), põe só a música no CapCut (a de sempre, −18 dB) e exporta sem texto como `noraNN-montado`. Acima de 30 MB, pelo Drive. (P27, P45)

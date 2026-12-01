@@ -91,6 +91,8 @@
 4. **Na Central, o campo "Atmosfera / mood":** "Caloroso e acolhedor" para fala de amiga; "Íntimo e confidencial" para o corpo da maioria (segredo, aviso). Só as opções da lista. (19/11 ~14h; 24/11 23h25)
 5. **O prompt da voz é o que segura a voz** (Gustavo, call de 18/11): repetir igual em todo take.
 
+- **Painel com 2 ou mais colagens = o formato do nora88 e do nora89 (regra 11.9, 30/11 ~23h37; trava no `conferir-painel.js`):** uma colagem por imagem de 1º quadro, 1 aviso do Muse por colagem com a imagem e os nomes dos arquivos dela, os campos da Central com o número de takes de cada colagem e o passo a passo por partes, numa ordem só. (`LICOES-FLOW-E-PROMPTS.md`, 30/11 ~17h45 e ~23h10)
+
 ## 5. O Muse
 1. **Isolado de tudo o que é da Nora e do aluno na Meta** (`REGRAS-DA-NORA.md`). Na conversa da Nora vai só o pedido de geração: pergunta e conversa gastam tokens (uma pergunta custou ~1% do grátis da semana). Dúvidas vêm para mim. (18/11; 19/11 ~10h30)
 2. **1 versão só por prompt** ("exactly ONE video clip, only one version"). Se sair errado, pede de novo só aquele. (18/11 ~17h05)
