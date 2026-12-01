@@ -1681,3 +1681,10 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 - **O que ele está pensando (ideias, sem decisão):** vídeos mais curtos e vídeos de engajamento, para puxar comentários ("o vídeo só bate view se tiver comentário", o que outros alunos disseram a ele; ele manda depois). Estão na `FILA` (01/12 ~17h05).
 - **Os prints vêm em seguida.** O CSV e o dashboard esperam os prints, com os números exatos, e a leitura só sai depois do "terminei" (o aluno: "por enquanto não faz nenhuma análise… só vai registrando até eu te avisar que eu terminei").
 - As leituras de 01/12 ~03h (os prints do Face e o 0 do nora88 no Insta) estão no CSV e no diário do `CLAUDE.md` (01/12 ~03h15).
+- **~17h22, a Biblioteca do Face (print; `MATERIAIS-PRINTS-METRICAS-01-12/face-biblioteca-01-12-17h22.png`), anotada no CSV sem leitura:**
+  - nora89-FACE (03h09, ~14 h): 210 views, 198 visualizadores, 1 engajamento, 0 seguidor, 204 impressões, 1 comentário, −2,6x, 27min47s, 8 s, 73 de 3 s (34,8%), 4 de 1 min;
+  - nora88-FACE (30/11 23h53, ~17h30): 169, 153, 4, 0, 157, 1, −3,4x, 26min7s, 10 s, 52 de 3 s (30,8%), 3 de 1 min;
+  - nora87-FACE (30/11 03h10, ~38 h): 203, 193, 1, 0, 197, 1, −8,1x, 15min41s, 5 s, 79 de 3 s (38,9%), 3 de 1 min;
+  - nora86-FACE (29/11 16h08, ~49 h): 189, 175, 8, 1, 172, 1, −0,3x, 25min47s, 9 s, 73 de 3 s (38,6%), 0 de 1 min;
+  - nora79-VAR2911-FACE (29/11 12h32, ~53 h): 206, 184, 7, 0, 192, 1, −0,8x, 22min26s, 7 s, 94 de 3 s (45,6%), 0 de 1 min;
+  - 3 posts sem texto, com 0 a 3 views (29/11 16h00, 16h08 e 23h56), batem com a troca da foto de perfil (~16h10) e da capa (~23h50) de 29/11: não são vídeos.
