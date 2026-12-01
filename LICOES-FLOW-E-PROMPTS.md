@@ -953,3 +953,9 @@ O Flow bateu o limite de geração de imagens, e o aluno gerou a imagem do nora8
     - de 7,5 a 9,9 s, surgem mais raios sozinhos, e o sol termina com 8.
 
     O prompt da 2ª tentativa pede a mão sempre dentro do quadro, cada raio começando encostado no círculo e nada dentro dele.
+- **01/12 ~02h35, decisão do aluno: fim dos clipes de mão desenhando** ("eu nao vou fazer mais esses hook visuais nao, vc nao consegue acertar nada. fica me dando prompt porco, sem detalhes, e dps eu tenho que ficar refazendo video 2h20 da manha"). Os erros foram meus:
+  1. pus o círculo e os 5 raios num clipe só;
+  2. fiz a imagem do sol à parte do círculo, e o sol saiu diferente;
+  3. não previ que o Muse faz o traço aparecer sozinho.
+
+  Daqui em diante, **nenhum painel traz clipe de mão desenhando ou escrevendo**, salvo pedido dele. O nora89 vai com os takes de fala e o B1 do círculo, que já estava aprovado e não pede mais nada do aluno. Os raios, o B2 e o B3 saem do vídeo.
