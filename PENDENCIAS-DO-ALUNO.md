@@ -1,21 +1,20 @@
-# O que espera você (27/11/2026 01h10; posto em dia em 29/11 10h10)
+# O que espera você (27/11/2026 01h10; posto em dia em 29/11 10h10 e no pente fino de 01/12 ~06h)
 
 A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda está aberto, numerado, para você responder pelo número (ex.: "1- sim / 2- não").
 
 ---
 
-## Hoje, domingo 29/11 (posto em dia às 10h10)
-- **Feito, 02h05:** o nora85, Insta e Face (o teste da 2ª frase como pico). Você disse que foi fraco nas 2 redes; os prints (views, skip e a % aos 3, 8 e 15 s) leem o teste.
-- **Agora:** os perfis para a mineração nova (seguidores, total de posts e posts dos últimos 3 dias); eu devolvo o corte de views de cada um.
-- **Depois da mineração:** a decisão 8 (abaixo) e o "pode montar" dos vídeos de hoje.
-- **Feito, tarde de 29/11:** o story novo, com a foto da avatar nova (vence na tarde de 30/11: repostar antes, nas 2 redes).
-- **Feito, 28 ou 29/11:** os minutos do GeeLark (item 10: 2.000 minutos comprados).
-
----
+## Hoje, terça 01/12 (posto em dia no pente fino, ~06h)
+- **Quando acordar:** as views do nora89 e do nora88 no Insta. O nora88 estava com 0 com ~3h20, e o nora89 é o teste: se ele ganhar views, o problema foi só o envio do nora88.
+- **Até ~16h10:** repostar o story, no Insta e no Face.
+- **Até 19h:** a tarefa 01 do sprint no #sprint-legacy (o texto foi dado em 01/12 ~00h45).
+- **20h:** a aula 2 do sprint (a gravação, quando sair, vem para cá).
+- **Quando der:** os Insights do Insta do nora87 (~24 h) e do nora89, e o Tracker de 30/11 e de hoje.
+- **A vaga na Appyon:** a combinação era não cobrar o Marcelo antes de 01/12; a partir de hoje, pode (o texto está no `FATOS`).
 
 ## Para você decidir
 
-### 1. A série das cores e dos cristais de 2027 por signo (nova, 27/11)
+### 1. A série das cores e dos cristais de 2027 por signo (nova, 27/11) **[parada: de 28/11 a 01/12 entraram as cópias da astróloga, e a série não rodou; volta junto com a decisão 9]**
 A minha opinião completa está na conversa. A proposta, para você aprovar ou mudar:
 - **(a)** 1 vídeo por signo, com o signo dito e escrito no 1º segundo;
 - **(b)** de 30 a 35 s, em 3 takes de até 10 s, e não de 20 s;
@@ -25,7 +24,7 @@ A minha opinião completa está na conversa. A proposta, para você aprovar ou m
 - **(f)** Sagitário primeiro;
 - **(g)** o trio de signos no papel do Face sai da fila, porque a série cobre o mesmo assunto.
 
-### 2. A ordem dos testes (1 por dia; o quadro está mais abaixo)
+### 2. A ordem dos testes (1 por dia; o quadro está mais abaixo) **[parada: a fase do gancho (decisão 9) muda a ordem; o quadro novo está no topo da `FILA`]**
 A proposta:
 
 | Dia | Teste |
@@ -68,7 +67,7 @@ Aprova a ordem? Pode trocar qualquer dia.
   - (c) a série primeiro e o "free" depois.
 - O mapa dos 3 eixos (formato × ângulo × persona) está no topo da `FILA-DE-IDEIAS-E-TESTES.md`.
 
-### 6. O CLAUDE.md mais curto (nova, 27/11)
+### ~~6. O CLAUDE.md mais curto (nova, 27/11)~~ **FEITO no pente fino de 01/12: de 264 para 94 KB; o diário até 24/11 e o estado antigo foram para o `HISTORICO-CLAUDE-MD.md`, e a seção 2 aponta para o `REGRAS-DA-NORA.md`.**
 O diário de decisões do `CLAUDE.md` tem hoje de 17 a 27/11, e o arquivo vai inteiro em toda mensagem. No Discord, o gabrielbfrota disse que é isso que faz o Claude "se perder". **A proposta:** mover o diário de 17 a 24/11 para o `HISTORICO-CLAUDE-MD.md`. Nada se perde, e o `buscar.py` continua achando tudo.
 
 
@@ -79,6 +78,19 @@ O diário de decisões do `CLAUDE.md` tem hoje de 17 a 27/11, e o arquivo vai in
 - **As fontes:** o Iorhan (27/11, 0:09:03 a 0:09:24): com um corpo validado, "testar várias variações diferentes de gancho a partir daquele script"; o Gustavo (aula 32, 1:29:26 a 1:29:43): "hoje eu vou postar seis vídeos, vai ser tudo com essa cópia. Não, não vai dar certo"; a aula 31 (0:10:48 a 0:10:54): "Todo dia a mesma cópia. Só muda o cenário…".
 - **A minha recomendação:** vale a 16.3. O corpo do nora81 continua no Insta, com um Take 1 diferente em cada post, tirado da Matriz (a skill `variacoes-copy` sobre a copy do nora81, proposta em 28/11 e ainda não rodada). No Face, o corpo novo (o m11 = m06, o ângulo A7 do mapa).
 - (a) vale a 16.3; (b) segue a 13.3b.
+
+### 9. A fase do gancho (nova, 01/12 ~03h; a sua ideia: "os testes precisam começar no gancho… por partes")
+- **(a)** um gancho diferente por post (o T01 e o T02), com o corpo e o CTA do pacote do nora81 fixos. Isso troca a regra 13.3b ("1 teste por dia") enquanto a fase durar, e continua sendo 1 variável por post;
+- **(b)** o mesmo cenário durante a fase, para a leitura dos 3 primeiros segundos sair limpa (a regra de 24/11 manda trocar a cada post);
+- **(c)** a ordem dos ganchos: o evento visual novo, os números ("If you keep seeing 11:11…"), a revelação de 2027, a pergunta. O detalhe está no topo da `FILA`.
+
+### 10. As cartas do funil no vídeo (o S2 do sprint, 01/12)
+O Gustavo, na aula 1 do sprint, manda usar as cartas do funil (o Louco, a Torre, a Estrela) no vídeo. A regra 3.5 (sem cartas na fala antes do quiz) veio dele mesmo, em 03/11. **A proposta:** virar teste A/B, um braço com as cartas e um sem.
+
+### 11. As 3 regras novas propostas (01/12; `REGRAS-DA-NORA.md`, seção 16)
+1. A fala do Muse sem palavras repetidas dentro do mesmo take, com a contagem de palavras no aviso.
+2. A revisão do inglês dos EUA em toda fala traduzida do português.
+3. A conferência das cores contra o post anterior, na cópia com a roupa e o cômodo do vídeo de referência.
 
 ### ~~7. Como um vencedor vira a base~~ **DECIDIDO em 28/11: "sim". Virou a regra 13.3c do `REGRAS-DA-NORA.md`.**
 O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variável ganha, vai para 50/50 e só depois para 100% (2:08:16).
@@ -91,7 +103,7 @@ O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variá
 
 ## Para você fazer
 - **10. [FEITO em 28 ou 29/11: o aluno comprou 2.000 minutos ("faz 1 ou 2 dias", 29/11 ~23h50).] Os minutos do GeeLark:** comprar outro pacote antes de acabar. Em 25/11 às 17h20 eram 234 min; com ~40 min por dia (estimativa), devem sobrar ~100 em 28/11 de manhã e acabar por volta de 30/11. Sem minutos, o celular do GeeLark para e não dá para postar no Insta. O número certo está na tela do GeeLark.
-- **11. A foto de perfil nova:**
+- ~~**11. A foto de perfil nova:**~~ **FEITO em 29/11:** a avatar nova já está no Insta e na Página.
   1. gerar no Muse com o prompt de `ferramentas-painel/prompts/foto-perfil-nora-v3.md`;
   2. me mandar, e eu confiro;
   3. trocar no Insta (pelo GeeLark) e na Página.
@@ -103,24 +115,20 @@ O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variá
 - **16. Em 05/12:** renovar o GeeLark (vence em 06/12 às 13h48) e a proxy (vence em 06/12 às 14h52). Nenhum dos dois tem renovação automática; eu te lembro a partir de 04/12.
 
 ## Material que espera você
-- **A aula de hoje às 19h** (anúncios do Discord): "COPY COM IA + FUNDAMENTOS DA COPY DO VÍDEO VIRAL", com o Iorhan. Preciso da gravação ou da transcrição (pelo Loom, pelo Zoom ou pelo Panda, como as do Kobata).
+- ~~**A aula do Iorhan de 27/11** ("COPY COM IA + FUNDAMENTOS DA COPY DO VÍDEO VIRAL")~~ chegou e foi lida em 28/11 (`MATERIAIS-AULA-27-11-IORHAN/`).
 - **O post da astróloga** (as fotos ou os prints das cores e dos cristais de cada signo), para a série do item 1.
 - ~~As aulas de copy do Kobata~~ (as 12 lidas em 27/11; `AULAS-COPY-KOBATA-MISSAO-3.md`).
 - A missão 08 ("Dúvidas frequentes") da área de membros.
-- As gravações do sprint, que começa em 30/11.
+- As gravações do sprint (a aula 1 chegou em 01/12 ~00h05 e foi lida; faltam as aulas 2 a 5, de 01 a 04/12).
+- **O "Briefing para Creators" do Manifestation** (no espaço da Appyon, pelo celular ou numa aba anônima no notebook): o briefing oficial que falta desde 17/11.
 - A aula de Muse do Gustavo e o `.md` com que ele treinou o Muse, quando saírem.
-- **A próxima mineração:** a de 26/11 vale até ~29/11. Mande os vídeos de quem vende Appyon com até 3 dias, com 5x mais views que os seguidores.
+- **A próxima mineração:** a de 29/11 vale até ~02/12. Mande os vídeos de quem vende Appyon com até 3 dias, com 5x mais views que os seguidores.
 
 ## Comigo (você não precisa fazer nada)
 - ~~Editar o nora81~~ feito (postado às 02h43).
-- As travas no gerador do painel, e as decisões das seções 15 e 16 nas seções certas do `REGRAS-DA-NORA.md`.
-- A copy da série dos signos, quando o material chegar: com as dicas do Robert, dos outros criadores e do Kobata, e passando pela checagem do Take 1.
-- As réguas com ~24 h:
-  - o nora77-VAR2511-FACE às ~13h45;
-  - o nora80 às ~18h50;
-  - o story dos campos trancados entre ~22h e 00h10;
-  - o noracurto2611 às ~23h56;
-  - o nora81 às ~02h43 de 28/11.
+- As travas no gerador do painel (as decisões das seções 15 e 16 foram para as seções certas do `REGRAS-DA-NORA.md` em 01/12).
+- A copy da série dos signos, se ela voltar (decisão 1).
+- As réguas com ~24 h: o nora88 por volta das 23h54 de 01/12 e o nora89 por volta das 03h10 de 02/12.
 
 ---
 
