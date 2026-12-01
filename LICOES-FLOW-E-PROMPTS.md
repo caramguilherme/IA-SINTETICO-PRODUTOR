@@ -923,3 +923,23 @@ O Flow bateu o limite de geração de imagens, e o aluno gerou a imagem do nora8
 ### 01/12/2026 ~02h15 - Flow: "Notamos uma atividade incomum" (38ª leitura do Discord)
 - O aviso "Falha. Notamos uma atividade incomum. As extensões do navegador que modificam a página podem causar problemas" vem de **extensão no navegador** da conta do Flow: a briza tinha o Claude in Chrome nele, tirou as extensões, trocou de navegador e "zerou de erro" (29/11 13h05 a 13h20). O Lucas Guitel teve o erro também no Chrome sem extensão e passou no Safari, "mas nem sempre"; ele desconfia da conta Ultra dividida por 5 pessoas.
 - **Na Nora (as imagens no Flow):** se aparecer, abrir o Flow num navegador sem extensão nenhuma (ou numa janela anônima sem extensões) e tentar de novo, antes de mexer no prompt.
+
+### 01/12/2026 ~02h05 - Muse: desenho à mão com vários traços (o B1 do nora89)
+- **O que aconteceu:** o B1 pedia o círculo e os 5 raios num clipe só (10 s). Nas 3 versões, **o traço aparece sozinho, sem a caneta passar**. Os tempos são do 1º clipe, conferido quadro a quadro:
+  - de 0,75 a 2,4 s, a metade de baixo do círculo foi desenhada de verdade, saindo da ponta da caneta;
+  - de 2,4 a 3,4 s, a caneta voltou ao começo no ar, sem fechar o círculo;
+  - aos 3,46 s, ela puxou uma linha para fora, e aos 3,67 s o círculo se fechou sozinho e essa linha virou o raio de cima (o erro que o aluno viu);
+  - de 3,9 a 9,9 s, os raios surgiram com a mão longe ou fora do quadro, a câmera deu zoom no fim e saíram 8 raios.
+
+  O 2º e o 3º saíram piores: no 3º, o círculo está pronto aos 2,0 s com a mão fora do quadro. Pedir ao Muse para "arrumar" na mesma conversa piorou as 2 vezes.
+- **Regra (o modelo de vídeo não segura muitos traços seguidos):**
+  1. 1 ação de desenho por clipe: o círculo num clipe e os raios em outro.
+  2. O 2º clipe começa do **último quadro do 1º**, que eu tiro do arquivo e devolvo ao aluno.
+  3. O prompt diz:
+     - a câmera travada, sem zoom;
+     - a mão dentro do quadro o tempo todo;
+     - a tinta só embaixo da ponta da caneta enquanto ela anda, e nada aparece com a caneta no ar;
+     - quantos traços, em que ordem, e ~1 s por traço;
+     - no fim, a mão parada.
+  4. Quando errar: **gerar de novo do zero com a imagem, nunca pedir ao Muse para "arrumar"**. No máximo 2 tentativas por clipe.
+  5. Se os raios não saírem, o plano B é o círculo + o corte para o B2 (que já começa com o sol pronto): um corte de tutorial, sem traço surgindo do nada.
