@@ -96,7 +96,7 @@ IMG_MAOS = f'{DIA}-maos-caderno-IMG'
 IMG_SOL = f'{DIA}-maos-sol-IMG'
 B1, B2, B3 = f'{DIA}-maos-B1-circulo-raios', f'{DIA}-maos-B2-marca-texto', f'{DIA}-maos-B3-embaixo'
 V89 = dict(
-    hora='em 01/12, no horário da grade seguinte ao nora88 (17h ou 20h30), no mínimo 3h30 depois dele', prazo='até ~1 h antes do horário', pref='janela',
+    hora='em 01/12 às ~02h30, pelo menos 2h30 depois do nora88 (postado às 23h54 de 30/11; decisão do aluno, 30/11 ~23h58)', prazo='até ~01h45 de 01/12', pref='janela',
     roupa_pt='cardigã preto de crochê com quadrados de florzinhas brancas, blusa preta por baixo e saia creme de crochê, argolas douradas pequenas e a pulseira de fio vermelho',
     obj_pt='o caderno vermelho no colo ou na mão',
     lugar_pt='sentada na sala clara, com a janela grande atrás à direita (morros verdes e uma faixa de mar), a cortina cinza fina, o mensageiro de conchas na parede da esquerda e o teto de madeira, de dia, com uma bandeira dos EUA pequena num quadro, discreta, na parede da esquerda',
