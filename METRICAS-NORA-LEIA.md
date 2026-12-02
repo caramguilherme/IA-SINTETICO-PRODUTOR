@@ -1711,3 +1711,6 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 - **O 1º da fase do gancho** (o G17, o 11:11), com o pacote do nora81 sem as letras. **No Insta foi só a V1** (sem texto no topo, o controle), como reel normal: o reel de teste não existe na conta da Nora (`FATOS`, 02/12), e as 3 versões juntas no feed seriam o mesmo vídeo 3 vezes. No Face, o nora90-final-FACE.
 - **Muda também a legenda:** no meio da tela, com o contorno grosso (a aula 2 do sprint; o 1º com ela). Na leitura, comparar a retenção aos 3 s e aos 8 s com o pacote (54/40% no nora84, 42/27% no nora85) sabendo que o gancho e a legenda mudaram juntos.
 - **A régua:** ~24 h, por volta das 02h35 de 03/12.
+
+## 02/12/2026 ~15h40, o lote de 02/12 (só registro; a leitura espera o "terminei" do aluno)
+- **Face, Biblioteca (print de ~15h40, últimos 28 dias):** nora90-FACE 50 views (~12h20; distribuição −0,7x, 9 s, 14 de 3 s, 1 seguidor); nora89-FACE 215 (−6,3x, 8 s); nora88-FACE 172 (−7,1x, 10 s); nora87-FACE 203 (−8,2x, 5 s); nora86-FACE 189 (−0,3x, 9 s, 1 seguidor). O "Story de foto" de 01/12 17h19 tem 1 view. Anotados no CSV.
