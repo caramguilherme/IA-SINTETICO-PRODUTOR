@@ -1672,3 +1672,15 @@ esse esqueminha sem gastar credito é o avatar 3 ilimitado do plano?
 e a voz vc faz no proprio heygen ou clona em outro lugar? aqui o que mais me pega é manter a mesma voz em todo video
 
 - **Por quê:** o gargalo da Nora é o tempo de produção (a grade é 3 no Insta e 4 no Face; saem ~2 por dia, `CLAUDE.md`, seção 1). A ideia foi para a `FILA` (02/12 ~15h05). O "comentar 777, salvar, mandar" já está do nora91 em diante (regra 3.7b).
+
+## RECEBIDO e SUGERIDO (02/12/2026 ~15h10; DM do Lito.Miguelito, de 30/11 18h22; print colado pelo aluno, sem arquivo no disco)
+- **O aluno mandou em 30/11 13h03** a resposta sugerida (3 no Insta e 4 no Face de meta, ~2 por dia na real; 1 teste por dia; as cartas na fala ou só na mão?).
+- **A resposta dele (30/11 18h22):** "nossa o muse é mto foda de configurar. to penando nele ate agr / dahora q a gnt faz igual me sinto menos delirante kkkk / ta mto foda pra mim, vender, man, isso tem me desmotivado bastante / nos de tarot eu tenho feito de tudo: so a carta na mao, so fala e as duas coisas juntas tbm".
+- **A resposta sugerida (uma mensagem só; conta como enviada, P44):**
+
+kkkk somos 2 delirantes entao
+tb ta foda aqui mano, fiz 1 venda só até agr e o insta ta travado em 150 views, mas bora que uma hora encaixa
+e desses 3 jeitos de tarot, qual deu mais view ou clique? só carta, só fala ou os 2?
+sobre o muse, o que me salvou foi passar a copy pela central de animação antes, ela divide em takes e já monta o prompt de cada um, aí eu só colo no muse
+
+- **Por quê:** a pergunta serve à decisão S2 do sprint (as cartas do funil no vídeo, `PENDENCIAS`, item 10). A dica do Muse é a regra 10.11 (todo take pela Central, desde 26/11).
