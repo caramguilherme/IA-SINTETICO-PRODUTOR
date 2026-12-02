@@ -42,3 +42,7 @@ Quando uma regra muda, a linha velha vem para cá, com a data e o motivo. A regr
 - **3.7, o trecho em teste:** "[Em teste desde 27/11: o "Guidelines" do Insta chama de engagement bait o pedido para curtir, compartilhar ou comentar feito "para inflar o engajamento", e diz que esse vídeo é mostrado para menos gente. Isso vale para os selos, o "amen", o "send to yourself" e o pedido da legenda. O teste é o A/B da `FILA`, com e sem os pedidos.]" → substituído pela 3.7b (decisão do aluno: o Insta pede engajamento, e o "follow me" entra no CTA).
 - **12.3, a legenda:** "legenda simples (Inter branca, contorno fino, até ~6 palavras, 2 linhas no máximo)", a 77,5% da altura → a legenda no meio da tela, com o contorno preto grosso (a aula 2 do sprint e o ok do aluno).
 - **16.1** (a proposta da fala do Muse) → virou a 10.13, em vigor.
+
+
+## 02/12/2026 ~13h50: as propostas 16.2 e 16.3 aprovadas (o aluno: "3- sim")
+- A 16.2 (a revisão do inglês dos EUA na fala traduzida) entrou na 3.3; a 16.3 (as cores contra o post anterior na cópia de roupa e cômodo) entrou na 8.2.

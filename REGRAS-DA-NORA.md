@@ -57,7 +57,7 @@
 1. **Fazer igual à maioria das contas da Auraly** (`RECEITA-DA-MAIORIA.md`): no Insta, a receita passa na frente das regras de copy da P42. (decisão sua, 23/11 15h34)
 2. A mesma copy pode voltar, mas cada post do Insta é **gerado de novo do 1º ao último take**, com outra roupa ou outro cenário. Nunca reaproveitar o arquivo de outro post. **[trava: roupa diferente do post anterior]** (decisão sua, 24/11 11h10; nora76 parado em ~135)
 2b. **No Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior.** **[trava]** (aprovada em 25/11; a canela no copo d'água foi 3 vezes e o skip subiu a cada uma: 55,9%, 64,0% e 67,8%)
-3. Até 22 palavras por take, inglês dos EUA. **[trava]** (P6, P41)
+3. Até 22 palavras por take, inglês dos EUA. **[trava]** (P6, P41) **Fala traduzida de um vídeo em português passa pela revisão do inglês dos EUA antes do painel** ("cash", "New Year's Eve", "get specific" e as frases que soam traduzidas). (a 16.2, aprovada pelo aluno em 02/12 ~14h40: "3- sim")
 4. Na fala gerada, nunca a palavra "link" (o filtro barra; a fala diz "check my story" ou "the first comment"). **[trava]** (13/11)
 5. Sem cartas na fala antes do quiz; o nome da leitura é "your private reading", igual ao funil. (Gustavo, 03/11)
 6. Com a carta ou um objeto parecido com cartão na mão: sem "receive", "lock in" e "claim" na fala. (14/11)
@@ -100,7 +100,7 @@
 
 ## 8. Avatar, roupa, cenário e bandeira
 1. **Desde o nora86 (29/11), a avatar é a nova, a da `MATERIAIS-NORA-V4/nora-v4-blueprint.png`** (decisão do aluno: "JA VOU USAR ELA NO NORA86 EM DIANTE"; o rosto saiu do FaceBlend). Antes: a personagem desta conta não troca (avatar nova só em conta nova, ou depois de ~3 semanas de flop, por decisão sua). Sem a pintura no rosto pode. (R19, R21, R79; call de 18/11)
-2. Roupa lisa de casa, sem estampa, diferente da do post anterior do Insta. **[trava]** (receita da maioria; 24/11)
+2. Roupa lisa de casa, sem estampa, diferente da do post anterior do Insta. **[trava]** (receita da maioria; 24/11) **Na cópia com a roupa e o cômodo iguais aos do vídeo de referência, eu confiro as cores contra o post anterior da Nora antes de montar.** (a 16.3, aprovada em 02/12 ~14h40)
 3. A bandeira dos EUA em toda cena nova: num quadro com moldura ou pendurada na vertical, maior, nunca colada chapada na parede; sem tapar rosto nem mãos. (16/11; 24/11 17h54) Na peça só do Face, nenhuma bandeira posta na edição: a restrição de país da Página já filtra; no vídeo que vai ao Insta também, a bandeira vai junto para o Face (decisão sua, 25/11 16h35 e 16h36).
 4. Um cenário por vídeo, o mesmo em todos os takes. (pesquisa oficial; receita)
 5. **Cada vídeo num lugar que a Nora nunca usou: outra parede, outra luz e outro jeito de mostrar a bandeira** (no quadro, pendurada na vertical, no mastro, na varanda, no broche). Nada de repetir a parede bege ou creme com a bandeira no quadro, que foi a cena do nora77 ao nora85. A cópia de um vídeo da mineração copia a ação, o objeto e a fala; o cenário muda sempre. (o aluno, 29/11 ~12h30: "vc viu os videos de mineraçao fazendo 5 videos iguais, no mesmo lugar? nao viu, eles mudam o cenario todo")
@@ -175,5 +175,5 @@
 
 ## 16. Regras novas que eu proponho (01/12; só entram com o seu ok)
 1. ~~A fala do Muse sem palavras que se repitam~~ → **em vigor desde 02/12 ~03h: a 10.13.**
-2. **Fala traduzida de um vídeo em português passa pela revisão do inglês dos EUA antes do painel** ("cash", "New Year's Eve", "get specific" e as frases que soam traduzidas). Entraria na 3.3. (30/11 ~16h30, a sua pergunta sobre o sotaque e as palavras da Nora)
-3. **Na cópia com a roupa e o cômodo iguais aos do vídeo de referência, eu confiro as cores contra o post anterior da Nora antes de montar.** Entraria na 8.2. (30/11 ~16h15: o nora88 repetia as cores do nora87)
+2. ~~A revisão do inglês dos EUA~~ → **em vigor desde 02/12 ~14h40: na 3.3.**
+3. ~~As cores contra o post anterior~~ → **em vigor desde 02/12 ~14h40: na 8.2.**

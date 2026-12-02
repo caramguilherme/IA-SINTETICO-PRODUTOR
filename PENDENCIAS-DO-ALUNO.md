@@ -42,6 +42,7 @@ Depois, nesta ordem: a caixa do topo × sem caixa (no Insta), o mesmo gancho com
 Aprova a ordem? Pode trocar qualquer dia.
 
 ### 3. As avatares novas (em aberto desde 25/11)
+- **02/12 ~14h40, o aluno:** uma avatar mais velha (da idade de quem compra) entra na decisão da próxima conta nova ("é algo pra pensarmos na prox conta").
 - **A divisão:** você acha que vai ser 3 do Manifestation + 2 do Risely, mas não decidiu.
 - **Faltam:** quando começar e qual vai primeiro.
 - **Já decidido:** sem aquecimento, postando desde o 1º dia.
@@ -118,10 +119,10 @@ O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variá
   2. me mandar, e eu confiro;
   3. trocar no Insta (pelo GeeLark) e na Página.
 - **17. (02/12 ~10h40) A mineração nova:** a última é de 29/11, e o Face precisa de um corpo novo. Anotar também a idade e a aparência das avatares que performam.
-- **18. (02/12 ~10h40) A "Nora menos perfeita" do nora91 ao nora97:** a mesma Nora, com pele com poros e textura, marquinhas, linhas finas, fios soltos, quase sem maquiagem, luz comum e cara de quase 40. Muda só o prompt da imagem.
-- **19. (02/12) O nora91 ao nora97 com 1 versão por vídeo no Insta** (o reel de teste não existe na conta). **[02/12 ~13h40: painéis ajustados e publicados na conta nova, na grade 7.1: nora91 17h00, nora92 20h30, nora93 0h00 de 03/12; nora94 17h00, nora95 20h30, nora96 0h00 de 04/12; nora97 17h00 de 04/12. Falta o ok do aluno nos horários.]**
+- **[02/12 ~14h40: espera o prompt do blueprint da Central, do Gustavo, que o aluno vai mandar.]** **18. (02/12 ~10h40) A "Nora menos perfeita" do nora91 ao nora97:** a mesma Nora, com pele com poros e textura, marquinhas, linhas finas, fios soltos, quase sem maquiagem, luz comum e cara de quase 40. Muda só o prompt da imagem.
+- **19. (02/12) O nora91 ao nora97 com 1 versão por vídeo no Insta** (o reel de teste não existe na conta). **[02/12 ~13h40: painéis ajustados e publicados na conta nova, na grade 7.1: nora91 17h00, nora92 20h30, nora93 0h00 de 03/12; nora94 17h00, nora95 20h30, nora96 0h00 de 04/12; nora97 17h00 de 04/12. Horários aprovados em 02/12 ~14h40: "4- sim".]**
 - **15. A tarefa 02 do sprint (hoje, 02/12, até as 19h, no #sprint-legacy):** o rascunho e o print do banco de ganchos estão em `MATERIAIS-SPRINT-2-01-12/` (o `LEIA.md` e o `tarefa02-banco-de-ganchos.png`).
-- **16. As 2 propostas de regra que seguem paradas** (`REGRAS-DA-NORA.md`, seção 16; a 16.1 entrou em 02/12 como a 10.13): a 16.2, a revisão do inglês dos EUA na fala traduzida de um vídeo em português, e a 16.3, conferir as cores contra o post anterior na cópia de roupa e cômodo. Perguntadas de novo em 02/12 ~03h15.
+- **[FEITO 02/12 ~14h40: "3- sim"; entraram na 3.3 e na 8.2.]** **16. As 2 propostas de regra que seguem paradas** (`REGRAS-DA-NORA.md`, seção 16; a 16.1 entrou em 02/12 como a 10.13): a 16.2, a revisão do inglês dos EUA na fala traduzida de um vídeo em português, e a 16.3, conferir as cores contra o post anterior na cópia de roupa e cômodo. Perguntadas de novo em 02/12 ~03h15.
 - **12. Responder o Pedro⚡** (você disse que ia responder). A resposta sugerida está no `CONTATOS-ALUNOS.md`.
 - ~~**13. A diferença da comissão**~~ **RESOLVIDO:** o Kadu Sousa (suporte, 26/11 17h54) respondeu que a Central não considerava a taxa de 10% do processamento; vale o painel da Appyon. Em 28/11 a Central já mostra US$ 13,73.
 - **14. Os Trial Reels** (o teste aprovado em 26/11): achar a opção no Insta da Nora, no celular do GeeLark. **[02/12 ~06h30: procurado na tela de postar, em Audience, Profile display e More options, e não existe na conta (`FATOS`). Próximo passo: atualizar o Instagram na Play Store do GeeLark e olhar de novo; ou o app Edits ("Add a version").]**
