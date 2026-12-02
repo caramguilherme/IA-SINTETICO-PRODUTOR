@@ -1,4 +1,6 @@
-# Painéis da FASE DO GANCHO (01 a 03/12/2026): nora90 a nora97, Insta (3 reels de teste por vídeo) e Face (1 versão).
+# Painéis da FASE DO GANCHO (01 a 04/12/2026): nora90 a nora97, Insta e Face (1 versão cada).
+# 02/12 ~13h40 (conta nova): o reel de teste não existe na conta (FATOS, 02/12), então do nora91 em diante o Insta leva só a V1 (sem texto no topo),
+# como reel normal, na grade da regra 7.1 (17h, 20h30, 0h00). A V2 e a V3 ficam guardadas nos dados.
 # A decisão do aluno (01/12 ~17h55 e ~18h20): "Volta ao formato que vendeu no Face… Vamos testar 8 tipos de gancho… no Insta vão ser 24 vídeos…
 # reels de teste… mudando só o texto que tá escrito na tela"; "o mesmo cenário, com velas, estátua e a carta que tá nos vídeos de mineração. o que vai
 # mudar é o local da casa… e a roupa… 8 looks diferentes em 8 lugares diferentes"; "pode montar os 8 painéis já".
@@ -43,7 +45,7 @@ V = {
         lugar_en='on the edge of her bed', luz='warm bedside lamp light at night', som='quiet bedroom sound at night',
         bandeira_pt='a bandeira num quadro de madeira na parede verde-sálvia, acima do criado-mudo'),
     'nora91': dict(
-        dia='d0112', pref='cozinha', hora='~2h30 depois do nora90, ainda na madrugada de 02/12', prazo='assim que terminar de gerar',
+        dia='d0112', pref='cozinha', hora='17h00 de 02/12 (quarta; 15h em Nova York)', prazo='até ~16h15 de 02/12',
         data='Thursday, December third', codigo='G07', porta='PROMESSA (o "você está prestes a…")',
         gancho="You're about to have people asking how your luck changed so fast.",
         g_gancho='her eyebrows lift with a bright, excited look and a knowing smile grows', suf='sorte',
@@ -57,7 +59,7 @@ V = {
         lugar_en='at her kitchen island', luz='soft natural morning daylight from the kitchen window', som='quiet kitchen sound in the morning',
         bandeira_pt='a bandeira estampada na camiseta, à mostra'),
     'nora92': dict(
-        dia='d0212', pref='sala', hora='20h00 de 02/12 (quarta; 18h em Nova York)', prazo='até ~19h15 de 02/12',
+        dia='d0212', pref='sala', hora='20h30 de 02/12 (quarta; 18h30 em Nova York)', prazo='até ~19h45 de 02/12',
         data='Friday, December fourth', codigo='G03', porta='CURIOSIDADE (a "fofoca": alguém mais recebeu?)',
         gancho="Did anyone else get the message Archangel Michael sent last night? One of you really needs to hear it.",
         g_gancho='she tilts her head slightly with a curious, serious look', suf='mensagem-ontem',
@@ -71,7 +73,7 @@ V = {
         lugar_en='on her living room sofa', luz='soft afternoon daylight from the large window', som='quiet living room sound in the afternoon',
         bandeira_pt='a bandeira pendurada na vertical na parede branca'),
     'nora93': dict(
-        dia='d0212', pref='varanda', hora='22h30 de 02/12 (quarta; 20h30 em Nova York)', prazo='até ~21h45 de 02/12',
+        dia='d0212', pref='varanda', hora='0h00 de 03/12 (22h de quarta em Nova York)', prazo='até ~23h15 de 02/12',
         data='Friday, December fourth', codigo='G01', porta='MEDO (o aviso)',
         gancho="Don't say the universe didn't warn you, because this one is for a woman watching right now.",
         g_gancho='she leans in slightly toward the lens with a serious, warning look', suf='aviso-universo',
@@ -85,7 +87,7 @@ V = {
         lugar_en='in the rocking chair on her front porch', luz='soft natural dusk light on the porch', som='quiet porch sound at dusk with distant birds',
         bandeira_pt='a bandeira no poste da varanda'),
     'nora94': dict(
-        dia='d0212', pref='garagem', hora='01h00 de 03/12 (23h de quarta em Nova York)', prazo='até ~00h15 de 03/12',
+        dia='d0212', pref='garagem', hora='17h00 de 03/12 (quinta; 15h em Nova York)', prazo='até ~16h15 de 03/12',
         data='Friday, December fourth', codigo='G19', porta='QUEBRA DE OBJEÇÃO ("você não está louca")',
         # 02/12 ~02h: era "You're not crazy, that number…": a abertura curta antes da vírgula (embolou no T09 do nora90 e no T10 do nora89); com o ponto
         # do G19, o "You're not crazy." (3 palavras) caberia no fim do CTA do Face e a Central juntaria. Uma frase só, com a abertura de 7 palavras:
@@ -101,7 +103,7 @@ V = {
         lugar_en='at the workbench in her garage', luz='natural daylight coming in through the open garage door', som='quiet garage sound in the daytime',
         bandeira_pt='a bandeira pendurada na vertical no painel de ferramentas'),
     'nora95': dict(
-        dia='d0312', pref='escritorio', hora='20h00 de 03/12 (quinta; 18h em Nova York)', prazo='até ~19h15 de 03/12',
+        dia='d0312', pref='escritorio', hora='20h30 de 03/12 (quinta; 18h30 em Nova York)', prazo='até ~19h45 de 03/12',
         data='Saturday, December fifth', codigo='G05', porta='DOR / PROBLEMA (o app do banco antes de dormir)',
         gancho="If you've been checking your bank app before bed and pretending you're fine, stop scrolling.",
         gancho_face="If you've been lying awake doing the math and pretending you're fine, stop scrolling.",
@@ -115,7 +117,7 @@ V = {
         lugar_en='at her home office desk', luz='bright natural morning daylight', som='quiet home office sound in the morning',
         bandeira_pt='a bandeira num quadro preto na parede, ao lado da estante'),
     'nora96': dict(
-        dia='d0312', pref='banheiro', hora='22h30 de 03/12 (quinta; 20h30 em Nova York)', prazo='até ~21h45 de 03/12',
+        dia='d0312', pref='banheiro', hora='0h00 de 04/12 (22h de quinta em Nova York)', prazo='até ~23h15 de 03/12',
         data='Saturday, December fifth', codigo='G16', porta='INIMIGO COMUM (o "pensa positivo")',
         gancho="Everyone tells you to just stay positive, but that's not what's been holding your blessings back.",
         g_gancho='she shakes her head slowly once with a knowing look', suf='pensa-positivo',
@@ -129,7 +131,7 @@ V = {
         lugar_en='on the edge of her bathtub', luz='warm bathroom light at night', som='quiet bathroom sound at night',
         bandeira_pt='a bandeira num quadro pequeno de madeira na parede de azulejo'),
     'nora97': dict(
-        dia='d0312', pref='quintal', hora='01h00 de 04/12 (23h de quinta em Nova York)', prazo='até ~00h15 de 04/12',
+        dia='d0312', pref='quintal', hora='17h00 de 04/12 (sexta; 15h em Nova York)', prazo='até ~16h15 de 04/12',
         data='Saturday, December fifth', codigo='G11', porta='HISTÓRIA / RELATO (a confissão da Nora)',
         gancho="I almost didn't post this, but Archangel Michael gave me a message for one of you.",
         g_gancho='she pauses for a second, then holds a soft, sincere look', suf='quase-nao-postei',
@@ -316,14 +318,15 @@ def montar(nn):
     T = TEXTOS[nn]
     P['roteiro'] = {
         'id': f'{nn}-{v["pref"].upper()}-{dia[1:]}',
-        'titulo': f'{nn} · Insta (3 reels de teste) e Face {v["hora"]} · a fase do gancho: {v["codigo"]}, {v["porta"]} · {v["lugar_pt"]}, de {v["roupa_pt"]}',
+        'titulo': f'{nn} · Insta (1 versão, a V1) e Face {v["hora"]} · a fase do gancho: {v["codigo"]}, {v["porta"]} · {v["lugar_pt"]}, de {v["roupa_pt"]}',
         'duracao_total': 98, 'descricao_instagram': T['insta'], 'descricao_face': T['face'],
     }
     P['videos'] = [{'rotulo': (f'T{i + 1:02d}' if i < n else f'T{i + 1:02d} (só Face)'), 'cena': (sufs[i] if i < n else face[i - n][2]), 'duracao': 10,
                     'primeiro_quadro': f'IMAGEM 1 ({nome_img})', 'acao': '', 'b_roll': '', 'fala': todas_falas[i], 'movimentacao': movs[i], 'arquivo': nomes[i]}
                    for i in range(n + nf)]
-    P['texto_tela'] = {'hook': f'V2 (curiosidade): {v["v2"]}', 'hook_comeca': '0,0 s', 'hook_termina': 'o fim do T01 (~3 s)',
-                       'hook_alt': f'V3 (resposta): {v["v3"]} · V1: sem texto no topo, como os vídeos que venderam. No Face: sem texto no topo. Os textos eu ponho na edição.',
+    P['texto_tela'] = {'hook': 'Sem texto no topo (a V1, como os vídeos que venderam), no Insta e no Face.', 'hook_comeca': '—', 'hook_termina': '—',
+                       'hook_alt': (f'Guardados, sem uso por agora (o reel de teste não existe na conta da Nora, FATOS 02/12): V2 “{v["v2"]}” e V3 “{v["v3"]}”. '
+                                    'A legenda eu ponho na edição, no meio da tela (12.3).'),
                        'extras': []}
     B24.mapa(P)
     P['comentario_fixado'] = {'insta': T['fix_insta'], 'face': T['fix_face'] + FB}
@@ -380,23 +383,21 @@ def montar(nn):
     face_corpo = [idx['mulher-deitada'], idx['reinicio'], idx['datas'], idx['fe'], idx['arcanjo'], idx['correntes'], idx['alinhada']]
     fora = {'aviso': 'a ameaça', 'sete-minutos': 'os 7 minutos e o pedido de envio', 'selos-amen': 'os selos e o amen', 'amanha': '“amanhã às 10”',
             'leitura': 'o CTA do story', 'cta-story': 'o CTA do story'}
-    como = (f'INSTA: T01 ao T{n:02d}, na ordem. Eu devolvo 3 arquivos iguais que só mudam o texto no topo: {nn}-final-V1 (sem texto), {nn}-final-V2 (“{v["v2"]}”) e '
-            f'{nn}-final-V3 (“{v["v3"]}”). FACE ({nn}-final-FACE, sem texto no topo, com a caixa do comentário no fim): {tk(n + 1)} (o gancho de novo) + '
+    como = (f'INSTA ({nn}-final, sem texto no topo): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE, sem texto no topo, com a caixa do comentário no fim): {tk(n + 1)} (o gancho de novo) + '
             + ', '.join(tk(i) for i in face_corpo) + f' (eu tiro o “money” do {tk(idx["fe"])}) + {tk(n)} (o comentário). Ficam fora do Face: o T01 (o Face abre '
             f'com o {tk(n + 1)}), ' + ', '.join(f'o {tk(idx[s_])} ({d})' for s_, d in fora.items()) + '.')
     P['edicao_linha'] = [
-        {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes de fala. As 3 versões do Insta e a do Face eu separo aqui.', 'como': como},
+        {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes de fala. A versão do Insta e a do Face eu separo aqui.', 'como': como},
         {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado', 'como': 'Começa direto no T01, sem gancho visual. Os takes só do Face ficam no fim, como vieram da FusionZ.'},
         {'quando': '1. Do começo ao fim', 'texto': 'Música de sempre (“Ambient Mystical Drone”), −18 dB, o vídeo todo', 'como': 'Começa no 1º quadro.'},
         {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': 'Exporte SEM nenhum texto e mande aqui no chat do Code',
-         'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). Eu devolvo em ~20 min os 4 prontos: {nn}-final-V1, -V2, -V3 (Insta) e {nn}-final-FACE.'},
+         'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). Eu devolvo em ~20 min os 2 prontos: {nn}-final (Insta) e {nn}-final-FACE.'},
     ]
     P['story'] = {'ja_postado': True, 'nota': STORY_90 if nn == 'nora90' else STORY_N}
     t1 = (f'O QUE ESTE VÍDEO TESTA (a fase do gancho, decisão sua de 01/12; 1 de 8): o gancho {v["codigo"]}, a porta {v["porta"]}: “{v["gancho"]}”. O resto é a fala '
-          'do nora81 (as letras saem; o corpo e o CTA ficam iguais, sem o “free”, como no nora81). No Insta, o mesmo vídeo em 3 reels de teste que só mudam o texto no '
-          f'topo: V1 sem texto (como o nora81, o nora83, o nora84 e o nora76-FACE), V2 “{v["v2"]}” (curiosidade, não entrega a resposta) e V3 “{v["v3"]}” '
-          '(a resposta, contra a regra 11.10: é o que o teste mede). A medida, com ~24 h: a % aos 3 s, a % aos 8 s e o skip do V1 contra os outros 7 ganchos e o '
-          'nora81 (49 a 55% aos 3 s), e as 3 versões entre si.')
+          'do nora81 (as letras saem; o corpo e o CTA ficam iguais, sem o “free”, como no nora81). No Insta, 1 versão só, sem texto no topo (a V1, como o nora81, o '
+          'nora83, o nora84 e o nora76-FACE), como reel normal: o reel de teste não existe na conta da Nora (FATOS, 02/12). A medida, com ~24 h: a % aos 3 s, a % aos '
+          '8 s e o skip contra os outros 7 ganchos e o nora81 (49 a 55% aos 3 s).')
     P['pecas'] = {
         'titulo_decisao': 'Resumo',
         'lista': ([{'nome': nome_img, 'tipo': 'imagem das falas', 'status': 'gerar', 'onde': 'No Muse (seção da imagem).', 'descricao': v['lugar_pt']}]
@@ -404,13 +405,10 @@ def montar(nn):
         'decisao': [
             t1,
             f'{n} takes no Insta ({palavras} palavras, ~1:35) + {nf} só do Face = {n + nf} clipes no Muse, todos com a mesma imagem e pela Central.',
-            (f'Insta: as 3 versões JUNTAS, a poucos minutos uma da outra, às {v["hora"]}, como REEL DE TESTE (o “Trial” na tela de compartilhar), nunca no feed '
-             'antes; a mesma legenda nas 3. O reel de teste aparece só para quem não te segue; depois de ~24 h você vê os números, e o melhor pode ir para o perfil '
-             'pelo botão do Insta. Face: no mesmo horário, 1 versão, sem texto no topo; abre com o gancho gerado de novo (regra 4.2) e termina no 1º comentário, sem '
+            (f'Insta: 1 versão ({nn}-final), às {v["hora"]}, como reel normal no feed (a grade da regra 7.1: 17h, 20h30 e 0h00). Face: no mesmo horário, 1 versão, sem texto no topo; abre com o gancho gerado de novo (regra 4.2) e termina no 1º comentário, sem '
              'dinheiro, selos, ameaça e prazos (regra 4.1). Legenda simples; 222 e 11:11 nos cantos; seta grande no fim.'),
             ('A CHECAGEM DO TAKE 1: ela fala desde o 1º quadro, com a carta na mão, a estátua e a vela (o gancho visual e o falado juntos, sem ação antes da fala, '
-             f'então sem riser); o gancho é a porta {v["porta"]}, saída dos 3 prompts da aula de copy com IA (`{COPY_IA}/3-VARIACOES.md`); o texto da V2 não '
-             'repete a fala nem entrega a resposta; a 2ª frase (“There’s a woman lying down…”) segue a do nora81.'),
+             f'então sem riser); o gancho é a porta {v["porta"]}, saída dos 3 prompts da aula de copy com IA (`{COPY_IA}/3-VARIACOES.md`); sem texto no topo; a 2ª frase (“There’s a woman lying down…”) segue a do nora81.'),
         ],
     }
     P['ordem'] = ['pecas', 'prehook', 'central', 'cenas', 'agente', 'silencio', 'textotela', 'story', 'descricao', 'comentario', 'respostasface']
