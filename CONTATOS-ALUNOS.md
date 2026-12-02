@@ -1627,3 +1627,23 @@ os cliques vieram mais do insta ou do face?
 
 - **Fora desta leitura:** o Tomas (o link na legenda do Reels): não sabemos com certeza; o Pedro⚡ (o "acesso limitado" no Face): não temos a solução.
 
+
+## RECEBIDO (02/12/2026 11h10 a 11h23; DM do Marcelo [MVM], resposta à de 26/11 10h47; colado pelo aluno em 02/12 ~15h)
+> bom diaa irmao beleza? me desculpa irmao nao respondi sua mensagem antes tava meio desfocado agora, mais nao parei de postar video mudei o avatar e consegui viralizar meu priemiro video mano bateu 23 mil vizu e ai consegui validade esse avartar na minha conta do instagram, voltei a ativa assisti essas duas aulas do gustavo ta ajudando muito em questão de fazer as copy ai postei mais 10 videos com esse avatar e ta pegando uma media boa de 2 a 7 mil vizu os videos nenhum flopou maiks / validar*
+> so que ainda nao consegui / fazer a primeira venda
+> entao eu consegui validar o avatar e cosegui aumentar minhas vizu e seguidores / estou tendo clicks mais muito pouco check out e nenhuma venda ainda / mais creio que agora estou no caminho certo mano me deu uma boa animada o unico poblema que ainda estou sofrendo e os iraniano na minha conta irmao sao a maioria o publico dos estados unidos esta a baixo de 20 por cento entao estou tentando colocar elementos dos usa no video e tentando postar depois das 20 sempre / estou postando 21:30 e 00:00
+> (11h22) conseguiu viralizar algo no insta? / como ta as vendas
+> (11h23) eu peguei esse roteiro do video de 4k e usei em outro personagem / entao o personagem ajuda muito a conta mano / e ai que consegui destrava foi para 23 mil o video
+
+**O que tirar para a Nora:** `FILA-DE-IDEIAS-E-TESTES.md`, 02/12 ~15h (a copy igual com outro personagem: de 4 mil para 23 mil).
+
+## SUGERIDO (02/12/2026 ~15h; DM ao Marcelo [MVM], resposta à de 02/12 11h10 a 11h23; uma mensagem só; conta como enviada)
+```
+boa marcelo!! 23k é mt bom mano, parabéns
+aqui no insta o maior recente foi 1,4k, o resto fica entre 150 e 600. venda foi 1 só até agr, veio do face
+me conta do avatar novo, quero muito entender oq vc mudou: ficou mais velha? mais simples, menos "perfeita"? mudou cabelo, roupa, cenário?
+vc trocou na mesma conta do insta ou abriu outra?
+e quais foram as 2 aulas do gustavo?
+sobre os iranianos: aqui o horário pesou mt. postando de madrugada (0h20 às 2h40) os eua ficaram entre 24% e 54%, postando das 18h às 20h ficou entre 6% e 25%
+```
+**Fontes:** o nora81 (1.409) e o nora83 e o nora84 (615 e 497), o resto do pacote entre ~110 e ~160 (CSV); a 1ª venda, 25/11, do Face; o horário e a plateia (`METRICAS-NORA-LEIA.md`, 29/11 ~00h55: 17 posts desde 17/11). É a Índia no nosso caso, o Irã no dele: o horário pode não valer igual.
