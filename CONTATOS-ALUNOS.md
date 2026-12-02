@@ -1725,3 +1725,14 @@ o app tem a opção de programar o reel, fica em "more options" na hora de posta
 outra coisa: a idade mínima dá pra pôr só pra índia (by country, índia 25), deixando o default vazio. assim não corta os eua. o marcelo ligou a geral e aconteceu igual com ele, o alcance caiu mt
 
 - **Fontes:** a opção "Schedule this reel" em More options do Insta (`FATOS`, 02/12, a tela de postar da Nora); os relatos contra o agendado (`REGRAS-DA-NORA.md`, 7.3: "leituras de outubro"); o passo a passo da idade mínima por país (`PLANO-MVM`, a configuração "By country → India → 25", com o Default vazio); o Marcelo [MVM], 04/11.
+
+## RECEBIDO e SUGERIDO (02/12/2026 ~19h25; DM do Lito.Miguelito, 02/12 18h50; print em `MATERIAIS-PRINTS-DMS-02-12/dm-lito-02-12-1850.png`)
+- **O aluno mandou às 15h00** a resposta sugerida (os 2 delirantes, 1 venda, a pergunta dos 3 jeitos de tarô e a dica da Central).
+- **O Lito:** "Nossa man, boa ideia! / Cara, o q deu mais view foi com a carta na mão. Mas carta do São Miguel Arcanjo sabe?"
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+
+aaa massa, faz sentido
+aqui tb o que mais rodou foi com a estátua do são miguel do lado e uma carta na mão, deu 1,4k no insta
+vc fala o nome dele na fala tb ou só aparece a carta?
+
+- **Fonte:** o nora81 (1.409 views no Insta; a mesa com a estátua de São Miguel e a carta; a fala com o Arcanjo Miguel). **Para a Nora:** a carta de São Miguel na mão (o santinho, não uma carta de tarô) foi o que deu mais view para o Lito; anotado na `FILA`.
