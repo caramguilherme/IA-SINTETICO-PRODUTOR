@@ -1684,3 +1684,13 @@ e desses 3 jeitos de tarot, qual deu mais view ou clique? só carta, só fala ou
 sobre o muse, o que me salvou foi passar a copy pela central de animação antes, ela divide em takes e já monta o prompt de cada um, aí eu só colo no muse
 
 - **Por quê:** a pergunta serve à decisão S2 do sprint (as cartas do funil no vídeo, `PENDENCIAS`, item 10). A dica do Muse é a regra 10.11 (todo take pela Central, desde 26/11).
+
+## ENVIADO, RECEBIDO e SUGERIDO (02/12/2026 14h57 a 14h58; DM do th [MVM]; print em `MATERIAIS-PRINTS-DMS-02-12/dm-th-02-12-1458.png`)
+- **O aluno mandou, em partes:** "fala bro, desculpa a demora mano / qual config vc fez? a idade mínima de 25+ ou outra?"; o th (14h57): **"idade minima"**; o aluno: "aqui o que mais ajudou contra indiano foi o horário"; o th: "qual horario se ta postando"; o aluno (14h58): a madrugada × 18h a 20h.
+- **Falta mandar** (o resto da sugestão de ~15h; uma mensagem só; conta como enviada):
+
+o marcelo ligou a idade mínima tb e aconteceu igual: melhorou os eua mas o alcance caiu mt
+aqui eu posto 17h, 20h30 e 0h, mas os que mais rodaram foram os da madrugada
+e o combo dos prompts eu uso sim, em toda copy nova antes de gerar
+
+- **Fato:** 2 colegas (o Marcelo em 04/11 e o th em 01/12) ligaram a idade mínima e viram a Índia sair e as views caírem muito. A da Nora está ligada desde antes de 20/10 (`FATOS`).
