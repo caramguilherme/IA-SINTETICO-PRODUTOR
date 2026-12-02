@@ -17,7 +17,21 @@ s = importlib.util.spec_from_file_location('b2911', R / 'ferramentas-painel/dia-
 B29 = importlib.util.module_from_spec(s); s.loader.exec_module(B29)
 B27, B23, B24 = B29.B27, B29.B23, B29.B24
 FB = B27.FB
-FOLHA = B29.FOLHA
+# 02/12 ~15h20: a "Nora menos perfeita" (o aluno: "a nora vai ser alterada no nora91"): a folha nova `MATERIAIS-NORA-V4/nora-v4b-blueprint.png`, feita no Muse
+# pela foto `nora-v4b-foto.png` + o prompt do blueprint da Central do Gustavo. A mesma Nora, ~35 anos, de pele real (poros, marquinhas, linhas finas, quase sem maquiagem).
+FOLHA = 'nora-v4b-blueprint'
+B29.DESC_V4 = ('her face, her warm hazel-brown eyes (never blue, gray or green), her fair complexion with many natural freckles, visible pores, a few small blemishes, '
+               'faint redness around the nose and fine lines at the corners of her eyes, almost no makeup, her golden blonde wavy hair with natural highlights and '
+               'slightly darker roots worn loose just past her shoulders, a few loose flyaway hairs, her small gold hoop earrings and her thin gold pendant necklace; '
+               'an ordinary real woman in her mid-thirties, not a model, never retouched or smoothed')
+TRAVA_V4B = (B29.TRAVA_V4.replace('apparent age early 30s, fair skin', 'apparent age mid-30s, an ordinary real woman and not a model, fair skin')
+             .replace('natural light freckles across her nose and cheeks,', 'many natural freckles across her nose and cheeks, visible pores, a few small blemishes, '
+                      'faint redness around the nose, fine lines at the corners of her eyes, almost no makeup,')
+             .replace('worn loose past her shoulders', 'worn loose just past her shoulders, with a few loose flyaway hairs')
+             .replace('short or shoulder-length hair', 'short hair')
+             .replace('a warm natural smile.', 'a warm natural smile. Never smooth, retouch or beautify her face: keep every pore, freckle, blemish and fine line of the sheet.'))
+for _velho in ('apparent age early 30s', 'natural light freckles across', 'short or shoulder-length hair'):
+    assert _velho not in TRAVA_V4B, _velho
 COPY_IA = 'copy-ia/2026-12-01-nora81'
 assert (R / COPY_IA / '3-VARIACOES.md').exists()
 
@@ -297,20 +311,20 @@ def montar(nn):
     palavras = sum(len(f.split()) for f in fala)
     B23.ROUPA = v['roupa']
     P = B23.base(nn)
-    P['trava_referencia'] = B29.TRAVA_V4
+    P['trava_referencia'] = TRAVA_V4B
     P['figurino'] = v['roupa']
     P['copyIA'] = COPY_IA
     prompt = prompt_img(v)
-    conf = (f'Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4-blueprint: loira, com sardas, os olhos castanho-esverdeados, o cabelo solto), depois: '
+    conf = (f'Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4b-blueprint: loira, com sardas, os olhos castanhos, cara de ~35 anos, a pele real com poros, marquinhas e linhas finas, quase sem maquiagem, o cabelo ondulado solto um pouco abaixo dos ombros; se vier lisinha ou com cara de modelo, gere de novo), depois: '
             f'{v["roupa_pt"]}; a carta erguida ao lado do ombro com a figura do Mundo (uma figura dançando com uma faixa roxa, dentro de uma coroa verde) e NENHUM texto '
             f'na carta; a estátua de São Miguel inteira à esquerda dela; a vela branca acesa no pote de vidro; {v["bandeira_pt"]}; 5 dedos em cada mão; nada escrito em '
             'lugar nenhum. Se a carta vier com letras, gere de novo.')
     P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
                        'conceito': (f'O mesmo cenário dos 8 vídeos da fase do gancho (a carta, a estátua de São Miguel e a vela, como nos vídeos da mineração), '
-                                    f'{v["lugar_pt"]}, de {v["roupa_pt"]}. A avatar nova (a nora-v4-blueprint). Ela fala desde o 1º quadro: sem gancho visual.'),
-                       'modo': 'Muse, na conversa da Nora, 1 imagem por vez, só com a nora-v4-blueprint (a folha nova) anexada.',
+                                    f'{v["lugar_pt"]}, de {v["roupa_pt"]}. A Nora menos perfeita (a nora-v4b-blueprint, de 02/12). Ela fala desde o 1º quadro: sem gancho visual.'),
+                       'modo': 'Muse, na conversa da Nora, 1 imagem por vez, só com a nora-v4b-blueprint (a folha nova, de 02/12) anexada.',
                        'etapas': [{'titulo': f'A imagem de todos os takes: {v["lugar_pt"]}; no Muse, só com o blueprint', 'nome': nome_img, 'tipo': 'img',
-                                   'anexar': f'só a {FOLHA} (a folha da avatar nova, em 1K)',
+                                   'anexar': f'só a {FOLHA} (a folha nova da Nora menos perfeita, de 02/12, em 1K)',
                                    'quadros': f'1 imagem por vez. {conf} Salve como {nome_img}.', 'prompt': prompt}]}
     P['imagens_titulo'] = 'A imagem das falas'
     P['refs'] = [f'{nome_img}: T01 a T{n + nf:02d}']
@@ -341,7 +355,7 @@ def montar(nn):
                     campo['copiar'] = campo['copiar'].replace('from the waist up', v['enquadre'].replace(', so her dress is visible', '').replace(', so her skirt is visible', ''))
     ct['colagens'] = [{'titulo': f'{nn}: a colagem do T01 ao T{n + nf:02d} (os {nf} últimos são só do Face)', 'fala': ' '.join(todas_falas),
                        'movimentacao': movs, 'takes': list(range(n + nf))}]
-    ct['conferir'] = (f'Conferir em cada take: o rosto da folha nova (loira, sardas), os olhos castanho-esverdeados, de {v["roupa_pt"]}, {v["lugar_pt"]}; a carta, a '
+    ct['conferir'] = (f'Conferir em cada take: o rosto da folha nova (loira, sardas, a pele real com poros e linhas finas), os olhos castanhos, de {v["roupa_pt"]}, {v["lugar_pt"]}; a carta, a '
                       'estátua e a vela; ela fala uma vez só e diz as datas e os números por extenso.')
     ag = copy.deepcopy(ct['agente'])
     ag['imagem'] = nome_img
@@ -362,7 +376,7 @@ def montar(nn):
         (f'O vídeo inteiro (T01 a T{n + nf:02d}, {n + nf} clipes): no Muse, anexe a {nome_img} + o aviso do Muse + o “COPIAR TUDO JUNTO”. O Muse gera 5 ou 6 '
          f'por vez: depois dos primeiros, mande na mesma conversa, com a mesma imagem: {msg} Repita a mesma mensagem até sair o T{n + nf:02d}.'),
         f'Confira os nomes ao baixar (o site põe “media-generation-” na frente e um código no fim; pode deixar). Se algum vier com nome aleatório, ouça o começo e renomeie: {lista}.',
-        (f'Confira cada take: o rosto da folha nova (loira, sardas); os olhos castanho-esverdeados (iguais em todos); {v["roupa_pt"]}; a carta, a estátua e a vela; ela fala '
+        (f'Confira cada take: o rosto da folha nova (loira, sardas, a pele real); os olhos castanhos (iguais em todos); {v["roupa_pt"]}; a carta, a estátua e a vela; ela fala '
          'uma vez só e fecha a boca no fim. Se o Muse recusar: “Generate prompt X again, exactly as written.”'),
         ('Se a voz de algum take sair diferente das outras, gere aquele de novo na mesma conversa, pedindo “exactly the same voice as the other clips of this video”. '
          'Se aparecer o erro de limite do dia, me avise com quantos saíram.')]
