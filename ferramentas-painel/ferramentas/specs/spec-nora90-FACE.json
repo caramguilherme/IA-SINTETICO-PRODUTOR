@@ -1,0 +1,35 @@
+{
+ "entrada": "/tmp/claude-0/-home-user-IA-SINTETICO-PRODUTOR/7e5823be-d591-507a-ae32-c342f8b46668/scratchpad/n90/out-face/nora90-legenda.mp4",
+ "saida": "/tmp/claude-0/-home-user-IA-SINTETICO-PRODUTOR/7e5823be-d591-507a-ae32-c342f8b46668/scratchpad/n90/out-face/nora90-final-FACE.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "itens": [
+  {
+   "tipo": "caixa",
+   "ini": 52.03,
+   "fim": 54.705322,
+   "x": 0,
+   "y": 470,
+   "tamanho": 10,
+   "linhas": [
+    "Your 2027 reading:",
+    "[link in the comments]"
+   ],
+   "caixa": {
+    "fundo": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "texto": "#000000",
+    "destaque": "#E53935",
+    "fonte": "bold",
+    "destaque_fonte": "bold",
+    "raio": 14,
+    "sombra": null
+   }
+  }
+ ]
+}

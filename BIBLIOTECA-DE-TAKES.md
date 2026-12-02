@@ -624,3 +624,18 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Tela e som:** a tela do v2 (o título "IT CAN HAPPEN IN JUST 1 DAY!" branco com brilho amarelo até ~4,5 s, a legenda amarela #E3F332) e sem música. A seta vai do "tap my profile picture" ao fim do "free reading" no Insta, e do "check the first comment" ao fim no Face.
 - **Os blocos do Face:** T02 a T05, T18, T07, T19, T09 a T12, T15 e T20.
 - **As specs e os mapas** estão em `ferramentas-painel/ferramentas/specs/`, nos arquivos `*nora89*`.
+
+## nora90 (02/12/2026, editado às ~01h50 de Brasília): a fase do gancho, vídeo 1 de 8 (o G17, o 11:11), no quarto, de regata branca e jeans, a carta (o Mundo), a estátua e a vela
+- **Montado:** `nora90-montado` (1:54, 16 takes: 14 do Insta + o T15 do CTA do comentário e o T16 do gancho de novo, no fim), sem borda dos lados. A data certa no T04 ("before Thursday, December third").
+- **4 arquivos:**
+  - **Insta** (T01 ao T14, 1:31), 3 arquivos iguais que só mudam o texto no topo, de 0 a 4,6 s (o fim do T01): `nora90-final-V1` (sem texto), `nora90-final-V2` ("11:11 [again??]", tamanho 11, Y 500) e `nora90-final-V3` ("Seeing 11:11?" / "[Good news is coming…]", tamanho 10, X −25, Y 508: no centro e no tamanho 11, a caixa encostava no 11:11✨).
+  - **Face** (`nora90-final-FACE`, 0:55): o T16 + T02, T03, T04, T05 (sem o "and money,"), T07, T08, T12 + T15, sem texto no topo, com a faixa "Your 2027 reading: [link in the comments]" do "Check the first comment" ao fim.
+- **4 erros do Muse, cortados aqui (0 crédito):**
+  - **o T09 embolou o "In seven minutes"** (o Whisper small e o medium ouviram "In 7 Minji of Bents,"; com o "In seven minutes" como dica, o medium inventou palavras que não estão no áudio): saiu tudo, e o T09 começa em "An energy of abundance will surround you" (o corte de 55,60 a 57,66 s do montado, pelas palavras). Só no Insta;
+  - **o T10 saiu "That save this video."**: o "That" saiu pela energia (63,985 a 64,118 s, antes do "s" do "save"), e fica "Save this video.". Só no Insta;
+  - **o T15 repetiu "Check the first comment below to get your reading."** (106,48 a 108,54 s): o take termina em 106,40 s (`FIM_ABS`);
+  - **o Whisper marcou o "If" do T16 em 108,38 s**, em cima do 2º "reading."; a voz do T16 começa em 109,52 s (`INI_ABS`, novo no `separar_takes_2611.py`). As palavras do T16 foram refeitas com os tempos do medium.
+- **No Face, o "and money,"** saiu de 26,13 a 26,86 s do montado (o "th" do "faith" acaba em 26,06; o "prosperity" começa em 26,92). Na 1ª passada, o "-ly" do "unexpectedly" foi comido (a varredura parou no vale do meio da palavra, como no nora86); com o fim posto em 32,44 s pela energia, saiu inteiro.
+- **A legenda:** o "St." do Whisper fechava o pedaço e ficava 0,3 s sozinho na tela; virou "Saint" (e o `editar_simples_2311.py` agora troca sozinho).
+- **Conferido:** o Insta e o Face transcritos de novo depois dos cortes, com todas as palavras certas.
+- **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora90*`; a separação no `ferramentas-painel/dia-2611/separar_takes_2611.py` (o `nora90`).

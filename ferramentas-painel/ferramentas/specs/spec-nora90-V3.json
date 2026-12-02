@@ -1,0 +1,43 @@
+{
+ "entrada": "/tmp/claude-0/-home-user-IA-SINTETICO-PRODUTOR/7e5823be-d591-507a-ae32-c342f8b46668/scratchpad/n90/out-insta/nora90-legenda.mp4",
+ "saida": "/tmp/claude-0/-home-user-IA-SINTETICO-PRODUTOR/7e5823be-d591-507a-ae32-c342f8b46668/scratchpad/n90/out-insta/nora90-final-V3.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "itens": [
+  {
+   "tipo": "caixa",
+   "ini": 0,
+   "fim": 4.6,
+   "x": -25,
+   "y": 508,
+   "tamanho": 10,
+   "linhas": [
+    "Seeing 11:11?",
+    "[Good news is coming…]"
+   ],
+   "caixa": {
+    "fundo": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "texto": "#000000",
+    "destaque": "#E53935",
+    "fonte": "bold",
+    "destaque_fonte": "bold",
+    "raio": 14,
+    "sombra": null
+   }
+  },
+  {
+   "tipo": "seta",
+   "ini": 85.047,
+   "fim": 91.259667,
+   "x": -285,
+   "y": -400,
+   "tamanho": 44
+  }
+ ]
+}

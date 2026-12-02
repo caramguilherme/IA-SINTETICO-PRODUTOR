@@ -972,3 +972,10 @@ O Flow bateu o limite de geração de imagens, e o aluno gerou a imagem do nora8
   2. **Frase de abertura curta ("One more thing,") não fica sozinha antes de uma vírgula longa.** Vai junto com a frase seguinte, sem pausa.
   3. **O aviso do Muse dá a contagem de palavras de cada Prompt** ("Prompt 7 has exactly 22 words; say exactly those 22, no more, no less").
   4. **Eu confiro cada take na transcrição antes da edição**, como agora, e corto quando dá.
+
+### 02/12/2026 ~01h50 - Muse/Central: 4 erros de fala no nora90, todos cortados na edição
+- **O que saiu:** o T09 embolou o "In seven minutes" (o Whisper ouviu "In 7 Minji of Bents"); o T10 começou com "That save" no lugar de "Now save"; o T15 do Face repetiu a frase inteira ("Check the first comment below to get your reading." 2 vezes); o T16 começou ~1 s depois do que o Whisper marcou.
+- **Como se consertou (0 crédito):** o T09 começa em "An energy of abundance…" (a frase fica certa sem os 7 minutos), o T10 em "Save this video.", o T15 termina no 1º "reading." e o começo do T16 foi medido pela energia (`INI_ABS` no `separar_takes_2611.py`). Conferido transcrevendo as 4 saídas (`BIBLIOTECA-DE-TAKES.md`, nora90).
+- **O padrão que se repete:** o take do CTA do comentário, o último do Face, sai com sobra no fim pela 3ª vez (o resmungo do nora85, o "thank me forever" do nora86, a frase repetida do nora90). **Na edição, conferir sempre o fim do T15 e o começo do T16 pela energia, não só pelo Whisper**, porque o small marca a 1ª palavra do take seguinte em cima da sobra.
+- **Palavra embolada:** quando o Whisper small e o medium ouvem a mesma palavra estranha, ela está no áudio. A dica de texto (initial_prompt) não serve para conferir: o medium inventou "an energy of abundance" num trecho em que ela ainda não tinha falado isso.
+- **Nos próximos painéis (nora91 a nora97):** nada muda no prompt; esses erros saem na edição, como manda a regra de 27/11 (deixar o erro pequeno para eu cortar, em vez de gerar de novo).

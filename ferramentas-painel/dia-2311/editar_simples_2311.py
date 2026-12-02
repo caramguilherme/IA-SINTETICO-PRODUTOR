@@ -102,6 +102,7 @@ for i, w in enumerate(ws):
     txt, a, b = w[0], w[1], w[2]
     if a < FIM_HOOK: continue
     if any(ca <= a and b <= cb + 0.05 for ca, cb in cj): continue  # palavra cortada
+    if txt in ('St.', 'St'): txt = 'Saint'  # 02/12 (nora90): o "St." do Whisper fechava o pedaço e ficava 0,3 s sozinho na tela
     if words and txt[:1] in '.:-' and txt[1:2].isdigit() and words[-1][0].isdigit():  # "10" ".10," -> "10:10," ("11" "-11" também)
         words[-1] = [words[-1][0] + ':' + txt[1:], words[-1][1], novo(b)]; continue
     words.append([txt, novo(a), novo(b)])
