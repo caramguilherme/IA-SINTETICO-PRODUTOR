@@ -1706,3 +1706,8 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 - **O Tracker caiu junto:** 28/11 5 cliques, 29/11 2, 30/11 0, 01/12 1 (até 17h25; Face). E o Tracker novo não mostra mais o começou e o terminou o quiz (ticket aberto pelo aluno).
 - **Decisão (a confirmar com o aluno):** o formato da astróloga sai; o Insta volta ao pacote do nora81, o único que já saiu da faixa (1.410, 615, 497), com a avatar nova; o problema a atacar são os 3 primeiros segundos, pela fase do gancho (decisão 9 das pendências) com os ganchos dos 3 prompts (regra 4b). A ideia do aluno de vídeos mais curtos entra como o teste do CTA mais cedo, aprovado e ainda não rodado (só 1 a 3% chegam ao CTA dos ~80 s). Os vídeos de engajamento esperam o que os alunos disseram a ele. O Face precisa de um corpo que ainda não rodou na Página (proposta de 29/11), da próxima mineração.
 - **Dashboard:** versão 57, asset `/_blob/fd4b453ff122fdcd2de818af213403c6`, 197 linhas.
+
+## 02/12/2026 ~02h40, o nora90 no ar (Insta e Face, 02h35)
+- **O 1º da fase do gancho** (o G17, o 11:11), com o pacote do nora81 sem as letras. **No Insta foi só a V1** (sem texto no topo, o controle), como reel normal: o reel de teste não existe na conta da Nora (`FATOS`, 02/12), e as 3 versões juntas no feed seriam o mesmo vídeo 3 vezes. No Face, o nora90-final-FACE.
+- **Muda também a legenda:** no meio da tela, com o contorno grosso (a aula 2 do sprint; o 1º com ela). Na leitura, comparar a retenção aos 3 s e aos 8 s com o pacote (54/40% no nora84, 42/27% no nora85) sabendo que o gancho e a legenda mudaram juntos.
+- **A régua:** ~24 h, por volta das 02h35 de 03/12.

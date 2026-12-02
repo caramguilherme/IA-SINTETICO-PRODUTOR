@@ -48,6 +48,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
     - o resto está no `PENDENCIAS-DO-ALUNO.md`.
   - **Produção:** as imagens e os vídeos saem no Muse (a Central de animação → o Muse). Desde 01/12 02h20, nada de clipe de mão desenhando ou escrevendo, por decisão do aluno.
 - **Postado (os 9 mais recentes; o resto está no CSV, na `BIBLIOTECA-DE-TAKES.md` e no `HISTORICO-CLAUDE-MD.md`):**
+  - nora90, o gancho do 11:11, a fase do gancho 1/8 (02/12 02h35; Insta só a V1, como reel normal, porque o reel de teste não existe na conta; Face o nora90-final-FACE; a legenda no meio da tela);
   - nora89, o sol no caderno (01/12 ~03h10, Insta e Face; `nora89-final` 1:31 e `nora89-final-FACE` 1:18);
   - nora88, a última carta mágica de 2026 (30/11 23h54; 2:07 e 1:48);
   - nora87, a carta mágica (30/11 ~03h10; 2:58);
