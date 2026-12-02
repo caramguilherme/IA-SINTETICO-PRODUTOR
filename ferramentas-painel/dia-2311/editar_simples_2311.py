@@ -131,11 +131,16 @@ def camada(desenha):
     return im
 
 
-def texto_sombra(im, xy, txt, f, anchor='mm', stroke=2):
+def texto_sombra(im, xy, txt, f, anchor='mm', stroke=2, contorno=110):
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
-    ds.text((xy[0] + 2, xy[1] + 3), txt, font=f, fill=(0, 0, 0, 170), anchor=anchor)
+    ds.text((xy[0] + 2, xy[1] + 3), txt, font=f, fill=(0, 0, 0, 170), anchor=anchor, stroke_width=max(0, stroke - 2), stroke_fill=(0, 0, 0, 170))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(3)))
-    ImageDraw.Draw(im).text(xy, txt, font=f, fill='#FFFFFF', anchor=anchor, stroke_width=stroke, stroke_fill=(0, 0, 0, 110))
+    ImageDraw.Draw(im).text(xy, txt, font=f, fill='#FFFFFF', anchor=anchor, stroke_width=stroke, stroke_fill=(0, 0, 0, contorno))
+
+
+# 02/12 (a aula 2 do sprint: "legenda legível, na altura dos olhos… no meiozinho da tela"): no meio da tela a legenda passa em cima
+# da roupa clara, e o contorno fino some no branco. LEGFORTE=1 engrossa o contorno (4 px, quase opaco); o padrão segue o de 18/11.
+LEG_STROKE, LEG_CONT = (4, 235) if os.environ.get('LEGFORTE') == '1' else (2, 110)
 
 
 def png_leg(txt):
@@ -152,7 +157,7 @@ def png_leg(txt):
             if ops: linhas = min(ops)[1]
         y = H * float(os.environ.get('YLEG', '0.775')) - (len(linhas) - 1) * 31  # 26/11: YLEG sobe a legenda quando a mão segura o objeto na faixa de baixo (nora80, a ametista)
         for ln in linhas:
-            texto_sombra(im, (W / 2, y), ln, f_leg); y += 62
+            texto_sombra(im, (W / 2, y), ln, f_leg, stroke=LEG_STROKE, contorno=LEG_CONT); y += 62
     return camada(d)
 
 

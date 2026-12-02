@@ -699,3 +699,15 @@
 - **Vídeos mais curtos** (o aluno: "a gente tô pensando em fazer vídeos mais curtos"). Para a leitura, o que já está anotado: a duração na série dos signos (30 a 35 s, acima; a aula 55, 0:14:38: o clickbait curto "converte infinitamente menor") e "não há duração ideal… o que importa é a sua copy" (o Gustavo, sprint 1, 1:11:53; `MATERIAIS-SPRINT-1-30-11/LEIA.md`).
 - **Vídeos de engajamento, para puxar comentários** (o aluno: "alguns alunos… me falaram que o vídeo só bate view se tiver comentário… quanto mais comentários, mais entrega"; ele manda o que os alunos disseram). Para a leitura: o "engagement bait" das Guidelines do Insta (27/11; o teste "sem nenhum pedido × os selos", acima) e o pedido de comentário do 222 na legenda (o pacote do nora81).
 - **Os 3 prompts da aula de copy com IA** (o Iorhan, 27/11; o aluno: "eu acho interessante da gente usar"): a próxima copy nova passa pela análise, pela modelagem e pelas variações antes do painel, e o aluno escolhe os ganchos (o combo, acima, na seção "Formatos e pré-ganchos na fila"). **Virou a regra 4b (~17h25), com trava no `conferir-painel.js`.**
+
+## 02/12/2026 ~02h40: da Sprint #02 do Gustavo, "Os pilares da operação" (01/12; `MATERIAIS-SPRINT-2-01-12/LEIA.md`; transcrição em `TRANSCRICOES/2026-12-01-sprint2-pilares-gustavo.md`)
+- **A legenda no meio da tela, com o contorno grosso** (12:20: "legenda na altura dos olhos… no meiozinho da tela… nada… sobrepõe"; os campeões da mineração também têm a legenda no meio). Proposta ao aluno para o nora90 em diante (espera o ok). É só edição: `YLEG=0.52 LEGFORTE=1` no `editar_simples_2311.py`.
+- **Teste, depois da fase do gancho: a música que desperta emoção** (21:48: "bota uma música mais triste… pra despertar a emoção no lead"). Hoje vai o "Ambient Mystical Drone" a −18 dB. A = o drone; B = uma música mais emotiva no mesmo pacote. Medida: a retenção aos 3 s e aos 15 s e o tempo médio.
+- **Teste: a prova social real no meio do vídeo** (17:48 e 31:14: "pouca gente tem trabalhado com provas sociais"). Só com as avaliações reais de `provas-trustpilot/`, nunca inventadas (HONESTIDADE). Vai contra a "tela limpa até o CTA" (Clone R50, 15/11), então é A/B.
+- **Formatos do sandbox do Creative Hub (36:00 a 37:40):**
+  - a cartomante com o hook de tela dividida, de duplo sentido: "isso aqui lá no início vendeu muito";
+  - o jogo de búzios, nos "formatos a validar": "ninguém explorou… é muito forte";
+  - o POV com a carta na tela enquanto ela fala.
+  Os vídeos só passaram na tela, sem o som; o aluno pode mandar os que achar no Creative Hub.
+- **A conta do Insta** (a pergunta do chat, ~51:00: "Facebook sempre ~200, e algumas mais de 5K. No Instagram ~150, vários abaixo de 100" → "a conta pode estar meio baleada… deixar essa conta de lado e ir pra próxima"): se a fase do gancho (24 reels de teste) não tirar o Insta dos ~120 a 200, a conta nova entra na decisão das avatares (`PENDENCIAS-DO-ALUNO.md`).
+- **Fora:** o "Me siga" no CTA (engagement bait, pelo "Guidelines" do Insta; 27/11) e as provas sociais criadas no GIF Generator (HONESTIDADE).
