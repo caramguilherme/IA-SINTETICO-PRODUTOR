@@ -98,7 +98,7 @@ As notas podem ficar só com quem fez.
 
 ## O que serve para a Nora, e o que eu proponho
 
-1. **A legenda no meio da tela (proposta ao aluno, 02/12 ~02h40; espera o ok).**
+1. **A legenda no meio da tela: APROVADA (o aluno, 02/12 ~03h: "1- aprovo… sair sempre a legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"). O nora90 foi refeito assim, e é o padrão do editor (12.3).**
    - **Hoje** a nossa fica a 77,5% da altura, no terço de baixo. A aula diz "no meiozinho da tela", e os campeões da mineração também têm a legenda no meio ("legenda branca no meio da tela", "legenda grande no meio da tela": `BIBLIOTECA-VIDEOS-VIRAIS.md`).
    - **O que já tínhamos:** "altura dos olhos" estava na aula de 09/11 e nas de 18/11, e eu tinha lido como "o padrão simples confere". O "meio da tela" de agora mostra que a posição não conferia.
    - **No meio, a legenda passa em cima da roupa** (no nora90, a regata branca), e o contorno fino some no branco. Por isso o `editar_simples_2311.py` ganhou o `LEGFORTE=1`, um contorno de 4 px quase opaco: a 52% com ele, a legenda fica legível (o teste está na imagem).
@@ -111,7 +111,19 @@ As notas podem ficar só com quem fez.
 
 ## O que não serve, e por quê
 
-- **"Me siga" no CTA:** o "curte e me segue" já tinha ficado fora em 27/11. O "Guidelines" do Insta chama de engagement bait o pedido de interação "para inflar o engajamento" (`MATERIAIS-DICAS-INSTA-26-11/LEIA.md`, item 4 e d2). O nosso CTA manda para o story, que é onde está o link. O exemplo da aula é para mostrar o AIDA, não um teste. Fica fora, salvo decisão do aluno.
+- ~~**"Me siga" no CTA:**~~ **[ENTROU do nora91 em diante, decisão do aluno, 02/12 ~03h: "a gente precisa que a pessoa engaje no vídeo. comente, salve, encaminha pra alguém"; `REGRAS-DA-NORA.md`, 3.7b.]** o "curte e me segue" já tinha ficado fora em 27/11. O "Guidelines" do Insta chama de engagement bait o pedido de interação "para inflar o engajamento" (`MATERIAIS-DICAS-INSTA-26-11/LEIA.md`, item 4 e d2). O nosso CTA manda para o story, que é onde está o link. O exemplo da aula é para mostrar o AIDA, não um teste. Fica fora, salvo decisão do aluno.
 - **"Pode criar provas sociais" com o GIF Generator:** depoimento inventado vai contra a HONESTIDADE, e é um dos 2 limites que ficaram mesmo depois do "tudo que é passado nas aulas é validado" (28/11). Prova social só com avaliações reais (`provas-trustpilot/`). Desde 15/11 (Clone R50) a tela fica limpa até o CTA, então a prova real no meio do vídeo seria um teste, que vai para a `FILA`.
 - **O Looping PRO e o Position Clone:** não usamos o DreamFace, e o Position Clone está "meio bugado".
 - **O funil em espanhol:** só com 300 vendas.
+
+## O rascunho da tarefa 02 (02/12 ~03h15, pedido do aluno: "quero o rascunho da aula 2 tb, pra postar no sprint legacy")
+O print do banco de ganchos é o `tarefa02-banco-de-ganchos.png`: os 10 salvos saem do garimpo de 29/11 (os 3 em espanhol, traduzidos) e os 3 reescritos são ganchos da fase do gancho (G17, G07 e G01). As notas são uma proposta a partir dos números; o aluno ajusta antes de postar. Prazo: 02/12 às 19h, no #sprint-legacy.
+```
+copywriting: 3/5
+edição: 3/5
+modelagem: 4/5
+avatar ia: 3/5
+meu pilar mais fraco: copy, no gancho. no face o vídeo que vendeu passou de 4 mil views, mas no insta a retenção aos 3s fica entre 34% e 54% e a maioria trava em ~150 views
+o que vou estudar pra melhorar: reassistir a missão 3 do kobata (aula 6, ganchos, e aula 7, frases de transição) e a oficina de hooks do mapa mental. e na prática: essa semana tô rodando um teste de 8 ganchos com o mesmo corpo (a copy que vendeu), 3 reels de teste por gancho no insta mudando só o texto da tela, medindo a % que fica aos 3s e aos 8s
+print do banco de ganchos: (em anexo)
+```

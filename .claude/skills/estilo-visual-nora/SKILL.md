@@ -5,6 +5,9 @@ description: Use toda vez que for pôr texto num vídeo ou imagem da Nora (ediç
 
 # Estilo visual da Nora: padrão "simples" (desde 18/11/2026 23h30)
 
+> **02/12/2026 ~03h (a aula 2 do sprint e o ok do aluno: "sair sempre a legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"):** a legenda vai **no meio da tela (52% da altura), branca, com o contorno preto de 4 px**, em todo Reels e -FACE. É o padrão do `ferramentas-painel/dia-2311/editar_simples_2311.py` desde então (`YLEG` muda a altura; `LEGFINO=1` volta ao contorno fino só para refazer vídeo antigo). Onde abaixo disser a legenda no terço de baixo ou "contorno fino", vale esta nota (`REGRAS-DA-NORA.md`, 12.3).
+
+
 **Decisão do aluno, 18/11/2026 23h30** (depois da Clone R75): "concordo com a legenda mais simples tb… a caixa branca com letra preta, em destaque a letra vermelha, nos primeiros segundos (gancho, headline)". Antes, no ini1811: "nao achei que o amarelo ficou bom, parece muito poluido".
 
 **De onde veio (conferido nas transcrições):**

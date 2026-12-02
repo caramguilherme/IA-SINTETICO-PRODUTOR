@@ -138,9 +138,11 @@ def texto_sombra(im, xy, txt, f, anchor='mm', stroke=2, contorno=110):
     ImageDraw.Draw(im).text(xy, txt, font=f, fill='#FFFFFF', anchor=anchor, stroke_width=stroke, stroke_fill=(0, 0, 0, contorno))
 
 
-# 02/12 (a aula 2 do sprint: "legenda legível, na altura dos olhos… no meiozinho da tela"): no meio da tela a legenda passa em cima
-# da roupa clara, e o contorno fino some no branco. LEGFORTE=1 engrossa o contorno (4 px, quase opaco); o padrão segue o de 18/11.
-LEG_STROKE, LEG_CONT = (4, 235) if os.environ.get('LEGFORTE') == '1' else (2, 110)
+# 02/12 (a aula 2 do sprint: "legenda legível, na altura dos olhos… no meiozinho da tela"; aprovado pelo aluno, 02/12 ~03h: "sair sempre a
+# legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"): no meio da tela a
+# legenda passa em cima da roupa clara, e o contorno fino sumia no branco. O padrão agora é o contorno preto de 4 px, quase opaco;
+# LEGFINO=1 volta ao contorno fino de 18/11 (só para refazer vídeo antigo).
+LEG_STROKE, LEG_CONT = (2, 110) if os.environ.get('LEGFINO') == '1' else (4, 235)
 
 
 def png_leg(txt):
@@ -155,7 +157,8 @@ def png_leg(txt):
                 a1, a2 = dr.textlength(l1, font=f_leg), dr.textlength(l2, font=f_leg)
                 if max(a1, a2) <= W * 0.78: ops.append((abs(a1 - a2), [l1, l2]))
             if ops: linhas = min(ops)[1]
-        y = H * float(os.environ.get('YLEG', '0.775')) - (len(linhas) - 1) * 31  # 26/11: YLEG sobe a legenda quando a mão segura o objeto na faixa de baixo (nora80, a ametista)
+        # 02/12: o padrão é o meio da tela (0,52; a aula 2 do sprint e o ok do aluno); até 01/12 era 0,775 (o terço de baixo)
+        y = H * float(os.environ.get('YLEG', '0.52')) - (len(linhas) - 1) * 31  # 26/11: YLEG muda a altura quando um objeto cobre a faixa (nora80, a ametista)
         for ln in linhas:
             texto_sombra(im, (W / 2, y), ln, f_leg, stroke=LEG_STROKE, contorno=LEG_CONT); y += 62
     return camada(d)

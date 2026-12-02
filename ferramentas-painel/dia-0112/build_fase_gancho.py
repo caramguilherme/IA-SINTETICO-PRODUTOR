@@ -211,6 +211,13 @@ def fala_pacote(v, antigo=False):
     fala[k] = 'An energy of abundance will surround you in seven minutes, so send this video to yourself and come back to feel it.'
     k = next(i for i, f in enumerate(fala) if f.startswith('Now save this video.'))
     fala[k] = "Now save this video, that's your first seal. Then tap the screen twice for the second, and write amen in the comments."
+    # 02/12 ~03h (o aluno: "do nora91 em diante, a gente precisa que a pessoa engaje no vídeo. comente, salve, encaminha pra alguém… se ngm
+    # interage, o insta nao entrega o video"; e o "Me siga" do CTA da aula 2 do sprint): o envio para outra pessoa no T09 (era "to yourself")
+    # e o "follow me" no CTA do story (T14). O comentário e o salvar já estão no T10. Só no Insta (o Face não leva pedido: 4.1).
+    k = next(i for i, f in enumerate(fala) if f.startswith('An energy of abundance'))
+    fala[k] = 'An energy of abundance will surround you in seven minutes, so send this video to a woman who needs this blessing too.'
+    k = next(i for i, f in enumerate(fala) if f.startswith('So tap my profile picture'))
+    fala[k] = "So follow me and tap my profile picture right now. You could be one step away from everything you've dreamed of."
     txt = ' '.join(fala).lower()
     assert 'receive' not in txt and 'free' not in re.findall(r"[a-z']+", txt)
     return fala, gestos, sufs
@@ -371,7 +378,7 @@ def montar(nn):
         return f'T{i + 1:02d}'
     idx = {s_: i for i, s_ in enumerate(sufs)}
     face_corpo = [idx['mulher-deitada'], idx['reinicio'], idx['datas'], idx['fe'], idx['arcanjo'], idx['correntes'], idx['alinhada']]
-    fora = {'aviso': 'a ameaça', 'sete-minutos': 'os 7 minutos e o “send to yourself”', 'selos-amen': 'os selos e o amen', 'amanha': '“amanhã às 10”',
+    fora = {'aviso': 'a ameaça', 'sete-minutos': 'os 7 minutos e o pedido de envio', 'selos-amen': 'os selos e o amen', 'amanha': '“amanhã às 10”',
             'leitura': 'o CTA do story', 'cta-story': 'o CTA do story'}
     como = (f'INSTA: T01 ao T{n:02d}, na ordem. Eu devolvo 3 arquivos iguais que só mudam o texto no topo: {nn}-final-V1 (sem texto), {nn}-final-V2 (“{v["v2"]}”) e '
             f'{nn}-final-V3 (“{v["v3"]}”). FACE ({nn}-final-FACE, sem texto no topo, com a caixa do comentário no fim): {tk(n + 1)} (o gancho de novo) + '

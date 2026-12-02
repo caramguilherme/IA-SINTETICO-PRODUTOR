@@ -52,8 +52,32 @@ function regraCopyIA(f,P){
   return errs;
 }
 
+// 02/12/2026 (regra 10.13 do REGRAS-DA-NORA.md; o aluno: "se é uma regra, tem que ser lida antes de fazer as coisas"): a fala de cada take
+// do Muse, do nora91 em diante. O nora89 e o nora90 erraram exatamente nos takes com a mesma palavra em 2 frases ("seal… seal", "reading…
+// reading") e na abertura curta antes da vírgula ("In seven minutes,", "One more thing,"); e o aviso do Muse tem que dar a contagem de palavras.
+const PARADA=new Set(("a an the and or but so if to of in on at for with this that that's it is are you your you're i me my her she he his we our "+
+  "they their be been was were will would can could do does did not no just as by from up out about there there's what who whose which when how all one").split(' '));
+function regraMuse(f,P){
+  const errs=[];
+  const m=path.basename(f).match(/^PAINEL-NORA(\d+)/i);
+  if(!m||Number(m[1])<91||!P)return errs;
+  (P.videos||[]).forEach(v=>{
+    const t=(v.fala||'').trim(); if(!t)return;
+    const frs=t.split(/(?<=[.!?])\s+/).filter(Boolean);
+    const conj=frs.map(x=>new Set((x.toLowerCase().replace(/’/g,"'").match(/[a-z']+/g)||[]).filter(w=>!PARADA.has(w))));
+    for(let a=0;a<conj.length;a++)for(let b=a+1;b<conj.length;b++){const rep=[...conj[a]].filter(w=>conj[b].has(w));
+      if(rep.length)errs.push(`regra 10.13: ${v.rotulo} repete “${rep.join(', ')}” em 2 frases do mesmo take`);}
+    const ab=t.match(/^([^,.!?]+),\s+(.+)$/);
+    if(ab&&ab[1].trim().split(/\s+/).length<=3&&ab[2].trim().split(/\s+/).length>4)errs.push(`regra 10.13: ${v.rotulo} abre com “${ab[1]},” (abertura curta antes da vírgula)`);
+  });
+  const ag=(P.central&&P.central.agente)||{};
+  const avisos=[ag.aviso||'',...(ag.avisos||[]).map(a=>a.texto||'')].join(' ');   // 1 colagem: o aviso; várias (11.9): 1 aviso por colagem
+  if(!/WORD COUNT/.test(avisos)||!/has exactly \d+ words/.test(avisos))errs.push('regra 10.13: o aviso do Muse não dá a contagem de palavras de cada Prompt');
+  return errs;
+}
+
 (async()=>{const b=await chromium.launch();
-for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P)];
+for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P)];
 pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
 await pg.goto('file://'+process.cwd()+'/'+f);await pg.waitForTimeout(200);console.log(f,'ERR:',errs.join('|')||'nenhum');await pg.close();}
 await b.close();})();

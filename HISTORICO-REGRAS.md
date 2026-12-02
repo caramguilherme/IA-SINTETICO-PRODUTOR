@@ -37,3 +37,8 @@ Quando uma regra muda, a linha velha vem para cá, com a data e o motivo. A regr
 ## 01/12/2026 (pente fino)
 - **10.10 (era, substituída pela 10.11 em 26/11):** **[SUBSTITUÍDA pela 10.11 em 26/11.]** **[APROVADO, "desde que saia certo: movimentação, voz, tudo".]** Take avulso (1 a 3 clipes: um Take 1 novo, uma data nova, um CTA do Face) vai só no Muse, com o prompt completo do take (voz travada, consistência de voz, movimentação, continuidade, regra da fala) e a imagem anexada; a Central só entra no corpo inteiro. O painel desses não mostra a seção da Central. (25/11, depois da dúvida do extra das 16h)
 - **Por que saiu do corpo:** a regra substituída ficava no `REGRAS-DA-NORA.md` com a marca "[SUBSTITUÍDA]", contra a linha 6 dele (a linha velha vai para o histórico).
+
+## 02/12/2026 ~03h: o que saiu do `REGRAS-DA-NORA.md`
+- **3.7, o trecho em teste:** "[Em teste desde 27/11: o "Guidelines" do Insta chama de engagement bait o pedido para curtir, compartilhar ou comentar feito "para inflar o engajamento", e diz que esse vídeo é mostrado para menos gente. Isso vale para os selos, o "amen", o "send to yourself" e o pedido da legenda. O teste é o A/B da `FILA`, com e sem os pedidos.]" → substituído pela 3.7b (decisão do aluno: o Insta pede engajamento, e o "follow me" entra no CTA).
+- **12.3, a legenda:** "legenda simples (Inter branca, contorno fino, até ~6 palavras, 2 linhas no máximo)", a 77,5% da altura → a legenda no meio da tela, com o contorno preto grosso (a aula 2 do sprint e o ok do aluno).
+- **16.1** (a proposta da fala do Muse) → virou a 10.13, em vigor.

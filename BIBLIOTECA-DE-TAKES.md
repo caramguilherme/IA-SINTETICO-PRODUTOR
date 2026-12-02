@@ -639,3 +639,4 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **A legenda:** o "St." do Whisper fechava o pedaço e ficava 0,3 s sozinho na tela; virou "Saint" (e o `editar_simples_2311.py` agora troca sozinho).
 - **Conferido:** o Insta e o Face transcritos de novo depois dos cortes, com todas as palavras certas.
 - **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora90*`; a separação no `ferramentas-painel/dia-2611/separar_takes_2611.py` (o `nora90`).
+- **Refeito às ~03h10 (o aluno aprovou a legenda da aula 2 do sprint):** os 4 arquivos com a legenda no meio da tela (52%), branca, com o contorno preto de 4 px. Fica legível em cima da regata branca (`MATERIAIS-SPRINT-2-01-12/teste-legenda-meio-nora90.jpg`). As mesmas specs; só a base da legenda mudou. Durações: 1:31 (Insta) e 0:55 (Face).

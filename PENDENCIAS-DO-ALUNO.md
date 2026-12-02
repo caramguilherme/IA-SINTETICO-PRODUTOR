@@ -117,6 +117,8 @@ O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variá
   1. gerar no Muse com o prompt de `ferramentas-painel/prompts/foto-perfil-nora-v3.md`;
   2. me mandar, e eu confiro;
   3. trocar no Insta (pelo GeeLark) e na Página.
+- **15. A tarefa 02 do sprint (hoje, 02/12, até as 19h, no #sprint-legacy):** o rascunho e o print do banco de ganchos estão em `MATERIAIS-SPRINT-2-01-12/` (o `LEIA.md` e o `tarefa02-banco-de-ganchos.png`).
+- **16. As 2 propostas de regra que seguem paradas** (`REGRAS-DA-NORA.md`, seção 16; a 16.1 entrou em 02/12 como a 10.13): a 16.2, a revisão do inglês dos EUA na fala traduzida de um vídeo em português, e a 16.3, conferir as cores contra o post anterior na cópia de roupa e cômodo. Perguntadas de novo em 02/12 ~03h15.
 - **12. Responder o Pedro⚡** (você disse que ia responder). A resposta sugerida está no `CONTATOS-ALUNOS.md`.
 - ~~**13. A diferença da comissão**~~ **RESOLVIDO:** o Kadu Sousa (suporte, 26/11 17h54) respondeu que a Central não considerava a taxa de 10% do processamento; vale o painel da Appyon. Em 28/11 a Central já mostra US$ 13,73.
 - **14. Os Trial Reels** (o teste aprovado em 26/11): achar a opção no Insta da Nora, no celular do GeeLark.

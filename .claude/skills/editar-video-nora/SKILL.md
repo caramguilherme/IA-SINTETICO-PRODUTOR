@@ -5,6 +5,9 @@ description: Use quando o Guilherme mandar um vídeo da Nora montado sem texto (
 
 # Edição automática da Nora (P45)
 
+> **02/12/2026 ~03h (a aula 2 do sprint e o ok do aluno: "sair sempre a legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"):** a legenda vai **no meio da tela (52% da altura), branca, com o contorno preto de 4 px**, em todo Reels e -FACE. É o padrão do `ferramentas-painel/dia-2311/editar_simples_2311.py` desde então (`YLEG` muda a altura; `LEGFINO=1` volta ao contorno fino só para refazer vídeo antigo). Onde abaixo disser a legenda no terço de baixo ou "contorno fino", vale esta nota (`REGRAS-DA-NORA.md`, 12.3).
+
+
 > **Modelo de edição desde 15/11/2026 (Clone R50, decisão do aluno: "vamos confiar no que o clone falou… pra fazermos exatamente do jeito que o clone falou"):**
 > - **padrão "simples" desde 18/11/2026 23h30** em todo Reels e -FACE (detalhe na skill `estilo-visual-nora`): caixa do topo branca com preto e a palavra-chave em vermelho **só no gancho** (3 a 5 s); legenda simples (Inter branca, contorno fino, sombra suave, até ~6 palavras, no máximo 2 linhas, sem destaque, sem caixa alta); os 2 números brancos (11:11 à direita e 222 à esquerda, em cima); faixa do CTA branca com preto e vermelho; seta vermelha em X −300, Y −400. [O alto contraste de 15/11 (caixa amarela, legenda Poppins de 3 palavras com destaque amarelo) saiu.] Linha antiga: **padrão único `"estilo": "alto-contraste"`** em todo Reels e -FACE (detalhe na skill `estilo-visual-nora`): caixa do topo amarela sólida com preto em negrito (`"caixa": TOPO_AMARELO`); legenda branca, contorno preto grosso, destaque amarelo forte, 3 palavras por vez no terço de baixo; números 11:11 branco, 888 ciano, 222 amarelo; faixa do CTA branca com preto e vermelho; seta vermelha;
 > - **tela limpa até o CTA:** sem o print do Trustpilot e sem a caixa "Rated 4.8" no meio do vídeo;
