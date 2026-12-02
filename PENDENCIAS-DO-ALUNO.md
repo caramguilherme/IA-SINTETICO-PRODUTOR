@@ -121,7 +121,7 @@ O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variá
 - **16. As 2 propostas de regra que seguem paradas** (`REGRAS-DA-NORA.md`, seção 16; a 16.1 entrou em 02/12 como a 10.13): a 16.2, a revisão do inglês dos EUA na fala traduzida de um vídeo em português, e a 16.3, conferir as cores contra o post anterior na cópia de roupa e cômodo. Perguntadas de novo em 02/12 ~03h15.
 - **12. Responder o Pedro⚡** (você disse que ia responder). A resposta sugerida está no `CONTATOS-ALUNOS.md`.
 - ~~**13. A diferença da comissão**~~ **RESOLVIDO:** o Kadu Sousa (suporte, 26/11 17h54) respondeu que a Central não considerava a taxa de 10% do processamento; vale o painel da Appyon. Em 28/11 a Central já mostra US$ 13,73.
-- **14. Os Trial Reels** (o teste aprovado em 26/11): achar a opção no Insta da Nora, no celular do GeeLark.
+- **14. Os Trial Reels** (o teste aprovado em 26/11): achar a opção no Insta da Nora, no celular do GeeLark. **[02/12 ~06h30: procurado na tela de postar, em Audience, Profile display e More options, e não existe na conta (`FATOS`). Próximo passo: atualizar o Instagram na Play Store do GeeLark e olhar de novo; ou o app Edits ("Add a version").]**
 - **15. Limpar os stories antigos do destaque "Part 2".**
 - ~~**17. O print do "Boas práticas → Alcance" do Insta da Nora**~~ **Feito em 27/11 ~16h35** (em inglês: Professional dashboard → Best practices → Reach). Deu 32 mil views nos Reels do último mês, que batem com o CSV, e 5 dicas genéricas. Nada muda na grade; o collab foi para a `FILA` (`MATERIAIS-DICAS-INSTA-26-11/LEIA.md`).
 - **16. Em 05/12:** renovar o GeeLark (vence em 06/12 às 13h48) e a proxy (vence em 06/12 às 14h52). Nenhum dos dois tem renovação automática; eu te lembro a partir de 04/12.
