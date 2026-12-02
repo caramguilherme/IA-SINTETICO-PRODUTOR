@@ -1694,3 +1694,24 @@ aqui eu posto 17h, 20h30 e 0h, mas os que mais rodaram foram os da madrugada
 e o combo dos prompts eu uso sim, em toda copy nova antes de gerar
 
 - **Fato:** 2 colegas (o Marcelo em 04/11 e o th em 01/12) ligaram a idade mínima e viram a Índia sair e as views caírem muito. A da Nora está ligada desde antes de 20/10 (`FATOS`).
+
+## SUGERIDO (02/12/2026 ~19h10; 39ª leitura; uma mensagem para cada um; contam como enviadas, P44)
+**1. Naybeth, chat-appyon, respondendo à de 02/12 18h33** ("com pouco caixa e sem dinheiro pra emulador e proxy, o facebook ainda dá boa parte das vendas?"):
+```
+dá sim, na aula de estrutura do facebook o gustavo fala que uns 70% das vendas vem do face
+e no face não precisa de proxy, a ju falou que dá pra rodar até 4 perfis direto no navegador do pc
+minha primeira venda veio do face tb
+```
+Fontes: Estrutura Facebook (aula 16), 0:52:06; a aula 2 do sprint ("No Facebook precisa de proxy? Não."); a Ju no chat-geral, 01/12 17h04 a 17h10; a 1ª venda da Nora (25/11, Face).
+
+**2. Felipe Peres, #vitórias-dólar, respondendo à de 01/12 19h56** (R$ 1.098,66 de 20 a 30/11, 28 vendas, 1ª venda no dia 20):
+```
+parabéns mano!! 28 vendas em 10 dias é mt
+vc tá postando quantos vídeos por dia?
+```
+
+**3. Thiago, #vitórias-dólar, respondendo à de 01/12 20h02** (R$ 2.189,23 de 29/10 a 30/11, 30 vendas, só 2 perfis):
+```
+parabéns thiago! 30 vendas com 2 perfis é brabo
+os 2 são insta ou face?
+```
