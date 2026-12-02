@@ -711,3 +711,16 @@
   Os vídeos só passaram na tela, sem o som; o aluno pode mandar os que achar no Creative Hub.
 - **A conta do Insta** (a pergunta do chat, ~51:00: "Facebook sempre ~200, e algumas mais de 5K. No Instagram ~150, vários abaixo de 100" → "a conta pode estar meio baleada… deixar essa conta de lado e ir pra próxima"): se a fase do gancho (24 reels de teste) não tirar o Insta dos ~120 a 200, a conta nova entra na decisão das avatares (`PENDENCIAS-DO-ALUNO.md`).
 - **Fora:** as provas sociais criadas no GIF Generator (HONESTIDADE). **O "Me siga" no CTA entrou do nora91 em diante** (decisão do aluno, 02/12 ~03h; `REGRAS-DA-NORA.md`, 3.7b). **A legenda no meio da tela foi aprovada** ("1- aprovo", 02/12 ~03h) e virou o padrão do editor (12.3).
+
+## 02/12/2026 ~10h40: a avatar "muito bonita, muito perfeita" (o aluno, com o nora90 abaixo de 100 no Face e ~150 no Insta com ~8 h)
+- **A ideia dele:** "acho que essa avatar ta muito bonita, muito perfeita, e isso ja da impressão de ser AI… precisa realmente ser uma pessoa da idade que compra, mais velha, experiente. apesar que tem videos… de minerações, de pessoas novas, bonitas, que performam bem… talvez deixar a minha avatar menos bonita, menos perfeito, com mais imperfeições".
+- **O que os números dizem:**
+  - o Face travou em ~200 em 25/11, 4 dias antes da avatar nova (29/11);
+  - o nora86 (a v4 com o pacote) segurou 49% aos 3 s, na faixa do pacote com a avatar antiga (42% a 54%);
+  - os 3 que estouraram no Insta (nora81, nora83, nora84) eram da avatar antiga, mas o mesmo pacote com ela também fez 157, 146 e 114;
+  - com a v4, só 2 vídeos do pacote rodaram: é pouco para concluir.
+- **A favor de testar:** a aula 2 do sprint (o Gustavo: "rosto… literalmente humano… sem cara de massinha"; "avatar com cara de robô derruba a retenção"; a rotina: "testar avatares e vozes na mesma copy, 2 ou 3 versões").
+- **Proposta (espera o ok; `PENDENCIAS`, 18):**
+  - **a Nora menos perfeita do nora91 ao nora97**, só no prompt da imagem e a mesma em todos: o mesmo rosto, com poros e textura, marquinhas, linhas finas, fios soltos, quase sem maquiagem, luz comum e cara de quase 40;
+  - **a pessoa mais velha numa conta nova**, na decisão das avatares;
+  - **a mineração nova** anotando a idade e a aparência das avatares que performam.

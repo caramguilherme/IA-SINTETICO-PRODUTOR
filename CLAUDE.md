@@ -13,8 +13,8 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 6. **Sessão nova (troca de conta):** `PASSAGEM-DE-CONTA.md`, este arquivo inteiro, o `REGRAS-DO-AGENTE.md`, `FATOS`, `CONTATOS` e as últimas entradas do `COMUNIDADE`.
 7. **Onde salvar cada coisa:** ideia tirada de conteúdo que ainda não virou vídeo → `FILA-DE-IDEIAS-E-TESTES.md`; transcrição inteira → `TRANSCRICOES/`; fato da conta, do funil ou de um contato → `FATOS-DO-ALUNO.md`; **o que o aluno conta da vida dele que mexe no projeto ou que eu ajudei a resolver (emprego, entrevista, horários, viagem, saúde da rotina) → `FATOS-DO-ALUNO.md`, no mesmo turno** (cobrança de 17/11 11h45: eu esqueci a entrevista dele na Appyon de 16/11, porque não estava anotada); erro do Flow, regra de prompt ou de painel → `LICOES-FLOW-E-PROMPTS.md`; Discord, conselho, aula, decisão de estratégia → `COMUNIDADE-E-ESTRATEGIA.md`; o que é do curso e da Appyon → `PLANO-MVM-LEGACY-APPYON.md`; números → CSV, `METRICAS-NORA-LEIA.md` e o dashboard; texto inteiro de conversa com o Clone → `CLONE-ORIGINAIS/` (o resumo e a conferência no `CLONE-DO-GUSTAVO-RESPOSTAS.md`); vídeo de referência → `BIBLIOTECA-VIDEOS-VIRAIS.md`; peça gerada ou postada → `BIBLIOTECA-DE-TAKES.md`; os 3 prompts de cada copy nova → `copy-ia/<data>-<base>/`; conversa com aluno → `CONTATOS-ALUNOS.md` (e a linha da pessoa no `FATOS`); estado e regra em vigor → seções 1 e 2 daqui. Arquivo novo entra no `LEIA-TUDO-ANTES.md` no mesmo turno. Commit e push a cada mudança.
 
-## 1. Estado atual (01/12/2026 ~06h; pente fino de 01/12; o estado anterior, os links antigos e os posts antigos foram para o `HISTORICO-CLAUDE-MD.md`)
-- **Conta do Claude: a contatocaram** (a mesma da 6ª e da 4ª), em uso desde 29/11 ~23h10.
+## 1. Estado atual (02/12/2026 ~10h50, na passagem de conta; o estado anterior, os links antigos e os posts antigos foram para o `HISTORICO-CLAUDE-MD.md`)
+- **Conta do Claude: a contatocaram** (a mesma da 6ª e da 4ª), em uso de 29/11 ~23h10 a 02/12 ~10h50. **Em 02/12 ~10h45, com 96% do limite semanal, o aluno passa para outra conta** (ele chamou esta de "caram.guilherme"; a sessão nova anota aqui qual conta é). O que fazer primeiro está no `PASSAGEM-DE-CONTA.md`, seção 0.
   - **Ambiente:** o "Default", com rede sem restrição. A cada sessão nova: `pip install -q faster-whisper gdown` (e `yt-dlp` para o Loom).
   - **Branch:** `claude/lucid-planck-zz5ob8`. Só uma sessão por vez mexe nela; ao voltar de outra conta, `git fetch` e `git merge --ff-only` antes de tudo. A `main` foi igualada à branch em 29/11 ~22h50, com o ok do aluno; de novo, só com o ok dele.
   - **Troca de conta:** o aluno troca quando o limite semanal acaba. A ordem está no `PASSAGEM-DE-CONTA.md`, seção 0. O histórico das contas e dos links de cada uma está lá e no `HISTORICO-CLAUDE-MD.md`.
@@ -31,22 +31,32 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - **O perfil:** 164 seguidores e 91 posts. A avatar é a nova (`MATERIAIS-NORA-V4/`) desde o nora86, em 29/11.
   - **Verificações faciais:** 2, em 13/10 e 17/11.
   - **Destaques:** só "Part 2" e "Reviews"; o aluno quer arrumar depois. O Face segue normal.
-- **Agora (01/12 ~06h):**
-  - **O nora88 tem 0 views no Insta com ~3h20.** O Reel publicou e toca; nunca tinha acontecido (o menor era o nora74, com 25). No Face, ele tem 108 com ~3 h.
-  - **O nora89 (01/12 ~03h10, Insta e Face) é o teste:**
-    - se ganhar views, o problema foi só o envio do nora88;
-    - se ficar em 0, o próximo do Insta sai sem o que os 2 têm em comum: a caneta montada na abertura, a aceleração de 1,15x e o título da astróloga.
-
-    Nada de apagar nem de repostar. **01/12 ~17h05, o aluno em texto:** o nora88 com 2 views e o nora89 com ~100 a 115 no Insta; no Face, os 2 com 200 e pouco. A leitura espera os prints e o "terminei".
-  - **Réguas de ~24 h:** o nora88 por volta das 23h54 de 01/12 e o nora89 por volta das 03h10 de 02/12. O nora87 já fechou o Face (202 views, −8,8x); falta o print de 24 h do Insta (131 com ~13 h).
-  - **Story:** o aluno, 02/12 ~01h55: "o story ja foi postado" (depois do nora90 editado; a hora certa não foi dita). Vence 24 h depois: repostar nos dois antes do 1º post da noite de 02/12.
+- **Agora (02/12 ~10h50):**
+  - **O nora90 está no ar** desde 02/12 02h35. No Insta, só a V1, como reel normal; no Face, o nora90-final-FACE.
+    - **Com ~8 h:** o Insta estava em ~150 e o Face abaixo de 100.
+    - **A medição de 24 h:** por volta das 02h35 de 03/12.
+    - **A V2 e a V3 ficaram guardadas:** o reel de teste não existe na conta (`FATOS`, 02/12). O mesmo vídeo no feed é conteúdo repetido, e o corte do Insta não serve no Face.
+  - **A variação do Face com o texto do V2:** não recomendei (regra 4.4; o Face está parado em ~200 desde 25/11, em qualquer formato).
+  - **A avatar (o aluno: "acho que essa avatar ta muito bonita, muito perfeita, e isso ja da impressão de ser AI… precisa realmente ser uma pessoa da idade que compra, mais velha"):** pelos números, ela não é a causa principal.
+    - O Face travou em 25/11, 4 dias antes da avatar nova.
+    - O nora86, com a avatar nova e o pacote, segurou 49% aos 3 s, na faixa do pacote.
+    - O que mais pesa é a copy repetida: as letras com o corpo da maioria estão no Face desde 23/11 e no Insta desde 27/11, e as aulas 31 e 32 dizem que a copy cansa em 7 a 10 dias.
+  - **As 3 propostas, esperando o aluno:**
+    - a mineração nova hoje, anotando também a idade e a aparência das avatares que performam;
+    - a "Nora menos perfeita" do nora91 ao nora97, mudando só o prompt da imagem;
+    - a pessoa mais velha numa conta nova, dentro da decisão das avatares.
+  - **Os painéis do nora91 ao nora97 (republicados às ~03h20)** já têm a regra 10.13, a contagem de palavras no aviso do Muse e o engajamento (o envio no T09 e o "So follow me" no T14). Antes do próximo:
+    - ajustar o Insta para 1 versão por vídeo (o V1) e a grade;
+    - aplicar a Nora menos perfeita, se o aluno aprovar.
+  - **Story:** repostado em ~01h55 de 02/12. Repostar antes do 1º post da noite.
+  - **Sprint:** a aula 3 é hoje, às 20h (estrutura de contas e de conteúdo). A tarefa 02 vence hoje às 19h, e o rascunho e o print estão em `MATERIAIS-SPRINT-2-01-12/`.
   - **Esperando o aluno:**
-    - a tarefa 02 do sprint (hoje, até as 19h; o rascunho está pronto) e as propostas 16.2 e 16.3 do `REGRAS-DA-NORA.md`;
-    - as 2 decisões da fase do gancho (no topo da `FILA`): um gancho por post e o mesmo cenário nesta fase;
-    - a decisão S2 do sprint (as cartas do funil no vídeo, contra a regra 3.5);
-    - a tarefa 01 do sprint, no #sprint-legacy até 01/12 às 19h;
-    - o resto está no `PENDENCIAS-DO-ALUNO.md`.
-  - **Produção:** as imagens e os vídeos saem no Muse (a Central de animação → o Muse). Desde 01/12 02h20, nada de clipe de mão desenhando ou escrevendo, por decisão do aluno.
+    - as 3 propostas acima;
+    - a tarefa 02;
+    - as propostas 16.2 e 16.3 do `REGRAS-DA-NORA.md`;
+    - a decisão S2 do sprint (as cartas do funil no vídeo);
+    - o resto, que está no `PENDENCIAS-DO-ALUNO.md`.
+  - **Produção:** as imagens e os vídeos saem no Muse (a Central de animação → o Muse). Nada de clipe de mão desenhando ou escrevendo (decisão do aluno, 01/12).
 - **Postado (os 9 mais recentes; o resto está no CSV, na `BIBLIOTECA-DE-TAKES.md` e no `HISTORICO-CLAUDE-MD.md`):**
   - nora90, o gancho do 11:11, a fase do gancho 1/8 (02/12 02h35; Insta só a V1, como reel normal, porque o reel de teste não existe na conta; Face o nora90-final-FACE; a legenda no meio da tela);
   - nora89, o sol no caderno (01/12 ~03h10, Insta e Face; `nora89-final` 1:31 e `nora89-final-FACE` 1:18);
@@ -109,6 +119,10 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 - **Dashboard:** para atualizar, editar o CSV, rodar `ferramentas-painel/dashboard/preparar_csv.py`, subir a cópia sem o BOM como asset e dar `update` em `datasets/metricas` (`source.url`, `source.name`, `updated`) com `if_version`; receita completa em `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
 
 ## 4. Diário de decisões (as novas entram aqui, datadas; as anteriores a 25/11 estão em `HISTORICO-CLAUDE-MD.md`)
+- **02/12/2026 ~10h50, a manhã de 02/12 e a passagem de conta:**
+  - **O V2 do nora90** (o aluno: "eu posso postar o v2 em qual rede social?"): em nenhuma, do jeito que está. No Insta, é o mesmo vídeo (3.2); no Face, é o corte do Insta (4.1 e 4.3). A variação do Face com o texto do V2 quebra a 4.4: não recomendei.
+  - **A avatar:** a hipótese do aluno ("muito bonita, muito perfeita… mais velha") e a leitura dos números estão no "Agora" da seção 1. As 3 propostas esperam a resposta dele.
+  - **A passagem:** o aluno, com 96% do limite semanal, passa para outra conta. O `PASSAGEM-DE-CONTA.md`, seção 0, foi reescrito com o dia, as perguntas abertas e o que falta nos painéis. Tudo está na branch; a `main` ficou 122 commits atrás e só se iguala com o ok dele.
 - **02/12/2026 ~02h40, o nora90 editado, os erros do Muse e a Sprint #02:**
   - **O nora90 entregue** (~01h50): 3 do Insta (V1 sem texto, V2 e V3 com o texto do topo) e o Face. 4 erros do Muse foram cortados na edição (`BIBLIOTECA-DE-TAKES.md`).
   - **Por que o Muse errou** (o aluno: "descobrir e ajustar nos paineis seguintes"): a regra de 01/12 03h (`LICOES`) não tinha entrado no gerador da fase do gancho. Os 2 takes com a mesma palavra em 2 frases (o T10, "seal"; o T15 do Face, "reading") e o da abertura curta antes da vírgula (o T09, "In seven minutes,") foram os que erraram. Corrigido do nora91 ao nora97 (republicados nos mesmos links), com a contagem de palavras no aviso e a trava `checar_muse` no gerador. O gancho do nora94 virou "You're not crazy for noticing that number, it really is following you…".

@@ -1,10 +1,59 @@
-# Passagem para outra conta do Claude (atualizado em 29/11/2026 ~22h50, na passagem da caram.guilherme para a contatocaram; os passos 4 a 6 postos em dia no pente fino de 01/12)
+# Passagem para outra conta do Claude (atualizado em 02/12/2026 ~10h50, na passagem pedida pelo aluno com 96% do limite semanal; a anterior foi em 29/11 ~22h50)
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra. Este arquivo diz o que a sessão nova faz primeiro. **Todo o conhecimento do projeto está no repositório** (regras, lições, estratégia, fatos, contatos, métricas, roteiros, painéis, histórico do Discord, aulas, VSL, briefings e a cópia principal do doc do MVM). Fora dele ficam só os Artifacts (painéis, dashboard) e o ambiente do Claude Code, que são de cada conta: a sessão nova recria os dois.
 
 **Branch com tudo:** `claude/lucid-planck-zz5ob8` do repositório `caramguilherme/ia-sintetico-produtor` (a `main` foi atualizada igual a ela em 29/11 ~22h50; mesmo assim, a sessão nova traz a branch, como abaixo, para pegar o que veio depois).
 
-## 0. Prioridade da próxima conta (revisto em 29/11/2026 ~22h50, na passagem da conta caram.guilherme para a contatocaram, pedida pelo aluno: "deixar tudo no jeito… sem nada pra trás, sem perdermos nada")
+## 0. Prioridade da próxima conta (02/12/2026 ~10h50; o aluno: "vc consegue deixar tudo no jeito? documentos, arquivos, skills, tudo atualizado certinho no github, sem nada pra tras, sem perdermos nada")
+**A conta que sai:** a desta sessão. Pelo registro, é a **contatocaram**, em uso desde 29/11 ~23h10. O aluno a chamou de "caram.guilherme" em 02/12 ~10h45, então **a sessão nova anota na seção 1 do `CLAUDE.md` qual conta é, pelo que o aluno disser**.
+- **Os Artifacts dela só abrem logados nela:** os painéis do nora90 ao nora97 (links no `CLAUDE.md`, seção 1) e o dashboard "Métricas da Nora".
+- **Tudo está na branch `claude/lucid-planck-zz5ob8`:** regras, skills, painéis, specs, transcrições, slides e o CSV.
+- **A `main` ficou 122 commits atrás.** Só se iguala com o ok do aluno.
+- **Fora do repositório, de propósito:** os vídeos finais do nora90 (o aluno já tem os 4) e o Loom da aula 2 do sprint (a transcrição e os slides estão no repositório).
+
+1. **Trazer a branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge origin/claude/lucid-planck-zz5ob8`, na branch que o sistema der. Se for outra, trabalhar nela e anotar o nome no `CLAUDE.md`, seção 1.
+2. **Ambiente:** `pip install -q faster-whisper gdown yt-dlp` e testar a rede: `curl -sS -o /dev/null -w "%{http_code}" https://drive.usercontent.google.com` e o mesmo para https://huggingface.co e https://www.loom.com. Se der 403, o passo 1b da seção 3.
+3. **Ler antes de responder:**
+   - o `CLAUDE.md` inteiro (o estado da seção 1 e o diário de 02/12 na seção 4);
+   - o `REGRAS-DA-NORA.md` inteiro, com as regras novas de 02/12:
+     - a 10.13 (a fala do Muse, com trava);
+     - a 12.3 (a legenda no meio da tela);
+     - a 3.7b (o engajamento no Insta);
+     - o item de processo da seção 1 (proposta de regra nunca fica parada);
+   - o `FATOS-DO-ALUNO.md` (nunca perguntar o que está lá), o `CONTATOS-ALUNOS.md` e o `PENDENCIAS-DO-ALUNO.md`.
+
+   Antes de roteiro, fala nova, prompt ou painel, a leitura obrigatória da seção 0, item 1, do `CLAUDE.md`.
+4. **O dia 02/12 (detalhe no `CLAUDE.md`, seção 1, e no diário de 02/12):**
+   - **O nora90 está no ar** desde 02/12 02h35. No Insta, só a V1, como reel normal; no Face, o nora90-final-FACE. Com ~8 h, o Insta estava em ~150 e o Face abaixo de 100. A medição de 24 h é por volta das 02h35 de 03/12.
+   - **O reel de teste ("Trial") não existe na conta da Nora** (`FATOS`, 02/12). A V2 e a V3 do nora90 ficaram guardadas: o mesmo vídeo no feed é conteúdo repetido, e no Face o corte do Insta quebra a 4.1 e a 4.3.
+   - **A variação do Face com o texto do V2:** não recomendada (regra 4.4; o Face está parado em ~200 desde 25/11).
+   - **Os 7 painéis seguintes (nora91 a nora97)** já têm a regra 10.13, a contagem de palavras no aviso do Muse e o engajamento (o envio no T09 e o "So follow me" no T14). Antes de republicar nesta conta, falta:
+     - **ajustar o Insta para 1 versão por vídeo** (o V1, sem texto no topo), porque o painel ainda fala em 3 reels de teste e na grade das 20h00, 22h30 e 01h00 com as 3 versões juntas;
+     - **aplicar a "Nora menos perfeita", se o aluno aprovar** (a pergunta de 02/12 ~10h40).
+
+     Depois: `node ferramentas-painel/conferir-painel.js` com "ERR: nenhum", `node ferramentas-painel/abrir-painel.js NN` com "falha: false", publicar e trocar os links no `CLAUDE.md`, seção 1.
+   - **Na edição do nora91 em diante:** pôr no `separar_takes_2611.py` os começos novos:
+     - o T09 começa em "an energy of";
+     - o T10 em "now save this";
+     - o T14 em "so follow me";
+     - o T15 em "that's why i left you";
+     - o T16 é o gancho de novo.
+
+     Conferir pela energia o fim do T15 e o começo do T16 (`LICOES`, 02/12). A legenda já sai no meio, com o contorno grosso, pelo padrão do `editar_simples_2311.py`.
+   - **Story:** repostado em ~01h55 de 02/12. Repostar antes do 1º post da noite.
+   - **Sprint:** a aula 3 é hoje, às 20h (estrutura de contas e de conteúdo); pedir a gravação. A tarefa 02 vence hoje às 19h, e o rascunho e o print estão em `MATERIAIS-SPRINT-2-01-12/`.
+   - **Em 05/12, renovar o GeeLark e a proxy.** Lembrar o aluno a partir de 04/12.
+5. **As perguntas abertas ao aluno** (fazer 1 vez, numeradas):
+   1. Ele faz a mineração nova hoje? A última é de 29/11, e o Face precisa de um corpo novo. Pedir que anote também a idade e a aparência das avatares que performam.
+   2. Ajusto a "Nora menos perfeita" nos painéis do nora91 ao nora97? É a mesma Nora: pele com poros e textura, marquinhas, linhas finas nos olhos, fios soltos, quase sem maquiagem, luz comum de casa, cara de quase 40. Muda só o prompt da imagem.
+   3. As propostas 16.2 e 16.3 do `REGRAS-DA-NORA.md` entram?
+   4. Os horários do nora91 ao nora97 com 1 versão por vídeo.
+   5. A pessoa mais velha numa conta nova entra na decisão das avatares.
+6. **Métricas:** testar se o dashboard abre nesta conta (Artifact `read` de https://claude.ai/artifact/HDHhSEAgHf82TWckygZFSx). Se não abrir, recriar pelo `ferramentas-painel/dashboard/COMO-RECRIAR.md`, a partir do `METRICAS-NORA.csv` (199 linhas; as do nora90 ainda sem números) e trocar o link no `CLAUDE.md`.
+7. **Skills:** as do projeto estão em `.claude/skills/` e carregam sozinhas: `editar-video-nora` e `estilo-visual-nora`, com a legenda no meio desde 02/12, `metricas-nora`, `leitura-discord-nora`, `story-nora` e as 3 dos prompts de copy (`estrutura-invisivel-copy`, `modelar-copy-vencedora`, `variacoes-copy`). As do claude.ai (`leitura-discord-mvm` v3 e `doc-mvm-legacy` v2) ficam na conta do claude.ai do aluno, com os zips em `ferramentas-painel/skills/`.
+
+## 0-anterior. A passagem de 29/11/2026 ~22h50 (da caram.guilherme para a contatocaram; histórico)
+ (revisto em 29/11/2026 ~22h50, na passagem da conta caram.guilherme para a contatocaram, pedida pelo aluno: "deixar tudo no jeito… sem nada pra trás, sem perdermos nada")
 **Tudo está no GitHub:** a branch `claude/lucid-planck-zz5ob8` e a `main` (igual à branch em 29/11 ~22h50, com o ok do aluno). **A conta que sai é a caram.guilherme** (em uso de 18/11 ~08h46 a 29/11 ~22h50, no ambiente `ia-sintetico-produtor`); os Artifacts dela (os painéis do nora70 ao nora88, os extras do Face e o noracurto2611) só abrem logados nela. **Nada ficou só no scratchpad dela** além dos vídeos finais já entregues ao aluno; as specs, as palavras, os cortes e os mapas de cada edição estão em `ferramentas-painel/ferramentas/specs/`. Ordem na conta nova:
 
 1. **Trazer a branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge origin/claude/lucid-planck-zz5ob8` na branch que o sistema der à sessão nova (se o sistema mandar usar outra branch, trabalhar nela e anotar o nome na seção 1 do `CLAUDE.md`). Anotar também que a conta é a contatocaram.
@@ -22,7 +71,9 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra.
 3. Colar a mensagem da seção 2 como primeira mensagem.
 
 ## 2. Mensagem para colar na sessão nova
-> Sou o Guilherme. Estou trazendo o projeto da Nora da minha outra conta do Claude (caram.guilherme) para esta (contatocaram). Todo o trabalho está no repositório `caramguilherme/ia-sintetico-produtor`, na branch `claude/lucid-planck-zz5ob8` (a `main` está igual a ela). Primeiro traga essa branch para a sua: `git fetch origin claude/lucid-planck-zz5ob8` e `git merge origin/claude/lucid-planck-zz5ob8`. Depois leia o `PASSAGEM-DE-CONTA.md` e siga a seção 0 na ordem: o ambiente (o Drive e o Hugging Face precisam responder), a leitura do `CLAUDE.md` inteiro, do `REGRAS-DA-NORA.md`, do `FATOS-DO-ALUNO.md` e do `CONTATOS-ALUNOS.md`, os painéis dos vídeos ainda não postados publicados nesta conta, o dia de hoje e as minhas pendências. Me responda sempre em português, curto, começando pelo que eu faço agora. No fim, me mande os links novos dos painéis e me pergunte o que eu já fiz desde a última mensagem na outra conta.
+> Sou o Guilherme. Estou trazendo o projeto da Nora da minha outra conta do Claude para esta. Todo o trabalho está no repositório `caramguilherme/ia-sintetico-produtor`, na branch `claude/lucid-planck-zz5ob8` (a `main` está atrás; use a branch). Primeiro traga essa branch para a sua: `git fetch origin claude/lucid-planck-zz5ob8` e `git merge origin/claude/lucid-planck-zz5ob8`. Depois leia o `PASSAGEM-DE-CONTA.md` e siga a seção 0 na ordem. Me responda sempre em português, curto, começando pelo que eu faço agora. No fim, me mande os links novos dos painéis e me pergunte o que eu já fiz desde a última mensagem na outra conta.
+
+(A mensagem que o aluno cola fica também na resposta do chat de 02/12 ~10h50, no formato de copiar.)
 
 ## 3. Passo a passo da sessão nova
 1. **Trazer a branch** (comandos acima) e conferir que chegaram `CLAUDE.md`, `FATOS-DO-ALUNO.md`, `CONTATOS-ALUNOS.md`, `LICOES-FLOW-E-PROMPTS.md`, `COMUNIDADE-E-ESTRATEGIA.md`, `METRICAS-NORA.csv` e os `PAINEL-NORANN.html` dos vídeos ainda não postados (`CLAUDE.md`, seção 1). Anotar na seção 1 do `CLAUDE.md` a conta nova (e a branch, se for outra).
