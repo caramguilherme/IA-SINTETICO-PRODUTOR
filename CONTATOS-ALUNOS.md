@@ -1715,3 +1715,13 @@ vc tá postando quantos vídeos por dia?
 parabéns thiago! 30 vendas com 2 perfis é brabo
 os 2 são insta ou face?
 ```
+
+## RECEBIDO e SUGERIDO (02/12/2026 ~19h20; DM do th [MVM], 02/12 15h05; print em `MATERIAIS-PRINTS-DMS-02-12/dm-th-02-12-1505.png`)
+- **O th:** "porra de madruga é foda / to de dormes kkskkskkkk / nao consigo nem programar / eu uso celular fisico".
+- **A resposta sugerida (uma mensagem só; conta como enviada; junta o que tinha ficado da sugestão de ~15h):**
+
+kkkk entendo mano
+o app tem a opção de programar o reel, fica em "more options" na hora de postar, mas tem gente que fala que programado entrega menos, eu posto na mão
+outra coisa: a idade mínima dá pra pôr só pra índia (by country, índia 25), deixando o default vazio. assim não corta os eua. o marcelo ligou a geral e aconteceu igual com ele, o alcance caiu mt
+
+- **Fontes:** a opção "Schedule this reel" em More options do Insta (`FATOS`, 02/12, a tela de postar da Nora); os relatos contra o agendado (`REGRAS-DA-NORA.md`, 7.3: "leituras de outubro"); o passo a passo da idade mínima por país (`PLANO-MVM`, a configuração "By country → India → 25", com o Default vazio); o Marcelo [MVM], 04/11.
