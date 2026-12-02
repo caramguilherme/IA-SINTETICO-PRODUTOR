@@ -87,7 +87,9 @@ V = {
     'nora94': dict(
         dia='d0212', pref='garagem', hora='01h00 de 03/12 (23h de quarta em Nova York)', prazo='até ~00h15 de 03/12',
         data='Friday, December fourth', codigo='G19', porta='QUEBRA DE OBJEÇÃO ("você não está louca")',
-        gancho="You're not crazy, that number really is following you, and today you'll find out why.",
+        # 02/12 ~02h: era "You're not crazy, that number…": a abertura curta antes da vírgula (embolou no T09 do nora90 e no T10 do nora89); com o ponto
+        # do G19, o "You're not crazy." (3 palavras) caberia no fim do CTA do Face e a Central juntaria. Uma frase só, com a abertura de 7 palavras:
+        gancho="You're not crazy for noticing that number, it really is following you, and today you'll find out why.",
         g_gancho='she shakes her head gently once with a warm, reassuring look', suf='nao-esta-louca',
         v2="That number isn't random…", v3="That number means it's finally your turn…",
         roupa_pt='jardineira jeans sobre camiseta branca lisa', lugar_pt='na garagem, à luz do dia que entra pela porta aberta, sentada num banquinho alto à bancada de trabalho, com o painel de ferramentas atrás',
@@ -190,7 +192,7 @@ STORY_N = ('Não faça story novo neste vídeo: só reposte o de sempre antes de
            '(STORYIG no Insta, FACE no Face). Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')
 
 
-def fala_pacote(v):
+def fala_pacote(v, antigo=False):
     """O pacote do nora81 com o gancho do teste no lugar das letras, a data do post e sem o "free" (o nora81 não tinha)."""
     corpo = list(B27.CORPO); g = list(B23.GESTO[1:]); sf = list(B27.SUF[1:])
     fala, gestos, sufs = [v['gancho']] + corpo, [v['g_gancho']] + g, [v['suf']] + sf
@@ -200,9 +202,49 @@ def fala_pacote(v):
     fala.insert(k, B27.REINICIO1); gestos.insert(k, B27.G_REINICIO1); sufs.insert(k, 'reinicio')
     k = next(i for i, f in enumerate(fala) if 'Saturday, November twenty-eighth' in f)
     fala[k] = fala[k].replace('Saturday, November twenty-eighth', v['data'])
+    # 02/12 ~02h (os erros do Muse no nora90; a regra de 01/12 03h do LICOES, que não tinha entrado nestes painéis):
+    # - T09: a abertura curta antes da vírgula ("In seven minutes,") embolou ("In 7 Minji of Bents"): as mesmas palavras, sem a abertura solta;
+    # - T10: "That's your first seal… That's your second seal" (o "seal" e o "That's" nas 2 frases) saiu "That save this video": sem palavra repetida.
+    k = next(i for i, f in enumerate(fala) if f.startswith('In seven minutes, '))
+    if antigo:   # o nora90 já foi gerado com a fala antiga
+        return fala, gestos, sufs
+    fala[k] = 'An energy of abundance will surround you in seven minutes, so send this video to yourself and come back to feel it.'
+    k = next(i for i, f in enumerate(fala) if f.startswith('Now save this video.'))
+    fala[k] = "Now save this video, that's your first seal. Then tap the screen twice for the second, and write amen in the comments."
     txt = ' '.join(fala).lower()
     assert 'receive' not in txt and 'free' not in re.findall(r"[a-z']+", txt)
     return fala, gestos, sufs
+
+
+# 02/12 ~02h: o CTA do Face sem o "reading" nas 2 frases (no nora90, o Muse falou a 2ª frase 2 vezes; o fim do T15 saiu com sobra no nora85 e no nora86)
+CTA_FACE_G = "That's why I left you a quick reading. Check the first comment below to get it."
+PARADA = set("a an the and or but so if to of in on at for with this that that's it is are you your you're i me my her she he his we our they their be been "
+             "was were will would can could do does did not no just as by from up out about there there's what who whose which when how all one".split())
+
+
+def checar_muse(nn, falas):
+    """A regra de 01/12 03h (LICOES), em código: (1) nenhuma palavra de conteúdo repetida entre 2 frases do mesmo take; (2) nenhuma abertura de
+    até 3 palavras sozinha antes de uma vírgula, num take com mais palavras depois dela."""
+    for i, t in enumerate(falas):
+        frs = [x for x in re.split(r'(?<=[.!?])\s+', t) if x]
+        conj = [set(re.findall(r"[a-z']+", f.lower())) - PARADA for f in frs]
+        for a in range(len(conj)):
+            for b in range(a + 1, len(conj)):
+                assert not (conj[a] & conj[b]), (nn, f'T{i + 1:02d}', 'palavra repetida entre 2 frases', conj[a] & conj[b], t)
+        m = re.match(r"^([^,.!?]+),\s+(.+)$", t)
+        if m and len(m.group(1).split()) <= 3 and len(m.group(2).split()) > 4:
+            raise AssertionError((nn, f'T{i + 1:02d}', 'abertura curta antes da vírgula', t))
+
+
+def contagem_muse(falas):
+    """A regra 3 de 01/12 03h: o aviso do Muse com a contagem de palavras, a 1ª e a última palavra de cada Prompt e o tempo de fala."""
+    partes = []
+    for i, t in enumerate(falas):
+        w = t.split()
+        seg = max(3, round(len(w) / 2.8))
+        partes.append(f'Prompt {i + 1} has exactly {len(w)} words, from "{" ".join(w[:2])}" to "{w[-1]}" (about {seg} seconds of speech)')
+    return (' WORD COUNT, say exactly these words once and stop after the last one: ' + '; '.join(partes) + '. If a Prompt is short, the clip stays '
+            'short or she stays silent after the last word: she never repeats a sentence, never adds a word and never takes a word from another Prompt.')
 
 
 def prompt_img(v):
@@ -228,13 +270,15 @@ def montar(nn):
                 f'the {v["sup"]}, and the American flag'),
         obj_pt='a carta (o Mundo, sem texto) na mão, a estátua de São Miguel e a vela branca acesa',
         fix_muse=True, img=nome_img)
-    fala, gestos, sufs = fala_pacote(v)
+    fala, gestos, sufs = fala_pacote(v, antigo=(nn == 'nora90'))
     g_face = v.get('gancho_face', v['gancho'])
-    face = [(B29.CTA_FACE, B29.G_CTA_FACE, 'FACE-cta-comentario'), (g_face, v['g_gancho'], 'FACE-gancho')]
+    face = [(CTA_FACE_G if nn != 'nora90' else B29.CTA_FACE, B29.G_CTA_FACE, 'FACE-cta-comentario'), (g_face, v['g_gancho'], 'FACE-gancho')]
     n, nf = len(fala), len(face)
     todas_falas = fala + [f for f, _, _ in face]
     todos_gestos = gestos + [g for _, g, _ in face]
     B27.conferir(dict(v, segura='her hands stay as in the reference image'), todas_falas, todos_gestos)
+    if nn != 'nora90':   # o nora90 já foi gerado com a fala antiga (02/12 ~01h); os outros passam pela regra de 01/12 03h
+        checar_muse(nn, todas_falas)
     for i in range(n + nf):
         fw = re.findall(r"[a-z']+", todas_falas[i].lower()); mw = re.findall(r"[a-z']+", B27.mov(v, todos_gestos[i]).lower())
         sobra = (set(zip(fw, fw[1:])) & set(zip(mw, mw[1:]))) - B27.COMUNS - B27.EXTRA
@@ -297,6 +341,8 @@ def montar(nn):
                                       + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(n + nf)) + '.')
     ag['aviso'] += (' Each clip says only the words of its own Prompt, once: never words from the previous or the next Prompt, never a sentence twice; '
                     'if the words end before the clip ends, she stays silent.')
+    if nn != 'nora90':
+        ag['aviso'] += contagem_muse(todas_falas)
     lista = ' · '.join(f'T{i + 1:02d} começa em “{" ".join(f.split()[:5])}…” → {nomes[i]}' for i, f in enumerate(todas_falas))
     msg = ('“Now generate the remaining prompts from my previous message, exactly as written, in the same order, using the attached image as the first '
            'frame of every clip, and name each clip with exactly this file name: ' + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(6, n + nf)) + '.”')

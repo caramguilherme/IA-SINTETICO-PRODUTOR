@@ -978,4 +978,15 @@ O Flow bateu o limite de geração de imagens, e o aluno gerou a imagem do nora8
 - **Como se consertou (0 crédito):** o T09 começa em "An energy of abundance…" (a frase fica certa sem os 7 minutos), o T10 em "Save this video.", o T15 termina no 1º "reading." e o começo do T16 foi medido pela energia (`INI_ABS` no `separar_takes_2611.py`). Conferido transcrevendo as 4 saídas (`BIBLIOTECA-DE-TAKES.md`, nora90).
 - **O padrão que se repete:** o take do CTA do comentário, o último do Face, sai com sobra no fim pela 3ª vez (o resmungo do nora85, o "thank me forever" do nora86, a frase repetida do nora90). **Na edição, conferir sempre o fim do T15 e o começo do T16 pela energia, não só pelo Whisper**, porque o small marca a 1ª palavra do take seguinte em cima da sobra.
 - **Palavra embolada:** quando o Whisper small e o medium ouvem a mesma palavra estranha, ela está no áudio. A dica de texto (initial_prompt) não serve para conferir: o medium inventou "an energy of abundance" num trecho em que ela ainda não tinha falado isso.
-- **Nos próximos painéis (nora91 a nora97):** nada muda no prompt; esses erros saem na edição, como manda a regra de 27/11 (deixar o erro pequeno para eu cortar, em vez de gerar de novo).
+- ~~Nos próximos painéis: nada muda no prompt.~~ **Corrigido às ~02h15 (o aluno: "Pq o muse errou? descobrir e ajustar nos paineis seguintes"):** a causa era minha. A regra de 01/12 03h (logo acima) não tinha entrado no `build_fase_gancho.py`, e os 2 takes que saíram errados eram os únicos com a mesma palavra em 2 frases:
+  - **T10:** "That's your first **seal**… That's your second **seal**" → o "That's" da 2ª frase foi puxado para a 1ª ("That save this video"), o mesmo erro do nora89;
+  - **T15 do Face:** "a quick **reading**… to get your **reading**" → a 2ª frase saiu 2 vezes;
+  - **T09:** "In seven minutes," é a abertura curta antes da vírgula (a regra 2; o "One more thing," do nora89) → embolou.
+  O nora81 ao nora86 tinham o mesmo texto e quase todos saíram certos: o Muse erra de vez em quando, e estes 3 padrões são onde ele erra.
+- **O conserto, do nora91 ao nora97 (painéis republicados nos mesmos links, 02/12 ~02h15):**
+  - T09: "An energy of abundance will surround you in seven minutes, so send this video to yourself and come back to feel it." (as mesmas palavras, sem a abertura solta);
+  - T10: "Now save this video, that's your first seal. Then tap the screen twice for the second, and write amen in the comments.";
+  - T15 do Face: "That's why I left you a quick reading. Check the first comment below to get it.";
+  - o gancho do nora94: "You're not crazy for noticing that number, it really is following you, and today you'll find out why." (era "You're not crazy, that number…", a abertura curta; com o ponto do G19, o "You're not crazy." caberia no fim do CTA do Face e a Central juntaria);
+  - o aviso do Muse com a contagem de palavras, a 1ª e a última palavra e os segundos de fala de cada Prompt (a regra 3);
+  - **trava:** o gerador agora para (`checar_muse`) se um take tiver palavra de conteúdo repetida entre 2 frases ou uma abertura de até 3 palavras antes da vírgula.

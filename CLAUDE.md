@@ -39,7 +39,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 
     Nada de apagar nem de repostar. **01/12 ~17h05, o aluno em texto:** o nora88 com 2 views e o nora89 com ~100 a 115 no Insta; no Face, os 2 com 200 e pouco. A leitura espera os prints e o "terminei".
   - **Réguas de ~24 h:** o nora88 por volta das 23h54 de 01/12 e o nora89 por volta das 03h10 de 02/12. O nora87 já fechou o Face (202 views, −8,8x); falta o print de 24 h do Insta (131 com ~13 h).
-  - **Story:** repostado em 30/11 ~16h10, no Insta e no Face. Vence por volta das 16h10 de 01/12: repostar antes, nos dois.
+  - **Story:** o aluno, 02/12 ~01h55: "o story ja foi postado" (depois do nora90 editado; a hora certa não foi dita). Vence 24 h depois: repostar nos dois antes do 1º post da noite de 02/12.
   - **Esperando o aluno:**
     - as 2 decisões da fase do gancho (no topo da `FILA`): um gancho por post e o mesmo cenário nesta fase;
     - a decisão S2 do sprint (as cartas do funil no vídeo, contra a regra 3.5);
