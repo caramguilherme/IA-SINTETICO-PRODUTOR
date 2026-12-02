@@ -1661,3 +1661,14 @@ aqui o que mais ajudou contra indiano foi o horário: postando de madrugada (0h2
 e o combo dos prompts eu uso sim, em toda copy nova antes de gerar
 
 - **Fontes:** o Marcelo [MVM], 04/11 13h43 (a idade mínima melhorou os EUA, "mas o alcance caiu muito"; `FATOS`, linha dele); o horário e a plateia (`METRICAS-NORA-LEIA.md`, 29/11 ~00h55); a regra 4b (os 3 prompts em toda copy nova).
+
+## RECEBIDO e SUGERIDO (02/12/2026 ~15h05; DM do Marcus [MVM], de 01/12 13h31; print em `MATERIAIS-PRINTS-DMS-02-12/dm-marcus-01-12-1331.png`)
+- **O aluno mandou em 30/11 13h22** a resposta sugerida (63 mil com 40 s; o pedido de comentário; o HeyGen).
+- **A resposta dele (01/12 13h31):** "padrao mano / comentar algo como 777 / salvar o video ou mandar para alguem / Qnt mais comentario tem, mais view pega"; usa o **HeyGen**, e o **Flow só para os hooks** mais elaborados; "pelo q eu vejo geral o usa o heygen msm / é mais facil e mais rápido… consegue fazer em escala"; o caminho: o frame master no Flow, sobe a imagem no HeyGen com a copy; **o plano de ~"100 conto"**; usa os créditos no **"avatar 6"** para os vídeos melhores e, quando acabam, "o esqueminha la p gerar os videos sem gastar credito" (pelo que já está no `COMUNIDADE`, deve ser o **Avatar III ilimitado** do plano; a confirmar com ele).
+- **A resposta sugerida (uma mensagem só; conta como enviada, P44):**
+
+valeu mano, ajudou mt
+esse esqueminha sem gastar credito é o avatar 3 ilimitado do plano?
+e a voz vc faz no proprio heygen ou clona em outro lugar? aqui o que mais me pega é manter a mesma voz em todo video
+
+- **Por quê:** o gargalo da Nora é o tempo de produção (a grade é 3 no Insta e 4 no Face; saem ~2 por dia, `CLAUDE.md`, seção 1). A ideia foi para a `FILA` (02/12 ~15h05). O "comentar 777, salvar, mandar" já está do nora91 em diante (regra 3.7b).
