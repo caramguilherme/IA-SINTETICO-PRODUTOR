@@ -1714,3 +1714,4 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 
 ## 02/12/2026 ~15h40, o lote de 02/12 (só registro; a leitura espera o "terminei" do aluno)
 - **Face, Biblioteca (print de ~15h40, últimos 28 dias):** nora90-FACE 50 views (~12h20; distribuição −0,7x, 9 s, 14 de 3 s, 1 seguidor); nora89-FACE 215 (−6,3x, 8 s); nora88-FACE 172 (−7,1x, 10 s); nora87-FACE 203 (−8,2x, 5 s); nora86-FACE 189 (−0,3x, 9 s, 1 seguidor). O "Story de foto" de 01/12 17h19 tem 1 view. Anotados no CSV.
+- **nora90-FACE, Insights (~15h45, ~13 h):** 50 views, parado desde ~4 h (o típico vai a ~200); abandono na marca de 0:01; 9 s de média, 16% assistido, 20 s 10,6%; ocultações 2,13%; 1 seguidor novo; 65+ e 45-54 com 32% cada. Prints em `MATERIAIS-PRINTS-METRICAS-02-12/`.
