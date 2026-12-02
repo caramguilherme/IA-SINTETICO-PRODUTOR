@@ -1647,3 +1647,17 @@ e quais foram as 2 aulas do gustavo?
 sobre os iranianos: aqui o horário pesou mt. postando de madrugada (0h20 às 2h40) os eua ficaram entre 24% e 54%, postando das 18h às 20h ficou entre 6% e 25%
 ```
 **Fontes:** o nora81 (1.409) e o nora83 e o nora84 (615 e 497), o resto do pacote entre ~110 e ~160 (CSV); a 1ª venda, 25/11, do Face; o horário e a plateia (`METRICAS-NORA-LEIA.md`, 29/11 ~00h55: 17 posts desde 17/11). É a Índia no nosso caso, o Irã no dele: o horário pode não valer igual.
+
+## RECEBIDO e SUGERIDO (02/12/2026 ~15h; DM do th [MVM], de 01/12; print em `MATERIAIS-PRINTS-DMS-02-12/dm-th-01-12-1413.png`)
+- **01/12 09h43, o th:** "ja usou isso aqui meu mano" (o print do doc "Prompts_ Estrutura Invisível + Modelagem", o Combo Copy da aula do Iorhan).
+- **01/12 12h19, o aluno:** um áudio de 1:08 (o conteúdo não está registrado; não achei no `CONTATOS` nem no `FATOS`).
+- **01/12 14h13, o th:** "fala pra vc que eu nao curti o resutado do muse / nao to sabendo fazer / eu to usando o google flow por enqaunto / mano aqui eu comecei recente as postagens / tava ate q vindo bem / mais era tudo indiano / ai fiz uma config la parou de vir indiano mas as viwes caieram demais demais".
+- **A resposta sugerida (uma mensagem só; conta como enviada, P44):**
+
+fala th, desculpa a demora mano
+qual config vc fez? a idade mínima de 25+ ou outra?
+pergunto pq o marcelo ligou a de 25+ e aconteceu igual com ele: melhorou os eua mas o alcance caiu mt
+aqui o que mais ajudou contra indiano foi o horário: postando de madrugada (0h20 às 2h40) os eua ficaram entre 24% e 54%, das 18h às 20h ficou entre 6% e 25%
+e o combo dos prompts eu uso sim, em toda copy nova antes de gerar
+
+- **Fontes:** o Marcelo [MVM], 04/11 13h43 (a idade mínima melhorou os EUA, "mas o alcance caiu muito"; `FATOS`, linha dele); o horário e a plateia (`METRICAS-NORA-LEIA.md`, 29/11 ~00h55); a regra 4b (os 3 prompts em toda copy nova).
