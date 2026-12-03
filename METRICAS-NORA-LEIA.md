@@ -1732,3 +1732,8 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 
 ### 03/12/2026 ~02h30 - o nora91 no ar
 - **Postado às 02h14 de 03/12, Insta e Face** (o story às ~02h05). Insta `nora91-final` (1:25) e Face `nora91-final-FACE` (0:46). O 1º com a Nora menos perfeita (v4b), o pedido de engajamento no T03 e a troca de plano por take. Régua com ~24 h: ~02h14 de 04/12. Medir a % aos 3 s contra o nora90 (31%) e as letras (42 a 54%).
+
+### 03/12/2026 ~10h20 - o nora91 com ~8 h (texto do aluno, sem print)
+- **Insta ~120, Face ~70.** O aluno: "as entregas estão caindo muito, principalmente no Facebook, que tava passando de 200, 300… agora não tá chegando nem a 100"; no Insta, "naquele primeiro lote… 120, 150".
+- **No Face, os 2 da fase do gancho estão abaixo de 100** (o nora90-FACE fez 50 com ~13 h, abandono "na marca de 0:01"), contra 185 a 340 de 27/11 a 01/12. **No Insta, a faixa de sempre** (~120 a 200 desde 11/11).
+- A leitura de 24 h é às ~02h14 de 04/12, com os Insights (a % aos 3 s contra o nora90, 31%, e as letras, 42 a 54%).

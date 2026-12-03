@@ -1,0 +1,21 @@
+# O site "Baixar ou não" (a régua da mineração, 03/12/2026)
+
+**Link (conta tiklojinhodogui):** https://claude.ai/artifact/52yGZpvRzAbNmxt8SKQpVJ (slug `20aaf99b-98b9-40d3-a0f6-196bd9d7579d`). O arquivo é o `index.html` desta pasta; para mudar, editar aqui e republicar com `publish_files` (slug + base_version).
+
+**O pedido do aluno (03/12 ~10h20):** "não quero ficar te mandando qual vídeo baixar e qual vídeo não baixar. Eu queria que tivesse regras… um site rapidão… a página tem tantos seguidores… o vídeo deu X visualizações… já mostra pra mim se é pra baixar ou não"; em conta grande, "não vai ter vídeo de 3 a 5 milhões… outras travas… com base em engajamento"; "não com base em mediana dos últimos vídeos"; "vídeos que foram postados nos últimos 2 dias, não nos últimos 3".
+
+## A régua (v1)
+- **Idade:** só vídeos de até 2 dias (a regra do aluno de 03/12; antes eram 3, `FILA`, 26/11).
+- **Piso de views:** 20 mil com 1 a 2 dias, 15 mil de 12 a 24 h, 10 mil até 12 h.
+- **Alcance pelo tamanho da conta:** até 100 mil seguidores, 5x os seguidores (o Thi Hernandes, dicas de 26/11); de 100 a 500 mil, 1x; acima de 500 mil, 0,5x (as 2 faixas grandes são régua minha). Com menos de 2 dias, a régua cai junto (×0,5 até 12 h; ×0,75 de 12 a 24 h).
+- **Ou 3x o normal da conta**, se o aluno preencher o normal de olho na grade (opcional; o critério da mineração de 29/11).
+- **Engajamento, em % das views** (a régua do Kallaway, `MATERIAIS-DICAS-INSTA-26-11/LEIA.md`): compartilhamentos ótimo ≥ 2%, médio ≥ 0,75%; curtidas 6% e 3%; salvos 1,5% e 0,5%; reposts 0,3% e 0,1%; comentários 1% e 0,2%. Campo vazio = o post não mostra.
+- **O veredito:** passou no alcance = baixar (ou talvez, se todos os números visíveis forem fracos: view sem reação); sem passar, com 40% da régua de alcance: 2 ótimos = baixar; 1 ótimo e 1 médio, ou 1 ótimo sendo o único visível = talvez; o resto = não. "Mesmo roteiro em outra conta" sobe um degrau (a receita da maioria). Conta que vende Appyon: aviso de "modelar a estrutura, nunca copiar a fala" (22/09).
+- **A força (0 a 10)** só ordena a lista: o alcance (até 4x a régua), o engajamento (compartilhamentos ×1,5 e comentários ×1,25, a Hayley, 26/11) e o roteiro repetido.
+- **Opcionais para a análise:** quem aparece (IA, pessoa real, sem pessoa) e a idade aparente (até 35, 35 a 50, 50+): para a pergunta do aluno sobre a idade da avatar.
+
+## Conferido (03/12, Playwright, 390 px e 1200 px, sem erro no console)
+Com os números da mineração de 29/11 (supondo 1 a 2 dias): o de 1,5 mi da @soyalma_navarro e o de 40,2 mil da @itsoliviasinclair_ = baixar; os da @claire_mayaus (87,3 mil) e da @takedanaomi_ (67,9 mil) = não, e baixar com o normal preenchido (21 mil e 22 mil); o v1 da astróloga (431 mil views, salvos 6,4%, comentários 0,33%, reposts 0,12%, numa conta de 1,2 mi suposta) = talvez.
+
+## Como a lista chega
+O aluno salva cada vídeo avaliado; a lista fica no navegador dele (localStorage, só como rascunho) e vai para mim pelo botão "Copiar a lista para o Claude", junto com os vídeos baixados (Drive). A régua muda com o uso: anotar aqui cada ajuste, com a data.
