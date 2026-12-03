@@ -1842,6 +1842,20 @@ vc vai subir o insta com conta nova ou tentar recuperar essa?
 ```
 - **Fontes:** a aula 3 do sprint (a régua dos 10: ~60% com 100+; `MATERIAIS-SPRINT-3-02-12/LEIA.md`) e a aula 54 (1:37:19, "joga fora… cria outra"; `CLONE-ATIVO` 6.6); os roteiros de aquecimento da Nora de outubro (`PLANO-MVM`, 10/10); o nora81 (1.409); a 1ª venda do Face (25/11); o Castanho ("vende só pelo Face", 04/11) e o Vinicius Almeida ("100% Facebook", outubro), no quadro deste arquivo.
 
+## RECEBIDO e SUGERIDO (03/12/2026 ~17h50; DM do Marcus [MVM], 13h23; print em `MATERIAIS-PRINTS-DMS-03-12/dm-marcus-03-12-1323.png`)
+- **O aluno mandou** a resposta de 03/12 ~11h50 (a régua dos 10 de aquecimento, a voz, a Nora travada no Insta, "vc vai subir o insta com conta nova ou tentar recuperar essa?").
+- **O Marcus:** "Foda q eles n falaram isso no começo ne. Falavam q c tinha q insistir até 15 videos pelo menos p saber / Dai c perde mt tempo"; "conseguir 'acertar' dois videos ontem / 5k de views / deu ate uns checkout mas n saiu venda. Volume muito baixo"; "Mas vou fazer p essa conta q ja ta a mais tempo"; "se vende uma vez pode vender varias, a questão é volume de gnt clicando nos stories"; "tem video q eu pego mais de 30 comentarios e o video n passa de 300 views / ai parece q é só qnd o facebook quer mesmo"; "Dai vou replicando os videos no Insta / Dai ja vou esquentar outras contas aq / Realmente n da p ficar com uma conta só, esperando o facebook fazer milagre".
+- **O que tirar:** 2 vídeos de 5 mil deram checkouts e nenhuma venda (o volume ainda é pouco, a régua oficial é ~330 cliques por venda); vídeo com 30+ comentários parado em 300 bate com a nossa leitura de 28/11 (o que tira o vídeo da faixa são os compartilhamentos e os salvos); ele vai manter a conta mais antiga e aquecer contas reserva (o mesmo da aula 3 do sprint).
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+pse mano, perdi mt tempo tb insistindo
+brabo os 2 de 5k, quando vem volume a venda sai
+sobre os 30 comentarios e nao passar de 300: aqui o que tirou os videos da faixa dos 150 foi compartilhamento e salvo. o meu de 1,4k teve 17 compartilhamentos e 17 salvos
+e o gustavo falou na aula 3 pra ter umas 3 contas reserva aquecidas, postando 1 a 3 videos por semana so pra nao ficar parada
+esses 2 de 5k tinham o que de diferente dos outros? gancho, formato?
+```
+- **Fontes:** o nora81 com ~9 h (1.352 views, 17 compartilhamentos e 17 salvos; `METRICAS-NORA-LEIA.md`, 27/11 12h20; fechou em ~1,4 mil); a leitura de 28/11 10h40 (os compartilhamentos e os salvos, 4 de 4 desde 18/11); a aula 3 do sprint (as contas reserva; `MATERIAIS-SPRINT-3-02-12/LEIA.md`).
+
 ## SUGERIDO (03/12/2026 ~12h; os 3 do #vitórias viram DM, a pedido do aluno: "sobre os 3 alunos que vc sugeriu responder no vitorias, eu quero chamar eles na dm"; substitui os textos 3, 4 e 5 de 03/12 ~11h40; uma mensagem para cada um; contam como enviadas)
 **David Nunes (DM):**
 ```
