@@ -103,10 +103,10 @@ O `CONTATOS-ALUNOS.md` tem 168 KB e é lido inteiro em toda leitura do Discord. 
 - mover para `arquivo/` as ferramentas antigas (`dia-1411`, `dia-1611`, `dia-2011`, `kit-portal` e `conferir_signos.py`), que não rodam mais porque os painéis que elas leem já estão em `arquivo/paineis/`;
 - juntar os 3 editores de vídeo, um por vídeo (`editar_astro_3011.py`, `editar_nora88.py` e `editar_nora89.py`), num só, com os cortes de cada vídeo num arquivo de dados.
 
-### 15. O rótulo de IA da Página do Face (nova, 03/12 ~10h15; o seu print das 10h08)
+### ~~15. O rótulo de IA da Página do Face~~ **FEITO em 03/12 ~10h40: você marcou o "Sim" (o Insta já estava marcado).**
 O Face troca o rótulo "criador de conteúdo de IA" (o da Página desde 12/10) pelo "Página gerada por IA" e pergunta: "Esta Página apresenta uma pessoa gerada por IA?". **A minha recomendação: "Sim".** O rótulo antigo fica até 16/12. **Quando:** no dia 05/12, depois do nora97, para não mexer no Face no meio da fase do gancho (ou já, se preferir resolver logo). Eu anoto a data para comparar o Face antes e depois. O Insta: confirmado por você em 03/12 ~10h20 ("no Instagram também"). Falta só dizer se o "Sim" da tela nova do Face já foi marcado e quando.
 
-### 16. Vídeos de aquecimento para destravar o alcance (nova, 03/12 ~03h30; a Sprint #03)
+### 16. Vídeos de aquecimento para destravar o alcance (nova, 03/12 ~03h30; a Sprint #03) **[APROVADO em 03/12 ~10h45: "eu topo fazer". A copy: os 3 prompts em `copy-ia/2026-12-03-aquecimento-nora43/` e os 4 aquecimentos propostos (W1 a W4). Espera a escolha e o "pode montar".]**
 O Gustavo: "entrega caindo, volte ao aquecimento"; e 1 de aquecimento para cada ~5 de venda. A proposta: 1 a 2 dias só de aquecimento (sem oferta, sem story, com o "me siga" e o comentário do signo) e depois 1 por dia no meio dos de venda (`FILA`, 03/12 ~03h30). Espera o seu sim ou não.
 
 ### ~~7. Como um vencedor vira a base~~ **DECIDIDO em 28/11: "sim". Virou a regra 13.3c do `REGRAS-DA-NORA.md`.**

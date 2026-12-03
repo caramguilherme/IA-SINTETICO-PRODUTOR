@@ -1737,3 +1737,17 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 - **Insta ~120, Face ~70.** O aluno: "as entregas estão caindo muito, principalmente no Facebook, que tava passando de 200, 300… agora não tá chegando nem a 100"; no Insta, "naquele primeiro lote… 120, 150".
 - **No Face, os 2 da fase do gancho estão abaixo de 100** (o nora90-FACE fez 50 com ~13 h, abandono "na marca de 0:01"), contra 185 a 340 de 27/11 a 01/12. **No Insta, a faixa de sempre** (~120 a 200 desde 11/11).
 - A leitura de 24 h é às ~02h14 de 04/12, com os Insights (a % aos 3 s contra o nora90, 31%, e as letras, 42 a 54%).
+
+### 03/12/2026 ~10h50 - o horário e o alcance no Insta (a pergunta do aluno: "vai vir mais Índia? Vai. Só que vai ter mais visualização… eu prefiro que o vídeo tenha 2.000 visualizações, 5% de Estados Unidos… do que 150 com 40%")
+Todos os posts do Insta desde 27/10 (o Manifestation), pela hora de Brasília, com a mediana das views e dos EUA em número absoluto (views × % dos EUA):
+
+| Faixa | Posts | Views (mediana) | EUA % (mediana) | Índia % (mediana) | EUA em número (mediana) |
+|---|---|---|---|---|---|
+| Manhã (5h a 11h) | 3 | 140 | 14,9% | 47,3% | ~49 |
+| Tarde (12h a 16h) | 4 | 168 | 17,2% | 35,9% | ~26 |
+| Noite (17h a 23h) | 31 | 181 | 18,8% | 31,7% | ~67 |
+| Madrugada (0h a 4h) | 20 | 141 | 37,0% | 23,6% | ~69 |
+
+- **A conta do aluno está certa** (2.000 × 5% = 100 > 150 × 40% = 60), mas, nos 7 posts de dia, as views ficaram na mesma faixa (120 a 192; a manhã de 31/10 fez 551) e os EUA em número caíram (~26 a ~49, contra ~67 a ~69 à noite e de madrugada). Com mais Índia, o vídeo não saiu do 1º lote.
+- **A noite (17h a 23h) tem a maior mediana de views (181) e os maiores picos**, com os mesmos EUA em número da madrugada.
+- **A proposta:** o horário novo entra como o teste de um dia, num aquecimento (que não vende): o W1b (os signos de terra) às 12h de 04/12 contra o W1 (os signos de fogo) às 18h de 03/12, o mesmo formato, mudando a hora. A medida é a do aluno: as views e os EUA em número. A amostra de dia é pequena (7 posts).
