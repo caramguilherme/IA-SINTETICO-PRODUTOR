@@ -1751,3 +1751,8 @@ Todos os posts do Insta desde 27/10 (o Manifestation), pela hora de Brasília, c
 - **A conta do aluno está certa** (2.000 × 5% = 100 > 150 × 40% = 60), mas, nos 7 posts de dia, as views ficaram na mesma faixa (120 a 192; a manhã de 31/10 fez 551) e os EUA em número caíram (~26 a ~49, contra ~67 a ~69 à noite e de madrugada). Com mais Índia, o vídeo não saiu do 1º lote.
 - **A noite (17h a 23h) tem a maior mediana de views (181) e os maiores picos**, com os mesmos EUA em número da madrugada.
 - **A proposta:** o horário novo entra como o teste de um dia, num aquecimento (que não vende): o W1b (os signos de terra) às 12h de 04/12 contra o W1 (os signos de fogo) às 18h de 03/12, o mesmo formato, mudando a hora. A medida é a do aluno: as views e os EUA em número. A amostra de dia é pequena (7 posts).
+
+### 03/12/2026 ~11h35 - o Tracker de 02/12 e de 03/12 (prints do aluno; `MATERIAIS-PRINTS-METRICAS-03-12/`; só o registro, a leitura vem com o "terminei")
+- **02/12 (o dia inteiro):** 0 cliques, 0 visualizações de página, 0 checkout, 0 vendas ("▼ 100,0%" contra 01/12; "0 perfis no período").
+- **03/12 (até 11h29):** 0, 0, 0, 0.
+- O dashboard novo do Tracker (desde 30/11) mostra só Cliques, Visualizações de página, Checkout e Vendas.
