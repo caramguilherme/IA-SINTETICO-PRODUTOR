@@ -35,3 +35,9 @@ O aluno salva cada vídeo avaliado; a lista fica no navegador dele (localStorage
   - o da @claire_mayaus (87,3 mil, com o normal de 21 mil) dá "não", porque precisava de 105 mil;
   - uma conta de 20 mil seguidores com 90 mil views (4,5x) dá "não";
   - o 3º vídeo forte da mesma conta vira "talvez".
+
+## A idade como o Insta mostra (03/12 ~18h05, versão 1796327994-d6f7, no mesmo link)
+- **O pedido do aluno:** "no insta os videos aparecem 'x horas atras' se for até 23h atras… 24h, aparece 1 dia atras… 2 dias atras… se for 3 dias atras eu nem olho".
+- **Os botões:** até 12 h (a régua × 0,5), 13 a 23 h (× 0,75), "1 dia atrás" e "2 dias atrás" (a régua inteira). Saiu o "mais de 2 dias". Testado no Chromium, sem erro.
+- **A lista salva não se perde:** ela fica no navegador do aluno, com a mesma chave (`mineracao-nora-v1`) desde a 1ª versão; republicar não mexe nela. Os vídeos salvos antes guardam o veredito e a idade escrita da hora em que foram salvos.
+- **O site está público desde ~18h** (o aluno abriu o compartilhamento): republicar pede `shared_live: "public"` e o título "Baixar ou não".

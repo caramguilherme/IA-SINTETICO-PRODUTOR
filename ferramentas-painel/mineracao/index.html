@@ -84,7 +84,7 @@ td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{col
 <div class="wrap">
   <header class="top">
     <h1>Esse vídeo está quente?</h1>
-    <p>Preencha o que o post mostra e o laudo diz se ele entra na mineração da Nora. Régua de 03/12: só vídeos postados há até 2 dias.</p>
+    <p>Preencha o que o post mostra e o laudo diz se ele entra na mineração da Nora. Régua de 03/12: só vídeos de até "2 dias atrás", como o Insta mostra.</p>
   </header>
   <div class="grid">
     <form id="f" autocomplete="off" novalidate>
@@ -124,10 +124,10 @@ td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{col
   <details>
     <summary>As regras e de onde vem cada uma</summary>
     <div class="rules">
-      <p><b>Idade.</b> Só vídeos postados há até 2 dias (a sua regra, 03/12; antes eram 3).</p>
+      <p><b>Idade, como o Insta mostra.</b> Até 12 h, 13 a 23 h, "1 dia atrás" e "2 dias atrás" (a sua regra, 03/12). "3 dias atrás" ou mais nem entra.</p>
       <p><b>Régua v2 (03/12 ~17h, o seu pedido: "um pouco mais difícil… o vídeo fora da curva").</b> A v1 deixava passar quase tudo que tinha alcance.</p>
-      <p><b>Piso de views.</b> 30 mil com 1 a 2 dias, 22,5 mil de 12 a 24 h, 15 mil até 12 h.</p>
-      <p><b>Fora da curva pelo tamanho da conta.</b> Até 100 mil seguidores: 10x os seguidores. De 100 a 500 mil: 2x. Acima de 500 mil: 1x. Com menos de 2 dias, a régua cai junto: metade até 12 h, 3/4 de 12 a 24 h.</p>
+      <p><b>Piso de views.</b> 30 mil com 1 ou 2 dias, 22,5 mil de 13 a 23 h, 15 mil até 12 h.</p>
+      <p><b>Fora da curva pelo tamanho da conta.</b> Até 100 mil seguidores: 10x os seguidores. De 100 a 500 mil: 2x. Acima de 500 mil: 1x. Com menos de 1 dia, a régua cai junto: metade até 12 h, 3/4 de 13 a 23 h.</p>
       <p><b>Ou 5x o normal da conta,</b> se você preencher o normal: aí vale o normal, que é a curva da própria conta (o melhor jeito de achar o fora da curva).</p>
       <p><b>Engajamento, em % das views</b> (a régua do Kallaway, dicas de 26/11). Para baixar, precisa de 1 número ótimo entre compartilhamentos, comentários e salvos (ou 2 ótimos quaisquer). Sem nenhum preenchido, o máximo é talvez: preencha pelo menos os comentários.</p>
       <table><thead><tr><th>Número</th><th class="n">Ótimo</th><th class="n">Médio</th></tr></thead><tbody id="regua"></tbody></table>
@@ -143,7 +143,7 @@ td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{col
 <script>
 {
 const $ = id => document.getElementById(id);
-const AGES = [{id:'12', t:'até 12 h', f:.5}, {id:'24', t:'12 a 24 h', f:.75}, {id:'48', t:'1 a 2 dias', f:1}, {id:'old', t:'mais de 2 dias', f:0}];
+const AGES = [{id:'12', t:'até 12 h', f:.5}, {id:'24', t:'13 a 23 h', f:.75}, {id:'48', t:'1 dia atrás', f:1}, {id:'72', t:'2 dias atrás', f:1}];  // como o Insta mostra (o aluno, 03/12 ~18h)
 const MET = [
   {id:'comp', t:'Compartilhamentos', c:'compart.', w:1.5, ot:2, md:.75},
   {id:'com', t:'Comentários', c:'coment.', w:1.25, ot:1, md:.2},
@@ -288,7 +288,7 @@ function textoLista() {
   efetivo();
   const linhas = lista.map((it, i) => [`${i + 1}. ${VERD[it.ve].t.toUpperCase()}${it.extra ? ' (3º ou mais da mesma conta)' : ''}`, `força ${nf(it.forca, 1)}`, it.at || 'sem @', `${fmt(it.F)} seguidores`, `${fmt(it.V)} views (${vx(it.V / it.F)})`, it.age,
     resumoMet(it), it.N ? 'normal ~' + fmt(it.N) : '', it.same ? 'mesmo roteiro em outra conta' : '', it.appyon ? 'vende Appyon' : '', [it.quem, it.idade].filter(Boolean).join(', '), it.audio ? 'áudio: ' + it.audio : '', it.link].filter(Boolean).join(' · '));
-  return `Mineração da Nora, ${hoje} (régua v2, 03/12: até 2 dias; piso de 30 mil views; fora da curva = 10x os seguidores até 100 mil, 2x de 100 a 500 mil, 1x acima, ou 5x o normal; engajamento forte obrigatório; no máximo 2 por conta)\n` + linhas.join('\n');
+  return `Mineração da Nora, ${hoje} (régua v2, 03/12: até "2 dias atrás"; piso de 30 mil views; fora da curva = 10x os seguidores até 100 mil, 2x de 100 a 500 mil, 1x acima, ou 5x o normal; engajamento forte obrigatório; no máximo 2 por conta)\n` + linhas.join('\n');
 }
 
 const msg = (id, t) => { $(id).textContent = t; };
