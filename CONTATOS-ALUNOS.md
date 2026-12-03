@@ -1759,6 +1759,7 @@ sobre horario: aqui madrugada (0h a 2h40) é o que mais traz eua. das 18h às 20
 entao os de venda eu deixo na madrugada, igual o felps. o gustavo fala que nao importa, mas no meu insta o horario muda o pais
 sobre chegar no funil: na aula 1 do sprint ele falou pra ler o tracker por etapa. clique com pouco checkout costuma ser o video prometendo uma coisa e o funil entregando outra. se o gancho é a bolsa de dolar, ve se o funil fala de dinheiro tb
 e aqui quase ngm chega no fim do video (só 3% chega aos 60s), entao eu passei o pedido pro começo
-no de 23k o dinheiro aparece no 1º segundo, antes de vc falar? e quanto deu de eua nele?
+uma duvida sobre o de 23k: o personagem abre a bolsa com os dolares e depois fala no mesmo cenario, ou o gancho é numa cena e a fala em outra? me manda o link dele pra eu ver?
 ```
+**Atualizada em 03/12 ~11h30, a pedido do aluno** ("seria interessante saber o seguinte: se o hook visual dele é… abrindo a bolsa com dolares no carro, o corpo do video (as falas), são do avatar falando no mesmo cenario do hook, ou nao?"): a última linha trocou a pergunta do 1º segundo e dos EUA pela do cenário e pelo link (para copiar o gancho igual, decisão do aluno). Conta como enviada a versão atualizada.
 **Fontes:** o nora90-FACE (65+ 32%, 45 a 54 32%, 55 a 64 10%: 74% com mais de 45); o horário (`METRICAS-NORA-LEIA.md`, 29/11 ~00h55 e 03/12 ~10h50: dos 7 posts de dia desde 27/10, 6 abaixo de 200); a aula 1 do sprint (`MATERIAIS-SPRINT-1-30-11/LEIA.md`: o Tracker por etapa, "a página não é o que o Reel prometeu"); o nora90 no Insta (3% aos 60 s); o pedido no T03 do nora91 em diante.
