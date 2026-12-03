@@ -290,6 +290,11 @@ def prompt_img(v):
     return B29.pmuse(p)
 
 
+# 03/12: o nora91 saiu com suspiros entre as frases e a boca fora da fala em partes (LICOES, 03/12 ~02h30)
+SEM_SUSPIRO = (' No sighs, no audible breaths between sentences, no breathy sounds before the first word: she starts speaking on the first frame. '
+               'Her lips are perfectly synced to every word, opening and closing exactly with each syllable.')
+
+
 def montar(nn):
     v = dict(V[nn])
     dia = v['dia']
@@ -358,6 +363,11 @@ def montar(nn):
     ct['config'] = B27.config(v, n + nf)
     for sc in ct['config']:
         for campo in sc['campos']:
+            # 03/12 (o nora91: suspiros e a boca fora da fala; o aluno: "sim, pode"): do nora92 em diante, a voz sem suspiro e a boca colada na fala
+            if campo['campo'].startswith('Prompt de consistência de voz') and nn not in ('nora90', 'nora91'):
+                assert 'a small natural pause before the key word' in campo['copiar']
+                campo['copiar'] = campo['copiar'].replace('a small natural pause before the key word', 'a small natural pause before the key word (silent: no sighs, no audible breaths)')
+                campo['copiar'] += SEM_SUSPIRO
             if campo['campo'].startswith('LIVRE'):
                 campo['valor'] = f'colar o texto abaixo (a imagem: {nome_img}; a Nora {v["lugar_pt"]}, de {v["roupa_pt"]})'
                 if v['enquadre'] != 'from the waist up':
@@ -377,6 +387,8 @@ def montar(nn):
                     'if the words end before the clip ends, she stays silent.')
     if nn != 'nora90':
         ag['aviso'] += contagem_muse(todas_falas)
+    if nn not in ('nora90', 'nora91'):
+        ag['aviso'] += SEM_SUSPIRO
     lista = ' · '.join(f'T{i + 1:02d} começa em “{" ".join(f.split()[:5])}…” → {nomes[i]}' for i, f in enumerate(todas_falas))
     msg = ('“Now generate the remaining prompts from my previous message, exactly as written, in the same order, using the attached image as the first '
            'frame of every clip, and name each clip with exactly this file name: ' + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(6, n + nf)) + '.”')
