@@ -1842,6 +1842,17 @@ vc vai subir o insta com conta nova ou tentar recuperar essa?
 ```
 - **Fontes:** a aula 3 do sprint (a régua dos 10: ~60% com 100+; `MATERIAIS-SPRINT-3-02-12/LEIA.md`) e a aula 54 (1:37:19, "joga fora… cria outra"; `CLONE-ATIVO` 6.6); os roteiros de aquecimento da Nora de outubro (`PLANO-MVM`, 10/10); o nora81 (1.409); a 1ª venda do Face (25/11); o Castanho ("vende só pelo Face", 04/11) e o Vinicius Almeida ("100% Facebook", outubro), no quadro deste arquivo.
 
+## RECEBIDO e SUGERIDO (03/12/2026 ~17h55; DM do Wendell Vieira, 13h23; print em `MATERIAIS-PRINTS-DMS-03-12/dm-wendell-03-12-1323.png`)
+- **O aluno mandou em 03/12 11h28** a DM sugerida às ~12h (insta ou face? quantos perfis?).
+- **O Wendell:** "Fala irmão beleza / Valeu mano tmj / Mano eu estou rodando Facebook e no insta ainda n virou, Facebook tá caindo algumas páginas mas eu trabalho com quantidade sabe / Tenho muitos avatares, depois que eu ativei o 2FA nas contas melhorou as e tá caindo menos / Instagram eu vou dar uma atenção maior e criar os avatares que validado no Facebook".
+- **O que tirar:** vende pelo Face, o Insta não virou (como a Nora); trabalha com muitos avatares e Páginas, que caem; **com o 2FA ligado nas contas, caem menos**. É mais 1 relato para a pendência do 2FA no perfil do Face do aluno, o admin da Página da Nora (`PENDENCIAS-DO-ALUNO.md`, item 4; não há registro de que esteja ligado). Ele vai levar ao Insta os avatares validados no Face.
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+boa mano, aqui foi parecido, a 1ª venda veio do face e o insta ainda nao virou
+valeu pela dica do 2fa, ja vi uns relatos de pagina caindo
+quantos videos por dia vc posta em cada pagina?
+```
+
 ## RECEBIDO e SUGERIDO (03/12/2026 ~17h50; DM do Marcus [MVM], 13h23; print em `MATERIAIS-PRINTS-DMS-03-12/dm-marcus-03-12-1323.png`)
 - **O aluno mandou** a resposta de 03/12 ~11h50 (a régua dos 10 de aquecimento, a voz, a Nora travada no Insta, "vc vai subir o insta com conta nova ou tentar recuperar essa?").
 - **O Marcus:** "Foda q eles n falaram isso no começo ne. Falavam q c tinha q insistir até 15 videos pelo menos p saber / Dai c perde mt tempo"; "conseguir 'acertar' dois videos ontem / 5k de views / deu ate uns checkout mas n saiu venda. Volume muito baixo"; "Mas vou fazer p essa conta q ja ta a mais tempo"; "se vende uma vez pode vender varias, a questão é volume de gnt clicando nos stories"; "tem video q eu pego mais de 30 comentarios e o video n passa de 300 views / ai parece q é só qnd o facebook quer mesmo"; "Dai vou replicando os videos no Insta / Dai ja vou esquentar outras contas aq / Realmente n da p ficar com uma conta só, esperando o facebook fazer milagre".
