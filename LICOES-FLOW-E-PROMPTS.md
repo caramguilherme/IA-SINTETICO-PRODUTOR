@@ -990,3 +990,11 @@ O Flow bateu o limite de geração de imagens, e o aluno gerou a imagem do nora8
   - o gancho do nora94: "You're not crazy for noticing that number, it really is following you, and today you'll find out why." (era "You're not crazy, that number…", a abertura curta; com o ponto do G19, o "You're not crazy." caberia no fim do CTA do Face e a Central juntaria);
   - o aviso do Muse com a contagem de palavras, a 1ª e a última palavra e os segundos de fala de cada Prompt (a regra 3);
   - **trava:** o gerador agora para (`checar_muse`) se um take tiver palavra de conteúdo repetida entre 2 frases ou uma abertura de até 3 palavras antes da vírgula.
+
+### 03/12/2026 ~02h30 - Muse: suspiros e a boca fora da fala no nora91 (o aluno: "uns suspiros dela durante o video, e parece que a fala dela nao acompanha os movimentos da boca. nao quero que vc refaça, mas… pra isso ser corrigido dps")
+- **Conferido por mim:** a minha edição não desloca a imagem da voz (comparei quadro a quadro o montado com a versão da troca de plano: os mesmos tempos). A boca fora da fala vem dos takes do Muse (a voz gerada junto com o vídeo) ou da montagem antes de mim.
+- **Os suspiros:** o meu corte de silêncio só corta pausa maior que 0,45 s (0,60 s depois de vírgula) e deixa 0,12 s depois de cada palavra; o Muse põe a respiração e o suspiro exatamente nesses vãos, e eles ficam.
+- **A correção, do nora92 em diante:**
+  1. **na edição:** achar pela energia o som entre palavras que não é fala (o suspiro e a respiração forte) e cortar, mesmo nas pausas curtas; conferir ouvindo a transcrição de novo;
+  2. **ao receber o montado:** olhar quadro a quadro 1 trecho de cada take (a boca abrindo na sílaba forte) e dizer ao aluno quais takes estão fora, antes de editar, para ele gerar de novo só esses;
+  3. **no prompt do Muse:** pedir "no sighs, no audible breaths between sentences, lips perfectly synced to every word" (entra no gerador dos painéis do nora92 ao nora97, com o ok do aluno).

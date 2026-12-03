@@ -1729,3 +1729,6 @@ O nora81 vai à noite e o nora82 (o teste da 2ª frase) às 17h de 27/11.
 - **Face:** o nora90-FACE parou em 50 desde ~4 h (o típico vai a ~200), abandono "na marca de 0:01", ocultações 2,13%. O Face segue travado em ~170 a 215 nos outros (nora86 a nora89).
 - **Tracker:** 01/12, 3 cliques (Face 2, Insta 1), 0 checkout; 02/12 até 15h49, 0.
 - **Proposta ao aluno (espera o ok):** a fase do gancho continua, mas com a parte que ganha fixa: as letras no começo do T01 e só o resto da frase variando (no nora91: "If your name starts with A, J, M, K, C, E, S, L, R, T or H, luck is coming." no lugar de "You're about to have people asking…"), 1 clipe novo no Muse, se o T01 ainda não foi gerado.
+
+### 03/12/2026 ~02h30 - o nora91 no ar
+- **Postado às 02h14 de 03/12, Insta e Face** (o story às ~02h05). Insta `nora91-final` (1:25) e Face `nora91-final-FACE` (0:46). O 1º com a Nora menos perfeita (v4b), o pedido de engajamento no T03 e a troca de plano por take. Régua com ~24 h: ~02h14 de 04/12. Medir a % aos 3 s contra o nora90 (31%) e as letras (42 a 54%).
