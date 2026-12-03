@@ -640,3 +640,17 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Conferido:** o Insta e o Face transcritos de novo depois dos cortes, com todas as palavras certas.
 - **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora90*`; a separação no `ferramentas-painel/dia-2611/separar_takes_2611.py` (o `nora90`).
 - **Refeito às ~03h10 (o aluno aprovou a legenda da aula 2 do sprint):** os 4 arquivos com a legenda no meio da tela (52%), branca, com o contorno preto de 4 px. Fica legível em cima da regata branca (`MATERIAIS-SPRINT-2-01-12/teste-legenda-meio-nora90.jpg`). As mesmas specs; só a base da legenda mudou. Durações: 1:31 (Insta) e 0:55 (Face).
+
+## nora91 (03/12/2026, editado às ~02h de Brasília): a fase do gancho, vídeo 2 de 8 (o "people asking how your luck changed"), na cozinha, de camiseta com a bandeira, a carta (o Mundo), a estátua e a vela; a 1ª com a Nora menos perfeita (v4b)
+- **Montado:** `nora91-montado` (1:54, 16 takes: 14 do Insta + o T15 do CTA do comentário e o T16 do gancho de novo), sem borda dos lados, sem troca de plano da FusionZ.
+- **2 arquivos:** `nora91-final` (Insta, T01 ao T14, 1:25, sem texto no topo, a seta do "tap my profile picture" ao fim) e `nora91-final-FACE` (0:46: T16 + T02, T04, T05, T07, T08, T12 + T15, com a faixa "Your 2027 reading: [link in the comments]" do "Check the first comment" ao fim).
+- **A edição nova (aula 2 do sprint):** a troca de plano por take, feita aqui (aberto e ~112%, recorte 964×1714 em X 58, Y 40, alternando; nos cortes de dentro de um take, o plano troca também, para esconder o pulo); os intervalos em `specs/planos-nora91.json`. O começo rápido já vinha dos cortes de silêncio.
+- **4 erros do Muse e a data, cortados aqui (0 crédito):**
+  - o T03 saiu "Now pause, save this video": o "pause," saiu de 11,44 a 12,20 s;
+  - o T04: a data vencida ("before Thursday, December third,", postado depois da 0h de quinta em NY) saiu de 23,12 a 25,34 s: fica "if this video found you, get ready";
+  - o T06 falou "brief pause" (37,22 a 38,40 s);
+  - o T07 trocou "Saint Michael the Archangel sent a warning." por "Saint Michael, the victory and prosperity is approaching your life." (repetida em seguida): o T07 começa em "A season" (45,44; o trecho de 41,84 a 45,44 sai no Insta);
+  - no Face, o "and money," do T05 (28,20 a 29,16; a 1ª tentativa, de 27,90, comeu o "faith").
+- **Legenda:** o "-ly" do "unexpectedly" era comido pelo corte de silêncio (o Whisper fechou a palavra em 33,94; pela energia vai a 34,40); as palavras cortadas saíram das palavras da legenda (o editor só tira a palavra inteira dentro do corte).
+- **Conferido:** o Insta e o Face transcritos de novo, com todas as palavras do painel; um quadro a cada 3,2 s.
+- **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora91*`; a separação no `separar_takes_2611.py` (o `nora91`).

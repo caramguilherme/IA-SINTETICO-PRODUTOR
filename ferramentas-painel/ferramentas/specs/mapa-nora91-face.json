@@ -1,0 +1,205 @@
+{
+ "keep": [
+  [
+   0.0,
+   4.46
+  ],
+  [
+   6.383,
+   12.463
+  ],
+  [
+   13.216,
+   18.216
+  ],
+  [
+   18.768,
+   25.913
+  ],
+  [
+   26.55,
+   34.809999999999995
+  ],
+  [
+   35.309999999999995,
+   45.769999999999996
+  ],
+  [
+   46.76,
+   51.440674
+  ]
+ ],
+ "cortes": [
+  [
+   4.46,
+   6.383
+  ],
+  [
+   12.463,
+   13.216
+  ],
+  [
+   18.216,
+   18.768
+  ],
+  [
+   25.913,
+   26.55
+  ],
+  [
+   34.809999999999995,
+   35.309999999999995
+  ],
+  [
+   45.769999999999996,
+   46.76
+  ]
+ ],
+ "legenda": [
+  [
+   "You're about to have people asking",
+   0.08,
+   1.48
+  ],
+  [
+   "how your luck changed so fast",
+   1.48,
+   4.52
+  ],
+  [
+   "There's a woman lying down with",
+   4.52,
+   6.5
+  ],
+  [
+   "her phone in her hand right now",
+   6.5,
+   8.04
+  ],
+  [
+   "Archangel Michael asked me to bring",
+   8.04,
+   9.7
+  ],
+  [
+   "her this message",
+   9.7,
+   10.6
+  ],
+  [
+   "I don't know your name or",
+   10.6,
+   12.459999999999999
+  ],
+  [
+   "what you did",
+   12.459999999999999,
+   13.4
+  ],
+  [
+   "but if this video found you",
+   13.4,
+   15.020000000000001
+  ],
+  [
+   "get ready",
+   15.020000000000001,
+   15.6
+  ],
+  [
+   "The universe saw your faith",
+   15.6,
+   17.325000000000003
+  ],
+  [
+   "prosperity and someone incredibly wonderful are",
+   17.325000000000003,
+   20.305
+  ],
+  [
+   "about to appear in your life unexpectedly",
+   20.305,
+   22.745
+  ],
+  [
+   "A season of victory and prosperity",
+   22.745,
+   24.225
+  ],
+  [
+   "is approaching your life",
+   24.225,
+   25.465
+  ],
+  [
+   "The worst is finally over",
+   25.465,
+   27.105
+  ],
+  [
+   "I can already see the chains",
+   27.105,
+   28.525000000000002
+  ],
+  [
+   "that kept you trapped in scarcity",
+   28.525000000000002,
+   30.515000000000004
+  ],
+  [
+   "breaking",
+   30.544999999999998,
+   31.005
+  ],
+  [
+   "The doors that wouldn't open will",
+   31.005,
+   32.864999999999995
+  ],
+  [
+   "finally open",
+   32.864999999999995,
+   34.175000000000004
+  ],
+  [
+   "But the universe is warning me",
+   34.205,
+   36.325
+  ],
+  [
+   "This change only happens for women",
+   36.325,
+   38.965
+  ],
+  [
+   "whose energy is aligned with abundance",
+   38.965,
+   41.465
+  ],
+  [
+   "That's why I left you a",
+   41.465,
+   42.925000000000004
+  ],
+  [
+   "quick reading",
+   42.925000000000004,
+   43.625
+  ],
+  [
+   "Check the first comment below to",
+   43.625,
+   45.685
+  ],
+  [
+   "get it",
+   45.685,
+   46.222333
+  ]
+ ],
+ "t_tap": 43.625,
+ "t_gancho": 4.34,
+ "hook_dur": 0.0,
+ "dur_final": 46.222333,
+ "video": "/tmp/claude-0/-home-user-IA-SINTETICO-PRODUTOR/79f19e89-e545-517f-b66c-9262e070ea60/scratchpad/n91/v/out-face/nora91-legenda.mp4"
+}

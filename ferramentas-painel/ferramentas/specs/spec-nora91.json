@@ -1,0 +1,17 @@
+{
+ "entrada": "/tmp/claude-0/-home-user-IA-SINTETICO-PRODUTOR/79f19e89-e545-517f-b66c-9262e070ea60/scratchpad/n91/v/out-insta/nora91-legenda.mp4",
+ "saida": "/tmp/claude-0/-home-user-IA-SINTETICO-PRODUTOR/79f19e89-e545-517f-b66c-9262e070ea60/scratchpad/n91/v/out-insta/nora91-final.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "itens": [
+  {
+   "tipo": "seta",
+   "ini": 79.6,
+   "fim": 85.314,
+   "x": -285,
+   "y": -400,
+   "tamanho": 44
+  }
+ ]
+}
