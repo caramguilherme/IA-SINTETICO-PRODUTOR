@@ -736,3 +736,7 @@
 - **A avatar mais velha, na próxima conta:** a da demonstração tem 45 anos, cabelo grisalho e a voz grave e rouca (32:51). Entra na decisão das avatares.
 - **O Flow de volta (se o aluno quiser):** o Gustavo prefere o Flow ("mais realistas… mais dinâmicos", 47:15 e 55:04; o Muse é "mais chato… porém mais barato", 43:12). O Low Priority tem a voz fina (o voice mirror no ElevenLabs). Trocar a ferramenta no meio da fase do gancho mistura 2 mudanças.
 - **Contas reserva e a planilha "Modelo de contas":** espera o arquivo (os materiais da Central pedem o login do aluno) e a decisão das avatares.
+
+## 03/12/2026 ~11h20: do Marcelo [MVM] (DM de 02/12 21h51; relato de 1 pessoa, sem print dos números; `CONTATOS-ALUNOS.md`)
+- **A avatar mais velha:** o homem de ~54 anos, barba branca e cabelo grisalho, "conectou com o publico mais velho" (de 4 mil para 23 mil views com o mesmo roteiro). Entra na decisão das avatares (a próxima conta; o aluno, 02/12), junto com a avatar de 45 anos da aula 3 do sprint.
+- **O gancho visual com dinheiro:** a avatar abrindo uma bolsa com dólares, depois a bolsa no porta-malas e escondida, sempre mostrando o dinheiro. É a família da "prova na tela antes da fala" (o Iorhan, 27/11; a mineração de 29/11). Candidato ao teste do gancho visual no Insta (a pergunta do aluno de 03/12: "se tem ou nao hook visual"); no Face, dinheiro fica fora (4.1). A conferir com a mineração nova.

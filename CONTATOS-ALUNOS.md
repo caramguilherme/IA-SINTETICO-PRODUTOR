@@ -1736,3 +1736,29 @@ aqui tb o que mais rodou foi com a estátua do são miguel do lado e uma carta n
 vc fala o nome dele na fala tb ou só aparece a carta?
 
 - **Fonte:** o nora81 (1.409 views no Insta; a mesa com a estátua de São Miguel e a carta; a fala com o Arcanjo Miguel). **Para a Nora:** a carta de São Miguel na mão (o santinho, não uma carta de tarô) foi o que deu mais view para o Lito; anotado na `FILA`.
+
+## RECEBIDO (02/12/2026 21h51 a 21h56; DM do Marcelo [MVM], resposta à de 02/12 14h52; prints em `MATERIAIS-PRINTS-DMS-03-12/dm-marcelo-02-12-2151-a.png` e `-b.png`)
+> (21h51) Boa noite irmao nlz / Consegui parar agora para dar uma atençao aqui / oque deu certo para mim no video foi colocar o dinheiro no gancho o personagem abrindo uma bolsa com dolares dentro e ai fui alternando colando essa bolsa no porta mals de um carro coloquei escondida dentro de alguma coisa fui alterando nesse sentido sabe e mudando o ambiente e roupa do personagem mais com o sentido de mostrar sempre o dinheiro / pegando algumas ideais de ambiente no scooped tambem sempre / e pegando referencia das contas do pessoal que ja ta validado / oque eu acho para mim e o meu roteiro nao esta conseguindo vender fazer a pessoa chegar ate o funil da venda essa esta sendo minha maior dificuldade mano / eu consegui validade um roteiro somente de 30 segundos por enquanto e ai estou replicando ele mudando o cta final ou o meio sempre
+> (21h53, sobre o avatar) EU fiz um homen de 54 anos aproximadamente aqueles coroa bonitao tlg kkk barba branca e cabelo grisalho acho que foi isso que deu boa conectou com o publico mais velho
+> (21h53, sobre a conta) foi tudo na mesma conta mano eu mudei o funil e personagem umas 4 veses ate acertar esse persona
+> (21h54, sobre as aulas) e esssas aulas que ele ta fazendo essa semana mano / essas mesmo que vai ter a semana toda
+> (21h56, sobre o horário) Qual o melhor horario para voce mano? para postar / eu acho foda pq o gustavo tambem falou que isso nao importa o horario / mais vejo que muita genta da essa dica de posta de madrugada / o felps ele posta 1 da manha eu acompanho a pagina dele / La ele posta 1 da manha 00
+
+**O que tirar para a Nora (relato de 1 pessoa, sem print dos números):**
+- **A avatar mais velha:** um homem de ~54 anos, barba branca e cabelo grisalho, "conectou com o publico mais velho"; na mesma conta do Insta, depois de trocar o funil e o personagem ~4 vezes. Pesa a favor da avatar mais velha na próxima conta (decisão do aluno de 02/12) e da avatar de 45 anos da aula 3 do sprint.
+- **O gancho visual com dinheiro:** o personagem abrindo uma bolsa com dólares, e depois a bolsa no porta-malas do carro e escondida em algum lugar, mudando o cenário e a roupa, "sempre mostrar o dinheiro". É a "prova na tela antes da fala" que a `FILA` já tem (o Iorhan, 27/11; a mineração de 29/11). No Face, dinheiro fica fora (4.1).
+- **O roteiro de 30 s validado**, replicado trocando o CTA ou o meio; os cenários tirados do Scoped e das contas validadas.
+- **A dificuldade dele é a nossa:** views sem chegar ao funil (cliques com pouco checkout, 02/12).
+- **O Felps posta à 1h da manhã** (pela página dele).
+
+## SUGERIDO (03/12/2026 ~11h20; DM ao Marcelo [MVM], resposta à de 02/12 21h51 a 21h56; uma mensagem só; conta como enviada)
+```
+valeu mano, ajudou mt
+o coroa de barba branca faz todo sentido, aqui no face 3 de cada 4 que assistem tem mais de 45. vou testar avatar mais velha na proxima conta
+sobre horario: aqui madrugada (0h a 2h40) é o que mais traz eua. das 18h às 20h vem um pouco mais de view, mas com mt india. postei 7 de dia (10h às 16h), 6 ficaram abaixo de 200 e com menos eua ainda
+entao os de venda eu deixo na madrugada, igual o felps. o gustavo fala que nao importa, mas no meu insta o horario muda o pais
+sobre chegar no funil: na aula 1 do sprint ele falou pra ler o tracker por etapa. clique com pouco checkout costuma ser o video prometendo uma coisa e o funil entregando outra. se o gancho é a bolsa de dolar, ve se o funil fala de dinheiro tb
+e aqui quase ngm chega no fim do video (só 3% chega aos 60s), entao eu passei o pedido pro começo
+no de 23k o dinheiro aparece no 1º segundo, antes de vc falar? e quanto deu de eua nele?
+```
+**Fontes:** o nora90-FACE (65+ 32%, 45 a 54 32%, 55 a 64 10%: 74% com mais de 45); o horário (`METRICAS-NORA-LEIA.md`, 29/11 ~00h55 e 03/12 ~10h50: dos 7 posts de dia desde 27/10, 6 abaixo de 200); a aula 1 do sprint (`MATERIAIS-SPRINT-1-30-11/LEIA.md`: o Tracker por etapa, "a página não é o que o Reel prometeu"); o nora90 no Insta (3% aos 60 s); o pedido no T03 do nora91 em diante.
