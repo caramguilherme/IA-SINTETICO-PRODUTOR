@@ -23,3 +23,15 @@ O aluno salva cada vídeo avaliado; a lista fica no navegador dele (localStorage
 ## O campo "Áudio do Reel" (03/12 ~16h, versão 1796310671-80aa, no mesmo link)
 - **Por quê:** o nome da música não sai da análise do som (o `ferramentas/analisar_audio.py` diz onde entra o riser, se tem música e de que tipo, mas não o nome). O Reel mostra o nome embaixo do perfil, com a notinha: "Áudio original" ou "Música · Artista".
 - **Como:** campo opcional; vai na lista e no texto copiado para mim ("áudio: …"); limpa a cada vídeo salvo. Testado no Chromium (salva, aparece na lista, vai no texto; sem erro no console).
+
+## A régua v2 (03/12 ~17h, versão 1796325851-27a4, no mesmo link)
+**O pedido do aluno:** "deixar ele um pouco mais difícil para aprovar um vídeo… eu não quero, tipo, olhar 10 contas e… ter 15 vídeos para baixar… pegar realmente o vídeo que tá bem… com views… com engajamento… fora da curva".
+- **Piso de views:** 30 mil com 1 a 2 dias, 22,5 mil de 12 a 24 h e 15 mil até 12 h (eram 20, 15 e 10 mil).
+- **Fora da curva pelos seguidores:** até 100 mil, 10x (eram 5x); de 100 a 500 mil, 2x (era 1x); acima de 500 mil, 1x (era 0,5x). Com o normal da conta preenchido, vale 5x o normal (eram 3x) no lugar da regra dos seguidores.
+- **O engajamento ficou obrigatório:** para baixar, 1 número ótimo entre compartilhamentos, comentários e salvos (ou 2 ótimos quaisquer). Sem nenhum preenchido, o máximo é "talvez"; com só médio, "talvez"; com tudo fraco, "não". Saiu o caminho de baixar sem passar no alcance.
+- **No máximo 2 por conta:** da mesma @, só os 2 mais fortes ficam em "baixar"; o 3º em diante vira "talvez" na lista e no texto copiado. O contador avisa quando passa de 10.
+- **Testado no Chromium (sem erro no console):**
+  - o de 1,5 mi da @soyalma_navarro dá "talvez" sem engajamento e "baixar" com os comentários;
+  - o da @claire_mayaus (87,3 mil, com o normal de 21 mil) dá "não", porque precisava de 105 mil;
+  - uma conta de 20 mil seguidores com 90 mil views (4,5x) dá "não";
+  - o 3º vídeo forte da mesma conta vira "talvez".

@@ -94,7 +94,7 @@ td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{col
       </div>
       <fieldset><legend>Postado há</legend><div class="seg" id="age" role="group" aria-label="Postado há"></div></fieldset>
       <div><label for="views">Views do vídeo</label><input type="text" id="views" inputmode="decimal" placeholder="ex.: 87,3 mil"><div class="bad" id="views-e"></div></div>
-      <fieldset><legend>Engajamento <span class="hint">deixe vazio o que o post não mostra</span></legend><div class="mets" id="mets"></div></fieldset>
+      <fieldset><legend>Engajamento <span class="hint">deixe vazio o que o post não mostra; sem nenhum, o máximo é Talvez (preencha pelo menos os comentários)</span></legend><div class="mets" id="mets"></div></fieldset>
       <div><label for="normal">O normal da conta <span class="hint">opcional: de olho na grade, as views mais comuns; em conta grande ajuda muito</span></label><input type="text" id="normal" inputmode="decimal" placeholder="ex.: 20 mil"><div class="bad" id="normal-e"></div></div>
       <label class="check"><input type="checkbox" id="same"> Já vi esse mesmo roteiro em outra conta</label>
       <label class="check"><input type="checkbox" id="appyon"> A conta leva para a Appyon (Auraly, Manifestation, Risely, Love Reading)</label>
@@ -125,15 +125,16 @@ td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{col
     <summary>As regras e de onde vem cada uma</summary>
     <div class="rules">
       <p><b>Idade.</b> Só vídeos postados há até 2 dias (a sua regra, 03/12; antes eram 3).</p>
-      <p><b>Piso de views.</b> 20 mil com 1 a 2 dias, 15 mil de 12 a 24 h, 10 mil até 12 h.</p>
-      <p><b>Alcance pelo tamanho da conta.</b> Até 100 mil seguidores: 5x os seguidores ("o vídeo está viralizado", o Thi Hernandes, dicas de 26/11). De 100 a 500 mil: 1x. Acima de 500 mil: 0,5x. As 2 faixas grandes são régua minha, para ajustar com o uso. Com menos de 2 dias, a régua cai junto: metade até 12 h, 3/4 de 12 a 24 h.</p>
-      <p><b>Ou 3x o normal da conta,</b> se você preencher o normal (o critério da mineração de 29/11).</p>
-      <p><b>Engajamento, em % das views</b> (a régua do Kallaway, dicas de 26/11):</p>
+      <p><b>Régua v2 (03/12 ~17h, o seu pedido: "um pouco mais difícil… o vídeo fora da curva").</b> A v1 deixava passar quase tudo que tinha alcance.</p>
+      <p><b>Piso de views.</b> 30 mil com 1 a 2 dias, 22,5 mil de 12 a 24 h, 15 mil até 12 h.</p>
+      <p><b>Fora da curva pelo tamanho da conta.</b> Até 100 mil seguidores: 10x os seguidores. De 100 a 500 mil: 2x. Acima de 500 mil: 1x. Com menos de 2 dias, a régua cai junto: metade até 12 h, 3/4 de 12 a 24 h.</p>
+      <p><b>Ou 5x o normal da conta,</b> se você preencher o normal: aí vale o normal, que é a curva da própria conta (o melhor jeito de achar o fora da curva).</p>
+      <p><b>Engajamento, em % das views</b> (a régua do Kallaway, dicas de 26/11). Para baixar, precisa de 1 número ótimo entre compartilhamentos, comentários e salvos (ou 2 ótimos quaisquer). Sem nenhum preenchido, o máximo é talvez: preencha pelo menos os comentários.</p>
       <table><thead><tr><th>Número</th><th class="n">Ótimo</th><th class="n">Médio</th></tr></thead><tbody id="regua"></tbody></table>
-      <p><b>Sem passar no alcance,</b> baixa se chegou a 40% da régua de alcance e tem 2 números ótimos; com 1 ótimo e 1 médio (ou 1 ótimo, quando é o único que aparece), é talvez.</p>
-      <p><b>Passou no alcance com tudo fraco:</b> talvez, porque view sem reação pode ser comprada ou o vídeo passa reto.</p>
-      <p><b>Mesmo roteiro em outra conta:</b> sobe um degrau (a receita da maioria).</p>
-      <p><b>Conta que vende Appyon:</b> pode modelar a estrutura, nunca copiar a fala igual (aviso oficial de 22/09).</p>
+      <p><b>Fora da curva com engajamento só médio:</b> talvez. <b>Com tudo fraco:</b> não (view sem reação pode ser comprada).</p>
+      <p><b>No máximo 2 por conta:</b> da mesma conta, só os 2 mais fortes ficam em baixar; o 3º em diante vira talvez (baixe só se for outro roteiro). O ideal é até 10 vídeos por mineração.</p>
+      <p><b>Mesmo roteiro em outra conta:</b> o talvez com engajamento sobe para baixar (a receita da maioria).</p>
+      <p><b>Conta que vende Appyon:</b> copiamos tudo e, na fala, trocamos o mínimo de palavras (aviso oficial de 22/09: o plágio pode tirar a comissão).</p>
       <p><b>A força ordena a lista:</b> o alcance, o engajamento (compartilhamentos e comentários pesam mais, a Hayley, dicas de 26/11) e o roteiro repetido.</p>
     </div>
   </details>
@@ -178,51 +179,45 @@ function parseN(raw) {
 const fmt = n => (n == null || !isFinite(n)) ? '–' : n >= 1e6 ? nf(n / 1e6, 1) + ' mi' : n >= 1e4 ? nf(n / 1e3, 0) + ' mil' : n >= 1e3 ? nf(n / 1e3, 1) + ' mil' : nf(n, 0);
 const pf = p => nf(p, p < 1 ? 2 : 1) + '%';
 const vx = r => nf(r, r >= 10 ? 0 : r >= 1 ? 1 : 2) + 'x';
-const faixa = F => F < 1e5 ? {m:5, t:'conta de até 100 mil: 5x'} : F < 5e5 ? {m:1, t:'conta de 100 a 500 mil: 1x'} : {m:.5, t:'conta acima de 500 mil: 0,5x'};
+const faixa = F => F < 1e5 ? {m:10, t:'conta de até 100 mil: 10x os seguidores'} : F < 5e5 ? {m:2, t:'conta de 100 a 500 mil: 2x'} : {m:1, t:'conta acima de 500 mil: 1x'};
+const CHAVE = ['comp', 'com', 'salv'];  // os números que mais dizem (compartilhar, comentar, salvar)
+const conta = at => String(at || '').trim().toLowerCase().replace(/^@/, '');
 
 function avaliar(d) {
+  // Régua v2 (03/12 ~17h, o aluno: "deixar ele um pouco mais difícil… pegar realmente o vídeo que tá bem… com views… com engajamento… fora da curva")
   const L = [];
   if (!d.age) return {v:null, motivo:'Escolha há quanto tempo o vídeo foi postado.', L, forca:0};
   if (d.age.id === 'old') return {v:'nao', motivo:'Postado há mais de 2 dias: fica de fora.', L:[{k:'f', t:'Só entram vídeos de até 2 dias (a sua regra, 03/12).'}], forca:0};
   if (!(d.F > 0) || !(d.V > 0)) return {v:null, motivo:'Preencha os seguidores e as views.', L, forca:0};
-  const f = d.age.f, piso = 2e4 * f, R = faixa(d.F);
-  const req = Math.max(piso, R.m * d.F * f), engPiso = Math.max(piso, .4 * R.m * d.F * f);
+  const f = d.age.f, piso = 3e4 * f;
+  let req, regra;
+  if (d.N > 0) { req = Math.max(piso, 5 * d.N * f); regra = `5x o normal da conta, ~${fmt(d.N)}`; }
+  else { const R = faixa(d.F); req = Math.max(piso, R.m * d.F * f); regra = R.t; }
   if (f < 1) L.push({k:'', t:`Postado ${d.age.t}: a régua vale ${f === .5 ? 'a metade' : '3/4'}, porque o vídeo ainda está subindo.`});
-  let alcance = d.V >= req, reqEf = req;
-  L.push({k: alcance ? 'q' : 'f', t:`Alcance: ${fmt(d.V)} views, ${vx(d.V / d.F)} os ${fmt(d.F)} seguidores (${R.t}; precisa de ${fmt(req)}).`});
-  if (d.N > 0) {
-    const alt = Math.max(piso, 3 * d.N * f), ok = d.V >= alt;
-    L.push({k: ok ? 'q' : 'f', t:`Normal da conta ~${fmt(d.N)}: o vídeo fez ${vx(d.V / d.N)} o normal (precisa de ${fmt(alt)}).`});
-    if (ok) alcance = true;
-    reqEf = Math.min(req, alt);
-  }
-  let vis = 0, ot = 0, md = 0, soma = 0, max = 0;
+  const alcance = d.V >= req;
+  L.push({k: alcance ? 'q' : 'f', t:`Fora da curva? ${fmt(d.V)} views, ${d.N > 0 ? vx(d.V / d.N) + ' o normal' : vx(d.V / d.F) + ' os seguidores'} (${regra}; precisa de ${fmt(req)}).`});
+  let vis = 0, ot = 0, md = 0, otChave = 0, soma = 0, max = 0;
   for (const m of MET) {
     const val = d.E[m.id];
     if (val == null) continue;
     const p = val / d.V * 100, lv = p >= m.ot ? 2 : p >= m.md ? 1 : 0;
-    vis++; if (lv === 2) ot++; else if (lv === 1) md++;
+    vis++; if (lv === 2) { ot++; if (CHAVE.includes(m.id)) otChave++; } else if (lv === 1) md++;
     soma += m.w * lv; max += m.w * 2;
     L.push({k: lv === 2 ? 'q' : lv === 1 ? 'm' : 'f', t:`${m.t}: ${pf(p)} das views, ${lv === 2 ? 'ótimo' : lv === 1 ? 'médio' : 'fraco'} (ótimo a partir de ${pf(m.ot)}).`});
   }
-  if (!vis) L.push({k:'', t:'Nenhum número de engajamento preenchido: vale só o alcance.'});
   let v, motivo;
   if (d.V < piso) { v = 'nao'; motivo = `Pouca view: precisa de pelo menos ${fmt(piso)} para um post de ${d.age.t}.`; }
-  else if (alcance) {
-    if (vis && !ot && !md) { v = 'talvez'; motivo = 'Muita view e quase nenhuma reação: pode ser view comprada ou vídeo que passa reto.'; }
-    else { v = 'baixar'; motivo = vis ? 'Passou do alcance para o tamanho da conta, com reação de verdade.' : 'Passou do alcance para o tamanho da conta.'; }
-  } else if (d.V >= engPiso) {
-    if (ot >= 2) { v = 'baixar'; motivo = 'Não passou do alcance, mas tem 2 números de engajamento ótimos ou mais.'; }
-    else if (ot >= 1 && (ot + md >= 2 || vis === 1)) { v = 'talvez'; motivo = vis === 1 ? 'Perto do alcance, e o único número que aparece é ótimo.' : 'Perto do alcance e com 1 número ótimo.'; }
-    else { v = 'nao'; motivo = 'Abaixo do alcance e sem engajamento forte.'; }
-  } else { v = 'nao'; motivo = `Abaixo do alcance para uma conta de ${fmt(d.F)} seguidores.`; }
+  else if (!alcance) { v = 'nao'; motivo = `Não está fora da curva: para ${d.N > 0 ? 'o normal dessa conta' : 'uma conta de ' + fmt(d.F) + ' seguidores'}, precisa de ${fmt(req)} views.`; }
+  else if (!vis) { v = 'talvez'; motivo = 'Fora da curva nas views, mas sem engajamento preenchido: preencha pelo menos os comentários.'; }
+  else if (otChave >= 1 || ot >= 2) { v = 'baixar'; motivo = 'Fora da curva nas views e com engajamento forte.'; }
+  else if (ot + md >= 1) { v = 'talvez'; motivo = 'Fora da curva nas views, mas o engajamento é só médio.'; }
+  else { v = 'nao'; motivo = 'Muita view e quase nenhuma reação: pode ser view comprada ou vídeo que passa reto.'; }
   if (d.same) {
     L.push({k:'q', t:'O mesmo roteiro já apareceu em outra conta: a receita da maioria.'});
-    if (v === 'talvez') { v = 'baixar'; motivo += ' Sobe para baixar: o roteiro se repete em outra conta.'; }
-    else if (v === 'nao' && d.V >= engPiso) { v = 'talvez'; motivo += ' Mas o roteiro se repete em outra conta.'; }
+    if (v === 'talvez' && vis) { v = 'baixar'; motivo += ' Sobe para baixar: o roteiro se repete em outra conta.'; }
   }
-  if (d.appyon) L.push({k:'m', t:'A conta vende Appyon: modelar a estrutura, nunca copiar a fala igual (aviso de 22/09).'});
-  const forca = Math.min(10, Math.min(d.V / reqEf, 4) / 4 * 5 + (vis ? soma / max * 4 : 2) + (d.same ? 1 : 0));
+  if (d.appyon) L.push({k:'m', t:'A conta vende Appyon: copiar tudo e, na fala, trocar o mínimo de palavras (aviso oficial de 22/09).'});
+  const forca = Math.min(10, Math.min(d.V / req, 4) / 4 * 5 + (vis ? soma / max * 4 : 1) + (d.same ? 1 : 0));
   return {v, motivo, L, forca};
 }
 
@@ -267,23 +262,33 @@ const limpaBotoes = (id, chave) => { st[chave] = null; for (const o of $(id).chi
 function resumoMet(it) {
   return MET.filter(m => it.E[m.id] != null).map(m => `${m.c} ${pf(it.E[m.id] / it.V * 100)}`).join(', ');
 }
-function renderLista() {
-  const ord = {baixar:0, talvez:1, nao:2};
+function efetivo() {
+  // no máximo 2 "baixar" por conta: o 3º em diante vira "talvez" (o aluno: "não quero olhar 10 contas e ter 15 vídeos para baixar")
+  const ord = {baixar:0, talvez:1, nao:2}, por = {};
   lista.sort((a, b) => ord[a.v] - ord[b.v] || b.forca - a.forca);
-  const c = {baixar:0, talvez:0, nao:0}; lista.forEach(i => c[i.v]++);
-  $('n').textContent = lista.length ? `· ${c.baixar} para baixar, ${c.talvez} talvez, ${c.nao} não` : '';
+  for (const it of lista) {
+    it.ve = it.v; it.extra = false;
+    if (it.v === 'baixar') { const k = conta(it.at) || ('sem@' + it.quando); por[k] = (por[k] || 0) + 1; if (por[k] > 2) { it.ve = 'talvez'; it.extra = true; } }
+  }
+  lista.sort((a, b) => ord[a.ve] - ord[b.ve] || b.forca - a.forca);
+}
+function renderLista() {
+  efetivo();
+  const c = {baixar:0, talvez:0, nao:0}; lista.forEach(i => c[i.ve]++);
+  $('n').textContent = lista.length ? `· ${c.baixar} para baixar${c.baixar > 10 ? ' (o ideal é até 10)' : ''}, ${c.talvez} talvez, ${c.nao} não` : '';
   $('items').innerHTML = lista.length ? lista.map((it, i) => {
     const link = /^https?:\/\//i.test(it.link) ? `<a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.link)}</a>` : '';
-    const extra = [resumoMet(it), it.N ? 'normal ~' + fmt(it.N) : '', it.same ? 'roteiro repetido' : '', it.appyon ? 'vende Appyon' : '', [it.quem, it.idade].filter(Boolean).join(', '), it.audio ? '♫ ' + it.audio : ''].filter(Boolean).join(' · ');
-    return `<div class="item"><span class="tag ${it.v}">${VERD[it.v].t}</span><div><b>${esc(it.at || 'sem @')}</b> · força ${nf(it.forca, 1)}<small>${fmt(it.F)} seguidores · ${fmt(it.V)} views (${vx(it.V / it.F)}) · ${esc(it.age)}</small>${extra ? `<small>${esc(extra)}</small>` : ''}${link ? `<small>${link}</small>` : ''}</div><button class="x" type="button" data-i="${i}" aria-label="Apagar este">apagar</button></div>`;
+    const extra = [it.extra ? '3º ou mais da mesma conta: só se for outro roteiro' : '', resumoMet(it), it.N ? 'normal ~' + fmt(it.N) : '', it.same ? 'roteiro repetido' : '', it.appyon ? 'vende Appyon' : '', [it.quem, it.idade].filter(Boolean).join(', '), it.audio ? '♫ ' + it.audio : ''].filter(Boolean).join(' · ');
+    return `<div class="item"><span class="tag ${it.ve}">${VERD[it.ve].t}</span><div><b>${esc(it.at || 'sem @')}</b> · força ${nf(it.forca, 1)}<small>${fmt(it.F)} seguidores · ${fmt(it.V)} views (${vx(it.V / it.F)}) · ${esc(it.age)}</small>${extra ? `<small>${esc(extra)}</small>` : ''}${link ? `<small>${link}</small>` : ''}</div><button class="x" type="button" data-i="${i}" aria-label="Apagar este">apagar</button></div>`;
   }).join('') : '<p class="vazio">Nada salvo ainda. Cada vídeo que você avaliar e salvar aparece aqui, do mais quente para o mais frio.</p>';
 }
 
 function textoLista() {
   const hoje = new Date().toLocaleDateString('pt-BR');
-  const linhas = lista.map((it, i) => [`${i + 1}. ${VERD[it.v].t.toUpperCase()}`, `força ${nf(it.forca, 1)}`, it.at || 'sem @', `${fmt(it.F)} seguidores`, `${fmt(it.V)} views (${vx(it.V / it.F)})`, it.age,
+  efetivo();
+  const linhas = lista.map((it, i) => [`${i + 1}. ${VERD[it.ve].t.toUpperCase()}${it.extra ? ' (3º ou mais da mesma conta)' : ''}`, `força ${nf(it.forca, 1)}`, it.at || 'sem @', `${fmt(it.F)} seguidores`, `${fmt(it.V)} views (${vx(it.V / it.F)})`, it.age,
     resumoMet(it), it.N ? 'normal ~' + fmt(it.N) : '', it.same ? 'mesmo roteiro em outra conta' : '', it.appyon ? 'vende Appyon' : '', [it.quem, it.idade].filter(Boolean).join(', '), it.audio ? 'áudio: ' + it.audio : '', it.link].filter(Boolean).join(' · '));
-  return `Mineração da Nora, ${hoje} (régua v1: até 2 dias; alcance 5x até 100 mil seguidores, 1x de 100 a 500 mil, 0,5x acima, ou 3x o normal; engajamento pela régua do Kallaway)\n` + linhas.join('\n');
+  return `Mineração da Nora, ${hoje} (régua v2, 03/12: até 2 dias; piso de 30 mil views; fora da curva = 10x os seguidores até 100 mil, 2x de 100 a 500 mil, 1x acima, ou 5x o normal; engajamento forte obrigatório; no máximo 2 por conta)\n` + linhas.join('\n');
 }
 
 const msg = (id, t) => { $(id).textContent = t; };
