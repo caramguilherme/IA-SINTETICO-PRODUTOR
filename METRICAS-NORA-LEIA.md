@@ -1756,3 +1756,16 @@ Todos os posts do Insta desde 27/10 (o Manifestation), pela hora de Brasília, c
 - **02/12 (o dia inteiro):** 0 cliques, 0 visualizações de página, 0 checkout, 0 vendas ("▼ 100,0%" contra 01/12; "0 perfis no período").
 - **03/12 (até 11h29):** 0, 0, 0, 0.
 - O dashboard novo do Tracker (desde 30/11) mostra só Cliques, Visualizações de página, Checkout e Vendas.
+
+### 03/12/2026 ~11h40 - a Biblioteca do Face (print do aluno; `MATERIAIS-PRINTS-METRICAS-03-12/face-biblioteca-1140.jpg`; só o registro)
+| Vídeo | Postado | Views | Visualizadores | 3 s | Tempo médio | Distribuição | Seguidores |
+|---|---|---|---|---|---|---|---|
+| nora91-FACE | 03/12 02h11 (~9h30) | 77 | 67 | 24 (31,2%) | 6 s | −0,5x | 0 |
+| nora90-FACE | 02/12 02h25 (~33 h) | 52 | 43 | 16 (30,8%) | 9 s | −0,9x | 1 |
+| nora89-FACE | 01/12 03h09 | 215 | 202 | 74 (34,4%) | 8 s | −6,3x | 0 |
+| nora88-FACE | 30/11 23h53 | 185 | 168 | 60 (32,4%) | 9 s | −7,2x | 0 |
+| nora87-FACE | 30/11 03h10 | 203 | 193 | 79 (38,9%) | 5 s | −8,2x | 0 |
+| nora86-FACE | 29/11 16h08 | 191 | 176 | 74 (38,7%) | 9 s | −0,2x | 1 |
+
+- **O story do Face de hoje (a foto, 03/12 02h08): 1 view** em ~9h30.
+- O nora90-FACE foi de 50 (02/12 ~15h40) para 52; o nora91-FACE, de ~70 (~8 h) para 77.
