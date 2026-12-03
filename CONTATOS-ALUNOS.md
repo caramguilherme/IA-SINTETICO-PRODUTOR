@@ -1831,3 +1831,25 @@ agora vou colocar uns videos de aquecimento no meio dos de venda pra ver se o in
 vc vai subir o insta com conta nova ou tentar recuperar essa?
 ```
 - **Fontes:** a aula 3 do sprint (a régua dos 10: ~60% com 100+; `MATERIAIS-SPRINT-3-02-12/LEIA.md`) e a aula 54 (1:37:19, "joga fora… cria outra"; `CLONE-ATIVO` 6.6); os roteiros de aquecimento da Nora de outubro (`PLANO-MVM`, 10/10); o nora81 (1.409); a 1ª venda do Face (25/11); o Castanho ("vende só pelo Face", 04/11) e o Vinicius Almeida ("100% Facebook", outubro), no quadro deste arquivo.
+
+## SUGERIDO (03/12/2026 ~12h; os 3 do #vitórias viram DM, a pedido do aluno: "sobre os 3 alunos que vc sugeriu responder no vitorias, eu quero chamar eles na dm"; substitui os textos 3, 4 e 5 de 03/12 ~11h40; uma mensagem para cada um; contam como enviadas)
+**David Nunes (DM):**
+```
+fala david, td bem? sou o guilherme aqui do mvm
+vi teu post no vitorias, brabo demais perder todas as contas no dia 19 e ainda fechar novembro assim
+to pensando em montar contingencia aqui e fiquei curioso: como vc recomeçou tão rapido? ja tinha contas reserva aquecidas ou criou do zero?
+```
+**Joana (DM):**
+```
+oi joana, td bem? sou o guilherme aqui do mvm
+vi teu post no vitorias, 1000 vendas num mes é surreal, parabens pra vc e pro teu pai!!
+to no comeco ainda (1 venda ate agr) e fiquei curioso: o que mudou no fim de outubro que fez disparar?
+```
+**Wendell Vieira (DM):**
+```
+fala wendell, td bem? sou o guilherme aqui do mvm
+vi teu post no vitorias, parabens pelo primeiro mes!
+to na mesma fase, a 1ª venda saiu dia 25/11, e queria trocar uma ideia
+vc vende mais pelo insta ou pelo face? e quantos perfis vc ta rodando?
+```
+- **Fontes:** os posts de 01 e 02/12 no #vitórias-dólar (o David perdeu as contas no dia 19; a Joana, 1.015 vendas, trabalha com o pai de 56 anos; o Wendell, 1ª venda em 19/11); a 1ª venda da Nora (25/11).
