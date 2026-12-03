@@ -1763,3 +1763,54 @@ uma duvida sobre o de 23k: o personagem abre a bolsa com os dolares e depois fal
 ```
 **Atualizada em 03/12 ~11h30, a pedido do aluno** ("seria interessante saber o seguinte: se o hook visual dele é… abrindo a bolsa com dolares no carro, o corpo do video (as falas), são do avatar falando no mesmo cenario do hook, ou nao?"): a última linha trocou a pergunta do 1º segundo e dos EUA pela do cenário e pelo link (para copiar o gancho igual, decisão do aluno). Conta como enviada a versão atualizada.
 **Fontes:** o nora90-FACE (65+ 32%, 45 a 54 32%, 55 a 64 10%: 74% com mais de 45); o horário (`METRICAS-NORA-LEIA.md`, 29/11 ~00h55 e 03/12 ~10h50: dos 7 posts de dia desde 27/10, 6 abaixo de 200); a aula 1 do sprint (`MATERIAIS-SPRINT-1-30-11/LEIA.md`: o Tracker por etapa, "a página não é o que o Reel prometeu"); o nora90 no Insta (3% aos 60 s); o pedido no T03 do nora91 em diante.
+
+## RECEBIDO e SUGERIDO (03/12/2026 ~11h40; DM do Lito.Miguelito, 03/12 01h39; print em `MATERIAIS-PRINTS-DMS-03-12/dm-lito-03-12-0139.png`)
+- **O aluno mandou em 02/12 20h37** a resposta sugerida (a estátua de São Miguel e a carta; "vc fala o nome dele na fala tb ou só aparece a carta?").
+- **O Lito (03/12 01h39):** "Falo o nome dele. Mas mano, eu tô batendo mto a cabeça pra arrumar minha copy / A estratégia q tô tentando agr é pegar hook q funcionou e jogando uma copy minha / CTA tipo a q o gustavão ensinou, mandando comentar e ir pra story / O q q vc tem tentado por aí?"
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+aqui to fazendo parecido mano
+em vez de escrever copy do zero, pego o video que acertou e passo pelos 3 prompts do iorhan (estrutura invisivel, modelagem e variações). sai uns 20 ganchos e 5 corpos e eu escolho
+passei o pedido de salvar, mandar e comentar pro começo do video, pq quase ngm chega no fim
+e agora vou fazer uns videos de aquecimento curtos no meio dos de venda, o gustavo falou na aula 3 que isso recupera o alcance
+e to minerando so video de até 2 dias com bem mais view que seguidor
+o cta de comentar + ir pro story tá trazendo clique pra vc?
+```
+- **Fontes:** a regra 4b (os 3 prompts; `copy-ia/`); o pedido no T03 do nora91 em diante; a aula 3 do sprint (`MATERIAIS-SPRINT-3-02-12/LEIA.md`); a mineração de até 2 dias (`ferramentas-painel/mineracao/LEIA.md`).
+
+## SUGERIDO (03/12/2026 ~11h40; alunos novos e conversas paradas, a pedido do aluno: "queria chamar alguns alunos novos, pra conversar com mais gente, pegar mais dicas, insights… tem alunos que estao vendendo e postaram no vitorias dolar agora dia 01"; uma mensagem para cada um; contam como enviadas)
+**Quem fica de fora agora (a nossa última mensagem segue sem resposta; regra de nunca mandar 2):** Felipe Peres e Thiago (39ª leitura, 02/12), carloscs (18/11), Castanho, Jessica Bento (06/11), joao (Sargento), Thawam (28/11) e Lívia (DM de 18/11; a ela, só o parabéns público, sem pergunta).
+
+**1. briza, DM** (ajudou em outubro; R$ 10.032 em novembro, 147 vendas, "somente de um perfil insta e 1 facebook"; 25.817 cliques, 1.478 checkouts, 142 vendas no Tracker):
+```
+fala briza, td bem? vc me deu umas dicas em outubro sobre cenario validado, me ajudou mt
+vi teu resultado de novembro com 1 insta e 1 face, brabo demais
+qual dos 2 vendeu mais? e quantos videos por dia vc postava em cada?
+```
+**2. Vinicius Almeida, DM** (fechada em 03/11, voltar com resultado; 100% Face em outubro; R$ 13.781 em novembro, 181 vendas, 36.689 cliques):
+```
+fala vinicius, voltando com o resultado q fiquei de te contar
+minha primeira venda veio do face, como vc falou. mas desde 25/11 a pagina travou em ~200 views, os ultimos nem chegaram a 100
+quando a tua pagina trava assim, o que vc faz? muda o gancho, o formato ou posta mais?
+e parabens pelo novembro mano
+```
+**3. David Nunes, #vitórias-dólar, respondendo à de 01/12 13h42** (R$ 24.842, 323 vendas; perdeu todas as contas no dia 19 e recomeçou):
+```
+brabo demais david, perder tudo no dia 19 e ainda fechar assim
+como vc recomeçou tão rapido? já tinha contas reserva aquecidas ou criou do zero?
+```
+**4. Joana, #vitórias-dólar, respondendo à de 02/12 12h39** (1.015 vendas em novembro; 177.986 cliques, 10.601 checkouts):
+```
+parabéns joana, 1000 vendas num mes é surreal!!
+o que mudou no fim de outubro que fez disparar?
+```
+**5. Wendell Vieira, #vitórias-dólar, respondendo à de 01/12 17h15** (1º mês, 1ª venda em 19/11, 20 vendas; a mesma fase da Nora):
+```
+parabéns wendell! tô na mesma fase, 1ª venda saiu esses dias
+vc vende mais pelo insta ou pelo face?
+```
+**6. Lívia, #vitórias-dólar, respondendo à de 02/12 10h22** (R$ 8.418, 115 vendas; agradeceu quem ajudou pela DM):
+```
+parabéns lívia!! mt merecido, bora pra cima
+```
+- **Fontes:** os posts de 01 e 02/12 no #vitórias-dólar (`HISTORICO-DISCORD/vitorias-dolar_01-12_00h15_a_02-12_18h49.md`, com a descrição dos prints); o quadro deste arquivo (briza, Vinicius Almeida, os que esperam resposta); o Face da Nora (`METRICAS-NORA-LEIA.md`: ~200 desde 25/11, nora90-FACE 50, nora91-FACE ~70).
