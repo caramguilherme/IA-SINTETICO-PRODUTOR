@@ -1,8 +1,11 @@
 """Mineração em lotes: baixa só os vídeos NOVOS de uma pasta pública do Drive,
-tira o áudio, transcreve (faster-whisper "small") e monta uma folha de quadros por vídeo.
+tira o áudio, transcreve (faster-whisper "small"), monta uma folha de quadros por vídeo e,
+desde 03/12/2026, analisa o som de cada um (o riser, o impacto, o whoosh, o sino, a música:
+`ferramentas-painel/ferramentas/analisar_audio.py`, ~1,5 min por vídeo), com a comparação
+entre os vídeos em TRABALHO/som/COMPARACAO-SOM.md.
 
 Uso (rodar com python3 -I; os arquivos baixados ficam fora do repositório):
-  HF_HUB_DISABLE_XET=1 python3 -I ferramentas-painel/mineracao/minerar.py PASTA_ID TRABALHO REGISTRO.tsv
+  HF_HUB_DISABLE_XET=1 python3 -I ferramentas-painel/mineracao/minerar.py PASTA_ID TRABALHO REGISTRO.tsv [--sem-som]
 
 - PASTA_ID: o id da pasta do Drive (a parte depois de /folders/).
 - TRABALHO: uma pasta no scratchpad (os vídeos leves, os .wav, os .json e as folhas).
@@ -25,7 +28,8 @@ def baixar(i, n, w):
         if sh(['curl', '-sS', '-L', '-o', v, f'https://drive.usercontent.google.com/download?id={i}&export=download&confirm=t']).returncode == 0:
             break
     sh(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', v, '-vn', '-ac', '1', '-ar', '16000', os.path.join(w, f'm{n}.wav')])
-    sh(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', v, '-vf', 'scale=-2:960', '-c:v', 'libx264', '-crf', '28', '-preset', 'veryfast', '-an', os.path.join(w, f'm{n}-leve.mp4')])
+    # o vídeo leve fica COM o som (desde 03/12): a análise do som (o riser, a música) roda nele
+    sh(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', v, '-vf', 'scale=-2:960', '-c:v', 'libx264', '-crf', '28', '-preset', 'veryfast', '-c:a', 'aac', '-b:a', '160k', os.path.join(w, f'm{n}-leve.mp4')])
     d = sh(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', v]).stdout.strip()
     os.remove(v)
     return float(d or 0)
@@ -64,8 +68,24 @@ def folha(n, w, d):
     dr.text((5, 10), f'm{n}  ({d:.0f} s)', fill='black', font=fonte)
     im.save(os.path.join(w, f'folha-m{n}.jpg'), quality=80)
 
+def analisar_som(ns, w):
+    """O som de cada vídeo novo e a comparação de todos os do TRABALHO (analisar_audio.py)."""
+    aqui = os.path.dirname(os.path.abspath(__file__))
+    ana = os.path.join(aqui, '..', 'ferramentas', 'analisar_audio.py')
+    som = os.path.join(w, 'som')
+    env = dict(os.environ, NORA_SOM_THREADS='2')  # 2 análises juntas, com 2 núcleos cada (~30% mais rápido que 1 a 1)
+    for k in range(0, len(ns), 2):
+        ps = [(n, subprocess.Popen([sys.executable, '-I', ana, som, os.path.join(w, f'm{n}-leve.mp4')], env=env,
+                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)) for n in ns[k:k + 2]]
+        for n, pr in ps:
+            out, err = pr.communicate()
+            linha = [l for l in out.splitlines() if l.strip()]
+            print('som', n, linha[-1] if linha else err[-300:], flush=True)
+    subprocess.run([sys.executable, '-I', ana, som, '--comparar'])
+
 def main():
-    pasta, w, reg = sys.argv[1:4]
+    sem_som = '--sem-som' in sys.argv
+    pasta, w, reg = [a for a in sys.argv[1:] if a != '--sem-som'][:3]
     os.makedirs(w, exist_ok=True)
     feitos = {}
     if os.path.exists(reg):
@@ -89,6 +109,8 @@ def main():
     transcrever([n for n, _, _ in novos], w)
     for n, _, _ in novos:
         folha(n, w, durs[n])
+    if not sem_som:
+        analisar_som([n for n, _, _ in novos], w)
     novo_reg = not os.path.exists(reg)
     with open(reg, 'a') as f:
         if novo_reg:

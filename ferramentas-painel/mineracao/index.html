@@ -101,6 +101,7 @@ td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{col
       <fieldset><legend>Quem aparece <span class="hint">opcional</span></legend><div class="seg" id="quem" role="group" aria-label="Quem aparece"></div></fieldset>
       <fieldset><legend>Idade aparente <span class="hint">opcional</span></legend><div class="seg" id="idade" role="group" aria-label="Idade aparente"></div></fieldset>
       <div><label for="link">Link do vídeo <span class="hint">opcional</span></label><input type="text" id="link" inputmode="url" placeholder="cole o link do post" autocapitalize="off"></div>
+      <div><label for="audio">Áudio do Reel <span class="hint">opcional: o nome que aparece embaixo do perfil, com a notinha (ex.: "Áudio original" ou "Música · Artista"); é o único jeito de eu saber o nome da música</span></label><input type="text" id="audio" placeholder="o nome do áudio" autocapitalize="off"></div>
       <div class="btns"><button class="btn main" id="save" type="submit" disabled>Salvar na lista</button><button class="btn" id="novo" type="button">Nova conta</button></div>
       <p class="hint" id="save-msg" aria-live="polite"></p>
     </form>
@@ -229,7 +230,7 @@ function dados() {
   const E = {};
   for (const m of MET) { const x = parseN($('m-' + m.id).value); E[m.id] = (x == null || isNaN(x)) ? null : x; }
   return {at: $('at').value.trim(), F: parseN($('seg').value), V: parseN($('views').value), N: parseN($('normal').value), age: AGES.find(a => a.id === st.age) || null,
-          E, same: $('same').checked, appyon: $('appyon').checked, quem: st.quem, idade: st.idade, link: $('link').value.trim()};
+          E, same: $('same').checked, appyon: $('appyon').checked, quem: st.quem, idade: st.idade, link: $('link').value.trim(), audio: $('audio').value.trim()};
 }
 
 function render() {
@@ -273,7 +274,7 @@ function renderLista() {
   $('n').textContent = lista.length ? `· ${c.baixar} para baixar, ${c.talvez} talvez, ${c.nao} não` : '';
   $('items').innerHTML = lista.length ? lista.map((it, i) => {
     const link = /^https?:\/\//i.test(it.link) ? `<a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.link)}</a>` : '';
-    const extra = [resumoMet(it), it.N ? 'normal ~' + fmt(it.N) : '', it.same ? 'roteiro repetido' : '', it.appyon ? 'vende Appyon' : '', [it.quem, it.idade].filter(Boolean).join(', ')].filter(Boolean).join(' · ');
+    const extra = [resumoMet(it), it.N ? 'normal ~' + fmt(it.N) : '', it.same ? 'roteiro repetido' : '', it.appyon ? 'vende Appyon' : '', [it.quem, it.idade].filter(Boolean).join(', '), it.audio ? '♫ ' + it.audio : ''].filter(Boolean).join(' · ');
     return `<div class="item"><span class="tag ${it.v}">${VERD[it.v].t}</span><div><b>${esc(it.at || 'sem @')}</b> · força ${nf(it.forca, 1)}<small>${fmt(it.F)} seguidores · ${fmt(it.V)} views (${vx(it.V / it.F)}) · ${esc(it.age)}</small>${extra ? `<small>${esc(extra)}</small>` : ''}${link ? `<small>${link}</small>` : ''}</div><button class="x" type="button" data-i="${i}" aria-label="Apagar este">apagar</button></div>`;
   }).join('') : '<p class="vazio">Nada salvo ainda. Cada vídeo que você avaliar e salvar aparece aqui, do mais quente para o mais frio.</p>';
 }
@@ -281,7 +282,7 @@ function renderLista() {
 function textoLista() {
   const hoje = new Date().toLocaleDateString('pt-BR');
   const linhas = lista.map((it, i) => [`${i + 1}. ${VERD[it.v].t.toUpperCase()}`, `força ${nf(it.forca, 1)}`, it.at || 'sem @', `${fmt(it.F)} seguidores`, `${fmt(it.V)} views (${vx(it.V / it.F)})`, it.age,
-    resumoMet(it), it.N ? 'normal ~' + fmt(it.N) : '', it.same ? 'mesmo roteiro em outra conta' : '', it.appyon ? 'vende Appyon' : '', [it.quem, it.idade].filter(Boolean).join(', '), it.link].filter(Boolean).join(' · '));
+    resumoMet(it), it.N ? 'normal ~' + fmt(it.N) : '', it.same ? 'mesmo roteiro em outra conta' : '', it.appyon ? 'vende Appyon' : '', [it.quem, it.idade].filter(Boolean).join(', '), it.audio ? 'áudio: ' + it.audio : '', it.link].filter(Boolean).join(' · '));
   return `Mineração da Nora, ${hoje} (régua v1: até 2 dias; alcance 5x até 100 mil seguidores, 1x de 100 a 500 mil, 0,5x acima, ou 3x o normal; engajamento pela régua do Kallaway)\n` + linhas.join('\n');
 }
 
@@ -297,10 +298,10 @@ $('f').addEventListener('submit', e => {
   e.preventDefault();
   if (!ultimo || !ultimo.r.v) return;
   const {d, r} = ultimo;
-  lista.push({at: d.at, F: d.F, V: d.V, N: d.N > 0 ? d.N : null, age: d.age.t, E: d.E, same: d.same, appyon: d.appyon, quem: d.quem, idade: d.idade, link: d.link, v: r.v, forca: Math.round(r.forca * 10) / 10, quando: Date.now()});
+  lista.push({at: d.at, F: d.F, V: d.V, N: d.N > 0 ? d.N : null, age: d.age.t, E: d.E, same: d.same, appyon: d.appyon, quem: d.quem, idade: d.idade, link: d.link, audio: d.audio, v: r.v, forca: Math.round(r.forca * 10) / 10, quando: Date.now()});
   guarda(); renderLista();
   msg('save-msg', `Salvo: ${VERD[r.v].t}${d.at ? ' · ' + d.at : ''}. A conta e os seguidores ficaram; preencha o próximo vídeo.`);
-  for (const id of ['views', 'link', ...MET.map(m => 'm-' + m.id)]) $(id).value = '';
+  for (const id of ['views', 'link', 'audio', ...MET.map(m => 'm-' + m.id)]) $(id).value = '';
   $('same').checked = false;
   limpaBotoes('age', 'age'); limpaBotoes('quem', 'quem'); limpaBotoes('idade', 'idade');
   render(); $('views').focus();

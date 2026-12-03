@@ -1769,3 +1769,25 @@ Todos os posts do Insta desde 27/10 (o Manifestation), pela hora de Brasília, c
 
 - **O story do Face de hoje (a foto, 03/12 02h08): 1 view** em ~9h30.
 - O nora90-FACE foi de 50 (02/12 ~15h40) para 52; o nora91-FACE, de ~70 (~8 h) para 77.
+
+### 03/12/2026 ~16h - o Insta do nora90 (~33h40) e do nora91 (~10 h) (prints do aluno de ~12h15; `MATERIAIS-PRINTS-METRICAS-03-12/nora90-insta-*.png` e `nora91-insta-*.png`; só o registro, a leitura vem com o "terminei")
+| | nora90 (o 11:11) | nora91 (a sorte, o pedido no T03) |
+|---|---|---|
+| Views / viewers | 168 / 167 (acima do típico, ~150) | 123 / 115 (abaixo do típico, ~145) |
+| Skip / 3 s | 71,9% / 30% | 52,2% / 47% |
+| 8 s / 15 s / 30 s / 60 s | 19% / 13% / 10% / 2% | 13% / 7% / 4% / 2% |
+| Tempo médio | 7 s | 7 s |
+| Curtidas / comentários / compart. / salvos | 1 / 1 / 2 / 2 | 2 / 1 / 0 / 1 |
+| Visitas ao perfil / follows | 1 / 0 | não apareceu / 0 |
+| Seguidores na plateia | 2,4% | 3,3% |
+| 45+ (45-54, 55-64, 65+) | 51,1% (23,2 + 19 + 8,9) | 59,1% (25,4 + 18,9 + 14,8) |
+| Países | EUA 42,3%, Reino Unido 10,1%, Austrália 7,7%, Canadá 6,5%, Alemanha 3% | EUA 42,6%, Austrália 8,2%, Canadá 8,2%, Reino Unido 4,9%, Irã 3,3% |
+
+## 03/12/2026 ~16h20, a leitura do lote de 03/12 (o aluno: "quando você terminar… a ferramenta de som, considere a frase terminei")
+- **O gancho do nora91 segurou: 47% aos 3 s** (skip 52,2%), contra 30% do nora90 (o 11:11) e perto das letras (42 a 54%). "You're about to have people asking how your luck changed so fast." funcionou como abertura.
+- **Mas o nora91 perdeu quase tudo entre os 3 e os 8 s: de 47% para 13%.** Ficaram 28% de quem passou dos 3 s, contra 63% no nora90 (30 → 19%) e ~74% no pacote do nora81 (54 → 40%). **O que mudou nesse trecho foi o T03:** o pedido "Now save this video, send it to a woman who needs this blessing, and comment amen below." (~6 s), no lugar de "Now, this part matters." do nora90 (`build_fase_gancho.py`, 02/12 ~16h40). E o pedido não trouxe engajamento: 0 compartilhamento e 1 salvo, contra 2 e 2 do nora90, que pedia aos ~50 s. É 1 caso (mudaram também a cozinha, a v4b e a troca de plano), mas é o trecho que mudou e é onde a curva despenca.
+- **A plateia que fica é mais velha:** 45+ é 51% (nora90) e 59% (nora91) no Insta; EUA ~42% nos 2 (postados de madrugada). Pesa na decisão da avatar mais velha.
+- **Face:** a fase do gancho ficou abaixo de 100 (nora90-FACE 52 em ~33 h; nora91-FACE 77 em ~9h30), contra 185 a 215 do nora86 ao nora89; ~31% aos 3 s (antes, 32 a 39%). O story do Face, 1 view.
+- **Tracker:** 0 cliques em 02/12 e em 03/12 (até 11h29). Com ~120 a 170 views no Insta, ~50 a 80 no Face e 2% chegando aos 60 s, quase ninguém chega ao CTA: o gargalo continua antes do clique.
+- **Para os próximos painéis (proposta; espera o ok do aluno):** (1) nada de pedido nos primeiros 8 s dos vídeos de venda: o T03 volta a ser uma frase que segura ("Now, this part matters." ou o re-gancho da mineração); (2) nos aquecimentos, o pedido (comentar, seguir, mandar) sai do 2º take e vai para depois da promessa principal (~10 a 15 s); (3) a abertura do nora91 entra como candidata na reconstrução do nora92 ao nora97, junto com o que a mineração trouxer.
+- **A régua de 24 h do nora91:** ~02h14 de 04/12. **Dashboard:** asset `/_blob/d2841455bb05abbef759159f316c8e45`, `datasets/metricas` na versão 3.

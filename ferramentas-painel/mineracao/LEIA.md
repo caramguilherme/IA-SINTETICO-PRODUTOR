@@ -19,3 +19,7 @@ Com os números da mineração de 29/11 (supondo 1 a 2 dias): o de 1,5 mi da @so
 
 ## Como a lista chega
 O aluno salva cada vídeo avaliado; a lista fica no navegador dele (localStorage, só como rascunho) e vai para mim pelo botão "Copiar a lista para o Claude", junto com os vídeos baixados (Drive). A régua muda com o uso: anotar aqui cada ajuste, com a data.
+
+## O campo "Áudio do Reel" (03/12 ~16h, versão 1796310671-80aa, no mesmo link)
+- **Por quê:** o nome da música não sai da análise do som (o `ferramentas/analisar_audio.py` diz onde entra o riser, se tem música e de que tipo, mas não o nome). O Reel mostra o nome embaixo do perfil, com a notinha: "Áudio original" ou "Música · Artista".
+- **Como:** campo opcional; vai na lista e no texto copiado para mim ("áudio: …"); limpa a cada vídeo salvo. Testado no Chromium (salva, aparece na lista, vai no texto; sem erro no console).

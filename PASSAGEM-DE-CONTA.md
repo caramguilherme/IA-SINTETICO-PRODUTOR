@@ -14,7 +14,7 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra.
 **[02/12 ~13h45, feito na conta nova: branch trazida, ambiente `ia-sintetico-produtor` criado, painéis do nora91 ao nora97 em 1 versão e publicados, dashboard recriado (links no `CLAUDE.md`, seção 1). Faltam as perguntas do item 5.]**
 
 1. **Trazer a branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge origin/claude/lucid-planck-zz5ob8`, na branch que o sistema der. Se for outra, trabalhar nela e anotar o nome no `CLAUDE.md`, seção 1.
-2. **Ambiente:** `pip install -q faster-whisper gdown yt-dlp` e testar a rede: `curl -sS -o /dev/null -w "%{http_code}" https://drive.usercontent.google.com` e o mesmo para https://huggingface.co e https://www.loom.com. Se der 403, o passo 1b da seção 3.
+2. **Ambiente:** `pip install -q faster-whisper gdown yt-dlp` (e, para o som da mineração, `pip install -q librosa scipy soundfile onnxruntime transformers matplotlib`) e testar a rede: `curl -sS -o /dev/null -w "%{http_code}" https://drive.usercontent.google.com` e o mesmo para https://huggingface.co e https://www.loom.com. Se der 403, o passo 1b da seção 3.
 3. **Ler antes de responder:**
    - o `CLAUDE.md` inteiro (o estado da seção 1 e o diário de 02/12 na seção 4);
    - o `REGRAS-DA-NORA.md` inteiro, com as regras novas de 02/12:

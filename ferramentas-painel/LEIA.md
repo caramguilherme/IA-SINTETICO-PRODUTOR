@@ -40,7 +40,7 @@ Só ficam aqui as ferramentas em uso. Os scripts antigos (painéis de 22/10 a 10
 - **`METRICAS-NORA.csv`:** BOM e CRLF; ler e gravar com `newline=''`, `encoding='utf-8-sig'` e `csv.DictWriter(..., lineterminator='\r\n')` (com `\n` o git mostra o arquivo inteiro mudado).
 
 ## Mineração em lotes: `mineracao/` (23/11/2026)
-- `minerar.py`: lista a pasta pública do Drive (pela visão `embeddedfolderview`, que mostra todos os arquivos; a página normal para em 50) e **baixa só os vídeos novos**, pelo id do Drive no registro do repositório. De cada vídeo, tira o áudio, uma cópia leve em 540p, a transcrição (faster-whisper "small") e uma folha de quadros (0, 1, 2, 3, 5 s e 20% a 80% e o fim). O vídeo original é apagado. A numeração continua de onde parou (m59, m60…).
+- `minerar.py`: lista a pasta pública do Drive (pela visão `embeddedfolderview`, que mostra todos os arquivos; a página normal para em 50) e **baixa só os vídeos novos**, pelo id do Drive no registro do repositório. De cada vídeo, tira o áudio, uma cópia leve em 540p, a transcrição (faster-whisper "small") e uma folha de quadros (0, 1, 2, 3, 5 s e 20% a 80% e o fim). O vídeo original é apagado. A numeração continua de onde parou (m59, m60…). **Desde 03/12, a cópia leve fica com o som e cada vídeo passa pelo `ferramentas/analisar_audio.py`** (o riser, o impacto, o whoosh, o sino e a música; em `TRABALHO/som/`, com o `COMPARACAO-SOM.md`; ~1,5 a 2 min por vídeo, 2 juntos); `--sem-som` pula essa parte.
   - Uso: `HF_HUB_DISABLE_XET=1 python3 -I ferramentas-painel/mineracao/minerar.py PASTA_ID <pasta no scratchpad> referencias-virais/AAAA-MM-DD-mineracao/processados.tsv`.
   - O registro de 23/11 é `referencias-virais/2026-11-23-mineracao/processados.tsv` (m01 a m58, lote das 14h28).
 
