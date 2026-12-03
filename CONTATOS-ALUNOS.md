@@ -1790,11 +1790,11 @@ qual dos 2 vendeu mais? e quantos videos por dia vc postava em cada?
 **1b. briza respondeu (DM, 03/12 13h29, áudio de 42 s; o aluno transcreveu ~17h40):**
 > Irmão suave, valeu, Guilherme, tamo junto, mano. Mano, que tipo assim, a conta Facebook, mano, ela começou a destravar depois de... Tipo assim, eu apenas peguei os vídeos que eu tava postando no Insta e botei pra rodar no Facebook, entendeu, mano? E começou a partir do dia 13, eu acho, 14. Aí ela começou a vender. Depois de uns 3, 4 dias já, tá ligado? Porque, né, os vídeos já estavam validados, tudo. E, mas o que mais vendeu foi o Instagram, né, mano? Sempre. Mas agora, tipo assim, por exemplo, ontem eu botei o resultado ali no Vitórias ali, mano. Foi 6 Facebook, 6 Instagram, tá ligado?
 
-- **O que fica:** o Insta foi o que mais vendeu; o Face destravou com os vídeos já validados no Insta (a partir de ~13 ou 14/11, vendendo 3 a 4 dias depois); em 02/12, 6 vendas no Face e 6 no Insta. É o que a Nora já faz (o Face com a versão do vídeo do Insta). Ele não disse quantos vídeos por dia posta em cada.
-- **A resposta (a pergunta que faltou, e se os vídeos são novos ou repetidos; enviada pelo aluno, conta como enviada):**
+- **O que fica:** o Insta foi o que mais vendeu; o Face destravou com os vídeos já validados no Insta (a partir de ~13 ou 14/11, vendendo 3 a 4 dias depois); "ontem… foi 6 Facebook, 6 Instagram" (o aluno ficou na dúvida se são vendas ou contas; pelo "mas agora", que compara qual rede vende mais, leio vendas de 02/12, a confirmar; o post de 02/12 no #vitórias-dólar não está na 39ª leitura, que vai até 18h49, e o de 01/12 era o de novembro, com 1 Insta e 1 Face). É o que a Nora já faz (o Face com a versão do vídeo do Insta). Ele não disse quantos vídeos por dia posta em cada.
+- **A resposta (confirma se o 6 e 6 são vendas e pergunta o que faltou; enviada pelo aluno, conta como enviada):**
 ```
 valeu demais mano, faz sentido, valida no insta e depois joga no face
-hj vc posta quantos por dia em cada um? e sao videos novos todo dia ou vc repete os que ja validaram?
+esses 6 e 6 de ontem foram vendas, ne? e hj vc posta quantos videos por dia em cada um?
 ```
 
 **2. Vinicius Almeida, DM** (fechada em 03/11, voltar com resultado; 100% Face em outubro; R$ 13.781 em novembro, 181 vendas, 36.689 cliques):
