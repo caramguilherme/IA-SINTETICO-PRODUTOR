@@ -1842,6 +1842,18 @@ vc vai subir o insta com conta nova ou tentar recuperar essa?
 ```
 - **Fontes:** a aula 3 do sprint (a régua dos 10: ~60% com 100+; `MATERIAIS-SPRINT-3-02-12/LEIA.md`) e a aula 54 (1:37:19, "joga fora… cria outra"; `CLONE-ATIVO` 6.6); os roteiros de aquecimento da Nora de outubro (`PLANO-MVM`, 10/10); o nora81 (1.409); a 1ª venda do Face (25/11); o Castanho ("vende só pelo Face", 04/11) e o Vinicius Almeida ("100% Facebook", outubro), no quadro deste arquivo.
 
+## SUGERIDO (03/12/2026 ~18h; DM ao Caio1094, voltar com o resultado; o aluno colou a conversa inteira, de 16/11 a 26/11 10h42)
+- **Onde parou:** o nosso fechamento de 26/11 10h42 ("quando eu testar aqui te conto como foi"), sem resposta; voltar com o resultado prometido é a exceção da regra de não mandar 2 (como o Vinicius Almeida em 03/12).
+- **O resultado que dá para contar:** a dica dele de 17/11 ("ve oq ta mais viral nas ultimas 48h, tenta fazer na sua") virou a mineração; o nora81 foi a ~1,4 mil no Insta (17 compartilhamentos e 17 salvos com ~9 h) e a 1ª venda saiu em 25/11, pelo Face. As 4 versões de um vídeo no Insta (o método dele de 25/11) ainda não rodaram (a `FILA`, item 6: só quando um vídeo do Insta for bem), então não entram na mensagem.
+- **A pergunta:** o aquecimento numa conta que já vende (a aula 3 do sprint: "entrega caindo, volte ao aquecimento"; o aluno não sabe como é o vídeo de aquecimento, `GUIA-VIDEO-DE-AQUECIMENTO.md`); o Caio já disse em 23/11 que no aquecimento o vídeo é o mesmo, com o CTA de comentar e seguir, mas falando de conta nova.
+```
+salve caio, voltando como prometi
+a tua dica de copiar o que ta mais viral nas ultimas 48h deu certo: um video foi pra 1,4k no insta, o maior em semanas, e a 1ª venda saiu dia 25/11 pelo face
+agora a entrega caiu de novo, insta em 150 e face abaixo de 100
+o gustavo falou na aula 3 pra voltar ao aquecimento quando a entrega cai
+vc ja fez isso numa conta que ja vendia? o video de aquecimento era o de venda so trocando o cta, ou outra coisa?
+```
+
 ## RECEBIDO e SUGERIDO (03/12/2026 ~17h55; DM do Wendell Vieira, 13h23; print em `MATERIAIS-PRINTS-DMS-03-12/dm-wendell-03-12-1323.png`)
 - **O aluno mandou em 03/12 11h28** a DM sugerida às ~12h (insta ou face? quantos perfis?).
 - **O Wendell:** "Fala irmão beleza / Valeu mano tmj / Mano eu estou rodando Facebook e no insta ainda n virou, Facebook tá caindo algumas páginas mas eu trabalho com quantidade sabe / Tenho muitos avatares, depois que eu ativei o 2FA nas contas melhorou as e tá caindo menos / Instagram eu vou dar uma atenção maior e criar os avatares que validado no Facebook".
