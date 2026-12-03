@@ -59,7 +59,7 @@ V = {
         lugar_en='on the edge of her bed', luz='warm bedside lamp light at night', som='quiet bedroom sound at night',
         bandeira_pt='a bandeira num quadro de madeira na parede verde-sálvia, acima do criado-mudo'),
     'nora91': dict(
-        dia='d0112', pref='cozinha', hora='assim que ficar pronto, na noite de 02/12', prazo='assim que terminar de gerar',
+        dia='d0112', pref='cozinha', hora='até ~02h15 de 03/12 (madrugada; 00h15 em Nova York)', prazo='assim que terminar de gerar',
         data='Thursday, December third', codigo='G07', porta='PROMESSA (o "você está prestes a…")',
         gancho="You're about to have people asking how your luck changed so fast.",
         g_gancho='her eyebrows lift with a bright, excited look and a knowing smile grows', suf='sorte',
@@ -73,7 +73,7 @@ V = {
         lugar_en='at her kitchen island', luz='soft natural morning daylight from the kitchen window', som='quiet kitchen sound in the morning',
         bandeira_pt='a bandeira estampada na camiseta, à mostra'),
     'nora92': dict(
-        dia='d0212', pref='sala', hora='23h30 de 02/12 (quarta; 21h30 em Nova York)', prazo='até ~22h45 de 02/12',
+        dia='d0212', pref='sala', hora='18h00 de 03/12 (quinta; 16h em Nova York)', prazo='até ~17h15 de 03/12',
         data='Friday, December fourth', codigo='G03', porta='CURIOSIDADE (a "fofoca": alguém mais recebeu?)',
         gancho="Did anyone else get the message Archangel Michael sent last night? One of you really needs to hear it.",
         g_gancho='she tilts her head slightly with a curious, serious look', suf='mensagem-ontem',
@@ -87,7 +87,7 @@ V = {
         lugar_en='on her living room sofa', luz='soft afternoon daylight from the large window', som='quiet living room sound in the afternoon',
         bandeira_pt='a bandeira pendurada na vertical na parede branca'),
     'nora93': dict(
-        dia='d0212', pref='varanda', hora='03h00 de 03/12 (01h de quinta em Nova York)', prazo='até ~02h15 de 03/12',
+        dia='d0212', pref='varanda', hora='21h00 de 03/12 (quinta; 19h em Nova York)', prazo='até ~20h15 de 03/12',
         data='Friday, December fourth', codigo='G01', porta='MEDO (o aviso)',
         gancho="Don't say the universe didn't warn you, because this one is for a woman watching right now.",
         g_gancho='she leans in slightly toward the lens with a serious, warning look', suf='aviso-universo',
@@ -101,7 +101,7 @@ V = {
         lugar_en='in the rocking chair on her front porch', luz='soft natural dusk light on the porch', som='quiet porch sound at dusk with distant birds',
         bandeira_pt='a bandeira no poste da varanda'),
     'nora94': dict(
-        dia='d0212', pref='garagem', hora='20h00 de 03/12 (quinta; 18h em Nova York)', prazo='até ~19h15 de 03/12',
+        dia='d0212', pref='garagem', hora='0h00 de 04/12 (22h de quinta em Nova York)', prazo='até ~23h15 de 03/12',
         data='Friday, December fourth', codigo='G19', porta='QUEBRA DE OBJEÇÃO ("você não está louca")',
         # 02/12 ~02h: era "You're not crazy, that number…": a abertura curta antes da vírgula (embolou no T09 do nora90 e no T10 do nora89); com o ponto
         # do G19, o "You're not crazy." (3 palavras) caberia no fim do CTA do Face e a Central juntaria. Uma frase só, com a abertura de 7 palavras:
@@ -117,7 +117,7 @@ V = {
         lugar_en='at the workbench in her garage', luz='natural daylight coming in through the open garage door', som='quiet garage sound in the daytime',
         bandeira_pt='a bandeira pendurada na vertical no painel de ferramentas'),
     'nora95': dict(
-        dia='d0312', pref='escritorio', hora='23h30 de 03/12 (quinta; 21h30 em Nova York)', prazo='até ~22h45 de 03/12',
+        dia='d0312', pref='escritorio', hora='18h00 de 04/12 (sexta; 16h em Nova York)', prazo='até ~17h15 de 04/12',
         data='Saturday, December fifth', codigo='G05', porta='DOR / PROBLEMA (o app do banco antes de dormir)',
         gancho="If you've been checking your bank app before bed and pretending you're fine, stop scrolling.",
         gancho_face="If you've been lying awake doing the math and pretending you're fine, stop scrolling.",
@@ -131,7 +131,7 @@ V = {
         lugar_en='at her home office desk', luz='bright natural morning daylight', som='quiet home office sound in the morning',
         bandeira_pt='a bandeira num quadro preto na parede, ao lado da estante'),
     'nora96': dict(
-        dia='d0312', pref='banheiro', hora='03h00 de 04/12 (01h de sexta em Nova York)', prazo='até ~02h15 de 04/12',
+        dia='d0312', pref='banheiro', hora='21h00 de 04/12 (sexta; 19h em Nova York)', prazo='até ~20h15 de 04/12',
         data='Saturday, December fifth', codigo='G16', porta='INIMIGO COMUM (o "pensa positivo")',
         gancho="Everyone tells you to just stay positive, but that's not what's been holding your blessings back.",
         g_gancho='she shakes her head slowly once with a knowing look', suf='pensa-positivo',
@@ -145,7 +145,7 @@ V = {
         lugar_en='on the edge of her bathtub', luz='warm bathroom light at night', som='quiet bathroom sound at night',
         bandeira_pt='a bandeira num quadro pequeno de madeira na parede de azulejo'),
     'nora97': dict(
-        dia='d0312', pref='quintal', hora='20h00 de 04/12 (sexta; 18h em Nova York)', prazo='até ~19h15 de 04/12',
+        dia='d0312', pref='quintal', hora='0h00 de 05/12 (22h de sexta em Nova York)', prazo='até ~23h15 de 04/12',
         data='Saturday, December fifth', codigo='G11', porta='HISTÓRIA / RELATO (a confissão da Nora)',
         gancho="I almost didn't post this, but Archangel Michael gave me a message for one of you.",
         g_gancho='she pauses for a second, then holds a soft, sincere look', suf='quase-nao-postei',
@@ -432,7 +432,7 @@ def montar(nn):
         'decisao': [
             t1,
             f'{n} takes no Insta ({palavras} palavras, ~1:35) + {nf} só do Face = {n + nf} clipes no Muse, todos com a mesma imagem e pela Central.',
-            (f'Insta: 1 versão ({nn}-final), às {v["hora"]}, como reel normal no feed (os horários de 02/12 ~16h40, decisão do aluno: o nora91 assim que ficar pronto e os outros 3 h depois da grade 7.1). Face: no mesmo horário, 1 versão, sem texto no topo; abre com o gancho gerado de novo (regra 4.2) e termina no 1º comentário, sem '
+            (f'Insta: 1 versão ({nn}-final), às {v["hora"]}, como reel normal no feed (os horários de 03/12, decisão do aluno: o nora92 às 18h de 03/12 e os outros de 3 em 3 h, 18h, 21h e 0h00). Face: no mesmo horário, 1 versão, sem texto no topo; abre com o gancho gerado de novo (regra 4.2) e termina no 1º comentário, sem '
              'dinheiro, selos, ameaça e prazos (regra 4.1). Legenda simples; 222 e 11:11 nos cantos; seta grande no fim.'),
             ('A CHECAGEM DO TAKE 1: ela fala desde o 1º quadro, com a carta na mão, a estátua e a vela (o gancho visual e o falado juntos, sem ação antes da fala, '
              f'então sem riser); o gancho é a porta {v["porta"]}, saída dos 3 prompts da aula de copy com IA (`{COPY_IA}/3-VARIACOES.md`); sem texto no topo; a 2ª frase (“There’s a woman lying down…”) segue a do nora81.'),
