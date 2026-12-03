@@ -1787,6 +1787,16 @@ fala briza, td bem? vc me deu umas dicas em outubro sobre cenario validado, me a
 vi teu resultado de novembro com 1 insta e 1 face, brabo demais
 qual dos 2 vendeu mais? e quantos videos por dia vc postava em cada?
 ```
+**1b. briza respondeu (DM, 03/12 13h29, áudio de 42 s; o aluno transcreveu ~17h40):**
+> Irmão suave, valeu, Guilherme, tamo junto, mano. Mano, que tipo assim, a conta Facebook, mano, ela começou a destravar depois de... Tipo assim, eu apenas peguei os vídeos que eu tava postando no Insta e botei pra rodar no Facebook, entendeu, mano? E começou a partir do dia 13, eu acho, 14. Aí ela começou a vender. Depois de uns 3, 4 dias já, tá ligado? Porque, né, os vídeos já estavam validados, tudo. E, mas o que mais vendeu foi o Instagram, né, mano? Sempre. Mas agora, tipo assim, por exemplo, ontem eu botei o resultado ali no Vitórias ali, mano. Foi 6 Facebook, 6 Instagram, tá ligado?
+
+- **O que fica:** o Insta foi o que mais vendeu; o Face destravou com os vídeos já validados no Insta (a partir de ~13 ou 14/11, vendendo 3 a 4 dias depois); em 02/12, 6 vendas no Face e 6 no Insta. É o que a Nora já faz (o Face com a versão do vídeo do Insta). Ele não disse quantos vídeos por dia posta em cada.
+- **A resposta (a pergunta que faltou, e se os vídeos são novos ou repetidos; enviada pelo aluno, conta como enviada):**
+```
+valeu demais mano, faz sentido, valida no insta e depois joga no face
+hj vc posta quantos por dia em cada um? e sao videos novos todo dia ou vc repete os que ja validaram?
+```
+
 **2. Vinicius Almeida, DM** (fechada em 03/11, voltar com resultado; 100% Face em outubro; R$ 13.781 em novembro, 181 vendas, 36.689 cliques):
 ```
 fala vinicius, voltando com o resultado q fiquei de te contar
