@@ -1814,3 +1814,20 @@ vc vende mais pelo insta ou pelo face?
 parabéns lívia!! mt merecido, bora pra cima
 ```
 - **Fontes:** os posts de 01 e 02/12 no #vitórias-dólar (`HISTORICO-DISCORD/vitorias-dolar_01-12_00h15_a_02-12_18h49.md`, com a descrição dos prints); o quadro deste arquivo (briza, Vinicius Almeida, os que esperam resposta); o Face da Nora (`METRICAS-NORA-LEIA.md`: ~200 desde 25/11, nora90-FACE 50, nora91-FACE ~70).
+
+## RECEBIDO e SUGERIDO (03/12/2026 ~11h50; DM do Marcus [MVM], 02/12 23h06 a 23h08; print em `MATERIAIS-PRINTS-DMS-03-12/dm-marcus-02-12-2306.png`)
+- **O aluno mandou em 02/12 14h59** a resposta sugerida (o avatar 3 ilimitado? a voz no próprio HeyGen ou clonada? "o que mais me pega é manter a mesma voz em todo vídeo").
+- **O Marcus:** "tmj meu mano / acabou q a conta q eu fiz flopou / so um video pegou mais de 200 views"; sobre o avatar 3: "isso, dai vc tem q abrir o editor la, gerar a previa gratuita, e baixar pelo inspecionar pagina / tem no forum o passo a passo"; **sobre a voz:** "Fiz meu avatar no flow, dai gerei um video de 10 segundos com omni 1.1 flash dessa avatar falando alguma frase qualquer / Dai meio q o Flow consegue colocar um voz q fica perfeita pro avatar, bem natural msm… melhor q ficar procurando voz no eleven labs / dai vc sobe esse video de 10 segundos no Heygen e ele copia a voz / Fica igual em todos depois"; "E aqui, suas contas do Insta vc aqueceu, ou foi na loucura? / to vendo q a galera de maior resultado ta viralizando mt mais pelo insta.. preciso subir a operação no insta p ontem".
+- **O que tirar:** a voz clonada de um clipe de 10 s do próprio avatar (no Flow, ou no Muse na Nora) dá a mesma voz em todo vídeo no HeyGen (`FILA`, 03/12). **Fora:** baixar a prévia gratuita pelo "inspecionar página" (contorna o pagamento do HeyGen; a mesma linha da extensão que tira a marca d'água, 02/12).
+- **A resposta sugerida (uma mensagem só; conta como enviada; a linha do aquecimento da Nora é do que está nos arquivos: os roteiros de aquecimento de outubro; o aluno ajusta se foi diferente):**
+```
+poxa mano, que pena da conta
+na aula 3 do sprint o gustavo falou que nos 10 de aquecimento, se uns 6 passarem de 100 views a conta ta saudavel. se nao passa, ele manda criar outra
+a ideia da voz é mt boa, gerar 10s no flow e clonar no heygen, vou guardar
+a nora eu aqueci no comeco, em outubro, com uns videos de aquecimento
+mas o insta dela nunca destravou de vez: fica entre 150 e 200, o maior recente foi 1,4k. a unica venda veio do face
+e tem gente grande vendendo quase so pelo face, o castanho e o vinicius almeida por exemplo
+agora vou colocar uns videos de aquecimento no meio dos de venda pra ver se o insta recupera
+vc vai subir o insta com conta nova ou tentar recuperar essa?
+```
+- **Fontes:** a aula 3 do sprint (a régua dos 10: ~60% com 100+; `MATERIAIS-SPRINT-3-02-12/LEIA.md`) e a aula 54 (1:37:19, "joga fora… cria outra"; `CLONE-ATIVO` 6.6); os roteiros de aquecimento da Nora de outubro (`PLANO-MVM`, 10/10); o nora81 (1.409); a 1ª venda do Face (25/11); o Castanho ("vende só pelo Face", 04/11) e o Vinicius Almeida ("100% Facebook", outubro), no quadro deste arquivo.
