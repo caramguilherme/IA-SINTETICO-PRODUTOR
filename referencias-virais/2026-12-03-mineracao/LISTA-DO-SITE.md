@@ -1,4 +1,4 @@
-# A lista do site "Baixar ou não" (03/12/2026 ~18h10, colada pelo aluno; régua v2)
+# A lista do site "Baixar ou não" (03/12/2026 ~17h20, colada pelo aluno; régua v2)
 
 Mineração da Nora, 03/12/2026 (régua v2, 03/12: até "2 dias atrás"; piso de 30 mil views; fora da curva = 10x os seguidores até 100 mil, 2x de 100 a 500 mil, 1x acima, ou 5x o normal; engajamento forte obrigatório; no máximo 2 por conta)
 1. BAIXAR · força 8,3 · mystikjam · 6,9 mil seguidores · 292 mil views (42x) · 2 dias atrás · compart. 3,2%, coment. 1,4%, curt. 4,1%, salvos 2,3%, reposts 0,15% · vende Appyon · IA

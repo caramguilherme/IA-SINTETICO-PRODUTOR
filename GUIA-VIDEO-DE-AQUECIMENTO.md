@@ -1,6 +1,6 @@
 # O vídeo de aquecimento: tudo o que temos nos arquivos (03/12/2026)
 
-**O pedido do aluno (03/12 ~17h):** "procurasse nos arquivos, nos documentos, em tudo que a gente tem sobre copy de vídeo de aquecimento… como que é o gancho, como que é o body, como que é headline, o que fala, o que não fala… a gente precisa fazer igual."
+**O pedido do aluno (03/12 ~16h15):** "procurasse nos arquivos, nos documentos, em tudo que a gente tem sobre copy de vídeo de aquecimento… como que é o gancho, como que é o body, como que é headline, o que fala, o que não fala… a gente precisa fazer igual."
 
 **Onde procurei:** o `buscar.py` em todos os arquivos (inclusive `arquivo/`), com "vídeo(s) de aquecimento", "copy de aquecimento", "roteiro(s) de aquecimento", "conteúdo de aquecimento" e "warm-up". Li as partes de cada fonte abaixo.
 

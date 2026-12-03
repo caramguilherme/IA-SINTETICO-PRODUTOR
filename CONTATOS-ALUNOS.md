@@ -1787,7 +1787,7 @@ fala briza, td bem? vc me deu umas dicas em outubro sobre cenario validado, me a
 vi teu resultado de novembro com 1 insta e 1 face, brabo demais
 qual dos 2 vendeu mais? e quantos videos por dia vc postava em cada?
 ```
-**1b. briza respondeu (DM, 03/12 13h29, áudio de 42 s; o aluno transcreveu ~17h40):**
+**1b. briza respondeu (DM, 03/12 13h29, áudio de 42 s; o aluno transcreveu ~16h35):**
 > Irmão suave, valeu, Guilherme, tamo junto, mano. Mano, que tipo assim, a conta Facebook, mano, ela começou a destravar depois de... Tipo assim, eu apenas peguei os vídeos que eu tava postando no Insta e botei pra rodar no Facebook, entendeu, mano? E começou a partir do dia 13, eu acho, 14. Aí ela começou a vender. Depois de uns 3, 4 dias já, tá ligado? Porque, né, os vídeos já estavam validados, tudo. E, mas o que mais vendeu foi o Instagram, né, mano? Sempre. Mas agora, tipo assim, por exemplo, ontem eu botei o resultado ali no Vitórias ali, mano. Foi 6 Facebook, 6 Instagram, tá ligado?
 
 - **O que fica:** o Insta foi o que mais vendeu; o Face destravou com os vídeos já validados no Insta (a partir de ~13 ou 14/11, vendendo 3 a 4 dias depois); "ontem… foi 6 Facebook, 6 Instagram" (o aluno ficou na dúvida se são vendas ou contas; pelo "mas agora", que compara qual rede vende mais, leio vendas de 02/12, a confirmar; o post de 02/12 no #vitórias-dólar não está na 39ª leitura, que vai até 18h49, e o de 01/12 era o de novembro, com 1 Insta e 1 Face). É o que a Nora já faz (o Face com a versão do vídeo do Insta). Ele não disse quantos vídeos por dia posta em cada.
@@ -1842,7 +1842,7 @@ vc vai subir o insta com conta nova ou tentar recuperar essa?
 ```
 - **Fontes:** a aula 3 do sprint (a régua dos 10: ~60% com 100+; `MATERIAIS-SPRINT-3-02-12/LEIA.md`) e a aula 54 (1:37:19, "joga fora… cria outra"; `CLONE-ATIVO` 6.6); os roteiros de aquecimento da Nora de outubro (`PLANO-MVM`, 10/10); o nora81 (1.409); a 1ª venda do Face (25/11); o Castanho ("vende só pelo Face", 04/11) e o Vinicius Almeida ("100% Facebook", outubro), no quadro deste arquivo.
 
-## SUGERIDO (03/12/2026 ~18h; DM ao Caio1094, voltar com o resultado; o aluno colou a conversa inteira, de 16/11 a 26/11 10h42)
+## SUGERIDO (03/12/2026 ~16h45; DM ao Caio1094, voltar com o resultado; o aluno colou a conversa inteira, de 16/11 a 26/11 10h42)
 - **Onde parou:** o nosso fechamento de 26/11 10h42 ("quando eu testar aqui te conto como foi"), sem resposta; voltar com o resultado prometido é a exceção da regra de não mandar 2 (como o Vinicius Almeida em 03/12).
 - **O resultado que dá para contar:** a dica dele de 17/11 ("ve oq ta mais viral nas ultimas 48h, tenta fazer na sua") virou a mineração; o nora81 foi a ~1,4 mil no Insta (17 compartilhamentos e 17 salvos com ~9 h) e a 1ª venda saiu em 25/11, pelo Face. As 4 versões de um vídeo no Insta (o método dele de 25/11) ainda não rodaram (a `FILA`, item 6: só quando um vídeo do Insta for bem), então não entram na mensagem.
 - **A pergunta:** o aquecimento numa conta que já vende (a aula 3 do sprint: "entrega caindo, volte ao aquecimento"; o aluno não sabe como é o vídeo de aquecimento, `GUIA-VIDEO-DE-AQUECIMENTO.md`); o Caio já disse em 23/11 que no aquecimento o vídeo é o mesmo, com o CTA de comentar e seguir, mas falando de conta nova.
@@ -1854,7 +1854,7 @@ o gustavo falou na aula 3 pra voltar ao aquecimento quando a entrega cai
 vc ja fez isso numa conta que ja vendia? o video de aquecimento era o de venda so trocando o cta, ou outra coisa?
 ```
 
-## RECEBIDO e SUGERIDO (03/12/2026 ~17h55; DM do Wendell Vieira, 13h23; print em `MATERIAIS-PRINTS-DMS-03-12/dm-wendell-03-12-1323.png`)
+## RECEBIDO e SUGERIDO (03/12/2026 ~16h43; DM do Wendell Vieira, 13h23; print em `MATERIAIS-PRINTS-DMS-03-12/dm-wendell-03-12-1323.png`)
 - **O aluno mandou em 03/12 11h28** a DM sugerida às ~12h (insta ou face? quantos perfis?).
 - **O Wendell:** "Fala irmão beleza / Valeu mano tmj / Mano eu estou rodando Facebook e no insta ainda n virou, Facebook tá caindo algumas páginas mas eu trabalho com quantidade sabe / Tenho muitos avatares, depois que eu ativei o 2FA nas contas melhorou as e tá caindo menos / Instagram eu vou dar uma atenção maior e criar os avatares que validado no Facebook".
 - **O que tirar:** vende pelo Face, o Insta não virou (como a Nora); trabalha com muitos avatares e Páginas, que caem; **com o 2FA ligado nas contas, caem menos**. É mais 1 relato para a pendência do 2FA no perfil do Face do aluno, o admin da Página da Nora (`PENDENCIAS-DO-ALUNO.md`, item 4; não há registro de que esteja ligado). Ele vai levar ao Insta os avatares validados no Face.
@@ -1865,7 +1865,7 @@ valeu pela dica do 2fa, ja vi uns relatos de pagina caindo
 quantos videos por dia vc posta em cada pagina?
 ```
 
-## RECEBIDO e SUGERIDO (03/12/2026 ~17h50; DM do Marcus [MVM], 13h23; print em `MATERIAIS-PRINTS-DMS-03-12/dm-marcus-03-12-1323.png`)
+## RECEBIDO e SUGERIDO (03/12/2026 ~16h40; DM do Marcus [MVM], 13h23; print em `MATERIAIS-PRINTS-DMS-03-12/dm-marcus-03-12-1323.png`)
 - **O aluno mandou** a resposta de 03/12 ~11h50 (a régua dos 10 de aquecimento, a voz, a Nora travada no Insta, "vc vai subir o insta com conta nova ou tentar recuperar essa?").
 - **O Marcus:** "Foda q eles n falaram isso no começo ne. Falavam q c tinha q insistir até 15 videos pelo menos p saber / Dai c perde mt tempo"; "conseguir 'acertar' dois videos ontem / 5k de views / deu ate uns checkout mas n saiu venda. Volume muito baixo"; "Mas vou fazer p essa conta q ja ta a mais tempo"; "se vende uma vez pode vender varias, a questão é volume de gnt clicando nos stories"; "tem video q eu pego mais de 30 comentarios e o video n passa de 300 views / ai parece q é só qnd o facebook quer mesmo"; "Dai vou replicando os videos no Insta / Dai ja vou esquentar outras contas aq / Realmente n da p ficar com uma conta só, esperando o facebook fazer milagre".
 - **O que tirar:** 2 vídeos de 5 mil deram checkouts e nenhuma venda (o volume ainda é pouco, a régua oficial é ~330 cliques por venda); vídeo com 30+ comentários parado em 300 bate com a nossa leitura de 28/11 (o que tira o vídeo da faixa são os compartilhamentos e os salvos); ele vai manter a conta mais antiga e aquecer contas reserva (o mesmo da aula 3 do sprint).

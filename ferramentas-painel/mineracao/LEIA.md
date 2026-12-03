@@ -24,7 +24,7 @@ O aluno salva cada vídeo avaliado; a lista fica no navegador dele (localStorage
 - **Por quê:** o nome da música não sai da análise do som (o `ferramentas/analisar_audio.py` diz onde entra o riser, se tem música e de que tipo, mas não o nome). O Reel mostra o nome embaixo do perfil, com a notinha: "Áudio original" ou "Música · Artista".
 - **Como:** campo opcional; vai na lista e no texto copiado para mim ("áudio: …"); limpa a cada vídeo salvo. Testado no Chromium (salva, aparece na lista, vai no texto; sem erro no console).
 
-## A régua v2 (03/12 ~17h, versão 1796325851-27a4, no mesmo link)
+## A régua v2 (03/12 ~16h25, versão 1796325851-27a4, no mesmo link)
 **O pedido do aluno:** "deixar ele um pouco mais difícil para aprovar um vídeo… eu não quero, tipo, olhar 10 contas e… ter 15 vídeos para baixar… pegar realmente o vídeo que tá bem… com views… com engajamento… fora da curva".
 - **Piso de views:** 30 mil com 1 a 2 dias, 22,5 mil de 12 a 24 h e 15 mil até 12 h (eram 20, 15 e 10 mil).
 - **Fora da curva pelos seguidores:** até 100 mil, 10x (eram 5x); de 100 a 500 mil, 2x (era 1x); acima de 500 mil, 1x (era 0,5x). Com o normal da conta preenchido, vale 5x o normal (eram 3x) no lugar da regra dos seguidores.
@@ -36,8 +36,8 @@ O aluno salva cada vídeo avaliado; a lista fica no navegador dele (localStorage
   - uma conta de 20 mil seguidores com 90 mil views (4,5x) dá "não";
   - o 3º vídeo forte da mesma conta vira "talvez".
 
-## A idade como o Insta mostra (03/12 ~18h05, versão 1796327994-d6f7, no mesmo link)
+## A idade como o Insta mostra (03/12 ~17h, versão 1796327994-d6f7, no mesmo link)
 - **O pedido do aluno:** "no insta os videos aparecem 'x horas atras' se for até 23h atras… 24h, aparece 1 dia atras… 2 dias atras… se for 3 dias atras eu nem olho".
 - **Os botões:** até 12 h (a régua × 0,5), 13 a 23 h (× 0,75), "1 dia atrás" e "2 dias atrás" (a régua inteira). Saiu o "mais de 2 dias". Testado no Chromium, sem erro.
 - **A lista salva não se perde:** ela fica no navegador do aluno, com a mesma chave (`mineracao-nora-v1`) desde a 1ª versão; republicar não mexe nela. Os vídeos salvos antes guardam o veredito e a idade escrita da hora em que foram salvos.
-- **O site está público desde ~18h** (o aluno abriu o compartilhamento): republicar pede `shared_live: "public"` e o título "Baixar ou não".
+- **O site está público desde ~17h** (o aluno abriu o compartilhamento): republicar pede `shared_live: "public"` e o título "Baixar ou não".
