@@ -65,13 +65,17 @@ FIM_ABS = {'nora85': {11: 83.45}, 'nora86': {15: 113.55},
            # nora91: o T15 termina no "it." (106,36; o Whisper marcou o "You're" do T16 em 106,40)
            'nora91': {15: 106.45},
            # noraaq01: o T04 termina no corte para o T05 (28,16): a respiração do T05 começa em 28,12
-           'noraaq01': {4: 28.16}}.get(NN, {})
+           'noraaq01': {4: 28.16},
+           # noraaq02: o T04 termina 0,12 s depois do "you." (a respiração do fim do T04 começa em 32,70)
+           'noraaq02': {4: 32.60}}.get(NN, {})
 # 02/12 (nora90): o começo de um take medido pela energia, quando o Whisper marca a 1ª palavra cedo demais (o "If" do T16 em 108,38,
 # em cima do 2º "reading." repetido do T15; a voz do T16 começa em 109,52)
 # nora91: o T07 começa em "A season" (45,44; o Muse trocou "Saint Michael the Archangel sent a warning." por "Saint Michael, the victory
 # and prosperity is approaching your life.") e a voz do T16 começa em 107,88
 # noraaq01: o T02 começa no 1º quadro dele (7,96; sem o fim do T01) e o T05 na voz (29,34; antes, uma respiração de 1 s)
-INI_ABS = {'nora90': {16: 109.40}, 'nora91': {7: 45.44, 16: 107.80}, 'noraaq01': {2: 7.96, 5: 29.34}}.get(NN, {})
+INI_ABS = {'nora90': {16: 109.40}, 'nora91': {7: 45.44, 16: 107.80}, 'noraaq01': {2: 7.96, 5: 29.34},
+           # noraaq02: o T05 começa na voz (33,68; antes, a respiração de 32,70 a 33,40)
+           'noraaq02': {5: 33.68}}.get(NN, {})
 # trecho tirado de dentro de um take do Face, em segundos do montado (o T15 do nora85 veio com um resmungo do Muse entre o "reading." e o "Check")
 CORTE_DENTRO = {'nora85': {15: [(110.92, 112.20)]},
                 # nora86: o "and money," do T05 (pela energia: 28,10 a 28,64) e o "brief pause" que o Muse falou no T16 (117,82 a 118,30)

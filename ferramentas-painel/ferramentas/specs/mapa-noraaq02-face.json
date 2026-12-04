@@ -1,0 +1,119 @@
+{
+ "keep": [
+  [
+   0.0,
+   6.416666666666667
+  ],
+  [
+   7.833333333333333,
+   13.916666666666666
+  ],
+  [
+   15.166666666666666,
+   19.5
+  ],
+  [
+   21.25,
+   23.5
+  ],
+  [
+   24.666666666666668,
+   30.416666666666668
+  ]
+ ],
+ "cortes": [
+  [
+   6.414,
+   7.814
+  ],
+  [
+   13.934,
+   15.174
+  ],
+  [
+   19.494,
+   21.254
+  ],
+  [
+   23.514,
+   24.664
+  ]
+ ],
+ "legenda": [
+  [
+   "There's a Cancer woman lying in",
+   0.034,
+   1.974
+  ],
+  [
+   "bed with her phone in her hand",
+   1.974,
+   3.974
+  ],
+  [
+   "who is about to receive a",
+   3.974,
+   5.354
+  ],
+  [
+   "great victory",
+   5.354,
+   6.457333333333334
+  ],
+  [
+   "You're the one who handles everything",
+   6.457333333333334,
+   8.417333333333334
+  ],
+  [
+   "who never asks for help",
+   8.417333333333334,
+   10.017333333333333
+  ],
+  [
+   "who says I'm fine without blinking",
+   10.017333333333333,
+   12.567333333333334
+  ],
+  [
+   "Picture finally sleeping through the night",
+   12.567333333333334,
+   14.767333333333335
+  ],
+  [
+   "without that weight on your shoulders",
+   14.767333333333335,
+   16.897333333333336
+  ],
+  [
+   "The universe saw every single tear",
+   16.897333333333336,
+   19.140666666666668
+  ],
+  [
+   "Follow me so you don't miss",
+   19.140666666666668,
+   20.33066666666667
+  ],
+  [
+   "your next sign",
+   20.33066666666667,
+   21.430666666666667
+  ],
+  [
+   "and comment Cancer below if this",
+   21.430666666666667,
+   23.890666666666668
+  ],
+  [
+   "one reached you",
+   23.890666666666668,
+   24.833333
+  ]
+ ],
+ "t_tap": null,
+ "t_gancho": 6.294,
+ "hook_dur": 0.0,
+ "dur_final": 24.833333,
+ "video": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/aq02/out-face/noraaq02-FACE-legenda.mp4"
+}

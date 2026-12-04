@@ -1,0 +1,34 @@
+{
+ "entrada": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/aq02/out-insta/noraaq02-legenda.mp4",
+ "saida": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/aq02/out-insta/noraaq02-final.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "itens": [
+  {
+   "tipo": "caixa",
+   "ini": 0,
+   "fim": 7.7,
+   "x": 0,
+   "y": 485,
+   "tamanho": 7,
+   "linhas": [
+    "CANCER: SOMETHING BIG IS ABOUT",
+    "TO HAPPEN TO YOU"
+   ],
+   "caixa": {
+    "fundo": [
+     30,
+     26,
+     22,
+     150
+    ],
+    "texto": "#FFFFFF",
+    "destaque": "#FFFFFF",
+    "fonte": "medium",
+    "destaque_fonte": "medium",
+    "raio": 4
+   }
+  }
+ ]
+}
