@@ -1952,6 +1952,19 @@ quanto tempo a conta 1 ficou nessa baixa ate voltar a crescer? vc mudou alguma c
 valeu mano, isso me acalma kkk
 nessas 2 semanas vc continuou modelando os virais novos ou repetiu os que ja tinham dado certo na conta?
 ```
+- **(04/12 ~20h; print em `MATERIAIS-PRINTS-DMS-04-12/dm-caio1094-04-12-1000.png`) O aluno mandou (09h38)** a resposta sugerida ("valeu mano, isso me acalma kkkkk" e a pergunta das 2 semanas) com 1 pergunta a mais: "quantos vídeos vc ta postando por dia, em cada conta? e em quais horários geralmente?". **O Caio (10h00):** "Sempre repito oq tá dando certo, crio 1 novo do zero , quando para tudo / Vejo oq pode tá dando certo a outros / Posto 14,16,18,20,22 / 5 dia / Mas só comecei c 5 dia quando começou dar certo / Se não, era 3 dia / Não sei como eh tuas copys / Mas tenta não botar data em todas / Vejo perfis colocando data em toda copy.. gera escassez na hora blz, mas quando passa a data não entrega mais / Meu perfil pessoal mesmo tradicional fora da appyon / Já tive vídeo viralizado pra 1M depois de 3 meses / Se o cara tem uma copy que fala before 6 dezembro / Pode entregar bem até dia 06 pq tem essa escassez, se vc viu até dia 06 vc eh abençoado / Mas aí quando passa a data já era".
+- **O que tirar (relato de 1 pessoa, regra 1.9; ele tem 25 vendas em novembro):**
+  - **O método:** repete o que dá certo e faz 1 novo do zero; quando tudo para, vai ver o que dá certo nos outros. É a regra 13.3b (1 teste por dia, o resto no que dá certo) e é a fase de agora: o Insta parou e o nora92 ao nora97 copiam a mineração.
+  - **O volume e o horário:** 5 por dia, a cada 2 h, das 14h às 22h (Brasília, pelo jeito); **só subiu de 3 para 5 quando começou a dar certo.** A Nora está em 5 por dia (03 a 07/12, decisão do aluno; regra 7.1) sem ter destravado: entra na decisão do volume depois do nora97, não muda os painéis.
+  - **A data na copy:** a data dá escassez enquanto vale e mata a entrega depois dela; um vídeo pode viralizar meses depois, se não tiver data. **Contra:** a data está nos roteiros da mineração (o m01 "before December 7th"; o m03 e o m05, o "lotería", em 2 contas, "los días 1, 2 o 3 de diciembre"), e o aluno decidiu copiá-los iguais (03/12 ~16h25). **E nos nossos números o vídeo morre antes da data:** quase todas as views vêm nas primeiras ~24 a 36 h (o nora55 no Face: 401 com 6 h, 3 mil e pouco com 25 h, 4.243 no fim; o nora76-FACE: 4 mil e pouco com 23h30, 4.531 no fim; o nora81 no Insta: 1.352 com 9 h, 1.409 no fim), e as datas dos painéis vencem 2 a 3 dias depois do post. O que a data já nos custa é o reaproveitamento: as 3 variações do Face de 27 a 29/11 tiveram a data vencida cortada.
+  - **Nos 13 painéis pendentes, nada muda.** Têm data com prazo o nora92 (7/12, também na caixa do topo), o nora93 (4, 5 ou 6/12), o nora95 (7/12) e o nora97 (6, 7 ou 8/12); o nora94, o nora96 e os 7 aquecimentos não têm prazo (o "best December" vale até 31/12; o "tonight" não vence). Na `FILA` (04/12 ~20h): o teste com data × sem data.
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+caramba, isso da data faz muito sentido
+aqui quase todos os de venda tem "before december 7" e tal, e nunca tinha pensado que depois disso morre
+no lugar da data vc usa o que pra dar urgencia? tipo "hoje", "esse mes", ou nem usa?
+```
+- **Fontes:** os painéis do nora92 ao nora97 e do aq03 ao aq09 (as falas com data); a `1-ESTRUTURA-INVISIVEL.md` da mineração de 03/12 (as datas dos originais); as leituras do nora55, do nora76-FACE e do nora81 (`METRICAS-NORA-LEIA.md`); as variações do Face sem a data vencida (`METRICAS-NORA.csv`, 27 a 29/11); a regra 7.1 e a 13.3b.
 
 ## SUGERIDO (03/12/2026 ~12h; os 3 do #vitórias viram DM, a pedido do aluno: "sobre os 3 alunos que vc sugeriu responder no vitorias, eu quero chamar eles na dm"; substitui os textos 3, 4 e 5 de 03/12 ~11h40; uma mensagem para cada um; contam como enviadas)
 **David Nunes (DM):**
