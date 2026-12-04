@@ -1797,6 +1797,7 @@ qual dos 2 vendeu mais? e quantos videos por dia vc postava em cada?
 valeu demais mano, faz sentido, valida no insta e depois joga no face
 esses 6 e 6 de ontem foram vendas, ne? e hj vc posta quantos videos por dia em cada um?
 ```
+**1c. (04/12 ~11h10; print em `MATERIAIS-PRINTS-DMS-04-12/dm-briza-03-12-1655.png`):** o aluno mandou a resposta acima em 03/12 16h40, igual. **A briza respondeu às 16h55 com outro áudio, de 44 s.** Eu não ouço áudio pelo print: **espera o aluno transcrever** (como fez com o de 13h29) ou mandar o arquivo do áudio; a resposta sai depois.
 
 **2. Vinicius Almeida, DM** (fechada em 03/11, voltar com resultado; 100% Face em outubro; R$ 13.781 em novembro, 181 vendas, 36.689 cliques):
 ```
