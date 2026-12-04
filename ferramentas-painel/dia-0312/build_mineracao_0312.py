@@ -44,6 +44,10 @@ G = dict(
 )
 
 # ---------------- os 6 vídeos de venda ----------------
+# 04/12/2026 ~20h10, sem data com prazo na fala (o Caio1094 em DM, 10h00: "quando passa a data não entrega mais"; o aluno: "quem assistir dps, vai ver
+# de data e nao vai mais fazer sentido… nao tem outra frase/palavra pra por no lugar?"): o "before December seventh" vira "today" (nora92 e nora95), o
+# "on December fourth, fifth or sixth" vira "this week" (nora93; "today" no nora97), o "before December sixth/eighth" sai ("Not everyone will see this
+# video." / "…be shown this video.") e a caixa do topo do nora92 vira "IN THE NEXT 7 DAYS". O "best December" do nora94 vale até 31/12 e fica.
 V = {
     # R1: a mystikjam (m01 = m04, 292 mil views, 42x os seguidores), já em inglês. A moça de moletom preto, sentada à mesa, com o pêndulo de cristal
     # sobre o tabuleiro do zodíaco e as velas; no topo "SCORPIO: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU BEFORE DECEMBER 7TH" e o 777 no canto.
@@ -55,7 +59,7 @@ V = {
         fala=[
             "There's a Scorpio woman lying in bed with her phone in her hand who is about to receive a great victory.",
             "This is the fourth time the universe tried to reach you, and you almost missed it again.",
-            "If this video appeared to you before December seventh, pay close attention, because what I'm about to say isn't meant for everyone.",
+            "If this video appeared to you today, pay close attention, because what I'm about to say isn't meant for everyone.",
             "You're a Scorpio and the one who handles everything, who never asks for help, who says I'm fine without blinking.",
             "And that's exactly why nobody imagines that when you're finally alone, you cry in the shower so nobody hears.",
             "Then you walk out like nothing happened, wondering how many more times you'll have to rebuild yourself.",
@@ -102,14 +106,14 @@ V = {
         som='quiet living room sound in the afternoon', bandeira_pt='a bandeira pequena num quadro de madeira, na prateleira de baixo da estante',
         conf_obj=('o pêndulo de cristal transparente na corrente de prata, sobre o meio do tabuleiro; o tabuleiro preto redondo com os 12 símbolos brancos do '
                   'zodíaco e NENHUMA letra ou número; a vela acesa no pote âmbar e a ametista à direita'),
-        topo='SCORPIO: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU BEFORE DECEMBER 7TH', numeros=[('777', 79, 18), ('11:11', 17, 22)],
+        topo='SCORPIO: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU IN THE NEXT 7 DAYS', numeros=[('777', 79, 18), ('11:11', 17, 22)],
         # 04/12 ~14h, medido no m01 (antes: 777 em 80/11, que batia na caixa, e o vídeo todo): a caixa do topo de 0 a ~7,7 s (9 a 16% da altura),
         # o 777 logo abaixo dela de 0 a ~9,5 s e o 11:11 de ~14 s em diante
         topo_quando='de 0 a ~7,7 s, uma caixa escura pequena (9 a 16% da altura), como no m01 (medido em 04/12)',
         numeros_onde={'777': 'de 0 a ~9,5 s, logo abaixo da caixa do topo (medido no m01)', '11:11': 'de ~14 s até o fim (medido no m01)'},
         musica='um coro angelical, triste e sem batida, bem baixo (~−24 dB, como no m01); no fim, uma subida curta da música (o m01 tem uma em 1:31)',
         textos=dict(
-            insta=("Scorpio, something big is about to happen to you before December 7th ♏️ Your personal reading is waiting in my story 🔮\n"
+            insta=("Scorpio, something big is about to happen to you in the next 7 days ♏️ Your personal reading is waiting in my story 🔮\n"
                    "Comment 222 if you're a Scorpio\n#scorpio #manifestation #2027 #lawofattraction #zodiac"),
             face="Scorpio, this one found you for a reason ♏️ Your reading is waiting in the first comment 🔮\n#scorpio #2027 #manifestation",
             fix_insta='Scorpio, your reading is waiting in my story ♏️ tap my profile picture above',
@@ -127,9 +131,9 @@ V = {
         fala=[
             "You're going to win the lottery. There will be some kind of celebration that you'll host, or where you'll receive something.",
             "Listen to this very carefully.",
-            "If this video appeared to you on December fourth, fifth or sixth, keep your mouth shut after watching it.",
+            "If this video appeared to you this week, keep your mouth completely shut after you finish watching it.",
             "No matter what happens, don't tell your friends or even your family. Something truly extraordinary is about to happen in your life.",
-            "You're about to live the biggest lucky streak of your life. Not everyone will see this video before December sixth.",
+            "You're about to live the biggest lucky streak of your life. Not everyone will see this video.",
             "And if you're watching it, it's because the universe chose you. The portal of abundance just opened for you.",
             "I see a powerful wave of prosperity, blessings and so much love coming toward you. You didn't find this video by accident.",
             "The universe arranged this meeting. Something is about to change in your favor.",
@@ -147,12 +151,12 @@ V = {
         ],
         gestos=['olhos', 'sussurro', 'inclina', 'seria', 'sobrancelha', 'confiante', 'sorriso', 'pequeno', 'inclina', 'encoraja', 'cuidado', 'dois',
                 'pequeno', 'alivio', 'baixo', 'cuidado', 'seria', 'cabeca', 'baixo'],
-        sufs=['loteria', 'escute', 'dias-4-5-6', 'boca-fechada', 'sorte', 'escolhida', 'onda', 'encontro', 'contra-voce', 'mande', 'mensagem-final',
+        sufs=['loteria', 'escute', 'esta-semana', 'boca-fechada', 'sorte', 'escolhida', 'onda', 'encontro', 'contra-voce', 'mande', 'mensagem-final',
               'selos', 'eu-recebo', 'amanha', 'cta-story', 'leitura', 'nao-ignore', 'espaco', 'cta-final'],
         # o Face (4.1): abre com o T03 gerado de novo (sem a loteria, que é promessa de dinheiro); sem a ameaça (T09), o envio (T10), os selos e o
         # comentário (T12, T13), o "amanhã" (T14) e o story (T15, T16, T19); o T05 sem o prazo fica fora
         face=[4, 6, 7, 8, 11, 17, 18],
-        face_gancho="If this video appeared to you on December fourth, fifth or sixth, keep your mouth shut after watching it.",
+        face_gancho="If this video appeared to you this week, keep your mouth completely shut after you finish watching it.",
         g_face_gancho='she leans in slightly toward the lens with a serious look and her voice gets quieter',
         roupa_pt='blusa de botão caramelo, lisa, de manga comprida', roupa='her plain camel-colored long-sleeve button-up blouse with no logo, and dark jeans',
         lugar_pt='na sala de jantar, de dia, ajoelhada no piso de madeira escura, com a estátua de São Miguel no chão, na frente dela, no meio de um círculo de velinhas acesas',
@@ -263,7 +267,7 @@ V['nora95'] = dict(
     fala=[
         "Taurus Gemini and Aquarius, pay close attention, don't you dare skip this video, or your blessing could pass you by.",
         "The person who stopped to watch this video is officially done struggling with money for the rest of twenty twenty-six.",
-        "I don't know your name or what you've done, but if this video appeared to you before December seventh, get ready.",
+        "I don't know your name or what you've done, but if this video appeared to you today, get ready.",
         "The universe has seen your faith, and a huge turn is coming in your life.",
         "Now look at me closely, there's a reason I showed up on your screen with this message.",
         "Before recording this video, something strange happened to me. I had a feeling about the person who would stop to watch this.",
@@ -407,7 +411,7 @@ V['nora96'] = dict(
         fix_face='A message from someone in heaven, your reading is here 🕊️ 👉 '))
 
 # R2 de novo: o mais repetido da mineração (2 contas), na versão do m03 (a blusa preta sem manga), no mesmo cenário do nora93, como as 2 contas
-# fizeram. As datas postas no dia do post (domingo, 06/12).
+# fizeram. Sem data com prazo desde 04/12 ~20h10 (o "today" e o "shown" no lugar do "this week" e do "see" do nora93).
 V['nora97'] = copy.deepcopy(V['nora93'])
 V['nora97'].update(
     pref='oracao-preta', hora='0h00 de 07/12 (22h de domingo, 06/12, em Nova York)', prazo='até ~23h15 de 06/12',
@@ -419,11 +423,11 @@ V['nora97'].update(
         face="This message chose you today 🕊️ Your reading is waiting in the first comment 🔮\n#archangelmichael #2027 #manifestation",
         fix_insta='Your lucky streak starts in my story 🍀 tap my profile picture above',
         fix_face='This message chose you today, your reading is here 🕊️ 👉 '))
-V['nora97']['fala'] = [f.replace('December fourth, fifth or sixth', 'December sixth, seventh or eighth').replace('before December sixth', 'before December eighth')
+V['nora97']['fala'] = [f.replace('appeared to you this week, keep your mouth completely shut after you finish watching it.', 'appeared to you today, I need you to keep your mouth shut after watching it.').replace('Not everyone will see this video.', 'Not everyone will be shown this video.')
                        for f in V['nora93']['fala']]
-V['nora97']['face_gancho'] = V['nora93']['face_gancho'].replace('December fourth, fifth or sixth', 'December sixth, seventh or eighth')
-V['nora97']['sufs'] = [s.replace('dias-4-5-6', 'dias-6-7-8') for s in V['nora93']['sufs']]
-assert V['nora97']['fala'] != V['nora93']['fala'] and 'eighth' in V['nora97']['face_gancho']
+V['nora97']['face_gancho'] = V['nora93']['face_gancho'].replace('appeared to you this week, keep your mouth completely shut after you finish watching it.', 'appeared to you today, I need you to keep your mouth shut after watching it.')
+V['nora97']['sufs'] = [s.replace('esta-semana', 'hoje') for s in V['nora93']['sufs']]
+assert V['nora97']['fala'] != V['nora93']['fala'] and 'today' in V['nora97']['face_gancho']
 
 # ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # 04/12/2026 ~13h40, as decisões do aluno sobre a resposta da outra IA (`MATERIAIS-HOOKS-VISUAIS/LEIA.md`):
