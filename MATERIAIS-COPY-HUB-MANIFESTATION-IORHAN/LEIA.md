@@ -9,6 +9,8 @@
 
 - **(~00h20) O documento "Prompts: Estrutura Invisível + Modelagem" (colado) e os 3 arquivos do Drive** (`modelar-copy-vencedora.zip`, `estrutura-invisivel-copy.zip`, `Exemplo Prático - Analise estrutura invisivel.pdf`): **já estavam no projeto desde 23/11** (`MATERIAIS-COPY-HUB-23-11/`): os 3 arquivos têm o mesmo md5 dos de lá, e o texto colado é o mesmo do `copy-hub-colado-23-11.md` (o combo, o Prompt 1, o 2.1 e o 2.2). As 2 skills já estão instaladas em `.claude/skills/` (iguais às do zip, mais a seção "NO PROJETO DA NORA") e são a regra 4b desde 01/12. Nada novo; não dupliquei os arquivos.
 
+- **(~00h25) As "Frases bilíngues por categoria — Cold Reading" (161 frases, colado):** já estão no `BIBLIOTECA-COLD-READING.md` desde outubro (as 161 linhas numeradas, conferidas por amostra das 11 categorias, do "Rainbow Ruses" aos "Confirmadores"). Nada novo; não dupliquei.
+
 **O que li:** os 2 inteiros. **O que não deu para ler:** nada.
 
 **Estado:** o aluno ainda vai mandar mais material. O retorno (o que serve, o que muda e como entra na regra 4b) sai quando ele disser que terminou.
