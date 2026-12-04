@@ -48,7 +48,7 @@ V = {
     # R1: a mystikjam (m01 = m04, 292 mil views, 42x os seguidores), já em inglês. A moça de moletom preto, sentada à mesa, com o pêndulo de cristal
     # sobre o tabuleiro do zodíaco e as velas; no topo "SCORPIO: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU BEFORE DECEMBER 7TH" e o 777 no canto.
     'nora92': dict(
-        pref='pendulo', hora='assim que ficar pronto, hoje (noite de 03/12 ou madrugada de 04/12)', prazo='assim que terminar de gerar',
+        pref='pendulo', hora='~02h30 a 03h00 de 04/12 (00h30 a 01h00 de sexta em Nova York; o aluno, 03/12 ~23h10)', prazo='até ~02h de 04/12',
         roteiro='R1', conta='mystikjam (m01 = m04, 292 mil views, 42x os seguidores)', formato='falado sentada à mesa, com o pêndulo sobre o tabuleiro do zodíaco',
         gancho_tipo='falado desde o 1º quadro, sem hook visual (signo + cena)', corpo='o espelho da dor de Escorpião + a promessa + a condição + os selos',
         persona='Escorpião', cenario='a sala com a estante, à tarde, à mesa com o tabuleiro',

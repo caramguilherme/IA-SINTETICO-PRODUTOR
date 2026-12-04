@@ -39,7 +39,7 @@ def papel(base, signos):
 # 06/12 (a venda: o R2 às 21h) → os do R4, do R3 e do R4
 AQ = {
     'noraaq01': dict(base='nora95', signos=('Aries', 'Leo', 'Sagittarius'), A='A3 (o H09 + o CORPO 3 + o CTA 2)',
-                     hora='12h00 de 04/12 (sexta; 10h em Nova York)', prazo='até ~11h15 de 04/12',
+                     hora='até 0h00 de 03 para 04/12 (quinta; até 22h em Nova York; o aluno, 03/12 ~23h10)', prazo='assim que terminar de gerar',
                      roupa_pt='suéter lilás de tricô, de gola redonda', roupa='her plain soft lilac crew-neck knit sweater with no logo',
                      fala=["Aries Leo and Sagittarius, pay close attention, don't you dare skip this video.",
                            "I don't know your name or what you've done, but the universe saw your faith, and a huge turn is coming.",
