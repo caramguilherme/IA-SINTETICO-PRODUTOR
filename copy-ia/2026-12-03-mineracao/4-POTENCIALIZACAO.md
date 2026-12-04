@@ -179,3 +179,21 @@ Um take por painel, o mais abstrato, sempre fora do corte do Face nos vídeos de
 | Take | Antes | Depois | Território e por quê |
 |---|---|---|---|
 | T02 | "The universe saw your faith, and in the next few days, something very unusual is going to start happening in your life." | "The universe saw your faith, and in the next few days, things are finally going to start turning your way." | D, como no aq01 ("things are finally turning your way"). |
+
+---
+# As frases sem data (04/12/2026 ~20h30; a 4ª etapa nas frases trocadas às ~20h10, o aluno: "vc passou as copys dos videos que faltam gerar naqueles prompts e skills que são regras?")
+Rodado o prompt de potencialização (lido inteiro, com o swipe file inteiro) só sobre as frases que mudaram; o resto já tinha passado pelas 4 etapas (03/12 e 04/12 ~13h40). Procurados também, pelo assunto (data, prazo, urgência), a pesquisa oficial, as aulas do Kobata e a do Iorhan.
+
+**1. Diagnóstico:** a função das frases é a qualificação e a exclusividade do gancho (o "não pule"). A pesquisa oficial tem esse caminho como o **Ângulo 02, "Se este vídeo te encontrou hoje": a data do dia como motivo para não pular**, que é o "today" que entrou; a "data marcada" (o Padrão 06) é o jeito que vence. As aulas do Kobata (a aula 9, liberada pelo aluno em 27/11 ~15h20) já tinham a urgência que não vence: "Not every woman will see this video today. If it found you, it's not by chance." e "this message won't find you twice". O prompt manda não mexer no que já cumpre a função: o "today" e o "this week" ficam.
+
+**2. A copy revisada (só o que mudou desta vez):**
+- nora97, T05: "You're about to live the biggest lucky streak of your life. Not every woman will see this video today."
+
+**3. Resumo das mudanças:**
+| Vídeo e take | Antes (20h10) | Depois | Por quê |
+|---|---|---|---|
+| nora97 T05 | "Not everyone will be shown this video." | "Not every woman will see this video today." | Naturalidade (item 8 do prompt): o "be shown" soa escrito; a frase das aulas do Kobata fala com ela ("every woman") e o "today" não vence. Segue diferente do nora93 ("Not everyone will see this video."). |
+| nora92 T03, nora95 T03 | "today" | igual | O Ângulo 02 da pesquisa oficial. |
+| nora93 T03 e a abertura do Face | "this week" | igual | A mesma função da janela de 3 dias do original, sem vencer. |
+| nora92, a caixa do topo e a legenda | "IN THE NEXT 7 DAYS" | igual | **A trava:** o swipe file e a pesquisa oficial pedem não pôr prazo como garantia ("NUNCA NO VÍDEO: … prazo ou resultado garantido"); o original da mineração já tinha ("BEFORE DECEMBER 7TH"), e o aluno decidiu copiar a mineração (03/12 ~16h25). Fica como no original, sem vencer. |
+

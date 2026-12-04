@@ -411,7 +411,7 @@ V['nora96'] = dict(
         fix_face='A message from someone in heaven, your reading is here 🕊️ 👉 '))
 
 # R2 de novo: o mais repetido da mineração (2 contas), na versão do m03 (a blusa preta sem manga), no mesmo cenário do nora93, como as 2 contas
-# fizeram. Sem data com prazo desde 04/12 ~20h10 (o "today" e o "shown" no lugar do "this week" e do "see" do nora93).
+# fizeram. Sem data com prazo desde 04/12 ~20h10 (o "today" e o "Not every woman will see this video today." no lugar do "this week" e do "Not everyone will see this video." do nora93; a 4ª etapa da 4b, 04/12 ~20h30).
 V['nora97'] = copy.deepcopy(V['nora93'])
 V['nora97'].update(
     pref='oracao-preta', hora='0h00 de 07/12 (22h de domingo, 06/12, em Nova York)', prazo='até ~23h15 de 06/12',
@@ -423,7 +423,7 @@ V['nora97'].update(
         face="This message chose you today 🕊️ Your reading is waiting in the first comment 🔮\n#archangelmichael #2027 #manifestation",
         fix_insta='Your lucky streak starts in my story 🍀 tap my profile picture above',
         fix_face='This message chose you today, your reading is here 🕊️ 👉 '))
-V['nora97']['fala'] = [f.replace('appeared to you this week, keep your mouth completely shut after you finish watching it.', 'appeared to you today, I need you to keep your mouth shut after watching it.').replace('Not everyone will see this video.', 'Not everyone will be shown this video.')
+V['nora97']['fala'] = [f.replace('appeared to you this week, keep your mouth completely shut after you finish watching it.', 'appeared to you today, I need you to keep your mouth shut after watching it.').replace('Not everyone will see this video.', 'Not every woman will see this video today.')
                        for f in V['nora93']['fala']]
 V['nora97']['face_gancho'] = V['nora93']['face_gancho'].replace('appeared to you this week, keep your mouth completely shut after you finish watching it.', 'appeared to you today, I need you to keep your mouth shut after watching it.')
 V['nora97']['sufs'] = [s.replace('esta-semana', 'hoje') for s in V['nora93']['sufs']]
