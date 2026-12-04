@@ -1,0 +1,119 @@
+{
+ "keep": [
+  [
+   0.0,
+   6.86
+  ],
+  [
+   7.782,
+   13.862
+  ],
+  [
+   14.517,
+   20.18
+  ],
+  [
+   20.2,
+   22.317
+  ],
+  [
+   22.777,
+   27.541341
+  ]
+ ],
+ "cortes": [
+  [
+   6.86,
+   7.782
+  ],
+  [
+   13.862,
+   14.517
+  ],
+  [
+   20.18,
+   20.2
+  ],
+  [
+   22.317,
+   22.777
+  ]
+ ],
+ "legenda": [
+  [
+   "Aries Leo and Sagittarius",
+   0.02,
+   2.49
+  ],
+  [
+   "Pay close attention because this message",
+   2.52,
+   4.92
+  ],
+  [
+   "found you for a reason",
+   4.92,
+   6.92
+  ],
+  [
+   "I don't know your name or",
+   6.92,
+   8.059999999999999
+  ],
+  [
+   "what you've done",
+   8.059999999999999,
+   8.98
+  ],
+  [
+   "but the universe saw your faith",
+   8.98,
+   10.600000000000001
+  ],
+  [
+   "and things are finally turning your way",
+   10.600000000000001,
+   13.000000000000002
+  ],
+  [
+   "Picture waking up excited about your",
+   13.000000000000002,
+   15.060000000000002
+  ],
+  [
+   "life with someone wonderful showing up",
+   15.060000000000002,
+   17.360000000000003
+  ],
+  [
+   "when you least expect it",
+   17.360000000000003,
+   18.62
+  ],
+  [
+   "Your unlucky chapter is closing",
+   18.62,
+   20.78
+  ],
+  [
+   "Follow me for the next three",
+   20.78,
+   22.020000000000003
+  ],
+  [
+   "signs and comment your sign below",
+   22.020000000000003,
+   24.3
+  ],
+  [
+   "if it's on my paper",
+   24.3,
+   25.535333
+  ]
+ ],
+ "t_tap": null,
+ "t_gancho": 2.14,
+ "hook_dur": 0.0,
+ "dur_final": 25.535333,
+ "video": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/aq01/out-face/noraaq01-FACE-legenda.mp4"
+}

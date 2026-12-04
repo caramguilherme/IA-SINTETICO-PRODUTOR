@@ -1,0 +1,8 @@
+{
+ "entrada": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/aq01/out-face/noraaq01-FACE-legenda.mp4",
+ "saida": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/aq01/out-face/noraaq01-final-FACE.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "itens": []
+}

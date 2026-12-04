@@ -32,6 +32,8 @@ INICIOS = {
     'nora90': ['if you keep', "there's a woman", 'now this part', "i don't know", 'the universe saw', 'but if you', 'st michael the', 'i can already', 'an energy of', 'save this video', 'but it gets', 'but the universe', "that's why i left a", 'so tap my', "that's why i left you", 'if you keep'],
     # 03/12: o nora91 (o T03 é o pedido "Now save this video…"; o Muse falou "Now pause, save", "brief pause" no T06 e trocou o começo do T07)
     'nora91': ["you're about to", "there's a woman", 'now save this', "i don't know", 'the universe saw', 'but if you', 'saint michael the', 'i can already', 'an energy of', 'then tap the', 'but it gets', 'but the universe', "that's why i left a", 'so follow me', "that's why i left you", "you're about to"],
+    # 04/12: o noraaq01, o 1º aquecimento (build_aquecimento_0312.py): 4 takes no Insta + o T05 (o gancho de novo, só do Face)
+    'noraaq01': ['aries leo and', "i don't know", 'picture waking up', 'follow me for', 'aries leo and'],
     'nora77': ['put cinnamon in', "there's a woman", "i don't know", 'the universe saw', 'but if you', 'st michael the',
                'i can already', 'in seven minutes', 'now save this', 'if you did', 'but the universe', "that's why i left a",
                'so tap my', 'if your name', "that's why i left you"],
@@ -39,10 +41,10 @@ INICIOS = {
                'sometimes a big', 'and because this new season opens differently for every woman, i left',
                'now pay attention', 'if your name', 'and because this new season opens differently for every woman, check'],
 }[NN]
-ORDEM_FACE = {'nora80': [14, 2, 3, 4, 6, 7, 11, 15], 'nora81': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora82': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora83': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora84': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora85': [14, 2, 3, 4, 6, 7, 11, 15], 'nora86': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora87': [27] + list(range(2, 26)) + [28], 'nora90': [16, 2, 3, 4, 5, 7, 8, 12, 15], 'nora91': [16, 2, 4, 5, 7, 8, 12, 15], 'nora77': [14, 2, 3, 4, 6, 7, 11, 15], 'nora78': [10, 2, 3, 4, 5, 6, 7, 11]}[NN]
+ORDEM_FACE = {'nora80': [14, 2, 3, 4, 6, 7, 11, 15], 'nora81': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora82': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora83': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora84': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora85': [14, 2, 3, 4, 6, 7, 11, 15], 'nora86': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora87': [27] + list(range(2, 26)) + [28], 'nora90': [16, 2, 3, 4, 5, 7, 8, 12, 15], 'nora91': [16, 2, 4, 5, 7, 8, 12, 15], 'noraaq01': [5, 2, 3, 4], 'nora77': [14, 2, 3, 4, 6, 7, 11, 15], 'nora78': [10, 2, 3, 4, 5, 6, 7, 11]}[NN]
 # palavras que saem dentro de um take do Face: (take, palavra)
-TIRAR_FACE = {'nora77': [(4, 'money,')], 'nora78': [], 'nora80': [], 'nora81': [], 'nora82': [], 'nora83': [], 'nora84': [], 'nora85': [], 'nora86': [], 'nora87': [], 'nora90': [], 'nora91': []}[NN]  # 26/11: o "and money," sai pela energia do áudio (LICOES-ATIVAS 8.2)
-N_INSTA = {'nora77': 13, 'nora78': 9, 'nora80': 13, 'nora81': 14, 'nora82': 14, 'nora83': 14, 'nora84': 14, 'nora85': 13, 'nora86': 14, 'nora87': 26, 'nora90': 14, 'nora91': 14}[NN]
+TIRAR_FACE = {'nora77': [(4, 'money,')], 'nora78': [], 'nora80': [], 'nora81': [], 'nora82': [], 'nora83': [], 'nora84': [], 'nora85': [], 'nora86': [], 'nora87': [], 'nora90': [], 'nora91': [], 'noraaq01': []}[NN]  # 26/11: o "and money," sai pela energia do áudio (LICOES-ATIVAS 8.2)
+N_INSTA = {'nora77': 13, 'nora78': 9, 'nora80': 13, 'nora81': 14, 'nora82': 14, 'nora83': 14, 'nora84': 14, 'nora85': 13, 'nora86': 14, 'nora87': 26, 'nora90': 14, 'nora91': 14, 'noraaq01': 4}[NN]
 # take que o Muse gerou com uma frase a mais no fim: o take termina antes dela (27/11: o T15 do nora81 saiu com "Check the first comment below." depois do "be very careful.")
 CORTA_FIM = {'nora81': {15: 'check the first comment'}}.get(NN, {})
 # 29/11 (nora85): o fim de um take medido pela energia, quando a 1ª palavra do take seguinte vem colada na última deste no palavras.json
@@ -54,12 +56,15 @@ FIM_ABS = {'nora85': {11: 83.45}, 'nora86': {15: 113.55},
            # e o T15 termina no 1º "reading." (106,28): o Muse falou "Check the first comment below to get your reading." 2 vezes
            'nora90': {8: 55.85, 15: 106.40},
            # nora91: o T15 termina no "it." (106,36; o Whisper marcou o "You're" do T16 em 106,40)
-           'nora91': {15: 106.45}}.get(NN, {})
+           'nora91': {15: 106.45},
+           # noraaq01: o T04 termina no corte para o T05 (28,16): a respiração do T05 começa em 28,12
+           'noraaq01': {4: 28.16}}.get(NN, {})
 # 02/12 (nora90): o começo de um take medido pela energia, quando o Whisper marca a 1ª palavra cedo demais (o "If" do T16 em 108,38,
 # em cima do 2º "reading." repetido do T15; a voz do T16 começa em 109,52)
 # nora91: o T07 começa em "A season" (45,44; o Muse trocou "Saint Michael the Archangel sent a warning." por "Saint Michael, the victory
 # and prosperity is approaching your life.") e a voz do T16 começa em 107,88
-INI_ABS = {'nora90': {16: 109.40}, 'nora91': {7: 45.44, 16: 107.80}}.get(NN, {})
+# noraaq01: o T02 começa no 1º quadro dele (7,96; sem o fim do T01) e o T05 na voz (29,34; antes, uma respiração de 1 s)
+INI_ABS = {'nora90': {16: 109.40}, 'nora91': {7: 45.44, 16: 107.80}, 'noraaq01': {2: 7.96, 5: 29.34}}.get(NN, {})
 # trecho tirado de dentro de um take do Face, em segundos do montado (o T15 do nora85 veio com um resmungo do Muse entre o "reading." e o "Check")
 CORTE_DENTRO = {'nora85': {15: [(110.92, 112.20)]},
                 # nora86: o "and money," do T05 (pela energia: 28,10 a 28,64) e o "brief pause" que o Muse falou no T16 (117,82 a 118,30)
@@ -69,7 +74,9 @@ CORTE_DENTRO = {'nora85': {15: [(110.92, 112.20)]},
                 # nora90: o "and money," do T05, pela energia (o "th" do "faith" acaba em 26,06; o "prosperity" começa em 26,92)
                 'nora90': {5: [(26.13, 26.86)]},
                 # nora91: a data vencida do T04 ("before Thursday, December third,"; postado depois da 0h de quinta em NY) e o "and money," do T05
-                'nora91': {4: [(23.12, 25.34)], 5: [(28.20, 29.16)]}}.get(NN, {})
+                'nora91': {4: [(23.12, 25.34)], 5: [(28.20, 29.16)]},
+                # noraaq01: o suspiro do T03 entre o "it." e o "Your" (20,34 a 20,80, pela banda aguda; REGRAS 10.14)
+                'noraaq01': {3: [(20.33, 20.83)]}}.get(NN, {})
 
 
 def norm(t):

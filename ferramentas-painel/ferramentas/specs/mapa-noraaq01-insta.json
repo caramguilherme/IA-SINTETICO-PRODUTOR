@@ -1,0 +1,135 @@
+{
+ "keep": [
+  [
+   0.1,
+   2.52
+  ],
+  [
+   2.8,
+   6.0200000000000005
+  ],
+  [
+   7.94,
+   14.02
+  ],
+  [
+   14.66,
+   20.33
+  ],
+  [
+   20.83,
+   22.96
+  ],
+  [
+   23.42,
+   28.080000000000002
+  ]
+ ],
+ "cortes": [
+  [
+   0.0,
+   0.1
+  ],
+  [
+   2.52,
+   2.8
+  ],
+  [
+   6.0200000000000005,
+   7.94
+  ],
+  [
+   14.02,
+   14.66
+  ],
+  [
+   20.33,
+   20.83
+  ],
+  [
+   22.96,
+   23.42
+  ],
+  [
+   28.080000000000002,
+   37.142
+  ]
+ ],
+ "legenda": [
+  [
+   "Aries Leo and Sagittarius",
+   0.0,
+   2.48
+  ],
+  [
+   "Pay close attention",
+   2.48,
+   4.04
+  ],
+  [
+   "Don't you dare skip this video",
+   4.04,
+   5.7
+  ],
+  [
+   "I don't know your name or",
+   5.7,
+   6.840000000000001
+  ],
+  [
+   "what you've done",
+   6.840000000000001,
+   7.760000000000001
+  ],
+  [
+   "but the universe saw your faith",
+   7.760000000000001,
+   9.379999999999999
+  ],
+  [
+   "and things are finally turning your way",
+   9.379999999999999,
+   11.78
+  ],
+  [
+   "Picture waking up excited about your",
+   11.78,
+   13.84
+  ],
+  [
+   "life with someone wonderful showing up",
+   13.84,
+   16.139999999999997
+  ],
+  [
+   "when you least expect it",
+   16.139999999999997,
+   17.419999999999998
+  ],
+  [
+   "Your unlucky chapter is closing",
+   17.419999999999998,
+   19.58
+  ],
+  [
+   "Follow me for the next three",
+   19.58,
+   20.819999999999997
+  ],
+  [
+   "signs and comment your sign below",
+   20.819999999999997,
+   23.099999999999998
+  ],
+  [
+   "if it's on my paper",
+   23.099999999999998,
+   24.279297
+  ]
+ ],
+ "t_tap": null,
+ "t_gancho": 2.3,
+ "hook_dur": 0.0,
+ "dur_final": 24.279297,
+ "video": "/tmp/claude-0/-workspace-IA-SINTETICO-PRODUTOR/0f1d3084-6c9c-5025-9335-535fd154c68d/scratchpad/aq01/out-insta/noraaq01-legenda.mp4"
+}
