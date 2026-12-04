@@ -248,7 +248,7 @@ V['nora94'] = dict(
 # indicador erguido na outra; o 11:11 e o 222 na tela; sem texto no topo. O "free" verdadeiro (27/11) e sem o "elige tres cartas" (3.5); sem a
 # credencial ("soy consejera espiritual"). Papel na mão: sem "receive" (3.6).
 V['nora95'] = dict(
-    pref='signos-papel', hora='21h00 de 05/12 (sábado; 19h em Nova York)', prazo='até ~20h15 de 05/12', free=True,
+    pref='signos-papel', hora='21h00 de 05/12 (sábado; 19h em Nova York)', prazo='até ~20h15 de 05/12', free=True, papel=True,
     roteiro='R4', conta='a loira do m06 (saraah.lewiis ou wandageorgeus)', formato='falado sentada na cama, com o papel dos 3 signos na mão',
     gancho_tipo='falado desde o 1º quadro, com o papel dos signos (o gancho visual e o falado juntos)', corpo='o corpo da maioria (a fé, o presentimento, São Miguel, os 7 minutos, os selos, a frequência)',
     persona='Touro, Gêmeos e Aquário', cenario='o quarto com a cabeceira escura e o abajur, à tarde',
@@ -436,7 +436,7 @@ def prompt_img(v):
              + v['cena_en'].split(', she sits ', 1)[1] + f'; she wears {v["roupa"]}; framed {v["enquadre"]}, her face in the upper middle of the image, looking '
              f'straight into the camera with a calm, serious look and her lips closed; {v["mao_img"]};')
     p = B29.pmuse(p)
-    if 'TAURUS' in v.get('mao_img', ''):   # o nora95: o papel escrito à mão é o gancho (o m06); o resto da imagem segue sem texto
+    if v.get('papel'):   # o nora95 e os aquecimentos dos signos: o papel escrito à mão é o gancho (o m06); o resto da imagem segue sem texto
         assert 'no text and no logo anywhere' in p
         p = p.replace('no text and no logo anywhere', 'no other text and no logo anywhere: the only writing in the image is the three handwritten words on the paper')
     return p
@@ -453,6 +453,8 @@ def montar(nn):
     assert len(gestos) == n and len(sufs) == n, (nn, n, len(gestos), len(sufs))
     g_face = v['face_gancho'] or fala[0]
     face = [(CTA_FACE_G, G_CTA_FACE, 'FACE-cta-comentario'), (g_face, v['g_face_gancho'], 'FACE-gancho')]
+    if v.get('aq'):   # o aquecimento (build_aquecimento_0312.py): no Face, sem CTA nem comentário; só o gancho gerado de novo (4.2)
+        face = [(g_face, v['g_face_gancho'], 'FACE-gancho')]
     nf = len(face)
     todas_falas = fala + [f for f, _, _ in face]
     todos_gestos = gestos + [g for _, g, _ in face]
@@ -474,7 +476,7 @@ def montar(nn):
     conf = ('Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4b-blueprint: loira, com sardas, os olhos castanhos, cara de ~35 anos, a pele real '
             'com poros, marquinhas e linhas finas, quase sem maquiagem, o cabelo ondulado solto um pouco abaixo dos ombros; se vier lisinha ou com cara de modelo, '
             f'gere de novo), depois: {v["roupa_pt"]}; {v["conf_obj"]}; {v["bandeira_pt"]}; 5 dedos em cada mão; '
-            + ('nada escrito em lugar nenhum além do papel.' if v.get('free') else 'nada escrito em lugar nenhum.'))
+            + ('nada escrito em lugar nenhum além do papel.' if v.get('papel') else 'nada escrito em lugar nenhum.'))
     P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
                        'conceito': (f'A cópia do vídeo da mineração de 03/12 ({v["roteiro"]}, {v["conta"]}): {v["lugar_pt"]}, de {v["roupa_pt"]}, igual ao vídeo. '
                                     'A Nora menos perfeita (a nora-v4b-blueprint, de 02/12). Ela fala desde o 1º quadro: sem gancho visual, como o vídeo copiado.'),

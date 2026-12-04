@@ -38,7 +38,8 @@ function regraColagens(P){
 function regraCopyIA(f,P){
   const errs=[];
   const m=path.basename(f).match(/^PAINEL-NORA(\d+)/i);
-  if(!m||Number(m[1])<90||!P)return errs;
+  const aq=/^PAINEL-NORAAQ\d+/i.test(path.basename(f));   // 03/12: os aquecimentos (noraaq01 a noraaq09) também passam pela 4b
+  if((!aq&&(!m||Number(m[1])<90))||!P)return errs;
   if(!P.copyIA){errs.push('regra 4b: o pacote não aponta para a pasta copy-ia/ (campo copyIA): rode os 3 prompts da aula de copy com IA antes do painel');return errs;}
   const pasta=path.resolve(RAIZ,P.copyIA);
   const ler=n=>{const p=path.join(pasta,n);return fs.existsSync(p)?fs.readFileSync(p,'utf8'):null;};
@@ -60,7 +61,8 @@ const PARADA=new Set(("a an the and or but so if to of in on at for with this th
 function regraMuse(f,P){
   const errs=[];
   const m=path.basename(f).match(/^PAINEL-NORA(\d+)/i);
-  if(!m||Number(m[1])<91||!P)return errs;
+  const aq=/^PAINEL-NORAAQ\d+/i.test(path.basename(f));   // 03/12: os aquecimentos também passam pela 10.13
+  if((!aq&&(!m||Number(m[1])<91))||!P)return errs;
   (P.videos||[]).forEach(v=>{
     const t=(v.fala||'').trim(); if(!t)return;
     const frs=t.split(/(?<=[.!?])\s+/).filter(Boolean);
