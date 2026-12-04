@@ -1652,3 +1652,7 @@ Loom (1:33:08) e slides lidos inteiros (`MATERIAIS-SPRINT-1-30-11/LEIA.md`; `TRA
 - **O que ela disse:** posta os 6 vídeos das 17h às 21h; o CTA do story só no fim do vídeo; "tem CTAs diferentes… tem que conectar com funil". Relato de 1 pessoa (147 vendas em novembro, 1 Insta e 1 Face).
 - **Decisão (minha, dita ao aluno):** nada muda sozinho nos painéis: o CTA dos 6 de venda já fica no fim. "Conectar com o funil" é o S1 da `FILA` (o Reel promete o que a 1ª tela entrega: o 2027 e as 3 cartas), e os nossos CTAs não falam disso; a troca do take do story dos 6 vai como opção, com o ok do aluno. O horário (17h às 21h; o Caio, das 14h às 22h) fica para quando o aluno decidir os horários. Detalhe no `CONTATOS-ALUNOS.md` (04/12 ~20h55).
 
+## 04/12/2026 ~21h05 - DM do Vinicius Almeida (16h26): Página travada
+- **O que ele disse:** com a Página travada, troca o formato e o gancho, "nao necessariamente a copy". Relato de 1 pessoa (181 vendas em novembro, quase todas pelo Face).
+- **Decisão (minha, dita ao aluno):** confirma o plano em curso; nada muda nos painéis (o nora92 ao nora97 trocam o formato pela mineração e o gancho pelo hook visual de 3 clipes, com o corpo da maioria). Detalhe no `CONTATOS-ALUNOS.md` (04/12 ~21h05).
+

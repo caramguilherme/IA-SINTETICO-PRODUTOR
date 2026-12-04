@@ -1830,6 +1830,15 @@ minha primeira venda veio do face, como vc falou. mas desde 25/11 a pagina travo
 quando a tua pagina trava assim, o que vc faz? muda o gancho, o formato ou posta mais?
 e parabens pelo novembro mano
 ```
+**2b. Vinicius Almeida respondeu (DM, 04/12 16h26; print em `MATERIAIS-PRINTS-DMS-04-12/dm-vinicius-almeida-04-12-1626.png`; registrado em 04/12 ~21h05):** o aluno mandou a mensagem acima em 03/12 11h22, quase igual ("e parabens pelo novembro mano, foda demais!!"). **O Vinicius:** "parabens pela primeira venda irmao / quando acontece isso eu mudo o formato e o gancho / nao necessariamente a copy" e, respondendo ao parabéns, "tmj irmao!".
+- **O que fica (relato de 1 pessoa, regra 1.9; 181 vendas em novembro, quase todas pelo Face):** com a Página travada, ele troca o formato e o gancho e não necessariamente a copy. É o que ele disse em 03/11 ("parar de insistir no formato que não vende") e é o que o nora92 ao nora97 já fazem: 5 formatos novos da mineração (o pêndulo à mesa, ajoelhada em oração, a carta de São Miguel, o papel dos signos, o sal), o hook visual de 3 clipes (regra 4c) e o Take 1 gerado de novo no Face (4.2), com o corpo da maioria por baixo. **Nos painéis pendentes, nada muda.**
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+valeu demais mano!
+faz sentido, to fazendo isso agora, mudei formato e gancho e mantive o corpo
+qnd tua pagina trava, quantos dias vc espera antes de trocar?
+```
+
 **3. David Nunes, #vitórias-dólar, respondendo à de 01/12 13h42** (R$ 24.842, 323 vendas; perdeu todas as contas no dia 19 e recomeçou):
 ```
 brabo demais david, perder tudo no dia 19 e ainda fechar assim
