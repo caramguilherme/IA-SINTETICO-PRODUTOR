@@ -82,6 +82,32 @@ function regraMuse(f,P){
   return errs;
 }
 
+// 04/12/2026 (regra 12.4b; o aluno: "toda vez que eu te mandar esses vídeos de mineração, já… travar uma regra pra você sempre analisar… em que
+// momento que os sons entram, qual som é, pra gente poder ter ele na galeria… na hora da edição, você já sabe certinho onde colocar"): o painel de
+// uma cópia da mineração (o campo mineracao, ou o copyIA de uma pasta "-mineracao") só passa com o som/ONDE-ENTRAM-OS-SONS.md da mineração, com a
+// seção "## Na Nora" e uma linha que comece pelo nome do painel em negrito ("- **nora92" ou "- **noraaq01"; os aquecimentos podem vir numa linha
+// só, "noraaq01 a noraaq09"), e com a mineração na galeria (ferramentas-painel/ferramentas/sons/galeria-mineracao/GALERIA.md).
+function regraSonsMineracao(f,P){
+  const errs=[];
+  if(!P)return errs;
+  const min=P.mineracao||(P.copyIA&&/-mineracao\/?$/.test(P.copyIA)?'referencias-virais/'+path.basename(P.copyIA):null);
+  if(!min)return errs;
+  const nome=path.basename(f).replace(/^PAINEL-/i,'').replace(/\.html$/i,'').toLowerCase();
+  const mapaP=path.resolve(RAIZ,min,'som','ONDE-ENTRAM-OS-SONS.md');
+  if(!fs.existsSync(mapaP)){errs.push(`regra 12.4b: falta o ${min}/som/ONDE-ENTRAM-OS-SONS.md (rode o galeria_sons.py na mineração)`);return errs;}
+  const mapa=fs.readFileSync(mapaP,'utf8');
+  const na=mapa.split(/^## Na Nora/m)[1];
+  if(!na)errs.push(`regra 12.4b: o ${min}/som/ONDE-ENTRAM-OS-SONS.md não tem a seção "## Na Nora"`);
+  else{
+    const aqn=nome.match(/^noraaq(\d+)$/);
+    const faixa=aqn&&[...na.matchAll(/noraaq(\d+)\s+a\s+noraaq(\d+)/gi)].some(x=>Number(aqn[1])>=Number(x[1])&&Number(aqn[1])<=Number(x[2]));
+    if(!faixa&&!new RegExp('^- \\*\\*'+nome+'\\b','mi').test(na))errs.push(`regra 12.4b: falta a linha do ${nome} na seção "Na Nora" do ${min}/som/ONDE-ENTRAM-OS-SONS.md (os sons dele e o take, ou "nenhum som")`);}
+  const galP=path.resolve(RAIZ,'ferramentas-painel/ferramentas/sons/galeria-mineracao/GALERIA.md');
+  const data=path.basename(min).slice(0,10);
+  if(!fs.existsSync(galP)||!new RegExp('^## '+data,'m').test(fs.readFileSync(galP,'utf8')))errs.push(`regra 12.4b: a mineração de ${data} não está na galeria dos sons (GALERIA.md): rode o galeria_sons.py`);
+  return errs;
+}
+
 (async()=>{const b=await chromium.launch();
 // 04/12/2026 (regra 10.14; o aluno: "isso virou regra/trava? na hr de montar os paineis"): sem suspiro e com a boca colada na fala, no aviso do Muse e no
 // prompt de consistência de voz da Central, do nora92 em diante e nos aquecimentos.
@@ -103,7 +129,7 @@ function regraSuspiro(f,P){
   return errs;
 }
 
-for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P),...regraSuspiro(f,P)];
+for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P),...regraSuspiro(f,P),...regraSonsMineracao(f,P)];
 pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
 await pg.goto('file://'+process.cwd()+'/'+f);await pg.waitForTimeout(200);console.log(f,'ERR:',errs.join('|')||'nenhum');await pg.close();}
 await b.close();})();

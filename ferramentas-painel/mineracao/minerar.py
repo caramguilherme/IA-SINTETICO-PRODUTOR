@@ -2,10 +2,15 @@
 tira o áudio, transcreve (faster-whisper "small"), monta uma folha de quadros por vídeo e,
 desde 03/12/2026, analisa o som de cada um (o riser, o impacto, o whoosh, o sino, a música:
 `ferramentas-painel/ferramentas/analisar_audio.py`, ~1,5 min por vídeo), com a comparação
-entre os vídeos em TRABALHO/som/COMPARACAO-SOM.md.
+entre os vídeos em TRABALHO/som/COMPARACAO-SOM.md; desde 04/12/2026 (regra 12.4b, com trava), roda também o
+`ferramentas-painel/ferramentas/galeria_sons.py`: os efeitos fora da fala recortados sem a voz para a galeria
+(`sons/galeria-mineracao/<DATA>/` e o GALERIA.md) e o mapa de onde cada um entra (`som/ONDE-ENTRAM-OS-SONS.md`).
 
 Uso (rodar com python3 -I; os arquivos baixados ficam fora do repositório):
   HF_HUB_DISABLE_XET=1 python3 -I ferramentas-painel/mineracao/minerar.py PASTA_ID TRABALHO REGISTRO.tsv [--sem-som]
+          [--mineracao referencias-virais/<AAAA-MM-DD>-mineracao]
+- --mineracao: a pasta da mineração no repositório; o mapa dos sons vai para <ela>/som/ e a DATA da galeria sai do nome dela
+  (sem ela, o mapa fica em TRABALHO/som/ e a DATA é a de hoje: copiar o mapa para a pasta da mineração depois).
 
 - PASTA_ID: o id da pasta do Drive (a parte depois de /folders/).
 - TRABALHO: uma pasta no scratchpad (os vídeos leves, os .wav, os .json e as folhas).
@@ -83,9 +88,19 @@ def analisar_som(ns, w):
             print('som', n, linha[-1] if linha else err[-300:], flush=True)
     subprocess.run([sys.executable, '-I', ana, som, '--comparar'])
 
+
+def galeria(w, mineracao):
+    """Regra 12.4b (04/12/2026): a galeria dos sons e o mapa de onde eles entram (galeria_sons.py), sobre TODOS os vídeos do TRABALHO."""
+    from zoneinfo import ZoneInfo
+    aqui = os.path.dirname(os.path.abspath(__file__))
+    data = os.path.basename(mineracao.rstrip('/'))[:10] if mineracao else datetime.datetime.now(ZoneInfo('America/Sao_Paulo')).strftime('%Y-%m-%d')
+    args = [sys.executable, '-I', os.path.join(aqui, '..', 'ferramentas', 'galeria_sons.py'), w, data] + (['--mineracao', mineracao] if mineracao else [])
+    subprocess.run(args)
+
 def main():
     sem_som = '--sem-som' in sys.argv
-    pasta, w, reg = [a for a in sys.argv[1:] if a != '--sem-som'][:3]
+    mineracao = sys.argv[sys.argv.index('--mineracao') + 1] if '--mineracao' in sys.argv else None
+    pasta, w, reg = [a for a in sys.argv[1:] if a not in ('--sem-som', '--mineracao', mineracao)][:3]
     os.makedirs(w, exist_ok=True)
     feitos = {}
     if os.path.exists(reg):
@@ -111,6 +126,7 @@ def main():
         folha(n, w, durs[n])
     if not sem_som:
         analisar_som([n for n, _, _ in novos], w)
+        galeria(w, mineracao)
     novo_reg = not os.path.exists(reg)
     with open(reg, 'a') as f:
         if novo_reg:

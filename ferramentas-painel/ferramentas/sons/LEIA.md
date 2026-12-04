@@ -28,3 +28,8 @@ Regras: Clone R34 e R13 (`CLONE-DO-GUSTAVO-RESPOSTAS.md`); mapa de momentos em `
 - **Uso:** os sons em uso (o riser "2", o riser "4" e o impact "B") **não mudam sem o aluno escolher pelo ouvido**. O pack é para o rodízio entre posts (uma variação horizontal; fila, item 6). Para entrar no `editar_video.py`, o som escolhido é cortado e ajustado como os de 12/11 (pico, cauda e sem a faixa da voz) e ganha um nome aqui na tabela.
 
 - **Desde 03/12/2026:** o `../analisar_audio.py` diz, para cada efeito achado na mineração, o som mais parecido deste pack (pelo vetor do CLAP), para repetir na edição. Os sons em uso continuam só com a escolha do aluno pelo ouvido.
+
+## A galeria da mineração (`galeria-mineracao/`, desde 04/12/2026; regra 12.4b)
+- Os efeitos que as contas da mineração usam, recortados do fundo sem a voz pelo `../galeria_sons.py` (que o `minerar.py` roda sozinho), com o vídeo de onde vieram, onde entram na fala e o volume contra a voz: o índice é o `galeria-mineracao/GALERIA.md`.
+- Na spec: `{"arquivo": "galeria-mineracao/<data>/<arquivo>", "pico_em": <s>, "db": <o db da galeria>}`. Onde cada um entra em cada painel: a seção "Na Nora" do `referencias-virais/<mineração>/som/ONDE-ENTRAM-OS-SONS.md`.
+- **A batida de coração e o sino**, que estavam fora desde 12/11 (R13), entram quando o vídeo copiado tiver (decisão do aluno de 04/12: copiar os sons do vídeo copiado).

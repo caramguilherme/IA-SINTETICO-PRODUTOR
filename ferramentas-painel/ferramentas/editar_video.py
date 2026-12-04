@@ -265,9 +265,55 @@ def filtros_sons(sp, idx0):
     return ins, fs, rel
 
 
+def checar_sons_mineracao(sp):
+    """Regra 12.4b (04/12/2026; o aluno: "quando for fazer o vídeo, na hora da edição, você já sabe certinho onde colocar"): o final de um painel
+    da mineração só sai com os sons da linha dele na seção "Na Nora" do som/ONDE-ENTRAM-OS-SONS.md (ou com "nenhum som" na linha).
+    "sons_mineracao": "<motivo>" na spec libera (por exemplo: a versão do Face sem os takes daquele som)."""
+    m = re.search(r'(nora(?:aq)?\d+)', os.path.basename(sp.get('saida', '')), re.I)
+    if not m or sp.get('sons_mineracao'):
+        return
+    nome = m.group(1).lower()
+    raiz = os.path.abspath(os.path.join(AQUI, '..', '..'))
+    painel = os.path.join(raiz, f'PAINEL-{nome.upper()}.html')
+    if not os.path.exists(painel):
+        return
+    lin = next((l for l in open(painel, encoding='utf-8') if l.startswith('const PACOTE = ')), '')
+    try:
+        P = json.loads(lin[len('const PACOTE = '):].strip().rstrip(';'))
+    except Exception:
+        return
+    if not isinstance(P, dict):
+        return
+    cia = P.get('copyIA') or ''
+    mineracao = P.get('mineracao') or ('referencias-virais/' + os.path.basename(cia.rstrip('/')) if cia.rstrip('/').endswith('-mineracao') else None)
+    if not mineracao:
+        return
+    mapa = os.path.join(raiz, mineracao, 'som', 'ONDE-ENTRAM-OS-SONS.md')
+    if not os.path.exists(mapa):
+        sys.exit(f'regra 12.4b: o {nome} é da mineração e falta o {mineracao}/som/ONDE-ENTRAM-OS-SONS.md (rode o galeria_sons.py)')
+    na = open(mapa, encoding='utf-8').read().split('## Na Nora', 1)
+    if len(na) < 2:
+        sys.exit(f'regra 12.4b: o {mapa} não tem a seção "## Na Nora"')
+    linha = next((l for l in na[1].splitlines() if re.match(r'- \*\*' + nome + r'\b', l, re.I)), None)
+    if linha is None:
+        aq = re.match(r'noraaq(\d+)$', nome)
+        linha = next((l for l in na[1].splitlines() if aq and any(int(a) <= int(aq.group(1)) <= int(b)
+                      for a, b in re.findall(r'noraaq(\d+)\s+a\s+noraaq(\d+)', l, re.I))), None)
+    if linha is None:
+        sys.exit(f'regra 12.4b: falta a linha do {nome} na seção "Na Nora" do {mineracao}/som/ONDE-ENTRAM-OS-SONS.md')
+    if 'nenhum som' in linha.lower():
+        return
+    if not sp.get('sons'):
+        sys.exit(f'regra 12.4b: o {nome} copia um vídeo da mineração e a spec não tem os "sons" dele. A linha do mapa:\n{linha}\n'
+                 'Ponha cada um em "sons" ({"arquivo": "galeria-mineracao/<data>/<arquivo>", "pico_em": <s>, "db": <db>}), '
+                 'ou "sons_mineracao": "<motivo>" se esta versão não leva (por exemplo, o Face sem aqueles takes).')
+    print(f'regra 12.4b: o {nome} leva os sons da mineração; a linha do mapa: {linha[:160]}…')
+
+
 def main(spec_path):
     global TEMA, COM_ESTILO
     sp = json.load(open(spec_path, encoding='utf-8'))
+    checar_sons_mineracao(sp)
     if sp.get('estilo'):
         TEMA = EST.tema(sp['estilo']); COM_ESTILO = True
     W, H = sonda(sp['entrada']); k = W / 720.0

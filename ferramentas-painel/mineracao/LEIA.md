@@ -41,3 +41,6 @@ O aluno salva cada vídeo avaliado; a lista fica no navegador dele (localStorage
 - **Os botões:** até 12 h (a régua × 0,5), 13 a 23 h (× 0,75), "1 dia atrás" e "2 dias atrás" (a régua inteira). Saiu o "mais de 2 dias". Testado no Chromium, sem erro.
 - **A lista salva não se perde:** ela fica no navegador do aluno, com a mesma chave (`mineracao-nora-v1`) desde a 1ª versão; republicar não mexe nela. Os vídeos salvos antes guardam o veredito e a idade escrita da hora em que foram salvos.
 - **O site está público desde ~17h** (o aluno abriu o compartilhamento): republicar pede `shared_live: "public"` e o título "Baixar ou não".
+
+## Os sons viram galeria (04/12/2026; regra 12.4b, com trava)
+Depois da análise do som, o `minerar.py` roda o `../ferramentas/galeria_sons.py`: os efeitos fora da fala de cada vídeo vão, sem a voz, para `../ferramentas/sons/galeria-mineracao/<data>/`, e o mapa de onde entram (a frase antes e depois, o volume contra a voz) para o `som/ONDE-ENTRAM-OS-SONS.md`. Rodar com `--mineracao referencias-virais/<AAAA-MM-DD>-mineracao` para o mapa ir direto para a pasta da mineração. Efeito mais de 25 dB abaixo da voz fica fora (é o silêncio entre as frases).
