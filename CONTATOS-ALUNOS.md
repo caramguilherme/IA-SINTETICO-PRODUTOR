@@ -1895,6 +1895,18 @@ e entre os de hook de 6s e os direto no heygen, qual ta indo melhor?
 ```
 - **Fontes:** a regra 7.3 e a 5.2 do `REGRAS-DA-NORA.md` (ao vivo; 3 a 5 hashtags do nicho); o GeeLark "#4 GeeLarkPhone|Nora" com a Proxy-Cheap de Los Angeles (`FATOS`, Infraestrutura); as hashtags do nora92 (#scorpio #manifestation #2027 #lawofattraction #zodiac) e do aq02 (o painel); o nora81 (1,4 mil, o pacote das letras + o corpo da maioria).
 
+## ENVIADO, RECEBIDO e SUGERIDO (04/12/2026 ~10h55; DM do Wendell Vieira, 03/12 17h08; print em `MATERIAIS-PRINTS-DMS-04-12/dm-wendell-03-12-1708.png`)
+- **O aluno mandou (03/12 16h44)** a resposta sugerida de 03/12 ~16h43, igual (a 1ª venda do Face, o Insta que não virou, o 2FA e a pergunta de quantos vídeos por dia em cada Página).
+- **O Wendell (17h08):** "Posto em média 6 por perfil por dia / Mas conforme for criando página eu diminuo para ter constância em todas / Tipo 5 ou 4 postagens por dia / Eu n tenho uma sequência exata, mas todo dia eu posto / Papo de 50 vídeos por dia facilmente".
+- **O que tirar:** 6 por Página por dia, caindo para 4 ou 5 quando abre Página nova, todo dia, sem horário fixo; ~50 vídeos por dia somando todas. Bate com o "no máximo 6 por conta" da aula 11 e com a grade da Nora (4 no Face, regra 7.2; 5 por dia de 03 a 05/12). O que separa ele da Nora é o volume de Páginas e de vídeos, não o número por Página. A pergunta útil é como ele produz 50 por dia (a produção é o gargalo do aluno: cada take gerado no Muse).
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+50 por dia é brabo demais mano
+aqui to em uns 5 por dia e ja to apanhando pra produzir, pq gero take por take no muse
+como vc consegue fazer tanto video? usa heygen ou repete a mesma copy trocando só o gancho?
+```
+- **Fontes:** a regra 7.1 e a 7.2 do `REGRAS-DA-NORA.md` (5 por dia de 03 a 05/12; 4 no Face); a aula 11 (1:15:40, "no máximo 6 por conta"); a produção no Muse (`FATOS`, Créditos e ferramentas).
+
 ## SUGERIDO (03/12/2026 ~12h; os 3 do #vitórias viram DM, a pedido do aluno: "sobre os 3 alunos que vc sugeriu responder no vitorias, eu quero chamar eles na dm"; substitui os textos 3, 4 e 5 de 03/12 ~11h40; uma mensagem para cada um; contam como enviadas)
 **David Nunes (DM):**
 ```
