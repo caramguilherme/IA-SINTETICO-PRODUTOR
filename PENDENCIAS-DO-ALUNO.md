@@ -1,10 +1,19 @@
-# O que espera você (27/11/2026 01h10; posto em dia em 29/11 10h10 e no pente fino de 01/12 ~06h)
+# O que espera você (27/11/2026 01h10; posto em dia em 29/11 10h10, no pente fino de 01/12 ~06h e na passagem de 04/12 ~15h)
 
 A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda está aberto, numerado, para você responder pelo número (ex.: "1- sim / 2- não").
 
 ---
 
-## Hoje, terça 01/12 (posto em dia no pente fino, ~06h)
+## Agora (04/12/2026 ~15h, na passagem para a caram.guilherme)
+- **No ar hoje:** o aq01 (~0h) e o aq02 (14h45), Insta e Face.
+- **1. O horário do nora92 e da fila** (você, ~15h: "os vídeos de venda eu tô no Nora 92"): a minha recomendação é o nora92 às 21h de hoje e a fila andando 1 horário (nora93 à 0h de 05/12, nora94 às 21h de 05/12, nora95 à 0h de 06/12, nora96 às 21h de 06/12, nora97 à 0h de 07/12; os aquecimentos ficam como estão). As datas das falas continuam valendo. Os painéis saem com o horário que você confirmar.
+- **2. A DM automática do Face** (lembrada às 14h de 04/12): ligar hoje ou depois; o link vai no texto da mensagem (se o Business Suite deixar) ou na seção Links da Página (a decisão de 26/11 era sem link ali).
+- **Hoje:** o aq03 às 18h (o montado até ~17h15); os 2 de venda às 21h e à 0h, com o story novo do dia junto do das 21h; a aula 5 do sprint às 20h (a gravação, quando sair, vem para cá).
+- **Amanhã (05/12):** renovar a proxy e o GeeLark (vencem em 06/12: o GeeLark às 13h48 e a proxy às 14h52; nenhum renova sozinho).
+- **Quando der:** as métricas do nora91 e do aq01 (com a hora certa do post do aq01), e as do aq02 com ~24 h (~14h45 de 05/12).
+- **Mais tarde:** os resultados de cada hook novo, para mandar de volta à outra IA; a resposta do Marcus sobre as hashtags.
+
+## Hoje, terça 01/12 (histórico; posto em dia no pente fino, ~06h)
 - **Quando acordar:** as views do nora89 e do nora88 no Insta. O nora88 estava com 0 com ~3h20, e o nora89 é o teste: se ele ganhar views, o problema foi só o envio do nora88.
 - **Até ~16h10:** repostar o story, no Insta e no Face.
 - **Até 19h:** a tarefa 01 do sprint no #sprint-legacy (o rascunho está no `MATERIAIS-SPRINT-1-30-11/LEIA.md`, logo abaixo da tarefa; percorrer o funil como cliente antes de postar).

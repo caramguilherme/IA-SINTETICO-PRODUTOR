@@ -1087,3 +1087,32 @@ Copiados palavra por palavra. O que vale hoje está na seção 1 do `CLAUDE.md`.
 ## Links da contatocaram (29/11 ~23h10 a 02/12 ~10h50; só abrem logados nela)
 - Painéis da fase do gancho: nora90 https://claude.ai/artifact/E6bePzwEPT1vCFF58EeVWp, nora91 https://claude.ai/artifact/RnK6zUsFHtbGTvY1udts3s, nora92 https://claude.ai/artifact/56LJ3G5snJ1SsbL6Jzni7M, nora93 https://claude.ai/artifact/8qdWePA3DaTwxf8xF3Fktt, nora94 https://claude.ai/artifact/SYzVdx21gwy8YaH3jw1saP, nora95 https://claude.ai/artifact/X59Uf692dSedMYrY8GNmjH, nora96 https://claude.ai/artifact/6Yu7eGjLBYpxcouSTjgf3W, nora97 https://claude.ai/artifact/LZ4zUA6pFwsKe2R9N9tC8Q.
 - Dashboard: https://claude.ai/artifact/HDHhSEAgHf82TWckygZFSx (asset `/_blob/fd4b453ff122fdcd2de818af213403c6`, dataset versão 57, 197 linhas).
+
+
+## O "Agora" da seção 1 do CLAUDE.md, de 02/12/2026 ~10h50 (substituído em 04/12 ~15h, na passagem para a caram.guilherme)
+- **Agora (02/12 ~10h50):**
+  - **O nora90 está no ar** desde 02/12 02h35. No Insta, só a V1, como reel normal; no Face, o nora90-final-FACE.
+    - **Com ~8 h:** o Insta estava em ~150 e o Face abaixo de 100.
+    - **A medição de 24 h:** por volta das 02h35 de 03/12.
+    - **A V2 e a V3 ficaram guardadas:** o reel de teste não existe na conta (`FATOS`, 02/12). O mesmo vídeo no feed é conteúdo repetido, e o corte do Insta não serve no Face.
+  - **A variação do Face com o texto do V2:** não recomendei (regra 4.4; o Face está parado em ~200 desde 25/11, em qualquer formato).
+  - **A avatar (o aluno: "acho que essa avatar ta muito bonita, muito perfeita, e isso ja da impressão de ser AI… precisa realmente ser uma pessoa da idade que compra, mais velha"):** pelos números, ela não é a causa principal.
+    - O Face travou em 25/11, 4 dias antes da avatar nova.
+    - O nora86, com a avatar nova e o pacote, segurou 49% aos 3 s, na faixa do pacote.
+    - O que mais pesa é a copy repetida: as letras com o corpo da maioria estão no Face desde 23/11 e no Insta desde 27/11, e as aulas 31 e 32 dizem que a copy cansa em 7 a 10 dias.
+  - **As 3 propostas, esperando o aluno:**
+    - a mineração nova hoje, anotando também a idade e a aparência das avatares que performam;
+    - a "Nora menos perfeita" do nora91 ao nora97, mudando só o prompt da imagem;
+    - a pessoa mais velha numa conta nova, dentro da decisão das avatares.
+  - **Os painéis do nora91 ao nora97 (republicados às ~03h20)** já têm a regra 10.13, a contagem de palavras no aviso do Muse e o engajamento (o envio no T09 e o "So follow me" no T14). Antes do próximo:
+    - ajustar o Insta para 1 versão por vídeo (o V1) e a grade;
+    - aplicar a Nora menos perfeita, se o aluno aprovar.
+  - **Story:** repostado em ~01h55 de 02/12. Repostar antes do 1º post da noite.
+  - **Sprint:** a aula 3 é hoje, às 20h (estrutura de contas e de conteúdo). A tarefa 02 vence hoje às 19h, e o rascunho e o print estão em `MATERIAIS-SPRINT-2-01-12/`.
+  - **Esperando o aluno:**
+    - as 3 propostas acima;
+    - a tarefa 02;
+    - as propostas 16.2 e 16.3 do `REGRAS-DA-NORA.md`;
+    - a decisão S2 do sprint (as cartas do funil no vídeo);
+    - o resto, que está no `PENDENCIAS-DO-ALUNO.md`.
+  - **Produção:** as imagens e os vídeos saem no Muse (a Central de animação → o Muse). Nada de clipe de mão desenhando ou escrevendo (decisão do aluno, 01/12).

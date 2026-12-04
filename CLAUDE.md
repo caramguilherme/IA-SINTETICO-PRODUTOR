@@ -14,14 +14,14 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 7. **Onde salvar cada coisa:** ideia tirada de conteúdo que ainda não virou vídeo → `FILA-DE-IDEIAS-E-TESTES.md`; transcrição inteira → `TRANSCRICOES/`; fato da conta, do funil ou de um contato → `FATOS-DO-ALUNO.md`; **o que o aluno conta da vida dele que mexe no projeto ou que eu ajudei a resolver (emprego, entrevista, horários, viagem, saúde da rotina) → `FATOS-DO-ALUNO.md`, no mesmo turno** (cobrança de 17/11 11h45: eu esqueci a entrevista dele na Appyon de 16/11, porque não estava anotada); erro do Flow, regra de prompt ou de painel → `LICOES-FLOW-E-PROMPTS.md`; Discord, conselho, aula, decisão de estratégia → `COMUNIDADE-E-ESTRATEGIA.md`; o que é do curso e da Appyon → `PLANO-MVM-LEGACY-APPYON.md`; números → CSV, `METRICAS-NORA-LEIA.md` e o dashboard; texto inteiro de conversa com o Clone → `CLONE-ORIGINAIS/` (o resumo e a conferência no `CLONE-DO-GUSTAVO-RESPOSTAS.md`); vídeo de referência → `BIBLIOTECA-VIDEOS-VIRAIS.md`; os sons de cada mineração → a galeria `ferramentas-painel/ferramentas/sons/galeria-mineracao/` e o mapa `referencias-virais/<mineração>/som/ONDE-ENTRAM-OS-SONS.md` (o `galeria_sons.py`, regra 12.4b); peça gerada ou postada → `BIBLIOTECA-DE-TAKES.md`; os 3 prompts de cada copy nova → `copy-ia/<data>-<base>/`; conversa com aluno → `CONTATOS-ALUNOS.md` (e a linha da pessoa no `FATOS`); estado e regra em vigor → seções 1 e 2 daqui. Arquivo novo entra no `LEIA-TUDO-ANTES.md` no mesmo turno. Commit e push a cada mudança.
 
 ## 1. Estado atual (02/12/2026 ~10h50, na passagem de conta; o estado anterior, os links antigos e os posts antigos foram para o `HISTORICO-CLAUDE-MD.md`)
-- **Conta do Claude: a tiklojinhodogui, desde 02/12 ~13h30** (o nome confirmado pelo aluno às ~14h40). A anterior foi a contatocaram, de 29/11 ~23h10 a 02/12 ~10h50; os links dela estão no `HISTORICO-CLAUDE-MD.md` e só abrem logados nela.
-  - **Ambiente:** o pessoal `ia-sintetico-produtor` (criado em 02/12 ~13h35; o "Default" desta conta bloqueia o Drive, o Hugging Face e o Loom), com 20 hosts (Drive, Docs, Hugging Face, Loom, Panda, Zoom, TransferNow, scoped) e o setup `pip install -q faster-whisper gdown yt-dlp`.
+- **Conta do Claude: a caram.guilherme, desde 04/12 ~15h** (a tiklojinhodogui chegou a 95% do limite semanal; o aluno já tinha editado o aq01 e o aq02 nela). A anterior foi a tiklojinhodogui, de 02/12 ~13h30 a 04/12 ~15h; antes, a contatocaram (29/11 ~23h10 a 02/12 ~10h50). Os links de cada conta só abrem logados nela (os da contatocaram estão no `HISTORICO-CLAUDE-MD.md`).
+  - **Ambiente:** na caram.guilherme, o que ela já usava (o Drive abriu nas edições do aq01 e do aq02). Na tiklojinhodogui, o pessoal `ia-sintetico-produtor` (criado em 02/12 ~13h35; o "Default" desta conta bloqueia o Drive, o Hugging Face e o Loom), com 20 hosts (Drive, Docs, Hugging Face, Loom, Panda, Zoom, TransferNow, scoped) e o setup `pip install -q faster-whisper gdown yt-dlp`.
   - **Branch:** `claude/lucid-planck-zz5ob8`. Só uma sessão por vez mexe nela; ao voltar de outra conta, `git fetch` e `git merge --ff-only` antes de tudo. A `main` só se iguala com o ok do aluno.
   - **Troca de conta:** a ordem está no `PASSAGEM-DE-CONTA.md`, seção 0.
-- **Links em uso nesta conta:**
+- **Links da tiklojinhodogui (só abrem logados nela; na caram.guilherme, os 13 painéis do nora92 ao nora97 e do aq03 ao aq09 são publicados de novo a partir dos `PAINEL-*.html` do repositório, e os links novos entram no `PASSAGEM-DE-CONTA.md`, seção 0, e aqui):**
   - **Os painéis de venda da mineração de 03/12 (nora92 a nora97, nos links da fase do gancho, refeitos em 03/12 ~22h30; o gerador é o `ferramentas-painel/dia-0312/build_mineracao_0312.py`):** nora92 (R1, o Escorpião com o pêndulo) https://claude.ai/artifact/D7CNb32RtSraF8LjXKUtav, nora93 (R2, a loteria ajoelhada, blusa caramelo) https://claude.ai/artifact/MSAuD5FrYnUt6NJExVfiPS, nora94 (R3, a carta de São Miguel) https://claude.ai/artifact/SWFWL3mLVFKfNsUJyeCjvH, nora95 (R4, Touro, Gêmeos e Aquário no papel) https://claude.ai/artifact/AmzFPagEWvWBd1rTnyNkDM, nora96 (R5, o sal com hook visual) https://claude.ai/artifact/Kgo7iAU6A3Cfir9a4bN2Hg e nora97 (R2 de novo, blusa preta) https://claude.ai/artifact/DWkZYVvsJtysYPypcgqsiv. O nora90 e o nora91 já foram postados.
   - **Os 9 aquecimentos (noraaq01 a noraaq09, painéis novos de 03/12 ~22h35; o gerador é o `ferramentas-painel/dia-0312/build_aquecimento_0312.py`):** aq01 https://claude.ai/artifact/T2zLH4AB8JWxqWKqVvnQ1k, aq02 https://claude.ai/artifact/G7AY7iuzggFevMSU5CmjLo, aq03 https://claude.ai/artifact/YPrQK4q1ojCftzFF8mKx1F, aq04 https://claude.ai/artifact/6AH6eLoenVCPxUXbKmkD1g, aq05 https://claude.ai/artifact/JBFjtofMTsm2qZNssibdYU, aq06 https://claude.ai/artifact/V4eWwdydC1uLtNBgRx1sMU, aq07 https://claude.ai/artifact/NzKpkQPjrXo7aiLG4Lw571, aq08 https://claude.ai/artifact/NqWaxMCWjD5qW7tixpu6Du e aq09 https://claude.ai/artifact/LCCVtrUua6HFXpwjBy6rbb.
-  - **A agenda (03/12 ~23h10, o aluno: "o video aquecimento01 vai sair ate 00h (hj 03/12). o nora 92 vai sair umas 2h30, 3h da manha… e ai depois os prox… vai andando conforme definimos"; o story novo de cada dia sai com o vídeo das 21h, e o de 04/12 com o nora92):** aq01 até 0h00 de 03/12; nora92 ~02h30 a 03h00 de 04/12; 04/12: aq02 15h, aq03 18h, nora93 21h, nora94 0h; 05/12: aq04 12h, aq05 15h, aq06 18h, nora95 21h, nora96 0h; 06/12: aq07 12h, aq08 15h, aq09 18h, nora97 21h. As datas da fala do nora93 e do nora97 estão nesses dias.
+  - **A agenda (03/12 ~23h10, o aluno: "o video aquecimento01 vai sair ate 00h (hj 03/12). o nora 92 vai sair umas 2h30, 3h da manha… e ai depois os prox… vai andando conforme definimos"; o story novo de cada dia sai com o vídeo das 21h, e o de 04/12 com o nora92):** aq01 até 0h00 de 03/12; nora92 ~02h30 a 03h00 de 04/12; 04/12: aq02 15h, aq03 18h, nora93 21h, nora94 0h; 05/12: aq04 12h, aq05 15h, aq06 18h, nora95 21h, nora96 0h; 06/12: aq07 12h, aq08 15h, aq09 18h, nora97 21h. As datas da fala do nora93 e do nora97 estão nesses dias. **04/12:** o aq01 saiu ~0h e o aq02 às 14h45; o nora92 não saiu às 02h30 e é o próximo de venda (o aluno, ~15h: "os vídeos de venda eu tô no Nora 92"); a fila andando 1 horário (nora92 às 21h de 04/12 … nora97 à 0h de 07/12) espera a confirmação dele (`PASSAGEM-DE-CONTA.md`, seção 0, item 5).
   - **Dashboard "Métricas da Nora" (recriado nesta conta em 02/12 ~13h45):** https://claude.ai/artifact/QqLHtw2UyY2L4rntoRFkv5. O asset do CSV é o `/_blob/d2841455bb05abbef759159f316c8e45` (201 linhas, com o Insta de 03/12 ~12h15); o dataset `datasets/metricas` está na versão 3.
   - **O site da mineração, "Baixar ou não" (03/12; desde ~16h com o campo "Áudio do Reel"; desde ~16h25 na régua v2, mais exigente; desde ~17h com a idade como o Insta mostra, e público):** https://claude.ai/artifact/52yGZpvRzAbNmxt8SKQpVJ (`ferramentas-painel/mineracao/`). O som de cada vídeo minerado sai do `ferramentas-painel/ferramentas/analisar_audio.py`.
   - **Doc do MVM:** a cópia principal é o `PLANO-MVM-LEGACY-APPYON.md`.
@@ -35,32 +35,14 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - **O perfil:** 164 seguidores e 91 posts. A avatar é a nova (`MATERIAIS-NORA-V4/`) desde o nora86, em 29/11.
   - **Verificações faciais:** 2, em 13/10 e 17/11.
   - **Destaques:** só "Part 2" e "Reviews"; o aluno quer arrumar depois. O Face segue normal.
-- **Agora (02/12 ~10h50):**
-  - **O nora90 está no ar** desde 02/12 02h35. No Insta, só a V1, como reel normal; no Face, o nora90-final-FACE.
-    - **Com ~8 h:** o Insta estava em ~150 e o Face abaixo de 100.
-    - **A medição de 24 h:** por volta das 02h35 de 03/12.
-    - **A V2 e a V3 ficaram guardadas:** o reel de teste não existe na conta (`FATOS`, 02/12). O mesmo vídeo no feed é conteúdo repetido, e o corte do Insta não serve no Face.
-  - **A variação do Face com o texto do V2:** não recomendei (regra 4.4; o Face está parado em ~200 desde 25/11, em qualquer formato).
-  - **A avatar (o aluno: "acho que essa avatar ta muito bonita, muito perfeita, e isso ja da impressão de ser AI… precisa realmente ser uma pessoa da idade que compra, mais velha"):** pelos números, ela não é a causa principal.
-    - O Face travou em 25/11, 4 dias antes da avatar nova.
-    - O nora86, com a avatar nova e o pacote, segurou 49% aos 3 s, na faixa do pacote.
-    - O que mais pesa é a copy repetida: as letras com o corpo da maioria estão no Face desde 23/11 e no Insta desde 27/11, e as aulas 31 e 32 dizem que a copy cansa em 7 a 10 dias.
-  - **As 3 propostas, esperando o aluno:**
-    - a mineração nova hoje, anotando também a idade e a aparência das avatares que performam;
-    - a "Nora menos perfeita" do nora91 ao nora97, mudando só o prompt da imagem;
-    - a pessoa mais velha numa conta nova, dentro da decisão das avatares.
-  - **Os painéis do nora91 ao nora97 (republicados às ~03h20)** já têm a regra 10.13, a contagem de palavras no aviso do Muse e o engajamento (o envio no T09 e o "So follow me" no T14). Antes do próximo:
-    - ajustar o Insta para 1 versão por vídeo (o V1) e a grade;
-    - aplicar a Nora menos perfeita, se o aluno aprovar.
-  - **Story:** repostado em ~01h55 de 02/12. Repostar antes do 1º post da noite.
-  - **Sprint:** a aula 3 é hoje, às 20h (estrutura de contas e de conteúdo). A tarefa 02 vence hoje às 19h, e o rascunho e o print estão em `MATERIAIS-SPRINT-2-01-12/`.
-  - **Esperando o aluno:**
-    - as 3 propostas acima;
-    - a tarefa 02;
-    - as propostas 16.2 e 16.3 do `REGRAS-DA-NORA.md`;
-    - a decisão S2 do sprint (as cartas do funil no vídeo);
-    - o resto, que está no `PENDENCIAS-DO-ALUNO.md`.
-  - **Produção:** as imagens e os vídeos saem no Muse (a Central de animação → o Muse). Nada de clipe de mão desenhando ou escrevendo (decisão do aluno, 01/12).
+- **Agora (04/12 ~15h, na passagem para a caram.guilherme; o "Agora" de 02/12 foi para o `HISTORICO-CLAUDE-MD.md`):**
+  - **No ar hoje:** o aq01 (~0h) e o aq02 (14h45), Insta e Face. O último de venda é o nora91 (03/12 02h14).
+  - **O próximo de venda é o nora92**; o horário dele e o da fila esperam o aluno (`PENDENCIAS-DO-ALUNO.md`, "Agora", item 1).
+  - **Hoje:** o aq03 às 18h (o montado até ~17h15); os 2 de venda às 21h e à 0h, com o story novo do dia junto do das 21h; a aula 5 do sprint às 20h.
+  - **Os painéis:** do nora92 e do aq02 em diante, a Nora com ~40 anos (v5); os 5 de venda com o hook visual de 3 clipes (regra 4c), que eu junto com os sons da linha "Na Nora" do `referencias-virais/2026-12-03-mineracao/som/ONDE-ENTRAM-OS-SONS.md`; a pegada do pêndulo descrita dedo por dedo (nora92, aq02 e aq06) e a tela do m01 medida.
+  - **A edição:** pelo `cortar_sincronizado.py` (a boca no som), nos 2 editores e no separador do Face; o modelo é o aq02 (`BIBLIOTECA-DE-TAKES.md`, "## noraaq02").
+  - **Esperando o aluno:** o horário do nora92 e da fila; a DM automática do Face (lembrada às 14h de 04/12); as métricas do nora91 e do aq01 (com a hora do post do aq01); o resto no `PENDENCIAS-DO-ALUNO.md`.
+  - **Produção:** as imagens e os vídeos saem no Muse. Nada de clipe de mão desenhando ou escrevendo (decisão do aluno, 01/12).
 - **Postado (os 9 mais recentes; o resto está no CSV, na `BIBLIOTECA-DE-TAKES.md` e no `HISTORICO-CLAUDE-MD.md`):**
   - noraaq02, o 2º aquecimento (Câncer, o pêndulo; a 1ª com a Nora v5), 04/12 14h45, Insta e Face (editado na outra conta);
   - noraaq01, o 1º aquecimento (Áries, Leão e Sagitário), ~0h de 04/12, Insta e Face (a hora exata vem com as métricas);
@@ -106,7 +88,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - a ficha e o painel de aquecimento de cada avatar novo, quando o aluno disser qual começa.
 - **Datas:**
   - sprint de 30/11 a 04/12, às 20h;
-  - 05/12: renovar o GeeLark e a proxy; marcar "Sim" no rótulo de IA da Página do Face (até 16/12, quando o rótulo antigo sai);
+  - 05/12: renovar o GeeLark e a proxy (o "Sim" no rótulo de IA da Página do Face já foi marcado em 03/12 ~10h40);
   - 08/12 (terça): lua nova em Sagitário, 21h51;
   - 12/12 (sábado): o portal 12:12;
   - ~18/12: o fim do 1º mês do YouTube Premium que veio com o Ultra;
@@ -125,6 +107,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 - **Dashboard:** para atualizar, editar o CSV, rodar `ferramentas-painel/dashboard/preparar_csv.py`, subir a cópia sem o BOM como asset e dar `update` em `datasets/metricas` (`source.url`, `source.name`, `updated`) com `if_version`; receita completa em `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
 
 ## 4. Diário de decisões (as novas entram aqui, datadas; as anteriores a 25/11 estão em `HISTORICO-CLAUDE-MD.md`)
+- **04/12/2026 ~15h, a passagem para a caram.guilherme** (o aluno: "meu limite semanal aqui já tá acabando, já tá em 95%… atualize tudo, a main, a branch, o GitHub… na outra conta só vai criar os painéis do vídeo de aquecimento do 3 para frente… do Nora 92 ao Nora 97 tem que levar os painéis"): os 13 painéis (nora92 a nora97, aq03 a aq09) gerados de novo sem diferença, conferidos e abertos; o `PASSAGEM-DE-CONTA.md`, seção 0, com a ordem da conta nova (publicar os 13 nela, confirmar os horários, os lembretes); o estado, as pendências e a `main` igualada à branch (com o ok dele; o clone daqui era raso e mostrava as 2 sem ancestral comum: com o histórico inteiro, a `main` estava 217 commits atrás e 0 na frente).
 - **04/12/2026 14h45, o noraaq02 no ar, Insta e Face** (o aluno: "noraaq02 postado insta e face / 14h45"; editado na outra conta, commits `0865751` e `d0fb8e1`, trazidos para cá). As linhas do aq01 e do aq02 entraram no CSV (o aq01 com a hora aproximada). A régua de 24 h do aq02: ~14h45 de 05/12. O nora92 segue sem horário (a proposta da fila andando 1 horário espera o aluno).
 - **04/12/2026 ~14h, a edição do aq02 vai para outra conta, e a mão do pêndulo** (o aluno: "vou precisar editar o aq02 na outra conta… pra quando eu enviar o video la, ela saber o que fazer"; "saiu bugao a mao dela no aq02 com o prompt que ta no painel"): o `PASSAGEM-DE-CONTA.md` ganhou a seção 0-AGORA do noraaq02 (a fala, a ordem, os comandos, o config com a tela do m01 medida, a caixa do topo e o que não fazer). O `separar_takes_2611.py` montava o Face com o som fora da boca (até +58 ms com 4 pedaços; o aq01 do Face foi assim) e agora usa o `cortar_sincronizado.py` (0 ms); o `editar_0412.py` aceita o "ini" e o "fim" dos números. A mão: o prompt de edição só da mão foi mandado ao aluno, e a pegada descrita dedo por dedo foi para o gerador (o nora92, o aq02 e o aq06, republicados nos mesmos links, com a tela do m01 medida: a caixa de 0 a ~7,7 s, o 777 em 79/18 de 0 a ~9,5 s e o 11:11 em 17/22 de ~14 s em diante). `LICOES`, 04/12 ~14h.
 - **04/12/2026 ~13h15 BRT (16h12 no relógio do contêiner), a folha da Nora com ~40 anos aprovada** (`MATERIAIS-NORA-V5/LEIA.md`): a `nora-v5-foto` e a `nora-v5-blueprint` são a mesma Nora da v4b (o rosto, as sardas, os olhos castanhos, o loiro com a raiz escura, as argolas, o colar e as tatuagens), com cara de ~40 na folha e um pouco mais na foto; o rótulo "AGE: MID-30S" da folha não pesa. Liberada para o aq02 (15h) e o resto.
