@@ -108,6 +108,39 @@ function regraSonsMineracao(f,P){
   return errs;
 }
 
+// 04/12/2026 (regra 3.9 do REGRAS-DA-NORA.md; o Caio1094 em DM: "quando passa a data não entrega mais"; o aluno: "pode sim, isso vira regra"): sem data
+// com prazo no que vai para o vídeo e para o post (a fala, a caixa do topo, as legendas, os comentários e o story): nada de mês com dia ("December
+// seventh", "DECEMBER 7TH"), dia da semana com prazo ("before Saturday", "this Sunday") ou data em número ("12/12"); o mês sozinho só no próprio mês do
+// post. Do nora92 em diante e nos aquecimentos. Nos campos com nota em português, só o que está entre aspas “…”.
+const MESES=['january','february','march','april','may','june','july','august','september','october','november','december'];
+const ORD='first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|thirteenth|fourteenth|fifteenth|sixteenth|seventeenth|eighteenth|nineteenth|twentieth|twenty-\\w+|thirtieth|thirty-first';
+const RE_MESDIA=new RegExp('\\b('+MESES.join('|')+')\\s+(\\d{1,2}(st|nd|rd|th)?|'+ORD+')\\b','i');
+const RE_DIADIA=new RegExp('\\b(\\d{1,2}(st|nd|rd|th)|'+ORD+')\\s+of\\s+('+MESES.join('|')+')\\b','i');
+const RE_SEMANA=/\b(before|on|by|until|till|this|next)\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/i;
+const RE_NUM=/\b\d{1,2}\/\d{1,2}(\/\d{2,4})?\b/;
+function regraSemData(f,P){
+  const errs=[];
+  const m=path.basename(f).match(/^PAINEL-NORA(\d+)/i);
+  const aq=/^PAINEL-NORAAQ\d+/i.test(path.basename(f));
+  if((!aq&&(!m||Number(m[1])<92))||!P)return errs;
+  const R=P.roteiro||{};
+  const ingles=[];   // [onde, texto]
+  (P.videos||[]).forEach(v=>ingles.push([v.rotulo,v.fala||'']));
+  ingles.push(['a legenda do Insta',R.descricao_instagram||''],['a legenda do Face',R.descricao_face||'']);
+  const cf=P.comentario_fixado||{};ingles.push(['o comentário fixado do Insta',cf.insta||''],['o comentário da Página',cf.face||'']);
+  const rf=P.respostas_face||{};[...(rf.comentario||[]),...(rf.insta||[])].forEach(x=>ingles.push(['as respostas aos comentários',x]));
+  const aspas=t=>(String(t||'').match(/“[^”]+”/g)||[]).join(' ');
+  const tt=P.texto_tela||{};ingles.push(['o texto na tela',aspas(tt.hook)+' '+aspas(tt.hook_alt)]);
+  ((P.mapa_tela||{}).estilos||[]).forEach(e=>ingles.push(['o texto na tela',aspas(e.obs)]));
+  ingles.push(['o story',aspas((P.story||{}).nota)]);
+  const mp=(R.titulo||'').match(/\b\d{1,2}\/(\d{1,2})\b/);const mesPost=mp?Number(mp[1]):0;
+  for(const [onde,t] of ingles){if(!t)continue;
+    for(const re of [RE_MESDIA,RE_DIADIA,RE_SEMANA,RE_NUM]){const x=t.match(re);if(x)errs.push(`regra 3.9: ${onde} tem data com prazo (“${x[0]}”)`);}
+    if(mesPost)MESES.forEach((n,i)=>{if(i+1!==mesPost&&new RegExp('\\b'+n+'\\b','i').test(t)&&!(n==='may'))errs.push(`regra 3.9: ${onde} fala de ${n}, fora do mês do post`);});
+  }
+  return errs;
+}
+
 (async()=>{const b=await chromium.launch();
 // 04/12/2026 (regra 10.14; o aluno: "isso virou regra/trava? na hr de montar os paineis"): sem suspiro e com a boca colada na fala, no aviso do Muse e no
 // prompt de consistência de voz da Central, do nora92 em diante e nos aquecimentos.
@@ -129,7 +162,7 @@ function regraSuspiro(f,P){
   return errs;
 }
 
-for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P),...regraSuspiro(f,P),...regraSonsMineracao(f,P)];
+for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P),...regraSuspiro(f,P),...regraSonsMineracao(f,P),...regraSemData(f,P)];
 pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
 await pg.goto('file://'+process.cwd()+'/'+f);await pg.waitForTimeout(200);console.log(f,'ERR:',errs.join('|')||'nenhum');await pg.close();}
 await b.close();})();
