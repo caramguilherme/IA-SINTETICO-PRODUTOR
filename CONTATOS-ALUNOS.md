@@ -1907,6 +1907,18 @@ como vc consegue fazer tanto video? usa heygen ou repete a mesma copy trocando s
 ```
 - **Fontes:** a regra 7.1 e a 7.2 do `REGRAS-DA-NORA.md` (5 por dia de 03 a 05/12; 4 no Face); a aula 11 (1:15:40, "no máximo 6 por conta"); a produção no Muse (`FATOS`, Créditos e ferramentas).
 
+## ENVIADO, RECEBIDO e SUGERIDO (04/12/2026 ~11h05; DM do Caio1094, 03/12 16h57 e 16h58; print em `MATERIAIS-PRINTS-DMS-04-12/dm-caio1094-03-12-1658.png`)
+- **O aluno mandou (03/12 16h46)** a DM sugerida de 03/12 ~16h45, quase igual (o resultado da dica das 48 h, o 1,4 mil, a 1ª venda pelo Face, a entrega que caiu, "é uma gangorra kkkk", o aquecimento da aula e a pergunta).
+- **O Caio1094:** "Boaaaaa" (à dica que deu certo); ao aquecimento numa conta que já vende: "Mano não fiz! / Cair assim faz parte / Minha conta 2 bateu 100k num vídeo / Depois de 2 dias 50k num vídeo / E agora tá sem vender, batendo nem 10k.. / Na minha visão faz parte esse alto baixo / A conta 1 passou por isso tb.. agora ela tá numa crescente mto foda / Mas ela tem mais tempo".
+- **O que tirar:** ele nunca voltou ao aquecimento numa conta que vende; para ele, a queda depois do pico é normal, e a conta mais antiga passou pela mesma fase e agora cresce (o tempo de conta pesa). Não muda o plano de 03 a 06/12 (os aquecimentos no meio dos de venda já rodam). A pergunta útil é quanto durou a fase baixa da conta 1 e se ele mudou algo nela.
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+faz sentido mano, e 100k e 50k é brabo
+aqui comecei a soltar uns de aquecimento no meio dos de venda pra testar, depois te conto se mudou algo
+quanto tempo a conta 1 ficou nessa baixa ate voltar a crescer? vc mudou alguma coisa nesse periodo ou so manteve o ritmo?
+```
+- **Fontes:** a agenda de 03 a 06/12 (os 9 aquecimentos no meio dos 6 de venda; `CLAUDE.md`, seção 1); o aq01 já foi ao ar (04/12).
+
 ## SUGERIDO (03/12/2026 ~12h; os 3 do #vitórias viram DM, a pedido do aluno: "sobre os 3 alunos que vc sugeriu responder no vitorias, eu quero chamar eles na dm"; substitui os textos 3, 4 e 5 de 03/12 ~11h40; uma mensagem para cada um; contam como enviadas)
 **David Nunes (DM):**
 ```
