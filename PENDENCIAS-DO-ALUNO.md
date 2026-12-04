@@ -184,3 +184,10 @@ A ordem é a do item 2.
 | O campeão com o mesmo arquivo de hook (nora74) | Insta 24 views, 84,6% de skip | nunca repetir o arquivo do hook |
 | As letras do nome na frente (nora73) | Insta 246, Face 307 | viraram o padrão (o nora76-FACE fez 4.516) |
 | As copys da claire_mayaus e a leve (nora69 a nora72) | Insta ~110 a 150, 0 a 1 visita, 0 clique | saíram |
+
+### Novos (03/12 ~23h15, da 40ª e 41ª leituras do Discord)
+- **A fala do nora92 ao nora97:** o Gustavo avisou (03/12 11h12) que a Meta detecta a fala copiada de outro criador, mesmo com outro personagem e cenário. A minha proposta: reescrever as palavras, mantendo o cenário, a roupa, o objeto e a estrutura. Espera o seu ok.
+- **Marcar cada vídeo como IA ao postar,** no Insta e no Face (não só o perfil e a Página).
+- **O material do Iorhan no Copy Hub:** o "prompt de potencialização de copy para Manifestação" e o "swipe file de copy para Manifestação" (central.mvmcreators.com.br/appyon/creative-hub, com o seu login). Baixar e mandar pelo Drive.
+- **A Appyon Pay:** pede CNPJ ativo (MEI) para receber. Você já tem CNPJ? Sem CNPJ, o Gustavo diz para não cadastrar nada por enquanto (as comissões acumulam).
+
