@@ -1929,6 +1929,24 @@ e entre os de hook de 6s e os direto no heygen, qual ta indo melhor?
 ```
 - **Fontes:** a regra 7.3 e a 5.2 do `REGRAS-DA-NORA.md` (ao vivo; 3 a 5 hashtags do nicho); o GeeLark "#4 GeeLarkPhone|Nora" com a Proxy-Cheap de Los Angeles (`FATOS`, Infraestrutura); as hashtags do nora92 (#scorpio #manifestation #2027 #lawofattraction #zodiac) e do aq02 (o painel); o nora81 (1,4 mil, o pacote das letras + o corpo da maioria).
 
+## ENVIADO, RECEBIDO e SUGERIDO (04/12/2026 ~21h15; DM do Marcus [MVM], 19h04 a 19h06; a conversa colada em texto pelo aluno)
+- **O aluno mandou (04/12 09h08)** a resposta sugerida de ~10h40 quase igual (sem a "proxy-cheap de LA"; as linhas separadas).
+- **O Marcus (19h04 a 19h06):** "Vou te mandar as contas q eu achei aq / se quiser manda as q vc achou / os com hook de 6 tem performado melhor"; as contas: maya.astor, martha_mcnelly_, claire_mayaus, avaokafor; "Meu proximo avatar vou tentar fazer algo nessa pegada": _austinbecker_, eleanorsoracle, wanellopedarwin; "vc ve.... o padrao é sempre o mesmo / mesmas copys / mesmos hooks / e neguim ta puxando mt view / … Tava tentando fazer os trem td original e sem mt apelação / Agora to largando o aço e to acertando mais videos / msm q ainda n tenha saido venda / to tendo mais fluxo de cliques / Minha conta do IG todos os 4 videos ate agora passaram de 100 views, mas travam em até 120 / Ta suave ne?". Não respondeu quais hashtags o modelado usa.
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **O hook de 6 s vai melhor que o vídeo direto no HeyGen** (o sal e a canela). É o 4c dos 5 de venda e o sal do nora96. É a 2ª fonte do pré-hook nos aquecimentos (o Wendell, 09h55): fica na `FILA` como pista, para depois de ver se o hook segura mais nos de venda.
+  - **O padrão das contas que puxam view é o mesmo** (as mesmas copys e os mesmos hooks, sem medo da "apelação"): é a decisão de 03/12 de copiar a mineração.
+  - **As contas:** a claire_mayaus (a dona do corpo da maioria) e a eleanorsoracle já estavam na lista de mineração (`BIBLIOTECA-VIDEOS-VIRAIS.md`, seção 49); a avaokafor já apareceu no sprint e nos stories de referência; **maya.astor, martha_mcnelly_, _austinbecker_ e wanellopedarwin são novas.** Entraram na lista, para a próxima mineração (e para ver as hashtags delas).
+  - **O "100 a 120 e trava":** é a faixa do Insta da Nora desde 11/11 (~120 a 200); o que tirou da faixa foram os compartilhamentos e os salvos (o nora81, 1,4 mil, com 17 e 17; 4 de 4 desde 18/11).
+  - **Nos painéis pendentes, nada muda.**
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+valeu demais pelas contas mano, vou colocar na minha mineração
+aqui as que eu achei: @mystikjam (ingles, um de escorpiao com pendulo fez 292k), @soyalma_navarro (espanhol, 1,5mi) e @cravjulian (espanhol, esse tem o hook do sal antes da fala)
+sobre os 100-120: aqui o insta ficou nessa faixa umas semanas, o que tirou foi o video que teve compartilhamento e salvamento (o de 1,4k teve 17 de cada)
+e as hashtags, o cara grande usa quantas e quais?
+```
+- **Fontes:** a mineração de 03/12 (`referencias-virais/2026-12-03-mineracao/LEIA.md`: o m01 da mystikjam, 292 mil, e o m02 do cravjulian, o único com hook visual, ~6 s) e a de 29/11 (o @soyalma_navarro, 1,5 mi); o nora81 no `METRICAS-NORA-LEIA.md`; a lista de contas da seção 49 da `BIBLIOTECA-VIDEOS-VIRAIS.md`.
+
 ## ENVIADO, RECEBIDO e SUGERIDO (04/12/2026 ~10h55; DM do Wendell Vieira, 03/12 17h08; print em `MATERIAIS-PRINTS-DMS-04-12/dm-wendell-03-12-1708.png`)
 - **O aluno mandou (03/12 16h44)** a resposta sugerida de 03/12 ~16h43, igual (a 1ª venda do Face, o Insta que não virou, o 2FA e a pergunta de quantos vídeos por dia em cada Página).
 - **O Wendell (17h08):** "Posto em média 6 por perfil por dia / Mas conforme for criando página eu diminuo para ter constância em todas / Tipo 5 ou 4 postagens por dia / Eu n tenho uma sequência exata, mas todo dia eu posto / Papo de 50 vídeos por dia facilmente".

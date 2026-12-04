@@ -1656,3 +1656,7 @@ Loom (1:33:08) e slides lidos inteiros (`MATERIAIS-SPRINT-1-30-11/LEIA.md`; `TRA
 - **O que ele disse:** com a Página travada, troca o formato e o gancho, "nao necessariamente a copy". Relato de 1 pessoa (181 vendas em novembro, quase todas pelo Face).
 - **Decisão (minha, dita ao aluno):** confirma o plano em curso; nada muda nos painéis (o nora92 ao nora97 trocam o formato pela mineração e o gancho pelo hook visual de 3 clipes, com o corpo da maioria). Detalhe no `CONTATOS-ALUNOS.md` (04/12 ~21h05).
 
+## 04/12/2026 ~21h15 - DM do Marcus [MVM] (19h04 a 19h06): o hook de 6 s e as contas que ele modela
+- **O que ele disse:** o hook de 6 s (o sal, a canela) vai melhor que o vídeo direto no HeyGen; as contas que puxam view usam as mesmas copys e os mesmos hooks; ele largou o "original e sem apelação" e acerta mais vídeos (mais cliques, sem venda ainda); o Insta dele em 100 a 120 views. Relato de 1 pessoa.
+- **Decisão (minha, dita ao aluno):** nada muda nos painéis (os 5 de venda já têm o hook visual, e o nora96 o sal). O pré-hook nos aquecimentos ganha a 2ª fonte e segue como pista na `FILA`; as 4 contas novas entraram na lista de mineração (`BIBLIOTECA-VIDEOS-VIRAIS.md`, seção 49). Detalhe no `CONTATOS-ALUNOS.md` (04/12 ~21h15).
+
