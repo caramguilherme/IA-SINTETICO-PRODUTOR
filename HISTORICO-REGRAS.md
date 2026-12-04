@@ -46,3 +46,5 @@ Quando uma regra muda, a linha velha vem para cá, com a data e o motivo. A regr
 
 ## 02/12/2026 ~13h50: as propostas 16.2 e 16.3 aprovadas (o aluno: "3- sim")
 - A 16.2 (a revisão do inglês dos EUA na fala traduzida) entrou na 3.3; a 16.3 (as cores contra o post anterior na cópia de roupa e cômodo) entrou na 8.2.
+
+- **3.5 (03/11 a 04/12/2026): "Sem cartas na fala antes do quiz; o nome da leitura é \"your private reading\", igual ao funil." (Gustavo, 03/11).** Saiu em 04/12 ~13h40 pela decisão do aluno ("pode liberar cartas sim, ja te mandei varios videos de mineraçao que usam cartas no hook visual, com o numero 1 e o numero 2 em cima"). A trava de palavra ("card", "cards") saiu do `build_dia_2711.py`.

@@ -153,7 +153,7 @@ def conferir(v, fala, gestos):
         fw = re.findall(r"[a-z']+", f.lower()); mw = re.findall(r"[a-z']+", mov(v, g).lower())
         sobra = (set(zip(fw, fw[1:])) & set(zip(mw, mw[1:]))) - COMUNS - EXTRA
         assert not sobra, (i + 1, sobra)
-        for w in ('link', 'free', 'card', 'tarot', 'private', 'cards'):
+        for w in ('link', 'free', 'tarot', 'private'):   # 04/12: 'card' e 'cards' liberadas (o aluno: "pode liberar cartas sim"; a regra 3.5 saiu)
             if w == 'free' and v.get('free'):
                 continue
             assert w not in re.findall(r"[a-z']+", f.lower()), (i + 1, w)

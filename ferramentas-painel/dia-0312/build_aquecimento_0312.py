@@ -162,6 +162,22 @@ PROMPT_SAL = ('RAW photo taken at night in a real lived-in American bedroom, fro
               'of a sheet of paper, never touching her head;')
 
 
+# 04/12/2026 ~13h40, a 4ª etapa da 4b nos aquecimentos (a trava pede; `copy-ia/2026-12-03-mineracao/4-POTENCIALIZACAO.md`): 1 take cada, na cena concreta
+# do swipe file, sem dinheiro (o Face usa os mesmos takes).
+POT_AQ = {
+    'noraaq02': (3, "Picture finally sleeping through the night, without that weight on your shoulders. The universe saw every single tear."),
+    'noraaq03': (3, "The worst season of your life is over. Picture waking up with peace in your heart and blessings coming in one wave."),
+    'noraaq04': (2, "To the person watching this, the universe saw your faith, and someone incredibly wonderful is about to walk into your life."),
+    'noraaq05': (3, "The portal of abundance just opened, and your lucky era is starting. You didn't find this video by accident."),
+    'noraaq06': (3, "This video is the sign you've been waiting for. Your unlucky chapter is closing, and the universe saw every tear."),
+    'noraaq07': (2, "The person who stopped to watch this video is about to see things finally going her way, and it's no coincidence."),
+    'noraaq08': (3, "Saint Michael the Archangel sent a sign. Picture waking up excited about your day, with the worst finally behind you."),
+    'noraaq09': (2, "The universe saw your faith, and in the next few days, things are finally going to start turning your way."),
+}
+for _k, (_t, _f) in POT_AQ.items():
+    AQ[_k]['fala'][_t - 1] = _f
+
+
 def montar(nn):
     a = AQ[nn]
     base = M.V[a['base']]
@@ -171,6 +187,7 @@ def montar(nn):
              face=[2, 3, 4], textos=dict(a['textos'], fix_face=''), topo=a.get('topo'), topo_so_hook=False,
              pref=f'aq{num}-{base["pref"]}')
     v.pop('hook', None)
+    v.pop('hook2', None)   # 04/12: o hook visual é só dos vídeos de venda
     if a['base'] == 'nora96':
         v['prompt_cena'] = PROMPT_SAL
     if a.get('face_gancho'):
@@ -189,7 +206,7 @@ def montar(nn):
                               f'de {v["roupa_pt"]}')
     P['roteiro']['duracao_total'] = round(palavras / 2.6)
     P['pre_gancho']['conceito'] = (f'Aquecimento (sem oferta e sem story): o cenário e o objeto do vídeo de venda do {v["roteiro"]} ({v["conta"]}), com outra roupa '
-                                   f'({v["roupa_pt"]}), para não ser a mesma imagem da venda. A Nora menos perfeita (a nora-v4b-blueprint). Ela fala desde o 1º quadro.')
+                                   f'({v["roupa_pt"]}), para não ser a mesma imagem da venda. ' + M.AVATAR_TXT + ' Ela fala desde o 1º quadro.')
     ag = P['central']['agente']
     ag['passos'][0] = (f'Na Central: preencha como na seção da Central (o LIVRE, a voz, o prompt de consistência de voz e as {n + 1} linhas de movimentação do '
                        f'{nn}) e cole a fala inteira, do T01 ao T{n + 1:02d}. Confira: {n + 1} takes (o T{n + 1:02d} é o gancho do Face, gerado de novo).')
@@ -222,7 +239,7 @@ def montar(nn):
 if __name__ == '__main__':
     pedidos = [a['textos']['insta'].split('\n')[1] for a in AQ.values()] + [v['textos']['insta'].split('\n')[1] for v in M.V.values() if not v.get('aq')]
     assert len(set(pedidos)) == len(pedidos), 'o pedido de comentário repete (3.7)'
-    quais = sys.argv[1:] or list(AQ)
+    quais = sys.argv[1:] or [k for k in AQ if k != 'noraaq01']   # 04/12: o aq01 já foi ao ar com a v4b; não se gera de novo
     for nn in quais:
         P, n, pal = montar(nn)
         print(nn, n, 'takes,', pal, 'palavras')

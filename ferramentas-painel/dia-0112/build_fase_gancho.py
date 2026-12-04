@@ -32,6 +32,19 @@ TRAVA_V4B = (B29.TRAVA_V4.replace('apparent age early 30s, fair skin', 'apparent
              .replace('a warm natural smile.', 'a warm natural smile. Never smooth, retouch or beautify her face: keep every pore, freckle, blemish and fine line of the sheet.'))
 for _velho in ('apparent age early 30s', 'natural light freckles across', 'short or shoulder-length hair'):
     assert _velho not in TRAVA_V4B, _velho
+
+# 04/12/2026 ~13h40, o caminho A (o aluno: "a partir do nora92, e do aq02"): a mesma Nora com ~40 anos, o cabelo na altura dos ombros, com menos volume.
+# A folha `nora-v5-blueprint` sai da `nora-v5-foto` pelos 2 prompts de `MATERIAIS-NORA-V5/PROMPTS.md`. O aq01 e o nora91 ficam na v4b.
+FOLHA_V5 = 'nora-v5-blueprint'
+DESC_V5 = ('her face, her warm hazel-brown eyes (never blue, gray or green), her fair complexion with many natural freckles, visible pores, a few small blemishes, '
+           'faint redness around the nose, fine lines at the corners of her eyes and a few soft expression lines around her mouth, almost no makeup, her golden '
+           'blonde wavy hair with natural highlights and slightly darker roots, shoulder-length, casually styled with a little less volume and a few loose flyaway '
+           'hairs, her small gold hoop earrings and her thin gold pendant necklace; an ordinary real woman of about forty, not a model, never retouched or smoothed')
+TRAVA_V5 = (TRAVA_V4B.replace('apparent age mid-30s', 'apparent age around 40')
+            .replace('worn loose just past her shoulders, with a few loose flyaway hairs',
+                     'shoulder-length, casually styled with a little less volume and a few loose flyaway hairs')
+            .replace('fine lines at the corners of her eyes,', 'fine lines at the corners of her eyes and a few soft expression lines around her mouth,'))
+assert 'apparent age around 40' in TRAVA_V5 and 'shoulder-length, casually styled' in TRAVA_V5 and 'expression lines around her mouth' in TRAVA_V5, 'TRAVA_V5'
 COPY_IA = 'copy-ia/2026-12-01-nora81'
 assert (R / COPY_IA / '3-VARIACOES.md').exists()
 

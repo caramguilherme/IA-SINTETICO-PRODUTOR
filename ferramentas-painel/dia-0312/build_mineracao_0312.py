@@ -417,6 +417,129 @@ V['nora97']['face_gancho'] = V['nora93']['face_gancho'].replace('December fourth
 V['nora97']['sufs'] = [s.replace('dias-4-5-6', 'dias-6-7-8') for s in V['nora93']['sufs']]
 assert V['nora97']['fala'] != V['nora93']['fala'] and 'eighth' in V['nora97']['face_gancho']
 
+# ---------------------------------------------------------------------------------------------------------------------------------------------------------
+# 04/12/2026 ~13h40, as decisões do aluno sobre a resposta da outra IA (`MATERIAIS-HOOKS-VISUAIS/LEIA.md`):
+#  - o caminho A ("a partir do nora92, e do aq02, que nenhum deles foi produzido ainda. so atualizar os paineis"): a Nora com ~40 anos, a nora-v5-blueprint
+#    (`MATERIAIS-NORA-V5/PROMPTS.md`); o aq01 já foi ao ar com a v4b e não se gera de novo;
+#  - os hooks visuais ("desde o nora92, e começando pelos que ela sugeriu… hooks visuais a gente gera umas 3 ou 4 imagens, uns 3 ou 4 videos, se necessario,
+#    pra ter os cortes certinhos do hook, e juntar em um hook só… e abusar do riser, e demais sons, no hook visual"): os 5 primeiros do ranking dela que
+#    cabem no cenário de cada vídeo (07 no nora92, 02 no nora93, 25 no nora94, 24 no nora95, 13 no nora97); o nora96 segue com o sal da mineração;
+#  - as cartas ("pode liberar cartas sim"): a regra 3.5 saiu; o nora94 abre com as 2 cartas, 1 e 2;
+#  - a 4ª etapa da 4b nos outros painéis (a trava pede): 1 take por vídeo, fora do Face (`copy-ia/2026-12-03-mineracao/4-POTENCIALIZACAO.md`).
+FOLHA = BFG.FOLHA_V5
+B29.DESC_V4 = BFG.DESC_V5
+AVATAR_TXT = ('A Nora com ~40 anos (a nora-v5-blueprint, de 04/12; antes de tudo, a foto e a folha nova pelos 2 prompts de `MATERIAIS-NORA-V5/PROMPTS.md`, '
+              'e me mande as 2 para eu conferir).')
+
+POT = {
+    'nora93': (16, "It can help you see what's been keeping you stuck, what to let go of, and which open doors deserve your attention."),
+    'nora94': (6, "I see bills paid without that knot in your stomach, and someone incredibly wonderful about to appear unexpectedly."),
+    'nora95': (8, "Money to pay every bill without fear is coming, along with someone wonderful who will show up when you least expect it."),
+    'nora96': (8, "Love and peace of mind and money for every bill are coming for you in one single wave."),
+    'nora97': (16, "It can help you see what's been keeping you stuck, what to let go of, and which open doors deserve your attention."),
+}
+for _nn, (_t, _f) in POT.items():
+    assert _t not in V[_nn]['face'], (_nn, _t)
+    V[_nn]['fala'][_t - 1] = _f
+
+HOOK2 = {
+    'nora92': dict(
+        ia='o 07 da outra IA, o ímã e os clipes', texto='Watch what gets pulled toward you...',
+        residuo=('beside the zodiac mat, a small clear glass bowl with a few silver paper clips and, next to it, a small red horseshoe magnet with a cluster of '
+                 'silver paper clips stuck to its two tips'),
+        h1=('she no longer holds the pendulum, which now lies on the zodiac mat; the clear glass bowl beside the mat is now full of silver paper clips, and she '
+            'holds the small red horseshoe magnet in one hand about twenty centimeters above the bowl, with no paper clips on it, looking down at the bowl with '
+            'curiosity; her other hand rests on the table'),
+        c1=('She slowly lowers the red horseshoe magnet toward the glass bowl; silver paper clips jump up from the bowl and stick to its two tips, forming a '
+            'small hanging cluster.'),
+        h2=("a cluster of silver paper clips now hangs from the tips of the red magnet, which she holds up beside her shoulder, a hand's width from her face, "
+            'looking into the camera with a knowing look; the glass bowl now holds only a few paper clips'),
+        c2=('She holds the magnet with the hanging paper clips still for a second, looking into the camera, then slowly lowers it and lays it on the table '
+            'beside the glass bowl.'),
+        c3='She lets the crystal pendulum swing slowly in a small circle above the center of the zodiac mat, looking into the camera with a calm, knowing look.',
+        som='the quiet room and the soft metallic clink of the paper clips',
+        conf1='o pêndulo deitado no tabuleiro, a tigela de vidro CHEIA de clipes prateados e o ímã vermelho de ferradura na mão, sem nenhum clipe',
+        conf2='o cacho de clipes pendurado no ímã, que ela segura ao lado do ombro; a tigela com poucos clipes',
+        confr='na mesa, ao lado do tabuleiro: a tigela de vidro com poucos clipes e o ímã vermelho com o cacho de clipes grudado',
+        sons='o riser do 1º quadro até o corte para a fala; um estalo curto quando os clipes grudam; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala'),
+    'nora93': dict(
+        ia='o 02 da outra IA, a chave no pote', texto='One door is about to open for you...',
+        residuo=('on the floor beside the ring of candles, a small round cream ceramic jar with its lid beside it, and on the floor in front of the statue a small '
+                 'antique gold key'),
+        h1=('her hands are no longer in prayer: she holds the small round cream ceramic jar with its lid on in both hands at heart height; the lid is no longer on '
+            'the floor and the gold key is no longer on the floor; she looks down at the jar with curiosity'),
+        c1=('She lifts the lid off the jar with one hand, looks inside with surprise, and with two fingers pulls out a small antique gold key, holding it up.'),
+        h2=("she holds the small antique gold key between her thumb and index finger beside her face, showing it to the camera; the open jar is in her other hand "
+            'and its lid lies on the floor beside the candles; she looks into the camera with a knowing look'),
+        c2=('She slowly turns the gold key toward the lens, then leans forward and lays it on the floor in front of the statue, and sets the jar down beside '
+            'the candles.'),
+        c3='She presses her hands together in prayer at heart height and looks into the camera with a calm, serious look.',
+        som='the quiet room and the soft clink of the ceramic lid',
+        conf1='as mãos fora da oração, segurando o pote de cerâmica creme FECHADO; nada de chave no chão',
+        conf2='a chave dourada entre os dedos, ao lado do rosto; o pote aberto na outra mão e a tampa no chão, perto das velinhas',
+        confr='no chão: o pote creme com a tampa ao lado, perto do círculo de velinhas, e a chave dourada na frente da estátua',
+        sons='o riser do 1º quadro até o corte para a fala; o sino (o da galeria, do m02) quando a chave aparece; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala'),
+    'nora94': dict(
+        ia='o 25 da outra IA, escolha uma carta (as cartas 1 e 2, como nos vídeos da mineração)', texto='Pick 1 or 2 before I turn it over 👇',
+        extra_tela=' e os números grandes “1” e “2” em cima de cada carta, enquanto elas estão na mesa (como nos vídeos da mineração que você mandou)',
+        residuo='on the table in front of her, a second card lies face down, showing only its plain dark-blue back with no pattern, no text and no numbers',
+        h1=('she no longer holds the card: two cards lie face down side by side on the table in front of her, both showing the same plain dark-blue back with no '
+            'pattern, no text and no numbers; she rests the index finger of each hand on one card and looks into the camera'),
+        c1=('She slides the two face-down cards a little toward the camera, taps the left card once and then the right card once, and looks into the lens as if '
+            'inviting you to choose one.'),
+        h2=("she holds the right card upright beside her shoulder, a hand's width from her face, showing only its plain dark-blue back to the camera; the left "
+            'card still lies face down on the table; she looks into the camera with a curious half smile, lips closed'),
+        c2='She holds the card still beside her shoulder for a moment and slowly raises one eyebrow, looking into the lens.',
+        c3='She holds the Saint Michael card still beside her shoulder and looks into the camera with a calm, serious look.',
+        som='the quiet room at night and the soft sound of the cards sliding on the table',
+        conf1='as 2 cartas viradas para baixo na mesa, com o verso azul-escuro liso (sem desenho, sem número), um dedo em cima de cada uma',
+        conf2='a carta da direita erguida ao lado do ombro, mostrando só o verso azul-escuro; a da esquerda ainda virada na mesa',
+        confr='a 2ª carta virada para baixo na mesa, com o verso azul-escuro liso',
+        sons='o riser do 1º quadro até a carta virar; um whoosh quando ela ergue a carta; o sino (o da galeria, do m02) na virada para a carta de São Miguel; o impacto no 1º quadro da fala'),
+    'nora95': dict(
+        ia='o 24 da outra IA, a câmera coberta (e o papel dos 3 signos revelado)', texto='Only 3 signs should see this... 🤫',
+        residuo='',
+        h1=('she holds the white paper folded in half against her collarbone with one hand, so nothing written on it is visible, and her other hand is raised '
+            'toward the camera with the palm facing the lens, close to it'),
+        c1='She reaches forward and covers the camera lens completely with her palm for a moment, then pulls her hand back.',
+        h2=('her raised hand now holds the index finger against her closed lips in a silent shush gesture; the folded paper is still against her collarbone, '
+            'nothing written on it visible; she looks into the camera with a secretive look'),
+        c2='She keeps the shush gesture for one second, then lowers that hand and starts unfolding the paper, keeping its written side turned toward herself.',
+        c3=('She holds the open paper still beside her shoulder, turned toward the camera, and raises the index finger of her other hand, looking into the '
+            'camera with a serious look.'),
+        som='the quiet bedroom and the soft rustle of the paper',
+        conf1='o papel DOBRADO junto da clavícula (nada escrito aparecendo) e a outra mão erguida para a câmera, com a palma virada para a lente',
+        conf2='o dedo nos lábios (o “shh”) e o papel ainda dobrado',
+        confr='o papel aberto com TAURUS, GEMINI e AQUARIUS (a imagem das falas de sempre)',
+        sons='o riser do 1º quadro até o corte para a fala; um impacto grave quando a mão sai da lente; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala'),
+    'nora97': dict(
+        ia='o 13 da outra IA, a folha de louro na carteira', texto='Keep this close before you leave home...',
+        residuo='on the floor in front of the statue, a closed brown leather wallet',
+        h1=('her hands are no longer in prayer: she holds an open brown leather wallet in one hand at heart height and a single dried bay leaf between the thumb '
+            'and index finger of her other hand; the wallet is no longer on the floor; she looks into the camera'),
+        c1='She slowly slides the dried bay leaf into an empty card slot of the open wallet, leaving its tip showing.',
+        h2=('the dried bay leaf is now inside a card slot of the wallet, its tip showing; she holds the open wallet toward the camera with both hands, looking '
+            'into the camera with a calm, knowing look'),
+        c2='She closes the wallet, leans forward and lays it on the floor in front of the statue, then straightens up.',
+        c3='She presses her hands together in prayer at heart height and looks into the camera with a calm, serious look.',
+        som='the quiet room and the soft sound of leather',
+        conf1='a carteira de couro marrom ABERTA numa mão e a folha de louro seca entre os dedos da outra; nada de carteira no chão',
+        conf2='a folha de louro dentro de um bolso de cartão da carteira, com a ponta aparecendo; a carteira aberta virada para a câmera',
+        confr='no chão, na frente da estátua: a carteira de couro marrom fechada',
+        sons='o riser do 1º quadro até o corte para a fala; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala'),
+}
+for _nn, _h in HOOK2.items():
+    V[_nn]['hook2'] = _h
+    V[_nn]['gancho_tipo'] = f'COM hook visual ({_h["ia"]}) + ' + V[_nn]['gancho_tipo']
+
+
+def prompt_clip_hook(img, clip, acao, som, dur):
+    p = (f'Generate exactly ONE video clip, only one version, vertical 9:16, about {dur} seconds, using the attached image ({img}) as the first frame. '
+         f'No one speaks and there is no music. Name it {clip}. The camera stays completely still. {acao} Her lips stay closed the whole time. '
+         f'Sound: {som}. Each hand has exactly five fingers; no text, no captions.')
+    B29._ok(p)
+    return p
+
 
 PEDIDO = {   # o pedido de comentário do Face (04/12): sem troca; a palavra é a da DM automática do Face
     'nora92': ("Comment two two two below if you believe what I just told you.", '222'),
@@ -472,6 +595,8 @@ def prompt_img(v):
         p = (f'RAW photo taken {hora}, from about one meter in front of her at collarbone height (no phone, phone stand or tripod visible): she sits '
              + v['cena_en'].split(', she sits ', 1)[1] + f'; she wears {v["roupa"]}; framed {v["enquadre"]}, her face in the upper middle of the image, looking '
              f'straight into the camera with a calm, serious look and her lips closed; {v["mao_img"]};')
+    if v.get('hook2') and v['hook2'].get('residuo'):   # 04/12: o que o hook deixa na cena fica nas falas (o objeto ainda na cena)
+        p = p.rstrip().rstrip(';') + '; ' + v['hook2']['residuo'] + ';'
     p = B29.pmuse(p)
     if v.get('papel'):   # o nora95 e os aquecimentos dos signos: o papel escrito à mão é o gancho (o m06); o resto da imagem segue sem texto
         assert 'no text and no logo anywhere' in p
@@ -513,20 +638,21 @@ def montar(nn):
     palavras = sum(len(f.split()) for f in fala)
     B23.ROUPA = v['roupa']
     P = B23.base(nn)
-    P['trava_referencia'] = BFG.TRAVA_V4B
+    P['trava_referencia'] = BFG.TRAVA_V5
     P['figurino'] = v['roupa']
     P['copyIA'] = COPY_IA
     prompt = '' if v.get('hook') else prompt_img(v)   # com hook, as imagens saem do bloco do hook (abaixo)
-    conf = ('Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4b-blueprint: loira, com sardas, os olhos castanhos, cara de ~35 anos, a pele real '
-            'com poros, marquinhas e linhas finas, quase sem maquiagem, o cabelo ondulado solto um pouco abaixo dos ombros; se vier lisinha ou com cara de modelo, '
-            f'gere de novo), depois: {v["roupa_pt"]}; {v["conf_obj"]}; {v["bandeira_pt"]}; 5 dedos em cada mão; '
+    conf = ('Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v5-blueprint: loira, com sardas, os olhos castanhos, cara de ~40 anos, a pele real '
+            'com poros, marquinhas e linhas finas, quase sem maquiagem, o cabelo ondulado na altura dos ombros, com menos volume; se vier lisinha, com cara de '
+            f'modelo ou mais velha, gere de novo), depois: {v["roupa_pt"]}; {v["conf_obj"]}'
+            + (f'; {v["hook2"]["confr"]}' if v.get('hook2') else '') + f'; {v["bandeira_pt"]}; 5 dedos em cada mão; '
             + ('nada escrito em lugar nenhum além do papel.' if v.get('papel') else 'nada escrito em lugar nenhum.'))
     P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
                        'conceito': (f'A cópia do vídeo da mineração de 03/12 ({v["roteiro"]}, {v["conta"]}): {v["lugar_pt"]}, de {v["roupa_pt"]}, igual ao vídeo. '
-                                    'A Nora menos perfeita (a nora-v4b-blueprint, de 02/12). Ela fala desde o 1º quadro: sem gancho visual, como o vídeo copiado.'),
-                       'modo': 'Muse, na conversa da Nora, 1 imagem por vez, só com a nora-v4b-blueprint (a folha nova, de 02/12) anexada.',
+                                    + AVATAR_TXT + ' Ela fala desde o 1º quadro: sem gancho visual, como o vídeo copiado.'),
+                       'modo': f'Muse, na conversa da Nora, 1 imagem por vez, só com a {FOLHA} (a folha nova, de 04/12) anexada.',
                        'etapas': [{'titulo': f'A imagem de todos os takes: {v["lugar_pt"]}; no Muse, só com o blueprint', 'nome': nome_img, 'tipo': 'img',
-                                   'anexar': f'só a {BFG.FOLHA} (a folha nova da Nora menos perfeita, de 02/12, em 1K)',
+                                   'anexar': f'só a {FOLHA} (a folha nova, da Nora com ~40 anos, em 1K)',
                                    'quadros': f'1 imagem por vez. {conf} Salve como {nome_img}.', 'prompt': prompt}]}
     h = v.get('hook')
     if h:   # o hook visual antes da fala (o nora96, a cópia do m02): a imagem do hook, o clipe sem fala e a imagem das falas, editada da do hook
@@ -536,11 +662,11 @@ def montar(nn):
         P['pre_gancho'] = {'titulo_secao': 'As 2 imagens e o clipe do hook (no Muse, antes dos takes)',
                            'conceito': (f'A cópia do vídeo da mineração de 03/12 ({v["roteiro"]}, {v["conta"]}): {v["lugar_pt"]}, de {v["roupa_pt"]}, igual ao vídeo. '
                                         'O único da mineração com hook visual: ~6 s sem fala (o “shh” e o sal derramado no prato) e depois a fala. '
-                                        'A Nora menos perfeita (a nora-v4b-blueprint, de 02/12).'),
+                                        + AVATAR_TXT),
                            'modo': 'Muse, na conversa da Nora, 1 por vez, na ordem abaixo.',
                            'etapas': [
                                {'titulo': 'A imagem do hook (o “shh”, o prato vazio e o pote de sal)', 'nome': h['img_a'], 'tipo': 'img',
-                                'anexar': f'só a {BFG.FOLHA} (em 1K)',
+                                'anexar': f'só a {FOLHA} (em 1K)',
                                 'quadros': f'1 imagem por vez. {conf.replace(v["conf_obj"], h["conf_a"])} Salve como {h["img_a"]}.', 'prompt': pa},
                                {'titulo': 'O clipe do hook (sem fala, ~6 s): ela derrama o sal no prato', 'nome': h['clip'], 'tipo': 'vid', 'duracao': 6,
                                 'anexar': f'a {h["img_a"]}',
@@ -548,8 +674,42 @@ def montar(nn):
                                             f'Salve como {h["clip"]}. Ele NÃO passa na FusionZ (ela cortaria o hook, que é sem fala).'),
                                 'prompt': pc},
                                {'titulo': 'A imagem das falas (o prato já com o sal), editada da do hook', 'nome': nome_img, 'tipo': 'img',
-                                'anexar': f'1º a {h["img_a"]}; 2º a {BFG.FOLHA}',
+                                'anexar': f'1º a {h["img_a"]}; 2º a {FOLHA}',
                                 'quadros': f'1 imagem por vez. Confira: a mesma Nora, a mesma roupa e o mesmo lugar; {h["conf_b"]}. Salve como {nome_img}.', 'prompt': pb}]}
+    h2 = v.get('hook2')
+    hook_nomes = []
+    if h2:   # 04/12: o hook visual da outra IA, em 3 clipes sem fala; as 2 imagens do hook saem editadas da imagem das falas (o mesmo cenário)
+        pre = f'{DIA}-{v["pref"]}'
+        i1, i2 = f'{pre}-HOOK1-IMG', f'{pre}-HOOK2-IMG'
+        k1, k2, k3 = f'{pre}-HOOK1', f'{pre}-HOOK2', f'{pre}-HOOK3'
+        hook_nomes = [k1, k2, k3]
+        p1, p2 = B29.pedit(nome_img, h2['h1']), B29.pedit(i1, h2['h2'])
+        q1 = prompt_clip_hook(i1, k1, h2['c1'], h2['som'], 4)
+        q2 = prompt_clip_hook(i2, k2, h2['c2'], h2['som'], 4)
+        q3 = prompt_clip_hook(nome_img, k3, h2['c3'], h2['som'], 3)
+        conf_n = ('Confira: a mesma Nora, a mesma roupa e o mesmo lugar da imagem das falas; ')
+        P['pre_gancho'] = {
+            'titulo_secao': 'A imagem das falas, as 2 imagens do hook e os 3 clipes do hook (no Muse, antes dos takes)',
+            'conceito': (f'A cópia do vídeo da mineração de 03/12 ({v["roteiro"]}, {v["conta"]}): {v["lugar_pt"]}, de {v["roupa_pt"]}, igual ao vídeo. '
+                         f'NA FRENTE DA FALA, O HOOK VISUAL ({h2["ia"]}; decisão sua, 04/12: "3 ou 4 imagens, uns 3 ou 4 videos… e juntar em um hook só"): '
+                         '3 clipes sem fala, que eu corto e junto num hook de 5 a 8 s, com o riser e os outros sons. ' + AVATAR_TXT),
+            'modo': 'Muse, na conversa da Nora, 1 por vez, na ordem abaixo (a imagem das falas primeiro: as do hook saem editadas dela).',
+            'etapas': [
+                {'titulo': f'1. A imagem das falas (todos os takes): {v["lugar_pt"]}', 'nome': nome_img, 'tipo': 'img',
+                 'anexar': f'só a {FOLHA} (a folha nova, da Nora com ~40 anos, em 1K)',
+                 'quadros': f'1 imagem por vez. {conf} Salve como {nome_img}.', 'prompt': prompt_img(v)},
+                {'titulo': '2. A 1ª imagem do hook, editada da imagem das falas', 'nome': i1, 'tipo': 'img', 'anexar': f'1º a {nome_img}; 2º a {FOLHA}',
+                 'quadros': f'{conf_n}{h2["conf1"]}; 5 dedos em cada mão. Salve como {i1}.', 'prompt': p1},
+                {'titulo': '3. O 1º clipe do hook (sem fala, ~4 s)', 'nome': k1, 'tipo': 'vid', 'duracao': 4, 'anexar': f'a {i1}',
+                 'quadros': f'Anexe a imagem e cole o bloco. Confira a ação e os 5 dedos; se sair errado, gere de novo. Salve como {k1}.', 'prompt': q1},
+                {'titulo': '4. A 2ª imagem do hook, editada da 1ª', 'nome': i2, 'tipo': 'img', 'anexar': f'1º a {i1}; 2º a {FOLHA}',
+                 'quadros': f'{conf_n}{h2["conf2"]}; 5 dedos em cada mão. Salve como {i2}.', 'prompt': p2},
+                {'titulo': '5. O 2º clipe do hook (sem fala, ~4 s)', 'nome': k2, 'tipo': 'vid', 'duracao': 4, 'anexar': f'a {i2}',
+                 'quadros': f'Anexe a imagem e cole o bloco. Confira a ação e os 5 dedos; se sair errado, gere de novo. Salve como {k2}.', 'prompt': q2},
+                {'titulo': '6. O 3º clipe do hook (sem fala, ~3 s), da imagem das falas: a ponte para a fala', 'nome': k3, 'tipo': 'vid', 'duracao': 3,
+                 'anexar': f'a {nome_img}',
+                 'quadros': f'Anexe a imagem das falas e cole o bloco. Salve como {k3}. Os 3 clipes NÃO passam na FusionZ: mande os 3 como saíram do Muse.',
+                 'prompt': q3}]}
     P['imagens_titulo'] = 'A imagem das falas'
     P['refs'] = [f'{nome_img}: T01 a T{n + nf:02d}']
     P['imagens'] = [{'rotulo': f'IMAGEM 1 · {nome_img}', 'cena': 'gerada no Muse (seção da imagem)', 'anexar': f'a {nome_img}'}]
@@ -567,8 +727,10 @@ def montar(nn):
                    for i in range(n + nf)]
     nums = (' e '.join(f'o {t}' for t, _, _ in v['numeros']) + ' na tela') if v['numeros'] else 'sem número de anjo na tela'
     quando_topo = 'só no hook (os ~6 s antes da fala), como no m02' if v.get('topo_so_hook') else 'o vídeo todo'
-    P['texto_tela'] = {'hook': (f'No Insta, o texto do topo igual ao do vídeo copiado: “{v["topo"]}”, {quando_topo}.' if v['topo'] else
-                                'Sem texto no topo, como o vídeo copiado.') + ' No Face, sem texto no topo.',
+    P['texto_tela'] = {'hook': ((f'No hook visual (os 5 a 8 s antes da fala, no Insta e no Face), o texto “{h2["texto"]}”{h2.get("extra_tela", "")}. Depois, na fala: '
+                                 if h2 else '')
+                                + (f'no Insta, o texto do topo igual ao do vídeo copiado: “{v["topo"]}”, {quando_topo}.' if v['topo'] else
+                                   'sem texto no topo, como o vídeo copiado.') + ' No Face, sem texto no topo depois do hook.'),
                        'hook_comeca': '0 s' if v['topo'] else '—',
                        'hook_termina': ('o começo da fala' if v.get('topo_so_hook') else 'o fim') if v['topo'] else '—',
                        'hook_alt': f'A legenda eu ponho na edição, no meio da tela (12.3); {nums}, como no vídeo copiado.', 'extras': []}
@@ -629,7 +791,8 @@ def montar(nn):
     P['silencio'] = {
         'intro': (f'Arraste na “M2M FusionZ” os {n + nf} takes de fala de uma vez (T01 a T{n + nf:02d}), sem separar nada. Ela junta pela ordem do nome, então os '
                   f'{nf} só do Face ficam no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO.'
-                  + (f' O clipe do hook ({v["hook"]["clip"]}) NÃO entra na FusionZ.' if v.get('hook') else '')),
+                  + (f' O clipe do hook ({v["hook"]["clip"]}) NÃO entra na FusionZ.' if v.get('hook') else '')
+                  + (f' Os 3 clipes do hook ({", ".join(hook_nomes)}) NÃO entram na FusionZ.' if h2 else '')),
         'nome': f'{nn}-cortado', 'juntar': 'LIGADO', 'transicao': 'Corte seco', 'ordem': f'T01 a T{n + nf:02d} (os {nf} últimos são os do Face)',
         'depois': [f'Suba os {n + nf} takes e espere a Prévia.', f'Confira a primeira palavra do T01 e a última do T{n + nf:02d}.',
                    'Se um corte comeu o fim de uma palavra, arraste a borda dele ou suba a margem de respiro.', f'Clique em Cortar e baixar e salve como {nn}-cortado.'],
@@ -642,10 +805,15 @@ def montar(nn):
             f'com a caixa do comentário no fim): {tk(n + nf - 1)} (o gancho de novo) + ' + ', '.join(f'T{i:02d}' for i in v['face'])
             + (f' + {tk(n + 1)} (o pedido de comentário: “{v["face_pedido"]}”) + {tk(n)} (o 1º comentário). ' if nf == 3 else f' + {tk(n)} (o 1º comentário). ')
             + 'Ficam fora do Face: o T01 (o Face abre com o gancho gerado de novo) e ' + ', '.join(tk(i) for i in fora)
-            + ' (o dinheiro, a ameaça, os pedidos, os prazos e o story; regra 4.1).')
+            + ' (o dinheiro, a ameaça, os pedidos, os prazos e o story; regra 4.1).'
+            + (' O hook visual (os 3 clipes, juntados por mim) vai na frente das 2 versões.' if h2 else ''))
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes de fala. A versão do Insta e a do Face eu separo aqui.', 'como': como},
-        ({'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut: o clipe do hook ({v["hook"]["clip"]}, inteiro, sem cortar) e, logo depois, o {nn}-cortado',
+        ({'quando': 'A. Antes de tudo', 'texto': (f'Os 3 clipes do hook ({", ".join(hook_nomes)}) NÃO passam na FusionZ nem no CapCut: mande os 3 como saíram do '
+                                                 f'Muse, junto com o {nn}-montado. O CapCut começa direto no {nn}-cortado.'),
+          'como': (f'Eu escolho os melhores pedaços dos 3 e junto o hook (5 a 8 s), na frente do Insta e do Face, com {h2["sons"] if h2 else ""} '
+                   '(regra 12.4: abusar do riser e dos sons no hook, decisão sua de 04/12). Os takes só do Face ficam no fim, como vieram da FusionZ.')} if h2 else
+         {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut: o clipe do hook ({v["hook"]["clip"]}, inteiro, sem cortar) e, logo depois, o {nn}-cortado',
           'como': ('O hook vai só no Insta (no Face eu abro direto no gancho gerado de novo). O som do hook (o sino e o som que sobe antes da fala) eu ponho '
                    'na edição (regra 12.4). Os takes só do Face ficam no fim, como vieram da FusionZ.')} if v.get('hook') else
          {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado', 'como': 'Começa direto no T01, sem gancho visual (como o vídeo copiado). Os takes só do Face ficam no fim, como vieram da FusionZ.'}),
@@ -657,11 +825,17 @@ def montar(nn):
     P['pecas'] = {
         'titulo_decisao': 'Resumo',
         'lista': ([{'nome': nome_img, 'tipo': 'imagem das falas', 'status': 'gerar', 'onde': 'No Muse (seção da imagem).', 'descricao': v['lugar_pt']}]
+                  + ([{'nome': x, 'tipo': ('imagem do hook' if x.endswith('IMG') else 'clipe do hook, sem fala'), 'status': 'gerar', 'onde': 'No Muse (seção da imagem).',
+                       'descricao': h2['ia']} for x in (f'{DIA}-{v["pref"]}-HOOK1-IMG', hook_nomes[0], f'{DIA}-{v["pref"]}-HOOK2-IMG', hook_nomes[1], hook_nomes[2])]
+                     if h2 else [])
                   + [{'nome': nomes[i], 'tipo': ('take' if i < n else 'take do Face'), 'status': 'gerar', 'descricao': f'“{todas_falas[i]}”'} for i in range(n + nf)]),
         'decisao': [
             (f'A CÓPIA DA MINERAÇÃO DE 03/12 (decisão sua: “copiar a copy, fazer igual exatamente… 100% igual”): o {v["roteiro"]}, da {v["conta"]}. A fala é a dele '
-             'em inglês dos EUA, com o mínimo de palavras trocadas (a conta vende Appyon: o aviso de 22/09), sem cartas e sem “link”; o cenário, a roupa, o objeto '
+             'em inglês dos EUA, com o mínimo de palavras trocadas (a conta vende Appyon: o aviso de 22/09), sem “link”; o cenário, a roupa, o objeto '
              f'e a tela iguais aos do vídeo. A análise: `{MINERACAO}`; os 3 prompts: `{COPY_IA}/`.'),
+            *([f'O HOOK VISUAL (decisão sua, 04/12: “desde o nora92, e começando pelos que ela sugeriu… 3 ou 4 imagens, uns 3 ou 4 videos… e abusar do riser”): '
+               f'{h2["ia"]}, adaptado a este cenário, com o texto “{h2["texto"]}”. 2 imagens editadas da imagem das falas e 3 clipes sem fala; eu junto o hook na edição.']
+              if h2 else []),
             (f'A marca no CSV (13.3b): formato “{v["formato"]}”; gancho “{v["gancho_tipo"]}”; corpo “{v["corpo"]}”; cenário “{v["cenario"]}”; persona “{v["persona"]}”.'),
             f'{n} takes no Insta ({palavras} palavras, ~{palavras // 150}:{round(palavras % 150 / 2.5):02d}) + {nf} só do Face = {n + nf} clipes no Muse, todos com a mesma imagem e pela Central.',
             (f'Insta: {v["hora"]}, como reel normal no feed. Face: no mesmo horário, sem texto no topo; abre com o gancho gerado de novo (regra 4.2), pede o comentário '
