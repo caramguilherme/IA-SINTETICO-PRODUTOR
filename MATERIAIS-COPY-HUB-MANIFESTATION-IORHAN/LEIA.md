@@ -11,9 +11,18 @@
 
 - **(~00h25) As "Frases bilíngues por categoria — Cold Reading" (161 frases, colado):** já estão no `BIBLIOTECA-COLD-READING.md` desde outubro (as 161 linhas numeradas, conferidas por amostra das 11 categorias, do "Rainbow Ruses" aos "Confirmadores"). Nada novo; não dupliquei.
 
+- **(~00h30) "Conceitos e frameworks" (o teasing do mecanismo da solução e da dor, os 6 ângulos de gancho, as 6 premissas, a hierarquia de prova e as 4 alavancas para bater o controle; colado):** já estão no `copy-hub-colado-23-11.md` desde 23/11 (e em parte no `BIBLIOTECA-COPY.md`). Nada novo.
+- **(~00h35) O aluno: "terminei".**
+
 **O que li:** os 2 inteiros. **O que não deu para ler:** nada.
 
-**Estado:** o aluno ainda vai mandar mais material. O retorno (o que serve, o que muda e como entra na regra 4b) sai quando ele disser que terminou.
+**Estado:** o aluno terminou de mandar (04/12 ~00h35). O retorno está abaixo.
+
+## O retorno (04/12 ~00h40)
+- **Novo de verdade, só 2 coisas:** o prompt de potencialização com a linguagem nativa do nicho e o Manifestation Swipe File. O resto (o combo estrutura invisível + modelagem, os 2 zips, o exemplo prático, as 161 frases de cold reading e os conceitos e frameworks) já estava no projeto desde 23/11 ou outubro, e as 2 skills já rodam em toda copy nova (regra 4b).
+- **O que o novo acrescenta ao que já fazemos:** os 3 prompts da 4b mexem na estrutura (o esqueleto, os ganchos, os corpos); este mexe nas palavras: troca o abstrato ("abundance", "blessings") por cenas que a americana vê ("Imagine paying your bills without that sinking feeling in your stomach"; "Go to bed without lying awake worrying about money"), usa as expressões que o mercado já conhece e deixa a fala com cara de gente falando.
+- **Proposta (espera o ok; muda a regra 4b):** a 4ª etapa da 4b: depois dos 3 prompts, a copy final passa pelo prompt de potencialização com o swipe file, com as nossas travas por cima (até 22 palavras por take, a 10.13, sem "link", sem cartas na fala, o Face da 4.1); o resultado vai para `copy-ia/<data>-<base>/4-POTENCIALIZACAO.md`, e a trava do `conferir-painel.js` passa a pedir os 4 arquivos. Começa na próxima copy nova (depois do nora97), ou no nora92 ao nora97 se a resposta do Gustavo pedir para mudar a fala: a potencialização troca as palavras sem mexer na estrutura, o que também tira a fala da cópia integral.
+- **Um ponto do próprio material:** a "aplicação responsável" do swipe file diz para não apresentar enriquecimento, sorte, resultados ou prazos como garantia ("Não apresente enriquecimento, sorte, resultados específicos ou prazos como garantias de um ritual ou da numerologia"). As cópias da mineração prometem assim ("You're going to win the lottery", "tomorrow at ten in the morning you'll get… news"). Fica dito para a decisão que vier com a resposta do Gustavo; o prompt, se rodar, vai puxar a copy para o "imagine…" em vez do "vai acontecer".
 
 ## O que cada um traz (o registro; a análise vem com o "terminei")
 - **O prompt (11 seções):** a persona de copywriter de direct response do mercado americano de manifestação; o princípio "não reinventar a linguagem do mercado"; os 10 territórios (A manifestação e desejos, B o Universo a favor, C dinheiro e prosperidade, D sorte, E bloqueios, F facilidade, G identidade e status, H merecimento e destino, I 2027 e novos ciclos, J numerologia); a "tradução visceral" do abstrato em cena concreta ("Imagine paying your bills without that sinking feeling in your stomach"), sempre como possibilidade e não como resultado garantido; a equação de valor (resultado, probabilidade, tempo, esforço); o vocabulário por categoria; a aplicação por bloco (hook, lead, problema, mecanismo, solução, future pacing, oferta, CTA); a cadência de fala natural; não descaracterizar a Big Idea nem mexer no que já funciona; a entrega em 3 partes (diagnóstico, a copy revisada inteira, o resumo das mudanças).

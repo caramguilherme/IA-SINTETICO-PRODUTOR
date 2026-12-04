@@ -752,6 +752,6 @@
 - **A régua da copy no começo de uma conta:** 30 vídeos com 10 copys, 3 por copy; o gancho que acertou pode ir em outros corpos.
 
 ## Do material de copy de Manifestação do Iorhan (Copy Hub, 04/12; `MATERIAIS-COPY-HUB-MANIFESTATION-IORHAN/LEIA.md`)
-- **O prompt de potencialização (com o swipe file) como mais um passo da copy nova**, depois dos 3 da regra 4b. Espera o "terminei" do aluno e o retorno; muda regra, então só entra com o ok dele.
+- **O prompt de potencialização (com o swipe file) como a 4ª etapa da regra 4b** (retorno dado em 04/12 ~00h40; espera o ok do aluno): a copy final passa por ele com as nossas travas; o resultado em `copy-ia/<data>-<base>/4-POTENCIALIZACAO.md`; a trava pede os 4 arquivos. Começa na próxima copy nova, ou no nora92 ao nora97 se a resposta do Gustavo pedir para mudar a fala.
 - **As narrativas prioritárias para 2027 do swipe file** (You were meant for more; Everything works in your favor; Stop chasing. Start attracting; Break the cycle of scarcity; Make 2027 your greatest comeback year) e **a tradução visceral** ("Imagine paying your bills without that sinking feeling in your stomach") como fonte de gancho e de corpo, sempre como possibilidade.
 
