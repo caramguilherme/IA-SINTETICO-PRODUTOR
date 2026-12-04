@@ -7,6 +7,8 @@
 - `Manifestation - Copy Swipe File.pdf` (11 páginas, pelo Drive) e o texto extraído em `swipe-file-texto.txt`.
 - **(~00h10) A versão em página do mesmo swipe file**, colada no chat: o texto é igual ao do PDF (conferido seção por seção); a novidade são os links das 8 fontes da seção 05, guardados em `swipe-file-versao-pagina-links.txt`. Os sites das fontes não foram abertos (são referências de garimpo; ficam para quando o aluno pedir).
 
+- **(~00h20) O documento "Prompts: Estrutura Invisível + Modelagem" (colado) e os 3 arquivos do Drive** (`modelar-copy-vencedora.zip`, `estrutura-invisivel-copy.zip`, `Exemplo Prático - Analise estrutura invisivel.pdf`): **já estavam no projeto desde 23/11** (`MATERIAIS-COPY-HUB-23-11/`): os 3 arquivos têm o mesmo md5 dos de lá, e o texto colado é o mesmo do `copy-hub-colado-23-11.md` (o combo, o Prompt 1, o 2.1 e o 2.2). As 2 skills já estão instaladas em `.claude/skills/` (iguais às do zip, mais a seção "NO PROJETO DA NORA") e são a regra 4b desde 01/12. Nada novo; não dupliquei os arquivos.
+
 **O que li:** os 2 inteiros. **O que não deu para ler:** nada.
 
 **Estado:** o aluno ainda vai mandar mais material. O retorno (o que serve, o que muda e como entra na regra 4b) sai quando ele disser que terminou.
