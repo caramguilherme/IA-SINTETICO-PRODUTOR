@@ -4,9 +4,12 @@ nora77 e T10/T11 no nora78). Aqui eu acho o começo de cada take pelas palavras 
   - insta: o cortes-extra que tira os takes do Face do fim (o editar_simples_2311.py corta o resto pelos silêncios);
   - face: um montado novo, na ordem da versão do Face, e as palavras dele com o tempo deslocado, mais o cortes-extra das
     palavras que saem dentro de um take (o "money," do T04 no nora77).
-Uso: python3 -I separar_takes_2411.py <montado.mp4> <palavras.json> <pasta> nora77|nora78
+Uso: python3 -I separar_takes_2611.py <montado.mp4> <palavras.json> <pasta> <noraNN>
+04/12: o montado do Face sai pelo cortar_sincronizado.py (a boca no som); no INICIOS, "|" separa as formas aceitas de um começo.
 """
 import json, os, re, subprocess, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ferramentas'))
+import cortar_sincronizado as CS  # noqa: E402  (04/12: a boca no som também no montado do Face)
 
 MONT, PAL, OUT, NN = sys.argv[1:5]
 ws = json.load(open(PAL, encoding='utf-8'))
@@ -34,6 +37,10 @@ INICIOS = {
     'nora91': ["you're about to", "there's a woman", 'now save this', "i don't know", 'the universe saw', 'but if you', 'saint michael the', 'i can already', 'an energy of', 'then tap the', 'but it gets', 'but the universe', "that's why i left a", 'so follow me', "that's why i left you", "you're about to"],
     # 04/12: o noraaq01, o 1º aquecimento (build_aquecimento_0312.py): 4 takes no Insta + o T05 (o gancho de novo, só do Face)
     'noraaq01': ['aries leo and', "i don't know", 'picture waking up', 'follow me for', 'aries leo and'],
+    # 04/12: o noraaq02 (Câncer, o pêndulo; build_aquecimento_0312.py): 4 takes no Insta + o T05 (o gancho de novo, só do Face).
+    # Com "|", qualquer uma das formas serve (o Whisper pode escrever "there is" no lugar de "there's").
+    'noraaq02': ["there's a cancer|there is a cancer", "you're the one|you are the one", 'picture finally sleeping',
+                 'follow me so', "there's a cancer|there is a cancer"],
     'nora77': ['put cinnamon in', "there's a woman", "i don't know", 'the universe saw', 'but if you', 'st michael the',
                'i can already', 'in seven minutes', 'now save this', 'if you did', 'but the universe', "that's why i left a",
                'so tap my', 'if your name', "that's why i left you"],
@@ -41,10 +48,10 @@ INICIOS = {
                'sometimes a big', 'and because this new season opens differently for every woman, i left',
                'now pay attention', 'if your name', 'and because this new season opens differently for every woman, check'],
 }[NN]
-ORDEM_FACE = {'nora80': [14, 2, 3, 4, 6, 7, 11, 15], 'nora81': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora82': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora83': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora84': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora85': [14, 2, 3, 4, 6, 7, 11, 15], 'nora86': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora87': [27] + list(range(2, 26)) + [28], 'nora90': [16, 2, 3, 4, 5, 7, 8, 12, 15], 'nora91': [16, 2, 4, 5, 7, 8, 12, 15], 'noraaq01': [5, 2, 3, 4], 'nora77': [14, 2, 3, 4, 6, 7, 11, 15], 'nora78': [10, 2, 3, 4, 5, 6, 7, 11]}[NN]
+ORDEM_FACE = {'nora80': [14, 2, 3, 4, 6, 7, 11, 15], 'nora81': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora82': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora83': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora84': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora85': [14, 2, 3, 4, 6, 7, 11, 15], 'nora86': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora87': [27] + list(range(2, 26)) + [28], 'nora90': [16, 2, 3, 4, 5, 7, 8, 12, 15], 'nora91': [16, 2, 4, 5, 7, 8, 12, 15], 'noraaq01': [5, 2, 3, 4], 'noraaq02': [5, 2, 3, 4], 'nora77': [14, 2, 3, 4, 6, 7, 11, 15], 'nora78': [10, 2, 3, 4, 5, 6, 7, 11]}[NN]
 # palavras que saem dentro de um take do Face: (take, palavra)
-TIRAR_FACE = {'nora77': [(4, 'money,')], 'nora78': [], 'nora80': [], 'nora81': [], 'nora82': [], 'nora83': [], 'nora84': [], 'nora85': [], 'nora86': [], 'nora87': [], 'nora90': [], 'nora91': [], 'noraaq01': []}[NN]  # 26/11: o "and money," sai pela energia do áudio (LICOES-ATIVAS 8.2)
-N_INSTA = {'nora77': 13, 'nora78': 9, 'nora80': 13, 'nora81': 14, 'nora82': 14, 'nora83': 14, 'nora84': 14, 'nora85': 13, 'nora86': 14, 'nora87': 26, 'nora90': 14, 'nora91': 14, 'noraaq01': 4}[NN]
+TIRAR_FACE = {'nora77': [(4, 'money,')], 'nora78': [], 'nora80': [], 'nora81': [], 'nora82': [], 'nora83': [], 'nora84': [], 'nora85': [], 'nora86': [], 'nora87': [], 'nora90': [], 'nora91': [], 'noraaq01': [], 'noraaq02': []}[NN]  # 26/11: o "and money," sai pela energia do áudio (LICOES-ATIVAS 8.2)
+N_INSTA = {'nora77': 13, 'nora78': 9, 'nora80': 13, 'nora81': 14, 'nora82': 14, 'nora83': 14, 'nora84': 14, 'nora85': 13, 'nora86': 14, 'nora87': 26, 'nora90': 14, 'nora91': 14, 'noraaq01': 4, 'noraaq02': 4}[NN]
 # take que o Muse gerou com uma frase a mais no fim: o take termina antes dela (27/11: o T15 do nora81 saiu com "Check the first comment below." depois do "be very careful.")
 CORTA_FIM = {'nora81': {15: 'check the first comment'}}.get(NN, {})
 # 29/11 (nora85): o fim de um take medido pela energia, quando a 1ª palavra do take seguinte vem colada na última deste no palavras.json
@@ -86,9 +93,10 @@ def norm(t):
 texto = [norm(w[0]) for w in ws]
 achados, k = [], 0
 for frase in INICIOS:
-    alvo = norm(frase).split()
+    alvos = [norm(f).split() for f in frase.split('|')]  # 04/12: "|" separa as formas aceitas
     while k < len(ws):
-        if texto[k:k + len(alvo)] == alvo:
+        alvo = next((a for a in alvos if texto[k:k + len(a)] == a), None)
+        if alvo:
             achados.append(k); k += len(alvo); break
         k += 1
     else:
@@ -118,11 +126,11 @@ def faixa(n):
 ins_extra = [[round(faixa(N_INSTA + 1)[0], 3), round(dur, 3)]]
 json.dump(ins_extra, open(os.path.join(OUT, f'cortes-extra-{NN}-insta.json'), 'w'))
 
-# face: o montado na ordem do Face
+# face: o montado na ordem do Face.
+# 04/12: pelo cortar_sincronizado.py (cada corte num quadro inteiro, o áudio em WAV juntado à parte e o AAC feito uma vez só).
+# Antes, cada pedaço saía com o AAC e o concat empurrava o som a cada emenda (LICOES, 04/12 ~12h).
 tmp = os.path.join(OUT, 'face-trechos'); os.makedirs(tmp, exist_ok=True)
-ENC = ['-c:v', 'libx264', '-crf', '14', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', '24',
-       '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2']
-partes, novas, extra_face, acc = [], [], [], 0.0
+novas, extra_face, acc = [], [], 0.0
 pedacos = []
 for n in ORDEM_FACE:
     a, b = faixa(n)
@@ -130,13 +138,10 @@ for n in ORDEM_FACE:
     for c1, c2 in cortes:
         pedacos.append((n, a, c1)); a = c2
     pedacos.append((n, a, b))
-for j, (n, a, b) in enumerate(pedacos):
-    p = os.path.join(tmp, f't{j:02d}-T{n:02d}.mp4')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-i', MONT, '-t', f'{b - a:.3f}',
-                    '-vf', 'scale=1080:1920,setsar=1,fps=24', '-af', f'afade=t=in:d=0.012,afade=t=out:st={max(0, b - a - 0.012):.3f}:d=0.012',
-                    *ENC, p], check=True)
-    d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p],
-                             capture_output=True, text=True).stdout)
+pedacos = [(n,) + CS.alinhar(MONT, a, b) for n, a, b in pedacos]
+mf = os.path.join(OUT, f'{NN}-montado-FACE.mp4')
+durs = CS.montar_base([{'src': MONT, 'a': a, 'b': b} for _, a, b in pedacos], mf, 1080, 1920, tmp)
+for (n, a, b), d in zip(pedacos, durs):
     for w in ws:
         if a <= w[1] < b:
             nw = [w[0], round(w[1] - a + acc, 3), round(min(w[2], b) - a + acc, 3)]
@@ -144,11 +149,7 @@ for j, (n, a, b) in enumerate(pedacos):
             for t, palavra in TIRAR_FACE:
                 if t == n and norm(w[0]) == norm(palavra):
                     extra_face.append([round(nw[1] - 0.03, 3), round(nw[2] + 0.02, 3)])
-    partes.append(p); acc += d
-lst = os.path.join(tmp, 'lista.txt')
-open(lst, 'w').write(''.join(f"file '{p}'\n" for p in partes))
-mf = os.path.join(OUT, f'{NN}-montado-FACE.mp4')
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', mf], check=True)
+    acc += d
 json.dump(novas, open(os.path.join(OUT, f'palavras-{NN}-FACE.json'), 'w'), ensure_ascii=False)
 json.dump(extra_face, open(os.path.join(OUT, f'cortes-extra-{NN}-face.json'), 'w'))
 print('ok insta: cortar', ins_extra, '| face:', mf, f'{acc:.2f}s', 'ordem', ORDEM_FACE, 'tirar', extra_face)

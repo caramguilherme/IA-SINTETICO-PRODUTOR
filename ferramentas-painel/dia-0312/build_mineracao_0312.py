@@ -87,10 +87,14 @@ V = {
                  'the twelve zodiac symbols drawn in thin white lines around its edge (only symbols, no letters, no words and no numbers); at the right side of '
                  'the mat, a lit candle in an amber glass jar and a small amethyst cluster; on a lower shelf behind her, a small real American cloth flag in a '
                  'simple wooden frame with glass, about the size of a sheet of paper, never touching her head'),
-        mao_img=('with one hand she holds a clear quartz crystal pendulum by its thin silver chain, letting the crystal hang just above the center of the zodiac mat; '
-                 'her other hand rests flat on the table beside the mat'),
-        segura=('one hand holds the clear quartz crystal pendulum by its thin silver chain just above the center of the round zodiac mat, the crystal hanging '
-                'still or swinging slowly in a small circle; her other hand rests flat on the table beside the mat'),
+        # 04/12 ~13h45 (o aluno, na imagem do aq02: "saiu bugao a mao dela"): a pegada do pêndulo descrita dedo por dedo (LICOES, 04/12)
+        mao_img=('with her right hand raised in front of her, at the height of her pendant necklace, she holds a clear quartz crystal pendulum by the very top of its thin silver chain, the chain '
+                 'pinched between the tips of her thumb and index finger, the back of her hand turned slightly toward the camera, her middle, ring and little '
+                 'fingers gently curled together under the index finger, a natural relaxed grip with normal knuckles and nails; the chain hangs straight down '
+                 'and the crystal hangs just above the center of the zodiac mat; her other hand rests flat on the table beside the mat'),
+        segura=('her right hand holds the clear quartz crystal pendulum by the top of its thin silver chain, pinched between the tips of her thumb and index '
+                'finger, the other three fingers gently curled, the hand keeping the same natural shape the whole clip, the crystal hanging just above the center '
+                'of the round zodiac mat, still or swinging slowly in a small circle; her other hand rests flat on the table beside the mat'),
         objeto=('the clear quartz crystal pendulum in her hand, the round black zodiac mat with the white symbols, the lit candle in the amber jar, the small '
                 'amethyst cluster and the small framed American flag on the lower shelf'),
         obj_pt='o pêndulo de cristal na mão, o tabuleiro preto do zodíaco, a vela acesa e a ametista',
@@ -98,7 +102,11 @@ V = {
         som='quiet living room sound in the afternoon', bandeira_pt='a bandeira pequena num quadro de madeira, na prateleira de baixo da estante',
         conf_obj=('o pêndulo de cristal transparente na corrente de prata, sobre o meio do tabuleiro; o tabuleiro preto redondo com os 12 símbolos brancos do '
                   'zodíaco e NENHUMA letra ou número; a vela acesa no pote âmbar e a ametista à direita'),
-        topo='SCORPIO: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU BEFORE DECEMBER 7TH', numeros=[('777', 80, 11), ('11:11', 12, 22)],
+        topo='SCORPIO: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU BEFORE DECEMBER 7TH', numeros=[('777', 79, 18), ('11:11', 17, 22)],
+        # 04/12 ~14h, medido no m01 (antes: 777 em 80/11, que batia na caixa, e o vídeo todo): a caixa do topo de 0 a ~7,7 s (9 a 16% da altura),
+        # o 777 logo abaixo dela de 0 a ~9,5 s e o 11:11 de ~14 s em diante
+        topo_quando='de 0 a ~7,7 s, uma caixa escura pequena (9 a 16% da altura), como no m01 (medido em 04/12)',
+        numeros_onde={'777': 'de 0 a ~9,5 s, logo abaixo da caixa do topo (medido no m01)', '11:11': 'de ~14 s até o fim (medido no m01)'},
         musica='um coro angelical, triste e sem batida, bem baixo (~−24 dB, como no m01); no fim, uma subida curta da música (o m01 tem uma em 1:31)',
         textos=dict(
             insta=("Scorpio, something big is about to happen to you before December 7th ♏️ Your personal reading is waiting in my story 🔮\n"
@@ -726,13 +734,13 @@ def montar(nn):
                     'primeiro_quadro': f'IMAGEM 1 ({nome_img})', 'acao': '', 'b_roll': '', 'fala': todas_falas[i], 'movimentacao': movs[i], 'arquivo': nomes[i]}
                    for i in range(n + nf)]
     nums = (' e '.join(f'o {t}' for t, _, _ in v['numeros']) + ' na tela') if v['numeros'] else 'sem número de anjo na tela'
-    quando_topo = 'só no hook (os ~6 s antes da fala), como no m02' if v.get('topo_so_hook') else 'o vídeo todo'
+    quando_topo = v.get('topo_quando') or ('só no hook (os ~6 s antes da fala), como no m02' if v.get('topo_so_hook') else 'o vídeo todo')
     P['texto_tela'] = {'hook': ((f'No hook visual (os 5 a 8 s antes da fala, no Insta e no Face), o texto “{h2["texto"]}”{h2.get("extra_tela", "")}. Depois, na fala: '
                                  if h2 else '')
                                 + (f'no Insta, o texto do topo igual ao do vídeo copiado: “{v["topo"]}”, {quando_topo}.' if v['topo'] else
                                    'sem texto no topo, como o vídeo copiado.') + ' No Face, sem texto no topo depois do hook.'),
                        'hook_comeca': '0 s' if v['topo'] else '—',
-                       'hook_termina': ('o começo da fala' if v.get('topo_so_hook') else 'o fim') if v['topo'] else '—',
+                       'hook_termina': (('~7,7 s' if v.get('topo_quando') else 'o começo da fala' if v.get('topo_so_hook') else 'o fim') if v['topo'] else '—'),
                        'hook_alt': f'A legenda eu ponho na edição, no meio da tela (12.3); {nums}, como no vídeo copiado.', 'extras': []}
     B24.mapa(P)
     m = P['mapa_tela']
@@ -741,7 +749,7 @@ def montar(nn):
                        {'nome': 'Texto no topo', 'fonte': '—', 'cor': '—', 'tamanho': '—', 'contorno': '—', 'obs': f'NENHUM, como no {v["roteiro"]}.'})
     m['regras'] = [('O texto do topo igual ao do vídeo copiado, só no Insta; ' if v['topo'] else 'Sem texto no topo, como o vídeo copiado; ')
                    + f'{nums}; a legenda no meio (12.3) e a seta grande no fim.', 'Eu ponho tudo (P45); você monta só o vídeo e a música.']
-    m['numeros'] = [{'t': t, 'x': x, 'y': y, 'onde': 'como no vídeo copiado, o vídeo todo', 'cor_nome': 'branco', 'cor': '#FFFFFF', 'tamanho': 11}
+    m['numeros'] = [{'t': t, 'x': x, 'y': y, 'onde': v.get('numeros_onde', {}).get(t, 'como no vídeo copiado, o vídeo todo'), 'cor_nome': 'branco', 'cor': '#FFFFFF', 'tamanho': 11}
                     for t, x, y in v['numeros']]
     P['comentario_fixado'] = {'insta': T['fix_insta'], 'face': T['fix_face'] + FB}
     ct = P['central']

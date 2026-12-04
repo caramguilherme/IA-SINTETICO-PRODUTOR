@@ -9,6 +9,7 @@ Mudanças:
     demais para o varrer_cortes.py, que estendia a fala para dentro dos suspiros: REGRAS 10.14c).
 Uso: python3 -I editar_0412.py <montado.mp4> <palavras.json> <pasta-saida> <nome> <cortes-extra.json> <config.json>
 config: {"fixos": [{"t": "11:11", "x": 0.22, "y": 0.23, "tam": 46}], "plano": [964, 1714, 58, 100], "plano_ini": 0}
+  (cada número pode ter "ini" e "fim", em segundos do vídeo final; sem eles, o vídeo todo)
 """
 import json, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -216,8 +217,10 @@ def png_num(t, x, y, tam):
     return camada(lambda im: texto_sombra(im, (W * x, H * y), t, f))
 
 
-# 04/12: os números do painel (texto, x e y em fração da tela), o vídeo todo
-fixos = [(png_num(n['t'], n['x'], n['y'], n.get('tam', 46)), 0.0, dur_b) for n in CONF.get('fixos', [])]
+# 04/12: os números do painel (texto, x e y em fração da tela), o vídeo todo; com "ini" e "fim" (segundos do vídeo final),
+# só naquele trecho (o m01, copiado no nora92 e no aq02: o 777 de 0 a ~9,5 s e o 11:11 de ~14 s em diante)
+fixos = [(png_num(n['t'], n['x'], n['y'], n.get('tam', 46)), float(n.get('ini', 0.0)), min(float(n.get('fim', dur_b)), dur_b))
+         for n in CONF.get('fixos', [])]
 args = ['ffmpeg', '-v', 'error', '-y', '-i', base]
 filt, ult = [], '0:v'
 if VER == 'face':

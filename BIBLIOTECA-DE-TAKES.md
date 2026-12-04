@@ -655,6 +655,10 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Conferido:** o Insta e o Face transcritos de novo, com todas as palavras do painel; um quadro a cada 3,2 s.
 - **Arquivos:** `ferramentas-painel/ferramentas/specs/*nora91*`; a separação no `separar_takes_2611.py` (o `nora91`).
 
+## noraaq02 (04/12/2026, a editar numa outra conta, não a tiklojinhodogui; `PASSAGEM-DE-CONTA.md`, 0-AGORA): o 2º aquecimento (Câncer), na sala, cardigã creme, o pêndulo sobre o tabuleiro do zodíaco, a Nora v5 (~40 anos)
+- **A imagem (~14h):** a `d0312-aq02-pendulo-IMG` saiu com a mão do pêndulo deformada; consertada por um prompt de edição só da mão (`LICOES`, 04/12 ~14h). O resto da imagem ficou bom (o rosto v5, a bandeira pequena no quadro, a vela e a ametista). Os símbolos do tabuleiro saíram repetidos e inventados (no tamanho do celular, quase não se vê; não se gastou crédito com isso).
+- A edição e os arquivos entram aqui quando a outra conta terminar.
+
 ## noraaq01 (04/12/2026, editado às ~00h05 de Brasília numa outra conta, não a tiklojinhodogui; `PASSAGEM-DE-CONTA.md`, 0-AGORA): o 1º aquecimento (Áries, Leão e Sagitário), no quarto, suéter lilás, o papel dos 3 signos
 - **[04/12 ~12h] A boca fora do som no Insta (o aluno: "a versão do insta eu percebi que tava meio bugada"):** era a minha edição (o corte em 6 trechos com o AAC juntado pelo concat; no teste, até ±40 ms com 6 trechos e +138 ms com 13), não o Muse. Consertado no `cortar_sincronizado.py` (`LICOES`, 04/12 ~12h); o aq01 já foi ao ar e fica como está.
 - **Montado:** `noraaq01-montado` (37 s, 5 takes: T01 a T04 + o T05, o gancho de novo, só do Face), sem borda dos lados. As palavras dos 5 takes batem com o painel.
