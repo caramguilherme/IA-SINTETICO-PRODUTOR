@@ -1811,6 +1811,16 @@ o que ainda me pega é o clique no story, a galera assiste e quase ninguem vai
 como é teu cta pra levar pro story? fala só no fim do video ou antes tb?
 ```
 **1e. (04/12 ~20h50; print em `MATERIAIS-PRINTS-DMS-04-12/dm-briza-04-12-1115.png`):** o aluno mandou a resposta acima em 04/12 09h15, com 3 linhas a mais: "um dia eu chego lá" e a pergunta do horário ("e geralmente vc posta os 6 videos na conta principal em qual horário? / tem quem fala pra postar dps das 17h / tem quem posta durante o dia todo"). **A briza respondeu às 11h15 com um áudio de 11 s.** Eu não ouço áudio pelo print: espera o aluno transcrever (como nos de 13h29 e 16h55) ou mandar o arquivo; a resposta sugerida sai depois.
+**1f. O áudio de 11h15, transcrito pelo aluno (04/12 ~20h55):**
+> Sim, mano, eu posto entre 17 e 21 horas. E a CTA para levar pro story, né? Fala só no fim do vídeo. Só que tem CTAs diferentes, né? Tem que conectar com funil.
+
+- **O que fica (relato de 1 pessoa, regra 1.9; 147 vendas em novembro):** os 6 vídeos do perfil principal saem **das 17h às 21h** (Brasília, pelo jeito; o Caio1094 posta das 14h às 22h); o CTA do story **só no fim do vídeo**, e **"tem que conectar com o funil"**, que é o S1 da `FILA` (a aula do sprint de 30/11: o Reel promete o que a 1ª tela do funil entrega, "Something POWERFUL wants to speak to you about 2027 / these 3 cards will reveal the truth about your year").
+- **Nos painéis pendentes:** o CTA já fica só no fim nos 6 de venda (o T17 do nora92, o T15 e o T19 do nora93 e do nora97, o T17 do nora94, o T21 e o T22 do nora95, o T24 e o T25 do nora96). O que eles não dizem é o que o funil mostra: falam de "a special reading", "your personal reading", "the second part of this sign" (nora94) e "a gift" (nora96), e nenhum fala do 2027 nem das 3 cartas (liberadas desde 04/12). **Opção, que espera o ok do aluno:** trocar só o take do story dos 6 para a promessa da 1ª tela (as 3 cartas que mostram o 2027 dela), passando pela 4ª etapa da 4b; nenhum foi gerado. O horário dela entra quando o aluno decidir os horários.
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+valeu mano, ajudou demais
+quando vc fala conectar com o funil, é falar no cta o que aparece na primeira tela do quiz? tipo as 3 cartas que mostram o 2027
+```
 - **Fontes:** a mensagem do aluno de 03/11 19h33 (no print); o gargalo dos cliques (`CLAUDE.md`, seção 1, Métricas; o nora81: 1,4 mil views e 2 visitas ao perfil, `METRICAS-NORA-LEIA.md`, 28/11 10h40).
 
 **2. Vinicius Almeida, DM** (fechada em 03/11, voltar com resultado; 100% Face em outubro; R$ 13.781 em novembro, 181 vendas, 36.689 cliques):
