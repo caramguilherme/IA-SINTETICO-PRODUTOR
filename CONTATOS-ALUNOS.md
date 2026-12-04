@@ -1923,3 +1923,8 @@ a mesma imagem como primeiro quadro em todos os takes
 no prompt de cada take, descrever o rosto (cor do olho, sardas, cabelo) e escrever que não pode mudar
 e eu gero 2 takes primeiro e confiro antes de mandar o resto
 
+## RASCUNHO (04/12/2026 ~08h20; resposta ao Gustavo Alves no Insta, à mensagem dele de 03/12 21h41: "se não tá viralizando tem que focar em hook / depois tu acerta os bodies")
+valeu demais gu, tmj!
+entao vou travar o body e focar só no hook agora, testando um por vez (falado e visual)
+quando tiver resultado te mando 🙏
+
