@@ -5,6 +5,7 @@
 **O que chegou (o aluno, 04/12 ~00h; "falta mais coisas, vou ir mandando… dps aviso quando terminar e vc me da um retorno"):**
 - `prompt-potencializacao-copy-linguagem-nativa.txt`: o prompt inteiro, colado no chat ("PROMPT — POTENCIALIZAÇÃO DE COPY COM LINGUAGEM NATIVA DO NICHO").
 - `Manifestation - Copy Swipe File.pdf` (11 páginas, pelo Drive) e o texto extraído em `swipe-file-texto.txt`.
+- **(~00h10) A versão em página do mesmo swipe file**, colada no chat: o texto é igual ao do PDF (conferido seção por seção); a novidade são os links das 8 fontes da seção 05, guardados em `swipe-file-versao-pagina-links.txt`. Os sites das fontes não foram abertos (são referências de garimpo; ficam para quando o aluno pedir).
 
 **O que li:** os 2 inteiros. **O que não deu para ler:** nada.
 
