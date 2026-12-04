@@ -1880,6 +1880,21 @@ esses 2 de 5k tinham o que de diferente dos outros? gancho, formato?
 ```
 - **Fontes:** o nora81 com ~9 h (1.352 views, 17 compartilhamentos e 17 salvos; `METRICAS-NORA-LEIA.md`, 27/11 12h20; fechou em ~1,4 mil); a leitura de 28/11 10h40 (os compartilhamentos e os salvos, 4 de 4 desde 18/11); a aula 3 do sprint (as contas reserva; `MATERIAIS-SPRINT-3-02-12/LEIA.md`).
 
+## ENVIADO, RECEBIDO e SUGERIDO (04/12/2026 ~10h40; DM do Marcus [MVM], 08h50 a 08h54; prints em `MATERIAIS-PRINTS-DMS-04-12/dm-marcus-04-12-0850-a.png`, `-b.png` e `dm-marcus-04-12-0854.png`)
+- **O aluno mandou (03/12 16h42)** a resposta sugerida de 03/12 ~16h40, igual (os compartilhamentos e os salvos, o de 1,4 mil, as 3 contas reserva da aula 3 e a pergunta do que os 2 de 5 mil tinham de diferente).
+- **O Marcus (04/12 08h50 a 08h54):** "parada é realmente de alguma forma ligada a conta"; os números de 4 vídeos (1 mil: 29 curtidas, 12 comentários, 1 compartilhamento; 492: 24, 28, 7; 5 mil: 112, 55, 5; o último de ontem, 1 mil: 59, 28, 2); vai começar as contas reserva no fim de semana ("conseguiria no max 3 contas simultaneas, com qualidade"; o trabalho principal toma tempo); **o que fez a diferença "é copy. achei uns cara validado aq e modelei"**, e agora varia: uns com **hook de 6 s ("aquelas parada de sal e canela")** e outros direto no HeyGen; **"toda vez q agendo um video, ele flopa"**; pergunta se o Insta é pelo GeeLark, com **1 conta, 1 cloud phone e 1 proxy**; e **as hashtags: "eles tinham falado q n precisa mais usar… mas o cara grande q to modelando, todos usam… e é nitido a diferença de quando nao coloca, n passava das 250 views no dia a dia, agora ta dando p conseguir mais videos com 1k+"**.
+- **O que tirar:** (1) o agendado que flopa bate com a regra 7 da Nora (sempre ao vivo, nunca agendado); (2) a copy modelada de quem está validado é o que já fazemos desde a mineração de 03/12; (3) **as hashtags:** a Nora já usa 3 a 5 do nicho em todo post (regra 5.2 do `REGRAS-DA-NORA.md`; o teste com e sem, de outubro, não mostrou diferença); o novo é usar as mesmas da conta grande que se modela, que vai para a `FILA` (04/12); (4) o vídeo de 492 com 7 compartilhamentos mostra que compartilhamento sozinho não garante a saída da faixa (1 caso, de outra conta).
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+pse, aqui tb foi copy, o de 1,4k saiu modelando o que a maioria tava fazendo
+agendado eu nem arrisco, posto sempre ao vivo
+sobre o geelark: sim, 1 conta = 1 celular do geelark = 1 proxy (uso a proxy-cheap de LA)
+hashtag eu uso 3 a 5 do nicho em todo post, tipo #manifestation #lawofattraction #2027 + o signo do video
+o cara que vc modela usa quantas e quais? se for diferente das minhas vou testar as dele
+e entre os de hook de 6s e os direto no heygen, qual ta indo melhor?
+```
+- **Fontes:** a regra 7.3 e a 5.2 do `REGRAS-DA-NORA.md` (ao vivo; 3 a 5 hashtags do nicho); o GeeLark "#4 GeeLarkPhone|Nora" com a Proxy-Cheap de Los Angeles (`FATOS`, Infraestrutura); as hashtags do nora92 (#scorpio #manifestation #2027 #lawofattraction #zodiac) e do aq02 (o painel); o nora81 (1,4 mil, o pacote das letras + o corpo da maioria).
+
 ## SUGERIDO (03/12/2026 ~12h; os 3 do #vitórias viram DM, a pedido do aluno: "sobre os 3 alunos que vc sugeriu responder no vitorias, eu quero chamar eles na dm"; substitui os textos 3, 4 e 5 de 03/12 ~11h40; uma mensagem para cada um; contam como enviadas)
 **David Nunes (DM):**
 ```

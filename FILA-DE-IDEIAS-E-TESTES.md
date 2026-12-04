@@ -355,6 +355,8 @@
   - **Caminho a testar depois da 2ª frase da R48:** uma frase que prometa o que vem, sem segredo nem prazo de horas (ex.: "Stay with me, because what this ritual opens for twenty twenty-seven is not what you expect.").
   - Antes, conferir com o Clone e com a P42 (que proíbe loop antes do CTA).
 
+- **As hashtags da conta que se modela (04/12/2026; o Marcus [MVM] em DM, 08h54: "eles tinham falado q n precisa mais usar… mas o cara grande q to modelando, todos usam… n passava das 250 views no dia a dia, agora ta dando p conseguir mais videos com 1k+"):** a Nora já usa 3 a 5 do nicho em todo post (regra 5.2), e o teste com e sem de outubro não mostrou diferença; o novo é copiar as hashtags exatas das contas da mineração. **Para pôr em pé:** anotar as hashtags de cada vídeo minerado (pedir ao aluno que copie a legenda junto, no site "Baixar ou não") e, se forem outras, usar as da conta copiada no vídeo copiado (0 crédito, só a legenda). Espera a resposta do Marcus (quantas e quais) e o ok do aluno.
+
 ## Contradições entre as aulas (o que vale hoje)
 - **Clickbait curto:**
   - aula 18, 02/06: foi o que mais converteu (20 a 30 s);
