@@ -1791,13 +1791,26 @@ qual dos 2 vendeu mais? e quantos videos por dia vc postava em cada?
 **1b. briza respondeu (DM, 03/12 13h29, áudio de 42 s; o aluno transcreveu ~16h35):**
 > Irmão suave, valeu, Guilherme, tamo junto, mano. Mano, que tipo assim, a conta Facebook, mano, ela começou a destravar depois de... Tipo assim, eu apenas peguei os vídeos que eu tava postando no Insta e botei pra rodar no Facebook, entendeu, mano? E começou a partir do dia 13, eu acho, 14. Aí ela começou a vender. Depois de uns 3, 4 dias já, tá ligado? Porque, né, os vídeos já estavam validados, tudo. E, mas o que mais vendeu foi o Instagram, né, mano? Sempre. Mas agora, tipo assim, por exemplo, ontem eu botei o resultado ali no Vitórias ali, mano. Foi 6 Facebook, 6 Instagram, tá ligado?
 
-- **O que fica:** o Insta foi o que mais vendeu; o Face destravou com os vídeos já validados no Insta (a partir de ~13 ou 14/11, vendendo 3 a 4 dias depois); "ontem… foi 6 Facebook, 6 Instagram" (o aluno ficou na dúvida se são vendas ou contas; pelo "mas agora", que compara qual rede vende mais, leio vendas de 02/12, a confirmar; o post de 02/12 no #vitórias-dólar não está na 39ª leitura, que vai até 18h49, e o de 01/12 era o de novembro, com 1 Insta e 1 Face). É o que a Nora já faz (o Face com a versão do vídeo do Insta). Ele não disse quantos vídeos por dia posta em cada.
+- **O que fica:** o Insta foi o que mais vendeu; o Face destravou com os vídeos já validados no Insta (a partir de ~13 ou 14/11, vendendo 3 a 4 dias depois); "ontem… foi 6 Facebook, 6 Instagram" (o aluno ficou na dúvida se são vendas ou contas; pelo "mas agora", que compara qual rede vende mais, leio vendas de 02/12, a confirmar; o post de 02/12 no #vitórias-dólar não está na 39ª leitura, que vai até 18h49, e o de 01/12 era o de novembro, com 1 Insta e 1 Face). É o que a Nora já faz (o Face com a versão do vídeo do Insta). Ele não disse quantos vídeos por dia posta em cada. **[04/12: o áudio de 16h55 corrige: não era "validar no Insta"; ela só começou o Face mais tarde (1d).]**
 - **A resposta (confirma se o 6 e 6 são vendas e pergunta o que faltou; enviada pelo aluno, conta como enviada):**
 ```
 valeu demais mano, faz sentido, valida no insta e depois joga no face
 esses 6 e 6 de ontem foram vendas, ne? e hj vc posta quantos videos por dia em cada um?
 ```
 **1c. (04/12 ~11h10; print em `MATERIAIS-PRINTS-DMS-04-12/dm-briza-03-12-1655.png`):** o aluno mandou a resposta acima em 03/12 16h40, igual. **A briza respondeu às 16h55 com outro áudio, de 44 s.** Eu não ouço áudio pelo print: **espera o aluno transcrever** (como fez com o de 13h29) ou mandar o arquivo do áudio; a resposta sai depois.
+**1d. O áudio de 16h55, transcrito pelo aluno (04/12 ~11h15):**
+> Não, mano, mas tipo assim, o validar no Insta foi tipo algo que eu fiz de vagabundo, né? Pra fazer isso, tá ligado? É pra você sempre postar os vídeos que você posta no Insta e no Facebook, independente se tipo tá vendendo ou não, entendeu? Porque, cara, eu basicamente dei sorte, porque os vídeos que deu boa no Insta deu boa no Facebook, beleza? Aí você não desce, tá ligado? Mas não é essa questão de validar no Insta, mano. É só tipo assim que eu comecei a postar depois, entendeu? Porque é aí que eu criei a parada de pensar, vou vender no Facebook também, porque eu tinha um preconceito que o Facebook não vendia. Aí eu comecei a vender bem no Facebook. Sim, esses 6 de ontem foram vendas, 6 do Facebook, 6 do Instagram. E, mano, no principal ali eu tô postando 6 vídeos.
+
+- **O que fica (corrige a leitura de 1b):** não existe "validar no Insta e depois levar ao Face": ela só começou o Face mais tarde, por achar que o Face não vendia; o certo, para ela, é postar sempre nas 2 redes, vendendo ou não (é o que a Nora já faz). Os 6 e 6 de 02/12 foram **vendas** (12 num dia, 1 Insta e 1 Face). No perfil principal, **6 vídeos por dia**. Nada muda na Nora (as 2 redes em todo post; 5 por dia de 03 a 05/12).
+- **A resposta sugerida (uma mensagem só; conta como enviada):** a pergunta do CTA do story, que ela não respondeu em 03/11 19h33 e que é o gargalo da Nora (a galera assiste e quase ninguém clica).
+```
+ahh entendi, entao é postar nos 2 sempre, desde o comeco
+aqui ja faço assim, o video no insta e uma versao dele no face
+6 e 6 num dia é brabo demais
+o que ainda me pega é o clique no story, a galera assiste e quase ninguem vai
+como é teu cta pra levar pro story? fala só no fim do video ou antes tb?
+```
+- **Fontes:** a mensagem do aluno de 03/11 19h33 (no print); o gargalo dos cliques (`CLAUDE.md`, seção 1, Métricas; o nora81: 1,4 mil views e 2 visitas ao perfil, `METRICAS-NORA-LEIA.md`, 28/11 10h40).
 
 **2. Vinicius Almeida, DM** (fechada em 03/11, voltar com resultado; 100% Face em outubro; R$ 13.781 em novembro, 181 vendas, 36.689 cliques):
 ```
