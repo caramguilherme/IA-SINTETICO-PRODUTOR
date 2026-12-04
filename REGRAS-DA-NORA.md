@@ -20,6 +20,7 @@
    - os 3 ficam em `copy-ia/<data>-<base>/` (`1-ESTRUTURA-INVISIVEL.md`, `2-MODELAGEM.md` e `3-VARIACOES.md`), o pacote do painel aponta para a pasta (campo `copyIA`) e você escolhe os ganchos antes do "pode montar";
    - na cópia frase por frase que você pedir, os 3 rodam do mesmo jeito sobre o vídeo copiado, e você escolhe entre a cópia fiel e o que saiu deles;
    - com o corpo repetido (o pacote de um vídeo que acertou), os ganchos novos saem da matriz já salva desse corpo.
+   - **(4) desde 04/12, a potencialização** (decisão do aluno, 04/12 ~00h50: "pode rodar ja no nora92 em diante"): a copy final passa pelo prompt de potencialização com a linguagem nativa do nicho e o Manifestation Swipe File (o Iorhan, Copy Hub; `MATERIAIS-COPY-HUB-MANIFESTATION-IORHAN/`), com as nossas travas por cima; o resultado vai para `4-POTENCIALIZACAO.md`, com uma seção `## <painel>` por painel. **[trava no `conferir-painel.js`: do nora92 em diante e nos aquecimentos, o painel sem a sua seção no `4-POTENCIALIZACAO.md` não passa]**
 
    **[trava no `conferir-painel.js`: do nora90 em diante, o painel sem a pasta e os 3 arquivos não passa]** (decisão sua, 01/12 ~17h: "eu acho interessante da gente usar… isso ta registrado nas regras? vc nao vai esquecer novamente ne?"; de 23/11 a 01/12 os prompts ficaram parados porque estavam só na leitura e no diário, sem regra nem trava)
 5. Painel só depois de um "pode montar" seu. Pergunta sobre o painel não é liberação. (13/11)

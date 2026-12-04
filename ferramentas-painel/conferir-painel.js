@@ -50,6 +50,10 @@ function regraCopyIA(f,P){
   const ganchos=c.split('\n').filter(l=>/^\s*\|/.test(l)&&!/^\s*\|\s*:?-{2,}/.test(l)&&!/c[óo]digo/i.test(l)).length;
   const corpos=[1,2,3,4,5].filter(n=>new RegExp('CORPO '+n,'i').test(c)).length;
   if(ganchos<20||corpos<5||!/CTA 1/i.test(c)||!/CTA 2/i.test(c))errs.push(`regra 4b: o ${P.copyIA}/3-VARIACOES.md não tem os 20 ganchos, os 5 corpos e os 2 CTAs (achei ${ganchos} linhas de gancho e ${corpos} corpos)`);
+  // 04/12 (o aluno: "pode rodar ja no nora92 em diante"): a 4ª etapa, a potencialização, com uma seção "## <painel>" por painel
+  const nome=path.basename(f).replace(/^PAINEL-/i,'').replace(/\.html$/i,'').toLowerCase();
+  if(aq||Number(m[1])>=92){const d=ler('4-POTENCIALIZACAO.md');
+    if(!d||!new RegExp('^## '+nome+'\\s*$','mi').test(d))errs.push(`regra 4b (4ª etapa): falta a seção "## ${nome}" no ${P.copyIA}/4-POTENCIALIZACAO.md (o prompt de potencialização do Iorhan)`);}
   return errs;
 }
 

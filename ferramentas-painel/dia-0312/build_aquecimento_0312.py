@@ -42,8 +42,8 @@ AQ = {
                      hora='até 0h00 de 03 para 04/12 (quinta; até 22h em Nova York; o aluno, 03/12 ~23h10)', prazo='assim que terminar de gerar',
                      roupa_pt='suéter lilás de tricô, de gola redonda', roupa='her plain soft lilac crew-neck knit sweater with no logo',
                      fala=["Aries Leo and Sagittarius, pay close attention, don't you dare skip this video.",
-                           "I don't know your name or what you've done, but the universe saw your faith, and a huge turn is coming.",
-                           "Prosperity and someone incredibly wonderful are about to appear when you least expect it. The worst is finally behind you.",
+                           "I don't know your name or what you've done, but the universe saw your faith, and things are finally turning your way.",
+                           "Picture waking up excited about your life, with someone wonderful showing up when you least expect it. Your unlucky chapter is closing.",
                            "Follow me for the next three signs, and comment your sign below if it's on my paper."],
                      gestos=['aponta', 'calma', 'sorriso', 'baixo'], sufs=['tres-signos', 'sua-fe', 'promessa', 'siga-comente'],
                      textos=dict(insta=("Aries, Leo and Sagittarius, this one is for you ♈️♌️♐️ Follow me for the next three signs 🔮\n"
