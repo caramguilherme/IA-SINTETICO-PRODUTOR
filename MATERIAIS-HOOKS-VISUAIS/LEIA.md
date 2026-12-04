@@ -76,6 +76,4 @@ São todos uma ação de mãos com um objeto que não muda sozinho.
 
 Essas 2 entram no prompt de imagem dos próximos painéis.
 
-**Espera o aluno:**
-1. o caminho A do nora98 em diante;
-2. o teste de 1 hook novo por dia (13, 19 e 2), sobre o corpo validado, do nora98 em diante.
+**Decidido pelo aluno (04/12 ~13h40), já nos painéis:** o caminho A do nora92 e do aq02 em diante (`MATERIAIS-NORA-V5/`); os hooks dela desde o nora92, pelo ranking dela (07, 02, 25, 24 e 13), cada um em 3 clipes juntados por mim com muito som (regra 4c); as cartas liberadas (a regra 3.5 saiu). O aluno discordou da minha lista de "arriscados no Muse" ("o muse nao errou em pontos que vc citou"): os arriscados entram nos próximos, também em 3 clipes. Os resultados de cada hook voltam para a outra IA.
