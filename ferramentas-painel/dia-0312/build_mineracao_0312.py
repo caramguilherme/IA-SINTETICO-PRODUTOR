@@ -418,6 +418,43 @@ V['nora97']['sufs'] = [s.replace('dias-4-5-6', 'dias-6-7-8') for s in V['nora93'
 assert V['nora97']['fala'] != V['nora93']['fala'] and 'eighth' in V['nora97']['face_gancho']
 
 
+PEDIDO = {   # o pedido de comentário do Face (04/12): sem troca; a palavra é a da DM automática do Face
+    'nora92': ("Comment two two two below if you believe what I just told you.", '222'),
+    'nora93': ("Comment amen below if you have faith that this blessing is already yours.", 'amen'),
+    'nora94': ("Comment eight eight eight below if you truly believe this December is going to be yours.", '888'),
+    'nora95': ("Comment blessed below if you believe this message found you for a reason.", 'blessed'),
+    'nora96': ("Comment yes below if you believe she sent this message to you from heaven tonight.", 'yes'),
+    'nora97': ("Comment I believe below if you have faith this lucky streak is yours.", 'i believe'),
+}
+STORY = {   # 04/12 (aprovado: "story novo todo dia sim"; a aula 4 do sprint): um story novo por dia, com o vídeo de venda das 21h
+    'nora92': ("Scorpio… the universe tried to reach you four times. Don't ignore this one.", 'MY READING ✨'),
+    'nora93': ("Not everyone will see this before December 6th. If it reached you, it's yours.", 'RECEIVE MY SIGN ✨'),
+    'nora95': ("Taurus, Gemini, Aquarius… are you one of them?", 'FIND OUT NOW ✨'),
+    'nora97': ("Something extraordinary is about to happen to you. Your reading is here.", 'SEE MY READING ✨'),
+}
+DIA_STORY = {'nora94': 'nora93', 'nora96': 'nora95'}   # os da 0h usam o story do dia, feito com o das 21h
+
+
+def nota_story(v):
+    nn = v['nn']
+    if v.get('aq'):
+        return ('Aquecimento: não faça story por causa deste vídeo e não fale do story. Só confira se o story do dia (com o link) está no ar no Insta e no Face. '
+                'Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')
+    if nn in DIA_STORY:
+        return (f'O story do dia já foi feito com o {DIA_STORY[nn]} (21h): só confira se está no ar no Insta e no Face. Antes de abrir o Insta, confira o IP e os EUA '
+                'no mylocation.org.')
+    texto, adesivo = STORY[nn]
+    return (f'STORY NOVO DE HOJE (regra 6.1, desde 04/12: um story novo por dia, congruente com o vídeo de venda do dia), postado logo antes deste vídeo, como na '
+            f'aula 4 do sprint: (1) no app do Insta, a imagem deste painel (a {M_IMG(v)}); (2) o texto nativo, curto, com fundo em tom pastel: “{texto}”; '
+            f'(3) o adesivo de link com o STORYIG e o texto do adesivo “{adesivo}”, e um emoji 👇 apontando para ele; (4) uma música calma; (5) o rótulo de IA. '
+            '(6) Salve a imagem com o texto e suba no Face (criar história → foto) com o botão de link FACE (“Saiba mais”). Se preferir, me mande a imagem que eu ponho '
+            'o texto. Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')
+
+
+def M_IMG(v):
+    return f'{DIA}-{v["pref"]}-IMG'
+
+
 def checar_textos():
     usados = ({t['fix_face'] for t in B27.TEXTOS.values()} | {t['fix_face'] for t in B29.TEXTOS.values()} | {t['fix_face'] for t in BFG.TEXTOS.values()})
     novos = [v['textos']['fix_face'] for v in V.values()]
@@ -444,6 +481,9 @@ def prompt_img(v):
 
 def montar(nn):
     v = dict(V[nn])
+    v['nn'] = nn
+    if not v.get('aq'):
+        v['face_pedido'], v['kw'] = PEDIDO[nn]
     nome_img = f'{DIA}-{v["pref"]}-IMG'
     cena_video = v.get('cena_video') or v['cena_en']
     v.update(cena=('Casual real video ' + cena_video + ', filmed from a static camera about one meter in front of her, looking exactly like a real phone video. '),
@@ -452,7 +492,11 @@ def montar(nn):
     n = len(fala)
     assert len(gestos) == n and len(sufs) == n, (nn, n, len(gestos), len(sufs))
     g_face = v['face_gancho'] or fala[0]
-    face = [(CTA_FACE_G, G_CTA_FACE, 'FACE-cta-comentario'), (g_face, v['g_face_gancho'], 'FACE-gancho')]
+    # 04/12 ~00h (o aluno: "os videos no face precisam voltar a pedir comentario… nao precisa pedir pra comentar em troca de algo, 'comente 222 se vc
+    # acredita no que eu falei'; 'comente amen se vc tem fé que vai receber essa benção'"): o Face pede o comentário (a palavra da DM automática do Face),
+    # na ordem CTA → pedido → gancho na colagem, para a Central não juntar o pedido curto no fim do CTA (a 1ª frase de cada take não cabe no anterior).
+    if not v.get('aq'):
+        face = [(CTA_FACE_G, G_CTA_FACE, 'FACE-cta-comentario'), (v['face_pedido'], G['dois'], 'FACE-pedido-comentario'), (g_face, v['g_face_gancho'], 'FACE-gancho')]
     if v.get('aq'):   # o aquecimento (build_aquecimento_0312.py): no Face, sem CTA nem comentário; só o gancho gerado de novo (4.2)
         face = [(g_face, v['g_face_gancho'], 'FACE-gancho')]
     nf = len(face)
@@ -513,7 +557,10 @@ def montar(nn):
     P['roteiro'] = {
         'id': f'{nn}-{v["pref"].upper()}-{DIA[1:]}',
         'titulo': f'{nn} · Insta e Face · {v["hora"]} · a cópia do {v["roteiro"]} da mineração de 03/12 · {v["lugar_pt"]}, de {v["roupa_pt"]}',
-        'duracao_total': round(palavras / 2.6), 'descricao_instagram': T['insta'], 'descricao_face': T['face'],
+        'duracao_total': round(palavras / 2.6), 'descricao_instagram': T['insta'],
+        # 04/12: a legenda do Face repete o pedido de comentário do vídeo (a palavra da DM automática)
+        'descricao_face': (T['face'].split('\n')[0] + '\n' + v['face_pedido'].replace(' below', '') + '\n' + '\n'.join(T['face'].split('\n')[1:])
+                           if v.get('face_pedido') and not v.get('aq') else T['face']),
     }
     P['videos'] = [{'rotulo': (f'T{i + 1:02d}' if i < n else f'T{i + 1:02d} (só Face)'), 'cena': (sufs[i] if i < n else face[i - n][2]), 'duracao': 10,
                     'primeiro_quadro': f'IMAGEM 1 ({nome_img})', 'acao': '', 'b_roll': '', 'fala': todas_falas[i], 'movimentacao': movs[i], 'arquivo': nomes[i]}
@@ -567,7 +614,8 @@ def montar(nn):
            'frame of every clip, and name each clip with exactly this file name: ' + ', '.join(f'Prompt {i + 1} = {nomes[i]}' for i in range(6, n + nf)) + '.”')
     ag['passos'] = [
         (f'Na Central: preencha como na seção da Central (o LIVRE, a voz, o prompt de consistência de voz e as {n + nf} linhas de movimentação do {nn}) e '
-         f'cole a fala inteira, do T01 ao T{n + nf:02d}. Confira: {n + nf} takes (o T{n + 1:02d} começa em “{" ".join(face[0][0].split()[:4])}…” e o T{n + 2:02d} é o gancho do Face).'),
+         f'cole a fala inteira, do T01 ao T{n + nf:02d}. Confira: {n + nf} takes (os {nf} últimos são só do Face: '
+         + ', '.join(f'o T{n + j + 1:02d} começa em “{" ".join(face[j][0].split()[:4])}…”' for j in range(nf)) + ').'),
         (f'O vídeo inteiro (T01 a T{n + nf:02d}, {n + nf} clipes): no Muse, anexe a {nome_img} + o aviso do Muse + o “COPIAR TUDO JUNTO”. O Muse gera 5 ou 6 '
          f'por vez: depois dos primeiros, mande na mesma conversa, com a mesma imagem: {msg} Repita a mesma mensagem até sair o T{n + nf:02d}.'),
         f'Confira os nomes ao baixar (o site põe “media-generation-” na frente e um código no fim; pode deixar). Se algum vier com nome aleatório, ouça o começo e renomeie: {lista}.',
@@ -576,7 +624,7 @@ def montar(nn):
         ('Se a voz de algum take sair diferente das outras, gere aquele de novo na mesma conversa, pedindo “exactly the same voice as the other clips of this video”. '
          'Se aparecer o erro de limite do dia, me avise com quantos saíram.')]
     ag['intro'] = (f'No Muse, na mesma conversa da Nora (a voz). São {n + nf} clipes de fala, todos com a {nome_img}, pela Central, numa colagem só: os {n} do Insta '
-                   f'e, no fim, os {nf} só do Face (o CTA do comentário e o gancho gerado de novo).')
+                   f'e, no fim, os {nf} só do Face ({", ".join(s_ for _, _, s_ in face)}).')
     ct['agente'] = ag
     P['silencio'] = {
         'intro': (f'Arraste na “M2M FusionZ” os {n + nf} takes de fala de uma vez (T01 a T{n + nf:02d}), sem separar nada. Ela junta pela ordem do nome, então os '
@@ -591,8 +639,9 @@ def montar(nn):
         return f'T{i + 1:02d}'
     fora = [i for i in range(1, n) if (i + 1) not in v['face']]
     como = (f'INSTA ({nn}-final{", com o texto do topo" if v["topo"] else ", sem texto no topo"}): T01 ao T{n:02d}, na ordem. FACE ({nn}-final-FACE, sem texto no topo, '
-            f'com a caixa do comentário no fim): {tk(n + 1)} (o gancho de novo) + ' + ', '.join(f'T{i:02d}' for i in v['face']) + f' + {tk(n)} (o comentário). '
-            'Ficam fora do Face: o T01 (o Face abre com o gancho gerado de novo) e ' + ', '.join(tk(i) for i in fora)
+            f'com a caixa do comentário no fim): {tk(n + nf - 1)} (o gancho de novo) + ' + ', '.join(f'T{i:02d}' for i in v['face'])
+            + (f' + {tk(n + 1)} (o pedido de comentário: “{v["face_pedido"]}”) + {tk(n)} (o 1º comentário). ' if nf == 3 else f' + {tk(n)} (o 1º comentário). ')
+            + 'Ficam fora do Face: o T01 (o Face abre com o gancho gerado de novo) e ' + ', '.join(tk(i) for i in fora)
             + ' (o dinheiro, a ameaça, os pedidos, os prazos e o story; regra 4.1).')
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes de fala. A versão do Insta e a do Face eu separo aqui.', 'como': como},
@@ -604,7 +653,7 @@ def montar(nn):
         {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': 'Exporte SEM nenhum texto e mande aqui no chat do Code',
          'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). Eu devolvo em ~20 min os 2 prontos: {nn}-final (Insta) e {nn}-final-FACE.'},
     ]
-    P['story'] = {'ja_postado': True, 'nota': BFG.STORY_N}
+    P['story'] = {'ja_postado': True, 'nota': nota_story(v)}
     P['pecas'] = {
         'titulo_decisao': 'Resumo',
         'lista': ([{'nome': nome_img, 'tipo': 'imagem das falas', 'status': 'gerar', 'onde': 'No Muse (seção da imagem).', 'descricao': v['lugar_pt']}]
@@ -615,8 +664,9 @@ def montar(nn):
              f'e a tela iguais aos do vídeo. A análise: `{MINERACAO}`; os 3 prompts: `{COPY_IA}/`.'),
             (f'A marca no CSV (13.3b): formato “{v["formato"]}”; gancho “{v["gancho_tipo"]}”; corpo “{v["corpo"]}”; cenário “{v["cenario"]}”; persona “{v["persona"]}”.'),
             f'{n} takes no Insta ({palavras} palavras, ~{palavras // 150}:{round(palavras % 150 / 2.5):02d}) + {nf} só do Face = {n + nf} clipes no Muse, todos com a mesma imagem e pela Central.',
-            (f'Insta: {v["hora"]}, como reel normal no feed. Face: no mesmo horário, sem texto no topo; abre com o gancho gerado de novo (regra 4.2) e termina no 1º '
-             'comentário, sem dinheiro, selos, ameaça, pedidos e prazos (regra 4.1). A legenda no meio da tela; a seta grande no fim.'),
+            (f'Insta: {v["hora"]}, como reel normal no feed. Face: no mesmo horário, sem texto no topo; abre com o gancho gerado de novo (regra 4.2), pede o comentário '
+             f'sem troca (“{v.get("face_pedido", "")}”; a palavra da DM automática do Face: {v.get("kw", "")}) e termina no 1º comentário, sem dinheiro, selos, ameaça e '
+             'prazos (regra 4.1, 04/12). A legenda no meio da tela; a seta grande no fim. **Marque o rótulo de IA no post, no Insta e no Face** (o Gustavo, 03/12).'),
         ],
     }
     P['ordem'] = ['pecas', 'prehook', 'central', 'cenas', 'agente', 'silencio', 'textotela', 'story', 'descricao', 'comentario', 'respostasface']

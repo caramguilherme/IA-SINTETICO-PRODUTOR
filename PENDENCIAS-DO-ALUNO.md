@@ -191,3 +191,7 @@ A ordem é a do item 2.
 - **O material do Iorhan no Copy Hub:** o "prompt de potencialização de copy para Manifestação" e o "swipe file de copy para Manifestação" (central.mvmcreators.com.br/appyon/creative-hub, com o seu login). Baixar e mandar pelo Drive.
 - **A Appyon Pay:** pede CNPJ ativo (MEI) para receber. Você já tem CNPJ? Sem CNPJ, o Gustavo diz para não cadastrar nada por enquanto (as comissões acumulam).
 
+### As respostas de 04/12 ~00h
+- **Fechados:** o story novo todo dia (aprovado; o texto de cada dia está no painel do vídeo das 21h); o Face volta a pedir comentário, sem troca (os 6 painéis de venda e os 9 aquecimentos refeitos nos mesmos links); o rótulo de IA em todo post (o aluno começa a pôr); o MEI (já tem; falta criar a conta da Appyon Pay pela aba Payments); a fala do nora92 ao nora97 fica como está por enquanto (o aluno manda a resposta do Gustavo pelo Insta, "depois de alguns dias"); a DM automática do Insta fica para depois da Youze.
+- **Abertos:** (1) a agenda andando 1 dia (nora92 hoje; nora93 21h de 04/12 e assim por diante); (2) a DM automática do Face (o Business Suite, de graça): pelo jeito do Gustavo, o link vai em Página → Sobre → Links, e a decisão de 26/11 era "sem link na seção Links da Página"; (3) um destaque fixo com o link; (4) o material do Copy Hub (o aluno vai mandar).
+

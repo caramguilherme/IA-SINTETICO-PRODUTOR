@@ -168,7 +168,7 @@ def montar(nn):
     v = papel(base, a['signos']) if a.get('signos') else copy.deepcopy(base)
     num = nn[-2:]
     v.update(aq=True, hora=a['hora'], prazo=a['prazo'], roupa=a['roupa'], roupa_pt=a['roupa_pt'], fala=a['fala'], gestos=a['gestos'], sufs=a['sufs'],
-             face=[2, 3], textos=dict(a['textos'], fix_face=''), topo=a.get('topo'), topo_so_hook=False,
+             face=[2, 3, 4], textos=dict(a['textos'], fix_face=''), topo=a.get('topo'), topo_so_hook=False,
              pref=f'aq{num}-{base["pref"]}')
     v.pop('hook', None)
     if a['base'] == 'nora96':
@@ -196,12 +196,13 @@ def montar(nn):
     ag['intro'] = (f'No Muse, na mesma conversa da Nora (a voz). São {n + 1} clipes de fala, todos com a {nome_img}, pela Central, numa colagem só: os {n} do Insta '
                    f'e, no fim, o gancho do Face gerado de novo.')
     face_txt = f'T{n + 1:02d} (o gancho de novo) + ' + ', '.join(f'T{i:02d}' for i in v['face'])
+    # 04/12 (o aluno: "os videos no face precisam voltar a pedir comentario"): o Face do aquecimento leva o T04 (seguir e comentar, sem troca)
     P['edicao_linha'][0]['como'] = (f'INSTA ({nn}-final{", com o texto do topo" if v["topo"] else ", sem texto no topo"}): T01 ao T{n:02d}, na ordem (o pedido de '
-                                    f'seguir e comentar no fim). FACE ({nn}-final-FACE, sem texto no topo e SEM pedido, regra 4.1): {face_txt}. Ficam fora do Face: o '
-                                    f'T01 (o Face abre com o gancho gerado de novo) e o T{n:02d} (o pedido).')
+                                    f'seguir e comentar no fim). FACE ({nn}-final-FACE, sem texto no topo): {face_txt} (o mesmo pedido de seguir e comentar, sem troca; '
+                                    'regra 4.1 de 04/12). Fica fora do Face só o T01 (o Face abre com o gancho gerado de novo).')
     P['comentario_fixado'] = {'insta': T['fix_insta'], 'face': 'Nenhum no Face: o aquecimento não leva link, comentário com link nem pedido.'}
-    P['story'] = {'ja_postado': True, 'nota': ('Aquecimento: não faça story novo e não fale do story. Só confira se o story de sempre (com o link) está no ar no Insta e '
-                                               'no Face; se ele vencer, reposte, como sempre. Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')}
+    P['story'] = {'ja_postado': True, 'nota': ('Aquecimento: não faça story por causa deste vídeo e não fale do story. O story novo do dia sai com o vídeo de venda das '
+                                               '21h (regra 6.1, 04/12); se o de ontem ainda estiver no ar, deixe. Antes de abrir o Insta, confira o IP e os EUA no mylocation.org.')}
     P['pecas']['decisao'] = [
         (f'O AQUECIMENTO {num} DE 9 (decisão sua de 03/12: 3 por dia, de dia e às 18h; o jeito 1 do `{GUIA}`, o mais repetido nos materiais): o vídeo de venda da '
          f'mineração cortado em ~25 a 30 s (o gancho e a promessa), sem oferta e sem story, com o fim trocado por “me siga e comenta”. É o {a["A"]} da matriz '
@@ -211,8 +212,8 @@ def montar(nn):
         (f'A marca no CSV (13.3b): formato “aquecimento, {v["formato"]}”; gancho “{v["gancho_tipo"]}”; corpo “cortado, sem oferta”; cenário “{v["cenario"]}”; '
          f'persona “{v["persona"] if not a.get("signos") else " e ".join(a["signos"])}”.'),
         f'{n} takes no Insta ({palavras} palavras, ~{round(palavras / 2.6)} s) + 1 só do Face = {n + 1} clipes no Muse, todos com a mesma imagem e pela Central.',
-        (f'Insta: {v["hora"]}, como reel normal no feed. Face: no mesmo horário, sem texto no topo e sem pedido (4.1); abre com o gancho gerado de novo (4.2) e '
-         'termina na promessa; sem comentário com link. A medida: as views e a % aos 3 s contra as vendas e o horário (o teste do horário de 03/12); a régua do '
+        (f'Insta: {v["hora"]}, como reel normal no feed. Face: no mesmo horário, sem texto no topo; abre com o gancho gerado de novo (4.2) e termina no mesmo pedido '
+         'de seguir e comentar (sem troca, 4.1 de 04/12); sem comentário com link. Marque o rótulo de IA no post, no Insta e no Face. A medida: as views e a % aos 3 s contra as vendas e o horário (o teste do horário de 03/12); a régua do '
          'Gustavo (sprint 3): 100 views ou mais em ~6 de cada 10 aquecimentos.'),
     ]
     return P, n, palavras

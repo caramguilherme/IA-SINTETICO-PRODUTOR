@@ -66,7 +66,7 @@
 8. Quando a fala for a copy leve (não a da maioria): a 2ª frase (dos 4 aos 8 s) valida a rotina ou o sintoma dela antes da promessa; o CTA diz para quem é, o que ela ganha, o que tem do outro lado e por que clicar; sem medo nem ameaça. (R48; aula 64, 0:14:59; P42)
 
 ## 4. Copy no Face
-1. A versão do Face sai **sem**: selos, pedido de comentário, "mande para você", promessa de dinheiro, os 7 minutos, o "amanhã às 10" e **ameaça por não interagir**. **[trava]** (P42 vale no Face; 23/11; 24/11 17h50, depois da Hawllie Hill)
+1. A versão do Face sai **sem**: selos, "mande para você", promessa de dinheiro, os 7 minutos, o "amanhã às 10" e **ameaça por não interagir**. **[trava]** (P42 vale no Face; 23/11; 24/11 17h50, depois da Hawllie Hill) **[04/12 ~00h, decisão do aluno: o Face volta a pedir comentário, nunca em troca de algo.** "os videos no face precisam voltar a pedir comentario, se na aula o gustavo falou da dm automatica la, é pq o video pede um comentario… nao precisa pedir pra comentar em troca de algo, 'comente 222 se vc acredita no que eu falei'; 'comente amen se vc tem fé que vai receber essa benção'". A palavra pedida é a da DM automática do Face; muda a cada vídeo (3.7). Nos aquecimentos, o Face leva o mesmo pedido de seguir e comentar do Insta.]
 2. A versão do Face abre com um **Take 1 gerado novo** (não o do Insta); o mesmo corpo pode ir no mesmo dia. **[trava]** (decisão sua, 24/11 10h59; nora76-FACE 1,6 mil)
 3. A fala do Face termina mandando para o 1º comentário ("Check the first comment below to get your reading."). (decisão sua, 24/11 11h51)
 4. Variação só de edição (espelho, filtro, 1,1x, recorte) não entra no Face: toda peça leva uma parte gerada nova. (21/11: 4 de 6 travaram)
@@ -85,12 +85,13 @@
 7. Directs parados desde 13/11; se voltarem, em 2 passos (a 1ª sem link). (12/11, 13/11)
 
 ## 6. Story e links
-1. Story todo dia, repostado antes de vencer (24 h), no Insta e no Face, ao vivo, sempre com o link (adesivo). (R1, R2)
+1. **Story novo todo dia (desde 04/12; decisão do aluno: "story novo todo dia sim, aprovado"; a aula 4 do sprint), congruente com o vídeo de venda do dia, postado com o vídeo das 21h:** uma tela só, a imagem do painel do dia, o texto curto em inglês com a mesma promessa do vídeo, o adesivo de link com texto próprio, um emoji apontando, música calma e o rótulo de IA; no Face, a mesma imagem com o botão de link. Antes: o mesmo story repostado antes de vencer. Sempre com o link (adesivo). (R1, R2; Gustavo, 03/12: "não pode ter uma conta sem story")
 2. Link só no story (STORYIG no Insta, FACE no Face) e no comentário da Página. Nunca na bio, nunca encurtador. **[trava]** (11/11)
 3. Story no estilo do texto nativo do Instagram (caixas do próprio app no meio da tela, adesivo com texto próprio). (18/11)
 4. Eu lembro você de repostar antes de vencer. (rotina)
 
 ## 7. Postagem e volume
+0. **O rótulo de IA em todo post e em todo story, no Insta e no Face** (desde 04/12; o aluno: "rotulo de ia nos posts eu vou começar a colocar, no perfil/pagina ja tem"; o aviso do Gustavo de 03/12 11h12 e o "Conteúdo realista de IA sem rótulo" do Face).
 1. **[De 03 a 05/12, decisão do aluno (03/12 ~11h): 5 por dia no Insta, 3 aquecimentos (de dia e às 18h; o 1º de hoje "assim que der… muito antes das 18h") e 2 vendas (21h e 0h, o nora92 ao nora97). Os horários dos aquecimentos são o teste do horário (`METRICAS-NORA-LEIA.md`, 03/12 ~10h50).]** **Insta: 3 por dia, às 17h, 20h30 e 0h00 (3h30 entre um e outro), cada um com abertura e formato diferentes e gerado inteiro de novo.** (decisão do aluno, 26/11 09h20: "pode ser 3 por dia no insta… 17h, 20h30 e 00h"; no lugar dos 2 por dia de 14/11 e da regra das 4 h entre posts, que era opinião do Clone, R36; as aulas falam em 4 a 6 por conta: aula 11, 1:15:40; aula 51, 1:06:41)
 2. **Face: 4 por dia, às 12h, 17h, 20h30 e 0h00** (decisão do aluno, 26/11 09h20): às 17h, 20h30 e 0h00, os 3 vídeos do Insta na versão do Face; às 12h, um corpo que já rodou no Face com um Take 1 novo, gerado. (Antes: 16h, 19h30, 21h30 e 0h00, de 25/11 01h20, R92.) Até 6 por dia se estiver estourando (aula 11, 1:15:40: "mais que 6 eu não acho inteligente"). (R38, R92)
 3. Sempre ao vivo, nunca agendado (na Nora). (leituras de outubro; o agendado é teste só em conta nova)
