@@ -744,3 +744,10 @@
 ## 03/12/2026 ~11h50: do Marcus [MVM] (DM de 02/12 23h08; relato de 1 pessoa)
 - **A mesma voz em todo vídeo no HeyGen:** gerar um clipe de 10 s do próprio avatar falando (ele usa o Flow, Omni 1.1 Flash) e subir no HeyGen para clonar a voz; "fica igual em todos depois". Na Nora, a fonte seria um clipe do Muse que já está no ar. Entra na decisão do HeyGen (a próxima conta; 02/12 ~15h). **Fora:** a prévia gratuita baixada pelo "inspecionar página" (contorna o pagamento).
 - **A conta nova dele flopou** (só 1 vídeo passou de 200): a régua dos 10 de aquecimento (aula 3 do sprint e aula 54) vale para as contas novas da Nora.
+
+## Da Sprint #04 do Gustavo (03/12; `MATERIAIS-SPRINT-4-03-12/LEIA.md`)
+- **O story novo todo dia, congruente com o vídeo de venda do dia** (uma tela, o texto curto em inglês da mesma promessa, o sticker com o texto personalizado, o rótulo de IA), no lugar de repostar o mesmo story. Sem imagem nova: o quadro da imagem do painel do dia + a skill `story-nora`. **Proposta ao aluno (04/12), espera o ok.**
+- **Um destaque com o link** ("deixa um link fixo no destaque também", 0:59:51).
+- **A DM automática por palavra-chave** (a tarefa 04): no Insta pela Youze, no GeeLark (R$ ~30 a 49 por mês), respondendo as palavras que os vídeos de venda já pedem; no Face pelo Business Suite (de graça), mas a 4.1 tira o pedido de comentário do Face. Mensagem de boas-vindas com botão antes do link; nunca responder o comentário em público. **Decisão do aluno** (adiada por ele em 06/11; o risco do "engajamento não autêntico" da 39ª leitura).
+- **A régua da copy no começo de uma conta:** 30 vídeos com 10 copys, 3 por copy; o gancho que acertou pode ir em outros corpos.
+

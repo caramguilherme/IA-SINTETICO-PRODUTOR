@@ -1631,3 +1631,7 @@ Loom (1:33:08) e slides lidos inteiros (`MATERIAIS-SPRINT-1-30-11/LEIA.md`; `TRA
   3. **O material do Iorhan (o prompt e o swipe file de Manifestação):** pedir ao aluno que baixe do Copy Hub e mande; quando chegar, vira leitura obrigatória e passo da regra 4b.
   4. **A Appyon Pay:** o aluno mora no Brasil e precisa de CNPJ (MEI) para receber; perguntar se ele já tem. A comissão da 1ª venda (25/11) espera nisso.
   5. **O "comente X para receber":** sem fonte oficial, fica como risco; o pedido de comentário da fala e da legenda segue a decisão do aluno de 02/12 ~19h15.
+
+## 04/12/2026 ~00h - Sprint #04 do Gustavo (03/12): do vídeo à venda (link, story e DM automática)
+- Lida inteira (`MATERIAIS-SPRINT-4-03-12/LEIA.md`; transcrição em `TRANSCRICOES/2026-12-03-sprint4-do-video-a-venda-gustavo.md`). O que muda ou pede decisão na Nora: (1) **o story novo todo dia, congruente com o vídeo do dia**, e um destaque com o link (proposta, espera o ok); (2) **a DM automática** (a tarefa 04; decisão do aluno, que a adiou em 06/11); (3) **o rótulo de IA em todo post e em todo story** ("sempre adicionar o rótulo de IA… que agora tá ficando ruim"); (4) o link do story segue o original, e o encurtado (short.io, nunca com o nome do app) só na DM; (5) o MEI. Confirma o que já fazemos: o comentário fixado com o link no Face, o Face separado do Insta, uma conta por dispositivo e por proxy.
+
