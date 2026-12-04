@@ -1,0 +1,15 @@
+# O material de copy de Manifestação do Iorhan (Copy Hub, 03/12/2026)
+
+**O que é:** os 2 materiais que o Gustavo anunciou no #avisos-appyon em 03/12 19h50 ("material de copy insano"; "a copy fica 10X melhor com isso", Iorhan), do Copy Hub, no Creative Hub do Arsenal Appyon. Na aula 4 do sprint (1:07:50), o Gustavo explicou o uso: mandar o prompt para o Claude, o GPT ou o Gemini e depois a copy; "ele vai analisar toda a copy e sugerir coisas pra melhorar".
+
+**O que chegou (o aluno, 04/12 ~00h; "falta mais coisas, vou ir mandando… dps aviso quando terminar e vc me da um retorno"):**
+- `prompt-potencializacao-copy-linguagem-nativa.txt`: o prompt inteiro, colado no chat ("PROMPT — POTENCIALIZAÇÃO DE COPY COM LINGUAGEM NATIVA DO NICHO").
+- `Manifestation - Copy Swipe File.pdf` (11 páginas, pelo Drive) e o texto extraído em `swipe-file-texto.txt`.
+
+**O que li:** os 2 inteiros. **O que não deu para ler:** nada.
+
+**Estado:** o aluno ainda vai mandar mais material. O retorno (o que serve, o que muda e como entra na regra 4b) sai quando ele disser que terminou.
+
+## O que cada um traz (o registro; a análise vem com o "terminei")
+- **O prompt (11 seções):** a persona de copywriter de direct response do mercado americano de manifestação; o princípio "não reinventar a linguagem do mercado"; os 10 territórios (A manifestação e desejos, B o Universo a favor, C dinheiro e prosperidade, D sorte, E bloqueios, F facilidade, G identidade e status, H merecimento e destino, I 2027 e novos ciclos, J numerologia); a "tradução visceral" do abstrato em cena concreta ("Imagine paying your bills without that sinking feeling in your stomach"), sempre como possibilidade e não como resultado garantido; a equação de valor (resultado, probabilidade, tempo, esforço); o vocabulário por categoria; a aplicação por bloco (hook, lead, problema, mecanismo, solução, future pacing, oferta, CTA); a cadência de fala natural; não descaracterizar a Big Idea nem mexer no que já funciona; a entrega em 3 partes (diagnóstico, a copy revisada inteira, o resumo das mudanças).
+- **O swipe file (11 páginas):** as expressões do mercado com a origem indicada (Gabrielle Bernstein, Roxie Nafousi, Mindvalley, Rhonda Byrne, Lucky Girl Syndrome…), com o aviso de que servem de referência de linguagem e que é melhor adaptar; as narrativas A a J (~12 frases cada); o vocabulário emocional; a tabela "do desejo abstrato à cena visceral" (12 traduções); as fontes para garimpar; e as "narrativas prioritárias para 2027" (You were meant for more; Everything works in your favor; Stop chasing. Start attracting; Break the cycle of scarcity; Unlock your personal manifestation number; Make 2027 your greatest comeback year). **A aplicação responsável, nas palavras do próprio material:** "Não apresente enriquecimento, sorte, resultados específicos ou prazos como garantias de um ritual ou da numerologia"; "Use os números como mecanismo de curiosidade, reflexão e orientação personalizada… Não há comprovação de que numerologia produza esses resultados."

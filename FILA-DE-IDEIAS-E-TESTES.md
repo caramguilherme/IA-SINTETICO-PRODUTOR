@@ -751,3 +751,7 @@
 - **A DM automática por palavra-chave** (a tarefa 04): no Insta pela Youze, no GeeLark (R$ ~30 a 49 por mês), respondendo as palavras que os vídeos de venda já pedem; no Face pelo Business Suite (de graça), mas a 4.1 tira o pedido de comentário do Face. Mensagem de boas-vindas com botão antes do link; nunca responder o comentário em público. **Decisão do aluno** (adiada por ele em 06/11; o risco do "engajamento não autêntico" da 39ª leitura).
 - **A régua da copy no começo de uma conta:** 30 vídeos com 10 copys, 3 por copy; o gancho que acertou pode ir em outros corpos.
 
+## Do material de copy de Manifestação do Iorhan (Copy Hub, 04/12; `MATERIAIS-COPY-HUB-MANIFESTATION-IORHAN/LEIA.md`)
+- **O prompt de potencialização (com o swipe file) como mais um passo da copy nova**, depois dos 3 da regra 4b. Espera o "terminei" do aluno e o retorno; muda regra, então só entra com o ok dele.
+- **As narrativas prioritárias para 2027 do swipe file** (You were meant for more; Everything works in your favor; Stop chasing. Start attracting; Break the cycle of scarcity; Make 2027 your greatest comeback year) e **a tradução visceral** ("Imagine paying your bills without that sinking feeling in your stomach") como fonte de gancho e de corpo, sempre como possibilidade.
+
