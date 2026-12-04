@@ -5,6 +5,8 @@ description: Use quando o Guilherme mandar um vídeo da Nora montado sem texto (
 
 # Edição automática da Nora (P45)
 
+> **04/12/2026 ~12h (o aluno: "o take do muse sai perfeito, mas quando chega sua versão, fica bem pior"):** nunca cortar trechos com vídeo + AAC e juntar pelo concat "-c copy": a cada corte o som sai da boca e o erro soma (+138 ms com 13 cortes). A base sai sempre pelo `ferramentas-painel/ferramentas/cortar_sincronizado.py` (`alinhar` os trechos aos quadros antes da legenda; `montar_base` com o vídeo em quadros exatos e o áudio em WAV), como já fazem o `editar_simples_2311.py` e o `editar_0412.py`. Conferir o 1º final com o take do Muse lado a lado num trecho do fim.
+
 > **02/12/2026 ~03h (a aula 2 do sprint e o ok do aluno: "sair sempre a legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"):** a legenda vai **no meio da tela (52% da altura), branca, com o contorno preto de 4 px**, em todo Reels e -FACE. É o padrão do `ferramentas-painel/dia-2311/editar_simples_2311.py` desde então (`YLEG` muda a altura; `LEGFINO=1` volta ao contorno fino só para refazer vídeo antigo). Onde abaixo disser a legenda no terço de baixo ou "contorno fino", vale esta nota (`REGRAS-DA-NORA.md`, 12.3).
 
 

@@ -29,6 +29,9 @@ Rodam no contêiner do Claude Code (Python e Node já instalados; Playwright e C
 - **Efeitos sonoros (12/11/2026):** `editar_video.py` mistura riser, impact, whoosh e sparkle pelo campo `"sons"` da spec (o volume é medido contra a voz e o pré-gancho); os arquivos, a licença e os volumes estão em `sons/LEIA.md`.
 - **`specs/` do nora69 (18/11, o visual limpo do modelo da claire_mayaus):** `palavras-nora69-montado.json` (o tempo de cada palavra do montado), `cortes-silencio-nora69.json` (os silêncios cortados), `mapa-nora69-insta.json` e `mapa-nora69-FACE.json` (os trechos mantidos e onde cada texto entrou). A edição sai do `ferramentas-painel/dia-1711/editar_nora69_limpo.py` (uso no começo do arquivo); para o nora70, adaptar as constantes e os cortes.
 
+## Cortar sem tirar o som da boca: `cortar_sincronizado.py` (04/12/2026)
+- Monta a base de um vídeo editado a partir dos trechos que ficam: cada corte num quadro inteiro, o vídeo com o número exato de quadros, o áudio em WAV com o número exato de amostras, juntados à parte, e o AAC uma vez só. Usado pelo `editar_simples_2311.py` e pelo `editar_0412.py`. O jeito antigo (vídeo + AAC por trecho e concat "-c copy") tirava o som da boca a cada corte (`LICOES`, 04/12 ~12h). Teste: `python3 -I cortar_sincronizado.py src.mp4 saida.mp4 "0.1-2.52,2.8-6.02"`.
+
 ## O som dos vídeos: `analisar_audio.py` (03/12/2026)
 - **O pedido do aluno:** "encontrar alguma ferramenta, que te faça ouvir e entender os sons de riser, em quais momentos ele entra, e as musicas tocadas". **Eu não ouço o áudio:** o script transforma o som em tempos, nomes e uma imagem que eu leio.
 - **Como funciona:**

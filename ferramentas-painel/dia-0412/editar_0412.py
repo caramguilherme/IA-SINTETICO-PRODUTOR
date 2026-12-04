@@ -16,6 +16,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, '..', 'ferramentas'))
 import variacao_face as VF  # noqa: E402
+import cortar_sincronizado as CS  # noqa: E402  (04/12: a boca no som)
 
 MONT, PAL, OUT, NOME, EXTRA_F, CONF_F = sys.argv[1:7]
 HOOK_LIMPO, VER = 'none', 'insta'
@@ -47,6 +48,9 @@ for a, b in cj:
 # o fim: o Muse segue mexendo o corpo, a boca e suspirando depois da última palavra; fica só ~0,6 s depois dela
 fim_m = min(dur_m, ws[-1][2] + 0.6) if ws else dur_m
 if fim_m - t > 0.05: keep.append((t, fim_m))  # 26/11: o corte extra pode ir até o fim (o take só do Face no fim do montado)
+# 04/12 (o aluno, no noraaq01: "o take do muse sai perfeito, mas quando chega sua versão, fica bem pior"): cada corte cai num
+# quadro inteiro do montado, e a base sai pelo cortar_sincronizado.py (vídeo com quadros exatos + áudio em WAV, juntados à parte).
+keep = [CS.alinhar(MONT, a, b) for a, b in keep]
 
 
 def novo(tm):
@@ -66,30 +70,28 @@ ENC = ['-c:v', 'libx264', '-crf', '14', '-preset', 'veryfast', '-pix_fmt', 'yuv4
        '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2']
 
 
-def trecho(n, src, a, d, vf_extra='', fade_audio=True):
-    p = os.path.join(tmp, f's{n:02d}.mp4')
-    af = f'afade=t=in:d=0.012,afade=t=out:st={max(0, d - 0.012):.3f}:d=0.012' if fade_audio else 'anull'
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-i', src, '-t', f'{d:.3f}',
-                    '-vf', f'scale={W}:{H},setsar=1,fps=24{vf_extra}', '-af', af, *ENC, p], check=True)
-    return p
+# 04/12: o trecho() antigo (vídeo e AAC por trecho, juntados com concat -c copy) tirava o som da boca a cada corte
+# (no teste com flash e bip, até +138 ms com 13 cortes); a base sai agora do cortar_sincronizado.py.
 
 
-partes = []
 REUSA = os.environ.get('REUSAR_BASE') and os.path.exists(os.path.join(tmp, 'base.mp4'))
 SEM_HOOK = HOOK_LIMPO == 'none'
-HOOK_DUR = 0.0 if SEM_HOOK else float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', HOOK_LIMPO],
-                                capture_output=True, text=True).stdout)
-if not REUSA and not SEM_HOOK:
-    partes.append(trecho(0, HOOK_LIMPO, 0, HOOK_DUR, f',fade=t=out:st={HOOK_DUR - 0.15:.3f}:d=0.15:color=white'))
+base = os.path.join(tmp, 'base.mp4')
+itens = []
+if not SEM_HOOK:
+    hd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', HOOK_LIMPO],
+                              capture_output=True, text=True).stdout)
+    itens.append(dict(src=HOOK_LIMPO, a=0.0, b=hd, vf=f',fade=t=out:st={hd - 0.15:.3f}:d=0.15:color=white'))
 PW, PH, PX, PY = CONF.get('plano', [964, 1714, 58, 100])
-for i, (a, b) in enumerate([] if REUSA else keep):
+for i, (a, b) in enumerate(keep):
     fechado = (i + CONF.get('plano_ini', 0)) % 2 == 1  # 04/12: troca de plano a cada corte (aberto, fechado, aberto…)
     fl = f',crop={PW}:{PH}:{PX}:{PY},scale={W}:{H},setsar=1' if fechado else ''
-    partes.append(trecho(i + 1, MONT, a, b - a, fl))
-lst = os.path.join(tmp, 'lista.txt')
-open(lst, 'w').write(''.join(f"file '{p}'\n" for p in partes))
-base = os.path.join(tmp, 'base.mp4')
-if not REUSA: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', base], check=True)
+    itens.append(dict(src=MONT, a=a, b=b, vf=fl))
+if not REUSA:
+    durs = CS.montar_base(itens, base, W, H, os.path.join(tmp, 'partes'))
+    HOOK_DUR = 0.0 if SEM_HOOK else durs[0]
+else:
+    HOOK_DUR = 0.0 if SEM_HOOK else (lambda ab: ab[1] - ab[0])(CS.alinhar(HOOK_LIMPO, 0.0, hd))
 dur_b = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', base],
                              capture_output=True, text=True).stdout)
 
