@@ -51,7 +51,7 @@ V = {
         pref='pendulo', hora='assim que ficar pronto, hoje (noite de 03/12 ou madrugada de 04/12)', prazo='assim que terminar de gerar',
         roteiro='R1', conta='mystikjam (m01 = m04, 292 mil views, 42x os seguidores)', formato='falado sentada à mesa, com o pêndulo sobre o tabuleiro do zodíaco',
         gancho_tipo='falado desde o 1º quadro, sem hook visual (signo + cena)', corpo='o espelho da dor de Escorpião + a promessa + a condição + os selos',
-        persona='Escorpião', cenario='o canto da biblioteca de casa, à noite, com velas',
+        persona='Escorpião', cenario='a sala com a estante, à tarde, à mesa com o tabuleiro',
         fala=[
             "There's a Scorpio woman lying in bed with her phone in her hand who is about to receive a great victory.",
             "This is the fourth time the universe tried to reach you, and you almost missed it again.",
@@ -80,23 +80,25 @@ V = {
         face_gancho=None,   # o T01 gerado de novo (4.2)
         g_face_gancho='she holds a calm, knowing look, as if she can see the woman she is talking about',
         roupa_pt='moletom preto liso, largo', roupa='her plain black oversized hoodie with no logo and no text',
-        lugar_pt='no canto da biblioteca de casa, à noite, sentada à mesa de madeira escura, com o tabuleiro do zodíaco, o pêndulo e as 2 velas',
-        cena_en=('at night in the reading corner of a real lived-in American home, she sits at a dark wooden table; behind her dark wooden bookshelves full of books and '
-                 'a few green plants, softly lit by two lit candles in amber glass jars on the table; in front of her on the table lies a round black zodiac mat '
-                 'with the twelve zodiac symbols in gold around its edge (only symbols, no letters, no words and no numbers); on a lower shelf behind her, a small '
-                 'real American cloth flag in a simple wooden frame with glass, about the size of a sheet of paper, never touching her head'),
+        lugar_pt='na sala, à tarde, sentada à mesa de madeira, com a estante alta atrás, o tabuleiro do zodíaco, o pêndulo, a vela e a ametista',
+        # 03/12 ~22h45 (a folha do m01): de dia, na sala com a estante alta à direita e as plantas; 1 vela no pote âmbar e a ametista à direita
+        cena_en=('in the late afternoon in the living room of a real lived-in American home, she sits at a wooden table; behind her a tall wooden bookshelf full '
+                 'of books at the right side and a few green plants, in warm afternoon light; in front of her on the table lies a round black zodiac mat with '
+                 'the twelve zodiac symbols drawn in thin white lines around its edge (only symbols, no letters, no words and no numbers); at the right side of '
+                 'the mat, a lit candle in an amber glass jar and a small amethyst cluster; on a lower shelf behind her, a small real American cloth flag in a '
+                 'simple wooden frame with glass, about the size of a sheet of paper, never touching her head'),
         mao_img=('with one hand she holds a clear quartz crystal pendulum by its thin silver chain, letting the crystal hang just above the center of the zodiac mat; '
                  'her other hand rests flat on the table beside the mat'),
         segura=('one hand holds the clear quartz crystal pendulum by its thin silver chain just above the center of the round zodiac mat, the crystal hanging '
                 'still or swinging slowly in a small circle; her other hand rests flat on the table beside the mat'),
-        objeto=('the clear quartz crystal pendulum in her hand, the round black zodiac mat with the gold symbols, the two lit candles in amber jars on the table '
-                'and the small framed American flag on the lower shelf'),
-        obj_pt='o pêndulo de cristal na mão, o tabuleiro preto do zodíaco e as 2 velas acesas',
-        enquadre='from the waist up, so the zodiac mat on the table is visible', luz='warm candle and lamp light at night',
-        som='quiet room sound at night', bandeira_pt='a bandeira pequena num quadro de madeira, na prateleira de baixo da estante',
-        conf_obj=('o pêndulo de cristal transparente na corrente de prata, sobre o meio do tabuleiro; o tabuleiro preto redondo com os 12 símbolos dourados do '
-                  'zodíaco e NENHUMA letra ou número; as 2 velas acesas em potes âmbar'),
-        topo='SCORPIO: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU BEFORE DECEMBER 7TH', numeros=[('777', 82, 16)],
+        objeto=('the clear quartz crystal pendulum in her hand, the round black zodiac mat with the white symbols, the lit candle in the amber jar, the small '
+                'amethyst cluster and the small framed American flag on the lower shelf'),
+        obj_pt='o pêndulo de cristal na mão, o tabuleiro preto do zodíaco, a vela acesa e a ametista',
+        enquadre='from the waist up, so the zodiac mat on the table is visible', luz='warm natural afternoon light',
+        som='quiet living room sound in the afternoon', bandeira_pt='a bandeira pequena num quadro de madeira, na prateleira de baixo da estante',
+        conf_obj=('o pêndulo de cristal transparente na corrente de prata, sobre o meio do tabuleiro; o tabuleiro preto redondo com os 12 símbolos brancos do '
+                  'zodíaco e NENHUMA letra ou número; a vela acesa no pote âmbar e a ametista à direita'),
+        topo='SCORPIO: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU BEFORE DECEMBER 7TH', numeros=[('777', 80, 11), ('11:11', 12, 22)],
         musica='um coro angelical, triste e sem batida, bem baixo (~−24 dB, como no m01); no fim, uma subida curta da música (o m01 tem uma em 1:31)',
         textos=dict(
             insta=("Scorpio, something big is about to happen to you before December 7th ♏️ Your personal reading is waiting in my story 🔮\n"
@@ -113,7 +115,7 @@ V = {
         roteiro='R2', conta='a loira do m03 e a morena do m05 (o mesmo roteiro em 2 contas, o mais repetido da mineração)',
         formato='falado ajoelhada no chão, as mãos em oração, com São Miguel no círculo de velas',
         gancho_tipo='falado desde o 1º quadro, sem hook visual (promessa extrema: a loteria)', corpo='o corpo da maioria (a escolhida, o portal, os 3 selos) + o CTA da leitura',
-        persona='a escolhida (sem signo)', cenario='a sala clara, ajoelhada no chão, com São Miguel no círculo de velas',
+        persona='a escolhida (sem signo)', cenario='a sala de jantar, ajoelhada no chão, com São Miguel no círculo de velas na frente dela',
         fala=[
             "You're going to win the lottery. There will be some kind of celebration that you'll host, or where you'll receive something.",
             "Listen to this very carefully.",
@@ -145,25 +147,33 @@ V = {
         face_gancho="If this video appeared to you on December fourth, fifth or sixth, keep your mouth shut after watching it.",
         g_face_gancho='she leans in slightly toward the lens with a serious look and her voice gets quieter',
         roupa_pt='blusa de botão caramelo, lisa, de manga comprida', roupa='her plain camel-colored long-sleeve button-up blouse with no logo, and dark jeans',
-        lugar_pt='na sala clara, ajoelhada no piso de madeira, com a estátua de São Miguel no chão, no meio de um círculo de velas acesas',
+        lugar_pt='na sala de jantar, de dia, ajoelhada no piso de madeira escura, com a estátua de São Miguel no chão, na frente dela, no meio de um círculo de velinhas acesas',
         cena_en=None,
-        prompt_cena=('RAW photo taken in the evening in a bright real lived-in American living room with white wainscoting on the walls and a light oak wood floor, '
-                     'from about one meter in front of her at the height of her face (no phone, phone stand or tripod visible): she kneels upright on the wood floor, '
-                     'both hands pressed together in prayer at heart height, looking straight into the camera with a calm, serious look and her lips closed; she '
-                     'wears {roupa}; framed from her knees up, her face in the upper middle of the image; on the floor beside her, at her left side, a colorful '
-                     'statue of Saint Michael the Archangel about 40 centimeters tall, fully visible (never cut off and never hidden behind her), standing in the '
-                     'middle of a circle of small lit white and red candles on the floor, each with a small real flame; behind her a dark walnut sideboard, and on '
-                     'it a small real American cloth flag in a simple wooden frame with glass, about the size of a sheet of paper, never touching her head; warm '
-                     'lamp light mixed with the candle light;'),
+        # 03/12 ~22h40: no m03 e no m05, São Miguel fica NA FRENTE dela, no meio do círculo de velas, e o cômodo é a sala de jantar (o armário de
+        # madeira à esquerda, a cadeira preta à direita, a planta, o piso de madeira escura); ela ajoelhada, as mãos em oração logo acima das asas.
+        cena_video=('in daylight in a real lived-in American dining area with a light-gray wall and a dark wood floor, she kneels upright on the floor with both '
+                    'hands pressed together in prayer; on the floor right in front of her a colorful statue of Saint Michael the Archangel with white wings, '
+                    'fully visible, in the middle of a ring of small lit tealight candles; behind her a tall dark wooden hutch at the left, a black wooden '
+                    'dining chair at the right and a green potted plant; a small framed American flag on the hutch'),
+        prompt_cena=('RAW photo taken in daylight in a real lived-in American dining area with a light-gray wall and a dark wood floor, from about one meter in '
+                     'front of her at the height of her face, the camera slightly above the statue (no phone, phone stand or tripod visible): she kneels upright '
+                     'on the floor, both hands pressed together in prayer at heart height, just above the wings of the statue, looking straight into the camera '
+                     'with a calm, serious look and her lips closed; she wears {roupa}; framed from her waist up, her face in the upper middle of the image; on '
+                     'the floor right in front of her, in the lower middle of the image, a colorful statue of Saint Michael the Archangel about 40 centimeters '
+                     'tall with white wings and a red cape, fully visible (never cut off and never hidden), standing in the middle of a ring of small lit tealight '
+                     'candles on the floor, each with a small real flame, with a few pink rose petals between them; on the floor at her right side, a glass jar '
+                     'of coarse pink salt; behind her, a tall dark wooden hutch cabinet at the left side of the image, a black wooden dining chair at the right '
+                     'side and a green potted plant hanging near the window light; on the hutch, a small real American cloth flag in a simple wooden frame with '
+                     'glass, about the size of a sheet of paper, never touching her head; soft natural daylight;'),
         segura='she stays kneeling upright on the wood floor with both hands pressed together in prayer at heart height the whole time',
-        objeto=('the colorful statue of Saint Michael the Archangel standing on the floor inside the circle of small lit white and red candles, the dark walnut '
-                'sideboard and the small framed American flag on it'),
-        obj_pt='a estátua de São Miguel no chão, no meio do círculo de velas brancas e vermelhas acesas',
-        enquadre='from her knees up, kneeling on the floor', luz='warm lamp light mixed with candle light in the evening',
-        som='quiet living room sound in the evening', bandeira_pt='a bandeira pequena num quadro de madeira, em cima do aparador de nogueira',
-        conf_obj=('ela ajoelhada no chão, as 2 mãos juntas em oração na altura do coração; a estátua de São Miguel inteira no chão, à esquerda dela, no meio do '
-                  'círculo de velas brancas e vermelhas acesas'),
-        topo=None, numeros=[('11:11', 84, 46), ('222', 16, 46)],
+        objeto=('the colorful statue of Saint Michael the Archangel standing on the floor in front of her inside the ring of small lit tealight candles, '
+                'the glass jar of pink salt, the dark wooden hutch with the small framed American flag on it'),
+        obj_pt='a estátua de São Miguel no chão, na frente dela, no meio do círculo de velinhas acesas',
+        enquadre='from her waist up, kneeling on the floor behind the statue', luz='soft natural daylight',
+        som='quiet dining room sound in the daytime', bandeira_pt='a bandeira pequena num quadro de madeira, em cima do armário de madeira escura',
+        conf_obj=('ela ajoelhada no chão, as 2 mãos juntas em oração logo acima das asas da estátua; a estátua de São Miguel inteira no chão, NA FRENTE dela, no '
+                  'meio do círculo de velinhas acesas; o pote de sal rosa ao lado'),
+        topo=None, numeros=[('11:11', 20, 23), ('222', 80, 21)],
         musica='um coro angelical, calmo e sem batida, bem baixo (~−30 dB, como no m03); sem riser no começo (ela fala desde o 1º quadro)',
         textos=dict(
             insta=("You're going to win the lottery 🍀 Your personal reading is waiting in my story 🔮\n"
@@ -172,6 +182,240 @@ V = {
             fix_insta='Your special reading is in my story 🍀 tap my profile picture above',
             fix_face='Keep this one to yourself, your reading is right here 🤫 👉 ')),
 }
+
+
+G['aponta'] = 'she points her index finger toward the lens for a moment with a serious look'
+
+# R3: "No muevas ese dedo" (m07 = m08, a de óculos; sem os óculos na Nora). Sentada à mesa, de blusa preta de cetim, a carta de São Miguel erguida ao
+# lado do rosto, a ametista e a vela na mesa, a cortina bege atrás; o 888 e o 222 na tela; sem texto no topo. Carta na mão: sem "receive" (3.6).
+V['nora94'] = dict(
+    pref='carta-miguel', hora='0h00 de 05/12 (22h de sexta, 04/12, em Nova York)', prazo='até ~23h15 de 04/12',
+    roteiro='R3', conta='a de óculos (m07 = m08; saraah.lewiis ou wandageorgeus)', formato='falado sentada à mesa, com a carta de São Miguel erguida ao lado do rosto',
+    gancho_tipo='falado desde o 1º quadro, sem hook visual (a interrupção: "não mexe esse dedo")', corpo='o corpo da maioria (a fé, São Miguel, as correntes, o futuro vivido, os selos)',
+    persona='a escolhida (sem signo)', cenario='a mesa de jantar com a cortina bege, à noite, com a ametista e a vela',
+    fala=[
+        "Don't move that finger, don't move that finger.",
+        "To the person watching this, you're about to have the best December, and I mean the best month of your whole year.",
+        "Don't you dare skip this video, or the universe could skip right past your blessing.",
+        "I don't know your name or what you did, but the universe saw your faith.",
+        "A big turn is coming your way in the next few days, and it's no coincidence you're hearing this.",
+        "I see money and prosperity and someone incredibly wonderful about to appear unexpectedly.",
+        "But if you turn your back on this message, the blessings will turn their back on you too.",
+        "So take it seriously, because Saint Michael the Archangel just sent you a warning.",
+        "A season of victory and prosperity is approaching your life. The worst is finally behind you.",
+        "I can already see the chains that kept you stuck in scarcity breaking one by one.",
+        "There's a December somewhere very close where this already happened. You wake up and there's nothing to brace for.",
+        "A powerful energy of abundance will surround you in the next seven minutes and stay with you for life.",
+        "So send this video to yourself right now, because in seven minutes you'll come back and confirm this energy shift yourself.",
+        "Now save this video, that will be your first seal. Then tap the screen twice quickly for the second.",
+        "Comment eight eight eight so I can see you did everything.",
+        "If you did everything right, tomorrow at ten in the morning you'll get incredible news confirming this new chapter.",
+        "The second part of this sign is in my story. Tap my profile picture down here and go see it right now.",
+    ],
+    gestos=['aponta', 'sobrancelha', 'inclina', 'calma', 'confiante', 'sorriso', 'seria', 'cuidado', 'alivio', 'confiante', 'pequeno', 'sorriso',
+            'encoraja', 'dois', 'pequeno', 'sobrancelha', 'baixo'],
+    sufs=['nao-mexe-o-dedo', 'melhor-dezembro', 'nao-pule', 'sua-fe', 'virada', 'promessa', 'ameaca', 'sao-miguel', 'vitoria', 'correntes',
+          'dezembro-vivido', 'sete-minutos', 'mande', 'selos', 'comente-888', 'amanha', 'cta-story'],
+    face=[2, 4, 5, 8, 9, 10, 11],
+    face_gancho=None, g_face_gancho='she points her index finger toward the lens for a moment with a serious look',
+    roupa_pt='blusa preta de cetim, de botão, lisa', roupa='her plain black satin button-up blouse with no logo',
+    lugar_pt='à mesa de jantar, à noite, com a cortina bege atrás, a carta de São Miguel erguida ao lado do rosto, a ametista e a vela acesa na mesa',
+    cena_en=('at night in the dining nook of a real lived-in American home, she sits at a light wooden table; behind her long beige linen curtains and a warm '
+             'floor lamp turned on; on the table in front of her, a large purple amethyst cluster and a lit white candle in a short glass jar; on the wall '
+             'beside the curtains, a small real American cloth flag in a simple wooden frame with glass, about the size of a sheet of paper, never touching her head'),
+    mao_img=("with one hand she holds one card upright beside her shoulder, a hand's width away from her face, showing its front: the classic colorful "
+             'devotional picture of Saint Michael the Archangel with white wings, a red cape and a raised sword, with no text, no letters and no numbers anywhere '
+             'on the card; her other hand rests on the table'),
+    segura=("one hand holds the devotional picture card upright beside her shoulder, a hand's width in front of her face and never covering it; her other "
+            'hand rests on the table or moves gently for emphasis'),
+    objeto=('the Saint Michael picture card in her hand, the purple amethyst cluster and the lit white candle on the table, the beige curtains and the small '
+            'framed American flag'),
+    obj_pt='a carta de São Miguel erguida ao lado do rosto, a ametista e a vela acesa',
+    enquadre='from the waist up', luz='warm lamp light at night', som='quiet dining room sound at night',
+    bandeira_pt='a bandeira pequena num quadro de madeira, na parede ao lado da cortina',
+    conf_obj=('a carta erguida ao lado do ombro com a figura colorida de São Miguel (asas brancas, capa vermelha, espada) e NENHUM texto; a ametista roxa e a '
+              'vela branca acesa na mesa'),
+    topo=None, numeros=[('888', 22, 24), ('222', 78, 11)],
+    musica='um piano emotivo, sem batida, baixo (~−16 dB, como no m07)',
+    textos=dict(
+        insta=("Don't move that finger 👆 This December is about to be yours. Your personal reading is waiting in my story 🔮\n"
+               "Comment 888 if this December is yours\n#manifestation #archangelmichael #888 #2027 #lawofattraction"),
+        face="This December is about to be yours 🕊️ Your reading is waiting in the first comment 🔮\n#archangelmichael #2027 #manifestation",
+        fix_insta='The second part of this sign is in my story 🕊️ tap my profile picture above',
+        fix_face='The second part of this sign is in your reading 🕊️ 👉 '))
+
+# R4: os signos no papel (m06, a loira de regata caramelo: "Tauro, Géminis y Acuario"). Sentada na cama, o papel escrito à mão numa mão e o
+# indicador erguido na outra; o 11:11 e o 222 na tela; sem texto no topo. O "free" verdadeiro (27/11) e sem o "elige tres cartas" (3.5); sem a
+# credencial ("soy consejera espiritual"). Papel na mão: sem "receive" (3.6).
+V['nora95'] = dict(
+    pref='signos-papel', hora='21h00 de 05/12 (sábado; 19h em Nova York)', prazo='até ~20h15 de 05/12', free=True,
+    roteiro='R4', conta='a loira do m06 (saraah.lewiis ou wandageorgeus)', formato='falado sentada na cama, com o papel dos 3 signos na mão',
+    gancho_tipo='falado desde o 1º quadro, com o papel dos signos (o gancho visual e o falado juntos)', corpo='o corpo da maioria (a fé, o presentimento, São Miguel, os 7 minutos, os selos, a frequência)',
+    persona='Touro, Gêmeos e Aquário', cenario='o quarto com a cabeceira escura e o abajur, à tarde',
+    fala=[
+        "Taurus Gemini and Aquarius, pay close attention, don't you dare skip this video, or your blessing could pass you by.",
+        "The person who stopped to watch this video is officially done struggling with money for the rest of twenty twenty-six.",
+        "I don't know your name or what you've done, but if this video appeared to you before December seventh, get ready.",
+        "The universe has seen your faith, and a huge turn is coming in your life.",
+        "Now look at me closely, there's a reason I showed up on your screen with this message.",
+        "Before recording this video, something strange happened to me. I had a feeling about the person who would stop to watch this.",
+        "In the next few days, something very unusual is going to start happening in your life.",
+        "Money and prosperity are coming, along with someone incredibly wonderful who will show up when you least expect it.",
+        "But if you turn your back on this message, the blessings will turn their back on you too.",
+        "So take it seriously, really. Saint Michael the Archangel has sent you a warning.",
+        "A season of victory and prosperity is coming into your life. The worst is finally behind you.",
+        "I can already see the chains that tied you to scarcity breaking.",
+        "The doors that stayed closed for so long are finally starting to open.",
+        "In the next seven minutes, a powerful energy of abundance will surround you and stay with you for life.",
+        "So send this video to yourself now, because in seven minutes you'll come back to see this shift with your own eyes.",
+        "Now save this video, that will be your first seal. Then tap the screen twice quickly for the second.",
+        "And write done in the comments so I can see you completed everything.",
+        "If you did it all right, tomorrow at eleven in the morning you'll get wonderful news confirming this new chapter.",
+        "But the universe is telling me this shift will only reach people whose energy is aligned with the frequency of abundance.",
+        "That's why I left a quick, free reading in my stories that will show you if you're one of them.",
+        "Tap my profile picture and find out now, because you could be one step away from living everything you've always dreamed of.",
+        "So tap my profile picture right now and look at my stories before they disappear for good.",
+    ],
+    gestos=['aponta', 'sobrancelha', 'inclina', 'calma', 'seria', 'cabeca', 'confiante', 'sorriso', 'seria', 'cuidado', 'alivio', 'confiante',
+            'sorriso', 'pequeno', 'encoraja', 'dois', 'pequeno', 'sobrancelha', 'cuidado', 'encoraja', 'baixo', 'baixo'],
+    sufs=['tres-signos', 'parou-de-sofrer', 'antes-dia-7', 'sua-fe', 'olhe-para-mim', 'presentimento', 'dias-proximos', 'promessa', 'ameaca',
+          'sao-miguel', 'vitoria', 'correntes', 'portas', 'sete-minutos', 'mande', 'selos', 'escreva-done', 'amanha', 'frequencia', 'leitura-gratis',
+          'cta-story', 'cta-final'],
+    # o Face (4.1): o gancho sem a ameaça; sem o dinheiro (T02, T08), a ameaça (T09, T10), os 7 minutos, os selos e o comentário (T14 a T17), o
+    # "amanhã" (T18) e o story (T19 a T22)
+    face=[3, 4, 5, 6, 7, 11, 12, 13],
+    face_gancho="Taurus Gemini and Aquarius, pay close attention, because this video found you for a reason.",
+    g_face_gancho='she points her index finger toward the lens for a moment with a serious look',
+    roupa_pt='regata canelada caramelo, lisa', roupa='her plain caramel-brown ribbed tank top with no logo',
+    lugar_pt='no quarto, no fim da tarde, sentada na cama, com o papel dos 3 signos numa mão e o indicador erguido na outra',
+    cena_en=('in the late afternoon in a real lived-in American bedroom with a warm gray wall, she sits on her bed; behind her a dark gray upholstered '
+             'headboard, a bedside lamp with a white shade turned on at her right side and a small framed landscape picture on the wall; on the wall above the '
+             'lamp, a small real American cloth flag in a simple wooden frame with glass, about the size of a sheet of paper, never touching her head'),
+    mao_img=("with one hand she holds a small white paper card upright beside her shoulder, a hand's width away from her face, with exactly three words "
+             'handwritten in black marker on three lines, TAURUS, GEMINI and AQUARIUS, spelled exactly like that, and nothing else written on it; her other '
+             'hand is raised beside it with the index finger pointing up'),
+    segura=("one hand holds the small white paper with the three handwritten words upright beside her shoulder, a hand's width in front of her face and never "
+            'covering it; her other hand stays raised with the index finger pointing up or rests in her lap'),
+    objeto='the small white paper with the three handwritten words in her hand, the dark headboard, the lit bedside lamp and the small framed American flag',
+    obj_pt='o papel branco com TAURUS, GEMINI e AQUARIUS escritos à mão',
+    enquadre='from the waist up', luz='warm late-afternoon light and the bedside lamp', som='quiet bedroom sound in the late afternoon',
+    bandeira_pt='a bandeira pequena num quadro de madeira, na parede acima do abajur',
+    conf_obj=('o papel branco com TAURUS, GEMINI e AQUARIUS escritos à mão, em 3 linhas, com as letras certas (se vier errado, gere de novo), e nada mais '
+              'escrito; o indicador da outra mão erguido'),
+    topo=None, numeros=[('11:11', 22, 23), ('222', 78, 21)],
+    musica='uma música calma e sem batida, bem baixa; o som que sobe aos ~24 s, como no m06 (eu ponho)',
+    textos=dict(
+        insta=("Taurus, Gemini and Aquarius, this one is for you ♉️♊️♒️ Your quick, free reading is waiting in my story 🔮\n"
+               "Comment your sign if it's on the paper\n#taurus #gemini #aquarius #manifestation #2027"),
+        face="Taurus, Gemini and Aquarius, this found you for a reason ✨ Your reading is waiting in the first comment 🔮\n#taurus #gemini #aquarius",
+        fix_insta='Taurus, Gemini and Aquarius, your quick reading is in my story ✨ tap my profile picture above',
+        fix_face='Taurus, Gemini and Aquarius, your reading is right here ✨ 👉 '))
+
+# R5: o cravjulian (m02, 363 mil views): o único com HOOK VISUAL (~6 s antes da fala: o "shh" e o sal rosa derramado do pote no prato), ajoelhado no
+# chão ao lado da cama, de camiseta preta. O texto do topo só no hook. O parente no céu entra (a regra 2.4 saiu em 29/11).
+V['nora96'] = dict(
+    pref='sal', hora='0h00 de 06/12 (22h de sábado, 05/12, em Nova York)', prazo='até ~23h15 de 05/12',
+    roteiro='R5', conta='cravjulian (m02, 363 mil views, 2,5x os seguidores)', formato='hook visual (o sal no prato, ~6 s) + falado ajoelhada no chão ao lado da cama',
+    gancho_tipo='COM hook visual: o "shh" e o sal derramado no prato antes da fala (o único da mineração)', corpo='o parente no céu + a virada do dinheiro + os selos + a âncora',
+    persona='a que paga tudo (sem signo)', cenario='o quarto à noite, ajoelhada no chão ao lado da cama, com o pote de sal e o prato rosa',
+    fala=[
+        "After watching this video, don't say a word.",
+        "A woman in your family who is now in heaven asked me to bring you a message that can't wait.",
+        "I think she's the one who used to call you by a nickname nobody uses anymore.",
+        "The universe won't warn you about your life again after this one.",
+        "In the next few days you'll live the biggest money change you've had since you became the one who pays for everything.",
+        "If you skip this video, the blessings turn against you, right in your bank account and your love life.",
+        "Watch it until the end and send it to yourself, and they'll be sealed for you in the spiritual world.",
+        "Love and prosperity and money are coming for you in one single wave, with all their weight.",
+        "Not a word to anyone, but Archangel Michael himself just opened the portal of abundance over your life.",
+        "The worst season of your life is already over.",
+        "I see the day you walk out of the job that's been making you sick, and you never look back.",
+        "And I see a wonderful man coming into your life, a real grown man, not another boy you have to raise.",
+        "Close your right hand and listen to me until the end. This was never meant for every woman.",
+        "Stay with me now, because this is the part she really wanted you to hear.",
+        "I see each knot of scarcity coming loose. Every block someone placed on you is going back where it came from.",
+        "And some of the people who sent them were smiling in your wedding photos.",
+        "In thirty-three minutes you'll get news that will completely change your money and your love life.",
+        "The universe wants obedience first, so open your right hand and activate the three magnetic seals that secure all of this.",
+        "Like the video as your first seal, and save it as your second.",
+        "Then share it with that one friend who would never envy you, and that's your third.",
+        "Now write sealed in the comments so I can see you did it all.",
+        "This energy is delicate and needs a manifestation anchor in your reality to hold it.",
+        "If you fall asleep tonight without your manifestation anchor, you'll wake up tomorrow with triple bad luck for six more months.",
+        "That's why I left you a gift in my story, so each of these blessings reaches you.",
+        "Tap my profile picture down here right now and open my story before this gift disappears for good.",
+    ],
+    gestos=['sussurro', 'cuidado', 'pequeno', 'inclina', 'aponta', 'seria', 'encoraja', 'sobrancelha', 'sussurro', 'alivio', 'sorriso',
+            'sobrancelha', 'seria', 'inclina', 'confiante', 'cabeca', 'aponta', 'encoraja', 'dois', 'pequeno', 'pequeno',
+            'cuidado', 'inclina', 'sorriso', 'baixo'],
+    sufs=['nem-uma-palavra', 'parente-no-ceu', 'apelido', 'ultimo-aviso', 'virada-dinheiro', 'ameaca', 'mande', 'onda',
+          'arcanjo-portal', 'pior-fase', 'trabalho', 'homem', 'mao-fechada', 'fique', 'nos-de-escassez', 'fotos-casamento', 'trinta-e-tres',
+          'mao-aberta', 'selos-1-2', 'selo-3', 'escreva-sealed', 'ancora', 'azar', 'presente', 'cta-story'],
+    # 03/12 ~23h: cortados o "Right in your bank account…" (entrou no T06), o "Do it right…" (repetia o T17), o "Six more months…" e o "prove you're
+    # ready" (o T18 junta a obediência e a mão aberta), para ficar abaixo de 3 min com o hook (regra 12.6; o original tem 2:24 em espanhol).
+    # o Face (4.1): sem o aviso e a ameaça (T04, T06), o dinheiro (T05, T08, T17), os pedidos e os selos (T07, T13, T18 a T21), a âncora e o azar
+    # (T22, T23) e o story (T24, T25)
+    face=[2, 3, 9, 10, 11, 12, 14, 15, 16],
+    face_gancho=None, g_face_gancho='she leans in slightly toward the lens with a serious look and her voice gets quieter',
+    roupa_pt='camiseta preta lisa e calça jeans escura', roupa='her plain black crew-neck T-shirt with no logo and dark jeans',
+    lugar_pt='no quarto, à noite, ajoelhada no chão de madeira ao lado da cama, com o pote de sal rosa e o prato rosa no chão',
+    cena_video=('at night in a real lived-in American bedroom, she kneels on the medium-brown wooden floor right beside her bed, the side of the bed with a '
+                'peach-beige duvet at the right; behind her a window with closed white blinds and soft warm lamp light; on the floor in front of her, a pale-pink '
+                'plate with a small pile of coarse pink salt and a tall glass jar of pink salt beside it'),
+    hook=dict(
+        img_a='d0312-sal-IMG-HOOK', clip='d0312-sal-HOOK-sal',
+        prompt_a=('RAW photo taken at night in a real lived-in American bedroom, from about one meter in front of her at the height of her face (no phone, '
+                  'phone stand or tripod visible): she kneels on the medium-brown wooden floor right beside her bed, the side of the bed with a peach-beige '
+                  'duvet hanging down at the right side of the image; behind her a window with closed white blinds and soft warm lamp light; on the floor in '
+                  'front of her, an empty round pale-pink ceramic plate and, next to it, a tall clear glass jar full of coarse pink salt; she wears {roupa}; '
+                  'framed from her waist up, her face in the upper middle of the image, looking straight into the camera with a calm, secretive look; she '
+                  'holds the index finger of one hand against her closed lips in a silent shush gesture and her other hand rests on her thigh; on the '
+                  'windowsill, a small real American cloth flag in a simple wooden frame with glass, about the size of a sheet of paper, never touching her head;'),
+        prompt_clip=('Generate exactly ONE video clip, only one version, vertical 9:16, about 6 seconds, using the attached image ({img_a}) as the first frame. '
+                     'No one speaks and there is no music. Name it {clip}. The camera stays completely still. She keeps her index finger on her closed lips for '
+                     'one second, then lowers that hand, picks up the glass jar of pink salt from the floor and slowly pours the coarse pink salt onto the '
+                     'pale-pink plate, making a small pile, then sets the jar down beside the plate and looks back at the lens with a calm, knowing look. Her '
+                     'lips stay closed the whole time. Sound: the quiet room at night and the soft sound of the salt falling on the plate. Each hand has '
+                     'exactly five fingers; no text, no captions.'),
+        mudanca_b=('her finger is no longer on her lips: both hands rest on her thighs and she looks into the camera with a calm, serious look; the pale-pink '
+                   'plate on the floor now holds a small pile of coarse pink salt, and the glass jar, now a little less full, stands beside the plate.'),
+        conf_a=('ela ajoelhada no chão ao lado da cama, o dedo nos lábios (o “shh”), o prato rosa VAZIO e o pote de vidro cheio de sal rosa no chão, na frente dela'),
+        conf_clip=('ela tira o dedo dos lábios, pega o pote, derrama o sal no prato, devolve o pote ao chão e olha para a câmera; ninguém fala; 5 dedos em cada mão'),
+        conf_b='o prato agora com o montinho de sal rosa, o pote ao lado, as 2 mãos nas coxas'),
+    segura=('she stays kneeling on the wooden floor beside the bed, close to the camera; her hands rest on her thighs, and from time to time one hand points '
+            'its index finger toward the lens for emphasis'),
+    objeto='the pale-pink plate with the small pile of pink salt and the glass jar of pink salt on the floor, the bed with the peach-beige duvet and the window blinds',
+    obj_pt='o prato rosa com o sal e o pote de sal no chão, na frente dela',
+    enquadre='from her waist up, kneeling on the floor', luz='soft warm lamp light at night', som='quiet bedroom sound at night',
+    bandeira_pt='a bandeira pequena num quadro de madeira, no parapeito da janela',
+    conf_obj='o prato rosa com o montinho de sal e o pote de vidro de sal rosa no chão, na frente dela',
+    topo="DON'T TELL ANYONE WHAT'S ABOUT TO HAPPEN TO YOU...", topo_so_hook=True, numeros=[],
+    musica='uma música lo-fi calma e sem batida, baixa (~−9 dB, como no m02); no hook, o sino e o som que sobe antes da fala (eu ponho, regra 12.4)',
+    textos=dict(
+        insta=("Don't tell anyone what's about to happen to you 🤫 Your gift is waiting in my story 🔮\n"
+               "Comment SEALED once you've done all three seals\n#manifestation #archangelmichael #blessings #2027 #lawofattraction"),
+        face="Someone in heaven wanted you to hear this 🕊️ Your reading is waiting in the first comment 🔮\n#heaven #2027 #manifestation",
+        fix_insta='Your gift is in my story before it disappears 🎁 tap my profile picture above',
+        fix_face='A message from someone in heaven, your reading is here 🕊️ 👉 '))
+
+# R2 de novo: o mais repetido da mineração (2 contas), na versão do m03 (a blusa preta sem manga), no mesmo cenário do nora93, como as 2 contas
+# fizeram. As datas postas no dia do post (domingo, 06/12).
+V['nora97'] = copy.deepcopy(V['nora93'])
+V['nora97'].update(
+    pref='oracao-preta', hora='21h00 de 06/12 (domingo; 19h em Nova York)', prazo='até ~20h15 de 06/12',
+    conta='a loira do m03 (a mesma fala e o mesmo cenário do nora93, na versão da blusa preta: o roteiro mais repetido, em 2 contas)',
+    roupa_pt='blusa preta lisa, sem manga, de gola redonda', roupa='her plain black sleeveless top with a round neck and no logo, and dark jeans',
+    textos=dict(
+        insta=("Something extraordinary is about to happen to you 🍀 Your personal reading is waiting in my story 🔮\n"
+               "Comment 🍀 if you're ready for your lucky streak\n#manifestation #archangelmichael #luck #2027 #lawofattraction"),
+        face="This message chose you today 🕊️ Your reading is waiting in the first comment 🔮\n#archangelmichael #2027 #manifestation",
+        fix_insta='Your lucky streak starts in my story 🍀 tap my profile picture above',
+        fix_face='This message chose you today, your reading is here 🕊️ 👉 '))
+V['nora97']['fala'] = [f.replace('December fourth, fifth or sixth', 'December sixth, seventh or eighth').replace('before December sixth', 'before December eighth')
+                       for f in V['nora93']['fala']]
+V['nora97']['face_gancho'] = V['nora93']['face_gancho'].replace('December fourth, fifth or sixth', 'December sixth, seventh or eighth')
+V['nora97']['sufs'] = [s.replace('dias-4-5-6', 'dias-6-7-8') for s in V['nora93']['sufs']]
+assert V['nora97']['fala'] != V['nora93']['fala'] and 'eighth' in V['nora97']['face_gancho']
 
 
 def checar_textos():
@@ -191,16 +435,17 @@ def prompt_img(v):
         p = (f'RAW photo taken {hora}, from about one meter in front of her at collarbone height (no phone, phone stand or tripod visible): she sits '
              + v['cena_en'].split(', she sits ', 1)[1] + f'; she wears {v["roupa"]}; framed {v["enquadre"]}, her face in the upper middle of the image, looking '
              f'straight into the camera with a calm, serious look and her lips closed; {v["mao_img"]};')
-    return B29.pmuse(p)
+    p = B29.pmuse(p)
+    if 'TAURUS' in v.get('mao_img', ''):   # o nora95: o papel escrito à mão é o gancho (o m06); o resto da imagem segue sem texto
+        assert 'no text and no logo anywhere' in p
+        p = p.replace('no text and no logo anywhere', 'no other text and no logo anywhere: the only writing in the image is the three handwritten words on the paper')
+    return p
 
 
 def montar(nn):
     v = dict(V[nn])
     nome_img = f'{DIA}-{v["pref"]}-IMG'
-    cena_video = (v['cena_en'] if v.get('cena_en') else
-                  ('in the evening in a bright real lived-in American living room with white wainscoting and a light oak wood floor, she kneels upright on the floor; '
-                   'beside her on the floor a colorful statue of Saint Michael the Archangel, fully visible, inside a circle of small lit white and red candles; '
-                   'behind her a dark walnut sideboard with a small framed American flag on it'))
+    cena_video = v.get('cena_video') or v['cena_en']
     v.update(cena=('Casual real video ' + cena_video + ', filmed from a static camera about one meter in front of her, looking exactly like a real phone video. '),
              cam='the camera stays static about one meter in front of her with an unchanged framing', fix_muse=True, img=nome_img, lugar_en=v['lugar_pt'])
     fala = list(v['fala']); gestos = [G[g] for g in v['gestos']]; sufs = list(v['sufs'])
@@ -225,10 +470,11 @@ def montar(nn):
     P['trava_referencia'] = BFG.TRAVA_V4B
     P['figurino'] = v['roupa']
     P['copyIA'] = COPY_IA
-    prompt = prompt_img(v)
+    prompt = '' if v.get('hook') else prompt_img(v)   # com hook, as imagens saem do bloco do hook (abaixo)
     conf = ('Confira primeiro o rosto (a mesma mulher da folha nova, a nora-v4b-blueprint: loira, com sardas, os olhos castanhos, cara de ~35 anos, a pele real '
             'com poros, marquinhas e linhas finas, quase sem maquiagem, o cabelo ondulado solto um pouco abaixo dos ombros; se vier lisinha ou com cara de modelo, '
-            f'gere de novo), depois: {v["roupa_pt"]}; {v["conf_obj"]}; {v["bandeira_pt"]}; 5 dedos em cada mão; nada escrito em lugar nenhum.')
+            f'gere de novo), depois: {v["roupa_pt"]}; {v["conf_obj"]}; {v["bandeira_pt"]}; 5 dedos em cada mão; '
+            + ('nada escrito em lugar nenhum além do papel.' if v.get('free') else 'nada escrito em lugar nenhum.'))
     P['pre_gancho'] = {'titulo_secao': 'A imagem (no Muse, antes dos takes)',
                        'conceito': (f'A cópia do vídeo da mineração de 03/12 ({v["roteiro"]}, {v["conta"]}): {v["lugar_pt"]}, de {v["roupa_pt"]}, igual ao vídeo. '
                                     'A Nora menos perfeita (a nora-v4b-blueprint, de 02/12). Ela fala desde o 1º quadro: sem gancho visual, como o vídeo copiado.'),
@@ -236,6 +482,28 @@ def montar(nn):
                        'etapas': [{'titulo': f'A imagem de todos os takes: {v["lugar_pt"]}; no Muse, só com o blueprint', 'nome': nome_img, 'tipo': 'img',
                                    'anexar': f'só a {BFG.FOLHA} (a folha nova da Nora menos perfeita, de 02/12, em 1K)',
                                    'quadros': f'1 imagem por vez. {conf} Salve como {nome_img}.', 'prompt': prompt}]}
+    h = v.get('hook')
+    if h:   # o hook visual antes da fala (o nora96, a cópia do m02): a imagem do hook, o clipe sem fala e a imagem das falas, editada da do hook
+        pa = B29.pmuse(h['prompt_a'].format(roupa=v['roupa']))
+        pc = h['prompt_clip'].format(img_a=h['img_a'], clip=h['clip']); B29._ok(pc)
+        pb = B29.pedit(h['img_a'], h['mudanca_b'])
+        P['pre_gancho'] = {'titulo_secao': 'As 2 imagens e o clipe do hook (no Muse, antes dos takes)',
+                           'conceito': (f'A cópia do vídeo da mineração de 03/12 ({v["roteiro"]}, {v["conta"]}): {v["lugar_pt"]}, de {v["roupa_pt"]}, igual ao vídeo. '
+                                        'O único da mineração com hook visual: ~6 s sem fala (o “shh” e o sal derramado no prato) e depois a fala. '
+                                        'A Nora menos perfeita (a nora-v4b-blueprint, de 02/12).'),
+                           'modo': 'Muse, na conversa da Nora, 1 por vez, na ordem abaixo.',
+                           'etapas': [
+                               {'titulo': 'A imagem do hook (o “shh”, o prato vazio e o pote de sal)', 'nome': h['img_a'], 'tipo': 'img',
+                                'anexar': f'só a {BFG.FOLHA} (em 1K)',
+                                'quadros': f'1 imagem por vez. {conf.replace(v["conf_obj"], h["conf_a"])} Salve como {h["img_a"]}.', 'prompt': pa},
+                               {'titulo': 'O clipe do hook (sem fala, ~6 s): ela derrama o sal no prato', 'nome': h['clip'], 'tipo': 'vid', 'duracao': 6,
+                                'anexar': f'a {h["img_a"]}',
+                                'quadros': (f'No Muse, na mesma conversa: anexe a imagem e cole o bloco. Confira: {h["conf_clip"]}. Se sair errado, gere de novo. '
+                                            f'Salve como {h["clip"]}. Ele NÃO passa na FusionZ (ela cortaria o hook, que é sem fala).'),
+                                'prompt': pc},
+                               {'titulo': 'A imagem das falas (o prato já com o sal), editada da do hook', 'nome': nome_img, 'tipo': 'img',
+                                'anexar': f'1º a {h["img_a"]}; 2º a {BFG.FOLHA}',
+                                'quadros': f'1 imagem por vez. Confira: a mesma Nora, a mesma roupa e o mesmo lugar; {h["conf_b"]}. Salve como {nome_img}.', 'prompt': pb}]}
     P['imagens_titulo'] = 'A imagem das falas'
     P['refs'] = [f'{nome_img}: T01 a T{n + nf:02d}']
     P['imagens'] = [{'rotulo': f'IMAGEM 1 · {nome_img}', 'cena': 'gerada no Muse (seção da imagem)', 'anexar': f'a {nome_img}'}]
@@ -248,18 +516,20 @@ def montar(nn):
     P['videos'] = [{'rotulo': (f'T{i + 1:02d}' if i < n else f'T{i + 1:02d} (só Face)'), 'cena': (sufs[i] if i < n else face[i - n][2]), 'duracao': 10,
                     'primeiro_quadro': f'IMAGEM 1 ({nome_img})', 'acao': '', 'b_roll': '', 'fala': todas_falas[i], 'movimentacao': movs[i], 'arquivo': nomes[i]}
                    for i in range(n + nf)]
-    nums = ' e '.join(f'o {t}' for t, _, _ in v['numeros'])
-    P['texto_tela'] = {'hook': (f'No Insta, o texto do topo igual ao do vídeo copiado: “{v["topo"]}”, o vídeo todo.' if v['topo'] else
+    nums = (' e '.join(f'o {t}' for t, _, _ in v['numeros']) + ' na tela') if v['numeros'] else 'sem número de anjo na tela'
+    quando_topo = 'só no hook (os ~6 s antes da fala), como no m02' if v.get('topo_so_hook') else 'o vídeo todo'
+    P['texto_tela'] = {'hook': (f'No Insta, o texto do topo igual ao do vídeo copiado: “{v["topo"]}”, {quando_topo}.' if v['topo'] else
                                 'Sem texto no topo, como o vídeo copiado.') + ' No Face, sem texto no topo.',
-                       'hook_comeca': '0 s' if v['topo'] else '—', 'hook_termina': 'o fim' if v['topo'] else '—',
-                       'hook_alt': f'A legenda eu ponho na edição, no meio da tela (12.3); {nums} na tela, como no vídeo copiado.', 'extras': []}
+                       'hook_comeca': '0 s' if v['topo'] else '—',
+                       'hook_termina': ('o começo da fala' if v.get('topo_so_hook') else 'o fim') if v['topo'] else '—',
+                       'hook_alt': f'A legenda eu ponho na edição, no meio da tela (12.3); {nums}, como no vídeo copiado.', 'extras': []}
     B24.mapa(P)
     m = P['mapa_tela']
     m['estilos'][0] = ({'nome': 'Texto no topo (eu ponho)', 'fonte': 'Inter, negrito, caixa alta', 'cor': 'branca com contorno preto', 'tamanho': '2 a 3 linhas',
-                        'contorno': 'preto', 'obs': f'“{v["topo"]}”, só no Insta, o vídeo todo (como no {v["roteiro"]}).'} if v['topo'] else
+                        'contorno': 'preto', 'obs': f'“{v["topo"]}”, só no Insta, {quando_topo} (como no {v["roteiro"]}).'} if v['topo'] else
                        {'nome': 'Texto no topo', 'fonte': '—', 'cor': '—', 'tamanho': '—', 'contorno': '—', 'obs': f'NENHUM, como no {v["roteiro"]}.'})
     m['regras'] = [('O texto do topo igual ao do vídeo copiado, só no Insta; ' if v['topo'] else 'Sem texto no topo, como o vídeo copiado; ')
-                   + f'{nums} na tela; a legenda no meio (12.3) e a seta grande no fim.', 'Eu ponho tudo (P45); você monta só o vídeo e a música.']
+                   + f'{nums}; a legenda no meio (12.3) e a seta grande no fim.', 'Eu ponho tudo (P45); você monta só o vídeo e a música.']
     m['numeros'] = [{'t': t, 'x': x, 'y': y, 'onde': 'como no vídeo copiado, o vídeo todo', 'cor_nome': 'branco', 'cor': '#FFFFFF', 'tamanho': 11}
                     for t, x, y in v['numeros']]
     P['comentario_fixado'] = {'insta': T['fix_insta'], 'face': T['fix_face'] + FB}
@@ -308,7 +578,8 @@ def montar(nn):
     ct['agente'] = ag
     P['silencio'] = {
         'intro': (f'Arraste na “M2M FusionZ” os {n + nf} takes de fala de uma vez (T01 a T{n + nf:02d}), sem separar nada. Ela junta pela ordem do nome, então os '
-                  f'{nf} só do Face ficam no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO.'),
+                  f'{nf} só do Face ficam no fim. Sai 1 arquivo só. “Zoom nos cortes” = DESLIGADO.'
+                  + (f' O clipe do hook ({v["hook"]["clip"]}) NÃO entra na FusionZ.' if v.get('hook') else '')),
         'nome': f'{nn}-cortado', 'juntar': 'LIGADO', 'transicao': 'Corte seco', 'ordem': f'T01 a T{n + nf:02d} (os {nf} últimos são os do Face)',
         'depois': [f'Suba os {n + nf} takes e espere a Prévia.', f'Confira a primeira palavra do T01 e a última do T{n + nf:02d}.',
                    'Se um corte comeu o fim de uma palavra, arraste a borda dele ou suba a margem de respiro.', f'Clique em Cortar e baixar e salve como {nn}-cortado.'],
@@ -323,7 +594,10 @@ def montar(nn):
             + ' (o dinheiro, a ameaça, os pedidos, os prazos e o story; regra 4.1).')
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes de fala. A versão do Insta e a do Face eu separo aqui.', 'como': como},
-        {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado', 'como': 'Começa direto no T01, sem gancho visual (como o vídeo copiado). Os takes só do Face ficam no fim, como vieram da FusionZ.'},
+        ({'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut: o clipe do hook ({v["hook"]["clip"]}, inteiro, sem cortar) e, logo depois, o {nn}-cortado',
+          'como': ('O hook vai só no Insta (no Face eu abro direto no gancho gerado de novo). O som do hook (o sino e o som que sobe antes da fala) eu ponho '
+                   'na edição (regra 12.4). Os takes só do Face ficam no fim, como vieram da FusionZ.')} if v.get('hook') else
+         {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado', 'como': 'Começa direto no T01, sem gancho visual (como o vídeo copiado). Os takes só do Face ficam no fim, como vieram da FusionZ.'}),
         {'quando': '1. Do começo ao fim', 'texto': f'A música: {v["musica"]}', 'como': 'Começa no 1º quadro, por baixo da voz o vídeo todo (o som da mineração: a música triste, sem batida e baixa em 7 dos 8 vídeos).'},
         {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': 'Exporte SEM nenhum texto e mande aqui no chat do Code',
          'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). Eu devolvo em ~20 min os 2 prontos: {nn}-final (Insta) e {nn}-final-FACE.'},
