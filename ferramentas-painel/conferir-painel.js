@@ -83,7 +83,27 @@ function regraMuse(f,P){
 }
 
 (async()=>{const b=await chromium.launch();
-for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P)];
+// 04/12/2026 (regra 10.14; o aluno: "isso virou regra/trava? na hr de montar os paineis"): sem suspiro e com a boca colada na fala, no aviso do Muse e no
+// prompt de consistência de voz da Central, do nora92 em diante e nos aquecimentos.
+function regraSuspiro(f,P){
+  const errs=[];
+  const m=path.basename(f).match(/^PAINEL-NORA(\d+)/i);
+  const aq=/^PAINEL-NORAAQ\d+/i.test(path.basename(f));
+  if((!aq&&(!m||Number(m[1])<92))||!P||!P.central)return errs;
+  const avisos=[P.central.agente&&P.central.agente.aviso].concat((P.central.agente&&P.central.agente.avisos||[]).map(a=>a.texto)).filter(Boolean);
+  if(!avisos.length)errs.push('regra 10.14: o painel não tem o aviso do Muse');
+  avisos.forEach((a,i)=>{
+    if(!/No sighs, no audible breaths/.test(a))errs.push(`regra 10.14: o aviso do Muse ${i+1} não pede "No sighs, no audible breaths…"`);
+    if(!/lips are perfectly synced to every word/.test(a))errs.push(`regra 10.14: o aviso do Muse ${i+1} não pede os lábios colados na fala`);});
+  const voz=[];for(const sc of P.central.config||[])for(const c of sc.campos||[])if(/^Prompt de consist[êe]ncia de voz/.test(c.campo||''))voz.push(c.copiar||'');
+  if(!voz.length)errs.push('regra 10.14: falta o prompt de consistência de voz da Central');
+  voz.forEach(v=>{
+    if(!/\(silent: no sighs, no audible breaths\)/.test(v))errs.push('regra 10.14: o prompt de consistência de voz não marca a pausa como "(silent: no sighs, no audible breaths)"');
+    if(!/lips are perfectly synced to every word/.test(v))errs.push('regra 10.14: o prompt de consistência de voz não pede os lábios colados na fala');});
+  return errs;
+}
+
+for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P),...regraSuspiro(f,P)];
 pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
 await pg.goto('file://'+process.cwd()+'/'+f);await pg.waitForTimeout(200);console.log(f,'ERR:',errs.join('|')||'nenhum');await pg.close();}
 await b.close();})();
