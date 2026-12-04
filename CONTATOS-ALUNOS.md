@@ -1810,6 +1810,7 @@ aqui ja faço assim, o video no insta e uma versao dele no face
 o que ainda me pega é o clique no story, a galera assiste e quase ninguem vai
 como é teu cta pra levar pro story? fala só no fim do video ou antes tb?
 ```
+**1e. (04/12 ~20h50; print em `MATERIAIS-PRINTS-DMS-04-12/dm-briza-04-12-1115.png`):** o aluno mandou a resposta acima em 04/12 09h15, com 3 linhas a mais: "um dia eu chego lá" e a pergunta do horário ("e geralmente vc posta os 6 videos na conta principal em qual horário? / tem quem fala pra postar dps das 17h / tem quem posta durante o dia todo"). **A briza respondeu às 11h15 com um áudio de 11 s.** Eu não ouço áudio pelo print: espera o aluno transcrever (como nos de 13h29 e 16h55) ou mandar o arquivo; a resposta sugerida sai depois.
 - **Fontes:** a mensagem do aluno de 03/11 19h33 (no print); o gargalo dos cliques (`CLAUDE.md`, seção 1, Métricas; o nora81: 1,4 mil views e 2 visitas ao perfil, `METRICAS-NORA-LEIA.md`, 28/11 10h40).
 
 **2. Vinicius Almeida, DM** (fechada em 03/11, voltar com resultado; 100% Face em outubro; R$ 13.781 em novembro, 181 vendas, 36.689 cliques):
