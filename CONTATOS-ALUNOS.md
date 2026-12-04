@@ -1932,6 +1932,13 @@ aqui comecei a soltar uns de aquecimento no meio dos de venda pra testar, depois
 quanto tempo a conta 1 ficou nessa baixa ate voltar a crescer? vc mudou alguma coisa nesse periodo ou so manteve o ritmo?
 ```
 - **Fontes:** a agenda de 03 a 06/12 (os 9 aquecimentos no meio dos 6 de venda; `CLAUDE.md`, seção 1); o aq01 já foi ao ar (04/12).
+- **(04/12 ~12h30; print em `MATERIAIS-PRINTS-DMS-04-12/dm-caio1094-04-12-0921.png`) O aluno mandou (09h12)** a resposta sugerida com 1 linha a mais ("preciso destravar o alcance da conta"). **O Caio (09h21):** "Ficou mais de 2 semanas / Só mantive, faz parte / Agora conta 1 tá estourada / A 2 tá bemmm ruim".
+- **O que tirar:** a fase baixa da conta 1 durou mais de 2 semanas, e ele só manteve o ritmo, sem mudar nada; depois estourou. O Insta da Nora está na faixa de ~120 a 200 desde 11/11 (mais de 3 semanas), com picos (o nora81, 1,4 mil). Fica a dúvida do que é "manter": os mesmos vídeos ou o mesmo ritmo com vídeos novos.
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+valeu mano, isso me acalma kkk
+nessas 2 semanas vc continuou modelando os virais novos ou repetiu os que ja tinham dado certo na conta?
+```
 
 ## SUGERIDO (03/12/2026 ~12h; os 3 do #vitórias viram DM, a pedido do aluno: "sobre os 3 alunos que vc sugeriu responder no vitorias, eu quero chamar eles na dm"; substitui os textos 3, 4 e 5 de 03/12 ~11h40; uma mensagem para cada um; contam como enviadas)
 **David Nunes (DM):**
