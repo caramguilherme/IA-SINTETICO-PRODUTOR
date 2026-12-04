@@ -5,6 +5,7 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra.
 **Branch com tudo:** `claude/lucid-planck-zz5ob8` do repositório `caramguilherme/ia-sintetico-produtor` (a `main` foi atualizada igual a ela em 29/11 ~22h50; mesmo assim, a sessão nova traz a branch, como abaixo, para pegar o que veio depois).
 
 ## 0-AGORA. Só a edição do noraaq02 numa outra conta (04/12/2026 ~14h; o aluno: "vou precisar editar o aq02 na outra conta… pra quando eu enviar o video la, ela saber o que fazer")
+**[FEITO, 04/12 14h45]** O noraaq02 foi editado na outra conta (`BIBLIOTECA-DE-TAKES.md`, "## noraaq02") e postado às 14h45, Insta e Face. A branch voltou para a tiklojinhodogui.
 **A conta principal continua a tiklojinhodogui** (os painéis, o dashboard e o site da mineração são dela). A outra conta entra **só para editar o noraaq02** e devolve a branch. Postagem: **15h00 de 04/12** (Insta e Face); se atrasar, posta assim que ficar pronto. O modelo é a edição do noraaq01 (`BIBLIOTECA-DE-TAKES.md`, "## noraaq01"): ler antes de começar.
 
 1. **Antes de tudo:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`. Ler o `CLAUDE.md` (seções 0 e 1), o `REGRAS-DA-NORA.md` seção 12 (12.2, 12.3, 12.4b, 12.6) e a 10.14 (os suspiros), a skill `editar-video-nora` e a entrada do noraaq01 na `BIBLIOTECA-DE-TAKES.md`.
