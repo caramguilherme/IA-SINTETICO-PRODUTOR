@@ -48,7 +48,7 @@ V = {
     # R1: a mystikjam (m01 = m04, 292 mil views, 42x os seguidores), já em inglês. A moça de moletom preto, sentada à mesa, com o pêndulo de cristal
     # sobre o tabuleiro do zodíaco e as velas; no topo "SCORPIO: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU BEFORE DECEMBER 7TH" e o 777 no canto.
     'nora92': dict(
-        pref='pendulo', hora='~02h30 a 03h00 de 04/12 (00h30 a 01h00 de sexta em Nova York; o aluno, 03/12 ~23h10)', prazo='até ~02h de 04/12',
+        pref='pendulo', hora='21h00 de 04/12 (sexta; 19h em Nova York; o aluno, 04/12 ~19h20)', prazo='até ~20h15 de 04/12',
         roteiro='R1', conta='mystikjam (m01 = m04, 292 mil views, 42x os seguidores)', formato='falado sentada à mesa, com o pêndulo sobre o tabuleiro do zodíaco',
         gancho_tipo='falado desde o 1º quadro, sem hook visual (signo + cena)', corpo='o espelho da dor de Escorpião + a promessa + a condição + os selos',
         persona='Escorpião', cenario='a sala com a estante, à tarde, à mesa com o tabuleiro',
@@ -119,7 +119,7 @@ V = {
     # a estátua de São Miguel no chão no meio de um círculo de velas; o 11:11 e o 222 nas laterais; sem texto no topo. A blusa caramelo é a do m05
     # (a preta do m03 ficaria igual ao moletom preto do nora92: regra 8.2).
     'nora93': dict(
-        pref='oracao', hora='21h00 de 04/12 (sexta; 19h em Nova York)', prazo='até ~20h15 de 04/12',
+        pref='oracao', hora='0h00 de 05/12 (22h de sexta, 04/12, em Nova York)', prazo='até ~23h15 de 04/12',
         roteiro='R2', conta='a loira do m03 e a morena do m05 (o mesmo roteiro em 2 contas, o mais repetido da mineração)',
         formato='falado ajoelhada no chão, as mãos em oração, com São Miguel no círculo de velas',
         gancho_tipo='falado desde o 1º quadro, sem hook visual (promessa extrema: a loteria)', corpo='o corpo da maioria (a escolhida, o portal, os 3 selos) + o CTA da leitura',
@@ -197,7 +197,7 @@ G['aponta'] = 'she points her index finger toward the lens for a moment with a s
 # R3: "No muevas ese dedo" (m07 = m08, a de óculos; sem os óculos na Nora). Sentada à mesa, de blusa preta de cetim, a carta de São Miguel erguida ao
 # lado do rosto, a ametista e a vela na mesa, a cortina bege atrás; o 888 e o 222 na tela; sem texto no topo. Carta na mão: sem "receive" (3.6).
 V['nora94'] = dict(
-    pref='carta-miguel', hora='0h00 de 05/12 (22h de sexta, 04/12, em Nova York)', prazo='até ~23h15 de 04/12',
+    pref='carta-miguel', hora='21h00 de 05/12 (sábado; 19h em Nova York)', prazo='até ~20h15 de 05/12',
     roteiro='R3', conta='a de óculos (m07 = m08; saraah.lewiis ou wandageorgeus)', formato='falado sentada à mesa, com a carta de São Miguel erguida ao lado do rosto',
     gancho_tipo='falado desde o 1º quadro, sem hook visual (a interrupção: "não mexe esse dedo")', corpo='o corpo da maioria (a fé, São Miguel, as correntes, o futuro vivido, os selos)',
     persona='a escolhida (sem signo)', cenario='a mesa de jantar com a cortina bege, à noite, com a ametista e a vela',
@@ -256,7 +256,7 @@ V['nora94'] = dict(
 # indicador erguido na outra; o 11:11 e o 222 na tela; sem texto no topo. O "free" verdadeiro (27/11) e sem o "elige tres cartas" (3.5); sem a
 # credencial ("soy consejera espiritual"). Papel na mão: sem "receive" (3.6).
 V['nora95'] = dict(
-    pref='signos-papel', hora='21h00 de 05/12 (sábado; 19h em Nova York)', prazo='até ~20h15 de 05/12', free=True, papel=True,
+    pref='signos-papel', hora='0h00 de 06/12 (22h de sábado, 05/12, em Nova York)', prazo='até ~23h15 de 05/12', free=True, papel=True,
     roteiro='R4', conta='a loira do m06 (saraah.lewiis ou wandageorgeus)', formato='falado sentada na cama, com o papel dos 3 signos na mão',
     gancho_tipo='falado desde o 1º quadro, com o papel dos signos (o gancho visual e o falado juntos)', corpo='o corpo da maioria (a fé, o presentimento, São Miguel, os 7 minutos, os selos, a frequência)',
     persona='Touro, Gêmeos e Aquário', cenario='o quarto com a cabeceira escura e o abajur, à tarde',
@@ -322,7 +322,7 @@ V['nora95'] = dict(
 # R5: o cravjulian (m02, 363 mil views): o único com HOOK VISUAL (~6 s antes da fala: o "shh" e o sal rosa derramado do pote no prato), ajoelhado no
 # chão ao lado da cama, de camiseta preta. O texto do topo só no hook. O parente no céu entra (a regra 2.4 saiu em 29/11).
 V['nora96'] = dict(
-    pref='sal', hora='0h00 de 06/12 (22h de sábado, 05/12, em Nova York)', prazo='até ~23h15 de 05/12',
+    pref='sal', hora='21h00 de 06/12 (domingo; 19h em Nova York)', prazo='até ~20h15 de 06/12',
     roteiro='R5', conta='cravjulian (m02, 363 mil views, 2,5x os seguidores)', formato='hook visual (o sal no prato, ~6 s) + falado ajoelhada no chão ao lado da cama',
     gancho_tipo='COM hook visual: o "shh" e o sal derramado no prato antes da fala (o único da mineração)', corpo='o parente no céu + a virada do dinheiro + os selos + a âncora',
     persona='a que paga tudo (sem signo)', cenario='o quarto à noite, ajoelhada no chão ao lado da cama, com o pote de sal e o prato rosa',
@@ -410,7 +410,7 @@ V['nora96'] = dict(
 # fizeram. As datas postas no dia do post (domingo, 06/12).
 V['nora97'] = copy.deepcopy(V['nora93'])
 V['nora97'].update(
-    pref='oracao-preta', hora='21h00 de 06/12 (domingo; 19h em Nova York)', prazo='até ~20h15 de 06/12',
+    pref='oracao-preta', hora='0h00 de 07/12 (22h de domingo, 06/12, em Nova York)', prazo='até ~23h15 de 06/12',
     conta='a loira do m03 (a mesma fala e o mesmo cenário do nora93, na versão da blusa preta: o roteiro mais repetido, em 2 contas)',
     roupa_pt='blusa preta lisa, sem manga, de gola redonda', roupa='her plain black sleeveless top with a round neck and no logo, and dark jeans',
     textos=dict(
@@ -558,12 +558,13 @@ PEDIDO = {   # o pedido de comentário do Face (04/12): sem troca; a palavra é 
     'nora97': ("Comment I believe below if you have faith this lucky streak is yours.", 'i believe'),
 }
 STORY = {   # 04/12 (aprovado: "story novo todo dia sim"; a aula 4 do sprint): um story novo por dia, com o vídeo de venda das 21h
+    # 04/12 ~19h20, o aluno confirmou o nora92 às 21h de 04/12 e a fila de venda andando 1 horário: os das 21h são o nora92, o nora94 e o nora96
+    # (os textos do nora94 e do nora96 saem da copy já aprovada de cada vídeo); os antigos do nora93 e do nora95 deixaram de ser usados.
     'nora92': ("Scorpio… the universe tried to reach you four times. Don't ignore this one.", 'MY READING ✨'),
-    'nora93': ("Not everyone will see this before December 6th. If it reached you, it's yours.", 'RECEIVE MY SIGN ✨'),
-    'nora95': ("Taurus, Gemini, Aquarius… are you one of them?", 'FIND OUT NOW ✨'),
-    'nora97': ("Something extraordinary is about to happen to you. Your reading is here.", 'SEE MY READING ✨'),
+    'nora94': ("This December is about to be yours. Saint Michael saw your faith.", 'YOUR DECEMBER ✨'),
+    'nora96': ("A woman in heaven asked me to bring you this. The worst is already over.", 'HER MESSAGE ✨'),
 }
-DIA_STORY = {'nora94': 'nora93', 'nora96': 'nora95'}   # os da 0h usam o story do dia, feito com o das 21h
+DIA_STORY = {'nora93': 'nora92', 'nora95': 'nora94', 'nora97': 'nora96'}   # os da 0h usam o story do dia, feito com o das 21h
 
 
 def nota_story(v):

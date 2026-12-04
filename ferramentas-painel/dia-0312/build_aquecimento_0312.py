@@ -64,7 +64,7 @@ AQ = {
                                  face="Cancer, the universe saw every single tear ♋️\n#cancer #zodiac #2027",
                                  fix_insta='Cancer, the worst is already over ♋️ follow me for your next sign')),
     'noraaq03': dict(base='nora96', A='A5 (o H13 + o CORPO 5 + o CTA 2)',
-                     hora='18h00 de 04/12 (sexta; 16h em Nova York)', prazo='até ~17h15 de 04/12',
+                     hora='horário a combinar (o das 18h de 04/12 passou; você me avisa antes de postar)', prazo='uns 45 min antes do horário que você me avisar',
                      roupa_pt='camiseta azul-marinho de manga comprida, lisa', roupa='her plain navy-blue long-sleeve T-shirt with no logo and dark jeans',
                      fala=["After watching this video, don't say a word.",
                            "A woman in your family who is now in heaven asked me to bring you a message that can't wait.",
