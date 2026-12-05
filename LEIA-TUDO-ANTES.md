@@ -148,3 +148,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - **`ferramentas-painel/prompts/foto-perfil-nora-v3.md` (26/11 23h58):** o prompt do Muse para a foto de perfil nova da Nora v3 (sem a pintura, olhos castanhos), no Insta e no Face, e o passo a passo da troca.
 
 - `MATERIAIS-REFERENCIAS-CENARIO/` (29/11): as fotos de cenário que o aluno manda como modelo (a 1ª: 9 cozinhas americanas bem cuidadas, verde-sálvia, azul-marinho e brancas, com ilha de quartzo e piso de madeira clara; o que ele quer quando diz "cozinha de verdade").
+- **`MATERIAIS-TESTES-AB-FACE/LEIA.md` (05/12 ~11h10):** os testes A/B do Face (Painel de negócios → Todas as ferramentas → Conteúdo → Testes A/B): o texto da Central de Ajuda da Meta colado pelo aluno, o que a ferramenta faz, o que serve para a Nora (o teste do hook no Face sem gastar post) e a proposta (espera o ok).
