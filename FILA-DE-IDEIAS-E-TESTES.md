@@ -808,7 +808,13 @@
     - O mesmo corpo às 21h e à 0h repete o vídeo no Insta (a regra 3.2).
     - O teste limpo do hook já está na fila, com o corpo validado do nora96 (a mineração de 05/12).
 - **A persona de 50 a 55 anos (banco):** já é a decisão de 02/12: a avatar mais velha fica para a próxima conta nova.
+- **A nossa copy × a Versão A dela, no nora93 e no nora97 (PROPOSTA de 05/12 ~20h45; espera o ok do aluno).**
+  - O nora93 e o nora97 são o mesmo roteiro (o R2, a loteria): um vai com a nossa copy, o outro com a Versão A dela, ajustada às regras do Muse sem mudar o sentido.
+  - Não custa a mais: os takes são gerados de qualquer jeito.
+  - A leitura é do que o corpo mexe: a retenção dos 8 s em diante, as visitas ao perfil, os toques no story e os cliques. As views ficam de fora, porque dependem do hook.
+  - Junta 3 testes que nunca rodaram: a promessa forte × a leve, o Arcanjo que abençoa × o que avisa (26/11) e a ponte para as 3 cartas (S1).
+  - **O porquê:** nenhum número nosso mostra que a ameaça ou a loteria vendem mais (o nora77-FACE sem a ameaça foi tão bem quanto o nora76-FACE com ela), e a pesquisa oficial manda tirar ("NUNCA NO VÍDEO: … promessa de dinheiro… prazo ou resultado garantido; ameaça ou medo"). `MATERIAIS-ANALISE-COPY-OUTRA-IA/LEIA.md`, "A correção".
 - **Fora:**
-  - as Versões A e B dela do nora92 ao nora97 e do aq03 ao aq09: os painéis ficam;
+  - a Versão B e o corpo mestre dela (o tom reflexivo, que perdeu no Face: o nora78-FACE com 267 views × o nora77-FACE com 3.392); nesta rodada, as copies dos painéis ficam (a decisão de 04/12: o hook primeiro);
   - os 14 hooks dela;
   - o vídeo curto dela, que abre com as 3 cartas e a contagem, sem surpresa, e fala sem a força do corpo da maioria que pedimos (sem ameaça, dinheiro ou urgência).

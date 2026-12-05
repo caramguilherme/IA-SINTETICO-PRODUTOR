@@ -242,7 +242,7 @@ O texto de correção foi mandado ao aluno para colar antes de ela seguir para o
    - A água violeta muda por corte (uma "imagem final gerada separadamente"), e não na frente da câmera.
    - No nora96, ela trocou pelo medalhão o sal no prato debaixo da cama (o hook da mineração, aprovado pelo aluno).
    - O vídeo curto abre com as 3 cartas viradas e a contagem: sem surpresa.
-2. **A Versão A ficou mais fraca que os nossos painéis.** Das frases fortes dos 6 de venda, saíram:
+2. **A Versão A tirou o que pedimos para manter** (corrigido às ~20h45: eu tinha escrito "ficou mais fraca que os nossos painéis", e nenhum número nosso mostra isso; ver "A correção" abaixo). Das frases fortes dos 6 de venda, saíram:
    - a loteria (o T01 do nora93 e do nora97: a essência do R2 da mineração);
    - o "great victory" (o T01 e o T20 do nora92);
    - o "keep your mouth completely shut" (o T03 do nora93);
@@ -288,10 +288,54 @@ O texto de correção foi mandado ao aluno para colar antes de ela seguir para o
     - O papel já está na imagem das falas. Se o Muse errar as letras, a saída é editar essa imagem antes dos takes, não a edição do vídeo.
 
 ### O veredito
-- **As copies dos nossos painéis ficam** (o nora92 ao nora97 e o aq03 ao aq09): as dela tiram a força que o aluno pediu e quebram as regras do Muse.
+- **As copies dos nossos painéis ficam nesta rodada** (o nora92 ao nora97 e o aq03 ao aq09): é a decisão do aluno de 04/12 (o hook primeiro, os corpos depois), e as dela quebram as regras do Muse. Não é porque a nossa seja provadamente mais forte (ver "A correção").
 - **Mandar a ela só o texto dos hooks.** É o `ENFASE-HOOKS-SURPRESA-05-12.md`, posto em dia às ~20h25:
   - os 10 hooks no estilo da mineração, 2 por vídeo;
   - o nora96 fica com o sal;
   - a parte 7 da nossa resposta, revogada;
   - "não refaça as copies".
 - **As propostas dela que o aluno decide** estão na `FILA`, na seção "Da 3ª resposta da outra IA".
+
+### A correção (05/12 ~20h45; o aluno: "Com base no que você está afirmando que as copies dela ficou mais fraca?… o que ela sugeriu é uma copy com base no AIDA… e tirar as ameaças")
+**Erro meu:** eu chamei a Versão A dela de "mais fraca" comparando com o que pedimos (manter a força da mineração, com outras palavras) e com a decisão do aluno de copiar a mineração (03/12). Não comparei com um resultado: não existe teste nosso que mostre que a nossa copy vende mais.
+
+**O AIDA não é a diferença.** A nossa também segue o AIDA: em 27/11, o pacote do nora81 foi marcado pela aula 5 do Kobata (`AULAS-COPY-KOBATA-MISSAO-3.md`, "Na Nora"):
+- A = o gancho;
+- I = a mulher deitada e a mensagem do Arcanjo;
+- D = o dinheiro, a pessoa e as portas abrindo;
+- A = a leitura no story.
+
+As diferenças reais entre as duas copies são 5:
+1. a ameaça (o bloqueio que volta para quem mandou; "não volta uma 5ª vez");
+2. a promessa garantida (a loteria, a "great victory", a notícia amanhã às 10);
+3. a urgência com hora (os 7 minutos);
+4. a ponte para as 3 cartas de 2027 antes do CTA, que só a dela tem;
+5. o tom reflexivo da Versão B e do corpo mestre dela.
+
+**O que os nossos números mostram.** O único teste de corpo foi o nora77 × nora78 no Face (`METRICAS-NORA-LEIA.md`, 25/11 13h):
+- o corpo da maioria fez 3.392 views, 10 seguidores e 4 cliques; o corpo leve, 267 views, 0 seguidor e 0 clique;
+- o leve já tinha rodado 3 vezes antes (do nora71 ao nora73: de 136 a 246 views, de 0 a 1 visita ao perfil, 0 clique);
+- a ressalva: os horários eram diferentes (19h25 × 00h18).
+
+Isso sustenta só o item 5: a Versão B e o corpo mestre dela estão no tom que perdeu.
+
+**O que os nossos números não mostram:** que a ameaça deixa a copy mais forte.
+- O nora77-FACE saiu sem a ameaça e foi tão bem quanto o nora76-FACE com ela: 3.392 × 4.497 views, e 4 × 3 cliques (o melhor clique por view foi o sem ameaça).
+- No Insta, a ameaça sozinha não levantou: o nora69 e o nora70 ficaram em ~120.
+- O teste do Arcanjo que abençoa × o que avisa, aprovado em 26/11, nunca rodou.
+- A loteria, os 7 minutos e o "amanhã às 10" nunca foram testados sozinhos. O nora76-FACE, o mais provável da venda junto com o nora77-FACE, saiu sem os 7 minutos, sem o "amanhã às 10" e sem o dinheiro.
+
+**As fontes oficiais estão do lado dela:**
+- **a pesquisa oficial da Appyon**, no prompt do briefing: "NUNCA NO VÍDEO: … promessa de dinheiro, quantia, cura, prazo ou resultado garantido; ameaça ou medo" (`PESQUISA-TAROT-MANIFESTATION.md`, linha 442);
+- **o Kobata:** a aula 2, 7:26 ("promessas mentirosas… as pessoas não vão acreditar"), a aula 7, 2:05, e a call de 11/11 sobre o chargeback;
+- **o Iorhan, na aula 36:** "o anjo não pode trazer dor";
+- **o Gustavo, na aula 66:** a negatividade "mais de leve… não na copy inteira";
+- **a Sprint #05:** a copy congruente com o funil vende mais (1 venda a cada 247 cliques × 1 a cada 875), e só a dela leva às 3 cartas de 2027.
+
+A favor da nossa há só a mineração: as contas que mais vendem usam a ameaça e a promessa forte, e é por isso que o aluno decidiu copiar.
+
+**O que fica:**
+- **A Versão A dela não é mais fraca.** Ela mantém o dinheiro, a dor, os sinais, os selos e o "manda para você mesma", suaviza a ameaça e põe a ponte para as 3 cartas.
+- O que ela tira nunca foi testado por nós, e as fontes oficiais mandam tirar.
+- Os erros dela que continuam valendo: a regra 3.9 aplicada aos tempos relativos e as ~28 aberturas curtas antes da vírgula (as regras do Muse).
+- **A proposta ao aluno (espera o ok):** testar as duas copies no nora93 e no nora97, que são o mesmo roteiro (o R2, a loteria), sem custo a mais (os takes são gerados de qualquer jeito). Um vai com a nossa copy, o outro com a Versão A dela, ajustada às regras do Muse sem mudar o sentido. A leitura é do que o corpo mexe: a retenção dos 8 s em diante, as visitas ao perfil, os toques no story e os cliques. As views ficam de fora, porque elas dependem do hook.
