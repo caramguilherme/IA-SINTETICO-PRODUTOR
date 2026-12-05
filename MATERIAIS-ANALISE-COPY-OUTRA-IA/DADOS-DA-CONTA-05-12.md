@@ -1,4 +1,4 @@
-<!-- Os dados da conta para a outra IA sugerir a bio (pedido do aluno, 05/12/2026 ~10h45: "os dados da conta (bio, seguidores, posts, etc.) pra poder passar pra outra IA, pra ver o que ela sugere mexer na bio"). Fonte: o print do perfil (MATERIAIS-PRINTS-CONTA-05-12/insta-perfil-05-12-1043.png), o FATOS-DO-ALUNO.md e o METRICAS-NORA-LEIA.md. Sem link de afiliado, sem dado pessoal do dono. A bio do Face espera o print da Página. -->
+<!-- Os dados da conta para a outra IA sugerir a bio (pedido do aluno, 05/12/2026 ~10h45: "os dados da conta (bio, seguidores, posts, etc.) pra poder passar pra outra IA, pra ver o que ela sugere mexer na bio"). Fonte: o print do perfil (MATERIAIS-PRINTS-CONTA-05-12/insta-perfil-05-12-1043.png), o FATOS-DO-ALUNO.md e o METRICAS-NORA-LEIA.md. Sem link de afiliado, sem dado pessoal do dono. A bio do Face espera o print da Página. NÃO vai sozinho: entra na resposta completa à outra IA, depois do "terminei" e dos vídeos dos hooks (o aluno, 05/12 ~10h48). -->
 
 # Os dados da conta da Nora (05/12/2026)
 
