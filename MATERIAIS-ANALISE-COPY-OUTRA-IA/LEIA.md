@@ -184,3 +184,114 @@ O texto de correção foi mandado ao aluno para colar antes de ela seguir para o
 - **Erro meu:** a parte 4 da resposta a ela (a 4.5.4, a 4.5.5 e o item 5 da parte 7) a levou para o hook de 1 objeto: as famílias como cardápio, o "1 clipe com 1 ação e 1 objeto", o caminho até o cofre como "nunca testado", os 3 clipes de 2 a 4 s, "um objeto do dia a dia" e as cotas de cartas, 2027 e amor (`LICOES`, 05/12 ~20h10).
 - **O que mudou:** a regra 4c (o teste das 2 perguntas; 4 ou 5 vídeos de que eu guardo 1 a 1,5 s de cada).
 - **Com ela:** o aluno já mandou a minha conferência da 2ª resposta e pediu para esperar a resposta dela ("calma, espera a resposta dela… depois a gente responde ela se necessario. so quis desabafar e te explicar"). O reforço sobre os hooks ficou de rascunho, não mandado (`ENFASE-HOOKS-SURPRESA-05-12.md`). Quando ela responder, eu confiro cada hook pelas 2 perguntas.
+
+## A 3ª resposta (colada pelo aluno em 05/12 ~20h16; `RESPOSTA-3-OUTRA-IA-05-12.md`)
+**O que veio:** tudo o que faltava, sem pular parte nenhuma:
+- as correções do diagnóstico;
+- o nora92 refeito (A, B, Face e AIDA), e o nora93 ao nora97 do mesmo jeito;
+- os hooks: tirou 7, manteve 6 e trouxe 4 novos;
+- um "corpo mestre original" para a semana de teste;
+- o aq03 ao aq09;
+- o vídeo de venda curto;
+- a bio, os destaques e a nota da foto;
+- o plano de 7 dias e a opinião sobre cada proposta;
+- as fontes da Meta.
+
+**O que li:** a resposta inteira. Conferi:
+- os números, com o CSV;
+- cada take, com o `PACOTE` dos painéis (as frases fortes, uma por uma);
+- cada frase em inglês, com as regras do gerador (`regras2.py` no scratchpad: 373 frases);
+- cada hook, com as 2 perguntas do aluno (a regra 4c de 05/12).
+
+**O que não li:** os 3 endereços da Meta (o about.fb.com não abre nesta rede) e as imagens de sites que ela pôs.
+
+### Conferido: o que está certo
+- **Os números batem:**
+  - os 17 posts e a % de EUA por horário: das 17h50 às 20h, de 6 a 25%; da 0h20 às 02h43, de 24 a 54%;
+  - o aq01 com 10 s contra 7 s do nora91 (42% contra 8% da duração);
+  - o aq01 com 622 views e 0 visita ao perfil.
+- **Ela corrigiu o que apontamos:**
+  - o nora81 não é original;
+  - o nora95 não tem mão escrevendo: o risco são as letras;
+  - a palavra do Face do nora92 ("two two two") fica;
+  - o T01 do nora92 volta à mulher deitada com o celular;
+  - respondeu sobre a Nora de ~40 anos: manter, e testar uma persona de 50 a 55 depois. Já é a nossa decisão de 02/12: a avatar mais velha fica para a próxima conta nova.
+- **Os corpos novos trazem as cartas do quiz** (O Louco, A Torre e A Estrela), sem dizer que a escolha muda o resultado.
+- **Ela separou o que a Meta diz do que é aviso do curso** (a 15.4):
+  - a Meta documenta o conteúdo duplicado e a edição superficial;
+  - a detecção da fala copiada com outro personagem é aviso do Gustavo.
+- **A fonte da 15.1:** o conteúdo realista de IA sem rótulo sai das recomendações (atualizada em 02/12).
+  - Bate com o post do Facebook for Creators que a comunidade trouxe em 03/12 (`COMUNIDADE`, 03/12).
+  - A Nora já tem o rótulo: a Página desde 03/12 e os posts desde 04/12.
+- **A bio:**
+  - o diagnóstico: a bio não diz o que a pessoa acha no story;
+  - as 6 opções cabem no limite (150 e 101 caracteres);
+  - o "Part 2" vira "3 Cards", e a nota da foto vira "Your 2027 message starts with 3 cards ✨".
+  - Tudo depende do S1 (o CTA das 3 cartas de 2027), que espera o ok do aluno.
+- **O critério de vencedor:** ela concorda com o nosso (+5 pontos aos 3 s, os 8 s sem piora, 2 repetições), e a ressalva dela é justa: não é regra estatística.
+- **A frase final dela:** "a bio só cumpre o papel depois que a visita ao perfil acontece" (o aq01: 622 views, 0 visita).
+
+### Conferido: onde ela errou
+1. **Os hooks, de novo (o mais importante).**
+   - Nenhum dos 14 passa nas 2 perguntas do aluno ("que surpresa tem nisso? que curiosidade tem nisso?"):
+     - os 4 novos: o envelope no livro de receitas, o sachê atrás do vaso, a água violeta e o medalhão;
+     - os 10 que ela manteve: o ímã, as cartas com a contagem, o papel dos signos, o louro na carteira, a carteira com a reserva e as águas que mudam de cor.
+   - Ela evitou de propósito os mecanismos da mineração: "A ação não utiliza escada, parede, alçapão, vaso, ar-condicionado ou rodapé da mineração"; a água violeta "não repete a água preta dos vídeos minerados".
+   - **A culpa é minha:** a parte 7 da nossa resposta pedia "sem copiar nenhum dos 26" (`LICOES`, 05/12 ~20h10).
+   - Ela segue com 3 clipes de 2 a 4 s. A regra nova pede 4 ou 5, e eu guardo de 1 a 1,5 s de cada.
+   - A água violeta muda por corte (uma "imagem final gerada separadamente"), e não na frente da câmera.
+   - No nora96, ela trocou pelo medalhão o sal no prato debaixo da cama (o hook da mineração, aprovado pelo aluno).
+   - O vídeo curto abre com as 3 cartas viradas e a contagem: sem surpresa.
+2. **A Versão A ficou mais fraca que os nossos painéis.** Das frases fortes dos 6 de venda, saíram:
+   - a loteria (o T01 do nora93 e do nora97: a essência do R2 da mineração);
+   - o "great victory" (o T01 e o T20 do nora92);
+   - o "keep your mouth completely shut" (o T03 do nora93);
+   - os 7 minutos (o nora92, o nora94 e o nora95);
+   - o "tomorrow at ten/eleven" (o nora94 e o nora95);
+   - o "triple bad luck" (o T23 do nora96);
+   - a "final message" (o T11 do nora93 e do nora97);
+   - o bloqueio que volta para quem mandou (o T14 do nora92).
+
+   E no nora97, o segredo virou "keep your mouth shut until you hear the entire message": o segredo depois do vídeo sumiu.
+3. **A regra 3.9 aplicada errado.** Ela tirou os 7 minutos e o "amanhã às dez" como um "prazo que torna o vídeo obsoleto". Mas a 3.9 vale só para a data do calendário: o "em 7 minutos" e o "amanhã às dez" contam a partir de quem assiste e não vencem.
+4. **O corpo mestre e a Versão B estão no tom brando.**
+   - O corpo mestre conta a mulher em 3ª pessoa: "There's a woman…", "She keeps seeing…", "What if those signs are simply inviting her…", "Your heart may be asking…".
+   - Não tem ameaça, dinheiro nem urgência.
+   - São 13 frases com "may", "might", "consider", "notice" ou "what if".
+   - É o tom que perdeu no Face por 13 vezes: o nora78-FACE com 279 views contra o nora77-FACE com 3.650.
+5. **O plano da semana tira o nora92 ao nora97.**
+   - Ela põe os 2 horários de venda de 06 a 12/12 com o corpo mestre, mais 12 aquecimentos que ainda não existem.
+   - É decisão do aluno. A minha opinião é não:
+     - (a) o Gustavo Alves disse "se não tá viralizando tem que focar em hook / depois tu acerta os bodies" (03/12 21h41), e o aluno, "vamos ver como vai ser os proximos 3 videos de venda… dps ajustamos se necessario" (04/12 ~00h50, `FATOS`);
+     - (b) os 6 painéis estão prontos;
+     - (c) o mesmo corpo às 21h e à 0h, 7 dias seguidos, repete o vídeo no Insta, contra a 3.2: cada post do Insta é gerado de novo, com outra roupa ou outro cenário.
+6. **O Face dos aquecimentos sem o T04.**
+   - Ela seguiu a seção 13 do nosso briefing ("No Face, sem pedido"), que estava vencida.
+   - Desde 04/12 (a regra 4.1), o Face dos aquecimentos leva o T04, o pedido de comentar sem troca.
+   - **Erro meu no briefing.**
+7. **As regras do Muse.** São ~28 frases com uma abertura curta antes da vírgula, contando as repetidas no Face:
+   - os signos com vírgula ("Taurus, Gemini, and Aquarius"), quando os nossos painéis escrevem sem vírgula de propósito;
+   - "Together,", "This morning,", "Turn away now,", "Before recording,", "Listen closely,", "Stay with me,", "I see prosperity,", "Love,".
+
+   Nenhuma delas está nos nossos painéis.
+8. **Os takes renumerados.** As montagens do Face usam a numeração dela, não a dos painéis: no nora92, o "T14" dela é o "send to yourself".
+9. **Ela decide o que é do aluno:**
+   - "Minha decisão: manter a Nora de 40 anos";
+   - "O corpo mestre será o roteiro original… e não o nora81";
+   - "não continuar copiando a fala dos concorrentes";
+   - o hook da bolsa como "ajustar", sem copiar.
+
+   A cópia da mineração (03/12) e a fala do nora92 ao nora97 (04/12) são decisões dele.
+10. **O texto dos signos na edição, no nora95.**
+    - Serve no hook.
+    - Nos 22 takes de fala, não: o papel está na mão dela e se mexe, e pôr o texto pela edição em todos pede acompanhar o papel quadro a quadro.
+    - O papel já está na imagem das falas. Se o Muse errar as letras, a saída é editar essa imagem antes dos takes, não a edição do vídeo.
+
+### O veredito
+- **As copies dos nossos painéis ficam** (o nora92 ao nora97 e o aq03 ao aq09): as dela tiram a força que o aluno pediu e quebram as regras do Muse.
+- **Mandar a ela só o texto dos hooks.** É o `ENFASE-HOOKS-SURPRESA-05-12.md`, posto em dia às ~20h25:
+  - os 10 hooks no estilo da mineração, 2 por vídeo;
+  - o nora96 fica com o sal;
+  - a parte 7 da nossa resposta, revogada;
+  - "não refaça as copies".
+- **As propostas dela que o aluno decide** estão na `FILA`, na seção "Da 3ª resposta da outra IA".

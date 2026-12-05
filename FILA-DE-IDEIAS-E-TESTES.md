@@ -785,7 +785,30 @@
 
 ## Da 2ª resposta da outra IA (05/12 ~19h40; `MATERIAIS-ANALISE-COPY-OUTRA-IA/LEIA.md`, "A 2ª resposta")
 - **[SAIU, 05/12 ~20h10: ia no sentido contrário do que o aluno quer. A chave não tem surpresa nem curiosidade (as 2 perguntas dele), e o hook agora são 4 ou 5 vídeos de que eu guardo 1 a 1,5 s (regra 4c nova); o do nora93 será trocado.]** O HOOK2 do nora93 com 1 ação só (PROPOSTA; espera o ok): o painel pede que ela gire a chave para a lente, ponha a chave no chão diante da estátua e ponha o pote ao lado das velas, em ~4 s. A outra IA tem razão: a nossa regra é 1 ação por clipe. Fica "ela gira a chave para a lente e segura".
-- **O hook das 3 cartas no estojo (o hook 1 dela; banco):** ela abre um estojo e mostra 3 cartas viradas para baixo. É o mais ligado ao quiz e vai junto do nora94 com 3 cartas. Fora das 6 famílias do nicho; o texto na tela precisa do par resultado + segredo.
+- **[SAIU, 05/12 ~20h30: não passa nas 2 perguntas do aluno (regra 4c), e a própria outra IA o tirou na 3ª resposta.]** **O hook das 3 cartas no estojo (o hook 1 dela; banco):** ela abre um estojo e mostra 3 cartas viradas para baixo. É o mais ligado ao quiz e vai junto do nora94 com 3 cartas. Fora das 6 famílias do nicho; o texto na tela precisa do par resultado + segredo.
 - **A leitura do story por etapa (PROPOSTA; espera o ok):** em toda leitura com venda, anotar 3 contas: visitas ao perfil ÷ views do Reel, views do story ÷ visitas ao perfil e toques no adesivo ÷ views do story. Hoje anotamos só os toques, e poucas vezes.
 - **Fora:** os 7 hooks de "abrir algo e mostrar um objeto bonito" (o relógio, o calendário, a caixa de joia, as xícaras, a bússola, o sino) e o tom brando ("may", "consider", "reflect"), que já perdeu no Face (nora78-FACE 279 × nora77-FACE 3.650).
-- **Os hooks novos do nora92, do nora93, do nora94, do nora95 e do nora97 (05/12 ~20h10; regra 4c nova):** esperam a resposta da outra IA à conferência que o aluno já mandou ("calma, espera a resposta dela… depois a gente responde ela se necessario"). Cada hook dela passa pelas 2 perguntas do aluno ("que surpresa tem nisso? que curiosidade tem nisso?") antes de ir para ele escolher. Se vierem fora do estilo, o reforço está de rascunho em `MATERIAIS-ANALISE-COPY-OUTRA-IA/ENFASE-HOOKS-SURPRESA-05-12.md`.
+- **Os hooks novos do nora92, do nora93, do nora94, do nora95 e do nora97 (05/12 ~20h10; regra 4c nova):** esperam a resposta da outra IA à conferência que o aluno já mandou ("calma, espera a resposta dela… depois a gente responde ela se necessario"). Cada hook dela passa pelas 2 perguntas do aluno ("que surpresa tem nisso? que curiosidade tem nisso?") antes de ir para ele escolher. Se vierem fora do estilo, o reforço está de rascunho em `MATERIAIS-ANALISE-COPY-OUTRA-IA/ENFASE-HOOKS-SURPRESA-05-12.md`. **(05/12 ~20h30: a 3ª resposta veio, e os 14 hooks dela não passam; o texto foi posto em dia para o aluno mandar a ela.)**
+
+## Da 3ª resposta da outra IA (05/12 ~20h16; `MATERIAIS-ANALISE-COPY-OUTRA-IA/LEIA.md`, "A 3ª resposta")
+- **Os 10 hooks no estilo da mineração (espera a resposta dela ao texto de ~20h25, `ENFASE-HOOKS-SURPRESA-05-12.md`):** 2 para cada um destes 5: o nora92, o nora93, o nora94, o nora95 e o nora97.
+  - Cada um sai de 4 ou 5 planos, de que eu guardo de 1 a 1,5 s, e passa pelas 2 perguntas do aluno antes de ir para ele escolher.
+  - O nora96 fica com o sal no prato debaixo da cama.
+- **A bio, os destaques e a nota da foto (PROPOSTA dela; espera o ok do aluno).**
+  - **A bio do Insta** (98 caracteres): "AI-created tarot storyteller ✨ Three cards reveal your message for 2027. Choose yours in my Story."
+  - **A bio do Face** (72): "AI-created tarot storyteller. Your 2027 message starts with three cards."
+  - **Os destaques:** o "Part 2" vira "3 Cards", entra um "About Nora" (quem ela é, com a IA declarada), e o "Reviews" fica só com depoimento real.
+  - **A nota da foto:** "Your 2027 message starts with 3 cards ✨" (hoje é "Today's vibe...").
+  - **A minha opinião:** sim, no mesmo dia em que o S1 entrar (o CTA dos vídeos, o story e a bio dizendo a mesma coisa: as 3 cartas de 2027). Sozinha, a bio não traz visita: o aq01 teve 622 views e 0 visita ao perfil.
+- **O "corpo mestre original" e a semana de teste (PROPOSTA dela; espera o aluno).**
+  - **A proposta:** de 06 a 12/12, os 2 horários de venda com o mesmo corpo novo; um teste por par (o hook visual × o falado, o texto do topo, o curto × o longo, o CTA); o nora92 ao nora97 depois.
+  - **A minha opinião:** não.
+    - O Gustavo Alves disse para focar no hook e acertar os corpos depois, e o aluno ficou com "vamos ver como vai ser os proximos 3 videos de venda… dps ajustamos" (`FATOS`, 03 e 04/12).
+    - O corpo dela está no tom brando, que perdeu no Face (o nora78-FACE com 279 views × o nora77-FACE com 3.650).
+    - O mesmo corpo às 21h e à 0h repete o vídeo no Insta (a regra 3.2).
+    - O teste limpo do hook já está na fila, com o corpo validado do nora96 (a mineração de 05/12).
+- **A persona de 50 a 55 anos (banco):** já é a decisão de 02/12: a avatar mais velha fica para a próxima conta nova.
+- **Fora:**
+  - as Versões A e B dela do nora92 ao nora97 e do aq03 ao aq09: os painéis ficam;
+  - os 14 hooks dela;
+  - o vídeo curto dela, que abre com as 3 cartas e a contagem, sem surpresa, e fala sem a força do corpo da maioria que pedimos (sem ameaça, dinheiro ou urgência).

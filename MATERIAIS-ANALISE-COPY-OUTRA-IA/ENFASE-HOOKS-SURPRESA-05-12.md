@@ -1,15 +1,19 @@
-<!-- RASCUNHO, NÃO MANDADO. 05/12/2026 ~20h12, o aluno: "calma, espera a resposta dela… depois a gente responde ela se necessario. so quis desabafar e te explicar". Usar só se os hooks dela vierem fora do estilo. O que o originou (~20h05): "Parece que eu mando os hooks a toa. Vc e ela não entendeu nada sobre os hooks que eu mandei… eu quero hooks assim, com esse tipo de ação, com esse tipo de surpresa, onde a pessoa assiste sem saber o que vai acontecer. hooks gerados em 4 ou 5 videos, que são cortados 1 segundo, 1 seg e meio de cada, pra virar um hook visual… quero que as sugestões de hooks sejam iguais aos que eu mandei, no mesmo estilo"; e ~20h08: "o hook do sal no prato, e o prato debaixo da cama, ok. coisas assim, nao uma chave girando. que surpresa tem nisso? que curiosidade tem nisso?". Sem nome de conta, sem link, sem dado pessoal. -->
+<!-- 05/12/2026 ~20h25. O texto para o aluno mandar à outra IA depois da 3ª resposta dela (RESPOSTA-3-OUTRA-IA-05-12.md), em que os hooks seguiram fora do estilo. O rascunho de ~20h10 ficou parado porque o aluno pediu para esperar a resposta dela ("calma, espera a resposta dela… depois a gente responde ela se necessario. so quis desabafar e te explicar"); com a 3ª resposta, ficou necessário, e o texto foi posto em dia. O que o originou (~20h05): "Parece que eu mando os hooks a toa. Vc e ela não entendeu nada sobre os hooks que eu mandei… eu quero hooks assim, com esse tipo de ação, com esse tipo de surpresa, onde a pessoa assiste sem saber o que vai acontecer. hooks gerados em 4 ou 5 videos, que são cortados 1 segundo, 1 seg e meio de cada, pra virar um hook visual… quero que as sugestões de hooks sejam iguais aos que eu mandei, no mesmo estilo"; e ~20h08: "o hook do sal no prato, e o prato debaixo da cama, ok. coisas assim, nao uma chave girando. que surpresa tem nisso? que curiosidade tem nisso?". Sem nome de conta, sem link, sem dado pessoal. -->
 
-# Os hooks: a correção mais importante (rascunho; só se ela errar de novo)
+# Os hooks: a correção mais importante
 
-Antes de seguir pelo nora93, uma correção sobre os hooks visuais. É a parte que mais importa para o dono, e nem os seus 10 hooks nem os nossos 6 acertaram o estilo.
+Obrigado pela revisão completa. As copies podem parar aqui: as dos nossos painéis ficam como estão, e você não precisa refazer nada delas. Agora só os hooks. É a parte que mais importa para o dono, e ainda não acertamos o estilo.
 
-**O erro começou na minha parte 4.**
+**Nenhum dos seus hooks passa no teste do dono.**
+- Nem os 4 novos: o envelope no livro, o sachê atrás do vaso, a água violeta e o medalhão.
+- Nem os 10 que você manteve: o ímã, as cartas com a contagem, o papel dos signos, o louro na carteira, a carteira com a reserva e as águas que mudam de cor por corte.
+
+**E o erro começou em mim, na parte 4 que eu te mandei.**
 - Eu pus as 6 famílias como um cardápio, como se o ritual sem surpresa valesse o mesmo que o dinheiro que aparece.
 - Escrevi que o Muse só faz bem "1 clipe com 1 ação e 1 objeto" e deixei o caminho até o cofre como "nunca testado".
-- Pedi 3 clipes de 2 a 4 s, "um objeto do dia a dia" e cotas de cartas, 2027 e amor.
+- Pedi 3 clipes de 2 a 4 s, "um objeto do dia a dia", cotas de cartas, 2027 e amor, e "sem copiar nenhum dos 26".
 
-Desconsidere a 4.5.4, a 4.5.5 e os limites e as cotas do item 5 da parte 7. O limite do Muse é de cada clipe, não do hook: a surpresa nasce no corte.
+Desconsidere tudo isso (a 4.5.4, a 4.5.5 e os limites e as cotas do item 5 da parte 7). O limite do Muse é de cada clipe, não do hook: a surpresa nasce no corte. Você evitou de propósito a escada, a parede, o alçapão, o vaso, o ar-condicionado, o rodapé, o sal debaixo da cama e a água preta. É exatamente esse tipo de hook que o dono quer.
 
 **O que o dono quer, nas palavras dele:** "hooks com esse tipo de ação, com esse tipo de surpresa, onde a pessoa assiste sem saber o que vai acontecer… gerados em 4 ou 5 vídeos, que são cortados 1 segundo, 1 segundo e meio de cada, pra virar um hook visual."
 
@@ -28,17 +32,18 @@ Desconsidere a 4.5.4, a 4.5.5 e os limites e as cotas do item 5 da parte 7. O li
   - O pé de cabra no degrau da escada: a tábua voa, e embaixo há um saco de notas.
   - Ou no rodapé do closet: a mão entra na parede e tira os maços.
 - **A árvore de Natal de dinheiro.** O isqueiro acende o topo da árvore, e o close mostra que a árvore é feita de maços de 100.
-- **A água que fica preta.** O alho no copo ou no vaso, e a água escurece até ficar preta.
+- **A água que fica preta.** O alho no copo ou no vaso, e a água escurece até ficar preta, na frente da câmera.
 - **O sal no prato que vai para debaixo da cama.**
   - Ela faz o "shh", despeja o sal num prato, alisa e empurra o prato para debaixo da cama.
   - O dono aprovou este tipo: a curiosidade é "por que debaixo da cama?".
 
-## O que esses têm e os nossos não têm
+## O que esses têm e os seus não têm
 1. Cada corte mostra algo novo, que a pessoa não esperava.
 2. O hook cresce até um final grande (o cofre, a chuva de notas, a água preta) ou fecha num segredo estranho (o prato escondido).
 3. A pessoa não sabe o que vem no plano seguinte.
-4. O texto do topo promete o resultado e pede segredo ("WHEN THE MONEY COMES, DON'T YOU DARE OPEN YOUR MOUTH…"). Nunca explica a ação.
-5. A fala começa onde o hook termina, ou com o objeto do hook na mão.
+4. A transformação acontece na tela (a água escurecendo, o vaso girando), não num corte entre 2 fotos: a surpresa é ver acontecer.
+5. O texto do topo promete o resultado e pede segredo ("WHEN THE MONEY COMES, DON'T YOU DARE OPEN YOUR MOUTH…"). Nunca explica a ação.
+6. A fala começa onde o hook termina, ou com o objeto do hook na mão.
 
 ## O formato de produção
 - São 4 ou 5 vídeos gerados no Muse, cada um com 1 ação clara.
@@ -46,8 +51,8 @@ Desconsidere a 4.5.4, a 4.5.5 e os limites e as cotas do item 5 da parte 7. O li
 - Na montagem entram o riser, um whoosh em cada corte, o som da própria ação e o impacto no final.
 - A voz da Nora entra até 0,3 s antes do corte para a fala.
 
-## O que eu quero agora (antes do resto da parte 3)
-**10 hooks nesse estilo, 2 para cada vídeo de venda:** o nora92, o nora93, o nora94, o nora95 e o nora97. O nora96 fica com o sal no prato debaixo da cama, que o dono aprovou.
+## O que eu quero agora
+**10 hooks nesse estilo, 2 para cada vídeo de venda:** o nora92, o nora93, o nora94, o nora95 e o nora97. O nora96 fica com o sal no prato debaixo da cama, que o dono aprovou (o medalhão sai).
 
 Para cada hook:
 1. **os 4 ou 5 planos, em ordem:**
@@ -74,6 +79,4 @@ Para cada hook:
 - nada que pareça o resultado real de uma pessoa (depoimento, print de banco, bilhete premiado);
 - casas e lugares americanos.
 
-**A entrega:**
-- Entregue os 10 numa resposta só, se couber. Se não couber, 2 vídeos por vez.
-- Depois, continue a parte 3 pelo nora93, de onde parou.
+**A entrega:** os 10 numa resposta só, se couber; se não couber, 2 vídeos por vez. Só os hooks: não refaça as copies.
