@@ -2053,3 +2053,26 @@ valeu demais gu, tmj!
 entao vou travar o body e focar só no hook agora, testando um por vez (falado e visual)
 quando tiver resultado te mando 🙏
 
+
+## ENVIADO, RECEBIDO e SUGERIDO (05/12/2026 ~01h30; DM do Marcelo [MVM], 04/12 22h43 a 22h49, resposta à nossa de 03/12; colada pelo aluno, com o vídeo do gancho em `MATERIAIS-MARCELO-04-12/`)
+- **Enviado (03/12 11h13):** a resposta sugerida de 03/12 ~11h20, como estava (a avatar mais velha, o horário da madrugada, o Tracker por etapa, o pedido no começo e a pergunta do cenário e do link).
+- **Recebido:**
+> (22h43) Fala gui tudo bem mano? / eu fiquei ontem sem usar aqui o pc estava sem luz aqui em casa maior b.o aqui mais agora tamo ai de volta kk / mano esse foi o gancho que viralizou mais acho foi o sentido de abrir a bolsa e mostrar o dinheiro e ai usei esse personagem que eu ja tinha criado com esse contexto homem mais velho e bonitao kkk
+> (o vídeo do gancho, 4,9 s: `MATERIAIS-MARCELO-04-12/gancho-bolsa-dolar-marcelo.mp4`)
+> (22h49) o ganch o visual geralmente uso de 5 a 8 seg maximo somente o viusal / depois eu começo o corpo do video e cta
+
+**O que tirar para a Nora (relato de 1 pessoa; o detalhe em `MATERIAIS-MARCELO-04-12/LEIA.md`):**
+- **O gancho:** o próprio personagem abre a bolsa preta cheia de notas de 100 no porta-malas, numa rua de subúrbio, sorri para a câmera e corta para o close com o "shh" (0 a 2,3 s e 2,3 a 4,9 s); só o visual, 5 a 8 s no máximo, e depois o corpo e o CTA. **É o formato da regra 4c**, que os 6 de venda pendentes já têm.
+- **A pergunta do cenário da fala segue sem resposta** (ele mandou só o gancho), e não mandou o vídeo inteiro nem os números.
+- **A proposta ao aluno:** o hook da bolsa no nora97 (no lugar do louro na carteira), "100% igual" (decisão de 03/12), e o Face sem a bolsa (4.1).
+
+**Sugerido (uma mensagem só; conta como enviada):**
+```
+fala marcelo, tranquilo mano? sem luz é foda kkk
+valeu pelo video, ajudou demais. entao é ele mesmo abrindo a bolsa no porta malas e depois o "shh", tudo em uns 5s, saquei
+aqui tamo fazendo parecido agora: hook só visual de 5 a 8s com riser, e depois ela começa a falar. to pensando em testar um com a bolsa de dolar igual o teu, se rodar te conto
+sobre chegar no funil, na aula 5 o gustavo separou assim: viraliza e ngm vai pro story é o body (nao gerou desejo). assiste ate o fim e nao clica é o cta, que tem que ser bem claro: "clica na minha foto de perfil, ve meu story, o resto da leitura ta la"
+e ele mostrou 2 contas com a mesma oferta, uma com 3x menos clique vendendo mais, pq a copy falava a mesma coisa que o funil
+uma duvida: no de 23k, depois do shh a fala é no mesmo lugar (no carro) ou corta pra outro cenario? e a fala puxa o dinheiro da bolsa ou é outro assunto?
+```
+- **Fontes:** o vídeo dele (o corte aos 2,3 s; `MATERIAIS-MARCELO-04-12/LEIA.md`); a regra 4c (o hook de 5 a 8 s, com o riser); a aula 5 do sprint (`MATERIAIS-SPRINT-5-04-12/LEIA.md`: o erro pelo sintoma, o CTA claro e os 2 comparativos, 1 venda a cada 875 × 247 cliques); a pergunta de 03/12 sobre o cenário, ainda sem resposta.
