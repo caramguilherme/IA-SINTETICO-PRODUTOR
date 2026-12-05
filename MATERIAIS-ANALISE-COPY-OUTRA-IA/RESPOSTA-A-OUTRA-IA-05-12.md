@@ -218,7 +218,169 @@ Você citou o anúncio de 02/12/2026 sobre conteúdo realista de IA sem rótulo 
 
 ## 4. Os hooks visuais que o nicho usa (descritos quadro a quadro)
 
-[A PREENCHER: a mineração de 05/12, os vídeos com hook visual de contas grandes do nicho, de 50 mil seguidores para cima, que vendem o mesmo funil.]
+### 4.1 O que é
+- **26 vídeos de 9 contas grandes do nicho** (50 mil seguidores ou mais), baixados pelo dono em 04 e 05/12. São de novembro e dezembro: as falas citam datas de 23/11 a 07/12.
+- **Vieram sem os números de cada vídeo** (views, comentários). O critério foi o tamanho da conta e o dono ter visto o vídeo rodando no nicho.
+- **11 em inglês (3 contas) e 15 em espanhol (6 contas).** Não vou dar o nome das contas; chamo de A a I.
+- **Como medi:** cada vídeo de 0,5 em 0,5 s nos primeiros 12 s, com os cortes de cena medidos, e a transcrição inteira.
+
+| Conta | Língua | Quem aparece | Vídeos |
+|---|---|---|---|
+| A | inglês | senhora negra de ~65+, grisalha de cabelo cacheado, óculos, blusa bege; ametista e vela na frente | m01, m06, m14, m17 |
+| B | espanhol | mulher de ~40 no carro, regata preta | m02 |
+| C | espanhol | mulher de ~45, casa com neve e picape | m03, m09 |
+| D | espanhol | homem de ~35, óculos, camiseta preta | m07, m10, m12, m15, m19 (e o m04, que parece a mesma conta) |
+| E | inglês | homem negro de barba, gorro e óculos, casa de luxo | m05, m08, m11, m13, m16, m18 |
+| F | espanhol | mulher de ~50, grisalha, camisa xadrez rosa | m20 |
+| G | espanhol | mulher de ~55, grisalha, blusa de cetim bege, São Miguel no quadro | m21, m22, m24 |
+| H | espanhol | mulher de ~35, cabelo escuro, óculos, roupa preta | m23 |
+| I | inglês | mulher loira de ~30 | m25, m26 |
+
+### 4.2 As 6 famílias de hook (o que mais se repete)
+| Família | Vídeos | Contas | O que acontece no hook |
+|---|---|---|---|
+| 1. O dinheiro escondido que aparece | 6 (m08, m13, m18, m21, m24, m26), mais 2 com o dinheiro como espetáculo (m05, m10) | 4 | A pessoa abre um esconderijo (o degrau, o alçapão debaixo da cama, o vaso, o ar-condicionado, o rodapé) e o dinheiro aparece: maços de notas de 100, um cofre, uma chuva de notas. |
+| 2. O ritual escondido | 6 (m03, m04, m09, m16, m23, m25) | 5 | Sal, canela ou um copo d'água com sal e moeda vai para debaixo de alguma coisa (o capacho, a cama, o tapete do carro). |
+| 3. O ritual em close, com a instrução estranha dita por cima | 5 (m01, m06, m14, m17, m22), mais o m15 | 3 | Close das mãos fazendo algo íntimo ou estranho (perfume ou canela na calcinha; a cruz de saliva no umbigo; notas presas na sola do pé), com a instrução em voz por cima desde o 1º quadro. |
+| 4. A água que fica preta | 3 (m07, m11, m20) | 3 | Alho ou um líquido no copo ou no vaso, e a água escurece até ficar preta. |
+| 5. O desafio da contagem | 2 (m02, m12) | 2 | Um objeto (uma folha seca, uma nota dobrada) acima da cabeça, "faça um pedido nos próximos 5 segundos", 5-4-3-2-1 nos dedos, "fez?". |
+| 6. A boca fechada como gesto | 3 (m19, m23, m16) | 3 | O "shh" com o dedo, ou um curativo colado na boca: abre o vídeo (m23), fecha o hook (m16) ou é o hook inteiro (m19). |
+
+### 4.3 A forma do hook (o que vale para quase todos)
+1. **A duração.** Em 23 dos 26, o hook é só a ação, sem a pessoa falar para a câmera.
+   - A pessoa aparece falando entre 4,0 e 7,4 s (a mediana é 6,0 s); só o m24 vai a 10,4 s.
+   - Os outros 3 começam com a pessoa no quadro, fazendo a ação e falando: o m02 e o m12 desde o 1º quadro, o m15 a partir dos 2,8 s.
+2. **Os planos.** Dos 23 hooks só de ação, 14 têm 1 ou 2 planos (as mãos em close fazendo a ação). Os outros 9 têm de 3 a 6 planos, com um corte a cada ~1 s, alternando o aberto (a pessoa inteira) e o close (a mão, o objeto, o resultado): o m05, o m09, o m10, o m13, o m19, o m20, o m21, o m24 e o m25.
+3. **A câmera.** Quase sempre em close nas mãos, ou de cima (o vaso, o prato, o tapete). Às vezes fica baixa, no chão (m03).
+4. **A voz.**
+   - Em 4 (o m01, o m06, o m14 e o m22), a instrução vem em voz por cima do close desde o 1º quadro: "Spray some perfume inside your panties tonight and don't tell anyone". No m03, a voz entra por cima da ação aos ~2,2 s.
+   - Nos outros, a voz entra junto do corte, até 0,3 s antes de a imagem trocar.
+5. **A passagem para a fala.** Dos 23 hooks só de ação, 17 têm corte seco. Os outros 6 têm um clarão branco, que é uma transição de edição (m06, m11, m14, m17, m23 e m26).
+6. **O texto na tela.** Em 20 dos 26, ele fica fixo do 1º quadro até o fim do hook (muitas vezes, o vídeo todo).
+   - **O que ele diz:** sempre o resultado e o segredo. Nunca explica a ação.
+   - **O estilo:** caixa branca com letra preta e a palavra-chave em vermelho (m11, m20, m22); letra branca com uma linha em amarelo (m13, m16); ou só letra branca.
+   - **Sem texto no topo (6):** o m02 e o m12 (só a legenda da fala), o m23 (só o "11:11"), o m03, o m10 e o m18.
+   - **Os textos:**
+     - "Do this once, and you'll understand why." (m01, m06, m17)
+     - "It works so fast it's scary…" (m14); "Este ritual funciona tan rápido que da miedo" (m15, m19)
+     - "When the money comes, don't (you) dare open your mouth…" (m05, m13)
+     - "When the money arrives, don't tell anyone what you've done 🤫" (m25, m26); "Cuando llegue el dinero… no le cuentes a nadie lo que hiciste 🤫" (m09)
+     - "When you need urgent and unexpected money" (m08); "If you need urgent and unexpected money, do this immediately / IT ALMOST SEEMS ILLEGAL" (m16)
+     - "If the water turns black, don't say a word…" (m11); "Si el agua se pone negra, mantén este secreto…" (m07); "Si el ajo se pone negro, ni tu familia debe saberlo…" (m20)
+     - "No le cuentes a nadie lo que está a punto de pasarte…" (m04); "Nadie puede saber que haces esto…" (m22)
+     - "Esto te encontrará 3 días antes de que suceda…" (m21); "5 de diciembre / Va a ser (FUERTE)" (m24)
+7. **Os números na tela.** O 222 aparece em 11, o 11:11 em 10, o 888 em 3, o 444 em 2, o 777 em 1 e o "amen" em 1. Quase sempre pequenos, no canto, às vezes na vertical (2/2/2).
+8. **A 1ª frase depois do hook (7 tipos; o nosso corpo da maioria já usa os mesmos):**
+   - a) "There is a woman lying down right now with her phone in her hand. If that woman is you…" (m05, m18, m21, m26; 3 contas)
+   - b) "You're making a big mistake if you ignore this. A woman saw this video before you, kept scrolling and missed a blessing…" (m03, m10, m13, m15, m24; 4 contas)
+   - c) "Keep your mouth shut after watching this. Do not tell your sister…" (m04, m08, m16, m17, m23; e é a 2ª frase do m07, do m11 e do m20)
+   - d) "Why do you think this water turned completely black?" (m07, m11, m20)
+   - e) "The first millionaire in your family is going to be you, and it's happening this December." (m09, m25, m26)
+   - f) "I know this might sound ridiculous, but you'll thank me for the rest of your life." (m01, m14, m22)
+   - g) "A woman in your family who is now in heaven… asked me to bring you a message." (m04, m07, m19, m20)
+   - O m14 continua com "This is the fourth time the universe has tried to communicate with you", a mesma ideia do story do nora92.
+9. **Quem aparece.** 3 das 9 contas são mulheres grisalhas de 50 a 65+ (A, F, G), e 2 são homens (D, E). São Miguel aparece no quadro em 3 vídeos (a conta G: a estátua ou um quadro) e na fala do m05.
+10. **A repetição.**
+   - **A mesma conta repete o hook mudando 1 coisa.** A conta A fez 4 vezes, mudando a calcinha (vermelha, amarela, vermelha de renda, azul) e o objeto (o perfume ou a canela). A conta E pôs o dinheiro em 3 esconderijos (o degrau, o alçapão da cama, o vaso).
+   - **O mesmo hook roda em contas e línguas diferentes:**
+     - o m09 (espanhol) e o m25 (inglês) têm a mesma ação, a mesma fala e o mesmo texto;
+     - o m13 (inglês) e o m24 (espanhol) fazem o mesmo caminho, do alçapão até o cofre;
+     - a água preta aparece em 3 contas.
+
+11. **O mesmo corpo com hooks diferentes (comparei as 26 transcrições inteiras, depois das primeiras 40 palavras).**
+   - **O m04, o m07, o m19 e o m20 têm o mesmo corpo** (92% a 95% iguais), com 4 hooks diferentes: o sal rosa debaixo da cama, o alho que deixa a água preta no copo, o curativo na boca e o alho no vaso. São 2 contas (D e F).
+   - **Esse corpo é o do nosso nora96.** Ele foi copiado de um vídeo da mineração de 03/12, e o m04 parece ser esse mesmo vídeo (97% igual na fala, o mesmo hook).
+   - **A conta A** repete o corpo do m01 no m14 (99% igual), trocando só a cor da calcinha.
+   - **A conta D** repete o corpo do m10 no m15 (96%), trocando a maleta pelo pé.
+   - **A conta I** repete o corpo do m25 no m26 (95%), trocando a canela no carro pelo pé de cabra.
+   - Ou seja: **as contas grandes mantêm o corpo e trocam só o hook.** É o que o nosso professor disse ("se não tá viralizando, tem que focar em hook; depois tu acerta os bodies") e o que o dono decidiu para esta semana.
+12. **O CTA. Todos os 26 mandam tocar na foto do perfil e abrir os stories.** O jeito de dizer o que tem lá:
+   - "a second part of this message waiting in my stories" (6: m01, m05, m11, m14, m16, m22);
+   - "a quick (free) reading in my stories that will reveal whether you're one of them" (4: m03, m17, m21, m23);
+   - "a gift in my stories… open the link before it disappears" (4: o corpo do nora96);
+   - **"tap my profile picture, choose three cards and find out now"** (3: m10, m12, m15), o único que fala do que o quiz pede;
+   - "follow the steps I left for you, the key to unlocking this abundance" (3: m09, m25, m26);
+   - "a message waiting for you… before it disappears" (2: m02, m24); "watch my latest story before it disappears" (2: m13, m18);
+   - "a frequency activator… for a limited time; your portal is about to close" (1: m06); "the nine-word prayer" (1: m08).
+13. **A duração.** Os 26 têm de 1:32 a 2:47 (a mediana é ~2:10) e de 267 a 517 palavras. Nenhum é curto: o hook curto abre um vídeo de venda longo.
+
+### 4.4 Os 26, quadro a quadro (o hook e a 1ª frase)
+Os tempos são em segundos. "Corte" é a troca de plano medida.
+
+**Família 1, o dinheiro escondido que aparece**
+- **m08 (conta E, inglês).** 0 a 2,5: ajoelhado na escada de madeira, ele força um degrau com um pé de cabra. 2,5: a tábua voa. 3 a 4: aparece o dinheiro escondido. 4,5 a 5,5: ele tira um saco plástico cheio de notas de 100. Texto: "When you need urgent and unexpected money". 5,7, corte: ele aponta para a câmera com o saco na mão, com o "amen" rosa e o "8 8 8" na vertical. Fala: "Keep your mouth shut after watching this. Do not tell your sister, do not tell your best friend…"
+- **m13 (conta E, inglês; cortes 1,7, 2,6, 5,3 e 6,2).** 0 a 1,5: ajoelhado ao lado da cama, de terno, ele levanta a base da cama (um alçapão). 2 a 2,5: desce uma escada de concreto. 3 a 3,5: anda num corredor de concreto. 4 a 5: gira a roda de uma porta de cofre. 5,5 a 6: o cofre aberto, cheio de pallets de notas de 100. Texto: "WHEN THE MONEY COMES, DON'T YOU DARE OPEN YOUR MOUTH…". 6,5, corte: ele na frente do cofre, com o "222" e o "11:11". Fala: "You are making a big mistake if you ignore this. A woman saw this video before you, kept scrolling, and missed the chance to receive a blessing…"
+- **m18 (conta E, inglês; corte 5,5).** Banheiro de mármore, câmera de cima. 0 a 1: ele joga sal de um potinho no vaso. 1 a 1,5: abaixa ao lado. 2 a 2,5: o vaso inteiro gira e se ergue, e aparece um cofre embutido no chão. 3 a 4,5: ele abre o cofre, cheio de maços de 100. 5 a 5,5: tira um maço e fica de pé. 6,0, corte: selfie de perto, com uma nota de 100 na mão e o cofre aberto embaixo, o "888" e o "11:11". Fala: "There is a woman lying down right now, holding her phone and listening to this exact message. If that woman is you, pay very close attention."
+- **m21 (conta G, espanhol; cortes 1,0, 1,6, 2,7, 4,1 e 5,0).** A estátua de São Miguel e uma vela no móvel ao lado. 0 a 0,5: ela levanta a tampa do ar-condicionado da parede. 1 a 1,5, close: o aparelho cheio de maços de notas. 2 a 2,5: as notas começam a sair. 3 a 4: chove nota de 100 sobre o móvel, a estátua e a vela. 4,5: ela pega as notas. 5 a 6, close: a mão pega uma nota na frente da estátua. Texto: "Esto te encontrará 3 días antes de que suceda…". ~6,5, corte: ela com a nota na frente do peito, com o "11:11" e o "222". Fala: "Hay una mujer acostada en este preciso momento con su teléfono en la mano…"
+- **m24 (conta G, espanhol; cortes 5,8, 7,3, 8,6 e 10,4).** 0 a 0,5: ajoelhada no pé da cama, ela puxa o painel de madeira. 1 a 1,5: um alçapão com escada. 2 a 3,5: desce. 4 a 5,5: anda na direção da câmera num corredor com quadros. 6 a 7: gira a roda do cofre e abre. 7,5 a 8,5: close das mãos sobre pilhas de maços de 100. 9 a 10: ela segura leques de notas na frente do peito. Texto: "5 de diciembre / Va a ser (FUERTE)" e o "11:11". 10,5, corte: selfie no corredor, com um quadro de São Miguel atrás e um maço na mão. Fala: "Vas a cometer un gran error…"
+- **m26 (conta I, inglês; o clarão aos 6,4).** Closet. 0 a 3: de cócoras, ela arranca o rodapé com um pé de cabra. 3,5 a 5: enfia a mão no buraco da parede e tira maços de 100. 5,5 a 6: mostra o maço. 6,5: o clarão branco, e ela aponta para a câmera. Texto: "When the money arrives Don't tell anyone what you've done 🤫" e o "11:11". Fala: "The first millionaire in your family is going to be you, and it's happening this December. There's someone lying down right now with a phone in their hand…"
+- **m05 (conta E, inglês; cortes 0,4, 2,1, 3,6 e 5,2).** Sala de luxo com árvore de Natal. 0 a 0,4: ele na escada ao lado da árvore. 0,5 a 2, close: a mão acende um isqueiro e põe fogo no topo da árvore. 2,5 a 3,5, aberto: a árvore pegando fogo no alto. 4 a 5, close: a árvore é feita de maços de notas de 100 e está em chamas. Texto: "WHEN THE MONEY COMES, DON'T DARE TO OPEN YOUR MOUTH…". 5,2, corte: ele de pé na frente da árvore de notas, com o "11:11", o "2 2 2" na vertical e bandeiras dos EUA. Fala: "There is a woman lying down right now with her phone in her hand. If that woman is you, pay very close attention. Archangel Michael asked me to deliver this message today."
+- **m10 (conta D, espanhol; cortes 2,1, 3,5 e 4,3).** Rua de Nova York à noite, com neve. 0 a 2: ele anda com uma maleta dourada até uma senhora sem-teto num banco. 2 a 3: abre a maleta, cheia de maços de 100, e pega um. 3,5 a 4: entrega o maço; ela chora. 4,3, corte: ele na rua, apontando, com o "222". Fala: "Vas a cometer un gran error si ignoras esto. Una mujer vio este vídeo antes que tú, lo pasó de largo y perdió una bendición que podría haber liquidado todas sus deudas de tarjetas de crédito."
+
+**Família 2, o ritual escondido**
+- **m03 (conta C, espanhol; corte 6,3).** Varanda com neve, câmera no chão. Agachada, ela levanta o capacho "PROSPERITY", derrama sal de um pote azul embaixo e baixa o capacho. "222" no canto. A voz entra por cima a partir de ~2,2: "Una mujer antes que tú pasó de largo este vídeo y acaba de perder una enorme bendición financiera que venía directamente del universo." 6,3, corte: ela mais perto, com o pote na frente.
+- **m04 (conta D, espanhol; corte 6,0).** Ajoelhado ao lado da cama de lençol rosa, ele derrama sal rosa num prato rosa e empurra o prato para debaixo da cama. Texto: "No le cuentes a nadie lo que está a punto de pasarte…". 6,0, corte: close dele apontando. Fala: "Después de ver este vídeo no digas ni una palabra. Una mujer de tu familia que ahora está en el cielo…"
+- **m09 (conta C, espanhol; cortes 1,1, 1,7, 2,1, 4,2 e 6,6).** 0 a 1: agachada na porta aberta da picape, com um pote de vidro de canela. 1,5, close: abre o pote. 2 a 3,5, close: levanta o tapete do carro e derrama a canela no carpete, numa nuvem de pó. 4: baixa o tapete. 4,5 a 6,5: entra e senta ao volante. Texto: "Cuando llegue el dinero… no le cuentes a nadie lo que hiciste 🤫". 6,6, corte: close dela apontando. Fala: "La primera persona millonaria de tu familia vas a ser tú, y sucederá este diciembre."
+- **m25 (conta I, inglês; cortes 1,1, 1,6, 2,4, 4,9, 5,9 e 6,7).** O mesmo hook do m09, em inglês. 0 a 1: agachada na porta da picape, com o pote de canela. 1,5, close: abre o pote. 2: olha para a câmera. 2,5 a 3,5, close: joga uma pitada de canela no tapete. 4 a 4,5: alisa e cobre. 5 a 6,5: entra e senta ao volante. Texto: "When the money arrives Don't tell anyone what you've done 🤫" e o "11:11". 7, corte: selfie ao volante. Fala: "The first millionaire in your family is going to be you, and it's happening this December."
+- **m16 (conta E, inglês; corte 3,5).** Quarto à noite, com luz vermelha. 0 a 2,5: ajoelhado no tapete, ele empurra um copo d'água com sal para debaixo da cama. 3,0: olha para a câmera e faz o "shh". 3,5: aponta. 4,0, corte: sentado, com o copo e a moeda na mesa da frente, o "888" e o "11:11". Texto: "If you need urgent and unexpected money, do this immediately / IT ALMOST SEEMS ILLEGAL". A voz entra aos 3,25: "Put a coin inside a glass of water and salt under your bed tonight. And after you do it, keep your mouth shut. Do not tell anyone what you did."
+- **m23 (conta H, espanhol; o clarão aos 7,0).** Sentada no chão ao pé da cama, à noite, com o "11:11". 0 a 0,5: o "shh" com o dedo. 1 a 3: despeja sal de um pote de vidro num prato branco. 3,5 a 4,5: alisa o sal. 5 a 6,5: empurra o prato para debaixo da cama. 7,0: o clarão branco. 7,5: ela com o pote na mão. Fala: "Mantén la boca cerrada si este vídeo apareció para ti el lunes 30…". Sem texto no topo.
+
+**Família 3, o ritual em close com a instrução por cima**
+- **m01, m06, m14 e m17 (conta A, inglês; corte ou clarão aos 5,1 a 6,0).**
+  - **A fórmula, nos 4:** close de mãos mais velhas fazendo algo com uma calcinha, numa pia de banheiro: o perfume borrifado dentro dela (m01, a vermelha de renda; m06, a amarela; m14, a vermelha de cetim) ou um pau de canela dobrado dentro dela (m17, a azul).
+  - **A voz,** nos 3 do perfume, vem por cima desde o 1º quadro: "Spray some perfume inside your panties tonight and don't tell anyone." No m17 (a canela), o hook não tem fala.
+  - **O texto:** "Do this once, and you'll understand why." (m01, m06, m17) ou "It works so fast it's scary…" (m14).
+  - **A passagem** (corte seco no m01; o clarão branco no m06, no m14 e no m17) leva à senhora sentada, com a calcinha na mão, a ametista e a vela na frente, e o "222" (no m06, também o "444").
+  - **As falas:** "I know this might sound ridiculous, but you'll thank me for the rest of your life after watching this video. This is the fourth time the universe has tried to communicate with you." (m14); "I don't know your name, but if this video found you before December 6th, it's not a coincidence." (m06); "Keep your mouth shut. On November 25th, something very important is going to happen in your life." (m17)
+- **m22 (conta G, espanhol; corte 7,3).** 0 a 0,5: ela lambe o dedo. 1 a 1,5: levanta a blusa. 2 a 7, close da barriga: o dedo molhado faz uma cruz no umbigo. A voz vem por cima: "Haz una cruz en tu ombligo con tu propia saliva antes de salir de casa. Sé que parece ridículo, pero te vas a enriquecer tan rápido…". Texto: "NADIE PUEDE SABER QUE HACES ESTO…" (o "PUEDE SABER" em vermelho). 7,5, corte: ela sentada à mesa, com a estátua de São Miguel na frente: "…que la gente te preguntará si vendiste tu alma a Satanás o si hiciste algún tipo de brujería."
+- **m15 (conta D, espanhol; sem corte).** À mesa, ele segura um pé de frente para a câmera, com notas de 100 na sola, e enrola filme plástico em volta delas. Já está em ação no 1º quadro. Texto: "ESTE RITUAL FUNCIONA TAN RÁPIDO QUE DA MIEDO". Aos 2,8 ele fala, apontando, com o pé ainda no quadro: "Vas a cometer un gran error si ignoras esto…"
+
+**Família 4, a água que fica preta**
+- **m07 (conta D, espanhol; corte 4,3).** Na cama, ele solta dentes de alho num copo d'água. 2,5 a 4, close: a água fica preta. Texto: "Si el agua se pone negra, mantén este secreto…". 4,3, corte: ele com o copo. Fala: "¿Por qué crees que esta agua se puso completamente negra? Después de ver este video no digas ni una palabra. Una mujer de tu familia que ahora está en el cielo…"
+- **m11 (conta E, inglês; corte 1,4 e o recorte branco aos 5,0).** Banheiro, de roupão. 0 a 1,4: ele derrama um líquido laranja de um pote no vaso. 1,5 a 4,5, de cima: a água amarela, a mão solta algo dentro e a água escurece até ficar preta. 5,0: o recorte branco. 5,2: ele sentado ao lado do vaso, com a água preta soltando vapor e o "222". Texto: "IF THE WATER TURNS BLACK, DON'T SAY A WORD…". Fala: "Why do you think this water turned completely black? After watching this video, do not tell anyone what you just heard."
+- **m20 (conta F, espanhol; corte 7,4).** 0 a 1,5: sentada ao lado do vaso, ela mostra um pote de vidro cheio de dentes de alho. 2 a 3,5, de cima: despeja o alho no vaso. 4,0: a mão aperta a descarga. 4,5 a 6: a água gira. 6,5 a 7: a água fica preta, com espuma. Texto: "SI EL AJO SE PONE NEGRO, NI TU FAMILIA DEBE SABERLO…". 7,5, corte: agachada ao lado do vaso, com o "11:11" e o "444". Fala: "¿Por qué crees que esta agua se puso completamente negra? Después de ver este video no digas ni una palabra…"
+
+**Família 5, o desafio da contagem**
+- **m02 (conta B, espanhol; corte 9,5).** No carro, ela fala desde o 1º quadro, segurando uma coisinha seca acima da cabeça com as 2 mãos: "Pide un deseo en los próximos 5 segundos." 3 a 8: conta 5, 4, 3, 2, 1 nos dedos. 8 a 9: "¿Lo pediste?". 9,5, corte: mais perto, apontando, com o "222". Fala: "Después de ver este video mantén la boca cerrada."
+- **m12 (conta D, espanhol; sem corte).** O mesmo formato: no carro, uma nota de dólar dobrada acima da cabeça; "Pide un deseo en los próximos 5 segundos"; 5-4-3-2-1 nos dedos; "¿Lo pediste?"; e "No se les ocurra pasar de largo porque el universo podría dejar pasar su bendición." Com o "777".
+
+**Família 6, a boca fechada como gesto**
+- **m19 (conta D, espanhol; cortes 0,8, 3,0, 5,3 e 6,0).** Banheiro. 1 a 3, close: as mãos abrem um curativo e tiram o papel. 3,5 a 5: ele cola o curativo sobre a boca, olhando para a câmera. 5,5: faz o "shh" com o dedo na boca tapada. Texto: "ESTE RITUAL FUNCIONA TAN RÁPIDO QUE DA MIEDO". 6,0, corte: ele já sem o curativo, apontando. Fala: "Una mujer de tu familia que ahora está en el cielo, creo que es la que te llamaba por un apodo que ya nadie usa, me pidió que te hiciera llegar un mensaje que no puede esperar."
+- O "shh" também abre o m23 e fecha o hook do m16 (acima). O hook do colega de curso (proposta 6.3.5) termina do mesmo jeito.
+
+### 4.5 O que eu tiro disso (confirme ou derrube)
+1. **O hook do nicho termina num resultado ou num segredo, não só numa ação.**
+   - Em 11 dos 26, o resultado aparece na tela antes da fala (o dinheiro, a água preta).
+   - Nos rituais escondidos, o "esconder" é o segredo, e o texto promete o resultado.
+2. **Os nossos 6 hooks planejados ficam no meio do caminho.** São da família do ritual, mas sem o esconder, sem a instrução estranha dita por cima e sem um resultado na tela:
+
+   | Vídeo | O hook | O texto na tela |
+   |---|---|---|
+   | nora92 | o ímã puxando clipes de uma tigela | "Watch what gets pulled toward you..." |
+   | nora93 | a chave tirada de um pote | "One door is about to open for you..." |
+   | nora94 | as cartas 1 e 2 viradas para baixo | "Pick 1 or 2 before I turn it over 👇" |
+   | nora95 | a câmera coberta e o papel dos 3 signos | "Only 3 signs should see this... 🤫" |
+   | nora96 | o "shh" e o sal rosa derramado num prato (sem esconder o prato) | — |
+   | nora97 | a folha de louro na carteira | "Keep this close before you leave home..." |
+
+   Os nossos textos prometem um mistério; os do nicho prometem dinheiro e pedem segredo. O único da família 1 é o da bolsa de dinheiro (proposta 6.3.5).
+3. **A voz entra antes de a imagem trocar** (até 0,3 s), e o corte é seco ou com um clarão branco. É edição, sem crédito a mais.
+4. **O que a gente sabe do Muse** (a ferramenta que gera os nossos clipes):
+   - **Sai bem:** 1 clipe com 1 ação simples e 1 objeto (abaixar e pegar, derramar, empurrar).
+   - **Sai mal:**
+     - o que tem de acontecer "sem querer": uma caneta caindo levou 3 tentativas e não caiu;
+     - a mão escrevendo ou desenhando, que está proibida.
+   - **Nunca testado:** a água mudando de cor, a chuva de notas e um caminho por 3 a 5 lugares (o alçapão, a escada, o corredor, o cofre).
+   - **A nossa regra 4c:** o hook sai de 2 imagens e 3 clipes de ~2 a 4 s, e eu junto na edição. Um caminho como o do m13 pediria de 4 a 5 imagens.
+5. **Os limites do dono para os hooks:**
+   - o aviso do curso de 22/09 e o do professor de 03/12 contra copiar vídeo;
+   - a decisão de 04/12: "não adianta ficar copiando dos outros, que vai saturar… eu não sei o que a minha conta aceita e preciso descobrir".
+
+   Então: hooks no padrão das famílias, com o objeto, o esconderijo e o texto da Nora, e não a cópia destes 26.
+6. **O Face.** Nos vídeos do Face, a regra 4.1 tira o dinheiro, a ameaça e os selos. Um hook com dinheiro na tela vai só no Insta; a versão A do teste A/B do Face precisaria de outro hook ou de outra versão sem o dinheiro.
+7. **Uma pergunta para você:** o teste mais limpo que isso sugere é o corpo do nora96 (o mesmo dos 4 vídeos acima) com um hook diferente a cada vez, um por dia, e o resto igual. Você faria assim, ou com um corpo nosso que já rodou (o pacote do nora81)?
+8. **A Nora tem ~40 anos.** Das 9 contas, 3 têm mulheres grisalhas de 50 a 65+ e 2 têm homens. A persona mais velha é a que mais aparece entre as que fazem o ritual em close (a conta A). Isso não muda os vídeos desta semana, mas entra no seu diagnóstico.
+9. **Os sons destes 26:** a análise de áudio (onde entram o riser, o whoosh e o impacto em cada hook) ainda está rodando. Mando na próxima mensagem se mudar alguma coisa no que eu peço.
 
 ---
 
@@ -262,9 +424,14 @@ Você citou o anúncio de 02/12/2026 sobre conteúdo realista de IA sem rótulo 
   - o story novo todo dia, com o rótulo de IA;
   - no Face, o pedido de comentário sem troca.
 
-### 6.2 Propostas de 05/12, pelos números da parte 1 (esperam o ok do dono; quero a sua opinião)
+### 6.2 Propostas de 05/12, pelos números da parte 1 e pela mineração da parte 4 (esperam o ok do dono; quero a sua opinião)
 1. **O pedido dos aquecimentos mais cedo:** nos 7 aquecimentos que faltam (aq03 ao aq09), o "me segue e comenta" sobe para logo depois da promessa (~8 a 12 s), porque no fim só 12% a 19% ouvem. O fim continua. Se o pedido estiver num take separado, é só edição; se não, ele precisa ser gerado de novo.
-2. **Um vídeo de venda curto (20 a 40 s) contra um longo, com o mesmo gancho:** os 2 vídeos de ~25 s distribuíram 3 a 4 vezes mais que o de venda de 1:25. A pesquisa oficial monta roteiros de 20 a 35 s, e o Iorhan fala em vendas com 20 a 40 s.
+2. **Um vídeo de venda curto (20 a 40 s) contra um longo, com o mesmo gancho:** os 2 vídeos de ~25 s distribuíram 3 a 4 vezes mais que o de venda de 1:25. A pesquisa oficial monta roteiros de 20 a 35 s, e o Iorhan fala em vendas com 20 a 40 s. Contra: os 26 vídeos do nicho (parte 4) têm de 1:32 a 2:47.
+3. **Da mineração dos hooks (parte 4):**
+   - **o teste limpo do hook:** o mesmo corpo, com um hook novo por dia (a pergunta 4.5.7);
+   - **o hook termina escondendo ou mostrando um resultado:** no nora96, o clipe termina empurrando o prato de sal para debaixo da cama;
+   - **o texto do hook diz o resultado e o segredo,** não o mistério (no Face, sem a palavra "money");
+   - **a edição do hook:** a voz até 0,3 s antes do corte, o clarão branco e a voz do T01 por cima dos clipes.
 
 ### 6.3 Propostas que já estavam abertas (também esperam o ok; quero a sua opinião)
 1. **O CTA ligado ao funil nos 6 de venda:** só o take do CTA, o texto do story e a legenda passam a falar das 3 cartas e de 2027, mantendo a força do vídeo. A sua frase ("Tap my profile picture and open my story to choose your three cards for twenty twenty-seven") é a base.
@@ -306,17 +473,20 @@ Você citou o anúncio de 02/12/2026 sobre conteúdo realista de IA sem rótulo 
    - a 1ª frase falada (até 22 palavras);
    - por que segura a mulher americana de 45+.
 
-   **Os limites:** nada de mão escrevendo ou desenhando; nada de brilho, luz ou estrelas feitos pela IA; um objeto do dia a dia ou do nicho; e movimento ou surpresa a cada 1 ou 2 s. **E o que pedir em cada hook:**
+   **Os limites:** nada de mão escrevendo ou desenhando; nada de brilho, luz ou estrelas feitos pela IA (o clarão branco é transição de edição e pode); um objeto do dia a dia ou do nicho; e movimento ou surpresa a cada 1 ou 2 s; o que o Muse faz e não faz (parte 4.5.4). **Nas famílias da parte 4.2, sem copiar nenhum dos 26.** **E o que pedir em cada hook:**
    - pelo menos 3 ligados ao que o funil entrega (as 3 cartas, o 2027, o 11:11);
    - pelo menos 2 do amor;
+   - pelo menos 4 que terminem escondendo algo ou mostrando um resultado (as famílias 1, 2 e 4), com a versão do Face sem dinheiro;
+   - o texto na tela no par do nicho (o resultado e o segredo);
    - para cada um, o vídeo de venda (nora92 a nora97) em que você o usaria.
+   - **E, para os 6 hooks que já planejamos (a tabela da parte 4.5.2):** manter, trocar ou ajustar cada um (o texto na tela incluído), com o motivo.
 6. **Um vídeo de venda curto (30 a 40 s),** com a força do corpo da maioria (não reflexivo), em Insta e Face. É o braço curto do teste da proposta 6.2.2.
 7. **A bio:**
    - a avaliação das 2 bios de hoje;
    - 3 bios novas para o Insta (até 150 caracteres) e 3 para o Face (até 101), em inglês dos EUA, sem link, com a Nora declarada IA, prometendo o que o quiz cumpre;
    - o que mudar nos destaques (nomes, ordem, quais criar) e na nota da foto;
    - para cada sugestão, por que ela faria quem chega pelo vídeo tocar no story.
-8. **A sua opinião sobre as propostas da parte 6:** o teste A/B do Face, as 2 de 05/12 e as 5 que estavam abertas. Para cada uma: sim, não ou como mudar, com o motivo.
+8. **A sua opinião sobre as propostas da parte 6:** o teste A/B do Face, as 3 de 05/12 (com as 4 da mineração) e as 5 que estavam abertas. Para cada uma: sim, não ou como mudar, com o motivo.
 9. **As fontes da Meta** (parte 3.8), com o endereço e a frase.
 
 ---
