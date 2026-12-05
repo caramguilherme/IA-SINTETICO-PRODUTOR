@@ -1846,21 +1846,21 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 
 ### 05/12/2026 ~10h46 - o nora91 no Insta com ~2 dias e 8h30 (Insights; prints `MATERIAIS-PRINTS-METRICAS-05-12/nora91-ig-insights-1.png` a `-5.png`; só o registro)
 - 139 views (123 em 03/12 ~12h15), 128 viewers, tempo médio 7 s, 0 follow, 0 visita ao perfil. O gráfico parou em ~140 desde 03/12, um pouco abaixo do reel típico (~150).
-- Skip 54,3%; like 1,6%; save 0,8%; repost 0,0%; comentário 0,8%. 2 curtidas (aos 0:00 e a ~1:00), 1 comentário, 1 salvo, 0 compartilhamento.
+- Skip 54,3%; like 1,6%; save 0,8%; repost 0,0%; comentário 0,8%. 2 curtidas (aos 0:00 e a ~1:00), 1 comentário (0 de fora), 1 salvo, 0 compartilhamento.
 - **A curva (o aluno, a % que fica):** 3 s 46%, 8 s 15%, 15 s 8%, 30 s 4%, 42 s 2%, 60 s 2%, 75 s 2%, 85 s 2% (o vídeo tem 1:25; em 03/12, com ~10 h, eram 47% e 13% aos 3 e 8 s).
 - 94,9% não seguidores. Idade: 45+ 61,6% (45-54 26,1%, 35-44 21,7%, 55-64 18,8%, 65+ 16,7%). Países: EUA 42,0%, Austrália 8,0%, Canadá 7,2%, Reino Unido 5,8%, Irã 4,3% (sem Índia no top 5).
 
 ### 05/12/2026 ~10h50 - o aq01 no Insta com ~34h40 (Insights; prints `MATERIAIS-PRINTS-METRICAS-05-12/aq01-ig-insights-1.png` a `-5.png`; só o registro)
 - **622 views**, 508 viewers, tempo médio 10 s, **4 follows**, 0 visita ao perfil. O gráfico subiu de 04/12 até ~600 no começo de 05/12 e quase parou, muito acima do reel típico (~130).
-- Skip 50,0%; like 3,6%; save 1,3%; repost 0,0%; comentário 0,6%. 19 curtidas, 3 comentários (quantos de fora: a conferir), 2 compartilhamentos, 7 salvos.
+- Skip 50,0%; like 3,6%; save 1,3%; repost 0,0%; comentário 0,6%. 19 curtidas, 3 comentários (2 de fora), 2 compartilhamentos, 7 salvos.
 - As curtidas no tempo: ~15% de 0 a 2 s, ~7% aos ~4 a 5 s, ~14% aos ~10 s, ~7% aos ~19, ~22 e ~24 s.
 - **A curva (o aluno, a % que fica):** 3 s 54%, 5 s 42%, 8 s 32%, 12 s 26%, 15 s 21%, 20 s 18%, 24 s 10% (o vídeo tem 0:24).
 - 99,2% não seguidores. Idade: 45+ 58,3% (35-44 24,2%, 45-54 22,4%, 55-64 19,9%, 65+ 16,0%). Países: EUA 24,7%, **Índia 13,2%**, Canadá 7,0%, Reino Unido 5,1%, Grécia 4,6%.
 
 ### 05/12/2026 ~10h53 - o aq02 no Insta com ~20h10 (Insights; prints `MATERIAIS-PRINTS-METRICAS-05-12/aq02-ig-insights-1.png` a `-5.png`; só o registro)
 - **375 views**, 331 viewers, tempo médio 7 s, **3 follows**, 0 visita ao perfil. O gráfico ainda sobe, bem acima do reel típico (~150).
-- Skip 46,0%; like 2,4%; save 0,0%; repost 0,0%; comentário 0,6%. 8 curtidas, 2 comentários (quantos de fora: a conferir), 0 compartilhamento, 0 salvo.
+- Skip 46,0%; like 2,4%; save 0,0%; repost 0,0%; comentário 0,6%. 8 curtidas, 2 comentários (1 de fora), 0 compartilhamento, 0 salvo.
 - As curtidas no tempo: ~15% a ~1 s, a ~5 a 7 s, a ~9 a 10 s e a ~25 s.
 - **A curva (o aluno, a % que fica):** 3 s 56%, 5 s 41%, 8 s 28%, 12 s 20%, 15 s 15%, 20 s 11%, 24 s 6%, 25 s 5% (o vídeo tem 0:25).
 - 99,7% não seguidores. Idade: 45+ 61,4% (45-54 25,3%, 35-44 23,4%, 55-64 20,1%, 65+ 16,0%). Países: EUA 14,9%, Reino Unido 8,4%, Canadá 5,4%, Alemanha 4,1%, Grécia 3,8% (o post de dia, às 14h45; sem Índia no top 5).
-
+- **Os comentários (o aluno, 05/12 ~10h55):** "no insta e no face eu comentei a mesma coisa… só tirar 1 comentario de cada video… não respondi nenhum". De fora: Insta aq01 2, aq02 1, nora91 0; Face aq01 0, aq02 1, nora91 0.
