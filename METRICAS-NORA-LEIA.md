@@ -1791,3 +1791,13 @@ Todos os posts do Insta desde 27/10 (o Manifestation), pela hora de Brasília, c
 - **Tracker:** 0 cliques em 02/12 e em 03/12 (até 11h29). Com ~120 a 170 views no Insta, ~50 a 80 no Face e 2% chegando aos 60 s, quase ninguém chega ao CTA: o gargalo continua antes do clique.
 - **Para os próximos painéis (proposta; espera o ok do aluno):** (1) nada de pedido nos primeiros 8 s dos vídeos de venda: o T03 volta a ser uma frase que segura ("Now, this part matters." ou o re-gancho da mineração); (2) nos aquecimentos, o pedido (comentar, seguir, mandar) sai do 2º take e vai para depois da promessa principal (~10 a 15 s); (3) a abertura do nora91 entra como candidata na reconstrução do nora92 ao nora97, junto com o que a mineração trouxer.
 - **A régua de 24 h do nora91:** ~02h14 de 04/12. **Dashboard:** asset `/_blob/d2841455bb05abbef759159f316c8e45`, `datasets/metricas` na versão 3.
+
+## 05/12/2026 ~01h10, a Nora lida pelo método da aula 5 do sprint (a pergunta do aluno: "e sobre os numeros, metricas, graficos que ele ensinou a ler"; `MATERIAIS-SPRINT-5-04-12/LEIA.md`; os desenhos em `slides/graficos-retencao-13-00-a-17-00.jpg`)
+- **Os 3 números (cliques, checkouts, vendas):** de 27/10 a 25/11, ~75 cliques para 1 venda (novembro até 25/11: 64 cliques, 1 checkout, 1 venda). A régua dele vai de 1 venda a cada 102 a 875 cliques; a nossa, ~330. Com 1 venda, a taxa não se lê ("um vídeo só não prova nada"). O que se lê é o volume: 0 a 5 cliques por dia desde 28/11 (0 em 02 e 03/12).
+- **O sintoma:** "não está viralizando" (o Insta em ~120 a 200 desde 11/11; o Face em ~50 a 215 desde 29/11) → pela tabela dele, o problema é o hook, antes do body e do CTA.
+- **As 3 formas do gráfico (o desenho dele) e os nossos:**
+  - cai quase toda no começo = o hook: o nora90 (30% aos 3 s) e o nora87 (35%);
+  - passa do hook e despenca no começo do body = o body: o nora91 (47% aos 3 s, 13% aos 8 s, onde entrava o pedido do T03);
+  - desce devagar, fica perto de 50% e só cai no fim = o vídeo bom: nenhum da Nora. O melhor do período, o nora84, fez 54% aos 3 s, 40% aos 8 s e 20% aos 15 s, e todos ficam em 1 a 3% aos 60 s.
+- **O CTA:** no fim, onde chegam 1 a 3% (2 a 4 pessoas por vídeo): por isso os cliques não sobem, e o CTA ainda não pode ser julgado.
+- **A conclusão pelo método:** o degrau é o hook (os 3 primeiros segundos), como o Gustavo disse em 03/12 ("se não tá viralizando tem que focar em hook"). Os de venda desta semana já testam isso (um hook visual por vídeo, o corpo da maioria fixo). **Daqui em diante, cada leitura diz em qual das 3 formas a curva ficou e o sintoma**, além da régua de 24 h.
