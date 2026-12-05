@@ -1801,3 +1801,19 @@ Todos os posts do Insta desde 27/10 (o Manifestation), pela hora de Brasília, c
   - desce devagar, fica perto de 50% e só cai no fim = o vídeo bom: nenhum da Nora. O melhor do período, o nora84, fez 54% aos 3 s, 40% aos 8 s e 20% aos 15 s, e todos ficam em 1 a 3% aos 60 s.
 - **O CTA:** no fim, onde chegam 1 a 3% (2 a 4 pessoas por vídeo): por isso os cliques não sobem, e o CTA ainda não pode ser julgado.
 - **A conclusão pelo método:** o degrau é o hook (os 3 primeiros segundos), como o Gustavo disse em 03/12 ("se não tá viralizando tem que focar em hook"). Os de venda desta semana já testam isso (um hook visual por vídeo, o corpo da maioria fixo). **A regra (proposta 16.4, corrigida às ~00h50 porque eu tinha escrito "daqui em diante" sem o ok dele; aprovada pelo aluno às ~01h05 de 05/12, "1- pode virar regra sim", e agora na 13.5 do `REGRAS-DA-NORA.md`, com o `ler_curva.py` obrigatório na skill `metricas-nora`):** cada leitura diz em qual das 3 formas a curva ficou e o sintoma, pelo `ferramentas-painel/ler_curva.py`, além da régua de 24 h. A 13.5 (o Robert, 25/11) já manda dizer onde a curva cai e o conserto.
+
+### 05/12/2026 ~10h20 - a Biblioteca do Face (print do aluno; `MATERIAIS-PRINTS-METRICAS-05-12/face-biblioteca-05-12-1020.png`; só o registro, a leitura vem com o "terminei")
+O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights vêm em seguida). Os últimos 28 dias (7/11 a 5/12):
+| Post | Hora (Biblioteca) | Idade | Views | Visualizadores | Engaj. | Seguidores | Impressões | Coment. | Distribuição | Tempo total | Médio | 3 s | 1 min |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| noraaq02-FACE | 04/12 14h44 | ~19h35 | 248 | 216 | 6 | 0 | 222 | 2 | −0,5x | 20min50s | 6 s | 88 (35,5%) | 0 |
+| noraaq01-FACE | 04/12 00h12 | ~34 h | 212 | 196 | 4 | 1 | 200 | 1 | −1,0x | 16min31s | 5 s | 64 (30,2%) | 0 |
+| nora91-FACE | 03/12 02h11 | ~2 dias e 8 h | 102 | 90 | 4 | 0 | 91 | 1 | −0,8x | 8min46s | 6 s | 32 (31,4%) | 0 |
+| nora90-FACE | 02/12 02h25 | ~3 dias e 8 h | 52 | 43 | 2 | 1 | 45 | 1 | −1,0x | 6min54s | 9 s | 16 (30,8%) | 0 |
+| nora89-FACE | 01/12 03h09 | ~4 dias e 7 h | 215 | 202 | 1 | 0 | 209 | 1 | −6,4x | 28min9s | 8 s | 74 (34,4%) | 4 |
+| nora88-FACE | 30/11 23h53 | ~4 dias e 10 h | 186 | 169 | 4 | 0 | 172 | 1 | −7,3x | 27min15s | 9 s | 60 (32,3%) | 3 |
+| nora87-FACE | 30/11 03h10 | ~5 dias e 7 h | 203 | 193 | 1 | 0 | 197 | 1 | −8,2x | 15min41s | 5 s | 79 (38,9%) | 3 |
+- **A hora exata do aq01 é 00h12 de 04/12** (a Biblioteca: "Ontem à 00:12"); a do aq02, 14h44.
+- O Face do aquecimento não leva o comentário da Página (`build_aquecimento_0312.py`: "Nenhum no Face"): o 1 comentário do aq01 e os 2 do aq02 devem ser de outras pessoas (a conferir).
+- O nora91-FACE passou de 77 (~9h30) para 102; o nora90-FACE ficou em 52; o nora87, o nora88 e o nora89 pararam.
+- **O story venceu em 05/12 ~01h** e não há outro no ar (`FATOS-DO-ALUNO.md`): os cliques do STORYIG de 05/12 saem baixos por isso.
