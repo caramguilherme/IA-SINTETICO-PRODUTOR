@@ -294,6 +294,7 @@ O texto de correção foi mandado ao aluno para colar antes de ela seguir para o
   - o nora96 fica com o sal;
   - a parte 7 da nossa resposta, revogada;
   - "não refaça as copies".
+  - **~20h50, o aluno perguntou o que mandar agora:** este texto, com a 1ª frase sem "as dos nossos painéis ficam como estão" (o teste da nossa copy × a Versão A dela no nora93 e no nora97 espera o ok dele; se ele topar, eu ajusto a Versão A às regras do Muse, sem pedir nada a ela).
 - **As propostas dela que o aluno decide** estão na `FILA`, na seção "Da 3ª resposta da outra IA".
 
 ### A correção (05/12 ~20h45; o aluno: "Com base no que você está afirmando que as copies dela ficou mais fraca?… o que ela sugeriu é uma copy com base no AIDA… e tirar as ameaças")
