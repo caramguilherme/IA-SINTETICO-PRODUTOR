@@ -1829,3 +1829,13 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - 1 reação, 3 cliques, 2 comentários (1 de fora, "Cancer"; 1 a resposta da Página), 0 compartilhamento, 0 seguidor novo; 99,6% não seguidores.
 - Reels 96%; Sugestões 95,6%. Idade: 45+ 71,1% (45-54 28,6%, 55-64 24,7%, 65+ 17,8%).
 - O post mostra "Conteúdo de IA": o rótulo foi marcado.
+
+### 05/12/2026 ~10h37 - o aq01 e o nora91 no Face (Insights; prints `MATERIAIS-PRINTS-METRICAS-05-12/aq01-face-insights-1.png` e `-2.png`, `nora91-face-insights-1.png` e `-2.png`; só o registro)
+| Face | idade | views | vs. o típico | 3 s | média | 20 s | assistido | reações | cliques | comentários de fora | compart. | seguidores novos | 45+ | Sugestões | rótulo de IA |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| aq01 (0:26) | ~34h25 | 212 | acima desde o começo (~210 × ~170) | 30,2% | 5 s | 5,3% | 19% | 3 | 0 | 0 (o 1 é da Página) | 0 | 1 | 69,8% | 94,8% | sim |
+| aq02 (0:25) | ~19h50 | 248 | acima desde ~3 h (~230 × ~170) | 35,9% | 6 s | 7,5% | 23% | 1 | 3 | 1 ("Cancer") | 0 | 0 | 71,1% | 95,6% | sim |
+| nora91 (0:46) | ~2 d 8 h | 102 | ABAIXO o tempo todo (~100 × ~175) | 31,4% | 6 s | 6,0% | 12% | 3 | 0 | 0 (o 1 é o da Página, com o link) | 0 | 0 | 75,5% | 98,0% | não (antes da 7.0) |
+- A maioria sai em 0:02 no aq01 e no aq02, e em 0:01 no nora91. A curva lida do gráfico: aq01 ~30% aos 3 s, ~20% aos 8 s, ~13% aos 10 a 15 s; nora91 ~30% aos 3 s, ~13% aos 10 s, ~5% aos 40 s.
+- Países: "sem dados suficientes" nos 3.
+
