@@ -668,6 +668,9 @@ def montar(nn):
                                    'anexar': f'só a {FOLHA} (a folha nova, da Nora com ~40 anos, em 1K)',
                                    'quadros': f'1 imagem por vez. {conf} Salve como {nome_img}.', 'prompt': prompt}]}
     h = v.get('hook')
+    # 05/12 ~11h20 (o aluno: "concordo/aceito"): nos de venda com hook (os 3 clipes da 4c ou o do vídeo copiado), o Face vai pelo teste A/B,
+    # A = com o hook e B = sem o hook (regra 4.9; MATERIAIS-TESTES-AB-FACE/LEIA.md)
+    ab = bool(v.get('hook') or v.get('hook2')) and not v.get('aq')
     if h:   # o hook visual antes da fala (o nora96, a cópia do m02): a imagem do hook, o clipe sem fala e a imagem das falas, editada da do hook
         pa = B29.pmuse(h['prompt_a'].format(roupa=v['roupa']))
         pc = h['prompt_clip'].format(img_a=h['img_a'], clip=h['clip']); B29._ok(pc)
@@ -740,7 +743,7 @@ def montar(nn):
                    for i in range(n + nf)]
     nums = (' e '.join(f'o {t}' for t, _, _ in v['numeros']) + ' na tela') if v['numeros'] else 'sem número de anjo na tela'
     quando_topo = v.get('topo_quando') or ('só no hook (os ~6 s antes da fala), como no m02' if v.get('topo_so_hook') else 'o vídeo todo')
-    P['texto_tela'] = {'hook': ((f'No hook visual (os 5 a 8 s antes da fala, no Insta e no Face), o texto “{h2["texto"]}”{h2.get("extra_tela", "")}. Depois, na fala: '
+    P['texto_tela'] = {'hook': ((f'No hook visual (os 5 a 8 s antes da fala, no Insta e na versão A do Face), o texto “{h2["texto"]}”{h2.get("extra_tela", "")}. Depois, na fala: '
                                  if h2 else '')
                                 + (f'no Insta, o texto do topo igual ao do vídeo copiado: “{v["topo"]}”, {quando_topo}.' if v['topo'] else
                                    'sem texto no topo, como o vídeo copiado.') + ' No Face, sem texto no topo depois do hook.'),
@@ -819,20 +822,24 @@ def montar(nn):
             + (f' + {tk(n + 1)} (o pedido de comentário: “{v["face_pedido"]}”) + {tk(n)} (o 1º comentário). ' if nf == 3 else f' + {tk(n)} (o 1º comentário). ')
             + 'Ficam fora do Face: o T01 (o Face abre com o gancho gerado de novo) e ' + ', '.join(tk(i) for i in fora)
             + ' (o dinheiro, a ameaça, os pedidos, os prazos e o story; regra 4.1).'
-            + (' O hook visual (os 3 clipes, juntados por mim) vai na frente das 2 versões.' if h2 else ''))
+            + (' O hook visual (os 3 clipes, juntados por mim) vai na frente do Insta e da versão A do Face.' if h2 else '')
+            + (f' NO FACE, O TESTE A/B (decisão sua, 05/12: “concordo/aceito”): {nn}-final-FACE-A (com o hook na frente) e {nn}-final-FACE-B '
+               '(sem o hook, abrindo direto no gancho gerado de novo); o resto igual nas 2.' if ab else ''))
     P['edicao_linha'] = [
         {'quando': 'O que vai em cada vídeo', 'texto': f'Você monta 1 arquivo só, com os {n + nf} takes de fala. A versão do Insta e a do Face eu separo aqui.', 'como': como},
         ({'quando': 'A. Antes de tudo', 'texto': (f'Os 3 clipes do hook ({", ".join(hook_nomes)}) NÃO passam na FusionZ nem no CapCut: mande os 3 como saíram do '
                                                  f'Muse, junto com o {nn}-montado. O CapCut começa direto no {nn}-cortado.'),
-          'como': (f'Eu escolho os melhores pedaços dos 3 e junto o hook (5 a 8 s), na frente do Insta e do Face, com {h2["sons"] if h2 else ""} '
+          'como': (f'Eu escolho os melhores pedaços dos 3 e junto o hook (5 a 8 s), na frente do Insta e da versão A do Face (a B, sem o hook: o teste A/B de 05/12), com {h2["sons"] if h2 else ""} '
                    '(regra 12.4: abusar do riser e dos sons no hook, decisão sua de 04/12). Os takes só do Face ficam no fim, como vieram da FusionZ.')} if h2 else
          {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut: o clipe do hook ({v["hook"]["clip"]}, inteiro, sem cortar) e, logo depois, o {nn}-cortado',
-          'como': ('O hook vai só no Insta (no Face eu abro direto no gancho gerado de novo). O som do hook (o sino e o som que sobe antes da fala) eu ponho '
+          'como': ('O hook vai no Insta e na versão A do Face (a B abre direto no gancho gerado de novo: o teste A/B do Face, decisão sua de 05/12). O som do hook (o sino e o som que sobe antes da fala) eu ponho '
                    'na edição (regra 12.4). Os takes só do Face ficam no fim, como vieram da FusionZ.')} if v.get('hook') else
          {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado', 'como': 'Começa direto no T01, sem gancho visual (como o vídeo copiado). Os takes só do Face ficam no fim, como vieram da FusionZ.'}),
         {'quando': '1. Do começo ao fim', 'texto': f'A música: {v["musica"]}', 'como': 'Começa no 1º quadro, por baixo da voz o vídeo todo (o som da mineração: a música triste, sem batida e baixa em 7 dos 8 vídeos).'},
         {'quando': f'2. Exportar e me mandar {v["prazo"]}', 'texto': 'Exporte SEM nenhum texto e mande aqui no chat do Code',
-         'como': f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). Eu devolvo em ~20 min os 2 prontos: {nn}-final (Insta) e {nn}-final-FACE.'},
+         'como': (f'1080×1920, nome {nn}-montado (acima de 30 MB, link do Drive). '
+                  + (f'Eu devolvo em ~20 min os 3 prontos: {nn}-final (Insta), {nn}-final-FACE-A e {nn}-final-FACE-B (o teste A/B do Face).' if ab else
+                     f'Eu devolvo em ~20 min os 2 prontos: {nn}-final (Insta) e {nn}-final-FACE.'))},
     ]
     P['story'] = {'ja_postado': True, 'nota': nota_story(v)}
     P['pecas'] = {
@@ -854,6 +861,11 @@ def montar(nn):
             (f'Insta: {v["hora"]}, como reel normal no feed. Face: no mesmo horário, sem texto no topo; abre com o gancho gerado de novo (regra 4.2), pede o comentário '
              f'sem troca (“{v.get("face_pedido", "")}”; a palavra da DM automática do Face: {v.get("kw", "")}) e termina no 1º comentário, sem dinheiro, selos, ameaça e '
              'prazos (regra 4.1, 04/12). A legenda no meio da tela; a seta grande no fim. **Marque o rótulo de IA no post, no Insta e no Face** (o Gustavo, 03/12).'),
+            *([f'**O FACE VAI PELO TESTE A/B** (regra 4.9, decisão sua de 05/12; `MATERIAIS-TESTES-AB-FACE/LEIA.md`): Painel de negócios → Todas as ferramentas → '
+               f'Testes A/B → Criar teste A/B. Versão A = {nn}-final-FACE-A (com o hook); Versão B = {nn}-final-FACE-B (sem o hook); formato Reel; a mesma legenda e o '
+               'mesmo rótulo de IA nas 2 (uma variável só). Duração de 30 min a 1 h; a métrica que a lista der mais perto das views (as views, as de 3 s ou o tempo '
+               'médio; nunca as views de 1 min, que nos nossos vídeos ficam entre 0 e 4). Quando o vencedor for postado na Página, o 1º comentário com o link vai nele. '
+               'Na 1ª vez, me mande o print da tela das opções (a métrica e a duração) antes de publicar.'] if ab else []),
         ],
     }
     P['ordem'] = ['pecas', 'prehook', 'central', 'cenas', 'agente', 'silencio', 'textotela', 'story', 'descricao', 'comentario', 'respostasface']
