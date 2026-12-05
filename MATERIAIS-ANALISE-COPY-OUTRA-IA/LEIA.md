@@ -2,6 +2,7 @@
 
 **O que tem aqui:**
 - `PROMPT-ANALISE-COPY-05-12.md` (05/12 ~01h25): o prompt que o aluno mandou ao ChatGPT.
+- `DADOS-DA-CONTA-05-12.md` (05/12 ~10h45): os dados do perfil do Insta e da Página, o funil e o pedido de bio, para o aluno passar à outra IA (a bio do Face espera o print da Página).
 - `RESPOSTA-OUTRA-IA-05-12.md`: a resposta inteira, colada pelo aluno às ~01h39. O link de compartilhamento não mostrava a resposta: na página aparecia "This response couldn't load".
 
 **O que li:** a resposta inteira. Conferi cada número com o `METRICAS-NORA.csv` e o prompt, cada take com o painel do vídeo (o `PACOTE` dos 15 painéis) e cada frase nova com as regras de produção da seção 3 do prompt.

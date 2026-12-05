@@ -34,7 +34,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - **Minutos do GeeLark:** 2.000 comprados em 28 ou 29/11.
 - **A folha da avatar:** do nora92 e do aq02 em diante, a `MATERIAIS-NORA-V5/nora-v5-blueprint.png`, a Nora com ~40 anos (decisão de 04/12 ~13h40; o aluno gera pelos 2 prompts de `MATERIAIS-NORA-V5/PROMPTS.md` e eu confiro). O nora91 e o aq01 saíram com a `nora-v4b-blueprint`, a Nora menos perfeita.
 - **Insta da Nora:** o Status da conta estava todo verde em 01/12 ~03h13, a "Recommendation eligibility" inclusive.
-  - **O perfil:** 164 seguidores e 91 posts. A avatar é a nova (`MATERIAIS-NORA-V4/`) desde o nora86, em 29/11.
+  - **O perfil (05/12 ~10h43):** 173 seguidores, 95 posts e 19,8 mil views em 30 dias; a bio de 04/11, sem link. A avatar é a nova (`MATERIAIS-NORA-V4/`) desde o nora86, em 29/11.
   - **Verificações faciais:** 2, em 13/10 e 17/11.
   - **Destaques:** só "Part 2" e "Reviews"; o aluno quer arrumar depois. O Face segue normal.
 - **Agora (04/12 ~19h20, na caram.guilherme; o "Agora" de 02/12 foi para o `HISTORICO-CLAUDE-MD.md`):**
