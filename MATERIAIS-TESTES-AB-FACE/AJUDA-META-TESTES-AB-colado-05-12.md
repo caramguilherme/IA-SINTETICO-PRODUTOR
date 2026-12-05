@@ -1,4 +1,4 @@
-<!-- O texto da Central de Ajuda da Meta "Sobre os testes A/B de conteúdo no Meta Business Suite" (https://www.facebook.com/business/help/942567712892076), colado pelo aluno em 05/12/2026 ~11h05 BRT, inteiro, como veio (com os links do rodapé). -->
+<!-- O texto da Central de Ajuda da Meta "Sobre os testes A/B de conteúdo no Meta Business Suite" (https://www.facebook.com/business/help/942567712892076), colado pelo aluno em 05/12/2026 ~10h27 BRT, inteiro, como veio (com os links do rodapé). -->
 
 [Começar](https://www.facebook.com/business/help/942567712892076?id=203539221057259#)
 [Anunciar](https://www.facebook.com/business/help/942567712892076?id=203539221057259#)

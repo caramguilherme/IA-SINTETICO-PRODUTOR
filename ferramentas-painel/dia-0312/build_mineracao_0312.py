@@ -668,7 +668,7 @@ def montar(nn):
                                    'anexar': f'só a {FOLHA} (a folha nova, da Nora com ~40 anos, em 1K)',
                                    'quadros': f'1 imagem por vez. {conf} Salve como {nome_img}.', 'prompt': prompt}]}
     h = v.get('hook')
-    # 05/12 ~11h20 (o aluno: "concordo/aceito"): nos de venda com hook (os 3 clipes da 4c ou o do vídeo copiado), o Face vai pelo teste A/B,
+    # 05/12 ~10h30 (o aluno: "concordo/aceito"): nos de venda com hook (os 3 clipes da 4c ou o do vídeo copiado), o Face vai pelo teste A/B,
     # A = com o hook e B = sem o hook (regra 4.9; MATERIAIS-TESTES-AB-FACE/LEIA.md)
     ab = bool(v.get('hook') or v.get('hook2')) and not v.get('aq')
     if h:   # o hook visual antes da fala (o nora96, a cópia do m02): a imagem do hook, o clipe sem fala e a imagem das falas, editada da do hook

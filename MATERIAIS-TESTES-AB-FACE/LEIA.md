@@ -1,7 +1,7 @@
 # Os testes A/B do Face (05/12/2026)
 
 **O que tem aqui:**
-- `AJUDA-META-TESTES-AB-colado-05-12.md`: o texto inteiro da Central de Ajuda da Meta, "Sobre os testes A/B de conteúdo no Meta Business Suite" (https://www.facebook.com/business/help/942567712892076). O aluno colou às ~11h05.
+- `AJUDA-META-TESTES-AB-colado-05-12.md`: o texto inteiro da Central de Ajuda da Meta, "Sobre os testes A/B de conteúdo no Meta Business Suite" (https://www.facebook.com/business/help/942567712892076). O aluno colou às ~10h27.
 - `tela-testes-ab-painel-de-negocios.png`: a tela "Testes A/B" da Página da Nora, com o botão "Criar teste A/B". O caminho é Painel de negócios → Todas as ferramentas → Conteúdo → Testes A/B.
 
 **O que li:** o texto colado, inteiro.
