@@ -782,3 +782,9 @@
 - **As famílias para os hooks do nora98 em diante (banco):** o ritual escondido (6 vídeos, 5 contas), o dinheiro que aparece (8, 4; só no Insta), o ritual em close com a instrução por cima (6, 3), a água preta (3, 3; nunca testado no Muse), a contagem 5-4-3-2-1 (2, 2; 1 take de fala) e o "shh" (3, 3).
 - **A 4ª fonte da S1:** 3 dos 26 terminam com "toca mi foto de perfil, elige tres cartas".
 - **Contra a proposta do vídeo de venda curto (05/12):** os 26 têm de 1:32 a 2:47; o hook curto abre um vídeo longo. A favor do curto, só os nossos aquecimentos.
+
+## Da 2ª resposta da outra IA (05/12 ~19h40; `MATERIAIS-ANALISE-COPY-OUTRA-IA/LEIA.md`, "A 2ª resposta")
+- **O HOOK2 do nora93 com 1 ação só (PROPOSTA; espera o ok):** o painel pede que ela gire a chave para a lente, ponha a chave no chão diante da estátua e ponha o pote ao lado das velas, em ~4 s. A outra IA tem razão: a nossa regra é 1 ação por clipe. Fica "ela gira a chave para a lente e segura".
+- **O hook das 3 cartas no estojo (o hook 1 dela; banco):** ela abre um estojo e mostra 3 cartas viradas para baixo. É o mais ligado ao quiz e vai junto do nora94 com 3 cartas. Fora das 6 famílias do nicho; o texto na tela precisa do par resultado + segredo.
+- **A leitura do story por etapa (PROPOSTA; espera o ok):** em toda leitura com venda, anotar 3 contas: visitas ao perfil ÷ views do Reel, views do story ÷ visitas ao perfil e toques no adesivo ÷ views do story. Hoje anotamos só os toques, e poucas vezes.
+- **Fora:** os 7 hooks de "abrir algo e mostrar um objeto bonito" (o relógio, o calendário, a caixa de joia, as xícaras, a bússola, o sino) e o tom brando ("may", "consider", "reflect"), que já perdeu no Face (nora78-FACE 279 × nora77-FACE 3.650).

@@ -95,3 +95,86 @@
 4. as frases nas regras do Muse (os números por extenso, nada de abertura curta antes da vírgula, até 22 palavras);
 5. 10 hooks no padrão dos vídeos do nicho, descritos quadro a quadro;
 6. as fontes da Meta, com o endereço.
+
+## A 2ª resposta (colada pelo aluno em 05/12 ~19h40; `RESPOSTA-2-OUTRA-IA-05-12.md`)
+**O que veio:** a parte 1 (o diagnóstico), a 2 (o plano de 7 dias), a 3 (primeiro o pedido dos roteiros, depois só o nora92), a 5 (os 10 hooks e os nossos 6) e o "ponto de retomada": o próximo é o nora93. O aluno pediu a ela o item 5 antes do resto.
+
+**O que li:** a resposta inteira. Conferi cada número com o `METRICAS-NORA.csv`, os takes e o hook de cada vídeo com o `PACOTE` dos painéis, cada frase em inglês com as regras do gerador (script `resposta2/scripts/regras2.py` no scratchpad) e cada pedido com as partes 4.5, 6, 7 e 8 da `RESPOSTA-A-OUTRA-IA-05-12.md`.
+
+**O que não li:** os links de imagem de sites de terceiros que o ChatGPT pôs (de novo, contra a parte 8). Não abri nenhum.
+
+### Conferido: o que está certo
+- **Os números batem:**
+  - Insta: as views, os seguidores e o tempo médio (aq01 10 s, aq02 7 s, nora91 7 s); a % de EUA, de Índia e de 45+; os 8 s (32, 28 e 15); os não seguidores (99,2% e 99,7%);
+  - Face: os 3 s (30,2, 35,9 e 31,4), o assistido (19, 23 e 12%) e os 20 s (5,3, 7,5 e 6,0%).
+- **O diagnóstico serve:**
+  - separa 3 problemas: parar a rolagem, continuar assistindo e agir no funil;
+  - os aquecimentos resolvem os 2 primeiros e não o 3º (o aq01 teve 622 views e 0 visita ao perfil);
+  - no Face, o problema está nos 2 primeiros segundos;
+  - nada de pedido de engajamento no começo dos de venda.
+- **O nora92:**
+  - os 17 takes do Insta e os 3 só do Face, sem pular nenhum;
+  - a ordem do Face é a do painel;
+  - o AIDA marcado nas 2 versões;
+  - todas as frases passam nas regras do gerador: números por extenso, até 22 palavras, sem "link", sem palavra curta antes da vírgula. Os "twenty" e "eleven" repetidos são o próprio número.
+- **Os nossos 6 hooks, lidos certo:**
+  - **o HOOK2 do nora93 tem 3 ações em 4 s:** gira a chave para a lente, põe no chão diante da estátua e põe o pote ao lado das velas. Ela tem razão, e a nossa regra é 1 ação por clipe;
+  - o pêndulo girando é o HOOK3 do nora92;
+  - o nora94 com 3 cartas é a nossa proposta 6.3.2.
+- **Os sons dos hooks** seguem a parte 4.6: o efeito em 0,1 s, o riser, o som da própria ação e o whoosh terminando na 1ª palavra.
+- **O funil:**
+  - o story está vencido desde 05/12 ~01h;
+  - o CTA e o story têm de dizer o que a pessoa vai achar (as 3 cartas de 2027, a S1);
+  - as 3 contas: perfil ÷ views, story ÷ perfil, toques ÷ story.
+- **Ela achou os roteiros sozinha:** o aluno não precisa mandar.
+
+### Conferido: onde ela falhou
+1. **A Versão A não é a pedida.**
+   - Pedimos a força da cópia da mineração, com outras palavras: a ameaça leve, o dinheiro, os selos, o "manda para você mesma" e o parente no céu podiam ficar.
+   - Ela avisou que tirou a ameaça, a certeza e a urgência: os T12 a T14 e os 7 minutos do T15 saíram, e o T07 perdeu o "the worst is already over".
+   - 5 dos 17 takes ficaram com "may", "could" ou "consider".
+   - A ponte para as 3 cartas de 2027 só aparece no próprio CTA (T17), não antes dele.
+2. **A reescrita contradiz o diagnóstico dela.**
+   - Na parte 1, o aq02 segura pela abertura concreta ("There's a Cancer woman lying in bed with her phone in her hand…"). O T01 e o T20 do nora92 têm essa mesma abertura, e ela os trocou por frases vagas: "…may be closer to a meaningful turning point…" e "If Scorpio is your sign, take a moment…".
+   - No T05, a dor concreta ("you cry in the shower so nobody hears") virou "you may finally feel the weight".
+   - **A Versão B** tem 8 dos 16 takes com "may", "consider", "reflect", "notice", "explore" ou "meaningful". Esse tom perdeu por 13 vezes no Face (a parte 3.6 que mandamos), e ela recomenda a B como a principal.
+3. **Os hooks: entendeu a forma, não as famílias.**
+   - A forma veio certa: os 3 clipes, os sons, a voz antes do corte e o clarão.
+   - **7 dos 10 estão fora das 6 famílias da parte 4.2:** o estojo, o relógio, o calendário, a caixa de joia, as xícaras, a bússola e o sino. São "abrir algo e mostrar um objeto bonito", e nenhum dos 26 é assim.
+   - **Nas famílias 1, 2 e 4, só 3 dos 4 pedidos:** o 4 (as notas na carteira), o 7 (o chá que muda de cor) e o 8 (a pedra escondida no bolso).
+   - **Nenhum texto na tela segue o par do nicho** (o resultado + o segredo: "When the money comes, don't dare open your mouth…"). Exemplos dela: "Three cards. One next chapter."; "Listen to what matters.". O mais perto é o do hook 4: "An unexpected financial surprise? / Keep this possibility private.".
+   - As 10 primeiras falas estão no tom brando.
+   - O "por que segura a americana de 45+" veio genérico; só o hook 1 fala da idade.
+   - O relógio com os ponteiros em onze e onze é dos que o gerador erra (o 11:11 pode ir na edição).
+4. **O hook não conversa com o corpo,** contra a hipótese do dia 4 dela ("a primeira frase precisa continuar o que o hook visual começou"):
+   - as xícaras e o chá (amor e calma) foram para o nora93, que é a loteria;
+   - a caixa de joia (amor) e a bússola, para o nora95, que é dinheiro;
+   - o calendário e a pedra, para o nora97, a loteria de novo;
+   - no nora92, a 1ª fala do hook 2 ("If eleven eleven keeps catching your eye…") não é o T01 da versão B dela.
+5. **O corpo do teste.**
+   - Ela recusa o nora96 por ser cópia e escolhe o nora81 "desde que seja original".
+   - O briefing já dizia que o corpo do nora81 é o "corpo da maioria", "copiado do que as contas que vendem Appyon usam" (`PROMPT-ANALISE-COPY-05-12.md`, linha 34). Pelo critério dela, ele também não serve, e ela mesma diz que então escreveria um "corpo mestre próprio", que não veio.
+   - O plano de 7 dias põe o mesmo corpo às 21h e à 0h todo dia: 2 por dia, e não 1 hook novo por dia, que foi a nossa proposta. Ela não diz como isso convive com os 6 de venda já roteirizados, que têm 6 corpos diferentes.
+6. **Os erros pequenos:**
+   - **o horário:** ela diz que há "apenas três observações", mas o briefing tem os 17 posts (das 17h50 às 20h, 6 a 25% de EUA; da 0h20 às 02h43, 24 a 54%; linha 136 do prompt);
+   - **"o aq01 teve tempo médio… superior ao dobro"** do nora91: são 10 s contra 7 s;
+   - **o nora95 não tem mão escrevendo.** O papel vem dobrado e ela o abre. O risco real, que ela também cita, é o gerador errar as letras de TAURUS, GEMINI e AQUARIUS, e esse papel está também na imagem das falas;
+   - **no Face, ela trocou a palavra do comentário** ("two two two" por "Scorpio"). As palavras dos 6 de venda são as da DM automática da Página (04/12);
+   - **a 4.5.8 ficou sem resposta:** a Nora de ~40 anos e as contas com mulheres de 50 a 65+;
+   - **as imagens e os links de sites,** contra a parte 8.
+
+### O que ainda falta (ela mesma diz que vem)
+- o nora93 ao nora97;
+- a parte 4 (do aq03 ao aq09);
+- a 6 (o vídeo de venda curto);
+- a 7 (a bio);
+- a 8 (a opinião sobre cada proposta; a 2.6 dela já responde parte: o A/B do Face sim, o curto contra o longo sim, o corpo do nora96 não);
+- a 9 (as fontes da Meta).
+
+### O que serve para nós (propostas; esperam o ok do aluno)
+- **O HOOK2 do nora93 com 1 ação só** (ela gira a chave para a lente e segura): o painel de hoje pede 3 ações em ~4 s.
+- **O hook das 3 cartas no estojo** (o hook 1 dela) como o candidato do funil, junto do nora94 com 3 cartas.
+- **A leitura do story por etapa** (perfil ÷ views, story ÷ perfil, toques ÷ story), anotada em toda leitura de métricas com venda.
+
+### O próximo passo
+O texto de correção foi mandado ao aluno para colar antes de ela seguir para o nora93 (os mesmos erros iam se repetir nos outros 5 vídeos).
