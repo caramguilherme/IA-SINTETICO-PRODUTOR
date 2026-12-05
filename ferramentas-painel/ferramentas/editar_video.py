@@ -268,7 +268,8 @@ def filtros_sons(sp, idx0):
 def checar_sons_mineracao(sp):
     """Regra 12.4b (04/12/2026; o aluno: "quando for fazer o vídeo, na hora da edição, você já sabe certinho onde colocar"): o final de um painel
     da mineração só sai com os sons da linha dele na seção "Na Nora" do som/ONDE-ENTRAM-OS-SONS.md (ou com "nenhum som" na linha).
-    "sons_mineracao": "<motivo>" na spec libera (por exemplo: a versão do Face sem os takes daquele som)."""
+    "sons_mineracao": "<motivo>" na spec libera (por exemplo: a versão do Face sem os takes daquele som).
+    Desde 05/12, todos os arquivos da galeria que a linha nomeia têm que estar nos "sons" (antes bastava 1 som qualquer)."""
     m = re.search(r'(nora(?:aq)?\d+)', os.path.basename(sp.get('saida', '')), re.I)
     if not m or sp.get('sons_mineracao'):
         return
@@ -307,6 +308,12 @@ def checar_sons_mineracao(sp):
         sys.exit(f'regra 12.4b: o {nome} copia um vídeo da mineração e a spec não tem os "sons" dele. A linha do mapa:\n{linha}\n'
                  'Ponha cada um em "sons" ({"arquivo": "galeria-mineracao/<data>/<arquivo>", "pico_em": <s>, "db": <db>}), '
                  'ou "sons_mineracao": "<motivo>" se esta versão não leva (por exemplo, o Face sem aqueles takes).')
+    # 05/12: cada som da galeria que a linha nomeia tem que estar nos "sons" da spec (antes bastava 1)
+    faltam = [a for a in dict.fromkeys(re.findall(r'`([^`]+\.m4a)`', linha))
+              if not any(a in (s.get('arquivo') or '') for s in sp['sons'])]
+    if faltam:
+        sys.exit(f'regra 12.4b: a linha do {nome} no mapa pede {len(faltam)} som(ns) da galeria que a spec não tem: {", ".join(faltam)}.\n'
+                 f'A linha:\n{linha}\nPonha cada um em "sons", ou "sons_mineracao": "<motivo>" se esta versão não leva.')
     print(f'regra 12.4b: o {nome} leva os sons da mineração; a linha do mapa: {linha[:160]}…')
 
 

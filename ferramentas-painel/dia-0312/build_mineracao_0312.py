@@ -473,7 +473,7 @@ HOOK2 = {
         conf1='o pêndulo deitado no tabuleiro, a tigela de vidro CHEIA de clipes prateados e o ímã vermelho de ferradura na mão, sem nenhum clipe',
         conf2='o cacho de clipes pendurado no ímã, que ela segura ao lado do ombro; a tigela com poucos clipes',
         confr='na mesa, ao lado do tabuleiro: a tigela de vidro com poucos clipes e o ímã vermelho com o cacho de clipes grudado',
-        sons='o riser do 1º quadro até o corte para a fala; um estalo curto quando os clipes grudam; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala'),
+        sons='o riser do 1º quadro até o corte para a fala; um estalo curto quando os clipes grudam; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala; o som que sobe do vídeo do sal (o da galeria, do m02) junto com o riser, no último segundo antes da fala'),
     'nora93': dict(
         ia='o 02 da outra IA, a chave no pote', texto='One door is about to open for you...',
         residuo=('on the floor beside the ring of candles, a small round cream ceramic jar with its lid beside it, and on the floor in front of the statue a small '
@@ -490,7 +490,7 @@ HOOK2 = {
         conf1='as mãos fora da oração, segurando o pote de cerâmica creme FECHADO; nada de chave no chão',
         conf2='a chave dourada entre os dedos, ao lado do rosto; o pote aberto na outra mão e a tampa no chão, perto das velinhas',
         confr='no chão: o pote creme com a tampa ao lado, perto do círculo de velinhas, e a chave dourada na frente da estátua',
-        sons='o riser do 1º quadro até o corte para a fala; o sino (o da galeria, do m02) quando a chave aparece; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala'),
+        sons='o riser do 1º quadro até o corte para a fala; o sino (o da galeria, do m02) quando a chave aparece; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala; o som que sobe do vídeo do sal (o da galeria, do m02) junto com o riser, no último segundo antes da fala'),
     'nora94': dict(
         ia='o 25 da outra IA, escolha uma carta (as cartas 1 e 2, como nos vídeos da mineração)', texto='Pick 1 or 2 before I turn it over 👇',
         extra_tela=' e os números grandes “1” e “2” em cima de cada carta, enquanto elas estão na mesa (como nos vídeos da mineração que você mandou)',
@@ -507,7 +507,7 @@ HOOK2 = {
         conf1='as 2 cartas viradas para baixo na mesa, com o verso azul-escuro liso (sem desenho, sem número), um dedo em cima de cada uma',
         conf2='a carta da direita erguida ao lado do ombro, mostrando só o verso azul-escuro; a da esquerda ainda virada na mesa',
         confr='a 2ª carta virada para baixo na mesa, com o verso azul-escuro liso',
-        sons='o riser do 1º quadro até a carta virar; um whoosh quando ela ergue a carta; o sino (o da galeria, do m02) na virada para a carta de São Miguel; o impacto no 1º quadro da fala'),
+        sons='o riser do 1º quadro até a carta virar; um whoosh quando ela ergue a carta; o sino (o da galeria, do m02) na virada para a carta de São Miguel; o impacto no 1º quadro da fala; o som que sobe do vídeo do sal (o da galeria, do m02) junto com o riser, no último segundo antes da fala'),
     'nora95': dict(
         ia='o 24 da outra IA, a câmera coberta (e o papel dos 3 signos revelado)', texto='Only 3 signs should see this... 🤫',
         residuo='',
@@ -523,7 +523,7 @@ HOOK2 = {
         conf1='o papel DOBRADO junto da clavícula (nada escrito aparecendo) e a outra mão erguida para a câmera, com a palma virada para a lente',
         conf2='o dedo nos lábios (o “shh”) e o papel ainda dobrado',
         confr='o papel aberto com TAURUS, GEMINI e AQUARIUS (a imagem das falas de sempre)',
-        sons='o riser do 1º quadro até o corte para a fala; um impacto grave quando a mão sai da lente; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala'),
+        sons='o riser do 1º quadro até o corte para a fala; um impacto grave quando a mão sai da lente; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala; o som que sobe do vídeo do sal (o da galeria, do m02) junto com o riser, no último segundo antes da fala'),
     'nora97': dict(
         ia='o 13 da outra IA, a folha de louro na carteira', texto='Keep this close before you leave home...',
         residuo='on the floor in front of the statue, a closed brown leather wallet',
@@ -538,7 +538,7 @@ HOOK2 = {
         conf1='a carteira de couro marrom ABERTA numa mão e a folha de louro seca entre os dedos da outra; nada de carteira no chão',
         conf2='a folha de louro dentro de um bolso de cartão da carteira, com a ponta aparecendo; a carteira aberta virada para a câmera',
         confr='no chão, na frente da estátua: a carteira de couro marrom fechada',
-        sons='o riser do 1º quadro até o corte para a fala; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala'),
+        sons='o riser do 1º quadro até o corte para a fala; um whoosh em cada troca de clipe; o impacto no 1º quadro da fala; o som que sobe do vídeo do sal (o da galeria, do m02) junto com o riser, no último segundo antes da fala'),
 }
 for _nn, _h in HOOK2.items():
     V[_nn]['hook2'] = _h

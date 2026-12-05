@@ -73,7 +73,7 @@
 7. **"2 Páginas com 3 vídeos cada"** entra na decisão das avatares novas (a escala, 25 e 26/11): ele prefere dividir 6 vídeos em 2 Páginas.
 8. **A copy:** ele escreve à mão e usa o Claude como ajuda, sem deixar criar 100%, e lê o prompt do Iorhan "lado a lado". Na Nora, eu escrevo a copy inteira pelos 4 prompts da regra 4b e o aluno aprova; a 4ª etapa já é o "lado a lado" (o `4-POTENCIALIZACAO.md` mostra o antes e o depois de cada frase).
 
-## A Nora lida pelo método (05/12 ~01h10; o detalhe no `METRICAS-NORA-LEIA.md`)
+## A Nora lida pelo método (05/12 ~00h45; o detalhe no `METRICAS-NORA-LEIA.md`)
 - O sintoma é "não está viralizando" → o hook. Os gráficos: o nora90 e o nora87 caem no começo (hook); o nora91 passa do hook e despenca aos 8 s (body); nenhum faz a curva boa (perto de 50% até o fim). O CTA, no fim, chega a 1 a 3%. A taxa de cliques por venda (~75 para 1, de 27/10 a 25/11) é de 1 caso.
 
 ## O rascunho da tarefa 05 (para o aluno ajustar e postar no #sprint-legacy)
