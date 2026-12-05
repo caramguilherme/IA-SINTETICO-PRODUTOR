@@ -178,3 +178,9 @@
 
 ### O próximo passo
 O texto de correção foi mandado ao aluno para colar antes de ela seguir para o nora93 (os mesmos erros iam se repetir nos outros 5 vídeos).
+
+## Os hooks: o que o aluno explicou (05/12 ~20h05 a ~20h12)
+- **O aluno:** "Parece que eu mando os hooks a toa. Vc e ela não entendeu nada sobre os hooks que eu mandei… eu quero hooks assim, com esse tipo de ação, com esse tipo de surpresa, onde a pessoa assiste sem saber o que vai acontecer. hooks gerados em 4 ou 5 videos, que são cortados 1 segundo, 1 seg e meio de cada…"; "o hook do sal no prato, e o prato debaixo da cama, ok. coisas assim, nao uma chave girando. que surpresa tem nisso? que curiosidade tem nisso?".
+- **Erro meu:** a parte 4 da resposta a ela (a 4.5.4, a 4.5.5 e o item 5 da parte 7) a levou para o hook de 1 objeto: as famílias como cardápio, o "1 clipe com 1 ação e 1 objeto", o caminho até o cofre como "nunca testado", os 3 clipes de 2 a 4 s, "um objeto do dia a dia" e as cotas de cartas, 2027 e amor (`LICOES`, 05/12 ~20h10).
+- **O que mudou:** a regra 4c (o teste das 2 perguntas; 4 ou 5 vídeos de que eu guardo 1 a 1,5 s de cada).
+- **Com ela:** o aluno já mandou a minha conferência da 2ª resposta e pediu para esperar a resposta dela ("calma, espera a resposta dela… depois a gente responde ela se necessario. so quis desabafar e te explicar"). O reforço sobre os hooks ficou de rascunho, não mandado (`ENFASE-HOOKS-SURPRESA-05-12.md`). Quando ela responder, eu confiro cada hook pelas 2 perguntas.

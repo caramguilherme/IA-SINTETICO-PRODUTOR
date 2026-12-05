@@ -97,7 +97,7 @@ O que se repete:
 ## O que serve para a Nora
 - **O hook com resultado ou segredo, não só a ação.**
   - **Os nossos 6 hooks planejados mostram só a ação,** sem esconder e sem resultado na tela: o ímã e os clipes, a chave, as cartas 1 e 2, a câmera coberta, o sal no prato e o louro na carteira.
-  - **O nora96** é o mais perto: o sal no prato, igual ao m04, mas sem empurrar o prato para debaixo da cama, que é como o m04 e o m23 terminam.
+  - **O nora96** é o mais perto: o sal no prato, igual ao m04, mas sem empurrar o prato para debaixo da cama, que é como o m04 e o m23 terminam. **[05/12 ~20h08, o aluno: "o hook do sal no prato, e o prato debaixo da cama, ok": o nora96 fica, com o prato empurrado para debaixo da cama.]**
 - **O texto do hook com o resultado e o segredo.** Os nossos prometem um mistério ("Watch what gets pulled toward you…"), e o texto eu ponho na edição, a 0 crédito.
 - **A edição:**
   - a voz entrando até 0,3 s antes do corte;
@@ -109,11 +109,13 @@ O que se repete:
   - **a contagem:** 1 take de fala;
   - **o dinheiro que aparece:** só no Insta (a regra 4.1 tira o dinheiro do Face);
   - **sem teste no Muse:** a água preta, a chuva de notas e o caminho por 4 a 5 lugares (o alçapão, a escada, o corredor, o cofre), que pediria 4 a 5 imagens.
+  - **[Corrigido em 05/12 ~20h10. Este bloco estava errado, e levou a outra IA e os nossos 6 painéis ao hook de 1 objeto.]** O aluno: "Vc acha mesmo que ação de chave girando, xicara com sei la o que, louro na carteira, vai parar tanto a atenção igual um hook da avatar abrindo uma passagem secreta debaixo da cama, e descendo em um cofre enorme no subsolo?… hooks gerados em 4 ou 5 videos, que são cortados 1 segundo, 1 seg e meio de cada"; e "que surpresa tem nisso? que curiosidade tem nisso?". O limite do Muse é de cada clipe, não do hook: o caminho do m13 e do m24, o vaso do m18, a chuva do m21 e a água preta são o estilo que ele quer, em 4 ou 5 vídeos de que eu guardo 1 a 1,5 s de cada (regra 4c nova).
 
 ## O que não serve, e por quê
 - **Copiar qualquer um dos 26 igual:**
   - os avisos de 22/09 e de 03/12;
   - a decisão do aluno de 04/12: "não adianta ficar copiando dos outros, que vai saturar… eu preciso descobrir".
+  - **[05/12 ~20h05, o aluno: "quero que as sugestões de hooks sejam iguais aos que eu mandei, no mesmo estilo".]** Vale o mesmo estilo e o mesmo tipo de mecanismo (a passagem até o cofre, o esconderijo que se abre), não o mesmo vídeo: o lugar, o caminho e o final de cada hook são os da Nora.
 - **A calcinha e a cruz de saliva no umbigo,** como estão: o close íntimo é decisão do aluno, e a Nora de ~40 anos nunca fez nada assim. Ficam como opção, não como proposta.
 - **A mão escrevendo ou desenhando:** não aparece em nenhum dos 26, e segue fora (decisão do aluno, 01/12).
 

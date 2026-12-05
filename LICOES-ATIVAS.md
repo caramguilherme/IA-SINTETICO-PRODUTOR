@@ -113,6 +113,7 @@
 - **Take com erro pequeno fica** (a palavra repetida, a frase a mais no fim, a letra dobrada): eu corto na edição. Só se pede de novo o take com palavra trocada ou faltando, rosto ou voz errados ou mão quebrada. O erro 503 ("sobrecarregado") é do Muse: esperar e mandar de novo. (27/11)
 - **Desenho e escrita à mão: fora dos painéis** (decisão do aluno, 01/12 ~02h20). O Muse faz o traço aparecer sozinho, e pedir para "arrumar" piorou 2 vezes. Se um dia voltar: 1 ação de desenho por clipe; cada clipe começa do último quadro do anterior, que eu tiro e devolvo; gerar de novo do zero; no máximo 2 tentativas. (01/12)
 - **Clipes sem fala em sequência (um passo a passo):** a imagem de partida vem do último quadro do clipe anterior, nunca de uma imagem gerada à parte (o sol da `d3011-maos-sol-IMG` saiu diferente do círculo do B1). (01/12)
+- **O hook visual (05/12):** 4 ou 5 vídeos, 1 ação clara em cada, e eu guardo 1 a 1,5 s de cada; a surpresa nasce no corte (o que o plano seguinte revela), nunca num clipe só com 1 objeto na cena da fala. O teste do aluno: "que surpresa tem nisso? que curiosidade tem nisso?" (regra 4c; `LICOES`, 05/12 ~20h10)
 
 ## 6. A Central do curso (Creative Hub)
 1. **Usada no corpo inteiro com 1 imagem:** as colagens (fala + movimentação) → "COPIAR TUDO JUNTO" → o aviso do Muse antes do bloco → o Muse, em lotes de 6. (18/11 11h57)
