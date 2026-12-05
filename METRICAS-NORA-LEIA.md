@@ -1817,4 +1817,5 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - O Face do aquecimento não leva o comentário da Página (`build_aquecimento_0312.py`: "Nenhum no Face"): o 1 comentário do aq01 e os 2 do aq02 devem ser de outras pessoas (a conferir).
 - O nora91-FACE passou de 77 (~9h30) para 102; o nora90-FACE ficou em 52; o nora87, o nora88 e o nora89 pararam.
 - **O story venceu em 05/12 ~01h** e não há outro no ar (`FATOS-DO-ALUNO.md`): os cliques do STORYIG de 05/12 saem baixos por isso.
+- **A Página nos últimos 28 dias (Painel de negócios → Insights → Visualizações, 7/11 a 4/12; print `face-painel-negocios-insights-28d.png`):** 23.698 views (↑354%), 10.272 de 3 s (↑452%), 370 de 1 min (↑1.021%), 2 dias e 10 h de tempo assistido (↑655%); Reel 99,5% e story 0,4%; não seguidores 98,5%. O gráfico tem os 2 picos (~12/11, o nora55; ~25/11, o nora76-FACE e o nora77-FACE) e fica baixo desde ~27/11.
 - **O dashboard foi recriado nesta conta** (o da tiklojinhodogui não abre aqui): https://claude.ai/artifact/48NJ2wKNJUK9tgv4Gdp8ho, com o CSV de 205 linhas.
