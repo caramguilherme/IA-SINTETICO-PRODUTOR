@@ -1660,3 +1660,8 @@ Loom (1:33:08) e slides lidos inteiros (`MATERIAIS-SPRINT-1-30-11/LEIA.md`; `TRA
 - **O que ele disse:** o hook de 6 s (o sal, a canela) vai melhor que o vídeo direto no HeyGen; as contas que puxam view usam as mesmas copys e os mesmos hooks; ele largou o "original e sem apelação" e acerta mais vídeos (mais cliques, sem venda ainda); o Insta dele em 100 a 120 views. Relato de 1 pessoa.
 - **Decisão (minha, dita ao aluno):** nada muda nos painéis (os 5 de venda já têm o hook visual, e o nora96 o sal). O pré-hook nos aquecimentos ganha a 2ª fonte e segue como pista na `FILA`; as 4 contas novas entraram na lista de mineração (`BIBLIOTECA-VIDEOS-VIRAIS.md`, seção 49). Detalhe no `CONTATOS-ALUNOS.md` (04/12 ~21h15).
 
+
+## 05/12/2026 ~00h50 - Sprint #05 do Gustavo (04/12): rodar, analisar e ajustar (a última do sprint)
+- Lida inteira (`MATERIAIS-SPRINT-5-04-12/LEIA.md`; transcrição em `TRANSCRICOES/2026-12-04-sprint5-rodar-analisar-ajustar-gustavo.md`). **Nos painéis pendentes, nada muda:** os de venda já fazem o que ele ensina (um corpo validado com hooks novos; o hook visual) e os aquecimentos já terminam pedindo para seguir e comentar.
+- **Para a `FILA`:** a fala começando por cima do hook visual (teste só de edição, depois desta semana); a congruência com o funil com a fonte mais forte até hoje (3 e 7 vezes menos cliques e mais vendas, na mesma oferta), que reforça a opção do take do CTA do story (espera o ok do aluno); "replicar" só o que fez 5 a 10 mil; o dia de revisão da semana (decisão do aluno); o garimpo no YouTube, no Rutube e no TikTok; 2 Páginas com 3 vídeos cada.
+- **A tarefa 05** (o planejamento): o rascunho está no `LEIA.md` da aula, com 2 campos para o aluno (a proporção depois dos aquecimentos e o dia de revisão).

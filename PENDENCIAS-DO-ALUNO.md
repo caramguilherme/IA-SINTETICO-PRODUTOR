@@ -12,6 +12,7 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 - **Amanhã (05/12):** renovar a proxy e o GeeLark (vencem em 06/12: o GeeLark às 13h48 e a proxy às 14h52; nenhum renova sozinho).
 - **Quando der:** as métricas do nora91 e do aq01 (com a hora certa do post do aq01), e as do aq02 com ~24 h (~14h45 de 05/12).
 - **Mais tarde:** os resultados de cada hook novo, para mandar de volta à outra IA; a resposta do Marcus sobre as hashtags.
+- **A tarefa 05 do sprint (o planejamento, no #sprint-legacy; o prazo está na mensagem da Ju no canal):** o rascunho está no fim do `MATERIAIS-SPRINT-5-04-12/LEIA.md`, com 2 campos seus: a proporção de venda para aquecimento depois dos 9 aquecimentos e o dia de revisão da semana (sugestão: domingo).
 
 ## Hoje, terça 01/12 (histórico; posto em dia no pente fino, ~06h)
 - **Quando acordar:** as views do nora89 e do nora88 no Insta. O nora88 estava com 0 com ~3h20, e o nora89 é o teste: se ele ganhar views, o problema foi só o envio do nora88.
@@ -150,7 +151,7 @@ O Bifi testa assim: o controle fica em 70% e a variável em 30%. Quando a variá
 - **O post da astróloga** (as fotos ou os prints das cores e dos cristais de cada signo), para a série do item 1.
 - ~~As aulas de copy do Kobata~~ (as 12 lidas em 27/11; `AULAS-COPY-KOBATA-MISSAO-3.md`).
 - A missão 08 ("Dúvidas frequentes") da área de membros.
-- As gravações do sprint (a aula 1 chegou em 01/12 ~00h05 e foi lida; faltam as aulas 2 a 5, de 01 a 04/12).
+- ~~As gravações do sprint~~ as 5 chegaram e foram lidas (a última, a aula 5, em 05/12 ~00h50; `MATERIAIS-SPRINT-5-04-12/LEIA.md`).
 - ~~O "Briefing para Creators" do Manifestation~~ **Não precisa (01/12 ~10h45):** é a pesquisa oficial que você colou em 17/11 e eu leio inteira antes de todo roteiro, o mesmo arquivo. Erro meu ter pedido.
 - A aula de Muse do Gustavo e o `.md` com que ele treinou o Muse, quando saírem.
 - **A próxima mineração:** a de 29/11 vale até ~02/12. Mande os vídeos de quem vende Appyon com até 3 dias, com 5x mais views que os seguidores.
