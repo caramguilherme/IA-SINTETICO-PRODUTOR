@@ -1814,7 +1814,8 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 | nora88-FACE | 30/11 23h53 | ~4 dias e 10 h | 186 | 169 | 4 | 0 | 172 | 1 | −7,3x | 27min15s | 9 s | 60 (32,3%) | 3 |
 | nora87-FACE | 30/11 03h10 | ~5 dias e 7 h | 203 | 193 | 1 | 0 | 197 | 1 | −8,2x | 15min41s | 5 s | 79 (38,9%) | 3 |
 - **A hora exata do aq01 é 00h12 de 04/12** (a Biblioteca: "Ontem à 00:12"); a do aq02, 14h44.
-- O Face do aquecimento não leva o comentário da Página (`build_aquecimento_0312.py`: "Nenhum no Face"): o 1 comentário do aq01 e os 2 do aq02 devem ser de outras pessoas (a conferir).
+- **Os comentários dos aquecimentos no Face** (o Painel de negócios, 05/12 ~10h40; print `face-painel-negocios-inicio.png`): o do aq01 é da própria Página ("Which sign are you? ♈♌♐ The next three signs come tomorrow"; o painel dizia "Nenhum no Face"); no aq02, pelo menos 1 é de outra pessoa: "Cancer", o que o T04 pede. O 1º comentário de fora em resposta ao pedido sem troca (regra 4.1).
+- **O início do Painel de negócios, 28 dias (7/11 a 4/12):** views 24 mil (+354%), engajamento 792 (+487%), seguidores líquidos 113 (+1.156%), 2 conversas por mensagem; comentários recentes 99+, menções 0. O último post, o aq02: 248 views, 6 engajamentos, US$ 0,00 de ganhos.
 - O nora91-FACE passou de 77 (~9h30) para 102; o nora90-FACE ficou em 52; o nora87, o nora88 e o nora89 pararam.
 - **O story venceu em 05/12 ~01h** e não há outro no ar (`FATOS-DO-ALUNO.md`): os cliques do STORYIG de 05/12 saem baixos por isso.
 - **A Página nos últimos 28 dias (Painel de negócios → Insights → Visualizações, 7/11 a 4/12; print `face-painel-negocios-insights-28d.png`):** 23.698 views (↑354%), 10.272 de 3 s (↑452%), 370 de 1 min (↑1.021%), 2 dias e 10 h de tempo assistido (↑655%); Reel 99,5% e story 0,4%; não seguidores 98,5%. O gráfico tem os 2 picos (~12/11, o nora55; ~25/11, o nora76-FACE e o nora77-FACE) e fica baixo desde ~27/11.
