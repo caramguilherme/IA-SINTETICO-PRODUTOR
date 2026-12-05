@@ -380,7 +380,55 @@ Os tempos são em segundos. "Corte" é a troca de plano medida.
 6. **O Face.** Nos vídeos do Face, a regra 4.1 tira o dinheiro, a ameaça e os selos. Um hook com dinheiro na tela vai só no Insta; a versão A do teste A/B do Face precisaria de outro hook ou de outra versão sem o dinheiro.
 7. **Uma pergunta para você:** o teste mais limpo que isso sugere é o corpo do nora96 (o mesmo dos 4 vídeos acima) com um hook diferente a cada vez, um por dia, e o resto igual. Você faria assim, ou com um corpo nosso que já rodou (o pacote do nora81)?
 8. **A Nora tem ~40 anos.** Das 9 contas, 3 têm mulheres grisalhas de 50 a 65+ e 2 têm homens. A persona mais velha é a que mais aparece entre as que fazem o ritual em close (a conta A). Isso não muda os vídeos desta semana, mas entra no seu diagnóstico.
-9. **Os sons destes 26:** a análise de áudio (onde entram o riser, o whoosh e o impacto em cada hook) ainda está rodando. Mando na próxima mensagem se mudar alguma coisa no que eu peço.
+9. **Os sons:** a parte 4.6, logo abaixo.
+
+### 4.6 Os sons dos hooks (medidos pela nossa ferramenta de áudio, que separa a voz do fundo; não ouvidos)
+**O que está no hook de cada um** (do 1º quadro até a pessoa falar para a câmera; "→ fala" quer dizer que o som termina na 1ª palavra):
+
+| Vídeo | Os sons do hook | A fala começa |
+|---|---|---|
+| m01 | a música sobe aos 5,0 a 5,5 s, junto do corte (a voz vem por cima desde o começo) | 0,3 s (por cima) |
+| m02 | a música sobe aos 4,8 a 6,3 s (ela fala desde o começo) | 0,3 s |
+| m03 | riser de 1,3 a 6,3 s → fala | 6,5 s |
+| m04 | sino a 1,9 s; um estalo a 3,7 s; um som que sobe aos 4,4 a 4,9 s | 6,2 s |
+| m05 | o som de fogo de 0,3 a 5,3 s (a árvore queimando) → fala | 5,3 s |
+| m06 | nada além da música (a voz por cima desde o começo) | 0,2 s (por cima) |
+| m07 | riser de 0 a 0,5 s; estalo a 2,2 s (o alho caindo) | 4,3 s |
+| m08 | impactos de 0,1 a 2,3 s (o pé de cabra no degrau); estalo a 2,3 s (a tábua voando); um tique de relógio a 5,6 s | 6,0 s |
+| m09 | riser de 1,8 a 6,8 s → fala | 6,8 s |
+| m10 | riser de 0,2 a 0,9 s; estalo a 2,0 s | 4,3 s |
+| m11 | o som de água de 0,2 a 5,2 s → fala | 5,2 s |
+| m12 | riser de 7,0 a 7,5 s, depois da contagem, → a frase seguinte (ele fala desde o começo) | 0,1 s |
+| m13 | impacto a 0,1 s; a música sobe aos 0,4 a 1,7 s; batida de coração a 2,0 s; riser de 3,8 a 4,8 s; impactos a 4,5 e 5,4 s; whoosh de 5,8 a 6,3 s → fala | 6,2 s |
+| m14 | a música sobe aos 3,6 a 4,3 s; riser de 4,9 a 5,7 s, até o clarão (a voz por cima desde o começo) | 0,4 s (por cima) |
+| m15 | riser de 0,1 a 1,6 s; o som de dinheiro a 1,9 s; estalo de 2,6 a 3,1 s → fala; **sem música** | 3,1 s |
+| m16 | whoosh a 1,1 s; brilho a 1,5 s; whoosh de 3,1 a 3,6 s → fala | 3,6 s |
+| m17 | riser de 0,1 a 1,4 s; estalo a 1,6 s | 6,1 s |
+| m18 | impactos a 2,3 e 2,7 s (o vaso girando); whoosh de 5,1 a 5,6 s → fala | 5,6 s |
+| m19 | riser de 0,05 a 0,8 s; 3 estalos de 0,9 a 1,8 s (o curativo sendo aberto); riser de 5,6 a 6,1 s → fala | 6,1 s |
+| m20 | sino de 0,2 a 0,7 s; brilho a 0,4 s; 2 risers (1,9 a 3,1 s e 3,5 a 4,7 s); o som de água a 5,8 e 6,9 s (a descarga) | 7,6 s |
+| m21 | tique de relógio de 0,7 a 1,2 s; riser de 1,3 a 3,3 s; estalo a 3,8 s; riser de 5,2 a 6,5 s → fala | 6,6 s |
+| m22 | nada além da música (a voz por cima desde o começo) | 0,2 s (por cima) |
+| m23 | brilho a 0,05 s; a música sobe aos 0,8 a 2,8 s; riser de 2,8 a 4,8 s | 7,2 s |
+| m24 | 2 risers (0,2 a 1,2 s e 1,9 a 3,2 s); sinos a 3,5 e 4,3 s; whoosh de 5,7 a 6,2 s; impacto a 6,2 s (o cofre abrindo); batidas de coração a 6,6 e 10,1 s; estalo a 8,0 s | 10,4 s |
+| m25 | estalo a 0,05 s; whooshes a 0,9 e 1,3 s; riser de 2,1 a 6,1 s | 7,0 s |
+| m26 | riser de 1,0 a 2,5 s; impacto a 2,5 s (o rodapé saindo); riser de 3,0 a 6,0 s; whoosh a 6,2 s, no clarão | 6,5 s |
+
+**O que se repete no som:**
+1. **Um som no 1º quinto de segundo:** em 12 dos 26, um riser, um impacto, um estalo ou um brilho começa entre 0 e 0,2 s. O vídeo não abre em silêncio.
+2. **O riser:** está no hook de 16 dos 26. Muitas vezes são 2, um no começo e outro no fim.
+3. **O último som termina na 1ª palavra:** em 10, um riser, um whoosh ou o próprio som da ação (o fogo, a água, o estalo) acaba exatamente quando a pessoa começa a falar.
+4. **O som da própria ação:** em 10, a ação tem o som dela, alto: o fogo, a água, o pé de cabra, o curativo sendo aberto, o dinheiro, a descarga.
+5. **Os outros efeitos:** whoosh (6), impacto (5), sino ou brilho (5), batida de coração (2) e tique de relógio (2).
+6. **A música:** tem música em 25 dos 26 (o m15 não tem).
+   - **O tipo:** coro angelical (12), meditação com taças (5), ambiente ou drone meditativo (4), lo-fi (2), caixinha de música (1) e suspense (1).
+   - **O volume:** quase sempre baixo, de 6 a 23 dB abaixo da voz. Em 2 (o m09 e o m25), fica na altura da voz.
+7. **Com a voz por cima, quase sem efeito:** nos 4 em que a voz vem por cima desde o começo (m01, m06, m14 e m22), o hook quase não tem efeito: a voz e a música fazem o papel.
+8. **O fim do vídeo:** em 19 dos 26, um impacto logo depois da última frase do CTA, muitas vezes com a música subindo antes.
+9. **Os nossos 6 hooks planejados** já levam o riser, o whoosh, o impacto e o som que sobe (decisão de 04/12). O que falta é:
+   - um efeito no 1º quinto de segundo;
+   - o som da própria ação (o sal caindo, a chave no pote, os clipes batendo no ímã);
+   - o último som terminando na 1ª palavra.
 
 ---
 
@@ -469,7 +517,7 @@ Os tempos são em segundos. "Corte" é a troca de plano medida.
    - a descrição quadro a quadro (0 a 1 s, 1 a 2 s…);
    - os 3 clipes de ~2 a 4 s, sem fala;
    - o texto na tela (3 a 8 palavras);
-   - os sons (riser, whoosh, impacto) e onde entram;
+   - os sons (riser, whoosh, impacto, o som da própria ação) e onde entram, no padrão da parte 4.6;
    - a 1ª frase falada (até 22 palavras);
    - por que segura a mulher americana de 45+.
 

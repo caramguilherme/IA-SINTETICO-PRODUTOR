@@ -76,8 +76,23 @@
 8. **A duração do vídeo:** de 1:32 a 2:47 (a mediana é ~2:10), com 267 a 517 palavras. Nenhum é curto. O hook curto abre um vídeo de venda longo, o que pesa contra a proposta do vídeo de venda de 20 a 40 s (05/12): os números a favor dela são os nossos aquecimentos, não estes vídeos.
 9. **Quem aparece:** 3 das 9 contas são mulheres grisalhas de 50 a 65+ (A, F, G), e 2 são homens (D, E). São Miguel aparece no quadro em 3 vídeos (a conta G).
 
-## O som (o `analisar_audio.py`)
-[preencher quando a análise terminar]
+## O som (o `analisar_audio.py`, 05/12 ~11h20 a ~12h25; os 26 em `som/`, o `COMPARACAO-SOM.md`, o mapa `som/ONDE-ENTRAM-OS-SONS.md` e a galeria `ferramentas-painel/ferramentas/sons/galeria-mineracao/2026-12-05/`, com 110 recortes)
+A tabela de cada hook está na parte 4.6 da resposta à outra IA (`MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-A-OUTRA-IA-05-12.md`).
+
+O que se repete:
+1. **Um som no 1º quinto de segundo** em 12 dos 26: um riser, um impacto, um estalo ou um brilho, entre 0 e 0,2 s.
+2. **O riser no hook** em 16, muitas vezes 2 (um no começo, outro no fim).
+3. **O último som termina na 1ª palavra** em 10: o riser, o whoosh, o fogo, a água ou o estalo.
+4. **O som da própria ação, alto,** em 10: o fogo da árvore, a água, o pé de cabra, o curativo, o dinheiro, a descarga, o cofre.
+5. **Os outros efeitos:** whoosh em 6, impacto em 5, sino ou brilho em 5, coração em 2, relógio em 2.
+6. **O fim do vídeo:** um impacto logo depois da última frase do CTA em 19.
+7. **A música:** está em 25 (o m15 não tem). É coro angelical em 12, taças em 5, drone meditativo em 4, lo-fi em 2, caixinha em 1 e suspense em 1. Fica de 6 a 23 dB abaixo da voz; no m09 e no m25, na altura da voz.
+8. **Com a voz por cima desde o começo** (m01, m06, m14, m22), o hook quase não tem efeito.
+
+**Para os nossos hooks (proposta, espera o ok; 0 crédito, na edição):**
+- um efeito no 1º quinto de segundo;
+- o som da própria ação, de biblioteca ou da galeria (o sal caindo, a chave no pote, os clipes no ímã);
+- o último som terminando na 1ª palavra.
 
 ## O que serve para a Nora
 - **O hook com resultado ou segredo, não só a ação.**
