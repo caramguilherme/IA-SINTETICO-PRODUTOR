@@ -1,4 +1,4 @@
-<!-- Os dados da conta para a outra IA sugerir a bio (pedido do aluno, 05/12/2026 ~10h45: "os dados da conta (bio, seguidores, posts, etc.) pra poder passar pra outra IA, pra ver o que ela sugere mexer na bio"). Fonte: o print do perfil (MATERIAIS-PRINTS-CONTA-05-12/insta-perfil-05-12-1043.png), o FATOS-DO-ALUNO.md e o METRICAS-NORA-LEIA.md. Sem link de afiliado, sem dado pessoal do dono. A bio do Face espera o print da Página. NÃO vai sozinho: entra na resposta completa à outra IA, depois do "terminei" e dos vídeos dos hooks (o aluno, 05/12 ~10h48). -->
+<!-- Os dados da conta para a outra IA sugerir a bio (pedido do aluno, 05/12/2026 ~10h45: "os dados da conta (bio, seguidores, posts, etc.) pra poder passar pra outra IA, pra ver o que ela sugere mexer na bio"). Fonte: o print do perfil (MATERIAIS-PRINTS-CONTA-05-12/insta-perfil-05-12-1043.png), o FATOS-DO-ALUNO.md e o METRICAS-NORA-LEIA.md. Sem link de afiliado, sem dado pessoal do dono. A bio do Face veio no print da Página (MATERIAIS-PRINTS-CONTA-05-12/face-pagina-05-12.webp). NÃO vai sozinho: entra na resposta completa à outra IA, depois do "terminei" e dos vídeos dos hooks (o aluno, 05/12 ~10h48). -->
 
 # Os dados da conta da Nora (05/12/2026)
 
@@ -19,7 +19,10 @@
   - O story tem ~12 a 19 views, quase todas de seguidores, e 0 a 1 toque no link na maioria dos dias.
 
 ## Página do Facebook (Nora Kensley)
-- **Bio:** [a confirmar pelo print da Página]
+- **Números:** 126 seguidores e 6 seguindo. A categoria é "Astrólogo e vidente".
+- **Bio:** "Manifestation ✨ If this found you, it was meant to. Your reading: first comment"
+- **Capa:** a frase "If this found you, it was meant to." e, embaixo, "MANIFESTATION ✦ LOVE, ABUNDANCE & NEW BEGINNINGS". A cena tem vela, caderno aberto, xícara, cristais e capim-dos-pampas, em tons de creme.
+- **Foto de perfil:** a mesma do Insta.
 - **Rótulo:** a Página está marcada como "Página gerada por IA".
 - **Restrição de país:** EUA, Canadá, Reino Unido, Austrália e Nova Zelândia.
 - **Últimos 28 dias:** 23.698 views (99,5% de Reels e 98,5% de quem não segue) e 113 seguidores a mais (líquido).

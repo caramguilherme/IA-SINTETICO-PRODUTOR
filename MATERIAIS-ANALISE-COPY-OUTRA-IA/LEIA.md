@@ -2,7 +2,7 @@
 
 **O que tem aqui:**
 - `PROMPT-ANALISE-COPY-05-12.md` (05/12 ~01h25): o prompt que o aluno mandou ao ChatGPT.
-- `DADOS-DA-CONTA-05-12.md` (05/12 ~10h45): os dados do perfil do Insta e da Página, o funil e o pedido de bio, que vai DENTRO da resposta completa à outra IA, não sozinho (o aluno, 05/12 ~10h48: "eu nao terminei de mandar as metricas, pq que vc ja me mandou o texto pra colar?"; erro meu, eu li o pedido como "agora"); a bio do Face espera o print da Página.
+- `DADOS-DA-CONTA-05-12.md` (05/12 ~10h45): os dados do perfil do Insta e da Página, o funil e o pedido de bio, que vai DENTRO da resposta completa à outra IA, não sozinho (o aluno, 05/12 ~10h48: "eu nao terminei de mandar as metricas, pq que vc ja me mandou o texto pra colar?"; erro meu, eu li o pedido como "agora"); a bio do Face veio no print da Página (05/12 ~10h55).
 - `RESPOSTA-OUTRA-IA-05-12.md`: a resposta inteira, colada pelo aluno às ~01h39. O link de compartilhamento não mostrava a resposta: na página aparecia "This response couldn't load".
 
 **O que li:** a resposta inteira. Conferi cada número com o `METRICAS-NORA.csv` e o prompt, cada take com o painel do vídeo (o `PACOTE` dos 15 painéis) e cada frase nova com as regras de produção da seção 3 do prompt.
