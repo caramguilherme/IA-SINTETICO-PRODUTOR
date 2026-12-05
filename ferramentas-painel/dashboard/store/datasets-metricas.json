@@ -4,11 +4,12 @@
     "format": "csv",
     "kind": "file",
     "name": "metricas-nora.csv",
-    "url": "/_blob/d14f58d73756946d59704e35d2a85e30"
+    "url": "/_blob/801b6176d75bd5491fbcf928baefd4c4"
   },
   "title": "Planilha de métricas da Nora",
   "updated": {
-    "at": "2026-11-03T01:50:39-03:00",
+    "at": "2026-12-05T10:18:00-03:00",
     "by": "Claude"
-  }
+  },
+  "fixed": true
 }
