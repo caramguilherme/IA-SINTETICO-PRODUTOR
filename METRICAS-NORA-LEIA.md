@@ -1822,3 +1822,10 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **A Recomendação da Página (05/12 ~10h55, print `face-recomendacao-da-pagina.png`): "Recomendável"**, a Página "nas listas das Páginas que sugerimos a novas pessoas". A mesma de 28/10 e de 16/11: o Face baixo desde ~27/11 não é punição da Página.
 - **O Status da Página (05/12 ~11h, print `face-status-da-pagina.png`):** "Não há problemas na Página", nenhuma violação, a conta "Sem restrições", as Recomendações "Ativo(a)". Só o "problemas de publicidade" de sempre (a conta de anúncios do perfil pessoal) e "Outras atualizações" vazia ("Não há nada para ver aqui", ~11h15): nenhum aviso de IA sem rótulo.
 - **O dashboard foi recriado nesta conta** (o da tiklojinhodogui não abre aqui): https://claude.ai/artifact/48NJ2wKNJUK9tgv4Gdp8ho, com o CSV de 205 linhas.
+
+### 05/12/2026 ~11h35 - o aq02 no Face com ~20h50 (Insights; prints `MATERIAIS-PRINTS-METRICAS-05-12/aq02-face-insights-1.png` e `-2.png`; só o registro)
+- 248 views e 216 visualizadores; **acima da linha do conteúdo típico desde ~3 h** (~230 contra ~170), parado desde ~3h30.
+- Tempo médio 6 s; 89 de 3 s (35,9%); 23% assistido; 20 s 7,5%; "a maioria abandonou na marca de 0:02". A curva lida do gráfico: ~40% aos 3 s, ~20% aos 8 s, ~13% aos 10 a 15 s, ~7% aos 25 s (o vídeo tem 0:25).
+- 1 reação, 3 cliques, 2 comentários (1 de fora, "Cancer"; 1 a resposta da Página), 0 compartilhamento, 0 seguidor novo; 99,6% não seguidores.
+- Reels 96%; Sugestões 95,6%. Idade: 45+ 71,1% (45-54 28,6%, 55-64 24,7%, 65+ 17,8%).
+- O post mostra "Conteúdo de IA": o rótulo foi marcado.
