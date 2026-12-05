@@ -1839,3 +1839,8 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - A maioria sai em 0:02 no aq01 e no aq02, e em 0:01 no nora91. A curva lida do gráfico: aq01 ~30% aos 3 s, ~20% aos 8 s, ~13% aos 10 a 15 s; nora91 ~30% aos 3 s, ~13% aos 10 s, ~5% aos 40 s.
 - Países: "sem dados suficientes" nos 3.
 
+### 05/12/2026 ~10h38 - o Tracker de 04 e 05/12 (o aluno; print `MATERIAIS-PRINTS-METRICAS-05-12/tracker-01-12.png`, atualizado às 10h37; só o registro)
+- **01/12:** 3 cliques (Face 2, Insta 1), 3 visualizações de página, 0 checkout, 0 venda (o mesmo já anotado em 02/12).
+- **De 02/12 até 05/12 às 10h37:** 0 em tudo (o aluno: "do dia 02/12 em diante, nada"). São 3 dias e meio sem clique, com o nora91 (o link no 1º comentário do Face e no story do Insta) e os 2 aquecimentos (sem link, de propósito) no ar.
+- O story do Insta venceu em 05/12 ~01h e não há outro no ar (`FATOS`).
+
