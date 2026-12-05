@@ -1857,3 +1857,10 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **A curva (o aluno, a % que fica):** 3 s 54%, 5 s 42%, 8 s 32%, 12 s 26%, 15 s 21%, 20 s 18%, 24 s 10% (o vídeo tem 0:24).
 - 99,2% não seguidores. Idade: 45+ 58,3% (35-44 24,2%, 45-54 22,4%, 55-64 19,9%, 65+ 16,0%). Países: EUA 24,7%, **Índia 13,2%**, Canadá 7,0%, Reino Unido 5,1%, Grécia 4,6%.
 
+### 05/12/2026 ~10h53 - o aq02 no Insta com ~20h10 (Insights; prints `MATERIAIS-PRINTS-METRICAS-05-12/aq02-ig-insights-1.png` a `-5.png`; só o registro)
+- **375 views**, 331 viewers, tempo médio 7 s, **3 follows**, 0 visita ao perfil. O gráfico ainda sobe, bem acima do reel típico (~150).
+- Skip 46,0%; like 2,4%; save 0,0%; repost 0,0%; comentário 0,6%. 8 curtidas, 2 comentários (quantos de fora: a conferir), 0 compartilhamento, 0 salvo.
+- As curtidas no tempo: ~15% a ~1 s, a ~5 a 7 s, a ~9 a 10 s e a ~25 s.
+- **A curva (o aluno, a % que fica):** 3 s 56%, 5 s 41%, 8 s 28%, 12 s 20%, 15 s 15%, 20 s 11%, 24 s 6%, 25 s 5% (o vídeo tem 0:25).
+- 99,7% não seguidores. Idade: 45+ 61,4% (45-54 25,3%, 35-44 23,4%, 55-64 20,1%, 65+ 16,0%). Países: EUA 14,9%, Reino Unido 8,4%, Canadá 5,4%, Alemanha 4,1%, Grécia 3,8% (o post de dia, às 14h45; sem Índia no top 5).
+
