@@ -1844,3 +1844,9 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **De 02/12 até 05/12 às 10h37:** 0 em tudo (o aluno: "do dia 02/12 em diante, nada"). São 3 dias e meio sem clique, com o nora91 (o link no 1º comentário do Face e no story do Insta) e os 2 aquecimentos (sem link, de propósito) no ar.
 - O story do Insta venceu em 05/12 ~01h e não há outro no ar (`FATOS`).
 
+### 05/12/2026 ~10h46 - o nora91 no Insta com ~2 dias e 8h30 (Insights; prints `MATERIAIS-PRINTS-METRICAS-05-12/nora91-ig-insights-1.png` a `-5.png`; só o registro)
+- 139 views (123 em 03/12 ~12h15), 128 viewers, tempo médio 7 s, 0 follow, 0 visita ao perfil. O gráfico parou em ~140 desde 03/12, um pouco abaixo do reel típico (~150).
+- Skip 54,3%; like 1,6%; save 0,8%; repost 0,0%; comentário 0,8%. 2 curtidas (aos 0:00 e a ~1:00), 1 comentário, 1 salvo, 0 compartilhamento.
+- **A curva (o aluno, a % que fica):** 3 s 46%, 8 s 15%, 15 s 8%, 30 s 4%, 42 s 2%, 60 s 2%, 75 s 2%, 85 s 2% (o vídeo tem 1:25; em 03/12, com ~10 h, eram 47% e 13% aos 3 e 8 s).
+- 94,9% não seguidores. Idade: 45+ 61,6% (45-54 26,1%, 35-44 21,7%, 55-64 18,8%, 65+ 16,7%). Países: EUA 42,0%, Austrália 8,0%, Canadá 7,2%, Reino Unido 5,8%, Irã 4,3% (sem Índia no top 5).
+
