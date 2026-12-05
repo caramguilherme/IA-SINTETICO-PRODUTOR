@@ -1864,3 +1864,29 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **A curva (o aluno, a % que fica):** 3 s 56%, 5 s 41%, 8 s 28%, 12 s 20%, 15 s 15%, 20 s 11%, 24 s 6%, 25 s 5% (o vídeo tem 0:25).
 - 99,7% não seguidores. Idade: 45+ 61,4% (45-54 25,3%, 35-44 23,4%, 55-64 20,1%, 65+ 16,0%). Países: EUA 14,9%, Reino Unido 8,4%, Canadá 5,4%, Alemanha 4,1%, Grécia 3,8% (o post de dia, às 14h45; sem Índia no top 5).
 - **Os comentários (o aluno, 05/12 ~10h55):** "no insta e no face eu comentei a mesma coisa… só tirar 1 comentario de cada video… não respondi nenhum". De fora: Insta aq01 2, aq02 1, nora91 0; Face aq01 0, aq02 1, nora91 0.
+
+## 05/12/2026 ~10h55: a leitura do lote (o aluno: "terminei"; o aq01, o aq02 e o nora91 no Insta e no Face, a Página, o Tracker; prints em `MATERIAIS-PRINTS-METRICAS-05-12/`)
+**As curvas pelo `ler_curva.py` (regra 13.5):**
+| vídeo | idade | views | 3 s | 8 s | metade | no pedido | forma | conserto |
+|---|---|---|---|---|---|---|---|---|
+| aq01-ig (0:24) | ~34h40 | 622 | 54% | 32% | 26% | 19% (18 s) | BOA | replicar |
+| aq02-ig (0:25) | ~20h10 | 375 | 56% | 28% | 19% | 12% (19 s) | BOA | replicar (abaixo de 500: o hook é o 1º suspeito) |
+| nora91-ig (1:25) | ~2 d 8h30 | 139 | 46% | 15% | 2% | 2% (75 s) | BODY no começo | a 2ª frase (3 a 8 s) re-engancha, sem pedido nem enrolação |
+| aq01-fb (0:26) | ~34h25 | 212 | 30% | ~20% | ~13% | ~9% | HOOK | trocar os 3 primeiros segundos |
+| aq02-fb (0:25) | ~19h50 | 248 | 36% | ~20% | ~13% | ~11% | HOOK | trocar os 3 primeiros segundos |
+| nora91-fb (0:46) | ~2 d 8 h | 102 | 31% | ~16% | ~9% | ~5% | HOOK | trocar os 3 primeiros segundos |
+(As curvas do Face foram lidas do gráfico, a olho; os 3 s vêm do número das views de 3 s.)
+
+**O que os números dizem:**
+1. **No Insta, os 2 aquecimentos curtos foram os que mais distribuíram desde o nora83:** o aq01 com 622 (o 5º falado desde 11/11, atrás do nora64, do ini1811, do nora81 e do nora75) e o aq02 com 375 e ainda subindo; o nora91, de venda e com 1:25, parou em 139, abaixo do reel típico. **Em seguidores, os 2 juntos deram 7** (4 e 3): o aq01 empata com o ini1811 como o que mais trouxe seguidores no Insta desde 11/11, e o nora90 e o nora91 trouxeram 0. As curvas dos 2 são "BOA" (descem devagar): 32% e 28% aos 8 s, contra 15% do nora91.
+2. **O nora91 confirma o "BODY no começo" de 03/12:** passa do gancho (46%) e despenca até os 8 s (15%), onde entrava o pedido do T03; da metade em diante só 2%. O pedido do story (75 s) chegou a 2% (~3 pessoas): 0 visita ao perfil, 0 clique.
+3. **O pedido do fim dos aquecimentos chega a poucos:** 19% do aq01 e 12% do aq02 ouvem o "me segue e comenta". Os comentários de fora ficaram fracos (aq01 2 em 622, 0,3%; aq02 1 em 375, 0,3%; a régua: abaixo de 1% é fraco), mas os seguidores vieram assim mesmo. As curtidas do aq01 se espalham pelo vídeo (no começo, aos ~10 s e no fim).
+4. **O horário muda a plateia do Insta:** o aq02 (14h45) teve 14,9% de EUA, o menor desde 17/11, sem Índia no top 5; o aq01 (00h12), 24,7% de EUA e 13,2% de Índia; o nora91 (02h14), 42% de EUA. Para aquecimento (sem venda) o horário de dia serve; para venda, a madrugada segue a janela de mais EUA.
+5. **No Face, os 3 têm a forma HOOK** (30% a 36% aos 3 s; a maioria sai em 0:01 ou 0:02). Os 2 aquecimentos ficaram acima do conteúdo típico da Página (212 e 248) e o nora91 abaixo (102). O Face trava entre ~100 e ~340 desde 27/11 em qualquer formato; a Página está limpa (Recomendável, sem restrições), então é o gancho, e o teste A/B (regra 4.9) é o caminho para medir o hook visual no Face.
+6. **Tracker:** 0 clique de 02/12 a 05/12 10h37. O último post com link é o nora91 (03/12 02h14), que quase ninguém viu até o pedido; o story venceu em 05/12 ~01h. Não há o que ler do funil.
+7. **Recordes (o `recordes.py`):** nada novo. Insta: o nora45 (3.742) e, nos falados, o nora49 (2.043, 19 seguidores). Face: o nora76-FACE (4.531) e o nora55 (44 seguidores).
+
+**Propostas (esperam o ok do aluno):**
+- **Nos aquecimentos que faltam (aq03 ao aq09), o pedido de seguir e comentar sobe para logo depois da promessa (~8 a 12 s)**, com o fim mantido; no aq01 e no aq02, só 12% a 19% ouviam o pedido do fim. Muda só a ordem dos takes na edição (0 crédito), se a fala do pedido estiver num take separado.
+- **O vídeo de venda curto (20 a 40 s, já na `FILA` desde 04/12) ganha força:** os 2 vídeos de ~25 s distribuíram 3 a 4 vezes mais que o nora91 de 1:25. O teste é um de venda curto contra um longo, com o mesmo gancho.
+- **Dashboard:** o CSV novo subiu como `/_blob/1e45d0fa0d0c2cf04ce4b64e7980856b` e o `datasets/metricas` está na versão 2 (https://claude.ai/artifact/48NJ2wKNJUK9tgv4Gdp8ho).
