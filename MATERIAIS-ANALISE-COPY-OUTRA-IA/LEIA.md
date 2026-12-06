@@ -490,7 +490,7 @@ Não precisa de resposta agora: ela não perguntou nada, e o próximo passo é p
 - O sim ao teste "curto contra longo" (a copy e a duração juntas).
 - Os aquecimentos com a fala dos painéis (os dela no banco).
 
-## A decisão do aluno (06/12 ~02h05) e a copy dela pelos 4 prompts (06/12 ~02h30)
+## A decisão do aluno (06/12 ~02h05) e a copy dela pelos 4 prompts (06/12 ~02h25)
 **O aluno, sobre a conferência acima:** "Nenhum pedido de engajamento no Insta… mas nao é pra usar essas iscas. eu to usando a outra ia pra mudarmos a copy, e parar de usar as copys de ameaça que os alunos usam. quero conectar o corpo (fala) com interesse e desejo em quem assiste, pra conectar ao funil. vamos testar nesses videos de venda igual a outra ia sugeriu, com a copy dela, sem essas iscas de engajamento. depois a gente vai colocando algumas iscas, quando finalizarmos do nora92 ao nora97"; "nao é pra mudar palavra e frase, senao fica diferente do que a outra ia sugeriu"; o vaso: "sim, vaso sanitario. ou nao?" e "IGUAL O QUE ELA SUGERIU"; a duração: "ok. vamos seguir a copy da outra IA"; os aquecimentos: "VAMOS SEGUIR O AQUECIMENTO DA OUTRA IA"; "1- PODE. ATUALIZA OS PAINEIS, NAO PRECISA CRIAR OUTROS"; "3- SIM"; "4- NAO. VAMOS USAR A COPY DE AQUECIMENTO DELA"; e "PRECISA PASSAR ESSAS COPYS NOS PROMPTS E SKILLS QUE TEMOS, PRA VER COMO SAI, E SE É APROVADO."
 
 **Erro meu:** os "consertos" do nora97 acima punham de volta as iscas (o take "Comment I believe below, save this video, and send it…" e o "Follow me" no CTA) e trocavam palavras dela, contra o que ele quer testar. Valem no lugar de "A minha opinião" e de "O que espera o aluno":
