@@ -7,21 +7,23 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra.
 ## 0. A passagem de 04/12/2026 ~15h (da tiklojinhodogui para a caram.guilherme)
 **[FEITO em 04/12 ~19h20: os itens 1, 2, 4 e 5.** A branch já estava em dia; o Drive e o Hugging Face respondem; o aluno escolheu o nora92 às 21h de 04/12 com a fila de venda andando 1 horário (o `hora`, o `prazo` e o story trocados no `build_mineracao_0312.py`); dos aquecimentos: "depois a gente ve os horarios… eu te aviso antes, pra poder att o painel caso necessário" (o aq03 "a combinar"; o aq04 ao aq09 com os horários de 03/12). Os 13 gerados de novo, conferidos e publicados nesta conta. **Para republicar no mesmo link (regra 11.2), o slug de cada um:**
 
+**06/12 ~17h10: os 13 atualizados nesses links com a copy da outra IA** (o aluno, ~12h20: "PODE"; o diário do `CLAUDE.md`, 06/12 ~17h10); os 13 com "horário a combinar".
+
 | Painel | Horário no painel | Link | Slug |
 |---|---|---|---|
-| nora92 | 21h de 04/12 (story novo) | https://claude.ai/artifact/Pco9e3JPqfqSUi8CcLao9W | b72885d3-f662-47cc-80cb-ed755ed3a3dd |
-| nora93 | 0h de 05/12 | https://claude.ai/artifact/EszBeMXDXEeahR3LWRu7o7 | 70653b4f-0a39-40af-9760-9f5b8bd645ca |
-| noraaq03 | a combinar | https://claude.ai/artifact/DepU85FZBrJPGNxdRUWiDj | 66756fb5-f1a8-47b5-b3b3-93c74c95295e |
-| noraaq04 | 12h de 05/12 (a confirmar) | https://claude.ai/artifact/L4vrw4PxT2QwuPiSecRekB | 9a6a0f0d-fbe8-47a5-96af-5a8ad9bfb5cc |
-| noraaq05 | 15h de 05/12 (a confirmar) | https://claude.ai/artifact/FYSqWgrJCPeiLZ5aGJW9WS | 75c3eb9c-f88a-4026-a03b-3227f6063b03 |
-| noraaq06 | 18h de 05/12 (a confirmar) | https://claude.ai/artifact/9NaXkTWzr4RZpWTZMBayd3 | 43cc6463-9d95-467c-9ac9-0a14b982a652 |
-| nora94 | 21h de 05/12 (story novo) | https://claude.ai/artifact/1Xx1wuw8RMyF3idTAYVitc | 045237d6-5333-4b21-a7bf-dc2a4b2aabe5 |
-| nora95 | 0h de 06/12 | https://claude.ai/artifact/Ekmhy1rvGVmS6RK3U21Rd3 | 6f6355ff-83ed-4cf9-a15d-c97e625c1ffa |
-| noraaq07 | 12h de 06/12 (a confirmar) | https://claude.ai/artifact/ReWDNszdqKyrVKzSXBoYhK | c797d9c9-4631-4be5-9cd0-ea506559bfce |
-| noraaq08 | 15h de 06/12 (a confirmar) | https://claude.ai/artifact/16ipgqEgj72gmSTeNWuUzn | 00cc7e20-c4bc-4001-96aa-d1e4700cce33 |
-| noraaq09 | 18h de 06/12 (a confirmar) | https://claude.ai/artifact/TPCeGihjbpH7kcfUtZbMiQ | d5a724a2-ce16-4b3a-ab91-8239c4847b21 |
-| nora96 | 21h de 06/12 (story novo) | https://claude.ai/artifact/AjKPojUABzng6FcUQ2yV3E | 4ecad24d-65e6-427a-b5a3-183af027c3e1 |
-| nora97 | 0h de 07/12 | https://claude.ai/artifact/2a9aQMK8Jwc9zc1ztJr77G | 0cb9f7d9-5a34-4eb9-8f2b-cf4c8d42681b |
+| nora92 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/Pco9e3JPqfqSUi8CcLao9W | b72885d3-f662-47cc-80cb-ed755ed3a3dd |
+| nora93 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/EszBeMXDXEeahR3LWRu7o7 | 70653b4f-0a39-40af-9760-9f5b8bd645ca |
+| noraaq03 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/DepU85FZBrJPGNxdRUWiDj | 66756fb5-f1a8-47b5-b3b3-93c74c95295e |
+| noraaq04 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/L4vrw4PxT2QwuPiSecRekB | 9a6a0f0d-fbe8-47a5-96af-5a8ad9bfb5cc |
+| noraaq05 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/FYSqWgrJCPeiLZ5aGJW9WS | 75c3eb9c-f88a-4026-a03b-3227f6063b03 |
+| noraaq06 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/9NaXkTWzr4RZpWTZMBayd3 | 43cc6463-9d95-467c-9ac9-0a14b982a652 |
+| nora94 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/1Xx1wuw8RMyF3idTAYVitc | 045237d6-5333-4b21-a7bf-dc2a4b2aabe5 |
+| nora95 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/Ekmhy1rvGVmS6RK3U21Rd3 | 6f6355ff-83ed-4cf9-a15d-c97e625c1ffa |
+| noraaq07 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/ReWDNszdqKyrVKzSXBoYhK | c797d9c9-4631-4be5-9cd0-ea506559bfce |
+| noraaq08 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/16ipgqEgj72gmSTeNWuUzn | 00cc7e20-c4bc-4001-96aa-d1e4700cce33 |
+| noraaq09 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/TPCeGihjbpH7kcfUtZbMiQ | d5a724a2-ce16-4b3a-ab91-8239c4847b21 |
+| nora96 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/AjKPojUABzng6FcUQ2yV3E | 4ecad24d-65e6-427a-b5a3-183af027c3e1 |
+| nora97 | a combinar (06/12 ~17h10) | https://claude.ai/artifact/2a9aQMK8Jwc9zc1ztJr77G | 0cb9f7d9-5a34-4eb9-8f2b-cf4c8d42681b |
 
 Quando o aluno avisar o horário de um aquecimento (ou mudar um de venda): trocar o `hora` e o `prazo` no gerador, gerar, conferir, abrir e republicar com o slug acima (`publish_files` com `slug` e o `base_version` do `get_artifact`). Numa venda, conferir a data da fala pela hora de NY (regra 1.7) e o story (o novo vai com o das 21h; `STORY` e `DIA_STORY`).]**
 O aluno: "meu limite semanal aqui já tá acabando, já tá em 95%… atualize tudo… na outra conta só vai criar os painéis do vídeo de aquecimento do 3 para frente… do Nora 92 ao Nora 97 tem que levar os painéis". **A conta principal passa a ser a caram.guilherme** (ela já editou o aq01 e o aq02, e o Drive abriu nela).

@@ -597,3 +597,5 @@ O aluno colou a resposta inteira, sem palavras dele (`RESPOSTA-7-OUTRA-IA-06-12.
   - a frase dos sinais (11:11, 222, déjà vu) está nas 13 por desenho dela. Nenhuma das 3 vai logo depois da outra no Insta (3.2b), então ficam.
 
 **Depois do sim do aluno:** os 13 painéis nos mesmos links, com as frases dela e a lista "Depois da resposta dela e dele", mais acima.
+
+**Feito em 06/12 ~17h10** (o aluno, ~12h20: "PODE", com o aq05 só com a 1ª frase dela nas 2 redes e o T02 do nora95 que ele aprovou): os 13 painéis nos mesmos links, com a copy dela palavra por palavra e as 9 frases da 7ª resposta. Os dois-pontos dela viraram vírgula (o T03 do aq07 e o T04 do aq08; o Muse lê "brief pause"). O resto está no diário do `CLAUDE.md`, 06/12 ~17h10.

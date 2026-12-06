@@ -192,7 +192,7 @@ V['nora95'] = dict(
     conf_obj=('o papel branco com TAURUS, GEMINI e AQUARIUS escritos à mão, em 3 linhas, com as letras certas (se vier errado, gere de novo), e nada mais '
               'escrito; o indicador da outra mão erguido'),
     topo=None, numeros=[('11:11', 22, 23), ('222', 78, 21)],
-    musica='uma música calma e sem batida, bem baixa; o som que sobe aos ~24 s, como no m06 (eu ponho)',
+    musica='uma música calma e sem batida, bem baixa (como no m06)',
 )
 
 # R5: o cravjulian (m02, 363 mil views): o único com HOOK VISUAL (~6 s antes da fala: o "shh" e o sal rosa derramado do pote no prato), ajoelhado no
@@ -610,13 +610,19 @@ for _nn in TK:
     _fc = next(f for c, f, *_ in TK[_nn] if c == 'Fc')
     V[_nn].update(hora=HORA, prazo=PRAZO, takes=TK[_nn], hook3=HOOK3[_nn], textos=_TEXTOS[_nn], gancho_tipo=_MARCA[_nn][0], persona=_MARCA[_nn][1],
                   corpo=CORPO_CSV, kw=_KW[_nn], face_pedido=_fc, ab=_nn in ('nora92', 'nora96', 'nora97'), topo=None, free=False,
-                  formato='hook visual + ' + V[_nn]['formato'])
+                  formato=V[_nn]['formato'] if V[_nn]['formato'].startswith('hook visual') else 'hook visual + ' + V[_nn]['formato'])
     for _k in ('topo_quando', 'topo_so_hook', 'hook'):
         V[_nn].pop(_k, None)
 # o nora92 sem a caixa do topo do m01 ("SOMETHING BIG… IN THE NEXT 7 DAYS": a promessa com prazo que a copy dela tirou); os números no mesmo lugar
 V['nora92']['numeros_onde'] = {'777': 'no alto à direita, nos primeiros ~9 s da fala (como no m01)', '11:11': 'de ~14 s da fala até o fim (como no m01)'}
 # o nora96: o prato agora fica até a metade debaixo da cama, na imagem das falas (o fim do hook)
 V['nora96'].update(
+    formato='hook visual (o sal no prato, empurrado até a metade para debaixo da cama, 6 a 8 s) + falado ajoelhada no chão ao lado da cama',
+    # a cena dos clipes de fala (a Central e o Muse) igual à imagem das falas: o prato até a metade debaixo da cama, o pote na frente dela
+    cena_video=('at night in a real lived-in American bedroom, she kneels on the medium-brown wooden floor right beside her bed, the side of the bed '
+                'with a peach-beige duvet at the right; behind her a window with closed white blinds and soft warm lamp light; on the floor, a pale-pink '
+                'plate with a small pile of coarse pink salt sits half under the bed, its front edge and the salt still visible, and a tall glass jar of '
+                'pink salt stands in front of her'),
     objeto=('the pale-pink plate with the small pile of pink salt pushed half under the bed, the glass jar of pink salt on the floor, the bed with the '
             'peach-beige duvet and the window blinds'),
     obj_pt='o prato rosa com o sal até a metade debaixo da cama e o pote de sal no chão, na frente dela',
