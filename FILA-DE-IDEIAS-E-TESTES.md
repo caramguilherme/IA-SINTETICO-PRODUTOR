@@ -791,7 +791,9 @@
 - **Os hooks novos do nora92, do nora93, do nora94, do nora95 e do nora97 (05/12 ~20h10; regra 4c nova):** esperam a resposta da outra IA à conferência que o aluno já mandou ("calma, espera a resposta dela… depois a gente responde ela se necessario"). Cada hook dela passa pelas 2 perguntas do aluno ("que surpresa tem nisso? que curiosidade tem nisso?") antes de ir para ele escolher. Se vierem fora do estilo, o reforço está de rascunho em `MATERIAIS-ANALISE-COPY-OUTRA-IA/ENFASE-HOOKS-SURPRESA-05-12.md`. **(05/12 ~20h30: a 3ª resposta veio, e os 14 hooks dela não passam; o texto foi posto em dia para o aluno mandar a ela.)**
 
 ## Da 3ª resposta da outra IA (05/12 ~20h16; `MATERIAIS-ANALISE-COPY-OUTRA-IA/LEIA.md`, "A 3ª resposta")
-- **Os 10 hooks no estilo da mineração (espera a resposta dela ao texto de ~20h25, ajustado às ~20h50 e mandado pelo aluno às ~20h51, `ENFASE-HOOKS-SURPRESA-05-12.md`):** 2 para cada um destes 5: o nora92, o nora93, o nora94, o nora95 e o nora97.
+- **Os 10 hooks no estilo da mineração (chegaram às ~20h57, na 4ª resposta, e os 10 passam nas 2 perguntas; conferidos no `LEIA.md` da análise de copy, "A 4ª resposta"; esperam a escolha do aluno):** 2 para cada um destes 5: o nora92, o nora93, o nora94, o nora95 e o nora97.
+  - **A minha escolha (espera o aluno):** nora92 = a cama até o cofre; nora93 = o ar-condicionado chovendo sobre São Miguel; nora94 = a árvore de notas, com o fogo no topo; nora95 = o rodapé, começando pelo pé de cabra; nora97 = o vaso que vira cofre. Com o teste da copy, o vaso no nora93 e no nora97.
+  - **O banco:** o ar-condicionado sobre o tabuleiro do zodíaco, o degrau com o saco, o espelho que é porta, o alçapão do tapete e a despensa.
   - Cada um sai de 4 ou 5 planos, de que eu guardo de 1 a 1,5 s, e passa pelas 2 perguntas do aluno antes de ir para ele escolher.
   - O nora96 fica com o sal no prato debaixo da cama.
 - **A bio, os destaques e a nota da foto (PROPOSTA dela; espera o ok do aluno).**

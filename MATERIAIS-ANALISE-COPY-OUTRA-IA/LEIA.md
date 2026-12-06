@@ -340,3 +340,70 @@ A favor da nossa há só a mineração: as contas que mais vendem usam a ameaça
 - O que ela tira nunca foi testado por nós, e as fontes oficiais mandam tirar.
 - Os erros dela que continuam valendo: a regra 3.9 aplicada aos tempos relativos e as ~28 aberturas curtas antes da vírgula (as regras do Muse).
 - **A proposta ao aluno (espera o ok):** testar as duas copies no nora93 e no nora97, que são o mesmo roteiro (o R2, a loteria), sem custo a mais (os takes são gerados de qualquer jeito). Um vai com a nossa copy, o outro com a Versão A dela, ajustada às regras do Muse sem mudar o sentido. A leitura é do que o corpo mexe: a retenção dos 8 s em diante, as visitas ao perfil, os toques no story e os cliques. As views ficam de fora, porque elas dependem do hook.
+
+## A 4ª resposta (os 10 hooks; colada pelo aluno em 05/12 ~20h57, sem palavras dele; o original inteiro em `RESPOSTA-4-OUTRA-IA-05-12.md`)
+
+**O que veio:**
+- os 10 hooks pedidos no texto que o aluno mandou às ~20h51, 2 para cada um destes: o nora92, o nora93, o nora94, o nora95 e o nora97;
+- em cada hook, os 5 planos (o lugar, a ação e o trecho de 1 a 1,5 s), as 2 respostas, o fim, o texto do topo, os sons e o Face;
+- a tabela para escolher, a ordem dela e 1 regra de edição.
+
+Ela não mexeu no nora96 nem nas copies. Li tudo; não havia link nem imagem.
+
+### Conferido: o que está certo
+- **Respondeu tudo o que foi pedido**, nos 6 campos de cada hook. Não precisa mandar mais nada a ela.
+- **Os 10 passam nas 2 perguntas do aluno:** cada corte abre uma pergunta nova, e a surpresa só aparece no fim. É o estilo dos minerados.
+  - **6 mecanismos são os deles:** a cama até o cofre (m13 e m24), o ar-condicionado com a chuva de notas (m21; usado 2 vezes), o vaso que gira e vira cofre (m18), a árvore de notas (m05), o pé de cabra no degrau (m08) e o rodapé do closet (m26).
+  - **3 são dela, no mesmo estilo:** o espelho que é porta, o alçapão debaixo do tapete e o fundo falso da despensa.
+- **A roupa, o cenário e o T01 de cada vídeo batem com os nossos painéis** (conferido no `build_mineracao_0312.py`).
+- **Os 10 textos do topo têm de 6 a 8 palavras**, com o resultado e o segredo, e sem data (regra 3.9).
+- **Os sons seguem a regra 4c:** o riser do 1º plano até a fala, um whoosh em cada corte, o som da ação e o impacto.
+- **A regra de edição dela já é a nossa:** o 1º plano mostra só o começo da ação, e a revelação fica para o último corte.
+- **O Face:** em vez de só tirar as notas, ela deu um final de capela escondida com São Miguel e velas, ou marcou "só Insta". Os vídeos do Face vão sem texto no topo, então não falta o texto deles.
+
+### Conferido: o que eu conserto no painel (nada disso precisa voltar a ela)
+1. **A repetição.**
+   - O cofre com a roda fecha 4 dos 10 (o 1, o 3, o 8 e o 9) e 3 dos 5 primeiros da ordem dela.
+   - O 9 repete os 3 últimos planos do 1 (a escada, o corredor e o cofre), e o ar-condicionado aparece 2 vezes (o 2 e o 4).
+   - Quem segue a Nora veria o mesmo final em 3 dias. Resolve na escolha: um mecanismo por vídeo.
+2. **A árvore (o hook 5) quebra a regra 9.4.** Os planos 2 e 5 acendem as luzes da árvore, que são luz feita pela IA num objeto. O m05 usa o fogo no topo da árvore, chama de verdade, como as velas. Fica em 4 planos, como no m05:
+   - na escada, ela leva o isqueiro ao topo (a árvore é alta);
+   - o topo pega fogo;
+   - o close: os galhos são maços de notas de 100;
+   - o aberto: a árvore inteira é de notas, com o topo em chamas.
+
+   Os planos 3 e 4 dela eram 2 aproximações da câmera seguidas, sem nada novo.
+3. **O rodapé (o hook 7) começa fraco.**
+   - Tirar o organizador de sapatos não surpreende, e é o 1º segundo que segura.
+   - O m26 começa arrancando o rodapé com o pé de cabra. O hook fica em 4 planos, começando por aí.
+   - No Face, a capela atrás do rodapé (um buraco no pé da parede) fica estranha. A minha opinião: só Insta.
+4. **A cama (o hook 1), plano 2:** ela escreveu "escada de concreto" no lugar e "a escada retrátil despenca" na ação. Fica como no m13 e no m24: ela desce a escada de concreto.
+5. **O vaso (o hook 3).**
+   - O do nicho é o vaso sanitário, no banheiro de mármore (o m18). O meu texto de ~20h25 dizia só "vaso", e ela fez um vaso de cerâmica na sala de jantar, ao lado de São Miguel.
+   - O dela emenda com a fala do nora93 e do nora97 (ajoelhada na frente da estátua). O do nicho é mais estranho.
+   - O aluno escolhe.
+6. **A estátua no hook 4:** ela põe São Miguel num aparador, debaixo do ar-condicionado. Na fala do nora93 e do nora97, a estátua está no chão, no meio do círculo de velas. Fica no chão, e a chuva cai ali.
+7. **O fim da despensa (o hook 10):** ela segura a folha de louro, que sobrou do hook antigo do nora97 (o louro na carteira). Sai.
+8. **Os nomes dos signos (o nora95, os hooks 7 e 8):** ela repete que vão pela edição. No nosso painel, os nomes estão no papel da imagem das falas desde 03/12; pela edição, só no hook.
+9. **A contradição dela no nora94.**
+   - No título, a árvore é a "primeira escolha"; na tabela, é "B primeiro"; na ordem de produção, entra a árvore.
+   - E o fim fala em finais de "água preta" no Face, mas nenhum dos 10 tem esse final.
+10. **A nota na fala.**
+    - Nos finais, ela põe a nota de 100 na mão da Nora. O Face usa os mesmos takes do T02 em diante e não pode ter dinheiro (regra 4.1).
+    - Então só o T01 do Insta sai numa imagem com a nota, numa colagem à parte (11.9). O Face abre no T01 gerado de novo (4.2).
+    - A fala fica no cenário de cada painel, que já tem o objeto do vídeo (o pêndulo, a carta de São Miguel, o papel dos signos, a estátua). No nora93 e no nora97, o hook do vaso e o da chuva já acontecem na sala de São Miguel, e a fala começa ali mesmo.
+
+### A minha escolha (espera o aluno; ele escolhe)
+- **Sem o teste da copy**, um final diferente por vídeo:
+  - **nora92:** o 1, a cama até o cofre. É o exemplo do aluno, e o T01 fala da mulher "lying in bed". O Face tem a capela.
+  - **nora93:** o 4, o ar-condicionado chovendo notas sobre São Miguel (o m21). Termina ajoelhada na frente da estátua, onde a fala começa. Só Insta.
+  - **nora94:** o 5, a árvore, com o fogo. É dezembro, como a fala ("the best December"). Só Insta.
+  - **nora95:** o 7, o rodapé, começando pelo pé de cabra. Só Insta.
+  - **nora97:** o 3, o vaso que vira cofre, na sala de São Miguel. O Face tem a capela.
+
+  Com o sal do nora96, os 6 vídeos ficam com 6 finais diferentes.
+- **Com o teste da nossa copy × a Versão A dela:** o nora93 e o nora97 vão com o mesmo hook, o 3 (tem a versão do Face). O 4 vai para o banco.
+- **O banco:** o 2, o 6, o 8, o 9 e o 10.
+- **O que custa:**
+  - cada hook são 4 ou 5 imagens e 4 ou 5 clipes no Muse (no mesmo lugar, a imagem sai do último quadro do clipe anterior), mais 1 ou 2 da capela do Face;
+  - os "só Insta" (o 4, o 5 e o 7) deixam o Face sem o teste A/B do hook (4.9) naquele vídeo.
