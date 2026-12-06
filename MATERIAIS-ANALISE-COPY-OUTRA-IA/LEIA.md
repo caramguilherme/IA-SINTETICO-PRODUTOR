@@ -444,3 +444,48 @@ O texto, mandado ao aluno às ~01h25 para colar na mesma conversa, está em `RES
 - O "pode montar" dos 5 hooks nos painéis, com os 4 ajustes de cena dela; as falas como estão (a decisão de 04/12).
 - O teste da copy: a dela, corrigida, só no nora97, contra o nora93, os 2 com o hook do vaso (o 3), para o hook não pesar na comparação; a chuva (o 4) vai para o banco. Mede a retenção dos 8 s, as visitas ao perfil, os toques no story e os cliques. Se ele não quiser o teste, a resposta a ela perde o "começando pela do nora97".
 
+
+## A 6ª resposta (as copies corrigidas; colada pelo aluno em 06/12 ~01h42, sem palavras dele; o original inteiro em `RESPOSTA-6-OUTRA-IA-06-12.md`)
+A resposta à 5ª rodada (`RESPOSTA-A-OUTRA-IA-5-06-12.md`), com as copies de novo: o nora97 primeiro (o teste contra o nora93), as outras 5 de venda e as 7 de aquecimento, em tabela, take por take. Conferidas com um script (o `checar_muse` do gerador, a 10.13a com a `PARADA` do `build_fase_gancho.py`, a 10.13b, a 3.3, o ano, os travessões, o "free", os nomes das cartas, a guia, as maiúsculas e os takes repetidos; 85 takes lidos), com os painéis (`build_mineracao_0312.py` e `build_aquecimento_0312.py`) e com as regras 3.7b, 4.2, 4.3 e 5.1.
+
+### Conferido: o que bate (quase tudo o que foi pedido)
+- **Os T01 ligados ao fim do hook:** nora92 "lying in bed" (2 versões, com o Escorpião e a ampla), nora93 ajoelhada diante de São Miguel, nora94 "Don't move that finger", nora95 o papel com os 3 signos, nora96 o sal no prato, nora97 o vaso que escondia o cofre.
+- **O "NUNCA NO VÍDEO" respeitado:** sem os nomes das cartas, sem a guia, sem "free", sem dinheiro, ameaça ou prazo; o funil espelhado pela tabela "Do quiz para a copy" (as 3 cartas de 2027, os 4 desejos, os sinais contados como cena, a dor do "o que mudar primeiro") e os 2 CTAs da pesquisa.
+- **O Muse:** até 22 palavras em todos, o ano por extenso, nenhum travessão, nenhuma palavra repetida em 2 frases do mesmo take.
+- **O Face:** o take com a palavra de cada vídeo (two two two, amen, eight eight eight, blessed, yes, I believe), sem troca; nos aquecimentos, o T04 nas 2 redes.
+- **Os corpos diferentes nos 6 de venda** e o nora92 e o aq06 em 2 versões (com o signo e a ampla); o aq07 e o aq09 com o signo.
+- **O teste:** o nora97 primeiro, o nora93 de hoje como o controle, e a copy nova só vira a base depois de ganhar 2 vezes (13.3c). A ressalva dela está certa ("Para medir somente o corpo, seria necessário manter o mesmo hook"), e o plano já faz isso: o vaso no nora93 e no nora97, na mesma cena (o R2).
+- **Os T01 dos aquecimentos** são os dos painéis (no aq07 e no aq09, o ", don't you dare" virou "and don't you dare").
+
+### Conferido: o que não bate
+1. **O Instagram sem nenhum pedido de engajamento** nos 6 de venda: nada de comentar, salvar, mandar para alguém ou seguir (a regra 3.7b, que estava no briefing, `PROMPT-ANALISE-COPY-05-12.md`, linha 79). O controle, o nora93, tem o "send this video to yourself", os 3 selos (curtir, salvar e compartilhar) e o "write I receive it in the comments". Sem o pedido, o teste mediria a copy e o pedido juntos. O CTA dela também não diz "tap my profile picture" (o CTA padrão, 5.1).
+2. **A abertura de até 3 palavras antes da vírgula (10.13b), que a trava barra:** "Love, abundance, peace, purpose." abre o T03 de 10 takes (os 6 de venda, o aq04, o aq05, o aq06 e o aq07), e "Three cards," abre o T06 do nora97 e do nora92.
+3. **"Go there before it disappears" no 1º comentário do Face** (os 6 -FB): o comentário não some; no story (Insta), está certo.
+4. **A ordem do Face:** ela termina no pedido de comentário (T08-FB), e o Face termina mandando ao 1º comentário (4.3); o T01 do Face é gerado de novo (4.2) e o Face dos de venda vai pelo teste A/B (4.9). São coisas do painel; ela não tinha como saber.
+5. **O vaso do nora97:** o T01 dela ("That vase was hiding a secret beneath its base.") serve ao vaso de cerâmica que ela pôs na sala de São Miguel; o vaso do m18 é o sanitário, num banheiro de mármore. O aluno escolhe; com o sanitário, o T01 muda.
+6. **A duração:** o nora97 dela tem 110 palavras (~45 s, mais o hook), e o nora93, 327 (~2:10). O teste mede a copy e a duração juntas: vira "o pacote curto contra o longo" (o vídeo de venda curto já estava na fila, e os 26 vídeos da mineração de 05/12 têm de 1:32 a 2:47).
+7. **Os critérios dela:** com o mesmo hook nos 2, a retenção aos 3 s mede o hook, que é igual, e não separa as copies; os 8 s pegam só o começo do T01. O "início do quiz" não aparece no Tracker desde 30/11 (só cliques, visualizações da página, checkout e vendas). Os compartilhamentos e os salvos, sim.
+8. **Os aquecimentos:** ela reescreveu o T02 ao T04 dos 7 (foi o pedido da 5ª rodada), mas os dos painéis deram o melhor resultado recente (o aq01 e o aq02: 9 seguidores em 1.199 views, contra 14 em 11.620 dos 38 vídeos de 11/11 a 03/12; 54% e 58% aos 3 s). Nos dela: 2 takes repetidos palavra por palavra (o aq03 T03 = o aq05 T02; o aq05 T03 = o aq07 T03), o "I'M READY" em maiúsculas no aq05 e as 3 cartas de 2027 num vídeo sem caminho para elas (o aquecimento não tem story).
+9. **Notas para quando as outras 5 de venda entrarem:** os mesmos consertos do 1 ao 4; no nora96, o "Watch the salt settle on the plate" vem depois de o hook já ter mostrado o sal.
+
+### O nora97 com a copy dela: os consertos que eu faço no painel (conferidos pelas travas em 06/12 ~01h47)
+- T03: "Which one has been asking for your attention: love, abundance, peace, or purpose?" (13 palavras)
+- T06: "Three cards and a few quick questions, then a moment to listen to what matters most." (16)
+- T07, só no Insta, antes do CTA: "Comment I believe below, save this video, and send it to a woman who needs this message too." (18; a legenda do Insta passa a pedir o mesmo comentário)
+- T08, o CTA: "Your first card already knows. Follow me and tap my profile picture to pick three in my Stories." (18)
+- Face: o T01 gerado de novo; o T01 ao T06; o pedido "Comment I believe below if this message found you for a reason."; e por último "The next part of this message is waiting in the first comment." (sem o "Go there before it disappears"); o teste A/B (4.9).
+- Com isso, ~138 palavras no Insta: ~1 min com o hook.
+
+### A minha opinião (vai ao aluno)
+- O nora97 com a copy dela e os 4 consertos, contra o nora93 de hoje, os 2 com o vaso: sim, como "o pacote curto contra o longo"; se o curto ganhar, o teste seguinte separa a copy da duração.
+- As outras 5 de venda e os 7 aquecimentos dela vão para o banco (`FILA`), como a regra 13.3c pede; os aquecimentos seguem com a fala dos painéis.
+- A medida do teste: a retenção aos 15 e aos 30 s, as visitas ao perfil, os toques no story, os compartilhamentos e os salvos e os cliques do Tracker; os 3 s não contam (o hook é o mesmo).
+
+### A resposta a ela
+Não precisa de resposta agora: ela não perguntou nada, e o próximo passo é produzir o nora97. Para deixá-la em dia para as próximas copies, o texto sugerido está em `RESPOSTA-A-OUTRA-IA-6-06-12.md` (mandado ao aluno às ~01h55, para colar se ele concordar com as respostas 3 e 4).
+
+### O que espera o aluno
+- O "pode montar" dos 5 hooks com os 4 ajustes dela, e o vaso no nora93 e no nora97.
+- O vaso: o sanitário do m18 ou o vaso de cerâmica dela.
+- O sim ao teste "curto contra longo" (a copy e a duração juntas).
+- Os aquecimentos com a fala dos painéis (os dela no banco).
