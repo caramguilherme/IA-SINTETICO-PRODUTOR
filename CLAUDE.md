@@ -45,6 +45,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - **A edição:** pelo `cortar_sincronizado.py` (a boca no som), nos 2 editores e no separador do Face; o modelo é o aq02 (`BIBLIOTECA-DE-TAKES.md`, "## noraaq02").
   - **Esperando o aluno:**
     - **Os 13 painéis estão prontos nos mesmos links (06/12 ~17h10):** ele produz quando der e avisa o horário antes; eu republico só se ele pedir uma troca. **Pergunta de ~17h10:** os textos do topo dos hooks (os da 4ª resposta dela, só no Insta: 4 com dinheiro e o "YOUR BEST DECEMBER" do nora94, a promessa que ela mesma tirou do aq08) ficam ou mudam?
+    - **O documento para o Muse (06/12 ~17h50; a 2ª conta, só de conversa):** `MATERIAIS-ANALISE-COPY-MUSE/BRIEFING-PARA-O-MUSE-06-12.md` (e a reserva em 3 partes, se o Muse cortar), mandado ao aluno; ele manda ao Muse, e a resposta vem para mim conferir (`MATERIAIS-ANALISE-COPY-MUSE/LEIA.md`).
     - **O resto:** a renovação do GeeLark (venceu hoje, 06/12, 13h48) e da proxy (14h52), sem registro de que foi feita (lembrada de novo às ~17h10); os horários dos aquecimentos (ele avisa antes, e eu republico o painel no mesmo link); a DM automática do Face (lembrada às 14h de 04/12); a hora do post do aq01 no Insta (as métricas do aq01, do aq02 e do nora91 já foram lidas); o resto no `PENDENCIAS-DO-ALUNO.md`.
   - **Produção:** as imagens e os vídeos saem no Muse. Nada de clipe de mão desenhando ou escrevendo (decisão do aluno, 01/12).
 - **Postado (os 9 mais recentes; o resto está no CSV, na `BIBLIOTECA-DE-TAKES.md` e no `HISTORICO-CLAUDE-MD.md`):**
@@ -111,6 +112,26 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 - **Dashboard:** para atualizar, editar o CSV, rodar `ferramentas-painel/dashboard/preparar_csv.py`, subir a cópia sem o BOM como asset e dar `update` em `datasets/metricas` (`source.url`, `source.name`, `updated`) com `if_version`; receita completa em `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
 
 ## 4. Diário de decisões (as novas entram aqui, datadas; as anteriores a 25/11 estão em `HISTORICO-CLAUDE-MD.md`)
+- **06/12/2026 ~17h50, o documento para o Muse** (o aluno, ~17h12: "O muse chegou no Brasil, e eu criei uma conta, diferente da conta que eu uso pra gerar videos e imagens da Nora… eu quero que vc gere um documento/resposta pra mandar pra ele, com dados, metricas, as copys que aprovamos e que estao no painel, os hooks, as regras dos hooks, que sao em 4/5 videos, tudo tudo"; a conversa dele com o Muse, colada às ~17h19, está em `MATERIAIS-ANALISE-COPY-MUSE/CONVERSA-MUSE-06-12.md`).
+  - **O documento:** `MATERIAIS-ANALISE-COPY-MUSE/BRIEFING-PARA-O-MUSE-06-12.md` (~170 KB; a reserva em 3 partes, se o Muse cortar), saído do `ferramentas-painel/dia-0312/build_briefing_muse.py`, com o texto fixo no `briefing_muse_modelo.md`. Ele leva:
+    - os números, com a tabela dos 135 posts, e os testes;
+    - as 2 minerações de dezembro e as regras do hook e dos sons;
+    - os 13 painéis de 06/12, palavra por palavra;
+    - as 7 rodadas da outra IA, a pesquisa oficial e as aulas;
+    - 9 tensões e o formato da resposta (as partes A a H).
+  - **Os números do chat, conferidos na seção 0b:**
+    - 1 venda; 58 vídeos de venda no Insta desde 27/10, mais os 2 aquecimentos (o perfil tem 95 posts);
+    - o maior falado do Insta é o nora49 (2.043); desde 11/11, só o nora81 passou de mil (1.410);
+    - os curtos de mais de mil eram de texto ou loop, com Índia; os 2 aquecimentos fizeram 622 e 577;
+    - a meta de 40 vendas dá ~R$ 3.230, ou seja, ~3.300 a 13.200 cliques, contra ~75 de 27/10 a 25/11.
+  - **O que ficou fora, pela regra 2.8 (o Muse é da Meta):**
+    - o @ e o nome completo da Nora, a Página, o celular na nuvem, a proxy e a conta da produção;
+    - os links e os nomes da rede, do app, do curso e das pessoas;
+    - qualquer sinal de que os vídeos saem do Muse (no documento, "a ferramenta de vídeo").
+
+    A trava no gerador para com erro se algum deles aparecer. A ressalva da 2ª conta (a mesma de 19/11) foi para o `FATOS`.
+  - **Erro meu, corrigido:** a nota da música do nora93 e do nora97 dizia "sem riser no começo (ela fala desde o 1º quadro)", vencida desde que os 2 ganharam o hook (06/12 ~17h10). Corrigi no gerador e republiquei nos mesmos links ("ERR: nenhum" e "falha: false"; só essa linha mudou).
+  - **Espera:** o aluno manda o documento ao Muse; a resposta vem para mim conferir, e o texto inteiro vai para `MATERIAIS-ANALISE-COPY-MUSE/`.
 - **06/12/2026 ~17h10, os 13 painéis com a copy da outra IA, nos mesmos links** (o aluno, ~12h20, à pergunta "Posso atualizar os 13 painéis nos mesmos links com as frases dela, a do nora95 que você aprovou e o aq05 abrindo só com essa frase, igual nas 2 redes?": "PODE"; a sessão caiu de ~12h40 a ~17h).
   - **A fala:** a dela, palavra por palavra (a 6ª resposta, com as 9 frases da 7ª; no nora95, o T02 aprovado às ~10h50; o aq05 só com "Something unexpected may be closer than you think." nas 2 redes), as 8 cenas do desejo, o "Go there now." do Face e o signo no nora92 e no aq06 nas 2 redes.
     - **Os dois-pontos dela viraram vírgula** (o T03 do aq07 e o T04 do aq08; o Muse lê "brief pause", `LICOES-ATIVAS`, 30/11), e o "I'M READY" do aq05 vai como "I'm ready" na fala (na legenda, fica em maiúscula).

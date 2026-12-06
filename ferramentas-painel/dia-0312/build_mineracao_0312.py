@@ -130,7 +130,7 @@ V = {
         conf_obj=('ela ajoelhada no chão, as 2 mãos juntas em oração logo acima das asas da estátua; a estátua de São Miguel inteira no chão, NA FRENTE dela, no '
                   'meio do círculo de velinhas acesas; o pote de sal rosa ao lado'),
         topo=None, numeros=[('11:11', 20, 23), ('222', 80, 21)],
-        musica='um coro angelical, calmo e sem batida, bem baixo (~−30 dB, como no m03); sem riser no começo (ela fala desde o 1º quadro)',
+        musica='um coro angelical, calmo e sem batida, bem baixo (~−30 dB, como no m03)',  # o hook (o riser e os outros) está na linha dos sons desde 06/12
     ),
 }
 
