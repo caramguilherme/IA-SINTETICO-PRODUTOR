@@ -545,7 +545,8 @@ As 75 frases diferentes passaram no checador da 3.3 e da 10.13; o único alerta 
 **Depois da resposta dela e dele:** os 13 painéis nos mesmos links. No gerador, isso inclui:
 - a exceção da 10.13b na trava;
 - o `copyIA` apontando para `copy-ia/2026-12-06-outra-ia`;
-- o "I'M READY" do aq05 escrito "I'm ready", que é a mesma palavra.
+- o "I'M READY" do aq05 escrito "I'm ready", que é a mesma palavra;
+- no nora93, no nora94 e no nora95, o hook só no Insta. No Face, vai 1 vídeo só, sem hook e sem o teste A/B. Hoje o `ab` do `build_mineracao_0312.py` liga sozinho quando o vídeo tem hook; nesses 3, ele fica desligado, e o texto do hook diz "só no Insta".
 
 **~11h10, o aluno:** "2- A. Mas com a seta visivel apontando pra foto nos videos do insta" e "5- B". A mensagem fica como está.
 - **O CTA:** é o dela, com a seta grande para a foto do perfil, do começo do CTA até o fim (REGRAS 5.1 e 12.3). Quem acha esse começo é o `ferramentas-painel/ferramentas/achar_cta.py`, já nos 2 editores. Antes, a seta só entrava no "tap my profile picture", que a fala dela não tem.
@@ -559,9 +560,11 @@ As 75 frases diferentes passaram no checador da 3.3 e da 10.13; o único alerta 
   - O limite: ninguém provou a causa. A imagem de dinheiro é suspeita, não prova.
   - **Erro meu, corrigido às ~11h20:** eu tinha escrito que os relatos eram só de texto. A busca achou a imagem de dinheiro na 30ª leitura.
 - **Quem marcou "só Insta":** no 93 e no 94, a outra IA ("prefiro não forçar uma substituição fraca"); no 95, eu (a capela atrás do rodapé me pareceu estranha).
-- **A proposta (espera o aluno):** um final sem dinheiro nos 3, sem repetir a capela:
+- **A proposta (recusada às ~11h25):** um final sem dinheiro nos 3, sem repetir a capela:
   - nora93: as penas brancas caindo do ar-condicionado. É o hook inteiro de novo (5 clipes), porque as notas aparecem desde o 1º plano;
   - nora94: a árvore de Natal feita de cartas. Mudam os planos 3 a 5 (3 clipes);
   - nora95: o papel antigo com os 3 signos atrás do rodapé, que liga ao "the names on this page". Mudam os planos 4 e 5 (2 clipes).
   - No total, 10 clipes a mais no Muse.
 - **Ou fica como está:** os 3 vão no Face só com o B (sem hook).
+
+**~11h25, o aluno: "fica como esta".** O nora93, o nora94 e o nora95 vão no Face só com o B, sem hook e sem o teste A/B. A proposta dos 10 clipes saiu. A mensagem à outra IA já diz isso ("Quando o hook é só do Instagram, vai só o B") e fica como está.
