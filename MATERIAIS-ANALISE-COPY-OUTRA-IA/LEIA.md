@@ -554,7 +554,10 @@ As 75 frases diferentes passaram no checador da 3.3 e da 10.13; o único alerta 
 **~11h20, o aluno: "no face nao vai videos com hook visual? pq?"**
 - **Vai em 3 dos 6:** no nora92 e no nora97, o final é a capela escondida, e no nora96 é o sal. Os 3 entram no A do teste A/B.
 - **Fora do Face:** os hooks do nora93 (a chuva de notas), do nora94 (a árvore de notas) e do nora95 (o dinheiro no rodapé) mostram dinheiro, e o Face não pode ter dinheiro (4.1; na tela, a 4c). A fonte são os relatos de Páginas de manifestação que caíram por dinheiro: a Zahzinha, a 3ª seguida (`COMUNIDADE`, 33ª leitura).
-  - O limite: os relatos falam de texto, não de nota na imagem. Tirar o dinheiro da tela é cautela.
+  - A nota de dinheiro na tela já ia só no Insta desde novembro, por cautela minha: no Face, ela pode contar como promessa de ganho (`CLONE-DO-GUSTAVO-RESPOSTAS.md`, a tabela dos pré-ganchos).
+  - A 30ª leitura (20 a 22/11): as Páginas de manifestação caíam mais que as de Love Reading, e o Adão Gomes, um dos que perderam Páginas, usava imagem de dinheiro (`COMUNIDADE`).
+  - O limite: ninguém provou a causa. A imagem de dinheiro é suspeita, não prova.
+  - **Erro meu, corrigido às ~11h25:** eu tinha escrito que os relatos eram só de texto. A busca achou a imagem de dinheiro na 30ª leitura.
 - **Quem marcou "só Insta":** no 93 e no 94, a outra IA ("prefiro não forçar uma substituição fraca"); no 95, eu (a capela atrás do rodapé me pareceu estranha).
 - **A proposta (espera o aluno):** um final sem dinheiro nos 3, sem repetir a capela:
   - nora93: as penas brancas caindo do ar-condicionado;
