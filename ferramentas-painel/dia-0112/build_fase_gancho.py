@@ -268,17 +268,24 @@ PARADA = set("a an the and or but so if to of in on at for with this that that's
              "was were will would can could do does did not no just as by from up out about there there's what who whose which when how all one".split())
 
 
+# 06/12 ~02h05, a exceção da 10.13b (o aluno: "nao é pra mudar palavra e frase, senao fica diferente do que a outra ia sugeriu"): nas copies da outra IA,
+# do nora92 ao nora97 e do aq03 ao aq09, estes 2 começos abrem o take como ela escreveu; só eles.
+EXC_1013B = ('Love, abundance, peace, purpose.', 'Three cards,')
+
+
 def checar_muse(nn, falas):
     """A regra de 01/12 03h (LICOES), em código: (1) nenhuma palavra de conteúdo repetida entre 2 frases do mesmo take; (2) nenhuma abertura de
-    até 3 palavras sozinha antes de uma vírgula, num take com mais palavras depois dela."""
+    até 3 palavras sozinha antes de uma vírgula, num take com mais palavras depois dela (menos a exceção da 10.13b); (3) sem dois-pontos na fala
+    (o Muse lê "brief pause" em voz alta; LICOES 30/11)."""
     for i, t in enumerate(falas):
         frs = [x for x in re.split(r'(?<=[.!?])\s+', t) if x]
-        conj = [set(re.findall(r"[a-z']+", f.lower())) - PARADA for f in frs]
+        conj = [set(re.findall(r"[a-z']+", f.lower().replace('’', "'"))) - PARADA for f in frs]
         for a in range(len(conj)):
             for b in range(a + 1, len(conj)):
                 assert not (conj[a] & conj[b]), (nn, f'T{i + 1:02d}', 'palavra repetida entre 2 frases', conj[a] & conj[b], t)
+        assert ':' not in t, (nn, f'T{i + 1:02d}', 'dois-pontos na fala (o Muse lê "brief pause")', t)
         m = re.match(r"^([^,.!?]+),\s+(.+)$", t)
-        if m and len(m.group(1).split()) <= 3 and len(m.group(2).split()) > 4:
+        if m and len(m.group(1).split()) <= 3 and len(m.group(2).split()) > 4 and not t.startswith(EXC_1013B):
             raise AssertionError((nn, f'T{i + 1:02d}', 'abertura curta antes da vírgula', t))
 
 

@@ -74,7 +74,10 @@ function regraMuse(f,P){
     for(let a=0;a<conj.length;a++)for(let b=a+1;b<conj.length;b++){const rep=[...conj[a]].filter(w=>conj[b].has(w));
       if(rep.length)errs.push(`regra 10.13: ${v.rotulo} repete “${rep.join(', ')}” em 2 frases do mesmo take`);}
     const ab=t.match(/^([^,.!?]+),\s+(.+)$/);
-    if(ab&&ab[1].trim().split(/\s+/).length<=3&&ab[2].trim().split(/\s+/).length>4)errs.push(`regra 10.13: ${v.rotulo} abre com “${ab[1]},” (abertura curta antes da vírgula)`);
+    // 06/12 ~02h05, a exceção da 10.13b: nas copies da outra IA, o "Love, abundance, peace, purpose." e o "Three cards," abrem o take como ela escreveu
+    const exc=/^(Love, abundance, peace, purpose\.|Three cards,)/.test(t);
+    if(ab&&!exc&&ab[1].trim().split(/\s+/).length<=3&&ab[2].trim().split(/\s+/).length>4)errs.push(`regra 10.13: ${v.rotulo} abre com “${ab[1]},” (abertura curta antes da vírgula)`);
+    if(/:/.test(t))errs.push(`regra 10.13: ${v.rotulo} tem dois-pontos na fala (o Muse lê “brief pause” em voz alta; LICOES 30/11)`);
   });
   const ag=(P.central&&P.central.agente)||{};
   const avisos=[ag.aviso||'',...(ag.avisos||[]).map(a=>a.texto||'')].join(' ');   // 1 colagem: o aviso; várias (11.9): 1 aviso por colagem
