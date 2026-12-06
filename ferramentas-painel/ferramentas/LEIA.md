@@ -29,6 +29,15 @@ Rodam no contêiner do Claude Code (Python e Node já instalados; Playwright e C
 - **Efeitos sonoros (12/11/2026):** `editar_video.py` mistura riser, impact, whoosh e sparkle pelo campo `"sons"` da spec (o volume é medido contra a voz e o pré-gancho); os arquivos, a licença e os volumes estão em `sons/LEIA.md`.
 - **`specs/` do nora69 (18/11, o visual limpo do modelo da claire_mayaus):** `palavras-nora69-montado.json` (o tempo de cada palavra do montado), `cortes-silencio-nora69.json` (os silêncios cortados), `mapa-nora69-insta.json` e `mapa-nora69-FACE.json` (os trechos mantidos e onde cada texto entrou). A edição sai do `ferramentas-painel/dia-1711/editar_nora69_limpo.py` (uso no começo do arquivo); para o nora70, adaptar as constantes e os cortes.
 
+## Onde a seta entra: `achar_cta.py` (06/12/2026)
+- Acha na fala o começo do CTA, onde entra a seta grande que aponta para a foto do perfil (REGRAS 12.3). Ela fica até o fim do vídeo. Os começos que ele procura:
+  - o "tap my" do CTA padrão (5.1);
+  - o "Check the" do Face antigo;
+  - desde 06/12, o CTA da copy da outra IA, que não diz "tap my profile picture": "The second part…", "Your first card already knows…", "The next part…" e "The rest of this message…".
+- O aquecimento não tem CTA: devolve None, e o vídeo sai sem seta.
+- Usado pelo `editar_0412.py` e pelo `editar_simples_2311.py`. O `spec_simples_2311.py` para com erro se o vídeo de venda vier sem o começo do CTA.
+- Teste: `python3 -I achar_cta.py`. Ele confere as falas da outra IA, as antigas e 2 aquecimentos. Conferido também nas 13 falas da mensagem à outra IA: os 6 de venda, no Insta e no Face, e os 7 aquecimentos sem seta.
+
 ## Cortar sem tirar o som da boca: `cortar_sincronizado.py` (04/12/2026)
 - Monta a base de um vídeo editado a partir dos trechos que ficam: cada corte num quadro inteiro, o vídeo com o número exato de quadros, o áudio em WAV com o número exato de amostras, juntados à parte, e o AAC uma vez só. Usado pelo `editar_simples_2311.py` e pelo `editar_0412.py`. O jeito antigo (vídeo + AAC por trecho e concat "-c copy") tirava o som da boca a cada corte (`LICOES`, 04/12 ~12h). Teste: `python3 -I cortar_sincronizado.py src.mp4 saida.mp4 "0.1-2.52,2.8-6.02"`.
 

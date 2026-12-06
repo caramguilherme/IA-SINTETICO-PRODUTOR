@@ -10,6 +10,8 @@ MAPA, SAIDA, SPEC = sys.argv[1:4]
 REDE = sys.argv[4] if len(sys.argv) > 4 else 'insta'
 m = json.load(open(MAPA))
 fim = m['dur_final']
+if m.get('t_tap') is None:  # 06/12: o vídeo de venda sem o começo do CTA ficaria sem a seta (o aquecimento não passa por aqui)
+    raise SystemExit('sem o t_tap no mapa: a fala não tem o CTA (achar_cta.py); o vídeo de venda não sai sem a seta')
 itens = [{'tipo': 'seta', 'ini': round(m['t_tap'], 3), 'fim': fim, 'x': -250 if REDE == 'face' else -285, 'y': -400, 'tamanho': 44}]
 # preset veryfast: o vídeo tem ~1:40 e o post é às 19h30 (o medium leva ~12 min nesse tamanho)
 json.dump({'entrada': m['video'], 'saida': SAIDA, 'crf': 17, 'preset': 'medium', 'estilo': 'alto-contraste', 'itens': itens},

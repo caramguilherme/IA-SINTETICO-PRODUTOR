@@ -18,6 +18,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, '..', 'ferramentas'))
 import variacao_face as VF  # noqa: E402
 import cortar_sincronizado as CS  # noqa: E402  (04/12: a boca no som)
+import achar_cta as AC  # noqa: E402  (06/12: o começo do CTA, onde a seta entra, também na copy da outra IA)
 
 MONT, PAL, HOOK_LIMPO, OUT, VER, NOME = sys.argv[1:7]
 EXTRA = json.load(open(sys.argv[7])) if len(sys.argv) > 7 else []
@@ -185,11 +186,12 @@ def png_seta():
     return camada(d)
 
 
-t_tap = next((w[1] for i, w in enumerate(words) if w[0].lower().startswith('tap') and i + 1 < len(words)
-              and words[i + 1][0].lower().startswith('my')), None)  # o "tap my profile picture"
-if t_tap is None:  # 24/11: a versão do Face do nora77 em diante manda para o comentário ("Check the first comment below")
-    t_tap = next(w[1] for i, w in enumerate(words) if w[0].lower().startswith('check') and i + 1 < len(words)
-                 and words[i + 1][0].lower().startswith('the'))
+# o começo do CTA, onde a seta entra (achar_cta.py): o "tap my profile picture" (5.1), o "Check the first comment" (o Face, desde
+# 24/11) ou, desde 06/12, o CTA da copy da outra IA ("The second part…", "Your first card already knows…", "The next part…",
+# "The rest of this message…"); o aquecimento não tem nenhum: None, sem seta
+t_tap = AC.achar_cta(words)
+if t_tap is None:
+    raise SystemExit('sem o começo do CTA na fala (o "tap my", o "Check the" ou o CTA da outra IA): a seta não tem onde entrar')
 t_g = next(w[2] for w in words if w[0].rstrip()[-1:] in '.!?')  # o fim da 1ª frase (o gancho)
 f_1111 = ImageFont.truetype(FONTE, 44)
 f_emo = ImageFont.truetype('/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf', 109)

@@ -546,3 +546,7 @@ As 75 frases diferentes passaram no checador da 3.3 e da 10.13; o único alerta 
 - a exceção da 10.13b na trava;
 - o `copyIA` apontando para `copy-ia/2026-12-06-outra-ia`;
 - o "I'M READY" do aq05 escrito "I'm ready", que é a mesma palavra.
+
+**~11h10, o aluno:** "2- A. Mas com a seta visivel apontando pra foto nos videos do insta" e "5- B". A mensagem fica como está.
+- **O CTA:** é o dela, com a seta grande para a foto do perfil, do começo do CTA até o fim (REGRAS 5.1 e 12.3). Quem acha esse começo é o `ferramentas-painel/ferramentas/achar_cta.py`, já nos 2 editores. Antes, a seta só entrava no "tap my profile picture", que a fala dela não tem.
+- **O nora93:** vai com a copy dela e o hook da chuva, só no Insta. O vaso fica só no nora97, e não há teste no mesmo dia.
