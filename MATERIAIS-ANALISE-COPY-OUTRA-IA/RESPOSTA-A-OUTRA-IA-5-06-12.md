@@ -16,7 +16,7 @@ Obrigado. Conferi as 3 respostas com o que você já tinha mandado, com as regra
 
 2. **Elas quebram o "NUNCA NO VÍDEO" da pesquisa oficial, que estava no briefing:** "explicar o produto ou listar benefícios" e "grátis". A pesquisa diz: "Não explique como a leitura funciona nem liste o que vem nela: quanto menos o vídeo entrega, mais ela quer saber." O T03 ao T06 explicam as 3 cartas e as 3 perguntas e listam a guia paga (carta do dia, rituais, afirmações, cristais, fases da lua). O T07 e o CTA do Face dizem "free".
 
-3. **Os nomes das cartas.** O quiz dá sempre O Louco, A Torre e A Estrela, e a pessoa escolhe 3 de 7 e ouve "Beautiful choice". Na 3ª resposta, você descreveu as cartas sem os nomes, para não mostrar que o resultado é fixo. Agora o vídeo diz os nomes. A pesquisa usa o sentido da carta, sem a lista: "Stuck between the life you have and the one you want? That's your message." e "Something that no longer serves you is about to fall."
+3. **Os nomes das cartas.** O quiz dá sempre O Louco, A Torre e A Estrela, e a pessoa escolhe 3 de 7 e ouve "Beautiful choice". Na 3ª resposta, você descreveu as cartas pelo sentido, sem os nomes, "sem afirmar que a escolha altera o resultado fixo da página". Agora o vídeo diz os nomes: ela escolhe 3 cartas e recebe as 3 que o vídeo já tinha dito. A pesquisa usa o sentido da carta, sem a lista: "Stuck between the life you have and the one you want? That's your message." e "Something that no longer serves you is about to fall."
 
 4. **Como a pesquisa manda "entregar o que o funil entrega"** (a tabela "Do quiz para a copy", também no briefing): cada tela do quiz vira uma alavanca, sem explicar a leitura.
    - "Three cards hold your message for 2027."
@@ -29,16 +29,16 @@ Obrigado. Conferi as 3 respostas com o que você já tinha mandado, com as regra
 
 6. **O Face.** Desde 04/12, o Face pede o comentário, sem troca: um take só do Face com a palavra de cada vídeo (nora92 "two two two", nora93 "amen", nora94 "eight eight eight", nora95 "blessed", nora96 "yes", nora97 "I believe"). Nos aquecimentos, o Face leva o T04, o mesmo pedido de seguir e comentar do Instagram. A seção 13 do briefing estava vencida; o erro foi nosso.
 
-7. **Os signos.** Na 1ª e na 2ª resposta, a identificação por signo era ponto forte ("já demonstrou potencial nos vídeos de aquecimento"), e a sua Versão A manteve o "Scorpio". Agora é "filtro desnecessário", sem número. E o nora95, que é de venda, ficou com os 3 signos no T01, contra a regra que você propôs. Os números da conta, no Instagram:
+7. **Os signos.** Na 1ª e na 2ª resposta, a identificação por signo era ponto forte ("já demonstrou potencial nos vídeos de aquecimento"), e a sua Versão A manteve o "Scorpio". Agora é "filtro desnecessário", sem número. Os números da conta, no Instagram:
    - os 22 vídeos que abriram com signo têm mediana de 838 views; os 73 sem signo, 149;
    - os 5 maiores da conta, de 2.815 a 3.742 views, abriram com 3 signos;
    - nos aquecimentos de 04/12, o de 3 signos fez 622 views e 54% aos 3 s, e o de Câncer sozinho, 375 e 56%, a melhor retenção aos 3 s dos últimos vídeos; o nora91, sem signo, 139 e 46%;
    - o limite: quase todos com 3 signos, quase todos de outubro, e aquela fase teve 0 checkout. O signo não espantou quem assiste; o que não está provado é que ele venda;
    - no nora92 dos painéis, o Escorpião está em 3 takes (o T01, o T04 e o T08, o pêndulo que para no Escorpião), no tabuleiro e no texto do topo. Tirar só do T01 não deixa o vídeo amplo.
 
-   O dono decide se testa a abertura ampla contra a do signo. Se testar, é o mesmo vídeo com as 2 aberturas.
+   O teste que você propôs, a abertura ampla contra a do signo com o resto do vídeo igual, é o caminho certo. O dono decide se roda e em qual vídeo.
 
-8. **As aberturas dos aquecimentos.** As dos painéis tiveram a melhor retenção aos 3 s dos últimos vídeos, e na 2ª resposta você disse que a identificação concreta segurava. As novas são perguntas e reflexões. Esse tom já perdeu no Face: o corpo leve fez 279 views, contra 3.650 do corpo da maioria.
+8. **As aberturas dos aquecimentos.** As dos painéis tiveram a melhor retenção aos 3 s dos últimos vídeos, e na 2ª resposta a sua hipótese principal era que a identificação concreta estava contribuindo para a retenção. As novas são perguntas e reflexões. Esse tom já perdeu no Face: o corpo leve fez 279 views, contra 3.650 do corpo da maioria.
 
 9. **As regras do Muse** (cada take passa pela Central de animação e pelo Muse):
    - até 22 palavras: o T04 do nora96 tem 23;
