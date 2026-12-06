@@ -550,3 +550,15 @@ As 75 frases diferentes passaram no checador da 3.3 e da 10.13; o único alerta 
 **~11h10, o aluno:** "2- A. Mas com a seta visivel apontando pra foto nos videos do insta" e "5- B". A mensagem fica como está.
 - **O CTA:** é o dela, com a seta grande para a foto do perfil, do começo do CTA até o fim (REGRAS 5.1 e 12.3). Quem acha esse começo é o `ferramentas-painel/ferramentas/achar_cta.py`, já nos 2 editores. Antes, a seta só entrava no "tap my profile picture", que a fala dela não tem.
 - **O nora93:** vai com a copy dela e o hook da chuva, só no Insta. O vaso fica só no nora97, e não há teste no mesmo dia.
+
+**~11h20, o aluno: "no face nao vai videos com hook visual? pq?"**
+- **Vai em 3 dos 6:** no nora92 e no nora97, o final é a capela escondida, e no nora96 é o sal. Os 3 entram no A do teste A/B.
+- **Fora do Face:** os hooks do nora93 (a chuva de notas), do nora94 (a árvore de notas) e do nora95 (o dinheiro no rodapé) mostram dinheiro, e o Face não pode ter dinheiro (4.1; na tela, a 4c). A fonte são os relatos de Páginas de manifestação que caíram por dinheiro: a Zahzinha, a 3ª seguida (`COMUNIDADE`, 33ª leitura).
+  - O limite: os relatos falam de texto, não de nota na imagem. Tirar o dinheiro da tela é cautela.
+- **Quem marcou "só Insta":** no 93 e no 94, a outra IA ("prefiro não forçar uma substituição fraca"); no 95, eu (a capela atrás do rodapé me pareceu estranha).
+- **A proposta (espera o aluno):** um final sem dinheiro nos 3, sem repetir a capela:
+  - nora93: as penas brancas caindo do ar-condicionado;
+  - nora94: a árvore de Natal feita de cartas;
+  - nora95: o papel antigo com os 3 signos atrás do rodapé, que liga ao "the names on this page".
+  - Custa 2 ou 3 clipes a mais por vídeo no Muse.
+- **Ou fica como está:** os 3 vão no Face só com o B (sem hook).

@@ -45,6 +45,13 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - **A edição:** pelo `cortar_sincronizado.py` (a boca no som), nos 2 editores e no separador do Face; o modelo é o aq02 (`BIBLIOTECA-DE-TAKES.md`, "## noraaq02").
   - **Esperando o aluno:**
     - **A mensagem à outra IA:** ele manda as 13 copies a ela, e a resposta dela volta para mim. Depois, eu atualizo os 13 painéis nos mesmos links.
+    - **O hook no Face do nora93, do nora94 e do nora95** (perguntado às ~11h20, quando ele perguntou: "no face nao vai videos com hook visual? pq?").
+      - **Hoje:** os 3 vão sem hook no Face, porque o hook mostra dinheiro (4.1 e 4c). O "só Insta" do 93 e do 94 foi da outra IA; o do 95 foi meu (achei estranha a capela atrás do rodapé).
+      - **A minha proposta:** um final sem dinheiro, com 2 ou 3 clipes a mais por vídeo e sem repetir a capela do 92 e do 97:
+        - nora93: penas brancas caindo do ar-condicionado sobre São Miguel;
+        - nora94: a árvore de Natal feita de cartas;
+        - nora95: um papel antigo com os 3 signos atrás do rodapé.
+      - **Ou fica como está.**
     - **O resto:** a renovação do GeeLark (vence hoje, 06/12, 13h48) e da proxy (14h52), sem registro de que já foi feita; os horários dos aquecimentos (ele avisa antes, e eu republico o painel no mesmo link); a DM automática do Face (lembrada às 14h de 04/12); a hora do post do aq01 no Insta (as métricas do aq01, do aq02 e do nora91 já foram lidas); o resto no `PENDENCIAS-DO-ALUNO.md`.
   - **Produção:** as imagens e os vídeos saem no Muse. Nada de clipe de mão desenhando ou escrevendo (decisão do aluno, 01/12).
 - **Postado (os 9 mais recentes; o resto está no CSV, na `BIBLIOTECA-DE-TAKES.md` e no `HISTORICO-CLAUDE-MD.md`):**
