@@ -44,7 +44,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - **Os painéis:** do nora92 e do aq02 em diante, a Nora com ~40 anos (v5); os 5 de venda com o hook visual de 3 clipes da 4c de 04/12 (**a 4c mudou em 05/12 ~20h10:** o hook com surpresa ou curiosidade, em 4 ou 5 vídeos de que eu guardo 1 a 1,5 s; os hooks do nora92, do nora93, do nora94, do nora95 e do nora97 saem quando o aluno escolher os novos, e o do nora96 fica, com o prato debaixo da cama), que eu junto com os sons da linha "Na Nora" do `referencias-virais/2026-12-03-mineracao/som/ONDE-ENTRAM-OS-SONS.md`; a pegada do pêndulo descrita dedo por dedo (nora92, aq02 e aq06) e a tela do m01 medida. **Desde 06/12 ~02h05, a fala é a copy da outra IA** (os 6 de venda e os 7 aquecimentos, sem isca na fala de venda até o nora97; os 5 hooks liberados), **com o que o aluno aprovou em 06/12 ~10h50:** as 8 cenas do desejo, o "Go there now" do Face e o signo no nora92 e no aq06 nas 2 redes. Os painéis mudam nos mesmos links depois da resposta dela à mensagem com as 13 copies (`MATERIAIS-ANALISE-COPY-OUTRA-IA/MENSAGEM-A-OUTRA-IA-COPIES-FINAIS-06-12.md`). **Às ~11h10, o aluno decidiu os 2 pontos que faltavam:** o CTA é o dela, com a seta visível apontando para a foto do perfil no Insta; o nora93 vai com a copy dela e o hook da chuva sobre São Miguel, e o vaso fica só no nora97. **Às ~11h25, o hook no Face ficou como está:** o nora93, o nora94 e o nora95 vão no Face só com a versão sem hook, sem o teste A/B; o nora92, o nora96 e o nora97 vão com o teste A/B.
   - **A edição:** pelo `cortar_sincronizado.py` (a boca no som), nos 2 editores e no separador do Face; o modelo é o aq02 (`BIBLIOTECA-DE-TAKES.md`, "## noraaq02").
   - **Esperando o aluno:**
-    - **A mensagem à outra IA:** ele manda as 13 copies a ela, e a resposta dela volta para mim. Depois, eu atualizo os 13 painéis nos mesmos links.
+    - **A resposta da outra IA às 13 copies chegou (~11h30) e foi conferida (~11h32).** Ela aprova com 9 frases no lugar. Falta o sim do aluno e a escolha do T01 do aq05; depois, eu atualizo os 13 painéis nos mesmos links (`MATERIAIS-ANALISE-COPY-OUTRA-IA/LEIA.md`, "A 7ª resposta").
     - **O resto:** a renovação do GeeLark (vence hoje, 06/12, 13h48) e da proxy (14h52), sem registro de que já foi feita; os horários dos aquecimentos (ele avisa antes, e eu republico o painel no mesmo link); a DM automática do Face (lembrada às 14h de 04/12); a hora do post do aq01 no Insta (as métricas do aq01, do aq02 e do nora91 já foram lidas); o resto no `PENDENCIAS-DO-ALUNO.md`.
   - **Produção:** as imagens e os vídeos saem no Muse. Nada de clipe de mão desenhando ou escrevendo (decisão do aluno, 01/12).
 - **Postado (os 9 mais recentes; o resto está no CSV, na `BIBLIOTECA-DE-TAKES.md` e no `HISTORICO-CLAUDE-MD.md`):**
@@ -111,6 +111,16 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 - **Dashboard:** para atualizar, editar o CSV, rodar `ferramentas-painel/dashboard/preparar_csv.py`, subir a cópia sem o BOM como asset e dar `update` em `datasets/metricas` (`source.url`, `source.name`, `updated`) com `if_version`; receita completa em `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
 
 ## 4. Diário de decisões (as novas entram aqui, datadas; as anteriores a 25/11 estão em `HISTORICO-CLAUDE-MD.md`)
+- **06/12/2026 ~11h32, a 7ª resposta da outra IA, conferida** (o aluno colou a resposta inteira, sem palavras dele; `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-7-OUTRA-IA-06-12.md` e o `LEIA.md` da pasta, "A 7ª resposta").
+  - **Ela aprova a estrutura e pede 9 frases no lugar.** As 9 passam nas regras do Muse.
+    - Saem as 3 promessas dos aquecimentos: a loteria do aq05, o "great victory" do aq06 e o "best December" do aq08.
+    - O T01 do nora97 e o do nora96 passam a servir também sem o hook, no B do Face.
+    - As 2 frases repetidas deixam de ser iguais.
+    - O Face termina com o pedido de comentário e o direcionamento em takes separados, como o checador já exige.
+  - **Errado:**
+    - o T02 do nora95: a regra conta só as palavras de conteúdo, e o "a" não conta (**erro meu:** a mensagem dizia "nenhuma palavra repetida", sem o "de conteúdo"). Fica a frase aprovada às ~10h50;
+    - a conta do fim dela: são 5 aprovados e 8 com ajuste, e não 6 e 7.
+  - **Espera o aluno:** o aq05 com o T01 novo igual nas 2 redes e só com a 1ª frase dela, porque a 2ª repete a pergunta do T03 no mesmo vídeo.
 - **06/12/2026 ~11h25, o hook visual no Face fica como está** (o aluno, ~11h20: "no face nao vai videos com hook visual? pq?"; às ~11h25: "fica como esta").
   - **Com hook no Face (a versão A do teste A/B, 4.9):** o nora92 e o nora97, com o final na capela escondida, e o nora96, com o sal.
   - **Sem hook no Face:** o nora93, o nora94 e o nora95, porque o hook mostra dinheiro (4.1 e 4c). Vai 1 vídeo só no Face, sem o teste A/B.

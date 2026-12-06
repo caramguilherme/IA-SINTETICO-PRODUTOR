@@ -568,3 +568,32 @@ As 75 frases diferentes passaram no checador da 3.3 e da 10.13; o único alerta 
 - **Ou fica como está:** os 3 vão no Face só com o B (sem hook).
 
 **~11h25, o aluno: "fica como esta".** O nora93, o nora94 e o nora95 vão no Face só com o B, sem hook e sem o teste A/B. A proposta dos 10 clipes saiu. A mensagem à outra IA já diz isso ("Quando o hook é só do Instagram, vai só o B") e fica como está.
+
+## A 7ª resposta: a aprovação das 13 copies (06/12 ~11h30; conferida às ~11h32)
+O aluno colou a resposta inteira, sem palavras dele (`RESPOSTA-7-OUTRA-IA-06-12.md`). Ela aprova a estrutura e pede 9 frases no lugar: 3 de venda (o T01 do nora97, o T02 do nora95 e o T01 do nora96) e 6 de aquecimento (o T03 do aq03, os 2 T01 do aq05, o T01 do aq06, o T03 do aq07 e o T01 do aq08). Pede também os takes finais do Face separados.
+
+**Conferido:**
+- **As 9 frases passam nas regras do Muse** (até 22 palavras, sem palavra de conteúdo repetida em 2 frases do mesmo take e sem abertura curta antes da vírgula; o checador da 10.13).
+- **Certo:**
+  - **as 3 promessas dos aquecimentos saem:** a loteria do aq05, o "great victory" do aq06 e o "best December" do aq08. As frases novas não garantem nada;
+  - **o T01 do nora97 e o do nora96 precisavam funcionar sem o hook (o B do Face).** No nora96, o que vai para debaixo da cama é o prato, não o sal;
+  - **os takes finais do Face separados:** juntos, o pedido de comentário e o direcionamento dão 24 palavras e repetem "comment" e "message". O checador do gerador já não deixa juntar;
+  - **as 8 cenas do desejo:** ela aprova 7. O "3 cards. 3 questions." está na pesquisa oficial (a linha 41), como ela diz;
+  - **as 2 frases repetidas que perguntamos** deixam de ser iguais.
+- **Errado:**
+  - **o T02 do nora95:** a regra do Muse conta só as palavras de conteúdo, e o "a" não conta. A frase aprovada passa no checador (19 palavras).
+    - **Erro meu:** a mensagem dizia "nenhuma palavra repetida", sem o "de conteúdo", e ela leu ao pé da letra.
+    - A frase dela também passa. **Fica a aprovada**, a não ser que o aluno prefira a dela.
+  - **a conta do fim:** ela escreveu 6 aprovados e 7 com ajuste, mas as listas dela têm 5 e 8 (5 + 8 = 13). As tabelas estão certas.
+- **O que muda por causa dela:**
+  - **o aq05:** o T01 novo não tem dinheiro, então pode ir igual nas 2 redes, como o aluno decidiu no nora92 e no aq06 ("vai ser igual nos dois lugares"). A frase só do Face dela sobra.
+    - O T01 novo repete a pergunta do T03 no mesmo vídeo de ~25 s: "What would you want to change first?" e "…what would you change first?".
+    - **A minha proposta (espera o aluno):** só a 1ª frase dela, "Something unexpected may be closer than you think." (8 palavras).
+  - **o nora96:** a frase dela fala do prato e do sal, então na imagem da fala o prato com o sal fica à vista, meio para debaixo da cama. Assim serve no A, logo depois do hook, e no B.
+- **Parecidas, mas de propósito:**
+  - o T01 novo do aq06 é quase o do nora92 (a mesma cena do m01, com outro signo);
+  - o T03 novo do aq07 lembra o do aq09, e os 2 são do cenário do nora95 e já abrem iguais, com os 3 signos;
+  - o T03 novo do aq03 é quase o T02 do aq08 (muda "clock" por "dashboard" e "different" por "personal"), e o aq03 fica sem as 3 cartas, como o aq04 e o aq06;
+  - a frase dos sinais (11:11, 222, déjà vu) está nas 13 por desenho dela. Nenhuma das 3 vai logo depois da outra no Insta (3.2b), então ficam.
+
+**Depois do sim do aluno:** os 13 painéis nos mesmos links, com as frases dela e a lista "Depois da resposta dela e dele", mais acima.
