@@ -19,7 +19,7 @@ Obrigado. Conferi as 3 respostas com o que você já tinha mandado, com as regra
 3. **Os nomes das cartas.** O quiz dá sempre O Louco, A Torre e A Estrela, e a pessoa escolhe 3 de 7 e ouve "Beautiful choice". Na 3ª resposta, você descreveu as cartas pelo sentido, sem os nomes, "sem afirmar que a escolha altera o resultado fixo da página". Agora o vídeo diz os nomes: ela escolhe 3 cartas e recebe as 3 que o vídeo já tinha dito. A pesquisa usa o sentido da carta, sem a lista: "Stuck between the life you have and the one you want? That's your message." e "Something that no longer serves you is about to fall."
 
 4. **Como a pesquisa manda "entregar o que o funil entrega"** (a tabela "Do quiz para a copy", também no briefing): cada tela do quiz vira uma alavanca, sem explicar a leitura.
-   - "Three cards hold your message for 2027."
+   - "Three cards hold your message for twenty twenty-seven."
    - Os 4 desejos ditos em sequência: love, abundance, peace, purpose.
    - Os sinais que ela já vê, contados como cena: o 11:11 no relógio, o 222 no recibo, o déjà vu.
    - A dor de "o que mudar primeiro": a decisão travada, o amor sem clareza, a oportunidade que não chega.
