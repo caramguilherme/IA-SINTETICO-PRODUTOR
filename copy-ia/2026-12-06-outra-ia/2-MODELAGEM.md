@@ -2,6 +2,8 @@
 
 **A base:** as 13 copies da 6ª resposta da outra IA, dissecadas em `1-ESTRUTURA-INVISIVEL.md`. **O que o aluno decidiu antes (06/12 ~02h05):** a copy dela vai como ela escreveu, sem pedido de engajamento na fala de venda, e "nao é pra mudar palavra e frase". Então a modelagem aqui não reescreve: o **Gancho A é o T01 dela (o controle)**, o **Gancho B é uma porta nova para o banco**, e as mudanças da tabela são **propostas**, que só entram no painel com o ok do aluno. Cada uma foi escolhida pelas perguntas da skill ("Escolha só as mudanças que mais aumentam a força. Não mude por mudar").
 
+**[06/12 ~10h50, as respostas do aluno:** o "Go there now." do Face, aprovado; o nora92 com o signo no Insta e no Face; a lista dentro da pergunta não entra (a lista fica solta, como ela escreveu, com a exceção da 10.13b); o caminho no CTA espera a resposta dele (explicado de novo às ~11h05: a fala dela com a seta na tela, a minha recomendação, ou o "Tap my profile picture"). **As 8 cenas do desejo da 4ª etapa, aprovadas.]**
+
 ## O diagnóstico comum (as perguntas da skill, nas 6 de venda)
 - **O gancho para o scroll nos 3 primeiros segundos?** Quem para é o hook visual; o T01 dela emenda no fim de cada hook. Fica.
 - **A dor está em cena?** Sim (o T05: a decisão adiada, o amor sem clareza, a oportunidade que não chega). Fica.

@@ -508,3 +508,41 @@ Não precisa de resposta agora: ela não perguntou nada, e o próximo passo é p
 4. **A potencialização:** passou o que cumpre a função; a "tradução visceral" pede 1 cena do desejo por vídeo, no lugar da frase abstrata, em 8 das 13 (os 6 de venda, o aq03 e o aq04); o aq05 ao aq09 ficam iguais. Nota: o T01 do aq05 ("You're going to win the lottery") é a única promessa garantida de dinheiro (a pesquisa: "NUNCA"); é o T01 do painel, mantido por ela, e vai só no Insta.
 
 **O que espera o aluno:** o ok às propostas (as 8 cenas, o caminho no CTA, o "Go there now"), o T01 do nora92 e do aq06 (o com o signo ou o amplo) e a minha leitura do nora93. Sem o ok, vai a copy dela palavra por palavra. Depois, os 13 painéis nos mesmos links.
+
+## As respostas do aluno às propostas e a mensagem com as 13 copies (06/12 ~11h05)
+**O aluno (~10h50):** "1- ok, aprovado. ai me manda como ficou a copy de todos os videos, que vou mandar pra outra IA responder se faz sentido com o funil, briefing, AIDA, etc."; "2- nao entendi, me explica melhor pra eu saber se aprovo ou nao"; "3- ok"; "4- nao, vai ser igual nos dois lugares. deixa do signo mesmo"; "5- nao entendi nada, me explica melhor tb"; "nota: mas a outra ia ja nao sabia que nao era pra usar essas promessas? eu nao pedi pra vc mandar tudo pra ela, com o que pode e o que nao pode, o briefing, o funil, tudo? vamos precisar mandar a msg pra ela, com a copy de todos os videos de venda e aquecimento, lembrar ela de algumas regras, e ver se ela aprova ou nao cada video".
+
+**Aprovados:**
+- as 8 cenas do desejo (`copy-ia/2026-12-06-outra-ia/4-POTENCIALIZACAO.md`);
+- o "Go there now." no 1º comentário do Face;
+- o nora92 e o aq06 com o signo, no Insta e no Face: o T01-A e, no aq06, também o T04-A ("comment Pisces").
+
+**A nota, respondida:** ela sabia. O briefing de 05/12 (`PROMPT-ANALISE-COPY-05-12.md`) tinha o "NUNCA NO VÍDEO" e a tabela do funil, e ela cumpriu isso nas 6 de venda. As 3 promessas que sobraram estão no T01 de 3 aquecimentos:
+- o aq05, a loteria;
+- o aq06, o "about to receive a great victory", que é a versão com o signo, a escolhida;
+- o aq08, o "the best December of your whole year".
+
+Elas vieram dos painéis: na 5ª resposta, eu pedi "nos aquecimentos, o T01 dos painéis, que é o que segurou" (erro meu).
+
+**A mensagem:** `MENSAGEM-A-OUTRA-IA-COPIES-FINAIS-06-12.md`. Traz:
+- o que mudou;
+- os hooks;
+- as regras: o NUNCA, sem isca na fala de venda, o Face e o Muse;
+- as 13 falas inteiras;
+- o pedido de aprovar ou não cada vídeo, com a frase, o motivo e a frase no lugar;
+- os pontos a conferir em especial: as 8 cenas, as 3 promessas dos aquecimentos, o aq05 no Face, o T01 de venda sem o hook (o B do A/B) e as 2 frases repetidas em 2 aquecimentos.
+
+As 75 frases diferentes passaram no checador da 3.3 e da 10.13; o único alerta é o "Love, abundance, peace, purpose.", que é a exceção. As falas foram conferidas contra a 6ª resposta com as trocas aprovadas, e todas batem.
+
+**Explicados de novo ao aluno (esperam a resposta; a mensagem vai com as minhas recomendações):**
+- **O 2, o caminho até o story:** a fala dela diz onde está a continuação (os stories), não como chegar lá (tocar na foto do perfil).
+  - **A, a minha recomendação:** fica a fala dela, que vem da pesquisa oficial, com a seta vermelha para a foto do perfil na tela. A edição já põe a seta (12.3), e é o que a pesquisa manda: "uma seta apontando para a foto do perfil, onde fica o anel do story".
+  - **B:** a fala ganha o "Tap my profile picture" da 5.1. Essa regra veio do Clone (R78 a R80), não de um teste nosso.
+- **O 5, o nora93:**
+  - **A:** a nossa copy antiga, com o vaso, para comparar com o nora97 no mesmo hook. Ela tem a loteria, o "keep your mouth completely shut", os selos e o envio.
+  - **B, a minha recomendação:** a copy dela, com a chuva sobre São Miguel. A 1ª frase dela ("As I kneel before Saint Michael") foi escrita para essa cena, os 6 ficam com hooks diferentes, e a comparação é com o nora90 e o nora91. O porquê: ele decidiu sair da ameaça, e o vídeo da A só mediria uma copy que ele não vai mais usar.
+
+**Depois da resposta dela e dele:** os 13 painéis nos mesmos links. No gerador, isso inclui:
+- a exceção da 10.13b na trava;
+- o `copyIA` apontando para `copy-ia/2026-12-06-outra-ia`;
+- o "I'M READY" do aq05 escrito "I'm ready", que é a mesma palavra.
