@@ -560,8 +560,8 @@ As 75 frases diferentes passaram no checador da 3.3 e da 10.13; o único alerta 
   - **Erro meu, corrigido às ~11h20:** eu tinha escrito que os relatos eram só de texto. A busca achou a imagem de dinheiro na 30ª leitura.
 - **Quem marcou "só Insta":** no 93 e no 94, a outra IA ("prefiro não forçar uma substituição fraca"); no 95, eu (a capela atrás do rodapé me pareceu estranha).
 - **A proposta (espera o aluno):** um final sem dinheiro nos 3, sem repetir a capela:
-  - nora93: as penas brancas caindo do ar-condicionado;
-  - nora94: a árvore de Natal feita de cartas;
-  - nora95: o papel antigo com os 3 signos atrás do rodapé, que liga ao "the names on this page".
-  - Custa 2 ou 3 clipes a mais por vídeo no Muse.
+  - nora93: as penas brancas caindo do ar-condicionado. É o hook inteiro de novo (5 clipes), porque as notas aparecem desde o 1º plano;
+  - nora94: a árvore de Natal feita de cartas. Mudam os planos 3 a 5 (3 clipes);
+  - nora95: o papel antigo com os 3 signos atrás do rodapé, que liga ao "the names on this page". Mudam os planos 4 e 5 (2 clipes).
+  - No total, 10 clipes a mais no Muse.
 - **Ou fica como está:** os 3 vão no Face só com o B (sem hook).
