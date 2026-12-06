@@ -489,3 +489,22 @@ Não precisa de resposta agora: ela não perguntou nada, e o próximo passo é p
 - O vaso: o sanitário do m18 ou o vaso de cerâmica dela.
 - O sim ao teste "curto contra longo" (a copy e a duração juntas).
 - Os aquecimentos com a fala dos painéis (os dela no banco).
+
+## A decisão do aluno (06/12 ~02h05) e a copy dela pelos 4 prompts (06/12 ~02h30)
+**O aluno, sobre a conferência acima:** "Nenhum pedido de engajamento no Insta… mas nao é pra usar essas iscas. eu to usando a outra ia pra mudarmos a copy, e parar de usar as copys de ameaça que os alunos usam. quero conectar o corpo (fala) com interesse e desejo em quem assiste, pra conectar ao funil. vamos testar nesses videos de venda igual a outra ia sugeriu, com a copy dela, sem essas iscas de engajamento. depois a gente vai colocando algumas iscas, quando finalizarmos do nora92 ao nora97"; "nao é pra mudar palavra e frase, senao fica diferente do que a outra ia sugeriu"; o vaso: "sim, vaso sanitario. ou nao?" e "IGUAL O QUE ELA SUGERIU"; a duração: "ok. vamos seguir a copy da outra IA"; os aquecimentos: "VAMOS SEGUIR O AQUECIMENTO DA OUTRA IA"; "1- PODE. ATUALIZA OS PAINEIS, NAO PRECISA CRIAR OUTROS"; "3- SIM"; "4- NAO. VAMOS USAR A COPY DE AQUECIMENTO DELA"; e "PRECISA PASSAR ESSAS COPYS NOS PROMPTS E SKILLS QUE TEMOS, PRA VER COMO SAI, E SE É APROVADO."
+
+**Erro meu:** os "consertos" do nora97 acima punham de volta as iscas (o take "Comment I believe below, save this video, and send it…" e o "Follow me" no CTA) e trocavam palavras dela, contra o que ele quer testar. Valem no lugar de "A minha opinião" e de "O que espera o aluno":
+- **A copy dela nos 6 de venda e nos 7 aquecimentos, palavra por palavra.** A fala de venda vai sem pedido de engajamento até o nora97 (a 3.7b suspensa); os aquecimentos ficam com o pedido de seguir e comentar dela.
+- **O "Love, abundance, peace, purpose." e o "Three cards," ficam:** a lista em sequência é a linha da pesquisa oficial ("Diga os 4 desejos em sequência, como uma lista que ela completa"); a trava da 10.13b ganhou a exceção desses takes (`REGRAS-DA-NORA.md`, 10.13).
+- **O vaso é o dela, o de cerâmica** na sala de São Miguel, que gira, sobe e mostra o cofre (a 4ª resposta, o hook 3; no Face, a capela escondida). O do m18 é o sanitário, e o T01 dela ("That vase was hiding a secret beneath its base") não serve a ele. Vai no nora93 e no nora97; a chuva sobre São Miguel vai para o banco.
+- **O que o painel ainda faz sem mexer nas palavras dela:** o T01 do Face gerado de novo (4.2), a ordem do Face terminando no 1º comentário (4.3: o pedido de comentário dela vem antes) e o teste A/B do Face (4.9).
+- **O teste "curto contra longo":** sim. A minha leitura (perguntada a ele): com a copy dela nos 6, o nora93 e o nora97 (o mesmo vaso) comparam 2 copies dela, e o "longo" de referência são o nora90 e o nora91, de antes.
+- **A resposta sugerida de ~01h55 (`RESPOSTA-A-OUTRA-IA-6-06-12.md`) ficou vencida:** pedia o take de engajamento. Não mandar.
+
+**Os 4 prompts (regra 4b), em `copy-ia/2026-12-06-outra-ia/`:**
+1. **A estrutura invisível:** as 13 seguem a tabela "Do quiz para a copy" da pesquisa oficial quase linha por linha (as 3 cartas de 2027, os 4 desejos, os sinais como cena, as dores, as 3 perguntas rápidas e o CTA do roteiro pronto: "Your first card already knows."). Sem ameaça, sem dinheiro no Face, sem os nomes das cartas, sem explicar a leitura. O que o esqueleto mostra: não tem a cena do desejo.
+2. **A modelagem:** o T01 dela é o Gancho A (o controle); um Gancho B por vídeo vai para o banco. As mudanças que o prompt sugeriu (a lista dentro da pergunta, o caminho no CTA, o "Go there now" do Face) ficam como proposta.
+3. **A matriz:** 20 ganchos, 5 corpos e 2 CTAs encaixáveis, para depois do nora97 (`FILA`).
+4. **A potencialização:** passou o que cumpre a função; a "tradução visceral" pede 1 cena do desejo por vídeo, no lugar da frase abstrata, em 8 das 13 (os 6 de venda, o aq03 e o aq04); o aq05 ao aq09 ficam iguais. Nota: o T01 do aq05 ("You're going to win the lottery") é a única promessa garantida de dinheiro (a pesquisa: "NUNCA"); é o T01 do painel, mantido por ela, e vai só no Insta.
+
+**O que espera o aluno:** o ok às propostas (as 8 cenas, o caminho no CTA, o "Go there now"), o T01 do nora92 e do aq06 (o com o signo ou o amplo) e a minha leitura do nora93. Sem o ok, vai a copy dela palavra por palavra. Depois, os 13 painéis nos mesmos links.
