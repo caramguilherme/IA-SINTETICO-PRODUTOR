@@ -1197,6 +1197,29 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O nora86 (o multi-ângulo, o teste de 29/11) vai à 0h00 de 30/11**, para cair na madrugada, como o nora83 e o nora85 (os controles), e não às 17h ou às 20h30, quando a plateia muda.
 - **No Face, o próximo passo é um corpo que ainda não rodou na Página.** A mineração mais nova é de 26/11 (3 dias): **pedir ao aluno uma mineração nova**, de vídeos de até 3 dias, e montar a proposta a partir dela.
 
+## 06/12/2026 ~01h27: o aq01 e o aq02 no Insta (prints em `MATERIAIS-PRINTS-METRICAS-06-12/`; a curva do aq02 mandada pelo aluno às ~01h35)
+- **O aq01 (~49h15) está igual à leitura de 05/12 ~10h50 em tudo:** 622 views, 508 viewers, 4 follows, skip 50,0%, as mesmas curtidas, idades e países. Parou na manhã de 05/12 (o gráfico plano desde então).
+- **O aq02 (~34h40) teve um 2º empurrão em 05/12, depois da leitura das ~10h53:** de 375 para **577 views** (511 viewers), de 3 para **5 follows**, o tempo médio de 7 para 8 s e o skip de 46,0% para 44,2%. Like 2,0%, save 0,2%, repost 0,0%, comentário 0,6%; 10 curtidas, 3 comentários (2 de fora, se o aluno não comentou de novo), 1 salvo, 0 compartilhamento, 0 visita ao perfil. O gráfico subiu até ~350 em 04/12, saltou para ~560 em 05/12 e parou.
+- **A curva (o aluno, a % que fica):** 3 s 58%, 5 s 43%, 8 s 30%, 12 s 22%, 15 s 18%, 19 s 15%, 20 s 14%, 24 s 8%, 25 s 7%. Subiu de 2 a 4 pontos em cada segundo contra a de 05/12 (56, 41, 28, 20, 15, 11 aos 20 s, 6 e 5).
+- **As curtidas no tempo:** o pico (~22%) aos ~7 s, logo depois do "great victory" (5,5 a 6,7 s); as outras a ~1 s, ~5 a 6 s, ~10 s e no fim.
+- **A plateia:** 99,8% não seguidores; 45+ 66,6% (era 61,4%); EUA 13,4% (era 14,9%), Reino Unido 10,1%, Canadá 4,4%, Grécia 4,2%, Israel 3,7%; sem Índia no top 5 (o post das 14h45).
+
+**A curva pelo `ler_curva.py` (regra 13.5):**
+| vídeo | idade | views | 3 s | 8 s | metade | no pedido | forma | conserto |
+|---|---|---|---|---|---|---|---|---|
+| aq02-ig (0:25) | ~34h40 | 577 | 58% | 30% | 21% | 15% (19 s) | BOA | replicar |
+
+(O sintoma que a ferramenta dá acima de 500 views, "viralizou → olhar o body e o CTA pelos cliques", não serve para o aquecimento, que não tem link: o CTA dele é o seguir e o comentar.)
+
+**O que os números dizem:**
+1. **Os 2 aquecimentos fecharam com ~4 vezes o reel típico** (aq01 622, aq02 577; o típico, ~130 a 150): o 5º e o 7º do Insta desde 11/11 em views, atrás do nora64, do ini1811, do nora81 e do nora75 (o nora83, 615, fica entre os 2).
+2. **Em seguidores, os 2 juntos deram 9 em 1.199 views; os 38 vídeos do Insta de 11/11 a 03/12 na planilha deram 14 em 11.620** (0,75% contra 0,12% das views, ~6 vezes). O aq02 é o que mais trouxe seguidores desde 11/11 (5; 0,87% das views).
+3. **Os 58% aos 3 s do aq02 são a melhor retenção aos 3 s do Insta desde 11/11 entre os vídeos com 300+ views** (os que passam dele tiveram de 3 a 192 views).
+4. **O pedido do fim chega a 15%** (aos 19 s); aos 12 s seriam 22% e aos 8 s, 30%, e o pico das curtidas é aos ~7 s, logo depois da promessa. Reforça a proposta de 05/12 ~10h55 (o pedido logo depois da promessa nos aquecimentos que faltam), que espera o ok; perguntada de novo ao aluno às ~01h40.
+5. **O horário:** o post de dia (14h45) segue com a menor fatia de EUA (13,4%) e a plateia mais velha (45+ 66,6%); para aquecimento, sem venda, serve.
+- **Recordes (o `recordes.py`):** nada novo na planilha inteira (o nora45 com 3.742 e, nos falados, o nora49 com 2.043 e 19 seguidores).
+- **Dashboard:** o CSV novo subiu como `/_blob/e41c50e8cc71ab7188dc63ae5079a0c3` e o `datasets/metricas` está na versão 3 (https://claude.ai/artifact/48NJ2wKNJUK9tgv4Gdp8ho).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

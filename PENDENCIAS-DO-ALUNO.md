@@ -10,7 +10,7 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 - **2. A DM automática do Face** (lembrada às 14h de 04/12): ligar hoje ou depois; o link vai no texto da mensagem (se o Business Suite deixar) ou na seção Links da Página (a decisão de 26/11 era sem link ali).
 - **Hoje:** o nora92 às 21h (o montado e os 3 clipes crus do hook até ~20h15; o story novo do Escorpião logo antes) e o nora93 à 0h; o aq03 a combinar; a aula 5 do sprint às 20h (a gravação, quando sair, vem para cá).
 - **Amanhã (05/12):** renovar a proxy e o GeeLark (vencem em 06/12: o GeeLark às 13h48 e a proxy às 14h52; nenhum renova sozinho).
-- **Quando der:** as métricas do nora91 e do aq01 (com a hora certa do post do aq01), e as do aq02 com ~24 h (~14h45 de 05/12).
+- **Quando der:** a hora certa do post do aq01 no Insta. (As métricas do aq01, do aq02 e do nora91 já foram lidas: 05/12 ~10h55 e 06/12 ~01h27.)
 - **Mais tarde:** os resultados de cada hook novo, para mandar de volta à outra IA; a resposta do Marcus sobre as hashtags.
 - **A tarefa 05 do sprint (o planejamento, no #sprint-legacy; o prazo está na mensagem da Ju no canal):** o rascunho está no fim do `MATERIAIS-SPRINT-5-04-12/LEIA.md`, com 2 campos seus: a proporção de venda para aquecimento depois dos 9 aquecimentos e o dia de revisão da semana (sugestão: domingo).
 
