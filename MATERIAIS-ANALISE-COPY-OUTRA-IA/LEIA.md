@@ -557,7 +557,7 @@ As 75 frases diferentes passaram no checador da 3.3 e da 10.13; o único alerta 
   - A nota de dinheiro na tela já ia só no Insta desde novembro, por cautela minha: no Face, ela pode contar como promessa de ganho (`CLONE-DO-GUSTAVO-RESPOSTAS.md`, a tabela dos pré-ganchos).
   - A 30ª leitura (20 a 22/11): as Páginas de manifestação caíam mais que as de Love Reading, e o Adão Gomes, um dos que perderam Páginas, usava imagem de dinheiro (`COMUNIDADE`).
   - O limite: ninguém provou a causa. A imagem de dinheiro é suspeita, não prova.
-  - **Erro meu, corrigido às ~11h25:** eu tinha escrito que os relatos eram só de texto. A busca achou a imagem de dinheiro na 30ª leitura.
+  - **Erro meu, corrigido às ~11h20:** eu tinha escrito que os relatos eram só de texto. A busca achou a imagem de dinheiro na 30ª leitura.
 - **Quem marcou "só Insta":** no 93 e no 94, a outra IA ("prefiro não forçar uma substituição fraca"); no 95, eu (a capela atrás do rodapé me pareceu estranha).
 - **A proposta (espera o aluno):** um final sem dinheiro nos 3, sem repetir a capela:
   - nora93: as penas brancas caindo do ar-condicionado;
