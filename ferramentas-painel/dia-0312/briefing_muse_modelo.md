@@ -11,7 +11,9 @@
 Você é um copywriter sênior de resposta direta, especialista em **vídeo curto orgânico (Instagram Reels e Facebook Reels)** para o mercado americano de **espiritualidade, manifestação, tarô e astrologia**, com público de **mulheres americanas de 45+**. Você entende de AIDA, de gancho (visual, falado e escrito), de retenção (3 s, 8 s, 15 s), de corpo (interesse e desejo), de CTA, de congruência com o funil e de testes com 1 variável por vez.
 
 **O problema, com os números (seção 5):**
-- Os vídeos de venda não saem da faixa: no Insta, ~120 a 200 views desde 11/11 (com 4 exceções; a última foi o nora81, 1.410 views, em 27/11); no Face, ~50 a 340 desde 27/11.
+- Os vídeos de venda não saem da faixa:
+  - no Insta, desde 11/11, os falados de venda ficaram entre 93 e 246 views, com 4 acima (o nora75, 695; o nora81, 1.410; o nora83, 615; e o nora84, 497, o último, em 28/11) e 2 abaixo (o nora74, 25, e o nora88, 3, que travou no envio);
+  - no Face, desde 28/11, todos os posts ficaram entre 52 e 292 views (em 27/11, uma variação do nora76-FACE fez 655).
 - Aos 3 s ficam 30% a 58%; aos 8 s, 13% a 32%; aos 60 s, 1% a 3%. O CTA está no fim, onde quase ninguém chega.
 - **1 venda em todo o projeto** (25/11, US$ 13,70, do Facebook) e **0 clique no link de 02/12 a 05/12**.
 
@@ -31,16 +33,17 @@ Uma outra IA já analisou este material em 7 rodadas, e a fala dos 13 vídeos pr
 - **"Uma venda em noventa vídeos":** é 1 venda (25/11 00h35, de Brasília; US$ 13,70, que deram R$ 80,78; veio do Facebook). O perfil tem 95 posts (05/12). Desde 27/10, foram **58 vídeos de venda deste funil no Insta**, quase todos com a versão própria no Face, e 2 aquecimentos.
 - **"O meu máximo no Instagram foi mil e poucas":** um pouco acima disso.
   - No Insta, o falado de mais views é o **nora49** (2.043 views e 19 seguidores, em 06/11). O maior de todos é um vídeo só de texto de outubro (o nora45, 3.742), com 20% da plateia na Índia, que não compra.
-  - Desde 11/11, só o **nora81** passou de mil no Insta (1.410, em 27/11).
-  - **No Face os maiores são mais altos:** o nora76-FACE (4.531, a venda), o nora55 (4.243, 44 seguidores) e o nora77-FACE (3.650).
+  - Desde 11/11, o **nora81** (1.410, em 27/11) é o único vídeo falado acima de mil no Insta; os 2 curtos sem fala desse período também passaram (abaixo).
+  - **No Face os maiores são mais altos:** o nora76-FACE (4.531; a venda veio provavelmente dele), o nora55 (4.243, 44 seguidores) e o nora77-FACE (3.650).
 - **"Quando passei disso eram vídeos bem curtos, mais de aquecimento":**
   - Os curtos de mais de mil foram de outubro e novembro, quase todos com muita Índia: os de texto, o loop de 8 s (o nora64, 2.204) e o "pause na sua inicial" (o ini1811, 1.705).
-  - **Os 2 aquecimentos de dezembro ficaram abaixo de mil:** o aq01 fez 622 e o aq02, 577. Mesmo assim, distribuíram 3 a 4 vezes mais que o último de venda (o nora91, 139). Deram 9 seguidores em 1.199 views, contra 14 seguidores em 11.620 views dos 38 vídeos de 11/11 a 03/12.
+  - **Os 2 aquecimentos de dezembro ficaram abaixo de mil:** o aq01 fez 622 e o aq02, 577. Mesmo assim, tiveram 4,5 e 4,2 vezes as views do último de venda (o nora91, 139). Deram 9 seguidores em 1.199 views, contra 14 seguidores em 11.620 views dos 38 vídeos de 11/11 a 03/12.
 - **"Nos primeiros 3 s fica 40, 50%; no fim, 3, 4%":** certo. Nos 5 vídeos de dezembro com leitura, 30% a 58% aos 3 s e 13% a 32% aos 8 s. Nos de venda, 1% a 3% aos 60 s.
-- **"O hook visual de ~5 s":** os 6 de venda prontos têm hooks de 5 a 7 s, montados de 4 a 5 clipes (o nora96, de 2). **Nenhum hook desse estilo foi ao ar ainda.**
+- **"O hook visual de ~5 s":** os 6 de venda prontos têm hooks de 5 a 7 s, montados de 4 a 5 clipes (o nora96, de 2). **Esse estilo nunca foi ao ar:** 4 ou 5 clipes que terminam num resultado escondido (o cofre, o dinheiro). Hooks mudos antes da fala, sim:
+  - **o tsunami era mudo:** ~8 s em 2 clipes (ela corre na praia com a onda gigante atrás e se tranca num bunker; a onda bate na porta), sem voz, só com o som (a onda ou um riser) e o texto na tela desde o 1º quadro; depois, um corte para outra cena, onde ela começava a falar. Com ele vieram os 3 vídeos falados de mais views do Insta desde 27/10, de 06 a 10/11: o nora49 (2.043 e 19 seguidores), o nora50 (1.678) e o nora48 (1.638), os 3 com 3 signos, antes do portal 11:11. O mesmo tsunami inteiro fez 579 no nora47 (04/11, o 1º com ele), 149 no nora59 (12/11) e 25 no nora74 (23/11);
+  - de 28 a 31/10, 7 falados abriram com um pré-gancho mudo (o geodo que racha, a pedra escura que racha, a fita na boca); no Insta, de 137 a 1.416 views (o maior, o nora40, com o geodo);
+  - de 13 a 20/11, os rituais com objeto comum (o bicarbonato, a canela, o sal, o café), o tsunami no rochedo, a canela no carro e o alçapão com a estátua de São Miguel ficaram entre 122 e 246 views no Insta e entre 22 e 339 no Face: não ganharam.
   - Os 2 últimos de venda postados (o nora90 e o nora91) abriram com ela falando desde o 1º quadro.
-  - Os hooks de ritual com objeto de novembro (a canela, o sal, o café, o alçapão, o açúcar) não ganharam.
-  - O melhor período da conta foi o "tsunami" (06 a 11/11): um evento visual com a fala por cima.
 - **"A meta é 40 vendas, ~R$ 3.200":** a R$ 80 por venda, são ~R$ 3.230. **O tamanho do caminho, em cliques:**
   - ~13.200 cliques pela régua oficial da rede de afiliados (~330 cliques por venda);
   - ~3.300 a 5.000 pelo aviso de 11/11 (0,8% a 1,2% para quem aplica as aulas novas).
@@ -72,9 +75,10 @@ Uma outra IA já analisou este material em 7 rodadas, e a fala dos 13 vídeos pr
   - 11/10 a 26/10: outros funis, sem venda.
   - Desde 27/10: o funil Manifestation (seção 2).
   - Outubro: os vídeos de placa e fita com texto (2.800 a 3.700 views no Insta), com 20% a 55% de Índia e 0 checkout.
-  - 06 a 11/11: o "tsunami" (o evento visual + a fala): os melhores falados do Insta (o nora49, 2.043, e o nora50, 1.678; 19 e 17 seguidores) e o nora55 no Face (4.243, 44 seguidores).
-  - 23 a 27/11: o "corpo da maioria" (o que as contas que vendem o mesmo funil falam) + a abertura das "letras do nome": o nora76-FACE (4.531, a venda) e o nora77-FACE (3.650) no Face; o nora81 no Insta (1.410, 18 compartilhamentos e 17 salvos).
-  - 28/11 a 03/12: tudo travou de novo.
+  - 04 a 11/11: o "tsunami" (o hook mudo de ~8 s e, depois do corte, a fala em outra cena; o 1º com ele foi o nora47, em 04/11, com 579): os 3 falados de mais views do Insta, de 06 a 10/11 (o nora49, 2.043; o nora50, 1.678; o nora48, 1.638) e, com o tsunami curto (só o 1º clipe, 3,9 s), o nora55 no Face (4.243, 44 seguidores).
+  - 23 a 27/11: o "corpo da maioria" (o que as contas que vendem o mesmo funil falam) + a abertura das "letras do nome": o nora76-FACE (4.531; a venda veio provavelmente dele) e o nora77-FACE (3.650) no Face; o nora81 no Insta (1.410, 18 compartilhamentos e 17 salvos).
+  - 27 a 29/11: o pacote do nora81 rodou em 6 vídeos no Insta e saiu da faixa 3 vezes (o nora81, 1.410; o nora83, 615; o nora84, 497, em 28/11).
+  - 29/11 a 03/12: o Insta travou; todos ficaram entre 93 e 186 views, fora o nora88, que travou no envio e ficou com 3.
   - 01 a 03/12: a "fase do gancho" (o mesmo corpo, só o gancho muda): o nora90 e o nora91. Fechada no nora91.
   - 03/12: a mineração das cenas (seção 7.1). 04/12: os 2 primeiros aquecimentos.
   - 05/12: a mineração dos hooks (26 vídeos; seção 7.2) e as regras novas do hook (seção 8).
@@ -166,7 +170,7 @@ Uma outra IA já analisou este material em 7 rodadas, e a fala dos 13 vídeos pr
 - **Vendas: 1 em todo o projeto.**
   - 25/11 00h35 (Brasília), o front de US$ 19, a comissão de US$ 13,70, do Facebook.
   - O botão da oferta só aparece aos 16:00 da VSL, então o clique foi até ~00h17.
-  - O vídeo mais provável é o **nora76-FACE** (4.531 views): as letras do nome + o corpo da maioria, sem "money", os 7 minutos, os selos e o "amanhã às 10", **mas com a ameaça**. A fala inteira está na seção 9c.
+  - O vídeo mais provável é o **nora76-FACE** (4.531 views): as letras do nome + o corpo da maioria, sem "money", os 7 minutos, os selos e o "amanhã às 10", **mas com a ameaça**. Não dá para ter certeza: o painel de cliques mostra a rede, não o post, e o clique pode ter vindo do nora75-FACE, do nora77-FACE ou do story do Face. A fala inteira está na seção 9c.
 - **Cliques por venda:**
   - de 27/10 a 25/11, ~75 cliques para 1 venda (em novembro até 25/11: 64 cliques, 1 checkout, 1 venda). Com 1 venda, a taxa não se lê;
   - a régua oficial da rede de afiliados é ~330 cliques por venda (0,30%); o aviso de 11/11 diz que quem aplica as aulas novas converte 0,8% a 1,2%;
@@ -177,6 +181,7 @@ Uma outra IA já analisou este material em 7 rodadas, e a fala dos 13 vídeos pr
   | Dia | Cliques |
   |---|---|
   | 26/11 | 1 |
+  | 27/11 | 2 (1 do Face, 1 do Insta) |
   | 28/11 | 5 (4 do Face) |
   | 29/11 | 2 |
   | 30/11 | 0 |
@@ -211,10 +216,10 @@ Uma outra IA já analisou este material em 7 rodadas, e a fala dos 13 vídeos pr
   - **nora81 1.410** (27/11; o corpo da maioria + as letras; 18 compartilhamentos, 17 salvos).
 - **Os 2 aquecimentos:** **aq01 622** (4 seguidores, 54% aos 3 s, 7 salvos, 2 compartilhamentos) e **aq02 577** (5 seguidores; 58% aos 3 s, a melhor retenção aos 3 s do Insta desde 11/11 entre os vídeos com 300+ views).
 - **Facebook, os maiores:**
-  - **nora76-FACE 4.531** (31 seguidores, 14 s, 46% aos 3 s, 78% de EUA; **a venda**);
+  - **nora76-FACE 4.531** (31 seguidores, 14 s, 46% aos 3 s, 78% de EUA; **a venda veio provavelmente dele**: o painel de cliques mostra a rede, não o post);
   - **nora55 4.243** (o tsunami curto; 44 seguidores);
   - **nora77-FACE 3.650** (11 seguidores);
-  - nora76-VAR2711-FACE 655 (a mesma edição do nora76-FACE, repostada);
+  - nora76-VAR2711-FACE 655 (27/11; uma variação do nora76-FACE, não a mesma edição: sem a ameaça e sem a data vencida, espelhada, com outra cor, um pouco mais perto e a 1,1x);
   - nora75-FACE 644;
   - todos os outros abaixo de 340.
 - **Os maiores tempos médios no Insta (100+ views):** nora70 25 s (126 views), nora50 21 s, nora43 20 s (983 views, 16 seguidores), nora48 19 s.
@@ -223,29 +228,29 @@ Uma outra IA já analisou este material em 7 rodadas, e a fala dos 13 vídeos pr
 
 | Vídeo | 3 s | 8 s | 15 s | 30 s | 60 s | Skip | O que era |
 |---|---|---|---|---|---|---|---|
-| tsunami (06 a 10/11) | ~70% | — | — | — | — | 28 a 32% | o hook de evento visual + a fala |
+| tsunami (06 a 10/11) | ~70% | — | — | — | — | 28 a 32% | o hook mudo do tsunami (~8 s, só o som e o texto na tela) e, depois do corte, a fala em outra cena |
 | nora84 (pacote do nora81; 497 views) | 54% | 40% | 20% | — | — | — | as letras + o corpo da maioria |
 | nora83 (pacote; 615) | 49% | 31% | 17% | — | — | — | idem |
 | nora85 (114) | 42% | 27% | 11% | — | — | — | a 2ª frase como "pico" ("You're about to experience the luckiest days…") |
 | nora87 (131) | 35% | 13% | 7% | 5% | 3% | 68,3% | a cópia de uma astróloga brasileira (a carta mágica) |
 | nora90 (168) | 30% | 19% | 13% | 10% | 2% | 71,9% | "If you keep seeing eleven eleven, this message is for you." + o corpo da maioria |
 | **nora91 (139)** | **46%** | **15%** | 8% | 4% | 2% (desde os 42 s) | 54,3% | "You're about to have people asking how your luck changed so fast." + **o pedido de salvar, mandar e comentar aos ~6 s** |
-| **aq01 (622; ~28 s)** | **54%** | **32%** | — | — | — | 50% | aquecimento: 3 signos no papel; o pedido de seguir e comentar no fim (aos 24 s, 10%) |
-| **aq02 (577; ~28 s)** | **58%** | **30%** | — | — | — | 44,2% | aquecimento: "There's a Cancer woman lying in bed…"; o pedido no fim (aos 25 s, 7%) |
+| **aq01 (622; 24 s)** | **54%** | **32%** | — | — | — | 50% | aquecimento: 3 signos no papel; o pedido de seguir e comentar começa aos 18 s (19% ainda assistindo); no fim (24 s), 10% |
+| **aq02 (577; 25 s)** | **58%** | **30%** | — | — | — | 44,2% | aquecimento: "There's a Cancer woman lying in bed…"; o pedido começa aos 19 s (15%); no fim (25 s), 7% |
 
 - **A régua do Kallaway (um especialista em vídeo curto):**
   - skip abaixo de 40% é ótimo e acima de 55% é ruim;
   - envio acima de 2%, curtida acima de 6% e salvo acima de 1,5%;
   - os campeões do tsunami tinham skip de 28% a 32%; do nora76 ao nora79, de 44% a 68%, com 0 curtida e 0 envio.
-- **O que tira um vídeo da faixa de ~125 no Insta são os compartilhamentos e os salvos, não o skip** (4 de 4 desde 18/11): o nora75 (695; 5 compartilhamentos e 5 salvos), o nora81 (1.410; 18 e 17), o nora83 (615), o nora84 (497; 4 salvos, 2 reposts, 1 compartilhamento).
+- **Os compartilhamentos e os salvos não bastam para dizer quem sai da faixa de ~125 no Insta.** Os 4 de venda que saíram dela desde 18/11 tinham os 2: o nora75 (695; 5 compartilhamentos e 5 salvos), o nora81 (1.410; 18 e 17), o nora83 (615; 2 e 5) e o nora84 (497; 4 salvos, 2 reposts, 1 compartilhamento). Mas o aq02 saiu da faixa (577) com 0 compartilhamento e 1 salvo, e o nora90 ficou nela (168) com 2 compartilhamentos e 2 salvos.
 - **O horário decide a plateia do Insta:** dos 17 posts de 17 a 29/11, os das 17h50 às 20h (Brasília) tiveram 6% a 25% de EUA; os da 0h20 às 02h43, 24% a 54%.
 - **O nora91 é a pista mais clara do corpo:** o gancho segurou (46% aos 3 s, contra 30% do nora90), mas a curva caiu para 15% aos 8 s, exatamente onde entrou o pedido "Now save this video, send it to a woman who needs this blessing, and comment amen below.". E o pedido não trouxe engajamento: 0 compartilhamento e 1 salvo.
 - **Os aquecimentos (o aq01 e o aq02):**
-  - com ~25 s, distribuíram 3 a 4 vezes mais que o nora91 (1:25) e trouxeram 9 seguidores em 1.199 views, contra 14 em 11.620 dos 38 vídeos de 11/11 a 03/12;
+  - com 24 e 25 s, tiveram 4,5 e 4,2 vezes as views do nora91 (1:25) e trouxeram 9 seguidores em 1.199 views, contra 14 em 11.620 dos 38 vídeos de 11/11 a 03/12;
   - em 05/12, o aq02 ganhou um 2º empurrão (de 375 para 577 views e 5 seguidores);
-  - **o começo do pedido de seguir e comentar, no fim, foi ouvido por só 12% a 19%;** aos 8 s, seria ~30%.
+  - **o pedido de seguir e comentar começa aos 18 s no aq01 (com 19% ainda assistindo) e aos 19 s no aq02 (15%, na leitura de 577 views);** aos 8 s, seria ~30%.
 - **O Face aos 3 s:** aq01 30,2%, aq02 35,9%, nora91 31,4%. São 102 a 248 views, a forma de um hook fraco.
-  - O Face está entre ~50 e 340 desde 27/11, com qualquer formato.
+  - Desde 28/11, todos os posts do Face ficaram entre 52 e 292 views, com qualquer formato (em 27/11, uma variação do nora76-FACE fez 655).
   - A Página está "Recomendável", sem restrição (05/12): a queda não é punição.
 
 ### 5.3 A leitura pelo método do professor (aula 5, seção 13)
@@ -268,27 +273,27 @@ Uma outra IA já analisou este material em 7 rodadas, e a fala dos 13 vídeos pr
 
 ## 6. O QUE JÁ FOI TESTADO (o mapa formato × ângulo × persona, até 03/12)
 
-**A base (27/11):** F1 + A1 + A2 + P1 = o pacote do nora81 (Insta 1.409; 17 compartilhamentos e 17 salvos) e dos 2 maiores da Página (nora76-FACE 4.531 e nora77-FACE 3.650).
+**A base (27/11):** F1 + A1 + A2 + P1 = o pacote do nora81 (Insta 1.410; 18 compartilhamentos e 17 salvos) e dos 2 maiores da Página (nora76-FACE 4.531 e nora77-FACE 3.650). O pacote rodou em 6 vídeos no Insta, do nora81 ao nora86 (27 a 29/11; o nora85 com o teste da 2ª frase), e saiu da faixa 3 vezes (o nora81, o nora83 e o nora84).
 
 **Formatos (como o vídeo é entregue):**
 | | Formato | Onde rodou | O que deu | Estado |
 |---|---|---|---|---|
-| **F1** | A Nora falando em casa, de frente, com um objeto na mão (a carta, a estátua, o copo) | nora65, nora75 a nora78, nora81 | Insta: nora81 1.409, nora75 695, os outros ~125 a 150. Face: nora76-FACE 4.531, nora77-FACE 3.650, nora75-FACE 644 | base |
-| F2 | Falando no carro | nora69, nora72, nora80 | Insta 123 a 142; Face 319 a 332 | sem ganho |
-| F3 | Hook de evento visual (o tsunami) + o falado | nora47 a nora50, nora55 a nora59, nora68, nora74 | Insta: nora49 2.043, nora50 1.678, nora48 1.638 (06 a 10/11). Face: nora55 4.243. O mesmo arquivo de hook repetido: nora74 25 | forte em 06 a 11/11; o arquivo do hook cansou |
-| F4 | Hook de ritual com objeto comum + o falado (canela, sal, café, alçapão, açúcar) | nora62, nora63, nora66, nora67, nora69, nora70, nora79 | Insta 122 a 159; Face 124 a 334 | sem ganho |
-| F5 | Multi-ângulo (a câmera muda a cada take) | nora79 | Insta 135; Face 334 | sem ganho |
+| **F1** | A Nora falando em casa, de frente, com um objeto na mão (a carta, a estátua, o copo) | nora65, nora75 a nora78, nora81 a nora86 | Insta: nora81 1.410, nora75 695, nora83 615, nora84 497, os outros de 114 a 186. Face: nora76-FACE 4.531, nora77-FACE 3.650, nora75-FACE 644 | base |
+| F2 | Falando no carro | nora69, nora72, nora73, nora80 | Insta 123 a 246; Face 312 a 332 | sem ganho |
+| F3 | Hook mudo de evento (o tsunami: ~8 s, só o som e o texto na tela) e, depois do corte, o falado em outra cena | nora47 a nora50, nora55 a nora59, nora68, nora74 | Insta: nora49 2.043, nora50 1.678, nora48 1.638 (06 a 10/11); o tsunami inteiro também no nora47 (579), no nora59 (149) e no nora74 (25); o curto (só o 1º clipe, 3,9 s) nos 4 de 11/11, de 120 a 192. Face: nora55 4.243 | forte em 06 a 11/11; o arquivo do hook cansou |
+| F4 | Hook de ritual com objeto comum + o falado (canela, sal, café, alçapão, açúcar) | nora62, nora63, nora66, nora67, nora69, nora70, nora79 | Insta 122 a 159; Face 22 a 339 | sem ganho |
+| F5 | Multi-ângulo (a câmera muda a cada take) | nora79 | Insta 135; Face 339 | sem ganho |
 | F6 | Placa ou fita com texto, sem fala | nora35 a nora45 (outubro) | Insta 2.815 a 3.742, mas com Índia e 0 checkout | fora (público errado) |
-| F7 | Curto sem fala (loop, iniciais, desafio de pausar) | nora64, ini1811, noracurto2611 | nora64 2.204 (54% Índia); ini1811 1.705 e 21 visitas; noracurto2611 148 | misto |
+| F7 | Curto sem fala (loop, iniciais, desafio de pausar) | nora64, ini1811, noracurto2611 | nora64 2.204 (54% Índia); ini1811 1.705 e 21 visitas; noracurto2611 156 | misto |
 | F8 | POV, voz sobre paisagens | nora61 | Face 106 | sem ganho |
 | F10 | Podcast | não rodou | — | a testar |
-| novo | Cópia de uma astróloga (tutorial: a carta escrita, o caderno) | nora87 a nora89 | Insta 131, 3, 93; Face 185 a 215 | sem ganho |
+| novo | Cópia de uma astróloga (tutorial: a carta escrita, o caderno) | nora87 a nora89 | Insta 131, 3, 93; Face 186 a 215 | sem ganho |
 
 **Ângulos (por onde o produto é apresentado; o quiz pergunta: dinheiro, amor, paz, propósito):**
 | | Ângulo | Onde rodou | O que deu | Estado |
 |---|---|---|---|---|
-| **A1** | A bênção do Arcanjo, o dinheiro e a sorte (o "corpo da maioria") | nora75 a nora81, nora90, nora91 | a base no Face e no nora81 | base |
-| **A2** | As letras do nome ("If your name starts with the letter A, J, M, K, C…") | nora73, nora76-FACE, nora77-FACE, nora80, nora81 | nora76-FACE 4.531 | base (junto com A1) |
+| **A1** | A bênção do Arcanjo, o dinheiro e a sorte (o "corpo da maioria") | nora75 a nora86, nora90, nora91 | a base no Face e no nora81 | base |
+| **A2** | As letras do nome ("If your name starts with the letter A, J, M, K, C…") | nora73, nora76-FACE, nora77-FACE, nora80, nora81 a nora86 | nora76-FACE 4.531 | base (junto com A1) |
 | A3 | Os signos (o trio de signos) | nora40 a nora45, nora48 a nora50 | nora49 2.043; nora43 983 e 16 follows | rodou forte junto com o tsunami |
 | A4 | Os sinais e os números (11:11, os "3 sinais") | nora46, nora71, nora72, nora90 | Insta 137 a 168; Face 52 a 339 | sem ganho no Insta |
 | A5 | O portal e a data (11/11) | nora51 a nora54 | nora51 889; os outros 146 a 219 | cansou |
@@ -308,12 +313,12 @@ Uma outra IA já analisou este material em 7 rodadas, e a fala dos 13 vídeos pr
 | P7 | Com a idade dita: "If you're a woman over 50…" | não rodou | — | a testar |
 | pico | Sem persona: "You're about to experience the luckiest days of your entire life. Are you ready?" | nora85 | 114; 42/27/11% contra 54/40/20 do nora84 | sem ganho |
 
-**Outros testes fechados:** o "free" no CTA (desde o nora84) sem leitura possível (só 1 a 2% chegam ao CTA); a "frase de reinício" ("Now, this part matters." e "But it gets better.") entrou no nora81, que foi o melhor; a caneta que cai na abertura (nora88, 3 views no Insta; nora89, 93); o pedido de engajamento no começo (nora91) derrubou a curva aos 8 s; o texto no topo: os vídeos que venderam e entregaram (nora81, nora83, nora84, nora76-FACE) não tinham texto no topo; repostar o mesmo arquivo trava (variações só de edição travaram 4 de 6 vezes no Face).
+**Outros testes fechados:** o "free" no CTA (desde o nora84) sem leitura possível (só 1 a 2% chegam ao CTA); a "frase de reinício" ("Now, this part matters." e "But it gets better.") entrou no nora81, que foi o melhor; a caneta que cai na abertura (nora88, 3 views no Insta; nora89, 93); o pedido de engajamento no começo (nora91) derrubou a curva aos 8 s; o texto no topo: os vídeos que venderam e entregaram (nora81, nora83, nora84, nora76-FACE) não tinham texto no topo; as peças do Face só de edição (espelho, cor, 1,1x, recorte ou corte, sem nada gerado de novo): até 21/11, 4 de 6 travaram (de 10 a 42 views); depois, as 3 de 27 a 29/11 fizeram 655, 292 e 206 (as 2 de 25 e 26/11 tinham takes gerados de novo e fizeram 270 e 233).
 
-**A ideia do dono (a hipótese dele):** "o que viraliza lá é uma estátua criando vida… alho na privada… água ficando preta… sal pegando fogo na porta": o gancho visual estranho, a "prova na tela antes da fala". Os hooks visuais de 3 clipes do nora92 em diante são a 1ª tentativa disso.
+**A ideia do dono (a hipótese dele):** "o que viraliza lá é uma estátua criando vida… alho na privada… água ficando preta… sal pegando fogo na porta": o gancho visual estranho, a "prova na tela antes da fala". Os hooks visuais de 4 ou 5 clipes do nora92 em diante (o do nora96, 2) são a 1ª tentativa disso.
 
 **Depois de 03/12:**
-- **Os aquecimentos** (o aq01 e o aq02, seção 10b): o formato curto (~25 s), sem oferta, com o pedido de seguir e comentar no fim. No Insta, 622 e 577 views, 4 e 5 seguidores, a forma BOA; no Face, 212 e 248. É o que mais andou desde 27/11.
+- **Os aquecimentos** (o aq01 e o aq02, seção 10b): o formato curto (24 e 25 s), sem oferta, com o pedido de seguir e comentar no fim. No Insta, 622 e 577 views, 4 e 5 seguidores, a forma BOA; no Face, 212 e 248. O aq01 (622) é o maior do Insta desde 28/11; o aq02 (577) fica atrás do nora83 (615, de 28/11).
 - **A copy nova** (a da outra IA, seção 11: sem ameaça, sem promessa de dinheiro, sem isca na fala de venda, com o CTA da pesquisa oficial) **e os hooks de 4 a 5 clipes com surpresa** (seção 8) **ainda não foram ao ar.** Os 13 painéis estão prontos.
 
 ---
@@ -335,7 +340,7 @@ As 2 minerações são de contas que vendem o mesmo funil da Nora, com vídeos d
 | m07 = m08 | a de óculos (espanhol) | — | "No muevas ese dedo, no muevas ese dedo." | à mesa, blusa preta, a carta de São Miguel, ametista e vela; o 222 e o 888 na tela |
 
 **O que se repete:**
-1. **O corpo é o "corpo da maioria":** "o universo viu a tua fé", São Miguel (avisa ou abriu o portal), as correntes da escassez se rompendo, "manda este vídeo para você mesma", os 7 minutos, os 3 selos e o comentário, a notícia de amanhã às 10 ou 11 e o CTA para o story. Os 3 selos e o "manda para você mesma" estão nos 5 roteiros; São Miguel em 4 de 5; a ameaça ("se der as costas, as bênçãos também te dão as costas") em 4 de 5.
+1. **O corpo é o "corpo da maioria":** "o universo viu a tua fé", São Miguel (avisa ou abriu o portal), as correntes da escassez se rompendo, "manda este vídeo para você mesma", os 7 minutos, os 3 selos e o comentário, a notícia de amanhã às 10 ou 11 e o CTA para o story. Os 3 selos e o "manda para você mesma" estão nos 5 roteiros; São Miguel em 4 de 5; a ameaça (se ela pular o vídeo, ignorar ou der as costas à mensagem, a bênção vai embora ou se volta contra ela) nos 8 vídeos; os 7 minutos em 5 dos 8; a loteria em 2 vídeos, do mesmo roteiro.
 2. **A fala começa no 1º quadro** em 4 de 5 contas. Só 1 tem hook visual.
 3. **O número de anjo na tela** nas 5 contas (11:11 + 222; 222 + 888; 777).
 4. **A legenda grande, palavra por palavra,** no meio para baixo da tela, nas 5. O texto no topo, só em 2.
@@ -476,7 +481,7 @@ Também com a copy da outra IA.
 
 {{COPIES_AQ}}
 
-### 9c. A fala do nora76-FACE (a venda, o mais provável) e do corpo da maioria, para comparar
+### 9c. A fala do nora76-FACE (o mais provável da venda) e do corpo da maioria, para comparar
 
 **O corpo da maioria, como foi no nora81** (o melhor falado do Insta desde 11/11, 1.410 views):
 - T01 "If your name starts with the letter A, J, M, K, C, E, S, L, R, T or H, be very careful."
@@ -506,9 +511,9 @@ Também com a copy da outra IA.
 - "So tap my profile picture and check it out right now. You could be one step away from everything you've dreamed of."
 - Cortados no Face: os 7 minutos, o "send this video to yourself", os selos e o "tomorrow at ten". A legenda dizia "in my story and in the comments", e o link estava no comentário fixado.
 
-**O nora77-FACE** (3.650; 24/11 19h25): o mesmo corpo **sem a ameaça**, terminando em "Check the first comment below". Teve mais cliques por view que o nora76-FACE: 4 em 3.392 views, contra 3 em 4.497 (as views do dia em que os cliques foram lidos), pelo Insights (números pequenos).
+**O nora77-FACE** (3.650; 24/11 19h27): o mesmo corpo **sem a ameaça**, terminando em "Check the first comment below". Teve mais cliques por view que o nora76-FACE: 4 em 3.392 views, contra 3 em 4.497 (as views do dia em que os cliques foram lidos), pelo Insights (números pequenos).
 
-Depois disso, o mesmo corpo, com outros ganchos e outros cenários, ficou entre 185 e 340 no Face.
+Depois do nora77-FACE, o mesmo corpo, com outros ganchos e outros cenários, ficou entre 52 (o nora90-FACE) e 339 (o nora79-FACE) no Face, fora a variação de 27/11 (655; seção 5.1).
 
 ---
 
@@ -523,7 +528,7 @@ Depois disso, o mesmo corpo, com outros ganchos e outros cenários, ficou entre 
 
 ### nora90
 
-- **Ficha:** nora90 · Insta (3 reels de teste) e Face assim que ficar pronto, na madrugada de 02/12 (a janela com mais EUA) · a fase do gancho: G17, QUALIFICAÇÃO DE PÚBLICO (os números que se repetem) · no quarto, à noite, sentada na beirada da cama, com o criado-mudo à esquerda e o abajur aceso, de regata branca canelada e calça jeans clara
+- **Ficha:** nora90 · Insta (o painel previa 3 reels de teste; foi ao ar só a V1, sem texto no topo, como 1 reel normal) e Face assim que ficar pronto, na madrugada de 02/12 (a janela com mais EUA) · a fase do gancho: G17, QUALIFICAÇÃO DE PÚBLICO (os números que se repetem) · no quarto, à noite, sentada na beirada da cama, com o criado-mudo à esquerda e o abajur aceso, de regata branca canelada e calça jeans clara
 - 14 takes no Insta (266 palavras, ~1:35) + 2 só do Face = 16 clipes, todos com a mesma imagem.
 - **Texto na tela (headline):** V2 (curiosidade): 11:11 again?? V3 (resposta): Seeing 11:11? Good news is coming… · V1: sem texto no topo, como os vídeos que venderam. No Face: sem texto no topo. Os textos eu ponho na edição.
 - **Hook visual:** nenhum (ela fala desde o 1º quadro).
@@ -544,7 +549,7 @@ Depois disso, o mesmo corpo, com outros ganchos e outros cenários, ficou entre 
   - T14 [cta-story]: "So tap my profile picture and check it out right now. You could be one step away from everything you've dreamed of."
   - T15 (só Face) [FACE-cta-comentario]: "That's why I left you a quick reading. Check the first comment below to get your reading."
   - T16 (só Face) [FACE-gancho]: "If you keep seeing eleven eleven, this message is for you."
-- **Montagem:** INSTA: T01 ao T14, na ordem. Eu devolvo 3 arquivos iguais que só mudam o texto no topo: nora90-final-V1 (sem texto), nora90-final-V2 (“11:11 again??”) e nora90-final-V3 (“Seeing 11:11? Good news is coming…”). FACE (nora90-final-FACE, sem texto no topo, com a caixa do comentário no fim): T16 (o gancho de novo) + T02, T03, T04, T05, T07, T08, T12 (eu tiro o “money” do T05) + T15 (o comentário). Ficam fora do Face: o T01 (o Face abre com o T16), o T06 (a ameaça), o T09 (os 7 minutos e o “send to yourself”), o T10 (os selos e o amen), o T11 (“amanhã às 10”), o T13 (o CTA do story), o T14 (o CTA do story).
+- **Montagem:** INSTA: T01 ao T14, na ordem. Eu devolvo 3 arquivos iguais que só mudam o texto no topo: nora90-final-V1 (sem texto), nora90-final-V2 (“11:11 again??”) e nora90-final-V3 (“Seeing 11:11? Good news is coming…”). Foi ao ar só o V1, como 1 reel normal: o reel de teste não existe na conta. FACE (nora90-final-FACE, sem texto no topo, com a caixa do comentário no fim): T16 (o gancho de novo) + T02, T03, T04, T05, T07, T08, T12 (eu tiro o “money” do T05) + T15 (o comentário). Ficam fora do Face: o T01 (o Face abre com o T16), o T06 (a ameaça), o T09 (os 7 minutos e o “send to yourself”), o T10 (os selos e o amen), o T11 (“amanhã às 10”), o T13 (o CTA do story), o T14 (o CTA do story).
 - **Legenda do Insta:** If you keep seeing 11:11, this message found you for a reason ✨ Your private reading is waiting in my story 🔮 / Comment 111 if 11:11 keeps finding you / #manifestation #1111 #angelnumbers #2027 #lawofattraction
 - **Legenda do Face:** If you keep seeing 11:11, this message is for you ✨ Your reading is waiting in the first comment 🔮 / #manifestation #1111 #2027
 - **Comentário fixado:** Insta: "11:11 found you again 🔢 tap my profile picture above, your reading is in my story" · Face: "Seeing 11:11 again? Your message is right here 🔢 👉 [link do funil]"
@@ -591,7 +596,7 @@ Depois disso, o mesmo corpo, com outros ganchos e outros cenários, ficou entre 
 - **Ficha:** noraaq01 · AQUECIMENTO 01 de 9 · Insta e Face · até 0h00 de 03 para 04/12 (quinta; até 22h em Nova York; o dono do projeto, 03/12 ~23h10) · A3 (o H09 + o CORPO 3 + o CTA 2) · o cenário do R4 (no quarto, no fim da tarde, sentada na cama, com o papel dos 3 signos numa mão e o indicador erguido na outra), de suéter lilás de tricô, de gola redonda
 - O AQUECIMENTO 01 DE 9 (decisão do dono do projeto de 03/12: 3 por dia, de dia e às 18h; o jeito mais repetido nos materiais do curso): o vídeo de venda da mineração cortado em ~25 a 30 s (o gancho e a promessa), sem oferta e sem story, com o fim trocado por “me siga e comenta”. É o A3 (o H09 + o CORPO 3 + o CTA 2) da matriz, sobre o R4 (a loira do m06).
 - A marca na planilha: formato “aquecimento, falado sentada na cama, com o papel dos 3 signos na mão”; gancho “falado desde o 1º quadro, com o papel dos signos (o gancho visual e o falado juntos)”; corpo “cortado, sem oferta”; cenário “o quarto com a cabeceira escura e o abajur, à tarde”; persona “Aries e Leo e Sagittarius”.
-- 4 takes no Insta (74 palavras, ~28 s) + 1 só do Face = 5 clipes, todos com a mesma imagem.
+- 4 takes no Insta (74 palavras; o vídeo no ar tem 24 s) + 1 só do Face = 5 clipes, todos com a mesma imagem.
 - **Texto na tela (headline):** Sem texto no topo, como o vídeo copiado. No Face, sem texto no topo. A legenda eu ponho na edição, no meio da tela; o 11:11 e o 222 na tela, como no vídeo copiado.
 - **Hook visual:** nenhum (ela fala desde o 1º quadro).
 - **Fala (os takes, em ordem de geração; cada take tem ~10 s):**
@@ -610,7 +615,7 @@ Depois disso, o mesmo corpo, com outros ganchos e outros cenários, ficou entre 
 - **Ficha:** noraaq02 · AQUECIMENTO 02 de 9 · Insta e Face · 15h00 de 04/12 (sexta; 13h em Nova York) · A4 (o H02 + o CORPO 1 + o CTA 2) · o cenário do R1 (na sala, à tarde, sentada à mesa de madeira, com a estante alta atrás, o tabuleiro do zodíaco, o pêndulo, a vela e a ametista), de cardigã creme de tricô sobre camiseta branca
 - O AQUECIMENTO 02 DE 9 (decisão do dono do projeto de 03/12: 3 por dia, de dia e às 18h; o jeito mais repetido nos materiais do curso): o vídeo de venda da mineração cortado em ~25 a 30 s (o gancho e a promessa), sem oferta e sem story, com o fim trocado por “me siga e comenta”. É o A4 (o H02 + o CORPO 1 + o CTA 2) da matriz, sobre o R1 (a conta em inglês (m01 = m04, 292 mil views, 42x os seguidores)).
 - A marca na planilha: formato “aquecimento, falado sentada à mesa, com o pêndulo sobre o tabuleiro do zodíaco”; gancho “falado desde o 1º quadro, sem hook visual (signo + cena)”; corpo “cortado, sem oferta”; cenário “a sala com a estante, à tarde, à mesa com o tabuleiro”; persona “Câncer”.
-- 4 takes no Insta (74 palavras, ~28 s) + 1 só do Face = 5 clipes, todos com a mesma imagem.
+- 4 takes no Insta (74 palavras; o vídeo no ar tem 25 s) + 1 só do Face = 5 clipes, todos com a mesma imagem.
 - **Texto na tela (headline):** no Insta, o texto do topo igual ao do vídeo copiado: “CANCER: SOMETHING BIG IS ABOUT TO HAPPEN TO YOU”, de 0 a ~7,7 s, uma caixa escura pequena (9 a 16% da altura), como no m01 (medido em 04/12). No Face, sem texto no topo. A legenda eu ponho na edição, no meio da tela; o 777 e o 11:11 na tela, como no vídeo copiado.
 - **Hook visual:** nenhum (ela fala desde o 1º quadro).
 - **Fala (os takes, em ordem de geração; cada take tem ~10 s):**
@@ -794,30 +799,30 @@ O dono mandou à outra IA um briefing como este (o de 05/12) e foi trazendo as r
      - a aula 5 ("congruente com o funil melhora 1.000%", "menos clickbait");
      - o nora77-FACE, sem ameaça, com mais cliques por view que o nora76-FACE.
    - **Contra:**
-     - as 2 minerações inteiras usam a ameaça, a loteria e os 7 minutos;
-     - o melhor falado recente do Insta (o nora81) tinha tudo isso.
+     - a ameaça está em quase todos os vídeos das 2 minerações (nos 8 de 03/12 e em 21 dos 26 de 05/12), e os 7 minutos, em 5 dos 8 e em 14 dos 26; a loteria, só em 2 vídeos de 03/12 (do mesmo roteiro) e em nenhum de 05/12;
+     - o melhor falado recente do Insta (o nora81) tinha a ameaça e os 7 minutos, sem a loteria.
    - **Ainda não há nenhum número da copy nova.** Ela segura a atenção sem a ameaça? O desejo dela é forte o bastante?
-2. **O texto do topo promete dinheiro, e a fala não.** 4 dos 6 hooks têm texto de dinheiro ("WHEN THE MONEY COMES, STAY QUIET.", "THREE SIGNS. BIG MONEY. SAY NOTHING."). O hook mostra dinheiro em 4 dos 6. A fala fala de 3 cartas, 2027 e 4 desejos. É a "promessa do começo ao fim" da aula 1? Ou é o "vídeo de dinheiro, link de amor" que a aula condena? O que você poria no topo?
+2. **O texto do topo promete dinheiro, e a fala não.** 4 dos 6 hooks têm texto de dinheiro ("WHEN THE MONEY COMES, STAY QUIET.", "THREE SIGNS. BIG MONEY. SAY NOTHING."). O hook mostra dinheiro em 5 dos 6 (só o do sal, o nora96, não mostra). A fala fala de 3 cartas, 2027 e 4 desejos. É a "promessa do começo ao fim" da aula 1? Ou é o "vídeo de dinheiro, link de amor" que a aula condena? O que você poria no topo?
 3. **O engajamento sem pedido.**
    - **Saiu da fala de venda do nora92 ao nora97:**
      - o Insta chama de "engagement bait";
      - o curso diz "no máximo 2 CTAs";
      - o nora91 caiu de 46% para 15% aos 8 s onde entrou o pedido.
-   - **O dono acredita no contrário** ("se ngm interage, o insta nao entrega o video"), e os vídeos que saíram da faixa foram os com compartilhamentos e salvos.
+   - **O dono acredita no contrário** ("se ngm interage, o insta nao entrega o video"), e os 4 de venda que saíram da faixa desde 18/11 tinham compartilhamentos e salvos (mas o aq02 saiu dela com 0 compartilhamento e 1 salvo, e o nora90 ficou nela com 2 e 2).
    - **A pergunta:** como gerar compartilhamento e salvo sem pedir? A legenda e o comentário fixado podem pedir?
 4. **O hook de 5 a 7 s antes da fala × a fala desde o 1º quadro.**
    - **Na mineração:** 23 dos 26 hooks são só ação até a fala, aos ~6 s; na de 03/12, 4 das 5 contas falam desde o 1º quadro.
    - **Na Nora:**
-     - o tsunami (um evento com a fala por cima) foi o melhor período;
+     - com o tsunami (mudo, ~8 s antes da fala, que vinha em outra cena) vieram os 3 falados de mais views do Insta (06 a 10/11);
      - os hooks de ritual de novembro não ganharam;
      - os de agora têm surpresa (seção 8).
    - **A pergunta:** o hook ajuda ou atrasa a promessa? Vale a voz do T01 por cima dos 2 últimos planos, como o professor ensina ("enquanto a pessoa faz as ações do pré-hook, ela já começa a narrar a copy")?
 5. **A duração.**
-   - Os 6 novos de venda têm ~45 a 55 s de fala + ~6 s de hook; os anteriores tinham 1:25 a 2:25.
-   - Os 26 minerados têm 1:32 a 2:47, a pesquisa oficial monta roteiros de 20 a 35 s, e os aquecimentos de ~25 s distribuíram 3 a 4 vezes mais.
+   - Os 6 novos de venda têm, pelas contas da seção 9, de ~42 a ~48 s de fala no Insta (mais ~6 s de hook) e de ~47 a ~53 s no Face. Do nora80 ao nora91, os de venda tinham de 1:25 a 1:36 no Insta e de 0:46 a 1:00 no Face, fora as 3 cópias da astróloga (o nora87, o nora88 e o nora89: 2:58, 2:07 e 1:31 no Insta; 2:58, 1:48 e 1:18 no Face).
+   - Os 26 minerados têm 1:32 a 2:47, a pesquisa oficial monta roteiros de 20 a 35 s, e os aquecimentos (24 e 25 s) tiveram 4,5 e 4,2 vezes as views do nora91.
    - **A pergunta:** a copy nova é curta demais para criar desejo, ou longa demais para chegar ao CTA?
 6. **O Face.**
-   - Ele está travado em ~50 a 340 desde 27/11, com qualquer formato, e a Página está "Recomendável".
+   - Desde 28/11, todos os posts ficaram entre 52 e 292 views, com qualquer formato (em 27/11, uma variação do nora76-FACE fez 655), e a Página está "Recomendável".
    - Os maiores da Página são de 11 e 24/11.
    - Dos 6 novos, 3 vão sem hook no Face (o hook mostra dinheiro), e 3 pelo A/B.
    - **A pergunta:** que abertura e que hook você poria no Face, dentro das regras da seção 3?
@@ -827,7 +832,7 @@ O dono mandou à outra IA um briefing como este (o de 05/12) e foi trazendo as r
    - As copies novas falam dos 4 desejos sem escolher um, e a Nora quase só testou o dinheiro e a sorte.
    - **A pergunta:** vale um vídeo de venda só do amor?
 9. **Os aquecimentos.**
-   - Eles deram mais alcance e seguidores que os de venda, mas o pedido do fim só foi ouvido por 12% a 19%.
+   - Eles deram mais alcance e seguidores que os de venda, mas o pedido de seguir e comentar, que começa aos 18 e aos 19 s, só foi ouvido por 15% a 19%.
    - Pôr o pedido logo depois da promessa (~8 a 12 s)? É uma proposta minha que espera o dono.
    - A copy deles está clickbait o bastante (a aula 3 diz que pode ser)?
 
