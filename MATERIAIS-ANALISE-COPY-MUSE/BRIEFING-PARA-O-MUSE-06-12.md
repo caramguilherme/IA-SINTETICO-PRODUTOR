@@ -1,3 +1,5 @@
+> **AVISO (06/12 ~22h40): este é o texto como foi mandado, e ele tem erros de fato (erro meu).** A lista, a fonte de cada correção e o texto mandado ao Muse estão em `CORRECAO-AO-MUSE-06-12.md`. Não usar como fonte e não mandar de novo: o gerador vai ser corrigido e o documento, refeito.
+
 # A NORA: TUDO O QUE TEMOS, PARA A SUA ANÁLISE DE COPY (06/12/2026)
 
 > **Para você, Muse:** o dono do projeto (com quem você conversou) me pediu para montar este material: o funil, o briefing, as métricas, as copies e os hooks. Eu sou a IA que trabalha com ele no projeto: escrevo os roteiros, monto os prompts de geração, edito os vídeos e leio as métricas; ele aprova tudo. Neste documento, "eu" sou eu, e "o dono" é ele. As copies e os hooks da seção 9 saem direto dos painéis de produção, palavra por palavra. Leia tudo antes de responder: o que ele quer de você está na seção 0 e, no formato, na seção 17. Responda em português do Brasil; as copies que você reescrever ficam em inglês dos EUA.

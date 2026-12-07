@@ -1,3 +1,5 @@
+> **AVISO (06/12 ~22h40): este é o texto como foi mandado, e ele tem erros de fato (erro meu).** A lista, a fonte de cada correção e o texto mandado ao Muse estão em `CORRECAO-AO-MUSE-06-12.md`. Não usar como fonte e não mandar de novo: o gerador vai ser corrigido e o documento, refeito.
+
 **PARTE 3 DE 3.** Esta é a última. Agora leia as 3 partes juntas e responda como pede a seção 17.
 
 ## 10. OS ÚLTIMOS POSTADOS (para comparar com a seção 9)

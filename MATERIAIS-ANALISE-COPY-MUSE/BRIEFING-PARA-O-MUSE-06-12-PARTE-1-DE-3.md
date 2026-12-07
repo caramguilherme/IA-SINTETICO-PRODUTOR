@@ -1,3 +1,5 @@
+> **AVISO (06/12 ~22h40): este é o texto como foi mandado, e ele tem erros de fato (erro meu).** A lista, a fonte de cada correção e o texto mandado ao Muse estão em `CORRECAO-AO-MUSE-06-12.md`. Não usar como fonte e não mandar de novo: o gerador vai ser corrigido e o documento, refeito.
+
 **PARTE 1 DE 3.** Guarde e não responda ainda: as partes 2 e 3 vêm a seguir.
 
 # A NORA: TUDO O QUE TEMOS, PARA A SUA ANÁLISE DE COPY (06/12/2026)

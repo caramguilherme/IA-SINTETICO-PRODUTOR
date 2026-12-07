@@ -45,7 +45,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - **A edição:** pelo `cortar_sincronizado.py` (a boca no som), nos 2 editores e no separador do Face; o modelo é o aq02 (`BIBLIOTECA-DE-TAKES.md`, "## noraaq02").
   - **Esperando o aluno:**
     - **Os 13 painéis estão prontos nos mesmos links (06/12 ~17h10):** ele produz quando der e avisa o horário antes; eu republico só se ele pedir uma troca. **Pergunta de ~17h10:** os textos do topo dos hooks (os da 4ª resposta dela, só no Insta: 4 com dinheiro e o "YOUR BEST DECEMBER" do nora94, a promessa que ela mesma tirou do aq08) ficam ou mudam?
-    - **O documento para o Muse (06/12 ~17h50; a 2ª conta, só de conversa):** `MATERIAIS-ANALISE-COPY-MUSE/BRIEFING-PARA-O-MUSE-06-12.md` (e a reserva em 3 partes, se o Muse cortar), mandado ao aluno; ele manda ao Muse, e a resposta vem para mim conferir (`MATERIAIS-ANALISE-COPY-MUSE/LEIA.md`).
+    - **O documento para o Muse (06/12 ~17h50; a 2ª conta, só de conversa) foi com erros de fato (erro meu, achado às ~22h30):** o aluno já tinha mandado, e o Muse já respondeu. A correção (21 pontos, com a linha e a fonte, e o texto para colar no Muse) está em `MATERIAIS-ANALISE-COPY-MUSE/CORRECAO-AO-MUSE-06-12.md`, mandada ao aluno às ~22h40. Ele manda ao Muse e cola aqui a resposta inteira (a 1ª e a da correção); eu guardo e marco o que veio de fato errado (`MATERIAIS-ANALISE-COPY-MUSE/LEIA.md`). **Pergunta aberta:** a trava do arquivo de conferência (diário, 06/12 ~22h40).
     - **O resto:** a renovação do GeeLark (venceu hoje, 06/12, 13h48) e da proxy (14h52), sem registro de que foi feita (lembrada de novo às ~17h10); os horários dos aquecimentos (ele avisa antes, e eu republico o painel no mesmo link); a DM automática do Face (lembrada às 14h de 04/12); a hora do post do aq01 no Insta (as métricas do aq01, do aq02 e do nora91 já foram lidas); o resto no `PENDENCIAS-DO-ALUNO.md`.
   - **Produção:** as imagens e os vídeos saem no Muse. Nada de clipe de mão desenhando ou escrevendo (decisão do aluno, 01/12).
 - **Postado (os 9 mais recentes; o resto está no CSV, na `BIBLIOTECA-DE-TAKES.md` e no `HISTORICO-CLAUDE-MD.md`):**
@@ -89,6 +89,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 
   Aviso oficial de 22/09: não copiar vídeo de quem vende Appyon.
 - **Meus próximos itens:**
+  - corrigir o gerador do documento do Muse (o `briefing_muse_modelo.md` e o `build_briefing_muse.py`, pelos 21 pontos do `CORRECAO-AO-MUSE-06-12.md`) e refazer o documento;
   - as travas do gerador do painel (`REGRAS-DA-NORA.md`, linha 8; pendentes desde 26/11; já feitas a 4b e a 11.9);
   - a ficha e o painel de aquecimento de cada avatar novo, quando o aluno disser qual começa.
 - **Datas:**
@@ -112,6 +113,20 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 - **Dashboard:** para atualizar, editar o CSV, rodar `ferramentas-painel/dashboard/preparar_csv.py`, subir a cópia sem o BOM como asset e dar `update` em `datasets/metricas` (`source.url`, `source.name`, `updated`) com `if_version`; receita completa em `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
 
 ## 4. Diário de decisões (as novas entram aqui, datadas; as anteriores a 25/11 estão em `HISTORICO-CLAUDE-MD.md`)
+- **06/12/2026 ~22h40, erro meu: o documento do Muse foi com erros de fato** (o aluno, à noite: "o hook visual do tsunami tinha fala durante ele?"; depois: "o que mais tem de diferente do documento, que vc informou errado? e pq vc informou errado algo tão importante no documento? eu ja mandei o documento, o muse ja respondeu, e agora? voce nao pode ficar errando, eu ja cansei de falar. o que a gente faz agora?").
+  - **O tsunami era mudo:** ~8 s em 2 clipes, só com o som (a onda ou um riser) e o texto na tela; a fala vinha depois do corte, em outra cena. O documento dizia "com a fala por cima".
+  - **A conferência linha por linha** (as seções 0 a 8, 10 a 12, 16 e 17, contra a planilha, a biblioteca de takes e as transcrições) achou 21 pontos, com a linha e a fonte, em `MATERIAIS-ANALISE-COPY-MUSE/CORRECAO-AO-MUSE-06-12.md`. Os que mais pesam:
+    - os hooks mudos antes da fala de 13 a 20/11 (os rituais, a canela no carro, o alçapão), que o documento dizia que nunca tinham ido ao ar;
+    - o pacote do nora81 fora da faixa 3 vezes (o nora81, o nora83 e o nora84) e o Insta travado só a partir de 29/11;
+    - a regra dos compartilhamentos e salvos, que caiu com o aq02 (577 com 0 compartilhamento);
+    - a loteria, que está em 1 roteiro de 03/12, em 0 dos 26 de 05/12 e não estava no nora81;
+    - o dinheiro no hook em 5 dos 6, com 4 ou 5 clipes;
+    - o Face entre 52 e 292 desde 28/11 (a variação de 27/11, sem a ameaça, fez 655);
+    - o pedido dos aquecimentos aos 18 e 19 s, com 19% e 15%.
+  - **Por quê:** a frase do tsunami veio do texto da outra IA de 05/12 ("evento visual + fala"), escrito de memória, sem abrir a biblioteca. No documento, eu conferi só os números do chat e as copies dos painéis; o histórico veio do texto de 05/12 e dos meus resumos, sem a planilha. Quebrei a regra 0. A trava do gerador olhava só as palavras proibidas.
+  - **Feito:** a correção para colar no Muse (os 21 pontos em 9 itens; a trava das palavras proibidas passou), mandada ao aluno; o aviso no topo do documento e das 3 partes (o texto mandado ficou igual); o `LEIA.md` da pasta.
+  - **Falta:** o aluno manda a correção e cola aqui a resposta inteira do Muse (a 1ª e a da correção); eu corrijo o gerador e refaço o documento.
+  - **Pergunta ao aluno (regra nova, espera o ok):** todo documento para outra IA sai com um arquivo de conferência ao lado, com cada número e cada descrição do passado e a fonte; os números do histórico saem da planilha pelo gerador; e o gerador não monta sem isso.
 - **06/12/2026 ~17h50, o documento para o Muse** (o aluno, ~17h12: "O muse chegou no Brasil, e eu criei uma conta, diferente da conta que eu uso pra gerar videos e imagens da Nora… eu quero que vc gere um documento/resposta pra mandar pra ele, com dados, metricas, as copys que aprovamos e que estao no painel, os hooks, as regras dos hooks, que sao em 4/5 videos, tudo tudo"; a conversa dele com o Muse, colada às ~17h19, está em `MATERIAIS-ANALISE-COPY-MUSE/CONVERSA-MUSE-06-12.md`).
   - **O documento:** `MATERIAIS-ANALISE-COPY-MUSE/BRIEFING-PARA-O-MUSE-06-12.md` (~170 KB; a reserva em 3 partes, se o Muse cortar), saído do `ferramentas-painel/dia-0312/build_briefing_muse.py`, com o texto fixo no `briefing_muse_modelo.md`. Ele leva:
     - os números, com a tabela dos 135 posts, e os testes;

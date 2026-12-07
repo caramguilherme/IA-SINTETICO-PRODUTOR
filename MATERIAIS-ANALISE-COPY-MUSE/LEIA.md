@@ -4,6 +4,7 @@
 
 ## O que tem nesta pasta
 - **`CONVERSA-MUSE-06-12.md`:** a conversa inteira do aluno com o Muse, como ele colou (~17h19), sem mudar nada.
+- **`CORRECAO-AO-MUSE-06-12.md`** (06/12 ~22h40): os erros de fato do documento (erro meu), com a linha e a fonte de cada um, e o texto da correção para colar no Muse.
 - **`BRIEFING-PARA-O-MUSE-06-12.md`** (~170 KB, 33 mil palavras): o documento para o aluno mandar ao Muse.
 - **`BRIEFING-PARA-O-MUSE-06-12-PARTE-1-DE-3.md` a `-PARTE-3-DE-3.md`:** o mesmo documento em 3 partes (~65, ~54 e ~51 KB). São a reserva, se o Muse cortar ou não aceitar o arquivo inteiro. A 1ª vai até a seção 8, a 2ª é a seção 9 e a 3ª vai da 10 ao fim. Cada parte diz no topo se é para esperar ou para responder.
 - **O gerador:** `ferramentas-painel/dia-0312/build_briefing_muse.py`, com o texto fixo em `ferramentas-painel/dia-0312/briefing_muse_modelo.md`.
@@ -47,5 +48,20 @@ A trava está no gerador (a lista `PROIBIDO` e as palavras com maiúscula): o do
 - **Os números de cada vídeo da mineração de 05/12** (views, data) não vieram, só os arquivos: o documento diz isso na seção 7.2.
 - **A copy nova não tem nenhum número:** nenhum dos 13 painéis foi ao ar. O documento diz isso nas seções 6, 9 e 16.
 
+## Erro meu: o documento foi mandado com erros de fato (06/12 ~22h40)
+- **Como apareceu:** o aluno perguntou "o hook visual do tsunami tinha fala durante ele?". Não tinha: era mudo (~8 s em 2 clipes, só com o som e o texto na tela; a fala vinha depois do corte). O documento dizia "um evento visual com a fala por cima".
+- **A conferência:** linha por linha, contra a planilha, a biblioteca de takes e as transcrições, nas seções 0 a 8, 10 a 12, 16 e 17. São 21 pontos, com a linha e a fonte de cada um, em `CORRECAO-AO-MUSE-06-12.md`. Os que mais pesam na análise dele:
+  - o tsunami era mudo;
+  - os hooks mudos antes da fala já foram ao ar de 13 a 20/11;
+  - o pacote do nora81 saiu da faixa 3 vezes, e o Insta travou a partir de 29/11;
+  - a regra dos compartilhamentos e salvos caiu;
+  - a loteria não está "nas 2 minerações inteiras" nem no nora81;
+  - o hook mostra dinheiro em 5 dos 6, com 4 ou 5 clipes;
+  - o Face está entre 52 e 292 desde 28/11;
+  - o pedido dos aquecimentos começa aos 18 e 19 s.
+- **Por quê:** a frase do tsunami veio do texto da outra IA de 05/12 ("evento visual + fala"), escrito de memória. No documento, eu conferi só os números do chat e as copies dos painéis; o histórico veio do texto de 05/12 e dos meus resumos, sem a planilha. Quebrei a regra 0 do `CLAUDE.md`. A trava do gerador conferia só as palavras proibidas.
+- **O que foi feito:** a correção para colar no Muse está no mesmo arquivo, mandada ao aluno às ~22h40; a trava das palavras proibidas passou nela. O documento e as 3 partes ganharam um aviso no topo (o texto, como foi mandado, ficou igual).
+- **Falta:** corrigir o gerador (o modelo e o `build_briefing_muse.py`) e refazer o documento. A proposta de trava (o arquivo de conferência com a fonte de cada fato, os números do histórico saindo da planilha) espera o ok do aluno.
+
 ## A resposta do Muse
-Quando vier, entra aqui (o texto inteiro em `RESPOSTA-MUSE-<data>.md`), conferida como as da outra IA: os números, o que ele pulou, o que bate com as regras e o que muda nos painéis.
+Quando vier, entra aqui (o texto inteiro em `RESPOSTA-MUSE-<data>.md`), conferida como as da outra IA: os números, o que ele pulou, o que bate com as regras e o que muda nos painéis. **Ela veio antes da correção:** marcar o que ele recomendou em cima de um fato errado (a tabela de `CORRECAO-AO-MUSE-06-12.md`).
