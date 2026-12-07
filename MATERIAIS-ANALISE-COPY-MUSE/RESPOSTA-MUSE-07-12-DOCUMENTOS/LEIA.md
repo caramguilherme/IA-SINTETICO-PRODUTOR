@@ -13,6 +13,7 @@ Cada documento (e cada versão dele) num arquivo, na ordem em que o aluno colou,
 | 07 | `07-run-sheet-hoje-a-noite-07-12.md` | "Run-sheet — hoje à noite, 07/12" (07/12 14h42): o Dia 1 (o nora92 silencioso às 22h × o J-cut à 01h de 08/12), o Story, o hook de 5 clipes e o corpo da reescrita de 07/12 (T01 a T08, 129 palavras) | 07/12 ~14h49 |
 | 08 | `08-analise-dos-5-reels-de-alunos-corrigida.md` | "Análise dos 5 Reels de alunos — corrigida" (07/12, depois das 13h27), já com as 2 correções do aluno; a 1ª versão, sem elas, não veio | 07/12 ~14h49 |
 | 09 | `09-copies-de-venda-reescritas-nora92-a-nora97.md` | "Copies de venda reescritas — nora92 a nora97" (07/12, antes das 12h30): as 6 copies de venda inteiras, 8 takes cada, pelas aulas do Iorhan, com a ação na tela, o Face e o Story de cada uma; as tabelas vieram achatadas | 07/12 ~14h50 |
+| 10 | `10-plano-revisado-07-12.md` | "Plano revisado — Avatar GC, 07/12/2026 (curto)", a resposta dele à nossa resposta de 07/12 (a conversa que veio junto está em `../RESPOSTA-MUSE-07-12-CONVERSA-4.md`) | 07/12 ~15h27 |
 
 **A colagem de 07/12 ~11h01** (`colagem-07-12-11h01-inteira.txt`, como veio, 180.450 bytes) trouxe os documentos 03 a 06 e, depois deles, mais 4 partes que já estavam guardadas (conferido por comparação, sem diferença):
 - a análise inteira 2 vezes (as linhas 663 a 1270 e 1313 a 1920 da colagem), iguais ao documento 02;
