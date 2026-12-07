@@ -20,3 +20,5 @@ Cada documento (e cada versão dele) num arquivo, na ordem em que o aluno colou,
 - o fim da conversa (das linhas 1921 em diante, "Recebido, e entendi o ponto principal…" até o item 7), que já está em `../RESPOSTA-MUSE-07-12-CONVERSA.md`.
 
 **A colagem de 07/12 ~14h49** (só a "Análise dos 5 Reels de alunos — 07/12/2026") é igual ao documento 08, palavra por palavra (comparada): não foi salva de novo.
+
+**07/12 ~15h15, conferidos** (o "terminei, pode responder"): a conferência dos 9 documentos e da conversa está em `../CONFERENCIA-RESPOSTA-MUSE-07-12.md`, e a resposta sugerida ao Muse em `../RESPOSTA-AO-MUSE-07-12.md` (com as fontes no `-FONTES.md`). Os documentos daqui ficam como vieram.
