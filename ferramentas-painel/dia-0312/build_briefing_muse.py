@@ -4,7 +4,11 @@
 # sao em 4/5 videos, tudo tudo."
 # - As copies, os hooks, as legendas e o story saem dos geradores dos painéis (build_mineracao_0312.py e build_aquecimento_0312.py) e da ordem de cada
 #   PAINEL-NORANN.html: o que está no documento é o que está no painel. Rodar de novo se um painel mudar.
-# - O texto fixo está em briefing_muse_modelo.md; as seções que não mudaram desde 05/12 vêm do PROMPT-ANALISE-COPY-05-12.md (a outra IA).
+# - O texto fixo está todo em briefing_muse_modelo.md. Até 06/12, 10 seções vinham copiadas do PROMPT-ANALISE-COPY-05-12.md (um texto meu para
+#   outra IA, escrito em parte de memória) e levaram erros ao documento mandado; em 07/12 elas foram para o modelo, corrigidas pelos 36 pontos do
+#   CORRECAO-AO-MUSE-06-12.md, e o gerador não lê mais nenhum texto meu para outra IA.
+# - A trava da regra 1.9b (07/12): o documento só é gravado se a conferência dos fatos passar (conferir_fatos.py, com a fonte de cada linha no
+#   BRIEFING-PARA-O-MUSE-FONTES.md). Sem passar, sai só o rascunho, fora do git, para preencher as fontes. O texto mandado em 06/12 nunca é reescrito.
 # - O Muse é da Meta (FATOS, 18/11; regra 2.8): fora do documento o @ e o nome completo da Nora, a Página, o celular na nuvem, a proxy, a outra conta do
 #   Muse, os links de afiliado e os @ e nomes de terceiros. A trava no fim (PROIBIDO) para com erro se algum deles aparecer.
 # Uso (raiz): python3 -I ferramentas-painel/dia-0312/build_briefing_muse.py
@@ -15,8 +19,10 @@ s = importlib.util.spec_from_file_location('ba', R / 'ferramentas-painel/dia-031
 A = importlib.util.module_from_spec(s); s.loader.exec_module(A)
 M = A.M
 MODELO = R / 'ferramentas-painel/dia-0312/briefing_muse_modelo.md'
-ANTIGO = R / 'MATERIAIS-ANALISE-COPY-OUTRA-IA/PROMPT-ANALISE-COPY-05-12.md'
-SAIDA = R / 'MATERIAIS-ANALISE-COPY-MUSE/BRIEFING-PARA-O-MUSE-06-12.md'
+ENVIADO = R / 'MATERIAIS-ANALISE-COPY-MUSE/BRIEFING-PARA-O-MUSE-06-12.md'   # o que foi mandado em 06/12, com erros: nunca reescrever
+SAIDA = R / 'MATERIAIS-ANALISE-COPY-MUSE/BRIEFING-PARA-O-MUSE.md'           # a versão corrigida, só gravada quando a conferência passa
+FONTES = R / 'MATERIAIS-ANALISE-COPY-MUSE/BRIEFING-PARA-O-MUSE-FONTES.md'  # a fonte de cada linha (regra 1.9b)
+RASCUNHO = R / 'MATERIAIS-ANALISE-COPY-MUSE/RASCUNHO-NAO-MANDAR-BRIEFING-PARA-O-MUSE.md'  # o texto montado, antes de passar (no .gitignore)
 VENDA = ['nora92', 'nora93', 'nora94', 'nora95', 'nora96', 'nora97']
 AQS = ['noraaq03', 'noraaq04', 'noraaq05', 'noraaq06', 'noraaq07', 'noraaq08', 'noraaq09']
 PALAVRAS_POR_S = 2.5   # a Nora fala ~150 palavras por minuto (medido em 30/11)
@@ -254,94 +260,28 @@ def tabela():
     return '\n'.join(L), n
 
 
-def secao_antiga(ini, fim=None):
-    """As linhas do PROMPT-ANALISE-COPY-05-12.md de um título '## ' até o próximo título da lista."""
-    t = ANTIGO.read_text(encoding='utf-8').split('\n')
-    i = next(k for k, l in enumerate(t) if l.startswith(ini))
-    j = next((k for k, l in enumerate(t) if k > i and fim and l.startswith(fim)), len(t))
-    return '\n'.join(t[i:j]).strip()
-
-
-REMAP = {'8': '9', '9': '12', '10': '13', '11': '14', '12': '15', '14': '16', '15': '17'}
-
-
-def troca_exata(t, pares):
-    """Troca cada texto o número de vezes esperado (1, se não disser): se o texto antigo mudou, para com erro em vez de deixar passar."""
-    for par in pares:
-        velho, novo = par[0], par[1]
-        n = par[2] if len(par) > 2 else 1
-        assert t.count(velho) == n, ('troca_exata', velho[:90], t.count(velho), n)
-        t = t.replace(velho, novo)
-    return t
-
-
-def renumera(t):
-    return re.sub(r'(seç(?:ão|ões) )(\d+)', lambda m: m.group(1) + REMAP.get(m.group(2), m.group(2)), t)
+def carrega(nome, caminho):
+    spec = importlib.util.spec_from_file_location(nome, caminho)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def main():
+    if not FONTES.is_file():
+        sys.exit(f'ERRO: falta o arquivo de conferência {FONTES.relative_to(R)} (regra 1.9b)')
     m = MODELO.read_text(encoding='utf-8')
     tab, n = tabela()
-    s2 = secao_antiga('## 2. O FUNIL', '## 3.')
-    s6 = secao_antiga('## 6. O QUE JÁ FOI TESTADO', '---')
-    s7 = secao_antiga('## 7. O QUE O MERCADO FAZ AGORA', '**A mineração anterior')
-    s7b = secao_antiga('**A mineração anterior', '---')
-    s9 = secao_antiga('## 9. A PESQUISA OFICIAL', '## 10.')
-    s10 = secao_antiga('## 10. AS 5 AULAS', '## 11.')
-    s11 = secao_antiga('## 11. AS 12 AULAS', '## 12.')
-    s12 = secao_antiga('## 12. A AULA DO IORHAN', '## 13.')
-    s8b = secao_antiga('### nora90', '## 8c.')
-    s8c = secao_antiga('### noraaq01', '### noraaq03')
     troca = {
-        '{{SECAO_2}}': troca_exata(renumera(s2), [('pesquisa oficial da Appyon', 'pesquisa oficial da rede de afiliados'),
-                                                   (' ("Aura Solene, Psychic")', '')]),
-        '{{SECAO_6}}': troca_exata(renumera(s6), [
-            ('## 6. O QUE JÁ FOI TESTADO (o mapa formato × ângulo × persona)', '## 6. O QUE JÁ FOI TESTADO (o mapa formato × ângulo × persona, até 03/12)'),
-            ('| nora85 | 111;', '| nora85 | 114;')]),  # o CSV fechou em 114
-        '{{SECAO_7_1}}': renumera(s7).replace('## 7. O QUE O MERCADO FAZ AGORA (a mineração de 03/12)', '### 7.1 A mineração de 03/12 (de onde saem as cenas dos 6 de venda)')
-                         .replace('Daqui saem os 6 vídeos de venda nora92 a nora97.', 'Daqui saem as cenas (o lugar, a roupa, o objeto) dos 6 vídeos de venda, nora92 a nora97; desde 06/12 a fala deles é outra (seção 9).'),
-        '{{SECAO_7_ANTES}}': s7b,
-        '{{SECAO_12}}': troca_exata(renumera(s9), [
-            ('## 9. A PESQUISA OFICIAL DO NICHO (da Appyon, dona do funil;', '## 12. A PESQUISA OFICIAL DO NICHO (da rede de afiliados, dona do funil;'),
-            ('(Atenção: o "corpo da maioria", que as contas que vendem usam e que a Nora usa no Insta, quebra a parte da promessa de dinheiro, do prazo e da '
-             'ameaça. Ver a seção 16.)',
-             '(Atenção: o "corpo da maioria", que as contas que vendem usam e que a Nora usou no Insta até o nora91, quebra a parte da promessa de dinheiro, '
-             'do prazo e da ameaça. As falas novas da seção 9 seguem esta regra; 4 dos 6 textos do topo dos hooks falam de dinheiro. Ver a seção 16.)')]),
-        '{{SECAO_13}}': troca_exata(renumera(s10), [
-            ('## 10. AS 5 AULAS DO SPRINT DESTA SEMANA (30/11 a 04/12, ao vivo, do professor do curso, o Gustavo)',
-             '## 13. AS 5 AULAS DO SPRINT DE 30/11 A 04/12 (ao vivo, do professor do curso)'),
-            (' Ele prefere vídeo do Flow ("mais realistas, mais dinâmicos") ao Muse.', '')]),
-        '{{SECAO_14}}': troca_exata(renumera(s11), [('## 11. AS 12 AULAS DE COPY DO KOBATA (Missão 3 do curso;', '## 14. AS 12 AULAS DE COPY DO CURSO (Missão 3;')]),
-        '{{SECAO_15}}': troca_exata(renumera(s12), [
-            ('## 12. A AULA DO IORHAN (27/11, copywriter do curso) E OS 3 PROMPTS (as skills que eu rodo em toda copy nova)',
-             '## 15. A AULA DO COPYWRITER DO CURSO (27/11) E OS PROMPTS DE COPY (que eu rodo em toda copy nova)'),
-            ('(Copy Hub, 03/12)', '(do material de copy do curso, 03/12)'),
-            ('O swipe file de Manifestação (Copy Hub), o essencial', 'O swipe file de Manifestação (do material de copy do curso), o essencial')]),
-        '{{POSTADOS_VENDA}}': troca_exata(limpa(renumera(s8b)), [
-            ('16 clipes no Muse, todos com a mesma imagem e pela Central.', '16 clipes, todos com a mesma imagem.', 2),
-            (' (o reel de teste não existe na conta da Nora, FATOS 02/12)', ' (o reel de teste não existe na conta da Nora)'),
-            ('; a sessão caiu e o horário da 0h00 passou', '')]),
-        '{{POSTADOS_AQ}}': troca_exata(limpa(renumera(s8c)), [
-            ('o jeito 1 do GUIA-VIDEO-DE-AQUECIMENTO.md, o mais repetido nos materiais', 'o jeito mais repetido nos materiais do curso', 2),
-            ('A marca no CSV (13.3b)', 'A marca na planilha', 2),
-            ('5 clipes no Muse, todos com a mesma imagem e pela Central.', '5 clipes, todos com a mesma imagem.', 2),
-            ('; regra 4.1 de 04/12)', ')', 2),
-            ('gancho “COM hook visual (o 07 da outra IA, o ímã e os clipes) + falado desde o 1º quadro, sem hook visual (signo + cena)”',
-             'gancho “falado desde o 1º quadro, sem hook visual (signo + cena)”'),
-            # o aq02 foi ao ar com Câncer e sem hook (BIBLIOTECA-DE-TAKES, ## noraaq02); o painel guardava o Escorpião do R1
-            ('persona “Escorpião”', 'persona “Câncer”'),
-            ('No Face, sem texto no topo depois do hook.', 'No Face, sem texto no topo.')]),
         '{{COPIES_VENDA}}': copies_venda(),
         '{{COPIES_AQ}}': copies_aq(),
         '{{TABELA_POSTS}}': tab,
         '{{N_LINHAS}}': str(n),
     }
     for k, v in troca.items():
-        assert k in m, k
+        assert m.count(k) == 1, k
         m = m.replace(k, v)
     assert '{{' not in m, re.findall(r'\{\{\w+\}\}', m)
-    # as seções antigas já terminam com '---', e o modelo põe outro depois delas
-    m = re.sub(r'\n---\n\n---\n', '\n---\n', m)
     baixo = m.lower()
     achados = [p for p in PROIBIDO if p in baixo]
     corpo = '\n'.join(m.split('\n')[LINHAS_CABECALHO:])
@@ -356,9 +296,18 @@ def main():
                     print('PROIBIDO', repr(p), '→', linha[:200])
                     break
         sys.exit('ERRO: o documento tem o que não pode ir para o Muse')
-    SAIDA.parent.mkdir(exist_ok=True)
+    # a trava da regra 1.9b (07/12): a fonte de cada linha, conferida antes de gravar. O texto mandado em 06/12 nunca é reescrito.
+    assert SAIDA.resolve() != ENVIADO.resolve()
+    RASCUNHO.write_text(m, encoding='utf-8')
+    cf = carrega('conferir_fatos', R / 'ferramentas-painel/conferir_fatos.py')
+    if cf.conferir(str(RASCUNHO), str(FONTES), esqueleto='--esqueleto' in sys.argv, mutar=True) != 0:
+        sys.exit(f'ERRO: a conferência dos fatos não passou (regra 1.9b): o documento não foi gravado.\n'
+                 f'O texto montado está em {RASCUNHO.relative_to(R)} (rascunho, fora do git: não mandar); a fonte de cada linha vai em '
+                 f'{FONTES.relative_to(R)}. Com --esqueleto, sai o modelo das entradas que faltam.')
+    RASCUNHO.unlink()
     SAIDA.write_text(m, encoding='utf-8')
     print(SAIDA.relative_to(R), len(m.encode('utf-8')), 'bytes;', n, 'linhas na tabela')
+    print('Antes de mandar: ler cada ponto fraco da lista acima contra a fonte e dizer na resposta quantos foram lidos (regra 1.9b, f).')
     # a reserva, se o Muse cortar o arquivo inteiro (~170 KB): 3 partes, a 1ª até a seção 8, a 2ª a seção 9 e a 3ª da 10 ao fim
     cortes = ['\n## 9. ', '\n## 10. ']
     pos = [m.index(c) for c in cortes]
