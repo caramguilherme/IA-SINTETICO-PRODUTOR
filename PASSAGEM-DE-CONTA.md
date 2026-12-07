@@ -13,6 +13,13 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra.
 - a trava: o gerador só grava o `MATERIAIS-ANALISE-COPY-MUSE/BRIEFING-PARA-O-MUSE.md` (e as 3 partes) se o `conferir_fatos.conferir()` passar com o `BRIEFING-PARA-O-MUSE-FONTES.md` (com o `--mutar`); sem passar, sai só o `RASCUNHO-NAO-MANDAR-BRIEFING-PARA-O-MUSE.md` (no `.gitignore`); o mandado em 06/12 (`BRIEFING-PARA-O-MUSE-06-12.md`) nunca é reescrito; sem o FONTES, o gerador para;
 - o `BRIEFING-PARA-O-MUSE-FONTES.md` criado só com as regiões (as 2 copies e a tabela, geradas; a seção 17, o pedido).
 
+**A conferência do que vai para a outra conta (07/12 ~10h08, o aluno: "confere tambem os demais documentos, ferramentas, se tudo esta no github pra outra conta conseguir usar e acessar"):**
+- a branch no GitHub igual à local, e nenhum arquivo do projeto fora do git (o `git status --ignored` vazio, fora o cache do Python);
+- ficaram só na máquina da caram.guilherme os arquivos de trabalho (os relatórios da trava, as listas de conferência das respostas da outra IA), que já estão resumidos nos `LEIA.md`, e a mídia baixada do Drive (727 arquivos, ~1,2 GB), que segue no Drive do aluno, como sempre;
+- o teste dos erros plantados foi para o repositório: `ferramentas-painel/testes/teste_erros_plantados_conferir_fatos.py` (rodado de lá: 11 de 12; o que passa é o "tempo de outro vídeo");
+- **os links publicados (os 13 painéis e o dashboard) só abrem na caram.guilherme.** Na outra conta, um painel que precisar mudar é publicado de novo a partir do `PAINEL-*.html` (os geradores estão no `ferramentas-painel/dia-0312/`), e o link novo vai para a seção 1 do `CLAUDE.md`; o dashboard se recria pelo `ferramentas-painel/dashboard/COMO-RECRIAR.md`;
+- a `main` está 80 commits atrás da branch (0 na frente): só se iguala com o ok do aluno. O prompt dele manda trabalhar na branch.
+
 **Falta, nesta ordem:**
 1. **Aplicar no `ferramentas-painel/dia-0312/briefing_muse_modelo.md` as 36 correções** das 2 tabelas do `CORRECAO-AO-MUSE-06-12.md` (as linhas 21 a 62), com as palavras do texto 2, que já passaram na trava. As frases erradas aparecem todas com:
    `grep -n "tsunami\|fala por cima\|Nenhum hook desse\|tudo travou\|a última foi\|50 a 340\|185 e 340\|passou de mil\|3 a 4 vezes\|12% a 19%\|28 s\|aos 24 s\|aos 25 s\|4 de 4\|mesma edição\|mais andou\|19h25\|minerações inteiras\|4 dos 6\|1:25 a 2:25\|45 a 55\|3 clipes\|3 reels\|1.409\|17 compart\|123 a 142\|319 a 332\|124 a 334\|148\|185 a 215\|Face 334\|122 a 159\|4 de 6\|(a venda\|a venda)" ferramentas-painel/dia-0312/briefing_muse_modelo.md`
