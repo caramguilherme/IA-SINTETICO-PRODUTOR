@@ -27,6 +27,8 @@ O arquivo de conferência (padrão: o TEXTO sem a extensão + "-FONTES.md"):
     contar: <arquivo> || <regex que abre cada parte> || <regex procurado> = <n> de <m>
     ocorrencias: <arquivo> || <regex> = <n>
     conta: <expressão> = <resultado>
+    lista: <valor>, <valor>, ... = <mín>..<máx>   (a faixa de valores já provados na entrada:
+                                             cada valor tem que estar na prova; serve de par)
     planilha: (os números da linha são os da planilha, pelos vídeos citados nela)
     busca: <termo> | <termo> | <termo>     (obrigatória em "nunca", "nenhum", "ainda não")
     citacao: sim                            (só quando a fonte é um texto meu para outra IA
@@ -40,12 +42,30 @@ O que é conferido:
      meu para outra IA (sem "citacao: sim"); cada "csv:" bate com a planilha; cada "conta:" fecha;
   2. fora das regiões "gerado" e "pedido", toda linha com conteúdo tem fonte (90% dela coberta
      pelos "doc:"), menos as linhas curtas de abertura ("Os números:");
-  3. todo número da linha (10 ou mais, todo decimal, %, dinheiro, data, hora e duração) está na
-     prova da entrada que cobre a linha (o trecho, a célula, a conta) ou bate com a planilha
-     nas linhas dos vídeos citados; nas regiões "pedido", só os números;
+  3. todo número da linha (desde 07/12, também os menores que 10; todo decimal, %, dinheiro,
+     data, hora e duração) está na prova da entrada que cobre a linha (o trecho, a célula, a
+     conta) ou bate com a planilha nas linhas dos vídeos citados; nas regiões "pedido", só os números;
   4. "nunca", "nenhum", "jamais" e "ainda não" vão com a "busca:", com uma contagem que dá 0
-     ("contar:", "ocorrencias:" ou "csv: contagem") ou com um trecho que diz o mesmo.
+     ("contar:", "ocorrencias:" ou "csv: contagem") ou com um trecho que diz o mesmo;
+  5. (07/12) as faixas ("de 10 a 42", "entre 52 e 292", "de 1:25 a 1:36", "de 13 a 20/11") e as
+     partes de um total ("4 de 6", "5 dos 6") valem como par: o par inteiro tem que estar na
+     prova (uma "csv: faixa", uma "lista:", um "contar: n de m" ou um trecho com o mesmo par);
+     os 2 números soltos, cada um num lugar da fonte, não bastam;
+  6. (07/12) o número colado num vídeo ("o nora83 (615", "339 (o nora79-FACE)", "579 no nora47",
+     "(o nora55) fez 4.243") não pode ser o de outro vídeo da mesma linha: se ele está na
+     planilha do outro e não na deste, é troca.
+
+O que ela NÃO pega (os testes de 07/12, com erros plantados de propósito):
+  - um número certo que também está na prova da mesma entrada, posto na frase errada (o 12% de
+    uma leitura antiga do aq02 no lugar do 15% de hoje, quando a entrada traz as 2 leituras).
+    Para achar esses pontos, o "--mutar" troca cada número da linha pelos outros da prova da
+    entrada (e por ±1) e lista os que passariam: cada um se lê contra a fonte antes de mandar,
+    ou a entrada se divide, para cada pedaço da linha levar só o seu trecho;
+  - uma afirmação sem número ("o melhor período", "o único"): a trava só vê que a linha tem
+    entrada e prova; se a prova diz o mesmo, quem lê sou eu.
 Sai com o código 1 se houver erro: o gerador do documento não grava o texto.
+
+    --mutar   depois da conferência, a lista dos pontos fracos (só aviso; não muda o resultado)
 """
 import ast
 import csv
@@ -108,7 +128,7 @@ ISENTOS = [
     r"\bnora(?:aq|curto)?\d+[\w-]*",
     r"\b(?:aq|ini|tsu|face|slide|emp)\d+[\w-]*",
     r"\b[tmrfashvwgpcbnd]\d{1,3}[a-z]?\b",
-    r"\b20[2-3]\d\b",
+    r"(?<!/)\b20[2-3]\d\b",  # o ano sozinho; numa data inteira (03/12/2026) a data vale
     r"\b\d+\s?[ªº°]",
     r"\b(?:seção|seções|secao|regra|regras|parte|partes|item|itens|aula|aulas|passo|etapa|etapas|"
     r"resposta|leitura|rodada|versão|versao|prompt|prompts|ângulo|angulo|roteiro|roteiros|tarefa|"
@@ -181,6 +201,36 @@ def tokens(linha, todos=False):
     return out
 
 
+CONECTOR_FAIXA = re.compile(r"^\s*~?\s*(a|até|-|\.\.|e)\s*~?\s*$")
+CONECTOR_PARTE = re.compile(r"^\s+(?:de|dos|das)\s+$")
+
+
+def ordem(k, v):
+    """O valor para comparar: a data vai por (mês, dia)."""
+    return (v[1], v[0]) if k == "data" else v
+
+
+def pares(linha, tk=None):
+    """As faixas ("de 10 a 42", "entre 52 e 292", "de 1:25 a 1:36", "de 13 a 20/11") e as partes
+    de um total ("4 de 6", "5 dos 6") de uma linha normalizada: [(i, j, tipo, v1, v2)], com i e j
+    os índices dos 2 números em tokens(linha, todos=True). O "e" só é faixa depois de "entre"."""
+    tk = tokens(linha, todos=True) if tk is None else tk
+    out = []
+    for i in range(len(tk) - 1):
+        x, y = tk[i], tk[i + 1]
+        meio = linha[x[1]:y[0]]
+        m = CONECTOR_FAIXA.match(meio)
+        if m and x[2] == y[2]:
+            if m.group(1) == "e" and not re.search(r"\bentre\s*~?\s*$", linha[:x[0]]):
+                continue
+            if ordem(x[2], x[3]) < ordem(y[2], y[3]):
+                out.append((i, i + 1, "faixa-" + x[2], x[3], y[3]))
+        elif (CONECTOR_PARTE.match(meio) and x[2] == y[2] == "num" and x[4] == y[4] == 0
+              and not re.search(r"[%x$]", x[5] + y[5]) and x[3] <= y[3]):
+            out.append((i, i + 1, "parte", x[3], y[3]))
+    return out
+
+
 def decimal_pt(s):
     """A planilha escreve 53.8 e 54.0; o texto, 53,8. Sem isto, o 53.8 cairia na isenção
     dos números de regra (10.13) e não entraria na prova."""
@@ -190,15 +240,20 @@ def decimal_pt(s):
 class Prova:
     def __init__(self):
         self.nums, self.datas, self.hms = set(), set(), set()
+        self.pares = set()
+        self.explicitos = set()  # (tipo, valor) vindos de trecho, célula, conta, contagem e lista
 
-    def junta_texto(self, texto, planilha=False):
+    def junta_texto(self, texto, planilha=False, implicita=False):
         t = norm(texto)
         if planilha:
             t = decimal_pt(t)
-        for _, _, k, v, _, _ in tokens(t, todos=True):
-            self.junta(k, v)
+        tk = tokens(t, todos=True)
+        for _, _, k, v, _, _ in tk:
+            self.junta(k, v, implicita)
+        for i, j, tp, v1, v2 in pares(t, tk):
+            self.junta_par(tp, v1, v2)
 
-    def junta(self, k, v):
+    def junta(self, k, v, implicita=False):
         if k == "num":
             self.nums.add(round(float(v), 6))
         elif k == "data":
@@ -207,6 +262,12 @@ class Prova:
             self.hms.add(tuple(v))
             if v[0] < 10:
                 self.nums.add(float(v[0] * 60 + v[1]))
+        if not implicita:
+            self.explicitos.add((k, round(float(v), 6) if k == "num" else tuple(v)))
+
+    def junta_par(self, tp, v1, v2):
+        f = (lambda v: round(float(v), 6)) if tp in ("faixa-num", "parte") else tuple
+        self.pares.add((tp, f(v1), f(v2)))
 
     def tem(self, k, v, casas):
         if k == "num":
@@ -214,6 +275,17 @@ class Prova:
         if k == "data":
             return tuple(v) in self.datas
         return tuple(v) in self.hms or (v[0] < 10 and float(v[0] * 60 + v[1]) in self.nums)
+
+    def tem_par(self, tp, v1, v2, c1=0, c2=0):
+        for t, a, b in self.pares:
+            if t != tp:
+                continue
+            if tp in ("faixa-num", "parte"):
+                if abs(round(a, c1) - v1) < 1e-6 and abs(round(b, c2) - v2) < 1e-6:
+                    return True
+            elif a == tuple(v1) and b == tuple(v2):
+                return True
+        return False
 
 
 # ---------------------------------------------------------------- planilha
@@ -246,7 +318,7 @@ class Planilha:
             r = self.por_id[i]
             for c in COLUNAS_METRICA:
                 if r.get(c):
-                    prova.junta_texto(r[c], planilha=True)
+                    prova.junta_texto(r[c], planilha=True, implicita=True)
 
     @staticmethod
     def data_postado(r):
@@ -300,6 +372,7 @@ def confere_csv(linha, pl, prova):
             if n != int(esperado.strip()):
                 return f"contagem {rede} {d1}..{d2}: a planilha tem {n}, não {esperado.strip()}"
             prova.junta("num", n)
+            prova.junta_par("faixa-data", (d1[0], d1[1]), (d2[0], d2[1]))
             return None
         if not col:
             return "faixa sem a coluna"
@@ -319,6 +392,8 @@ def confere_csv(linha, pl, prova):
                     f"(menor: {fora[0][1]}; maior: {fora[-1][1]})")
         prova.junta("num", mn)
         prova.junta("num", mx)
+        prova.junta_par("faixa-num", mn, mx)
+        prova.junta_par("faixa-data", (d1[0], d1[1]), (d2[0], d2[1]))
         return None
     m = re.fullmatch(r"([\w-]+)\s+(\w+)\s*(=|~)\s*(.+)", linha.strip())
     if not m:
@@ -418,7 +493,66 @@ def confere_arquivo(tipo, v, prova):
     prova.junta("num", n)
     if total is not None:
         prova.junta("num", total)
+        prova.junta_par("parte", n, total)
     return None
+
+
+# ---------------------------------------------------------------- o número colado num vídeo
+ID_RE = re.compile(r"\b(?:nora\d+(?:-var\d+)?(?:-face)?|noraaq\d+(?:-face)?|aq\d+(?:-face)?"
+                   r"|noracurto\d+|ini\d+|tsu\d+|face\d+|slide\d+|emp\d+)\b")
+DEPOIS_ID = re.compile(r"\s*\)?\s*(?:\(|:|,\s*com\b|com\b|fez\b|teve\b|ficou com\b)\s*(?:só\s+)?~?\s*")
+ANTES_ID = re.compile(r"^(?:\s*(?:views\s*)?\(\s*(?:o\s+|a\s+)?|\s+(?:no|do|da|em)\s+(?:o\s+|a\s+)?)$")
+
+
+def ligacoes(linha, tk, pl):
+    """{índice do token: [ids]}: o número logo depois do vídeo ("o nora83 (615", "o nora55) fez
+    4.243") ou logo antes ("339 (o nora79-face)", "579 no nora47")."""
+    out = {}
+    inicios = {t[0]: n for n, t in enumerate(tk)}
+    for m in ID_RE.finditer(linha):
+        ids = pl.ids_da_linha(m.group())
+        if not ids:
+            continue
+        d = DEPOIS_ID.match(linha, m.end())
+        if d and d.end() in inicios:
+            out.setdefault(inicios[d.end()], ids)
+        antes = [n for n, t in enumerate(tk) if t[1] <= m.start()]
+        if antes and ANTES_ID.match(linha[tk[antes[-1]][1]:m.start()]):
+            out.setdefault(antes[-1], ids)
+    return out
+
+
+def vizinhos(k, v, casas):
+    """As trocas por ±1 (na casa do número; o minuto; o dia)."""
+    if k == "num":
+        p = 10 ** -casas
+        return [round(v + p, casas), round(v - p, casas)]
+    if k == "hm":
+        h, mi = v
+        return [(h, mi + 1) if mi < 59 else (h + 1, 0), (h, mi - 1) if mi > 0 else (max(h - 1, 0), 59)]
+    d, mes = v
+    return [(d + 1, mes) if d < 31 else (1, mes % 12 + 1), (d - 1, mes) if d > 1 else (28, (mes - 2) % 12 + 1)]
+
+
+def parecido(k, v, w):
+    """A troca que passa por engano: o mesmo tipo e um tamanho parecido (a metade ao dobro;
+    a data a até 15 dias; a hora e a duração a até a metade)."""
+    if k == "num":
+        if v == 0 or w == 0:
+            return abs(v - w) <= 1
+        return 0.5 <= abs(w) / abs(v) <= 2
+    if k == "data":
+        return abs((w[1] * 31 + w[0]) - (v[1] * 31 + v[0])) <= 15
+    a, b = v[0] * 60 + v[1], w[0] * 60 + w[1]
+    return a > 0 and 0.5 <= b / a <= 2
+
+
+def mostra(k, v):
+    if k == "num":
+        return fmt(v)
+    if k == "data":
+        return f"{v[0]:02d}/{v[1]:02d}"
+    return f"{v[0]}h{v[1]:02d}"
 
 
 # ---------------------------------------------------------------- busca (como o buscar.py)
@@ -501,7 +635,7 @@ def acha_linha(linhas_norm, inicio, comeco):
 
 # ---------------------------------------------------------------- principal
 def conferir(caminho_texto, caminho_fontes, entre=None, esqueleto=False, mostrar_busca=False,
-             caminho_csv=CSV_PADRAO):
+             caminho_csv=CSV_PADRAO, mutar=False):
     erros, avisos = [], []
     with open(caminho_texto, encoding="utf-8") as f:
         bruto = f.read().split("\n")
@@ -573,6 +707,7 @@ def conferir(caminho_texto, caminho_fontes, entre=None, esqueleto=False, mostrar
         citacao = any(c == "citacao" and norm(v) in ("sim", "s") for c, v, _ in itens)
         fonte_atual = None
         texto_fonte = None
+        listas = []
         if not docs:
             erros.append(f"entrada '{e['nome']}' (linha {e['n']}): sem 'doc:'")
         for c, v, n in itens:
@@ -657,28 +792,69 @@ def conferir(caminho_texto, caminho_fontes, entre=None, esqueleto=False, mostrar
                 tem_prova = True
                 for d in docs:
                     dn = norm(d)
-                    if tokens(dn) or pl.ids_da_linha(dn):
+                    if tokens(dn, todos=True) or pl.ids_da_linha(dn):
                         erros.append(f"entrada '{e['nome']}' (linha {n}): marcada 'sem-fato', mas o 'doc:' tem número ou vídeo")
             elif c == "pedido":
                 # os números que são parte do pedido à outra IA ("me dê 10 hooks")
                 prova.junta_texto(v)
                 tem_prova = True
+            elif c == "lista":
+                listas.append((v, n))
             elif c in ("nota", "citacao"):
                 pass
             else:
                 avisos.append(f"entrada '{e['nome']}' (linha {n}): chave desconhecida '{c}'")
+        for v, n in listas:
+            # lista: v1, v2, ... = mín..máx (cada valor já provado na entrada)
+            esq, sinal, dir_ = v.rpartition("=")
+            vals = tokens(norm(esq), todos=True)
+            alvo = tokens(norm(dir_).replace("..", " a "), todos=True)
+            tipos = {t[2] for t in vals}
+            if not sinal or len(vals) < 2 or len(alvo) != 2 or len(tipos) != 1 or alvo[0][2] not in tipos:
+                erros.append(f"entrada '{e['nome']}' (linha {n}): 'lista:' tem que ser 'v1, v2, ... = mín..máx'")
+                continue
+            k_ = vals[0][2]
+            faltam = [t[5] for t in vals if not prova.tem(k_, t[3], t[4])]
+            if faltam:
+                erros.append(f"entrada '{e['nome']}' (linha {n}): na 'lista:', sem prova na entrada: {', '.join(faltam)}")
+                continue
+            mn = min(vals, key=lambda t: ordem(k_, t[3]))[3]
+            mx = max(vals, key=lambda t: ordem(k_, t[3]))[3]
+            if k_ == "num":
+                difere = abs(round(mn, alvo[0][4]) - alvo[0][3]) > 1e-6 or abs(round(mx, alvo[1][4]) - alvo[1][3]) > 1e-6
+            else:
+                difere = ordem(k_, mn) != ordem(k_, alvo[0][3]) or ordem(k_, mx) != ordem(k_, alvo[1][3])
+            if difere:
+                erros.append(f"entrada '{e['nome']}' (linha {n}): a lista vai de {mostra(k_, mn)} a {mostra(k_, mx)}, "
+                             f"não {alvo[0][5]}..{alvo[1][5]}")
+                continue
+            prova.junta_par("faixa-" + k_, mn, mx)
+            tem_prova = True
         if docs and not tem_prova:
             erros.append(f"entrada '{e['nome']}' (linha {e['n']}): sem prova (trecho, csv, conta, planilha, busca ou sem-fato)")
 
     # as linhas do texto
-    sem_fonte, sem_prova = [], []
+    sem_fonte, sem_prova, fracos = [], [], []
+    cache_id = {}
+
+    def prova_do_id(ids_):
+        chave = tuple(sorted(ids_))
+        if chave not in cache_id:
+            p_ = Prova()
+            pl.prova_das_linhas(list(chave), p_)
+            cache_id[chave] = p_
+        return cache_id[chave]
+
+    def donos_de(j):
+        return [kk for a_, b_, kk in vaos if a_ <= j < b_]
+
     for i, l in enumerate(ln):
         if not l or re.fullmatch(r"[-*_=|: ]+", l) or l.startswith("<!--") or l.startswith("```"):
             continue
         tipo = tipo_linha[i]
         if tipo == "gerado":
             continue
-        toks = tokens(l)
+        toks = tokens(l, todos=True)
         ids = pl.ids_da_linha(l)
         c0 = comeco[i]
         # a abertura (marcador de lista, título numerado) não conta
@@ -711,14 +887,76 @@ def conferir(caminho_texto, caminho_fontes, entre=None, esqueleto=False, mostrar
         # os números (a planilha pelos vídeos da linha vale para qualquer número da linha)
         prova_pl = Prova()
         pl.prova_das_linhas(ids, prova_pl)
-        for a, b, k, v, casas, t in toks:
-            j = c0 + a
-            donos = [kk for a_, b_, kk in vaos if a_ <= j < b_]
-            if any(provas[kk].tem(k, v, casas) for kk in donos) or prova_pl.tem(k, v, casas):
-                continue
-            if not donos and tipo == "estrita":
-                continue  # a linha já entra em "sem fonte"
-            sem_prova.append((i, t, ", ".join(entradas[kk]["nome"] for kk in donos) if donos else None))
+        prs = pares(l, toks)
+        lig = ligacoes(l, toks, pl)
+
+        def na_prova(idx, v):
+            a, _, k, _, casas, _ = toks[idx]
+            donos = donos_de(c0 + a)
+            return any(provas[kk].tem(k, v, casas) for kk in donos) or prova_pl.tem(k, v, casas)
+
+        def par_ok(pi, pj, tp, w1, w2):
+            if tp != "parte" and not ordem(tp[6:], w1) < ordem(tp[6:], w2):
+                return False
+            return any(provas[kk].tem_par(tp, w1, w2, toks[pi][4], toks[pj][4])
+                       for kk in donos_de(c0 + toks[pi][0]))
+
+        def troca(idx, v):
+            """O outro vídeo da linha que tem este número na planilha, se o vídeo ligado não tem."""
+            if idx not in lig:
+                return None
+            _, _, k, _, casas, _ = toks[idx]
+            if prova_do_id(lig[idx]).tem(k, v, casas):
+                return None
+            for o in ids:
+                if o not in lig[idx] and prova_do_id([o]).tem(k, v, casas):
+                    return o
+            return None
+
+        for idx, (a, b, k, v, casas, t) in enumerate(toks):
+            donos = donos_de(c0 + a)
+            if not na_prova(idx, v) and (donos or tipo != "estrita"):
+                sem_prova.append((i, t, ", ".join(entradas[kk]["nome"] for kk in donos) if donos else None))
+            o = troca(idx, v)
+            if o:
+                erros.append(f"linha {ini + i + 1}: o número '{t}' está colado no {'/'.join(lig[idx])}, mas na planilha "
+                             f"é do {o}: {linhas[i].strip()[:110]}")
+        for pi, pj, tp, v1, v2 in prs:
+            if donos_de(c0 + toks[pi][0]) and not par_ok(pi, pj, tp, v1, v2):
+                erros.append(f"linha {ini + i + 1}: '{l[toks[pi][0]:toks[pj][1]]}' não está na prova como par "
+                             f"({'a faixa' if tp != 'parte' else 'a parte de um total'}: uma 'csv: faixa', uma 'lista:', "
+                             f"um 'contar: n de m' ou um trecho com o mesmo par): {linhas[i].strip()[:100]}")
+        if mutar:
+            for idx, (a, b, k, v, casas, t) in enumerate(toks):
+                donos = donos_de(c0 + a)
+                if not na_prova(idx, v):
+                    continue
+                # as trocas: ±1 (nos números de 10 ou mais) e os outros números da prova da entrada;
+                # os números da própria linha ficam fora (a troca de ordem entre eles eu leio)
+                da_linha = {(k2, round(w2, 6) if k2 == "num" else tuple(w2)) for _, _, k2, w2, _, _ in toks}
+                cand = list(vizinhos(k, v, casas)) if (k != "num" or abs(v) >= 10 or casas) else []
+                for kk in donos:
+                    for k2, w in provas[kk].explicitos:
+                        if k2 == k:
+                            cand.append(round(w, casas) if k == "num" else w)
+                vistos_c, passam = set(), []
+                for w in cand:
+                    if not parecido(k, v, w):
+                        continue  # a troca absurda (1920 no lugar de 8 s) não é o erro que eu cometo
+                    chave = (round(w, 6) if k == "num" else tuple(w))
+                    if chave in vistos_c or chave == (round(v, 6) if k == "num" else tuple(v)) or (k, chave) in da_linha:
+                        continue
+                    vistos_c.add(chave)
+                    if not na_prova(idx, w) or troca(idx, w):
+                        continue
+                    ok = True
+                    for pi, pj, tp, v1, v2 in prs:
+                        if idx in (pi, pj) and not par_ok(pi, pj, tp, w if idx == pi else v1, w if idx == pj else v2):
+                            ok = False
+                    if ok:
+                        passam.append(mostra(k, w))
+                if passam:
+                    fracos.append((i, t, passam))
 
     # relatório
     for i, frac in sem_fonte:
@@ -743,6 +981,13 @@ def conferir(caminho_texto, caminho_fontes, entre=None, esqueleto=False, mostrar
             sugest = "planilha:" if pl.ids_da_linha(ln[i]) else "fonte: \ntrecho: "
             print(f"\n## L{ini + i + 1}\ndoc: {texto}\n{sugest}")
         print()
+    if mutar:
+        print(f"\n   PONTOS FRACOS ({len(fracos)}): o número da esquerda poderia virar um dos da direita sem a trava ver")
+        print("   (cada um se lê contra a fonte, ou a entrada se divide para levar só o trecho daquele pedaço):")
+        for i, t, passam in fracos:
+            print(f"   - linha {ini + i + 1}: '{t}' -> {', '.join(passam[:8])}{' …' if len(passam) > 8 else ''}"
+                  f"  | {linhas[i].strip()[:90]}")
+        print()
     if erros:
         print(f"   {len(erros)} ERRO(S):")
         for e in erros:
@@ -751,7 +996,8 @@ def conferir(caminho_texto, caminho_fontes, entre=None, esqueleto=False, mostrar
         return 1
     if sem_fontes:
         return 1
-    print("   RESULTADO: PASSOU (toda linha com fato tem fonte, e todo número está na prova ou na planilha).")
+    print("   RESULTADO: PASSOU (toda linha com fato tem fonte; todo número, faixa e parte de um total está na prova\n"
+          "   ou na planilha; nenhum número colado num vídeo é o de outro).")
     return 0
 
 
@@ -765,7 +1011,8 @@ def main(argv):
     entre = None
     esqueleto = "--esqueleto" in args
     mostrar = "--mostrar-busca" in args
-    args = [a for a in args if a not in ("--esqueleto", "--mostrar-busca")]
+    mutar = "--mutar" in args
+    args = [a for a in args if a not in ("--esqueleto", "--mostrar-busca", "--mutar")]
     i = 0
     while i < len(args):
         a = args[i]
@@ -785,7 +1032,7 @@ def main(argv):
     if not fontes:
         base, _ = os.path.splitext(texto)
         fontes = base + "-FONTES.md"
-    return conferir(texto, os.path.abspath(fontes), entre, esqueleto, mostrar)
+    return conferir(texto, os.path.abspath(fontes), entre, esqueleto, mostrar, mutar=mutar)
 
 
 if __name__ == "__main__":

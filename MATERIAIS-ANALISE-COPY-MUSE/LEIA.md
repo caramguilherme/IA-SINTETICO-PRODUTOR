@@ -4,7 +4,8 @@
 
 ## O que tem nesta pasta
 - **`CONVERSA-MUSE-06-12.md`:** a conversa inteira do aluno com o Muse, como ele colou (~17h19), sem mudar nada.
-- **`CORRECAO-AO-MUSE-06-12.md`** (06/12 ~22h40): os erros de fato do documento (erro meu), com a linha e a fonte de cada um, e o texto da correção para colar no Muse.
+- **`CORRECAO-AO-MUSE-06-12.md`** (06/12 ~22h40; o texto 2 em 07/12 ~10h): os erros de fato do documento (erro meu), com a linha e a fonte de cada um, e o texto da correção para colar no Muse. **Vale o texto 2** (entre os marcadores `COLAR-2`): o 1º, de 06/12, também tinha erros (a 2ª conferência, linhas 22 a 36 da tabela).
+- **`CORRECAO-AO-MUSE-06-12-FONTES.md`** (07/12): o arquivo de conferência do texto 2 (regra 1.9b): a fonte de cada linha (o trecho copiado igual, a linha da planilha, a conta ou a contagem). A conferência: `python3 -I ferramentas-painel/conferir_fatos.py MATERIAIS-ANALISE-COPY-MUSE/CORRECAO-AO-MUSE-06-12.md --entre "COLAR-2: início" "COLAR-2: fim" --mutar`.
 - **`BRIEFING-PARA-O-MUSE-06-12.md`** (~170 KB, 33 mil palavras): o documento para o aluno mandar ao Muse.
 - **`BRIEFING-PARA-O-MUSE-06-12-PARTE-1-DE-3.md` a `-PARTE-3-DE-3.md`:** o mesmo documento em 3 partes (~65, ~54 e ~51 KB). São a reserva, se o Muse cortar ou não aceitar o arquivo inteiro. A 1ª vai até a seção 8, a 2ª é a seção 9 e a 3ª vai da 10 ao fim. Cada parte diz no topo se é para esperar ou para responder.
 - **O gerador:** `ferramentas-painel/dia-0312/build_briefing_muse.py`, com o texto fixo em `ferramentas-painel/dia-0312/briefing_muse_modelo.md`.
@@ -61,7 +62,9 @@ A trava está no gerador (a lista `PROIBIDO` e as palavras com maiúscula): o do
   - o pedido dos aquecimentos começa aos 18 e 19 s.
 - **Por quê:** a frase do tsunami veio do texto da outra IA de 05/12 ("evento visual + fala"), escrito de memória. No documento, eu conferi só os números do chat e as copies dos painéis; o histórico veio do texto de 05/12 e dos meus resumos, sem a planilha. Quebrei a regra 0 do `CLAUDE.md`. A trava do gerador conferia só as palavras proibidas.
 - **O que foi feito:** a correção para colar no Muse está no mesmo arquivo, mandada ao aluno às ~22h40; a trava das palavras proibidas passou nela. O documento e as 3 partes ganharam um aviso no topo (o texto, como foi mandado, ficou igual).
-- **Falta:** corrigir o gerador (o modelo e o `build_briefing_muse.py`) e refazer o documento. A proposta de trava (o arquivo de conferência com a fonte de cada fato, os números do histórico saindo da planilha) espera o ok do aluno.
+- **A trava (o ok do aluno às ~22h40: "pode, nao quero que tenha erros novamente. o que precisar ser feito pra nao ocorrer isso novamente, pode fazer"):** a regra 1.9b do `REGRAS-DA-NORA.md` e o `ferramentas-painel/conferir_fatos.py`. Todo texto para outra IA sai com o arquivo `-FONTES.md` e só sai se a conferência passar.
+- **07/12 ~10h, o texto 2 da correção:** ao montar as fontes do 1º texto da correção, a trava achou 15 erros nele também (erro meu: a 1ª conferência foi feita à mão; a tabela da "2ª conferência", linhas 22 a 36). O texto 2 tem a fonte de cada linha, passou na trava (com as faixas, as partes de um total, os números pequenos e as trocas entre vídeos) e na das palavras proibidas; os 74 pontos fracos do `--mutar` foram lidos contra a planilha e as fontes. No teste com 12 erros plantados, a trava pegou 11. Também corrigido: a ameaça na mineração de 03/12 (`referencias-virais/2026-12-03-mineracao/LEIA.md`: estava "em 4 de 5"; está nos 8).
+- **Falta:** corrigir o gerador (o modelo e o `build_briefing_muse.py`, pelos 36 pontos) e pôr a trava nele; o documento só sai de novo com a fonte de cada linha.
 
 ## A resposta do Muse
 Quando vier, entra aqui (o texto inteiro em `RESPOSTA-MUSE-<data>.md`), conferida como as da outra IA: os números, o que ele pulou, o que bate com as regras e o que muda nos painéis. **Ela veio antes da correção:** marcar o que ele recomendou em cima de um fato errado (a tabela de `CORRECAO-AO-MUSE-06-12.md`).

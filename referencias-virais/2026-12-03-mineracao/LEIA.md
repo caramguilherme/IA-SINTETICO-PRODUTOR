@@ -24,7 +24,7 @@
    - **Os 3 selos e o comentário** (222, "hecho", "lo recibo") estão nos 5 roteiros.
    - **O "manda para você mesma"** está nos 5.
    - **São Miguel** está em 4 de 5 contas (na fala ou na cena).
-   - **A ameaça** ("se der as costas, as bênçãos também te dão as costas") está em 4 de 5.
+   - **A ameaça** (se ela pular o vídeo, ignorar ou der as costas à mensagem, a bênção vai embora ou se volta contra ela) está nos 8 vídeos, nos 5 roteiros. *(Corrigido em 07/12: aqui dizia "('se der as costas, as bênçãos também te dão as costas') está em 4 de 5". A frase de dar as costas está só no m06, no m07 e no m08; a de pular ou ignorar o vídeo, nos outros 5. Contado na `TRANSCRICOES/2026-12-03-mineracao-8-videos.md`; o erro foi para o documento do Muse de 06/12, `MATERIAIS-ANALISE-COPY-MUSE/CORRECAO-AO-MUSE-06-12.md`, linha 26 da 2ª conferência.)*
 2. **A fala começa no 1º quadro** em 4 de 5 contas (de 0,1 a 0,4 s). Só o cravjulian tem o hook visual antes (o sal no prato, ~6 s).
 3. **O número de anjo na tela** está nas 5 contas (11:11 + 222; 222 + 888; 777).
 4. **A legenda grande, palavra por palavra,** no meio para baixo da tela, está nas 5. **O texto no topo** está só em 2 (o Scorpio e o "no le cuentes").
