@@ -1,6 +1,6 @@
 # A conversa do aluno com o Muse, parte 2: os 5 Reels de alunos (07/12/2026)
 
-> **O que é:** o texto inteiro que o aluno colou aqui em 07/12/2026 ~14h31 (Brasília), depois do "vou continuar com a conversa e os documentos, primeiro a conversa". Continua a `RESPOSTA-MUSE-07-12-CONVERSA.md` (a parte 1, até a resposta ao texto 2): começa às 12h30 de 07/12, com os 5 Reels que o aluno mandou ao Muse (200 a 300 mil views), o login no Instagram, a 1ª análise, as 2 correções do aluno sobre o hook e o riser, a copy da maioria contra a copy nova e o que ele contou do Felps.
+> **O que é:** o texto inteiro que o aluno colou aqui em 07/12/2026 ~14h31 (Brasília), depois do "vou continuar com a conversa e os documentos, primeiro a conversa". Vem depois da parte 1 (`RESPOSTA-MUSE-07-12-CONVERSA.md`) e da parte 1b (`RESPOSTA-MUSE-07-12-CONVERSA-1b.md`, colada depois, às ~14h33): começa às 12h30 de 07/12, com os 5 Reels que o aluno mandou ao Muse (200 a 300 mil views), o login no Instagram, a 1ª análise, as 2 correções do aluno sobre o hook e o riser, a copy da maioria contra a copy nova e o que ele contou do Felps.
 > **Mudei só 1 coisa:** o código de 6 dígitos do app de autenticação que o aluno mandou ao Muse para o login saiu (está marcado entre colchetes). O resto está como veio, com os marcadores `[[hatch_widget:…]]`.
 > Os documentos que ele cita ("Análise dos 5 Reels de alunos — 07/12" e "Análise dos 5 Reels de alunos — corrigida") chegam depois, em `RESPOSTA-MUSE-07-12-DOCUMENTOS/`. A conferência só sai com o "terminei, pode responder" (`LEIA.md` desta pasta).
 
