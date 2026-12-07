@@ -6,3 +6,12 @@ Cada documento (e cada versão dele) num arquivo, na ordem em que o aluno colou,
 |---|---|---|---|
 | 01 | `01-checklist-do-projeto-avatar-ugc.md` | "Checklist do projeto Avatar GC" (06/12 ~14h41) | 07/12 ~10h56 |
 | 02 | `02-analise-independente-versao-07-12.md` | "Análise independente da Nora — 06/12/2026", na versão já com as "Correções — 07/12" (na conversa, "Análise corrigida — lista de 07/12", 07/12 ~10h46); as tabelas vieram achatadas na colagem | 07/12 ~10h57 |
+| 03 | `03-checklist-da-semana-07-a-13-12.md` | "Checklist da semana 07 a 13/12" (06/12 ~18h36), na versão já corrigida em 06/12 (o Dia 1 com o nora92 silencioso × J-cut; as vendas às 22h e à 01h) | 07/12 ~11h01 |
+| 04 | `04-roteiro-do-dia-1-nora92-x-nora96.md` | "Roteiro do Dia 1 — nora92 × nora96" (06/12 ~18h36), na versão corrigida em 06/12 (o texto já é o nora92 silencioso × J-cut; o nora96 saiu do Dia 1) | 07/12 ~11h01 |
+| 05 | `05-modelo-de-metricas-por-video.md` | "Modelo de métricas por vídeo" (06/12 ~18h36); as tabelas vieram achatadas | 07/12 ~11h01 |
+| 06 | `06-planilha-de-metricas-semana-07-a-13-12.md` | "Planilha de métricas — semana 07 a 13/12" (06/12 ~19h36), na versão corrigida em 06/12; as tabelas vieram achatadas | 07/12 ~11h01 |
+
+**A colagem de 07/12 ~11h01** (`colagem-07-12-11h01-inteira.txt`, como veio, 180.450 bytes) trouxe os documentos 03 a 06 e, depois deles, mais 4 partes que já estavam guardadas (conferido por comparação, sem diferença):
+- a análise inteira 2 vezes (as linhas 663 a 1270 e 1313 a 1920 da colagem), iguais ao documento 02;
+- o checklist da semana de novo (as linhas 1271 a 1312), igual ao 03, sem a linha "DOCUMENTO:";
+- o fim da conversa (das linhas 1921 em diante, "Recebido, e entendi o ponto principal…" até o item 7), que já está em `../RESPOSTA-MUSE-07-12-CONVERSA.md`.
