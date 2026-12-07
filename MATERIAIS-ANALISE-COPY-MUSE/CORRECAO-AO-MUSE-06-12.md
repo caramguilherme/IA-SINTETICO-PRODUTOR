@@ -15,7 +15,7 @@
 | # | Onde (linha do documento) | O que dizia | O certo | A fonte |
 |---|---|---|---|---|
 | 1 | 43, 75, 226, 414, 1220 | o tsunami era "um evento visual com a fala por cima" | **mudo:** ~8 s em 2 clipes (a praia, a onda, o bunker), só com o som (a onda ou um riser) e o texto na tela desde o 1º quadro; a fala vinha depois do corte, em outra cena | `BIBLIOTECA-DE-TAKES.md`, 12/11 ("o riser termina no corte para a fala"); `arquivo/ferramentas-antigas/r0411/patch_nora48_49.py` ("No hook fica só o som da onda"); o texto da tela nos painéis do nora47, do nora50, do nora55 e do nora59 |
-| 2 | 40 | "Nenhum hook desse estilo foi ao ar ainda." | hooks mudos antes da fala já foram ao ar: os rituais de 13 a 16/11 (3,7 a 4,8 s, 3 cortes, riser e impacto, a moeda em 3), a canela no carro (6 cortes, 6,8 s) e o alçapão com São Miguel (2 tomadas, 6,6 s), os 2 com flash; Insta 122 a 159, Face 22 a 339. Nunca foi ao ar o estilo de 4 ou 5 cenas até um resultado escondido | o CSV (o `obs` do nora62 ao nora72) |
+| 2 | 40 | "Nenhum hook desse estilo foi ao ar ainda." | hooks mudos antes da fala já foram ao ar: os rituais de 13 a 16/11 (3,7 a 4,8 s, riser e impacto, o sal e o café em 3 cortes, a moeda em 3), a canela no carro (6 cortes, 6,8 s) e o alçapão com São Miguel (2 tomadas, 6,6 s), os 2 com flash; Insta 122 a 159, Face 22 a 339. Nunca foi ao ar o estilo de 4 ou 5 cenas até um resultado escondido | o CSV (o `obs` do nora62 ao nora72) |
 | 3 | 14, 77 | a última exceção da faixa foi o nora81; "28/11 a 03/12: tudo travou" | o pacote rodou em 6: o nora81 1.410, o nora82 146 (17h50, 12% de EUA), o nora83 615, o nora84 497, o nora85 114 e o nora86 186; a última exceção foi o nora84 (28/11), e o travamento começou em 29/11 | o CSV |
 | 4 | 407, 412, 426, 427 | o F1, o A1 e o A2 "rodaram" até o nora81 | também do nora82 ao nora86 (o pacote) | o diário, 26 a 29/11 |
 | 5 | 240, 1215 | o que tira da faixa são os compartilhamentos e os salvos (4 de 4) | não vale mais: o aq02 saiu (577) com 0 compartilhamento e 1 salvo; o nora90 ficou (168) com 2 e 2 | o CSV |
@@ -48,7 +48,7 @@ Correções ao documento que te mandei. Conferi o documento linha por linha com 
 - Com o tsunami curto (só o 1º clipe, 3,9 s), os 4 vídeos de 11/11 ficaram entre 120 e 192 no Insta; no Face, um deles (o nora55) fez 4.243.
 
 2. Outros hooks mudos antes da fala já foram ao ar. O documento disse que nenhum hook desse estilo tinha ido.
-- De 13 a 16/11: rituais com objeto comum (o bicarbonato, a canela, o sal, o café), de 3,7 a 4,8 s, em 3 cortes, com riser e impacto; em 3 deles aparece uma moeda.
+- De 13 a 16/11: rituais com objeto comum (o bicarbonato, a canela, o sal, o café), de 3,7 a 4,8 s, com riser e impacto (o sal e o café em 3 cortes); em 3 deles aparece uma moeda.
 - De 17 a 20/11: a canela no carro (6 cortes, 6,8 s) e o alçapão com a estátua de São Miguel (2 tomadas, 6,6 s), os 2 com um flash branco antes da fala.
 - No Insta, ficaram entre 122 e 159 views; no Face, entre 22 e 339.
 - O que nunca foi ao ar é o estilo dos 6 novos: 4 ou 5 cenas que levam a um resultado escondido (o cofre, o dinheiro).
