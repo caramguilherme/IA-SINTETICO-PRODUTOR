@@ -39,6 +39,14 @@ fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/03-checklist-d
 trecho: Vencedor só vira base depois de ganhar 2 vezes
 citacao: sim
 
+## o que fica: copies novas
+doc: Testar copies novas, pelas aulas de copy e pelo AIDA, ao lado da copy da maioria, e ajustar pela retenção.
+fonte: REGRAS-DA-NORA.md
+trecho: A receita da maioria (`RECEITA-DA-MAIORIA.md`) é uma das bases; as copies novas, pelas aulas de copy e pelo AIDA (como as da outra IA e as do Muse), também entram. Cada copy é medida e ajustada pela retenção
+fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/09-copies-de-venda-reescritas-nora92-a-nora97.md
+trecho: reescrita integral das 6 copies de venda, a pedido do dono, aplicando as aulas do Loom do Iorhan Shintani, o briefing, o funil e AIDA
+citacao: sim
+
 ## o que fica: as 22h
 doc: O seu aviso de que as 22h ficam fora da janela com mais EUA: o horário é decisão minha e fica.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/03-checklist-da-semana-07-a-13-12.md
@@ -236,17 +244,18 @@ doc: O fim do hook e os textos do topo:
 sem-fato: o título do item.
 
 ## 5. os Reels que vendem
-doc: Nos cinco Reels que você analisou e que vendem, o 1º mostra os maços de dólares revelados, com o texto "When the money arrives... Don't tell anyone what you've done"; o 3º, "Cuando llegue el dinero... no le cuentes a nadie lo que hiciste." No Instagram, a minha regra é seguir a maioria.
+doc: Nos cinco Reels que você analisou e que vendem, o 1º mostra os maços de dólares revelados, com o texto "When the money arrives... Don't tell anyone what you've done"; o 3º, "Cuando llegue el dinero... no le cuentes a nadie lo que hiciste." Isso é um dado, e não uma regra: no Instagram, eu quero testar copies e hooks diferentes e ajustar pela retenção.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/08-analise-dos-5-reels-de-alunos-corrigida.md
 trecho: depois ela pegando os maços de dólares revelados no compartimento escondido. Texto na tela durante o gancho: "When the money arrives... Don't tell anyone what you've done
 trecho: Texto na tela: "Cuando llegue el dinero... no le cuentes a nadie lo que hiciste."
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-CONVERSA-2.md
 trecho: todos esses vídeos, eles vendem
 fonte: REGRAS-DA-NORA.md
-trecho: no Insta, a receita passa na frente das regras de copy da P42
+trecho: O que os vídeos que vendem fazem é dado e referência, não regra.
+trecho: Cada copy é medida e ajustada pela retenção
 
 ## 5. o brilho
-doc: O fim com "só brilho dourado" quebra outra regra minha: nada de brilho ou luz feitos pela IA em objeto. O mesmo vale para "a chama da vela fica mais firme", no documento das copies.
+doc: O fim com "só brilho dourado" quebra uma regra minha: nada de brilho ou luz feitos pela IA em objeto. O mesmo vale para "a chama da vela fica mais firme", no documento das copies.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/07-run-sheet-hoje-a-noite-07-12.md
 trecho: Fim do hook: só brilho dourado dentro do cofre, sem mostrar notas.
 citacao: sim
@@ -273,7 +282,12 @@ trecho: Qua 09/12 — Dia 3: vendas nora94 às 22h de 09/12 + nora95 à 01h de 1
 citacao: sim
 
 ## 5. a proposta
-doc: Proposta: no Instagram, o hook termina mostrando o dinheiro, e o topo fica como nos painéis; no Facebook, como já está, sem dinheiro na tela e sem texto no topo. Se você quiser medir o topo sem dinheiro, que seja no Dia 3, com os dois lados.
+doc: Proposta: no Dia 1, a variável é a voz, então o hook do Instagram termina como nos painéis, com as notas no cofre, e o topo fica como está. O fim e o topo sem dinheiro entram como teste no Dia 3, com os dois lados. No Facebook, como já está, sem dinheiro na tela e sem texto no topo.
+fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-CONVERSA-3.md
+trecho: A variável do dia é só a voz.
+citacao: sim
+fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+trecho: a porta do cofre aberta e, dentro, as prateleiras e os paletes com maços de notas de 100; ela na porta, meio virada para a câmera
 fonte: PAINEL-NORA92.html
 trecho: No Face, sem texto no topo (a versão A, com o hook, também).
 fonte: REGRAS-DA-NORA.md

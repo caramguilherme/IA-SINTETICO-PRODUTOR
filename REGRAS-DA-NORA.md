@@ -62,7 +62,7 @@
 12. Não contornar o filtro de política (do Flow ou do Muse) com truque; trocar a palavra ou o gesto que barrou. (24/10)
 
 ## 3. Copy no Insta
-1. **Fazer igual à maioria das contas da Auraly** (`RECEITA-DA-MAIORIA.md`): no Insta, a receita passa na frente das regras de copy da P42. (decisão sua, 23/11 15h34)
+1. **No Insta, a copy não precisa ser a da maioria.** A receita da maioria (`RECEITA-DA-MAIORIA.md`) é uma das bases; as copies novas, pelas aulas de copy e pelo AIDA (como as da outra IA e as do Muse), também entram. Cada copy é medida e ajustada pela retenção (os 3 s, os 8 s e a forma da curva, 13.5) e pelos números do funil. O que os vídeos que vendem fazem é dado e referência, não regra. (decisão sua, 07/12 ~15h25: "nao é regra usar a copy da maioria no insta, a gente pode sim usar outras copys, e analisar, pra ver o que ta dando certo pra ir ajustando, com base nas retenções"; a linha de 23/11 está no `HISTORICO-REGRAS.md`)
 2. A mesma copy pode voltar, mas cada post do Insta é **gerado de novo do 1º ao último take**, com outra roupa ou outro cenário. Nunca reaproveitar o arquivo de outro post. **[trava: roupa diferente do post anterior]** (decisão sua, 24/11 11h10; nora76 parado em ~135)
 2b. **No Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior.** **[trava]** (aprovada em 25/11; a canela no copo d'água foi 3 vezes e o skip subiu a cada uma: 55,9%, 64,0% e 67,8%)
 3. Até 22 palavras por take, inglês dos EUA. **[trava]** (P6, P41) **Fala traduzida de um vídeo em português passa pela revisão do inglês dos EUA antes do painel** ("cash", "New Year's Eve", "get specific" e as frases que soam traduzidas). (a 16.2, aprovada pelo aluno em 02/12 ~14h40: "3- sim")

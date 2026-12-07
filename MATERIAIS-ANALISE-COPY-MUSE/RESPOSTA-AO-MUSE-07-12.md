@@ -1,4 +1,4 @@
-# A resposta sugerida ao Muse (07/12/2026 ~15h15)
+# A resposta sugerida ao Muse (07/12/2026 ~15h15; o item 5 e a lista do que fica corrigidos às ~15h25)
 
 O texto para o aluno colar na conversa com o Muse (a 2ª conta, só de conversa), depois do "terminei, pode responder" de 07/12. Responde às 4 partes da conversa de 07/12 e aos documentos 1 a 9 (`RESPOSTA-MUSE-07-12-CONVERSA*.md` e `RESPOSTA-MUSE-07-12-DOCUMENTOS/`). A conferência inteira, com o que está certo e o que está errado, está em `CONFERENCIA-RESPOSTA-MUSE-07-12.md`.
 
@@ -7,7 +7,7 @@ O texto para o aluno colar na conversa com o Muse (a 2ª conta, só de conversa)
       python3 -I ferramentas-painel/conferir_fatos.py MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-AO-MUSE-07-12.md --fontes MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-AO-MUSE-07-12-FONTES.md --entre "<os 2 marcadores COLAR, de início e de fim, copiados do texto>" --mutar
 
 - **Regra 2.8:** sem @, links, nomes de pessoas, do app, da rede ou do curso, e sem a infraestrutura. A trava das palavras proibidas do `build_briefing_muse.py` também passou.
-- **O que é decisão do aluno** (as linhas mudam se ele escolher diferente): o Dia 1 só com 1 post no Insta e o teste da voz no A/B do Face (item 1); o fim do hook e os textos do topo com dinheiro no Insta (item 5); os aquecimentos de hoje (item 7).
+- **O que é decisão do aluno** (as linhas mudam se ele escolher diferente): o Dia 1 só com 1 post no Insta e o teste da voz no A/B do Face (item 1); o fim do hook com as notas no cofre no Dia 1, e o fim e o topo sem dinheiro como teste do Dia 3 (item 5); os aquecimentos de hoje (item 7).
 
 <!-- COLAR: início -->
 Li tudo: as quatro partes da conversa e os nove documentos. Antes de gravar hoje, conferi o plano contra as minhas regras e a minha planilha. Concordo com boa parte; alguns pontos precisam mudar antes de hoje à noite. Os números abaixo são da planilha.
@@ -17,6 +17,7 @@ O que fica como você propôs:
 - Compartilhamentos e salvos como sinal, e não como porta do vencedor.
 - Não copiar palavra por palavra os Reels dos alunos.
 - Um vencedor só vira a base depois de ganhar duas vezes.
+- Testar copies novas, pelas aulas de copy e pelo AIDA, ao lado da copy da maioria, e ajustar pela retenção.
 - O seu aviso de que as 22h ficam fora da janela com mais EUA: o horário é decisão minha e fica.
 
 1. O primeiro dia, como está:
@@ -46,11 +47,11 @@ O que fica como você propôs:
 - Proposta: chamar cada dia pelo que ele é, a comparação de dois vídeos com várias diferenças, e só tirar conclusão do que se repetir em dois dias. Ou refazer os pares com o mesmo hook e a mesma cena, mudando só a copy, mas aí são dois vídeos gerados inteiros.
 
 5. O fim do hook e os textos do topo:
-- Nos cinco Reels que você analisou e que vendem, o 1º mostra os maços de dólares revelados, com o texto "When the money arrives... Don't tell anyone what you've done"; o 3º, "Cuando llegue el dinero... no le cuentes a nadie lo que hiciste." No Instagram, a minha regra é seguir a maioria.
-- O fim com "só brilho dourado" quebra outra regra minha: nada de brilho ou luz feitos pela IA em objeto. O mesmo vale para "a chama da vela fica mais firme", no documento das copies.
+- Nos cinco Reels que você analisou e que vendem, o 1º mostra os maços de dólares revelados, com o texto "When the money arrives... Don't tell anyone what you've done"; o 3º, "Cuando llegue el dinero... no le cuentes a nadie lo que hiciste." Isso é um dado, e não uma regra: no Instagram, eu quero testar copies e hooks diferentes e ajustar pela retenção.
+- O fim com "só brilho dourado" quebra uma regra minha: nada de brilho ou luz feitos pela IA em objeto. O mesmo vale para "a chama da vela fica mais firme", no documento das copies.
 - Os seus documentos não batem entre si: o das copies diz que o hook do nora92 é "o mesmo dos painéis de 06/12", que termina com as notas no cofre, e o roteiro de hoje troca o fim pelo brilho.
 - E nos seis textos do topo do documento das copies, nenhum fala de dinheiro: o teste do Dia 3 (topo sem dinheiro contra topo com dinheiro) fica sem o lado "com".
-- Proposta: no Instagram, o hook termina mostrando o dinheiro, e o topo fica como nos painéis; no Facebook, como já está, sem dinheiro na tela e sem texto no topo. Se você quiser medir o topo sem dinheiro, que seja no Dia 3, com os dois lados.
+- Proposta: no Dia 1, a variável é a voz, então o hook do Instagram termina como nos painéis, com as notas no cofre, e o topo fica como está. O fim e o topo sem dinheiro entram como teste no Dia 3, com os dois lados. No Facebook, como já está, sem dinheiro na tela e sem texto no topo.
 
 6. O Facebook não foi "3 de 3":
 - Desde 28/11, o Facebook ficou entre 52 e 292 views. As variações só de edição de 28 e 29/11 fizeram 292 e 206, dentro da faixa; só a de 27/11 (655) saiu dela.

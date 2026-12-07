@@ -11,6 +11,10 @@ Quando uma regra muda, a linha velha vem para cá, com a data e o motivo. A regr
 - **Por que mudou:** na mineração de 29/11, o parente no céu apareceu em 5 vídeos de 4 contas (em 23/11 era 1, em 26/11 eram 2). O aluno: "pode tirar essa regra. se tiver que usar, vamos usar". A parte de saúde e cura continua.
 
 
+## 07/12/2026 ~15h25
+- **3.1 (era):** "**Fazer igual à maioria das contas da Auraly** (`RECEITA-DA-MAIORIA.md`): no Insta, a receita passa na frente das regras de copy da P42. (decisão sua, 23/11 15h34)"
+- **Por que mudou:** o aluno, ao ler a resposta sugerida ao Muse de 07/12 (que dizia "No Instagram, a minha regra é seguir a maioria"): "mas eu quero diversificar copys, por isso eu pedi pro muse sugerir novas copys, com base nas aulas de copy do iorhan, e no aida. nao é regra usar a copy da maioria no insta, a gente pode sim usar outras copys, e analisar, pra ver o que ta dando certo pra ir ajustando, com base nas retenções". Desde 06/12 ~02h25 a fala do nora92 ao nora97 e dos aquecimentos já era a copy da outra IA, sem a ameaça ("parar de usar as copys de ameaça que os alunos usam"); a linha não tinha mudado, e eu a citei ao Muse como regra (erro meu).
+
 ---
 
 ## Pente fino de 01/12/2026: as seções 15 e 16 do `REGRAS-DA-NORA.md`, como estavam (as decisões foram passadas para as seções certas)

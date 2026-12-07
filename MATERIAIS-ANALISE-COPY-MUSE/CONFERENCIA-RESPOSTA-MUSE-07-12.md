@@ -29,7 +29,7 @@ O que eu li inteiro: as 4 partes da conversa (`RESPOSTA-MUSE-07-12-CONVERSA.md`,
    - O controle com ameaça só roda no Insta (4.1).
 6. **O fim do hook do nora92 com "só brilho dourado":**
    - quebra a 9.4 (nada de luz feita pela IA em objeto), como o "a chama da vela fica mais firme" do documento 9;
-   - vai contra os Reels que vendem, que ele mesmo descreveu (o 1º mostra os maços de dólares, com "When the money arrives... Don't tell anyone what you've done"; o 3º, "Cuando llegue el dinero...");
+   - não bate com os Reels que vendem, que ele mesmo descreveu (o 1º mostra os maços de dólares, com "When the money arrives... Don't tell anyone what you've done"; o 3º, "Cuando llegue el dinero..."). Isso é dado, não regra: no Insta, a copy e o hook podem ser outros, medidos pela retenção (a 3.1, mudada por você em 07/12 ~15h25);
    - não bate com o documento 9, que diz que o hook é "o mesmo dos painéis de 06/12" (que termina com as notas no cofre).
 7. **Os textos do topo do documento 9:** os 6 saíram sem dinheiro, então o teste do Dia 3 (topo com dinheiro × sem dinheiro) ficou sem o lado "com".
 8. **O Face "3 de 3":** é 1 de 3. Desde 28/11, o Face fica entre 52 e 292 views; as variações de 28 e 29/11 fizeram 292 e 206, dentro da faixa, e só a de 27/11 (655) saiu dela. E a 4.4 não aceita variação só de edição no Face (decisão sua, se ela voltar).
@@ -60,7 +60,7 @@ O que eu li inteiro: as 4 partes da conversa (`RESPOSTA-MUSE-07-12-CONVERSA.md`,
 2. **O Dia 1:**
    - **Proposta (a minha recomendação):** o nora92 vai 1 vez só no Insta, e o silencioso × o J-cut vai para o teste A/B do Face (A silencioso, B J-cut, C sem hook; até 4 versões).
    - **O plano dele:** 2 posts no Insta.
-3. **O topo e o fim do hook no Insta:** com dinheiro (os painéis e os Reels que vendem; a minha recomendação) ou o segredo sem dinheiro dele? No Face, nada muda: sem dinheiro na tela e sem texto no topo.
+3. **O fim do hook e o topo no Insta:** a minha recomendação é o Dia 1 como nos painéis (as notas no cofre), porque a variável do dia é a voz, e o fim e o topo sem dinheiro dele como o teste do Dia 3, com os 2 lados. No Face, nada muda: sem dinheiro na tela e sem texto no topo.
 4. **Os aquecimentos de hoje:** o aq03 e o aq09 (ou o aq05), e não o aq06. Os horários são seus.
    - Uma ordem da semana sem cair no cenário do dia: Dia 1, aq03 e aq09; Dia 2, aq04 e aq07; Dia 3, aq05 e aq06; Dia 4, o aq08 e 1 gerado de novo.
 5. **O controle com ameaça no Dia 2** (a pergunta 3 dele): só no Insta, por 1 dia.
@@ -73,3 +73,8 @@ O que eu li inteiro: as 4 partes da conversa (`RESPOSTA-MUSE-07-12-CONVERSA.md`,
   - encerrar essas sessões: no Instagram, Central de Contas → Senha e segurança → Onde você fez login (encerrar a que não for o seu celular nem o seu computador); no Google, Gerenciar sua Conta → Segurança → Seus dispositivos (e "Apps de terceiros", se o Loom aparecer lá);
   - nunca entrar com as contas da Nora lá, e nunca mandar código de verificação a uma IA.
 - **Se o seu Instagram pessoal está na mesma Central de Contas do Facebook que tem a Página da Nora**, a Meta pode ligar a conta nova do Muse a ela.
+
+## A correção de 07/12 ~15h25 (a sua: "nao é regra usar a copy da maioria no insta")
+- **Erro meu:** a resposta ao Muse dizia "No Instagram, a minha regra é seguir a maioria". A linha 3.1 do `REGRAS-DA-NORA.md` ainda dizia isso (de 23/11), mas desde 06/12 a fala dos 13 painéis já é a copy da outra IA, sem a ameaça; a linha não tinha mudado, e eu a citei sem conferir contra a sua decisão.
+- **Feito:** a 3.1 agora diz que a copy da maioria é uma das bases, e as copies novas (pelas aulas de copy e pelo AIDA) também entram, medidas e ajustadas pela retenção (a linha antiga foi para o `HISTORICO-REGRAS.md`). Na resposta ao Muse, o item 5 trata os Reels que vendem como dado, a proposta do fim do hook vem da variável do Dia 1 (a voz), e a lista do que fica ganhou "testar copies novas… e ajustar pela retenção". A trava da 1.9b passou de novo (46 entradas; os 13 pontos fracos são os mesmos, já lidos) e a das palavras proibidas também.
+
