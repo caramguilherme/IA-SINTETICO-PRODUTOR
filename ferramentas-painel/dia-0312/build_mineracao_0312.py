@@ -1002,6 +1002,10 @@ def montar(nn):
 
 
 if __name__ == '__main__':
+    # 08/12: os painéis do nora92 ao nora97 e do aq03 ao aq09 saem do ferramentas-painel/dia-0812/build_muse_0812.py (a copy do Muse);
+    # os de 06/12 ficaram em arquivo/paineis/PAINEL-*-0612.html. Este gerador não grava mais na raiz.
+    sys.exit('08/12: os painéis do nora92 ao nora97 e do aq03 ao aq09 saem do ferramentas-painel/dia-0812/build_muse_0812.py; '
+             'os de 06/12 estão em arquivo/paineis/PAINEL-*-0612.html')
     checar_textos()
     quais = sys.argv[1:] or list(V)
     for nn in quais:

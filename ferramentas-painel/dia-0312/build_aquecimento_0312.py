@@ -241,6 +241,10 @@ def montar(nn):
 
 
 if __name__ == '__main__':
+    # 08/12: os painéis do nora92 ao nora97 e do aq03 ao aq09 saem do ferramentas-painel/dia-0812/build_muse_0812.py (a copy do Muse);
+    # os de 06/12 ficaram em arquivo/paineis/PAINEL-*-0612.html. Este gerador não grava mais na raiz.
+    sys.exit('08/12: os painéis do nora92 ao nora97 e do aq03 ao aq09 saem do ferramentas-painel/dia-0812/build_muse_0812.py; '
+             'os de 06/12 estão em arquivo/paineis/PAINEL-*-0612.html')
     pedidos = [a['textos']['insta'].split('\n')[1] for a in AQ.values()] + [v['textos']['insta'].split('\n')[1] for v in M.V.values() if not v.get('aq')]
     assert len(set(pedidos)) == len(pedidos), 'o pedido de comentário repete (3.7)'
     quais = sys.argv[1:] or [k for k in AQ if not AQ[k].get('postado')]   # o aq01 e o aq02 já foram ao ar: não se geram de novo
