@@ -14,6 +14,14 @@ Cada documento (e cada versão dele) num arquivo, na ordem em que o aluno colou,
 | 08 | `08-analise-dos-5-reels-de-alunos-corrigida.md` | "Análise dos 5 Reels de alunos — corrigida" (07/12, depois das 13h27), já com as 2 correções do aluno; a 1ª versão, sem elas, não veio | 07/12 ~14h49 |
 | 09 | `09-copies-de-venda-reescritas-nora92-a-nora97.md` | "Copies de venda reescritas — nora92 a nora97" (07/12, antes das 12h30): as 6 copies de venda inteiras, 8 takes cada, pelas aulas do Iorhan, com a ação na tela, o Face e o Story de cada uma; as tabelas vieram achatadas | 07/12 ~14h50 |
 | 10 | `10-plano-revisado-07-12.md` | "Plano revisado — Avatar GC, 07/12/2026 (curto)", a resposta dele à nossa resposta de 07/12 (a conversa que veio junto está em `../RESPOSTA-MUSE-07-12-CONVERSA-4.md`) | 07/12 ~15h27 |
+| 11 | `11-aulas-13-lote-1-aulas-1-a-3.md` | "Aulas 13 — Lote 1 (aulas 1–3)": as mentorias de 12 e 13/10 e o guia de 23/10 com os slides (a conversa em `../RESPOSTA-MUSE-07-12-CONVERSA-5.md`, parte B) | 07/12 ~23h05 |
+| 12 | `12-aulas-13-lote-2-aulas-4-a-6.md` | "Aulas 13 — Lote 2 (aulas 4–6)": a copy de 30/10, o "do medo ao desejo" de 02/11 e a de 03/11 (bloqueada: só o índice) | 07/12 ~23h10 |
+| 13 | `13-aulas-13-lote-3-aulas-7-a-9.md` | "Aulas 13 — Lote 3 (aulas 7–9)": a call de 09/11, a mentoria de 23/11 e o Sprint #1 | 07/12 ~23h15 |
+| 14 | `14-aulas-13-lote-4-aulas-10-a-13.md` | "Aulas 13 — Lote 4 (aulas 10–13)": os Sprints #2 a #5 | 07/12 ~23h20 |
+| 15 | `15-aulas-13-consolidado.md` | "As 13 aulas — consolidado final", com as 9 decisões para o aluno | 07/12 ~23h20 |
+| 16 | `16-run-sheet-corrigido-dia-1-07-12.md` | "Run-sheet CORRIGIDO — hoje, seg 07/12/2026 (noite)", a versão 2 do 07 (na conversa, às 18h37) | 07/12 ~23h25 |
+| 17 | `17-variante-estrutura-alunos-para-a-nora.md` | "Variante estrutura alunos (Felps) adaptada para a Nora" (na conversa, depois das 19h37) | 07/12 ~23h30 |
+| 18 | `18-correcoes-nas-copies-07-12.md` | "Correções nas copies", sobre o 09 (que fica como veio) | 07/12 ~23h30 |
 
 **A colagem de 07/12 ~11h01** (`colagem-07-12-11h01-inteira.txt`, como veio, 180.450 bytes) trouxe os documentos 03 a 06 e, depois deles, mais 4 partes que já estavam guardadas (conferido por comparação, sem diferença):
 - a análise inteira 2 vezes (as linhas 663 a 1270 e 1313 a 1920 da colagem), iguais ao documento 02;
@@ -23,3 +31,5 @@ Cada documento (e cada versão dele) num arquivo, na ordem em que o aluno colou,
 **A colagem de 07/12 ~14h49** (só a "Análise dos 5 Reels de alunos — 07/12/2026") é igual ao documento 08, palavra por palavra (comparada): não foi salva de novo.
 
 **07/12 ~15h15, conferidos** (o "terminei, pode responder"): a conferência dos 9 documentos e da conversa está em `../CONFERENCIA-RESPOSTA-MUSE-07-12.md`, e a resposta sugerida ao Muse em `../RESPOSTA-AO-MUSE-07-12.md` (com as fontes no `-FONTES.md`). Os documentos daqui ficam como vieram.
+
+**07/12 ~23h35, os documentos 11 a 18** vieram numa só leva de colagens, com a conversa em `../RESPOSTA-MUSE-07-12-CONVERSA-5.md`. Nos 12, 14 e 15, o e-mail da conta que o Muse usou no navegador virou "[o e-mail da conta contatocaram, omitido]"; o resto, como veio. A "proposta separada com candidatos de topo com dinheiro pro Dia 3", citada no run-sheet e na conversa, não veio.
