@@ -721,8 +721,9 @@ def montar(nn):
     nomes = [f'{DIA}-{v["pref"]}-T{i + 1:02d}-{tks[i][3]}' for i in range(N)]
     movs = [B27.mov(v, todos_gestos[i]) for i in range(N)]
     S = [i for i, c in enumerate(cats) if c == 'S']
-    ord_insta = [cats.index('I1')] + S + ([cats.index('I7')] if 'I7' in cats else [])
-    ord_face = [cats.index('F1')] + S + [cats.index(c) for c in ('Fc', 'Fd') if c in cats]
+    # 08/12: o controle do Dia 2 (o corpo da maioria) tem takes só do Insta no meio do corpo; a ordem dele vem pronta (ord_insta e ord_face)
+    ord_insta = v.get('ord_insta') or [cats.index('I1')] + S + ([cats.index('I7')] if 'I7' in cats else [])
+    ord_face = v.get('ord_face') or [cats.index('F1')] + S + [cats.index(c) for c in ('Fc', 'Fd') if c in cats]
     assert sorted(set(ord_insta) | set(ord_face)) == list(range(N)), nn
     palavras = sum(len(todas_falas[i].split()) for i in ord_insta)
 
