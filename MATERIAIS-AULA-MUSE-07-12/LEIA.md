@@ -57,7 +57,10 @@ Quase toda a aula é a apresentação de uma **ferramenta nova do Gustavo para W
 - **Para quem não vendeu ainda:** assistir as aulas da área de membros (MVM Legacy + App, a missão 4 para criar o Instagram) e as do sprint na Central MVM, "assistam com foco" (2:00:48 a 2:01:44; 2:04:46 a 2:06:13; 1:04:37 a 1:05:05). O mapa mental das aulas ao vivo tem um "Sumário" com busca (2:05:41 a 2:06:03).
 - **As próximas:** a call com o Alan Nicolas na terça, 08/12, às 19h, e outra com ele na quarta, 09/12 (2:13:00 a 2:13:22).
 
-## O que muda, e o que espera o aluno
+## A decisão do aluno (08/12 ~16h10)
+"Na verdade eu não vou usar o modelo de PDF dele, porque esse modelo de PDF já está dentro da ferramenta que ele criou… Eu já postei o Stories, mas ainda não recebi o acesso… quando eu receber o acesso, a gente vai começar a usar a ferramenta dele. Aí eu vou precisar da sua ajuda para poder configurar… por enquanto a gente vai seguir gerando conforme sempre foi." **Vale:** a produção de sempre até o acesso chegar; o passo a passo da configuração está em `CONFIGURAR-FERRAMENTA.md`. As propostas abaixo ficam como histórico.
+
+## O que muda, e o que espera o aluno (as propostas de ~16h05)
 **Nos 14 painéis de 08/12, nada muda sem o seu ok.** A copy é a do Muse e do corpo A, e o método de mandar ao Muse é o da regra 10.11 (tudo pela Central), que foi decisão sua. As propostas (na `FILA`, "08/12: da aula de Muse do Gustavo"):
 1. **Testar o método do PDF num aquecimento** (o aq03 ou o próximo que você for fazer, com 4 takes): 1 mensagem por take, com a imagem anexada antes do texto; a mensagem inteira do PDF, com a voz da Nora, a fala do Muse palavra por palavra (sem mudar a copy, só dividindo onde já tem ponto), a duração pela conta das palavras, o "QA" e o "RE-RECORD"; o take seguinte, no mesmo lugar, começando do último quadro do anterior. A medida: a boca no som, os suspiros, as palavras trocadas e quantos takes foram refeitos, contra os aquecimentos da Central (o aq01 e o aq02). O custo: o mesmo número de clipes, com mais mensagens suas no Muse (uma por take, esperando cada uma).
 2. **As imagens de volta no Flow grátis (o Nano Banana Pro, 0 crédito)**, como ele faz, com a "AVATAR FIDELITY MANDATE" no começo: só se o Muse começar a errar o rosto ou gastar demais; hoje as imagens no Muse estão boas (a sua decisão de 27/11).
