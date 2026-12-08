@@ -1,4 +1,4 @@
-<!-- O documento do Muse "Aulas 13 — Lote 2 (aulas 4–6)", colado pelo aluno em 07/12 ~23h10, como veio, com uma só troca: o endereço de e-mail da conta que o Muse usou virou "[o e-mail da conta contatocaram, omitido]". A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte C). Ainda não conferido: o aluno autoriza antes. -->
+<!-- O documento do Muse "Aulas 13 — Lote 2 (aulas 4–6)", colado pelo aluno em 07/12 ~23h10, como veio, com uma só troca: o endereço de e-mail da conta que o Muse usou virou "[o e-mail da conta contatocaram, omitido]". A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte C). A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
 
 Aulas 13 — Lote 2 (aulas 4–6) — análise entregue 07/12/2026
 O que não pôde ser aberto

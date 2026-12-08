@@ -33,3 +33,5 @@ Cada documento (e cada versão dele) num arquivo, na ordem em que o aluno colou,
 **07/12 ~15h15, conferidos** (o "terminei, pode responder"): a conferência dos 9 documentos e da conversa está em `../CONFERENCIA-RESPOSTA-MUSE-07-12.md`, e a resposta sugerida ao Muse em `../RESPOSTA-AO-MUSE-07-12.md` (com as fontes no `-FONTES.md`). Os documentos daqui ficam como vieram.
 
 **07/12 ~23h10, os documentos 11 a 18** vieram numa só leva de colagens, com a conversa em `../RESPOSTA-MUSE-07-12-CONVERSA-5.md`. Nos 12, 14 e 15, o e-mail da conta que o Muse usou no navegador virou "[o e-mail da conta contatocaram, omitido]"; o resto, como veio. A "proposta separada com candidatos de topo com dinheiro pro Dia 3", citada no run-sheet e na conversa, não veio.
+
+**07/12 ~23h50, os documentos 11 a 18 conferidos** (o "terminei, pode responder"): a conferência está em `../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md`, e a 3ª resposta sugerida ao Muse em `../RESPOSTA-AO-MUSE-3-07-12.md` (com as fontes no `-FONTES.md`), que junta a 2ª (nunca mandada). Os documentos daqui ficam como vieram.
