@@ -59,6 +59,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
     - **O resto:** a renovação do GeeLark (venceu hoje, 06/12, 13h48) e da proxy (14h52), sem registro de que foi feita (lembrada de novo às ~17h10); os horários dos aquecimentos (ele avisa antes, e eu republico o painel no mesmo link); a DM automática do Face (lembrada às 14h de 04/12); a hora do post do aq01 no Insta (as métricas do aq01, do aq02 e do nora91 já foram lidas); o resto no `PENDENCIAS-DO-ALUNO.md`.
   - **Produção:** as imagens e os vídeos saem no Muse. Nada de clipe de mão desenhando ou escrevendo (decisão do aluno, 01/12).
 - **Postado (os 9 mais recentes; o resto está no CSV, na `BIBLIOTECA-DE-TAKES.md` e no `HISTORICO-CLAUDE-MD.md`):**
+  - noraaq09, o 9º aquecimento (Libra, Escorpião e Capricórnio, o papel; a copy do Muse), 08/12 18h08, Insta e Face (o 1º depois de ~3 dias parados; régua ~18h08 de 09/12); o story do nora92 no ar antes dele, no mesmo dia;
   - noraaq02, o 2º aquecimento (Câncer, o pêndulo; a 1ª com a Nora v5), 04/12 14h45, Insta e Face (editado na outra conta);
   - noraaq01, o 1º aquecimento (Áries, Leão e Sagitário), ~0h de 04/12, Insta e Face (a hora exata vem com as métricas);
   - nora90, o gancho do 11:11, a fase do gancho 1/8 (02/12 02h35; Insta só a V1, como reel normal, porque o reel de teste não existe na conta; Face o nora90-final-FACE; a legenda no meio da tela);
