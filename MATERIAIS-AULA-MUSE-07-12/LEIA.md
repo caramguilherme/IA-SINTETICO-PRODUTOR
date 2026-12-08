@@ -1,4 +1,4 @@
-# A aula "(07/12) MUSE IA - Do zero ao avançado c/ @gstalves" (lida inteira em 08/12, de ~15h50 a ~16h50)
+# A aula "(07/12) MUSE IA - Do zero ao avançado c/ @gstalves" (lida inteira em 08/12, de ~15h50 a ~16h05)
 
 **O que veio do aluno (08/12 ~15h45):** o link do Loom, sem outras palavras: https://www.loom.com/share/654c430042db4d1bb20f2ebe197fe202 (veio por um redirecionamento do meta.ai). É a aula ao vivo do Gustavo Alves de 07/12, à noite (pelo relógio da tela, o trecho publicado vai de ~20h11 a ~22h25), postada pela conta do Diogo Kobata. É a "aula de Muse do Gustavo" que estava nas pendências de material.
 

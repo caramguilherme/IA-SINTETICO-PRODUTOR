@@ -826,7 +826,7 @@
   - os 14 hooks dela;
   - o vídeo curto dela, que abre com as 3 cartas e a contagem, sem surpresa, e fala sem a força do corpo da maioria que pedimos (sem ameaça, dinheiro ou urgência).
 
-## 08/12/2026 ~16h50: da aula de Muse do Gustavo (07/12; `MATERIAIS-AULA-MUSE-07-12/LEIA.md`)
+## 08/12/2026 ~16h05: da aula de Muse do Gustavo (07/12; `MATERIAIS-AULA-MUSE-07-12/LEIA.md`)
 - **O método do PDF num aquecimento (espera o ok do aluno; muda a regra 10.11 só nesse vídeo):** 1 mensagem completa por take no Muse, com a imagem anexada antes do texto (a mensagem do PDF com a voz da Nora, a fala do Muse palavra por palavra entre aspas, a duração = palavras ÷ 2,2 + 2 s, de 5 a 10, o "QA BEFORE DELIVERY" e o "RE-RECORD"); a fala dividida só onde já tem ponto, até 17 palavras por cena; o take seguinte no mesmo lugar começando do último quadro do anterior, com a linha de continuação; o refazer com as 2 linhas do PDF. A medida: a boca no som, os suspiros, as palavras trocadas e quantos takes foram refeitos, contra o aq01 e o aq02 (pela Central). Fonte: o PDF, páginas 1 a 11 e 24 (a aula, ~0:45:20).
 - **O som das ações feito pelo Muse** ("Sound: … The actions happen WHILE speaking… Place each action in the MIDDLE of a sentence"): junto com o teste acima, só nos takes com ação de toque; o risco, na própria aula, é o som por cima da voz (o garfo, 1:32:35 a 1:32:43).
 - **As imagens no Flow grátis (Nano Banana Pro, 0 crédito) com a "AVATAR FIDELITY MANDATE"** (o PDF, página 3; a aula, 0:05:31): reserva, se o Muse errar o rosto ou gastar demais.
