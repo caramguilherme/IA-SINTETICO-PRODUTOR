@@ -1,8 +1,29 @@
-# Passagem para outra conta do Claude (atualizado em 07/12/2026 ~10h45, com a tarefa da seção 0-AGORA-0712 feita; antes, 07/12 ~10h05; 04/12/2026 ~19h20, com os 13 painéis publicados na caram.guilherme; antes, 04/12 ~15h, a passagem da tiklojinhodogui para a caram.guilherme; antes, 04/12 ~14h, a edição avulsa do noraaq02; 04/12 ~01h, a do nora92 e do aq01; 02/12 ~10h50; 29/11 ~22h50)
+# Passagem para outra conta do Claude (atualizado em 08/12/2026 ~15h40, com os 14 painéis da copy do Muse publicados na tiklojinhodogui; antes, 07/12/2026 ~10h45, com a tarefa da seção 0-AGORA-0712 feita; antes, 07/12 ~10h05; 04/12/2026 ~19h20, com os 13 painéis publicados na caram.guilherme; antes, 04/12 ~15h, a passagem da tiklojinhodogui para a caram.guilherme; antes, 04/12 ~14h, a edição avulsa do noraaq02; 04/12 ~01h, a do nora92 e do aq01; 02/12 ~10h50; 29/11 ~22h50)
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra. Este arquivo diz o que a sessão nova faz primeiro. **Todo o conhecimento do projeto está no repositório** (regras, lições, estratégia, fatos, contatos, métricas, roteiros, painéis, histórico do Discord, aulas, VSL, briefings e a cópia principal do doc do MVM). Fora dele ficam só os Artifacts (painéis, dashboard) e o ambiente do Claude Code, que são de cada conta: a sessão nova recria os dois.
 
 **Branch com tudo:** `claude/lucid-planck-zz5ob8` do repositório `caramguilherme/ia-sintetico-produtor`. A `main` foi igualada a ela em 04/12 ~15h, com o ok do aluno; mesmo assim, a sessão nova traz a branch, como abaixo, para pegar o que veio depois. **Se o clone for raso** (`git rev-parse --is-shallow-repository` dá `true`), a `main` e a branch parecem não ter ancestral comum: antes de comparar as 2, `git fetch --unshallow origin claude/lucid-planck-zz5ob8`.
+
+## 0-AGORA-0812 (08/12 ~15h40: os 14 painéis da copy do Muse, publicados na tiklojinhodogui; valem estes links)
+
+O aluno, 08/12: "pode fazer os paineis novos, dos videos de venda e de aquecimento - com as copys do muse. e no video que for a copy de ameaça, vc coloca a copy de ameaça". O gerador é o `ferramentas-painel/dia-0812/build_muse_0812.py` (`python3 -I ferramentas-painel/dia-0812/build_muse_0812.py [nn...]`); os 2 geradores de 03/12 não geram mais (param com o aviso) e os painéis de 06/12 estão em `arquivo/paineis/PAINEL-*-0612.html`. **Os links da caram.guilherme (a tabela da seção 0 abaixo) ficam com a copy de 06/12: não usar.** Os 14 com "horário a combinar"; o teste do Dia 2 é o nora93 (Muse, 22h) contra o nora98 (ameaça, 01h). Para republicar no mesmo link (regra 11.2): `publish_files` com o `slug` daqui e o `base_version` do `get_artifact`; numa conta que não é a tiklojinhodogui, estes links não abrem: publicar de novo a partir do `PAINEL-*.html`, com links novos, e trocar esta tabela.
+
+| Painel | O quê | Link | Slug |
+|---|---|---|---|
+| nora92 | venda, copy v2 do Muse (doc 20); Face A, B e C | https://claude.ai/artifact/QuGCws69PW3FBxqa9WrGYA | c18e3c79-7299-4b7a-8d7a-7b69deee8ee3 |
+| nora93 | venda, copy do Muse; o lado Muse do teste do Dia 2 | https://claude.ai/artifact/ScV7p7MP1oa34TktyLMPpd | cf68d391-ec8a-40fd-8426-4cc578012472 |
+| nora94 | venda, copy do Muse | https://claude.ai/artifact/4RbmNUpt5yGKZqJHyfJB3E | 1bbab0ef-9a97-41dd-8810-b2e32163d271 |
+| nora95 | venda, copy do Muse | https://claude.ai/artifact/Prp7hE83YqD4Xozg21yRAx | b91d87f9-79cb-4cd8-abec-0202c1955c41 |
+| nora96 | venda, copy do Muse | https://claude.ai/artifact/KNTtXkofLE3w7XzL7z1RfK | 94c3af86-9a0d-4836-a34a-8d010374ad9e |
+| nora97 | venda, copy do Muse | https://claude.ai/artifact/Ar6X6t6noraT1tijx2gjmc | 4fbd1807-bd22-4b37-b341-f86bffe9888b |
+| nora98 | o controle do Dia 2: a copy que mais se repete (o corpo A, com a ameaça no Insta) | https://claude.ai/artifact/Y9rgTZgUizaoLvq6fgHWY4 | fc47dd7d-a882-4a7d-a7e7-473fbcfba40d |
+| noraaq03 | aquecimento, copy do Muse (doc 23) | https://claude.ai/artifact/XxqRHoLeRmZewjdnQhg8jC | fabde802-712c-4f9f-88b3-13610b5c6ac3 |
+| noraaq04 | aquecimento, copy do Muse | https://claude.ai/artifact/22SaTSvSP4ooo9Jo8AWMkK | 084ca50b-b42a-4258-ba81-805a03f47218 |
+| noraaq05 | aquecimento, copy do Muse | https://claude.ai/artifact/Tax4NT2UvdpAkZAHPLWLz5 | d74b1490-7904-4e9f-9857-be94d5388d92 |
+| noraaq06 | aquecimento, copy do Muse | https://claude.ai/artifact/SemA8ywQCjpG33fsDGfgrV | cfba32f4-888f-4989-924b-2f15bd490692 |
+| noraaq07 | aquecimento, copy do Muse | https://claude.ai/artifact/DQ2MLxZHXsG4rHrdr9bYjW | 64649a62-807a-4f77-8fd0-1098398617ed |
+| noraaq08 | aquecimento, copy do Muse | https://claude.ai/artifact/7N61RB3EHsW1TBSTy1dtaP | 33888973-7264-4824-8b58-ae9f58fbad5c |
+| noraaq09 | aquecimento, copy do Muse | https://claude.ai/artifact/Ft4Ab4wbJUnpt5w3BnP3PY | 7880d2fe-724c-4a94-a6ba-b93ceaa92c63 |
 
 ## 0-AGORA-0712 (07/12 ~10h05: a caram.guilherme chegou a 97% do limite semanal; a conta que entrar continua daqui, antes de tudo)
 
