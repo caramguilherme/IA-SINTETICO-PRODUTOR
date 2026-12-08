@@ -90,7 +90,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - **A Página:** a restrição de país está ligada (EUA, Canadá, Reino Unido, Austrália e Nova Zelândia).
   - **O tier:** o Tier 1 paga 80% na 1ª cobrança e 5% na recorrência. Ele é recalculado todo dia 01, pelas vendas de front do mês anterior.
 - **Pendente do aluno (material):**
-  - a aula de Muse do Gustavo e o `.md` dele, quando saírem;
+  - o PDF "Muse IA: o workflow completo, mensagem por mensagem" (25 páginas), que o Gustavo mandou no chat da aula de 07/12 (li dos quadros do vídeo; faltam as páginas 5 e 6 e algumas mensagens);
   - a missão 08 ("Dúvidas frequentes") da área de membros;
   - os arquivos dos materiais do sprint (a Central pede o login dele; as 5 gravações já foram lidas, a última em 05/12 ~00h50);
   - o link da pasta de vídeos da aula de 04/09;
@@ -106,6 +106,8 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - sprint de 30/11 a 04/12, às 20h (acabou; a próxima aula do Gustavo é na segunda, 07/12, com o horário no #anúncios);
   - 05/12: renovar o GeeLark e a proxy (o "Sim" no rótulo de IA da Página do Face já foi marcado em 03/12 ~10h40);
   - 08/12 (terça): lua nova em Sagitário, 21h51;
+  - 08/12, 19h: a call com o Alan Nicolas; 09/12 (quarta): outra call do Gustavo;
+  - 13/12 (domingo): o prazo do story para receber a ferramenta do Gustavo (decisão do aluno; do Insta pessoal);
   - 12/12 (sábado): o portal 12:12;
   - ~18/12: o fim do 1º mês do YouTube Premium que veio com o Ultra;
   - 21/12: o solstício, 17h50;
@@ -123,6 +125,11 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 - **Dashboard:** para atualizar, editar o CSV, rodar `ferramentas-painel/dashboard/preparar_csv.py`, subir a cópia sem o BOM como asset e dar `update` em `datasets/metricas` (`source.url`, `source.name`, `updated`) com `if_version`; receita completa em `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
 
 ## 4. Diário de decisões (as novas entram aqui, datadas; as anteriores a 25/11 estão em `HISTORICO-CLAUDE-MD.md`)
+- **08/12/2026 ~16h50, a aula de Muse do Gustavo (07/12), lida inteira** (o Loom mandado pelo aluno às ~15h45, sem palavras; `MATERIAIS-AULA-MUSE-07-12/LEIA.md`; a transcrição em `TRANSCRICOES/2026-12-07-aula-muse-ia-gustavo-ferramenta-gs-focus-hub.md`; o Loom publicado tem 2:13:32, e o "2:41" é a gravação crua).
+  - **A aula é quase toda a ferramenta nova dele, o "GS Focus Hub"** (ainda não liberada; Windows, Mac depois): o roteiro dividido em takes pelo Claude, as imagens no Flow grátis, os clipes no Muse, em várias contas em rodízio, um "auditor" que refaz até 2 vezes, a legenda e a música. Para receber: o story marcando @gstalves, @mvmcreators e @appyon.io e o @ do Discord na DM dele, até domingo, 13/12.
+  - **O PDF "Muse IA: o workflow completo, mensagem por mensagem"** (mostrado na tela e mandado no chat da aula; lido por mim dos quadros em 1080p, `PDF-WORKFLOW-MUSE-LIDO-DOS-QUADROS.md`): 1 mensagem completa por cena, com a imagem antes do texto; até 17 palavras, uma frase inteira; a duração = palavras ÷ 2,2 + 2 s; a cena no mesmo lugar começa do último quadro da anterior; a revisão e o refazer dentro da mensagem; o som das ações pelo Muse.
+  - **O exemplo de tarot dele é o corpo A** (o Arcanjo, os selos, o 222, o "Tomorrow at 11 AM", o "Tap my profile picture… The second part is waiting for you there"): confirma o controle do nora98.
+  - **Nos 14 painéis, nada muda sem o ok do aluno.** Propostas (na `FILA`): o método do PDF num aquecimento, contra o aq01 e o aq02; as imagens no Flow grátis só como reserva; a ferramenta e o story só do Insta pessoal, com várias contas do Muse fora (a regra de isolamento); pedir o PDF.
 - **08/12/2026 ~15h50, as 2 trocas dos aquecimentos aprovadas e a aula de Muse do Gustavo** (o aluno colou a resposta do Muse: "Pode trocar as duas, nos mesmos links. Você tem razão nas duas"; `MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-08-12-TROCAS-AQ04-AQ08.md`). O aq04 T03 ("Courage is not the absence of fear, it is standing up one more time when you are tired.", 18 palavras; **erro meu:** eu tinha contado 17) e o aq08 T04 ("…comment rest, love or peace, whichever you need most.", e a legenda do aq08 no mesmo pedido) no gerador (`TROCAS`); o aq04 com 64 palavras e o aq08 com 62, como o Muse contou; "ERR: nenhum" e "falha: false"; republicados nos mesmos links. **Também chegou o Loom da aula "(07/12) MUSE IA - Do zero ao avançado c/ @gstalves" (2:41:21)**, a aula de Muse que estava nas pendências: baixada e em transcrição.
 - **08/12/2026 ~15h40, os 14 painéis da copy do Muse e do controle, em links novos desta conta** (o aluno: "sim, a mesma copy do muse. ai tem algum dia, que nao sei qual, que vai ser testado essa copy do muse x a copy de ameaça que temos aqui / pode fazer os paineis novos, dos videos de venda e de aquecimento - com as copys do muse. e no video que for a copy de ameaça, vc coloca a copy de ameaça"; e, sobre o nora81: "não é mais fácil você olhar todas os vídeos que eu te mandei ultimamente das minerações e pegar as copies que mais se repetem").
   - **A copy de ameaça é a que mais se repete, não a do nora81** (`copy-ia/2026-12-08-maioria-corpo-a/0-A-COPY-QUE-MAIS-SE-REPETE.md`, das transcrições de 16/11 a 05/12): o corpo A tem 23 vídeos com 80% ou mais do corpo igual (o 2º grupo, 7; o 3º, 6; o das letras do nome, 5); 9 dos 23 são de 26/11 a 05/12; 13 dos 23 abrem com "Keep your mouth shut". As letras do nome, a abertura do nora81, estão em 9 dos 130 vídeos de venda (7%), e em 4 dos 66 das 2 últimas semanas. Ele tinha razão.

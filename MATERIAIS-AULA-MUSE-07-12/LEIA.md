@@ -1,4 +1,4 @@
-# A aula "(07/12) MUSE IA - Do zero ao avançado c/ @gstalves" (lida em 08/12 ~16h a ~17h)
+# A aula "(07/12) MUSE IA - Do zero ao avançado c/ @gstalves" (lida inteira em 08/12, de ~15h50 a ~16h50)
 
 **O que veio do aluno (08/12 ~15h45):** o link do Loom, sem outras palavras: https://www.loom.com/share/654c430042db4d1bb20f2ebe197fe202 (veio por um redirecionamento do meta.ai). É a aula ao vivo do Gustavo Alves de 07/12, à noite (pelo relógio da tela, o trecho publicado vai de ~20h11 a ~22h25), postada pela conta do Diogo Kobata. É a "aula de Muse do Gustavo" que estava nas pendências de material.
 
@@ -48,3 +48,18 @@ Quase toda a aula é a apresentação de uma **ferramenta nova do Gustavo para W
 - **O story marcando @appyon.io e a MVM:** vai do Instagram pessoal do aluno, nunca da Nora (a Nora não pode aparecer ligada à Appyon nem à ferramenta). Decisão dele; o prazo é domingo, 13/12.
 - **A ferramenta em si:** ainda não saiu, roda só no computador (Windows; Mac depois), pede o Claude pago (o aluno tem o Pro) ou o Antigravity, contas do Flow grátis e do AssemblyAI. Quando sair, ela faz o que hoje fazemos à mão (o painel, a Central, o Muse, a FusionZ, a legenda e a música). A minha edição continua para o que ela não faz: o hook de 4 ou 5 clipes, o texto do topo, a seta, o separador do Face e os sons da mineração.
 - **O cartão de 24 h para verificar a idade no Muse** (0:16:06 a 0:16:36): é para conta nova; a da Nora já está verificada.
+
+## O resto da aula (o que não é a ferramenta)
+- **A versão dos alunos só tem a aba "Meu roteiro"** (1:36:23 a 1:38:14; 1:52:26 a 1:52:52; 1:55:35 a 1:55:50). A dele tem também a "modelagem" (você joga um vídeo e "ele vai gerar basicamente igual o vídeo"), o aquecimento automático e a postagem, que ele não vai liberar: "o meu intuito com esta ferramenta é fazer vocês terem tempo hábil para se dedicar a acertar copywriting… Se eu libero a aba de modelar… vocês vão só ficar modelando".
+- **O limite do Muse grátis:** "tem um limite semanal… depois que ele acaba o limite, ele usa tokens" (1:53:10 a 1:53:56; ele mesmo diz que não tem certeza, e um aluno confirmou no chat). A ferramenta mostra quanto da semana cada vídeo gastou ("2%", "5%", "24% da semana" no total; 1:09:47, 1:38:26, 1:50:40).
+- **O Claude, para quem assinar:** o Sonnet 5.5 com esforço médio ou alto; o Opus 5.5 no máximo no alto, para o mais detalhado; nunca o Fable ("5 horas usando o Fable… consome todo o limite da semana"); o limite reinicia todo domingo (2:07:45 a 2:09:27).
+- **Conta e contingência:** "Se você fizer isolamento direitinho, tudo certinho, a conta não vai cair" (2:03:49 a 2:03:53). Um aluno que posta os vídeos pelo Multilogin e o story pelo GeeLark com a mesma proxy: "Se é a mesma conta, tá tudo de boa" (1:57:17 a 1:57:21). As Páginas dele: "20 de cada rede… rodando 100%" (2:06:29 a 2:06:37).
+- **Para quem não vendeu ainda:** assistir as aulas da área de membros (MVM Legacy + App, a missão 4 para criar o Instagram) e as do sprint na Central MVM, "assistam com foco" (2:00:48 a 2:01:44; 2:04:46 a 2:06:13; 1:04:37 a 1:05:05). O mapa mental das aulas ao vivo tem um "Sumário" com busca (2:05:41 a 2:06:03).
+- **As próximas:** a call com o Alan Nicolas na terça, 08/12, às 19h, e outra com ele na quarta, 09/12 (2:13:00 a 2:13:22).
+
+## O que muda, e o que espera o aluno
+**Nos 14 painéis de 08/12, nada muda sem o seu ok.** A copy é a do Muse e do corpo A, e o método de mandar ao Muse é o da regra 10.11 (tudo pela Central), que foi decisão sua. As propostas (na `FILA`, "08/12: da aula de Muse do Gustavo"):
+1. **Testar o método do PDF num aquecimento** (o aq03 ou o próximo que você for fazer, com 4 takes): 1 mensagem por take, com a imagem anexada antes do texto; a mensagem inteira do PDF, com a voz da Nora, a fala do Muse palavra por palavra (sem mudar a copy, só dividindo onde já tem ponto), a duração pela conta das palavras, o "QA" e o "RE-RECORD"; o take seguinte, no mesmo lugar, começando do último quadro do anterior. A medida: a boca no som, os suspiros, as palavras trocadas e quantos takes foram refeitos, contra os aquecimentos da Central (o aq01 e o aq02). O custo: o mesmo número de clipes, com mais mensagens suas no Muse (uma por take, esperando cada uma).
+2. **As imagens de volta no Flow grátis (o Nano Banana Pro, 0 crédito)**, como ele faz, com a "AVATAR FIDELITY MANDATE" no começo: só se o Muse começar a errar o rosto ou gastar demais; hoje as imagens no Muse estão boas (a sua decisão de 27/11).
+3. **A ferramenta:** se você quiser recebê-la, o story até domingo, 13/12, **do seu Instagram pessoal**, nunca do da Nora, e o seu @ do Discord na DM dele. Para usar, ela pede várias contas do Muse: a minha posição segue não (a conta da Nora tem o bilhão e é isolada); uma conta só no pago é o caminho que ele mesmo dá.
+4. **Pedir o PDF** no chat da aula ou no Discord, para eu ler as páginas 5 e 6 e as mensagens que faltaram.
