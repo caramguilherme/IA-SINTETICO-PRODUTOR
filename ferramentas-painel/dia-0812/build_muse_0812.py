@@ -103,6 +103,14 @@ CONSERTOS = {
                       'Eleven eleven on the clock, a candle, and a quiet evening can make December feel different.'),
 }
 
+# as trocas da 4ª etapa da 4b aprovadas pelo aluno (08/12 ~15h50: "Pode trocar as duas, nos mesmos links"; o Muse concordou e pôs no documento dele)
+TROCAS = {
+    ('noraaq04', 2): ('Courage is not feeling no fear, it is standing up one more time when you are tired.',
+                      'Courage is not the absence of fear, it is standing up one more time when you are tired.'),
+    ('noraaq08', 3): ('Follow me for more December messages, and comment which matters most to you.',
+                      'Follow me for more December messages, and comment rest, love or peace, whichever you need most.'),
+}
+
 
 def ler23():
     t = (R / DOC23).read_text()
@@ -119,6 +127,10 @@ def ler23():
                 antes, depois = CONSERTOS[(nn, i)]
                 assert x['fala'] == antes, (nn, i, x['fala'])
                 x['fala'], x['conserto'] = depois, antes
+            if (nn, i) in TROCAS:
+                antes, depois = TROCAS[(nn, i)]
+                assert x['fala'] == antes, (nn, i, x['fala'])
+                x['fala'], x['troca'] = depois, antes
         fix = re.search(r'^Comentário fixado: "(.+)"\s*$', sec, flags=re.M).group(1)
         out[nn] = dict(takes=tks, fix=fix)
     assert sorted(out) == [f'noraaq0{i}' for i in range(3, 10)]
@@ -571,8 +583,8 @@ TEXTOS_AQ = {
                      face=("Cancer, Virgo and Pisces, don't skip this one ♋️♍️♓️\nComment your sign with a ⭐ if it appears on my paper\n"
                            '#cancer #virgo #pisces #2027')),
     'noraaq08': dict(insta=('Imagine a December that gives you room to breathe 🎄 Follow me for more December messages\n'
-                            'Comment what matters most to you this December\n#december #manifestation #2027 #lawofattraction'),
-                     face='Imagine a December that gives you room to breathe 🎄\nComment what matters most to you this December\n#december #2027'),
+                            'Comment rest, love or peace, whichever you need most this December\n#december #manifestation #2027 #lawofattraction'),
+                     face='Imagine a December that gives you room to breathe 🎄\nComment rest, love or peace, whichever you need most this December\n#december #2027'),
     'noraaq09': dict(insta=('Libra, Scorpio and Capricorn, one of you was meant to see this today ♎️♏️♑️ Follow me so you don\'t miss your turn\n'
                             'Comment your first initial below\n#libra #scorpio #capricorn #manifestation #2027'),
                      face=('Libra, Scorpio and Capricorn, one of you was meant to see this today ♎️♏️♑️\nComment your first initial below\n'
@@ -618,10 +630,12 @@ def montar_aq(nn):
                                     f'4.1 de 04/12). Fica fora do Face só o T01; fica fora do Insta só o T{nt + 1:02d}.')
     P['comentario_fixado'] = {'insta': T['fix_insta'], 'face': 'Nenhum no Face: o aquecimento não leva link nem comentário da Página.'}
     conserto = [x for x in d['takes'] if x.get('conserto')]
+    troca = [x for x in d['takes'] if x.get('troca')]
     P['pecas']['decisao'] = [
         (f'O AQUECIMENTO {num} COM A COPY DO MUSE (o documento 23, de 08/12; o aluno: “pode fazer os paineis novos, dos videos de venda e de aquecimento - com as '
          f'copys do muse”): a fala é a dele, palavra por palavra' + (f', com 1 conserto da trava 10.13b (a abertura curta antes da vírgula): “{conserto[0]["conserto"]}” '
                                                                      f'virou “{conserto[0]["fala"]}”, as mesmas palavras' if conserto else '')
+         + (f'; e a troca da 4ª etapa da 4b que você aprovou em 08/12 (e o Muse também): “{troca[0]["troca"]}” virou “{troca[0]["fala"]}”' if troca else '')
          + f'. Sem oferta, sem story, sem dinheiro e sem as palavras de abundância na fala (o Face usa os mesmos takes). A copy: `{DOC23}`; os 4 prompts sobre ela: '
          f'`{COPY_MUSE}/`.'),
         *(['O TESTE DESTE AQUECIMENTO (o Muse): o pedido de seguir no meio, aos ~10 s (o T03), e de novo no fim; 1 variável, 1 vídeo. A medida: a retenção aos 3 e '

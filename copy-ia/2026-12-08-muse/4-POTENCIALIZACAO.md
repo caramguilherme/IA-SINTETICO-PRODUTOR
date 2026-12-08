@@ -43,13 +43,13 @@
 
 ## noraaq04
 **1. Diagnóstico:** o T03, "Courage is not feeling no fear", tem uma dupla negação que, falada, pode soar como erro de inglês.
-**2. A copy revisada (proposta; só o take que muda):**
+**2. A copy revisada (aprovada pelo aluno em 08/12 ~15h50, "Pode trocar as duas, nos mesmos links"; o Muse concordou e pôs no documento dele; no painel desde então):**
 - T03: "Courage is not the absence of fear, it is standing up one more time when you are tired."
 
 **3. Resumo das mudanças:**
 | Take | Antes (o do Muse) | Depois (a proposta) | Por quê |
 |---|---|---|---|
-| T03 | "Courage is not feeling no fear, it is standing up one more time when you are tired." | "Courage is not the absence of fear, it is standing up one more time when you are tired." | a mesma ideia, sem a dupla negação; 17 palavras; a abertura antes da vírgula tem 7 (10.13b) |
+| T03 | "Courage is not feeling no fear, it is standing up one more time when you are tired." | "Courage is not the absence of fear, it is standing up one more time when you are tired." | a mesma ideia, sem a dupla negação; 18 palavras (eu tinha contado 17: erro meu, o Muse contou certo; o aq04 fica com 64); a abertura antes da vírgula tem 7 (10.13b) |
 
 ## noraaq05
 **1. Diagnóstico:** o T03 ("closing the door on the year that tired you") é a cena do desejo. Sem oferta, como o aquecimento pede.
@@ -68,7 +68,7 @@
 
 ## noraaq08
 **1. Diagnóstico:** o T04 pede "comment which matters most to you" sem dizer entre o quê (a lista saiu do take).
-**2. A copy revisada (proposta; só o take que muda):**
+**2. A copy revisada (aprovada pelo aluno em 08/12 ~15h50; no painel desde então, e a legenda do aq08 pede o mesmo; o aq08 fica com 62 palavras):**
 - T04: "Follow me for more December messages, and comment rest, love or peace, whichever you need most."
 
 **3. Resumo das mudanças:**
