@@ -1,4 +1,4 @@
-<!-- O documento do Muse "Aulas 13 — Lote 3 (aulas 7–9)", colado pelo aluno em 07/12 ~23h15, como veio. A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte D). A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
+<!-- O documento do Muse "Aulas 13 — Lote 3 (aulas 7–9)", colado pelo aluno em 07/12 ~23h10, como veio. A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte D). A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
 
 Aulas 13 — Lote 3 (aulas 7–9) — análise entregue 07/12/2026
 Aula 7 — (09/11) Do zero ao vídeo que vende, step by step c/ Gustavo Alves (Loom 1h06)

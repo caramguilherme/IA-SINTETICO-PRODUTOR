@@ -1,4 +1,4 @@
-<!-- O documento do Muse "Aulas 13 — Lote 4 (aulas 10–13)", colado pelo aluno em 07/12 ~23h20, como veio, com uma só troca: o endereço de e-mail da conta que o Muse usou virou "[o e-mail da conta contatocaram, omitido]". A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte E). A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
+<!-- O documento do Muse "Aulas 13 — Lote 4 (aulas 10–13)", colado pelo aluno em 07/12 ~23h10, como veio, com uma só troca: o endereço de e-mail da conta que o Muse usou virou "[o e-mail da conta contatocaram, omitido]". A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte E). A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
 
 Aulas 13 — Lote 4 (aulas 10–13) — análise entregue 07/12/2026
 Último lote. As quatro aulas formam um sistema único: a 10 define o que é um bom vídeo, a 11 onde ele vive, a 12 como ele vende todos os dias, a 13 como se sabe se está funcionando.

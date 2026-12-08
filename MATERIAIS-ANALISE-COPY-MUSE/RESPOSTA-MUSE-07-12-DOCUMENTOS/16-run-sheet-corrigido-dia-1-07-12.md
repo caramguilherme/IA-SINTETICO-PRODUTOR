@@ -1,4 +1,4 @@
-<!-- O documento do Muse "Run-sheet CORRIGIDO — hoje, seg 07/12/2026 (noite)", a versão 2 do documento 07, colado pelo aluno em 07/12 ~23h25, como veio (na conversa, às 18h37). A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (partes E e F). A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
+<!-- O documento do Muse "Run-sheet CORRIGIDO — hoje, seg 07/12/2026 (noite)", a versão 2 do documento 07, colado pelo aluno em 07/12 ~23h10, como veio (na conversa, às 18h37). A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (partes E e F). A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
 
 Run-sheet CORRIGIDO — hoje, seg 07/12/2026 (noite) · Avatar GC · Dia 1
 Versão 2, montada em 07/12 à noite a partir de: plano-revisado-07-12.md (correções do Guilherme conferidas na planilha dele) + copies-venda-rewrite-iorhan-07-12.md (takes do nora92).

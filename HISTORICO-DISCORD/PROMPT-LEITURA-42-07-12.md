@@ -1,6 +1,6 @@
-# O prompt da 42ª leitura do Discord (07/12/2026 ~23h45)
+# O prompt da 42ª leitura do Discord (07/12/2026 ~23h10)
 
-O aluno, às ~23h40 de 07/12: "que dia e horario foi a ultima leitura do discord? preciso att o prompt da leitura. quero que leia mais um canal, o ''contabilidade'' com todos os posts que tem dentro dele. de resto, segue os mesmos canais e posts no forum, lembrando que os comentarios nos posts é pra ler só o que nao foi lido ainda." Ele colou o prompt de 05/12 ~01h05, que não chegou a rodar: a última leitura segue sendo a 41ª, de 03/12 às 22h22 (os arquivos `*_03-12_18h12_a_03-12_22h22.md`).
+O aluno, às ~23h10 de 07/12: "que dia e horario foi a ultima leitura do discord? preciso att o prompt da leitura. quero que leia mais um canal, o ''contabilidade'' com todos os posts que tem dentro dele. de resto, segue os mesmos canais e posts no forum, lembrando que os comentarios nos posts é pra ler só o que nao foi lido ainda." Ele colou o prompt de 05/12 ~01h05, que não chegou a rodar: a última leitura segue sendo a 41ª, de 03/12 às 22h22 (os arquivos `*_03-12_18h12_a_03-12_22h22.md`).
 
 O que mudou do prompt de 05/12: o canal "contabilidade" (8 canais), que nunca foi lido e se lê inteiro, post por post; o "[MVM]" do Siqueira; o que se entrega dele. Os pontos de partida foram conferidos nos arquivos da 41ª e da 40ª leitura (as fontes no `PROMPT-LEITURA-42-07-12-FONTES.md`).
 

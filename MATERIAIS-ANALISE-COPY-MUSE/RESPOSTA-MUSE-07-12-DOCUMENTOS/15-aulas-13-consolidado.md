@@ -1,4 +1,4 @@
-<!-- O documento do Muse "As 13 aulas — consolidado final", colado pelo aluno em 07/12 ~23h20, como veio, com uma só troca: o endereço de e-mail da conta que o Muse usou virou "[o e-mail da conta contatocaram, omitido]". A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
+<!-- O documento do Muse "As 13 aulas — consolidado final", colado pelo aluno em 07/12 ~23h10, como veio, com uma só troca: o endereço de e-mail da conta que o Muse usou virou "[o e-mail da conta contatocaram, omitido]". A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
 
 As 13 aulas — consolidado final — 07/12/2026
 Análise integral das 13 aulas (Loom + Google Docs, 12/10–04/12/2026). Lotes 1–4 entregues em 07/12. Aula 6 não lida: 8 arquivos com acesso negado para [o e-mail da conta contatocaram, omitido] (slides "Viralização x Conversão" da aula 4 também negados) — depende de acesso da Appyon ou da gravação de 03/11.

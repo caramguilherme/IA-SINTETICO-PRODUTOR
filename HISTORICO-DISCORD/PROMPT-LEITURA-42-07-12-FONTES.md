@@ -1,4 +1,4 @@
-# As fontes do prompt da 42ª leitura do Discord (07/12/2026 ~23h45)
+# As fontes do prompt da 42ª leitura do Discord (07/12/2026 ~23h10)
 
 O arquivo de conferência da regra 1.9b para o texto entre os marcadores COLAR de `PROMPT-LEITURA-42-07-12.md`. Os pontos de partida vêm dos arquivos da 41ª leitura (`*_03-12_18h12_a_03-12_22h22.md`) e, nos canais e posts sem nada novo nela, dos arquivos das leituras anteriores.
 
@@ -83,7 +83,7 @@ trecho: quero que leia mais um canal, o ''contabilidade'' com todos os posts que
 pedido: o jeito de ler o canal novo.
 ocorrencias: HISTORICO-DISCORD/resumo-leitura_03-12_18h12_a_03-12_22h22.md || #\S*contabilidade = 0
 ocorrencias: HISTORICO-DISCORD/resumo-leitura_02-12_18h49_a_03-12_18h12.md || #\S*contabilidade = 0
-nota: procurado em 07/12 ~23h40 em todo o HISTORICO-DISCORD: nenhum arquivo do canal; a palavra aparece só no aviso da Appyon Pay de 03/12 (o link das aulas de contabilidade da área de membros), na apresentação de um aluno (18/11) e na conversa sobre a Vibe Contabilidade (17/11), nunca como canal.
+nota: procurado em 07/12 ~23h10 em todo o HISTORICO-DISCORD: nenhum arquivo do canal; a palavra aparece só no aviso da Appyon Pay de 03/12 (o link das aulas de contabilidade da área de membros), na apresentação de um aluno (18/11) e na conversa sobre a Vibe Contabilidade (17/11), nunca como canal.
 
 ## os 7 posts
 doc: Nos 7 posts do fórum abaixo, ler SÓ o que é novo depois do último comentário já lido: os comentários novos, as imagens e anexos novos (com a descrição de cada um) e os links de sites novos escritos por extenso, exatamente como aparecem. Não repetir o post de abertura nem os comentários já lidos. Só dizer se o post de abertura foi editado ou apagado depois da última leitura e, se foi, copiar só o trecho que mudou.

@@ -1,4 +1,4 @@
-<!-- O documento do Muse "Aulas 13 — Lote 1 (aulas 1–3)", colado pelo aluno em 07/12 ~23h05, como veio. A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte B). Ainda não conferido: o aluno autoriza antes. -->
+<!-- O documento do Muse "Aulas 13 — Lote 1 (aulas 1–3)", colado pelo aluno em 07/12 ~23h10, como veio. A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte B). Ainda não conferido: o aluno autoriza antes. -->
 
 Aulas 13 — Lote 1 (aulas 1–3) — análise entregue 07/12/2026
 Transcrições lidas na íntegra no Loom + slides da aula 3 lidos na íntegra (23 slides). Nada baixado, nenhum plano atualizado.

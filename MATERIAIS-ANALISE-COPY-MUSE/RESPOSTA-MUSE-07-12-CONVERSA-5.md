@@ -1,8 +1,8 @@
 # A conversa com o Muse sobre as 13 aulas (07/12, coladas a partir de ~23h01)
 
-Colada pelo aluno sem palavras dele, em várias mensagens: a 1ª às 02h01 UTC de 08/12 (23h01 de 07/12), as outras logo depois, até ~23h35. As horas "18:37" e "19:37" no meio são da conversa dele com o Muse, coladas como vieram. "Mensagem do utilizador" e "Eu:" são o aluno; "Mensagem do assistente" e as partes B em diante são o Muse. O texto está como veio, com uma só troca: o endereço de e-mail da conta que o Muse usou no navegador virou "[o e-mail da conta contatocaram, omitido]".
+Colada pelo aluno sem palavras dele, em várias mensagens: a 1ª às 02h01 UTC de 08/12 (23h01 de 07/12), as outras logo depois, até ~23h12. As horas "18:37" e "19:37" no meio são da conversa dele com o Muse, coladas como vieram. "Mensagem do utilizador" e "Eu:" são o aluno; "Mensagem do assistente" e as partes B em diante são o Muse. O texto está como veio, com uma só troca: o endereço de e-mail da conta que o Muse usou no navegador virou "[o e-mail da conta contatocaram, omitido]".
 
-Os documentos que vieram junto estão em `RESPOSTA-MUSE-07-12-DOCUMENTOS/` (11 em diante). A conferência está em `CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md`. O aluno, às ~23h35: "isso tudo foi a conversa com a outra IA, mas ainda nao terminei de mandar o que quero pra voce. enquanto isso, vai lendo, salvando, vendo os pontos que batem, o que nao bate, o que responder pra ela, etc."; e logo depois: "quando eu autorizar, ai voce me responde com tudo, mas vai preparando as coisas ja, pra nao pensar muito quando eu te dar o comando".
+Os documentos que vieram junto estão em `RESPOSTA-MUSE-07-12-DOCUMENTOS/` (11 em diante). A conferência está em `CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md`. O aluno, às ~23h10: "isso tudo foi a conversa com a outra IA, mas ainda nao terminei de mandar o que quero pra voce. enquanto isso, vai lendo, salvando, vendo os pontos que batem, o que nao bate, o que responder pra ela, etc."; e logo depois: "quando eu autorizar, ai voce me responde com tudo, mas vai preparando as coisas ja, pra nao pensar muito quando eu te dar o comando".
 
 ---
 

@@ -1,4 +1,4 @@
-<!-- O documento do Muse "Correções nas copies — aplicadas sobre copies-venda-rewrite-iorhan-07-12.md", colado pelo aluno em 07/12 ~23h30, como veio. Corrige o documento 09 (09-copies-de-venda-reescritas-nora92-a-nora97.md), que fica como veio. A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte H). A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
+<!-- O documento do Muse "Correções nas copies — aplicadas sobre copies-venda-rewrite-iorhan-07-12.md", colado pelo aluno em 07/12 ~23h10, como veio. Corrige o documento 09 (09-copies-de-venda-reescritas-nora92-a-nora97.md), que fica como veio. A conversa que veio junto está em ../RESPOSTA-MUSE-07-12-CONVERSA-5.md (parte H). A conferência está em ../CONFERENCIA-AULAS-13-E-DIA-1-MUSE-07-12.md. -->
 
 Correções nas copies — aplicadas sobre copies-venda-rewrite-iorhan-07-12.md (07/12/2026)
 Só as correções que o plano revisado (plano-revisado-07-12.md) registrou como pendentes no documento das copies. Nada mais foi mexido. Todas as falas novas ficam em até 22 palavras, sem "link", sem dois-pontos, sem dígitos, sem "abundance"/"prosperity"/"scarcity".
