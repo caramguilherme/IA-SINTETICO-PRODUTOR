@@ -36,7 +36,7 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
 - **Funil:** o Manifestation (P41), desde 27/10. Os links STORYIG e FACE estão no `FATOS-DO-ALUNO.md`. O botão da oferta aparece aos 16:00 da VSL; o checkout é US$ 19 e depois US$ 29 por mês (`BRIEFING-MANIFESTACAO.md`).
 - **Proxy e GeeLark:**
   - **Proxy:** o IP 168.235.144.192, Los Angeles (conferido em 01/12 ~03h16). Conferir no mylocation.org antes de abrir o Insta; o detalhe está no `FATOS`.
-  - **Renovação:** a proxy vence em 06/12 14h52 e o GeeLark em 06/12 13h48. Renovar os 2 em 05/12, porque nenhum renova sozinho; lembrar o aluno a partir de 04/12.
+  - **Renovação:** **vencidos desde 06/12** (o GeeLark às 13h48, a proxy às 14h52) e não renovados (o aluno, 08/12 ~16h27: "nao renovei. depois eu renovo, tem 7 dias pra fazer isso dps que vence"). **O prazo do GeeLark é 13/12 ~13h48** (vencido, ele apaga os dados 7 dias depois). Sem a proxy ativa, o Insta da Nora não abre pelo IP dos EUA.
   - **Minutos do GeeLark:** 2.000 comprados em 28 ou 29/11.
 - **A folha da avatar:** do nora92 e do aq02 em diante, a `MATERIAIS-NORA-V5/nora-v5-blueprint.png`, a Nora com ~40 anos (decisão de 04/12 ~13h40; o aluno gera pelos 2 prompts de `MATERIAIS-NORA-V5/PROMPTS.md` e eu confiro). O nora91 e o aq01 saíram com a `nora-v4b-blueprint`, a Nora menos perfeita.
 - **Insta da Nora:** o Status da conta estava todo verde em 01/12 ~03h13, a "Recommendation eligibility" inclusive.
