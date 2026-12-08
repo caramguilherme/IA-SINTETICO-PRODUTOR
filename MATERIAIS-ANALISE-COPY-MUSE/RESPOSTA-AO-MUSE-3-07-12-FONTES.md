@@ -54,11 +54,17 @@ trecho: suspensa do nora92 ao nora97
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/17-variante-estrutura-alunos-para-a-nora.md
 trecho: T05 (selos): "Save this video for yourself, tap twice on the screen, and write two two two below."
 
-## o controle é decisão
-doc: - O controle do Dia 2 ainda é decisão minha: te aviso.
-fonte: CLAUDE.md
-trecho: (5) o controle com ameaça do Dia 2, só no Insta
-nota: a decisão (5) da conferência de 07/12 espera o aluno.
+## o controle nas duas redes
+doc: - O controle do Dia 2 entra nas duas redes. No Instagram, como está acima. No Facebook, o mesmo corpo na versão do Facebook, sem a ameaça, sem os sete minutos, sem os selos e sem dinheiro, como no nora77 do Facebook, que foi a 3.650 views. Põe o controle no plano, com o dia, a cena e o horário.
+fonte: REGRAS-DA-NORA.md
+trecho: A versão do Face sai **sem**: selos, "mande para você", promessa de dinheiro, os 7 minutos, o "amanhã às 10" e **ameaça por não interagir**.
+csv: nora77-fb views = 3650
+csv: nora77-fb video ~ o corpo do nora77 sem a ameaça, o dinheiro, os 7 minutos, os selos
+fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/17-variante-estrutura-alunos-para-a-nora.md
+trecho: Dia 2 (ter 08/12) já está: nora93 copy nova às 22h × corpo da maioria tipo nora81 às 01h.
+fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/10-plano-revisado-07-12.md
+trecho: O controle com ameaça só pode ir no Instagram — no Facebook, a ameaça não entra.
+nota: o aluno, 08/12 ~00h: "PQ NO FACE NAO? NO INSTA CONCORDO, PRA TESTAR O DA MAIORIA X A COPY DO MUSE"; no Face, a versão sem a ameaça (4.1), a minha recomendação; o aluno confere antes de mandar.
 
 ## o título das aulas
 doc: As aulas, três correções no consolidado:
@@ -106,7 +112,10 @@ fonte: COMUNIDADE-E-ESTRATEGIA.md
 trecho: Short.io quebrou o link de um lead: "website not available"
 
 ## as outras decisões
-doc: Das outras decisões do consolidado: cada post do Instagram continua gerado de novo, do primeiro ao último take. A DM automática e o número de vídeos por dia são decisões minhas: te aviso.
+doc: Das outras decisões do consolidado: cada post do Instagram continua gerado de novo, do primeiro ao último take. A DM automática fica para depois. O número de vídeos por dia fica como no plano até o fim da semana: duas vendas e dois aquecimentos.
+fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/10-plano-revisado-07-12.md
+trecho: Dia 2 — ter 08/12: nora93 às 22h + nora97 à 01h de 09/12. Aquecimentos: aq04 + aq07.
+nota: o aluno, 08/12 ~00h: "4- DEPOIS LIGAMOS ISSO" (a DM) e "5- CONCORDO" (manter o plano até o fim da semana).
 fonte: REGRAS-DA-NORA.md
 trecho: cada post do Insta é **gerado de novo do 1º ao último take**
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/15-aulas-13-consolidado.md
@@ -129,14 +138,12 @@ trecho: não cobrar nem perguntar o horário; os horários mudam quando ele mand
 nota: o Dia 1 do plano era 07/12 às 22h; o aluno avisa quando posta (decisão de 04/12 ~20h45).
 
 ## a copy e o topo do nora92
-doc: - A copy do nora92, a dos painéis ou a do seu documento, é decisão minha. O topo vai com ela: com a do seu documento, "ONE SECRET IS HIDING UNDER YOUR BED. SAY NOTHING."; com a dos painéis, o topo dos painéis.
+doc: - A copy do nora92 é a do seu documento, com o topo dele ("ONE SECRET IS HIDING UNDER YOUR BED. SAY NOTHING.") e com as correções abaixo, a do "tonight" e a da primeira carta.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/09-copies-de-venda-reescritas-nora92-a-nora97.md
 trecho: Texto do topo, só no Insta e só durante o hook: "ONE SECRET IS HIDING UNDER YOUR BED. SAY NOTHING."
 fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
 trecho: texto='WHEN THE MONEY COMES, STAY QUIET.',
-fonte: CLAUDE.md
-trecho: (1) a copy do nora92 de hoje, a do painel ou a do documento 9 do Muse
-nota: a frase "o topo fica como está" da 1ª resposta era nossa e ficou ambígua (a seção 4 da conferência).
+nota: o aluno, 08/12 ~00h: "2- A DO DOCUMENTO 9 DO MUSE. SÓ PEDIR PRA ELE CORRIGIR O QUE TIVER ERRADO". A frase "o topo fica como está" da 1ª resposta era nossa e ficou ambígua (a seção 4 da conferência).
 
 ## o J-cut
 doc: - No J-cut, a voz do T01 entra no último plano do hook, como nos painéis.
@@ -201,12 +208,20 @@ trecho: Cena: no quarto, à noite
 ocorrencias: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/09-copies-de-venda-reescritas-nora92-a-nora97.md || Stay with me for a few seconds, and I will show you the first card tonight = 2
 nota: os blocos do documento 09: o nora92 (linhas 64 a 87, à tarde), o nora93 (88 a 111, de dia), o nora94 (112 a 135, à noite), o nora95 (136 a 159, fim da tarde), o nora96 (160 a 184, à noite) e o nora97 (185 ao fim, de dia; o T03 dele, na linha 192, é igual ao do nora92). O T03 do nora95 perdeu o "tonight" no documento 18.
 
+## 4. a primeira carta do nora92
+doc: 4. No nora92, a "Ação na tela" do T03 mostra uma estrela desenhada na primeira carta. No quiz, a primeira carta é The Fool, e The Star é a terceira: quem vai para o quiz vê outra carta primeiro. Na primeira carta, a figura do The Fool, sem o nome.
+fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/09-copies-de-venda-reescritas-nora92-a-nora97.md
+trecho: Ação na tela: ela vira a primeira carta devagar, em close; a carta mostra uma estrela desenhada, ela não diz o nome da carta.
+fonte: ANALISE-FUNIL-MANIFESTATION-VSL.md
+trecho: The Fool, the Tower, and the Star, in this exact order.
+nota: sem o nome da carta na fala nem na tela (a pesquisa oficial, "NUNCA NO VÍDEO"); a figura, só para casar com o quiz.
+
 ## o título do plano
 doc: O plano:
 sem-fato: o título da lista.
 
-## 4. o topo do Dia 3
-doc: 4. O topo com dinheiro do Dia 3 já existe: é o dos painéis. O do nora95 é "THREE SIGNS. BIG MONEY. SAY NOTHING."; o do nora94 é "YOUR BEST DECEMBER. KEEP IT SECRET.", igual no seu documento, sem dinheiro. No Dia 3, o nora94 vai com o topo sem dinheiro e o nora95 com o topo do painel: não precisa da proposta separada. Os hooks dos dois ficam como nos painéis, que mostram dinheiro: um hook sem dinheiro pede clipes novos.
+## 5. o topo do Dia 3
+doc: 5. O topo com dinheiro do Dia 3 já existe: é o dos painéis. O do nora95 é "THREE SIGNS. BIG MONEY. SAY NOTHING."; o do nora94 é "YOUR BEST DECEMBER. KEEP IT SECRET.", igual no seu documento, sem dinheiro. No Dia 3, o nora94 vai com o topo sem dinheiro e o nora95 com o topo do painel: não precisa da proposta separada. Os hooks dos dois ficam como nos painéis, que mostram dinheiro: um hook sem dinheiro pede clipes novos.
 fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
 trecho: texto='THREE SIGNS. BIG MONEY. SAY NOTHING.',
 trecho: texto='YOUR BEST DECEMBER. KEEP IT SECRET.',
@@ -220,8 +235,8 @@ fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/16-run-sheet-c
 trecho: Dia 3 (qua 09/12) precisa do topo COM dinheiro — ver proposta separada com candidatos.
 nota: o 100 da fonte é o das notas no gerador (não está no texto). O hook do nora94 (a árvore de maços) e o do nora95 (o rodapé com os maços) mostram dinheiro nos painéis.
 
-## 5. os aquecimentos
-doc: 5. Os aquecimentos: o aq08 não entra em dia nenhum, e o aq06 entra em três (os Dias 3, 5 e 6). Troca: no Dia 5, aq05 + aq07; no Dia 6, aq06 + aq08. Os cenários continuam fora do dia da venda, cada aquecimento vai no máximo duas vezes, e o painel do aq08 já está pronto: é um a menos para gerar de novo.
+## 6. os aquecimentos
+doc: 6. Os aquecimentos: o aq08 não entra em dia nenhum, e o aq06 entra em três (os Dias 3, 5 e 6). Troca: no Dia 5, aq05 + aq07; no Dia 6, aq06 + aq08. Os cenários continuam fora do dia da venda, cada aquecimento vai no máximo duas vezes, e o painel do aq08 já está pronto: é um a menos para gerar de novo.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/10-plano-revisado-07-12.md
 trecho: Dia 3 — qua 09/12: nora94 às 22h + nora95 à 01h de 10/12. Aquecimentos: aq05 + aq06.
 trecho: Dia 5 — sex 11/12: nora94 às 22h + nora96 à 01h de 12/12 (2ª rodada). Aquecimentos: aq06 + aq07.
@@ -236,21 +251,27 @@ nota: a semana com a troca: D1 aq03 + aq09; D2 aq04 + aq07; D3 aq05 + aq06; D4 a
 conta: 2 + 1 + 2 + 2 + 2 + 1 + 2 = 12
 conta: 12 - 7 = 5
 
-## 6. o nora96
-doc: 6. No Dia 5, a 2ª rodada é só do nora94: o nora96 vai pela primeira vez.
+## 7. o nora96
+doc: 7. No Dia 5, a 2ª rodada é só do nora94: o nora96 vai pela primeira vez.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/10-plano-revisado-07-12.md
 trecho: Dia 5 — sex 11/12: nora94 às 22h + nora96 à 01h de 12/12 (2ª rodada).
 trecho: Dia 3 — qua 09/12: nora94 às 22h
 ocorrencias: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/10-plano-revisado-07-12.md || \* Dia [^\n]*nora96 = 1
 nota: o nora96 só aparece num dia da semana (o Dia 5); o nora94 vai no Dia 3 e de novo no Dia 5.
 
+## o pedido: o nora92 primeiro
+doc: - Primeiro, a copy do nora92 corrigida (os itens 3 e 4), porque ela vai no Dia 1.
+pedido: itens 3 e 4
+pedido: Dia 1
+
 ## o pedido: o documento
-doc: - O documento das copies inteiro, com as suas correções e as dos itens 1 a 3.
-pedido: itens 1 a 3
+doc: - Depois, o documento das copies inteiro, com as suas correções e as dos itens 1 a 4.
+pedido: itens 1 a 4
 
 ## o pedido: o plano
-doc: - O plano com as datas andando e as trocas dos itens 4 a 6.
-pedido: itens 4 a 6
+doc: - O plano com as datas andando, o controle do Dia 2 e as trocas dos itens 5 a 7.
+pedido: itens 5 a 7
+pedido: Dia 2
 
 ## o pedido: o consolidado
 doc: - O consolidado das aulas com as três correções acima.

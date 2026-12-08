@@ -3,7 +3,9 @@
 O que veio: a conversa (`RESPOSTA-MUSE-07-12-CONVERSA-5.md`, partes A a I) e os documentos 11 a 18 (`RESPOSTA-MUSE-07-12-DOCUMENTOS/`): os 4 lotes das aulas, o consolidado, o run-sheet corrigido do Dia 1, a variante dos alunos e as correções nas copies. O aluno, ~23h10: "vai lendo, salvando, vendo os pontos que batem, o que nao bate, o que responder pra ela"; e, depois: "terminei, pode responder". A resposta sugerida ao Muse é o `RESPOSTA-AO-MUSE-3-07-12.md` (com as fontes; regra 1.9b); ela junta a 2ª, que não foi mandada.
 
 ## 1. As 13 aulas: o que bate com as transcrições
-Das 13, temos 11 transcritas (as 2 mentorias de 12 e 13/10 foram baixadas às ~23h43 e estão sendo transcritas; o documento da aula de 03/11, que o Muse também não abriu, não está no projeto).
+Das 13, temos 13 transcritas (as 2 mentorias de 12 e 13/10 foram baixadas às ~23h43 e transcritas até ~00h07 de 08/12, em `TRANSCRICOES/2026-10-12-…` e `2026-10-13-…`; o documento da aula de 03/11, que o Muse também não abriu, não está no projeto).
+- **Aula 1 (12/10, a mentoria com o Gustavo e o Jemeson; conferida em 08/12 ~00h05):** o perfil "só pra lixo" (0:07:30); o mesmo avatar "30 dias" (0:13:26); o link na descrição "geralmente dá ruim" (0:17:42 a 0:17:56); a legenda "no máximo duas linhas" (0:19:03); a automação de DM, que "não entrega pra todo mundo" (0:39:35 a 0:40:27); "até quatro páginas" (0:42:33).
+- **Aula 2 (13/10, a mentoria com o Gustavo; conferida em 08/12 ~00h05):** "Você consegue usar o mesmo vídeo, tipo, assim, seis vezes. Ele não vai afetar entrega… postar eles, mas intercala. Faz um diferente, dois diferentes, depois posta esse que é parecido" e "não vai se prender… a usar o mesmo vídeo um milhão de vezes" (0:06:25 a 0:07:37); o proxy "não entrega… vai influenciar… na segurança da tua conta" (0:07:45). O 1º mentorado é o **Gabriel** ("Gabriel está entre nós… eu olhei um Gabriel, outro Gabriel. É o mesmo cara", 0:02:38 a 0:02:58), não um Guilherme.
 - **Aula 3 (23/10, `TRANSCRICOES/2026-10-23-aula-64-…`):** "35 mais, 40, 45 é um bom público… mais a metade do nosso público… acima de 55" (linha 278); a precisão ("accuracy", 320); a conversão de 1,7% × 0,35% (180 a 182). O lote 1 diz "50+" numa linha; a transcrição diz 55 (o consolidado já diz 55+). Os números dos slides (61%, 68,6%, n=105) não estão no projeto: não deu para conferir.
 - **Aulas 4 e 5 (30/10 e 02/11):** a "vara do Felps" e os 117 milhões de lagos (aula 66, linhas 14 a 16); "dois elementos de benefício pra 6 de negatividade" (aula 65, 829). O exemplo 1: a nossa transcrição diz "13 milhões" de views em 24 h, 2 vezes (aula 65, 617); o Muse escreveu 3 milhões (ele leu o documento). Não muda nada.
 - **Aula 9 (sprint 1):** "mil cliques e dez vendas, mil cliques e oito vendas" (184); o Baran, "dois meses", "três meses" sem vender (1653 a 1689).
@@ -48,14 +50,14 @@ Se o aluno quiser medir a estrutura dos alunos, é o controle do Dia 2 (a decis�
 4. O documento inteiro corrigido não veio (só as trocas).
 
 ## 7. As decisões do consolidado, com a minha recomendação (do aluno)
-1. **Reusar o vencedor 5 a 6 vezes (aula 2):** fica a regra 3.2 (cada post do Insta gerado de novo); a própria mentoria de 23/11 (linhas 58 a 62 e 86) e o "Guidelines" do Insta (27/11) vão contra o arquivo repetido. (A aula 2 ainda está sendo transcrita.)
+1. **Reusar o vencedor 5 a 6 vezes (aula 2):** a aula diz isso mesmo ("seis vezes… intercala", 0:06:31 a 0:06:59, em 13/10). Mesmo assim, fica a regra 3.2 (cada post do Insta gerado de novo): a mentoria de 23/11, mais nova (linhas 58 a 62 e 86), diz que as imagens repetidas dão "um flag" e diminuem o alcance, o "Guidelines" do Insta (27/11) não recomenda a cópia de Reel, e no Face 4 de 6 variações só de edição travaram (21/11, a 4.4).
 2. **O público de 35 a 50 (aula 3):** nada muda agora: a Nora tem ~40 desde 04/12; a idade na copy já está na `FILA` como a persona P7 (27/11).
 3. **A Nora com ~50 (aula 8):** sem fonte (seção 2, item 1). Fica a de ~40; a mais velha, se vier, é da próxima conta (02/12).
 4. **A ameaça, os selos e as datas:** já decidido em 06/12 (a copy sem iscas do nora92 ao nora97) e em 07/12 (a 3.1). O que falta é o controle do Dia 2 (a decisão 5 de 07/12).
 5. **A DM automática:** a do Insta tem custo (a ferramenta paga; o aluno, 03/12: "nao vou pagar nada agora"). A do Face é de graça (pendência 2, lembrada às 14h de 04/12) e casa com o pedido de comentário do Face (4.1); o link dela vai em Sobre → Links da Página (aula 12), que o aluno decidiu deixar sem link em 26/11. Minha recomendação: ligar a do Face, com o link inteiro (6.2), e medir pelo Tracker (o FACE).
 6. **3 a 6 vídeos de venda por dia:** a semana do plano já tem 2 de venda e 2 aquecimentos por dia; subir é decisão de escala, depois da semana.
 7. **O gancho falado:** é o teste do Dia 1 (o A/B do Face).
-8. **"Guilherme" na aula 2:** na nossa transcrição (ainda rodando às ~23h50), o 1º mentorado da mentoria de 13/10 é chamado de "Gabriel" (0:02:38 a 0:02:55). Confirmo quando terminar; o aluno também sabe se esteve lá.
+8. **"Guilherme" na aula 2:** na gravação, o 1º mentorado é o Gabriel (0:02:38 a 0:02:58; seção 1). Nada a responder ao Muse, salvo se o aluno disser que esteve lá.
 9. **Spark ou Star:** The Star (seção 2, item 2).
 
 ## 8. Segurança
