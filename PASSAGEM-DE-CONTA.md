@@ -1,8 +1,28 @@
-# Passagem para outra conta do Claude (atualizado em 08/12/2026 ~15h40, com os 14 painéis da copy do Muse publicados na tiklojinhodogui; antes, 07/12/2026 ~10h45, com a tarefa da seção 0-AGORA-0712 feita; antes, 07/12 ~10h05; 04/12/2026 ~19h20, com os 13 painéis publicados na caram.guilherme; antes, 04/12 ~15h, a passagem da tiklojinhodogui para a caram.guilherme; antes, 04/12 ~14h, a edição avulsa do noraaq02; 04/12 ~01h, a do nora92 e do aq01; 02/12 ~10h50; 29/11 ~22h50)
+# Passagem para outra conta do Claude (atualizado em 09/12/2026 ~02h, na saída da tiklojinhodogui depois do nora92 no ar; antes, 08/12/2026 ~15h40, com os 14 painéis da copy do Muse publicados na tiklojinhodogui; antes, 07/12/2026 ~10h45, com a tarefa da seção 0-AGORA-0712 feita; antes, 07/12 ~10h05; 04/12/2026 ~19h20, com os 13 painéis publicados na caram.guilherme; antes, 04/12 ~15h, a passagem da tiklojinhodogui para a caram.guilherme; antes, 04/12 ~14h, a edição avulsa do noraaq02; 04/12 ~01h, a do nora92 e do aq01; 02/12 ~10h50; 29/11 ~22h50)
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra. Este arquivo diz o que a sessão nova faz primeiro. **Todo o conhecimento do projeto está no repositório** (regras, lições, estratégia, fatos, contatos, métricas, roteiros, painéis, histórico do Discord, aulas, VSL, briefings e a cópia principal do doc do MVM). Fora dele ficam só os Artifacts (painéis, dashboard) e o ambiente do Claude Code, que são de cada conta: a sessão nova recria os dois.
 
 **Branch com tudo:** `claude/lucid-planck-zz5ob8` do repositório `caramguilherme/ia-sintetico-produtor`. A `main` foi igualada a ela em 04/12 ~15h, com o ok do aluno; mesmo assim, a sessão nova traz a branch, como abaixo, para pegar o que veio depois. **Se o clone for raso** (`git rev-parse --is-shallow-repository` dá `true`), a `main` e a branch parecem não ter ancestral comum: antes de comparar as 2, `git fetch --unshallow origin claude/lucid-planck-zz5ob8`.
+
+## 0-AGORA-0912 (09/12 ~02h: a tiklojinhodogui sai; a conta que entrar continua daqui, antes de tudo)
+
+O aluno, 09/12 ~01h55: "ta na hora de ir pra outra conta do claude… faz o comit, atualiza a branch, main, github, tudo… nao deixa nada pra tras"; e "nora92 postado insta 01h50 e face agora 01h55 (teste a/b)". A branch e a `main` foram igualadas no mesmo minuto, com o ok dele.
+
+**1. Os painéis só abrem logados na tiklojinhodogui** (a tabela da seção 0-AGORA-0812 abaixo). Se a conta nova não for ela, os painéis que faltam saem em links novos nela, pelo mesmo gerador (`python3 -I ferramentas-painel/dia-0812/build_muse_0812.py [nn...]`, as 2 travas, e o `publish_files` sem slug), e os links novos vão para a seção 1 do `CLAUDE.md`. O nora92 e o aq09 já foram ao ar; o painel do nora92 tem as mudanças de 09/12 (a regra 10.15, o hook com a imagem 1 de lado, os sons do m13).
+
+**2. O que espera o aluno agora:**
+- **~02h55 de 09/12:** o teste A/B do Face ("nora92 hook A B C", Views, 1 h) termina; o aluno põe o link FACE no 1º comentário do vencedor e manda o print do resultado das 3 (no CSV, a linha `nora92-fb` é a do vencedor; as perdedoras em linhas à parte; regra 4.9).
+- **~18h de 09/12:** o story do nora92 (postado em 08/12 ~18h) vence; o próximo vídeo de venda vai com o story do painel dele (6.1).
+- **18h08 de 09/12:** as métricas do aq09 com ~24 h (Insta e Face). O lembrete foi marcado na sessão da tiklojinhodogui e não chega à conta nova: a conta nova pede os prints nessa hora.
+- **~01h50 de 10/12:** as métricas do nora92 com ~24 h (Insta; e o Face, o vencedor e as 2 perdedoras).
+- **O Dia 2 do plano do Muse:** o nora93 (a copy do Muse) às 22h e o nora98 (o controle, o corpo A) à 01h, com os aquecimentos; o aluno decide o dia e avisa o horário. Os clipes passam por mim antes do montado (a regra 10.15; no nora92 eles não passaram e ficaram 2 cartas levantadas e a imagem C diferente).
+- **13/12 ~13h48:** o prazo do GeeLark (vencido desde 06/12; a proxy também).
+- **A pergunta aberta:** a linha da música nos 14 painéis com o número do CapCut (o aq09 foi com −25 dB; os números dos painéis são a medida da mineração, não o controle do CapCut).
+- **A 5ª resposta ao Muse** (`MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-AO-MUSE-5-08-12.md`): mandada ao aluno para colar; a resposta do Muse vem para conferir.
+
+**3. A edição de um vídeo de venda com hook (a receita do nora92, `BIBLIOTECA-DE-TAKES.md`, "## nora92 (09/12/2026"):** os clipes do hook pelo `ferramentas-painel/dia-0812/montar_hook_nora92.py` (os planos em quadros e os sons da linha do mapa); o montado pelo `separar_takes_2611.py` (as entradas do vídeo: `INICIOS`, `ORDEM_FACE`, `N_INSTA`, `INI_ABS` e `FIM_ABS` pela energia), o `editar_0412.py` (o Insta e o Face, com o config dos números e um corte de 1 quadro antes de cada take do Face, para trocar o plano), o `editar_video.py` (a seta do Insta e os sons do fim, com o `sons_mineracao` dizendo que os do hook vêm no hook) e o `ferramentas-painel/dia-0812/juntar_hook_nora92.py` (`j` = o corte em J, 18 quadros; `seco` = a A do Face). O Drive: `gdown` dá 403; listar a pasta pelo `embeddedfolderview?id=<pasta>` e baixar cada arquivo pelo `drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t`.
+
+**4. Os vídeos finais do nora92 e do aq09 ficaram no scratchpad desta conta** (não vão para o git, pelo tamanho): o aluno tem os 4 do nora92 e os 2 do aq09; o montado e os clipes do hook estão no Drive dele.
 
 ## 0-AGORA-0812 (08/12 ~15h40: os 14 painéis da copy do Muse, publicados na tiklojinhodogui; valem estes links)
 
