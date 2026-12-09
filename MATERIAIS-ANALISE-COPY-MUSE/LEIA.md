@@ -103,3 +103,7 @@ A trava está no gerador (a lista `PROIBIDO` e as palavras com maiúscula): o do
 
 ## A resposta do Muse
 Quando vier, entra aqui (o texto inteiro em `RESPOSTA-MUSE-<data>.md`), conferida como as da outra IA: os números, o que ele pulou, o que bate com as regras e o que muda nos painéis. **Ela veio antes da correção:** marcar o que ele recomendou em cima de um fato errado (a tabela de `CORRECAO-AO-MUSE-06-12.md`).
+
+## A auditoria e a planilha do Muse (08/12 ~23h20)
+- `RESPOSTA-MUSE-08-12-AUDITORIA-E-PLANILHA.md`: a conversa do aq09, a auditoria do projeto dele (34 correções nos arquivos dele, 21 itens para revisar) e a planilha da semana refeita, como vieram (sem o e-mail e sem o nome do texto pessoal do B9).
+- `CONFERENCIA-AUDITORIA-MUSE-08-12.md`: o controle do Dia 2 é o nora98 (o corpo A), não o nora97 "como no nora81"; o Muse não entra no Insta nem no Face da Nora para buscar os prints; as 2 decisões que ele pediu (a planilha como agenda, os números do nosso CSV; o teste extra no Face sai) e as respostas ao B6, B13 e B15.
