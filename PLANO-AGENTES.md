@@ -40,3 +40,9 @@ O pedido do aluno (08/12, depois da call do Alan Nicolas e com o Antigravity ins
 - Onde os agentes rodam: aqui, no Antigravity ou nos 2.
 - Qual é o 1º agente.
 - Qual é a 2ª conta e o produto dela (os 3 do Manifestation e os 2 do Risely de 25 e 26/11, ainda sem decisão).
+
+## 6. A ideia do aluno: uma conversa do Claude por assunto (08/12 ~23h40)
+O aluno: "ate aqui no claude, eu vou criar varias conversas, pra cada conversa falar de um determinado assunto, mas preciso de um pente fino nos documentos e skills que temos, mas depois fazemos isso".
+- **Uma conversa por assunto, aqui no Claude** (edição, métricas, copy e painel, mineração, Discord...), cada uma lendo a base e só os arquivos do seu assunto.
+- **Antes disso, quando ele pedir:** o pente fino dos documentos e das skills, para cada conversa saber o que ler, o que entregar e onde salvar sem depender do histórico das outras. Pendente, sem data.
+- **O cuidado:** a branch é uma só. 2 conversas mexendo ao mesmo tempo podem se atropelar; cada conversa traz a branch antes de mexer (`git fetch` e `git merge --ff-only`) e dá commit e push no fim de cada tarefa.
