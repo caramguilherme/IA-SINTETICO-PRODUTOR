@@ -266,83 +266,82 @@ VIRA1 = 'picks up the leftmost card, slowly turns it face up and holds it toward
 # 09/12: o aluno quer ver ela pegar e virar a carta (no T06 ela vira "do nada, só de tocar"); no T03 a carta voou quando ela a levou até a câmera.
 # Agora ela vira a carta nos dedos, baixinho, e a devolve no mesmo lugar, sem soltar.
 VIRA_DEDOS = ('pinches the {0} face-down card by its long edge between her thumb and fingertips, lifts that edge so the card rises just slightly '
-              'off the table, turns it over in one slow, continuous, clearly visible motion while still holding it, and lays it back down flat in the very '
-              'same spot, face up, so its picture is clearly visible ({2}); the card never leaves her fingers until it lies flat again, then her left hand '
-              'rests flat on the table beside it; there is only one {1} card in the scene, no card is thrown, doubled or moved anywhere else, and the card '
-              'backs stay plain dark navy blue with a thin gold border exactly as in the image; the pendulum stays in her right hand the whole clip and '
-              'never changes hands')
+              'off the {3}, turns it over in one slow, continuous, clearly visible motion while still holding it, and lays it back down flat in the very '
+              'same spot, face up, so its picture is clearly visible ({2}); the card never leaves her fingers until it lies flat again, then that hand '
+              'rests beside it; the scene holds only one {1} card, and no card gets thrown, doubled or moved anywhere else, and the card backs stay plain '
+              'dark navy blue with a thin gold border exactly as in the image')
+PEND = '; the pendulum stays in her right hand the whole clip and never changes hands'
+INTOCADAS = 'every card stays face down exactly where it is, untouched: none of them gets lifted, turned or moved and no new card appears'
+def vd(pos, nome, curto, lugar):
+    return VIRA_DEDOS.format(pos, nome, curto, lugar)
+FOOL3 = lambda lugar: vd('leftmost', 'Fool', FOOLCURTO, lugar)
+TOWER6 = lambda lugar: vd('middle', 'Tower', TOWERCURTO, lugar)
 VIRA2 = 'turns the middle card face up in its place, beside the face-up one, so its picture is clearly visible ({})'.format(TOWERCURTO)
 ACOES = {
+    # 09/12 (regra 10.15): nenhuma carta é pega, mostrada à câmera ou devolvida; a carta que vira, vira nos dedos, à vista, no mesmo lugar; o take 2 não
+    # toca em carta; dos takes 4 em diante (imagem B e C) só os objetos grandes, que a edição da imagem não perde (nada de reloginho, celular ou papel).
     'nora92': {
-        # 09/12: no T02 e no T03 gerados, o Muse fez ela pegar a carta no T02, trocou o pêndulo de mão e dobrou a carta (uma na mão e outra na mesa)
-        # e no T03 a carta voou: o T02 sem tocar em carta nenhuma; o T03 vira a carta no lugar, sem tirá-la da mesa (LICOES, 09/12)
         2: ('the crystal in her right hand swings in a small circle and then hangs still above the mat; her left hand stays flat on the table the whole clip '
-            'and touches nothing; every card stays face down exactly where it is, untouched: no card is lifted, turned or moved and no card appears; '
-            'her eyes go to the cards and back to the lens'),
-        3: f'her left hand {VIRA_DEDOS.format("leftmost", "Fool", FOOLCURTO)}; her eyes follow the card and come back to the lens',
-        # 09/12: no T04 e no T05 o pêndulo sumiu da mão e virou papel, e o celular apareceu e sumiu: a imagem B não tem o papel nem o celular,
-        # e o take pedia apontar para eles. Os 2 sem objeto nenhum; o T06 vira a carta nos dedos, à vista (LICOES, 09/12)
+            f'and touches nothing; {INTOCADAS}; her eyes go to the cards and back to the lens'),
+        3: f'her left hand {FOOL3("table")}{PEND}; her eyes follow the card and come back to the lens',
         4: ('her left hand stays flat on the table the whole clip and touches nothing; every card stays exactly where it is and nothing new appears on '
             'the table; the pendulum never leaves her right hand; she raises her eyebrows slightly, as if recognizing something familiar, and keeps '
             'looking into the lens'),
         5: ('her left hand stays flat on the table the whole clip and touches nothing; there is no phone anywhere in the scene and none appears; every '
             'card stays exactly where it is; the pendulum never leaves her right hand; she lowers her eyes for a moment with a thoughtful look and then '
             'looks back into the lens'),
-        6: f'her left hand {VIRA_DEDOS.format("middle", "Tower", TOWERCURTO)}',
+        6: f'her left hand {TOWER6("table")}{PEND}',
         7: 'her left hand rests on the table beside the two face-up cards; she looks into the lens with a calm, warm look',
     },
     'nora93': {
         1: 'she glances down at the statue in front of her for a moment and then looks back into the lens with a calm, serious look; her hands stay in prayer',
-        2: 'she lowers her hands, touches the back of the leftmost face-down card on the floor with her fingertips and brings her hands back together in prayer',
-        3: f'she lowers her hands, {VIRA1.replace("holds it toward the lens", "holds it at heart height")}, and brings her hands back together in prayer',
-        4: ('she touches the statue gently with her fingertips, then the face-up card on the floor, and brings her hands back together in prayer; her eyes '
-            'follow her hand and come back to the lens'),
+        2: f'her hands stay pressed together in prayer the whole clip; {INTOCADAS}; she lowers her eyes to the cards and raises them back to the lens',
+        3: f'she lowers her hands and her right hand {FOOL3("floor")}; then she brings her hands back together in prayer',
+        4: ('she touches the statue gently with her fingertips, then points at the face-up card on the floor without touching it, and brings her hands back '
+            'together in prayer; her eyes follow her hand and come back to the lens'),
         5: 'her hands stay pressed together in prayer; she closes her eyes for a moment, then opens them and looks into the lens',
-        6: f'she lowers her hands, {VIRA2}, and brings her hands back together in prayer',
+        6: f'she lowers her hands and her right hand {TOWER6("floor")}; then she brings her hands back together in prayer',
         7: 'her hands stay pressed together in prayer; she lowers her eyes to the two face-up cards, then raises them to the lens with a relieved smile',
     },
     'nora94': {
         1: 'she raises the index finger of her free hand beside her face with a serious look, then lowers that hand to the table',
-        2: ('her free hand touches the back of the leftmost face-down card on the table and goes back to rest; the picture card stays upright in her other '
-            'hand'),
-        3: f'her free hand {VIRA1} and rests on the table; the picture card stays upright in her other hand',
-        4: 'her free hand points at the face-up card on the table, then at the purple amethyst cluster, and goes back to rest; her eyes follow her hand',
+        2: f'her free hand rests flat on the table the whole clip and touches nothing; {INTOCADAS}; the picture card stays upright in her other hand',
+        3: f'her free hand {FOOL3("table")}; the picture card stays upright in her other hand',
+        4: ('her free hand points at the face-up card on the table without touching it, then at the purple amethyst cluster, and goes back to rest; her eyes '
+            'follow her hand'),
         5: 'her free hand rests on the purple amethyst cluster for a moment; she looks at it with a caring look and then back at the lens',
-        6: f'her free hand {VIRA2}, and goes back to rest on the table',
+        6: f'her free hand {TOWER6("table")}; the picture card stays upright in her other hand',
         7: 'her free hand rests on the table between the two face-up cards; she looks into the lens with a proud, calm look',
     },
     'nora95': {
         1: 'she holds the paper still beside her shoulder and keeps the index finger of her other hand raised beside her face, with a calm, serious look',
-        2: f'she lowers her raised hand and {VIRA1.replace("from the", "from the")} on the bed, then rests that hand in her lap',
-        3: 'her free hand points at the paper in her other hand, then at the cards on the bed, and goes back to her lap',
-        4: ('she glances at the small round clock on the nightstand, then at her phone lying face down on the bed, and back at the lens; her free hand stays '
-            'in her lap'),
-        5: 'she looks at the paper in her hand for a moment, then her free hand touches the back of the middle face-down card on the bed and goes back to her lap',
-        6: f'her free hand {VIRA2}, and goes back to her lap',
+        2: f'she lowers her raised hand and that hand {FOOL3("bed")}; the paper stays upright in her other hand',
+        3: 'her free hand points at the paper in her other hand, then at the cards on the bed without touching them, and goes back to her lap',
+        4: 'she glances down at the cards on the bed and back at the lens; her free hand stays in her lap and the paper stays upright in her other hand',
+        5: 'she looks at the paper in her hand for a moment, then looks back into the lens; her free hand stays in her lap and touches nothing',
+        6: f'her free hand {TOWER6("bed")}; the paper stays upright in her other hand',
         7: 'her free hand rests beside the two face-up cards on the bed; she looks into the lens with a calm, hopeful look',
     },
     'nora96': {
         1: ('she glances down at the pale-pink plate half under the bed and then back into the lens with a calm, serious look; her hands rest on her thighs'),
-        2: 'one hand touches the back of the leftmost face-down card on the floor and goes back to rest on her thigh',
-        3: f'one hand {VIRA1} and rests on her thigh',
-        4: 'one hand points at the small round clock by the window, then at the pale-pink plate, and goes back to rest on her thigh; her eyes follow her hand',
+        2: f'her hands rest on her thighs the whole clip and touch nothing; {INTOCADAS}; she glances at the cards and back at the lens',
+        3: f'one hand {FOOL3("floor")}',
+        4: 'one hand points at the pale-pink plate without touching it and goes back to rest on her thigh; her eyes follow her hand',
         5: 'her fingertips rest on the rim of the pale-pink plate for a moment and she looks down at it, then her hand goes back to her thigh',
-        6: f'one hand {VIRA2}, and goes back to rest on her thigh',
+        6: f'one hand {TOWER6("floor")}',
         7: 'one hand rests beside the two face-up cards on the floor; she looks into the lens with a relieved, calm look',
     },
     'nora97': {
         1: ('she glances at the tall cream ceramic vase at her left side and then back into the lens with a calm, knowing look; her hands stay in prayer'),
-        2: 'she lowers her hands, touches the back of the leftmost face-down card on the floor with her fingertips and brings her hands back together in prayer',
-        3: f'she lowers her hands, {VIRA1.replace("holds it toward the lens", "holds it at heart height")}, and brings her hands back together in prayer',
-        4: ('she points at the small round clock on the light-gray wall, then at the statue in front of her, and brings her hands back together in prayer; her '
-            'eyes follow her hand and come back to the lens'),
-        5: 'she touches the face-up card on the floor and then the statue with her fingertips, and brings her hands back together in prayer',
-        6: f'she lowers her hands, {VIRA2}, and brings her hands back together in prayer',
+        2: f'her hands stay pressed together in prayer the whole clip; {INTOCADAS}; she lowers her eyes to the cards and raises them back to the lens',
+        3: f'she lowers her hands and her right hand {FOOL3("floor")}; then she brings her hands back together in prayer',
+        4: ('she points at the statue in front of her and brings her hands back together in prayer; her eyes follow her hand and come back to the lens'),
+        5: 'she points at the face-up card on the floor without touching it, then touches the statue with her fingertips, and brings her hands back together in prayer',
+        6: f'she lowers her hands and her right hand {TOWER6("floor")}; then she brings her hands back together in prayer',
         7: ('she rests her fingertips beside the two face-up cards for a moment, then brings her hands back together in prayer and looks into the lens with a '
             'relieved look'),
     },
 }
-ACOES['nora95'][2] = f'she lowers her raised hand, {VIRA1.replace("then lays it face up back in its place", "then lays it face up back in its place on the bed")}, then rests that hand in her lap'
 VIRA = {'nora92': 3, 'nora93': 3, 'nora94': 3, 'nora95': 2, 'nora96': 3, 'nora97': 3}   # o take que vira a 1ª carta; a 2ª vira sempre no T06
 # o T01 de cada um, quando não tem ação (o gesto de sempre); o F1 (o T01 gerado de novo, só Face) repete o gesto ou a ação do T01
 G_T01 = {'nora92': 'calma'}
@@ -708,11 +707,11 @@ def tres_imagens(P, v, nn):
          'quadros': (f'1 imagem por vez. Confira: a mesma Nora, a mesma roupa, o mesmo lugar e o mesmo enquadramento da {imA}; a carta da esquerda virada para cima '
                      'NO MESMO LUGAR, com a figura do The Fool (o rapaz na beira do penhasco, a rosa branca, a trouxinha no pau, o céu amarelo) e NENHUM texto; '
                      'as outras 2 ainda viradas para baixo' + ('; a mão que estava erguida agora no colo, o papel na outra mão' if nn == 'nora95' else '')
-                     + f'; 5 dedos em cada mão. Salve como {imB}.'), 'prompt': pb},
+                     + f'; todos os outros objetos da {imA} continuam no mesmo lugar ({v["obj_pt"]}): se faltar algum, gere de novo (regra 10.15); 5 dedos em cada mão. Salve como {imB}.'), 'prompt': pb},
         {'titulo': '0. A imagem C das falas (editada da B): a 2ª carta virada, The Tower', 'nome': imC, 'tipo': 'img', 'anexar': f'1º a {imB}; 2º a {M.FOLHA}',
          'quadros': (f'1 imagem por vez. Confira: tudo igual à {imB}, menos a carta do meio, agora virada para cima NO MESMO LUGAR, com a figura da The Tower '
                      '(a torre de pedra no alto do rochedo, o raio, a coroa caindo, as chaminhas nas janelas, sem pessoas) e NENHUM texto; a da esquerda segue '
-                     f'com o The Fool e a 3ª segue virada para baixo; 5 dedos em cada mão. Salve como {imC}.'), 'prompt': pc},
+                     f'com o The Fool e a 3ª segue virada para baixo; todos os outros objetos da {imB} continuam no mesmo lugar: se faltar algum, gere de novo (regra 10.15); 5 dedos em cada mão. Salve como {imC}.'), 'prompt': pc},
     ]
     et[ia + 1:ia + 1] = novas
     for k, e in enumerate(et, 1):

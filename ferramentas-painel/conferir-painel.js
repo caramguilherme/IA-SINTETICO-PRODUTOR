@@ -166,7 +166,29 @@ function regraSuspiro(f,P){
   return errs;
 }
 
-for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P),...regraSuspiro(f,P),...regraSonsMineracao(f,P),...regraSemData(f,P)];
+// 09/12/2026 (regra 10.15; o aluno: "ja vai aprendendo esses erros do muse, pra vc salvar e fazer uma regra disso"): as mãos e os objetos no Muse.
+// Nenhum take pega um objeto pequeno para mostrar à câmera e devolver (o Muse joga, dobra ou troca de mão); a carta que vira, vira nos dedos, à vista,
+// no mesmo lugar, e só existe uma; nenhum take dos que começam na imagem B ou C aponta, toca ou levanta o reloginho, o celular ou o papel.
+function regraMaos(f,P){
+  const errs=[];
+  const m=path.basename(f).match(/^PAINEL-NORA(\d+)/i);
+  const aq=/^PAINEL-NORAAQ\d+/i.test(path.basename(f));
+  if((!aq&&(!m||Number(m[1])<92))||!P)return errs;
+  (P.videos||[]).forEach(v=>{
+    const t=v.movimentacao||'';const r=v.rotulo||'';
+    const x=t.match(/\bpicks? up\b|holds? it (toward|at|up)|\bshows? it to the (lens|camera)\b|\btoss(es)?\b|\bthrows\b/i);
+    if(x)errs.push(`regra 10.15: ${r} pede pegar e mostrar um objeto ("${x[0]}"): o Muse joga, dobra ou troca de mão`);
+    if(/face up/i.test(t)&&/\bturns?\b[^;]*\bface up\b/i.test(t)&&!/while still holding it/.test(t))errs.push(`regra 10.15: ${r} vira uma carta sem o gesto à vista ("while still holding it")`);
+    if(/while still holding it/.test(t)&&!/the scene holds only one \w+ card/.test(t))errs.push(`regra 10.15: ${r} vira uma carta sem dizer que só existe uma`);
+    if(/IMAGEM [23]/.test(v.primeiro_quadro||'')){
+      const y=t.match(/\b(points? at|touch(es)?|lifts?|picks?)\b[^;]{0,60}\b(clock|phone|paper slip)\b/i);
+      if(y)errs.push(`regra 10.15: ${r} começa na imagem B ou C e usa um objeto pequeno que a edição da imagem pode perder ("${y[0]}")`);
+    }
+  });
+  return errs;
+}
+
+for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P),...regraSuspiro(f,P),...regraMaos(f,P),...regraSonsMineracao(f,P),...regraSemData(f,P)];
 pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
 await pg.goto('file://'+process.cwd()+'/'+f);await pg.waitForTimeout(200);console.log(f,'ERR:',errs.join('|')||'nenhum');await pg.close();}
 await b.close();})();
