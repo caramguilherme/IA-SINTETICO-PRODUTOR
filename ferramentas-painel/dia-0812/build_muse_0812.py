@@ -263,6 +263,14 @@ def cenas_com_cartas():
 # nora92, o pêndulo fica na mão direita e a esquerda faz tudo; no nora94, a carta de São Miguel fica na mão; no nora95, o papel fica na mão; no nora96, o
 # prato não se mexe (o T05 "empurra o prato" mudaria o começo do T06); no nora93 e no nora97, as mãos voltam à oração.
 VIRA1 = 'picks up the leftmost card, slowly turns it face up and holds it toward the lens for two seconds so its picture is clearly visible ({}), then lays it face up back in its place'.format(FOOLCURTO)
+# 09/12: o aluno quer ver ela pegar e virar a carta (no T06 ela vira "do nada, só de tocar"); no T03 a carta voou quando ela a levou até a câmera.
+# Agora ela vira a carta nos dedos, baixinho, e a devolve no mesmo lugar, sem soltar.
+VIRA_DEDOS = ('pinches the {0} face-down card by its long edge between her thumb and fingertips, lifts that edge so the card rises just slightly '
+              'off the table, turns it over in one slow, continuous, clearly visible motion while still holding it, and lays it back down flat in the very '
+              'same spot, face up, so its picture is clearly visible ({2}); the card never leaves her fingers until it lies flat again, then her left hand '
+              'rests flat on the table beside it; there is only one {1} card in the scene, no card is thrown, doubled or moved anywhere else, and the card '
+              'backs stay plain dark navy blue with a thin gold border exactly as in the image; the pendulum stays in her right hand the whole clip and '
+              'never changes hands')
 VIRA2 = 'turns the middle card face up in its place, beside the face-up one, so its picture is clearly visible ({})'.format(TOWERCURTO)
 ACOES = {
     'nora92': {
@@ -271,15 +279,16 @@ ACOES = {
         2: ('the crystal in her right hand swings in a small circle and then hangs still above the mat; her left hand stays flat on the table the whole clip '
             'and touches nothing; every card stays face down exactly where it is, untouched: no card is lifted, turned or moved and no card appears; '
             'her eyes go to the cards and back to the lens'),
-        3: (f'her left hand slides to the leftmost face-down card and turns it face up right where it lies, flipping it over sideways without lifting it off '
-            f'the table, so its picture is clearly visible ({FOOLCURTO}), then rests flat on the table beside it; there is only one Fool card in the scene and '
-            'it stays in its place on the table: no card is held up, thrown, doubled or moved, and no other card appears; the pendulum stays in her right '
-            'hand the whole clip and never changes hands; her eyes follow the card and come back to the lens'),
-        4: ('her left hand points at the small round clock on the bookshelf behind her, then at the small blank paper slip on the table, and goes back to rest '
-            'on the table; her eyes follow her hand and come back to the lens'),
-        5: ('her left hand lifts her phone a few centimeters, its screen dark and blank, then sets it back face down exactly where it was; she looks at the '
-            'cards and back at the lens'),
-        6: f'her left hand {VIRA2}, and goes back to rest on the table',
+        3: f'her left hand {VIRA_DEDOS.format("leftmost", "Fool", FOOLCURTO)}; her eyes follow the card and come back to the lens',
+        # 09/12: no T04 e no T05 o pêndulo sumiu da mão e virou papel, e o celular apareceu e sumiu: a imagem B não tem o papel nem o celular,
+        # e o take pedia apontar para eles. Os 2 sem objeto nenhum; o T06 vira a carta nos dedos, à vista (LICOES, 09/12)
+        4: ('her left hand stays flat on the table the whole clip and touches nothing; every card stays exactly where it is and nothing new appears on '
+            'the table; the pendulum never leaves her right hand; she raises her eyebrows slightly, as if recognizing something familiar, and keeps '
+            'looking into the lens'),
+        5: ('her left hand stays flat on the table the whole clip and touches nothing; there is no phone anywhere in the scene and none appears; every '
+            'card stays exactly where it is; the pendulum never leaves her right hand; she lowers her eyes for a moment with a thoughtful look and then '
+            'looks back into the lens'),
+        6: f'her left hand {VIRA_DEDOS.format("middle", "Tower", TOWERCURTO)}',
         7: 'her left hand rests on the table beside the two face-up cards; she looks into the lens with a calm, warm look',
     },
     'nora93': {
