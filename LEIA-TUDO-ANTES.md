@@ -185,3 +185,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - **`ferramentas-painel/prompts/foto-perfil-nora-v3.md` (26/11 23h58):** o prompt do Muse para a foto de perfil nova da Nora v3 (sem a pintura, olhos castanhos), no Insta e no Face, e o passo a passo da troca.
 
 - `MATERIAIS-REFERENCIAS-CENARIO/` (29/11): as fotos de cenário que o aluno manda como modelo (a 1ª: 9 cozinhas americanas bem cuidadas, verde-sálvia, azul-marinho e brancas, com ilha de quartzo e piso de madeira clara; o que ele quer quando diz "cozinha de verdade").
+- **`PLANO-AGENTES.md` (08/12 ~23h35):** a proposta de 1 agente por tarefa do projeto (mineração, copy, painel, produção, edição, story, métricas, Discord, conferência), com 1 base de regras e 1 pasta por conta, para as avatares novas; onde rodar (aqui, o Antigravity ou a GS Focus Hub) e as decisões que esperam o aluno.
