@@ -832,3 +832,8 @@
 - **As imagens no Flow grátis (Nano Banana Pro, 0 crédito) com a "AVATAR FIDELITY MANDATE"** (o PDF, página 3; a aula, 0:05:31): reserva, se o Muse errar o rosto ou gastar demais.
 - **A "headline na tela" só nos 4 primeiros segundos** (o campo da ferramenta; 0:37:09): já é o nosso texto do topo do hook, só no Insta.
 - **Fora (decisão do aluno):** várias contas do Muse em rodízio (5 por IP, 10, 72; 0:03:48, 1:29:42, 0:14:26), pela regra de isolamento da conta da Nora; o story da ferramenta marcando a Appyon, nunca do Insta da Nora.
+
+## 09/12/2026 ~17h55: da call do Alan Nicolas (08/12; o PDF; `MATERIAIS-CALL-ALAN-NICOLAS-08-12/LEIA.md`)
+- **A skill "hooks-hormozi" no gancho (T01) e no texto do topo** (o PDF, páginas 16 a 27): 5 a 10 hooks ranqueados pela chamada + promessa, o ângulo pelo nível de consciência e o teste de rolagem. Proposta: instalar como skill do projeto, com a seção da Nora, e rodar junto da 4b na próxima copy nova. Espera o ok do aluno.
+- **O Hypit** (github.com/hypit-ai/hypit): desmonta um vídeo viral e gera variações com o agente. Só para avaliar (o custo dos modelos, a licença, e o aviso de 03/12 sobre cópia).
+

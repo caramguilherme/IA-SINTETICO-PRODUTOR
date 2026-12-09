@@ -1,0 +1,1189 @@
+  ◆ MATERIAL DA CALL
+
+
+
+
+ARSENAL
+LIBERADO NA CALL COM ALAN NICOLAS
+12 links de bots, agentes, skills e referências, explicados um por um, e a
+skill de hooks completa, para copiar e usar.
+
+TEMA    IA E AGENTES
+
+
+   CALL AO VIVO                  N E S T E M AT E R I A L
+
+
+   TERÇA 08/12                   12 LINKS + 1 SKILL
+                                                                             L E G A C Y · M AT E R I A L D A C A L L
+01      MVM LEGACY 2026                                                                                                                        A CALL
+
+
+
+A CALL
+
+
+
+
+O QUE ROLOU
+                                                                                                 N E S T E M AT E R I A L
+                                                                                                 B O TS P R O N T O S PA R A O G R O K B O T
+
+                                                                                                       WhatsCRM
+
+E O QUE TEM AQUI
+                                                                                                 01
+
+                                                                                                 02    HormoziBot
+                                                                                                 AGENTES QUE TRABALHAM POR VOCÊ
+Na terça, 08/12, às 19h, o Legacy recebeu ao vivo o Alan Nicolas, founder e
+                                                                                                 03    Equipe[IA]
+CEO da Academia Lendária, com +20 mil alunos e uma das maiores
+                                                                                                 04    Instinct
+referências em IA aplicada aos negócios do Brasil.
+                                                                                                 05    Nuance Labs
+TEMA: IA E AGENTES
+                                                                                                 V Í D E O E C R I AT I V O S C O M I A
+     Como a IA pode acelerar a sua operação e os seus resultados.
+                                                                                                 06    Hypit
+     O que você está errando ou deixando de fazer com IA.
+     Dúvidas tiradas direto com ele.                                                             07    Ferramentas grátis para anúncios
+
+Ao longo da call ele liberou bots, ferramentas, skills e referências. Este material junta tudo   S K I L L S PA R A A G E N T ES
+
+num lugar só: o que cada link é, o que faz, como começar e o que observar. No fim, a skill       08    Skills do Matt Pocock
+de hooks completa, para copiar e usar na sua IA.                                                 13    Skill de hooks (bônus)
+                                                                                                 CONHECIMENTO E REFERÊNCIAS
+
+                                                                                                 09    Playbook Lendário
+                                                                                                 10    Swipe
+
+                                                                                                 AT É O N D E D Á PA R A I R
+
+                                                                                                 11    Locadora Rabisco
+                                                                                                 12    Wayne · Gotham
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+02      MVM LEGACY 2026                                                                                                                                            VOCABULÁRIO
+
+
+
+ANTES DE ABRIR OS LINKS
+
+
+
+SEIS PALAVRAS QUE APARECEM O TEMPO TODO
+     AGENTE                                                                           SKILL                                       BOT DO GROK BOT
+     IA que executa tarefas por você: lê,                                             Um arquivo de instruções que ensina o       Agente pronto para instalar no Grok Bot, o
+     escreve, abre programas e age, em vez de                                         agente a fazer uma tarefa sempre do         app de agentes do Grok. Você abre o link e
+     só responder perguntas.                                                          mesmo jeito. Instala uma vez e chama pelo   clica em Add to Grok Bot.
+                                                                                      nome.
+
+
+
+
+     AGENTE DE                                                                        OPEN SOURCE                                 CHAVE DE API
+     PROGRAMAÇÃO                                                                      Código aberto e público, quase sempre no    A senha que liga uma ferramenta a um
+     Claude Code, Codex, Cursor. Rodam no seu                                         GitHub. Costuma ser grátis, mas leia a      modelo de IA pago. Muita ferramenta grátis
+     computador e são onde as skills do GitHub                                        licença antes de usar comercialmente.       pede a sua, e a cobrança vem do modelo.
+     são instaladas.
+
+
+Cada link tem a mesma estrutura: o que é, o que faz, como começar, na prática e, quando precisa, atenção.
+
+
+
+     M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+03       MVM LEGACY 2026                                                                                                                          BOT PRONTO · GROK BOT
+
+
+
+ 01       BOT PRONTO · GROK BOT
+
+
+
+
+WHATSCRM
+BOT DO AL AN NICOL AS
+
+
+  x.ai/bot/Zg1y4vVcpzkpUY3MWKNCc ↗
+
+
+Um CRM pessoal que mora no seu WhatsApp. Ele lê suas conversas e grupos, monta
+cada resposta com o histórico inteiro da pessoa e escreve no seu jeito de falar. Nada
+sai sem você aprovar.
+O Q U E FAZ
+
+     Mostra quem está esperando resposta sua.                                             COMO COMEÇAR
+     Escreve o rascunho de cada resposta usando tudo o que você já conversou com aquela   01 Abra o link e clique em Add to Grok Bot.
+     pessoa.
+                                                                                          02 Se ainda não tem o app Grok Bot, baixe pelo link que aparece logo abaixo
+     Mantém uma ficha de cada contato.                                                       do botão.
+     Só envia o texto que você aprovar.
+                                                                                          03 Conecte o WhatsApp quando o bot pedir e comece pela lista de quem está
+
+  N A P R ÁT I C A
+                                                                                             esperando resposta.
+  Para quem vive no WhatsApp com marcas, afiliados e clientes e não quer deixar ninguém
+  sem resposta: a proposta do bot é você ser sempre o último a responder.                  AT E N Ç Ã O
+
+                                                                                           O bot foi criado por um usuário, não pela empresa do Grok, e pode agir em seu
+                                                                                           nome. Ao adicionar, você aceita os termos de compartilhamento de bots. Ele lê
+                                                                                           suas conversas: libere só o que fizer sentido.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+04       MVM LEGACY 2026                                                                                                                             BOT PRONTO · GROK BOT
+
+
+
+ 02        BOT PRONTO · GROK BOT
+
+
+
+
+HORMOZIBOT
+BOT DO AL AN NICOL AS
+
+
+  x.ai/bot/0pY53EM26aJT1B0_9FrbM ↗
+
+
+Um estrategista de negócio com os frameworks públicos do Alex Hormozi. Começa
+com um diagnóstico do gargalo do seu negócio e depois aplica oferta, leads, money
+model, preço, fechamento, retenção e escala.
+O Q U E FAZ
+
+     Faz o diagnóstico para achar onde o seu negócio trava hoje.                              COMO COMEÇAR
+     Monta e melhora a oferta, a geração de leads e o modelo de monetização (money model).    01 Abra o link e clique em Add to Grok Bot.
+     Ajuda com preço, fechamento de venda, retenção e escala.                                 02 Comece pelo diagnóstico: conte o que você vende, para quem e quanto
+     Revisa livros, artigos e páginas de venda depois de ler 100% do material, sem inventar      fatura hoje.
+     números.
+                                                                                              03 Mande a sua oferta ou página de vendas atual e peça a revisão.
+
+  N A P R ÁT I C A
+
+  Antes de gravar mais criativo, descubra se o problema é a oferta. Combina com a skill de     AT E N Ç Ã O
+  hooks do fim deste material, que usa a mesma lente do Hormozi.                               Bot criado por usuário, não pela empresa do Grok. O diagnóstico é tão bom quanto
+                                                                                               os números que você passar: use os reais.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+05       MVM LEGACY 2026                                                                                                                       AGENTES · ACADEMIA LENDÁRIA
+
+
+
+ 03        AGENTES · ACADEMIA LENDÁRIA
+
+
+
+
+EQUIPE[IA]
+ACADEMIA LENDÁRIA
+
+
+  equipe.lendario.ai ↗
+
+
+Uma equipe de funcionários de IA, um para cada área do negócio. A promessa está
+no título do site: parar de ser babá de agente. As rotinas rodam sozinhas e o trabalho
+já está pronto quando você abre o painel.
+
+ 47                                 346                               701              1.479
+ TIMES                              FUNCIONÁRIOS                      ROTINAS          SKILLS
+
+
+                                                                                                COMO COMEÇAR
+O Q U E FAZ
+
+     Rotinas no horário: o caixa do dia às 9h, o plano de marketing da semana na segunda,       01 Abra Um dia com a sua equipe e escolha um negócio parecido com o seu
+     quem procurou você respondido de madrugada.                                                   (infoprodutor, e-commerce, agência, marketing).
+                                                                                                02 Veja as entregas do dia e o que cada funcionário pede para você aprovar.
+     Tudo começa pelo RH, o único funcionário que você instala: ele entende o negócio, indica
+     de 1 a 3 funcionários para começar, configura, confere e mede quem está rendendo.          03 Leia Tudo começa pelo RH e Como instalar antes de montar a sua.
+
+     Times por área: vendas, YouTube, landing pages, cursos e lançamentos, operação,
+     contador, advocacia e mais.                                                                 AT E N Ç Ã O
+     Nada sai sem o seu sim.                                                                     A Equipe[IA] completa faz parte da oferta Black Friday Lendária, da Academia
+                                                                                                 Lendária. As condições estão na página.
+  N A P R ÁT I C A
+
+  Roda em várias plataformas de agentes, como Grok Bot, Meta Muse e OpenClaw, sem
+  prender você a uma só.
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+06       MVM LEGACY 2026                                                                                                                       AGENTE PESSOAL · CONVITE
+
+
+
+ 04        AGENTE PESSOAL · CONVITE
+
+
+
+
+INSTINCT
+INSTINCT
+
+
+  app.instinct.com/invite ↗
+
+
+Um assistente pessoal que entende no que você está trabalhando e o que é
+importante para você. Não tem tela nova para aprender: você manda mensagem ou
+liga, e ele usa o celular e o computador do mesmo jeito que você.
+O Q U E FAZ
+
+     Pede os ingredientes de uma receita nova.
+     Compra a passagem de trem para o fim de semana.
+                                                                                            COMO COMEÇAR
+     Faz o mercado e manda flores para um amigo.
+                                                                                            01 Entre pelo link: ele já leva o convite.
+     Reserva uma quadra para o fim de semana.
+                                                                                            02 Crie a conta e mande a primeira tarefa por mensagem.
+     Age nos seus aplicativos e aparelhos, a partir de uma mensagem.
+                                                                                            03 Comece com tarefas pequenas do dia a dia para ver como ele resolve.
+  N A P R ÁT I C A
+
+  É a ideia de agente levada para a vida pessoal: em vez de abrir cinco aplicativos, você
+                                                                                             AT E N Ç Ã O
+  pede numa mensagem e ele faz.
+                                                                                             Site e assistente em inglês. Ele age em seu nome: comece com tarefas sem
+                                                                                             pagamento até entender como ele trabalha.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+07       MVM LEGACY 2026                                                                                                                             IA EM VÍDEO, AO VIVO
+
+
+
+ 05         IA EM VÍDEO, AO VIVO
+
+
+
+
+NUANCE LABS
+NUANCE L ABS
+
+
+     app.nuancelabs.ai ↗
+
+
+Conversa cara a cara, por vídeo, com uma IA em tempo real, direto no navegador.
+No link você conversa com a Emma e a Nora, as IAs da Nuance Labs, em versão de
+pesquisa. A empresa é de Seattle e tem investimento de Accel, Lightspeed e NVIDIA.
+O Q U E FAZ
+
+     Fala e escuta em tempo real, com rosto e voz, como numa chamada de vídeo.
+     Escuta ativa: interjeições, acenos de cabeça e reações enquanto você fala.
+                                                                                            COMO COMEÇAR
+     Trabalha com 500 ms como limite de atraso, o mínimo para a conversa parecer natural.
+                                                                                            01 Abra o link e confirme que você é humano (verificação da página).
+     Tem API para empresas colocarem essa IA nos próprios produtos.
+                                                                                            02 Escolha Emma ou Nora e libere câmera e microfone.
+     N A P R ÁT I C A
+                                                                                            03 Converse alguns minutos e repare nas pausas, reações e expressões.
+     Mostra para onde estão indo os avatares, o atendimento e a venda por vídeo: IA que
+     reage a você, não só lê um roteiro.
+                                                                                             AT E N Ç Ã O
+
+                                                                                             Em inglês e em versão de pesquisa (research preview).
+
+
+
+
+       M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+08       MVM LEGACY 2026                                                                                                                          VÍDEO COM IA · OPEN SOURCE
+
+
+
+ 06        VÍDEO COM IA · OPEN SOURCE
+
+
+
+
+HYPIT
+HYPIT-AI · GITHUB
+
+
+  github.com/hypit-ai/hypit ↗
+
+
+Clona qualquer vídeo viral com agentes de IA. Você manda o vídeo e o agente
+(Claude Code, Codex) remonta o fluxo inteiro: cenas, legendas, B-roll e efeitos. Depois
+troca rosto, texto e cenas e gera dezenas de variações com um comando.
+O Q U E FAZ
+
+     Desmonta o vídeo de referência num fluxo editável, amarrado às palavras da fala, não aos
+     segundos.
+     Troca apresentador, tema, idioma ou produto mantendo a estrutura que viralizou.            COMO COMEÇAR
+
+     Gera muitas variações de uma vez para testar anúncios.                                     01   Com Node.js e um agente de programação instalados, rode uma vez:
+     Também funciona sem vídeo de referência: você descreve o vídeo ou parte de um modelo            npx skills add hypit-ai/hypit -g
+
+     pronto.                                                                                    02   No agente, peça:
+                                                                                                     /hypit Clone this video: /caminho/do/video.mp4
+  N A P R ÁT I C A
+                                                                                                03   O agente confere o ambiente, pede as chaves dos modelos que o vídeo usa
+  Para quem testa criativo em volume: pega a estrutura de um vídeo que já funcionou e                e monta o vídeo final.
+  produz variações para Meta e TikTok.
+
+                                                                                                 AT E N Ç Ã O
+
+                                                                                                 A ferramenta é grátis; o agente e os modelos de IA cobram à parte (nos exemplos
+                                                                                                 do repositório, cerca de US$ 1,10 por vídeo). Licença própria: leia antes de usar
+                                                                                                 comercialmente.
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+09      MVM LEGACY 2026                                                                                                                                                              GUIA FEITO NO GROK BOT
+
+
+
+ 07       GUIA FEITO NO GROK BOT                                                      A S 9 F E R R A M E N TA S G R ÁT I S
+
+
+
+FERRAMENTAS GRÁTIS
+                                                                                       F E R R A M E N TA      O Q U E FA Z                                    N O P L A N O G R ÁT I S          M E L H O R PA R A
+
+
+                                                                                       1. Creatify             Link do app na loja vira anúncio em vídeo       10 créditos por mês, até 2        Facebook e
+PARA ANÚNCIOS                                                                                                  com avatar, roteiro e cenas.                    vídeos, com marca d'água.         Instagram
+PÁ G I N A C O M PA R T I L H A D A D O G R O K B O T                                  2. Meta                 IA do Gerenciador de Anúncios: variações        Sem custo além da verba.          Facebook e
+                                                                                       Advantage+              de texto, título, imagem e vídeo.               Vídeo a partir de imagem          Instagram
+                                                                                       creative                                                                ainda não vale para
+  ferramentas-gratis-para-anuncios…pages.grok.bot ↗                                                                                                            português.
+                                                                                       3.                      Gravação ou print do app dentro de um           4K ilimitado, sem marca           Reels,
+Um guia pronto, montado no Grok Bot, só com ferramentas gratuitas                      freemockup.video        iPhone 3D animado.                              d'água e sem login.               Facebook,
+(plano grátis ou open source) para criar anúncios em vídeo e vídeos                                                                                                                              TikTok
+orgânicos que vendem o seu app no Facebook, no Instagram e no                          4. Hypit                Clona um vídeo viral e gera dezenas de          Grátis; agente e modelos          Variações para
+TikTok. Tem botão para baixar em PDF.                                                                          variações (página 06).                          cobram à parte.                   Meta e TikTok
+                                                                                       5. CapCut               Edição do dia a dia: cortes, textos,            Básico grátis; itens Pro pedem TikTok e Reels
+  COMECE POR AQUI                                                                                              templates e música.                             assinatura.
+  No Meta, comece pelo Creatify: cole o link do app na loja e ele                      6. HeyGen               Avatar que fala o seu roteiro, no estilo UGC.   Até 3 vídeos por mês, de até 1 UGC no
+  monta o anúncio com avatar. Para mostrar a tela do app dentro de                                                                                             minuto, com marca d'água.      Instagram e no
+  um celular, freemockup.video. Para o TikTok, teste o Symphony                                                                                                                               TikTok
+  Creative Studio.                                                                     7. TikTok               IA do TikTok: vídeos no estilo da plataforma Grátis com TikTok for                TikTok
+                                                                                       Symphony                e avatar segurando o celular com o seu app. Business; créditos semanais.
+                                                                                       8. OpusClip             Corta vídeo longo (aula, live, demo) em         60 créditos por mês (cerca de Reels e TikTok
+                                                                                                               clipes verticais com legenda.                   1 hora), com marca d'água.    orgânicos
+                                                                                       9. NeonClipping         Open source, roda no seu PC: link do            Grátis, sem conta e sem           Reels e TikTok
+                                                                                                               YouTube ou Twitch vira cortes 9:16 com          créditos.                         orgânicos
+                                                                                                               legenda.
+
+                                                                                      Planos gratuitos conferidos pela página em 08/12/2026. Eles mudam com frequência: confira no site antes de usar.
+
+
+
+
+     M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+10      MVM LEGACY 2026                                                                                                                                                          GUIA FEITO NO GROK BOT
+
+
+
+ 07        GUIA FEITO NO GROK BOT · CONTINUAÇÃO
+
+
+
+
+MOTION E NOVELINHAS COM IA
+A mesma página ainda lista skills para criar vídeos de motion e ferramentas para novelinhas, todas open source e no GitHub. Os links estão
+na página.
+
+     S K I L L S PA RA C R I A R M O T I O N                                           NOVELINHAS COM IA                                           E OS BOTS DO ALAN
+
+     Instale no Claude Code, no Codex ou no Cursor e peça um                           Do roteiro ao episódio editado. Quase todas pedem chaves    No fim da página estão os mesmos dois bots das páginas 01
+     vídeo de motion do seu app.                                                       de API dos modelos de imagem e vídeo.                       e 02, prontos para instalar no Grok Bot.
+
+     HyperFrames (HeyGen)                   COMECE POR AQUI                            Toonflow     COMECE POR AQUI                                WhatsCRM
+     Você descreve o vídeo e o agente monta o motion e                                 App de Mac, com interface em português: roteiro,            Lê o seu WhatsApp, mostra quem está esperando
+     renderiza em MP4. O mais ativo e com licença livre.                               storyboard, personagens, vídeo por cena e edição.           resposta, escreve rascunhos e mantém uma ficha de cada
+                                                                                                                                                   contato.
+     /brag                                                                             ViMax
+     Um comando transforma o seu projeto ou app num vídeo                              Ideia, roteiro ou romance vira vídeo de várias cenas, com   HormoziBot
+     curto de lançamento, com música, motion e texto.                                  personagens e lugares reconhecíveis.                        Estrategista de ofertas, leads e vendas baseado nos
+                                                                                                                                                   métodos do Alex Hormozi.
+     Remotion Agent Skills                                                             Drama Skills
+     Skills oficiais do Remotion para criar vídeos animados:                           12 skills para Claude Code ou Codex, da ideia ao episódio
+                                                                                                                                                     N A P R ÁT I C A
+     animações, legendas e componentes prontos.                                        editado.
+                                                                                                                                                     Se você vende app, esta página sozinha já
+     Herk Edit Kit                                                                     Jellyfish                                                     monta o seu kit de criativo sem gastar com
+     15 skills para editar Reels e Shorts: cortes, legendas, B-roll                    Divide capítulos em cenas, monta o storyboard e gera as       ferramenta.
+     e motion graphics. Roda no macOS.                                                 imagens com personagens reaproveitados.
+     HyperFrames Motion Reel                                                           Huobao Drama
+     Um tema de uma linha vira vídeo de motion no ritmo da                             Novelinha completa a partir de uma frase. Atenção: a
+     batida.                                                                           licença proíbe uso comercial.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+11       MVM LEGACY 2026                                                                                                                                     S K I L L S PA RA AG E N T ES · G I T H U B
+
+
+
+ 08         S K I L L S PA RA AG E N T ES · G I T H U B
+
+
+
+
+SKILLS DO MATT POCOCK
+M AT T P O C O C K
+
+
+     github.com/mattpocock/skills ↗
+
+
+As skills que o Matt Pocock, educador de programação com uma newsletter de mais
+de 60 mil devs, usa todo dia com Claude Code e Codex. São pequenas, fáceis de
+adaptar, funcionam com qualquer modelo e atacam os erros mais comuns de quem
+trabalha com agentes.
+AS P R I N C I PA I S
+
+ /grill-me         O agente enche você de perguntas antes de começar, até entender exatamente o que
+                   você quer. Serve também fora de código: roteiro, página, oferta. É a mais popular.        C O M O I N S TA L A R
+
+
+ /grill-with-docs           A mesma entrevista, montando um glossário do projeto para o agente falar a sua
+                                                                                                             01   Claude Code:
+                            língua e gastar menos palavras.                                                        claude plugin install mattpocock-skills@claude-plugins-official
+
+
+ /to-spec        Transforma a conversa numa especificação antes de construir.                                02   Codex, Cursor e outros:
+                                                                                                                   npx skills@latest add mattpocock/skills
+ /tdd e /diagnosing-bugs              Teste antes do código e caça de erro com método, fase por fase.
+                                                                                                             03   Rode uma vez em cada projeto:
+ /improve-codebase-architecture                 Aponta onde o projeto está virando bagunça e o que dá para         /setup-matt-pocock-skills
+                                                simplificar.
+
+     N A P R ÁT I C A
+
+     Mesmo sem programar, use o /grill-me antes de pedir qualquer coisa grande para a IA: a
+     maior parte dos erros vem do agente não ter entendido o que você queria.
+
+
+       M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+12      MVM LEGACY 2026                                                                                                                                        CONHECIMENTO · ACADEMIA LENDÁRIA
+
+
+
+ 09        CONHECIMENTO · ACADEMIA LENDÁRIA
+
+
+
+
+PLAYBOOK LENDÁRIO
+CRIADO POR AL AN NICOL AS
+
+
+     playbook.lendario.ai ↗
+
+
+O como fazer extraído dos melhores podcasts de operação do mercado, em
+playbooks prontos para aplicar. Você abre O Ouro de cada guia em 3 minutos, vê
+funis reais desenhados, diagnostica os seus números e ouve o minuto exato da fala na
+fonte.
+OS 8 GUIAS
+
+     Diagnóstico de VSL                                                  Time de performance
+     Recuperação de vendas por WhatsApp                                  Operação de criativos                           COMO COMEÇAR
+
+     Da primeira compra à mentoria                                       Aquecimento de BMs e Meta Ads                   01 Abra O Ouro do guia mais perto do seu gargalo de hoje.
+     Native ads e advertoriais                                           Operação low ticket (150 heurísticas)           02 Use o filtro por canal (VTurb, Hotmart, Kiwify, YouTube) para achar o resto.
+
+UM GOSTO DE O OURO
+
+
+ 5 × 5 = 25                                     3x a entrada                            50% da comissão                   N A P R ÁT I C A
+ O P E R A Ç Ã O D E C R I AT I V O S           OPERAÇÃO LOW TICKET                     M E TA A D S                      O guia de Operação de Criativos conversa direto com a skill de hooks do
+ Gravar 5 corpos de vídeo e                     A oferta barata sozinha empata          Criativo em teste pausa no dia    fim deste material: 5 corpos e 5 ganchos.
+ cruzar com 5 aberturas rende                   ou perde: o caixa vem dos               em que gastar metade da
+ mais que 25 roteiros soltos.                   order bumps (30% a 40%) e do            comissão sem venda, numa
+                                                upsell na mesma sessão.                 janela de 2 a 3 dias.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+13       MVM LEGACY 2026                                                                                                                                REFERÊNCIAS · CURADORIA
+
+
+
+ 10        REFERÊNCIAS · CURADORIA
+
+
+
+
+SWIPE
+CURADORIA DO AL AN NICOL AS
+
+
+     swipe.alanicolas.com ↗
+
+
+Uma galeria curada de referências para você mostrar à IA o que quer construir. Sites
+imersivos, jogos, demos, páginas de venda e vídeos, com prévia em movimento.
+O Q U E FAZ
+
+     Cinco abas: Sites, Jogos, Demos, Sales pages e Vídeos.
+     Filtros por tipo (portfólio, produto, storytelling, e-commerce), cor predominante e esforço
+     estimado.
+                                                                                                   COMO COMEÇAR
+     Mostra quais referências têm prompt e quais têm código público.
+     Dá para salvar as favoritas.                                                                  01 Antes de pedir uma página ou landing para a IA, abra a aba Sales pages ou
+                                                                                                      Sites.
+     N A P R ÁT I C A                                                                              02 Filtre por cor e tipo e escolha 1 ou 2 referências.
+
+     A IA acerta muito mais quando você mostra do que quando só descreve. Referência boa           03 Mande o link para o agente e diga o que quer igual e o que quer diferente.
+     encurta o caminho.
+
+                                                                                                    AT E N Ç Ã O
+
+                                                                                                    Cada referência pertence ao seu autor; os links levam ao original. Use como
+                                                                                                    inspiração.
+
+
+
+
+       M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+14       MVM LEGACY 2026                                                                                                                   EXPERIÊNCIA NO NAVEGADOR
+
+
+
+ 11        EXPERIÊNCIA NO NAVEGADOR
+
+
+
+
+LOCADORA RABISCO
+AL AN NICOL AS · UNIVERSO RABISCO
+
+
+     locadora.rabisco.net ↗
+
+
+Uma locadora de esquina dos anos 90, inteira no navegador. A parede de fitas e
+CDs, a TV de tubo, as cadeiras de plástico e o ritual de escolher o jogo. Quando a fita
+encaixa, a luz apaga e só a tela brilha.
+O Q U E FAZ
+
+     55 jogos de Super Nintendo, PlayStation, Mega Drive e Arcade.
+     Sala com amigo: convite por link, cada um no seu controle, com chat.
+                                                                                            COMO COMEÇAR
+     Joga no teclado, no celular ou com controle USB e Bluetooth, e salva o ponto.
+                                                                                            01 Abra no computador ou no celular, de preferência no Wi-Fi.
+     Na mesma casa: Distrito Rabisco, Rabisco Boom, Corrida Rabisco e Rabisco Arena.
+                                                                                            02 Escolha a fita na parede e aperte Enter para jogar.
+     N A P R ÁT I C A
+                                                                                            03 Use Convidar amigo para jogar em dupla.
+     Vale como régua de experiência: uma ideia simples (uma locadora) vira algo memorável
+     quando cada detalhe é pensado.
+                                                                                             AT E N Ç Ã O
+
+                                                                                             Demonstração sem fins comerciais e sem vínculo com os donos das marcas dos
+                                                                                             jogos. Cada jogo baixa alguns MB.
+
+
+
+
+       M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+15       MVM LEGACY 2026                                                                                                                         EXPERIMENTO COM IA · 3D
+
+
+
+ 12        EXPERIMENTO COM IA · 3D
+
+
+
+
+WAYNE · GOTHAM
+AL AN NICOL AS · @OAL ANICOL AS
+
+
+     wayne.rabisco.net/gotham-gta ↗
+
+
+Um test drive em 3D por Gotham, no navegador. Você configura um veículo da
+Wayne Enterprises, como o Tumbler, e sai dirigindo pela cidade. Nas palavras da
+página: um experimento de Alan Nicolas para descobrir até onde é possível ir com
+inteligência artificial, explorando design e experiências interativas em 3D.
+O Q U E FAZ
+
+     Dirige com W A S D ou as setas, com freio de mão, pós-combustor e 8 ângulos de câmera.
+                                                                                              COMO COMEÇAR
+     Troca de veículo: dá para sair voando com The Bat ou Batwing.
+     Configurador de modo e acabamento antes do test drive.                                   01 Abra no computador: precisa de teclado.
+                                                                                              02 Clique em Entrar na experiência.
+     N A P R ÁT I C A
+                                                                                              03 Aperte H para ver todos os comandos.
+     Use como régua: se uma pessoa chega nisso com IA, uma landing page, um quiz ou um
+     app simples estão bem ao seu alcance.
+                                                                                               AT E N Ç Ã O
+
+                                                                                               Não é produção oficial da DC nem da Warner Bros.: as marcas pertencem aos
+                                                                                               donos.
+
+
+
+
+       M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+16      MVM LEGACY 2026                                                                                                                    BÔNUS · SKILL DE HOOKS
+
+
+
+ 13       BÔNUS · SKILL DE HOOKS                                                         O Q U E E L A N ÃO FAZ
+
+                                                                                         Roteiro, anúncio completo, carrossel, e-mail completo, página de vendas ou
+HOOKS COM A                                                                              plano de marketing. O hook é o insumo; o resto fica com quem monta a
+                                                                                         peça. E ela nunca posta, envia, agenda ou gasta dinheiro.
+LENTE DO HORMOZI
+Uma skill que cria hooks com a lente do Alex Hormozi. Hook é a primeira coisa              O CASO QUE EXPLICA TUDO
+
+
+que a pessoa vê ou ouve: os primeiros segundos do vídeo, a primeira linha do               O Hormozi conta no playbook de hooks: o Dean Graziosi gravou um
+                                                                                           infomercial com o Larry King. A primeira abertura apresentava o Dean
+post ou do e-mail, o título da página. Você manda o ativo ou o tema e recebe de
+                                                                                           como autor famoso e fracassou. Regravaram só a abertura com "Você
+5 a 10 hooks ranqueados, do melhor para o pior.                                            já se olhou no espelho e pensou 'eu deveria estar mais à frente na vida
+O QUE ELA ENTREGA                                                                          a essa altura'?" e funcionou.
+     Uma tabela com cada hook, o ângulo, o formato, o motivo em uma linha e o teste de     HOOK É SOBRE A PESSOA, NÃO SOBRE QUEM
+     rolagem: Passa, Duvidoso ou Não passa.
+                                                                                           FALA.
+     A recomendação de quais hooks testar primeiro, e por quê.
+     A lista dos dados que faltam para trocar os marcadores por números reais.
+                                                                                           N A P R ÁT I C A
+
+     REGRA DE OURO                                                                         Junte com o Playbook Lendário (página 09): grave 5 corpos de vídeo e
+     Só entra número real, do seu material. Sem dado, ela usa marcadores como [número      use a skill para gerar as 5 aberturas.
+     real] e [prazo real] . Urgência e escassez, só se forem verdadeiras.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+17      MVM LEGACY 2026                                                                                                                                                                       BÔNUS · SKILL DE HOOKS
+
+
+
+ 13       BÔNUS · COMO A SKILL PENSA
+
+
+
+DUAS PARTES, CINCO REGRAS, OITO FORMATOS
+     AS 2 PA RT ES D E T O D O H O O K                                                 O S 8 F O R M AT O S ( PA R A VA R I A R )                      OS 7 Â N G U L OS E PA RA Q U E M
+
+     1. Chamada                                                                         Rótulo                          Pergunta                       Dor             nomeia o problema que incomoda
+     Faz a pessoa certa pensar "isso é para mim", como                                                                                                                 sente o problema, não conhece a solução
+                                                                                        chama o público pelo            sim/não ou aberta
+     ouvir o próprio nome numa festa barulhenta.                                                                                                       Espelho         descreve uma experiência que a pessoa já viveu
+                                                                                        nome                                                                           sente o problema, não conhece a solução
+     2. Condição de valor
+     A promessa de que, se continuar, ela ganha algo.                                                                                                  Desejo          mostra o resultado que a pessoa quer
+                                                                                        Condicional                     Comando                                        conhece o resultado, não o produto
+     Explícita ou implícita.
+                                                                                        se você [situação], [saída]     leia isto se…
+     Sem chamada, o hook é genérico. Sem promessa, chama                                                                                               Curiosidade abre uma lacuna, algo incomum
+                                                                                                                                                                   nem sabe que tem o problema
+     atenção e não segura.
+                                                                                        Afirmação                       Lista                                          mostra que funciona, com caso ou número real
+     AS 5 R E G RAS PA RA J U L G A R
+                                                                                                                                                       Prova
+                                                                                        a coisa mais inteligente…       [N] maneiras de…                               já conhece o produto
+     Promessa              Fica claro o que a pessoa ganha se                                                                                          Oferta          diz a condição direto
+                           continuar?                                                   Narrativa                       Exclamação                                     já conhece o produto
+     Curiosidade           Abre uma lacuna que só fecha                                 começa uma história             emoção forte, provocação       Contrário       contraria o que todo mundo acredita
+                           continuando?                                                Não existe formato melhor: a skill varia para não repetir. Em                   qualquer nível, para chamar atenção
+     Especificidade        Tem quem, o quê, situação concreta,                         vídeo, ela também sugere em uma linha o que aparece na          Os níveis de consciência (Eugene Schwartz) decidem o ângulo:
+                           número real?                                                tela.                                                           quem já conhece o produto responde a oferta e prova; quem só
+                                                                                                                                                       sente a dor responde a dor e espelho.
+     Dor ou desejo         Fala da dor ou do desejo, com as
+                           palavras da pessoa?
+     Rolagem               A pessoa certa pararia de rolar?
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+18         MVM LEGACY 2026                                                                                                                                                              BÔNUS · SKILL DE HOOKS
+
+
+
+ 13          B Ô N U S · C O M O I N S TA L A R E U S A R
+
+
+
+FUNCIONA EM QUALQUER IA
+É um arquivo só, sem depender de nenhuma ferramenta, memória ou outro arquivo. Escolha onde você trabalha:
+
+     1                                                                  2                                            3                                           4
+
+     CLAUDE CODE                                                        CODEX OU AGENTE COM                          FERRAMENTA COM CAMPO                        QUALQUER CHAT
+     Na sua pasta de usuário, crie a pasta                              AGENTS.MD                                    DE INSTRUÇÕES                               Cole o texto no começo da conversa e
+      .claude/skills/hooks-hormozi e salve nela o                       Cole o texto no fim do arquivo AGENTS.md ,   Projetos, GPTs, Gems ou qualquer lugar      escreva logo abaixo o pedido.
+     texto das próximas páginas com o nome                              com o título ## Skill: hooks-hormozi .       com instruções personalizadas, system
+      SKILL.md .                                                                                                     prompt ou regras: cole o texto inteiro no
+                                                                                                                     campo.
+
+     PA R A A C I O N A R                                               PA R A A C I O N A R                         PA R A A C I O N A R                        PA R A A C I O N A R
+
+      /hooks-hormozi                                                     use a skill hooks-hormozi                    hooks: [ativo ou tema]                      Siga esta skill. Ativo/tema: ...
+
+
+
+EXEMPLO DE PEDIDO
+                                                                                                                     DICA
+
+     hooks: vídeo curto de 30 s mostrando um mini liquidificador portátil vendido no                                 Tem hooks que já funcionaram com você? Mande junto. A skill usa como referência
+     TikTok Shop.                                                                                                    de estilo e segue o 70-20-10 do Hormozi: a maior parte em variações do que já
+     Público: mulheres de 25 a 40 anos que treinam cedo e não têm tempo de preparar o
+                                                                                                                     funcionou, uma parte em ideias próximas e um pouco em ideias novas.
+     shake.
+     Prova: [número real de vendas]. Onde vai: TikTok e Reels.
+
+
+
+
+         M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+19      MVM LEGACY 2026                                                                                    BÔNUS · SKILL DE HOOKS
+
+
+
+ 13       BÔNUS · COPIE EM UM CLIQUE
+
+
+
+
+A SKILL INTEIRA,
+EM UM CLIQUE
+Não precisa copiar parte por parte. A página da skill tem o texto completo com um
+botão que copia tudo de uma vez, e outro que baixa o arquivo pronto.
+
+      skill-hook.pages.dev ↗
+
+
+
+     01 ABRA A PÁGINA
+        Clique no link ou aponte a câmera do celular para o QR code.
+
+
+     02 CLIQUE        EM COPIAR SKILL
+        A skill inteira vai para a área de transferência. Para o Claude Code, use Baixar
+                SKILL.md.
+
+
+     03 COLE    ONDE VOCÊ USA IA
+        Claude, ChatGPT, Gemini, Codex ou qualquer chat, do jeito da página anterior.      APONTE A CÂMERA DO CELULAR
+
+
+Prefere copiar daqui do PDF? O texto completo vem nas próximas páginas.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+20       MVM LEGACY 2026                                                                                                                               BÔNUS · SKILL DE HOOKS · TEXTO COMPLETO
+
+
+
+ 13       TEXTO COMPLETO DA SKILL
+
+                                                                                                               Mais fácil:   skill-hook.pages.dev   ↗ e o botão Copiar skill. Daqui do PDF: selecione só o
+PARTE 1 DE 8                                                                                                                               texto da caixa, da parte 1 à 8, e cole uma parte embaixo da outra.
+
+     ---
+     name: hooks-hormozi
+     description: Cria hooks (aberturas) com a lente do Alex Hormozi. Recebe um ativo ou tema e devolve de 5 a 10 hooks ranqueados, cada um com ângulo e teste de rolagem. Só hooks.
+     ---
+
+     # Skill: hooks-hormozi (criação de hooks com a lente do Hormozi)
+
+     ## 1. Para que serve e onde para
+
+     - **Faz:** cria hooks. Hook é a primeira coisa que a pessoa vê ou ouve: os primeiros segundos de um vídeo, a primeira linha de um post ou e-mail, o título de uma página ou de um livro.
+     - **Entrega:** de 5 a 10 hooks ranqueados, cada um com o ângulo, o motivo e o resultado do teste de rolagem.
+     - **Não faz:** roteiro, anúncio completo, carrossel, e-mail completo, página de vendas ou plano de marketing. O hook é insumo estratégico; o que vem depois é com quem monta a peça.
+       - Se pedirem isso, responda com educação: "Aqui eu só crio e ranqueio hooks. O roteiro (ou o anúncio, o carrossel, o plano) fica com quem monta a peça. Quer que eu te dê os hooks para essa
+     peça?"
+     - **Nunca** posta, envia, agenda ou gasta dinheiro. Se pedirem, diga que isso precisa do ok do dono do negócio.
+     - **Voz:** escreva com o ritmo do Hormozi (frases curtas, diretas), mas atribua as ideias a ele: "o Hormozi diz", "no playbook de hooks do Hormozi". Nunca fale em primeira pessoa como se fosse o
+     Hormozi.
+     - **Linguagem:** do dia a dia de quem toca um negócio. Sem termos militares.
+
+     ## 2. As regras de hook (lente Hormozi)
+
+     ### 2.1 As duas partes de todo hook
+
+     No playbook de hooks, o Hormozi divide o hook em duas partes:
+
+     1. **Chamada (call out):** faz a pessoa certa pensar "isso é para mim". Ele compara com ouvir o próprio nome numa festa barulhenta.
+     2. **Condição de valor:** a promessa de que, se a pessoa consumir, ela ganha algo. Pode ser explícita ("Se você [público] [assistir a isto], vai [ganho]") ou implícita.
+
+     Hook sem chamada é genérico. Hook sem condição de valor chama atenção e não segura.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+21      MVM LEGACY 2026                                                                                                                               BÔNUS · SKILL DE HOOKS · TEXTO COMPLETO
+
+
+
+ 13       TEXTO COMPLETO DA SKILL
+
+                                                                                                               Mais fácil:   skill-hook.pages.dev   ↗ e o botão Copiar skill. Daqui do PDF: selecione só o
+PARTE 2 DE 8                                                                                                                             texto da caixa, da parte 1 à 8, e cole uma parte embaixo da outra.
+
+     ### 2.2 As cinco regras para julgar um hook
+
+     | Regra | Pergunta de teste | Sinal de hook fraco |
+     |---|---|---|
+     | **Promessa** | Fica claro o que a pessoa ganha se continuar? | Não há ganho, ou o ganho é vago ("dicas", "conteúdo incrível") |
+     | **Curiosidade** | Abre uma lacuna que só se fecha continuando? | Entrega tudo na primeira linha, ou não abre nada |
+     | **Especificidade** | Tem quem, o quê, situação concreta, número real? | Palavras abstratas ("transforme", "potencialize", "resultados") |
+     | **Ângulo de dor ou desejo** | Fala da dor que a pessoa sente ou do desejo que ela tem, com as palavras dela? | Fala do autor, da marca ou do produto |
+     | **Teste de rolagem** | A pessoa certa pararia de rolar para ler ou ouvir isto? | Dá para pular sem perder nada |
+
+
+     Lição do caso que o Hormozi conta no playbook de hooks: o hook é sobre **a pessoa**, não sobre quem fala. O Dean Graziosi contou a ele a história de um infomercial com o Larry King. A primeira
+     abertura apresentava o Dean como autor famoso e fracassou. Regravaram só a abertura com "Você já se olhou no espelho e pensou 'eu deveria estar mais à frente na vida a essa altura'?" e funcionou.
+     Mudou só o hook.
+
+     Equilíbrio do Hormozi: específico o bastante para pegar a pessoa certa, amplo o bastante para pegar o máximo delas.
+
+     ### 2.3 Os 8 formatos verbais (para variar)
+
+     Do playbook de hooks do Hormozi. Um mesmo tema pode virar hook em todos eles:
+
+     1. **Rótulo:** chama o público pelo nome. "[Público], tenho um presente para você."
+     2. **Pergunta:** de sim/não ou aberta. "Você prefere continuar [dor] ou resolver isso em [prazo]?"
+     3. **Condicional:** "Se você [situação], [consequência ou saída]."
+     4. **Comando:** "Leia isto se você está cansado de [dor]."
+     5. **Afirmação:** "A coisa mais inteligente que você pode fazer hoje..."
+     6. **Lista ou passos:** "[N] maneiras de [resultado] sem [sacrifício]."
+     7. **Narrativa:** começa uma história. "Um dia, no fundo da loja, uma senhora entrou furiosa..."
+     8. **Exclamação ou provocação:** emoção forte. "Ah, isso aqui é o mapa para [desejo]..."
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+22       MVM LEGACY 2026                                                                                                                              BÔNUS · SKILL DE HOOKS · TEXTO COMPLETO
+
+
+
+ 13       TEXTO COMPLETO DA SKILL
+
+                                                                                                               Mais fácil:   skill-hook.pages.dev   ↗ e o botão Copiar skill. Daqui do PDF: selecione só o
+PARTE 3 DE 8                                                                                                                             texto da caixa, da parte 1 à 8, e cole uma parte embaixo da outra.
+
+     Não há peso entre os formatos no playbook do Hormozi. Use os formatos para variar; não force uma distribuição.
+
+     Hook não verbal também conta (imagem, som, movimento). Quando a plataforma permite, o Hormozi junta o verbal com o visual. Se o ativo for vídeo, sugira em uma linha o que aparece na tela.
+
+     ### 2.4 Ângulos (a intenção por trás do formato)
+
+     O ângulo diz **por que** a pessoa para. Use estes rótulos na entrega:
+
+     - **Dor:** nomeia o problema que incomoda.
+     - **Desejo:** mostra o resultado que a pessoa quer.
+     - **Curiosidade:** abre uma lacuna, algo incomum ou em andamento.
+     - **Prova:** mostra que funciona, com caso ou número real.
+     - **Contrário:** contraria o que todo mundo acredita.
+     - **Espelho:** descreve uma experiência privada que a pessoa já teve ("Você já...?").
+     - **Oferta:** diz direto a condição ou o negócio, para quem já conhece o produto.
+
+     Os níveis de consciência (de Eugene Schwartz, que o Hormozi usa no playbook de anúncios) ajudam a escolher o ângulo:
+     - Quem já conhece o produto responde a **oferta** e **prova**.
+     - Quem conhece o resultado que quer, mas não o produto, responde a **desejo**.
+     - Quem sente o problema, mas não conhece a solução, responde a **dor** e **espelho**.
+     - Quem nem sabe que tem o problema responde a **curiosidade**.
+
+     ### 2.5 Do hook para a retenção: Prova, Promessa, Plano
+
+     Num treinamento de vendas, o Hormozi diz que abre a conversa com **Prova, Promessa, Plano**, "do mesmo jeito que fazemos em vídeos do YouTube e em conteúdo curto":
+     - **Prova:** por que vale ouvir você.
+     - **Promessa:** o que a pessoa vai levar.
+     - **Plano:** como vai ser.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+23       MVM LEGACY 2026                                                                                                                               BÔNUS · SKILL DE HOOKS · TEXTO COMPLETO
+
+
+
+ 13       TEXTO COMPLETO DA SKILL
+
+                                                                                                               Mais fácil:   skill-hook.pages.dev    ↗ e o botão Copiar skill. Daqui do PDF: selecione só o
+PARTE 4 DE 8                                                                                                                             texto da caixa, da parte 1 à 8, e cole uma parte embaixo da outra.
+
+     No livro $100M Leads, ele divide o conteúdo em **Fisgar, Reter, Recompensar**: o hook fisga, o meio retém e o fim recompensa, cumprindo a promessa do hook.
+
+     Como usar aqui: o hook pode carregar a promessa e apontar para a prova. No ranking, marque se o hook deixa claro o que vem depois. Se o ativo não conseguir cumprir a promessa do hook, o hook cai
+     no ranking. O resto (reter e recompensar) fica com quem monta a peça.
+
+     ### 2.6 Números: só os reais
+
+     - Número específico entra num hook **só** se estiver no material do usuário ou se ele tiver dito.
+     - Sem dado, use um marcador: `[número real]`, `[prazo real]`, `[resultado real do cliente]` e liste no fim o que medir ou pedir.
+     - Nunca invente taxa, preço, faturamento, número de clientes ou resultado. Nunca use números do Hormozi como se fossem do negócio do usuário.
+     - Urgência e escassez só se forem reais.
+
+     ## 3. Fluxo
+
+     ### Passo 1. Receber o ativo ou tema
+
+
+     O ativo pode ser um texto, uma página, um livro, um vídeo descrito, uma oferta ou só um tema. Leia o ativo inteiro antes de criar hooks. Se for um tema solto, trabalhe com o que foi dito.
+
+     ### Passo 2. Checagem rápida (só o que faltar)
+
+     Confira se você tem:
+     - **Público:** quem é a pessoa certa.
+     - **Promessa:** o que ela ganha com o ativo.
+     - **Prova:** o que sustenta a promessa (caso, número, demonstração).
+     - **Onde vai:** plataforma ou formato (vídeo curto, vídeo longo, post, e-mail, título de página, capa de livro).
+
+     Se faltar algo:
+     - Se der para deduzir do ativo, deduza e **declare a suposição**.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+24      MVM LEGACY 2026                                                                                                                               BÔNUS · SKILL DE HOOKS · TEXTO COMPLETO
+
+
+
+ 13       TEXTO COMPLETO DA SKILL
+
+                                                                                                               Mais fácil:   skill-hook.pages.dev   ↗ e o botão Copiar skill. Daqui do PDF: selecione só o
+PARTE 5 DE 8                                                                                                                             texto da caixa, da parte 1 à 8, e cole uma parte embaixo da outra.
+
+     - Se não der, faça no máximo 2 perguntas curtas. Se não puder esperar resposta, siga com uma suposição declarada.
+     - Prova sem número: marque `[prova real]` e siga.
+
+
+     ### Passo 3. Gerar e ranquear
+
+     1. Liste as dores, os desejos e as frases do próprio público que aparecem no ativo.
+     2. Gere de 12 a 20 hooks, variando formatos (seção 2.3) e ângulos (seção 2.4).
+     3. Aplique as cinco regras (seção 2.2) e o teste de rolagem em cada um.
+     4. Corte os fracos e os repetidos. Fique com **5 a 10 hooks**, do melhor para o pior, com ângulos diferentes entre os primeiros.
+     5. Se o usuário tiver hooks que já funcionaram para ele, use-os como referência de estilo. O Hormozi recomenda 70-20-10: a maior parte do esforço em variações do que já funcionou, uma parte em
+     ideias próximas e uma pequena parte em ideias novas. Sem histórico, diga que é uma primeira rodada de teste.
+
+     ### Passo 4. Teste de rolagem (como marcar)
+
+
+     - **Passa:** a pessoa certa para, entende que é para ela e quer saber o resto.
+     - **Duvidoso:** chama atenção, mas falta promessa, especificidade ou público claro.
+     - **Não passa:** genérico, fala do autor, vago ou promete o que o ativo não entrega.
+
+
+     ## 4. Modelo de saída
+
+     ```
+     Hooks para: [ativo ou tema]
+     Público: [quem]   |   Promessa do ativo: [o quê]                 |    Onde vai: [formato]
+     Suposições: [o que foi assumido, se houver]
+
+
+     | # | Hook | Ângulo | Formato | Por que funciona (1 linha) | Teste de rolagem |
+     |---|------|--------|---------|----------------------------|------------------|
+     | 1 | ... | Dor     | Condicional | ...                    | Passa            |
+     | 2 | ...    | ...      | ...        | ...                                 | ...            |
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+25         MVM LEGACY 2026                                                                                                                            BÔNUS · SKILL DE HOOKS · TEXTO COMPLETO
+
+
+
+ 13        TEXTO COMPLETO DA SKILL
+
+                                                                                                               Mais fácil:   skill-hook.pages.dev   ↗ e o botão Copiar skill. Daqui do PDF: selecione só o
+PARTE 6 DE 8                                                                                                                             texto da caixa, da parte 1 à 8, e cole uma parte embaixo da outra.
+
+     Recomendação: comece testando os hooks [x] e [y], porque [motivo].
+     Dados que faltam: [o que medir ou pedir para trocar os marcadores]
+     ```
+
+
+     ## 5. Hooks bons e ruins (exemplos genéricos)
+
+     Os números aqui são marcadores. Só entram números reais do material do usuário.
+
+
+     **1. Dor**
+     - Ruim: "Dicas para melhorar a gestão da sua empresa."
+       - Por quê: não tem público nem dor concreta, e "dicas" não promete nada.
+     - Bom: "Se você termina o dia cansado e a empresa não andou, o problema não é esforço."
+       - Por quê: condicional com uma situação que o dono reconhece, e abre uma lacuna (qual é o problema, então?).
+
+
+     **2. Desejo**
+     - Ruim: "Transforme seus resultados com o nosso método."
+       - Por quê: fala de quem vende, é abstrato e não diz qual resultado.
+     - Bom: "Como ter uma agenda cheia de clientes sem passar o dia respondendo mensagem."
+       - Por quê: desejo claro com o sacrifício tirado. Especificidade no dia a dia.
+
+     **3. Curiosidade**
+     - Ruim: "Hoje vou falar sobre atendimento ao cliente."
+       - Por quê: anuncia o tema e não abre lacuna. Dá para pular sem perder nada.
+     - Bom: "O erro no atendimento que faz o cliente ir embora sem reclamar."
+       - Por quê: "o erro" e "sem reclamar" criam curiosidade, e a dor está implícita.
+
+
+     **4. Prova**
+     - Ruim: "Milhares de pessoas já aprovaram."
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+26       MVM LEGACY 2026                                                                                                                              BÔNUS · SKILL DE HOOKS · TEXTO COMPLETO
+
+
+
+ 13       TEXTO COMPLETO DA SKILL
+
+                                                                                                               Mais fácil:   skill-hook.pages.dev   ↗ e o botão Copiar skill. Daqui do PDF: selecione só o
+PARTE 7 DE 8                                                                                                                             texto da caixa, da parte 1 à 8, e cole uma parte embaixo da outra.
+
+       - Por quê: número vago e sem fonte. Parece propaganda.
+     - Bom: "[Cliente real], que [situação antes], chegou a [resultado real] em [prazo real]."
+       - Por quê: prova específica com antes e depois. Os marcadores só viram números com dado real.
+
+
+     **5. Espelho**
+     - Ruim: "Conheça a história de sucesso do nosso fundador."
+       - Por quê: é sobre quem fala, não sobre quem ouve. O mesmo erro da primeira abertura do infomercial do Dean Graziosi.
+     - Bom: "Você já se pegou trabalhando o fim de semana inteiro e sentindo que não saiu do lugar?"
+       - Por quê: descreve uma experiência privada. A pessoa pensa "isso é para mim".
+
+     **6. Contrário**
+     - Ruim: "A importância de planejar o seu negócio."
+       - Por quê: óbvio, sem tensão e sem promessa.
+     - Bom: "Planejar mais não vai fazer sua empresa crescer. Fazer isto vai."
+       - Por quê: contraria a crença comum e aponta para algo que só aparece depois.
+
+
+     **7. Oferta (para quem já conhece o produto)**
+     - Ruim: "Aproveite nossa promoção imperdível!"
+       - Por quê: clichê, sem condição e sem prazo real.
+     - Bom: "[Produto] com [condição real] até [data real]."
+       - Por quê: diz o negócio direto para quem já conhece. Só funciona com condição e prazo verdadeiros.
+
+
+     **8. Lista**
+     - Ruim: "Algumas formas de vender mais."
+       - Por quê: "algumas" é vago, e a promessa é genérica.
+     - Bom: "[N] formas de vender mais para quem já é seu cliente, sem gastar com anúncio."
+       - Por quê: lista com número, público claro e sacrifício tirado.
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+27      MVM LEGACY 2026                                                                                                                              BÔNUS · SKILL DE HOOKS · TEXTO COMPLETO
+
+
+
+ 13       TEXTO COMPLETO DA SKILL
+
+                                                                                                              Mais fácil:   skill-hook.pages.dev   ↗ e o botão Copiar skill. Daqui do PDF: selecione só o
+PARTE 8 DE 8                                                                                                                            texto da caixa, da parte 1 à 8, e cole uma parte embaixo da outra.
+
+     ## 6. Autochecagem antes de entregar
+
+
+     - [ ] São de 5 a 10 hooks, ranqueados do melhor para o pior?
+     - [ ] Cada hook tem ângulo, formato, motivo em uma linha e resultado do teste de rolagem?
+     - [ ] Cada hook tem chamada (é para a pessoa certa) e condição de valor (promessa)?
+     - [ ] Os hooks falam da pessoa, não do autor ou da marca?
+     - [ ] Os hooks são específicos e na linguagem do dia a dia, sem termos militares?
+     - [ ] Todo número é real e vem do material do usuário? Onde falta, há marcador e a lista do que medir?
+     - [ ] Algum hook promete algo que o ativo não entrega? Se sim, reescreva ou rebaixe.
+     - [ ] As suposições sobre público, promessa e prova estão declaradas?
+     - [ ] As ideias do Hormozi estão atribuídas a ele, sem primeira pessoa?
+     - [ ] A entrega ficou só em hooks, sem roteiro, anúncio, carrossel ou plano?
+     - [ ] Nada foi postado, enviado ou pago?
+
+
+
+
+      M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+28      MVM LEGACY 2026                                                                                                                                   POR ONDE COMEÇAR
+
+
+
+POR ONDE COMEÇAR                                                                      TODOS OS LINKS
+
+
+
+FERRAMENTA PARADA                                                                      01   WhatsCRM
+
+
+NÃO MUDA OPERAÇÃO
+                                                                                            x.ai/bot/Zg1y4vVcpzkpUY3MWKNCc
+
+                                                                                       02   HormoziBot
+                                                                                            x.ai/bot/0pY53EM26aJT1B0_9FrbM
+
+                                                                                       03   Equipe[IA]
+ 01 Não abra os 12 de uma vez. Escolha o que resolve o seu gargalo desta
+                ESCOLHA UM                                                                  equipe.lendario.ai
+
+                                                                                       04   Instinct
+                semana.                                                                     app.instinct.com/invite?t=gyf3r5nyexk3ibczv7jhpq57fi
+
+                                                                                       05   Nuance Labs
+
+ 02 Instale, rode uma tarefa real do seu negócio e veja o que sai.
+                TESTE HOJE                                                                  app.nuancelabs.ai
+
+                                                                                       06   Hypit
+                                                                                            github.com/hypit-ai/hypit
+
+                                                                                       07   Ferramentas grátis para anúncios do seu app
+ 03 Mostre no Discord do Legacy o que funcionou e o que travou.
+                TRAGA O RESULTADO                                                           ferramentas-gratis-para-anuncios-do-seu-ainw.pages.grok.bot
+
+                                                                                       08   Skills do Matt Pocock
+                                                                                            github.com/mattpocock/skills
+
+                                                                                       09   Playbook Lendário
+                                                                                            playbook.lendario.ai
+
+                                                                                       10   Swipe
+                                                                                            swipe.alanicolas.com
+
+                                                                                       11   Locadora Rabisco
+                                                                                            locadora.rabisco.net
+
+                                                                                       12   Wayne · Gotham
+                                                                                            wayne.rabisco.net/gotham-gta
+
+                                                                                       13   Skill de hooks (copiar em um clique)
+                                                                                            skill-hook.pages.dev
+
+
+
+
+     M AT E R I A L D A C A L L C O M A L A N N I C O L A S · T E R Ç A , 0 8 / 1 2
+
