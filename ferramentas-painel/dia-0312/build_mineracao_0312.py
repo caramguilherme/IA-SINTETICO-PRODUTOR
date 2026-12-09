@@ -372,11 +372,16 @@ FIM_DINHEIRO = B27.FIM.replace('no text and no logo anywhere',
 assert FIM_DINHEIRO != B27.FIM
 
 
-def pcena(ref, cena, roupa, dinheiro=False, ela=True):
+def pcena(ref, cena, roupa, dinheiro=False, ela=True, prev=None):
     """Um plano novo do hook: a mesma Nora e a mesma roupa (a imagem aprovada anterior + a folha), noutro enquadramento ou noutro lugar (9.2).
     Sem ela no quadro (o close de um objeto), só a imagem anterior, para o lugar e os objetos seguirem iguais."""
     fim = FIM_DINHEIRO if dinheiro else B27.FIM
-    if ela:
+    if ela and prev:   # 09/12: o plano continua o clipe anterior (o lugar sai do último quadro dele, para não nascer um 2º buraco, uma 2ª escada…)
+        p = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached images are: first, the last frame of the previous clip (' + prev + '), which '
+             'shows the place exactly as it must stay: keep this same room, this same furniture and this same opening exactly as they are, in the same position, '
+             'and add nothing new to the floor; second, the approved image of this woman (' + ref + '); third, her character sheet. Keep exactly ' + B29.DESC_V4 +
+             '. Same woman, same face, same hair and same clothes (' + roupa + '), now in this new shot of that same place: ' + cena + ' ' + fim)
+    elif ela:
         p = ('Generate exactly ONE photorealistic vertical 9:16 image. The attached images are: first, the approved image of this woman (' + ref + '); second, her '
              'character sheet. Keep exactly ' + B29.DESC_V4 + '. Same woman, same face, same hair and same clothes (' + roupa + '), now in this new shot: ' + cena + ' '
              + fim)
@@ -387,8 +392,8 @@ def pcena(ref, cena, roupa, dinheiro=False, ela=True):
     return p
 
 
-def _pl(cena, acao, som, conf, conf_clip, dinheiro=False, dur=4, ela=True):
-    return dict(cena=cena, acao=acao, som=som, conf=conf, conf_clip=conf_clip, dinheiro=dinheiro, dur=dur, ela=ela)
+def _pl(cena, acao, som, conf, conf_clip, dinheiro=False, dur=4, ela=True, prev=False):
+    return dict(cena=cena, acao=acao, som=som, conf=conf, conf_clip=conf_clip, dinheiro=dinheiro, dur=dur, ela=ela, prev=prev)
 
 
 SONS_HOOK = ('o riser do 1º quadro até a fala, um whoosh em cada corte, o som da ação de cada clipe (o do próprio Muse), o som que sobe do m02 no último segundo '
@@ -412,10 +417,11 @@ HOOK3 = {
                 'She lifts the whole bed up on hidden hinges, like a storage bed, and a dark square opening with concrete steps going down appears in the floor '
                 'underneath it.', 'the creak of the hinges and a soft thud of the bed frame',
                 'de lado (3/4): a cama à esquerda e ela ajoelhada no chão à direita, ao lado da cama, o corpo inteiro fora dela (nada da cama passa na frente dela); as 2 mãos por baixo da beirada de madeira, na altura das coxas', 'ela levanta a cama inteira e aparece a abertura escura com a escada'),
-            _pl('RAW photo at night, seen from behind her and a little above: the bed stands raised on its hinges, and under it a square opening in the wooden floor '
-                'with concrete steps going down into the dark; she stands on the top step, looking down the stairs; a bare light bulb lights the first steps;',
+            _pl('RAW photo at night, seen from behind her and a little above: the same bed stands raised on its hinges, and right under it the same single square '
+                'opening with concrete steps going down into the dark, the only opening in the floor; the steps start right under the raised bed; she stands on the '
+                'top step inside this opening, looking down the stairs; there is no second hole, no second stairwell and no other opening anywhere in the floor;',
                 'She walks down the concrete steps, one step at a time, and goes below the floor line.', 'her footsteps on the concrete steps',
-                'a cama erguida, a abertura no chão e a escada de concreto descendo; ela no 1º degrau, de costas', 'ela desce a escada de concreto e some no chão'),
+                'a cama erguida e UMA abertura só, debaixo dela, com a escada de concreto (nenhum 2º buraco no chão); ela no 1º degrau, dentro dessa abertura, de costas', 'ela desce a escada de concreto e some no chão', prev=True),
             _pl('RAW photo of a long, narrow underground concrete corridor with bare light bulbs on the ceiling, already turned on, warm light; at the far end, a '
                 'large round steel vault door; she walks away from the camera toward the door, seen from behind;',
                 'She walks along the corridor toward the round steel vault door at the end.', 'her footsteps echoing in the concrete corridor',
@@ -802,12 +808,15 @@ def montar(nn):
                 img = f'{pre}-HOOK{j}-IMG'
                 ref = ref_ela if pl['ela'] else ref_lugar
                 nada = 'nada escrito' + (' além do que vem impresso nas notas' if pl['dinheiro'] else '')
+                prev = f'{pre}-HOOK{j-1}-FIM' if pl.get('prev') else None
                 etapas.append({'titulo': f'{num}. A imagem do {j}º plano do hook' + (' (com as notas de 100: só no Insta)' if pl['dinheiro'] else ''), 'nome': img,
-                               'tipo': 'img', 'anexar': (f'1º a {ref}; 2º a {FOLHA}' if pl['ela'] else f'só a {ref} (sem a folha: a Nora não aparece neste plano)'),
+                               'tipo': 'img', 'anexar': ((f'1º a {prev} (o último quadro do {pre}-HOOK{j-1}: eu te mando, ou pause no fim do clipe e tire o print); '
+                                                         f'2º a {ref}; 3º a {FOLHA}') if prev else
+                                                        f'1º a {ref}; 2º a {FOLHA}' if pl['ela'] else f'só a {ref} (sem a folha: a Nora não aparece neste plano)'),
                                'quadros': ((f'1 imagem por vez. Confira: a mesma Nora (o rosto da folha nova) e a mesma roupa ({v["roupa_pt"]}); {pl["conf"]}; 5 dedos em '
                                             f'cada mão; {nada}. Salve como {img}.') if pl['ela'] else
                                            f'1 imagem por vez. Confira: o mesmo lugar e os mesmos objetos; {pl["conf"]}; {nada}. Salve como {img}.'),
-                               'prompt': pcena(ref, pl['cena'], v['roupa'], pl['dinheiro'], pl['ela'])})
+                               'prompt': pcena(ref, pl['cena'], v['roupa'], pl['dinheiro'], pl['ela'], prev)})
                 num += 1
                 ref_lugar = img
                 if pl['ela']:
