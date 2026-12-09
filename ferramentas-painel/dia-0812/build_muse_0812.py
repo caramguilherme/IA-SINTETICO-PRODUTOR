@@ -266,9 +266,15 @@ VIRA1 = 'picks up the leftmost card, slowly turns it face up and holds it toward
 VIRA2 = 'turns the middle card face up in its place, beside the face-up one, so its picture is clearly visible ({})'.format(TOWERCURTO)
 ACOES = {
     'nora92': {
-        2: ('the crystal in her right hand swings in a small circle and then hangs still above the mat; her left hand touches the back of the leftmost face-down '
-            'card and goes back to rest on the table; her eyes go to the cards and back to the lens'),
-        3: f'her left hand {VIRA1} and rests beside it on the table; her eyes follow the card and come back to the lens',
+        # 09/12: no T02 e no T03 gerados, o Muse fez ela pegar a carta no T02, trocou o pêndulo de mão e dobrou a carta (uma na mão e outra na mesa)
+        # e no T03 a carta voou: o T02 sem tocar em carta nenhuma; o T03 vira a carta no lugar, sem tirá-la da mesa (LICOES, 09/12)
+        2: ('the crystal in her right hand swings in a small circle and then hangs still above the mat; her left hand stays flat on the table the whole clip '
+            'and touches nothing; every card stays face down exactly where it is, untouched: no card is lifted, turned or moved and no card appears; '
+            'her eyes go to the cards and back to the lens'),
+        3: (f'her left hand slides to the leftmost face-down card and turns it face up right where it lies, flipping it over sideways without lifting it off '
+            f'the table, so its picture is clearly visible ({FOOLCURTO}), then rests flat on the table beside it; there is only one Fool card in the scene and '
+            'it stays in its place on the table: no card is held up, thrown, doubled or moved, and no other card appears; the pendulum stays in her right '
+            'hand the whole clip and never changes hands; her eyes follow the card and come back to the lens'),
         4: ('her left hand points at the small round clock on the bookshelf behind her, then at the small blank paper slip on the table, and goes back to rest '
             'on the table; her eyes follow her hand and come back to the lens'),
         5: ('her left hand lifts her phone a few centimeters, its screen dark and blank, then sets it back face down exactly where it was; she looks at the '
