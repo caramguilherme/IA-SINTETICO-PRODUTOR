@@ -111,7 +111,6 @@ As seções 0 a 5 dizem o que ler, onde estamos e o que vale hoje. As instruçõ
   - 08/12, 19h: a call com o Alan Nicolas; 09/12 (quarta): outra call do Gustavo;
   - 13/12 (domingo): o prazo do story da ferramenta do Gustavo (o aluno já postou em 08/12; espera o acesso);
   - 12/12 (sábado): o portal 12:12;
-  - ~18/12: o fim do 1º mês do YouTube Premium que veio com o Ultra;
   - 21/12: o solstício, 17h50;
   - 23/12: a última lua cheia de 2026, em Câncer, 22h28;
   - 28/12 a 02/01: a virada para 2027.
