@@ -4,6 +4,25 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra.
 
 **Branch com tudo:** `claude/lucid-planck-zz5ob8` do repositório `caramguilherme/ia-sintetico-produtor`. A `main` foi igualada a ela em 04/12 ~15h, com o ok do aluno; mesmo assim, a sessão nova traz a branch, como abaixo, para pegar o que veio depois. **Se o clone for raso** (`git rev-parse --is-shallow-repository` dá `true`), a `main` e a branch parecem não ter ancestral comum: antes de comparar as 2, `git fetch --unshallow origin claude/lucid-planck-zz5ob8`.
 
+## 0-AGORA-0912b (09/12 ~15h30: a contatocaram assumiu; os 12 painéis que faltam publicados nela; valem estes links)
+
+O aluno: "continuar aqui". A branch já estava em dia. Os links da tiklojinhodogui dão "not found" nesta conta; os 12 painéis que ainda não foram ao ar (o nora93 ao nora98 e o aq03 ao aq08) foram gerados de novo pelo `build_muse_0812.py` (sem diferença no git), passaram nas 2 travas ("ERR: nenhum" e "falha: false") e foram publicados aqui. O nora92 e o aq09 já foram ao ar e não foram republicados. Para republicar no mesmo link: `publish_files` com o slug daqui e o `base_version` do `get_artifact`. O resto do que espera o aluno segue na seção 0-AGORA-0912 abaixo.
+
+| Painel | O quê | Link | Slug |
+|---|---|---|---|
+| nora93 | venda, copy do Muse; o lado Muse do teste do Dia 2 | https://claude.ai/artifact/EwDkvayxc8mhdTsVhFwKqR | 70d8d400-5d7f-4151-a689-0ff5e16021d0 |
+| nora94 | venda, copy do Muse | https://claude.ai/artifact/61Gbr8rZV6EMeXjafMvNPi | 28874ec1-ab35-41f0-b20c-9a10556feda1 |
+| nora95 | venda, copy do Muse | https://claude.ai/artifact/J9xzMh9pj9u89RuKQroxmT | 8aebcfd0-3ff5-48b5-8ca6-cadf9e7317ee |
+| nora96 | venda, copy do Muse | https://claude.ai/artifact/Kmj9npTuTBUnN5yo6uoED8 | 980332d5-e418-41ce-bf16-91677f6e71a3 |
+| nora97 | venda, copy do Muse | https://claude.ai/artifact/C8GgXKEoxGC1zh6ooCnjCu | 5a18654a-baf0-4560-930a-bde1c17dc412 |
+| nora98 | o controle do Dia 2 (o corpo A, com a ameaça no Insta) | https://claude.ai/artifact/AZFpP8AwB3vDjGJcUJVDCP | 4d632e09-7af9-4ef9-bf79-4e5c0bb87ad4 |
+| noraaq03 | aquecimento, copy do Muse (doc 23) | https://claude.ai/artifact/W6cYNYZYj737Ht1sDSpA9f | eba1a491-226b-4fc2-b285-22b7c8c68322 |
+| noraaq04 | aquecimento | https://claude.ai/artifact/BRDZMfXN3EitpkkMdorayq | 545cf9e4-5525-4edf-887d-33ec3e9bb90c |
+| noraaq05 | aquecimento | https://claude.ai/artifact/9aerCwnpmUJikBkzrN2AYh | 457bfa84-5621-496b-b4db-b65c8628394a |
+| noraaq06 | aquecimento | https://claude.ai/artifact/4sJJ4Eymu866oP36tKKYQu | 1f514327-e2c4-4f28-b28e-caea7f34cfd6 |
+| noraaq07 | aquecimento | https://claude.ai/artifact/RLMNrk1zHpXa3vv5f69w7v | c50f0464-24ef-44c5-8182-cdecc66621f9 |
+| noraaq08 | aquecimento | https://claude.ai/artifact/FXdurZi5tpLRXS6Qt7uhGm | 75a70071-398e-4100-af6a-034a36a90fd2 |
+
 ## 0-AGORA-0912 (09/12 ~02h: a tiklojinhodogui sai; a conta que entrar continua daqui, antes de tudo)
 
 O aluno, 09/12 ~01h55: "ta na hora de ir pra outra conta do claude… faz o comit, atualiza a branch, main, github, tudo… nao deixa nada pra tras"; e "nora92 postado insta 01h50 e face agora 01h55 (teste a/b)". A branch e a `main` foram igualadas no mesmo minuto, com o ok dele.
