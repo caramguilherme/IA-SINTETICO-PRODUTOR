@@ -46,3 +46,7 @@ O aluno: "ate aqui no claude, eu vou criar varias conversas, pra cada conversa f
 - **Uma conversa por assunto, aqui no Claude** (edição, métricas, copy e painel, mineração, Discord...), cada uma lendo a base e só os arquivos do seu assunto.
 - **Antes disso, quando ele pedir:** o pente fino dos documentos e das skills, para cada conversa saber o que ler, o que entregar e onde salvar sem depender do histórico das outras. Pendente, sem data.
 - **O cuidado:** a branch é uma só. 2 conversas mexendo ao mesmo tempo podem se atropelar; cada conversa traz a branch antes de mexer (`git fetch` e `git merge --ff-only`) e dá commit e push no fim de cada tarefa.
+
+## 6. 09/12/2026 ~18h05: a decisão do aluno sobre onde
+O aluno: "o negocio é criar agentes mesmo, no openboot, e la eu defino as regras de cada um, vc fica impossibilitando mt coisa kk". Os agentes vão para a plataforma de agentes que ele escolheu ("openboot"; a confirmar se é o OpenClaw, citado no PDF do Alan Nicolas e pelo gabrielbfrota em 23/11), e as regras de cada agente são dele. O meu papel: entregar, por agente, a instrução pronta para colar (o que faz, o que lê, o que entrega), tirada do `REGRAS-DA-NORA.md`, das skills e dos scripts daqui, com as decisões dele já aplicadas.
+
