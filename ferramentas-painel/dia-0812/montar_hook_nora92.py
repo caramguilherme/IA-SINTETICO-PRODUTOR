@@ -38,18 +38,20 @@ def montar(ultimo, nome, topo):
     sons = [('2026-12-05-m13-impacto-0,1s.m4a', 0.05, -2), ('2026-12-05-m13-subida-da-musica-0,4s.m4a', cuts[1], -11),
             ('2026-12-05-m13-coracao-2,0s.m4a', cuts[1] + 0.6, -11), ('2026-12-05-m13-riser-3,8s.m4a', cuts[4] - 0.08, -3),
             ('2026-12-05-m13-impacto-4,5s.m4a', cuts[3], -4), ('2026-12-05-m13-impacto-5,4s.m4a', cuts[4], -8),
-            ('2026-12-05-m13-whoosh-5,8s.m4a', dur - 0.15, -8)]
+            ('2026-12-05-m13-whoosh-5,8s.m4a', dur - 0.15, -8),
+            (R + '/sons/riser-nora.wav', cuts[4] - 0.05, 8)]  # o riser do m13 é fraco (a extração tem 0,6 s audível): o riser do pack, o escolhido pelo aluno em 12/11, sobe do corredor até a porta abrir
     labs, rel = ['[ac]'], []
     k0 = len(pl)
     for j, (arq, pico, db) in enumerate(sons):
-        ins += ['-i', G + arq]
-        ec, w = janelas_db(G + arq, hp=0); pk = int(ec.argmax()) * w; mxc = float(ec.max())
-        mx = float(janelas_db(G + arq)[0].max())
+        A = arq if arq.startswith('/') else G + arq
+        ins += ['-i', A]
+        ec, w = janelas_db(A, hp=0); pk = int(ec.argmax()) * w; mxc = float(ec.max())
+        mx = float(janelas_db(A)[0].max())
         ganho = min(REF + db - mx, -3 - mxc)
         ini = pico - pk
         cad = f'atrim=start={max(0, -ini):.3f},asetpts=PTS-STARTPTS,adelay={int(max(0, ini) * 1000)}:all=1,aresample=48000'
         fc.append(f'[{k0 + j}:a]{cad},volume={ganho:.1f}dB[s{j}]'); labs.append(f'[s{j}]')
-        rel.append(f'{arq}: pico em {pico:.2f} s, {db} dB da voz (ganho {ganho:.1f} dB)')
+        rel.append(f'{os.path.basename(arq)}: pico em {pico:.2f} s, {db} dB da voz (ganho {ganho:.1f} dB)')
     fc.append(''.join(labs) + f'amix=inputs={len(labs)}:normalize=0:duration=first,atrim=0:{dur:.4f},alimiter=limit=0.89[aout]')
     vlab = '[vc]'
     if topo:
