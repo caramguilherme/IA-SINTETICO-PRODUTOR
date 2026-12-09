@@ -1,0 +1,96 @@
+{
+ "keep": [
+  [
+   0.0,
+   3.3333333333333335
+  ],
+  [
+   5.416666666666667,
+   11.583333333333334
+  ],
+  [
+   12.166666666666666,
+   18.0
+  ],
+  [
+   19.583333333333332,
+   25.041666666666668
+  ]
+ ],
+ "cortes": [
+  [
+   3.337,
+   5.4270000000000005
+  ],
+  [
+   11.587,
+   12.148
+  ],
+  [
+   18.015,
+   19.565
+  ]
+ ],
+ "legenda": [
+  [
+   "Saint Michael is standing beside you",
+   0.0,
+   1.937
+  ],
+  [
+   "and he has not left yet",
+   1.937,
+   3.4036666666666666
+  ],
+  [
+   "He shows up when you are",
+   3.4036666666666666,
+   4.663666666666666
+  ],
+  [
+   "tired of fighting the same battle",
+   4.663666666666666,
+   6.923666666666666
+  ],
+  [
+   "especially as 2027 comes closer",
+   6.923666666666666,
+   9.541333333333334
+  ],
+  [
+   "Courage is not the absence of fear",
+   9.541333333333334,
+   12.060333333333334
+  ],
+  [
+   "It is standing up one more",
+   12.088333333333335,
+   13.748333333333333
+  ],
+  [
+   "time when you are tired",
+   13.748333333333333,
+   15.375000000000002
+  ],
+  [
+   "Follow me for the next message",
+   15.375000000000002,
+   16.784
+  ],
+  [
+   "and comment 111 if his reminder",
+   16.784,
+   20.084000000000003
+  ],
+  [
+   "reached you",
+   20.084000000000003,
+   20.791667
+  ]
+ ],
+ "t_tap": null,
+ "t_gancho": 3.217,
+ "hook_dur": 0.0,
+ "dur_final": 20.791667,
+ "video": "/tmp/claude-0/s/671738801547/scratchpad/aq04/final/noraaq04-final-FACE-legenda.mp4"
+}
