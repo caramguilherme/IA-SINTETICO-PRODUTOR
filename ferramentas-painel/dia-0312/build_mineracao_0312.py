@@ -393,6 +393,11 @@ def _pl(cena, acao, som, conf, conf_clip, dinheiro=False, dur=4, ela=True):
 
 SONS_HOOK = ('o riser do 1º quadro até a fala, um whoosh em cada corte, o som da ação de cada clipe (o do próprio Muse), o som que sobe do m02 no último segundo '
              'antes da fala (db −3) e o impacto no 1º quadro da fala')
+# 09/12 (o aluno: "sim" à troca): o hook do nora92 copia o m13 da mineração de 05/12 (a cama, a escada, o cofre), e leva os sons dele, nos mesmos tempos
+SONS_HOOK_NN = {'nora92': ('os sons do m13 da mineração de 05/12, o hook que ele copia, nos mesmos tempos ajustados aos 5 planos: o impacto no 1º quadro (db −2), '
+                           'a música subindo de ~0,4 a ~1,7 s (db −11), a batida de coração aos ~2 s (db −11), o riser de ~3,8 a ~4,8 s (db −3), 2 impactos '
+                           'aos ~4,4 e ~5,4 s (db −4 e −8) e o whoosh até a 1ª palavra (db −8), mais o som da ação de cada clipe (o do próprio Muse); '
+                           'você só põe a música no CapCut')}
 HOOK3 = {
     'nora92': dict(
         ia='a cama que se abre até o cofre (o hook 1 da 4ª resposta da outra IA; o mecanismo do m13 e do m24)',
@@ -948,7 +953,7 @@ def montar(nn):
         else:
             como_h = ('Eu guardo de 1 a 1,5 s de cada clipe e monto o hook (5 a 7 s) na frente do Insta'
                       + (' e da versão A do Face, com o final sem dinheiro' if h.get('face') else ' e da versão A do Face' if ab else ' (só no Insta: o Face vai sem o hook)')
-                      + f', com {SONS_HOOK} (regra 4c).')
+                      + f', com {SONS_HOOK_NN.get(nn, SONS_HOOK)} (regra 4c).')
         como_h += f' A voz do T01 entra ainda no último plano do hook (corte em J). O texto do topo “{h["texto"]}” só no hook do Insta.'
         linha_a = {'quando': 'A. Antes de tudo',
                    'texto': (f'Os clipes do hook ({", ".join(hook_todos)}) NÃO passam na FusionZ nem no CapCut: mande todos como saíram do Muse, junto com o '
