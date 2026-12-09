@@ -398,12 +398,15 @@ HOOK3 = {
         ia='a cama que se abre até o cofre (o hook 1 da 4ª resposta da outra IA; o mecanismo do m13 e do m24)',
         texto='WHEN THE MONEY COMES, STAY QUIET.',
         planos=[
-            _pl('RAW photo at night in a real lived-in American bedroom, from about one meter away at the height of her face: she kneels on the wooden floor at '
-                'the foot of her bed, both hands gripping the underside of the wooden bed frame, looking at the frame with a focused, secretive look and her lips '
-                'closed; a plain bed with a gray duvet and a nightstand with a lamp turned on; framed from her head to her knees; warm lamp light;',
+            _pl('RAW photo at night in a real lived-in American bedroom, seen from the side at a three-quarter angle, from about one and a half meters away: the bed '
+                'is on the left side of the frame, and she kneels on the wooden floor to the right of it, next to the side of the bed, with all of her in the '
+                'open floor space beside the bed, fully outside it; nothing of the bed passes in front of her, and the bed and she never overlap; she leans '
+                'forward and slides both hands under the lower edge of the wooden bed frame, at the height of her thighs, looking at the frame with a focused, '
+                'secretive look and her lips closed; a plain low bed with a gray duvet and a nightstand with a lamp turned on behind it; she is fully visible, '
+                'from head to knees, with the floor between her knees and the bed; warm lamp light;',
                 'She lifts the whole bed up on hidden hinges, like a storage bed, and a dark square opening with concrete steps going down appears in the floor '
                 'underneath it.', 'the creak of the hinges and a soft thud of the bed frame',
-                'ela ajoelhada no pé da cama, as 2 mãos segurando a madeira da cama por baixo', 'ela levanta a cama inteira e aparece a abertura escura com a escada'),
+                'de lado (3/4): a cama à esquerda e ela ajoelhada no chão à direita, ao lado da cama, o corpo inteiro fora dela (nada da cama passa na frente dela); as 2 mãos por baixo da beirada de madeira, na altura das coxas', 'ela levanta a cama inteira e aparece a abertura escura com a escada'),
             _pl('RAW photo at night, seen from behind her and a little above: the bed stands raised on its hinges, and under it a square opening in the wooden floor '
                 'with concrete steps going down into the dark; she stands on the top step, looking down the stairs; a bare light bulb lights the first steps;',
                 'She walks down the concrete steps, one step at a time, and goes below the floor line.', 'her footsteps on the concrete steps',
