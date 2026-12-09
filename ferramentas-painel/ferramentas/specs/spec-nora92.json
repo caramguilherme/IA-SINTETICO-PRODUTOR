@@ -1,0 +1,30 @@
+{
+ "entrada": "/tmp/claude-0/s/283680491018/scratchpad/c92/out-insta/nora92-legenda.mp4",
+ "saida": "/tmp/claude-0/s/283680491018/scratchpad/c92/out-insta/nora92-fala.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "sons_mineracao": "os sons do hook (o m13 de 05/12 e o riser-nora) já saem no nora92-hook-INSTA do montar_hook_nora92.py, juntado depois pelo juntar_hook_nora92.py; aqui, só o fim da linha (a subida da música e o impacto do m01)",
+ "sons": [
+  {
+   "arquivo": "galeria-mineracao/2026-12-03/2026-12-03-m01-subida-da-musica-91,1s.m4a",
+   "pico_em": 45.133,
+   "db": 0
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-03/2026-12-03-m01-impacto-91,5s.m4a",
+   "pico_em": 45.503,
+   "db": -1
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "seta",
+   "ini": 38.967,
+   "fim": 45.583,
+   "x": -285,
+   "y": -400,
+   "tamanho": 44
+  }
+ ]
+}
