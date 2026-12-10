@@ -68,6 +68,8 @@ def msg(gi):
         p = p[:m.start()] + 'MOVEMENT: ' + novo + p[m.end():]
         p = re.sub(r'\(clip \d+ of \d+\)', f'(clip {i} of {len(sel)})', p)
         corpo.append(f'Prompt {i} ({k}):\n{p}')
+    comum = comum.replace('real breathing, natural micro-pauses', 'natural micro-pauses that stay completely silent (no sighs, no audible breaths, no breathy sounds before, between or after the sentences)')
+    assert 'breathing' not in comum
     return img, cab + comum + '\n\n' + '\n\n'.join(corpo)
 
 secs = []
@@ -88,6 +90,6 @@ for i, (tit, t) in enumerate(secs):
 H.append('</body></html>')
 out = R / 'ferramentas-painel/dia-0812/nora93-correcao-takes.html'
 out.write_text('\n'.join(H))
-for w in ('touches the statue',):
+for w in ('touches the statue', 'real breathing'):
     assert all(w not in t for _, t in secs), w
 print('ok', out, [len(t) for _, t in secs])

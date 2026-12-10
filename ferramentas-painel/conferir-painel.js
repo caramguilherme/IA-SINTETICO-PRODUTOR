@@ -163,6 +163,14 @@ function regraSuspiro(f,P){
   voz.forEach(v=>{
     if(!/\(silent: no sighs, no audible breaths\)/.test(v))errs.push('regra 10.14: o prompt de consistência de voz não marca a pausa como "(silent: no sighs, no audible breaths)"');
     if(!/lips are perfectly synced to every word/.test(v))errs.push('regra 10.14: o prompt de consistência de voz não pede os lábios colados na fala');});
+  // 10/12 (regra 10.14 d; o nora93 saiu com suspiros): o perfil de voz da Central sem "real breathing" e com o "No sighs", do nora94 em diante e nos aquecimentos
+  if(aq||Number(m[1])>=94){
+    const perf=[];for(const sc of P.central.config||[])for(const c of sc.campos||[])if(/^Perfil de voz/.test(c.campo||''))perf.push(c.copiar||'');
+    if(!perf.length)errs.push('regra 10.14: falta o perfil de voz da Central');
+    perf.forEach(v=>{
+      if(/breathing/i.test(v))errs.push('regra 10.14: o perfil de voz da Central pede respiração ("breathing")');
+      if(!/No sighs, no audible breaths/.test(v))errs.push('regra 10.14: o perfil de voz da Central não pede "No sighs, no audible breaths…"');});
+  }
   return errs;
 }
 

@@ -314,6 +314,18 @@ def prompt_img(v):
 SEM_SUSPIRO = (' No sighs, no audible breaths between sentences, no breathy sounds before the first word: she starts speaking on the first frame. '
                'Her lips are perfectly synced to every word, opening and closing exactly with each syllable.')
 
+def voz_sem_suspiro(campo):
+    """10/12 (o aluno: "nos takes do nora93 sairam varios suspiros e respiraçoes antes e depois… do nora94 pra frente… corrigir"; regra 10.14 d):
+    o perfil de voz da Central pedia "real breathing" (Naturalness), o contrário da 10.14; sai, e entra o pedido sem suspiro."""
+    if 'No sighs, no audible breaths between sentences' in campo['copiar'] and 'breathing' not in campo['copiar']:
+        return
+    assert 'real breathing, natural micro-pauses' in campo['copiar']
+    campo['copiar'] = campo['copiar'].replace('real breathing, natural micro-pauses', 'natural micro-pauses that stay completely silent (no sighs, no audible breaths, no breathy sounds before, between or after the sentences)')
+    campo['copiar'] = campo['copiar'].replace('a natural pause before the key word', 'a natural, silent pause before the key word')
+    campo['copiar'] += SEM_SUSPIRO
+    assert 'breathing' not in campo['copiar']
+
+
 
 def montar(nn):
     v = dict(V[nn])
@@ -388,6 +400,8 @@ def montar(nn):
                 assert 'a small natural pause before the key word' in campo['copiar']
                 campo['copiar'] = campo['copiar'].replace('a small natural pause before the key word', 'a small natural pause before the key word (silent: no sighs, no audible breaths)')
                 campo['copiar'] += SEM_SUSPIRO
+            if campo['campo'].startswith('Perfil de voz') and nn not in ('nora90', 'nora91'):
+                voz_sem_suspiro(campo)
             if campo['campo'].startswith('LIVRE'):
                 campo['valor'] = f'colar o texto abaixo (a imagem: {nome_img}; a Nora {v["lugar_pt"]}, de {v["roupa_pt"]})'
                 if v['enquadre'] != 'from the waist up':

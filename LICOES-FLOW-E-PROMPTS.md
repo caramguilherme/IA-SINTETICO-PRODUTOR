@@ -1044,3 +1044,8 @@ O 3º plano do hook do nora93 (`MATERIAIS-NORA93/hook-plano3-errado-igreja.webp`
 - No T02 e no T05, o MOVEMENT dizia "her hands stay pressed together in prayer" e "every card stays face down… untouched", e mesmo assim ela virou uma carta durante a fala (no T05, pegou a The Fool, que virou outra). No T06, "the middle card" não bastou: ela pegou a da esquerda, a única já virada.
 - **O que fazer:** nos takes sem carta, "her hands… for the WHOLE clip and never move down toward the floor; she never touches, lifts, turns, slides or moves any card"; no take que vira, nomear a carta que NÃO se toca ("The LEFT card is The Fool… she never touches it") e virar "like turning the page of a book: its other edge stays on the floor"; e dizer como as cartas ficam no fim.
 - **Também:** nos takes da imagem C, a The Fool virou "The Magician" no rótulo: travar o nome e a figura das cartas viradas em todo take que as mostra.
+
+## 10/12/2026 ~15h20, os suspiros do nora93: o perfil de voz pedia respiração
+- O aviso do Muse e o prompt de consistência de voz pediam "No sighs, no audible breaths" (regra 10.14), mas o perfil de voz da Central, colado em todo vídeo, dizia "Naturalness: … real breathing, natural micro-pauses". As 2 ordens brigavam, e o Muse fez as respirações antes e depois das falas.
+- **O conserto:** o perfil de voz pede as micropausas em silêncio e leva o "No sighs…" no fim (10.14 d, com trava). Os 10 painéis que faltam (nora94 a nora98, aq03, aq05 a aq08) republicados nos mesmos links. No nora93, os suspiros eu corto na edição.
+

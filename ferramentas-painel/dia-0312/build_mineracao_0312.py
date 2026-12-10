@@ -895,6 +895,8 @@ def montar(nn):
                 campo['copiar'] = campo['copiar'].replace('a small natural pause before the key word',
                                                           'a small natural pause before the key word (silent: no sighs, no audible breaths)')
                 campo['copiar'] += BFG.SEM_SUSPIRO
+            if campo['campo'].startswith('Perfil de voz'):
+                BFG.voz_sem_suspiro(campo)
             if campo['campo'].startswith('LIVRE'):
                 campo['valor'] = f'colar o texto abaixo (a imagem: {nome_img}; a Nora {v["lugar_pt"]}, de {v["roupa_pt"]})'
                 assert 'from the waist up' in campo['copiar']
