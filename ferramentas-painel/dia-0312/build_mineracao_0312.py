@@ -450,22 +450,22 @@ HOOK3 = {
                 'She lifts the front cover of the air conditioner up with both hands.', 'the plastic click of the cover',
                 'ela em pé na cadeira preta, as 2 mãos no ar-condicionado branco na parede; São Miguel no chão, no círculo de velas, lá embaixo',
                 'ela levanta a tampa da frente do ar-condicionado'),
-            _pl('RAW photo, close-up from below of the open white air conditioner: instead of a filter, it is packed tight with folded hundred-dollar bills; her two '
+            _pl('RAW photo, in the same dining area of her own home as the previous image (the same light-gray wall, the same dark wood floor, the tall dark wooden hutch and the black wooden dining chair; an ordinary house, never a church, chapel or museum), close-up from below of the open white air conditioner on her light-gray wall: instead of a filter, it is packed tight with folded hundred-dollar bills; her two '
                 'hands grip the edge of the filter frame;',
                 'She pulls the filter frame out and folded bills start slipping out and falling.', 'the rustle of paper bills',
                 'o close do ar-condicionado aberto, cheio de notas de 100 dobradas; as 2 mãos dela na grade do filtro', 'ela puxa a grade e as notas começam a cair',
                 dinheiro=True),
-            _pl('RAW photo, low angle from the floor next to the statue of Saint Michael: hundred-dollar bills flutter down through the air from the air conditioner '
+            _pl('RAW photo, in the same dining area of her own home as the previous image (the same light-gray wall, the same dark wood floor, the tall dark wooden hutch and the black wooden dining chair; an ordinary house, never a church, chapel or museum), low angle from the floor next to the same small colorful Saint Michael statue as in the previous image (about 30 cm tall, white wings, red cape), inside the ring of small lit tealight candles: hundred-dollar bills flutter down through the air from the air conditioner '
                 'high on the wall; she stands upright with both feet flat on the seat of the black chair (never on the rungs below the seat), looking up at them;',
                 'More bills flutter down slowly through the air.', 'the soft rustle of falling bills',
                 'de baixo, do chão ao lado de São Miguel: as notas de 100 caindo do ar-condicionado; ela na cadeira, olhando para cima',
                 'mais notas caindo devagar', dinheiro=True),
-            _pl('RAW photo, close-up of the statue of Saint Michael on the floor inside the ring of small lit tealight candles, each with a small real flame; '
+            _pl('RAW photo, in the same dining area of her own home as the previous image (the same light-gray wall, the same dark wood floor, the tall dark wooden hutch and the black wooden dining chair; an ordinary house, never a church, chapel or museum), close-up of the same small colorful Saint Michael statue as in the previous image (about 30 cm tall, white wings, red cape), on the dark wood floor inside the ring of small lit tealight candles, each with a small real flame; '
                 'hundred-dollar bills land on the floor around the ring and in front of it, never covering the statue and never touching the flames;',
                 'Bills keep landing softly on the floor around the ring of candles; the flames stay small and steady.', 'the soft rustle of bills landing',
                 'o close de São Miguel no círculo de velas, sem a Nora; as notas caem em volta e na frente, SEM cobrir a estátua e SEM tocar as chamas',
                 'as notas caem em volta das velas; as chamas ficam pequenas e paradas', dinheiro=True, ela=False),
-            _pl('RAW photo, wide shot from a little higher: the air conditioner high on the wall still lets bills fall; she kneels on the floor, centered, behind '
+            _pl('RAW photo, in the same dining area of her own home as the previous image (the same light-gray wall, the same dark wood floor, the tall dark wooden hutch and the black wooden dining chair; an ordinary house, never a church, chapel or museum), wide shot from a little higher: the white air conditioner high on her light-gray wall still lets bills fall; she kneels on the floor, centered, behind '
                 'the statue and the candles, both hands pressed together in prayer, her eyes closed and her head slightly bowed; hundred-dollar bills lie on the '
                 'floor around her;',
                 'She slowly raises her face toward the falling bills and opens her eyes.', 'the soft rustle of falling bills',

@@ -1036,3 +1036,6 @@ O T04 do nora93 e o T05 do nora97 pediam "touches the statue (gently) with her f
 
 ## 10/12/2026 ~00h35: "stands on the chair" pôs os pés na travessa de baixo
 Na imagem do 1º plano do hook do nora93 (`MATERIAIS-NORA93/hook-plano1-errado-cadeira.webp`), o Muse pôs a Nora com os pés na travessa debaixo do assento, uma posição em que ninguém fica sem cair (o aluno: "impossivel se apoiar ali e nao cair"). "Stands on the chair" não disse onde. Agora o prompt diz: "both bare feet flat on the flat wooden seat… never on the rungs or crossbars below the seat, her legs straight". Em todo prompt com alguém em cima de um móvel, dizer a parte exata em que o pé fica e a postura do corpo.
+
+## 10/12/2026 ~00h50: o plano do hook sem o lugar foi parar numa igreja
+O 3º plano do hook do nora93 (`MATERIAIS-NORA93/hook-plano3-errado-igreja.webp`) dizia "low angle from the floor next to the statue of Saint Michael", sem o lugar: o Muse fez uma estátua grande de pedra, numa igreja. A imagem anexada era só a da Nora (o ramo sem o "prev" do `pcena`), que não trava o lugar. Conserto: cada plano diz a mesma sala da casa dela, com a parede, o piso e os móveis, "never a church, chapel or museum", e o objeto do tamanho dele.
