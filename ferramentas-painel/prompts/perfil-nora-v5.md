@@ -1,0 +1,13 @@
+# A foto de perfil da Nora com ~40 anos (a nora-v5; 10/12/2026 ~00h45, pedido do aluno)
+
+O aluno: "a foto de perfil da nora, no face e insta, esta com ela mais nova. preciso de um prompt pra usar o blueprint atual, dela mais velha, pra gerar uma foto de perfil".
+
+**De onde vem:** o prompt da foto de perfil da v4 (`perfil-e-story-nora-v4.md`) com a descrição da v5 (`MATERIAIS-NORA-V5/PROMPTS.md`, o prompt 1): ~40 anos, o cabelo na altura dos ombros, a pele real, as linhas finas. Outra blusa (a v4 usou a bege; a v5, a verde-sálvia): um suéter cinza-claro.
+
+**No Muse:** anexar 1º a `nora-v5-blueprint` e 2º a `nora-v5-foto`; 1 imagem por mensagem; para ter opções: "Generate it again, exactly the same prompt, one new version." Eu confiro antes de trocar (a mesma Nora, ~40, não mais velha, sem cara de modelo).
+
+```
+Generate exactly ONE photorealistic square 1:1 image. The attached images are: first, the character sheet of this woman; second, her approved photo. Keep exactly the same woman as in both images: the same face shape, her warm hazel-brown eyes (never blue, gray or green), eyebrows, nose, lips, her many natural freckles across the nose and cheeks, her golden blonde wavy hair with natural highlights and slightly darker roots, worn shoulder-length and casually styled, with a few loose flyaway strands, her small gold hoop earrings and her thin gold pendant necklace. She looks around 40 years old, an ordinary real American woman and not a model, with visible fine lines at the corners of her eyes, a few soft expression lines around her mouth, visible pores and almost no makeup; do not copy the sheet layout, the labels or the white background. Close-up portrait from just above the top of her head down to her shoulders, centered, her face filling most of the frame and placed exactly in the middle of the image, because it will be cropped into a circle. She wears a plain soft light-gray knit sweater with no logo. A warm, genuine, friendly smile, looking straight into the camera, like a kind friend you trust. Behind her, a bright, cozy American living room in soft natural window light from the side, a white wall, a bookshelf and a green plant slightly out of focus. Looks exactly like a real casual iPhone portrait photo, natural colors, not a studio photo; never smooth, retouch or beautify her face, no airbrush; she must not look older than about 40; no glow, no sparkle, no light effect; no hands in the frame; no text, no logo and no watermark anywhere; photorealistic, unretouched, square 1:1.
+```
+
+**Como trocar:** o passo a passo de 09/10 no `perfil-e-story-nora-v4.md` (no Insta, pelo GeeLark com a proxy conferida, e sair; na Página, "Atualizar foto", sem "Tornar temporária").
