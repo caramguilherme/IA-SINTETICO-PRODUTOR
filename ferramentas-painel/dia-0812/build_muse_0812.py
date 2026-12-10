@@ -297,7 +297,7 @@ ACOES = {
         1: 'she glances down at the statue in front of her for a moment and then looks back into the lens with a calm, serious look; her hands stay in prayer',
         2: f'her hands stay pressed together in prayer the whole clip; {INTOCADAS}; she lowers her eyes to the cards and raises them back to the lens',
         3: f'she lowers her hands and her right hand {FOOL3("floor")}; then she brings her hands back together in prayer',
-        4: ('she touches the statue gently with her fingertips, then points at the face-up card on the floor without touching it, and brings her hands back '
+        4: ('she points toward the statue without touching it, then points at the face-up card on the floor without touching it, and brings her hands back '
             'together in prayer; her eyes follow her hand and come back to the lens'),
         5: 'her hands stay pressed together in prayer; she closes her eyes for a moment, then opens them and looks into the lens',
         6: f'she lowers her hands and her right hand {TOWER6("floor")}; then she brings her hands back together in prayer',
@@ -336,7 +336,7 @@ ACOES = {
         2: f'her hands stay pressed together in prayer the whole clip; {INTOCADAS}; she lowers her eyes to the cards and raises them back to the lens',
         3: f'she lowers her hands and her right hand {FOOL3("floor")}; then she brings her hands back together in prayer',
         4: ('she points at the statue in front of her and brings her hands back together in prayer; her eyes follow her hand and come back to the lens'),
-        5: 'she points at the face-up card on the floor without touching it, then touches the statue with her fingertips, and brings her hands back together in prayer',
+        5: 'she points at the face-up card on the floor without touching it, then points toward the statue without touching it, and brings her hands back together in prayer',
         6: f'she lowers her hands and her right hand {TOWER6("floor")}; then she brings her hands back together in prayer',
         7: ('she rests her fingertips beside the two face-up cards for a moment, then brings her hands back together in prayer and looks into the lens with a '
             'relieved look'),
