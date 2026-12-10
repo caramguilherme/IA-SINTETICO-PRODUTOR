@@ -1937,3 +1937,9 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **O aq04-FACE (~14 h):** 66 views, 1 seguidor, 10 s de média (a mais alta dos aquecimentos), 21 views de 3 s (31,8%), +0,2x. Abaixo do aq09 com ~21 h (761), mas com mais tempo de vista; a régua de 24 h é às ~23h47.
 - **Na mesma tela:** o aq09 em 772 (+0,9x, 4 seguidores), o aq02 531, o aq01 214, o nora91 103, o nora90 52. O story do Face de 00h03 aparece com 0 (a Biblioteca não conta o story).
 - **Falta:** o nora92 no Insta (24 h às 01h50 de hoje) e o aq04 no Insta.
+
+## 10/12/2026 ~14h: o nora92 no Insta com ~36 h (prints do aluno; a curva dele: 41/7/3)
+- **112 views, 3 s de média, skip 59,3%, 0 seguidor, 0 visita, 0 salvo e 0 compartilhamento.** EUA 34,8% e Índia 5,4% (o horário da madrugada segurou a plateia), 45+ 48,2%.
+- **A forma é HOOK (`ler_curva.py`), e a queda cai dentro do hook mudo:** 41% aos 3 s e 7% aos 8 s; a voz do T01 só entra aos 6,1 s (o hook tem 6,9 s). Dos que passaram dos 3 s, 83% saíram antes dos 8 s. Para comparar, sem hook mudo: o aq09 52/34 (a fala desde o 1º quadro), o nora91 46/15, o nora81 48,7/40.
+- **A leitura:** o hook visual de ~7 s, sem a voz, não segurou nesta conta (1 vídeo; no Face, o aviso de IA mistura a leitura). A mineração de 05/12 também tem hooks de ~6 s sem voz, mas a conta da Nora não é a deles.
+- **Proposta (espera o ok):** no nora93 e no nora98 (os 2 do Dia 2, o mesmo tratamento, para a copy seguir comparável), a voz do T01 entra mais cedo, por cima do hook (o corte em J longo, a voz a partir de ~1,5 a 2 s), só na edição, sem gerar nada de novo.
