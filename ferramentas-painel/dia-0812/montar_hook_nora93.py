@@ -70,6 +70,7 @@ def montar(ultimo, nome, topo):
                     f'{OUT}/{nome}.mp4'], check=True)
     return dict(nome=nome, dur=round(dur, 3), cortes=[round(c, 3) for c in cuts], ref_voz=round(REF, 1), sons=rel)
 os.makedirs(OUT, exist_ok=True)
-rel = [montar(None, 'nora93-hook-INSTA', ['MONEY IS ABOUT', 'TO FALL.', '[STAY QUIET.]'])]
+# 10/12 ~15h30: o topo é o do Muse (o documento 20; o painel), e não o da 4ª resposta da outra IA (o 1º hook saiu com o antigo; erro meu)
+rel = [montar(None, 'nora93-hook-INSTA', ["DON'T TELL ANYONE", '[WHAT FELL TODAY.]'])]
 json.dump(rel, open(f'{OUT}/relatorio.json', 'w'), ensure_ascii=False, indent=1)
 print(json.dumps(rel, ensure_ascii=False, indent=1))

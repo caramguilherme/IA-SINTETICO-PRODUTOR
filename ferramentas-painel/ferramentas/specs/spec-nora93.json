@@ -1,0 +1,19 @@
+{
+ "entrada": "/tmp/claude-0/s/671738801547/scratchpad/n93e/out-insta/nora93-legenda.mp4",
+ "saida": "/tmp/claude-0/s/671738801547/scratchpad/n93e/out-insta/nora93-fala.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "sons_mineracao": "os sons do hook (o riser lento e o metálico do aluno, os whooshes, o som da ação e o som que sobe do m02) já saem no nora93-hook-INSTA do montar_hook_nora93.py, juntado depois pelo juntar_hook_nora93.py; no meio e no fim, nenhum (a linha do nora93 no ONDE-ENTRAM-OS-SONS)",
+ "sons": [],
+ "itens": [
+  {
+   "tipo": "seta",
+   "ini": 33.42,
+   "fim": 39.292,
+   "x": -285,
+   "y": -400,
+   "tamanho": 44
+  }
+ ]
+}
