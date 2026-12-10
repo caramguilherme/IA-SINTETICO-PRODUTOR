@@ -679,6 +679,12 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Sai** `nora93-hook-INSTA.mp4`, pelo `ferramentas-painel/dia-0812/montar_hook_nora93.py`. O Face do nora93 vai sem o hook.
 - **10/12 ~14h05, a voz por cima do hook (o aluno: "Voz no hook"):** na junção com o montado, a voz do T01 entra a ~2 s do hook (o corte em J longo), com o riser, os whooshes e o som que sobe abaixados por baixo da voz; vale também para o nora98.
 
+### 10/12/2026 ~14h35: os 11 takes do nora93 conferidos (o 1º lote)
+- **Certos:** T01, T03, T04, T09, T10, T11 (as falas palavra por palavra pelo Whisper). O T03 vira a The Fool depois da fala e levanta a carta até ~20 cm (6,5 a 7,2 s), no mesmo lugar e sem trocar a carta: fica. O T11 baixa as mãos no colo depois da fala (8,5 s): eu corto.
+- **Errados, gerar de novo (obrigatório):** T02 (ela vira a 1ª carta durante a fala; o take não toca em carta); T05 (pega a The Fool e ela vira outra carta, durante a fala); T06 (pega a The Fool em vez da do meio, ela vira The Tower, vai para o meio, e a 1ª fica virada para baixo).
+- **Opcional:** T07, T08, T09 e T10 (imagem C): a 1ª carta, The Fool na imagem, aparece com o rótulo "THE MAGICIAN" (e "THE KNIGHT" no T10), e no T08 a figura é de roupa vermelha. Pequeno na tela do celular.
+- **As mensagens de correção:** `ferramentas-painel/dia-0812/nora93-correcao-takes.html` (https://claude.ai/artifact/LN359GfHmFnqJKjSm3qwbg), do `build_correcao_nora93.py`: no T02 e no T05, as mãos em oração o clipe inteiro, sem tocar nenhuma carta; no T06, só a carta do MEIO, virada como página de livro, com a outra borda no chão, e a The Fool nunca tocada; nos opcionais, a trava das 2 cartas viradas.
+
 ## story do nora93 (10/12/2026 ~00h20, na contatocaram)
 - `ferramentas-painel/dia-0812/story-nora93-1012.jpg` (a foto do aluno, a d0812-oracao-IMG do painel: ajoelhada, as mãos em oração, São Miguel no meio das velinhas, as 3 cartas viradas), pelo `texto_story_nativo.py --topo 0.50 --tamanho 0.037`: "What would peace feel like in your life?" (branco) e "Your three cards are waiting 👇" (coral), de 50% a 58,6% da altura, na blusa, logo abaixo das mãos; o adesivo "PICK 3 CARDS" a ~61%, no centro. O texto é o do painel do nora93. STORYIG no Insta, FACE no Face, com o rótulo de IA (6.1, 7.0).
 

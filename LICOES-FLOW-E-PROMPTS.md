@@ -1039,3 +1039,8 @@ Na imagem do 1º plano do hook do nora93 (`MATERIAIS-NORA93/hook-plano1-errado-c
 
 ## 10/12/2026 ~00h50: o plano do hook sem o lugar foi parar numa igreja
 O 3º plano do hook do nora93 (`MATERIAIS-NORA93/hook-plano3-errado-igreja.webp`) dizia "low angle from the floor next to the statue of Saint Michael", sem o lugar: o Muse fez uma estátua grande de pedra, numa igreja. A imagem anexada era só a da Nora (o ramo sem o "prev" do `pcena`), que não trava o lugar. Conserto: cada plano diz a mesma sala da casa dela, com a parede, o piso e os móveis, "never a church, chapel or museum", e o objeto do tamanho dele.
+
+## 10/12/2026 ~14h35, o Muse mexe nas cartas mesmo quando o take diz "as mãos em oração" (nora93)
+- No T02 e no T05, o MOVEMENT dizia "her hands stay pressed together in prayer" e "every card stays face down… untouched", e mesmo assim ela virou uma carta durante a fala (no T05, pegou a The Fool, que virou outra). No T06, "the middle card" não bastou: ela pegou a da esquerda, a única já virada.
+- **O que fazer:** nos takes sem carta, "her hands… for the WHOLE clip and never move down toward the floor; she never touches, lifts, turns, slides or moves any card"; no take que vira, nomear a carta que NÃO se toca ("The LEFT card is The Fool… she never touches it") e virar "like turning the page of a book: its other edge stays on the floor"; e dizer como as cartas ficam no fim.
+- **Também:** nos takes da imagem C, a The Fool virou "The Magician" no rótulo: travar o nome e a figura das cartas viradas em todo take que as mostra.
