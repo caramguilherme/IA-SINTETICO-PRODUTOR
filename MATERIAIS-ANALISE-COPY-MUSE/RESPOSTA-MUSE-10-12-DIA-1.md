@@ -22,3 +22,8 @@ Registro: o aq09 não conta como Dia 1 estrito (o nora92 foi em 09/12, o aq09 em
 - **Sem prova:** "os 3 signos não escolhem geografia" e "o Instagram do nicho puxa Índia em todos os formatos". Os nossos aquecimentos dizem o horário sim, mas não limpo: o aq01 (3 signos, ~00h12) teve 24,7% de EUA e 13,2% de Índia; o aq02 (1 signo, 14h45, de dia) teve 13,4% de EUA e a Índia fora do top 3. O de dia sem a Índia em cima (o aq02) não encaixa no "é o horário"; o de madrugada (aq01) encaixa.
 - **O "competindo":** o nora93 iria às 02h30–3h, não à ~0h; mesmo assim, o nora98 (o controle) cairia de manhã, fora da janela, e o par do Dia 2 deixaria de ser comparável. Esperar mantém o par nos horários do plano (22h e 01h).
 - **A minha recomendação:** esperar, como ele diz.
+
+## A 2ª troca (10/12 ~00h20, colada pelo aluno)
+O aluno ao Muse: "o nora93 vai ser postado por volta das 02h da manha do dia 10/12 e o nora98 vai ser postado por volta das 02h da manha do dia 11/12".
+O Muse: anotado nos arquivos dele (plano, agenda, resultados); os 2 no slot das ~02h, na janela de mais EUA; o par em 2 noites seguidas, no mesmo horário; o slot das 22h não é testado; os Dias 3 a 7 andam 1 dia ("Dia 3 passa a ser 11/12"); antes do nora93: o rótulo de IA nas 2 redes, o story no ar, no Face a versão sem hook como post normal; a curva do nora92 às ~01h50.
+**Conferência:** bate com o que o aluno decidiu e com o painel do nora93 (o story, o "PICK 3 CARDS", o Face sem hook). **Falta nele:** o story postado às ~00h07 de 10/12 vence antes do nora98 (02h de 11/12): repostar antes. **A ver:** "Dia 3 = 11/12" — o nora98 sai às 02h de 11/12; o 1º vídeo do Dia 3 vai na madrugada de 12/12, se seguir o mesmo slot.
