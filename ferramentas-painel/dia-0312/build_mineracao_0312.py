@@ -444,7 +444,7 @@ HOOK3 = {
         ia='o ar-condicionado cheio de notas que chovem sobre São Miguel (o hook 4 da 4ª resposta da outra IA; o mecanismo do m21)',
         texto='MONEY IS ABOUT TO FALL. STAY QUIET.',
         planos=[
-            _pl('RAW photo in daylight in the same dining area: she stands on the black wooden dining chair, reaching up with both hands to a white wall-mounted split '
+            _pl('RAW photo in daylight in the same dining area: she stands upright with both bare feet flat on the flat wooden seat of the black wooden dining chair (the part where a person sits, never on the rungs or crossbars below the seat), her legs straight, reaching up with both hands to a white wall-mounted split '
                 'air conditioner high on the light-gray wall; on the floor below, the statue of Saint Michael inside the ring of small lit tealight candles, each '
                 'with a small real flame; seen from a little below, framed from her knees up;',
                 'She lifts the front cover of the air conditioner up with both hands.', 'the plastic click of the cover',
@@ -456,7 +456,7 @@ HOOK3 = {
                 'o close do ar-condicionado aberto, cheio de notas de 100 dobradas; as 2 mãos dela na grade do filtro', 'ela puxa a grade e as notas começam a cair',
                 dinheiro=True),
             _pl('RAW photo, low angle from the floor next to the statue of Saint Michael: hundred-dollar bills flutter down through the air from the air conditioner '
-                'high on the wall; she stands on the chair, looking up at them;',
+                'high on the wall; she stands upright with both feet flat on the seat of the black chair (never on the rungs below the seat), looking up at them;',
                 'More bills flutter down slowly through the air.', 'the soft rustle of falling bills',
                 'de baixo, do chão ao lado de São Miguel: as notas de 100 caindo do ar-condicionado; ela na cadeira, olhando para cima',
                 'mais notas caindo devagar', dinheiro=True),

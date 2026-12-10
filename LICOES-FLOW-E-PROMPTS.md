@@ -1033,3 +1033,6 @@ O Flow bateu o limite de geração de imagens, e o aluno gerou a imagem do nora8
 
 ## 10/12/2026 ~00h30: "tocar a estátua" também é 10.15 (b)
 O T04 do nora93 e o T05 do nora97 pediam "touches the statue (gently) with her fingertips". A 10.15 (b) fala de carta, mas o risco é o mesmo com qualquer objeto: o Muse lê o toque como pegar ou mexer. Troquei por "points toward the statue without touching it". A trava do `conferir-painel.js` não pegou, porque procura o toque só nas cartas; ao montar um painel, procurar também "touch" fora de "without touching".
+
+## 10/12/2026 ~00h35: "stands on the chair" pôs os pés na travessa de baixo
+Na imagem do 1º plano do hook do nora93 (`MATERIAIS-NORA93/hook-plano1-errado-cadeira.webp`), o Muse pôs a Nora com os pés na travessa debaixo do assento, uma posição em que ninguém fica sem cair (o aluno: "impossivel se apoiar ali e nao cair"). "Stands on the chair" não disse onde. Agora o prompt diz: "both bare feet flat on the flat wooden seat… never on the rungs or crossbars below the seat, her legs straight". Em todo prompt com alguém em cima de um móvel, dizer a parte exata em que o pé fica e a postura do corpo.
