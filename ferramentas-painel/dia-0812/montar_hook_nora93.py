@@ -37,13 +37,16 @@ def montar(ultimo, nome, topo):
     fc.append(''.join(f'[v{i}]' for i in range(len(pl))) + f'concat=n={len(pl)}:v=1:a=0[vc]')
     fc.append(''.join(f'[a{i}]' for i in range(len(pl))) + f'concat=n={len(pl)}:v=0:a=1[ac]')
     # os sons do m13, com o pico no tempo do hook (os tempos do m13 ajustados aos 5 planos)
-    sons = [(R + '/sons/riser-nora.wav', dur - 0.1, 6)]
+    # os 2 risers do aluno (os de outubro; 10/12: "vc nao ta usando o som do riser certo"): o lento sobe pelo hook e termina no corte para a fala;
+    # o metálico marca a revelação, a chuva de notas (o corte para o plano 3)
+    sons = [(R + '/sons/riser sound effect (aluno).mp3', dur - 0.1, 4), (R + '/sons/Riser Metallic Sound Effect shorts (aluno).mp3', cuts[2], 0)]
     sons += [(R + '/sons/whoosh-nora.wav', c, -8) for c in cuts[1:]]
     sons += [(R + '/sons/galeria-mineracao/2026-12-03/2026-12-03-m02-som-que-sobe-4,4s.m4a', dur - 0.15, -3)]
     labs, rel = ['[ac]'], []
     k0 = len(pl)
     for j, (arq, pico, db) in enumerate(sons):
         A = arq if arq.startswith('/') else G + arq
+        assert not ('riser' in A.lower() and '(aluno)' not in A), f'regra 12.4a: o riser {A} não é um dos 2 do aluno'
         ins += ['-i', A]
         ec, w = janelas_db(A, hp=0); pk = int(ec.argmax()) * w; mxc = float(ec.max())
         mx = float(janelas_db(A)[0].max())

@@ -45,7 +45,10 @@ COM_ESTILO = False
 SONS_DIR = os.path.join(AQUI, 'sons')
 # Escolhidos pelo aluno em 12/11 ~13h40 (teste de 5 risers e 3 impacts no nora55): riser = o 2 (orquestra dramática, tensão que explode no
 # fim), riser-lento = o 4 (o "riser sound effect" de outubro do aluno), alternados entre posts seguidos da mesma rede; impact = o B ajustado.
-SONS = {'riser': ('riser-nora.wav', 0), 'riser-lento': ('riser-lento-nora.wav', 0), 'impact': ('impact-nora.wav', 1),
+# 10/12/2026 (regra 12.4a; o aluno: "vc nao ta usando o som do riser certo, ja falei isso mais de uma vez"): o riser é sempre um dos 2 do aluno, o lento
+# ("riser" e "riser-lento") e o metálico ("riser-metalico", na revelação); o riser-nora.wav (Mixkit 632) saiu.
+SONS = {'riser': ('riser sound effect (aluno).mp3', 0), 'riser-lento': ('riser sound effect (aluno).mp3', 0),
+        'riser-metalico': ('Riser Metallic Sound Effect shorts (aluno).mp3', 0), 'impact': ('impact-nora.wav', 1),
         'whoosh': ('whoosh-nora.wav', -8), 'sparkle': ('sparkle-nora.wav', -12)}
 
 
@@ -235,6 +238,8 @@ def filtros_sons(sp, idx0):
     ref = None
     for j, s in enumerate(sp['sons']):
         arq, db_pad = SONS[s['som']] if s.get('som') in SONS else (s['arquivo'], -10)
+        if 'riser' in arq.lower() and '(aluno)' not in arq:
+            sys.exit(f'regra 12.4a: o riser {arq} não é um dos 2 do aluno (riser sound effect e Riser Metallic): troque na spec')
         arq = arq if os.path.isabs(arq) else os.path.join(SONS_DIR, arq)
         pe = s['pico_em']
         if isinstance(pe, str) and pe.startswith('corte'):  # "corte" ou "corte-0.08" (antes do corte)

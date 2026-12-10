@@ -3,6 +3,8 @@
 Pedido do aluno (12/11 ~13h): "quem vai pôr o riser é você"; ele só monta no CapCut o vídeo cortado, o pré-gancho e a música.
 Regras: Clone R34 e R13 (`CLONE-DO-GUSTAVO-RESPOSTAS.md`); mapa de momentos em `COMUNIDADE-E-ESTRATEGIA.md` (12/11 ~12h55).
 
+**Desde 10/12/2026 (regra 12.4a; o aluno: "vc nao ta usando o som do riser certo, ja falei isso mais de uma vez"):** o riser é sempre um dos 2 do aluno: o `riser sound effect (aluno).mp3` ("riser" e "riser-lento" na spec; sobe pelo hook e termina no corte para a fala) e o `Riser Metallic Sound Effect shorts (aluno).mp3` ("riser-metalico"; na revelação). O `riser-nora.wav` (Mixkit 632) saiu do uso; a tabela abaixo é a de 12/11.
+
 | Arquivo (nome na spec) | O que é | Onde entra | db padrão |
 |---|---|---|---|
 | `riser-nora.wav` (`riser`) | **escolhido pelo aluno (o "2"):** "Cinematic drama riser" (Mixkit 632), trecho de 23,0 a 26,05 s: tensão de orquestra que explode no fim; 3,05 s, fade in 0,35 s, termina no pico | termina 0,1 s antes do corte do pré-gancho para a fala | 0 |

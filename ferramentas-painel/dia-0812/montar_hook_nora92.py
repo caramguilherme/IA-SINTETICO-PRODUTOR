@@ -44,6 +44,7 @@ def montar(ultimo, nome, topo):
     k0 = len(pl)
     for j, (arq, pico, db) in enumerate(sons):
         A = arq if arq.startswith('/') else G + arq
+        assert not ('riser' in A.lower() and '(aluno)' not in A), f'regra 12.4a: o riser {A} não é um dos 2 do aluno'
         ins += ['-i', A]
         ec, w = janelas_db(A, hp=0); pk = int(ec.argmax()) * w; mxc = float(ec.max())
         mx = float(janelas_db(A)[0].max())
