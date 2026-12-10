@@ -180,6 +180,8 @@ function regraMaos(f,P){
     if(x)errs.push(`regra 10.15: ${r} pede pegar e mostrar um objeto ("${x[0]}"): o Muse joga, dobra ou troca de mão`);
     if(/face up/i.test(t)&&/\bturns?\b[^;]*\bface up\b/i.test(t)&&!/while still holding it/.test(t))errs.push(`regra 10.15: ${r} vira uma carta sem o gesto à vista ("while still holding it")`);
     if(/while still holding it/.test(t)&&!/the scene holds only one \w+ card/.test(t))errs.push(`regra 10.15: ${r} vira uma carta sem dizer que só existe uma`);
+    const z=t.replace(/without touching (it|them)/gi,'').match(/\btouch(es|ing)?\b[^;]{0,50}\b(statue|candle|vase|jar|pendulum|plate)\b/i);
+    if(z)errs.push(`regra 10.15: ${r} toca num objeto ("${z[0]}"): o Muse lê o toque como pegar ou mexer; apontar sem tocar ("points toward … without touching it")`);
     if(/IMAGEM [23]/.test(v.primeiro_quadro||'')){
       const y=t.match(/\b(points? at|touch(es)?|lifts?|picks?)\b[^;]{0,60}\b(clock|phone|paper slip)\b/i);
       if(y)errs.push(`regra 10.15: ${r} começa na imagem B ou C e usa um objeto pequeno que a edição da imagem pode perder ("${y[0]}")`);
@@ -188,7 +190,26 @@ function regraMaos(f,P){
   return errs;
 }
 
-for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P),...regraSuspiro(f,P),...regraMaos(f,P),...regraSonsMineracao(f,P),...regraSemData(f,P)];
+// 10/12/2026 (regra 10.16; o aluno: "ja anota nas regras, pra nao acontecer novamente"): a Nora em cima de um móvel. "Stands on the chair" pôs os pés
+// na travessa de baixo (o hook do nora93). Todo prompt com alguém em pé, ajoelhado ou sentado em cima de um móvel diz a parte exata em que o pé ou o
+// joelho fica (o assento, o tampo) e que nunca é a travessa ou o pé do móvel.
+function regraCorpo(f,P){
+  const errs=[];
+  const m=path.basename(f).match(/^PAINEL-NORA(\d+)/i);
+  const aq=/^PAINEL-NORAAQ\d+/i.test(path.basename(f));
+  if((!aq&&(!m||Number(m[1])<93))||!P)return errs;
+  const s=JSON.stringify(P);
+  const re=/\b(stands?|standing|kneels?|kneeling|climbs?|climbing|steps?) (up )?on(to)? (the|a|top of the) [^;,."]{0,40}?\b(chair|stool|table|counter|bench|ladder|box|bed|dresser|cabinet)\b[^;"]{0,180}/gi;
+  let x;
+  while((x=re.exec(s))){
+    if(/\b(floor|ground|rug|beside|next to|in front of|behind)\b/i.test(x[0].split(x[5])[0]))continue;
+    if(!/\b(seat|tabletop|top surface|flat top|step of the ladder|mattress)\b/i.test(x[0])||!/\bnever on the (rungs?|crossbars?|legs?|frame)/i.test(x[0]))
+      errs.push(`regra 10.16: "${x[0].slice(0,70)}…" não diz em que parte do móvel ficam os pés (o assento ou o tampo) nem "never on the rungs or crossbars"`);
+  }
+  return errs;
+}
+
+for(const f of process.argv.slice(2)){const pg=await b.newPage();const {P,erro}=lerPacote(f);const errs=erro?[erro]:[...regraColagens(P),...regraCopyIA(f,P),...regraMuse(f,P),...regraSuspiro(f,P),...regraMaos(f,P),...regraCorpo(f,P),...regraSonsMineracao(f,P),...regraSemData(f,P)];
 pg.on('pageerror',e=>errs.push(e.message));pg.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
 await pg.goto('file://'+process.cwd()+'/'+f);await pg.waitForTimeout(200);console.log(f,'ERR:',errs.join('|')||'nenhum');await pg.close();}
 await b.close();})();

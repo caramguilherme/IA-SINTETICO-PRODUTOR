@@ -477,7 +477,7 @@ HOOK3 = {
         texto='YOUR BEST DECEMBER. KEEP IT SECRET.',
         planos=[
             _pl('RAW photo at night in the same dining nook, beside the long beige linen curtains: a tall natural Christmas tree with no lights and no ornaments '
-                'stands in the corner; she stands on a small step ladder next to it, holding a lit lighter with a small real flame up toward the very top of the '
+                'stands in the corner; she stands upright with both feet flat on the second step of a small step ladder next to it (never on the rungs between the steps or on the frame), holding a lit lighter with a small real flame up toward the very top of the '
                 'tree; framed from her knees up; warm lamp light;',
                 'She brings the small flame of the lighter to the very top of the tree.', 'the flick of the lighter',
                 'a árvore alta, sem luzes e sem enfeites, no canto da sala com a cortina bege; ela na escadinha, com o isqueiro aceso perto do topo',
