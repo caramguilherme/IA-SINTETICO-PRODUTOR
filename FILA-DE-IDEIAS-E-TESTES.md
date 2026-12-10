@@ -837,3 +837,10 @@
 - **A skill "hooks-hormozi" no gancho (T01) e no texto do topo** (o PDF, páginas 16 a 27): 5 a 10 hooks ranqueados pela chamada + promessa, o ângulo pelo nível de consciência e o teste de rolagem. **Instalada em 09/12 ~18h** (o ok do aluno): roda junto da 4b na próxima copy nova.
 - **O Hypit** (github.com/hypit-ai/hypit): desmonta um vídeo viral e gera variações com o agente. Só para avaliar (o custo dos modelos, a licença, e o aviso de 03/12 sobre cópia).
 
+## Do podcast do Diogo Kobata (Segredos da Escala #059; 10/12/2026 ~17h45; `MATERIAIS-PODCAST-KOBATA-059/LEIA.md`; esperam o ok do aluno, nenhum muda o Dia 2)
+- **K1, o hook mudo de no máximo ~3 s** (o "stop scrolling" dele é de até 3 s, 1:24:56; o do nora92 tinha 6,9 s e caiu de 41% para 7% entre os 3 e os 8 s): o próximo teste se a voz por cima não levantar os 8 s no nora93 e no nora98.
+- **K2, a legenda do Insta como variável sozinha** (1:29:18: só a legenda trocada levou o mesmo anúncio de 1,5 a 1,9 de ROAS); só como reel de teste (3.2).
+- **K3, o formato podcast com o CTA "CVI"** (curiosidade, valor e indireto; 1:11:44): o 1º CTA leve a ~1 min, falando com o "apresentador", e o 2º direto no fim; junto do "CTA mais cedo" aprovado em 28/11.
+- **K4, o "arrume-se comigo"** (1:36:48): a Nora se arrumando enquanto conta a mensagem; o risco é o objeto pequeno nas mãos (10.15).
+- **A régua dele:** 55% aos 3 s é bom, 70 a 80% é top (1:08:25); é de anúncio pago, serve só de referência (o nora92 fez 41%, o aq09 52%).
+
