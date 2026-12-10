@@ -842,5 +842,6 @@
 - **K2, a legenda do Insta como variável sozinha** (1:29:18: só a legenda trocada levou o mesmo anúncio de 1,5 a 1,9 de ROAS); só como reel de teste (3.2).
 - **K3, o formato podcast com o CTA "CVI"** (curiosidade, valor e indireto; 1:11:44): o 1º CTA leve a ~1 min, falando com o "apresentador", e o 2º direto no fim; junto do "CTA mais cedo" aprovado em 28/11.
 - **K4, o "arrume-se comigo"** (1:36:48): a Nora se arrumando enquanto conta a mensagem; o risco é o objeto pequeno nas mãos (10.15).
+- **K5, 4 ganchos no mesmo corpo (o aluno, 10/12 ~18h: "nos nao fazemos varios ganchos no mesmo corpo… por isso ngm fica nos videos")**: o corpo gerado 1 vez e o T01 falado em 4 versões (4 clipes a mais; pela skill `hooks-hormozi`), cada uma com no máximo ~3 s de imagem muda antes da voz. No Face, os 4 no teste A/B (a ferramenta aceita até 4); no Insta, 1 gancho por post, rodando o mesmo corpo na semana (3.2). O gancho que ganhar ganha o empilhamento (um 2º gancho ou um clipe de até 3 s na frente). Espera o ok e o vídeo de início.
 - **A régua dele:** 55% aos 3 s é bom, 70 a 80% é top (1:08:25); é de anúncio pago, serve só de referência (o nora92 fez 41%, o aq09 52%).
 
