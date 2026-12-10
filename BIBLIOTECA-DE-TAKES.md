@@ -682,6 +682,7 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 ### 10/12/2026 ~14h35: os 11 takes do nora93 conferidos (o 1º lote)
 - **Certos:** T01, T03, T04, T09, T10, T11 (as falas palavra por palavra pelo Whisper). O T03 vira a The Fool depois da fala e levanta a carta até ~20 cm (6,5 a 7,2 s), no mesmo lugar e sem trocar a carta: fica. O T11 baixa as mãos no colo depois da fala (8,5 s): eu corto.
 - **Errados, gerar de novo (obrigatório):** T02 (ela vira a 1ª carta durante a fala; o take não toca em carta); T05 (pega a The Fool e ela vira outra carta, durante a fala); T06 (pega a The Fool em vez da do meio, ela vira The Tower, vai para o meio, e a 1ª fica virada para baixo).
+- **O aluno (~14h40): "Só os 3 obrigatórios"**: o T07 ao T10 ficam como estão (a The Fool com o rótulo de The Magician).
 - **Opcional:** T07, T08, T09 e T10 (imagem C): a 1ª carta, The Fool na imagem, aparece com o rótulo "THE MAGICIAN" (e "THE KNIGHT" no T10), e no T08 a figura é de roupa vermelha. Pequeno na tela do celular.
 - **As mensagens de correção:** `ferramentas-painel/dia-0812/nora93-correcao-takes.html` (https://claude.ai/artifact/LN359GfHmFnqJKjSm3qwbg), do `build_correcao_nora93.py`: no T02 e no T05, as mãos em oração o clipe inteiro, sem tocar nenhuma carta; no T06, só a carta do MEIO, virada como página de livro, com a outra borda no chão, e a The Fool nunca tocada; nos opcionais, a trava das 2 cartas viradas.
 
