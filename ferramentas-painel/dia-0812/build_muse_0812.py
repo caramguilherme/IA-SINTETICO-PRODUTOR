@@ -460,9 +460,60 @@ MARCA = {
                'a do próximo capítulo (sem signo)'),
     'nora95': ('hook visual de 4 planos (o rodapé arrancado com o pé de cabra; só no Insta) + o T01 do Muse (os 3 signos no papel)', 'Touro, Gêmeos e Aquário'),
     'nora96': ('hook visual (o sal no prato, empurrado para debaixo da cama) + o T01 do Muse (o sal no prato)', 'a que quer largar um peso (sem signo)'),
-    'nora97': ('hook visual de 5 planos (o vaso que gira e vira cofre; no Face A, a capela) + o T01 do Muse (o segredo debaixo do vaso)',
+    'nora97': ('hook visual de 5 planos (o fundo falso da despensa; no Face A, a capela) + o T01 do Muse (o segredo debaixo do vaso)',
                'a que tem uma dúvida que tira o sono (sem signo)'),
 }
+# 10/12 (o aluno: "sim, troca o hook do nora97"; o Muse viu que o nora98 já abre com o vaso no Dia 2): o nora97 troca para o hook 10 da 4ª resposta
+# da outra IA, o fundo falso da despensa (`MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-4-OUTRA-IA-05-12.md`, "Hook 10"). O nora98 segue com o vaso.
+_DESP = ('in the walk-in pantry of her own home (narrow, with white wooden shelves full of ordinary groceries, a light-gray wall and a dark wood '
+         'floor; an ordinary American house, never a church, chapel, museum, store or warehouse), ')
+_PL = M._pl
+HOOK97 = dict(
+    ia='o fundo falso da despensa (o hook 10 da 4ª resposta da outra IA; a estante que corre, o painel, a alavanca, a caixa e a parede de compartimentos)',
+    texto=None,
+    planos=[
+        _PL('RAW photo in daylight ' + _DESP + 'seen from the side at a three-quarter angle, framed from her knees up: she stands upright on the floor next to a '
+            'tall white wooden shelf unit full of jars, cans and boxes, both hands flat on the side of the shelf unit, about to push it, with a focused, '
+            'secretive look and her lips closed;',
+            'She pushes the whole shelf unit sideways along the wall; it rolls smoothly on hidden wheels, and a thin vertical seam appears in the wall behind it.',
+            'the low rumble of the shelf rolling on the floor',
+            'na despensa da casa dela (as prateleiras brancas com mantimentos): ela em pé no chão, as 2 mãos espalmadas na lateral da estante alta',
+            'ela empurra a estante inteira de lado, ela corre sobre rodinhas escondidas, e aparece uma fresta vertical na parede'),
+        _PL('RAW photo in daylight, in the same pantry of her own home as the previous image (the same white shelves, the same light-gray wall and dark wood floor; '
+            'an ordinary house, never a church, chapel or museum), closer: the shelf unit has been rolled aside, and the light-gray wall behind it shows a tall '
+            'wooden panel with a small recessed metal handle; her right hand grips the recessed handle;',
+            'She pulls the handle and the wooden panel swings open toward her, showing a dark space behind the wall.', 'the creak of the wooden panel',
+            'a estante já de lado; na parede, o painel alto de madeira com a alcinha de metal embutida; a mão direita dela na alça',
+            'ela puxa a alça e o painel abre na direção dela, mostrando o escuro atrás da parede', prev=True),
+        _PL('RAW photo in daylight, in the same pantry of her own home as the previous image (the same white shelves, the same light-gray wall and dark wood floor; '
+            'an ordinary house, never a church, chapel or museum), close-up of a long black metal lever fixed on the inside of the open wall, and her right hand '
+            'gripping its rubber end; the rest of the hidden space is still dark;',
+            'She pulls the lever down, and with a click a narrow metal drawer slides out of the wall by itself.', 'a sharp metallic click and a sliding sound',
+            'o close da alavanca preta de metal dentro da parede aberta, a mão direita dela na ponta de borracha',
+            'ela puxa a alavanca para baixo e uma gaveta estreita de metal desliza sozinha para fora da parede'),
+        _PL('RAW photo in daylight, in the same pantry of her own home as the previous image (the same light-gray wall; an ordinary house, never a church, chapel or '
+            'museum), close-up of the narrow metal drawer that came out of the wall: on it, a closed flat gray metal box with a hinged lid; her two hands hold '
+            'the front edge of the lid;',
+            'She lifts the lid open, and the box is full of banded bundles of hundred-dollar bills; the box and the bundles stay where they are.',
+            'the metal squeak of the hinge',
+            'o close da gaveta de metal com a caixa cinza fechada; as 2 mãos dela na beirada da tampa',
+            'ela levanta a tampa e a caixa está cheia de maços de notas de 100; a caixa e os maços ficam no lugar (ela não pega nenhum)', dinheiro=True),
+        _PL('RAW photo in daylight, in the same pantry of her own home as the previous image (the same white shelves, the same light-gray wall and dark wood floor; '
+            'an ordinary house, never a church, chapel or museum), wider, from a little behind her: the whole wooden panel stands wide open, and the hidden '
+            'space behind the pantry wall is lit by a warm light: a wall of small open compartments, from the floor to the ceiling, each packed with banded '
+            'bundles of hundred-dollar bills; she stands upright on the floor in front of it, half turned toward the camera;',
+            'The warm light in the hidden space brightens a little; she turns her head to the camera with a calm, knowing look and her lips closed.',
+            'a low hum and a soft click of the light',
+            'o painel aberto e, atrás da parede, a parede de compartimentos do chão ao teto, todos com maços de notas de 100; ela em pé no chão, meio virada para a câmera',
+            'a luz do esconderijo acende um pouco e ela olha para a câmera; ela não pega nada', dinheiro=True)],
+    face=_PL('RAW photo in daylight, in the same pantry of her own home as the previous image (the same white shelves, the same light-gray wall and dark wood floor), '
+             'wider, from a little behind her: the whole wooden panel stands wide open, and behind the pantry wall there is a small hidden chapel: a statue of '
+             'Saint Michael the Archangel with white wings on a simple stone shelf and many white candles, each with a small real flame; she stands upright on the '
+             'floor in its doorway, half turned toward the camera;',
+             'The candle flames flicker softly; she turns her head to the camera with a calm, knowing look and her lips closed.',
+             'the soft crackle of the candles',
+             'o painel aberto e, atrás da parede, a capelinha escondida com São Miguel e as velas acesas (chama de verdade); NENHUM dinheiro; ela em pé na porta',
+             'as chamas tremem e ela olha para a câmera; nenhum dinheiro'))
 TOPO_DIA3 = {'nora94': 'o lado SEM dinheiro do teste do topo do Dia 3 (o hook mostra as notas; o texto, não)',
              'nora95': 'o lado COM dinheiro do teste do topo do Dia 3'}
 
@@ -474,7 +525,7 @@ def preparar_vendas():
         v = M.V[nn]
         tks = takes_venda(nn)
         cols = colagens(nn, tks)
-        h = copy.deepcopy(H0[nn])
+        h = copy.deepcopy(HOOK97 if nn == 'nora97' else H0[nn])
         h['texto'] = d['topo']
         if nn == 'nora96':   # os nomes do hook do sal passam para d0812 (os de d0312 são os de 06/12); a imagem A do hook ganha as cartas e o relógio
             for k in ('img_a', 'clip1', 'img_b', 'clip2'):
