@@ -9,3 +9,6 @@
 **O que serve:** a lista de quem vende e já conversa com o aluno, para escolher a quem perguntar. Os que responderam por DM nas últimas semanas e estão no top 100: **Wendell (65º)**, Lucas Dusi (22º), Allan Mayer (20º), Lívia (42º). Os que deram dados no Discord nesta semana: Davi Lopes (44º) e brendon (63º) (a régua do funil, 42ª leitura).
 
 **O que não serve:** o ranking não diz o funil nem a rede de cada um; os "Membro MVM" vêm sem nome.
+
+## O print do topo (11/12 ~12h50, sem palavras do aluno; `ranking-mvm-11-12-top-4-a-8.png`)
+Do 4º ao 8º, com o ícone roxo da Appyon e um selo: gustavintrem (4º, 250K), Leo nogueira (5º, 500K), Eric & Marcos (6º, 500K), Joana (7º, 250K), Chubs (8º, 250K). O selo parece ser a marca de faturamento (250 mil e 500 mil); a tela não diz. A Joana do 7º deve ser a do #vitórias de 02/12 (1.015 vendas em novembro, trabalha com o pai), a quem sugerimos a DM de 03/12; a foto não confirma.
