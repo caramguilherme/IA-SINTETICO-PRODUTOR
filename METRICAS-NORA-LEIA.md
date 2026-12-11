@@ -1948,3 +1948,9 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **O nora93 com ~2h:** Insta 1 view; Face 26 views (o aluno: "o nora93 no insta tava com 1 view e no face com 26 views, depois de 2h e pouco que tinha postado").
 - **O Insta travado no começo, como o nora88 em 30/11** (0 a 3 views com ~3h, e o Status da conta todo verde; o nora89, o seguinte, voltou à faixa). Sem tirar conclusão com 2 h: a régua é a de ~24 h (~23h55 de 11/12). Nada de apagar nem repostar.
 - **O nora98:** no ar às 02h28 (Insta e Face); o Face é o `nora98-final-FACE`, com o "Comment 777" (o aluno: "foi a versao do face, que vc mandou junto com o insta, e nao essa ultima dps da leitura do discord").
+
+## 11/12/2026 10h22, o Dia 2 parcial (o aluno, em texto: "Os 2 vídeos flopou no Face e no Insta")
+- **Insta:** nora93 10 views (~10h30 no ar; anormal, como o nora88 de 30/11); nora98 110 (~8 h; dentro da faixa de venda de ~93 a 186 desde 11/11).
+- **Face:** os 2 abaixo de 50. **A queda do Face começa em 09/12:** aq09 769 (08/12, post normal) → nora92 8 (o teste A/B com o aviso de IA sem rótulo) → aq04 66 → nora93 e nora98 abaixo de 50. Antes do aviso: nora90 52, nora91 102, aq01 212, aq02 248.
+- **A minha leitura:** no Face, o mais provável é a Página fora da recomendação depois do aviso de IA de 09/12 (o Jemeson, na 41ª leitura: 9, 17 e 12 views depois do aviso), somado ao risco do pedido de comentário de palavra ("engajamento não autêntico", 42ª leitura). No Insta, a venda segue na faixa de sempre; o nora93 com 10 pede o Status da conta. A comparação do Dia 2 fica sem sinal (os 2 abaixo de qualquer régua); a leitura com 24 h segue de pé.
+- **Pedidos:** o print da "Recomendação da Página" (Face) e o do "Status da conta" (Insta).
