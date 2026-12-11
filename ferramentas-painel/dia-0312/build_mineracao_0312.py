@@ -869,17 +869,22 @@ def montar(nn):
     P['videos'] = [{'rotulo': rot(i), 'cena': tks[i][3], 'duracao': 10, 'primeiro_quadro': f'IMAGEM 1 ({nome_img})', 'acao': '', 'b_roll': '',
                     'fala': todas_falas[i], 'movimentacao': movs[i], 'arquivo': nomes[i]} for i in range(N)]
     nums = (' e '.join(f'o {t}' for t, _, _ in v['numeros']) + ' na tela') if v['numeros'] else 'sem número de anjo na tela'
+    tf = v.get('topo_fala')   # a 4c nova (11/12): sem hook visual, o texto do topo vai por cima dos ~3 s da abertura da fala, só no Insta
     P['texto_tela'] = {'hook': ((f'No hook visual (os 5 a 7 s antes da fala), só no Insta: o texto do topo “{h["texto"]}”, do 1º quadro do hook até o começo da fala. '
-                                 'Depois, na fala, sem texto no topo. ' if h else 'Sem texto no topo. ')
+                                 'Depois, na fala, sem texto no topo. ' if h else
+                                 f'Sem hook visual (regra 4c, 11/12): só no Insta, o texto do topo “{tf}” por cima dos primeiros ~3 s da fala, do 1º quadro do T01; '
+                                 'depois, sem texto no topo. ' if tf else 'Sem texto no topo. ')
                                 + ('No Face, sem texto no topo (a versão A, com o hook, também).' if ab else 'No Face, sem texto no topo.')),
-                       'hook_comeca': '0 s' if h else '—', 'hook_termina': 'o começo da fala' if h else '—',
+                       'hook_comeca': '0 s' if (h or tf) else '—', 'hook_termina': 'o começo da fala' if h else '~3 s (o fim da 1ª frase)' if tf else '—',
                        'hook_alt': f'A legenda eu ponho na edição, no meio da tela (12.3); {nums}.', 'extras': []}
     B24.mapa(P)
     m = P['mapa_tela']
     m['estilos'][0] = ({'nome': 'Texto no topo (eu ponho)', 'fonte': 'Inter, negrito, caixa alta', 'cor': 'branca com contorno preto', 'tamanho': '2 a 3 linhas',
                         'contorno': 'preto', 'obs': f'“{h["texto"]}”, só no Insta e só no hook (do 1º quadro até o começo da fala).'} if h else
+                       {'nome': 'Texto no topo (eu ponho)', 'fonte': 'Inter, negrito, caixa alta', 'cor': 'branca com contorno preto', 'tamanho': '2 a 3 linhas',
+                        'contorno': 'preto', 'obs': f'“{tf}”, só no Insta, por cima dos ~3 s da abertura da fala (regra 4c, 11/12).'} if tf else
                        {'nome': 'Texto no topo', 'fonte': '—', 'cor': '—', 'tamanho': '—', 'contorno': '—', 'obs': 'NENHUM.'})
-    m['regras'] = [('O texto do topo só no hook e só no Insta; ' if h else 'Sem texto no topo; ') + f'{nums}; a legenda no meio (12.3)'
+    m['regras'] = [('O texto do topo só no hook e só no Insta; ' if h else 'O texto do topo só nos ~3 s da abertura e só no Insta; ' if tf else 'Sem texto no topo; ') + f'{nums}; a legenda no meio (12.3)'
                    + ('; sem seta (o aquecimento não leva ao story).' if aq else
                       '; a seta grande embaixo à esquerda, apontando para a foto do perfil, do começo do CTA até o fim (5.1 e 12.3), só no Insta.'),
                    'Eu ponho tudo (P45); você monta só o vídeo e a música.']
@@ -945,7 +950,8 @@ def montar(nn):
     }
     fc = cats.index('Fc') if 'Fc' in cats else None
     fd = cats.index('Fd') if 'Fd' in cats else None
-    como = (f'INSTA ({nn}-final, sem texto no topo depois do hook): ' + ('o hook + ' if h else '') + ', '.join(tk(i) for i in ord_insta) + '. '
+    como = (f'INSTA ({nn}-final, ' + ('sem texto no topo depois do hook' if h else f'o texto do topo só nos ~3 s da abertura' if tf else 'sem texto no topo')
+            + '): ' + ('o hook + ' if h else '') + ', '.join(tk(i) for i in ord_insta) + '. '
             + f'FACE ({nn}-final-FACE' + ('-A e -B' if ab else '') + ', sem texto no topo): ' + ('[o hook, só na A] + ' if ab else '')
             + ', '.join(tk(i) for i in ord_face) + f' ({tk(ord_face[0])} = o T01 gerado de novo, 4.2'
             + (f'; {tk(fc)} = o pedido de comentário' if fc is not None else '') + (f'; {tk(fd)} = o 1º comentário, 4.3' if fd is not None else '') + ').'
@@ -955,7 +961,8 @@ def montar(nn):
                '(sem o hook, abrindo direto no T01 gerado de novo); o resto igual nas 2.' if ab else ''))
     if not h:
         linha_a = {'quando': 'A. Antes de tudo', 'texto': f'Projeto novo no CapCut com o {nn}-cortado',
-                   'como': 'Começa direto no T01, sem hook visual. Os takes ficam na ordem da colagem; eu separo o Insta e o Face aqui.'}
+                   'como': 'Começa direto no T01, sem hook visual (regra 4c, 11/12: ela fala desde o 1º quadro). Os takes ficam na ordem da colagem; eu separo o Insta e o Face aqui.'
+                           + (f' O texto do topo “{tf}” vai só no Insta, por cima dos ~3 s da abertura.' if tf else '')}
     else:
         if h.get('planos') is None:
             como_h = ('Eu monto o hook com o sal derramado (do 1º clipe) e o prato empurrado para debaixo da cama (do 2º), de 6 a 8 s, na frente do Insta e da versão A '

@@ -514,6 +514,9 @@ HOOK97 = dict(
              'the soft crackle of the candles',
              'o painel aberto e, atrás da parede, a capelinha escondida com São Miguel e as velas acesas (chama de verdade); NENHUM dinheiro; ela em pé na porta',
              'as chamas tremem e ela olha para a câmera; nenhum dinheiro'))
+# 11/12 ~00h05 (o aluno: "O NORA98 VAI SEM HOOK VISUAL… OS VIDEOS VAO COMEÇAR COM A AVATAR FALANDO DESDE O INICIO DO VIDEO"): a regra 4c nova,
+# do nora94 ao nora98 sem hook; o nora92 e o nora93 (já postados) ficam como foram.
+SEM_HOOK = {'nora94', 'nora95', 'nora96', 'nora97', 'nora98'}
 TOPO_DIA3 = {'nora94': 'o lado SEM dinheiro do teste do topo do Dia 3 (o hook mostra as notas; o texto, não)',
              'nora95': 'o lado COM dinheiro do teste do topo do Dia 3'}
 
@@ -527,7 +530,28 @@ def preparar_vendas():
         cols = colagens(nn, tks)
         h = copy.deepcopy(HOOK97 if nn == 'nora97' else H0[nn])
         h['texto'] = d['topo']
-        if nn == 'nora96':   # os nomes do hook do sal passam para d0812 (os de d0312 são os de 06/12); a imagem A do hook ganha as cartas e o relógio
+        if nn in SEM_HOOK:   # a 4c nova (11/12): sem hook visual; o texto do topo vai por cima dos ~3 s da abertura da fala, só no Insta
+            v['topo_fala'] = d['topo']
+            v['formato'] = re.sub(r'^hook visual[^+]*\+ ', '', v['formato'])
+            v['musica'] = re.sub(r'; no hook, [^)]*\)', '', v['musica'])
+            MARCA[nn] = ('falado desde o 1º quadro, sem hook visual (regra 4c, 11/12) + o T01 do Muse' + MARCA[nn][0].split('+ o T01 do Muse', 1)[1], MARCA[nn][1])
+            if nn == 'nora96':   # sem o hook do sal, a imagem das falas sai inteira de um prompt (o prato até a metade debaixo da cama, como no fim do hook)
+                pc = H0['nora96']['prompt_a']
+                for velho, novo in (
+                        ('on the floor in front of her, an empty round pale-pink ceramic plate and, next to it, a tall clear glass jar full of coarse pink salt;',
+                         'on the floor right beside the bed, a round pale-pink ceramic plate with a small pile of coarse pink salt sits half under the bed, its '
+                         f'front edge and the salt still visible, and beside the plate, {CARTAS}; in front of her, a tall clear glass jar of coarse pink salt;'),
+                        ('looking straight into the camera with a calm, secretive look; she holds the index finger of one hand against her closed lips in a '
+                         'silent shush gesture and her other hand rests on her thigh;',
+                         'looking straight into the camera with a calm, serious look and her lips closed; both hands rest on her thighs;'),
+                        ('about the size of a sheet of paper, never touching her head;',
+                         f'about the size of a sheet of paper, never touching her head, and next to the flag, {RELOGIO};')):
+                    assert velho in pc, velho
+                    pc = pc.replace(velho, novo)
+                v['prompt_cena'] = pc
+                v['conf_obj'] += '; ao lado do prato, as 3 cartas viradas para baixo, em fila; o reloginho no parapeito; as 2 mãos nas coxas'
+            h = None
+        if h and nn == 'nora96':   # os nomes do hook do sal passam para d0812 (os de d0312 são os de 06/12); a imagem A do hook ganha as cartas e o relógio
             for k in ('img_a', 'clip1', 'img_b', 'clip2'):
                 h[k] = h[k].replace('d0312', DIA)
             h['prompt_a'] = acrescenta(h['prompt_a'], 'a tall clear glass jar full of coarse pink salt;',
@@ -576,9 +600,8 @@ def preparar_controle():
     v = copy.deepcopy(V0['nora97'])
     t01 = CONTROLE[0][2]
     tks = [(c, (t01 if c == 'F1' else f), g, SUF98[i]) for i, (c, g, f) in enumerate(CONTROLE)]
-    h = copy.deepcopy(H0['nora97'])
-    h['face'] = None
-    h['texto'] = 'THE BIG WIN IS NEAR. TELL NO ONE.'
+    h = None   # a 4c nova (11/12): sem hook visual
+    v['topo_fala'] = 'THE BIG WIN IS NEAR. TELL NO ONE.'
     v.update(nn='nora98', pref='controle', hora=hora('nora98'), prazo=M.PRAZO,
              conta='a loira do m03 (o cenário e o hook do nora97 de 06/12: o vaso que gira e vira cofre), com a copy que mais se repete nas minerações de 17/11 a 05/12',
              roteiro='o controle do Dia 2', roupa_pt='blusa cinza-chumbo lisa, de manga comprida, e calça jeans escura',
@@ -590,9 +613,9 @@ def preparar_controle():
                        '#manifestation #archangelmichael #2027'),
                  fix_insta="The doors that wouldn't open are finally going to start opening 🕊️ tap my profile picture above, your quick reading is in my stories",
                  fix_face='A season of victory is coming into your life, your quick reading is here 🕊️ 👉 '),
-             gancho_tipo=('hook visual de 5 planos (o vaso que gira e vira cofre; só no Insta) + o T01 da maioria (“Keep your mouth shut”)'),
+             gancho_tipo=('falado desde o 1º quadro, sem hook visual (regra 4c, 11/12) + o T01 da maioria (“Keep your mouth shut”)'),
              persona='a escolhida (sem signo)', corpo='o corpo da maioria (o corpo A: a fé, São Miguel, as correntes, os 7 minutos, os selos, a frequência) + o CTA da leitura rápida',
-             formato='hook visual + falado ajoelhada no chão, as mãos em oração, com São Miguel no círculo de velas', kw='777',
+             formato='falado ajoelhada no chão, as mãos em oração, com São Miguel no círculo de velas', kw='777',
              face_pedido=CONTROLE[18][2], ab=False, free=True, g_face_gancho='she leans in slightly toward the lens with a serious look and her voice gets quieter',
              ord_insta=list(range(15)) + [16, 17], ord_face=[15, 1, 2, 5, 6, 7, 18, 13, 19], grupos=None)
     M.V['nora98'] = v
@@ -934,12 +957,13 @@ def textos_controle(P, v):
               '“amanhã às onze” e o pedido de comentário vão só no Insta). No Face (4.1: sem ameaça, dinheiro, selos, “mande para você”, 7 minutos e “amanhã às '
               'onze”; como no nora77-FACE): T16 (o T01 gerado de novo, 4.2), T02, T03, T06, T07, T08, T19 (o pedido de comentário, sem troca), T14 e T20 (o 1º '
               'comentário, 4.3). O “prosperity”, o “scarcity” e o “abundance” ficam no Face, como no nora77-FACE: é o teste da 4.8, não regra.')
-    dec.insert(2, ('O HOOK E O CENÁRIO: os do nora97 de 06/12 (o vaso que gira e vira cofre; o cenário ajoelhada com São Miguel no círculo de velas), só no Insta, '
-                   'com a blusa cinza-chumbo (o nora97 de 08/12 vai de preto e o nora93, de caramelo). O mesmo cenário do nora93, no mesmo dia: a copy é o que muda '
-                   '(o hook também, porque a abertura não pode repetir a do post anterior, 3.2b). Risco, a 2.6: a fala da maioria é de quem vende Appyon; as '
-                   'trocas são as mínimas, como no nora81.'))
+    dec.insert(2, ('O CENÁRIO E A ABERTURA: o cenário do nora97 de 06/12 (ajoelhada com São Miguel no círculo de velas), com a blusa cinza-chumbo (o nora97 de '
+                   '08/12 vai de preto e o nora93, de caramelo). SEM HOOK VISUAL (a regra 4c nova; o aluno, 11/12: “O NORA98 VAI SEM HOOK VISUAL”): ela fala '
+                   'desde o 1º quadro; no Insta, o texto do topo “THE BIG WIN IS NEAR. TELL NO ONE.” por cima dos ~3 s da abertura. O mesmo cenário do nora93: a '
+                   'copy e a abertura são o que muda (o nora93 teve o hook com a voz a ~2,5 s). Risco, a 2.6: a fala da maioria é de quem vende Appyon; as trocas '
+                   'são as mínimas, como no nora81.'))
     for k, x in enumerate(dec):
-        if 'O HOOK VISUAL' in x[:20]:
+        if 'O HOOK VISUAL' in x[:20] and v.get('hook3'):
             dec[k] = x.replace('“' + H0['nora97']['texto'] + '”', '“' + v['hook3']['texto'] + '”')
     P['roteiro']['titulo'] = (f'nora98 · Insta e Face · {v["hora"]} · O CONTROLE DO DIA 2: a copy de ameaça (o corpo que mais se repete nas minerações) · '
                               f'{v["lugar_pt"]}, de {v["roupa_pt"]}')
