@@ -1,0 +1,11 @@
+# Ranking MVM (colado pelo aluno em 11/12/2026 ~12h25, sem palavras dele)
+
+**Original:** `ranking-mvm-11-12-colado.txt` (o texto da página "RANKING MVM™", com as abas Total / Mês atual / Geral / TikTok BR / Appyon / MVM Infoprodutos; o texto não diz qual aba estava aberta).
+
+**O aluno:** 1.421º de 1.720. **Antes (10/11, `FATOS`, linha 333):** 1.313º de 1.379. Entraram ~340 membros; a posição caiu 108.
+
+**Contatos nossos no top 100 (11/12):** Vitor Kretzer (17º), Vinicius Almeida (19º), Allan Mayer (20º), Lucas Dusi (22º), Adão Gomes (23º), Rundouglas (26º), LeandroRio (29º), briza (35º), MJ COMPANY (38º), Eduardo Pinaffi (41º), Lívia (42º), Davi Lopes (44º), Herick (47º), Vinicius B (52º), brendon (63º), wendell.vieira. (65º), Evair (68º), Maycon Douglas (73º), Juliana Kli (75º), Rafael Maia (79º), rodrigo (87º), Matheus Baffa (88º), ASAF (89º), gui_soares2504 (90º), Kassio Nunes (95º); "joao" (11º) pode ser o joao (Sargento). **Saíram do top 100 desde 10/11:** Castanho (8º), Lucas Mascarenhas (15º), Rodrigo Rechmann (30º), Gabriel (89º), Joao Paulo (93º) (pelo texto colado, que esconde os "Membro MVM").
+
+**O que serve:** a lista de quem vende e já conversa com o aluno, para escolher a quem perguntar. Os que responderam por DM nas últimas semanas e estão no top 100: **Wendell (65º)**, Lucas Dusi (22º), Allan Mayer (20º), Lívia (42º). Os que deram dados no Discord nesta semana: Davi Lopes (44º) e brendon (63º) (a régua do funil, 42ª leitura).
+
+**O que não serve:** o ranking não diz o funil nem a rede de cada um; os "Membro MVM" vêm sem nome.
