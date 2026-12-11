@@ -111,11 +111,11 @@ TROCAS = {
                       'Follow me for more December messages, and comment rest, love or peace, whichever you need most.'),
     # 11/12 ~11h20, a 4.1 nova nos aquecimentos (o aluno: "Trocar nos aquecimentos"): a pergunta de escolha com os desejos do quiz no lugar da palavra; sem "money", pelo documento 23 (aquecimento sem dinheiro, a trava do montar_aq)
     ('noraaq05', 3): ("Follow me for more signs, and comment I'm ready if you want to welcome a new chapter.",
-                      'Follow me for more signs, and tell me what you want this new chapter to bring, love, peace or purpose.'),
+                      'Follow me for more signs, and tell me what this chapter should bring, love, luck or a whole new life.'),
     ('noraaq06', 4): ('Follow me for your next message, and comment Pisces if this one felt familiar.',
-                      'Follow me for your next message, and tell me what your heart needs most, love, peace or purpose.'),
+                      'Follow me for your next message, and tell me what your heart needs most, love, luck or a whole new life.'),
     ('noraaq07', 3): ('Follow me for more messages, and comment your sign with a star if it appears on my paper.',
-                      'Follow me for more messages, and tell me which one you would welcome first, love, peace or purpose.'),
+                      'Follow me for more messages, and tell me which one you would welcome first, love, luck or a whole new life.'),
 }
 
 
@@ -361,20 +361,21 @@ SUF = {
     'nora97': ['segredo-no-vaso', 'tres-cartas', 'mostra-1a-carta', 'numeros', 'escolha-adiada', 'nada-para-responder', 'desejo-dormir', 'cta-story'],
 }
 KW = {'nora92': '222', 'nora93': 'amen', 'nora94': '888', 'nora95': 'blessed', 'nora96': 'yes', 'nora97': 'i believe'}
+# 11/12 ~11h45: as opções trocadas pelas do quiz novo, o "Abundance Numbers" (o aluno: "Trocar as opções"; MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md).
 # 11/12 ~10h30, a 4.1 nova (o aluno: "o pedido no Face pode tirar. Aí a gente usa uma outra pergunta pra pessoa poder responder… Amor, dinheiro ou paz…
 # Alguma parada que faça sentido com o funil"; a 42ª leitura: o "Comment [palavra]" conta como engajamento não autêntico): no Face, uma pergunta de escolha
 # com os desejos do quiz ("What does your heart want most right now?", BRIEFING-MANIFESTACAO.md), sem palavra imposta. Os já postados ficam como foram.
 FC_NOVO = {
-    'nora94': 'Tell me below what your new chapter needs most, love, money, peace or purpose.',
-    'nora95': 'Tell me in the comments what your heart wants first, love, money, peace or purpose.',
-    'nora96': 'What would you make room for first, love, money, peace or purpose? Tell me below.',
-    'nora97': 'Which one is your heart quietly asking for, love, money, peace or purpose? Tell me below.',
+    'nora94': 'Tell me below what your next chapter needs most, money, love, luck or a whole new life.',
+    'nora95': 'Tell me in the comments what your heart wants first, money, love, luck or a whole new life.',
+    'nora96': 'What would you make room for first, money, love, luck or a whole new life? Tell me below.',
+    'nora97': 'Which one is your heart quietly asking for, money, love, luck or a whole new life? Tell me below.',
 }
 # 11/12 ~11h35: as mesmas perguntas para a 2ª rodada do Dia 4 (combinadas com o Muse na 14ª mensagem); entram quando os painéis da 2ª rodada forem gerados
 FC_RODADA2 = {
-    'nora92': 'Tell me in the comments what you hope finds you first, love, money, peace or purpose.',
-    'nora93': 'Tell me below what your heart is hoping for most, love, money, peace or purpose.',
-    'noraaq09': 'Follow me so you do not miss your turn, and tell me what you want first, love, peace or purpose.',   # a fala do T04, nas 2 redes
+    'nora92': 'Tell me in the comments what you hope finds you first, money, love, luck or a whole new life.',
+    'nora93': 'Tell me below what your heart is hoping for most, money, love, luck or a whole new life.',
+    'noraaq09': 'Follow me so you do not miss your turn, and tell me what you want, love, luck or a whole new life.',   # a fala do T04, nas 2 redes
 }
 for _nn, _fc in FC_NOVO.items():
     D20[_nn]['fc'] = _fc
@@ -684,16 +685,16 @@ TEXTOS_AQ = {
                             'Comment 111 if his reminder reached you\n#archangelmichael #courage #manifestation #2027'),
                      face='Saint Michael is standing beside you, and he has not left yet 🕊️\nComment 111 if his reminder reached you\n#archangelmichael #courage #2027'),
     'noraaq05': dict(insta=('She has been waiting all year for one chapter to finally turn ✨ Follow me for more signs\n'
-                            "What should your new chapter bring, love, peace or purpose? Tell me in the comments\n#newchapter #manifestation #2027 #lawofattraction"),
-                     face=("She has been waiting all year for one chapter to finally turn ✨\nWhat should your new chapter bring, love, peace or purpose? Tell me in the comments\n"
+                            "What should this chapter bring, love, luck or a whole new life? Tell me in the comments\n#newchapter #manifestation #2027 #lawofattraction"),
+                     face=("She has been waiting all year for one chapter to finally turn ✨\nWhat should this chapter bring, love, luck or a whole new life? Tell me in the comments\n"
                            '#newchapter #2027')),
     'noraaq06': dict(insta=("There's a Pisces woman lying in bed, wondering what the year ahead might hold ♓️ Follow me for your next message\n"
-                            'What does your heart need most, love, peace or purpose? Tell me in the comments\n#pisces #zodiac #manifestation #2027'),
-                     face=("There's a Pisces woman lying in bed, wondering what the year ahead might hold ♓️\nWhat does your heart need most, love, peace or purpose? Tell me in the comments\n"
+                            'What does your heart need most, love, luck or a whole new life? Tell me in the comments\n#pisces #zodiac #manifestation #2027'),
+                     face=("There's a Pisces woman lying in bed, wondering what the year ahead might hold ♓️\nWhat does your heart need most, love, luck or a whole new life? Tell me in the comments\n"
                            '#pisces #zodiac #2027')),
     'noraaq07': dict(insta=("Cancer, Virgo and Pisces, don't skip this one ♋️♍️♓️ Follow me for more messages\n"
-                            'Which would you welcome first, love, peace or purpose? Tell me in the comments\n#cancer #virgo #pisces #manifestation #2027'),
-                     face=("Cancer, Virgo and Pisces, don't skip this one ♋️♍️♓️\nWhich would you welcome first, love, peace or purpose? Tell me in the comments\n"
+                            'Which would you welcome first, love, luck or a whole new life? Tell me in the comments\n#cancer #virgo #pisces #manifestation #2027'),
+                     face=("Cancer, Virgo and Pisces, don't skip this one ♋️♍️♓️\nWhich would you welcome first, love, luck or a whole new life? Tell me in the comments\n"
                            '#cancer #virgo #pisces #2027')),
     'noraaq08': dict(insta=('Imagine a December that gives you room to breathe 🎄 Follow me for more December messages\n'
                             'Comment rest, love or peace, whichever you need most this December\n#december #manifestation #2027 #lawofattraction'),
