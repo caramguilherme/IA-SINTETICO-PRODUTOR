@@ -2095,3 +2095,28 @@ parabens andrei!! 3 no dia é brabo
 ta rodando mais em perfil ou em pagina no face?
 
 **Não respondidas (o que não sabemos com certeza fica de fora):** a queda de vendas depois do rótulo de IA (LeandroRio), o arquivar vídeo com Índia (Thawam) e o agendar pelo Business Suite (Eduarda Kelly, Aurélio Messi).
+
+## ENVIADO, RECEBIDO e SUGERIDO (11/12/2026 ~12h15; DM do Marcelo [MVM], 05/12 11h26 a 11h34 e 11/12 11h44; colada em texto pelo aluno: "preciso de ajuda pra responder alguns alunos que eu nao respondo faz alguns dias")
+- **Enviado (05/12):** a resposta sugerida de 05/12 ~01h30, quase igual (em 10 linhas; sem o "saquei").
+- **Recebido:**
+> (05/12 11h26) Mano / aqui ta chegando a desanimar irmão / 70 POR CENTO DO IRANIANO / no meu video mano / assim nao vai vender nunca kkk / pego a fatia do publico errada man
+> (11h28) mano ele faz essa abertura ai eu continuo do exato frame que ele termina o gancho / pq ai fica mais real fica continuo o video / ai eu separo assim / eu faço só o gancho no de 5 a 8 segundos no maximo fazendo uma ação por exemplo abrir a bolsa com o dinheiro depois sinal de silencio / e depois eu faço a naração do roteiro corrida e o cta final e junto tudo vou fazendo de takes de 10 em 10 segundos no flow mesmo / e depois jogo na feramenta do gustavo para juntar os clips / depois junto tudo no capcut
+> (11h33) testa isso tenta colocar no maximo o dinheiro tem que aperecer rapido para chamar atenção por exemplo a pessoa abrindo uma gaveta com dinheiro abrindo a bolsa muita gente usa cofre escondido atras da parede tambem
+> (11h34) Entao estou nesse processo mano de tentar achar um borry que vai converter o dificil para mim que to tendo clicks todo dia e ver o quiz mais a fatia do publico ainda ta errada
+> (11/12 11h44) eae mano de boas / conseguiu vender mais alguma kkk
+- **O que tirar (relato de 1 pessoa, regra 1.9):** a fala continua do último quadro do gancho, no mesmo lugar (a resposta à nossa pergunta de 03/12 e 05/12); o dinheiro aparece rápido no gancho (gaveta, bolsa, cofre atrás da parede); takes de 10 s no Flow, juntados na ferramenta do Gustavo e no CapCut; ele tem cliques todo dia, mas o público é de fora (70% do Irã num vídeo). **Para a Nora:** nada muda (a 4c nova é sem hook visual); o "continuar do último quadro" é o que o PDF do Gustavo pede (a cena no mesmo lugar começa do último quadro da anterior, `MATERIAIS-AULA-MUSE-07-12/`).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+de boa mano, e vc?
+venda nova ainda nao, só aquela primeira msm kkk
+semana punk aqui tb, os 2 de venda de ontem ficaram em ~100 no insta e menos de 50 no face
+70% ira é foda mano. o que mexeu meu publico aqui:
+- horario: o mesmo tipo de video postado 18h deu 9% de eua, e postado 23h47 deu 18% (madrugada aqui é noite la)
+- no face coloquei restrição de pais na pagina (eua, canada, uk, australia e nova zelandia), la vem 69% eua e 85% com 45+
+- idade minima 25
+vc ja usa a restrição de pais na pagina?
+valeu pelas dicas do gancho, anotei a do dinheiro aparecer rapido e a de continuar do ultimo frame
+aqui acabei parando com o hook visual pq demorava mt pra gerar, agora ela fala desde o primeiro segundo, vou ver se segura mais
+e se liga: o funil de manifestação ta rodando 2 versões no mesmo link agora, uma de tarot e uma de numerologia (as 3 cartas viram numeros e pede data de nascimento). vc ta no manifestation tb?
+```
+- **Fontes:** a 1ª e única venda registrada (25/11, `FATOS`); o nora93 e o nora98 (`METRICAS-NORA-LEIA.md`, 11/12 10h22: Insta 10 e 110, Face abaixo de 50); o aq09 (18h08, EUA 9,3%) e o aq04 (23h47, EUA 18,6%) no CSV; a restrição de país da Página (`FATOS`, linha 6) e o aq09-FACE (EUA 68,9%, 45+ 85,5%); a idade mínima 25 (o quadro, "Idade 25+ já estava ligada"); a 4c nova (11/12); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
