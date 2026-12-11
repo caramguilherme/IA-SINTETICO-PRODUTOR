@@ -2285,7 +2285,7 @@ seguindo tua dica de minerar o #manifestation, modelei os virais e o insta foi p
 agora o funil de manifestação ta rodando 2 versões no mesmo link (tarot e numerologia)
 vc mudou algo no teu video ou no cta por causa disso?
 ```
-**Adão Gomes (23º; só conversamos em público, no #chat-appyon de 10/11):**
+**Adão Gomes (23º) — SUBSTITUÍDA às ~12h55 (o aluno: "pro adao eu ja tinha conversa com ele na dm"; a volta com resultado está na entrada seguinte):**
 ```
 fala adão, tudo certo? sou o guilherme do mvm, a gente trocou ideia no chat em novembro sobre cta de engajamento
 vi no chat na epoca que tuas paginas de manifestação cairam no face
@@ -2336,3 +2336,17 @@ deixei a minha avatar mais velha (uns 40 anos) e o face foi pra 80% de 45+
 mas no insta ainda vem uns 40% de india. hoje vc faz mais alguma coisa contra isso, ou é só avatar e horario?
 ```
 - **Fontes:** as falas do Discord acima; a produção da Nora (`FATOS`, Créditos e ferramentas: take por take no Muse); a Nora v5 (~40 anos, desde 04/12); o Face do aq04 (45+ 80,3%) e o Insta do aq04 e do aq09 (Índia 41,6% e 39,3%) no CSV; a 1ª venda (`FATOS`, 25/11).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h55; DM do Adão Gomes, a conversa de 21/10 a 30/10, colada em texto pelo aluno; substitui a 1ª DM sugerida às ~12h50)
+- **Erro meu:** o quadro dizia só "resposta pública enviada em 10/11"; a DM de 21 a 30/10 não estava anotada aqui (o "Views primeiro; hook com diferencial; alongar a placa com boa copy" do quadro veio dela).
+- **A conversa (resumo; o texto inteiro foi colado pelo aluno):** o Adão: destravar as views antes de pensar em clique; o hook é a parte principal da entrega e precisa de diferencial; não se apegar à retenção com poucos dados; minerar pelos próprios perfis, interagindo para o algoritmo entregar mais; no caso da placa curta, "pegar essa mesma ideia e alongar um pouco com uma boa copy". Termina na dele (30/10 10h21: "boaa, bora pra cimaaa").
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+fala adão, voltando com o resultado depois de um tempão kkk
+segui tua dica: foquei em view primeiro e modelei os virais. a placa alongada com copy chegou a 3,7k e uns aquecimentos passaram de 1k no insta
+e a primeira venda saiu dia 25/11, pelo face
+2 duvidas:
+1- vi no chat que tuas paginas de manifestação cairam no face em novembro. hj vc ainda roda face? mudou algo pra nao cair de novo?
+2- vc ainda usa hook visual? aqui parei pq demorava muito pra gerar, agora ela fala desde o primeiro segundo
+```
+- **Fontes:** a conversa colada; o ranking final do Insta das fitas e placas (2,9 mil a 3,7 mil; `METRICAS-NORA-LEIA.md`); o aq09 no Insta (1.221, o CSV); a 1ª venda (`FATOS`, 25/11); a 30ª leitura (`COMUNIDADE`, 23/11: as Páginas do Adão caíram); a regra 4c nova (11/12).
