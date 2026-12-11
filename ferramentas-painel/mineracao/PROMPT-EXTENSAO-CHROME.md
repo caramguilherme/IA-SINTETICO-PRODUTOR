@@ -23,15 +23,15 @@ Os perfis (um por linha; se a lista estiver vazia, abra o meu perfil, clique em 
 Para cada perfil:
 1. Abra instagram.com/NOME-DO-PERFIL/reels/
 2. Anote os seguidores, como aparecem no topo do perfil.
-3. Na grade de Reels, deixe de fora os fixados (os que têm o ícone de alfinete). Anote as views (o número em cima de cada miniatura) dos 12 Reels mais recentes e calcule a mediana. Esse é o normal_12. Com menos de 12 Reels, use os que tiver.
-4. Abra os Reels um a um, do mais novo para o mais antigo, e pare no primeiro com mais de 2 dias. De cada Reel de até 2 dias, anote:
+3. Abra primeiro o Reel mais recente (sem os fixados). Se ele tiver mais de 2 dias, faça uma linha só, com o link vazio e a idade "sem recente", e siga para o próximo perfil, sem fazer os passos 4 e 5.
+4. Na grade de Reels, deixe de fora os fixados (os que têm o ícone de alfinete). Anote as views (o número em cima de cada miniatura) dos 12 Reels mais recentes e calcule a mediana. Esse é o normal_12. Com menos de 12 Reels, use os que tiver.
+5. Abra os Reels um a um, do mais novo para o mais antigo, e pare no primeiro com mais de 2 dias. De cada Reel de até 2 dias, anote:
    - o link do Reel;
    - a idade como o Instagram mostra (como 5 h, 1 d, 2 d);
    - as views, da miniatura na grade;
    - as curtidas, os comentários, os compartilhamentos, os salvos e os reposts, só os que aparecerem; o que não aparecer fica vazio (não invente e não estime);
    - o áudio (o nome embaixo do perfil: "Áudio original" ou a música);
    - a legenda: as 15 primeiras palavras, numa linha só, sem ponto e vírgula.
-5. Perfil sem Reel de até 2 dias: uma linha só, com o link vazio e a idade "sem recente".
 6. Perfil que não abrir (página indisponível ou apagada): uma linha só, com o link vazio e a idade "não abre", e siga para o próximo.
 
 No fim, entregue tudo num arquivo markdown chamado mineracao-lote-NN.md, com uma tabela de texto dentro de um bloco de código, separada por ponto e vírgula, uma linha por Reel, com este cabeçalho:
