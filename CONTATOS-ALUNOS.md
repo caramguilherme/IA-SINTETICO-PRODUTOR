@@ -2500,3 +2500,11 @@ e quantos videos vc da pro avatar antes de decidir trocar?
 ## RECEBIDO (11/12/2026 ~16h50; DM do briza, 11/12 13h17; print em `MATERIAIS-PRINTS-DMS-11-12/dm-briza-11-12-1317.png`)
 - **Enviado (13h05):** a volta sugerida de ~13h05, igual (os 6 por dia são copys diferentes ou a mesma trocando cenário e gancho; de quanto em quanto tempo troca a copy).
 - **Recebido (13h17):** um áudio de 14 s. Eu não ouço áudio pelo print: espera o aluno transcrever ou mandar o arquivo; a volta sai depois.
+- **O áudio de 13h17, transcrito pelo aluno (11/12 ~16h55):**
+> Mano, então, depende da conta, mano. Tem conta que eu repito e coloco umas copy novas, tipo 2, assim. Não sei, tipo, depende do feeling, tá ligado? Não tem muito uma métrica aqui, nenhuma disciplina pra fazer isso, entendeu?
+- **O que fica (relato de 1 pessoa, regra 1.9; 147 vendas em novembro, com 1 perfil no Insta e 1 no Face):** nos 6 por dia, ele **repete a copy que roda e põe ~2 copys novas**, sem regra fixa ("depende do feeling"). Bate com o Caio1094 (repete o que dá certo e cria 1 do zero por dia) e com o Evair (a mesma copy em várias Páginas): **a maior parte do volume é a mesma copy repetida, com 1 ou 2 novas por dia.**
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+saquei mano, repete a que roda e testa umas 2 novas
+ultima, prometo kkk: quando uma copy vende, vc fica repetindo ela por quantos dias até trocar?
+```
