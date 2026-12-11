@@ -2688,11 +2688,12 @@ e a avatar que mais vende é como? homem ou mulher, idade, estilo
 **O que serve:** (1) para falar com ele, marcar o @ no chat principal do Discord (está off das redes); (2) a conta que não reage em 3 a 4 vídeos ele descarta, no Insta e no Face (a Página é excluída e ele cria outra), sem insistir; (3) hoje 3 a 5 contas (2 muito boas, 1 mais ou menos), ~4 vídeos por dia (4 a 5); (4) **no fim, uma pergunta (não uma afirmação; corrigido pelo aluno às ~17h45):** se a Nora testa muito vídeo e muda tudo de um para o outro.
 
 ## SUGERIDO (11/12/2026 ~17h40; DM ao Felps, volta aos 4 áudios de 17h28; uma mensagem só)
+**Nunca falar da Alma (@soyalma_navarro) com o Felps: ele não sabe que o aluno conhece a conta dele** (o aluno, ~17h50: "nao posso falar da alma, ele nao sabe"). A pergunta da avatar foi trocada.
 ```
 valeu demais pelos audios mano, e pela dica do @ no chat, vou usar
 respondendo tua pergunta: sim, aqui cada video sai bem diferente do outro (copy, hook, formato), com 1 avatar só, uns 2 por dia
 3 coisas rapidas, pra eu entender teu processo:
-as 3 contas sao todas com a alma, ou cada uma tem uma avatar?
+as 3 contas sao com a mesma avatar, ou cada uma tem a sua?
 quando vc fala que a conta nao reagiu nos 3/4 primeiros, é ficar abaixo de quantas views?
 e quando um video pega, vc repete ele igual nos dias seguintes e nas outras contas, ou faz variação?
 ```
