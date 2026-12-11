@@ -2076,3 +2076,22 @@ e ele mostrou 2 contas com a mesma oferta, uma com 3x menos clique vendendo mais
 uma duvida: no de 23k, depois do shh a fala é no mesmo lugar (no carro) ou corta pra outro cenario? e a fala puxa o dinheiro da bolsa ou é outro assunto?
 ```
 - **Fontes:** o vídeo dele (o corte aos 2,3 s; `MATERIAIS-MARCELO-04-12/LEIA.md`); a regra 4c (o hook de 5 a 8 s, com o riser); a aula 5 do sprint (`MATERIAIS-SPRINT-5-04-12/LEIA.md`: o erro pelo sintoma, o CTA claro e os 2 comparativos, 1 venda a cada 875 × 247 cliques); a pergunta de 03/12 sobre o cenário, ainda sem resposta.
+
+## ENVIADO (11/12/2026 ~02h15; respostas da 42ª leitura do Discord, no jeito do aluno; marcadas como enviadas, como o combinado de 01/12)
+**1. Bruno Freitas, no #chat-appyon (responder a mensagem dele de 10/12 05h45, "1 video flopa (0-10 views), outro tb, e dps outros volta ao normal?"):**
+opa bruno, aqui aconteceu igual
+os que flopam pra mim foram 2 casos:
+1- quando esqueci de marcar o rotulo de ia no video, o face mandou aviso e travou em 4/5 views
+2- quando postei pelo teste a/b do face, as versoes somaram 7 views em 4h
+no mesmo dia um post normal, com o rotulo marcado, fez mais de 700
+hj posto tudo normal e marco o rotulo em cada video, antes de publicar
+
+**2. Daniel Cardoso, no #vitórias-dólar (responder a mensagem dele de 08/12 12h39, a 1ª venda):**
+parabens daniel!! a primeira é a mais dificil, agora é só escalar
+saiu pelo insta ou pelo face?
+
+**3. Andrei Magno, no #vitórias-dólar (responder a mensagem dele de 10/12 22h22, 3 vendas no dia):**
+parabens andrei!! 3 no dia é brabo
+ta rodando mais em perfil ou em pagina no face?
+
+**Não respondidas (o que não sabemos com certeza fica de fora):** a queda de vendas depois do rótulo de IA (LeandroRio), o arquivar vídeo com Índia (Thawam) e o agendar pelo Business Suite (Eduarda Kelly, Aurélio Messi).

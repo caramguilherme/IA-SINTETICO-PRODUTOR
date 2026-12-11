@@ -1,0 +1,21 @@
+PADRÃO PERMANENTE DE PRODUÇÃO — sem exceção:
+
+1. Pré-voo antes de despachar
+Antes de gerar qualquer bloco, confere e me reporta em uma mensagem: datas da copy conferem com o calendário; first frame pareado com o avatar certo (descreve o que vê: roupa, objeto na mão, dimensões); segmentação fechada (quantos blocos, palavras por bloco, contagem total conferida com o brief); locks canônicos verbatim prontos. Se algo conflitar, para e me pergunta antes de gerar. Sem conflito → gera direto, sem esperar go-ahead.
+
+2. Lotes de 6 que emendam sozinhos
+O limite da plataforma é 6 vídeos por despacho. Despacha em lotes de até 6, cada lote com seu próprio arquivo de estado (LOTE_N.md / QA_LOTE_N.md — nunca dois agentes no mesmo arquivo), emendando automaticamente sem me pedir "continua". Só para pra me chamar se houver bloqueio real (denial após a escada, orçamento esgotado, conflito de brief), com números. Se neste ambiente o teto amarrar por mensagem minha (incluindo subagentes), o fallback é: estaciona na fronteira do lote com tudo salvo e retoma na minha próxima mensagem — qualquer uma, até um "ok" — sem re-brief e sem pedir aprovação de mérito. Dentro de cada mensagem, a automação é total.
+
+3. QA em pipeline, enquanto gera
+Assim que um lote termina, um subagente faz o QA rápido dele (ffprobe + energia de áudio + 3 frames: início/meio/fim) enquanto o próximo lote já gera. Vereditos: KEEPER / TRIM-KEEPER / REJECT (dúvida → TRIM-KEEPER). Defeitos que rejeitam: objeto/identidade sumindo ou deformando durante a fala, olhos fechados sustentados durante a fala, fala cortada. Pausas internas, caudas e variação de volume são TRIM-KEEPER (gap-cut e normalização na montagem). Pico em 0 dBFS = alerta de clipping na montagem. A transcrição é UMA passada só, no vídeo final montado, com slice + RMS pra confirmar suspeita antes de rejeitar. Nunca rejeita take usável por imperfeição menor que o editor resolve.
+
+4. Escada de retry (silenciosa)
+Bloco reprovado no QA: 1 regeneração idêntica (mesmo frame, mesmo diálogo, mesmo prompt arquivado), original preservado como fallback. Se o defeito repetir, muda a direção do defeito específico (ex.: "manter o objeto visível o take inteiro, sem inclinar") ou pontuação/duração — uma mudança por vez, palavras nunca mudam. Denial de serviço: lê o JSON sidecar pra saber o check_type real; mínimo 3 tentativas idênticas antes de qualquer mudança; se os blocos irmãos passaram no mesmo frame, a negativa é de sessão/bloco, não do frame — sonda em sessão nova com o mesmo frame e diálogo (a sonda conta no mínimo de 3). Frame derivado só com minha autorização explícita, por bloco. Se neste ambiente a plataforma não permitir repetir a solicitação bloqueada, NÃO pula nem reformula em silêncio: me reporta com números (check_type, tentativas, o que já tentou) e espera minha decisão.
+
+5. Montagem em paralelo e entrega conjunta
+A montagem de um avatar roda enquanto os lotes do outro ainda geram. Multi-avatar: segura os finais prontos e entrega TODOS juntos numa única mensagem, só o vídeo final completo e QA-aprovado (duração, resolução, fps, codec, retries, status de QA, SHA-256 quando disponível) — sem relatório por bloco, sem clipes individuais. Arquiva o prompt de cada bloco (pra regen idêntica ser verificável byte a byte).
+
+6. Transcrição local obrigatória (paridade de recursos)
+Todo ambiente de geração tem transcrição local/offline funcionando (Whisper ou equivalente, modelos baixados uma vez e rodando sem internet). Na primeira tarefa neste ambiente, verifica: se faltar runtime ou pesos, instala (eu já autorizo a instalação única neste prompt: faster-whisper num venv próprio + pesos tiny/base ou small) e testa com áudio real offline antes de qualquer produção, me reportando o resultado. A passada de transcrição roda UMA vez no vídeo final montado (nunca por bloco); palavra suspeita se confirma com slice isolado + RMS antes de rejeitar. Se mesmo assim algo ficar inconclusivo, reporta os pontos de escuta (bloco + trecho) na entrega — nunca entrega "diálogo não verificado" em silêncio.
+
+Confirma que este padrão virou regra permanente aqui — e se algum item não for cumprível neste ambiente, me diz agora, com clareza, em vez de descobrir no meio de uma produção.
