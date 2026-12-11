@@ -2132,3 +2132,17 @@ mas em outubro testei com e sem e nao vi diferença nas views, e o gustavo falou
 e o lance do indiano, melhorou com a idade só pra india?
 ```
 - **Fontes:** a regra 5.2 do `REGRAS-DA-NORA.md` (3 a 5 hashtags do nicho, em inglês); as legendas do Face do nora92 e do aq09 (3 e 4 hashtags; os painéis); o teste com e sem hashtag de outubro (nora25 a nora28 no CSV; `FATOS`, linha 152: "não mostrou diferença"); o Clone (`CLONE-DO-GUSTAVO-RESPOSTAS.md`: o Gustavo testou, "não muda nada"); a sugestão de 02/12 20h33 (a idade mínima só para a Índia).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h15; DM do Wendell Vieira, 07/12 12h05 e 12h07; colada em texto pelo aluno)
+- **Enviado (04/12 19h57):** a resposta sugerida de 04/12 ~19h35, igual (as 4 versões na mesma Página ou espalhadas; o pré-hook).
+- **Recebido:** "(12h05) Salveee irmão / Vi agr / Mano mas eu já tenho meus avatares validados / Tem avatar que não vai dar certo fazer isso, / Pelo menos aqui eu sempre to testando avatar quando crio perfil novo / (12h07) Isso exatamente / Da uma olhadas nos vídeos em alta desse nicho para ir tendo idéias e criando novos formatos"
+- **O que tirar (relato de 1 pessoa, regra 1.9):** as 4 versões (o corpo com gancho novo, o espelhado com outra música a 1,03x) vão nos avatares que já validaram; em perfil novo ele testa avatar; o pré-hook é o clipe curto antes da fala ("Isso exatamente"); minerar os vídeos em alta do nicho (já fazemos). Nada muda na Nora; a pergunta útil é como ele decide que um avatar validou (serve para o `VALIDACAO-CONTA-E-AVATAR.md`).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+salve mano, de boa
+entendi, as variações vão nos avatares que ja validaram
+a dos videos em alta eu faço direto, minero o nicho e modelo
+aqui acabei parando com o pré hook visual pq demorava mt pra gerar no muse, agora ela fala desde o primeiro segundo
+uma duvida: como vc sabe que um avatar validou? é por view nos primeiros videos, por clique ou pela primeira venda?
+```
+- **Fontes:** a DM de 04/12 09h55 (as 4 versões); a regra 4c nova (11/12, sem hook visual); as minerações de 26/11, 03/12 e 05/12 (`referencias-virais/`).
