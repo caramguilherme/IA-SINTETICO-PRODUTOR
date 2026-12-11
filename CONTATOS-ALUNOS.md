@@ -2729,3 +2729,14 @@ faz sentido, qualidade antes de volume
 quando vc acertou esse primeiro video bom, o que postou nos dias seguintes? ele de novo com variações?
 e pra vc um video "dando bom no momento" é a partir de quantas views, em quantos dias?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h50; DM do Vinicius B, 11/12 17h33, colada em texto pelo aluno)
+- **Enviado:** a mensagem sugerida às ~17h25, igual.
+- **Recebido (17h33):** "hoje eu tenho **4 insta e 6 pags do face** / e o volume todo de geraçao é pelo muse msm, **em media 4 videos por dia** / aqui hoje eu tenho **15 MUSE** q gero videos, todos configurados e que rodam 1000% / o processo aq se eu quero remodelar um video por exemplo é: Achar um video bom de ref no insta/face / Mando pro meu Codex gerar os first frames/hook caso tenha no video em questao **pros meus 6 avatares** / Depois disso modelo a copy, e o ''ultimo'' processo é enviar esses first frames pro meu Chat q ja tem treinado junto da copy que modelei e depois so vou passando pro/pros MUSE / como tem o **limite hoje de 50takes por muse** e meu GPT ja me entrega a quantia de cada take, eu divido de uma forma que consiga produzir todos os videos simultaneamente e depois so pegar eles prontos / tem alguns muses que geram o video completo de uma vez e tem outros q pedem ''continue'' a cada 6 ''blocos de takes'' ent funciona dessa forma / depois dos videos prontos jogo pro meu claude que edita tudo e tenho la **meus 24 videos prontos (4 pra cada avatar)**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o mesmo padrão do Evair e do Wendell: **1 vídeo de referência, a mesma copy em 6 avatares**, 4 por avatar por dia (24 no total), 4 perfis no Insta e 6 Páginas. A produção: os 1ºs quadros (a imagem de cada avatar) gerados de uma vez para as 6; a copy modelada; um chat treinado divide em takes; **cada conta do Muse recebe o vídeo inteiro numa mensagem** (algumas pedem "continue" a cada 6 blocos), em várias contas ao mesmo tempo; **o limite é de ~50 takes por conta do Muse** (o Wendell: 3 a 10 vídeos por conta); a edição por um Claude. Na Nora, um vídeo de 10 a 17 takes daria uns 3 a 5 vídeos por conta do Muse.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+caraca, 24 videos por dia com 15 muse, isso que é linha de produção kkk
+esse limite de 50 takes é por dia em cada muse? e as contas sao gratis ou pagas?
+e dos 6 avatares, qual vende mais? homem ou mulher, mais ou menos que idade e o estilo?
+```
