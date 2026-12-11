@@ -2306,13 +2306,13 @@ o que mudou da primeira venda pra cá? mais paginas, mais videos por dia ou outr
 ```
 - **Fontes:** o quadro (Vitor: a mineração do #manifestation e a DM fechada; Adão: a resposta pública de 10/11; Evair: "No face mano", 12/11); a 30ª leitura (`COMUNIDADE`, 23/11: as Páginas de manifestação do Adão caíram); o Herick (`COMUNIDADE`: o assistente da Meta AI e o 2º administrador); a 1ª venda (`FATOS`, 25/11); o nora81 (1,4 mil, `METRICAS-NORA-LEIA.md`); o ranking de 11/12; o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`); a Página (`FATOS`, 11/12).
 
-## SUGERIDO (11/12/2026 ~12h55; 1ª DM ao 4º, 5º, 6º e 8º do ranking, a pedido do aluno: "e a msg pros que eu te mandei?", com o print do 4º ao 8º; uma mensagem para cada; contam como enviadas)
+## SUGERIDO (11/12/2026 ~12h50; 1ª DM ao 4º, 5º, 6º e 8º do ranking, a pedido do aluno: "e a msg pros que eu te mandei?", com o print do 4º ao 8º; uma mensagem para cada; contam como enviadas)
 - **O que temos de cada um (do Discord, nunca DM):** gustavintrem (4º): usa o Muse e o GeeLark com proxy (`MATERIAIS-MUSE/LEIA.md`; `PLANO-MVM`); Leo Nogueira (5º): a Proxy-Cheap Dedicated (`PLANO-MVM`, 07/10); Eric & Marcos (6º): R$ 11.630,71 em 7 dias com só 2 perfis, "sempre sendo intencional nos testes" (`COMUNIDADE`, 17/11); Chubs (8º, o João Chubs): avatar validada com mais de mil views (5 mil, certeza), avatar menos atraente puxa menos Índia, copy de até 2 min (`PLANO-MVM`, 09 e 10/2026).
 **gustavintrem:**
 ```
-fala gustavo, tudo certo? sou o guilherme do mvm
+fala mano, tudo certo? sou o guilherme do mvm
 vi no forum que vc tb usa o muse, aqui to gerando tudo nele
-meu maior gargalo hj é produção, gero take por take e sai uns 2 videos por dia
+meu maior gargalo hj é produção, gero take por take e saem poucos videos por dia
 como vc organiza pra produzir no muse? quantos videos por dia vc consegue fazer?
 ```
 **Leo Nogueira:**
