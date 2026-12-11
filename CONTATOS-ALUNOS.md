@@ -2403,3 +2403,13 @@ pra eu entender teu processo:
 1- nas contas novas vc aquece quantos dias ou videos antes de voltar com os de venda?
 2- teu hook visual hj tem quantos segundos? a avatar ja aparece nele ou é só a ação/objeto?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~13h15; DM do Herick [MVM], 11/12 13h06, colada em texto pelo aluno)
+- **Enviado (11/12):** a 1ª DM sugerida de ~12h50, igual.
+- **Recebido (13h06):** "Opa fala mano / Quando não passa nem de 100 views eu geralmente deixo a página de lado e inicio outra mano"
+- **O que tirar (relato de 1 pessoa, regra 1.9; 47º no ranking):** Página abaixo de 100 views, ele larga e abre outra. A Página da Nora está nessa faixa desde 09/12 (o nora92 8, o aq04 71, o nora93 e o nora98 abaixo de 50 parciais). **Para o aluno decidir:** uma 2ª Página no Face (é a proposta do 2º administrador e da contingência, parada nas pendências). O aq05 de hoje à tarde é o último teste antes disso.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+faz sentido mano
+pra eu entender teu processo: quantas paginas vc roda ao mesmo tempo? e quantos videos ou dias vc da pra uma pagina antes de largar?
+```
