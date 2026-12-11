@@ -2571,3 +2571,17 @@ quando vc abre uma pagina nova, quanto tempo ela leva até a primeira venda? e q
 essa automação faz o que: manda os prompts sozinha pro muse e baixa os videos, ou junta e edita tb?
 e o homem que mais vende hj é o velhão ou o de meia idade?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h15; DM da Lívia, 11/12 17h04 a 17h07, colada em texto pelo aluno)
+- **Enviado (12h40):** a volta sugerida de ~12h40, com 2 linhas a mais ("e consegue me ajudar a destravar? minhas views no insta nao passam de 200, e no face tb ta bem fraca, mal to tendo clique nos ultimos dias / nao sei onde to errando").
+- **Recebido, o processo dela (42º no ranking; "acho q nn cheguei ai ainda"):**
+  - o "engajamento não autêntico", para ela, é **pedir engajamento em troca de recompensa**; segue com a automação da DM e as copys "parecidas com a do pessoal";
+  - **espionar e modelar ou copiar o que viralizou em no máximo 2 dias** ("se a pessoa postou a mais que isso, eu nn recomendo pegar");
+  - acertando uma, fazer variações: **"se posta 5 videos por dia, 3 variações do que deu certo e 2 diferentes"**; nos diferentes, prioriza os que têm elementos parecidos com o que deu certo, e 1 completamente diferente; acertou outro, repete o processo com ele.
+- **O que fica (relato de 1 pessoa, regra 1.9):** é o 3º a dizer o mesmo: **o viral de no máximo 2 a 3 dias** (o Evair, 2 a 3) e **a maior parte do dia repetindo o que deu certo, com 1 ou 2 testes** (o briza, o Caio). A regra dela para a Nora: 3 variações do que deu certo + 2 novos por dia.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+mt obrigado livia, isso clareou demais
+o de pegar só viral de até 2 dias eu nao fazia, vou mudar isso agora
+2 coisas pra eu entender teu processo: vc roda quantas paginas/perfis hj? e tua avatar é como (idade mais ou menos, estilo)?
+```
