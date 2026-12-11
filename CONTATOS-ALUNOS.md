@@ -2615,3 +2615,4 @@ esses 13 avatares rodam a mesma copy? e vc gera no muse ou ainda no heygen?
 valeu mano, o velhão entao
 e no insta, vc vai rodar no geelark com proxy ou no dolphin tb? quantas contas e quantos videos por dia por conta vc pensa em fazer lá?
 ```
+- **(11/12 ~17h20) O Evair completou (17h12):** "não tem muito essa parada de tempo pra vender não kkk, tem que ir testando... **no começo fiz umas coisas da minha cabeça e não estava indo.. até que decidi fazer o que ja esta dando certo, modelar alguma coisa e ai que comçou a vingar**". A volta sugerida às ~17h15 (o que as 3 Páginas que vendem têm de diferente) segue valendo, com 1 linha antes: "faz mt sentido, aqui tb foi quando modelei que comecou a ir".
