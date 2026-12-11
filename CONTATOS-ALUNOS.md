@@ -1823,6 +1823,17 @@ quando vc fala conectar com o funil, é falar no cta o que aparece na primeira t
 ```
 - **Fontes:** a mensagem do aluno de 03/11 19h33 (no print); o gargalo dos cliques (`CLAUDE.md`, seção 1, Métricas; o nora81: 1,4 mil views e 2 visitas ao perfil, `METRICAS-NORA-LEIA.md`, 28/11 10h40).
 
+**1g. (11/12 ~12h25; colada em texto pelo aluno):** o aluno mandou a resposta acima em 04/12 20h25, com 1 linha a mais ("no de manifestação no caso"). **A briza (04/12 20h28):** "conectar ao funil é fazer uma cta q seja condizente com o funil".
+- **O que fica:** o mesmo do 1f (o CTA conversa com o funil); nada muda. As copies v2 do nora94 ao nora97 já levam as 3 cartas no CTA do story ("pick three in my Stories").
+- **A resposta sugerida (uma mensagem só; conta como enviada):**
+```
+saquei, faz sentido
+aqui o cta agora fala das 3 cartas e da leitura, que é o que aparece no começo do quiz
+e se liga: o funil de manifestação ta rodando 2 versões no mesmo link agora, uma de tarot e uma de numerologia (as cartas viram numeros e pede data de nascimento)
+se vc ta no manifestation, viu isso no teu? mudou algo na conversão?
+```
+- **Fontes:** os painéis do nora94 ao nora97 (o T08, "pick three in my Stories"); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`, 11/12).
+
 **2. Vinicius Almeida, DM** (fechada em 03/11, voltar com resultado; 100% Face em outubro; R$ 13.781 em novembro, 181 vendas, 36.689 cliques):
 ```
 fala vinicius, voltando com o resultado q fiquei de te contar
