@@ -2305,3 +2305,34 @@ vi que vc ja ta no top 70 do ranking, brabo demais
 o que mudou da primeira venda pra cá? mais paginas, mais videos por dia ou outra coisa?
 ```
 - **Fontes:** o quadro (Vitor: a mineração do #manifestation e a DM fechada; Adão: a resposta pública de 10/11; Evair: "No face mano", 12/11); a 30ª leitura (`COMUNIDADE`, 23/11: as Páginas de manifestação do Adão caíram); o Herick (`COMUNIDADE`: o assistente da Meta AI e o 2º administrador); a 1ª venda (`FATOS`, 25/11); o nora81 (1,4 mil, `METRICAS-NORA-LEIA.md`); o ranking de 11/12; o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`); a Página (`FATOS`, 11/12).
+
+## SUGERIDO (11/12/2026 ~12h55; 1ª DM ao 4º, 5º, 6º e 8º do ranking, a pedido do aluno: "e a msg pros que eu te mandei?", com o print do 4º ao 8º; uma mensagem para cada; contam como enviadas)
+- **O que temos de cada um (do Discord, nunca DM):** gustavintrem (4º): usa o Muse e o GeeLark com proxy (`MATERIAIS-MUSE/LEIA.md`; `PLANO-MVM`); Leo Nogueira (5º): a Proxy-Cheap Dedicated (`PLANO-MVM`, 07/10); Eric & Marcos (6º): R$ 11.630,71 em 7 dias com só 2 perfis, "sempre sendo intencional nos testes" (`COMUNIDADE`, 17/11); Chubs (8º, o João Chubs): avatar validada com mais de mil views (5 mil, certeza), avatar menos atraente puxa menos Índia, copy de até 2 min (`PLANO-MVM`, 09 e 10/2026).
+**gustavintrem:**
+```
+fala gustavo, tudo certo? sou o guilherme do mvm
+vi no forum que vc tb usa o muse, aqui to gerando tudo nele
+meu maior gargalo hj é produção, gero take por take e sai uns 2 videos por dia
+como vc organiza pra produzir no muse? quantos videos por dia vc consegue fazer?
+```
+**Leo Nogueira:**
+```
+fala leo, tudo certo? sou o guilherme do mvm
+to no manifestation com 1 avatar só (insta e face), 1 venda até agora, e queria aprender com quem ta no topo
+se vc tivesse que escolher 1 coisa que mais fez diferença pra chegar onde ta, foi volume de contas, copy ou formato?
+```
+**Eric & Marcos:**
+```
+fala eric e marcos, tudo certo? sou o guilherme do mvm
+vi no vitorias que vcs fizeram 11k em 7 dias com só 2 perfis, "sendo intencional nos testes", isso me pegou
+aqui to com 1 avatar só e testando uma coisa por vez (gancho, copy, horario)
+como vcs organizam os testes nos 2 perfis? cada perfil testa uma coisa ou os 2 rodam igual?
+```
+**Chubs:**
+```
+fala joão, tudo certo? sou o guilherme do mvm
+li umas dicas tuas no chat de outubro, de avatar menos atraente puxar menos indiano e de copy longa, e usei aqui
+deixei a minha avatar mais velha (uns 40 anos) e o face foi pra 80% de 45+
+mas no insta ainda vem uns 40% de india. hoje vc faz mais alguma coisa contra isso, ou é só avatar e horario?
+```
+- **Fontes:** as falas do Discord acima; a produção da Nora (`FATOS`, Créditos e ferramentas: take por take no Muse); a Nora v5 (~40 anos, desde 04/12); o Face do aq04 (45+ 80,3%) e o Insta do aq04 e do aq09 (Índia 41,6% e 39,3%) no CSV; a 1ª venda (`FATOS`, 25/11).
