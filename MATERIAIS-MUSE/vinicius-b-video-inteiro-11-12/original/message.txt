@@ -1,0 +1,240 @@
+Avatar: Ainara Alarcón.
+First Frame: Ainara - FIRST FRAME.webp — IMG 1 — Cardigã cinza, duas velas vermelhas.
+Voice ID: AINARA_ALARCON_VOICE_LOCK_V1.
+Language: Neutral Latin American Spanish.
+Output: One complete vertical 9:16 Reel.
+
+## IDENTITY LOCKS
+
+VISUAL & ENVIRONMENT LOCK
+
+Use the original attached First Frame matching this brief as the beginning of EVERY take.
+
+Preserve the exact facial identity, brown eyes, freckles, beauty mark, natural skin texture, dark curly high bun, loose framing curls, gold hoop earrings, charcoal-gray cardigan, light crew-neck top, black nail polish and visible wrist accessories. Preserve the original nighttime residential interior, window, distant city lights, dark curtain on screen-right, blue, green and magenta ambient illumination and warm candlelight. Maintain original camera perspective, exposure and background geometry.
+
+HAND & OBJECT LOCK
+
+The visible hand and forearm on screen-left support the original white scalloped ceramic bowl containing dried botanical material and exactly two upright red lit candles. Keep the complete arrangement visible, level and securely supported in the original hand throughout every take. Preserve the original grip, finger placement, wrist accessories, ceramic geometry, botanical material, red wax, candle proportions and individual wicks. Allow only physically realistic flame flicker and corresponding light variation. The other hand is outside the original visible composition; do not force it into view. Do not tilt, shake, rotate or move the bowl toward the lens. Keep hair, clothing and hands clear of the flames. Do not depict ignition or spreading fire.
+
+Preserve realistic fingers, joints, wrist articulation, natural occlusion and physically coherent perspective throughout movement.
+
+EYE & GAZE LOCK
+
+Preserve original iris identity, eye color, anatomical alignment, coordinated pupil movement, natural asymmetry and realistic eyelid behavior. Maintain engaging camera eye contact, natural blinking and brief motivated gaze shifts. Preserve physically coherent eye reflections under the original lighting.
+
+CANONICAL VOICE LOCK
+
+Include the following canonical voice-identity text verbatim in every individual take generation prompt. Reuse the existing identity without modification or replacement.
+
+### 1. Voice Identity
+
+- Gender presentation: Female.
+- Vocal age: Adult, approximately 28–38.
+- Language: Spanish.
+- Accent: Neutral Latin American Spanish (español latinoamericano neutro).
+- Regional neutrality: Avoid strong Mexican, Argentine, Colombian, Caribbean or Peninsular Spanish characteristics.
+- Pitch: Medium, slightly warm and feminine.
+- Timbre: Soft, naturally textured, smooth and subtly breathy.
+- Resonance: Warm and intimate, with clear vocal presence.
+- Articulation: Precise, natural Spanish pronunciation.
+- Vocal identity: Distinctive, recognizable and consistent across recordings.
+
+### 2. Personality and Delivery
+
+Ainara should sound like a real adult woman speaking naturally to her social media audience.
+
+Her voice should communicate:
+
+- Warmth and emotional intelligence.
+- Confidence without arrogance.
+- Genuine enthusiasm.
+- Natural friendliness.
+- Subtle mystery and curiosity.
+- Reassurance and optimism.
+- Personal connection with the listener.
+
+She should sound like a relatable spiritual and astrology content creator, not a professional television presenter or commercial voice-over artist.
+
+### 3. Speaking Characteristics
+
+- Natural conversational rhythm.
+- Medium speaking speed.
+- Smooth sentence transitions.
+- Natural breathing and pauses.
+- Expressive but controlled intonation.
+- Clear emphasis on important words.
+- Subtle changes in pitch when expressing excitement.
+- Natural sentence endings without artificial dramatic drops.
+
+### 4. Emotional Range
+
+The voice must support these delivery styles without changing its fundamental identity:
+
+**Friendly:** Warm, intimate and relaxed, like talking to a friend.
+
+**Excited:** Genuine enthusiasm, brighter intonation and increased energy.
+
+**Mysterious:** Slightly slower delivery, softer emphasis and natural suspense.
+
+**Reassuring:** Calm, confident and emotionally supportive.
+
+**Persuasive:** Convincing and expressive without sounding aggressive or artificial.
+
+### 5. Strict Voice Consistency
+
+The following characteristics must remain stable across every future generation:
+
+- Same vocal identity.
+- Same accent.
+- Same fundamental pitch range.
+- Same timbre.
+- Same pronunciation characteristics.
+- Same overall speaking personality.
+
+Emotional expression may change according to the dialogue, but the underlying voice must never change.
+
+Do not create a different voice for individual takes.
+
+Do not automatically modify this Voice Lock during video generation.
+
+### 6. Prohibited Characteristics
+
+Avoid:
+
+- Robotic or synthetic-sounding speech.
+- Excessively high-pitched delivery.
+- Childlike vocal characteristics.
+- Exaggerated theatrical performance.
+- Excessive whispering.
+- Aggressive advertising delivery.
+- Strong regional accents.
+- Artificially perfect or excessively polished narration.
+- Inconsistent pronunciation between takes.
+
+## PERFORMANCE DIRECTION
+
+Expressiveness comes primarily from natural facial articulation, lively eyebrows, meaningful head movements, vocal phrasing and comfortable shoulder movement compatible with the stable bowl. The occupied hand must remain physically stable without making the entire body appear frozen.
+
+Performance-first semantic acting: let facial expressions, eyebrows, eyes, head, posture, available gestures and vocal phrasing respond organically to the actual meaning of each phrase.
+
+Start speaking immediately. Give the first three to five seconds particular attention through natural facial engagement, clear articulation and authentic conversational presence.
+
+Direct communicative intention rather than rigid choreography. Allow spontaneous intermediate movements, natural emotional transitions and local variations in rhythm and intonation within the canonical vocal identity.
+
+Viewer instructions do not require literal physical demonstrations. Avoid prolonged breathing, unnecessary silence, artificial pauses and padding.
+
+Do not intensify unsupported predictions or engagement-related threats through acting. Present numerological interpretations as such, without adding claims of scientific certainty.
+
+CAMERA
+
+Preserve the original medium-close smartphone composition. Keep the face, bowl and both flames visible. Avoid camera movement that compromises their visibility.
+
+Leave controlled editorial punch zooms and other editing effects to the separate editing workflow.
+
+## DIALOGUE & ACTING BLOCKS
+
+Total spoken words: 124.
+Blocks: 8.
+Pace reference: 138 WPM, provisional planning reference only. The canonical Voice Lock specifies medium speaking speed without a numerical WPM. This reference does not modify the registered voice.
+
+Word-count convention: whitespace-delimited spoken words; hyphenated compounds count as individual spoken components. Repeated numerical sequences, where present, are already written directly as comma-separated spoken words.
+
+Target duration = spoken word count × 60 / 138, rounded to the nearest 0.5 seconds. Maximum block length: 21 spoken words. Keep unrounded targets below 9.5 seconds. Never exceed ten seconds per take.
+
+Only SPOKEN TEXT is spoken. Preserve every supplied word, quotation, intentional repetition and sequence, including any authorized numerical normalization.
+
+T01 — Opening hook | 12 words | target: ~5.0s
+SPOKEN TEXT (verbatim — ONLY this is spoken, word for word):
+"¡En treinta y tres minutos vas a recibir una noticia increíblemente buena!"
+DIRECTION (never spoken):
+Begin speaking immediately. Allow the eyebrows and facial expression to become naturally engaged. Articulate the time reference clearly without exaggerating certainty about the prediction.
+
+T02 — Transition | 15 words | target: ~6.5s
+SPOKEN TEXT (verbatim — ONLY this is spoken, word for word):
+"Pero no dejes de ver este video, o esa noticia se volverá en tu contra."
+DIRECTION (never spoken):
+Maintain ordinary conversational delivery. Let the expression change naturally without intimidating gestures or heightened fear.
+
+T03 — First instruction | 17 words | target: ~7.5s
+SPOKEN TEXT (verbatim — ONLY this is spoken, word for word):
+"No tienes idea de la noticia que te está esperando. Ahora, dale me gusta a este video."
+DIRECTION (never spoken):
+Transition fluidly from reflection into clear instructional phrasing. Allow a natural change in head position and facial expression.
+
+T04 — First and second seals | 13 words | target: ~5.5s
+SPOKEN TEXT (verbatim — ONLY this is spoken, word for word):
+"Ese será tu primer sello. Guarda este video. Ese será tu segundo sello."
+DIRECTION (never spoken):
+Distinguish the two instructions through natural vocal phrasing and facial reactions. Maintain connected conversational speech.
+
+T05 — Third seal | 13 words | target: ~5.5s
+SPOKEN TEXT (verbatim — ONLY this is spoken, word for word):
+"Y comparte este video con quien tú quieras. Ese será tu tercer sello."
+DIRECTION (never spoken):
+Use an approachable expression and comfortable head movement. Allow the rhythm of the instruction to guide the performance.
+
+T06 — Comment instruction | 16 words | target: ~7.0s
+SPOKEN TEXT (verbatim — ONLY this is spoken, word for word):
+"Escribe “dos, dos, dos” en los comentarios para que yo sepa que has hecho todo correctamente."
+DIRECTION (never spoken):
+Articulate each repeated word distinctly. Allow a naturally affirmative facial reaction without forced counting gestures.
+
+T07 — Good news | 17 words | target: ~7.5s
+SPOKEN TEXT (verbatim — ONLY this is spoken, word for word):
+"Si has hecho todo bien, en treinta y tres minutos recibirás esa buena noticia. Ahora, presta atención."
+DIRECTION (never spoken):
+Maintain fluent articulation. Transition naturally into the next instruction without amplifying the unsupported prediction.
+
+T08 — Stories invitation | 21 words | target: ~9.0s
+SPOKEN TEXT (verbatim — ONLY this is spoken, word for word):
+"Toca mi foto de perfil y mira mis últimas Stories, porque la segunda parte de esta señal te está esperando allí."
+DIRECTION (never spoken):
+Finish with approachable eye contact and natural conversational phrasing. Resolve the sentence warmly and end promptly after the final word.
+
+## NEGATIVE CONSTRAINTS
+
+No identity or Voice Lock drift, unauthorized dialogue changes, omitted or repeated words beyond the supplied script, robotic acting, repetitive gestures, anatomical deformation, extra fingers, crossed eyes, independent pupil drift, unstable pupils, frozen expressions, artificial facial smoothing, jewelry deformation, disappearing objects, environmental morphing, incompatible lip sync, abrupt camera changes or unsolicited music, captions and graphics.
+
+These are generation constraints only, not visual QA rejection criteria.
+
+## EXECUTION & DELIVERY
+
+PROBE TAKE
+
+Generate T01 first. If successful, continue autonomously through all 8 takes and permitted batches without intermediate approvals. Preserve usable takes and respect actual provider generation limits. Do not regenerate usable material unnecessarily.
+
+DENIAL HANDLING
+
+For recoverable service errors, allow up to three identical attempts using the original First Frame, dialogue and Voice Lock. If unsuccessful, one fresh-session diagnostic with identical inputs is permitted only when authorized by the provider.
+
+If T01 fails the permitted diagnostic sequence, stop the batch and report the exact blocker before generating other takes.
+
+Any derivative First Frame or micro-adjustment to dialogue requires explicit user authorization and provider compliance. Never use retries, session changes or input modifications to circumvent enforced integrity or likeness restrictions.
+
+On 429 video_daily_budget_exhausted or another explicit nonrecoverable restriction, stop immediately and preserve progress.
+
+ASSEMBLY
+
+Trim head and tail only for each usable take, preserving every spoken word. No internal gap-cuts.
+
+Use FFmpeg concat FILTER in a single assembly pass, followed by one loudnorm on the final assembled video only. No per-segment loudness measurement, gain or limiter.
+
+Maintain native resolution without upscale. Confirm technical file properties with ffprobe.
+
+TRANSCRIPT-ONLY QA
+
+Run one local Whisper transcription on the complete assembled video. Compare every spoken word against the 124-word production script, including the normalized sequence dos, dos, dos.
+
+Allow transcript formatting differences only when they represent the same spoken words. Confirm suspected missing, substituted or repeated words using the relevant audio slice and RMS as supporting evidence before rejecting a block. RMS alone is not proof of lexical identity.
+
+Only confirmed dialogue deviations trigger regeneration of the affected block. Preserve unaffected takes. Reassemble and repeat final transcript verification after correction.
+
+No visual frame-analysis QA, visual rejection or visual-defect regeneration. Report unavailable verification honestly.
+
+FINAL DELIVERY
+
+Deliver only the complete assembled MP4:
+
+AINARA_33_MINUTOS_RED_CANDLES.mp4
+
+Preserve source takes internally. Report actual technical properties and transcript QA status. Do not declare completion while mandatory dialogue blocks or verification remain pending.
