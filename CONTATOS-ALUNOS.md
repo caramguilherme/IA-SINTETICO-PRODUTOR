@@ -2162,3 +2162,16 @@ e se liga que o funil de manifestation ta rodando 2 versões no mesmo link agora
 teu funil é o manifestation tb?
 ```
 - **Fontes:** a regra do link inteiro, nunca encurtador (`COMUNIDADE`, 11/11: o Kaio Guerra, o Short.io e o "website not available"); o link FACE no comentário da Página e o STORYIG no story (`FATOS`); a aula 5 do sprint (`MATERIAIS-SPRINT-5-04-12/LEIA.md`, os 2 comparativos); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h20; DM do Caio1094, 04/12 20h54 e 20h55; colada em texto pelo aluno, com a conversa de 04/12)
+- **Enviado (04/12 20h15):** a resposta sugerida de 04/12 ~20h, na versão do aluno ("não tinha pensado nisso antes, e eu uso data em algumas copy / inclusive a única venda veio de um vídeo com data na copy" e a pergunta da urgência).
+- **Recebido:** "(20h54) Nada / Crio 1 com data e resto sem / Aí esse c data eu já crio uma nova sem data tb / (20h55) As copys já tem muita urgencia / "Em 7 min recebe uma notícia.. " / "Amanhã quando acordar vai se abençoar" / Já tem mto na copy mesmo"
+- **O que tirar (relato de 1 pessoa, regra 1.9):** 1 vídeo com data e o resto sem; o de data ganha uma versão sem data; a urgência já está na copy ("em 7 minutos", "amanhã quando acordar"). Bate com a regra 9 da seção 3 (sem data com prazo; a urgência que não vence). É dele também a frase da 42ª leitura sobre o "engajamento não autêntico" (05/12 14h59: "é pq fica pedindo pra comentar X palavra"), que virou a 4.1 nova.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+fechou mano, tirei a data de todos aqui e deixei a urgencia na propria copy
+e valeu pela dica que vc deu no chat, do engajamento nao autentico por pedir pra comentar palavra
+no face troquei por uma pergunta de escolha, tipo "tell me below what your heart wants first, money, love, peace or luck"
+vc faz assim tb ou nem pede comentario no face?
+```
+- **Fontes:** a regra 9 da seção 3 do `REGRAS-DA-NORA.md` (sem data com prazo); a 42ª leitura (`COMUNIDADE`, 11/12 ~02h15: o Caio1094, 05/12 14h59); a 4.1 nova e a frase do nora95 (`build_muse_0812.py`, `FC_NOVO`).
