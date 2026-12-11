@@ -73,11 +73,12 @@ doc: - as curtidas, os comentários, os compartilhamentos, os salvos e os repost
 doc: - o áudio (o nome embaixo do perfil: "Áudio original" ou a música);
 doc: - a legenda: as 15 primeiras palavras, numa linha só, sem ponto e vírgula.
 doc: 5. Perfil sem Reel de até 2 dias: uma linha só, com o link vazio e a idade "sem recente".
+doc: 6. Perfil que não abrir (página indisponível ou apagada): uma linha só, com o link vazio e a idade "não abre", e siga para o próximo.
 fonte: ferramentas-painel/mineracao/regua_v3.py
 trecho: - idade como o Insta mostra: "5 h", "1 d", "2 d" (ou "5 horas", "1 dia", "2 dias");
 trecho: - normal_12: a mediana das views dos 12 Reels mais recentes da conta, sem os fixados.
 trecho: return set(re.findall(r"[a-záéíóúãõâêôçñ']+", (leg or '').lower())[:15])
-pedido: o aluno, 11/12 ~17h55: a idade ("se fazia 2 dias, se fazia 1 dia, ou… tantas horas"), as views, "curtida, comentário, compartilhamento, salvo e repost, se tiver" e "o link do vídeo"; o normal_12 é o da régua v3 (a conta grande, "a conta do Felps… 2 milhões de seguidores"); a legenda e o áudio, para a receita da maioria e os sons.
+pedido: o aluno, 11/12 ~17h55: a idade ("se fazia 2 dias, se fazia 1 dia, ou… tantas horas"), as views, "curtida, comentário, compartilhamento, salvo e repost, se tiver" e "o link do vídeo"; o normal_12 é o da régua v3 (a conta grande, "a conta do Felps… 2 milhões de seguidores"); a legenda e o áudio, para a receita da maioria e os sons; o perfil que não abre: o export de 11/12 tem 113 seguidos e o aluno vê 85 no perfil (contas apagadas ou desativadas).
 
 ## a tabela
 doc: No fim, entregue tudo num arquivo markdown chamado mineracao-lote-04.md, com uma tabela de texto dentro de um bloco de código, separada por ponto e vírgula, uma linha por Reel, com este cabeçalho:

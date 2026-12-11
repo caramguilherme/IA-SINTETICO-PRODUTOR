@@ -162,7 +162,8 @@ def main():
                 cab = [c.lower() for c in r]; continue
             if cab and any(r):
                 linhas.append(dict(zip(cab, r + [''] * (len(cab) - len(r)))))
-    sem_recente = sorted({r['conta'] for r in linhas if not r.get('link')})
+    nao_abre = sorted({r['conta'] for r in linhas if not r.get('link') and 'abre' in r.get('idade', '').lower()})
+    sem_recente = sorted({r['conta'] for r in linhas if not r.get('link') and r['conta'] not in nao_abre})
     _vistos = set()
     linhas = [r for r in linhas if r.get('link') and not (r['link'] in _vistos or _vistos.add(r['link']))]
     res = []
@@ -210,6 +211,8 @@ def main():
         for a in tal:
             print(f"- @{a['r']['conta'].lstrip('@')} · {fmt(a['info']['V'])} views · força {a['forca']:.1f} · {a['mot']} · {a['r']['link']}")
     nao = [a for a in res if a['v'] == 'nao']
+    if nao_abre:
+        print(f'\n## Não abriram: {len(nao_abre)} perfis ({", ".join(nao_abre)})')
     if sem_recente:
         print(f'\n## Sem Reel de até 2 dias: {len(sem_recente)} perfis ({", ".join(sem_recente)})')
     print(f'\n## Não: {len(nao)}')

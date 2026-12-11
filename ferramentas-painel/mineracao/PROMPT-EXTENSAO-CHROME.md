@@ -32,6 +32,7 @@ Para cada perfil:
    - o áudio (o nome embaixo do perfil: "Áudio original" ou a música);
    - a legenda: as 15 primeiras palavras, numa linha só, sem ponto e vírgula.
 5. Perfil sem Reel de até 2 dias: uma linha só, com o link vazio e a idade "sem recente".
+6. Perfil que não abrir (página indisponível ou apagada): uma linha só, com o link vazio e a idade "não abre", e siga para o próximo.
 
 No fim, entregue tudo num arquivo markdown chamado mineracao-lote-NN.md, com uma tabela de texto dentro de um bloco de código, separada por ponto e vírgula, uma linha por Reel, com este cabeçalho:
 
