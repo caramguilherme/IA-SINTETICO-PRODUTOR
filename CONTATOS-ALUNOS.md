@@ -2508,3 +2508,10 @@ e quantos videos vc da pro avatar antes de decidir trocar?
 saquei mano, repete a que roda e testa umas 2 novas
 ultima, prometo kkk: quando uma copy vende, vc fica repetindo ela por quantos dias até trocar?
 ```
+
+## A PERGUNTA DA AVATAR (11/12/2026 ~16h55; o aluno: "queria entender tb o tipo de avatar deles que vem dando certo, pq to achando que o meu problema é esse (100 videos com 180 seguidores no insta, e 130 seguidor no face), e ja troquei de avatar umas 3x ne?")
+- **A linha para pôr no fim das mensagens que ainda vão** (João Chubs, Wendell, Vitor Kretzer, Herick, Evair, Maycon, briza), no jeito do aluno:
+```
+e outra, tua avatar que mais vende é como? homem ou mulher, mais ou menos que idade, e o estilo (realista de celular, roupa, cenario)? se nao for segredo, me passa o @ que eu dou uma olhada
+```
+- **O que já sabemos (as minerações e o quadro):** na de 26/11, 9 de 13 avatares com 50 anos ou mais (2 homens carecas), nenhum com pintura no rosto, roupa preta em 9; na de 05/12, de 9 contas, 6 com ~40 anos ou mais (a senhora negra grisalha de ~65+, 3 mulheres de ~45 a ~55, 2 grisalhas) e 2 homens; o Marcus validou na 6ª avatar com "algum elemento marcante no rosto", realista; o João Chubs, avatar menos atraente puxa menos Índia; o Gustavo (aulas): avatar nova vai em conta nova, nunca mexer na que roda; o diagnóstico da gravação de 23/11: a Nora "muito mística".

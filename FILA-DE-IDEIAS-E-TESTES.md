@@ -17,6 +17,7 @@
 ## O QUE O TOP FAZ (as DMs de 11/12; `COMUNIDADE`, 11/12 ~16h45; esperam o ok do aluno)
 - **V1:** uma 2ª Página no Face (no mesmo perfil ou num 2º), com **outra avatar e a mesma copy** dos vídeos da Nora (o Evair: 6 Páginas, a mesma copy, avatares diferentes); a régua do Herick: se os 3 primeiros não passam de 100, troca.
 - **V2:** 3 a 4 vídeos por dia por conta (o João Chubs, o Vitor), com a mesma copy em mais de uma avatar para caber na produção.
+- **V1 + avatar (11/12 ~16h55, o aluno acha que o problema é a avatar: ~100 vídeos, ~180 seguidores no Insta e ~130 no Face, 3 trocas):** a 2ª Página já nasce com uma avatar do tipo que mais aparece nas contas que vendem (as minerações de 26/11 e 05/12: mulher de 55 a 65, grisalha, óculos, roupa simples e escura, realista de celular, sem nada místico no rosto), com a mesma copy do dia da Nora; a régua do Herick (3 vídeos abaixo de 100 = trocar) e a das aulas (avatar nova em conta ou Página nova, sem mexer na que roda).
 - **V3:** a avatar nova também como teste na Página da Nora, se o Face seguir abaixo de 100 (o Maycon: a conta de 20 a 50 views destravou trocando a avatar).
 
 ## CONTRA A ÍNDIA NO INSTA (o João Chubs, 8º do ranking, DM de 11/12/2026 13h06; `CONTATOS-ALUNOS.md`) **[EM TESTE desde 11/12 ~13h20, o aluno: "ja vamos testar hj"; a medida: a % da Índia e dos EUA no Insta, contra o aq09 (39,3% e 9,3%) e o aq04 (41,6% e 18,6%)]**
