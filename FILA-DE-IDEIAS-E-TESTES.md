@@ -14,10 +14,10 @@
 3. **Quando um item vira vídeo:** marcar "feito (noraNN)" com o resultado. **Quando sai:** "fora", com o motivo.
 4. **Uma variável por vez:** a ordem do "Próximos testes" vale; o resto espera a vez.
 
-## CONTRA A ÍNDIA NO INSTA (o João Chubs, 8º do ranking, DM de 11/12/2026 13h06; `CONTATOS-ALUNOS.md`; esperam o ok do aluno)
-- **C1:** bloquear, aos poucos, as contas da Índia que curtem ou seguem a Nora (ele: Índia abaixo de 4%, "n sei se isso realmente influenciou"); poucos por dia, pela regra 3.9 (nunca rajada de ações).
-- **C2:** hashtags americanas no Insta (#godblessamerica, #usreels) no lugar de 1 ou 2 das do nicho (em outubro, #usa e #usareels no nora38 e nora39 não mostraram diferença; `FATOS`, linha 152).
-- **C3:** as bandeiras da Austrália e do Reino Unido junto da dos EUA (a regra 8.3 já põe a dos EUA em toda cena).
+## CONTRA A ÍNDIA NO INSTA (o João Chubs, 8º do ranking, DM de 11/12/2026 13h06; `CONTATOS-ALUNOS.md`) **[EM TESTE desde 11/12 ~13h20, o aluno: "ja vamos testar hj"; a medida: a % da Índia e dos EUA no Insta, contra o aq09 (39,3% e 9,3%) e o aq04 (41,6% e 18,6%)]**
+- **C1 (o aluno, à mão, no GeeLark com a proxy):** bloquear, aos poucos, as contas da Índia que curtem ou seguem a Nora (ele: Índia abaixo de 4%, "n sei se isso realmente influenciou"); poucos por dia, pela regra 3.9 (nunca rajada de ações).
+- **C2 (nos painéis desde 11/12 ~13h20: o nora94 ao nora97 e o aq03, aq05 a aq08, a legenda do Insta com as 3 primeiras do nicho + #usreels #godblessamerica; o `tags_eua` do `build_muse_0812.py`):** hashtags americanas no Insta (#godblessamerica, #usreels) no lugar de 1 ou 2 das do nicho (em outubro, #usa e #usareels no nora38 e nora39 não mostraram diferença; `FATOS`, linha 152).
+- **C3 (só nas imagens novas, a partir da 2ª rodada de 12/12; as de hoje já podem estar geradas):** as bandeiras da Austrália e do Reino Unido junto da dos EUA (a regra 8.3 já põe a dos EUA em toda cena).
 
 ## O FUNIL NOVO, "Abundance Numbers" (11/12/2026 ~11h40; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`; tudo espera o ok do aluno)
 - **N1 (urgente, congruência):** as opções da pergunta de escolha do Face passam a ser as do quiz novo: "money, love, luck or a whole new life" (nos aquecimentos, sem "money": "love, luck or a whole new life").

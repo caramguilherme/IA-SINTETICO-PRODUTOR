@@ -707,6 +707,22 @@ TEXTOS_AQ = {
 }
 
 
+# 11/12 ~13h20, o teste C2 da FILA (o João Chubs, 8º do ranking; o aluno: "ja vamos testar hj"): no Insta, as 2 últimas hashtags
+# viram as americanas (#usreels #godblessamerica); ficam as 3 primeiras do nicho (5 no total, a regra 5.2). O Face fica como está.
+TAGS_EUA = ['#usreels', '#godblessamerica']
+
+
+def tags_eua(txt):
+    linhas = txt.split('\n')
+    i = max(k for k, l in enumerate(linhas) if l.strip().startswith('#'))
+    tags = [t for t in linhas[i].split() if t.startswith('#') and t not in TAGS_EUA]
+    linhas[i] = ' '.join(tags[:3] + TAGS_EUA)
+    return '\n'.join(linhas)
+
+
+for _t in list(TEXTOS.values()) + list(TEXTOS_AQ.values()):
+    _t['insta'] = tags_eua(_t['insta'])
+
 def montar_aq(nn):
     a = A.AQ[nn]
     d = D23[nn]
