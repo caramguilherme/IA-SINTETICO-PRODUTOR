@@ -2765,3 +2765,14 @@ view: os de venda travam em ~100/150 no insta, e o face caiu pra menos de 100 de
 como vc manda o video inteiro numa msg pro muse? a imagem da avatar + a copy toda dividida em takes, e ele gera tudo seguido?
 e quando sai take com erro, vc refaz só ele ou deixa passar?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~19h05; DM do Evair, 11/12 18h08, colada em texto pelo aluno)
+- **Enviado (17h43):** a volta sugerida de ~17h40 ("qual é esse ponto pra vc descartar uma pagina? / tipo ''x'' videos abaixo de ''y'' views? / e pra fazer os 12 videos por dia (6 paginas x 2), quantas contas do muse vc usa?").
+- **Recebido (18h08):** "Cara ainda não cheguei no ponto pra descartar.. **como comprei um face e 4 proxy pra começar insta**, vou ver se dou conta de fazer todos esses vídeos, conforme for ficando mais difícil vou ir tirando ou diminuir as que não estão dando resultados e focar uma energia nas novas e nas que vendem / **Contas do muse acho que tenho umas 20 / Mas estou usando umas 6**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** ele ainda não descartou Página nenhuma (só trocou 1); vai abrir 4 contas no Insta, com 1 proxy por conta; usa ~6 contas do Muse (tem ~20) para os ~12 vídeos por dia.
+- **Sugerido (o item 2c do método: o aquecimento das contas novas; uma mensagem só; conta como enviada):**
+```
+saquei, 6 muse pra 12 videos por dia
+e nessas 4 contas novas do insta, como vc vai fazer o aquecimento?
+os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros videos, mais curtos? quantos posta antes do 1º de venda?
+```
