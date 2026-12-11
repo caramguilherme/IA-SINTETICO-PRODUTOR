@@ -2595,3 +2595,13 @@ o de pegar só viral de até 2 dias eu nao fazia, vou mudar isso agora
 70 videos, paciencia de monge kkk
 e como é a mesma copy nas 6, o que as 3 que vendem tem de diferente das outras 3? a avatar, o cenario ou o horario?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h20; DM do Vitor Kretzer, 11/12 17h12, colada em texto pelo aluno)
+- **Enviado (16h50 e 16h57):** a volta sugerida de ~16h45, igual, e a pergunta da avatar.
+- **Recebido (17º no ranking):** "Isso, faço **4 a 6 por dia por avatar, tenho 13 avatares**"; "eu tento **até uns 30 videos**, dai se não vingou e **ficou nesses 1k** é provavelmente problema do avatar, dai eu troco"; "**A que mais vende é careca / mulher 40 e poucos anos, realista mulher comum**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** 13 avatares × 4 a 6 por dia; a régua dele para trocar a avatar é **~30 vídeos parados em ~1 mil views** (a Nora fica em ~100 a 200 nos de venda); a que mais vende: **mulher careca, de 40 e poucos, realista, "mulher comum"**. Junta com o Marcus ("algum elemento marcante no rosto") e o João Chubs (avatar menos atraente): **comum, realista e com um traço que marca**, não bonita nem mística.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+mulher careca, essa eu nao esperava kkk mas faz sentido, chama atenção e é real
+esses 13 avatares rodam a mesma copy? e vc gera no muse ou ainda no heygen?
+```
