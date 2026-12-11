@@ -2214,3 +2214,14 @@ mudar a avatar zera a validação? devia ter voltado pras copys virais com ela a
 e quantos videos vc dá pra uma avatar nova antes de decidir se ela validou?
 ```
 - **Fontes:** a 1ª venda (`FATOS`, 25/11); a Nora v5 (`CLAUDE.md`, seção 1, "A folha da avatar"; o aq02 no CSV, 04/12); as copies do Muse desde o nora92 (09/12); o público 45+ do Face (o aq09-FACE, 85,5%; o aq04-FACE, 80,3%).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h35; DM do Vinicius Almeida, a conversa inteira até 04/12 20h27, colada em texto pelo aluno; a volta do top 100)
+- **A última mensagem é nossa** (04/12 20h27: "qnd tua pagina trava, quantos dias vc espera antes de trocar?"), sem resposta há 7 dias. Na conversa, ele posta **3 por dia em cada Página** (03/11 22h57) e, quando a Página trava, **muda o formato e o gancho, não necessariamente a copy** (04/12 16h26). Os áudios de 03/11 não vieram no texto colado.
+- **A minha recomendação:** uma mensagem só, curta, que troca a pergunta parada por uma com dado novo (o horário no Face), sem cobrar a anterior.
+- **Sugerido (uma mensagem só; conta como enviada, se o aluno mandar):**
+```
+fala vini, um dado que achei aqui e queria tua opiniao
+no face os meus que foram postados de dia (14h e 18h) passaram de 500 views, e os da noite/madrugada travaram em menos de 100 nessa semana
+vc tem horario fixo pros 3 da pagina ou espalha no dia?
+```
+- **Fontes:** o aq02-FACE (14h44, 531) e o aq09-FACE (18h06, 773), contra o aq04-FACE (23h47, 71) e o nora93 e o nora98 no Face (abaixo de 50) (`METRICAS-NORA-LEIA.md`, 11/12 ~11h20 e ~11h25); os 3 por Página (a DM de 03/11 22h57).
