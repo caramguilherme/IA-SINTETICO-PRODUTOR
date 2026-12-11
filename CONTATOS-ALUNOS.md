@@ -2354,3 +2354,14 @@ e a primeira venda saiu dia 25/11, pelo face
 
 ## ENVIADO (11/12/2026 ~13h; o aluno: "pronto, todas as msgs enviadas")
 As DMs sugeridas de 11/12, das ~12h10 às ~12h55: Marcelo, th, Wendell, Marcus, Caio1094, briza, Lucas Dusi, Allan Mayer, Vinicius Almeida, Lívia, Rafael Maia, Maycon Douglas, Joana (a 2ª), Vitor Kretzer, Adão Gomes (a volta), Herick, Evair, gustavintrem, Leo Nogueira, Eric & Marcos e Chubs. **A lição do aluno sobre as do top 100** está no método, item 2b: o foco era entender como eles fazem; nas voltas, a pergunta é sobre o processo deles.
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~13h05; DM da briza, 11/12 12h54; print em `MATERIAIS-PRINTS-DMS-11-12/dm-briza-11-12-1254.png`)
+- **Enviado (11/12 12h26):** a sugerida de ~12h15, quase igual (sem o "e se liga:").
+- **Recebido (12h54):** "não" (à pergunta "viu isso no seu? mudou algo na conversão?").
+- **O que fica:** ela não viu mudança (ou não viu os 2 funis); nada muda. **Pelo item 2b do método:** a volta pergunta do processo dela. O que já sabemos (o quadro e as DMs de 03 e 04/12): 6 por dia no perfil que pegou, das 17h às 21h; HeyGen; o modelo fixo de edição no CapCut; o cenário validado; 5 vídeos em 5 cenários; o CTA só no fim. **Falta a copy:** de onde vem e quanto ela repete.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+show, valeu
+uma ultima pra eu entender teu processo: os 6 por dia são copys diferentes ou vc repete a mesma copy trocando cenario e gancho?
+e de quanto em quanto tempo vc troca a copy?
+```
