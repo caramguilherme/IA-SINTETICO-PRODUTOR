@@ -2264,3 +2264,14 @@ na recomendação da pagina ta só "recomendável", sem aquele aviso que aparece
 quando vc rotulou, as paginas voltaram a entregar? em quantos dias?
 ```
 - **Fontes:** a mensagem dele de 11/12 01h46 e o print; o aviso de IA no nora92 do Face (`FATOS`, 09/12 ~15h33); o Face desde então (`METRICAS-NORA-LEIA.md`, 11/12); a Recomendação da Página de hoje (`FATOS`, 11/12 ~11h25).
+
+## ENVIADO e SUGERIDO (11/12/2026 ~12h50; DM da Joana (joanaagds), 2ª mensagem a pedido do aluno: "eu mandaria outra msg, nao ligo kkkkk"; print em `MATERIAIS-PRINTS-DMS-11-12/dm-joana-03-12-1127.png`)
+- **Enviado (03/12 11h27):** a DM sugerida de 03/12 ~12h, quase igual ("…e fiquei com uma dúvida / o que mudou no fim de outubro que fez disparar e vender tanto?"). **Sem resposta** em 8 dias. Ela está em 7º no ranking (selo 250K).
+- **A decisão do aluno:** mandar uma 2ª, contra a regra de nunca mandar 2 (a decisão é dele). A minha sugestão: curta, uma pergunta de 1 linha, fácil de responder, com algo útil para ela.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+oi joana, sei que vc deve receber mt msg, entao vou direto kkk
+uma pergunta rapida só: tuas vendas tão vindo mais do insta ou do face?
+e se vc roda o manifestation, se liga que ele ta com 2 versões no mesmo link agora (tarot e numerologia)
+```
+- **Fontes:** o print da DM de 03/12; o ranking de 11/12 (7º, 250K); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
