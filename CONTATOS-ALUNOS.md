@@ -2538,3 +2538,14 @@ e tua avatar que mais vende é como? homem ou mulher, mais ou menos que idade, e
 se puder me passa uns 5 desses que mais viralizam, que eu coloco na minha mineração
 e outra, tua avatar que mais vende é como? homem ou mulher, mais ou menos que idade, e o estilo (realista de celular, roupa, cenario)?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h05; DM do Wendell Vieira, 11/12 17h01 e 17h02; print em `MATERIAIS-PRINTS-DMS-11-12/dm-wendell-11-12-1701.png`)
+- **Enviado (~17h):** a volta corrigida, na versão do aluno ("heygen, muse ou flow?").
+- **Recebido:** uma foto da mesa dele (**3 computadores lado a lado**, um monitor e 2 notebooks, todos abertos); "**Muse 100%** kkk / Heygen é mt travado e no flow da mt atividade incomum"; e, à pergunta da avatar: "**Mais homem velho deu mais certo aqui, mulher eu só acertei uma que deu boa**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** produz tudo no **Muse**, em **3 computadores ao mesmo tempo** (pela foto; o número de contas do Muse ele não disse); o Flow dá "atividade incomum" com volume. **Avatar: o homem mais velho vende mais que a mulher** (das mulheres, só 1 deu certo). Bate com a mineração de 26/11 (2 homens carecas de ~65 entre 13; o @itsadrian.reed) e de 05/12 (2 homens entre 9 contas), e com as aulas ("avatar homem vende tão bem quanto mulher", `PLANO-MVM`).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+3 pcs rodando muse, isso que é estrutura kkk
+vc usa uma conta do muse em cada pc? e quantos videos sai por conta por dia mais ou menos?
+e esse homem velho, é tipo vovô sabio, careca/grisalho? que cenario vc usa pra ele?
+```
