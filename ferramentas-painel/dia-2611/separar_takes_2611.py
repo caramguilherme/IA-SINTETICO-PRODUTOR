@@ -55,6 +55,12 @@ INICIOS = {
     # começa em "just" (o Muse disse "There is not what these three believe yet," no lugar de "There is nothing to believe yet,": sai)
     'nora93': ['i am kneeling', 'three cards hold', 'give me a', 'on the clock', 'maybe you wake', 'just watch what',
                'imagine waking up', 'your first card', 'comment amen', 'the next part', 'i am kneeling'],
+    # 11/12: o nora98 (o controle do Dia 2, o corpo A; build_muse_0812.py): 15 takes no Insta + o T16 (o gancho de novo), o T17 e o T18
+    # (Insta) e o T19 e o T20 (Face). O Muse trocou o começo do T02 ("I made your turnaround is coming…"): o T02 começa no "the universe"
+    'nora98': ['keep your mouth', 'i made your', 'in the coming', 'there is money', 'but if you turn', 'st michael the', 'the worst is',
+               'the doors that', 'in the next', 'so send this', 'now save this', 'that will be your second', 'if you did',
+               'but the universe is', "that's why i left a", 'keep your mouth', 'so tap my', 'because you could', 'comment',
+               "that's why i left you"],
     'nora77': ['put cinnamon in', "there's a woman", "i don't know", 'the universe saw', 'but if you', 'st michael the',
                'i can already', 'in seven minutes', 'now save this', 'if you did', 'but the universe', "that's why i left a",
                'so tap my', 'if your name', "that's why i left you"],
@@ -62,10 +68,10 @@ INICIOS = {
                'sometimes a big', 'and because this new season opens differently for every woman, i left',
                'now pay attention', 'if your name', 'and because this new season opens differently for every woman, check'],
 }[NN]
-ORDEM_FACE = {'nora80': [14, 2, 3, 4, 6, 7, 11, 15], 'nora81': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora82': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora83': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora84': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora85': [14, 2, 3, 4, 6, 7, 11, 15], 'nora86': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora87': [27] + list(range(2, 26)) + [28], 'nora90': [16, 2, 3, 4, 5, 7, 8, 12, 15], 'nora91': [16, 2, 4, 5, 7, 8, 12, 15], 'noraaq01': [5, 2, 3, 4], 'noraaq02': [5, 2, 3, 4], 'noraaq09': [5, 2, 3, 4], 'noraaq04': [5, 2, 3, 4], 'nora92': [11, 2, 3, 4, 5, 6, 7, 9, 10], 'nora93': [11, 2, 3, 4, 5, 6, 7, 9, 10], 'nora77': [14, 2, 3, 4, 6, 7, 11, 15], 'nora78': [10, 2, 3, 4, 5, 6, 7, 11]}[NN]
+ORDEM_FACE = {'nora80': [14, 2, 3, 4, 6, 7, 11, 15], 'nora81': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora82': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora83': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora84': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora85': [14, 2, 3, 4, 6, 7, 11, 15], 'nora86': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora87': [27] + list(range(2, 26)) + [28], 'nora90': [16, 2, 3, 4, 5, 7, 8, 12, 15], 'nora91': [16, 2, 4, 5, 7, 8, 12, 15], 'noraaq01': [5, 2, 3, 4], 'noraaq02': [5, 2, 3, 4], 'noraaq09': [5, 2, 3, 4], 'noraaq04': [5, 2, 3, 4], 'nora92': [11, 2, 3, 4, 5, 6, 7, 9, 10], 'nora93': [11, 2, 3, 4, 5, 6, 7, 9, 10], 'nora98': [16, 2, 3, 6, 7, 8, 19, 14, 20], 'nora77': [14, 2, 3, 4, 6, 7, 11, 15], 'nora78': [10, 2, 3, 4, 5, 6, 7, 11]}[NN]
 # palavras que saem dentro de um take do Face: (take, palavra)
-TIRAR_FACE = {'nora77': [(4, 'money,')], 'nora78': [], 'nora80': [], 'nora81': [], 'nora82': [], 'nora83': [], 'nora84': [], 'nora85': [], 'nora86': [], 'nora87': [], 'nora90': [], 'nora91': [], 'noraaq01': [], 'noraaq02': [], 'noraaq09': [], 'noraaq04': [], 'nora92': [], 'nora93': []}[NN]  # 26/11: o "and money," sai pela energia do áudio (LICOES-ATIVAS 8.2)
-N_INSTA = {'nora77': 13, 'nora78': 9, 'nora80': 13, 'nora81': 14, 'nora82': 14, 'nora83': 14, 'nora84': 14, 'nora85': 13, 'nora86': 14, 'nora87': 26, 'nora90': 14, 'nora91': 14, 'noraaq01': 4, 'noraaq02': 4, 'noraaq09': 4, 'noraaq04': 4, 'nora92': 8, 'nora93': 8}[NN]
+TIRAR_FACE = {'nora77': [(4, 'money,')], 'nora78': [], 'nora80': [], 'nora81': [], 'nora82': [], 'nora83': [], 'nora84': [], 'nora85': [], 'nora86': [], 'nora87': [], 'nora90': [], 'nora91': [], 'noraaq01': [], 'noraaq02': [], 'noraaq09': [], 'noraaq04': [], 'nora92': [], 'nora93': [], 'nora98': []}[NN]  # 26/11: o "and money," sai pela energia do áudio (LICOES-ATIVAS 8.2)
+N_INSTA = {'nora77': 13, 'nora78': 9, 'nora80': 13, 'nora81': 14, 'nora82': 14, 'nora83': 14, 'nora84': 14, 'nora85': 13, 'nora86': 14, 'nora87': 26, 'nora90': 14, 'nora91': 14, 'noraaq01': 4, 'noraaq02': 4, 'noraaq09': 4, 'noraaq04': 4, 'nora92': 8, 'nora93': 8, 'nora98': 15}[NN]
 # take que o Muse gerou com uma frase a mais no fim: o take termina antes dela (27/11: o T15 do nora81 saiu com "Check the first comment below." depois do "be very careful.")
 CORTA_FIM = {'nora81': {15: 'check the first comment'}}.get(NN, {})
 # 29/11 (nora85): o fim de um take medido pela energia, quando a 1ª palavra do take seguinte vem colada na última deste no palavras.json
@@ -91,7 +97,9 @@ FIM_ABS = {'nora85': {11: 83.45}, 'nora86': {15: 113.55},
            'nora92': {1: 7.22, 2: 15.30, 3: 20.56, 4: 29.54, 5: 35.26, 6: 43.72, 7: 49.95, 8: 57.66, 9: 63.56, 10: 69.10},
            # nora93 (10/12): cada take termina ~0,1 s depois da última palavra, pela energia (os suspiros e as respirações do Muse depois
            # da fala saem; REGRAS 10.14)
-           'nora93': {1: 4.56, 2: 12.72, 3: 19.24, 4: 26.58, 5: 32.98, 6: 40.06, 7: 48.66, 8: 57.16, 9: 61.76, 10: 66.02}}.get(NN, {})
+           'nora93': {1: 4.56, 2: 12.72, 3: 19.24, 4: 26.58, 5: 32.98, 6: 40.06, 7: 48.66, 8: 57.16, 9: 61.76, 10: 66.02},
+           # nora98 (11/12): os fins pela energia (o T03 sem o "life" repetido; o T10 sem o "and confirm this energetic shift" repetido)
+           'nora98': {1: 5.1, 2: 13.6, 3: 19.5, 4: 27.66, 5: 36.4, 6: 43.8, 7: 50.6, 8: 56.78, 9: 66.0, 10: 73.88, 11: 81.72, 12: 87.18, 13: 96.54, 14: 105.0, 15: 112.5, 16: 118.7, 17: 124.92, 18: 132.78, 19: 139.38, 20: 146.38}}.get(NN, {})
 # 02/12 (nora90): o começo de um take medido pela energia, quando o Whisper marca a 1ª palavra cedo demais (o "If" do T16 em 108,38,
 # em cima do 2º "reading." repetido do T15; a voz do T16 começa em 109,52)
 # nora91: o T07 começa em "A season" (45,44; o Muse trocou "Saint Michael the Archangel sent a warning." por "Saint Michael, the victory
@@ -109,7 +117,9 @@ INI_ABS = {'nora90': {16: 109.40}, 'nora91': {7: 45.44, 16: 107.80}, 'noraaq01':
            'nora92': {1: 0.95, 2: 8.79, 3: 16.33, 4: 23.45, 5: 30.39, 6: 36.69, 7: 46.27, 8: 50.99, 9: 58.59, 10: 64.65, 11: 69.67},
            # nora93 (10/12): os começos pela voz (o Whisper marcava cedo; antes, as respirações e um suspiro de ~1 s no T03, que saem).
            # O T06 começa no "Just" (36,86): o começo errado do Muse fica fora
-           'nora93': {1: 0.06, 2: 6.62, 3: 14.94, 4: 20.58, 5: 28.20, 6: 36.86, 7: 43.90, 8: 51.28, 9: 57.44, 10: 62.26, 11: 66.88}}.get(NN, {})
+           'nora93': {1: 0.06, 2: 6.62, 3: 14.94, 4: 20.58, 5: 28.20, 6: 36.86, 7: 43.90, 8: 51.28, 9: 57.44, 10: 62.26, 11: 66.88},
+           # nora98 (11/12): os começos pela energia; o T02 começa no "the universe" (8,92), sem o começo trocado pelo Muse
+           'nora98': {1: 0.36, 2: 8.92, 3: 13.94, 4: 21.58, 5: 27.48, 6: 36.96, 7: 44.22, 8: 52.26, 9: 58.7, 10: 66.5, 11: 76.12, 12: 82.13, 13: 88.64, 14: 97.18, 15: 106.24, 16: 113.6, 17: 120.64, 18: 128.16, 19: 134.14, 20: 141.1}}.get(NN, {})
 # trecho tirado de dentro de um take do Face, em segundos do montado (o T15 do nora85 veio com um resmungo do Muse entre o "reading." e o "Check")
 CORTE_DENTRO = {'nora85': {15: [(110.92, 112.20)]},
                 # nora86: o "and money," do T05 (pela energia: 28,10 a 28,64) e o "brief pause" que o Muse falou no T16 (117,82 a 118,30)
@@ -125,7 +135,9 @@ CORTE_DENTRO = {'nora85': {15: [(110.92, 112.20)]},
                 # noraaq09: o "turn" repetido pelo Muse no T04 ("miss your turn turn and"; sai o 1º, entre as quedas de 23,89 e 24,19)
                 'noraaq09': {4: [(23.89, 24.19)]},
                 # noraaq04: a pausa de ~0,8 s do Muse no meio do T03, entre o "fear." (até 13,16) e o "It" (13,96); ficam ~0,15 s de cada lado
-                'noraaq04': {3: [(13.30, 13.82)]}}.get(NN, {})
+                'noraaq04': {3: [(13.30, 13.82)]},
+                # nora98: o "saw your faith," repetido no T02 (10,62 a 11,94, pela energia) e o "Brief pause." que o Muse falou no T16
+                'nora98': {2: [(10.62, 11.94)], 16: [(114.50, 115.42)]}}.get(NN, {})
 
 
 def norm(t):

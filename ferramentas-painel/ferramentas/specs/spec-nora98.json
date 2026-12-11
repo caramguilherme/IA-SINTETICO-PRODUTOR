@@ -1,0 +1,51 @@
+{
+ "entrada": "/tmp/claude-0/s/671738801547/scratchpad/n98/out-insta/nora98-legenda.mp4",
+ "saida": "/tmp/claude-0/s/671738801547/scratchpad/n98/out-insta/nora98-final.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "sons_mineracao": "a linha do nora98 no ONDE-ENTRAM-OS-SONS (sem hook desde 11/12): só um riser no começo do T18, o último do Insta; o metálico do aluno no lugar do riser curto do m03 (regra 12.4a)",
+ "sons": [
+  {
+   "som": "riser-metalico",
+   "pico_em": 97.12,
+   "db": -13
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "caixa",
+   "ini": 0,
+   "fim": 3.0,
+   "x": 0,
+   "y": 540,
+   "tamanho": 11,
+   "linhas": [
+    "THE BIG WIN IS NEAR.",
+    "[TELL NO ONE.]"
+   ],
+   "caixa": {
+    "fundo": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "texto": "#000000",
+    "destaque": "#E53935",
+    "fonte": "bold",
+    "destaque_fonte": "bold",
+    "raio": 14,
+    "sombra": null
+   }
+  },
+  {
+   "tipo": "seta",
+   "ini": 92.81,
+   "fim": 97.08,
+   "x": -285,
+   "y": -400,
+   "tamanho": 44
+  }
+ ]
+}
