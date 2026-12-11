@@ -2146,3 +2146,19 @@ aqui acabei parando com o pré hook visual pq demorava mt pra gerar no muse, ago
 uma duvida: como vc sabe que um avatar validou? é por view nos primeiros videos, por clique ou pela primeira venda?
 ```
 - **Fontes:** a DM de 04/12 09h55 (as 4 versões); a regra 4c nova (11/12, sem hook visual); as minerações de 26/11, 03/12 e 05/12 (`referencias-virais/`).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h15; DM do Marcus [MVM], 05/12 08h39 e 06/12 12h01; colada em texto pelo aluno, com a conversa de 04 e 05/12)
+- **Enviado (05/12 00h22):** a resposta sugerida de 04/12 ~21h15, na versão do aluno (as contas da mineração; "algumas que vc mandou eu já usava aqui tb"; e o aquecimento da aula do sprint, "passou de 300/400 views").
+- **Recebido:** "(05/12 08h39) Tmj mano / boa / Ou / nitido a diferença de resultado / qnd começa a apelar nas copys / Mas o foda q n ta saindo venda mano / q caralho kkkkkkkkkkk / dois ultimos de ontem um com 5k e outro com 4k" e "(06/12 12h01) Fala mano / ou / qual ferramenta ta usando p encurtar os links"
+- **O que tirar (relato de 1 pessoa, regra 1.9):** a copy "apelativa" da maioria dá mais view (5 mil e 4 mil), mas sem venda: é o sintoma da aula 5 (view e clique sem venda = a copy não bate com o funil). Nada muda na Nora.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+fala mano, foi mal a demora
+eu nao encurto nada, uso o link inteiro do afiliado no adesivo do story e no comentario da pagina no face
+uns alunos no chat falaram que com o short.io os cliques no tracker cairam e um lead recebeu "website not available", entao nem arrisquei
+5k e 4k é mt bom mano
+sobre nao sair venda: na aula 5 o gustavo mostrou 2 contas com a mesma oferta, uma com 3x menos clique vendendo mais, pq a copy falava a mesma coisa que o funil
+e se liga que o funil de manifestation ta rodando 2 versões no mesmo link agora, uma de tarot e uma de numerologia
+teu funil é o manifestation tb?
+```
+- **Fontes:** a regra do link inteiro, nunca encurtador (`COMUNIDADE`, 11/11: o Kaio Guerra, o Short.io e o "website not available"); o link FACE no comentário da Página e o STORYIG no story (`FATOS`); a aula 5 do sprint (`MATERIAIS-SPRINT-5-04-12/LEIA.md`, os 2 comparativos); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
