@@ -370,6 +370,12 @@ FC_NOVO = {
     'nora96': 'What would you make room for first, love, money, peace or purpose? Tell me below.',
     'nora97': 'Which one is your heart quietly asking for, love, money, peace or purpose? Tell me below.',
 }
+# 11/12 ~11h40: as mesmas perguntas para a 2ª rodada do Dia 4 (combinadas com o Muse na 14ª mensagem); entram quando os painéis da 2ª rodada forem gerados
+FC_RODADA2 = {
+    'nora92': 'Tell me in the comments what you hope finds you first, love, money, peace or purpose.',
+    'nora93': 'Tell me below what your heart is hoping for most, love, money, peace or purpose.',
+    'noraaq09': 'Follow me so you do not miss your turn, and tell me what you want first, love, peace or purpose.',   # a fala do T04, nas 2 redes
+}
 for _nn, _fc in FC_NOVO.items():
     D20[_nn]['fc'] = _fc
     KW[_nn] = None
