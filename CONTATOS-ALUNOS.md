@@ -2751,3 +2751,16 @@ boa, a mineração com ia eu ja faço, mas de vez em quando, vou passar pra todo
 esse gancho da cruz no umbigo rodou quantos dias antes de saturar?
 e quando satura, vc troca só o gancho e mantem o corpo, ou troca tudo?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h55; DM do Vinicius B, 11/12 17h48 e 17h49, colada em texto pelo aluno)
+- **Enviado (17h48):** a volta sugerida de ~17h50, com "e eu com dificuldade pra gerar 4/5 vídeos no dia".
+- **Recebido:** (17h48) "mas oq tem sido suas dificuldades??"; (17h49) "aq geralmente **mulher 28-40 anos / e homem tbm nessa casa 25-35 / avatares bem bons**"; o limite de 50 takes é "em cada muse" (por dia).
+- **O que fica (relato de 1 pessoa, regra 1.9):** as avatares dele são jovens e bonitas, como as da Lívia (27 a 30) e as do Evair (30 a 45). **A avatar não tem um padrão único entre os que vendem** (do outro lado, o homem velho do Wendell, a careca de 40 e poucos do Vitor e a grisalha de 55 a 60 do Felps). O que todos têm em comum é o volume (várias avatares ou contas) e o viral modelado.
+- **Sugerido (responde a pergunta dele e volta ao processo; uma mensagem só; conta como enviada):**
+```
+minha dificuldade hj é produção e view
+produção: gero take por take no muse, numa conta só, e muito take sai com erro (mão, objeto mudando), ai refaço
+view: os de venda travam em ~100/150 no insta, e o face caiu pra menos de 100 desde dia 9
+como vc manda o video inteiro numa msg pro muse? a imagem da avatar + a copy toda dividida em takes, e ele gera tudo seguido?
+e quando sai take com erro, vc refaz só ele ou deixa passar?
+```
