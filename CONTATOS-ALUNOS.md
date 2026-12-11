@@ -2496,3 +2496,7 @@ quando vc troca o avatar, cria uma pagina nova pra ele ou troca na mesma?
 e quantos videos vc da pro avatar antes de decidir trocar?
 ```
 - **Fontes:** as conversas coladas; a frequência da Nora (o CSV, 02 a 11/12: ~1 a 2 por dia); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
+
+## RECEBIDO (11/12/2026 ~16h50; DM do briza, 11/12 13h17; print em `MATERIAIS-PRINTS-DMS-11-12/dm-briza-11-12-1317.png`)
+- **Enviado (13h05):** a volta sugerida de ~13h05, igual (os 6 por dia são copys diferentes ou a mesma trocando cenário e gancho; de quanto em quanto tempo troca a copy).
+- **Recebido (13h17):** um áudio de 14 s. Eu não ouço áudio pelo print: espera o aluno transcrever ou mandar o arquivo; a volta sai depois.
