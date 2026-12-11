@@ -25,3 +25,6 @@
 
 ## O que não deu para ler
 - O vídeo da VSL (o player da VTurb pede o navegador); só o texto em volta e o segundo do botão.
+
+## O documento colado pelo aluno às ~11h40 (`colado-11-12-detalhes-do-funil-e-vsl-tarot.md`)
+"Funil de Manifestação: detalhes do funil" e a VSL "Tarot Manifestation (inglês)", lidos inteiros. **É o funil antigo**, o mesmo documento do Content Hub de 07/11 que já está no `BRIEFING-MANIFESTACAO.md` (linha 76) e no `ANALISE-FUNIL-MANIFESTATION-VSL.md`: o `tm-ing-v1.5`, "about 2026", 7 cartas e 3 escolhidas (The Fool → The Tower → The Star), a "Sarah Miller / Psychic Sarah", ~5.600 palavras (31 a 37 min), o botão "YES! BEGIN MY MANIFESTATION JOURNEY" aos 16:00, o Hierofante, a "semente energética" de US$ 19 e os 7 bônus. Nada novo em relação ao que temos; não descreve o funil que o link abre hoje (o NB-ING, numerologia, 2027, a Aurelia, a data de nascimento, o botão aos 20:39). Se o Content Hub tiver o documento e a VSL do "Abundance Numbers", são esses que faltam.
