@@ -109,6 +109,13 @@ TROCAS = {
                       'Courage is not the absence of fear, it is standing up one more time when you are tired.'),
     ('noraaq08', 3): ('Follow me for more December messages, and comment which matters most to you.',
                       'Follow me for more December messages, and comment rest, love or peace, whichever you need most.'),
+    # 11/12 ~11h20, a 4.1 nova nos aquecimentos (o aluno: "Trocar nos aquecimentos"): a pergunta de escolha com os desejos do quiz no lugar da palavra; sem "money", pelo documento 23 (aquecimento sem dinheiro, a trava do montar_aq)
+    ('noraaq05', 3): ("Follow me for more signs, and comment I'm ready if you want to welcome a new chapter.",
+                      'Follow me for more signs, and tell me what you want this new chapter to bring, love, peace or purpose.'),
+    ('noraaq06', 4): ('Follow me for your next message, and comment Pisces if this one felt familiar.',
+                      'Follow me for your next message, and tell me what your heart needs most, love, peace or purpose.'),
+    ('noraaq07', 3): ('Follow me for more messages, and comment your sign with a star if it appears on my paper.',
+                      'Follow me for more messages, and tell me which one you would welcome first, love, peace or purpose.'),
 }
 
 
@@ -671,16 +678,16 @@ TEXTOS_AQ = {
                             'Comment 111 if his reminder reached you\n#archangelmichael #courage #manifestation #2027'),
                      face='Saint Michael is standing beside you, and he has not left yet 🕊️\nComment 111 if his reminder reached you\n#archangelmichael #courage #2027'),
     'noraaq05': dict(insta=('She has been waiting all year for one chapter to finally turn ✨ Follow me for more signs\n'
-                            "Comment I'M READY if you want to welcome a new chapter\n#newchapter #manifestation #2027 #lawofattraction"),
-                     face=("She has been waiting all year for one chapter to finally turn ✨\nComment I'M READY if you want to welcome a new chapter\n"
+                            "What should your new chapter bring, love, peace or purpose? Tell me in the comments\n#newchapter #manifestation #2027 #lawofattraction"),
+                     face=("She has been waiting all year for one chapter to finally turn ✨\nWhat should your new chapter bring, love, peace or purpose? Tell me in the comments\n"
                            '#newchapter #2027')),
     'noraaq06': dict(insta=("There's a Pisces woman lying in bed, wondering what the year ahead might hold ♓️ Follow me for your next message\n"
-                            'Comment PISCES if this one felt familiar\n#pisces #zodiac #manifestation #2027'),
-                     face=("There's a Pisces woman lying in bed, wondering what the year ahead might hold ♓️\nComment PISCES if this one felt familiar\n"
+                            'What does your heart need most, love, peace or purpose? Tell me in the comments\n#pisces #zodiac #manifestation #2027'),
+                     face=("There's a Pisces woman lying in bed, wondering what the year ahead might hold ♓️\nWhat does your heart need most, love, peace or purpose? Tell me in the comments\n"
                            '#pisces #zodiac #2027')),
     'noraaq07': dict(insta=("Cancer, Virgo and Pisces, don't skip this one ♋️♍️♓️ Follow me for more messages\n"
-                            'Comment your sign with a ⭐ if it appears on my paper\n#cancer #virgo #pisces #manifestation #2027'),
-                     face=("Cancer, Virgo and Pisces, don't skip this one ♋️♍️♓️\nComment your sign with a ⭐ if it appears on my paper\n"
+                            'Which would you welcome first, love, peace or purpose? Tell me in the comments\n#cancer #virgo #pisces #manifestation #2027'),
+                     face=("Cancer, Virgo and Pisces, don't skip this one ♋️♍️♓️\nWhich would you welcome first, love, peace or purpose? Tell me in the comments\n"
                            '#cancer #virgo #pisces #2027')),
     'noraaq08': dict(insta=('Imagine a December that gives you room to breathe 🎄 Follow me for more December messages\n'
                             'Comment rest, love or peace, whichever you need most this December\n#december #manifestation #2027 #lawofattraction'),
