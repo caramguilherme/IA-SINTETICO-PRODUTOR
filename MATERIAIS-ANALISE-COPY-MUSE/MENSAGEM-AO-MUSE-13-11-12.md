@@ -1,4 +1,4 @@
-# A 13ª mensagem ao Muse (11/12/2026 ~11h40): os números que fecharam, a Página e a pergunta de escolha no Face
+# A 13ª mensagem ao Muse (11/12/2026 ~11h35): os números que fecharam, a Página e a pergunta de escolha no Face
 
 O aluno colou a conversa dele com o Muse sobre o flop do Dia 2 (o rótulo confirmado, o aq05 às 14h e o aq06 às 17h, 1 story só no Dia 3) e pediu: "preciso resp ele, e passar as metricas dos videos que ja fechou 24h e que ele nao tem ainda". O Muse já tem os finais do nora92 e do aq09; falta o aq04. As fontes estão em `MENSAGEM-AO-MUSE-13-11-12-FONTES.md`.
 

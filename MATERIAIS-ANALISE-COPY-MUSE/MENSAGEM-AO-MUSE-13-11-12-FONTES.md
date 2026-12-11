@@ -1,4 +1,4 @@
-# As fontes da 13ª mensagem ao Muse (11/12/2026 ~11h40)
+# As fontes da 13ª mensagem ao Muse (11/12/2026 ~11h35)
 
     python3 -I ferramentas-painel/conferir_fatos.py MATERIAIS-ANALISE-COPY-MUSE/MENSAGEM-AO-MUSE-13-11-12.md --fontes MATERIAIS-ANALISE-COPY-MUSE/MENSAGEM-AO-MUSE-13-11-12-FONTES.md --entre "<!-- COLAR: início -->" "<!-- COLAR: fim -->" --mutar
 
