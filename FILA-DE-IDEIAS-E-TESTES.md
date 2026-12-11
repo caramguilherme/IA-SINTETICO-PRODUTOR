@@ -14,6 +14,11 @@
 3. **Quando um item vira vídeo:** marcar "feito (noraNN)" com o resultado. **Quando sai:** "fora", com o motivo.
 4. **Uma variável por vez:** a ordem do "Próximos testes" vale; o resto espera a vez.
 
+## CONTRA A ÍNDIA NO INSTA (o João Chubs, 8º do ranking, DM de 11/12/2026 13h06; `CONTATOS-ALUNOS.md`; esperam o ok do aluno)
+- **C1:** bloquear, aos poucos, as contas da Índia que curtem ou seguem a Nora (ele: Índia abaixo de 4%, "n sei se isso realmente influenciou"); poucos por dia, pela regra 3.9 (nunca rajada de ações).
+- **C2:** hashtags americanas no Insta (#godblessamerica, #usreels) no lugar de 1 ou 2 das do nicho (em outubro, #usa e #usareels no nora38 e nora39 não mostraram diferença; `FATOS`, linha 152).
+- **C3:** as bandeiras da Austrália e do Reino Unido junto da dos EUA (a regra 8.3 já põe a dos EUA em toda cena).
+
 ## O FUNIL NOVO, "Abundance Numbers" (11/12/2026 ~11h40; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`; tudo espera o ok do aluno)
 - **N1 (urgente, congruência):** as opções da pergunta de escolha do Face passam a ser as do quiz novo: "money, love, luck or a whole new life" (nos aquecimentos, sem "money": "love, luck or a whole new life").
 - **N2 (congruência):** nas copies, as cartas ficam só como a entrada ("tap three cards", a tela 1) e o que elas revelam passa a ser "your numbers" / "your 2027 numbers"; sai o nome das cartas de tarot (The Fool, The Tower, The Star), que o quiz não mostra mais.

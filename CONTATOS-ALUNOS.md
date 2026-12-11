@@ -2413,3 +2413,13 @@ pra eu entender teu processo:
 faz sentido mano
 pra eu entender teu processo: quantas paginas vc roda ao mesmo tempo? e quantos videos ou dias vc da pra uma pagina antes de largar?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~13h15; DM do João Chubs [MVM], 11/12 13h06, colada em texto pelo aluno)
+- **Enviado (11/12):** a 1ª DM sugerida de ~12h50, igual (com o "na epoca").
+- **Recebido (13h06):** "…uma parada que eu faço desde o começo das minhas é ir bloqueando todo indiano possivel que curtir ou seguir kkkkkk n sei se isso realmente influenciou mas minha % de indiano eh muito baixa, menos de 4%. Maioria UK e USA. Colocar bandeira da australia, usa, uk nos videos tbm ajuda. E as # tbm tipo godblessamerica usreels e coisas assim"
+- **O que tirar (relato de 1 pessoa, regra 1.9; 8º no ranking):** (1) bloquear quem é da Índia e curte ou segue (ele não sabe se é isso; a Índia dele fica abaixo de 4%); (2) bandeiras da Austrália, dos EUA e do Reino Unido nos vídeos (a Nora já tem a dos EUA em toda cena, regra 8.3); (3) hashtags americanas (#godblessamerica, #usreels). **Na `FILA` (C1 a C3, esperam o ok).** Cuidado no (1): a regra 3.9 do Insta (nunca rajada de ações); bloquear poucos por dia.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+valeu demais joão, vou testar o bloqueio e as hashtags
+pra eu entender teu processo: quantos videos por dia vc posta e em quantas contas? e a copy vc escreve do zero ou modela dos virais?
+```
