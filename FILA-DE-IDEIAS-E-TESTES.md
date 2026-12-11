@@ -14,6 +14,11 @@
 3. **Quando um item vira vídeo:** marcar "feito (noraNN)" com o resultado. **Quando sai:** "fora", com o motivo.
 4. **Uma variável por vez:** a ordem do "Próximos testes" vale; o resto espera a vez.
 
+## O QUE O TOP FAZ (as DMs de 11/12; `COMUNIDADE`, 11/12 ~16h50; esperam o ok do aluno)
+- **V1:** uma 2ª Página no Face (no mesmo perfil ou num 2º), com **outra avatar e a mesma copy** dos vídeos da Nora (o Evair: 6 Páginas, a mesma copy, avatares diferentes); a régua do Herick: se os 3 primeiros não passam de 100, troca.
+- **V2:** 3 a 4 vídeos por dia por conta (o João Chubs, o Vitor), com a mesma copy em mais de uma avatar para caber na produção.
+- **V3:** a avatar nova também como teste na Página da Nora, se o Face seguir abaixo de 100 (o Maycon: a conta de 20 a 50 views destravou trocando a avatar).
+
 ## CONTRA A ÍNDIA NO INSTA (o João Chubs, 8º do ranking, DM de 11/12/2026 13h06; `CONTATOS-ALUNOS.md`) **[EM TESTE desde 11/12 ~13h20, o aluno: "ja vamos testar hj"; a medida: a % da Índia e dos EUA no Insta, contra o aq09 (39,3% e 9,3%) e o aq04 (41,6% e 18,6%)]**
 - **C1 (o aluno, à mão, no GeeLark com a proxy):** bloquear, aos poucos, as contas da Índia que curtem ou seguem a Nora (ele: Índia abaixo de 4%, "n sei se isso realmente influenciou"); poucos por dia, pela regra 3.9 (nunca rajada de ações).
 - **C2 (nos painéis desde 11/12 ~13h20: o nora94 ao nora97 e o aq03, aq05 a aq08, a legenda do Insta com as 3 primeiras do nicho + #usreels #godblessamerica; o `tags_eua` do `build_muse_0812.py`):** hashtags americanas no Insta (#godblessamerica, #usreels) no lugar de 1 ou 2 das do nicho (em outubro, #usa e #usareels no nora38 e nora39 não mostraram diferença; `FATOS`, linha 152).

@@ -1681,3 +1681,12 @@ Arquivos: `HISTORICO-DISCORD/*_03-12_22h22_a_07-12_23h20.md` e `*_07-12_a_11-12.
 2. O rótulo de IA segue em todo vídeo do Face (já é regra).
 3. A régua do funil do Brendon entra nas leituras de métricas como referência (4% a 7% clique → checkout).
 4. O horário segue o nosso (a madrugada), não o "17h às 21h" dos outros.
+
+## 11/12/2026 ~16h50 - O que o top do ranking faz (as DMs de 11/12; `CONTATOS-ALUNOS.md`, 11/12)
+O aluno: "queremos saber como eles fazem, precisamos vender". As respostas (relatos de 1 pessoa cada, regra 1.9):
+- **Volume com vários avatares e Páginas:** Evair (68º), 6 Páginas no Face com **a mesma copy e avatares diferentes**, 2 vídeos por dia em cada, e mais 5 Páginas a caminho; Herick (47º), 6 Páginas; Wendell (65º), muitos avatares; Vitor Kretzer (17º), ~4 vídeos por dia por avatar; o João Chubs (8º) é a exceção: 1 conta forte (+300 mil seguidores), 3 a 4 por dia.
+- **A copy modelada, não inventada:** João, Evair, Marcus ("replicando o mesmo formato"), Wendell (os vídeos em alta); o Evair pega no Insta, num swipe de perfis, vídeos de no máximo 2 a 3 dias.
+- **Quando trava, trocar:** Herick descarta a Página se os 3 primeiros vídeos não passam de 100; Maycon (73º) troca o avatar ou o formato (uma conta de 20 a 50 views destravou com outro avatar); Wendell testa outro avatar na mesma conta se ela morreu.
+- **O hook visual divide:** Wendell parou pelo volume (como a Nora, a 4c); o Adão (23º) e o Marcelo dizem que é o principal.
+- **O funil:** o Marcus viu 3 funis no mesmo link, aleatórios.
+**Para a Nora (a minha leitura; decisões do aluno):** a Nora roda 1 avatar numa Página e num perfil, com ~1 a 2 vídeos por dia desde 02/12, contra o padrão de 4 a 12 por dia em várias Páginas e avatares. As 2 alavancas que se repetem: (1) **uma 2ª Página no Face com outra avatar e a mesma copy** (o Evair, o Herick e o Maycon), e (2) **mais vídeos por dia** (3 a 4). Na `FILA`: V1 e V2.

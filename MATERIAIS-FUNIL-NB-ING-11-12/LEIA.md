@@ -34,3 +34,6 @@
 - **O arquivo público do funil de tarot** (`funil-tm-ing-tarot-publico-11-12.json`, "[TM-ING] Tarot Manifest | Creators", gerado em 02/12) tem a `tm-ing-v1-20` "ativa" ("TM-ING-V1.7 com a VSL Lead 1… pitch 16:17; teste de leads (APPYON-6800)") e mais ~20 variantes ativas. O meu acesso, às ~11h38, caiu no NB-ING v1.4 com o `rtkcmpid` da nossa campanha.
 - **A leitura:** a nossa campanha gira entre os 2 funis (tarot e numerologia) e entre as variantes de cada um; cada clique cai num. Não dá para saber a proporção daqui sem abrir o link de novo (cada abertura conta clique no Tracker).
 - **O que vale nos 2:** as 3 cartas na entrada, o 2027, o 11:11/222; no desejo, "money" e "love" estão nos 2 (Financial abundance / Money & abundance; True love / Love & relationships); "peace" e "purpose" só no tarot; "luck" e "a whole new life" só na numerologia.
+
+## 11/12 ~16h50: o Marcus viu 3 funis
+O Marcus (DM, 15h51): "na real é aleatorio / vi aq 3 funis diferentes" (o de numerologia é um). O 3º não foi descrito; pela lista do arquivo público do tarot, pode ser uma das variantes de quiz longo (a tm-v2 ou a tm-v3). A pergunta foi a ele.

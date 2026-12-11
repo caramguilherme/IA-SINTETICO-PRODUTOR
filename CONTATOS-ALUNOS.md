@@ -2435,3 +2435,64 @@ pô mano, valeu demais, ajudou mt
 1- nas 6 paginas vc posta o mesmo video em todas ou cada pagina tem a sua copy/avatar?
 2- esse espionar é onde? nos reels do face, em paginas especificas ou na biblioteca de anuncios?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~16h50; 8 conversas coladas juntas pelo aluno: "lembrando que queremos saber como eles fazem, precisamos vender"; uma mensagem para cada; contam como enviadas)
+**O que cada um contou (relatos, regra 1.9):**
+- **João Chubs (8º, 16h21):** vende com **1 conta só, forte (+300 mil seguidores)**; outra do Insta caiu; aquecendo uma nova; **3 a 4 vídeos por dia no máximo**; **modela todas as copys** ("se quiser ficar inventando roda… perda de tempo"), espiona e muda algumas coisas.
+- **Marcus (15h48 e 15h51):** a conta "deu um salto sinistro replicando o mesmo formato"; vai testar a copy direcionada ao funil; **viu 3 funis diferentes no mesmo link, aleatórios** (o de numerologia é um deles).
+- **Wendell (65º, 14h24 e 14h26):** parou o hook visual também ("demora mt e eu não consigo ter volume se focar em hooks"), mas "acertar um hook… aumenta chance de viralizar"; trabalha com **muitos avatares**; avatar validado "é mais no feeling"; "todo avatar uma hora vai dar bom", mas alguns não compensam: **testar outros, até na mesma conta, se a conta morreu**.
+- **Vitor Kretzer (17º, 13h53):** perguntou a nossa frequência ("4 vídeos por dia por avatar?"), o que sugere o número dele; não mudou nada pelo funil novo.
+- **Herick (47º, 13h38):** **6 Páginas agora**, começando "meio que do 0"; **se os 3 primeiros vídeos não passam de 100, descarta a Página**.
+- **Evair (68º, 13h30):** nas 6 Páginas, **a mesma copy, mudando só os avatares**; espiona **no Insta**, num swipe de perfis que viralizam, e pega **vídeos de no máximo 2 a 3 dias**; quer criar copy própria só depois de vender mais.
+- **Caio1094 (13h31):** alterna o pedido de comentário no Face; a DM automática "dispara pra kct e tem mt pouco clique".
+- **Maycon Douglas (73º, 13h19):** rotulou ontem; um vídeo de hoje de manhã já passou de 700; **quando a conta fica muito tempo em poucas views, troca o avatar ou o formato**; uma conta de 20 a 50 views destravou trocando o avatar: "talvez seja seu avatar".
+
+**O que se repete (para a Nora; o resumo no `COMUNIDADE`, 11/12 ~16h50):** volume com vários avatares e Páginas (a mesma copy, outro avatar); a copy modelada de virais recentes (2 a 3 dias); trocar o avatar ou a Página quando trava (Herick: 3 vídeos abaixo de 100); 3 a 4 vídeos por dia por conta. O hook visual divide (Wendell e a Nora pararam pelo volume; o Adão e o Marcelo dizem que é o principal).
+
+**Sugeridos:**
+**João Chubs:**
+```
+pô, valeu demais joão
+essa de 300k é brabo. quanto tempo ela levou até a primeira venda? e nesse começo vc postava quantos por dia?
+e na nova que vc ta aquecendo, vc faz o que antes de postar os de venda?
+```
+**Marcus:**
+```
+boa mano, salto sinistro é isso ai
+3 funis? quais vc viu? aqui eu vi o de tarot e o de numerologia
+e o formato que deu o salto é qual? hook visual + copy da maioria?
+```
+**Wendell:**
+```
+faz sentido mano
+quantos avatares vc roda hj, e em quantas contas? e quantos videos por dia no total?
+e quando troca o avatar na mesma conta, vc posta o mesmo roteiro com o avatar novo ou muda a copy tb?
+```
+**Vitor Kretzer:**
+```
+aqui to em uns 2 por dia, com 1 avatar só (insta e face)
+vc ta em 4 por dia por avatar? quantos avatares/contas vc roda hj?
+e quando uma conta trava, vc espera ou ja troca o avatar?
+```
+**Herick:**
+```
+saquei, 3 videos abaixo de 100 e descarta
+essas 6 paginas tão num perfil só ou em perfis diferentes? e é o mesmo avatar e a mesma copy em todas?
+```
+**Evair:**
+```
+show, mesma copy e muda o avatar, faz mt sentido
+esse swipe tem uns quantos perfis? e nas 6 paginas vc posta tudo no mesmo horario ou espalha no dia?
+```
+**Caio1094:**
+```
+faz sentido, a dm automatica entao nao vale tanto
+teu clique no face vem mais de onde? do comentario fixado com o link ou do story da pagina?
+```
+**Maycon Douglas:**
+```
+boa, 700 ja é outro patamar
+quando vc troca o avatar, cria uma pagina nova pra ele ou troca na mesma?
+e quantos videos vc da pro avatar antes de decidir trocar?
+```
+- **Fontes:** as conversas coladas; a frequência da Nora (o CSV, 02 a 11/12: ~1 a 2 por dia); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
