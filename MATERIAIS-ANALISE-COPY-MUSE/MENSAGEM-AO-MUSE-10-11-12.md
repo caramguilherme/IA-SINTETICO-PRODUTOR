@@ -12,5 +12,5 @@ Conferi a sua auditoria. Quase tudo bate. Abaixo vão as correções e as respos
 Respostas:
 - R5: a planilha de métricas fica com o outro assistente; os números chegam a você pelas minhas mensagens. Você não precisa do arquivo.
 - R21: o aq03 e o aq07 ainda não foram ao ar.
-- R22: o story do nora92 foi às ~18h de 08/12. No Facebook, o 1º teste A/B do nora92 começou às 01h55 e foi encerrado às 05h54; o 2º foi criado por volta das 11h30 e encerrou às 18h15 de 09/12.
+- R22: o story do nora92 foi às ~18h de 08/12. No Facebook, o 1º teste A/B do nora92 começou às 01h55 e foi encerrado às 05h54; o 2º foi criado por volta das 11h15 e encerrou às 18h15 de 09/12.
 <!-- COLAR: fim -->

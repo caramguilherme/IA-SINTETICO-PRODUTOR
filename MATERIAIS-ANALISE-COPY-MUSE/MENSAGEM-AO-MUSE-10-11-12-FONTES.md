@@ -42,11 +42,11 @@ fonte: CLAUDE.md
 trecho: R21, o aq03 e o aq07 não foram ao ar
 
 ## R22
-doc: - R22: o story do nora92 foi às ~18h de 08/12. No Facebook, o 1º teste A/B do nora92 começou às 01h55 e foi encerrado às 05h54; o 2º foi criado por volta das 11h30 e encerrou às 18h15 de 09/12.
+doc: - R22: o story do nora92 foi às ~18h de 08/12. No Facebook, o 1º teste A/B do nora92 começou às 01h55 e foi encerrado às 05h54; o 2º foi criado por volta das 11h15 e encerrou às 18h15 de 09/12.
 csv: nora92-ig obs ~ O story do nora92 foi postado em 08/12 ~18h
 fonte: FATOS-DO-ALUNO.md
 trecho: o 1º, "nora92 hook A B C", de 01h55, foi encerrado às 05:54
-trecho: foi criado ~11h30 ("há 4 horas")
+trecho: foi criado ~11h15
 trecho: o fim passou de 16:15 para 18:15
 trecho: **O aluno (~17h30): "Esperar até 18h15".**
 csv: nora92-fb postado ~ 09/12 01h55
