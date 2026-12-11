@@ -1062,7 +1062,7 @@ def salvar(P, nn, rot):
 # 11/12 (o pente fino; o aluno: "Fazer as 2 travas"): os painéis dos vídeos que já foram ao ar não se gravam de novo. Rodado, o gerador
 # os refazia com as regras de depois (o perfil de voz de 10/12, a 4c de 11/12) e eles ficavam diferentes do que foi usado e publicado.
 # A cada post novo, entra aqui o vídeo e a hora (só regrava com --forcar-postado).
-POSTADOS = {'nora92': '09/12 01h50', 'nora93': '10/12 23h55', 'noraaq04': '09/12 23h47', 'noraaq09': '08/12 18h08', 'nora98': '11/12 02h28'}
+POSTADOS = {'nora92': '09/12 01h50', 'nora93': '10/12 23h55', 'noraaq04': '09/12 23h47', 'noraaq09': '08/12 18h08', 'nora98': '11/12 02h28', 'noraaq05': '11/12 16h40'}
 
 if __name__ == '__main__':
     seco = '--seco' in sys.argv
