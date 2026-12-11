@@ -2708,3 +2708,13 @@ faz sentido mano, volume e descarte
 qual é esse ponto pra vc descartar uma pagina? tipo x videos abaixo de y views?
 e pra fazer os 12 videos por dia (6 paginas x 2), quantas contas do muse vc usa?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h45; DM do Wendell, 11/12 17h24, colada em texto pelo aluno)
+- **Enviado (17h17):** "valeu irmão / o dolphin é o que? não manjo muito dessas paradas ainda / to aprendendo aos poucos / e no insta, vc vai rodar no geelark com proxy? ou celular físico? / quantas contas e quantos videos por dia por conta vc pensa em fazer lá?".
+- **Recebido (17h24):** "Mano tem conta que eu consigo fazer 10 vídeos, outra conta 3 / As vezes dá um limite de 429 que é um erro lá / **Mas o segredo é ter muitas** / Nunca se limitar, e essas contas estão poucas pq as vezes acaba o limite e eu tenho que ficar criando mais".
+- **O que fica (relato de 1 pessoa, regra 1.9):** a resposta é sobre as contas do Muse (a pergunta de 17h04): **cada conta do Muse faz de 3 a 10 vídeos até dar o erro 429** (o limite), e por isso ele tem ~30 e vive criando mais. O Dolphin e o Insta (GeeLark ou celular) ficaram sem resposta. **O Dolphin** (o Dolphin Anty) é um navegador antidetecção: cada perfil do Face abre num navegador separado, com os próprios cookies, a impressão digital e a proxy, para o Face não ligar uma conta à outra (no `COMUNIDADE`, o João, a Juliana Kli e a Cassia também usam; a Stefany acha o AdsPower melhor).
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+saquei, entao o limite é por conta do muse, por isso as 30
+e no insta, vc vai rodar no geelark com proxy ou celular fisico? e quantos videos por conta por dia vc pensa em fazer la?
+```
