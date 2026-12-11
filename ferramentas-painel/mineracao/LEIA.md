@@ -51,7 +51,7 @@ Depois da análise do som, o `minerar.py` roda o `../ferramentas/galeria_sons.py
 - **A régua v3, no `regua_v3.py`** (roda na tabela da extensão; o site segue na v2, na outra conta, para o uso à mão):
   1. **Fora da curva = 5x o normal da própria conta** (a mediana das views dos 12 Reels mais recentes, sem os fixados, que a extensão calcula na grade), em toda conta. Resolve a conta grande: a do Felps, com o normal de ~100 mil, pede 500 mil (o de 1,5 mi passa), e não 1,8 mi. Os seguidores só entram sem o normal (acima de 500 mil, 0,5x).
   2. **2 números ótimos** entre compartilhamentos (2%), comentários (1%) e salvos (1,5%) para baixar (na v2, 1 bastava); com 1 só visível, ele ótimo e 10x o normal.
-  3. **No máximo 2 por conta e 10 no total** (`--top`); o resto vira "talvez".
+  3. **No máximo 2 por conta e 15 no total** (`--top`; eram 10 até 11/12 ~18h30, o aluno: "pode deixar 15 vídeos no máximo"); o resto vira "talvez".
   4. **A mesma legenda em outra conta** (a receita da maioria) soma na força e sobe o "talvez" de 1 número forte.
 - **Testado** com os 8 da lista de 03/12 (sem o normal, pelos seguidores), o de 1,5 mi da Alma (com o normal de ~100 mil) e casos inventados: dos 8 de 03/12 (todos "baixar" na v2), **3 passam** (o de 292 mil e o de 83 mil da @mystikjam e o da @cravjulian), 4 viram "talvez" (só 1 número forte) e 1 "não" (a @mireia_vargass1, 129 mil com 13 mil seguidores, abaixo dos 10x); o de 1,5 mi da Alma passa (na v2, com 1x os seguidores, não passava).
 
@@ -60,4 +60,4 @@ O aluno: "salva esse prompt, que depois eu vou te mandar todos os perfis que eu 
 1. salvar a lista em `referencias-virais/<data>-mineracao/perfis-seguidos.txt`;
 2. `python3 -I ferramentas-painel/mineracao/montar_lotes.py <perfis-seguidos.txt> referencias-virais/<data>-mineracao/prompts --por 20` (um `PROMPT-LOTE-NN.md` por lote, com o "Lote NN de MM", a lista e o nome do arquivo `mineracao-lote-NN.md`; o texto é o do prompt conferido, só com a lista dele no lugar);
 3. mandar ao aluno um lote por vez; cada `mineracao-lote-NN.md` que volta vai para `referencias-virais/<data>-mineracao/lotes/`;
-4. `python3 -I ferramentas-painel/mineracao/regua_v3.py referencias-virais/<data>-mineracao/lotes/*.md --top 10` (lê a tabela do bloco de código; junta os lotes; o mesmo link entra uma vez só).
+4. `python3 -I ferramentas-painel/mineracao/regua_v3.py referencias-virais/<data>-mineracao/lotes/*.md` (lê a tabela do bloco de código; junta os lotes; o mesmo link entra uma vez só).

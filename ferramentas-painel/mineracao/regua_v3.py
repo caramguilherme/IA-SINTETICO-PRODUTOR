@@ -2,7 +2,7 @@
 """A régua v3 da mineração (11/12/2026): lê a tabela que a extensão do Claude no Chrome
 junta (um Reel por linha) e devolve o que baixar, do mais forte para o mais fraco.
 
-Uso: python3 -I regua_v3.py lote-01.md [lote-02.md ...] [--top 10]  (ou .csv)
+Uso: python3 -I regua_v3.py lote-01.md [lote-02.md ...] [--top 15]  (ou .csv)
 
 A tabela (separada por ";", com o cabeçalho):
 conta;seguidores;normal_12;link;idade;views;curtidas;comentarios;compartilhamentos;salvos;reposts;audio;legenda
@@ -16,7 +16,7 @@ O que mudou da v2 (o aluno, 11/12 ~17h55: "deixar ele um pouco mais difícil de 
    os seguidores só entram se faltar o normal (e acima de 500 mil, 0,5x, e não mais 1x).
 2. Engajamento: 2 números ótimos entre compartilhamentos, comentários e salvos para baixar
    (na v2, 1 bastava); com 1 só visível, ele ótimo e 10x o normal.
-3. No máximo 2 por conta e, no total, só os N mais fortes (10 por padrão); o resto vira "talvez".
+3. No máximo 2 por conta e, no total, só os N mais fortes (15 por padrão; o aluno, 11/12 ~18h30: "pode deixar 15 vídeos no máximo"); o resto vira "talvez".
 4. A mesma legenda em outra conta (a receita da maioria) soma na força e desempata.
 """
 import csv, re, sys, statistics
@@ -145,7 +145,7 @@ def avaliar(r):
 
 def main():
     args = sys.argv[1:]
-    top = 10
+    top = 15
     if '--top' in args:
         i = args.index('--top'); top = int(args[i + 1]); del args[i:i + 2]
     linhas = []
