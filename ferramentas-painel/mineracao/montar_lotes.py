@@ -18,6 +18,7 @@ modelo = (AQUI / 'PROMPT-EXTENSAO-CHROME.md').read_text()
 ini, fim = '<!-- COLAR: início -->\n', '<!-- COLAR: fim -->'
 texto = modelo[modelo.index(ini) + len(ini):modelo.index(fim)].rstrip('\n')
 assert texto.count('[COLE AQUI OS PERFIS]') == 1 and texto.count('mineracao-lote-NN.md') == 1
+base_fontes = (AQUI / 'PROMPT-EXTENSAO-CHROME-FONTES.md').read_text()
 perfis, vistos = [], set()
 for linha in lista.read_text(encoding='utf-8').splitlines():
     s = linha.strip()
@@ -32,5 +33,15 @@ for n, lote in enumerate(lotes, 1):
     nn = f'{n:02d}'
     t = texto.replace('[COLE AQUI OS PERFIS]', '\n'.join(lote)).replace('mineracao-lote-NN.md', f'mineracao-lote-{nn}.md')
     t = t.replace('Tarefa: juntar', f'Lote {nn} de {len(lotes):02d}. Tarefa: juntar', 1)
-    (saida / f'PROMPT-LOTE-{nn}.md').write_text(t + '\n', encoding='utf-8')
+    (saida / f'PROMPT-LOTE-{nn}.md').write_text('<!-- COLAR: início -->\n' + t + '\n<!-- COLAR: fim -->\n', encoding='utf-8')
+    # o arquivo de conferência da 1.9b de cada lote: o do modelo, com o lote e a lista
+    f = base_fontes.replace('pedido: Tarefa: || FIM', 'pedido: Lote || FIM')
+    f = f.replace('doc: Tarefa: juntar', f'doc: Lote {nn} de {len(lotes):02d}. Tarefa: juntar', 1)
+    f = f.replace('pedido: o aluno, 11/12 ~17h55: "entrar em cada perfil',
+                  f'pedido: Lote {nn} de {len(lotes):02d} (o número deste lote e o total de lotes)\npedido: o aluno, 11/12 ~17h55: "entrar em cada perfil', 1)
+    f = f.replace('doc: [COLE AQUI OS PERFIS]\n', ''.join(f'doc: {h}\n' for h in lote)
+                  + f'fonte: {lista.as_posix()}\n' + ''.join(f'trecho: {h}\n' for h in lote))
+    f = f.replace('mineracao-lote-NN.md', f'mineracao-lote-{nn}.md')
+    f = f.replace('com uma tabela de texto', 'com uma tabela de texto', 1)
+    (saida / f'PROMPT-LOTE-{nn}-FONTES.md').write_text(f, encoding='utf-8')
 print(f'{len(perfis)} perfis em {len(lotes)} lotes de até {por}: {saida}/PROMPT-LOTE-01.md ...')

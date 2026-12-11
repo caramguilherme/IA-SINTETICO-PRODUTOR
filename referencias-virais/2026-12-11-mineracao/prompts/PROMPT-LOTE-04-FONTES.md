@@ -1,0 +1,90 @@
+# As fontes do prompt da extensão do Chrome (11/12/2026 ~18h)
+
+O arquivo de conferência da regra 1.9b para o texto entre os marcadores COLAR de `PROMPT-EXTENSAO-CHROME.md`. O texto não tem fato do histórico (nenhum número, data, conta ou resultado): só o pedido do aluno e o formato que o `regua_v3.py` lê.
+
+    python3 -I ferramentas-painel/conferir_fatos.py ferramentas-painel/mineracao/PROMPT-EXTENSAO-CHROME.md --fontes ferramentas-painel/mineracao/PROMPT-EXTENSAO-CHROME-FONTES.md --entre "<!-- COLAR: início -->" "<!-- COLAR: fim -->" --mutar
+
+## regioes
+pedido: Lote || FIM
+
+## a tarefa
+doc: Lote 04 de 05. Tarefa: juntar os números dos Reels recentes de uma lista de perfis do Instagram. Só leitura.
+pedido: Lote 04 de 05 (o número deste lote e o total de lotes)
+pedido: o aluno, 11/12 ~17h55: "entrar em cada perfil, olhar os vídeos dos últimos 2 dias e anotar".
+
+## a segurança
+doc: Regras de segurança:
+doc: Só leia. Não curta, não siga, não deixe de seguir, não comente, não salve, não compartilhe, não mande mensagem e não abra link de fora do Instagram.
+doc: Um perfil por vez, com uma pausa de alguns segundos entre um e outro.
+doc: Se o Instagram mostrar "Tente novamente mais tarde", um aviso de atividade, um pedido de login ou de código, pare na hora, entregue a tabela do que já fez e diga em que perfil parou.
+pedido: minha regra de segurança para a conta de mineração (só leitura; parar no 1º aviso).
+
+## os perfis
+doc: Os perfis (um por linha; se a lista estiver vazia, abra o meu perfil, clique em "Seguindo" e use os 20 primeiros):
+doc: soyloganastro
+doc: laurenmatthewsmn
+doc: iamila_rojas
+doc: kamilyrebs
+doc: jamesoadamss
+doc: darius.whitmore
+doc: margaret.readsme
+doc: imsebastian.hayes
+doc: tati.peterson
+doc: soymercedes.rodriguez
+doc: imjamalwilliams
+doc: patriciaastrodaily
+doc: martha_mcnelly_
+doc: antoiinehayes
+doc: soma_chhaya
+doc: jonhsonclark5
+doc: elenamarlowe.ofc
+doc: mundoespiritualbrasil
+fonte: referencias-virais/2026-12-11-mineracao/perfis-seguidos.txt
+trecho: soyloganastro
+trecho: laurenmatthewsmn
+trecho: iamila_rojas
+trecho: kamilyrebs
+trecho: jamesoadamss
+trecho: darius.whitmore
+trecho: margaret.readsme
+trecho: imsebastian.hayes
+trecho: tati.peterson
+trecho: soymercedes.rodriguez
+trecho: imjamalwilliams
+trecho: patriciaastrodaily
+trecho: martha_mcnelly_
+trecho: antoiinehayes
+trecho: soma_chhaya
+trecho: jonhsonclark5
+trecho: elenamarlowe.ofc
+trecho: mundoespiritualbrasil
+pedido: o aluno: "mandar todos os perfis que eu sigo"; o lote de 20 é meu.
+
+## o passo a passo
+doc: Para cada perfil:
+doc: 1. Abra instagram.com/NOME-DO-PERFIL/reels/
+doc: 2. Anote os seguidores, como aparecem no topo do perfil.
+doc: 3. Na grade de Reels, deixe de fora os fixados (os que têm o ícone de alfinete). Anote as views (o número em cima de cada miniatura) dos 12 Reels mais recentes e calcule a mediana. Esse é o normal_12. Com menos de 12 Reels, use os que tiver.
+doc: 4. Abra os Reels um a um, do mais novo para o mais antigo, e pare no primeiro com mais de 2 dias. De cada Reel de até 2 dias, anote:
+doc: - o link do Reel;
+doc: - a idade como o Instagram mostra (como 5 h, 1 d, 2 d);
+doc: - as views, da miniatura na grade;
+doc: - as curtidas, os comentários, os compartilhamentos, os salvos e os reposts, só os que aparecerem; o que não aparecer fica vazio (não invente e não estime);
+doc: - o áudio (o nome embaixo do perfil: "Áudio original" ou a música);
+doc: - a legenda: as 15 primeiras palavras, numa linha só, sem ponto e vírgula.
+doc: 5. Perfil sem Reel de até 2 dias: uma linha só, com o link vazio e a idade "sem recente".
+fonte: ferramentas-painel/mineracao/regua_v3.py
+trecho: - idade como o Insta mostra: "5 h", "1 d", "2 d" (ou "5 horas", "1 dia", "2 dias");
+trecho: - normal_12: a mediana das views dos 12 Reels mais recentes da conta, sem os fixados.
+trecho: return set(re.findall(r"[a-záéíóúãõâêôçñ']+", (leg or '').lower())[:15])
+pedido: o aluno, 11/12 ~17h55: a idade ("se fazia 2 dias, se fazia 1 dia, ou… tantas horas"), as views, "curtida, comentário, compartilhamento, salvo e repost, se tiver" e "o link do vídeo"; o normal_12 é o da régua v3 (a conta grande, "a conta do Felps… 2 milhões de seguidores"); a legenda e o áudio, para a receita da maioria e os sons.
+
+## a tabela
+doc: No fim, entregue tudo num arquivo markdown chamado mineracao-lote-04.md, com uma tabela de texto dentro de um bloco de código, separada por ponto e vírgula, uma linha por Reel, com este cabeçalho:
+pedido: o aluno, 11/12 ~18h15: "a extensão ela vai devolver em arquivo markdown, que seria o .md".
+doc: conta;seguidores;normal_12;link;idade;views;curtidas;comentarios;compartilhamentos;salvos;reposts;audio;legenda
+doc: Os números exatamente como o Instagram mostra (como 45,3 mil, 1,2 mi ou 830): não arredonde e não converta.
+fonte: ferramentas-painel/mineracao/regua_v3.py
+trecho: conta;seguidores;normal_12;link;idade;views;curtidas;comentarios;compartilhamentos;salvos;reposts;audio;legenda
+trecho: - os números como aparecem: "1,2 mi", "45,3 mil", "12.4K", "3M", "830"; vazio = o post não mostra;
+nota: o formato que o `regua_v3.py` lê (o cabeçalho e o separador); os números de exemplo são só a forma de escrever, não fatos.
