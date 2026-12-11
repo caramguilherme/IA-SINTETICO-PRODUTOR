@@ -1,4 +1,4 @@
-# A 15ª mensagem ao Muse (11/12/2026 ~12h05): os 2 funis no mesmo link e a pergunta que serve nos 2
+# A 15ª mensagem ao Muse (11/12/2026 ~12h00): os 2 funis no mesmo link e a pergunta que serve nos 2
 
 O Muse viu o tarot no link às 11h47; eu vi a numerologia às ~11h38. Os 2 funis estão ativos na nossa campanha (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`). O aluno escolheu a mistura ("Usar a mistura"). As fontes estão em `MENSAGEM-AO-MUSE-15-11-12-FONTES.md`.
 
