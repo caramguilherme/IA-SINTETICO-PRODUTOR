@@ -2515,3 +2515,14 @@ ultima, prometo kkk: quando uma copy vende, vc fica repetindo ela por quantos di
 e outra, tua avatar que mais vende é como? homem ou mulher, mais ou menos que idade, e o estilo (realista de celular, roupa, cenario)? se nao for segredo, me passa o @ que eu dou uma olhada
 ```
 - **O que já sabemos (as minerações e o quadro):** na de 26/11, 9 de 13 avatares com 50 anos ou mais (2 homens carecas), nenhum com pintura no rosto, roupa preta em 9; na de 05/12, de 9 contas, 6 com ~40 anos ou mais (a senhora negra grisalha de ~65+, 3 mulheres de ~45 a ~55, 2 grisalhas) e 2 homens; o Marcus validou na 6ª avatar com "algum elemento marcante no rosto", realista; o João Chubs, avatar menos atraente puxa menos Índia; o Gustavo (aulas): avatar nova vai em conta nova, nunca mexer na que roda; o diagnóstico da gravação de 23/11: a Nora "muito mística".
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h; DM do Wendell Vieira, 11/12 16h56 e 16h57, colada em texto pelo aluno)
+- **Enviado (16h49):** a volta sugerida de ~16h45, igual.
+- **Recebido, o processo dele (65º no ranking):** "To com uns 12 agr, mas to criando mais. Mas to subindo estrutura pq ta caindo os perfis… E agr indo pro insta"; **5 a 6 vídeos por dia por avatar, todo dia** (4 quando não dá, "mas nunca deixo de postar"); **"Geralmente mesma copy que uso nos outros avatares / Vamos supor que eu tenha 5 copys aqui e 13 avatar, então eu faço 65 vídeos"**.
+- **O que fica (relato de 1 pessoa, regra 1.9):** o volume dele vem de **poucas copys × muitos avatares** (5 × 13 = 65 vídeos), o mesmo do Evair (a mesma copy, avatares diferentes); até aqui, quase todo no Face, começando o Insta agora. **Falta:** como ele produz isso (a ferramenta) e o tipo de avatar que vende.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+caraca, 5 copys x 13 avatares é mt inteligente, mano
+2 coisas: como vc gera esse tanto de video? heygen, muse ou a ferramenta do gustavo?
+e tua avatar que mais vende é como? homem ou mulher, mais ou menos que idade, e o estilo (realista de celular, roupa, cenario)? se nao for segredo, me passa o @ que eu dou uma olhada
+```
