@@ -55,7 +55,7 @@ trecho: Os 2 aquecimentos de dia (aq02 14h44, aq09 18h06) foram os que passaram 
 csv: contagem fb 23/11..01/12 = 22
 csv: contagem fb 02/12..11/12 = 9
 fonte: CLAUDE.md
-trecho: **Depois, ao Muse (colado pelo aluno às ~11h35): o aq05 às 14h e o aq06 às 17h**
+trecho: **Depois, ao Muse (colado pelo aluno às ~11h30): o aq05 às 14h e o aq06 às 17h**
 trecho: e 1 story só no Dia 3 ("eu vou postar um story só, não dois")
 
 ## 5. a regra nova no Facebook
