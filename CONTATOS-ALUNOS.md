@@ -2526,3 +2526,14 @@ caraca, 5 copys x 13 avatares é mt inteligente, mano
 2 coisas: como vc gera esse tanto de video? heygen, muse ou a ferramenta do gustavo?
 e tua avatar que mais vende é como? homem ou mulher, mais ou menos que idade, e o estilo (realista de celular, roupa, cenario)? se nao for segredo, me passa o @ que eu dou uma olhada
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h; DM do Evair, 11/12 16h52 e 16h53, colada em texto pelo aluno)
+- **Enviado (16h50):** a volta sugerida de ~16h45, quase igual.
+- **Recebido:** o swipe tem "uns 100 perfils mais o menos… vai aparecendo uns novos ai vou add"; posta **depois das 15h** (quando termina os vídeos): **a 1ª remessa das 15h às ~18h e a 2ª das ~22h à 00h**.
+- **O que fica (relato de 1 pessoa, regra 1.9):** ~100 perfis acompanhados para modelar; 2 janelas de post no Face (a tarde e a noite), as 2 em horário de Brasília. A tarde bate com o teste de hoje (o aq05 às 16h40).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+100 perfis, brabo, isso que é espionagem kkk
+se puder me passa uns 5 desses que mais viralizam, que eu coloco na minha mineração
+e outra, tua avatar que mais vende é como? homem ou mulher, mais ou menos que idade, e o estilo (realista de celular, roupa, cenario)?
+```

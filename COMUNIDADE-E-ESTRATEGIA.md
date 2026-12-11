@@ -1688,6 +1688,7 @@ O aluno: "queremos saber como eles fazem, precisamos vender". As respostas (rela
 - **Poucas copys × muitos avatares (11/12 ~17h):** o Wendell (65º), ~12 avatares (criando mais; perfis caindo), 5 a 6 vídeos por dia por avatar, a mesma copy em todos: "5 copys… e 13 avatar, então eu faço 65 vídeos".
 - **A copy modelada, não inventada:** João, Evair, Marcus ("replicando o mesmo formato"), Wendell (os vídeos em alta); o Evair pega no Insta, num swipe de perfis, vídeos de no máximo 2 a 3 dias.
 - **A mesma copy repetida, com 1 ou 2 novas por dia:** o briza (35º; 6 por dia: repete a que roda e põe ~2 copys novas, "depende do feeling"), o Caio1094 (repete o que dá certo e cria 1 do zero) e o Evair (a mesma copy nas 6 Páginas).
+- **O Evair (11/12 16h52):** acompanha ~100 perfis no swipe; posta no Face das 15h às ~18h (a 1ª remessa) e das ~22h à 00h (a 2ª).
 - **Quando trava, trocar:** Herick descarta a Página se os 3 primeiros vídeos não passam de 100; Maycon (73º) troca o avatar ou o formato (uma conta de 20 a 50 views destravou com outro avatar); Wendell testa outro avatar na mesma conta se ela morreu.
 - **O hook visual divide:** Wendell parou pelo volume (como a Nora, a 4c); o Adão (23º) e o Marcelo dizem que é o principal.
 - **O funil:** o Marcus viu 3 funis no mesmo link, aleatórios.
