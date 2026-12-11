@@ -14,6 +14,14 @@
 3. **Quando um item vira vídeo:** marcar "feito (noraNN)" com o resultado. **Quando sai:** "fora", com o motivo.
 4. **Uma variável por vez:** a ordem do "Próximos testes" vale; o resto espera a vez.
 
+## O FUNIL NOVO, "Abundance Numbers" (11/12/2026 ~11h40; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`; tudo espera o ok do aluno)
+- **N1 (urgente, congruência):** as opções da pergunta de escolha do Face passam a ser as do quiz novo: "money, love, luck or a whole new life" (nos aquecimentos, sem "money": "love, luck or a whole new life").
+- **N2 (congruência):** nas copies, as cartas ficam só como a entrada ("tap three cards", a tela 1) e o que elas revelam passa a ser "your numbers" / "your 2027 numbers"; sai o nome das cartas de tarot (The Fool, The Tower, The Star), que o quiz não mostra mais.
+- **N3 (gancho):** os números que seguem a pessoa ("If the same numbers keep following you…": 11:11, 222, a placa do carro; a tela 4).
+- **N4 (gancho):** a data de nascimento ("Your birth date decides how 2027 opens for you"; a tela 6), com os signos como hoje.
+- **N5 (corpo):** o "best month" de 2027 e o "your 2027 number" (a tela 2) como curiosidade do mecanismo.
+- **Fora:** o "1 in 100,000" como promessa da Nora (a HONESTIDADE).
+
 ## A FASE DO GANCHO [FECHADA em 03/12 ~11h15 no nora91, decisão do aluno: "prefiro ir com base na mineração… a gente precisa achar o que da certo na conta da nora… qual corpo, se tem ou nao hook visual… nao descobrimos o nosso publico ainda"; lidos o nora90 (31% aos 3 s) e o nora91 (24 h às ~02h14 de 04/12); o nora92 ao nora97 saem da mineração nova] (DECIDIDA pelo aluno em 01/12 ~17h55: o nora90 ao nora97, 2 em 01/12 e 3 em 02 e 03/12, cada um com um gancho novo sobre o corpo e o CTA do pacote do nora81; no Insta, 3 reels de teste por vídeo, mudando só o texto na tela; no Face, 1 versão; os 3 prompts em `copy-ia/2026-12-01-nora81/`, com os 20 ganchos e a proposta dos 8) (01/12/2026 ~03h; a ideia do aluno: "os testes precisam começar no gancho… o take 1, o take 2… quando a gente acertar, aí a gente vai testando a continuação do vídeo… o corpo… o CTA… por partes"; espera o ok dele)
 - **Por quê:** a nossa curva cai no começo. O nora87 ficou com 35% aos 3 s, 13% aos 8 s e 7% aos 15 s (skip de 68,3%); o pacote do nora81, com 54/40/20 no nora84; os campeões de 06 a 10/11 (o tsunami), com ~70% aos 3 s.
 - **Como:**
