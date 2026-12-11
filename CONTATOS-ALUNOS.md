@@ -2646,8 +2646,8 @@ e a geração vc faz no muse ou ainda no heygen?
 fala felps, sumi mas to vivo kkk
 segui tuas dicas da avatar com cara de iphone, e a primeira venda saiu dia 25/11, pelo face
 to tentando entender o que separa quem vende de quem trava, e tu é referencia nisso
-hj vc ainda roda tudo numa conta só? quantos videos por dia?
-e a avatar que mais vende pra vc é como? idade, estilo, homem ou mulher?
+a alma ainda é a unica avatar ou vc criou outras depois? quantos videos por dia vc posta nela, e é insta e face?
+e o que vc acha que fez ela dar certo logo de cara? a aparencia mais comum, a casa simples, o roteiro?
 ```
 **Jessica Bento** (a última foi nossa, em 06/11, sem resposta; ela disse "mais contas, quando acertar, faz sentido colocar mais volume nessa", o Auto Editor, o ângulo positivo e "qualificar mais" o CTA):
 ```
@@ -2679,3 +2679,5 @@ to no manifestation com 1 avatar só, e vc é dos que mais vendem nele
 queria entender como vc faz: quantas contas/avatares vc roda e quantos videos por dia?
 e a avatar que mais vende é como? homem ou mulher, idade, estilo
 ```
+
+- **(11/12 ~17h30) A mensagem do Felps trocada** (o aluno: "do felps, eu ja te falei qual é a avatar dele (soyalma_navarro), so nao sei se ele tem somente ela ou outras… parece que só ela, pq deu mto certo na unica que ele criou"): sem a pergunta da avatar; no lugar, se a Alma é a única, o volume nela e o que a fez dar certo de cara. **A Alma (a grade do perfil, `referencias-virais/2026-11-29-mineracao/perfis/soyalma_navarro-grade-1.jpg`):** mulher latina de ~55 a 60, **grisalha**, blusa simples de cetim bege, casa rústica (o teto de madeira, a colcha florida, os santos na parede), realista, "comum"; em espanhol; 1,8 milhão de seguidores, ~100 mil views de mediana (29/11).
