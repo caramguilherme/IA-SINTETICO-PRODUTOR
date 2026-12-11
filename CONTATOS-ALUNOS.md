@@ -2776,3 +2776,14 @@ saquei, 6 muse pra 12 videos por dia
 e nessas 4 contas novas do insta, como vc vai fazer o aquecimento?
 os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros videos, mais curtos? quantos posta antes do 1º de venda?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~19h; DM do Vinicius B, 11/12 17h53 a 17h57, colada pelo aluno com o print)
+- **Enviado (17h51):** a volta sugerida de ~17h55, com "insta e face com 100 videos, e 130 e 180 seguidores / e ainda consegui fazer 1 venda, que foi só pra iludir kkkk".
+- **Recebido:** "exato / inclusive recomendo mt q vc faça parecido / … Drift leve do avatar - mudança de voz - mudança leve de ambiente / isso ai sao coisas bem toleraveis / n precisa se apegar dms na perfeiçao / hoje os prompts vao assim pro muse que me devolve o video completo", com o prompt (o `message.txt`, 14 KB) e o print do GPT dele. Guardado em `MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/` (parcial).
+- **Sugerido (o processo dele e o item 2c; uma mensagem só; conta como enviada):**
+```
+valeu demais vini, isso muda meu jogo
+vou testar mandar o video inteiro numa msg e parar de refazer take por take
+esse teu gpt treinado, vc montou com as configs do teu guia do forum ou tem mais coisa nele?
+e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros, mais curtos? quantos posta antes do 1º de venda?
+```
