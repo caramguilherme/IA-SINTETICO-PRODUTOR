@@ -2365,3 +2365,16 @@ show, valeu
 uma ultima pra eu entender teu processo: os 6 por dia são copys diferentes ou vc repete a mesma copy trocando cenario e gancho?
 e de quanto em quanto tempo vc troca a copy?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~13h10; DM do th [MVM], 11/12 12h15, colada em texto pelo aluno)
+- **Enviado (11/12 12h14):** a sugerida de ~12h10, igual.
+- **Recebido (12h15):** "nada / vou mudar o avatar / minha viwes tao horrives / pegando 100 views / postei uns 40 video"
+- **O que fica:** a idade mínima só para a Índia não resolveu para ele; ~40 vídeos em ~100 views; vai trocar a avatar. É a faixa dos de venda da Nora no Insta.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+po mano, 40 videos em 100 é osso msm, aqui os de venda tbm tão nessa faixa
+o que mais me ajudou foi os videos curtos de aquecimento (uns 20s, sem link, a avatar falando uma mensagem boa e pedindo pra seguir): os meus fizeram 790 e 1,2k enquanto os de venda ficaram em ~100
+antes de trocar o avatar, testaria uns 5 assim nele. se nenhum passar de mil, ai troca mesmo
+teu avatar é mulher? de que idade mais ou menos?
+```
+- **Fontes:** o aq04 (790) e o aq09 (1.221) no Insta e a faixa de venda de ~93 a 186 (CSV; `CLAUDE.md`, seção 1); a duração dos aquecimentos (o aq04, 0:21,7; o aq09, 0:22,8); a régua do João Chubs (mais de mil views é sinal de avatar validada; `PLANO-MVM`).
