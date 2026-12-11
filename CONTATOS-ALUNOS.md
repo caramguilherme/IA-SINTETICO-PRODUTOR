@@ -2225,3 +2225,16 @@ no face os meus que foram postados de dia (14h e 18h) passaram de 500 views, e o
 vc tem horario fixo pros 3 da pagina ou espalha no dia?
 ```
 - **Fontes:** o aq02-FACE (14h44, 531) e o aq09-FACE (18h06, 773), contra o aq04-FACE (23h47, 71) e o nora93 e o nora98 no Face (abaixo de 50) (`METRICAS-NORA-LEIA.md`, 11/12 ~11h20 e ~11h25); os 3 por Página (a DM de 03/11 22h57).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h40; DM da Lívia, a conversa até 06/11 12h33, colada em texto pelo aluno; a volta do top 100)
+- **A conversa colada termina na dela** (06/11 12h33: "sim, insta é só story mesmo / entendi"). O que ela contou: vendeu Manifestation pelo **Face**, com o clique vindo da **DM automática**; 1 venda de Love Reading no Insta, pelo story; tirando a ameaça das copys, as views caíram; modelando sem manter tão igual, 300 a 700. Depois, em público (02/12), perguntou do tier 2 e da restrição de países (respondida em 04/12). **Hoje está em 42º no ranking** (`MATERIAIS-RANKING-MVM/LEIA.md`).
+- **A pergunta da fase de agora:** a DM automática do Face depende de pedir um comentário com palavra, e a 42ª leitura mostrou Páginas suspensas por "engajamento não autêntico" por isso (o motivo da 4.1 nova). Ela vende exatamente por esse caminho.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+oi livia, sumi kkk
+vi que vc ta no top 50 do ranking, parabens!! o face com a dm automatica deu certo né
+aqui saiu a primeira venda dia 25/11, pelo face tb
+uma duvida: vi no chat gente com pagina suspensa por "engajamento nao autentico" por pedir pra comentar palavra, e a dm automatica depende disso
+vc ainda pede pra comentar uma palavra pra disparar a dm, ou mudou o jeito?
+```
+- **Fontes:** o ranking de 11/12 (Lívia 42º); a 1ª venda (`FATOS`, 25/11, pelo Face); a 42ª leitura (`COMUNIDADE`, 11/12 ~02h15: o "engajamento não autêntico" pelo pedido de palavra); a conversa de 06/11 (a DM automática).
