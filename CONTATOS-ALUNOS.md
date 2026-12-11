@@ -2200,3 +2200,17 @@ o de mandar pra si mesma eu testei agora num de venda, mas o insta segue travand
 2- no teu tarot vc fala o nome das cartas no video ou só "escolhe 3 cartas no meu story"?
 ```
 - **Fontes:** a 1ª venda (`FATOS`, 25/11; o nora76-FACE no CSV; o vídeo sem carta, a resposta ao Diogo de 29/11 no quadro); o nora98 ("So send this video to yourself right now…", o painel; 110 no Insta, `METRICAS-NORA-LEIA.md` 11/12 10h22); a faixa de ~93 a 186 (`CLAUDE.md`, seção 1); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h35; DM do Allan Mayer, a conversa até 05/11 01h43, colada em texto pelo aluno; a volta com resultado do top 100)
+- **A conversa colada termina na nossa (05/11 01h43: "volto aqui com o resultado quando sair").** O método dele: avatar sem venda = copy viral validada até as 1ªs vendas; depois a variável é a copy; nunca 2 variáveis juntas; as copys tiradas do Facebook, na mão.
+- **O ponto da fase de agora:** a 1ª venda saiu em 25/11 (o nora76-FACE, a v2); em 04/12 a Nora virou a v5 (~40 anos, desde o aq02) e, no mesmo período, entraram as copies novas do Muse (nora92 em diante). Pelo método dele, são 2 variáveis ao mesmo tempo (a avatar nova e a copy nova). O controle do Dia 2 (o nora98, a copy que mais se repete) é a avatar nova com a copy validada.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+fala allan, voltando com o resultado como prometi
+a primeira venda saiu dia 25/11, pelo face, com copy modelada dos virais como vc falou
+depois disso deixei a avatar mais velha (uns 40 anos), pra conversar mais com o publico 45+, e comecei a testar copy nova junto
+ai lembrei do teu esquema das 2 variaveis kkk
+mudar a avatar zera a validação? devia ter voltado pras copys virais com ela antes de testar copy nova?
+e quantos videos vc dá pra uma avatar nova antes de decidir se ela validou?
+```
+- **Fontes:** a 1ª venda (`FATOS`, 25/11); a Nora v5 (`CLAUDE.md`, seção 1, "A folha da avatar"; o aq02 no CSV, 04/12); as copies do Muse desde o nora92 (09/12); o público 45+ do Face (o aq09-FACE, 85,5%; o aq04-FACE, 80,3%).
