@@ -2616,3 +2616,13 @@ valeu mano, o velhão entao
 e no insta, vc vai rodar no geelark com proxy ou no dolphin tb? quantas contas e quantos videos por dia por conta vc pensa em fazer lá?
 ```
 - **(11/12 ~17h20) O Evair completou (17h12):** "não tem muito essa parada de tempo pra vender não kkk, tem que ir testando... **no começo fiz umas coisas da minha cabeça e não estava indo.. até que decidi fazer o que ja esta dando certo, modelar alguma coisa e ai que comçou a vingar**". A volta sugerida às ~17h15 (o que as 3 Páginas que vendem têm de diferente) segue valendo, com 1 linha antes: "faz mt sentido, aqui tb foi quando modelei que comecou a ir".
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h20; DM da Lívia, 11/12 17h15 e 17h17, colada em texto pelo aluno)
+- **Enviado (17h12):** a volta sugerida de ~17h15, com 1 linha a mais ("tava pegando vídeos de 5/6 dias atrás tb").
+- **Recebido:** "eu tenho **2 perfis no insta e 2 páginas no face**, mas eu trabalho com meu namorado, cada um cuida de 1 face e 1 insta"; "sobre avatar, **ambos tem entre 27 e 30 anos** mais ou menos"; "**se vc for tentando tentando tentando com os virais e mesmo assim nada sair do lugar, eu tentaria mudar avatar**, tem uns que não dão certo mesmo"; "se precisar, pode perguntar".
+- **O que fica (relato de 1 pessoa, regra 1.9):** ela está no 42º com **pouca estrutura** (2 avatares, 2 perfis e 2 Páginas, a 2 pessoas), então o que a separa é a rotina (o viral de até 2 dias; 3 variações + 2 testes), não o volume de contas. Avatar de 27 a 30. A ordem dela: primeiro os virais recentes; se nada andar, trocar a avatar.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+valeu demais livia, de vdd
+ultima: vcs postam uns 5 por dia em cada perfil/pagina? e a espionagem vcs fazem mais no insta ou no face?
+```
