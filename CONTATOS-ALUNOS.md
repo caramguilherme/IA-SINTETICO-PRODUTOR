@@ -2275,3 +2275,33 @@ uma pergunta rapida só: tuas vendas tão vindo mais do insta ou do face?
 e se vc roda o manifestation, se liga que ele ta com 2 versões no mesmo link agora (tarot e numerologia)
 ```
 - **Fontes:** o print da DM de 03/12; o ranking de 11/12 (7º, 250K); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
+
+## SUGERIDO (11/12/2026 ~12h50; os outros 4 do top 100 que o aluno listou: "e dos outros que sugeri, o que madnar pra cada um?"; uma mensagem para cada; contam como enviadas)
+**Vitor Kretzer (17º; DM fechada em 03/11 com "Fechou mano, tamo junto!", voltar com resultado):**
+```
+fala vitor, voltando com o resultado como combinei
+a primeira venda saiu dia 25/11, pelo face
+seguindo tua dica de minerar o #manifestation, modelei os virais e o insta foi pra 1,4k num deles
+agora o funil de manifestação ta rodando 2 versões no mesmo link (tarot e numerologia)
+vc mudou algo no teu video ou no cta por causa disso?
+```
+**Adão Gomes (23º; só conversamos em público, no #chat-appyon de 10/11):**
+```
+fala adão, tudo certo? sou o guilherme do mvm, a gente trocou ideia no chat em novembro sobre cta de engajamento
+vi no chat na epoca que tuas paginas de manifestação cairam no face
+hoje vc ainda roda o face? mudou algo na copy ou nas imagens pra nao cair de novo?
+```
+**Herick (47º; só conversamos em público, no #vitórias):**
+```
+fala herick, tudo certo? sou o guilherme do mvm
+vi no chat tua dica do assistente da meta e de colocar um 2º admin na pagina, ajudou demais
+aqui a pagina ta "recomendável", sem violação, mas desde o começo do mes trava em menos de 100 views
+quando a tua trava assim, vc espera, troca o formato ou abre outra pagina?
+```
+**Evair (68º; o parabéns pela 1ª venda em 12/11 no #vitórias, ele respondeu "No face mano"):**
+```
+fala evair, lembra de mim? te dei parabens pela primeira venda em novembro kkk
+vi que vc ja ta no top 70 do ranking, brabo demais
+o que mudou da primeira venda pra cá? mais paginas, mais videos por dia ou outra coisa?
+```
+- **Fontes:** o quadro (Vitor: a mineração do #manifestation e a DM fechada; Adão: a resposta pública de 10/11; Evair: "No face mano", 12/11); a 30ª leitura (`COMUNIDADE`, 23/11: as Páginas de manifestação do Adão caíram); o Herick (`COMUNIDADE`: o assistente da Meta AI e o 2º administrador); a 1ª venda (`FATOS`, 25/11); o nora81 (1,4 mil, `METRICAS-NORA-LEIA.md`); o ranking de 11/12; o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`); a Página (`FATOS`, 11/12).
