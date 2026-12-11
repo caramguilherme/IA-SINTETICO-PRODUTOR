@@ -2560,3 +2560,14 @@ valeu demais mano, vou minerar esses
 e a avatar é bem parecida com a minha (loira, uns 40)
 quando vc abre uma pagina nova, quanto tempo ela leva até a primeira venda? e quantos videos ela posta antes de vc decidir se vale manter?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h10; DM do Wendell Vieira, 11/12 17h06 e 17h07, colada em texto pelo aluno)
+- **Enviado (17h04 e 17h05):** a volta sugerida de ~17h05, igual (em 2 mensagens).
+- **Recebido:** "Mano acho que eu tenho umas **30 contas** aqui / Nem sei / Pq eu tenho **automação** kk / Eu só vou criando conta e adicionando, é como se fosse uma **linha de produção** sabe / Aquele programa que o gustavo vai fornecer, eu faço algo parecido aqui já"; e a avatar: "Eu tenho várias variações kkk / Com barba, sem barba, bigode / Velhão / Meia idade".
+- **O que fica (relato de 1 pessoa, regra 1.9):** ~30 contas do Muse numa automação própria, parecida com a ferramenta do Gustavo (o GS Focus Hub); o homem em variações (barba, bigode, velho, meia-idade). **Para a Nora:** o volume dele vem da automação com muitas contas do Muse; a Nora roda numa conta só, isolada, com o grátis semanal (`FATOS`). A ferramenta do Gustavo, quando sair, é o caminho oficial para isso (`MATERIAIS-AULA-MUSE-07-12/CONFIGURAR-FERRAMENTA.md`); contas a mais do Muse são decisão do aluno (a regra de isolamento da conta da Nora, 08/12).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+30 contas com automação, isso é outro nivel kkk
+essa automação faz o que: manda os prompts sozinha pro muse e baixa os videos, ou junta e edita tb?
+e o homem que mais vende hj é o velhão ou o de meia idade?
+```
