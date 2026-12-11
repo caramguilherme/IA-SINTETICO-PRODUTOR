@@ -1947,4 +1947,4 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 ## 11/12/2026 ~02h30, o nora93 com ~2h (em texto, o aluno, sem print)
 - **O nora93 com ~2h:** Insta 1 view; Face 26 views (o aluno: "o nora93 no insta tava com 1 view e no face com 26 views, depois de 2h e pouco que tinha postado").
 - **O Insta travado no começo, como o nora88 em 30/11** (0 a 3 views com ~3h, e o Status da conta todo verde; o nora89, o seguinte, voltou à faixa). Sem tirar conclusão com 2 h: a régua é a de ~24 h (~23h55 de 11/12). Nada de apagar nem repostar.
-- **O nora98:** no ar às 02h28 (Insta e Face); o Face é a versão que mandei depois da edição (o aluno: "foi a versão que vc me mandou, após editar").
+- **O nora98:** no ar às 02h28 (Insta e Face); o Face é o `nora98-final-FACE`, com o "Comment 777" (o aluno: "foi a versao do face, que vc mandou junto com o insta, e nao essa ultima dps da leitura do discord").
