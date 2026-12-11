@@ -2423,3 +2423,15 @@ pra eu entender teu processo: quantas paginas vc roda ao mesmo tempo? e quantos 
 valeu demais joão, vou testar o bloqueio e as hashtags
 pra eu entender teu processo: quantos videos por dia vc posta e em quantas contas? e a copy vc escreve do zero ou modela dos virais?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~13h20; DM do Evair, 11/12 13h10, colada em texto pelo aluno)
+- **Enviado (11/12):** a 1ª DM sugerida de ~12h50, com 1 linha a mais ("to muito travado no insta e face, precisava de uma ajuda/insights").
+- **Recebido (13h10), o processo dele (68º no ranking; a 1ª venda em 12/11, pelo Face):** "literalmente comecei"; **6 Páginas no Face, num perfil pessoal**, e comprou outro perfil hoje para mais 5; **só Face**; "começo o dia espionando… pego uma copy que está com bastante view e comentário e modelo com aquele prompt do Iorhan"; a copy vai para a **Central de animação do Gustavo**, depois o **Claude põe no padrão do Muse**, junta na **FusionZ** e edita no **CapCut**; **2 vídeos por dia em cada Página** (às vezes 1, e 3 no dia seguinte).
+- **O que tirar (relato de 1 pessoa, regra 1.9):** a produção dele é a nossa (o prompt do Iorhan, a Central, o Muse, a FusionZ, o CapCut); a diferença é o **volume de Páginas**: 6 Páginas × 2 por dia, contra 1 Página da Nora com ~1 por dia desde 02/12. É o 2º hoje (com o Herick) a apontar mais Páginas no Face. **Para o aluno decidir:** a 2ª Página (e mais), depois do aq05 de hoje.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+pô mano, valeu demais, ajudou mt
+2 coisas pra eu entender teu processo:
+1- nas 6 paginas vc posta o mesmo video em todas ou cada pagina tem a sua copy/avatar?
+2- esse espionar é onde? nos reels do face, em paginas especificas ou na biblioteca de anuncios?
+```
