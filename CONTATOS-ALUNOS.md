@@ -2718,3 +2718,14 @@ e pra fazer os 12 videos por dia (6 paginas x 2), quantas contas do muse vc usa?
 saquei, entao o limite é por conta do muse, por isso as 30
 e no insta, vc vai rodar no geelark com proxy ou celular fisico? e quantos videos por conta por dia vc pensa em fazer la?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h50; DM da Lívia, 11/12 17h23, colada em texto pelo aluno)
+- **Enviado (17h20):** "valeu demais livia, de vdd / ta me ajudando mto / vcs postam uns 5 por dia em cada perfil/pagina? / e a espionagem vcs fazem mais no insta ou no face?".
+- **Recebido (17h23):** "mais ou menos isso" (uns 5 por dia em cada); "insta, pq face precisa de vpn, ai da mais trabalho"; "**mas eu nn recomendaria vc começar com isso, melhor vc gastar tempo espionando e procurando vídeos que realmente estão dando bom no momento** / **quando eu acertei meu primeiro vídeo bom, eu postei 2 só no dia** / **qualidade é muito melhor que quantidade** / depois que vc acertar, ai vc vai aumentando volume, mas sem perder qualidade / **pra gente, não funcionou esse negócio de várias páginas, é muito fácil de se perder e perder qualidade tbm**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** é o contraponto ao volume do Evair, do Wendell e do Felps: **primeiro acertar 1 vídeo (pela espionagem do que está pegando agora), depois aumentar o volume**; várias Páginas não deram certo para eles. O que os 2 lados dizem igual: modelar o viral de agora (até 2 a 3 dias) e repetir o que pegou.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+faz sentido, qualidade antes de volume
+quando vc acertou esse primeiro video bom, o que postou nos dias seguintes? ele de novo com variações?
+e pra vc um video "dando bom no momento" é a partir de quantas views, em quantos dias?
+```
