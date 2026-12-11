@@ -2766,7 +2766,7 @@ como vc manda o video inteiro numa msg pro muse? a imagem da avatar + a copy tod
 e quando sai take com erro, vc refaz só ele ou deixa passar?
 ```
 
-## RECEBIDO e SUGERIDO (11/12/2026 ~19h05; DM do Evair, 11/12 18h08, colada em texto pelo aluno)
+## RECEBIDO e SUGERIDO (11/12/2026 ~18h57; DM do Evair, 11/12 18h08, colada em texto pelo aluno)
 - **Enviado (17h43):** a volta sugerida de ~17h40 ("qual é esse ponto pra vc descartar uma pagina? / tipo ''x'' videos abaixo de ''y'' views? / e pra fazer os 12 videos por dia (6 paginas x 2), quantas contas do muse vc usa?").
 - **Recebido (18h08):** "Cara ainda não cheguei no ponto pra descartar.. **como comprei um face e 4 proxy pra começar insta**, vou ver se dou conta de fazer todos esses vídeos, conforme for ficando mais difícil vou ir tirando ou diminuir as que não estão dando resultados e focar uma energia nas novas e nas que vendem / **Contas do muse acho que tenho umas 20 / Mas estou usando umas 6**".
 - **O que fica (relato de 1 pessoa, regra 1.9):** ele ainda não descartou Página nenhuma (só trocou 1); vai abrir 4 contas no Insta, com 1 proxy por conta; usa ~6 contas do Muse (tem ~20) para os ~12 vídeos por dia.
