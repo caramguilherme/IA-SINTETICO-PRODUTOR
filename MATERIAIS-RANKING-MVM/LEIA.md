@@ -12,3 +12,6 @@
 
 ## O print do topo (11/12 ~12h50, sem palavras do aluno; `ranking-mvm-11-12-top-4-a-8.png`)
 Do 4º ao 8º, com o ícone roxo da Appyon e um selo: gustavintrem (4º, 250K), Leo nogueira (5º, 500K), Eric & Marcos (6º, 500K), Joana (7º, 250K), Chubs (8º, 250K). O selo parece ser a marca de faturamento (250 mil e 500 mil); a tela não diz. A Joana do 7º deve ser a do #vitórias de 02/12 (1.015 vendas em novembro, trabalha com o pai), a quem sugerimos a DM de 03/12; a foto não confirma.
+
+## O ranking da Appyon no total, não só do mês (colado pelo aluno em 11/12 ~17h25: "top 30 geral appyon, nao só do mes atual")
+**O aluno: 426º de 1.721** nessa aba (o 1.421º de mais cedo era outra aba). O top 30 com nome: Bruno Avelino 6º, Chubs 9º, Joana 10º, Dudu Moletta 11º, gustavintrem 12º, Allan Mayer 13º, patryck_junior 14º, Leo nogueira 16º, Vinicius B 17º, Lucas Dusi 19º, Vitor Filgueiras 20º, Maraisa Pinheiro 21º, Canuto 22º, Paiva 24º, ana carolina alves 26º, Paula 27º, David Nunes 28º, Ane & Clécia 29º, Eric Veiga 30º (os outros aparecem como "Membro MVM", sem nome).

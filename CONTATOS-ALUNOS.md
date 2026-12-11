@@ -2637,3 +2637,45 @@ replicar ate saturar, faz mt sentido
 e como vc sabe que saturou? quando as views caem pra quanto vc para de replicar?
 e a geração vc faz no muse ou ainda no heygen?
 ```
+
+## SUGERIDO (11/12/2026 ~17h25; a pedido do aluno: o top 30 da Appyon no total ("algume pra conversar?") e voltar ao Felps e à Jessica Bento ("vc me orienta com o que falar agora, com base no que queremos saber agora"); uma mensagem para cada; contam como enviadas)
+**As dúvidas de agora (a fase de 11/12):** o tipo de avatar que vende; a estrutura (quantas contas, Páginas e avatares) e os vídeos por dia; como produzem esse volume; a rotina de modelar (de quantos dias o viral, quanto repetem o que deu certo).
+
+**Felps** (a última foi nossa, em 17/11, sem resposta; antes ele mandou as dicas da avatar com cara de iPhone e a referência do Pinterest):
+```
+fala felps, sumi mas to vivo kkk
+segui tuas dicas da avatar com cara de iphone, e a primeira venda saiu dia 25/11, pelo face
+to tentando entender o que separa quem vende de quem trava, e tu é referencia nisso
+hj vc ainda roda tudo numa conta só? quantos videos por dia?
+e a avatar que mais vende pra vc é como? idade, estilo, homem ou mulher?
+```
+**Jessica Bento** (a última foi nossa, em 06/11, sem resposta; ela disse "mais contas, quando acertar, faz sentido colocar mais volume nessa", o Auto Editor, o ângulo positivo e "qualificar mais" o CTA):
+```
+oi jé, td bem? sumi kkk
+segui tuas dicas: ângulo positivo, cta mais qualificado, e a primeira venda saiu dia 25/11, pelo face
+agora quero escalar do jeito certo, e queria entender como vc faz hj:
+quantas contas/avatares vc roda e quantos videos por dia em cada?
+e a avatar que mais vende pra vc é como? idade, estilo
+```
+**Os novos do top 30 (1ª DM):**
+- **Vinicius B (17º; escreveu o guia do Muse no fórum, `MATERIAIS-MUSE/LEIA.md`; o Lito agradeceu a ajuda dele na 1ª venda):**
+```
+fala vini, tudo certo? sou o guilherme do mvm
+usei teu guia do muse no forum, me ajudou demais
+to com 1 avatar só e meu gargalo é produção, gero take por take
+hj vc roda quantas contas/avatares e quantos videos por dia? e como vc produz esse volume no muse?
+```
+- **Ane & Clécia (29º; em outubro, passaram de 5 mil num dia com 1 conta e 1 avatar; "avatar falando nunca deu certo no Face" para elas):**
+```
+oi meninas, tudo certo? sou o guilherme do mvm
+vi lá atras vcs falando que destravaram com 1 conta e 1 avatar só, e que avatar falando nao dava certo no face pra vcs
+to nessa fase, 1 avatar, insta e face
+hj o que vcs postam no face, se nao é avatar falando? e a avatar que mais vende é como (idade, estilo)?
+```
+- **Patryck Junior (14º; 744 vendas no Manifestation em setembro, a tabela do `PLANO-MVM`):**
+```
+fala patryck, tudo certo? sou o guilherme do mvm
+to no manifestation com 1 avatar só, e vc é dos que mais vendem nele
+queria entender como vc faz: quantas contas/avatares vc roda e quantos videos por dia?
+e a avatar que mais vende é como? homem ou mulher, idade, estilo
+```
