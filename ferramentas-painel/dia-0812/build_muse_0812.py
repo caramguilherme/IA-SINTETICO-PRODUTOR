@@ -354,6 +354,18 @@ SUF = {
     'nora97': ['segredo-no-vaso', 'tres-cartas', 'mostra-1a-carta', 'numeros', 'escolha-adiada', 'nada-para-responder', 'desejo-dormir', 'cta-story'],
 }
 KW = {'nora92': '222', 'nora93': 'amen', 'nora94': '888', 'nora95': 'blessed', 'nora96': 'yes', 'nora97': 'i believe'}
+# 11/12 ~10h30, a 4.1 nova (o aluno: "o pedido no Face pode tirar. Aí a gente usa uma outra pergunta pra pessoa poder responder… Amor, dinheiro ou paz…
+# Alguma parada que faça sentido com o funil"; a 42ª leitura: o "Comment [palavra]" conta como engajamento não autêntico): no Face, uma pergunta de escolha
+# com os desejos do quiz ("What does your heart want most right now?", BRIEFING-MANIFESTACAO.md), sem palavra imposta. Os já postados ficam como foram.
+FC_NOVO = {
+    'nora94': 'Tell me below what your new chapter needs most, love, money, peace or purpose.',
+    'nora95': 'Tell me in the comments what your heart wants first, love, money, peace or purpose.',
+    'nora96': 'What would you make room for first, love, money, peace or purpose? Tell me below.',
+    'nora97': 'Which one is your heart quietly asking for, love, money, peace or purpose? Tell me below.',
+}
+for _nn, _fc in FC_NOVO.items():
+    D20[_nn]['fc'] = _fc
+    KW[_nn] = None
 
 
 def takes_venda(nn):
@@ -368,7 +380,7 @@ def takes_venda(nn):
         else:
             g = G_T01.get(nn, 'calma') if k == 1 else 'baixo'
         out.append((cat, x['fala'], g, SUF[nn][k - 1]))
-    out.append(('Fc', d['fc'], 'dois', f'FACE-comente-{KW[nn].replace(" ", "-")}'))
+    out.append(('Fc', d['fc'], 'dois', f'FACE-comente-{KW[nn].replace(" ", "-")}' if KW[nn] else 'FACE-pergunta'))
     out.append(('Fd', d['fd'], 'cta_face', 'FACE-1o-comentario'))
     out.append(('F1', d['takes'][0]['fala'], out[0][2], 'FACE-gancho'))
     return out

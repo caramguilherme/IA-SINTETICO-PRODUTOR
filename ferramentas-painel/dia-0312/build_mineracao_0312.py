@@ -863,7 +863,7 @@ def montar(nn):
         'titulo': (f'{nn} · Insta e Face · {v["hora"]} · ' + ('aquecimento' if aq else 'venda') + f' com a copy da outra IA · {v["lugar_pt"]}, de {v["roupa_pt"]}'),
         'duracao_total': round(palavras / 2.6), 'descricao_instagram': T['insta'],
         # a legenda do Face repete o pedido de comentário do vídeo (a palavra da DM automática), sem o "below"
-        'descricao_face': (T['face'].split('\n')[0] + '\n' + v['face_pedido'].replace(' below', '') + '\n' + '\n'.join(T['face'].split('\n')[1:])
+        'descricao_face': (T['face'].split('\n')[0] + '\n' + v['face_pedido'].replace(' Tell me below.', ' Tell me in the comments.').replace(' below', '') + '\n' + '\n'.join(T['face'].split('\n')[1:])
                            if v.get('face_pedido') and not aq else T['face']),
     }
     P['videos'] = [{'rotulo': rot(i), 'cena': tks[i][3], 'duracao': 10, 'primeiro_quadro': f'IMAGEM 1 ({nome_img})', 'acao': '', 'b_roll': '',
@@ -1013,8 +1013,8 @@ def montar(nn):
             (f'{len(ord_insta)} takes no Insta ({palavras} palavras, ~{palavras // 150}:{round(palavras % 150 / 2.5):02d} de fala) e {len(ord_face)} no Face; '
              f'{N} clipes de fala no Muse, todos com a mesma imagem e pela Central.'),
             (f'Insta: {v["hora"]}, como reel normal no feed; a seta grande embaixo à esquerda, apontando para a foto do perfil, do começo do CTA até o fim (5.1 e 12.3). '
-             f'Face: no mesmo horário, sem texto no topo; abre com o T01 gerado de novo (4.2), pede o comentário sem troca (“{v["face_pedido"]}”; a palavra da DM '
-             f'automática do Face: {v["kw"]}) e termina no 1º comentário, sem dinheiro (4.1). A legenda no meio da tela. '
+             f'Face: no mesmo horário, sem texto no topo; abre com o T01 gerado de novo (4.2), ' + (f'pede o comentário sem troca (“{v["face_pedido"]}”; a palavra da DM '
+             f'automática do Face: {v["kw"]})' if v.get('kw') else f'faz a pergunta de escolha (“{v["face_pedido"]}”), sem palavra imposta (a regra 4.1 nova, 11/12)') + ' e termina no 1º comentário, sem dinheiro (4.1). A legenda no meio da tela. '
              '**Marque o rótulo de IA no post, no Insta e no Face** (o Gustavo, 03/12).'),
             *([f'**O FACE VAI PELO TESTE A/B** (regra 4.9, decisão sua de 05/12; `MATERIAIS-TESTES-AB-FACE/LEIA.md`): Painel de negócios → Todas as ferramentas → '
                f'Testes A/B → Criar teste A/B. Versão A = {nn}-final-FACE-A (com o hook); Versão B = {nn}-final-FACE-B (sem o hook); formato Reel; a mesma legenda e o '
