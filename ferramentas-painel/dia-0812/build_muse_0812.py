@@ -540,7 +540,7 @@ def preparar_vendas():
             h['conf_fala'] += '; as 3 cartas viradas para baixo ao lado do prato'
             h['mudanca_fala'] += ' The three face-down cards stay in their place on the floor beside the plate.'
         v.update(nn=nn, hora=hora(nn), takes=tks, hook3=h, textos=TEXTOS[nn], gancho_tipo=MARCA[nn][0], persona=MARCA[nn][1], corpo=CORPO, kw=KW[nn],
-                 face_pedido=d['fc'], ab=nn in ('nora92', 'nora96', 'nora97'), grupos=[g for _, g in cols], colagens=cols)
+                 face_pedido=d['fc'], ab=(nn == 'nora92'), grupos=[g for _, g in cols], colagens=cols)
     M.STORY.update({nn: (D20[nn]['story'], D20[nn]['botao']) for nn in D20})
 
 

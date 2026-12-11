@@ -831,7 +831,7 @@ def montar(nn):
             hook_lista.append((clip, 'clipe do hook, sem fala'))
             hook_ins.append(clip)
         hook_face = list(hook_ins) if ab else []
-        if h.get('face'):   # o final do Face A, sem dinheiro (4.1): sai da imagem do penúltimo plano
+        if h.get('face') and ab:   # o final do Face A, sem dinheiro (4.1): só com o teste A/B (a 4.9 nova, 11/12: o Face vai como post normal)
             pl, jf = h['face'], len(h['planos'])
             img, clip = f'{pre}-HOOK{jf}-FACE-IMG', f'{pre}-HOOK{jf}-FACE'
             etapas.append({'titulo': f'{num}. A imagem do final do Face (a versão A do teste A/B), sem dinheiro', 'nome': img, 'tipo': 'img',
@@ -950,7 +950,7 @@ def montar(nn):
             + ', '.join(tk(i) for i in ord_face) + f' ({tk(ord_face[0])} = o T01 gerado de novo, 4.2'
             + (f'; {tk(fc)} = o pedido de comentário' if fc is not None else '') + (f'; {tk(fd)} = o 1º comentário, 4.3' if fd is not None else '') + ').'
             + (' Ficam fora do Face: ' + ', '.join(tk(i) for i in range(N) if cats[i] in SO_INSTA) + ' (o T01 do Insta e o CTA do story).' if not aq else '')
-            + (' O hook só vai no Insta (o dinheiro na tela; decisão sua de 06/12 ~11h25): o Face é 1 vídeo só, sem o teste A/B.' if h and not ab else '')
+            + (' O hook só vai no Insta: o Face é 1 vídeo só, post normal, sem o hook e sem o teste A/B (a regra 4.9 nova, 11/12: "Post normal no Face").' if h and not ab else '')
             + (f' NO FACE, O TESTE A/B (4.9): {nn}-final-FACE-A (com o hook' + (', com o final sem dinheiro' if h.get('face') else '') + f') e {nn}-final-FACE-B '
                '(sem o hook, abrindo direto no T01 gerado de novo); o resto igual nas 2.' if ab else ''))
     if not h:
@@ -1000,7 +1000,7 @@ def montar(nn):
              + '; o Face = ' + ', '.join(tk(i) for i in ord_face) + ' (o comentário antes do 1º comentário).'),
             *([f'O HOOK VISUAL ({h["ia"]}), com o texto do topo “{h["texto"]}” só no Insta: {n_img} imagens e {n_clip} clipes sem fala no Muse; eu monto o hook '
                'na edição, com os sons (regra 4c). ' + ('No Face: o teste A/B (4.9), a versão A com o hook' + (' e o final sem dinheiro.' if h.get('face') else '.')
-                                                       if ab else 'No Face: só a versão sem o hook (o dinheiro na tela; decisão sua de 06/12 ~11h25).')]
+                                                       if ab else 'No Face: só a versão sem o hook, como post normal (a regra 4.9 nova, 11/12: "Post normal no Face").')]
               if h else []),
             (f'A marca no CSV (13.3b): formato “{v["formato"]}”; gancho “{v["gancho_tipo"]}”; corpo “{v["corpo"]}”; cenário “{v["cenario"]}”; persona “{v["persona"]}”.'),
             (f'{len(ord_insta)} takes no Insta ({palavras} palavras, ~{palavras // 150}:{round(palavras % 150 / 2.5):02d} de fala) e {len(ord_face)} no Face; '
