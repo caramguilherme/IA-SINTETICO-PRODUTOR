@@ -2186,3 +2186,17 @@ no face troquei por uma pergunta de escolha, tipo "tell me below what your heart
 vc faz assim tb ou nem pede comentario no face?
 ```
 - **Fontes:** a regra 9 da seção 3 do `REGRAS-DA-NORA.md` (sem data com prazo); a 42ª leitura (`COMUNIDADE`, 11/12 ~02h15: o Caio1094, 05/12 14h59); a 4.1 nova e a frase do nora95 (`build_muse_0812.py`, `FC_NOVO`).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h30; DM do Lucas Dusi, a conversa até 13/11 17h50, colada em texto pelo aluno; a volta com resultado do top 100, pedido do aluno: "pra fazermos perguntas certeiras, com base na nossa fase atual")
+- **A conversa colada termina em 13/11 17h50** (o Lucas: "tmj irmão / depois me conta o resultado"). **Correção do registro:** a volta com resultado sugerida em 16/11 (o loop de 8 s) estava marcada como enviada (o combinado de que a sugestão conta como enviada), mas não aparece na conversa: não foi.
+- **A fase de agora, para as perguntas:** a 1ª venda em 25/11, pelo Face (o nora76-FACE, as letras do nome + a mensagem do Arcanjo, sem carta); os de venda no Insta em ~100 a 180; o Face caindo desde 02/12; o funil alternando o tarot e a numerologia desde 11/12; o "send this video to yourself" no controle nora98 (110 no Insta com ~8 h). Ele tem a melhor conversão que vimos (~109 cliques por venda) e faz tarot.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+fala lucas, demorei mas voltei com o resultado
+a primeira venda saiu dia 25/11, pelo face, num video com a mensagem do arcanjo e sem carta
+o de mandar pra si mesma eu testei agora num de venda, mas o insta segue travando em 100-180 views
+2 duvidas:
+1- o funil de manifestação ta rodando 2 versões no mesmo link agora (tarot e numerologia, que pede data de nascimento). vc mudou teu cta por causa disso?
+2- no teu tarot vc fala o nome das cartas no video ou só "escolhe 3 cartas no meu story"?
+```
+- **Fontes:** a 1ª venda (`FATOS`, 25/11; o nora76-FACE no CSV; o vídeo sem carta, a resposta ao Diogo de 29/11 no quadro); o nora98 ("So send this video to yourself right now…", o painel; 110 no Insta, `METRICAS-NORA-LEIA.md` 11/12 10h22); a faixa de ~93 a 186 (`CLAUDE.md`, seção 1); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
