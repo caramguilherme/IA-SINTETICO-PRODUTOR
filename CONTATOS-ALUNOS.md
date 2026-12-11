@@ -2378,3 +2378,16 @@ antes de trocar o avatar, testaria uns 5 assim nele. se nenhum passar de mil, ai
 teu avatar é mulher? de que idade mais ou menos?
 ```
 - **Fontes:** o aq04 (790) e o aq09 (1.221) no Insta e a faixa de venda de ~93 a 186 (CSV; `CLAUDE.md`, seção 1); a duração dos aquecimentos (o aq04, 0:21,7; o aq09, 0:22,8); a régua do João Chubs (mais de mil views é sinal de avatar validada; `PLANO-MVM`).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~13h10; DM do Marcelo [MVM], 11/12 12h13 a 12h21, colada em texto pelo aluno)
+- **Enviado (11/12 12h11 e 12h13):** a sugerida de ~12h10, quase igual (o horário "23h45").
+- **Recebido:** usa a restrição de país só no Facebook; está no Manifestation; um aluno "que já fez 50K" mandou postar às 17h (os iranianos dormindo); às 18h deu 60% Irã, às 20h subiu para 14% EUA e 50% Irã; ganhou ~3 mil seguidores do Irã e da Índia, e "o insta recomenda primeiro meus vídeos para o público do canal", então a média de 2 a 4 mil views vem do público errado; "o HOOK é o que faz dar vizu… muitos vídeos meus sem HOOK dão uma flopada".
+- **O que tirar (relato de 1 pessoa, regra 1.9):** o Insta mostra primeiro aos seguidores, então seguidor do país errado puxa o vídeo para o país errado (um ciclo). A Nora tem poucos seguidores (173 em 05/12), então isso ainda não pesa aqui. O "sem hook flopa" é o contrário do que o Dia 2 mostrou até agora (o nora93, com hook, 10 no Insta com ~10 h; o nora98, sem hook, 110 com ~8 h), mas é 1 par só; a leitura de 24 h decide.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+po mano, faz sentido, se o insta mostra primeiro pros seguidores e eles sao do ira, vira um ciclo
+aqui o perfil ainda é pequeno (uns 170 seguidores), entao ainda nao pesa
+vc ve no insights de onde sao teus seguidores? se a maioria for ira/india, talvez um perfil novo ja com idade 25+ e postando de madrugada saia mais rapido que tentar virar esse
+sobre o hook: aqui foi o contrario essa semana, o com hook travou em 10 views e o sem hook foi pra 110, mas é 1 video só, vou ver nos proximos
+```
+- **Fontes:** o perfil da Nora (`FATOS`, 05/12: 173 seguidores); o nora93 e o nora98 (`METRICAS-NORA-LEIA.md`, 11/12 10h22); a madrugada com mais EUA (o aq04, 23h47, EUA 18,6%).
