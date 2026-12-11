@@ -2120,3 +2120,15 @@ aqui acabei parando com o hook visual pq demorava mt pra gerar, agora ela fala d
 e se liga: o funil de manifestação ta rodando 2 versões no mesmo link agora, uma de tarot e uma de numerologia (as 3 cartas viram numeros e pede data de nascimento). vc ta no manifestation tb?
 ```
 - **Fontes:** a 1ª e única venda registrada (25/11, `FATOS`); o nora93 e o nora98 (`METRICAS-NORA-LEIA.md`, 11/12 10h22: Insta 10 e 110, Face abaixo de 50); o aq09 (18h08, EUA 9,3%) e o aq04 (23h47, EUA 18,6%) no CSV; a restrição de país da Página (`FATOS`, linha 6) e o aq09-FACE (EUA 68,9%, 45+ 85,5%); a idade mínima 25 (o quadro, "Idade 25+ já estava ligada"); a 4c nova (11/12); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h15; DM do th [MVM], 10/12 11h20; colada em texto pelo aluno, com a conversa de 02/12)
+- **A conversa de 02/12 bate com o registro** (02/12 14h57 a 20h33: a idade mínima, o horário da madrugada e o "more options" para programar).
+- **Recebido (10/12 11h20):** "boa irmão / tu posta com ## os videos"
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+posto sim mano, 3 a 5 do nicho em ingles, tipo #manifestation #lawofattraction #2027 + o signo do video (#scorpio etc)
+no face uso umas 3 ou 4
+mas em outubro testei com e sem e nao vi diferença nas views, e o gustavo falou que testou e nao muda nada, entao nao é isso que destrava
+e o lance do indiano, melhorou com a idade só pra india?
+```
+- **Fontes:** a regra 5.2 do `REGRAS-DA-NORA.md` (3 a 5 hashtags do nicho, em inglês); as legendas do Face do nora92 e do aq09 (3 e 4 hashtags; os painéis); o teste com e sem hashtag de outubro (nora25 a nora28 no CSV; `FATOS`, linha 152: "não mostrou diferença"); o Clone (`CLONE-DO-GUSTAVO-RESPOSTAS.md`: o Gustavo testou, "não muda nada"); a sugestão de 02/12 20h33 (a idade mínima só para a Índia).
