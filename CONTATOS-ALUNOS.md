@@ -2121,7 +2121,7 @@ e se liga: o funil de manifestação ta rodando 2 versões no mesmo link agora, 
 ```
 - **Fontes:** a 1ª e única venda registrada (25/11, `FATOS`); o nora93 e o nora98 (`METRICAS-NORA-LEIA.md`, 11/12 10h22: Insta 10 e 110, Face abaixo de 50); o aq09 (18h08, EUA 9,3%) e o aq04 (23h47, EUA 18,6%) no CSV; a restrição de país da Página (`FATOS`, linha 6) e o aq09-FACE (EUA 68,9%, 45+ 85,5%); a idade mínima 25 (o quadro, "Idade 25+ já estava ligada"); a 4c nova (11/12); o funil (`MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`).
 
-## RECEBIDO e SUGERIDO (11/12/2026 ~12h15; DM do th [MVM], 10/12 11h20; colada em texto pelo aluno, com a conversa de 02/12)
+## RECEBIDO e SUGERIDO (11/12/2026 ~12h10; DM do th [MVM], 10/12 11h20; colada em texto pelo aluno, com a conversa de 02/12)
 - **A conversa de 02/12 bate com o registro** (02/12 14h57 a 20h33: a idade mínima, o horário da madrugada e o "more options" para programar).
 - **Recebido (10/12 11h20):** "boa irmão / tu posta com ## os videos"
 - **Sugerido (uma mensagem só; conta como enviada):**
