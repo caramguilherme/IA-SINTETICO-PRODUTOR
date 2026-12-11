@@ -1682,7 +1682,7 @@ Arquivos: `HISTORICO-DISCORD/*_03-12_22h22_a_07-12_23h20.md` e `*_07-12_a_11-12.
 3. A régua do funil do Brendon entra nas leituras de métricas como referência (4% a 7% clique → checkout).
 4. O horário segue o nosso (a madrugada), não o "17h às 21h" dos outros.
 
-## 11/12/2026 ~16h50 - O que o top do ranking faz (as DMs de 11/12; `CONTATOS-ALUNOS.md`, 11/12)
+## 11/12/2026 ~16h45 - O que o top do ranking faz (as DMs de 11/12; `CONTATOS-ALUNOS.md`, 11/12)
 O aluno: "queremos saber como eles fazem, precisamos vender". As respostas (relatos de 1 pessoa cada, regra 1.9):
 - **Volume com vários avatares e Páginas:** Evair (68º), 6 Páginas no Face com **a mesma copy e avatares diferentes**, 2 vídeos por dia em cada, e mais 5 Páginas a caminho; Herick (47º), 6 Páginas; Wendell (65º), muitos avatares; Vitor Kretzer (17º), ~4 vídeos por dia por avatar; o João Chubs (8º) é a exceção: 1 conta forte (+300 mil seguidores), 3 a 4 por dia.
 - **A copy modelada, não inventada:** João, Evair, Marcus ("replicando o mesmo formato"), Wendell (os vídeos em alta); o Evair pega no Insta, num swipe de perfis, vídeos de no máximo 2 a 3 dias.

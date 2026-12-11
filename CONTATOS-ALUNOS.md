@@ -2436,7 +2436,7 @@ pô mano, valeu demais, ajudou mt
 2- esse espionar é onde? nos reels do face, em paginas especificas ou na biblioteca de anuncios?
 ```
 
-## RECEBIDO e SUGERIDO (11/12/2026 ~16h50; 8 conversas coladas juntas pelo aluno: "lembrando que queremos saber como eles fazem, precisamos vender"; uma mensagem para cada; contam como enviadas)
+## RECEBIDO e SUGERIDO (11/12/2026 ~16h45; 8 conversas coladas juntas pelo aluno: "lembrando que queremos saber como eles fazem, precisamos vender"; uma mensagem para cada; contam como enviadas)
 **O que cada um contou (relatos, regra 1.9):**
 - **João Chubs (8º, 16h21):** vende com **1 conta só, forte (+300 mil seguidores)**; outra do Insta caiu; aquecendo uma nova; **3 a 4 vídeos por dia no máximo**; **modela todas as copys** ("se quiser ficar inventando roda… perda de tempo"), espiona e muda algumas coisas.
 - **Marcus (15h48 e 15h51):** a conta "deu um salto sinistro replicando o mesmo formato"; vai testar a copy direcionada ao funil; **viu 3 funis diferentes no mesmo link, aleatórios** (o de numerologia é um deles).
@@ -2447,7 +2447,7 @@ pô mano, valeu demais, ajudou mt
 - **Caio1094 (13h31):** alterna o pedido de comentário no Face; a DM automática "dispara pra kct e tem mt pouco clique".
 - **Maycon Douglas (73º, 13h19):** rotulou ontem; um vídeo de hoje de manhã já passou de 700; **quando a conta fica muito tempo em poucas views, troca o avatar ou o formato**; uma conta de 20 a 50 views destravou trocando o avatar: "talvez seja seu avatar".
 
-**O que se repete (para a Nora; o resumo no `COMUNIDADE`, 11/12 ~16h50):** volume com vários avatares e Páginas (a mesma copy, outro avatar); a copy modelada de virais recentes (2 a 3 dias); trocar o avatar ou a Página quando trava (Herick: 3 vídeos abaixo de 100); 3 a 4 vídeos por dia por conta. O hook visual divide (Wendell e a Nora pararam pelo volume; o Adão e o Marcelo dizem que é o principal).
+**O que se repete (para a Nora; o resumo no `COMUNIDADE`, 11/12 ~16h45):** volume com vários avatares e Páginas (a mesma copy, outro avatar); a copy modelada de virais recentes (2 a 3 dias); trocar o avatar ou a Página quando trava (Herick: 3 vídeos abaixo de 100); 3 a 4 vídeos por dia por conta. O hook visual divide (Wendell e a Nora pararam pelo volume; o Adão e o Marcelo dizem que é o principal).
 
 **Sugeridos:**
 **João Chubs:**
