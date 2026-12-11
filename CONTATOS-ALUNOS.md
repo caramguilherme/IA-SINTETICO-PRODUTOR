@@ -2239,7 +2239,7 @@ vc ainda pede pra comentar uma palavra pra disparar a dm, ou mudou o jeito?
 ```
 - **Fontes:** o ranking de 11/12 (Lívia 42º); a 1ª venda (`FATOS`, 25/11, pelo Face); a 42ª leitura (`COMUNIDADE`, 11/12 ~02h15: o "engajamento não autêntico" pelo pedido de palavra); a conversa de 06/11 (a DM automática).
 
-## SUGERIDO (11/12/2026 ~12h45; 1ª DM ao Rafael Maia, a pedido do aluno: "com o rafael, eu nunca falei na dm"; ele está em 79º no ranking)
+## SUGERIDO (11/12/2026 ~12h40; 1ª DM ao Rafael Maia, a pedido do aluno: "com o rafael, eu nunca falei na dm"; ele está em 79º no ranking)
 - **O que tínhamos:** só o parabéns público no #vitórias (17/11, 25ª leitura), com a pergunta dos administradores das Páginas novas; não está anotada resposta. O caso dele: 52 vendas de 01 a 16/11 (8.983 cliques, 0,58%); o Facebook caiu com todas as Páginas em 16/11, ele montou a contingência e voltou (a 34ª leitura cita que voltou e caiu de novo no mesmo dia).
 - **A pergunta da fase de agora:** o Face da Nora caiu desde 02/12, com a Página "Recomendável" e sem violação; ele é quem mais passou por queda de Página no Face entre os contatos.
 - **Sugerido (uma mensagem só; conta como enviada):**
