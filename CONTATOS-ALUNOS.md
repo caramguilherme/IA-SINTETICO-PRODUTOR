@@ -2605,3 +2605,13 @@ e como é a mesma copy nas 6, o que as 3 que vendem tem de diferente das outras 
 mulher careca, essa eu nao esperava kkk mas faz sentido, chama atenção e é real
 esses 13 avatares rodam a mesma copy? e vc gera no muse ou ainda no heygen?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h20; DM do Wendell Vieira, 11/12 17h13, colada em texto pelo aluno)
+- **Enviado (17h10):** a volta sugerida de ~17h10, na versão do aluno (sem a pergunta da automação; com "eu to esperando essa ferramenta do gu pra poder escalar a produção aqui e fazer mais contas" e a pergunta do cuidado com os perfis do Face).
+- **Recebido:** "**O mais velho com ctz**"; "Eu isolo com **dolphin** aqui / Pra evitar dar atividade incomum / Mas tá complicado, muita instabilidade / Por isso **to migrando pro insta**, já era pra ter focado lá / Pessoal disse q lá tá caindo menos, porém demora pra tracionar".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o homem **mais velho** é o que mais vende para ele; os perfis do Face isolados num navegador antidetecção (o Dolphin), e mesmo assim instáveis; ele está indo para o Insta, que "cai menos" mas "demora pra tracionar". **Para a Nora:** o Insta dela já roda isolado no GeeLark com a proxy; a Página do Face está no perfil pessoal do aluno (o risco já anotado; a proposta do 2º administrador, nas pendências).
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+valeu mano, o velhão entao
+e no insta, vc vai rodar no geelark com proxy ou no dolphin tb? quantas contas e quantos videos por dia por conta vc pensa em fazer lá?
+```
