@@ -2626,3 +2626,14 @@ e no insta, vc vai rodar no geelark com proxy ou no dolphin tb? quantas contas e
 valeu demais livia, de vdd
 ultima: vcs postam uns 5 por dia em cada perfil/pagina? e a espionagem vcs fazem mais no insta ou no face?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h25; DM do Vitor Kretzer, 11/12 17h18, colada em texto pelo aluno)
+- **Enviado (17h16):** a volta sugerida de ~17h15, com 1 linha a mais ("eu ja vi uma bem famosa, sera que é a sua? :eyes:").
+- **Recebido:** "Olha talvez kkk, mas tem umas ai antigas no mercado que são dos tops lá, não sei se felps ou jessica bento, mas **mulher careca da boa** mano"; "eu faço um **levantamento… de algumas referencias** e aí vou **testando umas copies/ganchos em uns, outras em outros**, e depois **o que da certo eu replico ate saturar**". Não disse se gera no Muse ou no HeyGen.
+- **O que fica (relato de 1 pessoa, regra 1.9):** a mulher careca vende também nos tops antigos; o método dele: as referências, copies e ganchos diferentes em avatares diferentes, e o que dá certo replicado até saturar. É o mesmo da Lívia e do briza (repetir o que deu certo, testar o resto).
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+replicar ate saturar, faz mt sentido
+e como vc sabe que saturou? quando as views caem pra quanto vc para de replicar?
+e a geração vc faz no muse ou ainda no heygen?
+```
