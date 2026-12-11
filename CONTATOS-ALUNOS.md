@@ -2343,10 +2343,10 @@ mas no insta ainda vem uns 40% de india. hoje vc faz mais alguma coisa contra is
 - **Sugerido (uma mensagem só; conta como enviada):**
 ```
 fala adão, voltando com o resultado depois de um tempão kkk
-segui tua dica: foquei em view primeiro e modelei os virais. a placa alongada com copy chegou a 3,7k e uns aquecimentos passaram de 1k no insta
+segui tua dica: foquei em view primeiro e modelei os virais. os curtos com texto na tela chegaram a 3,7k, o melhor falado com copy longa foi a 2k, e uns aquecimentos passaram de 1k no insta
 e a primeira venda saiu dia 25/11, pelo face
 2 duvidas:
 1- vi no chat que tuas paginas de manifestação cairam no face em novembro. hj vc ainda roda face? mudou algo pra nao cair de novo?
 2- vc ainda usa hook visual? aqui parei pq demorava muito pra gerar, agora ela fala desde o primeiro segundo
 ```
-- **Fontes:** a conversa colada; o ranking final do Insta das fitas e placas (2,9 mil a 3,7 mil; `METRICAS-NORA-LEIA.md`); o aq09 no Insta (1.221, o CSV); a 1ª venda (`FATOS`, 25/11); a 30ª leitura (`COMUNIDADE`, 23/11: as Páginas do Adão caíram); a regra 4c nova (11/12).
+- **Fontes:** a conversa colada; o nora45 (3.742, a fita na boca, texto na tela) e o nora49 (2.043, o recorde dos falados) no CSV; o aq09 no Insta (1.221, o CSV); a 1ª venda (`FATOS`, 25/11); a 30ª leitura (`COMUNIDADE`, 23/11: as Páginas do Adão caíram); a regra 4c nova (11/12).
