@@ -425,6 +425,9 @@ def salvar(P, nn, rotulo):
 
 
 if __name__ == '__main__':
+    # 11/12 (o pente fino; o aluno: "Fazer as 2 travas"): os vídeos deste gerador já foram ao ar, e os painéis estão em arquivo/paineis/.
+    # Rodado, ele gravaria painéis antigos na raiz. Ele segue só como biblioteca dos geradores novos.
+    raise SystemExit('11/12: gerador antigo, travado; os painéis de hoje saem do ferramentas-painel/dia-0812/build_muse_0812.py')
     for nn, rot in (('nora82', 'Painel nora82 · o pacote do nora81, no quarto · 27/11 17h'),
                     ('nora83', 'Painel nora83 · o pacote do nora81, na sala · 27/11 21h20'),
                     ('nora84', 'Painel nora84 · o pacote do nora81 com o “free”, à escrivaninha · 28/11 ~18h45')):

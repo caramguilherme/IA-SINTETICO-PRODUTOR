@@ -151,6 +151,9 @@ def painel():
 
 
 if __name__ == '__main__':
+    # 11/12 (o pente fino; o aluno: "Fazer as 2 travas"): os vídeos deste gerador já foram ao ar, e os painéis estão em arquivo/paineis/.
+    # Rodado, ele gravaria painéis antigos na raiz. Ele segue só como biblioteca dos geradores novos.
+    raise SystemExit('11/12: gerador antigo, travado; os painéis de hoje saem do ferramentas-painel/dia-0812/build_muse_0812.py')
     P = painel()
     html = MODELO.replace('const PACOTE = null;', 'const PACOTE = ' + json.dumps(P, ensure_ascii=False) + ';')
     html = re.sub(r'<title>[^<]*</title>', '<title>Painel nora77-VAR2511-FACE · a pergunta + o corpo do nora77 · Face 12h de 26/11</title>', html, count=1)

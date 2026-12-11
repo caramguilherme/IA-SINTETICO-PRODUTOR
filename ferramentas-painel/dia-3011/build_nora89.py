@@ -516,6 +516,9 @@ def montar89():
 
 
 if __name__ == '__main__':
+    # 11/12 (o pente fino; o aluno: "Fazer as 2 travas"): os vídeos deste gerador já foram ao ar, e os painéis estão em arquivo/paineis/.
+    # Rodado, ele gravaria painéis antigos na raiz. Ele segue só como biblioteca dos geradores novos.
+    raise SystemExit('11/12: gerador antigo, travado; os painéis de hoje saem do ferramentas-painel/dia-0812/build_muse_0812.py')
     s3 = importlib.util.spec_from_file_location('b3011', R / 'ferramentas-painel/dia-3011/build_dia_3011.py')
     B30 = importlib.util.module_from_spec(s3); s3.loader.exec_module(B30)
     s4 = importlib.util.spec_from_file_location('b88', R / 'ferramentas-painel/dia-3011/build_nora88.py')

@@ -99,7 +99,7 @@ Ele vai junto em toda mensagem e tem 93 KB, dos quais 71 são o diário de 25/11
 ### 13. Uma versão curta dos contatos (nova, 01/12 ~10h30, do pente fino)
 O `CONTATOS-ALUNOS.md` tem 168 KB e é lido inteiro em toda leitura do Discord. **A proposta:** um `CONTATOS-ATIVO.md` só com as conversas abertas, como as `LICOES-ATIVAS` e o `CLONE-ATIVO`; o arquivo inteiro fica como histórico.
 
-### 14. A limpeza técnica (nova, 01/12 ~10h30, do pente fino; não muda nada no seu dia)
+### 14. A limpeza técnica (nova, 01/12 ~10h30, do pente fino; não muda nada no seu dia) **[PARTE FEITA em 11/12 ~00h50: os 14 geradores de 19/11 a 30/11 travados (param com aviso se rodados); mover as pastas para `arquivo/` e juntar os editores seguem abertos.]**
 - mover para `arquivo/` as ferramentas antigas (`dia-1411`, `dia-1611`, `dia-2011`, `kit-portal` e `conferir_signos.py`), que não rodam mais porque os painéis que elas leem já estão em `arquivo/paineis/`;
 - juntar os 3 editores de vídeo, um por vídeo (`editar_astro_3011.py`, `editar_nora88.py` e `editar_nora89.py`), num só, com os cortes de cada vídeo num arquivo de dados.
 
