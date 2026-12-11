@@ -2740,3 +2740,14 @@ caraca, 24 videos por dia com 15 muse, isso que é linha de produção kkk
 esse limite de 50 takes é por dia em cada muse? e as contas sao gratis ou pagas?
 e dos 6 avatares, qual vende mais? homem ou mulher, mais ou menos que idade e o estilo?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h50; DM do Vitor Kretzer, 11/12 17h35 e 17h37, colada em texto pelo aluno)
+- **Enviado (17h22):** "replicar ate saturar, faz sentido / eu preciso melhorar a mineração, faz dias que não faço / e como vc sabe que saturou? quando as views caem pra quanto vc para de replicar? / e a geração vc faz no muse ou no heygen/flow?".
+- **Recebido:** (17h35) "**Bota a IA pra fazer pra ti** haha / **Minera varios perfis, dai passa pra IA e pede pra ele gerar relatorios todos os dias**"; (17h37) "Sim da pra ver perceptivelmente que saturou, eu tava rodando uma que eu tinha acertado **o gancho do da cruz no umbigo com saliva**, ai agora saturou porque **caiu bastante as views e as metricas no appyon**"; "**muse porque ta de graça**, mas fazia heygen mais flow".
+- **O que fica (relato de 1 pessoa, regra 1.9):** a mineração **todo dia**, com a IA fazendo o relatório; a saturação ele vê sem número fixo (as views e os números do Tracker caem bastante); um gancho que pegou (a cruz no umbigo com saliva) roda até cair. Gera no Muse (grátis).
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+boa, a mineração com ia eu ja faço, mas de vez em quando, vou passar pra todo dia
+esse gancho da cruz no umbigo rodou quantos dias antes de saturar?
+e quando satura, vc troca só o gancho e mantem o corpo, ou troca tudo?
+```
