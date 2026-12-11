@@ -2251,3 +2251,16 @@ quando isso aconteceu contigo, o que vc fez? trocou de pagina, mudou horario/vol
 e nas paginas novas vc deixou mais de um admin pra nao cair tudo junto?
 ```
 - **Fontes:** o quadro (Rafael Maia: 52 vendas, a queda de 16/11, o parabéns de 17/11); o ranking de 11/12 (79º); a Página (`FATOS`, 11/12: "Recomendável" e "Não há problemas na Página"); o Face desde 02/12 (`METRICAS-NORA-LEIA.md`, 11/12 ~11h25).
+
+## SUGERIDO (11/12/2026 ~12h45; 1ª DM ao Maycon Douglas, a pedido do aluno: "mais alguem pra chamar?"; ele está em 73º no ranking)
+- **Por que ele:** no #chat-appyon de hoje (11/12 01h46) ele avisou que o Facebook parou de entregar algumas Páginas por falta do rótulo de IA, com o print da "Recomendação da Página": "Recomendável", mas com o aviso "Parte do conteúdo na sua Página não está sendo recomendado – Você compartilhou conteúdo de IA realista na sua Página sem os rótulos de IA obrigatórios" (`HISTORICO-DISCORD/chat-appyon_07-12_a_11-12.md`, 01h46). Também já recuperou conta pelo atendente humano do suporte da Meta (34ª leitura; e 10/12 19h35, ao BH Scale). **A Página da Nora, no print de hoje, não mostra esse aviso** (só "Recomendável"; `FATOS`, 11/12 ~11h25).
+- **Antes dele:** ver se o David Nunes (21º) e a Joana (7º) responderam às DMs de 03/12 (sugeridas às ~12h; sem resposta anotada). Se não responderam, não mandar outra (a regra de nunca mandar 2).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+fala maycon, tudo certo? sou o guilherme do mvm
+vi teu aviso no chat sobre o rotulo de ia no face, me ajudou demais
+aqui tive aviso parecido dia 09/12 num video sem o rotulo, e desde entao a pagina trava em menos de 100 views, mesmo com tudo marcado agora
+na recomendação da pagina ta só "recomendável", sem aquele aviso que apareceu no teu print
+quando vc rotulou, as paginas voltaram a entregar? em quantos dias?
+```
+- **Fontes:** a mensagem dele de 11/12 01h46 e o print; o aviso de IA no nora92 do Face (`FATOS`, 09/12 ~15h33); o Face desde então (`METRICAS-NORA-LEIA.md`, 11/12); a Recomendação da Página de hoje (`FATOS`, 11/12 ~11h25).
