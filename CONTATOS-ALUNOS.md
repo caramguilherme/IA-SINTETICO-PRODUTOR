@@ -2697,3 +2697,14 @@ as 3 contas sao com a mesma avatar, ou cada uma tem a sua?
 quando vc fala que a conta nao reagiu nos 3/4 primeiros, é ficar abaixo de quantas views?
 e quando um video pega, vc repete ele igual nos dias seguintes e nas outras contas, ou faz variação?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h40; DM do Evair, 11/12 17h23, colada em texto pelo aluno)
+- **Enviado (17h19):** "faz sentido, aqui tb foi quando modelei que comecou a ir / e como é a mesma copy nas 6, o que as 3 que vendem tem de diferente das outras 3? / a avatar, o cenario ou o horario?".
+- **Recebido (17h23):** "Mano acho que não tem explicação não… pq nao tem como acertar 100% né… **por isso que precisamos ter volume, e chegar em um ponto pra descartar a conta, e com isso ter mais contas acertando**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** com a mesma copy, metade das Páginas vende e ele não sabe dizer por quê; a resposta dele é o volume (várias contas) e o descarte das que não pegam. É o que dizem o Felps, o Herick, o Vitor e o Wendell.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+faz sentido mano, volume e descarte
+qual é esse ponto pra vc descartar uma pagina? tipo x videos abaixo de y views?
+e pra fazer os 12 videos por dia (6 paginas x 2), quantas contas do muse vc usa?
+```
