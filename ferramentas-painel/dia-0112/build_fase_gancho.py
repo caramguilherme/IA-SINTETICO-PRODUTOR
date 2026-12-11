@@ -489,6 +489,9 @@ def montar(nn):
 
 
 if __name__ == '__main__':
+    # 11/12 (pente fino): a fase do gancho acabou em 03/12; o nora92 em diante sai do dia-0812/build_muse_0812.py. Rodar este gravaria
+    # por cima dos painéis de hoje (o PAINEL-NORA94 ao 97 na raiz). Ele segue só como biblioteca dos geradores novos.
+    sys.exit('11/12: a fase do gancho acabou; os painéis saem do ferramentas-painel/dia-0812/build_muse_0812.py')
     # os textos do comentário da Página não repetem os de antes (regra 5.5: um texto só volta depois de 2 semanas)
     usados = {t['fix_face'] for t in B27.TEXTOS.values()} | {t['fix_face'] for t in B29.TEXTOS.values()}
     novos = [t['fix_face'] for t in TEXTOS.values()]

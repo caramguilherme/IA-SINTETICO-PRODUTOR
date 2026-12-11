@@ -1,26 +1,16 @@
-# O que espera você (27/11/2026 01h10; posto em dia em 29/11 10h10, no pente fino de 01/12 ~06h e na passagem de 04/12 ~15h)
+# O que espera você (27/11/2026 01h10; posto em dia em 29/11 10h10, no pente fino de 01/12 ~06h, na passagem de 04/12 ~15h e no pente fino de 11/12 ~00h35)
 
 A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda está aberto, numerado, para você responder pelo número (ex.: "1- sim / 2- não").
 
 ---
 
-## Agora (04/12/2026 ~19h20, na caram.guilherme)
-- **No ar hoje:** o aq01 (~0h) e o aq02 (14h45), Insta e Face.
-- ~~**1. O horário do nora92 e da fila**~~ **DECIDIDO em 04/12 ~19h20:** o nora92 às 21h de 04/12 e a fila de venda andando 1 horário (nora93 0h de 05/12, nora94 21h de 05/12, nora95 0h de 06/12, nora96 21h de 06/12, nora97 0h de 07/12). **Os aquecimentos:** você avisa o horário antes de cada um, e eu republico o painel no mesmo link (o aq03 está "a combinar"; o aq04 ao aq09 seguem com os horários de 03/12).
-- **2. A DM automática do Face** (lembrada às 14h de 04/12): ligar hoje ou depois; o link vai no texto da mensagem (se o Business Suite deixar) ou na seção Links da Página (a decisão de 26/11 era sem link ali). **08/12 ~00h05, o aluno: "DEPOIS LIGAMOS ISSO"** (a minha recomendação, na conferência das 13 aulas do Muse: ligar, com o link inteiro, e medir pelo Tracker).
-- **Hoje:** o nora92 às 21h (o montado e os 3 clipes crus do hook até ~20h15; o story novo do Escorpião logo antes) e o nora93 à 0h; o aq03 a combinar; a aula 5 do sprint às 20h (a gravação, quando sair, vem para cá).
-- **Amanhã (05/12):** renovar a proxy e o GeeLark (vencem em 06/12: o GeeLark às 13h48 e a proxy às 14h52; nenhum renova sozinho).
-- **Quando der:** a hora certa do post do aq01 no Insta. (As métricas do aq01, do aq02 e do nora91 já foram lidas: 05/12 ~10h55 e 06/12 ~01h27.)
-- **Mais tarde:** os resultados de cada hook novo, para mandar de volta à outra IA; a resposta do Marcus sobre as hashtags.
-- **A tarefa 05 do sprint (o planejamento, no #sprint-legacy; o prazo está na mensagem da Ju no canal):** o rascunho está no fim do `MATERIAIS-SPRINT-5-04-12/LEIA.md`, com 2 campos seus: a proporção de venda para aquecimento depois dos 9 aquecimentos e o dia de revisão da semana (sugestão: domingo).
-
-## Hoje, terça 01/12 (histórico; posto em dia no pente fino, ~06h)
-- **Quando acordar:** as views do nora89 e do nora88 no Insta. O nora88 estava com 0 com ~3h20, e o nora89 é o teste: se ele ganhar views, o problema foi só o envio do nora88.
-- **Até ~16h10:** repostar o story, no Insta e no Face.
-- **Até 19h:** a tarefa 01 do sprint no #sprint-legacy (o rascunho está no `MATERIAIS-SPRINT-1-30-11/LEIA.md`, logo abaixo da tarefa; percorrer o funil como cliente antes de postar).
-- **20h:** a aula 2 do sprint (a gravação, quando sair, vem para cá).
-- **Quando der:** os Insights do Insta do nora87 (~24 h) e do nora89, e o Tracker de 30/11 e de hoje.
-- **A vaga na Appyon:** você já mandou o acompanhamento ao Marcelo em 30/11, até ~11h35; agora é esperar a resposta dele, sem mandar outra (corrigido em 01/12 ~10h30: eu tinha escrito que a cobrança era a partir de hoje).
+## Agora (11/12/2026 ~00h35, no pente fino; os blocos de 01/12 e 04/12 estão no histórico do git)
+- **Hoje (11/12):** o nora98 às 02h30, sem hook visual, Insta e Face (o Face como post normal); o story dele antes (o do nora93 vence ~00h07); me mande o montado das falas e eu edito.
+- **Quando der:** os números do Insta do aq04 (09/12 23h47; só o Face foi lido) e, com ~24 h, os do nora93 (~23h55 de 11/12) e do nora98 (~02h30 de 12/12).
+- **Até 13/12 ~13h48:** renovar o GeeLark (vencido desde 06/12; depois disso ele apaga os dados). A proxy já foi renovada (até 09/01/2027).
+- **Quando chegar:** o acesso ao GS Focus Hub (eu ajudo a configurar).
+- **Depois:** a DM automática do Face (08/12: "DEPOIS LIGAMOS ISSO"); a foto de perfil nova (a Nora com ~40 anos; o prompt foi mandado em 10/12).
+- **Os itens do pente fino de 11/12 que esperam você** estão na resposta daquele dia e no `CLAUDE.md`, diário de 11/12.
 
 ## Para você decidir
 
@@ -82,7 +72,7 @@ Aprova a ordem? Pode trocar qualquer dia.
 O diário de decisões do `CLAUDE.md` tem hoje de 17 a 27/11, e o arquivo vai inteiro em toda mensagem. No Discord, o gabrielbfrota disse que é isso que faz o Claude "se perder". **A proposta:** mover o diário de 17 a 24/11 para o `HISTORICO-CLAUDE-MD.md`. Nada se perde, e o `buscar.py` continua achando tudo.
 
 
-### 8. A abertura que repete no Insta (nova, 29/11 10h10; as regras brigam)
+### 8. A abertura que repete no Insta (nova, 29/11 10h10; as regras brigam) **[DECIDIDO: virou a regra 2b do `REGRAS-DA-NORA.md` (a abertura nunca repete a do post anterior), aplicada desde 08/12 (o nora97 trocou de hook por ela em 10/12).]**
 - **A 16.3** (aprovada em 25/11): no Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior.
 - **A 13.3b** (26/11 16h00): o resto dos vídeos vai com as letras + o corpo da maioria, mudando só a roupa e o cenário.
 - **O que aconteceu:** eu apliquei a 13.3b, e as letras abriram os 6 vídeos do Insta do nora80 ao nora85 e todas as versões do Face. No Face, o pacote parou entre 190 e 340 desde 25/11; no Insta, os da madrugada caíram de 1.401 (nora81) para 611 (nora83) e para o nora85.
@@ -90,20 +80,20 @@ O diário de decisões do `CLAUDE.md` tem hoje de 17 a 27/11, e o arquivo vai in
 - **A minha recomendação:** vale a 16.3. O corpo do nora81 continua no Insta, com um Take 1 diferente em cada post, tirado da Matriz (a skill `variacoes-copy` sobre a copy do nora81, proposta em 28/11 e ainda não rodada). No Face, o corpo novo (o m11 = m06, o ângulo A7 do mapa).
 - (a) vale a 16.3; (b) segue a 13.3b.
 
-### 9. A fase do gancho (nova, 01/12 ~03h; a sua ideia: "os testes precisam começar no gancho… por partes") **[(a) DECIDIDO em 01/12 ~17h55: 8 ganchos, do nora90 ao nora97, com 3 reels de teste por vídeo no Insta. Abertos: (b) o cenário e as perguntas da resposta de ~18h05.]**
+### 9. A fase do gancho (nova, 01/12 ~03h; a sua ideia: "os testes precisam começar no gancho… por partes") **[(a) DECIDIDO em 01/12 ~17h55: 8 ganchos, do nora90 ao nora97, com 3 reels de teste por vídeo no Insta. Abertos: (b) o cenário e as perguntas da resposta de ~18h05.]** **[FECHADA em 03/12 ~11h15: a fase do gancho acabou no nora91, e o nora92 em diante saiu da mineração e da copy do Muse.]**
 - **(a)** um gancho diferente por post (o T01 e o T02), com o corpo e o CTA do pacote do nora81 fixos. Isso troca a regra 13.3b ("1 teste por dia") enquanto a fase durar, e continua sendo 1 variável por post;
 - **(b)** o mesmo cenário durante a fase, para a leitura dos 3 primeiros segundos sair limpa (a regra de 24/11 manda trocar a cada post);
 - **(c)** a ordem dos ganchos: o evento visual novo, os números ("If you keep seeing 11:11…"), a revelação de 2027, a pergunta. O detalhe está no topo da `FILA`.
 
-### 10. As cartas do funil no vídeo (o S2 do sprint, 01/12)
+### 10. As cartas do funil no vídeo (o S2 do sprint, 01/12) **[DECIDIDO em 04/12 ~13h45: "pode liberar cartas sim"; a regra 3.5 saiu, e as 3 cartas estão nos 6 de venda.]**
 O Gustavo, na aula 1 do sprint, manda usar as cartas do funil (o Louco, a Torre, a Estrela) no vídeo. A regra 3.5 (sem cartas na fala antes do quiz) veio dele mesmo, em 03/11. **A proposta:** virar teste A/B, um braço com as cartas e um sem.
 
-### 11. As 3 regras novas propostas (01/12; `REGRAS-DA-NORA.md`, seção 16)
+### 11. As 3 regras novas propostas (01/12; `REGRAS-DA-NORA.md`, seção 16) **[FEITO: a 1 virou a 10.13 (com trava, 02/12); a 2 e a 3 entraram na 3.3 e na 8.2 em 02/12 ~13h50.]**
 1. A fala do Muse sem palavras repetidas dentro do mesmo take, com a contagem de palavras no aviso.
 2. A revisão do inglês dos EUA em toda fala traduzida do português.
 3. A conferência das cores contra o post anterior, na cópia com a roupa e o cômodo do vídeo de referência.
 
-### 12. O `CLAUDE.md` ainda mais curto (nova, 01/12 ~10h30, do pente fino)
+### 12. O `CLAUDE.md` ainda mais curto (nova, 01/12 ~10h30, do pente fino) **[FEITO no pente fino de 11/12: de 246 para ~71 KB; o diário até 06/12 e o estado antigo foram para o `HISTORICO-CLAUDE-MD.md`.]**
 Ele vai junto em toda mensagem e tem 93 KB, dos quais 71 são o diário de 25/11 a 01/12. **A proposta:** deixar no diário só os últimos 3 dias e levar o resto para o `HISTORICO-CLAUDE-MD.md`, sem perder nada: fica com ~54 KB e gasta menos do limite semanal.
 
 ### 13. Uma versão curta dos contatos (nova, 01/12 ~10h30, do pente fino)
@@ -116,7 +106,7 @@ O `CONTATOS-ALUNOS.md` tem 168 KB e é lido inteiro em toda leitura do Discord. 
 ### ~~15. O rótulo de IA da Página do Face~~ **FEITO em 03/12 ~10h40: você marcou o "Sim" (o Insta já estava marcado).**
 O Face troca o rótulo "criador de conteúdo de IA" (o da Página desde 12/10) pelo "Página gerada por IA" e pergunta: "Esta Página apresenta uma pessoa gerada por IA?". **A minha recomendação: "Sim".** O rótulo antigo fica até 16/12. **Quando:** no dia 05/12, depois do nora97, para não mexer no Face no meio da fase do gancho (ou já, se preferir resolver logo). Eu anoto a data para comparar o Face antes e depois. O Insta: confirmado por você em 03/12 ~10h20 ("no Instagram também"). Falta só dizer se o "Sim" da tela nova do Face já foi marcado e quando.
 
-### 16. Vídeos de aquecimento para destravar o alcance (nova, 03/12 ~03h30; a Sprint #03) **[APROVADO em 03/12 ~10h45: "eu topo fazer". A copy: os 3 prompts em `copy-ia/2026-12-03-aquecimento-nora43/` e os 4 aquecimentos propostos (W1 a W4). Espera a escolha e o "pode montar".] [03/12 ~11h10, o seu plano: 9 aquecimentos de 20 a 30 s e 2 vendas por dia, de 03 a 05/12; os painéis só depois das conversas, das métricas e da mineração. Em aberto: a minha proposta de pôr as vendas às 21h e à 0h e os aquecimentos de dia e às 18h.]**
+### 16. Vídeos de aquecimento para destravar o alcance (nova, 03/12 ~03h30; a Sprint #03) **[APROVADO em 03/12 ~10h45: "eu topo fazer". A copy: os 3 prompts em `copy-ia/2026-12-03-aquecimento-nora43/` e os 4 aquecimentos propostos (W1 a W4). Espera a escolha e o "pode montar".] [03/12 ~11h10, o seu plano: 9 aquecimentos de 20 a 30 s e 2 vendas por dia, de 03 a 05/12; os painéis só depois das conversas, das métricas e da mineração. Em aberto: a minha proposta de pôr as vendas às 21h e à 0h e os aquecimentos de dia e às 18h.]** **[FEITO: os aquecimentos rodam desde 04/12 (o aq01, o aq02, o aq09 e o aq04 no ar).]**
 O Gustavo: "entrega caindo, volte ao aquecimento"; e 1 de aquecimento para cada ~5 de venda. A proposta: 1 a 2 dias só de aquecimento (sem oferta, sem story, com o "me siga" e o comentário do signo) e depois 1 por dia no meio dos de venda (`FILA`, 03/12 ~03h30). Espera o seu sim ou não.
 
 ### ~~7. Como um vencedor vira a base~~ **DECIDIDO em 28/11: "sim". Virou a regra 13.3c do `REGRAS-DA-NORA.md`.**
