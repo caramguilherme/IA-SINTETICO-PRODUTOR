@@ -209,7 +209,7 @@ Em 03/10 apareceu o mesmo vídeo de venda (uns 25 min) com outra especialista. A
 - **O que o funil cobre (Herick, 15/10):** amor, prosperidade, abundância, "tudo o que você quiser". Pra entender o funil: ver a VSL, transcrever e pedir pro ChatGPT resumir.
 
 **O que manifestar (do mais forte pro mais fraco, call de 07/09):** dinheiro, amor (manifestar o amor ou a pessoa certa, sem prometer revelar o rosto, que é coisa do Soulmate), ex voltar, carreira, paz, proteção, estabilidade. Fertilidade não é o público.
-- **Quem compra (38ª leitura, 30/11 21h53; slide postado pelo Wendel, sem dizer de onde vem nem de qual app; "Post-purchase · who answered", n = 105, 16 a 22/09/2026):** "Our buyer is older and mostly female": 55+ = 61,0%; 35 a 54 = 32,4%; 25 a 34 = 6,7%; abaixo de 25 = 0%; mulheres 77,1%, homens 19,0%. "93% are 35 or older… If a screen is confusing… they quit" e "what they ask about is love and loneliness". A briza, sem fonte: no Manifestation, "50/50 de gênero"; no Love Reading, mais mulher.
+- **Quem compra (38ª leitura, 30/11 21h53; slide postado pelo Wendel, sem dizer de onde vem nem de qual app; "Post-purchase · who answered", n = 105, 16 a 22/09/2026):** "Our buyer is older and mostly female": 55+ = 61,0%; 35 a 54 = 32,4%; 25 a 34 = 6,7%; abaixo de 25 = 0%; mulheres 77,1%, homens 19,0%. "93% are 35 or older… If a screen is confusing… they quit" e "what they ask about is love and loneliness". O briza, sem fonte: no Manifestation, "50/50 de gênero"; no Love Reading, mais mulher.
 
 ### Formatos e referências
 

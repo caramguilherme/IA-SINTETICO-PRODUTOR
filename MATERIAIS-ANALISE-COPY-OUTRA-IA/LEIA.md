@@ -29,7 +29,7 @@
 - **O quiz** pede 3 das 7 cartas, e o resultado é sempre O Louco, A Torre e A Estrela (`ANALISE-FUNIL-MANIFESTATION-VSL.md`, linha 12).
 - **A congruência com o funil é a mesma lição do nosso professor e da comunidade.**
   - A aula 1 do sprint diz: "o reel promete o que o quiz entrega"; "a promessa exagerada que a página não cumpre: o erro principal". A seção 10 do prompt traz as duas frases.
-  - A briza, com 147 vendas em novembro, disse o mesmo: "tem que conectar com funil" (`FILA`, S1).
+  - O briza, com 147 vendas em novembro, disse o mesmo: "tem que conectar com funil" (`FILA`, S1).
   - Nos 6 de venda, o CTA fala de "reading", "gift" e "the second part", sem o 2027 e sem as 3 cartas da 1ª tela do quiz.
 
 ## Conferido: onde ela falhou

@@ -1798,7 +1798,7 @@ qual dos 2 vendeu mais? e quantos videos por dia vc postava em cada?
 valeu demais mano, faz sentido, valida no insta e depois joga no face
 esses 6 e 6 de ontem foram vendas, ne? e hj vc posta quantos videos por dia em cada um?
 ```
-**1c. (04/12 ~11h10; print em `MATERIAIS-PRINTS-DMS-04-12/dm-briza-03-12-1655.png`):** o aluno mandou a resposta acima em 03/12 16h40, igual. **A briza respondeu às 16h55 com outro áudio, de 44 s.** Eu não ouço áudio pelo print: **espera o aluno transcrever** (como fez com o de 13h29) ou mandar o arquivo do áudio; a resposta sai depois.
+**1c. (04/12 ~11h10; print em `MATERIAIS-PRINTS-DMS-04-12/dm-briza-03-12-1655.png`):** o aluno mandou a resposta acima em 03/12 16h40, igual. **O briza respondeu às 16h55 com outro áudio, de 44 s.** Eu não ouço áudio pelo print: **espera o aluno transcrever** (como fez com o de 13h29) ou mandar o arquivo do áudio; a resposta sai depois.
 **1d. O áudio de 16h55, transcrito pelo aluno (04/12 ~11h15):**
 > Não, mano, mas tipo assim, o validar no Insta foi tipo algo que eu fiz de vagabundo, né? Pra fazer isso, tá ligado? É pra você sempre postar os vídeos que você posta no Insta e no Facebook, independente se tipo tá vendendo ou não, entendeu? Porque, cara, eu basicamente dei sorte, porque os vídeos que deu boa no Insta deu boa no Facebook, beleza? Aí você não desce, tá ligado? Mas não é essa questão de validar no Insta, mano. É só tipo assim que eu comecei a postar depois, entendeu? Porque é aí que eu criei a parada de pensar, vou vender no Facebook também, porque eu tinha um preconceito que o Facebook não vendia. Aí eu comecei a vender bem no Facebook. Sim, esses 6 de ontem foram vendas, 6 do Facebook, 6 do Instagram. E, mano, no principal ali eu tô postando 6 vídeos.
 
@@ -1811,7 +1811,7 @@ aqui ja faço assim, o video no insta e uma versao dele no face
 o que ainda me pega é o clique no story, a galera assiste e quase ninguem vai
 como é teu cta pra levar pro story? fala só no fim do video ou antes tb?
 ```
-**1e. (04/12 ~20h50; print em `MATERIAIS-PRINTS-DMS-04-12/dm-briza-04-12-1115.png`):** o aluno mandou a resposta acima em 04/12 09h15, com 3 linhas a mais: "um dia eu chego lá" e a pergunta do horário ("e geralmente vc posta os 6 videos na conta principal em qual horário? / tem quem fala pra postar dps das 17h / tem quem posta durante o dia todo"). **A briza respondeu às 11h15 com um áudio de 11 s.** Eu não ouço áudio pelo print: espera o aluno transcrever (como nos de 13h29 e 16h55) ou mandar o arquivo; a resposta sugerida sai depois.
+**1e. (04/12 ~20h50; print em `MATERIAIS-PRINTS-DMS-04-12/dm-briza-04-12-1115.png`):** o aluno mandou a resposta acima em 04/12 09h15, com 3 linhas a mais: "um dia eu chego lá" e a pergunta do horário ("e geralmente vc posta os 6 videos na conta principal em qual horário? / tem quem fala pra postar dps das 17h / tem quem posta durante o dia todo"). **O briza respondeu às 11h15 com um áudio de 11 s.** Eu não ouço áudio pelo print: espera o aluno transcrever (como nos de 13h29 e 16h55) ou mandar o arquivo; a resposta sugerida sai depois.
 **1f. O áudio de 11h15, transcrito pelo aluno (04/12 ~20h55):**
 > Sim, mano, eu posto entre 17 e 21 horas. E a CTA para levar pro story, né? Fala só no fim do vídeo. Só que tem CTAs diferentes, né? Tem que conectar com funil.
 
@@ -1824,8 +1824,8 @@ quando vc fala conectar com o funil, é falar no cta o que aparece na primeira t
 ```
 - **Fontes:** a mensagem do aluno de 03/11 19h33 (no print); o gargalo dos cliques (`CLAUDE.md`, seção 1, Métricas; o nora81: 1,4 mil views e 2 visitas ao perfil, `METRICAS-NORA-LEIA.md`, 28/11 10h40).
 
-**1g. (11/12 ~12h25; colada em texto pelo aluno):** o aluno mandou a resposta acima em 04/12 20h25, com 1 linha a mais ("no de manifestação no caso"). **A briza (04/12 20h28):** "conectar ao funil é fazer uma cta q seja condizente com o funil".
-- **O que fica:** o mesmo do 1f (o CTA conversa com o funil); nada muda. As copies v2 do nora94 ao nora97 já levam as 3 cartas no CTA do story ("pick three in my Stories").
+**1g. (11/12 ~12h25; colada em texto pelo aluno):** o aluno mandou a resposta acima em 04/12 20h25, com 1 linha a mais ("no de manifestação no caso"). **O briza (04/12 20h28):** "conectar ao funil é fazer uma cta q seja condizente com o funil".
+- **O que fica:** o mesmo do 1f (o CTA conversa com o funil); nada muda. (O briza é homem: o aluno, 11/12.) As copies v2 do nora94 ao nora97 já levam as 3 cartas no CTA do story ("pick three in my Stories").
 - **A resposta sugerida (uma mensagem só; conta como enviada):**
 ```
 saquei, faz sentido
@@ -2355,10 +2355,10 @@ e a primeira venda saiu dia 25/11, pelo face
 ## ENVIADO (11/12/2026 ~13h; o aluno: "pronto, todas as msgs enviadas")
 As DMs sugeridas de 11/12, das ~12h10 às ~12h55: Marcelo, th, Wendell, Marcus, Caio1094, briza, Lucas Dusi, Allan Mayer, Vinicius Almeida, Lívia, Rafael Maia, Maycon Douglas, Joana (a 2ª), Vitor Kretzer, Adão Gomes (a volta), Herick, Evair, gustavintrem, Leo Nogueira, Eric & Marcos e Chubs. **A lição do aluno sobre as do top 100** está no método, item 2b: o foco era entender como eles fazem; nas voltas, a pergunta é sobre o processo deles.
 
-## RECEBIDO e SUGERIDO (11/12/2026 ~13h05; DM da briza, 11/12 12h54; print em `MATERIAIS-PRINTS-DMS-11-12/dm-briza-11-12-1254.png`)
+## RECEBIDO e SUGERIDO (11/12/2026 ~13h05; DM do briza (homem: o aluno, 11/12 ~13h05, "é ele, nao ela"), 11/12 12h54; print em `MATERIAIS-PRINTS-DMS-11-12/dm-briza-11-12-1254.png`)
 - **Enviado (11/12 12h26):** a sugerida de ~12h15, quase igual (sem o "e se liga:").
 - **Recebido (12h54):** "não" (à pergunta "viu isso no seu? mudou algo na conversão?").
-- **O que fica:** ela não viu mudança (ou não viu os 2 funis); nada muda. **Pelo item 2b do método:** a volta pergunta do processo dela. O que já sabemos (o quadro e as DMs de 03 e 04/12): 6 por dia no perfil que pegou, das 17h às 21h; HeyGen; o modelo fixo de edição no CapCut; o cenário validado; 5 vídeos em 5 cenários; o CTA só no fim. **Falta a copy:** de onde vem e quanto ela repete.
+- **O que fica:** ele não viu mudança (ou não viu os 2 funis); nada muda. **Pelo item 2b do método:** a volta pergunta do processo dele. O que já sabemos (o quadro e as DMs de 03 e 04/12): 6 por dia no perfil que pegou, das 17h às 21h; HeyGen; o modelo fixo de edição no CapCut; o cenário validado; 5 vídeos em 5 cenários; o CTA só no fim. **Falta a copy:** de onde vem e quanto ela repete.
 - **Sugerido (uma mensagem só; conta como enviada):**
 ```
 show, valeu
