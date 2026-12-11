@@ -2096,7 +2096,7 @@ ta rodando mais em perfil ou em pagina no face?
 
 **Não respondidas (o que não sabemos com certeza fica de fora):** a queda de vendas depois do rótulo de IA (LeandroRio), o arquivar vídeo com Índia (Thawam) e o agendar pelo Business Suite (Eduarda Kelly, Aurélio Messi).
 
-## ENVIADO, RECEBIDO e SUGERIDO (11/12/2026 ~12h15; DM do Marcelo [MVM], 05/12 11h26 a 11h34 e 11/12 11h44; colada em texto pelo aluno: "preciso de ajuda pra responder alguns alunos que eu nao respondo faz alguns dias")
+## ENVIADO, RECEBIDO e SUGERIDO (11/12/2026 ~12h10; DM do Marcelo [MVM], 05/12 11h26 a 11h34 e 11/12 11h44; colada em texto pelo aluno: "preciso de ajuda pra responder alguns alunos que eu nao respondo faz alguns dias")
 - **Enviado (05/12):** a resposta sugerida de 05/12 ~01h30, quase igual (em 10 linhas; sem o "saquei").
 - **Recebido:**
 > (05/12 11h26) Mano / aqui ta chegando a desanimar irmão / 70 POR CENTO DO IRANIANO / no meu video mano / assim nao vai vender nunca kkk / pego a fatia do publico errada man
