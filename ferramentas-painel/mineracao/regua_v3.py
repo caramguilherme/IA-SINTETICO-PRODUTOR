@@ -2,7 +2,7 @@
 """A régua v3 da mineração (11/12/2026): lê a tabela que a extensão do Claude no Chrome
 junta (um Reel por linha) e devolve o que baixar, do mais forte para o mais fraco.
 
-Uso: python3 -I regua_v3.py tabela.csv [--top 10]
+Uso: python3 -I regua_v3.py lote-01.md [lote-02.md ...] [--top 10]  (ou .csv)
 
 A tabela (separada por ";", com o cabeçalho):
 conta;seguidores;normal_12;link;idade;views;curtidas;comentarios;compartilhamentos;salvos;reposts;audio;legenda
@@ -148,11 +148,23 @@ def main():
     top = 10
     if '--top' in args:
         i = args.index('--top'); top = int(args[i + 1]); del args[i:i + 2]
-    with open(args[0], encoding='utf-8-sig', newline='') as fh:
-        linhas = [{(k or '').strip().lower(): (v or '').strip() for k, v in r.items()}
-                  for r in csv.DictReader(fh, delimiter=';')]
+    linhas = []
+    for arq in args:  # um ou mais lotes (.csv, ou o .md da extensão, com a tabela num bloco de código)
+        txt = open(arq, encoding='utf-8-sig').read()
+        if arq.lower().endswith('.md'):
+            blocos = re.findall(r'```[^\n]*\n(.*?)```', txt, re.S)
+            txt = '\n'.join(b for b in blocos if 'conta;seguidores' in b) or txt
+            txt = '\n'.join(l for l in txt.splitlines() if l.count(';') >= 10)
+        cab = None
+        for r in csv.reader(txt.splitlines(), delimiter=';'):
+            r = [c.strip() for c in r]
+            if r and r[0].lower() == 'conta':
+                cab = [c.lower() for c in r]; continue
+            if cab and any(r):
+                linhas.append(dict(zip(cab, r + [''] * (len(cab) - len(r)))))
     sem_recente = sorted({r['conta'] for r in linhas if not r.get('link')})
-    linhas = [r for r in linhas if r.get('link')]
+    _vistos = set()
+    linhas = [r for r in linhas if r.get('link') and not (r['link'] in _vistos or _vistos.add(r['link']))]
     res = []
     for r in linhas:
         v, mot, forca, info = avaliar(r)

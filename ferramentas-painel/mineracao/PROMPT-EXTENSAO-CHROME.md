@@ -33,11 +33,11 @@ Para cada perfil:
    - a legenda: as 15 primeiras palavras, numa linha só, sem ponto e vírgula.
 5. Perfil sem Reel de até 2 dias: uma linha só, com o link vazio e a idade "sem recente".
 
-No fim, entregue tudo numa tabela de texto dentro de um bloco de código, separada por ponto e vírgula, uma linha por Reel, com este cabeçalho:
+No fim, entregue tudo num arquivo markdown chamado mineracao-lote-NN.md, com uma tabela de texto dentro de um bloco de código, separada por ponto e vírgula, uma linha por Reel, com este cabeçalho:
 
 conta;seguidores;normal_12;link;idade;views;curtidas;comentarios;compartilhamentos;salvos;reposts;audio;legenda
 
 Os números exatamente como o Instagram mostra (como 45,3 mil, 1,2 mi ou 830): não arredonde e não converta.
 <!-- COLAR: fim -->
 
-**Depois:** colar a tabela de cada lote aqui na conversa. Eu salvo em `referencias-virais/<data>-mineracao/tabela-extensao.csv`, rodo `python3 -I ferramentas-painel/mineracao/regua_v3.py <tabela> --top 10` e devolvo a lista (no máximo 10 para baixar, 2 por conta).
+**Os lotes (o aluno, 11/12 ~18h15: "depois eu vou te mandar todos os perfis que eu sigo, pra daí você separar em cada prompt… e aí no caso a extensão ela vai devolver em arquivo markdown"):** quando a lista chegar, o `montar_lotes.py` divide os perfis em lotes de 20 e grava um prompt por lote (o `NN` vira o número do lote, e a lista entra no lugar do `[COLE AQUI OS PERFIS]`). **Depois:** mandar aqui o `.md` de cada lote. Eu salvo em `referencias-virais/<data>-mineracao/tabela-extensao.csv`, rodo `python3 -I ferramentas-painel/mineracao/regua_v3.py <tabela> --top 10` e devolvo a lista (no máximo 10 para baixar, 2 por conta).

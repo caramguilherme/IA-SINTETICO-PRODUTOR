@@ -54,3 +54,10 @@ Depois da análise do som, o `minerar.py` roda o `../ferramentas/galeria_sons.py
   3. **No máximo 2 por conta e 10 no total** (`--top`); o resto vira "talvez".
   4. **A mesma legenda em outra conta** (a receita da maioria) soma na força e sobe o "talvez" de 1 número forte.
 - **Testado** com os 8 da lista de 03/12 (sem o normal, pelos seguidores), o de 1,5 mi da Alma (com o normal de ~100 mil) e casos inventados: dos 8 de 03/12 (todos "baixar" na v2), **3 passam** (o de 292 mil e o de 83 mil da @mystikjam e o da @cravjulian), 4 viram "talvez" (só 1 número forte) e 1 "não" (a @mireia_vargass1, 129 mil com 13 mil seguidores, abaixo dos 10x); o de 1,5 mi da Alma passa (na v2, com 1x os seguidores, não passava).
+
+### Os lotes (11/12 ~18h20)
+O aluno: "salva esse prompt, que depois eu vou te mandar todos os perfis que eu sigo, pra daí você separar em cada prompt… e aí no caso a extensão ela vai devolver em arquivo markdown". Quando a lista chegar:
+1. salvar a lista em `referencias-virais/<data>-mineracao/perfis-seguidos.txt`;
+2. `python3 -I ferramentas-painel/mineracao/montar_lotes.py <perfis-seguidos.txt> referencias-virais/<data>-mineracao/prompts --por 20` (um `PROMPT-LOTE-NN.md` por lote, com o "Lote NN de MM", a lista e o nome do arquivo `mineracao-lote-NN.md`; o texto é o do prompt conferido, só com a lista dele no lugar);
+3. mandar ao aluno um lote por vez; cada `mineracao-lote-NN.md` que volta vai para `referencias-virais/<data>-mineracao/lotes/`;
+4. `python3 -I ferramentas-painel/mineracao/regua_v3.py referencias-virais/<data>-mineracao/lotes/*.md --top 10` (lê a tabela do bloco de código; junta os lotes; o mesmo link entra uma vez só).

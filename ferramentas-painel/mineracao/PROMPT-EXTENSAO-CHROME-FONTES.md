@@ -43,7 +43,8 @@ trecho: return set(re.findall(r"[a-záéíóúãõâêôçñ']+", (leg or '').lo
 pedido: o aluno, 11/12 ~17h55: a idade ("se fazia 2 dias, se fazia 1 dia, ou… tantas horas"), as views, "curtida, comentário, compartilhamento, salvo e repost, se tiver" e "o link do vídeo"; o normal_12 é o da régua v3 (a conta grande, "a conta do Felps… 2 milhões de seguidores"); a legenda e o áudio, para a receita da maioria e os sons.
 
 ## a tabela
-doc: No fim, entregue tudo numa tabela de texto dentro de um bloco de código, separada por ponto e vírgula, uma linha por Reel, com este cabeçalho:
+doc: No fim, entregue tudo num arquivo markdown chamado mineracao-lote-NN.md, com uma tabela de texto dentro de um bloco de código, separada por ponto e vírgula, uma linha por Reel, com este cabeçalho:
+pedido: o aluno, 11/12 ~18h15: "a extensão ela vai devolver em arquivo markdown, que seria o .md".
 doc: conta;seguidores;normal_12;link;idade;views;curtidas;comentarios;compartilhamentos;salvos;reposts;audio;legenda
 doc: Os números exatamente como o Instagram mostra (como 45,3 mil, 1,2 mi ou 830): não arredonde e não converta.
 fonte: ferramentas-painel/mineracao/regua_v3.py
