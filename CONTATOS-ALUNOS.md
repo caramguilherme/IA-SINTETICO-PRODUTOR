@@ -2549,3 +2549,14 @@ e outra, tua avatar que mais vende é como? homem ou mulher, mais ou menos que i
 vc usa uma conta do muse em cada pc? e quantos videos sai por conta por dia mais ou menos?
 e esse homem velho, é tipo vovô sabio, careca/grisalho? que cenario vc usa pra ele?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h10; DM do Evair, 11/12 17h05, colada em texto pelo aluno)
+- **Enviado (17h02):** a volta sugerida de ~17h, com 2 linhas a mais ("100 perfis é bastante, o meu tem uns 60/70"; "caso eu já não tenha eles né kkkk").
+- **Recebido:** **16 perfis do swipe dele** ("os mais recentes que coloquei aqui"; na `BIBLIOTECA-VIDEOS-VIRAIS.md`, seção 49: 11 novos para nós) e a avatar: "**todas as minhas são mulheres… uma loira, uma ruiva e as outras todas brancas com cabelo preto… 30 a 45 anos +/-**… o estilo faço conforme o video que vou modelar… as vezes mudo cor da roupa só".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a avatar dele é do tipo da Nora** (mulher branca de 30 a 45, uma loira); o estilo (roupa, cenário) segue o vídeo modelado. Contra o Wendell ("homem velho deu mais certo"). **A leitura:** o Evair vende com o tipo da Nora, então a avatar sozinha não explica a Nora travada; o que ele tem e a Nora não tem é o volume (6 Páginas × 2 por dia, a mesma copy, avatares diferentes).
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+valeu demais mano, vou minerar esses
+e a avatar é bem parecida com a minha (loira, uns 40)
+quando vc abre uma pagina nova, quanto tempo ela leva até a primeira venda? e quantos videos ela posta antes de vc decidir se vale manter?
+```
