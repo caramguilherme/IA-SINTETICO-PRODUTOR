@@ -2391,3 +2391,15 @@ vc ve no insights de onde sao teus seguidores? se a maioria for ira/india, talve
 sobre o hook: aqui foi o contrario essa semana, o com hook travou em 10 views e o sem hook foi pra 110, mas é 1 video só, vou ver nos proximos
 ```
 - **Fontes:** o perfil da Nora (`FATOS`, 05/12: 173 seguidores); o nora93 e o nora98 (`METRICAS-NORA-LEIA.md`, 11/12 10h22); a madrugada com mais EUA (o aq04, 23h47, EUA 18,6%).
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~13h10; DM do Adão Gomes, 11/12 13h03, colada em texto pelo aluno)
+- **Enviado (11/12 12h53):** a volta sugerida de ~12h55, quase igual.
+- **Recebido (13h03):** "Opa / Essas últimas semana, foquei em subir novas contas e páginas / Voltei semana passada com os conteúdos de vendas / Testando algumas coisas pra ver se minimiza as restrições, logo eu faço uma publicação ali no fórum do que deu certo / Sim, o hook e a parte mais importante do vídeo"
+- **O que tirar (relato de 1 pessoa, regra 1.9; 23º no ranking):** subiu contas e Páginas novas nas últimas semanas e voltou aos de venda na semana passada; vai publicar no fórum o que diminuiu as restrições (**ficar de olho na próxima leitura do Discord**); **segue usando hook visual, "a parte mais importante do vídeo".** É o 2º hoje a dizer isso (o Marcelo, 12h21: "muitos vídeos meus sem HOOK dão uma flopada"), contra a 4c nova (sem hook visual, pelo tempo de produção). A leitura do Dia 2 (o nora93 com hook × o nora98 sem) decide; o K1 da `FILA` (o hook curto, de até ~3 s) é o meio-termo.
+- **Sugerido (pelo item 2b do método: o processo dele; uma mensagem só; conta como enviada):**
+```
+boa, vou ficar de olho no forum entao
+pra eu entender teu processo:
+1- nas contas novas vc aquece quantos dias ou videos antes de voltar com os de venda?
+2- teu hook visual hj tem quantos segundos? a avatar ja aparece nele ou é só a ação/objeto?
+```
