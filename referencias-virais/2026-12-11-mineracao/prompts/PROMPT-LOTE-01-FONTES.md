@@ -64,21 +64,21 @@ pedido: o aluno: "mandar todos os perfis que eu sigo"; o lote de 20 é meu.
 doc: Para cada perfil:
 doc: 1. Abra instagram.com/NOME-DO-PERFIL/reels/
 doc: 2. Anote os seguidores, como aparecem no topo do perfil.
-doc: 3. Na grade de Reels, deixe de fora os fixados (os que têm o ícone de alfinete). Anote as views (o número em cima de cada miniatura) dos 12 Reels mais recentes e calcule a mediana. Esse é o normal_12. Com menos de 12 Reels, use os que tiver.
-doc: 4. Abra os Reels um a um, do mais novo para o mais antigo, e pare no primeiro com mais de 2 dias. De cada Reel de até 2 dias, anote:
+doc: 3. Abra primeiro o Reel mais recente (sem os fixados). Se ele tiver mais de 2 dias, faça uma linha só, com o link vazio e a idade "sem recente", e siga para o próximo perfil, sem fazer os passos 4 e 5.
+doc: 4. Na grade de Reels, deixe de fora os fixados (os que têm o ícone de alfinete). Anote as views (o número em cima de cada miniatura) dos 12 Reels mais recentes e calcule a mediana. Esse é o normal_12. Com menos de 12 Reels, use os que tiver.
+doc: 5. Abra os Reels um a um, do mais novo para o mais antigo, e pare no primeiro com mais de 2 dias. De cada Reel de até 2 dias, anote:
 doc: - o link do Reel;
 doc: - a idade como o Instagram mostra (como 5 h, 1 d, 2 d);
 doc: - as views, da miniatura na grade;
 doc: - as curtidas, os comentários, os compartilhamentos, os salvos e os reposts, só os que aparecerem; o que não aparecer fica vazio (não invente e não estime);
 doc: - o áudio (o nome embaixo do perfil: "Áudio original" ou a música);
 doc: - a legenda: as 15 primeiras palavras, numa linha só, sem ponto e vírgula.
-doc: 5. Perfil sem Reel de até 2 dias: uma linha só, com o link vazio e a idade "sem recente".
 doc: 6. Perfil que não abrir (página indisponível ou apagada): uma linha só, com o link vazio e a idade "não abre", e siga para o próximo.
 fonte: ferramentas-painel/mineracao/regua_v3.py
 trecho: - idade como o Insta mostra: "5 h", "1 d", "2 d" (ou "5 horas", "1 dia", "2 dias");
 trecho: - normal_12: a mediana das views dos 12 Reels mais recentes da conta, sem os fixados.
 trecho: return set(re.findall(r"[a-záéíóúãõâêôçñ']+", (leg or '').lower())[:15])
-pedido: o aluno, 11/12 ~17h55: a idade ("se fazia 2 dias, se fazia 1 dia, ou… tantas horas"), as views, "curtida, comentário, compartilhamento, salvo e repost, se tiver" e "o link do vídeo"; o normal_12 é o da régua v3 (a conta grande, "a conta do Felps… 2 milhões de seguidores"); a legenda e o áudio, para a receita da maioria e os sons; o perfil que não abre: o export de 11/12 tem 113 seguidos e o aluno vê 85 no perfil (contas apagadas ou desativadas).
+pedido: o aluno, 11/12 ~17h55: a idade ("se fazia 2 dias, se fazia 1 dia, ou… tantas horas"), as views, "curtida, comentário, compartilhamento, salvo e repost, se tiver" e "o link do vídeo"; o normal_12 é o da régua v3 (a conta grande, "a conta do Felps… 2 milhões de seguidores"); a legenda e o áudio, para a receita da maioria e os sons; o perfil parado sai logo no 1º Reel (o aluno, ~18h55: "parei de seguir porque já não posta mais vídeo… 4, 5 dias, 1 semana, 2 semanas que não posta"); o perfil que não abre: o export de 11/12 tem 113 seguidos e o aluno vê 85 no perfil (contas apagadas ou desativadas).
 
 ## a tabela
 doc: No fim, entregue tudo num arquivo markdown chamado mineracao-lote-01.md, com uma tabela de texto dentro de um bloco de código, separada por ponto e vírgula, uma linha por Reel, com este cabeçalho:
