@@ -2585,3 +2585,13 @@ mt obrigado livia, isso clareou demais
 o de pegar só viral de até 2 dias eu nao fazia, vou mudar isso agora
 2 coisas pra eu entender teu processo: vc roda quantas paginas/perfis hj? e tua avatar é como (idade mais ou menos, estilo)?
 ```
+
+## RECEBIDO e SUGERIDO (11/12/2026 ~17h15; DM do Evair, 11/12 17h12, colada em texto pelo aluno)
+- **Enviado (17h09):** a volta sugerida de ~17h10, igual (em 2 mensagens).
+- **Recebido:** "de todas as 6 troquei somente de 1 pagina... **teve pagina que começou a engatar depois de uns 70 videos**.... mas **das 6 só 3 vende**, ainda nao troquei porque as que estava na mira pra trocar começou a pegar umas views ai deixei por enquanto".
+- **O que fica (relato de 1 pessoa, regra 1.9):** paciência com a Página (uma engatou com ~70 vídeos), contra a régua rápida do Herick (3 vídeos abaixo de 100). Com a mesma copy nas 6 e avatares diferentes, **só 3 vendem**: a diferença entre as que vendem e as que não vendem está na avatar ou na Página, não na copy. É a pergunta que responde à dúvida do aluno sobre a avatar.
+- **Sugerido (pelo item 2b do método; uma mensagem só; conta como enviada):**
+```
+70 videos, paciencia de monge kkk
+e como é a mesma copy nas 6, o que as 3 que vendem tem de diferente das outras 3? a avatar, o cenario ou o horario?
+```
