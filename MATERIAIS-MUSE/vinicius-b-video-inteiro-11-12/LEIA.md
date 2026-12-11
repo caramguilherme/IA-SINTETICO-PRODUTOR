@@ -2,7 +2,7 @@
 
 **O que veio (~19h):** o print e o texto da DM do Vinicius B (17º do ranking da Appyon; escreveu o guia do Muse do fórum, `MATERIAIS-MUSE/LEIA.md`), colados pelo aluno sem palavras dele: `prompt-colado-parcial.md` e `print-dm-vinicius-b-11-12-1757.png`.
 
-**O prompt inteiro chegou às ~19h05** (o `message.txt` mandado pelo aluno, sem palavras): `original/message.txt`, 240 linhas, guardado igual. O `prompt-colado-parcial.md` fica como o 1º colado.
+**O prompt inteiro chegou às ~19h** (o `message.txt` mandado pelo aluno, sem palavras): `original/message.txt`, 240 linhas, guardado igual. O `prompt-colado-parcial.md` fica como o 1º colado.
 
 **O que serve para a Nora:**
 1. **A estrutura da mensagem:** um cabeçalho (avatar, imagem do 1º quadro, ID da voz, idioma, "One complete vertical 9:16 Reel"), os "locks" (o visual e o cenário, as mãos e os objetos, os olhos, a voz canônica repetida em todo take) e os takes. É o mesmo caminho do PDF do Gustavo (1 mensagem por cena) e da página do nora93 sem a Central (10/12), mas o vídeo inteiro de uma vez.
