@@ -2817,3 +2817,15 @@ e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando s
 - **Recebido:** "Mano, quando uma copy vende, **repete ela até, sei lá, mano, tem que parar de vender**. Mano, em questão de avatar que mais vende, mano, não tem muito disso aí… **tem vários avatares que vendem bem, mano. Mais velho, mais jovem, meia idade, homem, mulher, branco, preto, azul, tudo.**"
 - **O que fica (relato de 1 pessoa, regra 1.9):** repete a copy que vende até parar de vender (o Vitor diz o mesmo: "até saturar"); e não há um tipo de avatar que venda (o mesmo que o quadro de 11/12 ~17h55 mostrou: 3 do top com avatar mais velha ou comum, 3 com jovem e bonita). **Fecha a pergunta da avatar com o top:** o tipo não decide; vende a avatar que roda com a copy que já vende, em volume (o Allan: valida com venda).
 - **Sem volta por ora:** ele já respondeu às 2 perguntas e disse que é a última; só um "valeu demais mano, ajudou mt" se o aluno quiser.
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h; DM do gustavintrem, 4º da Appyon no mês, 11/12 22h01, colada pelo aluno)
+- **Enviado:** a 1ª DM ("vi no forum que vc tb usa o muse… meu maior gargalo hj é produção… como vc organiza pra produzir no muse? quantos videos por dia… parabéns pelo top 4").
+- **Recebido (22h01):** "mano **no muse eu so faço gancho** kkk / **visual** / **eu uso heygen ate hj** / **a qualidade eh inferior, mas como ta dando certo eu to mantendo** / … quero começar ainda a fazer os video nele, mas to de viajem…".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o 4º do mês faz **o gancho visual no Muse e a fala no HeyGen**, com qualidade mais baixa, porque vende. Na Nora, o gancho visual saiu em 11/12 (a 4c: demorava a gerar); ele mostra que o gancho visual segue no topo, e que a qualidade da fala não é o que decide.
+- **Sugerido (o processo dele e o aquecimento; uma mensagem só; conta como enviada):**
+```
+que massa, gancho visual no muse e a fala no heygen, faz sentido
+esse gancho visual dura quantos segundos antes dela começar a falar?
+quantos videos por dia vc posta, e em quantas contas?
+e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta ou outros, mais curtos?
+```
