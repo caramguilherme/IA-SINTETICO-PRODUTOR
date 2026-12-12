@@ -2981,3 +2981,16 @@ entendi, então foi o "comente x pra ganhar y" que pegou, faz sentido com o que 
 massa esse da dm com o alfabeto e os numeros, não sabia, assim qualquer resposta dispara
 nas 3 que sobraram, hoje vc ta testando o que no cta?
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~10h10; DM do th, 12/12 09h49 a 09h53, colada pelo aluno)
+- **Enviado (09h49 a 09h53):** a explicação do aquecimento; "eu postaria 3 /3 / 4… 3 dias, 10 videos"; "vc aqueceu?…"; "como vc criou esses avatar?".
+- **Recebido:** "eu tinha treinando um gpt pro la / jogava a copy e ele remodelava / eu joguei todos os conteudos do iohran / mas agr deixei de lado esse projeto / to copiando / mudando avatar ambiente roupa"; "acho quue vou fazer da soma chaya / pq e video curto"; "so na duvida de avatar / to com um arsenal aqui de blueprint… se faço mais velha"; "crii pagina no fb ontem… segunda quero comerçar"; "no começo usava aquela ferramenta do gustavo / ai depois pegava ref no pinterest mesmo / e so mudava alguns traços".
+- **O que fica:** ele largou a copy "remodelada" pelo GPT com as aulas do Iorhan e agora copia, mudando a avatar, o ambiente e a roupa; vai aquecer com os vídeos curtos da @soma_chhaya; cria as avatares de referência do Pinterest, mudando traços (o mesmo caminho do Felps, `FATOS`, 10/11).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+sobre a avatar, o que o pessoal do top falou é que o tipo não decide, vende novo, velho, homem, mulher
+o que eles fazem é rodar a mesma copy em avatar diferente e ver qual vende
+como vc tem 2 contas, faz uma mais velha numa e uma mais nova na outra, com a mesma copy, ai a venda te mostra
+aqui no face, a minha (uns 40) puxou 85% de publico 45+, então a mais velha conversa bem com quem compra
+e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o felps me deu tb
+```
