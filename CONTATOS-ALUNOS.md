@@ -2904,3 +2904,17 @@ vi tb tua pergunta no chat sobre o cta de engajamento depois das suspensões, aq
 hoje vc pede o que no cta do face? e quantas paginas e videos por dia vc roda?
 ```
 - **Fica para depois (sem registro nosso):** Dudu Moletta (11º no total), Canuto (22º no total, 47º no mês), Maraisa e Bruno primeiro.
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h40; DM do th, 12/12 09h13 a 09h17, colada pelo aluno)
+- **Enviado (09h11 a 09h13):** a volta de ~09h20 (repetir o que pegou, o viral de até 2 dias, o tipo de avatar não importa, os 10 vídeos abaixo de 200).
+- **Recebido:** "acho q ja vou trocar / pq eu repeti / e n deu nada / e esse de 1k so indiano / … criei outra conta tbmm / tava s com 1 / so quero meus 10kzin".
+- **O que fica:** ele já repetiu o de 1k e a view era da Índia; troca a avatar e abriu a 2ª conta. A volta: apoiar a troca e passar o que o João Chubs (8º) faz contra a Índia.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+então faz sentido trocar mesmo, se o de 1k foi indiano não validou
+na conta nova, uma dica que o joão chubs (top 10) me passou contra indiano:
+bloquear os indianos que curtem ou seguem, poucos por dia
+hashtag americana tipo #usreels #godblessamerica
+e bandeira dos eua, uk ou australia no cenario
+bora pros 10k mano, vamo junto
+```
