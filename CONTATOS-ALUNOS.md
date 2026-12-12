@@ -2957,3 +2957,16 @@ e tu, como ta remodelando a copy? usa os prompts do iorhan, outra ia, ou na mão
 muda o que nela, só o gancho ou mexe no corpo tb?
 e qual foi a dica do vitor que mais fez diferença pra ti?
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~10h; DM do th, 12/12 09h46 e 09h47, colada pelo aluno)
+- **Enviado (09h42 a 09h46):** as 2 mensagens sugeridas de ~09h55 (sem os nomes do Evair, do Allan e do gustavintrem) e, do aluno: "to com dificuldade em copy… hook visual eu to quase desistindo de fazer / demora pra gerar, e ja ta saturado pq todo mundo usa"; "o vitor falou que foi ele que fez o da cruz com saliva no umbigo / e eu vi o felps usando".
+- **Recebido:** "**o vitor falo para literalmete copiar e colar / no começo / ate sair as priemiras vendas / se uma copy q vc pegou deu muito certo / ai remodela ela / muda gancho / muda cta / mas mantem a ideia do body**"; "os cara tem mais maregm de teste… pq ja vende todo dia"; "no aquecimento de conta nçao entendi" (o trecho do aquecimento).
+- **O que fica:** o Vitor Kretzer (top 20), pelo th: copiar e colar a copy até as primeiras vendas; depois, na que deu certo, mudar o gancho e o CTA e manter o corpo. É a regra 3.1b (12/12) e a régua do Allan.
+- **Sugerido (a explicação do aquecimento; uma mensagem só; conta como enviada):**
+```
+foi isso que o vitor falou pra mim tb, copiar igual ate vender, depois mexe no gancho e no cta
+sobre o aquecimento, é quando vc cria conta nova, antes de começar a postar video de venda (com cta pro story):
+1º jeito: uns 15 videos copiando o conteudo viral de influencer do nicho, tipo a soma chhaya, só pra conta ganhar view e seguidor
+2º jeito: 3 dias só rolando o feed, sem postar. dps 1 ou 2 dias de video de venda sem o cta. quando 1 ou 2 passam de 100 views, começa a venda de verdade, com cta
+nas tuas 2 contas novas da pra usar um dos dois
+```
