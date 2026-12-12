@@ -1,0 +1,8 @@
+# dia-1212: o vídeo inteiro numa mensagem ao Muse (o teste P1 da FILA)
+
+**O pedido do aluno (11/12 ~21h15, ao "Monto esse modelo para a Nora e testamos num aquecimento?"):** "Montar o modelo".
+
+- **O gerador:** `muse_video_inteiro.py NORAAQ06` lê o PACOTE do painel (a cena do LIVRE, o perfil de voz sem suspiro, a consistência de voz, as falas e a movimentação de cada take) e monta a mensagem no molde do Vinicius B (`MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/`): o cabeçalho, as travas (cena, personagem, mãos e objetos, olhos, voz), a direção, os blocos (a fala igual + a direção), as proibições e a execução (o T01 primeiro, depois sozinho; parar no 429; juntar cortando só o começo e o fim de cada take; conferir a fala pela transcrição; refazer só o bloco com a fala errada ou com erro grosseiro de imagem; entregar o `<nn>-montado.mp4`).
+- **O que mudei do molde dele:** a voz é a da Nora sem suspiro (10.14 d), e não "subtly breathy"; o refazer também vale para o erro grosseiro de imagem (outro rosto, dedos a mais, objeto que aparece, some ou troca de mão; a 10.15), e não só para a fala; a fala igual de outro take (a versão do Face) não vai de novo.
+- **A trava:** nenhum bloco acima de 22 palavras (a 10.13); a mensagem passa pela 1.9b (`<nn>-video-inteiro-FONTES.md`, a região gerada) e o painel de origem pelo `conferir-painel.js`.
+- **O 1º teste: o aq06** (`noraaq06-video-inteiro.md` e a página https://claude.ai/artifact/6rZUXXcqH3DKywzbFDSqod, slug `2f6926b5-9833-44aa-a81a-1843ee26b3b8`): 5 takes, 80 palavras (o T06 do Face é a mesma fala do T01). A medida: o tempo do aluno, da imagem ao montado, contra o de hoje, e quantos blocos o Muse refez.
