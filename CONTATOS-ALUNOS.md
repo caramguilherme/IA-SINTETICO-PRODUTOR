@@ -2838,3 +2838,14 @@ e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando s
 caraca vini, valeu demais mesmo, vou ativar aqui e te conto como foi
 só ficou uma que acho que passou batido: quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta, ou outros, mais curtos? quantos antes do 1º de venda?
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h15; DM do Maycon Douglas, 11/12 20h35 e 20h41, colada pelo aluno)
+- **Enviado (11/12 16h51):** "boa, 700 ja é outro patamar / quando vc troca o avatar, cria uma pagina nova pra ele ou troca na mesma? / e quantos videos vc da pro avatar antes de decidir trocar? / e outra, tua avatar que mais vende é como?…".
+- **Recebido:** (20h35) "**Não descarto conta até testar mais formatos e avatar geralmente é 10 videos se continuar abaixo dos 200 descarto o avatar** e faço novos testes."; (20h41) "**Já vendi bem com avatar mulher, homen, velha, nao tem um estilo de avatar específico que vende bem** vc precisa testar a sua conta… **a roupa é a coisa que eu menos me importo só vou me importar se viralizou ai eu vou fazendo testes de cenário e roupa pra ver se consigo escalar mais com aquele video** / É só vc perceber pelos afiliados que roda no insta ou face um avatar diferente do outro".
+- **O que fica (relato de 1 pessoa, regra 1.9):** a régua dele é 10 vídeos por avatar: abaixo de 200, troca a avatar (a conta fica, e testa outros formatos antes de descartar a conta); o tipo de avatar não decide (o 3º a dizer isso, com o briza e o quadro de 11/12); a roupa e o cenário só entram para escalar o vídeo que já viralizou.
+- **Sugerido (o processo dele e o aquecimento; uma mensagem só; conta como enviada):**
+```
+faz sentido mano, 10 videos e a regua dos 200, vou usar
+quando um video viraliza, como vc escala ele? repete a mesma copy em outro cenario/roupa no mesmo dia, ou nos dias seguintes?
+e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta ou outros, mais curtos?
+```
