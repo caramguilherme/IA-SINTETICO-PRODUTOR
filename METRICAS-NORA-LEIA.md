@@ -1970,3 +1970,6 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **790 views** (o 2º aquecimento do Insta, atrás do aq09 com 1.221), 5 follows, 50 curtidas, 9 comentários, 7 salvos, 4 compartilhamentos; 41% aos 3 s, 22% aos 8 s, 15% aos 15 s (ler_curva: forma HOOK); skip 61,2%; 45+ 57,7%.
 - **Os EUA em 18,6%**, o dobro do aq09 (9,3%, postado às 18h08); a Índia segue em 1º (41,6%). Confirma no Insta: a noite traz mais EUA. No Face foi o contrário (o aq04 da noite travou em 71; o aq09 de dia, 773).
 - **A leitura:** no Insta, o aquecimento curto distribui de noite também (790); a venda é que fica na faixa de ~93 a 186. No Face, a noite travou nesta semana. Proposta: no Face, um post de dia; no Insta, a noite segue.
+
+## 11/12/2026 ~21h25: o 1º comentário na pergunta de escolha (o aq05 do Face)
+- O print do aluno (21h25, o Messenger da Página): a Kathleen Gunell comentou **"Luck"** no aq05 do Face (a pergunta "love, peace or luck", a 4.1 nova; 16h40 de hoje); o Face abriu um chat que some em 7 dias se a Página não escrever. **O que fazer:** responder só em público, sem link (o aquecimento não leva link nem comentário da Página), e não abrir o chat (os directs seguem parados desde 13/11; e o "comente e receba" no Face é o que suspendeu Páginas por engajamento não autêntico, a 42ª leitura).
