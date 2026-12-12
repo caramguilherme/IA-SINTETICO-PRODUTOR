@@ -19,7 +19,7 @@ O que mudou da v2 (o aluno, 11/12 ~17h55: "deixar ele um pouco mais difícil de 
 2. Engajamento: 2 números ótimos entre compartilhamentos, comentários e salvos para baixar
    (na v2, 1 bastava); com 1 só visível, ele ótimo e 10x o normal.
 3. No máximo 2 por conta e, no total, só os N mais fortes (15 por padrão; o aluno, 11/12 ~18h30: "pode deixar 15 vídeos no máximo"); o resto vira "talvez".
-4. A mesma legenda em outra conta (a receita da maioria) soma na força e desempata.
+4. A mesma legenda em outra conta soma 0,5 na força e só desempata (na web a legenda é quase sempre o CTA e as hashtags).
 """
 import csv, re, sys, statistics
 
@@ -188,9 +188,8 @@ def main():
                 break
     for a in res:
         if a['same'] and a['v'] in ('baixar', 'talvez'):
-            a['forca'] += 1
-            if a['v'] == 'talvez' and 'só 1 número forte' in a['mot']:
-                a['v'], a['mot'] = 'baixar', a['mot'] + '; sobe: a mesma legenda em outra conta'
+            a['forca'] += 0.5  # só desempata: na web, a legenda do nicho é quase sempre o CTA e as hashtags
+            # (11/12, lote 03: "Check out my Stories right now…" em 2 contas), e não o roteiro; não sobe o "talvez"
     bons = sorted([a for a in res if a['v'] == 'baixar'], key=lambda a: -a['forca'])
     por_conta, final = {}, []
     for a in bons:
