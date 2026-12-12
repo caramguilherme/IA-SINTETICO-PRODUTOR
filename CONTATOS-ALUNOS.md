@@ -2872,3 +2872,14 @@ então antes de trocar o teu, eu repetiria o de 1k umas vezes
 boa, a soma eu ja acompanho, inclusive ja modelei uns dela
 quais sao essas 2 que vc acompanha? coloco na minha mineração tb
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h30; DM da Lívia, 11/12 18h01 e 18h02, colada pelo aluno)
+- **Enviado (17h46):** a volta sugerida de ~17h50 (o que postou depois do 1º vídeo bom; o que é "dando bom").
+- **Recebido:** (18h01) "eu nn fiz mt isso, mas deveria e to fazendo agora, mas basicamente seria **variar figurino, cenário, hook visual parecido, hook visual novo com mesma copy, falar o hook com palavras parecidas**, coisas assim"; (18h02) "**pra mim, dar bom é vender** / ai eu tento identificar mais ou menos pelas views qual q vendeu".
+- **O que fica (relato de 1 pessoa, regra 1.9):** a variação do vídeo que vendeu mexe na roupa, no cenário e no gancho (o visual parecido ou novo, o gancho falado com outras palavras), com a mesma copy; o critério é a venda (o mesmo que o Allan), lida pelas views do vídeo que vendeu.
+- **Sugerido (o item 2c; uma mensagem só; conta como enviada):**
+```
+perfeito, vender é a regua, vou pensar assim tb
+ultima pra nao te encher kkk: quando vcs abriram os 2 perfis, como foi o aquecimento?
+eram os videos de venda trocando só o cta, ou outros, tipo copiando influencer do nicho? quantos antes do 1º de venda?
+```
