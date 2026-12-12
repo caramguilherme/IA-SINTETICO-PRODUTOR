@@ -4,6 +4,14 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra.
 
 **Branch com tudo:** `claude/lucid-planck-zz5ob8` do repositório `caramguilherme/ia-sintetico-produtor`. A `main` foi igualada a ela em 04/12 ~15h, com o ok do aluno; mesmo assim, a sessão nova traz a branch, como abaixo, para pegar o que veio depois. **Se o clone for raso** (`git rev-parse --is-shallow-repository` dá `true`), a `main` e a branch parecem não ter ancestral comum: antes de comparar as 2, `git fetch --unshallow origin claude/lucid-planck-zz5ob8`.
 
+## 0-AGORA-1212 (12/12 ~09h05: a contatocaram pode sair; a conta que entrar continua daqui, antes de tudo)
+1. `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`; ler o `CLAUDE.md` inteiro (o diário de 11 e 12/12) e este arquivo.
+2. **Os links desta conta (contatocaram) só abrem logados nela.** Na conta nova, os painéis que forem usados se publicam de novo (o arquivo `PAINEL-*.html` da raiz, com `publish_files`): o nora94 ao nora97, o aq03, o aq06 ao aq08; e a página do vídeo inteiro do aq06 (`ferramentas-painel/dia-1112/noraaq06-video-inteiro.html`). O dashboard daqui (versão 60, 217 linhas) não abre lá: recriar pelo `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
+3. **O que foi ao ar:** o último post é o aq05 (11/12 16h40). O nora94 não saiu; é o próximo de venda (o story dele no painel). A decisão em aberto: voltar à copy do nora98 (a que mais se repete) até a avatar nova vender (o Allan, 12/12), ou seguir o plano do Muse.
+4. **A mineração de 11/12** (`referencias-virais/2026-12-11-mineracao/LEIA.md`): os lotes 01 a 03 rodados (9 para baixar, `RESULTADO-LOTES-01-03.md`); faltam o 04 e o 05 (`prompts/PROMPT-LOTE-04.md` e `05`), no jeito econômico (~14% do limite de 5 h por lote).
+5. **O vídeo inteiro no Muse** (`ferramentas-painel/dia-1112/LEIA.md`): o aq06 pronto para o teste; a ativação do Muse do Vinicius B (`MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/`) fica para depois (o aluno: "Depois").
+6. **Os contatos:** as voltas sugeridas de 11 e 12/12 no fim do `CONTATOS-ALUNOS.md` (o método 2b e 2c: o processo deles e o aquecimento das contas novas).
+
 ## 0-AGORA-0912b (09/12 ~15h30: a contatocaram assumiu; os 12 painéis que faltam publicados nela; valem estes links)
 
 O aluno: "continuar aqui". A branch já estava em dia. Os links da tiklojinhodogui dão "not found" nesta conta; os 12 painéis que ainda não foram ao ar (o nora93 ao nora98 e o aq03 ao aq08) foram gerados de novo pelo `build_muse_0812.py` (sem diferença no git), passaram nas 2 travas ("ERR: nenhum" e "falha: false") e foram publicados aqui. O nora92 e o aq09 já foram ao ar e não foram republicados. Para republicar no mesmo link: `publish_files` com o slug daqui e o `base_version` do `get_artifact`. O resto do que espera o aluno segue na seção 0-AGORA-0912 abaixo.
