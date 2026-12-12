@@ -197,3 +197,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `referencias-virais/2026-12-11-mineracao/` (11/12/2026): a mineração pela extensão do Chrome; a lista dos 90 perfis do nicho seguidos no Insta de mineração e os 5 prompts por lote (conferidos pela 1.9b). O `LEIA.md` da pasta diz a ordem.
 - `MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/` (11/12/2026): o prompt do Vinicius B para o Muse devolver o vídeo inteiro (parcial: falta o `message.txt` inteiro) e o print da DM. Lido pelo assunto (produção no Muse).
 - `ferramentas-painel/dia-1112/` (11/12/2026): o vídeo inteiro numa mensagem ao Muse (o gerador e o 1º teste, o aq06). O `LEIA.md` da pasta explica.
+- `MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/original/ativacao-muse-zerada-v3.txt` e `gpt-master-zerado.txt` (12/12/2026): a ativação do Muse e o "GPT master" do Vinicius B; o que serve no `LEIA.md` da pasta.

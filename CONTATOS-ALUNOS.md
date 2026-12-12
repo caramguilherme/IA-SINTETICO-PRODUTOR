@@ -2829,3 +2829,12 @@ esse gancho visual dura quantos segundos antes dela começar a falar?
 quantos videos por dia vc posta, e em quantas contas?
 e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta ou outros, mais curtos?
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h; DM do Vinicius B, 11/12 20h35 e 20h50, colada pelo aluno)
+- **Enviado:** a volta sugerida de ~19h (o GPT treinado; o aquecimento), com "quantos posta antes do 1º de venda? uns 10?".
+- **Recebido:** "ele tem mais umas coisinhas / te mandar aq tudo oq tenho atualizado pra vc ativar / isso é pro Muse" (a ativação V3, 31 KB) e "isso aqui vc manda pra um chatgpt ZERADO" (o AI VIDEO PRODUCTION MASTER, 32 KB). Guardados em `MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/original/`. **O aquecimento ficou sem resposta.**
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+caraca vini, valeu demais mesmo, vou ativar aqui e te conto como foi
+só ficou uma que acho que passou batido: quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta, ou outros, mais curtos? quantos antes do 1º de venda?
+```
