@@ -1,4 +1,4 @@
-# dia-1212: o vídeo inteiro numa mensagem ao Muse (o teste P1 da FILA)
+# dia-1112: o vídeo inteiro numa mensagem ao Muse (o teste P1 da FILA)
 
 **O pedido do aluno (11/12 ~21h15, ao "Monto esse modelo para a Nora e testamos num aquecimento?"):** "Montar o modelo".
 

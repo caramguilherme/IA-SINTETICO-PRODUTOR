@@ -196,4 +196,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `ferramentas-painel/mineracao/regua_v3.py` e `PROMPT-EXTENSAO-CHROME.md` (com o `-FONTES.md`) (11/12/2026): a mineração pela extensão do Claude no Chrome (o Insta de mineração) e a régua v3, mais difícil de passar (5x o normal da conta, 2 números fortes, no máximo 15); o detalhe no `ferramentas-painel/mineracao/LEIA.md`.
 - `referencias-virais/2026-12-11-mineracao/` (11/12/2026): a mineração pela extensão do Chrome; a lista dos 90 perfis do nicho seguidos no Insta de mineração e os 5 prompts por lote (conferidos pela 1.9b). O `LEIA.md` da pasta diz a ordem.
 - `MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/` (11/12/2026): o prompt do Vinicius B para o Muse devolver o vídeo inteiro (parcial: falta o `message.txt` inteiro) e o print da DM. Lido pelo assunto (produção no Muse).
-- `ferramentas-painel/dia-1212/` (12/12/2026): o vídeo inteiro numa mensagem ao Muse (o gerador e o 1º teste, o aq06). O `LEIA.md` da pasta explica.
+- `ferramentas-painel/dia-1112/` (11/12/2026): o vídeo inteiro numa mensagem ao Muse (o gerador e o 1º teste, o aq06). O `LEIA.md` da pasta explica.
