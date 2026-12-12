@@ -9,6 +9,8 @@ conta;seguidores;normal_12;link;idade;views;curtidas;comentarios;compartilhament
 - idade como o Insta mostra: "5 h", "1 d", "2 d" (ou "5 horas", "1 dia", "2 dias");
 - os números como aparecem: "1,2 mi", "45,3 mil", "12.4K", "3M", "830"; vazio = o post não mostra;
 - normal_12: a mediana das views dos 12 Reels mais recentes da conta, sem os fixados.
+- a extensão abre só os destaques da grade: pelo menos 3x o normal_12 e pelo menos 15 mil views
+  (11/12 ~22h, para gastar menos; o que esta régua pede para baixar, 5x e 30 mil × 0,5 a 1, fica sempre dentro).
 
 O que mudou da v2 (o aluno, 11/12 ~17h55: "deixar ele um pouco mais difícil de passar";
 "a conta do Felps… 2 milhões de seguidores. Não vai ter vídeo com 2 milhões de views"):
@@ -162,8 +164,10 @@ def main():
                 cab = [c.lower() for c in r]; continue
             if cab and any(r):
                 linhas.append(dict(zip(cab, r + [''] * (len(cab) - len(r)))))
-    nao_abre = sorted({r['conta'] for r in linhas if not r.get('link') and 'abre' in r.get('idade', '').lower()})
-    sem_recente = sorted({r['conta'] for r in linhas if not r.get('link') and r['conta'] not in nao_abre})
+    sem_link = {}
+    for r in linhas:
+        if not r.get('link'):
+            sem_link.setdefault(r.get('idade', '') or 'sem idade', set()).add(r['conta'])
     _vistos = set()
     linhas = [r for r in linhas if r.get('link') and not (r['link'] in _vistos or _vistos.add(r['link']))]
     res = []
@@ -211,10 +215,8 @@ def main():
         for a in tal:
             print(f"- @{a['r']['conta'].lstrip('@')} · {fmt(a['info']['V'])} views · força {a['forca']:.1f} · {a['mot']} · {a['r']['link']}")
     nao = [a for a in res if a['v'] == 'nao']
-    if nao_abre:
-        print(f'\n## Não abriram: {len(nao_abre)} perfis ({", ".join(nao_abre)})')
-    if sem_recente:
-        print(f'\n## Sem Reel de até 2 dias: {len(sem_recente)} perfis ({", ".join(sem_recente)})')
+    for idt, contas in sorted(sem_link.items()):
+        print(f'\n## Sem Reel para avaliar ("{idt}"): {len(contas)} perfis ({", ".join(sorted(contas))})')
     print(f'\n## Não: {len(nao)}')
     motivos = {}
     for a in nao:

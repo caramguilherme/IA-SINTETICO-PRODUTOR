@@ -22,10 +22,10 @@ Os perfis (um por linha; se a lista estiver vazia, abra o meu perfil, clique em 
 
 Para cada perfil:
 1. Abra instagram.com/NOME-DO-PERFIL/reels/
-2. Anote os seguidores, como aparecem no topo do perfil.
-3. Abra primeiro o Reel mais recente (sem os fixados). Se ele tiver mais de 2 dias, faça uma linha só, com o link vazio e a idade "sem recente", e siga para o próximo perfil, sem fazer os passos 4 e 5.
-4. Na grade de Reels, deixe de fora os fixados (os que têm o ícone de alfinete). Anote as views (o número em cima de cada miniatura) dos 12 Reels mais recentes e calcule a mediana. Esse é o normal_12. Com menos de 12 Reels, use os que tiver.
-5. Abra os Reels um a um, do mais novo para o mais antigo, e pare no primeiro com mais de 2 dias. De cada Reel de até 2 dias, anote:
+2. Sem abrir nenhum Reel, leia na página: os seguidores (no topo do perfil) e as views em cima das miniaturas dos 12 primeiros Reels da grade, deixando de fora os fixados (os que têm o ícone de alfinete). Prefira ler o texto da página e tire print só se o número não aparecer no texto.
+3. A mediana dessas views é o normal_12. Com menos de 12 Reels, use os que tiver.
+4. Destaques são só os Reels da grade com pelo menos 3 vezes o normal_12 e pelo menos 15 mil views. Sem nenhum destaque, faça uma linha só, com o link vazio e a idade "sem destaque", e siga para o próximo perfil.
+5. Abra só os destaques, do mais novo para o mais antigo. Se um destaque tiver mais de 2 dias, deixe ele de fora e siga para o próximo perfil. De cada destaque de até 2 dias, anote:
    - o link do Reel;
    - a idade como o Instagram mostra (como 5 h, 1 d, 2 d);
    - as views, da miniatura na grade;
@@ -42,3 +42,5 @@ Os números exatamente como o Instagram mostra (como 45,3 mil, 1,2 mi ou 830): n
 <!-- COLAR: fim -->
 
 **Os lotes (o aluno, 11/12 ~18h15: "depois eu vou te mandar todos os perfis que eu sigo, pra daí você separar em cada prompt… e aí no caso a extensão ela vai devolver em arquivo markdown"):** quando a lista chegar, o `montar_lotes.py` divide os perfis em lotes de 20 e grava um prompt por lote (o `NN` vira o número do lote, e a lista entra no lugar do `[COLE AQUI OS PERFIS]`). **Depois:** mandar aqui o `.md` de cada lote. Eu salvo em `referencias-virais/<data>-mineracao/tabela-extensao.csv`, rodo `python3 -I ferramentas-painel/mineracao/regua_v3.py <tabela> --top 15` e devolvo a lista (no máximo 15 para baixar, 2 por conta).
+
+**A versão econômica (o aluno, 11/12 ~22h: "o consumo de 5h ja ta em quase 50%, vamos precisar melhorar isso pra consumir menos"):** a extensão não abre mais todos os Reels de até 2 dias: lê só a grade (os seguidores e as views das 12 miniaturas, de preferência pelo texto da página), calcula o normal e abre só os destaques (3x o normal e 15 mil views ou mais). O que a régua v3 pede para baixar (5x o normal, 30 mil views, a metade até 12 h) está sempre dentro desse corte.

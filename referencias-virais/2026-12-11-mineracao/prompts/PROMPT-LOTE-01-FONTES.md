@@ -63,16 +63,22 @@ pedido: o aluno: "mandar todos os perfis que eu sigo"; o lote de 20 é meu.
 ## o passo a passo
 doc: Para cada perfil:
 doc: 1. Abra instagram.com/NOME-DO-PERFIL/reels/
-doc: 2. Anote os seguidores, como aparecem no topo do perfil.
-doc: 3. Abra primeiro o Reel mais recente (sem os fixados). Se ele tiver mais de 2 dias, faça uma linha só, com o link vazio e a idade "sem recente", e siga para o próximo perfil, sem fazer os passos 4 e 5.
-doc: 4. Na grade de Reels, deixe de fora os fixados (os que têm o ícone de alfinete). Anote as views (o número em cima de cada miniatura) dos 12 Reels mais recentes e calcule a mediana. Esse é o normal_12. Com menos de 12 Reels, use os que tiver.
-doc: 5. Abra os Reels um a um, do mais novo para o mais antigo, e pare no primeiro com mais de 2 dias. De cada Reel de até 2 dias, anote:
+doc: 2. Sem abrir nenhum Reel, leia na página: os seguidores (no topo do perfil) e as views em cima das miniaturas dos 12 primeiros Reels da grade, deixando de fora os fixados (os que têm o ícone de alfinete). Prefira ler o texto da página e tire print só se o número não aparecer no texto.
+doc: 3. A mediana dessas views é o normal_12. Com menos de 12 Reels, use os que tiver.
+doc: 4. Destaques são só os Reels da grade com pelo menos 3 vezes o normal_12 e pelo menos 15 mil views. Sem nenhum destaque, faça uma linha só, com o link vazio e a idade "sem destaque", e siga para o próximo perfil.
+doc: 5. Abra só os destaques, do mais novo para o mais antigo. Se um destaque tiver mais de 2 dias, deixe ele de fora e siga para o próximo perfil. De cada destaque de até 2 dias, anote:
 doc: - o link do Reel;
 doc: - a idade como o Instagram mostra (como 5 h, 1 d, 2 d);
 doc: - as views, da miniatura na grade;
 doc: - as curtidas, os comentários, os compartilhamentos, os salvos e os reposts, só os que aparecerem; o que não aparecer fica vazio (não invente e não estime);
 doc: - o áudio (o nome embaixo do perfil: "Áudio original" ou a música);
 doc: - a legenda: as 15 primeiras palavras, numa linha só, sem ponto e vírgula.
+fonte: ferramentas-painel/mineracao/regua_v3.py
+trecho: a extensão abre só os destaques da grade: pelo menos 3x o normal_12 e pelo menos 15 mil views
+trecho: - normal_12: a mediana das views dos 12 Reels mais recentes da conta, sem os fixados.
+trecho: return set(re.findall(r"[a-záéíóúãõâêôçñ']+", (leg or '').lower())[:15])
+trecho: - idade como o Insta mostra: "5 h", "1 d", "2 d" (ou "5 horas", "1 dia", "2 dias");
+pedido: o aluno, 11/12 ~22h: "vamos precisar melhorar isso pra consumir menos".
 doc: 6. Perfil que não abrir (página indisponível ou apagada): uma linha só, com o link vazio e a idade "não abre", e siga para o próximo.
 fonte: ferramentas-painel/mineracao/regua_v3.py
 trecho: - idade como o Insta mostra: "5 h", "1 d", "2 d" (ou "5 horas", "1 dia", "2 dias");

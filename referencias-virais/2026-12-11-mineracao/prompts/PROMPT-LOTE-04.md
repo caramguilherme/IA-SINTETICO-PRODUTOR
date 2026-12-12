@@ -28,10 +28,10 @@ mundoespiritualbrasil
 
 Para cada perfil:
 1. Abra instagram.com/NOME-DO-PERFIL/reels/
-2. Anote os seguidores, como aparecem no topo do perfil.
-3. Abra primeiro o Reel mais recente (sem os fixados). Se ele tiver mais de 2 dias, faça uma linha só, com o link vazio e a idade "sem recente", e siga para o próximo perfil, sem fazer os passos 4 e 5.
-4. Na grade de Reels, deixe de fora os fixados (os que têm o ícone de alfinete). Anote as views (o número em cima de cada miniatura) dos 12 Reels mais recentes e calcule a mediana. Esse é o normal_12. Com menos de 12 Reels, use os que tiver.
-5. Abra os Reels um a um, do mais novo para o mais antigo, e pare no primeiro com mais de 2 dias. De cada Reel de até 2 dias, anote:
+2. Sem abrir nenhum Reel, leia na página: os seguidores (no topo do perfil) e as views em cima das miniaturas dos 12 primeiros Reels da grade, deixando de fora os fixados (os que têm o ícone de alfinete). Prefira ler o texto da página e tire print só se o número não aparecer no texto.
+3. A mediana dessas views é o normal_12. Com menos de 12 Reels, use os que tiver.
+4. Destaques são só os Reels da grade com pelo menos 3 vezes o normal_12 e pelo menos 15 mil views. Sem nenhum destaque, faça uma linha só, com o link vazio e a idade "sem destaque", e siga para o próximo perfil.
+5. Abra só os destaques, do mais novo para o mais antigo. Se um destaque tiver mais de 2 dias, deixe ele de fora e siga para o próximo perfil. De cada destaque de até 2 dias, anote:
    - o link do Reel;
    - a idade como o Instagram mostra (como 5 h, 1 d, 2 d);
    - as views, da miniatura na grade;
