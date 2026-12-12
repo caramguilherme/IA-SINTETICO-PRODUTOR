@@ -2800,3 +2800,14 @@ quantas paginas/contas vc roda e quantos videos por dia?
 a copy vc modela de algum viral ou escreveu a tua?
 e no começo, os videos de aquecimento eram os de venda trocando só o cta, ou outros, mais curtos?
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h; DM do Allan Mayer, 12/12 00h15, colada pelo aluno)
+- **Enviado (11/12 12h34):** a volta com o resultado (a 1ª venda em 25/11, a avatar mais velha e a copy nova juntas; "mudar a avatar zera a validação?"; "quantos videos vc dá pra uma avatar nova antes de decidir se ela validou?").
+- **Recebido (00h15):** "sim mano, é isso. **Uma variavel por vez. Primeiro valida o avatar pra depois testar copy nova.** Não qeu seja impossivel acertar assim, mas é mais dificil / **sempre com venda mano** / **Ja tive avatar que viralizava muito mas não vendia**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** a avatar só está validada com venda, não com view. **Na Nora:** a avatar de ~40 (a folha v5, desde 04/12) ainda não vendeu, e a semana testa copy nova com ela (as 2 variáveis juntas). Pela régua dele, a avatar nova roda primeiro com a copy que já vende no mercado (o corpo A, o nora98) até a 1ª venda; a copy nova vem depois.
+- **Sugerido (o processo dele e o aquecimento; uma mensagem só; conta como enviada):**
+```
+faz total sentido, vou voltar com a copy viral na avatar nova até sair venda
+e se ela não vender, quantos videos (ou dias) vc dá antes de trocar?
+e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros, mais curtos?
+```
