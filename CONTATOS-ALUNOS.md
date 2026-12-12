@@ -2849,3 +2849,16 @@ faz sentido mano, 10 videos e a regua dos 200, vou usar
 quando um video viraliza, como vc escala ele? repete a mesma copy em outro cenario/roupa no mesmo dia, ou nos dias seguintes?
 e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta ou outros, mais curtos?
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h20; DM do th, 11/12 12h15 e 20h42, colada pelo aluno)
+- **Recebido:** (12h15) "nada / vou mudar o avatar / minha viwes tao horrives / pegando 100 views / postei uns 40 video"; (20h42, à pergunta da avatar) "ele tem uns 28 / mas teve ja teve video que pego 1k".
+- **O que fica:** o th está na mesma faixa da Nora (~100 views em ~40 vídeos) e não é do top; a volta divide o que os tops disseram em 11 e 12/12 (o tipo de avatar não decide; repetir o que pegou; modelar o viral de até 2 dias; a régua do Maycon, 10 vídeos abaixo de 200).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+esse de 1k vc repetiu? essa semana conversei com uns do top e todos falaram parecido:
+repetir o que pegou (mesma copy, troca só cenario/roupa) até parar de pegar
+pegar viral de no maximo 2 dias pra modelar
+e o tipo de avatar não importa tanto, vende homem, mulher, novo, velho
+o maycon usa 10 videos por avatar, se ficar abaixo de 200 troca
+então antes de trocar o teu, eu repetiria o de 1k umas vezes
+```
