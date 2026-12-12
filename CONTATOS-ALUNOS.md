@@ -2970,3 +2970,14 @@ sobre o aquecimento, é quando vc cria conta nova, antes de começar a postar vi
 2º jeito: 3 dias só rolando o feed, sem postar. dps 1 ou 2 dias de video de venda sem o cta. quando 1 ou 2 passam de 100 views, começa a venda de verdade, com cta
 nas tuas 2 contas novas da pra usar um dos dois
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~10h05; DM da Maraisa Pinheiro, 12/12 09h40 e 09h41, colada pelo aluno)
+- **Enviado (09h32 e 09h33):** a volta sugerida de ~09h50, com "hj eu só roda 1 face e 1 insta, to tentando entender o jogo pra começar a criar mais contas".
+- **Recebido:** (09h40) "tava com **cta triplo de engajamento com beneficio, tipo: comente 222 pra quebrar esse bloqueio**...**dm automatica para qualquer palavra comentada, é so configurar pelas letras do alfabeto e os numeros, assim dispara para qualquer comentario**"; (09h41, sobre as 3 Páginas que sobraram) "tudo igual....só mudava o criativo".
+- **O que fica (relato de 1 pessoa, regra 1.9):** as Páginas dela caíram com o pedido de comentário em troca de um benefício ("comente 222 pra quebrar esse bloqueio"), o mesmo padrão das suspensões da 42ª leitura; as que sobraram não tinham nada diferente. **O truque da DM:** a automação com cada letra e cada número como palavra-chave dispara para qualquer comentário (serve para a pergunta de escolha, quando a DM do Face voltar).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+entendi, então foi o "comente x pra ganhar y" que pegou, faz sentido com o que vi no chat
+massa esse da dm com o alfabeto e os numeros, não sabia, assim qualquer resposta dispara
+nas 3 que sobraram, hoje vc ta testando o que no cta?
+```
