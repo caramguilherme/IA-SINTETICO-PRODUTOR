@@ -2923,3 +2923,17 @@ bora pros 10k mano, vamo junto
 - **Enviado (09h17):** a volta sugerida de ~09h30 (o aquecimento), com "uns 10 antes ou menos/mais?".
 - **Recebido:** "acho que a gnt nn é mt parâmetro pro aquecimento… **a gnt fez os 3 dias aquecendo sem postar, dps fizemos um/dois dias fazendo videos de venda mas sem o cta, se tava pegando views 100+ (pelo menos 1 ou dois) já começamos a fazer vídeos de venda mesmo** / e sobre quantos antes da primeira venda… **hora que vc acertar um, ja vai vender e foi meio que do nada, tava tudo pegando poucas views e ai um estourou** / e se nn tiver acertado nada mesmo fazendo igual os virais em alguns dias (vai sobre seu feeling essa parte) eu trocaria avatar".
 - **O que fica (relato de 1 pessoa, regra 1.9):** o aquecimento dela: 3 dias só consumindo, 1 a 2 dias de vídeos de venda sem o CTA, e, com 1 ou 2 acima de 100 views, os vídeos de venda de verdade. O 2º jeito de aquecer que ouvimos (o Evair: ~15 copiando influencer do nicho). **Sem volta:** a conversa fechou bem; só um "valeu demais livia" se o aluno quiser.
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h50; DM da Maraisa Pinheiro, 12/12 09h26, colada pelo aluno)
+- **Enviado:** a 1ª DM sugerida às ~09h35, com "desculpa tanta pergunta, mas quero aprender e entender com quem ta tendo resultados pra conseguir destravar aqui".
+- **Recebido (09h26):** "e ta dando certo, o pessoal ta engajando ? / eu ainda não consegui resolver isso...na verdade **quase todas minhas paginas tomaram suspensão, sobraram apenas 3 e ficaram com pessima distribuição sem o cta de engajamento**...e ainda não consegui um meio termo que não viole as diretrizes e mantenha a distribuição / **atualmente 13 paginas no face e 2 insta** - 90$ dessa estrutura é nova, mas ainda to sem distribuição dos videos / **6 post por dia, copys diferentes**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** a suspensão por engajamento derrubou quase todas as Páginas dela; as 3 que ficaram, sem o CTA de engajamento, distribuem mal; a estrutura nova (13 Páginas, 2 Insta, 6 posts por dia com copys diferentes) ainda sem distribuição. Ninguém achou ainda o meio-termo no Face. Na Nora, a pergunta de escolha (desde 11/12) teve 1 comentário ("Luck", no aq05) e o Face segue abaixo de 100.
+- **Sugerido (a resposta honesta e o processo dela; uma mensagem só; conta como enviada):**
+```
+tudo bem sim!
+aqui ainda é cedo pra dizer, comecei ontem: teve comentario respondendo a pergunta, mas o face ainda ta fraco de view, não sei se é por causa disso
+que pena das paginas, 13 é estrutura demais pra cair
+antes da suspensão, teu cta era comentar uma palavra pra disparar a dm?
+e essas 3 que sobraram, tinham alguma coisa diferente das outras (perfil, idade da pagina, cta)?
+se eu descobrir um meio termo que funcione te conto
+```
