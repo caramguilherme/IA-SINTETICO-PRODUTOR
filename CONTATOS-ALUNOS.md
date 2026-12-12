@@ -2811,3 +2811,9 @@ faz total sentido, vou voltar com a copy viral na avatar nova até sair venda
 e se ela não vender, quantos videos (ou dias) vc dá antes de trocar?
 e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros, mais curtos?
 ```
+
+## RECEBIDO (12/12/2026 ~09h; áudio do briza de 11/12 23h21, 0:31, transcrito pelo aluno; o print em `MATERIAIS-PRINTS-DMS-11-12/briza-audio-11-12-2321.png`)
+- **Enviado (11/12 16h53):** "quando uma copy vende, vc fica repetindo ela por quantos dias até trocar? / e outra, tua avatar que mais vende é como?…".
+- **Recebido:** "Mano, quando uma copy vende, **repete ela até, sei lá, mano, tem que parar de vender**. Mano, em questão de avatar que mais vende, mano, não tem muito disso aí… **tem vários avatares que vendem bem, mano. Mais velho, mais jovem, meia idade, homem, mulher, branco, preto, azul, tudo.**"
+- **O que fica (relato de 1 pessoa, regra 1.9):** repete a copy que vende até parar de vender (o Vitor diz o mesmo: "até saturar"); e não há um tipo de avatar que venda (o mesmo que o quadro de 11/12 ~17h55 mostrou: 3 do top com avatar mais velha ou comum, 3 com jovem e bonita). **Fecha a pergunta da avatar com o top:** o tipo não decide; vende a avatar que roda com a copy que já vende, em volume (o Allan: valida com venda).
+- **Sem volta por ora:** ele já respondeu às 2 perguntas e disse que é a última; só um "valeu demais mano, ajudou mt" se o aluno quiser.
