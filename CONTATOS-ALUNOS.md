@@ -2937,3 +2937,23 @@ antes da suspensão, teu cta era comentar uma palavra pra disparar a dm?
 e essas 3 que sobraram, tinham alguma coisa diferente das outras (perfil, idade da pagina, cta)?
 se eu descobrir um meio termo que funcione te conto
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h55; DM do th, 12/12 09h26 a 09h38, colada pelo aluno)
+- **Enviado (09h25 a 09h37):** as dicas do Chubs contra a Índia, o post do fórum "COMO VARRER OS INDIANOS DA FACE…", a conversa sobre perfis "fake" no ranking e o conselho de chamar 20 a 25 do ranking da Central (o troféu amarelo, Appyon, geral ou mês).
+- **Recebido:** "aqui eu ja uso"; "vc usa essas # junto com #manisfest ??"; "teve um mlk que entro 1 mes fez 4k no dia… so acertar 1"; **o Vitor Kretzer (top 20) "me da mo suporte no wpp… me da muita dica"**; "o felps nunca aparece ali"; "a galera n foi muito perceptiva"; "**qual outro insht que tu pegou / tipo de conteudo / os gancho / pq mano / copy / ta facil de remodelar**".
+- **O pedido do aluno:** "perguntar pra ele como ele ta remodelando, alem de responder as outras coisas, e tb perguntar outras coisas que vc julga como necessario".
+- **Sugerido (2 mensagens, na ordem; contam como enviadas):**
+```
+uso sim, as 3 primeiras do nicho (#manifestation #lawofattraction e a do signo) + #usreels #godblessamerica, comecei ontem entao ainda não sei se muda
+o que mais peguei com o pessoal do top:
+- gancho: o gustavintrem (top 4) faz só o gancho visual no muse e a fala no heygen, qualidade menor mas vende
+- volume: a mesma copy em varios avatares (o evair roda 6 paginas, o vini b 6 avatares e 24 videos por dia)
+- avatar só ta validado quando vende, view não conta (o allan). e uma coisa por vez: avatar nova com copy que ja vende
+- aquecimento de conta nova: o evair posta uns 15 copiando influencer do nicho (tipo a soma chhaya), a livia posta video de venda sem cta até 1 ou 2 passarem de 100 views
+- o vini b manda o video inteiro numa msg pro muse e ele devolve pronto, sem gerar take por take
+```
+```
+e tu, como ta remodelando a copy? usa os prompts do iorhan, outra ia, ou na mão?
+muda o que nela, só o gancho ou mexe no corpo tb?
+e qual foi a dica do vitor que mais fez diferença pra ti?
+```
