@@ -64,7 +64,7 @@ def num(raw):
 
 def idade(raw):
     """(fator, texto) ou None se passou de 2 dias."""
-    s = str(raw or '').strip().lower()
+    s = re.sub(r'^(há|ha)\s+', '', str(raw or '').strip().lower())  # o Insta na web: "há 14 horas"
     m = re.match(r'(\d+)\s*(h|hora|horas|hr|hrs|min|m|minutos?)\b', s)
     if m:
         h = int(m.group(1)) if m.group(2).startswith('h') else 0
