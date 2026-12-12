@@ -2918,3 +2918,8 @@ hashtag americana tipo #usreels #godblessamerica
 e bandeira dos eua, uk ou australia no cenario
 bora pros 10k mano, vamo junto
 ```
+
+## RECEBIDO (12/12/2026 ~09h45; DM da Lívia, 12/12 09h18, colada pelo aluno)
+- **Enviado (09h17):** a volta sugerida de ~09h30 (o aquecimento), com "uns 10 antes ou menos/mais?".
+- **Recebido:** "acho que a gnt nn é mt parâmetro pro aquecimento… **a gnt fez os 3 dias aquecendo sem postar, dps fizemos um/dois dias fazendo videos de venda mas sem o cta, se tava pegando views 100+ (pelo menos 1 ou dois) já começamos a fazer vídeos de venda mesmo** / e sobre quantos antes da primeira venda… **hora que vc acertar um, ja vai vender e foi meio que do nada, tava tudo pegando poucas views e ai um estourou** / e se nn tiver acertado nada mesmo fazendo igual os virais em alguns dias (vai sobre seu feeling essa parte) eu trocaria avatar".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o aquecimento dela: 3 dias só consumindo, 1 a 2 dias de vídeos de venda sem o CTA, e, com 1 ou 2 acima de 100 views, os vídeos de venda de verdade. O 2º jeito de aquecer que ouvimos (o Evair: ~15 copiando influencer do nicho). **Sem volta:** a conversa fechou bem; só um "valeu demais livia" se o aluno quiser.
