@@ -2862,3 +2862,13 @@ e o tipo de avatar não importa tanto, vende homem, mulher, novo, velho
 o maycon usa 10 videos por avatar, se ficar abaixo de 200 troca
 então antes de trocar o teu, eu repetiria o de 1k umas vezes
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~09h25; DM do Evair, 11/12 19h03 e 19h04, colada pelo aluno)
+- **Enviado (18h58):** a pergunta do aquecimento (o item 2c), com "quantos posta antes do 1º de venda? uns 10?".
+- **Recebido:** "**Foi uns 15 acho**" (os de aquecimento antes do 1º de venda); "Mano, **da pra usar o da soma chaia** lá… **ou alguma influencer do nicho mesmo** / Tem umas 2 que acompanho uns conteúdo que viraliza. / **Aí dá pra literalmente copiar delas**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o aquecimento dele não é o vídeo de venda com outro CTA: é **o conteúdo viral de influencer do nicho (a @soma_chhaya, pessoa real, 3,3 mi; ou 2 que ele acompanha), copiado**, uns 15 antes do 1º de venda. Bate com a mineração de 23/11 (a @soma_chhaya nos m42, m45, m50 e m56, só engajamento) e com o portal 11:11 do nora51 a nora54 (10/11). A @soma_chhaya está no lote 04 da mineração de 11/12.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+boa, a soma eu ja acompanho, inclusive ja modelei uns dela
+quais sao essas 2 que vc acompanha? coloco na minha mineração tb
+```
