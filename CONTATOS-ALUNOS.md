@@ -2787,3 +2787,16 @@ vou testar mandar o video inteiro numa msg e parar de refazer take por take
 esse teu gpt treinado, vc montou com as configs do teu guia do forum ou tem mais coisa nele?
 e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros, mais curtos? quantos posta antes do 1º de venda?
 ```
+
+## SUGERIDO (12/12/2026 ~09h; 1ª DM ao BH Scale; pedido do aluno: "eu preciso falar com o bh scale, um aluno que ta vendendo bem… lembrando das regras sobre o que queremos saber")
+- **O que temos dele (o HISTORICO-DISCORD):** entrou na última turma; 01/12, o Tracker de novembro com 71 cliques, 4 checkouts e 0 venda; 01/12, perguntou se vale trocar de avatar numa Página com alguns vídeos; 04/12, as views do Face caíram para 5 a 29; **05/12, as 2 primeiras vendas de manhã ("a segunda semana postando todos os dias") e, à noite, "R$700 dia com 10 vendas"**; 09/12, a conta do Face suspensa e devolvida pelo suporte em ~1 h ("ja voltou aq"); 10/12, perguntou se rodar no Face com a DM bloqueada atrapalha as vendas; 11/12 01h46, o aviso do rótulo de IA no Face; usa Muse e Flow; 40º no ranking do mês (11/12).
+- **Sugerido (os itens 2b e 2c do método: o processo dele e o aquecimento; uma mensagem só; conta como enviada):**
+```
+fala bh, tudo certo? sou o guilherme do mvm
+vi teu dia de 10 vendas, brabo demais, ainda mais na 2ª semana postando
+to tentando entender o que separa quem vende de quem trava, e tu destravou rapido
+3 coisas, se puder:
+quantas paginas/contas vc roda e quantos videos por dia?
+a copy vc modela de algum viral ou escreveu a tua?
+e no começo, os videos de aquecimento eram os de venda trocando só o cta, ou outros, mais curtos?
+```
