@@ -2883,3 +2883,24 @@ perfeito, vender é a regua, vou pensar assim tb
 ultima pra nao te encher kkk: quando vcs abriram os 2 perfis, como foi o aquecimento?
 eram os videos de venda trocando só o cta, ou outros, tipo copiando influencer do nicho? quantos antes do 1º de venda?
 ```
+
+## SUGERIDO (12/12/2026 ~09h35; quem chamar a mais, pelo ranking de hoje, total e mês, colado pelo aluno: "qual outro aluno chamar? que temos registros… ou que fazem sentido")
+O aluno: 427º de 1.724 no total da Appyon e 1.422º no mês. Já falando com o aluno (ou com volta pronta): gustavintrem, Joana, Chubs, Allan, Vinicius B, Vitor Kretzer, Lucas Dusi, Adão, briza, BH Scale, Lívia, Herick, Wendell, Maycon, Evair, Vinicius Almeida, Rafael Maia (e o Leo Nogueira, o Eric & Marcos, o patryck_junior e a Ane & Clécia com 1ª DM sugerida em 11/12).
+- **Bruno Avelino (6º no total, 14º no mês; ganhou o iPhone do prêmio; o Insta: "7 contas" criadas pelo AdsPower com a mesma proxy quando o GeeLark dá "try again later"; e, em outubro, "todas as variações possíveis" da copy validada: cenário, avatar, gancho):**
+```
+fala bruno, tudo certo? sou o guilherme do mvm
+acompanho teus resultados faz tempo, brabo demais o top 6
+to tentando entender o que separa quem vende de quem trava
+3 coisas, se puder:
+hoje vc roda quantas contas no insta e quantos videos por dia em cada?
+quando um video vende, como vc varia ele nos dias seguintes?
+e nas contas novas, os videos de aquecimento sao os de venda trocando só o cta, ou outros? quantos antes do 1º de venda?
+```
+- **Maraisa Pinheiro (21º no total, 25º no mês; no Face; teve 6 perfis com a suspensão por engajamento e perguntou no chat "Como vc ta pensando em fazer o CTA de engajamento ???"):**
+```
+oi maraisa, tudo bem? sou o guilherme do mvm
+vi teu resultado no ranking, parabens!!
+vi tb tua pergunta no chat sobre o cta de engajamento depois das suspensões, aqui troquei o pedido de palavra por uma pergunta de escolha (love, money, peace)
+hoje vc pede o que no cta do face? e quantas paginas e videos por dia vc roda?
+```
+- **Fica para depois (sem registro nosso):** Dudu Moletta (11º no total), Canuto (22º no total, 47º no mês), Maraisa e Bruno primeiro.
