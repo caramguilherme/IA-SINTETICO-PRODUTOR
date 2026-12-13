@@ -1,0 +1,47 @@
+# O perfil pessoal do Face suspenso (13/12/2026, prints e texto do aluno às ~12h43 e ~12h45)
+
+## Tela 1 (`face-perfil-pessoal-suspenso-1243.png`)
+"Guilherme Caram · **Sua conta está suspensa** · Sua conta não está visível para outras pessoas, e você não pode usá-la.
+Sua conta não segue nossos Padrões da Comunidade: Seu perfil "Nora Kensley" não segue nossos Padrões da Comunidade sobre integridade da conta. Mais informações.
+Você pode solicitar uma análise se acredita que cometemos um engano. **Após 10 de janeiro de 2027, sua conta será desativada permanentemente.** Baixar seus dados.
+[Pedir análise] Leva cerca de 30 segundos." (e o botão "Obter suporte")
+
+## Tela 2 (o "Mais informações"; só o print na conversa, transcrito aqui)
+"Leia mais sobre essa regra · **Por que suspendemos sua conta** · Não permitimos que as pessoas no Facebook criem contas falsas.
+Exemplos do que não é permitido: Criar uma conta, Página, grupo ou evento para burlar nossas regras · Criar e usar várias contas · Ocultar sua identidade usando um nome diferente daquele que você usa na no seu dia a dia.
+Ler na íntegra: Integridade da conta"
+
+## O texto da política "Integridade da Conta" (colado pelo aluno às ~12h46, do Centro de Transparência da Meta, em português de Portugal; aqui o corpo da política, sem o menu e o rodapé do site)
+Fundamentação Lógica da Política
+De forma a manter um ambiente seguro e incentivar a liberdade de expressão, restringimos ou removemos contas que são prejudiciais para a comunidade. Criámos uma combinação de sistemas manuais e automatizados para restringir e remover contas que desrespeitem de forma constante ou flagrante as nossas políticas em qualquer um dos nossos produtos.
+Uma vez que a remoção da conta é uma ação séria, sempre que seja possível, pretendemos dar à nossa comunidade oportunidades para aprender as nossas regras e seguir os nossos Padrões da Comunidade. Por exemplo, é enviada uma notificação sempre que removemos conteúdos e, na maioria dos casos, também fornecemos às pessoas informações sobre a natureza da infração e as restrições aplicadas. As nossas ações de aplicação das regras foram criadas para ser proporcionais à severidade da infração, ao histórico de infrações na conta e ao risco ou danos causados à comunidade. Desrespeito continuado, apesar dos avisos e restrições consecutivos, ou infrações que representem riscos de segurança graves vão levar à desativação da conta.
+Podemos restringir ou desativar contas, outras entidades (Páginas, grupos, eventos) ou ativos do negócio (Gestores de Negócios, contas de anúncios) que:
+* Desrespeitem os nossos Padrões da Comunidade através de danos flagrantes, incluindo aqueles que encaminhamos para as autoridades devido ao risco de perigo iminente à segurança individual ou pública
+* Desrespeitem os nossos Padrões da Comunidade através de quaisquer danos que justifiquem o encaminhamento para as autoridades devido ao risco de perigo iminente à segurança individual ou pública
+* Desrespeitem as nossas Normas de Publicidade através de danos comerciais enganadores ou perigosos
+* Desrespeitem constantemente os nossos Padrões da Comunidade ao publicar conteúdos em infração e/ou gerir entidades ou ativos do negócio em infração
+* Desrespeitem constantemente as nossas Normas de Publicidade
+* Demonstrem atividade ou comportamento indicativo de um claro objetivo de infração
+* Pertençam a utilizadores com menos de 18 anos que desrespeitem persistentemente os nossos Padrões da Comunidade ao publicar ou partilhar conteúdos que não sejam adequados à idade, incluindo (sem cariz limitativo) nudez ou atividade sexual de adultos, promoção ou representação de drogas, álcool ou tabaco, violência explícita ou automutilação ou distúrbios alimentares
+Podemos restringir ou desativar contas, outras entidades (Páginas, grupos, eventos) ou ativos do negócio (Gestores de Negócios, contas de anúncios) que são:
+* Propriedade da mesma pessoa ou entidade com uma conta que foi desativada
+* Criados ou reutilizados para contornar uma remoção anterior de uma conta ou entidade, incluindo as que tenham propriedade comum e conteúdos como contas ou entidades anteriormente removidas
+* Criados para contactar um utilizador que bloqueou uma conta
+* De outra forma, utilizados para contornar as nossas ações de aplicação das regras ou processos de revisão
+Podemos restringir ou desativar contas, outras entidades (Páginas, grupos, eventos) ou ativos do negócio (Gestores de Negócios, conta de anúncios) que demonstrem:
+* Ligação próxima a uma rede de contas ou outras entidades que desrespeitam ou contornam as nossas políticas
+* Coordenação numa rede de contas ou outras entidades que desrespeitem constantemente ou de forma grave as nossas políticas
+* Atividade ou comportamento indicativo de um claro objetivo de infração através de uma rede de contas
+Vamos restringir ou desativar contas ou outras entidades (Páginas, grupos, eventos) ou ativos do negócio (Gestores de Negócios, contas de anúncios) que pratiquem atividades fora da plataforma que possam provocar danos na nossa plataforma, incluindo:
+* Contas de agressores sexuais condenados por crimes relacionados com o abuso sexual de crianças ou adultos
+* Propriedade de uma Entidade Designada ou gerida em seu nome
+* Proibidos de receber os nossos produtos, serviços ou software nos termos da legislação aplicável
+Nos seguintes cenários, podemos pedir informações adicionais sobre uma conta para confirmar a propriedade e/ou atividade permitida:
+* Contas em risco
+* Criar ou utilizar uma conta ou outra entidade através de meios automatizados, como scripting (a menos que a atividade de scripting ocorra através de vias autorizadas e não desrespeitem, de outra forma, as nossas políticas)
+* Contas vazias com inatividade prolongada
+
+## O que serve (a minha leitura)
+- **O que pesa para a Nora:** (1) "gerir entidades… em infração" (a Página derruba o perfil que a administra; o mesmo padrão da onda de 17/11 e do João Paulo, 05/12: a Página "Katharine readings" com as recomendações suspensas e depois o perfil); (2) "Propriedade da mesma pessoa… com uma conta que foi desativada" e "Criados… para contornar uma remoção": **conta ou Página nova durante a suspensão pode ser lida como contorno**; (3) a Meta pode pedir documento e selfie para confirmar o dono.
+- **A causa:** não dá para saber qual. A mais recente mudança na Página foi a das ~04h20 às ~05h10 de 13/12 (o comentário com link apagado e postado de novo no aq05, o do aq09 editado e ~22 respostas apontando para o link em ~1 h), que eu recomendei; o nome inventado da Página ("Ocultar sua identidade usando um nome diferente") e a onda de suspensões de dezembro (BH Scale 09/12, João Paulo 05/12, Diego Brito 05/12) também cabem.
+- **Os casos que voltaram:** o BH Scale (mesma tela, 09/12 18h14) voltou às 19h38 só com a análise; o Herick, no dia seguinte; a Marcia, com documento e selfie em vídeo, perdeu algumas Páginas. A dica do Maycon (09/12): se passar de 3 dias, "Obter suporte" e pedir um atendente humano.

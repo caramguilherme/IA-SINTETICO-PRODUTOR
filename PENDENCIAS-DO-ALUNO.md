@@ -5,6 +5,7 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 ---
 
 ## Agora (13/12/2026 12h42, domingo; o bloco de 11/12 logo abaixo)
+- **NOVO 12h45: o perfil pessoal do Face foi suspenso** ("integridade da conta", pelo perfil "Nora Kensley"). Pedir a análise já, do aparelho e da internet de sempre; prazo 10/01/2027; se passar de 3 dias, "Obter suporte" e pedir um atendente humano. Nada de conta ou Página nova até a resposta. O item dos comentários do Face abaixo fica parado até a conta voltar (`MATERIAIS-PRINTS-CONTA-13-12/LEIA.md`).
 - **Até ~13h48 de hoje:** renovar o GeeLark (vencido desde 06/12; depois ele apaga os dados).
 - **Face, os comentários com link:** fixar o do aq09 (saiu sem o alfinete) e conferir o do aq05 (sem a prévia e fixado); as respostas do aq05 (17) e do aq09 (5), se ainda não foram (`METRICAS-NORA-LEIA.md`, 13/12 ~04h15).
 - **A decisão da copy "Família no céu":** os 6 pontos (ex.: "1C, 2A, 3B, 4B, 5B, 6A"; `referencias-virais/2026-12-12-mineracao/LEIA.md`, seção (c)); só depois o painel. Nada foi ao ar desde o aq05 (11/12 16h40), e o vídeo copiado tinha 1 dia em 12/12 (a 3.1b: o viral de até 2 dias).
