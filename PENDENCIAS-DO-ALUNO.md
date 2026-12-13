@@ -4,6 +4,16 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 
 ---
 
+## Agora (13/12/2026 12h42, domingo; o bloco de 11/12 logo abaixo)
+- **Até ~13h48 de hoje:** renovar o GeeLark (vencido desde 06/12; depois ele apaga os dados).
+- **Face, os comentários com link:** fixar o do aq09 (saiu sem o alfinete) e conferir o do aq05 (sem a prévia e fixado); as respostas do aq05 (17) e do aq09 (5), se ainda não foram (`METRICAS-NORA-LEIA.md`, 13/12 ~04h15).
+- **A decisão da copy "Família no céu":** os 6 pontos (ex.: "1C, 2A, 3B, 4B, 5B, 6A"; `referencias-virais/2026-12-12-mineracao/LEIA.md`, seção (c)); só depois o painel. Nada foi ao ar desde o aq05 (11/12 16h40), e o vídeo copiado tinha 1 dia em 12/12 (a 3.1b: o viral de até 2 dias).
+- **Quantas vendas valem como "voltou a vender"** (para a Nora voltar a modelar; a 2.6 suspensa).
+- **A proposta da conclusão das DMs** (13/12 ~02h19, `COMUNIDADE-E-ESTRATEGIA.md`): 3 a 4 por dia com o vídeo inteiro numa mensagem ao Muse, a régua de troca da avatar e a mineração a cada 2 dias.
+- **Os números de 24 h:** o nora93, o nora98 e o aq05 (Insta e Face) e o Insta do aq04.
+- **As respostas aos alunos sugeridas em 12 e 13/12** (`CONTATOS-ALUNOS.md`), as que ainda não foram.
+- **Depois:** as ideias da call do Alan na `FILA`; o GS Focus Hub quando liberar; a DM automática do Face; a foto de perfil nova.
+
 ## Agora (11/12/2026 ~00h35, no pente fino; os blocos de 01/12 e 04/12 estão no histórico do git)
 - **Hoje (11/12):** o nora98 às 02h30, sem hook visual, Insta e Face (o Face como post normal); o story dele antes (o do nora93 vence ~00h07); me mande o montado das falas e eu edito.
 - **Quando der:** os números do Insta do aq04 (09/12 23h47; só o Face foi lido) e, com ~24 h, os do nora93 (~23h55 de 11/12) e do nora98 (~02h30 de 12/12).
