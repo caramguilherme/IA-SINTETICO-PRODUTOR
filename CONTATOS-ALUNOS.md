@@ -3039,3 +3039,20 @@ ja montei aqui o video inteiro numa msg no teu modelo, assim que rodar te conto 
 quando vc modela a copy da ref, mantem a fala quase igual ou reescreve? pergunto pq o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario
 e esse cta de engajamento nas tuas 6 pags do face, vc pede o que? aqui teve gente tomando suspensão de pagina por pedir pra comentar palavra
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~21h50; DM do Marcelo [MVM], 12/12 10h09 a 15h00, colada pelo aluno com a conversa desde 05/12)
+- **O que já estava salvo:** até a de 11/12 12h21 (a entrada de 11/12 ~13h10) e a nossa de 13h09, enviada como sugerida (com "uns 180 seguidores" e 2 linhas a mais do aluno: "vc usa algum texto no topo, durante seu hook? / algum som?").
+- **Recebido (12/12):** (10h09) "qual feramente vc ta usando para a produçao doos videos"; (10h11, às 2 perguntas do hook) "eu uso o **NOT SKIP THE VIDEO** ou alguma outra frase assim para pessoa parar de rolar a tela" / "eu uso mais efeito sonoro / **RISER** / para dar um impacto no video"; "eu vi os **top criador usa o heygen**"; "agora fico pesado tbm a questao do **flow ta gastando 30 credito a cada 10 segundos**"; (15h00) "quando tiver tempo da uma atenção / man **queria rachar com alguem o flow** ta pesado".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o gancho dele: a frase de parar a rolagem no topo e o riser, por 5 a 8 s, com uma ação (a bolsa de dinheiro, o sinal de silêncio), e a fala continuando do último quadro (05/12). Ele produz no Flow, que ficou caro, e pede para dividir a assinatura.
+- **A resposta à pergunta dele, com o que temos:** a Nora não usa mais o Flow: as contas caíram em 18/11 (`FATOS`, linha 20, os ~40 mil créditos perdidos) e a produção foi para o Muse (a conta de 18/11 com o código de 1 bilhão de tokens e o grátis semanal, que renova toda quarta; `FATOS`, linha 22); o Muse está liberado no Brasil desde 03/12 e "substitui o HeyGen e o Flow" (o Gustavo, `COMUNIDADE`, 03/12); o Muse é da Meta, e por isso a conta fica separada de tudo da Meta (`FATOS`, linha 23); o guia do Vinicius B no fórum (o aluno ao Vini, 11/12: "usei teu guia do muse no forum, me ajudou demais"). Então não há Flow para rachar. **A pergunta que cabe:** ele tem a restrição de país só no Face (11/12) e só falou do Insta; o Face é o que trava na Nora.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+opa mano, to usando só o muse, imagem e video
+o flow caiu todas as minhas contas em novembro e perdi os creditos, ai migrei pro muse
+criei pelo esquema do forum, com o codigo de 1 bilhão de tokens, e o gratis semanal renova toda quarta. o gustavo falou que agora ta liberado no brasil tb
+o vinicius b tem um guia do muse no forum que me ajudou muito, vale ver
+só um cuidado: o muse é da meta, entao faz conta separada, com email só dele, sem entrar com o face/insta
+por isso nao vou rachar o flow, mas acho que o muse resolve teu custo
+valeu pela do not skip e do riser
+e no face, que vc ja tem a restrição de pais, o publico ta vindo certo? quantas views ta pegando la?
+```
