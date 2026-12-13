@@ -101,6 +101,15 @@ O m01 não se repete; o m05 e o m10 (@mundoespiritualbrasil) não são a mesma f
 
 **O que já bate, sem decisão:** o parente no céu (a 2.4 saiu em 29/11); o São Miguel no cenário (a 4.7); o CTA pela foto do perfil e o story (a 5.1); a seta no fim. **Na produção, pelas nossas regras:** a Nora e a voz dela, o cenário novo com a bandeira (a 8.3 e a 8.5), a roupa diferente do post anterior (a 8.2), o copo de sal com a tesoura parado numa mão e a outra palma aberta (a 10.15).
 
+### (d) As decisões do aluno sobre a "Família no céu" (13/12 ~13h10: "1B, 2A, 3A, 4C, 5A, 6A")
+Antes, a lista com as opções, o porquê de cada uma e a minha escolha (13/12 ~13h05; a minha era "1B, 2A, 3A, 4C, 5B, 6A"). O que não está aqui fica 100% igual ao m06.
+1. **B, sem o gancho mudo:** a Nora fala desde o 1º quadro, com o copo de sal com a tesoura parado numa mão e a outra palma aberta (como o m02, da mesma copy); o "This only works once…" no topo por cima dos ~3 primeiros s, só no Insta (a 4c).
+2. **A, as datas do dia do post,** no padrão da Linda (o dia de antes, o do post e o seguinte; o prazo é o dia seguinte). Exceção à 3.9, decidida pelo aluno (a 3.1b, d). O vídeo perde o sentido depois do prazo (o Caio1094): não se reposta depois.
+3. **A, a frase do dinheiro igual,** com a data nova ("If your bank account doesn't receive a shocking sum of money before <dia da semana> <data> I'll change my name").
+4. **C, a dívida com "If":** "If there's any debt, you're going to clear every single one" (a 2.3 deixa com "If").
+5. **A, "open the link in my story" igual,** contra a minha B. Exceção à 3.4, decidida pelo aluno. Se o Muse não gerar a palavra, o take vai com "open my story", sem truque (a 2.12).
+6. **A, o Face pelas nossas regras** (a seção 4): saem os selos, o "share", a promessa de dinheiro, o "tomorrow… news", a ameaça, o 222 e as datas; ficam a família no céu, o "say nothing", o choro escondido, o homem que a fez se sentir pouco e a afirmação da manhã; um T01 novo (a 4.2), a pergunta de escolha (a 4.1) e o fim no 1º comentário (a 4.3). O Face só posta de 14/12 em diante (a Página voltou da suspensão em 13/12 ~12h53).
+
 ### (c2) Os pontos da "Taurus, Libra, Capricorn" (a 2ª no desempate) que batem nas nossas regras (a versão do m11, @agnestarot_, 104 mil)
 1. **As datas** ("If you're watching this video on December 10th, 11th, or 12th"; "before Saturday, December 12th") contra a 3.9 (sem data com prazo). Manter: as 9 contas fazem assim, com a data do dia do post; o vídeo perde o sentido depois da data (o Caio1094). Mexer: "If you're watching this video today" e "Not everyone is going to see this today", sem prazo.
 2. **A ameaça** ("if you skip this video, this energy can turn against you and send everything down the drain"; "don't stop watching or the news may turn against you"). No Insta, nenhuma regra proíbe (as 9 têm); no Face, sai (a 4.1).
