@@ -1977,3 +1977,23 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 ## 13/12/2026 ~04h15: os 20 comentários e as 4 DMs do aq05 do Face
 - O aluno: "Meu ultimo video postado, teve 20 comentários no face, e eu so respondi um. O que eu faco? Respondo todos? Mando msg na dm? Vai que a gente consegue trazer mais alguma venda" e "4 pessoas mandou dm". O aq05 (11/12 16h40) é aquecimento: sem link, sem comentário da Página e sem story.
 - **A minha recomendação:** (1) os 20 comentários: responder todos em público, à mão, um por um, cada texto diferente, em inglês, espelhando a escolha da pessoa (love, peace ou luck), sem link, sem dinheiro, sem 222 nem "chosen" (a 5.6; o aq05 não leva link); (2) as 4 DMs: quem escreveu primeiro não é direct frio; responder em 2 passos (a 5.7: a 1ª sem link, com o primeiro nome; o link FACE só se a pessoa disser que quer), cada texto diferente; parar no 1º "confirme sua identidade" ou bloqueio do Messenger e me avisar; (3) nada de DM a quem só comentou (directs parados desde 13/11: 0 clique depois da 2ª leva; o "comente e receba" suspendeu Páginas, a 42ª leitura). Os textos de cada resposta saem dos prints (cada pessoa é um caso). Espera o ok do aluno para reabrir as DMs só para quem escreve primeiro.
+
+- **Corrigido às ~04h20, pelos prints (04h15 e 04h16):** as "4 DMs" são os chats que o Face abre sozinho a partir do comentário; o texto de cada um é o próprio comentário (Flavia Martin "Love peace", Carmen Lucero "Luck 🍀", Robert D Pickens "Luck", Kathleen Gunell "Luck"). Ninguém escreveu à Página. **Vale o de 11/12 ~21h25:** não abrir os chats (a Página começaria a conversa a partir do comentário, o padrão do "comente e receba"; directs parados desde 13/11). A pergunta da regra nova (as DMs para quem escreve primeiro) saiu.
+- **Os comentários nos prints (17):** Nadine Viruet "1111 Amen 🙏", Jerry Attebery (GIF de macaco no celular), Katauros Woodsr "11 11", Cheryl Doese Duran "Love 💔", Rosangela Dos "Amen" (10 🙏), Patricia A Johnson "11 11 I can picture that for sure !", Flavia Martin "Love peace", Trenae Warren "222", Carmen Lucero "Luck 🍀", Maida Velazquez "Amen", Natasha L Sampson "Love, Peace and Luck 🤞 all three 12:12,444,777" (segue a Página), Melanie Riehl "11:11 222", Sandra Harmon "1111. Money to help me. Show my business work. So I can help clients. Stand tall sandy", Penny Hampton "Luck", Nany Keovongsa "777", Robert D Pickens "Luck" e Kathleen Gunell "Luck" (já respondida: "Luck it is 🍀 a lucky turn is closer than you think. Follow me so you don't miss it ✨"). Dos 5 números (11:11, 222, 777, 444, 12:12), 2 estão na tela do aq05 (o 11:11 e o 222).
+- **As 16 respostas mandadas ao aluno** (em público, cada uma diferente, sem link, sem dinheiro, sem pedido de palavra; 3 com o convite para seguir): ficam aqui para a próxima leva não repetir.
+  - Nadine: "Amen 🙏 11:11 is a door quietly opening for you. Step through it with an open heart ✨"
+  - Jerry: "Ha! That's exactly me checking the clock at 11:11 😄"
+  - Katauros: "11:11 seen and received ✨ Your new chapter is already writing its first page."
+  - Cheryl: "Sending you warmth 🤍 May love find its way back to your heart, softly and at the right time."
+  - Rosangela: "Amen and amen 🙏 Your faith shines through every one of those prayers."
+  - Patricia: "Keep holding that picture 💫 What you can see so clearly is already finding its way to you."
+  - Flavia: "Love and peace together, what a beautiful pair to ask for 🕊️ May both settle gently into your home."
+  - Trenae: "2:22 is a quiet sign of balance ✨ Trust that things are lining up for you."
+  - Carmen: "Lucky clover received 🍀 May this new chapter surprise you in the sweetest way."
+  - Maida: "Amen 🙏 So happy to have you here with me."
+  - Natasha: "All three it is 🤞 Love, peace and luck walking into your new chapter together ✨"
+  - Melanie: "Two signs at once 👀 Something new is clearly beginning for you."
+  - Sandra: "Standing tall with you 🙏 May this new chapter open the right doors for your business and your work."
+  - Penny: "Luck is on its way to you 🍀 Follow me so you catch the next sign when it comes ✨"
+  - Nany: "777, a blessing coming full circle ✨ Keep your heart open this week."
+  - Robert: "Good choice 🍀 Luck tends to find the ones who are ready for it. Stay close, there's more coming here."
