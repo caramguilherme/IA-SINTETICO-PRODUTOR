@@ -22,7 +22,7 @@
 
 ## A análise da regra 3.1b (13/12/2026 ~02h45)
 
-**O que veio:** a pasta do Drive do aluno (13/12 ~02h21) com os 11 vídeos do `RESULTADO-FINAL.md`. Baixados, transcritos e medidos pelo `ferramentas-painel/mineracao/minerar.py` (registro no `processados.tsv`). As transcrições inteiras: `TRANSCRICOES/2026-12-12-mineracao-11-videos.md`. As folhas: `folhas/folha-mNN.jpg`. O som: `som/` (um `mNN-som.md` por vídeo e o `ONDE-ENTRAM-OS-SONS.md`). A comparação de cada corpo com os 142 vídeos das minerações de 16/11 a 05/12: `analise/comparar_historico.py` (a saída em `analise/comparar_historico.txt`).
+**O que veio:** a pasta do Drive do aluno (13/12 ~02h21) com os 11 vídeos do `RESULTADO-FINAL.md`. Baixados, transcritos e medidos pelo `ferramentas-painel/mineracao/minerar.py` (registro no `processados.tsv`). As transcrições inteiras: `TRANSCRICOES/2026-12-12-mineracao-11-videos.md`. As folhas: `folhas/folha-mNN.jpg`. O som: `som/` (um `mNN-som.md` por vídeo e o `ONDE-ENTRAM-OS-SONS.md`). A comparação de cada corpo com os 142 vídeos das minerações de 16/11 a 05/12 (`analise/comparar_historico.py` e `.txt`) fica só como registro: a escolha é só entre os 11 (o aluno, 13/12 ~02h50).
 
 **O que não deu:**
 - **Qual dos 2 é do @hellenmanifest e qual é do @iamlinda.bennett** (o m06 e o m07): os arquivos vieram sem o código do Reel e sem marca d'água. Um fez 83,2 mil e o outro 329 mil.
@@ -44,7 +44,18 @@
 | m10 | @mundoespiritualbrasil · 56,4 mil | pt · 1:14 · 247 | não | "Alerta sobre a casa que você mora🏠" e "12/12🎈" | a mesma mulher real | estátua de Nossa Senhora | — | "clica agora no link da BIO… últimas vagas para o portal do 12 do 12" |
 | m11 | @agnestarot_ · 104 mil | en · 1:29 · 272 | não: fala desde 0 s | sem caixa; o papel na mão é o título ("TAURUS LIBRA CAPRICORN", papel rosa); no fim, "222 check my stories" grande | moça asiática de ~25, cabelo laranja, regata preta; parede bege com luz de teto | o papel numa mão e a outra palma aberta | branca em itálico, 1 a 3 palavras | o mesmo do m07; a seta no fim |
 
-**O som de cada um:** no `som/mNN-som.md`; o resumo entra aqui quando a medição dos 11 terminar (13/12 ~02h45, ela ia no 6º).
+**O som de cada um** (o `analisar_audio.py`; o detalhe no `som/mNN-som.md`, o mapa no `som/ONDE-ENTRAM-OS-SONS.md` e os recortes na galeria `ferramentas-painel/ferramentas/sons/galeria-mineracao/2026-12-12/`; medido, não ouvido):
+- **m01:** fala em 0,04 s; 16 som(ns) por baixo da fala; música: ambiente/drone meditativo, 5 dB abaixo da voz
+- **m02:** fala em 0,11 s; estalo 4,00 s; subida da música 45,83 s–46,58 s → fala em 46,38 s; 8 som(ns) por baixo da fala; música: coro angelical, 18 dB abaixo da voz
+- **m03:** fala em 0,08 s; 52 som(ns) por baixo da fala; música: coro angelical, 24 dB abaixo da voz
+- **m04:** fala em 8,17 s; riser 0,08 s–0,83 s; estalo 0,17 s; riser 1,24 s–1,99 s; estalo 1,94 s; estalo 2,23 s–2,73 s; impacto 3,61 s; impacto 3,83 s–6,33 s; impacto 4,15 s; brilho 6,37 s–7,37 s; whoosh 7,85 s; 28 som(ns) por baixo da fala; música: coro angelical, 23 dB abaixo da voz
+- **m05:** fala em 0,14 s; fogo 27,54 s; subida da música 57,76 s–58,76 s → fala em 58,76 s; estalo 1:02,6; 3 som(ns) por baixo da fala; música: coro angelical, 14 dB abaixo da voz
+- **m06:** fala em 0,11 s; estalo 1,42 s; subida da música 4,97 s–6,22 s; riser 7,09 s–8,59 s → fala em 8,59 s; fogo 46,56 s; fogo 52,48 s; 6 som(ns) por baixo da fala; música: coro angelical, 19 dB abaixo da voz
+- **m07:** fala em 0,33 s; 1 som(ns) por baixo da fala; música: ambiente/drone meditativo, 4 dB acima da voz
+- **m08:** fala em 0,11 s; coração 44,57 s; 21 som(ns) por baixo da fala; sem música
+- **m09:** fala em 0,17 s; 14 som(ns) por baixo da fala; sem música
+- **m10:** fala em 0,24 s; relógio 28,44 s–29,19 s → fala em 29,29 s; 6 som(ns) por baixo da fala; sem música
+- **m11:** fala em 0,20 s; 2 som(ns) por baixo da fala; música: coro angelical, 8 dB abaixo da voz
 
 **O que se repete nos 9 que vendem a Appyon (fora os 2 do @mundoespiritualbrasil):**
 - **A data com prazo: 9 de 9** (o m01, "December 11th, 12th, or 13th"; o m03, "Wednesday, December 9th"; o m07, "before Monday, December 14th"…). Cada conta põe a data do dia em que posta.
@@ -57,16 +68,23 @@
 
 **O @mundoespiritualbrasil não entra na escolha:** parece uma mulher real, e vende o próprio serviço ("clica agora no link da BIO… últimas vagas para o portal do 12 do 12"), não a Appyon.
 
-### (b) Os roteiros que se repetem
-| Roteiro | Nesta mineração | Nas minerações anteriores | Contas | Para a Nora |
-|---|---|---|---|---|
-| **"Família no céu"** ("Someone in your family who's gone on to heaven is standing right beside you now…") | 2: o m06 (inglês) e o m02 (espanhol) | 1: o m01 de 29/11 (@itshannahmoonn), **96% do corpo igual** | **3 contas, 2 línguas, desde 29/11** | 2:47, ~22 takes; gancho visual mudo de 8 s |
-| **"Taurus, Libra, Capricorn, be very careful"** | 2: o m07 e o m11 (**93% igual**) | nenhuma | 2 contas, desta semana | 1:18 a 1:29, ~13 takes; fala desde 0 s, com o papel dos signos na mão |
-| "A mulher deitada com o celular" ("There is a Scorpio woman lying in bed with her cell phone in her hand…") | 2: o m08 e o m09 (o signo trocado) | 2: o m01 e o m04 de 03/12 (95%) | **1 conta só** (@mystikjam), 4 vídeos desde 03/12 | o vencedor de uma conta, não do mercado |
-| Os "3 selos magnéticos" com o "frequency aligner" | 1 igual (o m03) e 1 parecido (o m04) | 5 com 76% a 82% do corpo igual (23/11, 26/11 e 05/12: as letras do nome, o perfume, a loteria) | várias, desde 23/11 | **o CTA vende um "alinhador de frequência"**, e o nosso funil é uma leitura: não bate (a 2.1) |
-| O m01 (o "corpo A" com palavrão) | 1 | nenhuma acima de 45% | 1 | "fucking" na fala |
+### (b) A copy que se repete nos 11 (só os 11 desta mineração; o aluno, 13/12 ~02h50: "sua analise tem que ser com base nos 11 videos que mandei agora. esquece todos os outros que eu mandei antes, pq ja faz tempo e passou dos 2 dias")
+**Nenhuma copy aparece mais de 2 vezes nos 11.** As que aparecem 2 vezes (a semelhança das palavras, pelo `difflib` nas transcrições):
+| Copy | Vídeos | Contas | Igual |
+|---|---|---|---|
+| **"Taurus, Libra, Capricorn, be very careful"** | m07 e m11 | 2 (@agnestarot_ e @hellenmanifest ou @iamlinda.bennett) | **94%**, as 2 em inglês |
+| **"Família no céu"** ("Someone in your family who's gone on to heaven…") | m06 (inglês) e m02 (espanhol) | 2 (@hellenmanifest ou @iamlinda.bennett, e @soymercedes.rodriguez) | a mesma fala, frase por frase, traduzida (lida nas 2 transcrições) |
+| "A mulher deitada com o celular" | m08 (Scorpio) e m09 (Aquarius) | 1 (@mystikjam) | 71% (o signo e a cena de choro trocados) |
+| Os "3 selos magnéticos" com o "aligner" | m03 e m04 | 2 (@_master.wei e @robincooktarot) | 27% inteiro, 59% na 2ª metade (o fim igual, o começo diferente); o CTA vende um "alinhador", e o nosso funil é uma leitura (a 2.1) |
 
-**A que mais se repete é a "Família no céu":** 3 contas e 2 línguas em 2 semanas. **A que eu escolheria primeiro é a "Taurus, Libra, Capricorn":** 2 contas na mesma semana, com a metade do tamanho, sem gancho visual (a 4c) e com o CTA igual ao nosso (a foto do perfil e o story). Com o vídeo inteiro numa mensagem ao Muse, a "Família no céu" pode vir depois.
+O m01 não se repete; o m05 e o m10 (@mundoespiritualbrasil) não são a mesma fala (24%) e não vendem a Appyon.
+
+**O desempate entre as 2 de 2 contas** (a "Taurus" e a "Família no céu") é pelas views, e depende de quem é o m06 e o m07: a "Taurus" soma 104 mil (m11) mais 83,2 ou 329 mil; a "Família no céu", 36,6 mil (m02) mais 329 ou 83,2 mil. **A "Taurus" é a única repetida na mesma língua e quase palavra por palavra.**
+
+### O gancho nos 11
+- **Gancho visual antes de começar a falar (mudo, só imagem e som): 2,** o m04 (~8,2 s: o salto no lago, 6 planos, com riser, estalos, impactos e whoosh) e o m06 (~8,4 s: a tesoura no copo de sal, 3 planos, com o riser no fim).
+- **Gancho visual com a fala junto (uma ação desde o 1º segundo, falando): 2,** o m03 (o sal caindo dos dedos na palma, com "PUT SALT ON YOUR PEE" no topo) e o m09 (aponta para o olho grego que "rachou", com "AQUARIUS: THIS CRACKED THIS MORNING" no topo).
+- **Fala desde o 1º segundo, sem gancho (com um objeto parado na mão ou na mesa): 7,** o m01 (o cartão dos signos), o m02 (a estátua de São Miguel), o m05 (a estátua), o m07 e o m11 (o papel dos signos), o m08 (as mãos juntas, as cartas na bancada) e o m10 (a estátua).
 
 ### (c) Os pontos da "Taurus, Libra, Capricorn" que batem nas nossas regras (a versão do m11, @agnestarot_, 104 mil)
 1. **As datas** ("If you're watching this video on December 10th, 11th, or 12th"; "before Saturday, December 12th") contra a 3.9 (sem data com prazo). Manter: as 9 contas fazem assim, com a data do dia do post; o vídeo perde o sentido depois da data (o Caio1094). Mexer: "If you're watching this video today" e "Not everyone is going to see this today", sem prazo.
