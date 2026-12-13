@@ -3079,3 +3079,16 @@ po, entao avatar nao é o problema mesmo, o pessoal do top ta me falando a mesma
 e a copy, é a mesma em todas as paginas ou cada uma roda uma diferente?
 e quando vc larga uma pagina e inicia outra, cria no mesmo perfil ou num perfil novo?
 ```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~04h25; DM da Ane & Clécia [MVM], 12/12 12h00, colada pelo aluno com a 1ª DM)
+- **O que já estava salvo:** a 1ª DM sugerida em 11/12 (a entrada "Os novos do top 30"), enviada igual, quebrada em linhas. Delas, já tínhamos: 04/10, o Dolphin no lugar do AdsPower; 06/10, mais de 5 mil num dia com 1 conta e 1 avatar; 09/10, largam a conta que fica em 100 a 150 e a avatar falando no Face nunca deu certo, só no Insta (`PLANO-MVM-LEGACY-APPYON.md`, linhas 1233, 1670 e 2061).
+- **Recebido (12/12 12h00):** "no inicio destravamos com **texto na tela facebook**, demoramos muito pra destravar avatar falando no instagram... Texto na tela no inicio vendia muito bem mas depois de um tempo **viralizava muito mas vendia muito pouco**, alem disso **perdemos 3 facebooks** e por enquanto **estamos só no instagram**... A nossa **conta principal de instagram sofreu uma restrição** de depois disso ela **viraliza quase nada** entao tivemos uma queda muito grande nas vendas no ultimo mes... Agora estamos **testando avatares novos**, validamos alguns mas sem quantidade significativa de vendas ainda... Por enquanto **só conseguimos validar avatar mulher, de 30+**... Estamos na luta também, rsrs".
+- **O que fica (relato de 1 dupla, regra 1.9):** (1) o texto na tela dá view e, com o tempo, quase não vende (o mesmo que o Lucas disse em outubro: "a placa dá view, mas não converte"); (2) perderam 3 Facebooks e saíram do Face; (3) uma restrição na conta principal do Insta derrubou a distribuição e as vendas do último mês; (4) só validaram mulher de 30+ (a Nora tem ~40, a `nora-v5-blueprint.png`). **O que elas não disseram e pesa para a Nora:** o que causou a restrição do Insta (a Nora vive do Insta) e o que derrubou os 3 Facebooks (a Página da Nora está no perfil pessoal do aluno). As 2 perguntas saem do que elas contaram.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+poxa, obrigado por contar com tanto detalhe
+aqui a minha é mulher de uns 40, bom saber que é o perfil que vcs validaram
+essa restrição na conta principal do insta foi por que? apareceu algum aviso no status da conta?
+e os 3 facebooks, caíram os perfis ou as paginas? sabem o que derrubou?
+força ai, to na luta tb kkk
+```
