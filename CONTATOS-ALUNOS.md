@@ -3209,3 +3209,15 @@ vc falou que no ingles da pra copiar mas é mais sofisticado, o que muda? é que
 kkkkk pc novo é perigo
 bora sim, marca um dia ai que a gente faz junto
 ```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~06h10; a conversa do aluno com o th, 13/12 02h04 a 02h11, colada pelo aluno)
+- **O que houve (o aluno falou direto, sem sugestão minha):** o th vai mudar a avatar e está aquecendo outra conta "pra postar o 2"; os 2 vão trocar as fotos das avatares e opinar ("manda foto deles pra eu ver… ai te mando do meu"); a conversa fica para o dia 13 ("acho que a noite mesmo"); o aluno contou a mineração: "agora vou baixar os 11 videos e mandar pro claude / pra ele analisar tudo / copy, roupa, cenario, hook"; "o claude aprovou 11 videos… sao os que tao desempenhando melhor nos ultimos 2 dias".
+- **Recebido (02h10 e 02h11):** "11 videos ? / como assim / 1 de cada perfil ?"; "**carakho como q tu treinou esse skill nele**"; "**mano o vitor lá q nois troca ideia ele fez um baguio q o clouds ta criando uns 30 vídeo pra ele sozinho**".
+- **O que fica (relato de 2ª mão, do th sobre o Vitor Kretzer; regra 1.9):** o Vitor tem uma automação em que o Claude cria ~30 vídeos para ele sozinho (bate com o que o Vitor disse ao aluno em 12/12 10h05: 50 e poucos vídeos por dia, a produção barata). Não sabemos como (o Muse, o GS Focus Hub ou outra coisa). **O que cabe:** responder ao th como a mineração funciona (é do aluno decidir se conta) e perguntar como é a do Vitor, já que o th fala com ele.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+kkkk é a extensão do claude no chrome
+passo uma lista de perfis, ele abre um por um e anota views, curtidas, comentarios e compartilhamentos
+ai separa só os que fizeram 5x mais que o normal da propria conta, com ate 2 dias
+e esse do vitor, o claude cria os 30 videos como? gera no muse sozinho, ou é a ferramenta do gustavo?
+```
