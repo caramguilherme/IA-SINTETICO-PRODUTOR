@@ -77,3 +77,6 @@ O que você pode fazer: Se você tem um perfil do Facebook ou do Instagram que e
 - **Recomendação da Página: "Recomendável"** ("Agora, sua Página está nas listas das Páginas que sugerimos a novas pessoas").
 - **Status da Página:** "Não há problemas na Página"; "Boa notícia: nenhuma violação para mostrar"; Status da conta "Sem restrições"; Recomendações "Ativo(a)"; Monetização "Não qualificado"; "Você tem problemas de publicidade" (a conta de anúncios "Gerenciador 1", antiga); "Outras atualizações: Esses problemas não prejudicam sua Página…" (não aberto).
 - **A leitura:** a Página está como antes da suspensão (igual a 05/12 e 09/12). O Face volta a postar amanhã, 14/12, sem comentário com link em aquecimento e sem respostas em série apontando para o link.
+
+## ~13h05, o Insta pessoal de volta
+O aluno: "o insta ja voltou, caiu e voltou na hora, quando pedi a analise". **Fim do caso:** o Face pessoal, a Página da Nora e o Insta pessoal de volta em ~20 min, só com as análises. O Insta de mineração não caiu.
