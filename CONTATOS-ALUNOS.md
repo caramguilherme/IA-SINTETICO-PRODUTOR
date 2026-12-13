@@ -3000,7 +3000,7 @@ e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o f
 O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergunta da lista só entra na volta de quem responder se couber no que a pessoa falou (o método 2d: cada aluno é um caso; no máximo 2 por mensagem; nunca 2 DMs seguidas sem resposta).
 1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35), ao BH Scale (13/12 ~04h35) e à Lívia (13/12 ~05h05).**
 2. **O funil alternando (o tarot e a numerologia "Abundance Numbers", desde 11/12; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`):** **falta:** mudaram a copy ou o story por isso? A conversão mudou? Ninguém foi perguntado ainda.
-3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~04h45).**
+3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~04h45) e ao Caio1094 (~05h15).**
 4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) e ao BH Scale (13/12 ~04h35).**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
@@ -3137,4 +3137,15 @@ quando tiver resultado aqui te conto
 kkkk tomara, valeu pela força
 ja que vc liberou, uma que ficou martelando aqui
 quando vc copia um viral, mantem a fala 100% igual ou muda umas palavras? o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario, e fiquei com medo
+```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~05h15; DM do Caio1094, 12/12 10h20, colada pelo aluno com a conversa desde 04/12)
+- **O que já estava salvo:** a de 04/12 (1 copy com data e o resto sem; "As copys já tem muita urgencia / 'Em 7 min recebe uma notícia..' / 'Amanhã quando acordar vai se abençoar'"), a nossa de 11/12 12h25, a dele de 13h31 (alterna o pedido de comentário no Face; a DM automática "dispara pra kct e tem mt pouco clique") e a nossa de 16h51, enviada como sugerida (a entrada de 11/12 ~16h45).
+- **Recebido (12/12 10h20), à pergunta de onde vem o clique no Face:** "**Ambos** / Mas **axo q fixado**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** no Face dele, o clique vem do comentário fixado com o link e do story da Página, mais do fixado. A Nora já faz os 2 (o link no 1º comentário da Página; `FATOS`, 14/11: o fixar voltou a funcionar). **O que cabe, pelo que ele contou:** o texto do fixado (só o link ou um texto chamando), que mexe no clique do Face da Nora, e se a copy do Face é a mesma do Insta (as perguntas 3 e 6 da lista em aberto; a copy dele é a de urgência do corpo A).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+saquei, o fixado entao
+no fixado vc poe só o link ou um texto chamando junto? tipo "sua leitura ta aqui"
+e a copy do face é a mesma do insta, ou vc tira as partes mais pesadas la?
 ```
