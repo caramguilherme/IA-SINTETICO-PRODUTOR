@@ -3162,3 +3162,15 @@ faz sentido demais a escala, com 2 por dia eu to jogando na loteria kkk
 a ferramenta do gustavo ainda nao liberou o acesso pra mim, ja ta rodando ai? quantos videos por dia ela ta te entregando?
 e com esse volume replicando os virais, ja tomou algum aviso da meta de conteudo nao original?
 ```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~05h35; DM do th, 12/12 10h03 e 10h04, colada pelo aluno com a conversa desde 12/12 ~09h45)
+- **O que já estava salvo:** até 12/12 09h53 (a entrada de 12/12 ~10h10; e antes, o "e eu vi o felps usando / na conta dele de 2 milhoes", na de ~09h55).
+- **Enviado (12/12 09h57):** a volta sugerida de ~10h10, com "(uns 40 anos)" e "45+ anos", e 2 linhas a mais do aluno: "mas ai eu entrei no pinterest, e nao achei tarologa, cartomante, nada kkkk / como vc pesquisa la?".
+- **Recebido (10h03 e 10h04):** "mano / perai ai / e que o meu ja ta meioq treinando / entãp **a maioria q eu tenho de avatar e tudo menina UGC / mais nova** / pesquisa por / * **woman selfie** / ja vai encontrar bastante coisa lá / **old american woman selfie**".
+- **O que fica:** para achar a referência da avatar no Pinterest, buscar a foto comum, e não a profissão: "woman selfie" e "old american woman selfie" (o feed dele já está treinado nisso). As avatares dele são quase todas moças de UGC, mais novas. Serve para a avatar da 2ª Página, se ela sair (a `FILA`, V1).
+- **Sugerido (uma mensagem só; conta como enviada; ele começa a postar na segunda, 14/12):**
+```
+boa, nao sabia, vou testar o "old american woman selfie"
+valeu mano
+segunda me conta como foi o aquecimento, que eu te conto o meu tb
+```
