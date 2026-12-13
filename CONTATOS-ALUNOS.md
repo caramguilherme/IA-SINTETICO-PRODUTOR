@@ -2998,10 +2998,10 @@ e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o f
 
 ## PERGUNTAS EM ABERTO para a decisão da copy (12/12/2026 ~21h15; o aluno: "ja pode ir perguntando agora, pq a mineraçao vai ficar pronta ainda hj / entao se faltar alguma info, a gente ja pergunta")
 O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergunta da lista só entra na volta de quem responder se couber no que a pessoa falou (o método 2d: cada aluno é um caso; no máximo 2 por mensagem; nunca 2 DMs seguidas sem resposta).
-1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35), ao BH Scale (13/12 ~04h35), à Lívia (13/12 ~05h05), ao Vitor Kretzer (~05h25) e ao gustavintrem (~05h55: ele disse que no inglês copiar "eh mais sofisticado um pouco").**
+1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35), ao BH Scale (13/12 ~01h26), à Lívia (13/12 ~01h38), ao Vitor Kretzer (~01h40) e ao gustavintrem (~01h53: ele disse que no inglês copiar "eh mais sofisticado um pouco").**
 2. **O funil alternando (o tarot e a numerologia "Abundance Numbers", desde 11/12; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`):** **falta:** mudaram a copy ou o story por isso? A conversão mudou? Ninguém foi perguntado ainda.
-3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~04h45) e ao Caio1094 (~05h15).**
-4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) ao BH Scale (13/12 ~04h35) e ao Maycon (~05h45).**
+3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~01h28) e ao Caio1094 (~01h39).**
+4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) ao BH Scale (13/12 ~01h26) e ao Maycon (~01h48).**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
 7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
@@ -3080,7 +3080,7 @@ e a copy, é a mesma em todas as paginas ou cada uma roda uma diferente?
 e quando vc larga uma pagina e inicia outra, cria no mesmo perfil ou num perfil novo?
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~04h25; DM da Ane & Clécia [MVM], 12/12 12h00, colada pelo aluno com a 1ª DM)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h22; DM da Ane & Clécia [MVM], 12/12 12h00, colada pelo aluno com a 1ª DM)
 - **O que já estava salvo:** a 1ª DM sugerida em 11/12 (a entrada "Os novos do top 30"), enviada igual, quebrada em linhas. Delas, já tínhamos: 04/10, o Dolphin no lugar do AdsPower; 06/10, mais de 5 mil num dia com 1 conta e 1 avatar; 09/10, largam a conta que fica em 100 a 150 e a avatar falando no Face nunca deu certo, só no Insta (`PLANO-MVM-LEGACY-APPYON.md`, linhas 1233, 1670 e 2061).
 - **Recebido (12/12 12h00):** "no inicio destravamos com **texto na tela facebook**, demoramos muito pra destravar avatar falando no instagram... Texto na tela no inicio vendia muito bem mas depois de um tempo **viralizava muito mas vendia muito pouco**, alem disso **perdemos 3 facebooks** e por enquanto **estamos só no instagram**... A nossa **conta principal de instagram sofreu uma restrição** de depois disso ela **viraliza quase nada** entao tivemos uma queda muito grande nas vendas no ultimo mes... Agora estamos **testando avatares novos**, validamos alguns mas sem quantidade significativa de vendas ainda... Por enquanto **só conseguimos validar avatar mulher, de 30+**... Estamos na luta também, rsrs".
 - **O que fica (relato de 1 dupla, regra 1.9):** (1) o texto na tela dá view e, com o tempo, quase não vende (o mesmo que o Lucas disse em outubro: "a placa dá view, mas não converte"); (2) perderam 3 Facebooks e saíram do Face; (3) uma restrição na conta principal do Insta derrubou a distribuição e as vendas do último mês; (4) só validaram mulher de 30+ (a Nora tem ~40, a `nora-v5-blueprint.png`). **O que elas não disseram e pesa para a Nora:** o que causou a restrição do Insta (a Nora vive do Insta) e o que derrubou os 3 Facebooks (a Página da Nora está no perfil pessoal do aluno). As 2 perguntas saem do que elas contaram.
@@ -3093,7 +3093,7 @@ e os 3 facebooks, caíram os perfis ou as paginas? sabem o que derrubou?
 força ai, to na luta tb kkk
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~04h35; DM do BH Scale, 12/12 11h28 e 11h29, colada pelo aluno com a 1ª DM)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h26; DM do BH Scale, 12/12 11h28 e 11h29, colada pelo aluno com a 1ª DM)
 - **O que já estava salvo:** a 1ª DM sugerida em 12/12 ~09h, enviada quase igual ("fala irmão" no lugar de "fala bh"; "3 dúvidas se puder me responder"). Dele, do Discord: 05/12, as 2 primeiras vendas de manhã ("a segunda semana postando todos os dias") e "R$700 dia com 10 vendas" à noite; 09/12, a conta do Face suspensa e devolvida pelo suporte em ~1 h; 10/12, a dúvida do Face com a DM bloqueada; 11/12, o aviso do rótulo de IA no Face; usa Muse e Flow.
 - **Recebido (12/12):** "mano **foquei em uma pagina** nesse começo, postando de **4 a 6 videos**"; "**minero no insta**, vejo como a galera ta fazendo e aplico nos meus videos / **modelando**"; ao aquecimento: "isso, **so trocando o cta**".
 - **O que fica (relato de 1 pessoa, regra 1.9):** 1 Página só no começo, 4 a 6 vídeos por dia; a copy modelada da mineração do Insta (o mesmo caminho da 3.1b); o aquecimento com os próprios vídeos de venda, trocando só o CTA (o 5º relato de aquecimento; a `FILA`, A1). **O que cabe perguntar, pelo que ele mesmo disse:** quanto ele muda ao modelar (a pergunta 1 da lista em aberto, o aviso da Meta) e o CTA na Página (a 4), ligado à suspensão da conta dele em 09/12.
@@ -3105,7 +3105,7 @@ quando vc modela, mantem a fala do viral quase igual ou muda bastante? pergunto 
 e o cta na pagina, vc pede pra comentar palavra ou é outra coisa? vi que tua conta do face caiu dia 9 e fiquei pensando se foi por isso
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~04h45; DM da Maraisa Pinheiro, 12/12 10h57, colada pelo aluno com a conversa desde 11/12)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h28; DM da Maraisa Pinheiro, 12/12 10h57, colada pelo aluno com a conversa desde 11/12)
 - **O que já estava salvo:** até a de 12/12 09h41 (a entrada de 12/12 ~10h05) e a nossa de 09h55, enviada como sugerida ("legal" no lugar de "massa", e a linha a mais do aluno: "to anotando pra não repetir quando for escalar e criar mais paginas").
 - **Recebido (12/12 10h57), à pergunta do CTA nas 3 Páginas que sobraram:** "to começando hoje..to implementando **uma pergunta relacionada ao conteudo da copy, de preferencia no inicio da copy**..e pedindo pra escrever nos comentarios, espero que de certo".
 - **O que fica (relato de 1 pessoa, regra 1.9; começou em 12/12, sem resultado ainda):** a mesma saída da nossa 4.1 (a pergunta no lugar do "comente x pra ganhar y"), com 1 diferença: ela põe a pergunta **no começo da copy**; a nossa vai no fim (o T09 do Face). Na `FILA`, D2. A 1ª resposta à pergunta de escolha da Nora no Face foi o "Luck" da Kathleen Gunell no aq05 (11/12 ~21h25); os números de 24 h do aq05 ainda não chegaram. **O que cabe perguntar, pelo que ela contou:** o antigo CTA dela era "comente 222 pra quebrar esse bloqueio", com o "bloqueio" dentro; então, se ela tirou também a ameaça da copy ou só trocou o CTA (a pergunta 3 da lista em aberto).
@@ -3116,7 +3116,7 @@ aqui a pergunta ta no fim do video, depois a gente troca qual engajou mais
 e na copy em si, vc tirou tb a parte do bloqueio, ou só mudou o cta?
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~04h55; DM do briza, 12/12 10h35, colada pelo aluno com a conversa desde 11/12)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h37; DM do briza, 12/12 10h35, colada pelo aluno com a conversa desde 11/12)
 - **O que já estava salvo:** até o áudio de 11/12 23h21 (a entrada de 12/12 ~09h: repete a copy até parar de vender; o tipo de avatar não decide). As linhas vazias da colagem (11/12 13h17 e 23h21) são os 2 áudios, já transcritos.
 - **Enviado (12/12 08h57), do aluno:** "valeu demais mano, ajudou mt / só mais uma rapida que esqueci / quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros, mais curtos?".
 - **Recebido (12/12 10h35):** "**vou variando, tem mais curtos e tem os de venda trocando cta**".
@@ -3127,7 +3127,7 @@ show, valeu mesmo irmão, ajudou demais
 quando tiver resultado aqui te conto
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~05h05; DM da Lívia, 12/12 10h22, colada pelo aluno com a conversa desde 11/12)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h38; DM da Lívia, 12/12 10h22, colada pelo aluno com a conversa desde 11/12)
 - **O que já estava salvo:** de 11/12 17h04 a 12/12 09h18 (as entradas de 11/12 ~17h20, ~17h50, 12/12 ~09h30 e ~09h45).
 - **Enviado (12/12 09h30), do aluno:** "valeu demais livia, ajudou muito / espero conseguir meus resultados e poder te agradecer dps / qlq dúvida eu volto pra te encher de pergunta kkkk".
 - **Recebido (12/12 10h22):** "ja ja vai estar fazendo post no vitórias" / "magina, **pode perguntar**".
@@ -3139,7 +3139,7 @@ ja que vc liberou, uma que ficou martelando aqui
 quando vc copia um viral, mantem a fala 100% igual ou muda umas palavras? o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario, e fiquei com medo
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~05h15; DM do Caio1094, 12/12 10h20, colada pelo aluno com a conversa desde 04/12)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h39; DM do Caio1094, 12/12 10h20, colada pelo aluno com a conversa desde 04/12)
 - **O que já estava salvo:** a de 04/12 (1 copy com data e o resto sem; "As copys já tem muita urgencia / 'Em 7 min recebe uma notícia..' / 'Amanhã quando acordar vai se abençoar'"), a nossa de 11/12 12h25, a dele de 13h31 (alterna o pedido de comentário no Face; a DM automática "dispara pra kct e tem mt pouco clique") e a nossa de 16h51, enviada como sugerida (a entrada de 11/12 ~16h45).
 - **Recebido (12/12 10h20), à pergunta de onde vem o clique no Face:** "**Ambos** / Mas **axo q fixado**".
 - **O que fica (relato de 1 pessoa, regra 1.9):** no Face dele, o clique vem do comentário fixado com o link e do story da Página, mais do fixado. A Nora já faz os 2 (o link no 1º comentário da Página; `FATOS`, 14/11: o fixar voltou a funcionar). **O que cabe, pelo que ele contou:** o texto do fixado (só o link ou um texto chamando), que mexe no clique do Face da Nora, e se a copy do Face é a mesma do Insta (as perguntas 3 e 6 da lista em aberto; a copy dele é a de urgência do corpo A).
@@ -3150,7 +3150,7 @@ no fixado vc poe só o link ou um texto chamando junto? tipo "sua leitura ta aqu
 e a copy do face é a mesma do insta, ou vc tira as partes mais pesadas la?
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~05h25; DM do Vitor Kretzer, 12/12 10h04 e 10h05, colada pelo aluno com a conversa desde 26/10)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h40; DM do Vitor Kretzer, 12/12 10h04 e 10h05, colada pelo aluno com a conversa desde 26/10)
 - **O que já estava salvo:** de 26/10 a 11/12 17h37 (as entradas de 11/12 ~17h25 e ~17h50; antes, `FATOS` e `COMUNIDADE`, 30/10 e 01/11).
 - **Enviado:** (11/12 17h49) a volta sugerida de ~17h50, com 3 linhas a mais do aluno ("vc faz como? conecta o claude no seu insta e passa os perfis pra ele ir olhando? / e anotando as metricas"); (12/12 09h39) "desculpa tanta pergunta irmão, mas quero aprender e entender com quem ta tendo resultados pra conseguir destravar aqui".
 - **Recebido (12/12):** (10h04) "**Eu deixo uma conta logada no insta e daí peço pro claude acessar e fazer as buscas por ela** / Conta pessoal mesmo"; (10h05) o gancho da cruz no umbigo: "**uns 3/4**" dias até saturar; quando satura, "**Eu parto pra remodelar outras referências que tão viralizando tanto gancho quanto copy / Ou faço variações do gancho com o mesmo estilo**"; "**o maior segredo… é escalar as contas / Imagina que eu faço 50 e poucos videos por dia / Eu tenho pelo menos 20x mais chance de acertar do que você, simplesmente por conta da escala / Então você precisa transformar o teu custo de produção em algo barato… / A ferramenta que o gustavo disponibilizou essa semana é perfeita pra isso**".
@@ -3163,7 +3163,7 @@ a ferramenta do gustavo ainda nao liberou o acesso pra mim, ja ta rodando ai? qu
 e com esse volume replicando os virais, ja tomou algum aviso da meta de conteudo nao original?
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~05h35; DM do th, 12/12 10h03 e 10h04, colada pelo aluno com a conversa desde 12/12 ~09h45)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h47; DM do th, 12/12 10h03 e 10h04, colada pelo aluno com a conversa desde 12/12 ~09h45)
 - **O que já estava salvo:** até 12/12 09h53 (a entrada de 12/12 ~10h10; e antes, o "e eu vi o felps usando / na conta dele de 2 milhoes", na de ~09h55).
 - **Enviado (12/12 09h57):** a volta sugerida de ~10h10, com "(uns 40 anos)" e "45+ anos", e 2 linhas a mais do aluno: "mas ai eu entrei no pinterest, e nao achei tarologa, cartomante, nada kkkk / como vc pesquisa la?".
 - **Recebido (10h03 e 10h04):** "mano / perai ai / e que o meu ja ta meioq treinando / entãp **a maioria q eu tenho de avatar e tudo menina UGC / mais nova** / pesquisa por / * **woman selfie** / ja vai encontrar bastante coisa lá / **old american woman selfie**".
@@ -3175,7 +3175,7 @@ valeu mano
 segunda me conta como foi o aquecimento, que eu te conto o meu tb
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~05h45; DM do Maycon Douglas, 12/12 22h07 a 22h11, colada pelo aluno com a conversa desde 11/12)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h48; DM do Maycon Douglas, 12/12 22h07 a 22h11, colada pelo aluno com a conversa desde 11/12)
 - **O que já estava salvo:** até 11/12 20h41 (a entrada de 12/12 ~09h15: 10 vídeos por avatar, abaixo de 200 troca; o tipo de avatar não decide; a roupa e o cenário só para escalar o que viralizou).
 - **Enviado (12/12 09h10):** a volta sugerida de ~09h15 (como escala o vídeo que viralizou; o aquecimento), com a linha "desculpa tanta pergunta irmão…".
 - **Recebido (12/12):** (22h07) "**eu replico a mesma copy 1 vez por dia e todo dia com algumas variações de hook**" / "Sim **mesma copy mudando cenário roupa** etc…"; (22h09, ao aquecimento) "**só mudo CTA pra engajamento**"; (22h11) "**melhor coisa que vc faz é não ficar preso a um avatar**, aqui avatar nao deu certo já parto pra outro".
@@ -3188,7 +3188,7 @@ lembro de vc falando no chat lá atras que 80% das tuas vendas vinham da dm auto
 depois dessas suspensões por engajamento nao autentico, vc ainda pede pra comentar palavra pra disparar a dm, ou mudou?
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~05h55; DM do gustavintrem, 12/12 23h30 a 23h34, colada pelo aluno com a conversa desde 11/12)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h53; DM do gustavintrem, 12/12 23h30 a 23h34, colada pelo aluno com a conversa desde 11/12)
 - **O que já estava salvo:** até 12/12 19h33 (a entrada de 12/12 ~21h20, corrigida às ~21h25).
 - **Enviado (12/12 21h19), mudado pelo aluno:** "valeu demais mano, ajudou muito / esse aquecimento alternando os curtos com copy validada eu ainda nao tinha visto, vou testar / aqui testei um hook visual de uns 7s sem fala e a galera saiu antes dela começar a falar **(tempo médio de 3s)** / o teu tem voz ou narração por cima desde o começo, ou é só imagem com som e texto? / e boa viagem meu irmão!!". **A pergunta do inglês (como era antes de liberar o espanhol) não foi.**
 - **Recebido (12/12):** (23h30) "**tem ganchos que sao com voz, e ganchos que sao normal** / eu minero bastante tambem / **treinei o algoritmo p mostrar varios perfis com ganchos assim** / **filtra pela #manifestation** tb / a galera ta sempre com uns ganchos bons ali, **eu copio a maioria** / n precisa inventar a roda n mn, **ctrl c + ctrl v** / **como eu faço espanhol, da p copiar dboa, no ingles tb da, porem eh mais sofisticado um pouco**"; (23h34) "geralmente **os de rituais**, tipo aquele de **sal no sapato**… **precisa de narração. Sal na taça de vinho, canela na taça de agua** etc / mas **o resto eh so gancho e headline**".
@@ -3200,7 +3200,7 @@ o ctrl c ctrl v to fazendo agora, minerando os perfis
 vc falou que no ingles da pra copiar mas é mais sofisticado, o que muda? é que a copy precisa ser mais trabalhada, ou da mais problema copiar igual (a meta pegar)?
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~06h; DM do th, 13/12 01h48, colada pelo aluno)
+## RECEBIDO e SUGERIDO (13/12/2026 ~01h57; DM do th, 13/12 01h48, colada pelo aluno)
 - **Enviado (13/12 01h47), mudado pelo aluno:** "boa, nao sabia, vou testar o "old american woman selfie" / valeu mano / depois me conta como foi o aquecimento ai / e se os vídeos melhoraram as entregas / com as dicas que te dei" (sem o "segunda… eu te conto o meu tb").
 - **Recebido (01h48):** "dmr irmão / o insta era pra eu ter criado hoje / mas peguei um pc novo / fiquei jogando / ksksksk / **bora entrar em call qualquer dia mano / fazer junto as paradas**".
 - **O que fica:** ele ainda não criou o Insta novo; chamou o aluno para uma call, para fazerem juntos. A call é decisão do aluno (o tempo dele); o th está no mesmo ponto da Nora, então é troca entre iguais, não aula.
@@ -3210,7 +3210,7 @@ kkkkk pc novo é perigo
 bora sim, marca um dia ai que a gente faz junto
 ```
 
-## RECEBIDO e SUGERIDO (13/12/2026 ~06h10; a conversa do aluno com o th, 13/12 02h04 a 02h11, colada pelo aluno)
+## RECEBIDO e SUGERIDO (13/12/2026 ~02h16; a conversa do aluno com o th, 13/12 02h04 a 02h11, colada pelo aluno)
 - **O que houve (o aluno falou direto, sem sugestão minha):** o th vai mudar a avatar e está aquecendo outra conta "pra postar o 2"; os 2 vão trocar as fotos das avatares e opinar ("manda foto deles pra eu ver… ai te mando do meu"); a conversa fica para o dia 13 ("acho que a noite mesmo"); o aluno contou a mineração: "agora vou baixar os 11 videos e mandar pro claude / pra ele analisar tudo / copy, roupa, cenario, hook"; "o claude aprovou 11 videos… sao os que tao desempenhando melhor nos ultimos 2 dias".
 - **Recebido (02h10 e 02h11):** "11 videos ? / como assim / 1 de cada perfil ?"; "**carakho como q tu treinou esse skill nele**"; "**mano o vitor lá q nois troca ideia ele fez um baguio q o clouds ta criando uns 30 vídeo pra ele sozinho**".
 - **O que fica (relato de 2ª mão, do th sobre o Vitor Kretzer; regra 1.9):** o Vitor tem uma automação em que o Claude cria ~30 vídeos para ele sozinho (bate com o que o Vitor disse ao aluno em 12/12 10h05: 50 e poucos vídeos por dia, a produção barata). Não sabemos como (o Muse, o GS Focus Hub ou outra coisa). **O que cabe:** responder ao th como a mineração funciona (é do aluno decidir se conta) e perguntar como é a do Vitor, já que o th fala com ele.
