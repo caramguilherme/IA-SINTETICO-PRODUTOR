@@ -129,7 +129,10 @@ function regraSemData(f,P){
   if((!aq&&(!m||Number(m[1])<92))||!P)return errs;
   const R=P.roteiro||{};
   const ingles=[];   // [onde, texto]
-  (P.videos||[]).forEach(v=>ingles.push([v.rotulo,v.fala||'']));
+  // 13/12 ~13h10, a exceção decidida pelo aluno (a 3.1b d, "2A"): no nora99 (a Família no céu, 100% igual), as datas do dia do post ficam na fala dos
+  // takes só do Insta, como na original; as legendas, os comentários, o story e os takes do Face seguem sem data.
+  const exc39=/^PAINEL-NORA99\.html$/i.test(path.basename(f));
+  (P.videos||[]).forEach(v=>{if(!(exc39&&/só Insta/.test(v.rotulo||'')))ingles.push([v.rotulo,v.fala||'']);});
   ingles.push(['a legenda do Insta',R.descricao_instagram||''],['a legenda do Face',R.descricao_face||'']);
   const cf=P.comentario_fixado||{};ingles.push(['o comentário fixado do Insta',cf.insta||''],['o comentário da Página',cf.face||'']);
   const rf=P.respostas_face||{};[...(rf.comentario||[]),...(rf.insta||[])].forEach(x=>ingles.push(['as respostas aos comentários',x]));

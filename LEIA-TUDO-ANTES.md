@@ -201,3 +201,5 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `ferramentas-painel/dia-1112/` (11/12/2026): o vídeo inteiro numa mensagem ao Muse (o gerador e o 1º teste, o aq06). O `LEIA.md` da pasta explica.
 - `MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/original/ativacao-muse-zerada-v3.txt` e `gpt-master-zerado.txt` (12/12/2026): a ativação do Muse e o "GPT master" do Vinicius B; o que serve no `LEIA.md` da pasta.
 - `MATERIAIS-PRINTS-DMS-11-12/` e `MATERIAIS-PRINTS-METRICAS-11-12/` (11 e 12/12/2026): os prints das DMs dos alunos (Joana, briza, Wendell, Felps…) e das métricas (aq04, a Recomendação e o Status da Página). Lidos pelo assunto; o texto de cada um está no `CONTATOS-ALUNOS.md` e no `METRICAS-NORA-LEIA.md`.
+
+- `copy-ia/2026-12-13-familia-no-ceu/` (13/12): os 4 prompts da 4b sobre a "Família no céu" (o m06), para entender a copy (a 3.1b d); e `ferramentas-painel/dia-1312/build_nora99.py`, o gerador do painel do nora99.
