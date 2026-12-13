@@ -6,8 +6,8 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 
 ## Agora (13/12/2026 12h42, domingo; o bloco de 11/12 logo abaixo)
 - **NOVO 12h45: o perfil pessoal do Face foi suspenso** ("integridade da conta", pelo perfil "Nora Kensley"). Pedir a análise já, do aparelho e da internet de sempre; prazo 10/01/2027; se passar de 3 dias, "Obter suporte" e pedir um atendente humano. Nada de conta ou Página nova até a resposta. O item dos comentários do Face abaixo fica parado até a conta voltar (`MATERIAIS-PRINTS-CONTA-13-12/LEIA.md`).
-- **NOVO 12h46: o Insta de mineração (@_guilherme4real) caiu junto.** Pedir a análise dele depois da do Face. Proteger o Insta da Nora: só pelo GeeLark, renovar o GeeLark até ~13h48, mandar o print do status dela, nenhum post hoje. Conferir o Insta pessoal (caramguilherme). A mineração parada.
-- **Até ~13h48 de hoje:** renovar o GeeLark (vencido desde 06/12; depois ele apaga os dados).
+- **NOVO 12h46: o Insta de mineração (@_guilherme4real) caiu junto.** Pedir a análise dele (a do Face foi enviada às ~12h50; o resultado em ~1 dia). Proteger o Insta da Nora: só pelo GeeLark, mandar o print do status dela, nenhum post hoje. Conferir o Insta pessoal (caramguilherme). A mineração parada.
+- **[FEITO ~11/12] o GeeLark renovado** (o aluno, 13/12 ~12h50: "ja ta renovado faz uns 2 dias"; não estava anotado).
 - **Face, os comentários com link:** fixar o do aq09 (saiu sem o alfinete) e conferir o do aq05 (sem a prévia e fixado); as respostas do aq05 (17) e do aq09 (5), se ainda não foram (`METRICAS-NORA-LEIA.md`, 13/12 ~04h15).
 - **A decisão da copy "Família no céu":** os 6 pontos (ex.: "1C, 2A, 3B, 4B, 5B, 6A"; `referencias-virais/2026-12-12-mineracao/LEIA.md`, seção (c)); só depois o painel. Nada foi ao ar desde o aq05 (11/12 16h40), e o vídeo copiado tinha 1 dia em 12/12 (a 3.1b: o viral de até 2 dias).
 - **Quantas vendas valem como "voltou a vender"** (para a Nora voltar a modelar; a 2.6 suspensa).
@@ -19,7 +19,7 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 ## Agora (11/12/2026 ~00h35, no pente fino; os blocos de 01/12 e 04/12 estão no histórico do git)
 - **Hoje (11/12):** o nora98 às 02h30, sem hook visual, Insta e Face (o Face como post normal); o story dele antes (o do nora93 vence ~00h07); me mande o montado das falas e eu edito.
 - **Quando der:** os números do Insta do aq04 (09/12 23h47; só o Face foi lido) e, com ~24 h, os do nora93 (~23h55 de 11/12) e do nora98 (~02h30 de 12/12).
-- **Até 13/12 ~13h48:** renovar o GeeLark (vencido desde 06/12; depois disso ele apaga os dados). A proxy já foi renovada (até 09/01/2027).
+- **[FEITO ~11/12] o GeeLark renovado** (o aluno, 13/12). A proxy já foi renovada (até 09/01/2027).
 - **Quando chegar:** o acesso ao GS Focus Hub (eu ajudo a configurar).
 - **Depois:** a DM automática do Face (08/12: "DEPOIS LIGAMOS ISSO"); a foto de perfil nova (a Nora com ~40 anos; o prompt foi mandado em 10/12).
 - **Os itens do pente fino de 11/12 que esperam você** estão na resposta daquele dia e no `CLAUDE.md`, diário de 11/12.
