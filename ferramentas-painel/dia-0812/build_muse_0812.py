@@ -1019,7 +1019,8 @@ def textos_controle(P, v):
 
 # Os comentários da Página postados à mão, fora de um painel (a regra 5.5: um texto só volta 2 semanas depois).
 # 13/12/2026: o aq05 do Face ganhou o comentário com o link FACE depois dos 17 comentários (a ideia do aluno).
-FIX_FACE_A_MAO = {'Love, peace or luck, whatever you chose, your private reading is right here 🕊️ 👉 '}
+FIX_FACE_A_MAO = {'Love, peace or luck, whatever you chose, your private reading is right here 🕊️ 👉 ',
+                  'Libra, Scorpio or Capricorn ♎♏♑ your private reading is right here 👉 '}  # o 2º: o aq09 do Face, 13/12
 
 
 def checar_textos(nns):
