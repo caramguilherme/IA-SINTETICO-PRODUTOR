@@ -2998,7 +2998,7 @@ e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o f
 
 ## PERGUNTAS EM ABERTO para a decisão da copy (12/12/2026 ~21h15; o aluno: "ja pode ir perguntando agora, pq a mineraçao vai ficar pronta ainda hj / entao se faltar alguma info, a gente ja pergunta")
 O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergunta da lista só entra na volta de quem responder se couber no que a pessoa falou (o método 2d: cada aluno é um caso; no máximo 2 por mensagem; nunca 2 DMs seguidas sem resposta).
-1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35) e ao BH Scale (13/12 ~04h35).**
+1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35), ao BH Scale (13/12 ~04h35) e à Lívia (13/12 ~05h05).**
 2. **O funil alternando (o tarot e a numerologia "Abundance Numbers", desde 11/12; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`):** **falta:** mudaram a copy ou o story por isso? A conversão mudou? Ninguém foi perguntado ainda.
 3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~04h45).**
 4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) e ao BH Scale (13/12 ~04h35).**
@@ -3125,4 +3125,16 @@ e na copy em si, vc tirou tb a parte do bloqueio, ou só mudou o cta?
 ```
 show, valeu mesmo irmão, ajudou demais
 quando tiver resultado aqui te conto
+```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~05h05; DM da Lívia, 12/12 10h22, colada pelo aluno com a conversa desde 11/12)
+- **O que já estava salvo:** de 11/12 17h04 a 12/12 09h18 (as entradas de 11/12 ~17h20, ~17h50, 12/12 ~09h30 e ~09h45).
+- **Enviado (12/12 09h30), do aluno:** "valeu demais livia, ajudou muito / espero conseguir meus resultados e poder te agradecer dps / qlq dúvida eu volto pra te encher de pergunta kkkk".
+- **Recebido (12/12 10h22):** "ja ja vai estar fazendo post no vitórias" / "magina, **pode perguntar**".
+- **O que cabe, pelo que ela mesma contou:** ela "modela ou copia" o viral de até 2 dias (11/12 17h07) e disse que as copys dela "tão parecidas com a do pessoal" (17h06). Ela é quem melhor responde à pergunta 1 da lista em aberto (a fala igual × o aviso da Meta de 03/12), e liberou a pergunta. Uma só, porque a conversa tinha fechado.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+kkkk tomara, valeu pela força
+ja que vc liberou, uma que ficou martelando aqui
+quando vc copia um viral, mantem a fala 100% igual ou muda umas palavras? o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario, e fiquei com medo
 ```
