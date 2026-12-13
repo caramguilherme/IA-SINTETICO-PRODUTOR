@@ -2998,10 +2998,10 @@ e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o f
 
 ## PERGUNTAS EM ABERTO para a decisão da copy (12/12/2026 ~21h15; o aluno: "ja pode ir perguntando agora, pq a mineraçao vai ficar pronta ainda hj / entao se faltar alguma info, a gente ja pergunta")
 O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergunta da lista só entra na volta de quem responder se couber no que a pessoa falou (o método 2d: cada aluno é um caso; no máximo 2 por mensagem; nunca 2 DMs seguidas sem resposta).
-1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno.
+1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35).**
 2. **O funil alternando (o tarot e a numerologia "Abundance Numbers", desde 11/12; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`):** **falta:** mudaram a copy ou o story por isso? A conversão mudou? Ninguém foi perguntado ainda.
 3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno.
-4. **O CTA do Face depois das suspensões:** a pergunta à Maraisa (12/12 ~10h05) espera; também para o BH e o Evair.
+4. **O CTA do Face depois das suspensões:** a pergunta à Maraisa (12/12 ~10h05) espera; também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35).**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno.
 7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
@@ -3025,4 +3025,17 @@ aqui testei um hook visual de uns 7s sem fala e a galera saiu antes dela começa
 o teu tem voz ou narração por cima desde o começo, ou é só imagem com som e texto?
 e quando vc tava no ingles, antes de liberar o espanhol, era esse mesmo esquema (hook no muse, heygen, 3 contas)?
 boa viagem mano
+```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~21h35; DM do Vinicius B, 12/12 15h13, colada pelo aluno com a conversa inteira desde 11/12 17h33)
+- **O que já estava salvo:** a conversa de 11/12 (17h33 a 20h50: 4 Insta e 6 Páginas; ~4 vídeos por dia por avatar, 24 no total; 15 contas do Muse; o processo da ref ao Claude que edita; a mulher de 28 a 40 e o homem de 25 a 35; os 2 arquivos, a ativação V3 e o AI VIDEO PRODUCTION MASTER) e a volta de 12/12 09h04, enviada como sugerida (com "irmão" no lugar de "vini").
+- **Recebido (15h13), à pergunta do aquecimento:** "eu geralmente **exploro os 2** / alguns **mais curtos** / **30-40** / ou até menos as vezes / mas **o geral é video de venda mais curtos cm CTA de engajamento**". Quantos antes do 1º de venda ficou sem número.
+- **O que fica (relato de 1 pessoa, regra 1.9):** o 4º jeito de aquecer que ouvimos: o vídeo de venda encurtado (30 a 40 s ou menos) com CTA de engajamento, e às vezes os curtos. O exemplo de prompt dele é em espanhol ("Neutral Latin American Spanish"; a copy do exemplo é o corpo A em espanhol, `MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/LEIA.md`, item 9). **O que cabe perguntar a ele, pelo que ele mesmo contou:** o passo "depois disso modelo a copy" (o quanto ele muda da fala da ref, com o aviso da Meta de 03/12) e o "CTA de engajamento" (o que ele pede no Face, com 6 Páginas, depois das suspensões que outros tomaram). **A promessa da volta:** "vou ativar aqui e te conto como foi": o modelo do vídeo inteiro foi montado a partir do dele (11/12 ~21h20, o aq06), mas ainda não rodou.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+massa, video de venda mais curto com cta de engajamento faz sentido
+ja montei aqui o video inteiro numa msg no teu modelo, assim que rodar te conto como foi
+2 coisas que fiquei curioso no teu processo:
+quando vc modela a copy da ref, mantem a fala quase igual ou reescreve? pergunto pq o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario
+e esse cta de engajamento nas tuas 6 pags do face, vc pede o que? aqui teve gente tomando suspensão de pagina por pedir pra comentar palavra
 ```
