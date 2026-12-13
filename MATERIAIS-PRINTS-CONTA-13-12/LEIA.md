@@ -80,3 +80,6 @@ O que você pode fazer: Se você tem um perfil do Facebook ou do Instagram que e
 
 ## ~13h05, o Insta pessoal de volta
 O aluno: "o insta ja voltou, caiu e voltou na hora, quando pedi a analise". **Fim do caso:** o Face pessoal, a Página da Nora e o Insta pessoal de volta em ~20 min, só com as análises. O Insta de mineração não caiu.
+
+## ~13h10, o Insta da Nora conferido pelo GeeLark (`insta-nora-account-status.png`; o relógio do GeeLark marca 7:56)
+"Account Status · **Your profile meets all our guidelines** · You don't have removed content or messages, feature restrictions or recommendation limits." Features, Content and message removals, Recommendation eligibility, Availability to people under 18 e Monetization: todos verdes. A Nora não foi atingida.
