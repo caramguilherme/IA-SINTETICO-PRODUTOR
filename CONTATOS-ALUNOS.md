@@ -3003,7 +3003,7 @@ O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergu
 3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno.
 4. **O CTA do Face depois das suspensões:** a pergunta à Maraisa (12/12 ~10h05) espera; também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35).**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
-6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno.
+6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
 7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
 
 ## DESCARTADO (12/12/2026 ~21h20; o aluno: "nao quero sugestao de msg padrao agora, eu vou te mandar a conversa, e ai vc vai sugerir com base na conversa, no que foi falado etc / cada aluno é um caso"). Era a pergunta pública no #chat-appyon, os itens 1 e 2 acima; não foi mandada
@@ -3055,4 +3055,16 @@ só um cuidado: o muse é da meta, entao faz conta separada, com email só dele,
 por isso nao vou rachar o flow, mas acho que o muse resolve teu custo
 valeu pela do not skip e do riser
 e no face, que vc ja tem a restrição de pais, o publico ta vindo certo? quantas views ta pegando la?
+```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~21h55; DM do Wendell Vieira, 12/12 13h09 e 13h10, colada pelo aluno com a conversa desde 11/12 17h06)
+- **O que já estava salvo:** de 11/12 17h06 a 17h24 (as ~30 contas do Muse com automação; as variações do homem; o velhão; o Dolphin e o Insta; o limite de 3 a 10 vídeos por conta do Muse) e a nossa de 17h44, enviada como sugerida (com "igual ao face mesmo?" no fim).
+- **Recebido (12/12):** (13h09) "Isso, mas **tem como comprar tokens** então ajuda mt tmb"; (13h10) "Estou rodando no **dolphin** mas estou analisando se eu coloco no **celular e no tablet físico** tmb"; "**Vou aproveitar o mesmo vídeo em ambas redes**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o limite é por conta do Muse, e comprar tokens ajuda; o Insta dele no Dolphin, talvez em celular e tablet físicos; o mesmo vídeo no Insta e no Face (a pergunta 6 da lista em aberto). **O que ele não disse e cabe, pelo que ele mesmo contou:** que "instabilidade" o tirou do Face (o perfil caindo por atividade incomum, que ele isola com o Dolphin, ou a Página com restrição por engajamento, a da 42ª leitura e da Maraisa) e se o vídeo que vai para o Face leva o mesmo CTA do Insta. Na Nora, a mesma copy vai às 2 redes, e o Face muda o fim (sem a ameaça e, desde 11/12, a pergunta de escolha; a 4.1).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+saquei, comprar token ajuda mesmo
+aqui tb uso a mesma copy nas 2 redes, só mudo o final no face
+essa instabilidade que te tirou do face era mais perfil caindo por atividade incomum, ou pagina tomando restrição por engajamento?
+e quando o video vai pro face, vc mantem o mesmo cta do insta ou muda?
 ```
