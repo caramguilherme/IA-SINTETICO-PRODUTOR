@@ -3467,3 +3467,17 @@ colocava um texto
 13. pqp
 14. q merda
 ```
+
+### 13/12/2026 ~15h35, Caio1094 (a volta, colada pelo aluno)
+```
+11. Guilherme [MVM],  — 15:33
+pqp mano, que merda
+12. aqui minha pagina caiu hj de manha tb e voltou na apelacao, logo depois de eu por link nos comentarios e responder um monte de gente levando pro link
+13. tu pediu analise?
+14. qq deu?
+15. Caio1094 — 15:34
+Pedi sim
+16. Mas falam 7 dias
+17. Tu tomou por essa ou outra violação?
+```
+- O que falta dele (a lista em aberto, item 3): se tira a ameaça da copy no Face (perguntado às ~01h40, sem resposta). A nossa foi outra violação: "integridade da conta", contas falsas, no perfil "Nora Kensley" (`MATERIAIS-PRINTS-CONTA-13-12/LEIA.md`), e voltou em ~10 min com a análise.
