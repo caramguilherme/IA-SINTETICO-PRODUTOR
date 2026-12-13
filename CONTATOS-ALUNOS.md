@@ -3004,11 +3004,25 @@ O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergu
 4. **O CTA do Face depois das suspensões:** a pergunta à Maraisa (12/12 ~10h05) espera; também para o BH e o Evair.
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno.
-7. **Esperando resposta (já perguntado):** o gancho visual do gustavintrem (quantos segundos antes da fala); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
+7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
 
 ## DESCARTADO (12/12/2026 ~21h20; o aluno: "nao quero sugestao de msg padrao agora, eu vou te mandar a conversa, e ai vc vai sugerir com base na conversa, no que foi falado etc / cada aluno é um caso"). Era a pergunta pública no #chat-appyon, os itens 1 e 2 acima; não foi mandada
 ```
 galera, 2 duvidas pra quem ta vendendo manifestation:
 1- desde o dia 11 o link do quiz ta alternando entre o tarot e um de numerologia (abundance numbers). vcs mudaram algo na copy ou no story por causa disso? a conversao mudou?
 2- quem copia a copy do viral igual, palavra por palavra: depois do aviso do gustavo (03/12) de que a meta ta identificando video copiado mesmo trocando avatar e cenario, alguem tomou algo? ou ta rodando normal?
+```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~21h20; DM do gustavintrem, 4º da Appyon no mês, 12/12 19h33, colada pelo aluno com a conversa inteira)
+- **Enviado (12/12 08h59):** a volta sugerida de ~09h (o gancho visual em segundos; vídeos por dia e contas; o aquecimento), com a linha a mais do aluno: "desculpa tanta pergunta irmão, mas quero aprender e entender com quem ta tendo resultados pra conseguir destravar aqui".
+- **Recebido (19h33):** "hook visual meus duram **no máximo 7 segundos** tlgd, mas **bem dinamico eu acelero corto** pq è mt importante o gancho, è onde vc vai chamar a atenção da pessoa. / atualmente estou com **3 contas de insta e 5 videos por dia em cada**, **vou começar com o face** kkk tava com preguiça / videos de aquecimento eu **alterno entre aqueles videos curtos que vc so pede pra pessoa seguir comentar etc, e algumas copies validadas tb porém com cta para engajamento, 2 videos por dia durante 5 dias** na fase de aquecimento / basicamente è isso mano / e **atualmente so faço espanhol**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o 4º do mês: o gancho visual no Muse, até 7 s, acelerado e cortado (a fala no HeyGen, 11/12); 3 contas de Insta × 5 vídeos por dia (15 por dia), sem Face ainda; o 3º jeito de aquecer que ouvimos (2 por dia por 5 dias, alternando os curtos de seguir e comentar com copies validadas de CTA de engajamento; o Evair: ~15 copiando influencer; a Lívia: 3 dias só consumindo e depois venda sem CTA). **O que muda a leitura:** ele vende **só em espanhol**, então o que ele faz é do mercado em espanhol, não do inglês dos EUA da Nora. **Não diz:** se o gancho visual dele tem fala ou narração por cima (o nora92 perdeu as pessoas no gancho mudo de 6,9 s: 41% aos 3 s e 7% aos 8 s, com a voz só aos 6,1 s; `METRICAS-NORA-LEIA.md`, 10/12 ~14h).
+- **Sugerido (a partir desta conversa: o gancho, que ele mesmo chamou de "mt importante", e o espanhol, que ele trouxe no fim; uma mensagem só; conta como enviada):**
+```
+valeu demais mano, ajudou muito
+esse aquecimento alternando os curtos com copy validada eu ainda nao tinha visto, vou testar
+aqui testei um hook visual de uns 7s sem fala e a galera saiu antes dela começar a falar
+o teu tem voz ou narração por cima desde o começo, ou é só imagem com som e texto?
+e por que espanhol? ta vendendo mais que ingles, ou é menos concorrencia?
+boa viagem mano
 ```
