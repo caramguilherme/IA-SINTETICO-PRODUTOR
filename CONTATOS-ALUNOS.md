@@ -3068,3 +3068,14 @@ aqui tb uso a mesma copy nas 2 redes, só mudo o final no face
 essa instabilidade que te tirou do face era mais perfil caindo por atividade incomum, ou pagina tomando restrição por engajamento?
 e quando o video vai pro face, vc mantem o mesmo cta do insta ou muda?
 ```
+
+## RECEBIDO e SUGERIDO (12/12/2026 ~22h; DM do Herick [MVM], 12/12 12h03, colada pelo aluno com a conversa desde 11/12)
+- **O que já estava salvo:** a 1ª DM e a resposta de 11/12 13h06 (Página abaixo de 100, larga e abre outra); a de 13h38 (6 Páginas, "começando meio que do 0"; 3 vídeos abaixo de 100 e descarta; o resumo de 11/12 ~16h45); as nossas de 16h50 (as 6 num perfil ou em vários; a mesma avatar e a mesma copy) e de 16h58 (a pergunta da avatar).
+- **Recebido (12/12 12h03), só à da avatar:** "mano pior que aqui eu tenho **vários avatares e etnias e generos e todos vendem**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o tipo de avatar não decide, para ele também (o briza, o Maycon e o quadro de 11/12 disseram o mesmo). **Ficou sem resposta** a de 16h50: se as 6 Páginas estão num perfil só e se a copy é a mesma. Pelo que ele contou ("deixo a página de lado e inicio outra"), as 2 que cabem: a copy (se todos vendem com avatares diferentes, o que se repete entre eles) e onde ele cria a Página nova (no mesmo perfil ou num perfil novo; a Página da Nora está no perfil pessoal do aluno, `FATOS`).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+po, entao avatar nao é o problema mesmo, o pessoal do top ta me falando a mesma coisa
+e a copy, é a mesma em todas as paginas ou cada uma roda uma diferente?
+e quando vc larga uma pagina e inicia outra, cria no mesmo perfil ou num perfil novo?
+```
