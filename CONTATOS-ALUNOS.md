@@ -3232,3 +3232,238 @@ e esse do vitor, o claude cria os 30 videos como? gera no muse sozinho, ou é a 
 - **Maraisa:** "tirei apenas o CTA e o que estava condicionado a ele".
 - **Caio1094:** "acordei hj com as 2 contas banidas por conteudo n autentico no face… parece que ate link nos comentarios leva como ban isso"; no fixado ele punha um texto com o link.
 - **O que muda (minha leitura, 13/12 ~16h):** a cópia 100% fica (Lívia, Vitor e BH sem aviso de não original); o link no comentário do Face é o risco do dia (o Caio banido hoje, a Ane com a restrição do link no Insta, a nossa suspensão de hoje depois dos comentários com link); a escala é a alavanca (Vitor), e a produção barata e sem erro vem antes dela.
+
+### 13/12/2026 ~16h, o texto inteiro das voltas (colado pelo aluno)
+
+**briza**
+```
+1. valeu demais mano, ajudou mt
+2. só mais uma rapida que esqueci
+3. quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros, mais curtos?
+4. briza — Ontem às 10:35
+vou variando, tem mais curtos e tem os de venda trocando cta
+5. Guilherme [MVM],  — 01:37
+show, valeu mesmo irmão, ajudou demais
+6. quando tiver resultado aqui te conto
+7. briza — 14:41
+tmjjj pai jaja chega
+```
+
+**BH Scale**
+```
+1. fala irmão, tudo certo? sou o guilherme do mvm
+2. vi teu dia de 10 vendas, brabo demais, ainda mais na 2ª semana postando
+3. to tentando entender o que separa quem vende de quem trava, e vc destravou rapido
+4. 3 dúvidas se puder me responder
+5. quantas paginas/contas vc roda e quantos videos por dia?
+6. a copy vc modela de algum viral ou escreveu a tua?
+7. e no começo, os videos de aquecimento eram os de venda trocando só o cta, ou outros, mais curtos?
+8. BH Scale — Ontem às 11:28
+opa, salve
+9. BH Scale — Ontem às 11:29
+mano foquei em uma pagina nesse começo, postando de 4 a 6 videos
+10. BH Scale — Ontem às 11:29
+minero no insta, vejo como a galera ta fazendo e aplico nos meus videos
+11. modelando
+12. BH Scale — Ontem às 11:29
+isso, so trocando o cta
+13. Guilherme [MVM],  — 01:26
+valeu irmão, ajudou demais
+14. aqui to fazendo igual, minerando no insta agora pra modelar
+15. quando vc modela, mantem a fala do viral quase igual ou muda bastante?
+16. pergunto pq o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario
+17. e o cta na pagina, vc pede pra comentar palavra ou é outra coisa?
+18. BH Scale — 14:29
+depende, tem video que deixo igual, tem video que faço frankstein das copys, e tem video que eu mudo so o hook
+19. BH Scale — 14:29
+será?
+20. BH Scale — 14:29
+comentar 222 msm, padrao
+```
+
+**th**
+```
+1. ahhhhh kkk
+2. th [MVM],  — 02:06
+1 ano e meio
+3. Guilherme [MVM],  — 02:06
+isso é foda irmao
+4. th [MVM],  — 02:06
+baguio tá louco
+5. mas acontece
+6. vamo vê
+7. Guilherme [MVM],  — 02:06
+eu fiz 1 ano e 1 mes agora dia 9
+8. mas desde quando nois ta saindo mesmo
+9. faz 1 ano e meio ja
+10. th [MVM],  — 02:06
+e entao
+11. mulher é complicado
+12. eu só queria ficar de boinha fazendo minhas parada
+13. mas ta safe
+14. vamo de marcha
+15. amanhã dou um alô
+16. Guilherme [MVM],  — 02:07
+fechou irmao
+17. se eu conseguir nois troca uma ideia durante o dia
+18. senao so mais a tarde mesmo
+19. começo da noite
+20. mas vamo se falando sim
+21. agora vou baixar os 11 videos e mandar pro claude
+22. pra ele analisar tudo
+23. copy, roupa, cenario, hook, tudo
+24. kkkkkkk
+25. th [MVM],  — 02:10
+11 videos ?
+26. como assim
+27. 1 de cada perfil ?
+28. Guilherme [MVM],  — 02:10
+os que eu te mandei ali em cima
+29. o claude aprovou 11 videos
+30. de todos que ele analisou
+31. sao os que tao desempenhando melhor
+32. nos ultimos 2 ias
+33. dias
+34. th [MVM],  — 02:11
+carakho como q tu treinou esse skill nele
+35. mano o vitor lá q nois troca ideia ele fez um baguio q o clouds ta criando uns 30 vídeo pra ele sozinho
+36. Guilherme [MVM],  — 02:17
+kkkk é a extensão do claude no chrome
+37. passo uma lista de perfis, ele abre um por um e anota views, curtidas, comentarios e compartilhamentos
+38. ai separa só os que fizeram 5x mais que o normal da propria conta, com ate 2 dias
+39. e ele so aprova o que passa na regra
+40. em 85 perfis, so 11 videos foi aprovao
+41. por isso tem que minerar bem
+42. Guilherme [MVM],  — 02:17
+e esse do vitor, o claude cria os 30 videos como?
+43. ele te passou algo ensinando?
+44. irmão, saiu a aula do nicolas
+45. eu vi uma hr ao vivo no dia, mto foda viu
+46. vou assistir ela depois
+47. te aconselho a ver, a parte que eu vi no dia fiquei surpreso
+48. achei o conteudo mt util pra nois
+49. a pensar em automatizar varias coisas
+50. th [MVM],  — 11:56
+esse call seria das IAs
+51. mano sabe qual a fita
+52. baguio de automatizar é foda
+53. pq a gente ainda n tem muito resultado
+```
+
+**Ane & Clécia**
+```
+1. oi meninas, tudo certo? sou o guilherme do mvm
+2. vi lá atras vcs falando que destravaram com 1 conta e 1 avatar só, e que avatar falando nao dava certo no face pra vcs
+3. to nessa fase, 1 avatar, insta e face
+4. hj o que vcs postam no face, se nao é avatar falando?
+5. e a avatar que mais vende é como (idade, estilo)
+6. Ane & Clécia [MVM],  — Ontem às 12:00
+Oii, tudo bom... Guilherme, no inicio destravamos com texto na tela facebook, demoramos muito pra destravar avatar falando no instagram... Texto na tela no inicio vendia muito bem mas depois de um tempo viralizava muito mas vendia muito pouco, alem disso perdemos 3 facebooks e por enquanto estamos só no instagram... A nossa conta principal de instagram sofreu uma restrição de depois disso ela viraliza quase nada entao tivemos uma queda muito grande nas vendas no ultimo mes... Agora estamos testando avatares novos, validamos alguns mas sem quantidade significativa de vendas ainda... Por enquanto só conseguimos validar avatar mulher, de 30+...  Estamos na luta também, rsrs
+7. Guilherme [MVM],  — 01:24
+poxa, obrigado por contar com tantos detalhes meninas
+8. me deu um norte
+9. aqui a minha é mulher de uns 40, bom saber que é o perfil que vcs validaram
+10. essa restrição na conta principal do insta foi por que? apareceu algum aviso no status da conta?
+11. e os 3 facebooks, caíram os perfis ou as paginas? sabem o que derrubou?
+12. força ai, to na luta tb aqui kkkkk
+13. Ane & Clécia [MVM],  — 09:28
+de nadaa.. o do insta é uma restrição até comum que dá sem você nem ter feito nada de mais, uma de não poder responder dm sendo q não tinha nem automação de resposta na dm, e uma famosa de link nos comentários, essa já deu em quase todos os perfis.. Os facebooks mesmo que caíram em uma onda de ban que teve uns dias atrás, mas a gente não tava mais tão focada em Facebook então não foi o fim do mundo, rsrs 
+E não sei oq derrubou, mas foi uma onde de ban mesmo que teve que tava levando até Instagram pessoal junto.. 
+
+Esses dias não tá fácil aqui principalmente pq ainda estamos ajustando onde gerar os vídeos, estávamos fazendo no flow mas agora tá inviável, agora estamos no heygen mas é muito ruim o avatar que gasta menos créditos, e estamos começando a testar o muse tbm.. Mas uma hora vai dar certo, rsrs
+```
+
+**Vitor Kretzer**
+```
+1. desculpa tanta pergunta irmão, mas quero aprender e entender com quem ta tendo resultados pra conseguir destravar aqui
+2. Vitor Kretzer — Ontem às 10:04
+Opa, bom dia mano
+3. Tranquilo rapaz
+4. Eu deixo uma conta logada no insta e daí peço pro claude acessar e fazer as buscas por ela
+5. Conta pessoal mesmo
+6. Vitor Kretzer — Ontem às 10:05
+Ah depende muito, achos que uns 3/4
+7. Vitor Kretzer — Ontem às 10:05
+Eu parto pra remodelar outras referências que tão viralizando tanto gancho quanto copy
+8. Ou faço variações do gancho com o mesmo estilo
+9. Mas cara o maior segredo na verdade nao é nem segredo hehe, é escalar as contas
+10. Imagina que eu faço 50 e poucos videos por dia
+11. Eu tenho pelo menos 20x mais chance de acertar do que você, simplesmente por conta da escala
+12. Então você precisa transformar o teu custo de produção em algo barato, pra tu conseguir fazer o maximo de videos e contas por dia
+13. A ferramenta que o gustavo disponibilizou essa semana é perfeita pra isso
+14. Guilherme [MVM],  — 01:45
+massa, aqui to fazendo igual agora, o claude no chrome minerando os perfis
+15. inclusive to terminando o ultimo lote da mineração (foi uns 80 perfis) kkkkk
+16. mas configurei pra aprovar os videos que tem views e engajamento acima da media da conta
+17. Guilherme [MVM],  — 01:46
+faz sentido demais a escala, com 2 por dia eu to jogando na loteria kkk
+18. a ferramenta do gustavo ainda nao liberou o acesso pra mim, ja ta rodando ai?
+19. nao ne?
+20. e com esse volume replicando os virais, ja tomou algum aviso da meta de conteudo nao original?
+21. Vitor Kretzer — 08:24
+Poisé mano, e pior que mesmo postando nesse volume, tem dias que eu não vendo quase nada, os últimos 2/3 dias aqui estão fracos, cerca de 2 a 3 vendas, o que salva um pouco é a renovação agora haha
+22. Vitor Kretzer — 08:25
+Não, no meu caso eu criei uma automação própria minha com o Claude, só que dai eu gasto bastante crédito, tenho que usar o plano de 1k mensal
+23. O dele com certeza vai ser mais em conta
+24. Vitor Kretzer — 08:25
+Conteudo não original nunca
+```
+
+**Lívia**
+```
+1. valeu demais livia, ajudou muito
+2. espero conseguir meus resultados e poder te agradecer dps
+3. qlq dúvida eu volto pra te encher de pergunta kkkk
+4. Lívia — Ontem às 10:22
+ja ja vai estar fazendo post no vitórias
+5. Lívia — Ontem às 10:22
+magina, pode perguntar
+6. Guilherme [MVM],  — 01:38
+kkkk tomara, valeu pela força
+7. ja que vc liberou, uma que ficou martelando aqui
+8. quando vc copia um viral, mantem a fala 100% igual ou muda umas palavras?
+9. o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario, e fiquei com medo
+10. Lívia — 07:50
+eu só mudo a data, arrumo se tiver alguma coisa errada ou mt repetida e mudo a cta o comentário nn seja da minha automação
+11. Lívia — 07:50
+pra mim nn deu nd
+```
+
+**Maraisa Pinheiro**
+```
+1. entendi, então foi o "comente x pra ganhar y" que pegou, faz sentido com o que vi no chat
+2. to anotando pra não repetir quando for escalar e criar mais paginas
+3. Guilherme [MVM],  — Ontem às 09:55
+legal esse da dm com o alfabeto e os numeros, não sabia, assim qualquer resposta dispara
+4. nas 3 que sobraram, hoje vc ta testando o que no cta?
+5. Maraisa Pinheiro — Ontem às 10:57
+to começando hoje..to implementando uma pergunta relacionada ao conteudo da copy, de preferencia no inicio da copy..e pedindo pra escrever nos comentarios, espero que de certo
+6. Guilherme [MVM],  — 01:36
+boa, no inicio faz sentido, pega a pessoa antes dela sair
+7. aqui a pergunta ta no fim do video, depois a gente troca qual engajou mais
+8. e na copy em si, vc tirou tb a parte do bloqueio, ou só mudou o cta?
+9. Maraisa Pinheiro — 07:31
+tirei apenas o CTA e o que estava condicionado a ele
+```
+
+**Caio1094**
+```
+1. faz sentido, a dm automatica entao nao vale tanto
+2. teu clique no face vem mais de onde? do comentario fixado com o link ou do story da pagina?
+3. Caio1094 — Ontem às 10:20
+Ambos
+4. Mas axo q fixado
+5. Guilherme [MVM],  — 01:40
+no fixado vc poe só o link ou um texto chamando junto?
+6. tipo "sua leitura ta aqui"
+7. e a copy do face é a mesma do insta, ou vc tira as partes mais pesadas la?
+8. no caso as ameaças
+9. Caio1094 — 06:52
+krai acordei hj com as 2 contas banidas por conteudo n autentico no face
+10. nem me leva mais como exemplo kkk
+11. Caio1094 — 06:52
+colocava um texto
+12. mas parece que ate link nos comentarios leva como ban isso
+13. pqp
+14. q merda
+```
