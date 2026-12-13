@@ -9,7 +9,7 @@ Mudanças:
     demais para o varrer_cortes.py, que estendia a fala para dentro dos suspiros: REGRAS 10.14c).
 Uso: python3 -I editar_0412.py <montado.mp4> <palavras.json> <pasta-saida> <nome> <cortes-extra.json> <config.json>
 config: {"fixos": [{"t": "11:11", "x": 0.22, "y": 0.23, "tam": 46}], "plano": [964, 1714, 58, 100], "plano_ini": 0}
-  (cada número pode ter "ini" e "fim", em segundos do vídeo final; sem eles, o vídeo todo)
+  (cada número pode ter "ini" e "fim", em segundos do vídeo final; sem eles, o vídeo todo; desde 13/12, "cor" e "brilho": um ✨ de cada lado)
 """
 import json, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -35,6 +35,38 @@ for w1, w2 in zip(ws, ws[1:]):  # silêncio longo entre palavras (a pausa de ví
     lim = 0.60 if w1[0].endswith(',') else 0.45
     if w2[1] - w1[2] > lim: cortes.append((w1[2] + 0.12, w2[1] - 0.06))
 if ws and ws[0][1] > 0.25: cortes.append((0.0, ws[0][1] - 0.10))  # silêncio antes da 1ª palavra
+
+
+def _voz_no_corte(cortes):
+    """13/12 (nora99, o aluno: "pq acontece esses erros de corte do silencio?"): o Whisper marcou o "Something" do T14 0,3 s
+    tarde e o corte do silêncio comeu o "Some" (virou "thing"). Agora cada corte de silêncio é conferido na energia do áudio
+    (quadros de 20 ms): um trecho de voz seguido (3 quadros ou mais acima de -20 dB) a até 0,4 s do fim do corte é o começo da
+    palavra seguinte, e o corte termina 0,06 s antes dele; a até 0,4 s do começo do corte, é o fim da palavra anterior, e o corte
+    começa 0,06 s depois. Voz no meio do corte (respiração, suspiro) segue cortada (10.14). O cortes-extra não passa por aqui."""
+    import numpy as np, tempfile, wave
+    wav = os.path.join(tempfile.mkdtemp(), 'a.wav')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', MONT, '-ac', '1', '-ar', '16000', '-c:a', 'pcm_s16le', wav], check=True)
+    w = wave.open(wav); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(float) / 32768
+    db = lambda s: 20 * np.log10(np.sqrt((x[int(s * sr):int((s + 0.02) * sr)] ** 2).mean()) + 1e-9)
+    novos = []
+    for a, b in cortes:
+        qs = [(s, db(s) > -20) for s in np.arange(a, b, 0.02)]
+        runs, ini = [], None
+        for s, alto in qs + [(b, False)]:
+            if alto and ini is None: ini = s
+            if not alto and ini is not None:
+                if s - ini >= 0.06: runs.append((ini, s))
+                ini = None
+        a2, b2 = a, b
+        for r0, r1 in runs:
+            if b - r1 <= 0.4: b2 = min(b2, r0 - 0.06)
+            elif r0 - a <= 0.4: a2 = max(a2, r1 + 0.06)
+        if (a2, b2) != (a, b): print(f'trava: voz no corte {a:.2f}-{b:.2f}; fica {a2:.2f}-{b2:.2f}')
+        if b2 - a2 > 0.1: novos.append((a2, b2))
+    return novos
+
+
+cortes = _voz_no_corte(cortes)
 cortes += [tuple(c) for c in EXTRA]
 cortes.sort()
 # junta cortes sobrepostos
@@ -138,11 +170,11 @@ def camada(desenha):
     return im
 
 
-def texto_sombra(im, xy, txt, f, anchor='mm', stroke=2, contorno=110):
+def texto_sombra(im, xy, txt, f, anchor='mm', stroke=2, contorno=110, cor='#FFFFFF'):
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
     ds.text((xy[0] + 2, xy[1] + 3), txt, font=f, fill=(0, 0, 0, 170), anchor=anchor, stroke_width=max(0, stroke - 2), stroke_fill=(0, 0, 0, 170))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(3)))
-    ImageDraw.Draw(im).text(xy, txt, font=f, fill='#FFFFFF', anchor=anchor, stroke_width=stroke, stroke_fill=(0, 0, 0, contorno))
+    ImageDraw.Draw(im).text(xy, txt, font=f, fill=cor, anchor=anchor, stroke_width=stroke, stroke_fill=(0, 0, 0, contorno))
 
 
 # 02/12 (a aula 2 do sprint: "legenda legível, na altura dos olhos… no meiozinho da tela"; aprovado pelo aluno, 02/12 ~03h: "sair sempre a
@@ -212,14 +244,24 @@ def png_1111(x_pct=0.18, y_pct=0.16):
 
 
 # 24/11 (nora77): com a bandeira no quadro do alto à esquerda, o 11:11 vai para o alto à direita (X1111=0.82)
-def png_num(t, x, y, tam):
+def png_num(t, x, y, tam, cor='#FFFFFF', brilho=False):
+    """13/12 (nora99, a cópia do m06): "cor" muda a cor do número e "brilho" põe um ✨ de cada lado (o ✨11:11✨ amarelo do m06)."""
     f = ImageFont.truetype(FONTE, tam)
-    return camada(lambda im: texto_sombra(im, (W * x, H * y), t, f))
+
+    def d(im):
+        texto_sombra(im, (W * x, H * y), t, f, cor=cor)
+        if brilho:
+            tw = ImageDraw.Draw(im).textlength(t, font=f); ew = int(tam * 1.0)
+            e = Image.new('RGBA', (140, 140), (0, 0, 0, 0)); ImageDraw.Draw(e).text((0, 0), '\u2728', font=f_emo, embedded_color=True)
+            e = e.crop(e.getbbox()).resize((ew, ew), Image.LANCZOS)
+            for ex in (W * x - tw / 2 - 8 - ew, W * x + tw / 2 + 8):
+                im.alpha_composite(e, (int(ex), int(H * y - ew / 2)))
+    return camada(d)
 
 
 # 04/12: os números do painel (texto, x e y em fração da tela), o vídeo todo; com "ini" e "fim" (segundos do vídeo final),
 # só naquele trecho (o m01, copiado no nora92 e no aq02: o 777 de 0 a ~9,5 s e o 11:11 de ~14 s em diante)
-fixos = [(png_num(n['t'], n['x'], n['y'], n.get('tam', 46)), float(n.get('ini', 0.0)), min(float(n.get('fim', dur_b)), dur_b))
+fixos = [(png_num(n['t'], n['x'], n['y'], n.get('tam', 46), n.get('cor', '#FFFFFF'), n.get('brilho', False)), float(n.get('ini', 0.0)), min(float(n.get('fim', dur_b)), dur_b))
          for n in CONF.get('fixos', [])]
 args = ['ffmpeg', '-v', 'error', '-y', '-i', base]
 filt, ult = [], '0:v'

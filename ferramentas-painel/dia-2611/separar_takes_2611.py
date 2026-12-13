@@ -69,11 +69,20 @@ INICIOS = {
     'nora78': ['put cinnamon in', "if you're tired", 'and still feeling', "i don't know", 'the hardest stretch', 'a message you',
                'sometimes a big', 'and because this new season opens differently for every woman, i left',
                'now pay attention', 'if your name', 'and because this new season opens differently for every woman, check'],
+    # 13/12: o nora99, a Família no céu (a cópia 100% do m06 de 12/12; build_nora99.py): 32 takes no Insta + o T33 ao T35 do Face;
+    # o vídeo inteiro numa mensagem ao Muse (o modelo do Vinicius B), em lotes de 6, juntado pela FusionZ
+    'nora99': ['someone in your', "they're begging me", "don't move that", 'say nothing and', 'if this video', 'not every woman',
+               'if your bank', 'the universe saw', 'the universe chose', 'your aura is', 'leaving this video',
+               "you're about to experience", "you'll be in", 'something extremely', "this video didn't", 'and the man',
+               "you're going to have|you're gonna have", "if there's any", 'and there will', 'really a lot', "you've been the",
+               'now like this', "that's your second", 'comment', 'tomorrow when you', 'put your hand', 'today belongs',
+               'i trust the', 'then look at', 'now pay attention', 'so follow me', 'because i left', 'someone you loved',
+               'tell me below', 'so check the'],
 }[NN]
-ORDEM_FACE = {'nora80': [14, 2, 3, 4, 6, 7, 11, 15], 'nora81': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora82': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora83': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora84': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora85': [14, 2, 3, 4, 6, 7, 11, 15], 'nora86': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora87': [27] + list(range(2, 26)) + [28], 'nora90': [16, 2, 3, 4, 5, 7, 8, 12, 15], 'nora91': [16, 2, 4, 5, 7, 8, 12, 15], 'noraaq01': [5, 2, 3, 4], 'noraaq02': [5, 2, 3, 4], 'noraaq09': [5, 2, 3, 4], 'noraaq04': [5, 2, 3, 4], 'noraaq05': [5, 2, 3, 4], 'nora92': [11, 2, 3, 4, 5, 6, 7, 9, 10], 'nora93': [11, 2, 3, 4, 5, 6, 7, 9, 10], 'nora98': [16, 2, 3, 6, 7, 8, 19, 14, 20], 'nora77': [14, 2, 3, 4, 6, 7, 11, 15], 'nora78': [10, 2, 3, 4, 5, 6, 7, 11]}[NN]
+ORDEM_FACE = {'nora80': [14, 2, 3, 4, 6, 7, 11, 15], 'nora81': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora82': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora83': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora84': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora85': [14, 2, 3, 4, 6, 7, 11, 15], 'nora86': [15, 2, 3, 4, 5, 7, 8, 12, 16], 'nora87': [27] + list(range(2, 26)) + [28], 'nora90': [16, 2, 3, 4, 5, 7, 8, 12, 15], 'nora91': [16, 2, 4, 5, 7, 8, 12, 15], 'noraaq01': [5, 2, 3, 4], 'noraaq02': [5, 2, 3, 4], 'noraaq09': [5, 2, 3, 4], 'noraaq04': [5, 2, 3, 4], 'noraaq05': [5, 2, 3, 4], 'nora92': [11, 2, 3, 4, 5, 6, 7, 9, 10], 'nora93': [11, 2, 3, 4, 5, 6, 7, 9, 10], 'nora98': [16, 2, 3, 6, 7, 8, 19, 14, 20], 'nora77': [14, 2, 3, 4, 6, 7, 11, 15], 'nora78': [10, 2, 3, 4, 5, 6, 7, 11], 'nora99': [33, 2, 4, 8, 9, 10, 13, 14, 15, 16, 21, 25, 26, 27, 28, 30, 34, 35]}[NN]
 # palavras que saem dentro de um take do Face: (take, palavra)
-TIRAR_FACE = {'nora77': [(4, 'money,')], 'nora78': [], 'nora80': [], 'nora81': [], 'nora82': [], 'nora83': [], 'nora84': [], 'nora85': [], 'nora86': [], 'nora87': [], 'nora90': [], 'nora91': [], 'noraaq01': [], 'noraaq02': [], 'noraaq09': [], 'noraaq04': [], 'noraaq05': [], 'nora92': [], 'nora93': [], 'nora98': []}[NN]  # 26/11: o "and money," sai pela energia do áudio (LICOES-ATIVAS 8.2)
-N_INSTA = {'nora77': 13, 'nora78': 9, 'nora80': 13, 'nora81': 14, 'nora82': 14, 'nora83': 14, 'nora84': 14, 'nora85': 13, 'nora86': 14, 'nora87': 26, 'nora90': 14, 'nora91': 14, 'noraaq01': 4, 'noraaq02': 4, 'noraaq09': 4, 'noraaq04': 4, 'noraaq05': 4, 'nora92': 8, 'nora93': 8, 'nora98': 15}[NN]
+TIRAR_FACE = {'nora77': [(4, 'money,')], 'nora78': [], 'nora80': [], 'nora81': [], 'nora82': [], 'nora83': [], 'nora84': [], 'nora85': [], 'nora86': [], 'nora87': [], 'nora90': [], 'nora91': [], 'noraaq01': [], 'noraaq02': [], 'noraaq09': [], 'noraaq04': [], 'noraaq05': [], 'nora92': [], 'nora93': [], 'nora98': [], 'nora99': []}[NN]  # 26/11: o "and money," sai pela energia do áudio (LICOES-ATIVAS 8.2)
+N_INSTA = {'nora77': 13, 'nora78': 9, 'nora80': 13, 'nora81': 14, 'nora82': 14, 'nora83': 14, 'nora84': 14, 'nora85': 13, 'nora86': 14, 'nora87': 26, 'nora90': 14, 'nora91': 14, 'noraaq01': 4, 'noraaq02': 4, 'noraaq09': 4, 'noraaq04': 4, 'noraaq05': 4, 'nora92': 8, 'nora93': 8, 'nora98': 15, 'nora99': 32}[NN]
 # take que o Muse gerou com uma frase a mais no fim: o take termina antes dela (27/11: o T15 do nora81 saiu com "Check the first comment below." depois do "be very careful.")
 CORTA_FIM = {'nora81': {15: 'check the first comment'}}.get(NN, {})
 # 29/11 (nora85): o fim de um take medido pela energia, quando a 1ª palavra do take seguinte vem colada na última deste no palavras.json
@@ -109,7 +118,9 @@ FIM_ABS = {'nora85': {11: 83.45}, 'nora86': {15: 113.55},
 # nora91: o T07 começa em "A season" (45,44; o Muse trocou "Saint Michael the Archangel sent a warning." por "Saint Michael, the victory
 # and prosperity is approaching your life.") e a voz do T16 começa em 107,88
 # noraaq01: o T02 começa no 1º quadro dele (7,96; sem o fim do T01) e o T05 na voz (29,34; antes, uma respiração de 1 s)
-INI_ABS = {'nora90': {16: 109.40}, 'nora91': {7: 45.44, 16: 107.80}, 'noraaq01': {2: 7.96, 5: 29.34},
+INI_ABS = {'nora90': {16: 109.40},
+           # nora99 (Face): o take começa na emenda real, depois do fim do take anterior com o copo baixado (o CORTE_INSTA)
+           'nora99': {4: 20.46, 8: 49.75, 14: 89.12, 15: 95.25, 28: 186.79, 30: 200.71, 34: 226.25, 35: 233.17}, 'nora91': {7: 45.44, 16: 107.80}, 'noraaq01': {2: 7.96, 5: 29.34},
            # noraaq02: o T05 começa na voz (33,68; antes, a respiração de 32,70 a 33,40)
            'noraaq02': {5: 33.68},
            # noraaq05: o T05 começa na voz (30,96; antes, uma respiração)
@@ -143,7 +154,20 @@ CORTE_DENTRO = {'nora85': {15: [(110.92, 112.20)]},
                 # noraaq04: a pausa de ~0,8 s do Muse no meio do T03, entre o "fear." (até 13,16) e o "It" (13,96); ficam ~0,15 s de cada lado
                 'noraaq04': {3: [(13.30, 13.82)]},
                 # nora98: o "saw your faith," repetido no T02 (10,62 a 11,94, pela energia) e o "Brief pause." que o Muse falou no T16
-                'nora98': {2: [(10.62, 11.94)], 16: [(114.50, 115.42)]}}.get(NN, {})
+                'nora98': {2: [(10.62, 11.94)], 16: [(114.50, 115.42)]},
+                # nora99: o "yet." repetido pelo Muse no fim do T25 (a 1ª, "yet,", acaba em 165,79; a 2ª vai de 166,86 a 167,06, pela energia)
+                'nora99': {25: [(165.90, 167.12)]}}.get(NN, {})
+# 13/12 (nora99): trechos tirados de dentro dos takes do Insta, em segundos do montado (as repetições do Muse, pela energia do áudio)
+CORTE_INSTA = {'nora99': [(146.74, 147.66),   # T22: o "so you have morning." a mais (depois do "tomorrow morning")
+                          (151.56, 153.26),   # T23/T24: o "That's your third seal." falado 2 vezes (sai a 2ª)
+                          (165.90, 167.12),   # T25: o "yet." repetido
+                          # o fim de 14 takes: depois da última palavra, o Muse fez a Nora baixar o copo e a mão (a pose fora da
+                          # imagem), e o Whisper marcou a 1ª palavra do take seguinte 0,2 a 0,7 s antes da emenda; achados pela
+                          # diferença de cada quadro contra a pose da imagem (sem voz dentro, pela energia)
+                          (20.29, 20.46), (25.25, 25.50), (49.29, 49.75), (67.42, 68.12), (75.96, 76.31), (88.71, 89.12),
+                          (94.42, 95.25), (113.33, 114.38), (118.29, 119.03), (147.83, 147.95), (185.67, 186.79),
+                          (192.37, 192.59), (200.37, 200.71), (207.79, 208.37)]}.get(NN, [])
+
 
 
 def norm(t):
@@ -183,7 +207,7 @@ def faixa(n):
 
 
 # insta: corta do começo do 1º take do Face até o fim
-ins_extra = [[round(faixa(N_INSTA + 1)[0], 3), round(dur, 3)]]
+ins_extra = [[round(a, 3), round(b, 3)] for a, b in CORTE_INSTA] + [[round(faixa(N_INSTA + 1)[0], 3), round(dur, 3)]]
 json.dump(ins_extra, open(os.path.join(OUT, f'cortes-extra-{NN}-insta.json'), 'w'))
 
 # face: o montado na ordem do Face.

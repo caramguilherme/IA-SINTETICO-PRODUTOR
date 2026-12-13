@@ -1,0 +1,50 @@
+{
+ "entrada": "/tmp/claude-0/s/631746395876/scratchpad/n99/out-insta/nora99-legenda.mp4",
+ "saida": "/tmp/claude-0/s/631746395876/scratchpad/n99/out-insta/nora99-final.mp4",
+ "crf": 17,
+ "preset": "medium",
+ "estilo": "alto-contraste",
+ "sons": [
+  {
+   "arquivo": "galeria-mineracao/2026-12-12/2026-12-12-m06-fogo-46,6s.m4a",
+   "pico_em": 40.49,
+   "db": -25
+  }
+ ],
+ "itens": [
+  {
+   "tipo": "caixa",
+   "ini": 0,
+   "fim": 3.0,
+   "x": 0,
+   "y": 474,
+   "tamanho": 12,
+   "linhas": [
+    "This only works once..."
+   ],
+   "caixa": {
+    "fundo": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "texto": "#FFFFFF",
+    "destaque": "#FFFFFF",
+    "fonte": "medium",
+    "destaque_fonte": "medium",
+    "contorno": "#000000",
+    "raio": 14,
+    "sombra": null
+   }
+  },
+  {
+   "tipo": "seta",
+   "ini": 158.43,
+   "fim": 167.12,
+   "x": -285,
+   "y": -400,
+   "tamanho": 44
+  }
+ ]
+}
