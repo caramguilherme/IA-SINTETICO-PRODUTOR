@@ -3199,3 +3199,13 @@ boa, ritual com narração e o resto gancho + headline, faz sentido
 o ctrl c ctrl v to fazendo agora, minerando os perfis
 vc falou que no ingles da pra copiar mas é mais sofisticado, o que muda? é que a copy precisa ser mais trabalhada, ou da mais problema copiar igual (a meta pegar)?
 ```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~06h; DM do th, 13/12 01h48, colada pelo aluno)
+- **Enviado (13/12 01h47), mudado pelo aluno:** "boa, nao sabia, vou testar o "old american woman selfie" / valeu mano / depois me conta como foi o aquecimento ai / e se os vídeos melhoraram as entregas / com as dicas que te dei" (sem o "segunda… eu te conto o meu tb").
+- **Recebido (01h48):** "dmr irmão / o insta era pra eu ter criado hoje / mas peguei um pc novo / fiquei jogando / ksksksk / **bora entrar em call qualquer dia mano / fazer junto as paradas**".
+- **O que fica:** ele ainda não criou o Insta novo; chamou o aluno para uma call, para fazerem juntos. A call é decisão do aluno (o tempo dele); o th está no mesmo ponto da Nora, então é troca entre iguais, não aula.
+- **Sugerido (uma mensagem só; conta como enviada; se o aluno quiser a call):**
+```
+kkkkk pc novo é perigo
+bora sim, marca um dia ai que a gente faz junto
+```
