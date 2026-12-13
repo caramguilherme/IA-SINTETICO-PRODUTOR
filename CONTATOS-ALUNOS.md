@@ -2998,10 +2998,10 @@ e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o f
 
 ## PERGUNTAS EM ABERTO para a decisão da copy (12/12/2026 ~21h15; o aluno: "ja pode ir perguntando agora, pq a mineraçao vai ficar pronta ainda hj / entao se faltar alguma info, a gente ja pergunta")
 O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergunta da lista só entra na volta de quem responder se couber no que a pessoa falou (o método 2d: cada aluno é um caso; no máximo 2 por mensagem; nunca 2 DMs seguidas sem resposta).
-1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35).**
+1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35) e ao BH Scale (13/12 ~04h35).**
 2. **O funil alternando (o tarot e a numerologia "Abundance Numbers", desde 11/12; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`):** **falta:** mudaram a copy ou o story por isso? A conversão mudou? Ninguém foi perguntado ainda.
 3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno.
-4. **O CTA do Face depois das suspensões:** a pergunta à Maraisa (12/12 ~10h05) espera; também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35).**
+4. **O CTA do Face depois das suspensões:** a pergunta à Maraisa (12/12 ~10h05) espera; também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) e ao BH Scale (13/12 ~04h35).**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
 7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
@@ -3091,4 +3091,16 @@ aqui a minha é mulher de uns 40, bom saber que é o perfil que vcs validaram
 essa restrição na conta principal do insta foi por que? apareceu algum aviso no status da conta?
 e os 3 facebooks, caíram os perfis ou as paginas? sabem o que derrubou?
 força ai, to na luta tb kkk
+```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~04h35; DM do BH Scale, 12/12 11h28 e 11h29, colada pelo aluno com a 1ª DM)
+- **O que já estava salvo:** a 1ª DM sugerida em 12/12 ~09h, enviada quase igual ("fala irmão" no lugar de "fala bh"; "3 dúvidas se puder me responder"). Dele, do Discord: 05/12, as 2 primeiras vendas de manhã ("a segunda semana postando todos os dias") e "R$700 dia com 10 vendas" à noite; 09/12, a conta do Face suspensa e devolvida pelo suporte em ~1 h; 10/12, a dúvida do Face com a DM bloqueada; 11/12, o aviso do rótulo de IA no Face; usa Muse e Flow.
+- **Recebido (12/12):** "mano **foquei em uma pagina** nesse começo, postando de **4 a 6 videos**"; "**minero no insta**, vejo como a galera ta fazendo e aplico nos meus videos / **modelando**"; ao aquecimento: "isso, **so trocando o cta**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** 1 Página só no começo, 4 a 6 vídeos por dia; a copy modelada da mineração do Insta (o mesmo caminho da 3.1b); o aquecimento com os próprios vídeos de venda, trocando só o CTA (o 5º relato de aquecimento; a `FILA`, A1). **O que cabe perguntar, pelo que ele mesmo disse:** quanto ele muda ao modelar (a pergunta 1 da lista em aberto, o aviso da Meta) e o CTA na Página (a 4), ligado à suspensão da conta dele em 09/12.
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+valeu irmão, ajudou demais
+aqui to fazendo igual, minerando no insta agora pra modelar
+quando vc modela, mantem a fala do viral quase igual ou muda bastante? pergunto pq o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario
+e o cta na pagina, vc pede pra comentar palavra ou é outra coisa? vi que tua conta do face caiu dia 9 e fiquei pensando se foi por isso
 ```
