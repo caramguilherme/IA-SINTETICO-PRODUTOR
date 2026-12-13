@@ -1017,9 +1017,14 @@ def textos_controle(P, v):
                      'Ficam fora do Insta: T16, T19 e T20.')
 
 
+# Os comentários da Página postados à mão, fora de um painel (a regra 5.5: um texto só volta 2 semanas depois).
+# 13/12/2026: o aq05 do Face ganhou o comentário com o link FACE depois dos 17 comentários (a ideia do aluno).
+FIX_FACE_A_MAO = {'Love, peace or luck, whatever you chose, your private reading is right here 🕊️ 👉 '}
+
+
 def checar_textos(nns):
     usados = ({t['fix_face'] for t in B27.TEXTOS.values()} | {t['fix_face'] for t in B29.TEXTOS.values()} | {t['fix_face'] for t in BFG.TEXTOS.values()}
-              | {t['fix_face'] for t in M._TEXTOS.values()})
+              | {t['fix_face'] for t in M._TEXTOS.values()} | FIX_FACE_A_MAO)
     novos = [M.V[nn]['textos']['fix_face'] for nn in nns if not M.V[nn].get('aq')]
     assert not usados & set(novos) and len(set(novos)) == len(novos), 'o texto do comentário da Página repete (5.5)'
     pedidos = ([M.V[nn]['textos']['insta'].split('\n')[1] for nn in nns] + [a['textos']['insta'].split('\n')[1] for a in A.AQ.values() if a.get('postado')])

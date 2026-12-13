@@ -1997,3 +1997,23 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
   - Penny: "Luck is on its way to you 🍀 Follow me so you catch the next sign when it comes ✨"
   - Nany: "777, a blessing coming full circle ✨ Keep your heart open this week."
   - Robert: "Good choice 🍀 Luck tends to find the ones who are ready for it. Stay close, there's more coming here."
+
+- **~04h40, a ideia do aluno: o link no aq05** ("Da pra editar o comentário da nora fixado e por link, e ai responder o comentário de cada pessoa levando pro link do comentário fixado. Uma ideia, nao sei"; antes: "A gente precisa levar as pessoas pro funil"). **A minha resposta: sim, com um comentário novo da Página, e não editando o da Kathleen** (é resposta, não se fixa; no Face o clique vem do comentário da Página, `METRICAS` 25/11). É uma exceção só neste aquecimento (o aquecimento não leva link, o painel do aq05), com 17 comentários de quem engajou. O comentário: "Love, peace or luck, whatever you chose, your private reading is right here 🕊️ 👉 " + o link FACE inteiro (conferido com o `FATOS`), sem a prévia, fixado pelo app (5.5; o texto entrou no `FIX_FACE_A_MAO` do `build_muse_0812.py`, para não voltar antes de 2 semanas). **As respostas trocadas** (as 16 de ~04h20 não apontavam para o link; quem já recebeu uma não ganha outra), cada uma diferente, apontando para o comentário fixado:
+  - Nadine: "Amen 🙏 11:11 is a door quietly opening. I left your reading in the pinned comment ✨"
+  - Jerry: "Ha! That's me checking the clock at 11:11 😄 Your reading is pinned at the top if you're curious."
+  - Katauros: "11:11 seen and received ✨ The next step is in the first comment, right at the top."
+  - Cheryl: "Sending you warmth 🤍 May love find its way to you, gently. I left a private reading for you in the pinned comment."
+  - Rosangela: "Amen and amen 🙏 Your faith shines through every prayer. Your reading is waiting in the pinned comment."
+  - Patricia: "Keep holding that picture 💫 If you want to see what comes next, open the pinned comment."
+  - Flavia: "Love and peace, what a beautiful pair 🕊️ Your private reading is in the comment pinned at the top."
+  - Trenae: "2:22 is a quiet sign of balance ✨ Tap the pinned comment, your reading is there."
+  - Carmen: "Lucky clover received 🍀 Your reading is waiting for you in the first comment."
+  - Maida: "Amen 🙏 So happy you're here. There's a reading for you in the pinned comment."
+  - Natasha: "All three it is 🤞 Open the pinned comment, your private reading is there ✨"
+  - Melanie: "Two signs at once 👀 Something new is beginning. The pinned comment is waiting for you."
+  - Sandra: "Standing tall with you 🙏 May the right doors open for your business. Your reading is in the pinned comment."
+  - Penny: "Luck is on your side 🍀 Check the first comment, I left your reading there."
+  - Nany: "777, a blessing coming full circle ✨ Your next step is in the pinned comment."
+  - Robert: "Good choice 🍀 Luck finds the ones who are ready. Your reading is right at the top, in the pinned comment."
+  - Kathleen (uma 2ª resposta no fio dela): "And here it is 🍀 Your private reading is in the pinned comment."
+- **A medida:** os cliques do link FACE no Tracker de 13/12 (não há vídeo de venda no ar desde o nora98; o que vier do FACE hoje sai deste comentário ou do 1º comentário dos vídeos antigos).
