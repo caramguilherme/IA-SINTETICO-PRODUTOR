@@ -3221,3 +3221,14 @@ passo uma lista de perfis, ele abre um por um e anota views, curtidas, comentari
 ai separa só os que fizeram 5x mais que o normal da propria conta, com ate 2 dias
 e esse do vitor, o claude cria os 30 videos como? gera no muse sozinho, ou é a ferramenta do gustavo?
 ```
+
+## 13/12/2026 ~16h, as voltas das DMs (coladas pelo aluno; o resumo com as frases que pesam)
+- **briza:** aquecimento "vou variando, tem mais curtos e tem os de venda trocando cta". Fechada.
+- **BH Scale:** a copy "depende, tem video que deixo igual, tem video que faço frankstein das copys, e tem video que eu mudo so o hook"; ao aviso do Gustavo: "será?"; o CTA da Página: "comentar 222 msm, padrao".
+- **th:** nada novo de processo; a call fica para quando der ("baguio de automatizar é foda / pq a gente ainda n tem muito resultado").
+- **Ane & Clécia:** a restrição do Insta principal é "uma famosa de link nos comentários, essa já deu em quase todos os perfis" e outra de não poder responder DM; os 3 Faces caíram "numa onda de ban… que tava levando até Instagram pessoal junto"; validaram só mulher 30+; o Flow inviável, a HeyGen ruim, testando o Muse.
+- **Vitor Kretzer:** 50+ vídeos por dia e "tem dias que eu não vendo quase nada, os últimos 2/3 dias… 2 a 3 vendas"; "uma automação própria minha com o Claude… o plano de 1k mensal"; "Conteudo não original nunca".
+- **Lívia:** "eu só mudo a data, arrumo se tiver alguma coisa errada ou mt repetida e mudo a cta… pra mim nn deu nd" (copia 100% sem aviso).
+- **Maraisa:** "tirei apenas o CTA e o que estava condicionado a ele".
+- **Caio1094:** "acordei hj com as 2 contas banidas por conteudo n autentico no face… parece que ate link nos comentarios leva como ban isso"; no fixado ele punha um texto com o link.
+- **O que muda (minha leitura, 13/12 ~16h):** a cópia 100% fica (Lívia, Vitor e BH sem aviso de não original); o link no comentário do Face é o risco do dia (o Caio banido hoje, a Ane com a restrição do link no Insta, a nossa suspensão de hoje depois dos comentários com link); a escala é a alavanca (Vitor), e a produção barata e sem erro vem antes dela.
