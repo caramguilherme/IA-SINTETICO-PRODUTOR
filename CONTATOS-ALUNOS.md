@@ -2994,3 +2994,20 @@ como vc tem 2 contas, faz uma mais velha numa e uma mais nova na outra, com a me
 aqui no face, a minha (uns 40) puxou 85% de publico 45+, então a mais velha conversa bem com quem compra
 e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o felps me deu tb
 ```
+
+## PERGUNTAS EM ABERTO para a decisão da copy (12/12/2026 ~21h15; o aluno: "ja pode ir perguntando agora, pq a mineraçao vai ficar pronta ainda hj / entao se faltar alguma info, a gente ja pergunta")
+O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Cada pergunta vai junto da volta de quem responder (no máximo 2 por mensagem; o método 2: nunca 2 DMs seguidas sem resposta); as 2 primeiras também em público, no #chat-appyon.
+1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno.
+2. **O funil alternando (o tarot e a numerologia "Abundance Numbers", desde 11/12; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`):** **falta:** mudaram a copy ou o story por isso? A conversão mudou? Ninguém foi perguntado ainda.
+3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno.
+4. **O CTA do Face depois das suspensões:** a pergunta à Maraisa (12/12 ~10h05) espera; também para o BH e o Evair.
+5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
+6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno.
+7. **Esperando resposta (já perguntado):** o gancho visual do gustavintrem (quantos segundos antes da fala); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
+
+## SUGERIDO (12/12/2026 ~21h15; pergunta pública no #chat-appyon, os itens 1 e 2 acima; conta como enviada só quando o aluno confirmar)
+```
+galera, 2 duvidas pra quem ta vendendo manifestation:
+1- desde o dia 11 o link do quiz ta alternando entre o tarot e um de numerologia (abundance numbers). vcs mudaram algo na copy ou no story por causa disso? a conversao mudou?
+2- quem copia a copy do viral igual, palavra por palavra: depois do aviso do gustavo (03/12) de que a meta ta identificando video copiado mesmo trocando avatar e cenario, alguem tomou algo? ou ta rodando normal?
+```
