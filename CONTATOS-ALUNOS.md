@@ -3115,3 +3115,14 @@ boa, no inicio faz sentido, pega a pessoa antes dela sair
 aqui a pergunta ta no fim do video, depois a gente troca qual engajou mais
 e na copy em si, vc tirou tb a parte do bloqueio, ou só mudou o cta?
 ```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~04h55; DM do briza, 12/12 10h35, colada pelo aluno com a conversa desde 11/12)
+- **O que já estava salvo:** até o áudio de 11/12 23h21 (a entrada de 12/12 ~09h: repete a copy até parar de vender; o tipo de avatar não decide). As linhas vazias da colagem (11/12 13h17 e 23h21) são os 2 áudios, já transcritos.
+- **Enviado (12/12 08h57), do aluno:** "valeu demais mano, ajudou mt / só mais uma rapida que esqueci / quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros, mais curtos?".
+- **Recebido (12/12 10h35):** "**vou variando, tem mais curtos e tem os de venda trocando cta**".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o 6º relato de aquecimento (a `FILA`, A1): os 2 jeitos misturados, como o gustavintrem e o Vinicius B. **Sem pergunta nova:** o aluno já disse 2 vezes que era "a ultima" e ainda fez mais uma; ele respondeu tudo. As perguntas em aberto (a fala igual, a ameaça no Face) ficam para quando houver um resultado da Nora para contar a ele (o item 5 do método: voltar só com resultado).
+- **Sugerido (só fechar; conta como enviada):**
+```
+show, valeu mesmo irmão, ajudou demais
+quando tiver resultado aqui te conto
+```
