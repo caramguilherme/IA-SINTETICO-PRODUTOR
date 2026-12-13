@@ -10,7 +10,7 @@
 - **O CTA com o segredo** e a palavra "link" (5A).
 
 ## As trocas mínimas (só a forma, pelas regras do Muse: a 10.13, até 22 palavras por take, e a junção da Central)
-1. **As datas por extenso** (a LICOES 3.1): "December thirteenth, fourteenth or fifteenth" e "before Tuesday, December fifteenth" (o padrão da Linda: o dia de antes, o do post e o seguinte, com o prazo no dia seguinte; centrado em 14/12, que serve para o post da noite de 13/12 e para o de 14/12).
+1. **As datas por extenso** (a LICOES 3.1): "December twelfth, thirteenth or fourteenth" e "before Monday, December fourteenth" (**trocado às ~13h35**, quando o aluno decidiu postar em 13/12 até as 18h, no Insta e no Face; antes era "December thirteenth, fourteenth or fifteenth" e "before Tuesday, December fifteenth", centrado em 14/12) (o padrão da Linda: o dia de antes, o do post e o seguinte, com o prazo no dia seguinte; centrado em 14/12, que serve para o post da noite de 13/12 e para o de 14/12).
 2. **"Begging me to tell you…"** vira "They're begging me to tell you…" (frase inteira, 10.13).
 3. **"Say nothing. Don't tell anybody…"** vira "Say nothing and don't tell anybody…" (a frase curta solta caberia no take anterior, e a Central juntaria).
 4. **"You were picked by the universe and the man who…"** fica em 2 takes: "This video didn't come to you by accident, you were picked by the universe." e "And the man who made you feel you weren't enough is going to watch you rise from very far away." (mais de 22 palavras juntas).

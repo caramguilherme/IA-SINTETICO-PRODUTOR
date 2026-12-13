@@ -27,7 +27,8 @@ COPY_IA = 'copy-ia/2026-12-13-familia-no-ceu'
 MINERACAO = 'referencias-virais/2026-12-12-mineracao'
 # 2A: o dia do post nos EUA no centro (o dia de antes, o do post e o seguinte), o prazo no dia seguinte, como a Linda (postou em 12/12: "11th 12th or 13th",
 # "before Sunday December 13th"). Centrado em 14/12: vale para o post da noite de 13/12 (22h a 00h em Nova York) e para qualquer hora de 14/12.
-DATA_POST = dict(dias='December thirteenth, fourteenth or fifteenth', prazo='Tuesday, December fifteenth', rotulo='14/12')
+# 13/12 ~13h35 (o aluno: "vou postar ate 18h do dia 13/12 no face e insta"): o dia do post é 13/12 (16h em Nova York), como a Linda.
+DATA_POST = dict(dias='December twelfth, thirteenth or fourteenth', prazo='Monday, December fourteenth', rotulo='13/12')
 
 TAKES = [   # (categoria, gesto, fala, sufixo); I2 = do m06, só no Insta (as datas, a ameaça, o dinheiro, os selos, o "news")
     ('I1', 'sussurro', "Someone in your family who's gone on to heaven is standing right beside you now.", 'familia-no-ceu'),
@@ -75,19 +76,25 @@ ROUPA = ('her plain deep burgundy long-sleeve fitted top with a scoop neck and n
 SEGURA = ("her right hand (on the left side of the image) holds the clear cut-glass tumbler of coarse white salt with the open white-handled scissors standing "
           'upright in it, still, a hand\'s width below her chin; that glass never leaves that hand, never changes hands, is never lifted toward the lens and '
           'the scissors never move; her other hand stays raised beside her shoulder with the palm open toward the lens and the fingers together')
-CENA = ('in the late morning in a real lived-in American dining nook, she sits at a round medium-brown wooden table, the edge of the table at the bottom of '
-        'the frame; behind her a sage-green wall with a simple wooden open shelf holding two trailing green pothos plants and the same small colorful '
-        'Saint Michael statue, about 30 cm tall, with a red cape and gold wings; a real American cloth flag about 60 cm tall hangs vertically on the wall at '
-        'her left side, never touching her head; soft late-morning daylight from a window')
-PROMPT_CENA = ('RAW photo taken in the late morning in a real lived-in American dining nook, from about one meter in front of her at collarbone height (no '
-               'phone, phone stand or tripod visible): she sits at a round medium-brown wooden table, the edge of the table at the bottom of the image; behind '
-               'her a sage-green wall with a simple wooden open shelf holding two trailing green pothos plants and a small colorful Saint Michael '
-               'statue, about 30 cm tall, with a red cape and gold wings; a real American cloth flag about 60 cm tall hangs vertically on the wall at her left '
-               'side, never touching her head; soft late-morning daylight from a window; she wears {roupa}; framed from the waist up, her face in the upper '
-               'middle of the image, looking straight into the camera with a calm, serious look and her lips closed; with her right hand (on the left side of '
-               'the image) she holds, a hand\'s width below her chin, one clear cut-glass tumbler about 10 cm tall filled almost to the top with coarse white '
-               'salt, with one pair of open white-handled scissors standing upright in the salt, the blades down inside the salt and the white handles above '
-               'the rim; her other hand is raised beside her shoulder with the palm open toward the camera and the fingers together;')
+# 13/12 ~13h35 (o aluno: "a cena tem que ser parecida com o video da mineraçao, a roupa tb"; exceção à 8.5, decidida por ele): a cena do m06, a parede
+# branca com as jiboias penduradas, a mesa de madeira com a bandeja escura e o São Miguel de capa vermelha na prateleira, à esquerda dela; a bandeira (8.3)
+# pequena, num quadro, ao lado da estatueta; a blusa bordô de manga comprida e a correntinha com a moeda, como a do m06.
+CENA = ('in the late morning in a real lived-in American home, she sits at a light-brown wooden table, the edge of the table at the bottom of the frame '
+        'with a round dark-wood tray on it at the right; behind her a plain white wall with several trailing green pothos plants hanging from above on '
+        'both sides of her head; on a small wooden shelf behind her left shoulder, the same small colorful Saint Michael statue, about 30 cm tall, with a '
+        'red cape and gold wings, and beside it a small real American cloth flag in a simple wooden frame with glass, about the size of a sheet of paper, '
+        'never touching her head; soft late-morning daylight from a window')
+PROMPT_CENA = ('RAW photo taken in the late morning in a real lived-in American home, from about one meter in front of her at collarbone height (no phone, '
+               'phone stand or tripod visible): she sits at a light-brown wooden table, the edge of the table at the bottom of the image with a round '
+               'dark-wood tray on it at the right side; behind her a plain white wall with several trailing green pothos plants hanging from above on both '
+               'sides of her head; on a small wooden shelf behind her left shoulder (the right side of the image), a colorful Saint Michael statue, about '
+               '30 cm tall, with a red cape and gold wings, and beside it a small real American cloth flag in a simple wooden frame with glass, about the '
+               'size of a sheet of paper, never touching her head; soft late-morning daylight from a window; she wears {roupa}; framed from the waist up, '
+               'her face in the upper middle of the image, looking straight into the camera with a calm, serious look and her lips closed; with her right '
+               'hand (on the left side of the image) she holds, a hand\'s width below her chin, one clear cut-glass tumbler about 10 cm tall filled almost '
+               'to the top with coarse white salt, with one pair of open white-handled scissors standing upright in the salt, the blades down inside the '
+               'salt and the white handles above the rim; her other hand is raised beside her shoulder with the palm open toward the camera and the '
+               'fingers together;')
 
 TEXTOS = dict(
     insta=("Someone in your family who's gone on to heaven is standing right beside you now 🕊️ The secret is waiting in my story 🔮\n"
@@ -113,24 +120,24 @@ def preparar():
         v.pop(k, None)
     v.update(
         nn=NN, pref='familia-no-ceu', prazo=M.PRAZO,
-        hora=('a combinar: no Insta, hoje (13/12) à noite ou em 14/12 (as datas da fala servem para os 2); no Face, só de 14/12 em diante '
-              '(a Página voltou da suspensão em 13/12 ~12h53)'),
+        hora=('13/12 até as 18h, no Insta e no Face (o aluno, ~13h35: "vou postar ate 18h do dia 13/12 no face e insta"; a Página voltou da '
+              'suspensão às ~12h53: a Recomendação conferida de novo antes de postar)'),
         roteiro='a Família no céu (a 3.1b)', conta='a @iamlinda.bennett (o m06, 329 mil views; a mesma copy no m02, @soymercedes.rodriguez, 36,6 mil)',
         formato='falado sentada à mesa, com o copo de sal e a tesoura numa mão e a outra palma aberta (como o m06 e o m02)',
         gancho_tipo='falado desde o 1º quadro, sem hook visual (a decisão 1B; a 4c) + o T01 do m06 (“Someone in your family who’s gone on to heaven…”)',
         persona='a mulher que perdeu alguém e é a forte de todos (sem signo)',
         corpo='o corpo do m06: o parente no céu, a frase da manhã, o segredo, as datas, a dor escondida, a virada, os selos, a afirmação e o CTA do segredo',
-        cenario='o cantinho de jantar de manhã, com a parede verde-sálvia, as plantas e São Miguel na prateleira',
-        lugar_pt='sentada à mesa redonda de madeira de um cantinho de jantar, de manhã, com a parede verde-sálvia, as plantas e São Miguel na prateleira',
+        cenario='como o do m06: a parede branca com as jiboias penduradas, a mesa de madeira e São Miguel na prateleira',
+        lugar_pt='sentada à mesa de madeira, de manhã, na frente da parede branca com as jiboias penduradas e São Miguel na prateleira (como no m06)',
         roupa_pt='blusa vinho lisa, de manga comprida e decote redondo, calça jeans escura e a correntinha dourada com a moedinha (como a do m06)',
         roupa=ROUPA, prompt_cena=PROMPT_CENA, cena_video=CENA, cena_en=CENA, segura=SEGURA,
         objeto=('the clear cut-glass tumbler of coarse white salt with the open white-handled scissors standing in it, the shelf with the pothos plants and the '
-                'small Saint Michael statue, and the American flag hanging on the wall'),
+                'small Saint Michael statue, the trailing pothos plants and the small framed American flag'),
         obj_pt='o copo de vidro com sal grosso e a tesoura branca aberta em pé dentro dele',
         conf_obj=('o copo de vidro lavrado, quase cheio de sal grosso branco, com UMA tesoura de cabo branco aberta em pé dentro do sal (as lâminas dentro, os '
                   'cabos para fora), na mão direita dela (à esquerda da imagem), um palmo abaixo do queixo; a outra mão erguida ao lado do ombro, com a palma '
-                  'aberta para a câmera; na prateleira, as plantas e a estatueta colorida de São Miguel (~30 cm), não uma estátua de pedra'),
-        bandeira_pt='a bandeira de pano (~60 cm) pendurada na vertical, na parede à esquerda dela',
+                  'aberta para a câmera; atrás, a parede branca com as jiboias penduradas; na prateleira, a estatueta colorida de São Miguel (~30 cm, capa vermelha), não uma estátua de pedra'),
+        bandeira_pt='a bandeira pequena num quadro de madeira, na prateleira, ao lado do São Miguel',
         enquadre='from the waist up', luz='soft late-morning daylight from a window', som='quiet home sound in the late morning',
         topo=None, topo_fala='This only works once...', numeros=[('11:11', 50, 86)],
         numeros_onde={'11:11': 'embaixo, no meio, com um ✨ de cada lado, o vídeo todo (como no m06)'},
@@ -156,16 +163,15 @@ def textos_99(P, v):
     dec[1] = ('A ORDEM: 1 colagem só (1 imagem), na ordem do painel; o Muse em lotes de 6. No Insta: T01 a T32. No Face (4.1: sem as datas, a ameaça, o '
               'dinheiro, os selos, o “share” e o “news”): T33 (o T01 gerado de novo, 4.2), T02, T04, T08, T09, T10, T13 a T16, T21, T25 a T28, T30, T34 (a '
               'pergunta de escolha, 4.1) e T35 (o 1º comentário, 4.3).')
-    dec.insert(2, (f'AS DATAS (a decisão 2A): a fala diz “{DATA_POST["dias"]}” e “before {DATA_POST["prazo"]}”, centradas em {DATA_POST["rotulo"]}: valem '
-                   'para o post da noite de 13/12 (nos EUA ainda é 13/12) e para qualquer hora de 14/12. Se o post passar para 15/12, me avise antes de gerar os '
-                   'takes T05, T06 e T07, que eu troco as datas. Depois do prazo, o vídeo não se reposta (o Caio1094: “quando passa a data não entrega mais”).'))
-    dec.insert(3, ('O CENÁRIO E A ABERTURA: um lugar que a Nora nunca usou (a 8.5): o cantinho de jantar de manhã, com a parede verde-sálvia, as plantas e São '
-                   'Miguel na prateleira (como as plantas e o São Miguel vermelho do m06), e a bandeira pendurada na vertical; a blusa vinho do m06 (o aq05 foi de '
-                   'camisa branca). O copo de sal com a tesoura fica parado na mão o vídeo todo, como no m06 e no m02: nada de pôr a tesoura no copo nem de '
-                   'mexer no copo (a 4c e a 10.15). SEM HOOK VISUAL (a decisão 1B): ela fala desde o 1º quadro; no Insta, o texto do topo “This only works '
-                   'once...” por cima dos ~3 primeiros s.'))
-    # 12.6 (abaixo de 3 min): a Nora fala ~3 palavras por segundo depois do corte (o nora98); o m06 fez 476 palavras em 2:39 de fala
-    P['roteiro']['duracao_total'] = round(sum(len(TAKES[i][2].split()) for i in ORD_INSTA) / 3.0)
+    dec.insert(2, (f'AS DATAS (a decisão 2A): a fala diz “{DATA_POST["dias"]}” e “before {DATA_POST["prazo"]}”, centradas em {DATA_POST["rotulo"]}, o dia do post '
+                   '(até as 18h de 13/12, 16h em Nova York), como a Linda (o dia de antes, o do post e o seguinte; o prazo no dia seguinte). Se o post passar '
+                   'para 14/12, me avise antes de gerar, que eu troco as datas. Depois do prazo, o vídeo não se reposta (o Caio1094: “quando passa a data não entrega mais”).'))
+    dec.insert(3, ('O CENÁRIO E A ABERTURA: como o do m06 (o aluno, 13/12: “a cena tem que ser parecida com o video da mineraçao, a roupa tb”; exceção '
+                   'à 8.5, decidida por ele): a parede branca com as jiboias penduradas, a mesa de madeira com a bandeja escura e o São Miguel de capa vermelha '
+                   'na prateleira, à esquerda dela, com a bandeira pequena num quadro ao lado (8.3); a blusa bordô de manga comprida e a correntinha com a moeda, '
+                   'como a do m06 (o aq05 foi de camisa branca). O copo de sal com a tesoura fica parado na mão o vídeo todo, como no m06 e no m02: nada de pôr a '
+                   'tesoura no copo nem de mexer no copo (a 4c e a 10.15). SEM HOOK VISUAL (a decisão 1B): ela fala desde o 1º quadro; no Insta, o texto do '
+                   'topo “This only works once...” por cima dos ~3 primeiros s.'))
     pal = sum(len(TAKES[i][2].split()) for i in ORD_INSTA)
     for k, x in enumerate(dec):
         if ' palavras, ~' in x and 'de fala)' in x:
