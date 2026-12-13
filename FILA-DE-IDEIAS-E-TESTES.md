@@ -361,6 +361,12 @@
 - **O CTA da "abundance reading" com as 2 setas vermelhas e "Check the link on my stories now!!"** (o mesmo vídeo de exemplo, 1:19 a 1:30: "tap my profile picture and check my stories. I left an abundance reading there to help you explore what you're ready to release and what you're finally ready to receive."). O motivo do CTA é o que ela vai descobrir (soltar e receber), sem prazo nem dinheiro. Variante de CTA para um corpo que der views sem clique. **Fora do mesmo vídeo:** "you will never be poor again" e "poor identities" (atributo pessoal, aula 35, 0:25:07; dinheiro, pesquisa oficial).
 
 ## Processo (como trabalhar)
+- **Do "Copy Viva" do Alan Nicolas (o PDF da call de 08/12, mandado pelo aluno em 13/12 ~02h55; `MATERIAIS-CALL-ALAN-NICOLAS-08-12/LEIA.md`; tudo espera o ok do aluno):**
+  - **A frase de cada teste lido:** "Para a persona P, a combinação C venceu na métrica M. Vale até Z." (o slide "O aprendizado atômico"), no fim de cada leitura do `METRICAS-NORA-LEIA.md`, com a combinação inteira (persona, dor, curiosidade e gancho) e a amostra; sem amostra, "é observação, não regra".
+  - **O controle anotado:** a copy que está no ar respondendo às 4 perguntas do slide "02 · O porquê anotado" (o que está no ar, por quê, quem decidiu, desde quando e o que rodava antes). Na Nora, entra no topo do quadro de testes, a começar pela copy copiada 100% da mineração de 12/12.
+  - **Os 3 Ds** (o slide "04"): o "dito" (a ideia de um aluno, de uma call ou de uma IA) fica na `FILA`; o "decidido" (o controle) no `REGRAS-DA-NORA.md` e no quadro; o "deu certo" (o teste com métrica e amostra) no `METRICAS-NORA-LEIA.md`. É o que já fazemos com as DMs ("o relato de 1 pessoa é dado, não regra"), com nome.
+  - **Os 7 átomos** (gancho, promessa, mecanismo, prova, objeção, oferta e CTA) para destrinchar a copy copiada e cada referência, junto da estrutura invisível (a 4b).
+  - **"Metade da remessa parte do controle, metade explora o novo"** (o slide "O ativo do marketing direto"): o mesmo que o 70-20-10 da skill de hooks e o "3 variações do que deu certo e 2 diferentes" da Lívia.
 - **A pirâmide de variações:** quando um corpo der clique, ele fica 7 a 10 dias recebendo só variações horizontais antes de corpo novo: Take 1, gancho visual, caixa do topo, efeito, música, legenda, faixa.
   - **Fonte:** os slides da aula 28 (`MATERIAIS-CALL-10-07/LEIA.md`).
   - **Status:** a confirmar com o Clone (item 6 da R50).
