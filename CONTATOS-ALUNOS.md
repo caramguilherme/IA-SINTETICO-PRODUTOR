@@ -3000,8 +3000,8 @@ e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o f
 O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergunta da lista só entra na volta de quem responder se couber no que a pessoa falou (o método 2d: cada aluno é um caso; no máximo 2 por mensagem; nunca 2 DMs seguidas sem resposta).
 1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35) e ao BH Scale (13/12 ~04h35).**
 2. **O funil alternando (o tarot e a numerologia "Abundance Numbers", desde 11/12; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`):** **falta:** mudaram a copy ou o story por isso? A conversão mudou? Ninguém foi perguntado ainda.
-3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno.
-4. **O CTA do Face depois das suspensões:** a pergunta à Maraisa (12/12 ~10h05) espera; também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) e ao BH Scale (13/12 ~04h35).**
+3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~04h45).**
+4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) e ao BH Scale (13/12 ~04h35).**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
 7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
@@ -3103,4 +3103,15 @@ valeu irmão, ajudou demais
 aqui to fazendo igual, minerando no insta agora pra modelar
 quando vc modela, mantem a fala do viral quase igual ou muda bastante? pergunto pq o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario
 e o cta na pagina, vc pede pra comentar palavra ou é outra coisa? vi que tua conta do face caiu dia 9 e fiquei pensando se foi por isso
+```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~04h45; DM da Maraisa Pinheiro, 12/12 10h57, colada pelo aluno com a conversa desde 11/12)
+- **O que já estava salvo:** até a de 12/12 09h41 (a entrada de 12/12 ~10h05) e a nossa de 09h55, enviada como sugerida ("legal" no lugar de "massa", e a linha a mais do aluno: "to anotando pra não repetir quando for escalar e criar mais paginas").
+- **Recebido (12/12 10h57), à pergunta do CTA nas 3 Páginas que sobraram:** "to começando hoje..to implementando **uma pergunta relacionada ao conteudo da copy, de preferencia no inicio da copy**..e pedindo pra escrever nos comentarios, espero que de certo".
+- **O que fica (relato de 1 pessoa, regra 1.9; começou em 12/12, sem resultado ainda):** a mesma saída da nossa 4.1 (a pergunta no lugar do "comente x pra ganhar y"), com 1 diferença: ela põe a pergunta **no começo da copy**; a nossa vai no fim (o T09 do Face). Na `FILA`, D2. A 1ª resposta à pergunta de escolha da Nora no Face foi o "Luck" da Kathleen Gunell no aq05 (11/12 ~21h25); os números de 24 h do aq05 ainda não chegaram. **O que cabe perguntar, pelo que ela contou:** o antigo CTA dela era "comente 222 pra quebrar esse bloqueio", com o "bloqueio" dentro; então, se ela tirou também a ameaça da copy ou só trocou o CTA (a pergunta 3 da lista em aberto).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+boa, no inicio faz sentido, pega a pessoa antes dela sair
+aqui a pergunta ta no fim do video, depois a gente troca qual engajou mais
+e na copy em si, vc tirou tb a parte do bloqueio, ou só mudou o cta?
 ```
