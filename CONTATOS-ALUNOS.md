@@ -3001,7 +3001,7 @@ O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergu
 1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35), ao BH Scale (13/12 ~04h35), à Lívia (13/12 ~05h05) e ao Vitor Kretzer (~05h25).**
 2. **O funil alternando (o tarot e a numerologia "Abundance Numbers", desde 11/12; `MATERIAIS-FUNIL-NB-ING-11-12/LEIA.md`):** **falta:** mudaram a copy ou o story por isso? A conversão mudou? Ninguém foi perguntado ainda.
 3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~04h45) e ao Caio1094 (~05h15).**
-4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) e ao BH Scale (13/12 ~04h35).**
+4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) ao BH Scale (13/12 ~04h35) e ao Maycon (~05h45).**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
 7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
@@ -3173,4 +3173,17 @@ e com esse volume replicando os virais, ja tomou algum aviso da meta de conteudo
 boa, nao sabia, vou testar o "old american woman selfie"
 valeu mano
 segunda me conta como foi o aquecimento, que eu te conto o meu tb
+```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~05h45; DM do Maycon Douglas, 12/12 22h07 a 22h11, colada pelo aluno com a conversa desde 11/12)
+- **O que já estava salvo:** até 11/12 20h41 (a entrada de 12/12 ~09h15: 10 vídeos por avatar, abaixo de 200 troca; o tipo de avatar não decide; a roupa e o cenário só para escalar o que viralizou).
+- **Enviado (12/12 09h10):** a volta sugerida de ~09h15 (como escala o vídeo que viralizou; o aquecimento), com a linha "desculpa tanta pergunta irmão…".
+- **Recebido (12/12):** (22h07) "**eu replico a mesma copy 1 vez por dia e todo dia com algumas variações de hook**" / "Sim **mesma copy mudando cenário roupa** etc…"; (22h09, ao aquecimento) "**só mudo CTA pra engajamento**"; (22h11) "**melhor coisa que vc faz é não ficar preso a um avatar**, aqui avatar nao deu certo já parto pra outro".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o viral se escala com a mesma copy todo dia, 1 vez por dia, variando o gancho, o cenário e a roupa (o mesmo do briza, do Evair e do Vitor: repetir até saturar); o aquecimento com o vídeo de venda e o CTA de engajamento (o 7º relato; a `FILA`, A1); trocar a avatar sem apego (o 4º a dizer, com o Felps, a Lívia e o Herick). **O que cabe, pelo que sabemos dele:** em 10/2026 ele disse no chat que 80% das vendas vinham da DM automática no Face (`COMUNIDADE`, linha 82); depois das suspensões por engajamento não autêntico, se ainda pede a palavra para disparar a DM (a pergunta 4 da lista em aberto).
+- **Sugerido (uma mensagem só; conta como enviada):**
+```
+saquei mano, mesma copy todo dia mudando hook, cenario e roupa, e sem se apegar ao avatar
+vou fazer isso aqui
+lembro de vc falando no chat lá atras que 80% das tuas vendas vinham da dm automatica no face
+depois dessas suspensões por engajamento nao autentico, vc ainda pede pra comentar palavra pra disparar a dm, ou mudou?
 ```
