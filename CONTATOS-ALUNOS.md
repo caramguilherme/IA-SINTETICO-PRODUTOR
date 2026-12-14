@@ -5032,3 +5032,108 @@ manda sim o nome da ferramenta de voz, quero testar
 e o desenho é uma personagem narrando (tipo uma taróloga animada) ou são cenas ilustrando o que a voz fala?
 quanto tempo leva pra sair 1 video assim no claude code?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h55; th, a continuação, colada pelo aluno; o novo são as linhas 44 a 53, de 11h25 a 11h26)
+```
+1. vou assistir
+2. preciso ver o video de muse tmb
+3. google flow ta cara demaiss
+4. Guilherme [MVM],  — 10:57
+o do muse que vale é o do gustavo de 07/12
+5. e hj 20h tem a call do gustavo liberando a ferramenta dele (gs focus hub), ele pediu pra ja ir criando umas 20 contas no muse
+6. vc fez o role pra conseguir a ferramenta?
+7. de postar o story ate ontem
+8. th [MVM],  — 10:57
+então
+9. Guilherme [MVM],  — 10:57
+acho que resolve esse problema do flow caro
+10. e as contas novas, ja começou o aquecimento copiando a soma chhaya? como tao as views dos primeiros?
+11. th [MVM],  — 10:57
+postar ey postei
+12. mas n peguie conta muse
+13.  [MVM], 
+th [MVM],  — 10:57
+ainda n
+14. meus videos começaram a engrenar na conta la
+15. do nada
+16. antes de mudar o avatar
+17. os 3 ultimos videos deram a cima de 1k e maioria USA
+18. agora to replicando a copy
+19. mudando ambiete e cor de roupa
+20. como faz para ter 20 conta de muse
+21. Guilherme [MVM],  — 11:03
+boa mano, 3 acima de 1k e maioria eua é bom dms, parabens
+22. aqui os meus no insta fica em 120 views, toma no cu kkkk
+23. nao engrena
+24. mas tb eu to postando mt pouco mano, papo de 1 a 2 videos por dia
+25. teve dia que nao postei nd
+26. acho que falta constancia, pra conta começar a engrenar (nao sei se isso ajuda ou nao)
+27.  [MVM], 
+Guilherme [MVM],  — 11:04
+o que vc mudou antes de engrenar? copy nova, horario, gancho? e quantos videos tinha postado ate ali?
+28.  [MVM], 
+Guilherme [MVM],  — 11:05
+vou puxar aqui o passo a passo e te mando, guenta ai
+29. th [MVM],  — 11:05
+cara uma coisa que percebi das redes socias é que varia muito de conta para conta mas a constancia é um fator mega importante, ajude a entender que vc e um criador serio
+30. eu tava postando de 2 a 3 tbm
+31. esses que pegaram acima de 1k postei das 17h em diante
+32. deu boa
+33.  [MVM], 
+Guilherme [MVM],  — 11:13
+pra criar as contas do muse (gmail sem numero)
+
+pelo app do youtube > foto do perfil > contas > + > criar conta > uso pessoal, e no telefone toca em "pular"
+34. pique flow, que a gnt criava varias contas pra ter varios flow
+35.  [MVM], 
+Guilherme [MVM],  — 11:14
+faz sentido, constancia aqui ta zero kkkkk
+36. esses 3 que pegaram eram a mesma copy, copiada de algum viral?
+37. e vc ta postando tipo as 17h, ai dps vc posta dps de 2h ou 3h?
+38.  [MVM], 
+th [MVM],  — 11:14
+2 a mesma copy e uma copy que peguei de um perfil
+39.  [MVM], 
+th [MVM],  — 11:15
+nao tem muita regra nao
+40. ontem mesmo postei as 18hrs e depois as 23hrs
+41. postei só 2
+42.  [MVM], 
+th [MVM],  — 11:15
+eu ja tenho varios gmail aqui
+43. seria 1 conta por gmail w
+44. Guilherme [MVM],  — 11:25
+isso, 1 conta do muse por gmail
+45. so nao cria no navegador do teu insta/face de venda, pq aqui a conta do muse apareceu na central de contas da meta
+46. use o app do yt pra criar
+47.  [MVM], 
+Guilherme [MVM],  — 11:25
+e essa copy que vc repetiu, era de qual tema?
+48. vc lembra?
+49. tipo, parente falecido no ceu, começa com as letras iniciais, vai ganhar na loteria
+50. th [MVM],  — 11:26
+mano era um daquele de 33 minutes la tlg
+51.  [MVM], 
+th [MVM],  — 11:26
+puts
+52. eu uso pelo celular
+53. se eu colocar no navegador aqui sem proxy vai da ruim w
+```
+- **Enviado (11h25):** 1 conta do Muse por Gmail; não criar no navegador do Insta/Face de venda; criar o Gmail pelo app do YouTube. E a pergunta: de qual tema era a copy repetida (com 3 exemplos do aluno). A parte da lista de espera (a VPN) não foi.
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **A copy que engrenou** era "um daquele de 33 minutes": a promessa com prazo em minutos, a mesma família do nosso corpo A (os "7 minutos" do nora98; o "in 33 minutes" está na `BIBLIOTECA`, na copy dos 3 selos). Repetida 2 vezes nos 3 vídeos acima de 1 mil.
+  - **O Insta e o Face dele ficam no celular.** O receio: "se eu colocar no navegador aqui sem proxy vai da ruim".
+- **A resposta ao receio:**
+  - O Muse é da Meta (`FATOS`, linha 23), mas o Gustavo libera o navegador comum "sem antidetect por enquanto" (o aviso de 13/12).
+  - O que protege é a conta do Muse ficar separada: o Gmail só dela, nunca entrar com o Face ou o Insta, e nunca no aparelho e no navegador das contas de venda.
+  - Como as contas de venda dele ficam no celular, o navegador do computador já é outro lugar.
+- **Para a Nora:** mais 1 relato a favor da copy com prazo em minutos (o corpo A). O nora98 é dessa família, e a leitura do Dia 2 dele ainda espera os números de 24 h.
+- **Falta dele:** o link ou o @ do vídeo original do "33 minutes" (pode entrar na mineração) e como o Insta roda no celular (o 4G, a VPN ou a proxy).
+- **Sugerido:**
+```
+tranquilo, o muse no navegador do pc pode, o gustavo liberou sem antidetect
+o que importa é a conta do muse ser separada: gmail so dela, nunca entrar com face/insta, e nunca no aparelho onde ta teu insta de venda. como o teu ta no celular, o pc ja é outro lugar
+se cair na lista de espera do muse: vpn no canada, depois troca pra eua e da ctrl+f5 (ta no post "muse criar conta" do forum)
+o de 33 minutes é brabo, tem o link do original ai? quero por na minha mineraçao
+e o insta no celular vc roda no 4g normal ou com vpn/proxy?
+```
