@@ -6280,3 +6280,41 @@ e a regua dos 100 comentarios vou usar aqui
 quando passa dos 100 e nao viraliza, oq vc mexe primeiro? o gancho, o cenario ou a copy?
 valeu demais mesmo, boa mudança!!
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~17h40; Thales Cruz, a 1ª volta, colada pelo aluno; a mensagem do aluno é a sugerida em 14/12 na lista dos top, item 3; o novo são as linhas 6 a 10, de 13h12 a 13h22)
+```
+1. fala thales, td bem? sou o guilherme do mvm
+2. parabéns pela primeira venda, e logo no 2º video da conta, foda demais
+3. eu fiz minha única venda dia 25/11
+4. como foi o aquecimento dessa conta antes do 1º video?
+5. e a copy desse video vc modelou de algum viral ou escreveu a tua?
+6. Thales Cruz [MVM],  — 13:12
+E ai mano, valeu irmão... Parabéns pela sua tbm....
+7. mano, eu rodava só love reading, com 2 perfil, somente face. Ai postei em torno de 120 videos somando as 2, tive uns videos que pegou bastante views e comentários, tive checkout mas nada de venda.
+8. Thales Cruz [MVM],  — 13:22
+Ai decidi subir uma conta no funil de manifestação, meu primeiro video de aquecimento pegou 800  e poucas views. usei essa copy (If you're seeing this on December 7th or 8th, you stopped believing money could ever feel easy. But the universe didn't — a calm, unexpected piece of money from a place you never looked, maybe closer than you think. In the next 24 hours, watch for a sign. It may show up as a number, a message, or a small surprise. Send this to yourself, follow me, and type 222 in the comments so the universe knows you're ready.)
+9. é uma copy curta, modelei ela e o cenario, e joguei naquele prompt do Iorhan de pontecialização de copy sabe
+10. postei 8 videos de aquecimento, dos oito, 5 passaram das 200 views. Postei 1 video de venda modelei aquele da "canela no copo" pegou só 59 views. Ai o 2 modelei do ritual do alho no copo que sai um liquido preto, esse q vendeu a principio, ta em 7,8k de views
+
+﻿
+Thales Cruz
+thalescruz_70226
+```
+- **Enviado:** a sugestão da lista dos top (item 3), com "foda demais" no lugar de "brabo demais" e a linha "eu fiz minha única venda dia 25/11".
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **Antes:** só o Love Reading, 2 perfis, só no Face, ~120 vídeos somando os 2; vídeos com bastante view e comentário, checkout, nenhuma venda.
+  2. **A conta nova, no Manifestation:** o 1º aquecimento fez 800 e poucas views, com uma copy curta modelada (a copy e o cenário), passada pelo prompt de potencialização do Iorhan: "If you're seeing this on December 7th or 8th, you stopped believing money could ever feel easy… Send this to yourself, follow me, and type 222 in the comments so the universe knows you're ready."
+  3. **8 aquecimentos; 5 dos 8 passaram de 200 views.**
+  4. **O 1º de venda, a "canela no copo" modelada: 59 views.** **O 2º, o "ritual do alho no copo que sai um líquido preto": vendeu, e está em 7,8 mil views.**
+- **Para a Nora (na `FILA`; esperam o ok):**
+  - **O ritual do alho no copo com o líquido preto** como gancho a procurar na mineração (a ação com a fala junto, a 4c). A "canela no copo" não pegou para ele nem na Nora (o skip subiu nas 3 vezes, de 23 a 25/11; `METRICAS-NORA-LEIA.md`).
+  - **O aquecimento dele:** 8 vídeos curtos, com o pedido de comentário (o 222) e o "send this to yourself"; 5 de 8 passaram de 200. A Nora fez 4 aquecimentos (o aq01, o aq02, o aq09 e o aq04) e o aq05; o aq09 passou de 1.200 no Insta.
+  - **Trocar de funil destravou:** do Love Reading (nenhuma venda em ~120 vídeos) para o Manifestation (venda no 2º vídeo de venda). O mesmo que a Isadora contou (o funil que "paga melhor").
+- **Falta dele (sobre o processo):** em que rede é a conta nova; se o do alho tem hook visual antes da fala ou ela fala desde o começo, e de que perfil ele modelou; quantos vídeos por dia.
+- **Sugerido:**
+```
+valeu demais thales, ajudou mt
+8 de aquecimento com 5 passando de 200 é bom dms
+essa conta nova é insta ou face?
+e o do alho no copo, tem hook visual antes da avatar falar ou ela ja começa falando? vc modelou de qual perfil, lembra?
+```
