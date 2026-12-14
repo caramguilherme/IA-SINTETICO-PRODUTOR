@@ -3004,7 +3004,7 @@ O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergu
 4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) ao BH Scale (13/12 ~01h26) e ao Maycon (~01h48).**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
-7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); quantos vídeos o Allan dá a uma avatar antes de trocar (o Maycon já disse: 10, abaixo de 200).
+7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); ~~quantos vídeos o Allan dá a uma avatar antes de trocar~~ (respondido em 13/12 16h06: "depende muito das views… se tiver 'quase engrenando' eu insisto, se não, nem", sem número; o Maycon já disse: 10, abaixo de 200).
 
 ## DESCARTADO (12/12/2026 ~21h20; o aluno: "nao quero sugestao de msg padrao agora, eu vou te mandar a conversa, e ai vc vai sugerir com base na conversa, no que foi falado etc / cada aluno é um caso"). Era a pergunta pública no #chat-appyon, os itens 1 e 2 acima; não foi mandada
 ```
@@ -3651,4 +3651,28 @@ pq mta gente copia os ganchos ent satura mais rápido
 faz sentido, se todo mundo copia o mesmo gancho o publico ja viu
 e como vc percebe que um gancho saturou? as views caem em quantos dias mais ou menos?
 e quando vc cria um novo, tira a ideia de onde? de outro nicho, do tiktok, ou vc pega um gancho que deu certo e muda o ritual/objeto?
+```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~00h05; Allan Mayer, a continuação da conversa salva em 12/12 ~09h (até a linha 28 igual); colada pelo aluno, o texto novo)
+```
+29. Guilherme [MVM],  — Ontem às 08:54
+faz total sentido, vou voltar com a copy viral na avatar nova até sair venda
+30. e se ela não vender, quantos videos (ou dias) vc dá antes de trocar?
+31. e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros, mais curtos?
+32.  [MVM], 
+Allan Mayer
+ — 16:06
+depende muito das views mano, se tiver "quase engrenando" eu insisto, se não, nem
+33.  [MVM], 
+Allan Mayer
+ — 16:06
+sem cta de venda
+```
+- **O que tirar (relato de 1 pessoa, regra 1.9):** a troca da avatar sem número fixo: insiste se as views estão "quase engrenando"; o aquecimento é "sem cta de venda" (não disse se são os de venda ou outros, mais curtos). Os números de quem deu número: o Maycon, 10 vídeos abaixo de 200; o Vitor, ~30 vídeos em ~1 mil; o Herick, 3 abaixo de 100 (a Página). **A Nora já está no método dele desde 13/12:** a copy viral 100% igual (o nora99) na avatar de ~40 (a v5, desde 09/12), uma variável por vez.
+- **Falta dele:** o que é "quase engrenando" em número; a ameaça e o 222 na copy do Face (a lista em aberto, item 3; ele minerava as copies no Face).
+- **Sugerido (2 perguntas):**
+```
+fechou mano, ja to fazendo assim, copy viral igual na avatar nova, uma variavel so
+esse "quase engrenando" pra vc é o que? tipo os videos passando de quantas views?
+e no face vc posta a copy igual a do viral, com a ameaça e o 222, ou tira essas partes la?
 ```
