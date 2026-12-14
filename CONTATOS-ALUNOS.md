@@ -5650,10 +5650,14 @@ deixo fazendo durante a noite
 ```
 - **Enviado (11h46 a 11h48):** "acho que o que me falta é escalar mais mesmo… nao to conseguindo postar nem 2 videos por dia" e a sugestão de 11h50, com 2 perguntas a mais do aluno: o consumo de tokens e se gasta muito do limite semanal.
 - **O que tirar (relato de 1 pessoa, regra 1.9):** ela "vai reunir as informações" e manda (a voz, a personagem ou as cenas, o tempo). Faz "até bastante" no "plano de 110" e deixa o Claude fazendo os vídeos durante a noite.
-- **Para a Nora:** o animado no Claude Code cabe num plano de ~110 por mês rodando à noite, pelo relato dela. Não se sabe ainda se são R$ 110 (o Pro) ou US$ 110. Anotado no item do animado na `FILA`. A conta do aluno é a "gui · Pro" (`CLAUDE.md`, seção 6).
+- **Para a Nora:** o animado no Claude Code cabe num plano de ~110 por mês rodando à noite, pelo relato dela. O plano é o de R$ 110 do Claude (ela é brasileira, e a conversa era sobre o Claude Code e os tokens). Anotado no item do animado na `FILA`. A conta do aluno é a "gui · Pro" (`CLAUDE.md`, seção 6).
 - **Falta dela:** o material que ela vai mandar.
 - **Sugerido (o agradecimento e 1 pergunta):**
 ```
 valeu demais, fico no aguardo, sem pressa
 esse plano de 110 é o pro do claude, em reais?
+```
+- **Corrigido (14/12 ~12h15; o aluno: "nossa, vc faz umas perguntas meio nada a ver ne? se eu falei do claude, falei dos tokens, ela respondeu sobre isso… e sim, em reais, ela é brasileira"):** erro meu. A pergunta do plano já estava respondida pela conversa; saiu. Ela vai mandar o material, então a volta é só o agradecimento:
+```
+valeu demais, fico no aguardo, sem pressa
 ```
