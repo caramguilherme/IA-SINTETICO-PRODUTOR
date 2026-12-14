@@ -4420,3 +4420,47 @@ no muse, se cair na lista de espera: vpn no canada, depois troca pra eua e da ct
 o gustavo falou que pode ser no mesmo navegador sem antidetect por enquanto
 so nao cria no navegador do teu insta/face de venda, pq aqui a conta do muse apareceu na central de contas da meta
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h06; Caio1094, a continuação, colada pelo aluno; o novo são as linhas 11 a 16, de 14/12 10h33 a 11h03)
+```
+1. porra mano, 12 de março é tenso
+2. tomara que volte logo
+3. e o cta no face, vc pedia pra comentar uma palavra pra disparar dm automatica, ou era outra coisa?
+4. quantos posts por dia vc fazia nessa pagina?
+5.  [MVM], 
+Caio1094 — 08:50
+Cta era story ainda
+6.  [MVM], 
+Caio1094 — 08:50
+Tava 5
+Última semana foi pra 6
+7. Não dá pra saber oq eh sinceramente
+8. Eu não acho q seja pedir pra comentar X coisa pq eu faço isso no meu perfil profissional a anos e nunca deu nada
+9. E tem mto criador grande que faz isso
+10. Eu acho que é mais a junção de tudo, pedir pra curtir, compartilhar,
+11. Guilherme [MVM],  — 10:33
+faz sentido irmão, meio que a junção de tudo
+12. aqui no face eu ja tirei os pedidos de curtir, salvar e compartilhar faz tempo, deixo so uma pergunta no fim
+13. e no insta, essa mesma copy pedindo pra curtir e compartilhar roda normal pra vc? ou ja deu algum aviso la tb?
+14. e agora vc vai subir outra pagina ou focar no insta?
+15.  [MVM], 
+Caio1094 — 11:03
+mano la nao deu nadaaaaaaaaaa
+16.  [MVM], 
+Caio1094 — 11:03
+ah eu vou subir ne, preguiça e desanimo mas como to postando no insta o video ja fica 'prointo' ne
+```
+- **Enviado (10h33):** a volta sugerida às ~10h32, com "irmão" e "meio que".
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **No Insta:** a mesma copy, pedindo curtir e compartilhar, "nao deu nada".
+  - **No Face:** ele vai subir outra Página, aproveitando os vídeos que já faz para o Insta.
+- **Para a Nora:** é o 1º dado sobre o risco anotado no nora99 do Insta (o T11 e os selos, a entrada do Maycon de hoje): no Insta, o pedido de curtir e compartilhar não deu aviso para ele. Nada muda; o Face segue sem os pedidos.
+- **Falta dele (o que cabe):**
+  - o que ele muda na Página nova, que é o que ele acha que derrubou a outra;
+  - o story do Insta, de onde vem o clique: quantos por dia e o que ele escreve. É a pergunta que mais falta (`CONTATOS`, 14/12 ~10h35).
+- **Sugerido (2 perguntas):**
+```
+boa, pelo menos o insta ta de boa
+e na pagina nova vc vai mudar algo? tirar o link do comentario ou os pedidos de curtir e compartilhar?
+e no insta, quantos stories vc posta por dia e oq escreve neles?
+```
