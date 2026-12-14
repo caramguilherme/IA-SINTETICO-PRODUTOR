@@ -5792,3 +5792,77 @@ pera, deixa eu entender essa da conta 1 e 2
 eram avatares diferentes? tipo uma mais nova e uma mais velha, ou homem e mulher?
 e oq dava bom na 1 e nao dava na 2, era a copy toda ou so o gancho? que tipo de copy pegava em cada uma?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~14h50; Caio1094, a continuação, colada pelo aluno; o novo são as linhas 24 a 37, de 12h18 a 12h22)
+```
+1. faz sentido, vai testando assim
+2. um amigo aqui perguntou pra IA de ajuda da meta e ela disse que o problema nao é pedir pra comentar, é prometer algo em troca (tipo comenta 222 que a noticia chega)
+3. entao talvez valha pedir o comentario sem prometer nada
+4. e esse boom no insta foi com qual video? copy ou gancho diferente?
+5. no story vc escreve oq? so "link aqui" ou algo da leitura tb?
+6. vejo gente colocando um texto no story
+7. e gente que nao coloca nada, só um link
+8. no adesivo
+9.  [MVM], 
+Caio1094 — 12:01
+eu vejo quem é grande oq coloca, e vejo o dia que teve mais venda pra usar oq teve mais venda kkk
+10. seja aqui tem uma leitura
+oq vc procura ta aqui
+muita gente passa esse story mas se chegou até vc é um sinal
+seila, cada dia faço um
+fiz um word com uns 10-12 e vou analisando qual da melhor em cada perfil
+11.  [MVM], 
+Caio1094 — 12:02
+foi c mesma coisa q posto no face mas infelizmente oq dava bom no isnta n dava no face
+isso é foda pqp
+12. Guilherme [MVM],  — 12:06
+boa, o word com os textos e ir trocando é bom, vou pensar em fazer algo parecido tb
+13. e pra saber qual texto vendeu mais, vc olha a venda do dia na appyon ou os toques no link do story?
+14. Guilherme [MVM],  — 12:07
+então
+15. vc conseguiu descobrir oq sobre isso?
+16. eu ja reparei isso
+17. so que atualmente eu to pegando um video bom no insta, recente, e fazendo 100% igual
+18. ai no insta que foi aonde eu minerei, nao performa na minha conta
+19. e no face performa
+20. kkkkkk
+21.  [MVM], 
+Caio1094 — 12:08
+é assim mesmo, cada rede social tem um publico mais forte
+mas agora eu vou focar mais no insta, oq der bom la eu vou postar nos 2..
+
+pq eu tinha o face forte, ai via oq dava bom no face e refazia mais vezes
+porem o face ta perdendo mt rapido então vou focar noq der bom noinsta vou replicar mais vezes e é isso
+22.  [MVM], 
+Caio1094 — 12:09
+mas isso é normal, cada avatar se da bem com algo melhor, é minerar, testar mto e ver oq da certo em cda
+23. oq dava bom na minha 1, nao dava na 2, entao n dava pra usar mesma copy
+24. Guilherme [MVM],  — 12:18
+faz sentido, cada rede e cada avatar com o seu publico
+25. mas é meio louco isso kkkkk
+26. e quando um da bom no insta, vc replica ele quantas vezes por dia, e por quantos dias?
+27. ou até parar de dar views?
+28. e o texto do story, vc mede pela venda do dia na appyon mesmo?
+29. Guilherme [MVM],  — 12:19
+como assim? tipo a copy do parente no ceu pode dar bom no avatar homem, e nao dar bom na avatar mulher?
+30. pqp
+31. achei que essas copy tava meio que validada, independente do tipo do avatar
+32.  [MVM], 
+Caio1094 — 12:22
+Claro
+33. Não mano não eh fácil assim não
+34. Copy validada eh copy que funcionou
+35. Mas não significa que funciona com todo mundo kkk
+36. Minha avatar 2 não funciona
+37. Não vai essas do heaven
+```
+- **Enviado (12h18 a 12h19):** a sugestão de ~12h20 (quantas vezes ele repete o que deu certo; como mede o texto do story), e a pergunta do aluno: "tipo a copy do parente no ceu pode dar bom no avatar homem, e nao dar bom na avatar mulher?… achei que essas copy tava meio que validada, independente do tipo do avatar".
+- **O que tirar (relato de 1 pessoa, regra 1.9):** "Copy validada eh copy que funcionou / Mas não significa que funciona com todo mundo". Na avatar 2 dele, "Não vai essas do heaven" (a família do céu, a mesma família da copy do nora99). Sem resposta: as repetições e o texto do story.
+- **Para a Nora:** a "Família no céu" é a cópia 100% que está no ar (o nora99). Pelo relato dele, uma copy que vende noutra conta pode não pegar na Nora. Quem decide são os números do nora99 nas 2 redes: se não pegar, a próxima rodada vai com outra copy da mineração, e não com outra avatar. É uma variável por vez, como o Allan disse (`CONTATOS`, 14/12). Os números do nora99 ainda não chegaram.
+- **Falta dele:** a diferença entre a avatar 1 e a 2, o que pega na 2 no lugar das "do heaven", e quantas vezes ele testa uma copy antes de dizer que não vai.
+- **Sugerido:**
+```
+caraca, entao copy validada é so ponto de partida mesmo
+qual a diferença da tua avatar 1 pra 2? idade, homem/mulher, estilo?
+e na 2, que tipo de copy funciona no lugar das do heaven? e quantas vezes vc testou a do heaven nela ate ver que nao ia?
+```
