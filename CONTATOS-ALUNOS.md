@@ -5523,3 +5523,47 @@ boa, o word com os textos e ir trocando é mt bom, vou fazer igual
 e pra saber qual texto vendeu mais, vc olha a venda do dia na appyon ou os toques no link do story?
 e no adesivo do link vc escreve algo (tipo "sua leitura") ou deixa o padrao?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~12h10; gustavintrem, a continuação, colada pelo aluno; o novo são as linhas 14 a 21, de 11h19 a 12h02)
+```
+1. mano ele satura qnd para de pegar views mesmo, as vezes eu repito ele sem mudar nd, as vezes mudo so ambiente, as vezes so roupa
+2. tlgd
+3. eu tiro ideia da mineração mesmo #manifestation
+4. as vezes mudo objeto, as vezes copio na cara dura mesmo kkkkkk
+5. da p minerar de outros apps tb man, treina seu algoritmo
+6. p aparecer esses videos
+7. Guilherme [MVM],  — 10:52
+vou treinar o algoritmo em outros apps tb
+8. por enquanto uso o insta pra minerar
+9. com a extensao do claude, que faz tudo pra mim, e anota apenas os videos fora da curva em views e engajamento
+10. e o story, que é de onde vem o clique no insta
+11. quantos vc posta por dia em cada conta?
+12. e oq vc escreve nele? so "link aqui" ou algo da leitura?
+13. gustavintrem [MVM],  — 11:08
+mano posto 5 por dia, no story ali so coloco algum bgl de urgencia, tipo, essa mensagem nao vai encontrar voce mais, algo nesse sentio tlgd, e no botao do link coloco ver minha mensagem, ou revelar minha benção
+14. Guilherme [MVM],  — 11:19
+boaaa
+15. oloco irmão, 5 storys por conta? pq tantos storys assim? kkkk
+16. achei que 1 por dia, em cada conta, tava bom
+17. esses 5 storys vc posta 1 antes de cada video, ou todos de uma vez?
+18. gustavintrem [MVM],  — 12:02
+anao, story so um po
+19. por dia
+20. td dia tenho despertador p renovar o story
+21. nas conta plus eh 2 dia de story
+
+﻿
+gustavintrem
+drunkzzzzz
+```
+- **Enviado (11h19):** a pergunta sobre os "5 storys por conta" (se vão 1 antes de cada vídeo ou todos de uma vez).
+- **A correção (erro meu, de 14/12 ~11h18):** os "5 por dia" eram os vídeos, e não os stories. **Ele posta 1 story por dia**, renovado todo dia com um despertador. "nas conta plus eh 2 dia de story" (o Instagram Plus, já registrado no `COMUNIDADE`, linha 987). A S1 da `FILA` foi corrigida: tinha "1 story por vídeo" tirado da minha leitura errada.
+- **O que fica dele (relato de 1 pessoa, regra 1.9):** 1 story por dia com um texto de urgência ("essa mensagem nao vai encontrar voce mais") e o adesivo do link personalizado ("ver minha mensagem", "revelar minha benção").
+- **Para a Nora:** o 1 story por dia segue (as aulas 46 e 64). Da S1 fica só o adesivo personalizado e o texto de urgência, junto do banco de textos do Caio.
+- **Falta dele:** nada urgente. Fica a pergunta do adesivo: se os toques mudaram quando ele trocou o "padrão" pelo texto dele.
+- **Sugerido (o agradecimento e 1 pergunta):**
+```
+ahh entendi, 1 story por dia e 5 videos, saquei errado kkk
+a do despertador pra renovar é boa, aqui ja aconteceu de vencer e ficar sem story
+e o adesivo com "ver minha mensagem", vc sentiu diferença nos cliques quando trocou do padrao pra esse texto?
+```
