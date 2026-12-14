@@ -4531,3 +4531,54 @@ faz sentido, constancia aqui ta zero kkk
 esse 17h é horario de brasilia ne?
 e esses 3 que pegaram eram a mesma copy, copiada de algum viral?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h15; Isadora Tolentino, a continuação, colada pelo aluno; o novo são as linhas 15 a 27, de 14/12 11h01 a 11h02)
+```
+1. oi isadora, td bem? sou o guilherme do mvm
+2. vi sua primeira venda no manifestation, parabéns!!
+3. to na mesma fase aqui, com 1 venda so
+4. 2 duvidas se puder
+5. qual formato de video vc mudou?
+6. e as 2 paginas que tomaram block, como vc recuperou?
+7. Isadora Tolentino — 10:26
+oi guilherme 
+tudo joia e vc?
+8. as paginas estavam paradas, ia desistir delas. ai comecei a fazer desenho animado e melhorou todas
+9. o que eu acho que me deu block foi a automação, acho até que vou tirar sabe
+10. consegui recuperar 2
+ontem perdi um perfil que tava subindo
+11. https://www.instagram.com/sophiahartreadings?hvrq=enhrbnNrNGhxNm9y
+12. uma das páginas que vendeu depois que fiz isso
+13. no face ela tá bem indo bem tb
+14. hj saiu mais uma venda nesse formato
+15. Guilherme [MVM],  — 11:01
+td bem tb, e parabens pela 2ª venda!!
+16. desenho animado faz sentido demais, sai do padrao de avatar que todo mundo ta usando
+17. o alan falou na call de ia semana passada sobre isso
+18. e eu ja tava pensando em fazer igual, pq vi mt gente vendendo outros produtos com esse formato de vídeo
+19. o desenho é a mesma copy de venda narrada, so trocando a avatar pela animação?
+20. e vc gera ele em qual ferramenta?
+21. Isadora Tolentino — 11:02
+eu me identifiquei mais com esses pro agora, a produção é mais fácil tb
+22. eu sou uma ajustada no copy 
+mas basicamente dá pra usar o mesmo do avatar
+23. to usando claude code
+24. todos os meus tenho 4 insta e 4 face 
+tudo de manifestação agora e está saindo melhor
+25. vou melhorar esse estilo e fazer pro outro app tb
+26. vou testar a ferramenta do gustavo tb 
+pq acho interessante ter a possibilidade do avatar, mas minha preferência é para desenho
+27. qual funil vc vendeu?
+```
+- **Enviado (11h01):** a volta sugerida, com o que o aluno acrescentou (o Alan falou disso na call de IA; ele já via muita gente vendendo outros produtos nesse formato).
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **O desenho animado:** a produção "é mais fácil", e a copy é basicamente a mesma do avatar, com um ajuste. Ela faz no **Claude Code**.
+  - **A estrutura:** 4 Insta e 4 Face, todos de Manifestation agora, e "está saindo melhor". Vai levar o estilo ao outro app. Vai testar a ferramenta do Gustavo, mas prefere o desenho.
+- **Para a Nora:** o animado feito no Claude Code é o que eu mesmo poderia produzir aqui, sem o Muse (a ideia do animado na `FILA`, com esta fonte). Antes, falta saber como ela faz: o que o Claude Code gera e de onde sai a voz. Espera o ok, e só depois da copy copiada rodar.
+- **A pergunta dela ("qual funil vc vendeu?"):** o Manifestation; a 1ª venda saiu pelo Face, em 25/11 (`CLAUDE.md`, seção 1).
+- **Sugerido (2 perguntas, sobre como ela faz o animado):**
+```
+foi no manifestation tb, a 1ª saiu pelo face dia 25/11
+o claude code monta o video inteiro (os desenhos, a animação e a narração), ou vc gera as imagens em outra ferramenta?
+e a voz da narração sai de onde?
+```
