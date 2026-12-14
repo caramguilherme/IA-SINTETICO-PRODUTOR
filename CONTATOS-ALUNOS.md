@@ -4628,3 +4628,67 @@ boa, "revelar minha benção" no botao é mt bom
 esses 5 stories vc posta 1 antes de cada video, ou todos de uma vez?
 e a imagem do story é foto da avatar ou print do proprio video?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h21; Maycon Douglas, a continuação, colada pelo aluno; o novo são as linhas 17 a 24, de 14/12 10h37 a 11h10)
+```
+1. faz sentido mano, 10 videos e a regua das 200 views
+2. vou me basear nisso
+3. quando um video viraliza, como vc escala ele?
+4. repete a mesma copy em outro cenario/roupa no mesmo dia, ou nos dias seguintes?
+5. e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta ou outros, mais curtos?
+6. desculpa tanta pergunta irmão, mas quero aprender e entender com quem ta tendo resultados pra conseguir destravar aqui
+7.  [MVM], 
+Maycon Douglas — 12/12/2026 22:07
+Mano, eu replico a mesma copy 1 vez por dia e todo dia com algumas variações de hook
+8.  [MVM], 
+Maycon Douglas — 12/12/2026 22:07
+Sim mesma copy mudando cenário roupa etc…
+9.  [MVM], 
+Maycon Douglas — 12/12/2026 22:09
+Mano só mudo CTA pra engajamento
+10.  [MVM], 
+Maycon Douglas — 12/12/2026 22:11
+Mano melhor coisa que vc faz é não ficar preso a um avatar, aqui avatar nao deu certo já parto pra outro
+11. Guilherme [MVM],  — Ontem às 01:52
+entendi mano, mesma copy todo dia mudando hook, cenario e roupa, e sem se apegar ao avatar
+12. vou fazer isso aqui
+13. lembro de vc falando no chat lá atras que 80% das tuas vendas vinham da dm automatica no face
+14. depois dessas suspensões por engajamento nao autentico, vc ainda pede pra comentar palavra pra disparar a dm, ou mudou?
+15.  [MVM], 
+Maycon Douglas — 08:37
+mesma copy sem mudar nada, ai os outros posts do dia vou variando hook etc... 
+16.  [MVM], 
+Maycon Douglas — 08:40
+ainda peço mano mas vou começar a testar não prometer nada se a pessoa comentar pq conversei com chat de ajuda da meta IA e mandei a copy, e a resposta da IA foi que minhas copy e de todo mundo no geral, prometem algo se a pessoa ter alguma atitude seja ela comentar, curtir, seguir etc... o problema não é pedir pra comentar e sim prometer algo em troca.
+17. Guilherme [MVM],  — 10:37
+boa irmão, isso da ia da meta faz mt sentido, bate com o que vi de quem caiu
+18. aqui no face eu so pergunto oq a pessoa ta buscando (dinheiro, amor, paz), sem prometer nada, e o link fica no 1º comentario
+19. me conta depois como foi o teste sem prometer
+20. e na dm automatica, a 1ª msg ja vai com o link ou vc manda uma pergunta antes?
+21. quantos posts por dia vc faz em cada pagina hj?
+22.  [MVM], 
+Maycon Douglas — 11:10
+então, aqui fiz esse teste porem, não converteu bem, DM converte muito no face.
+23.  [MVM], 
+Maycon Douglas — 11:10
+com link já
+24.  [MVM], 
+Maycon Douglas — 11:10
+3
+```
+- **Enviado (10h37):** a volta sugerida às ~10h35, com "irmão".
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **O teste da pergunta com o link no comentário:** ele fez e "não converteu bem"; "DM converte muito no face".
+  - **A DM automática:** a 1ª mensagem já vai com o link.
+  - **Os posts:** 3 por dia em cada Página.
+- **Para a Nora (a pendência "a DM automática do Face (depois)"):** os relatos agora se dividem.
+  - **A favor:** o Maycon. Converte "muito" (80% das vendas dele, em outubro), com o link na 1ª mensagem.
+  - **Contra:** o BH (~2 semanas de restrição na DM), a Isadora (acha que o block veio da automação) e o Caio ("dispara pra kct e tem mt pouco clique").
+  - Anotado no item da `FILA` (a DM automática por palavra-chave). A decisão é do aluno.
+- **Falta dele (o que cabe):** que ferramenta faz a DM (a automação do Business Suite ou outra) e se ele já tomou restrição na DM.
+- **Sugerido (2 perguntas):**
+```
+saquei, entao a dm ainda é o que mais converte no face
+a automação vc faz pelo proprio business suite ou usa outra ferramenta?
+e nunca tomou restrição na dm? um amigo aqui ficou 2 semanas sem poder mandar dm por causa da automação
+```

@@ -809,6 +809,7 @@
 - **O story novo todo dia, congruente com o vídeo de venda do dia** (uma tela, o texto curto em inglês da mesma promessa, o sticker com o texto personalizado, o rótulo de IA), no lugar de repostar o mesmo story. Sem imagem nova: o quadro da imagem do painel do dia + a skill `story-nora`. **Proposta ao aluno (04/12), espera o ok.**
 - **Um destaque com o link** ("deixa um link fixo no destaque também", 0:59:51).
 - **A DM automática por palavra-chave** (a tarefa 04): no Insta pela Youze, no GeeLark (R$ ~30 a 49 por mês), respondendo as palavras que os vídeos de venda já pedem; no Face pelo Business Suite (de graça), mas a 4.1 tira o pedido de comentário do Face. Mensagem de boas-vindas com botão antes do link; nunca responder o comentário em público. **Decisão do aluno** (adiada por ele em 06/11; o risco do "engajamento não autêntico" da 39ª leitura).
+  - **14/12, os relatos se dividem (`CONTATOS`, 14/12).** **A favor:** o Maycon (11h10). Testou a pergunta com o link no comentário e "não converteu bem"; "DM converte muito no face", com o link já na 1ª mensagem; 3 posts por dia por Página. **Contra:** o BH (~2 semanas de restrição na DM pela automação), a Isadora (acha que o block veio da automação) e o Caio (11/12: "dispara pra kct e tem mt pouco clique").
 - **A régua da copy no começo de uma conta:** 30 vídeos com 10 copys, 3 por copy; o gancho que acertou pode ir em outros corpos.
 
 ## Da Sprint #05 do Gustavo (04/12; `MATERIAIS-SPRINT-5-04-12/LEIA.md`)
