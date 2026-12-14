@@ -4034,11 +4034,12 @@ E não precisa pedir desculpas não.. estamos todos aqui tentando, e nos ajudand
   - **A pele que muda** é a mesma família do olho que mudou no nora99: só a conferência dos clipes pega.
 - **A correção que vai na volta:** o "tarot e um de numerologia" da linha 23 era o nosso registro de 11/12. Pelo aviso do Gustavo de 13/12, os 2 funis são o Abundance Numbers e o Life Path, com os briefings no Content Hub.
 - **Falta delas (o que cabe, pelo que contaram: só Insta, a avatar falando, a conta principal restringida pelo link nos comentários):** de onde vem o clique no Insta (o story ou o link nos comentários) e quantos posts por dia por conta.
-- **Sugerido (2 perguntas):**
+- **Sugerido (2 perguntas: a extensão e o clique no Insta):**
 ```
 caraca, o claude fazendo tudo no muse é outro nivel, inclusive o continue kkk
 vcs usam a extensao do claude no chrome pra isso?
 corrigindo o que falei: pelo aviso do gustavo, os 2 funis agora sao o abundance numbers e o life path, e ele pos os briefings e as vsls dos 2 no content hub
 aqui vi que o cta tem que servir pros 2 (a leitura gratis pela data de nascimento), pq "3 cartas" so existe num deles
-e no insta, o clique de vcs vem do story ou do link nos comentarios? quantos posts por dia vcs fazem por conta?
+e no insta, o clique de vcs vem do story ou do link nos comentarios?
 ```
+- **Ficou para a próxima volta:** quantos posts por dia por conta (no máximo 2 perguntas por mensagem: a da extensão, que serve à P2, e a do clique, que é o que mais falta saber).
