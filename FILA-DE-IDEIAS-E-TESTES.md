@@ -897,3 +897,8 @@
 - **J2, adaptar em vez de copiar, quando a Nora voltar a vender:** a estrutura da copy que funcionou com o conteúdo trocado por trechos de vídeos do TikTok e do YouTube (o método do Iorhan, a 4b). Vai contra a 2.6 de hoje (copiar 100% até vender); fica para quando a 2.6 voltar.
 - **J1 (atualizado, 13/12 ~23h45):** o Gustavo mostrou os 1ºs pré-ganchos (hook mudo) gerados pelo GS Focus Hub (#avisos-appyon 13/12 01h36, em teste). O motivo da 4c (o tempo de gerar) pode cair quando a ferramenta chegar (a call de 14/12 20h).
 - **GS1, a skill do Nano Banana 3 do Gustavo** (https://gstalves.com/skills/, o prompt de foto realista 9:16; #avisos-appyon 11/12 01h07): para a foto do story ou da avatar, se o Muse errar muito nas imagens. Não aberta; espera o ok.
+
+## 14/12/2026 ~01h40: da 43ª leitura e da busca dos top (`COMUNIDADE-E-ESTRATEGIA.md`, 14/12; esperam o ok do aluno)
+- **D1, a Irlanda na restrição de países da Página** (o Gustavo, pelo Guilherme Affeldt, 13/12 08h48: EUA, Reino Unido, Austrália, Nova Zelândia, Irlanda e Canadá).
+- **D2, a copy casada com o funil novo:** depois do briefing e das VSLs do Content Hub (Abundance Numbers e Life Path Number), conferir a promessa, o CTA e a pergunta de escolha da copy copiada (o Lucas Dusi, o LeandroRio, o Allan e o Vinicius B ligam a conversão a isso).
+- **D3, a Página fora do perfil principal depois de uma restrição** (o Eric Veiga, 25/11): só informação; pede outro perfil administrador, e um perfil novo cai na regra de não contornar remoção. Não proposto.
