@@ -4094,3 +4094,92 @@ saquei mano, entao o perfil aguenta e quem cai é a pagina
 em media uma pagina tua dura quantos dias ate cair? ela ja vende antes disso?
 e no face o clique vem de onde, link no comentario, story da pagina ou dm automatica?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~10h48; gustavintrem, a conversa inteira desde 11/12, colada pelo aluno; o novo são as linhas 41 a 50, de 13/12 23h43 a 14/12 00h22)
+```
+1. fala mano, tudo certo? sou o guilherme do mvm
+2. vi no forum que vc tb usa o muse, aqui to gerando tudo nele
+3. meu maior gargalo hj é produção, gero take por take e saem poucos videos por dia
+4. como vc organiza pra produzir no muse? quantos videos por dia vc consegue fazer?
+5. e parabéns pelo top 4 na appyon esse mês!!
+6. gustavintrem [MVM],  — 11/12/2026 22:01
+fala irmao blz? mano no muse eu so faço gancho kkk
+7. visual
+8. eu uso heygen ate hj
+9. a qualidade eh inferior, mas como ta dando certo eu to mantendo
+10.  [MVM], 
+gustavintrem [MVM],  — 11/12/2026 22:01
+valeu, tmj
+11. quero começar ainda a fazer os video nele, mas to de viajem e to no notebook, qnd chegar vou dar uma estudada nele
+12. Guilherme [MVM],  — 12/12/2026 08:59
+esse hook visual dura quantos segundos antes dela começar a falar?
+13. quantos videos por dia vc posta, e em quantas contas?
+14. e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta ou outros, mais curtos?
+15. desculpa tanta pergunta irmão, mas quero aprender e entender com quem ta tendo resultados pra conseguir destravar aqui
+16. gustavintrem [MVM],  — 12/12/2026 19:33
+mano ent, hook visual meus duram no máximo 7 segundos  tlgd, mas bem dinamico eu acelero corto pq è mt importante o gancho, è onde vc vai chamar a atenção da pessoa. 
+
+atualmente estou com 3 contas de insta e 5 videos por dia em cada, vou começar com o face kkk tava com preguiça 
+
+videos de aquecimento eu alter o entre aqueles videos curtis que vc so pede pra pessoa seguir comentar etc, e algumas copies validadas tb porém com cta para engajamento, 2 videos por dia durante 5 dias na fase de aquecimento
+17. basicamente è  isso mano
+18. e atualmente so faço espanhol
+19. Guilherme [MVM],  — 12/12/2026 21:19
+valeu demais mano, ajudou muito
+20. esse aquecimento alternando os curtos com copy validada eu ainda nao tinha visto, vou testar
+21. aqui testei um hook visual de uns 7s sem fala e a galera saiu antes dela começar a falar (tempo médio de 3s)
+22. o teu tem voz ou narração por cima desde o começo, ou é só imagem com som e texto?
+23. e boa viagem meu irmão!!
+24.  [MVM], 
+gustavintrem [MVM],  — 12/12/2026 23:30
+valeu mano
+25.  [MVM], 
+gustavintrem [MVM],  — 12/12/2026 23:30
+cara entao, tem ganchos que sao com voz, e ganchos que sao normal
+26. eu minero bastante tambem tlgd
+27. treinei o algoritmo p mostrar varios perfis com ganchos assim
+28. filtra pela #manifestation tb
+29. tlg, a galera ta sempre com uns ganchos bons ali, eu copio a maioria kkkk
+30. n precisa inventar a roda n mn, ctrl c + ctrl v
+31. como eu faço espanhol, da p copiar dboa, no ingles tb da, porem eh mais sofisticado um pouco
+32.  [MVM], 
+gustavintrem [MVM],  — 12/12/2026 23:34
+geralmente os de rituais, tipo aquele de sal no sapato q vc ja deve ter visto, aqueles tipo precisa de narração. Sal na taça de vinho, canela na taça de agua etc
+33. mas o resto eh so gancho e headline
+34. Guilherme [MVM],  — Ontem às 01:54
+boa irmão
+35. o ctrl c + ctrl v to fazendo agora, minerando os perfis
+36. vc falou que no ingles da pra copiar mas é mais sofisticado, o que muda?
+37. é que a copy precisa ser mais trabalhada, ou da mais problema copiar igual (a meta pegar)?
+38. gustavintrem [MVM],  — Ontem às 16:17
+pq mta gente copia os ganchos ent satura mais rápido
+39. espanhol tá começando a ter mta gnt fazendo tb
+40. mas se ir inovando e ir criando novos da p fazer grana
+41. Guilherme [MVM],  — Ontem às 23:43
+e como vc percebe que um gancho saturou? as views caem em quantos dias mais ou menos?
+42. e quando vc cria um novo, tira a ideia de onde?
+43. de outro nicho, do tiktok, ou vc pega um gancho que deu certo e muda o ritual/objeto?
+44. desculpa tantas perguntas irmão, to querendo entender e aprender com quem ta tendo resultados
+45. gustavintrem [MVM],  — 00:22
+mano ele satura qnd para de pegar views mesmo, as vezes eu repito ele sem mudar nd, as vezes mudo so ambiente, as vezes so roupa
+46. tlgd
+47. eu tiro ideia da mineração mesmo #manifestation
+48. as vezes mudo objeto, as vezes copio na cara dura mesmo kkkkkk
+49. da p minerar de outros apps tb man, treina seu algoritmo
+50. p aparecer esses videos
+```
+- **Enviado (13/12 23h43):** a volta sugerida de ~00h, sobre o gancho que satura e de onde tira o novo.
+- **O que tirar (relato de 1 pessoa, o 4º do mês na Appyon, regra 1.9):**
+  - **Quando um gancho satura:** "qnd para de pegar views mesmo", sem número de dias.
+  - **Como ele repete:** às vezes igual, sem mudar nada; às vezes muda só o ambiente, ou só a roupa (uma coisa por vez).
+  - **O gancho novo:** sai da mineração do #manifestation. Às vezes ele muda o objeto, às vezes copia "na cara dura".
+  - **Outros apps:** dá para minerar em outros apps também, treinando o algoritmo (a Joana, 13/12, modela com vídeos do TikTok e do YouTube).
+- **Para a Nora:** confirma a 3.1b (copiar o que mais se repete e variar uma coisa por vez). A régua de saturação dele é a views caindo, a mesma do Vitor ("caiu bastante as views e as metricas no appyon").
+- **Falta dele (o que cabe: Insta só, 3 contas × 5 por dia, o 4º do mês):** o story, de onde vem o clique no Insta. Quantos por dia e o que ele escreve.
+- **Sugerido (2 perguntas, sobre o story):**
+```
+faz sentido mano, repetir ate parar de pegar e mudar uma coisa so
+vou treinar o algoritmo em outros apps tb
+e o story, que é de onde vem o clique no insta: quantos vc posta por dia em cada conta?
+e oq vc escreve nele? so "link aqui" ou algo da leitura?
+```
