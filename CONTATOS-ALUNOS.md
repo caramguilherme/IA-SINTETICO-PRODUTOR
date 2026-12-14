@@ -5137,3 +5137,11 @@ se cair na lista de espera do muse: vpn no canada, depois troca pra eua e da ctr
 o de 33 minutes é brabo, tem o link do original ai? quero por na minha mineraçao
 e o insta no celular vc roda no 4g normal ou com vpn/proxy?
 ```
+- **Corrigido (14/12 ~12h; o aluno: "vc tem a copy dos 33 minutes nao tem? achei que nos videos que te mandei de mineraçao tinha"):** temos. O "33 minutes" é a frase do bloco do portal 1111 e dos 3 selos ("In 33 minutes, you'll receive news that will completely transform your financial and love life… comment 222… you will receive good news in 33 minutes"). Está na mineração de 12/12, no m01 (@dresmith001), no m03 (@_master.wei) e no m04 (@robincooktarot), e nas de 26/11, 29/11 (as 2 da Alma), 03/12 e 05/12 (`TRANSCRICOES/`). Erro meu: pedi o link do original sem buscar. A pergunta trocada por qual delas ele usou:
+```
+tranquilo, o muse no navegador do pc pode, o gustavo liberou sem antidetect
+o que importa é a conta do muse ser separada: gmail so dela, nunca entrar com face/insta, e nunca no aparelho onde ta teu insta de venda. como o teu ta no celular, o pc ja é outro lugar
+se cair na lista de espera do muse: vpn no canada, depois troca pra eua e da ctrl+f5 (ta no post "muse criar conta" do forum)
+o de 33 minutes é aquele do portal 1111, dos 3 selos e do comenta 222 ne? vc copiou igual ou mudou alguma parte?
+e o insta no celular vc roda no 4g normal ou com vpn/proxy?
+```
