@@ -6346,13 +6346,13 @@ n pode acontecer nunca kkk
 - **Enviado (12h10):** "ahh entendi, 1 story por dia e 5 videos / tinha entendido errado…" e a pergunta do adesivo.
 - **O que ele respondeu (relato de 1 pessoa, regra 1.9):**
   1. **1 story só por dia** (os 5 eram vídeos; erro de leitura meu, corrigido na conversa anterior); "td dia tenho despertador p renovar o story".
-  2. **"nas conta plus eh 2 dia de story"** (uma conta "plus" em que o story dura 2 dias; ele não disse o que é: não achei "conta plus" nos nossos arquivos).
+  2. **"nas conta plus eh 2 dia de story"** (o Instagram Plus, já anotado na volta de 14/12 ~12h20 e no `COMUNIDADE`, só como registro).
   3. **O adesivo de link nunca com o texto padrão,** "pq mostra o link… tem q ser qqr outra coisa escrita… n pode acontecer nunca". O que ele escreve: "ver minha mensagem" ou "revelar minha benção" (14/12 11h08).
 - **Para a Nora:** já é a regra (a 6.3: "adesivo com texto próprio"; a 6.4: eu lembro de repostar antes de vencer). Confirma as 2. O alarme diário é o que o aluno faz do lado dele.
-- **Falta dele (sobre o processo):** o que é a "conta plus" e se vale.
+- **Falta dele (sobre o processo):** em que horários vão os 5 vídeos do dia.
 - **Sugerido:**
 ```
 faz sentido, o link aparecendo espanta mesmo
 aqui ja uso texto no adesivo, ainda bem kkk
-essa conta plus é a assinatura do insta? vale a pena pagar pelo story de 2 dias?
+e os 5 por dia vc posta em que horarios? espaça igual ou concentra mais a noite?
 ```

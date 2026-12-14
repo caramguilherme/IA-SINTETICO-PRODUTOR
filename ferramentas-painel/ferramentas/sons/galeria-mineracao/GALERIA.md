@@ -6,6 +6,26 @@ Os efeitos que as contas que viralizam usam (o sino, o estalo de fogo, a batida 
 - **"Limpo?":** "limpo" = o efeito fica 10 dB ou mais acima do fundo; "a música dela por baixo" = 4 a 10 dB (um pedacinho da música dela vem junto); "misturado na música dela" = menos de 4 dB (é a própria música subindo: na edição, a nossa música subindo faz o mesmo papel, ou o parecido do pack).
 - **De onde vêm:** de vídeos de outras contas. São efeitos de biblioteca (os do CapCut e do Insta), de 0,5 a 2 s; a música delas, quando vem junto, é um pedaço curto.
 
+## 2026-12-14 (a mineração de 2026-12-14; o mapa em `referencias-virais/2026-12-14-mineracao/som/ONDE-ENTRAM-OS-SONS.md`)
+
+| Arquivo | O quê | De onde (o vídeo e o tempo) | Depois de · antes de | db contra a voz | Limpo? | Parecido no pack |
+|---|---|---|---|---|---|---|
+| `2026-12-14-m02-riser-39,2s.m4a` (1,1 s; o pico aos 0,25 s) | **RISER** | m02, 39,22 s a 39,72 s | “ so rich and so fast that people will start to think you're involved in something illegal.” (38,16 s) · “You'll make a big mistake if you skip this video.” (39,60 s) | -14 | limpo (11 dB) | `riser-nora.wav` (0,40) |
+| `2026-12-14-m05-estalo-4,0s.m4a` (0,2 s; o pico aos 0,00 s) | **ESTALO** | m05, 4,00 s | — (o começo do vídeo) · “Me está rogando que te diga lo único que necesitas decir mañana por la mañana antes de aga” (4,44 s) | -23 | do vídeo original, na pausa da fala (o separador levou o som com a voz; 0.20 s) (1 dB) | — |
+| `2026-12-14-m05-subida-da-musica-45,8s.m4a` (0,2 s; o pico aos 0,00 s) | **SUBIDA DA MÚSICA** | m05, 45,83 s a 46,58 s | “Me cambio el nombre. El universo vio todo lo que has vivido.” (43,14 s) · “Y ahora te va a recompensar por todo eso.” (46,26 s) | -23 | do vídeo original, na pausa da fala (o separador levou o som com a voz; 0.23 s) (2 dB) | `riser-nora.wav` (0,38) |
+| `2026-12-14-m11-coracao-49,0s.m4a` (1,8 s; o pico aos 0,15 s) | **CORAÇÃO** | m11, 48,89 s | “three cards of abundance came up in a row.” (47,00 s) · “which I only see when you're about to go” (49,60 s) | -17 | limpo (21 dB) | — |
+| `2026-12-14-m12-fogo-111,7s.m4a` (1,1 s; o pico aos 0,12 s) | **FOGO** | m12, 1:51,7 | “Now, pay very close attention.” (1:51,9) · “With all three seals activated, you've shown the universe that you're ready.” (1:51,9) | -19 | misturado na música dela (0 dB) | — |
+| `2026-12-14-m13-estalo-1,4s.m4a` (1,8 s; o pico aos 0,12 s) | **ESTALO** | m13, 1,42 s | — (o começo do vídeo) · “Someone in your family who's gone on to heaven is standing right beside you now” (8,24 s) | -20 | a música dela por baixo (7 dB) | — |
+| `2026-12-14-m13-subida-da-musica-5,0s.m4a` (1,9 s; o pico aos 0,25 s) | **SUBIDA DA MÚSICA** | m13, 4,97 s a 6,22 s | — (o começo do vídeo) · “Someone in your family who's gone on to heaven is standing right beside you now” (8,24 s) | -12 | limpo (15 dB) | `pack-aula19/Rise/ES_Riser Flange - SFX Producer.mp3` (0,26) |
+| `2026-12-14-m13-riser-7,1s.m4a` (2,1 s; o pico aos 0,25 s) | **RISER** | m13, 7,09 s a 8,59 s | — (o começo do vídeo) · “Someone in your family who's gone on to heaven is standing right beside you now” (8,24 s) | -5 | limpo (19 dB) | `pack-aula19/Rise/ES_Riser Reverse - SFX Producer.mp3` (0,44) |
+| `2026-12-14-m13-fogo-46,6s.m4a` (1,1 s; o pico aos 0,12 s) | **FOGO** | m13, 46,56 s | “If your bank account doesn't receive a shocking sum of money before Sunday December 13th” (44,88 s) · “Every night you cried where nobody could hear you and it's going to repay you the universe” (49,54 s) | -25 | misturado na música dela (3 dB) | — |
+| `2026-12-14-m14-riser-0,8s.m4a` (1,1 s; o pico aos 0,25 s) | **RISER** | m14, 0,81 s a 1,31 s | — (o começo do vídeo) · “A relative of yours who has passed on is standing right next to you now, insisting that I ” (10,69 s) | -13 | limpo (31 dB) | `Riser Metallic Sound Effect shorts (aluno).mp3` (0,35) |
+| `2026-12-14-m14-subida-da-musica-1,6s.m4a` (2,4 s; o pico aos 0,04 s) | **SUBIDA DA MÚSICA** | m14, 1,63 s a 3,63 s | — (o começo do vídeo) · “A relative of yours who has passed on is standing right next to you now, insisting that I ” (10,69 s) | -3 | do vídeo original, na pausa da fala (o separador levou o som com a voz; 2.39 s) (25 dB) | `riser-lento-nora.wav` (0,34) |
+| `2026-12-14-m14-subida-da-musica-4,1s.m4a` (3,1 s; o pico aos 0,25 s) | **SUBIDA DA MÚSICA** | m14, 4,11 s a 6,61 s | — (o começo do vídeo) · “A relative of yours who has passed on is standing right next to you now, insisting that I ” (10,69 s) | -9 | limpo (20 dB) | `riser-nora.wav` (0,33) |
+| `2026-12-14-m14-coracao-4,4s.m4a` (1,8 s; o pico aos 0,15 s) | **CORAÇÃO** | m14, 4,36 s | — (o começo do vídeo) · “A relative of yours who has passed on is standing right next to you now, insisting that I ” (10,69 s) | -9 | limpo (19 dB) | — |
+
+Fora da galeria (quase inaudíveis no original, mais de 25 dB abaixo da voz: o detector achou, mas ninguém ouve): m06 whoosh 2:22,5; m13 fogo 52,48 s.
+
 ## 2026-12-12 (a mineração de 2026-12-12; o mapa em `referencias-virais/2026-12-12-mineracao/som/ONDE-ENTRAM-OS-SONS.md`)
 
 | Arquivo | O quê | De onde (o vídeo e o tempo) | Depois de · antes de | db contra a voz | Limpo? | Parecido no pack |
