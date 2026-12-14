@@ -4885,3 +4885,65 @@ e no agente de ganchos: quando o hook visual tem varias cenas (tipo 5), vc gera 
 e esse gancho dos 8 mil, vc replicou em quantos ambientes ate parar de pegar?
 ```
 - **Ficou para a próxima volta:** de onde vem o clique no Insta; quantos posts por dia por conta.
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h45; Ane & Clécia, a conversa desde 14/12 10h42, colada pelo aluno; o novo são as linhas 9 a 25, de 11h37 a 11h40)
+```
+1. caramba, o claude fazendo tudo no muse é outro nivel, nunca tinha pensado nisso e olha que eu uso o claude bastante
+2. vcs usam a extensao do claude no chrome pra isso? na hora de minerar (comecei a fazer isso tb, ajudou mt aqui)
+3. outra duvida
+4. no insta, o clique de vcs vem do story ou do link nos comentarios?
+5. eu sou mto teimoso com hook visual, acho mt trabalho gerar, e sempre que gerei algo novo, ou copiei, nunca deu bom, ai fico com aquele preconceito sobre ele sabe
+6. vcs usam bastante o hook visual? ou os videos ja começam com a avatar falando desde o primeiro segundo?
+7. Ane & Clécia [MVM],  — 11:23
+Como ainda estamos testando o muse, só fiz 5 contas, cada uma em um perfil do chrome e todos com a extensão do Claude.. Eu fiz tipo um app que tem tudo oq uso lá dentro, as copy’s, os testes, a mineração, organização do dia, todo material que o iorhan manda, tudo separado e bem organizado, se um dia eu testo 4 copy’s tá tudo lá separado por data, 24 hrs depois vou lá e anoto tudo de cada vídeo, views, curtidas, comentários, salvos, e etc.. Criei um agente no Claude só pra analisar esses dados e me dar ideias do que fazer em cada conta. Fazendo assim eu consigo enxergar oq funciona com cada avatar, copy, cenário, roupa, tudo fica mais claro na cabeça, entende?.. 
+
+Quanto ao muse, tenho um agente editor, ele tbm tem acesso a esse app, quando termino de fazer todas as copy’s do dia ele vai no app pega a copy, vai nas pastas onde deixei as fotos de cada avatar, e vai no muse e faz todo o trabalho.. 
+
+Estou tentando ao máximo delegar trabalho pro Claude e estou gostando muito, me sobra muito tempo pra analisar oq realmente importa.
+
+
+Quanto aos ganchos eu fiz o agente de ganchos tem uma semana, ele pega aquele gancho, e já me passa o prompt pra eu mandar pro flow, e tá dando certo.. Eu não tenho mta criatividade pra gancho não, então eu copio mesmo, se um der bom aí sim eu penso em algo naquele estilo pra remodelar, inclusive o vídeo que me deu 8 mil reais foi um que eu peguei o gancho de alguém e ao invés de fazer no banheiro como era o original eu fiz na porta de casa, esse viralizou e fez mais de 8 mil reais.. então fica de olho nisso, um gancho deu bom, replica ele em outros ambientes.
+8. Ane & Clécia [MVM],  — 11:32
+O App que criei com Claude é esse HC, tudo fica aí dentro e bem organizado.. Acho que quanto mais eu organizo mais fácil fica na minha cabeça, pq é coisa demais pra gente lembrar, pra testar..
+9. Guilherme [MVM],  — 11:37
+parabens!!!! que puta organização, de vdd
+10. achei muito foda essa linha de produção e o app
+11. o rumo a bmw é aquele incentivo ne, oq a gente pede, e visualiza todo dia, um dia vai acontecer
+12. quero montar um parecido aqui, posso te perguntar como funciona?
+13. algumas duvidas que surgiram
+14.  [MVM], 
+Ane & Clécia [MVM],  — 11:39
+Com certezaaa
+15. Guilherme [MVM],  — 11:39
+1- vc fez ele no claude code? os dados de cada video vc mesma digita no app 24h depois, ou o agente puxa da conta?
+
+2- se o agente puxa, ele entra logado no insta? como vc faz com a conta americana e a vpn pra nao dar problema?
+16. e no agente de ganchos
+17.  [MVM], 
+Ane & Clécia [MVM],  — 11:39
+Sim pode sim.. agora eu vou me ocupar aqui pq estou em processo de mudança de cidade, organizando as coisas.. mas a tarde vou trabalhar e aí eu te respondo.. pode mandar as dúvidas aê
+18. Guilherme [MVM],  — 11:40
+quando o hook visual tem varias cenas (tipo 5), vc gera 1 take no muse pra cada cena e corta os segundos de cada um, ou gera tudo num take so?
+19. e esse gancho visual dos 8 mil, vc replicou em quantos ambientes ate parar de pegar?
+20. aqui eu to com 1 insta e 1 face, e assim, foram 100 videos, mudei avatar umas 3x e nao bati nem 200 seguidores em cada conta
+21. e mesmo assim eu ainda fiz 1 venda, nao sei como kkkkkkk
+22. mas ta dificil destravar, porem acredito que uma hr vai dar certo
+23. talvez me falte criar mais contas, nao sei
+24. ou mudar a avatar pela 4ª vez
+25. meu insta nao passa de 200 views, e meu face bate 2k, 3k de views as vezes, mas tb nao vendeu mais
+
+﻿
+Ane & Clécia
+1993_ane
+```
+- **Enviado (11h37 a 11h40):** a sugestão de 11h35, com as palavras do aluno, em 3 perguntas sobre o app (o Claude Code; quem digita os números; o acesso à conta) e 2 sobre os ganchos (as cenas do hook, num take ou num para cada cena; o gancho dos R$ 8 mil). No fim, o aluno contou a situação dele: 1 Insta e 1 Face, 100 vídeos, a avatar trocada ~3 vezes, menos de 200 seguidores em cada conta, 1 venda, o Insta até 200 views e o Face às vezes com 2 a 3 mil.
+- **Ela (11h39):** "Com certezaaa… agora eu vou me ocupar aqui pq estou em processo de mudança de cidade… a tarde vou trabalhar e aí eu te respondo.. pode mandar as dúvidas aê". Responde à tarde.
+- **A conferência do que ele disse:** bate com o registro. O Insta da Nora tinha 173 seguidores e 95 posts em 05/12; a Página tem ~130; os de venda no Insta ficam em ~93 a 186; no Face, o nora76-FACE fez 4.531 e o nora77-FACE 3.650.
+- **Falta delas (ela pediu as dúvidas, então cabem agora):** de onde vem o clique no Insta (as 2 vezes anteriores ficaram sem resposta); quantos posts por dia por conta; e o "Guia de testes" do app (como ela escolhe o que testar no dia).
+- **Sugerido (o complemento, numa mensagem só):**
+```
+mais 2 que ficaram aqui, pra vc responder com calma a tarde:
+- quantos videos por dia vc posta em cada conta? e no insta o clique vem mais do story ou do link nos comentarios?
+- no app vi uma aba "guia de testes", como vc decide o que testar no dia? tipo 1 copy nova e o resto repetindo a que vendeu?
+boa mudança, sem pressa!!
+```
