@@ -6356,3 +6356,48 @@ faz sentido, o link aparecendo espanta mesmo
 aqui ja uso texto no adesivo, ainda bem kkk
 e os 5 por dia vc posta em que horarios? espaça igual ou concentra mais a noite?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~20h15; Thales Cruz, a conversa inteira, colada pelo aluno; o novo são as linhas 11 a 18, de 17h26 a 18h34)
+```
+1. fala thales, td bem? sou o guilherme do mvm
+2. parabéns pela primeira venda, e logo no 2º video da conta, foda demais
+3. eu fiz minha única venda dia 25/11
+4. como foi o aquecimento dessa conta antes do 1º video?
+5. e a copy desse video vc modelou de algum viral ou escreveu a tua?
+6. Thales Cruz [MVM],  — 13:12
+E ai mano, valeu irmão... Parabéns pela sua tbm....
+7. mano, eu rodava só love reading, com 2 perfil, somente face. Ai postei em torno de 120 videos somando as 2, tive uns videos que pegou bastante views e comentários, tive checkout mas nada de venda.
+8. Thales Cruz [MVM],  — 13:22
+Ai decidi subir uma conta no funil de manifestação, meu primeiro video de aquecimento pegou 800  e poucas views. usei essa copy (If you're seeing this on December 7th or 8th, you stopped believing money could ever feel easy. But the universe didn't — a calm, unexpected piece of money from a place you never looked, maybe closer than you think. In the next 24 hours, watch for a sign. It may show up as a number, a message, or a small surprise. Send this to yourself, follow me, and type 222 in the comments so the universe knows you're ready.)
+9. é uma copy curta, modelei ela e o cenario, e joguei naquele prompt do Iorhan de pontecialização de copy sabe
+10. postei 8 videos de aquecimento, dos oito, 5 passaram das 200 views. Postei 1 video de venda modelei aquele da "canela no copo" pegou só 59 views. Ai o 2 modelei do ritual do alho no copo que sai um liquido preto, esse q vendeu a principio, ta em 7,8k de views
+11. Guilherme [MVM],  — 17:26
+valeu demais irmão, ajudou mt
+12. 8 de aquecimento com 5 passando de 200 é um bom número
+13. essa conta nova é insta ou face?
+14. e o do alho no copo, tem hook visual antes da avatar falar ou ela ja começa falando?
+15. Thales Cruz [MVM],  — 18:26
+a conta é no face, não to rodando insta ainda de pão duro kkkkk
+16. vou te mandar o video, modela, depois me fala como foi
+17. Thales Cruz [MVM],  — 18:34
+https://drive.google.com/file/d/19eioJhaKpAYcJyCsHOQfkCecqRCNCVt2/view?usp=sharing
+Google Docs
+[Avatar celeste venda 2.mp4](https://drive.google.com/file/d/19eioJhaKpAYcJyCsHOQfkCecqRCNCVt2/view?usp=sharing)
+18. repliquei esse video, e o outro pegou umas 6k de views
+
+﻿
+Thales Cruz
+thalescruz_70226
+```
+- **Enviado (17h26):** a sugestão de ~17h40, sem a pergunta do perfil de onde ele modelou.
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):** a conta nova é **só no Face** ("não to rodando insta ainda de pão duro"); **mandou o vídeo do alho** ("modela, depois me fala como foi"); **replicou o vídeo, e o 2º fez ~6 mil views.**
+- **O vídeo, baixado e lido** (`MATERIAIS-THALES-ALHO-14-12/LEIA.md`; a fala em `TRANSCRICOES/2026-12-14-thales-cruz-alho-no-copo.md`): 1:07, 174 palavras; o gancho mudo de 4,6 s (o alho cai no copo e a água fica preta; "This ritual works so fast / it's scary." e "If the water turns black, keep this a secret."); a avatar mulher negra de ~45, blazer caramelo, parede verde, mesa com carta, vela, ametista, dólares e anjo dourado; 222 e 888; os selos, o "Comment 888" e o CTA "I left a free three-card reading in my story. Tap my profile picture and open it." **No Face, com o pedido de comentário e a ameaça leve, e vendeu.**
+- **Para a Nora (proposta; espera o ok, junto da decisão da Família no céu):** o gancho do alho é a referência de gancho curto (4,6 s, uma ação, a revelação dentro dele); a `FILA` (o ritual do alho) posta em dia.
+- **Falta dele (sobre o processo):** em que ferramenta gerou a água ficando preta; o que mudou na réplica (cenário, roupa, avatar) e quantos posts por dia na Página.
+- **Sugerido:**
+```
+valeu demais irmão, ja baixei aqui
+o gancho é curtinho e ja mostra a agua ficando preta, mt bom
+a agua escurecendo vc gerou em qual ferramenta? muse, flow?
+e na replica que fez 6k, vc mudou oq? cenario, roupa ou so gerou de novo igual?
+```
