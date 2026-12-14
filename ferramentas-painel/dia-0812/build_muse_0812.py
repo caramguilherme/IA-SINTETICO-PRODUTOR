@@ -1068,6 +1068,8 @@ def salvar(P, nn, rot):
 # 11/12 (o pente fino; o aluno: "Fazer as 2 travas"): os painéis dos vídeos que já foram ao ar não se gravam de novo. Rodado, o gerador
 # os refazia com as regras de depois (o perfil de voz de 10/12, a 4c de 11/12) e eles ficavam diferentes do que foi usado e publicado.
 # A cada post novo, entra aqui o vídeo e a hora (só regrava com --forcar-postado).
+# Aposentados pelo aluno em 14/12 (as cartas do tarot, que não casam com os 2 funis de hoje): não se gravam mais; os painéis em arquivo/paineis/.
+APOSENTADOS = {'nora94', 'nora95', 'nora96', 'nora97'}
 POSTADOS = {'nora92': '09/12 01h50', 'nora93': '10/12 23h55', 'noraaq04': '09/12 23h47', 'noraaq09': '08/12 18h08', 'nora98': '11/12 02h28', 'noraaq05': '11/12 16h40'}
 
 if __name__ == '__main__':
@@ -1088,6 +1090,9 @@ if __name__ == '__main__':
         P, n, pal = montar_aq(nn) if nn.startswith('noraaq') else montar_venda(nn)
         print(nn, n, 'takes no Insta,', pal, 'palavras,', len(M.V[nn]['takes']), 'clipes de fala',
               '' if nn.startswith('noraaq') or nn == 'nora98' else '· colagens: ' + ' | '.join(f'{img}: ' + ','.join(f'T{i + 1:02d}' for i in g) for img, g in M.V[nn]['colagens']))
+        if nn in APOSENTADOS:
+            print(f'   {nn} foi aposentado em 14/12 (as cartas do tarot): o painel não se grava (está em arquivo/paineis/)')
+            continue
         if not seco and nn in POSTADOS and not forcar:
             print(f'   {nn} já foi ao ar ({POSTADOS[nn]}): o painel não se grava de novo (o arquivo e o link ficam como foram)')
         elif not seco:
