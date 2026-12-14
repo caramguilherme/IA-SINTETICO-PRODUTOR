@@ -4692,3 +4692,90 @@ saquei, entao a dm ainda é o que mais converte no face
 a automação vc faz pelo proprio business suite ou usa outra ferramenta?
 e nunca tomou restrição na dm? um amigo aqui ficou 2 semanas sem poder mandar dm por causa da automação
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h23; th, a continuação, colada pelo aluno; o novo são as linhas 33 a 43, de 14/12 11h13 a 11h15)
+```
+1. vou assistir
+2. preciso ver o video de muse tmb
+3. google flow ta cara demaiss
+4. Guilherme [MVM],  — 10:57
+o do muse que vale é o do gustavo de 07/12
+5. e hj 20h tem a call do gustavo liberando a ferramenta dele (gs focus hub), ele pediu pra ja ir criando umas 20 contas no muse
+6. vc fez o role pra conseguir a ferramenta?
+7. de postar o story ate ontem
+8. th [MVM],  — 10:57
+então
+9. Guilherme [MVM],  — 10:57
+acho que resolve esse problema do flow caro
+10. e as contas novas, ja começou o aquecimento copiando a soma chhaya? como tao as views dos primeiros?
+11. th [MVM],  — 10:57
+postar ey postei
+12. mas n peguie conta muse
+13.  [MVM], 
+th [MVM],  — 10:57
+ainda n
+14. meus videos começaram a engrenar na conta la
+15. do nada
+16. antes de mudar o avatar
+17. os 3 ultimos videos deram a cima de 1k e maioria USA
+18. agora to replicando a copy
+19. mudando ambiete e cor de roupa
+20. como faz para ter 20 conta de muse
+21. Guilherme [MVM],  — 11:03
+boa mano, 3 acima de 1k e maioria eua é bom dms, parabens
+22. aqui os meus no insta fica em 120 views, toma no cu kkkk
+23. nao engrena
+24. mas tb eu to postando mt pouco mano, papo de 1 a 2 videos por dia
+25. teve dia que nao postei nd
+26. acho que falta constancia, pra conta começar a engrenar (nao sei se isso ajuda ou nao)
+27.  [MVM], 
+Guilherme [MVM],  — 11:04
+o que vc mudou antes de engrenar? copy nova, horario, gancho? e quantos videos tinha postado ate ali?
+28.  [MVM], 
+Guilherme [MVM],  — 11:05
+vou puxar aqui o passo a passo e te mando, guenta ai
+29. th [MVM],  — 11:05
+cara uma coisa que percebi das redes socias é que varia muito de conta para conta mas a constancia é um fator mega importante, ajude a entender que vc e um criador serio
+30. eu tava postando de 2 a 3 tbm
+31. esses que pegaram acima de 1k postei das 17h em diante
+32. deu boa
+33.  [MVM], 
+Guilherme [MVM],  — 11:13
+pra criar as contas do muse (gmail sem numero)
+
+pelo app do youtube > foto do perfil > contas > + > criar conta > uso pessoal, e no telefone toca em "pular"
+34. pique flow, que a gnt criava varias contas pra ter varios flow
+35.  [MVM], 
+Guilherme [MVM],  — 11:14
+faz sentido, constancia aqui ta zero kkkkk
+36. esses 3 que pegaram eram a mesma copy, copiada de algum viral?
+37. e vc ta postando tipo as 17h, ai dps vc posta dps de 2h ou 3h?
+38.  [MVM], 
+th [MVM],  — 11:14
+2 a mesma copy e uma copy que peguei de um perfil
+39.  [MVM], 
+th [MVM],  — 11:15
+nao tem muita regra nao
+40. ontem mesmo postei as 18hrs e depois as 23hrs
+41. postei só 2
+42.  [MVM], 
+th [MVM],  — 11:15
+eu ja tenho varios gmail aqui
+43. seria 1 conta por gmail w
+```
+- **Enviado (11h13 e 11h14):** só a parte do Gmail do passo a passo sugerido (faltaram a lista de espera do Muse e o cuidado com o navegador), mais "pique flow…"; e a volta, com a pergunta do intervalo entre os posts no lugar da do horário de Brasília.
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **Os 3 que passaram de 1 mil:** 2 são a mesma copy, e o 3º é uma copy que ele pegou de um perfil (cópia, nos 3).
+  - **O horário:** "nao tem muita regra"; ontem ele postou às 18h e às 23h, só 2 vídeos. O "17h em diante" é a tarde e a noite, não um horário fixo.
+  - **As contas do Muse:** ele já tem vários Gmail e pergunta se é 1 conta do Muse por Gmail.
+- **Para a Nora:**
+  - **A H1 da `FILA`:** fica com o ajuste (o th não segue horário fixo).
+  - **O que se confirma:** a cópia repetida (2 dos 3 da mesma copy), que é a 3.1b de hoje.
+- **A resposta à pergunta dele:** sim, cada conta do Muse com o seu e-mail (a nossa regra da conta da Nora: e-mail só dela). Na mesma volta vai o resto do passo a passo que faltou.
+- **Sugerido (1 pergunta: o tema da copy que ele repetiu e o perfil de onde tirou, que pode entrar na nossa mineração):**
+```
+isso, 1 conta do muse por gmail
+no muse, se cair na lista de espera: vpn no canada, depois troca pra eua e da ctrl+f5 (ta no post "muse criar conta" do forum, la tb tem codigo de convite)
+o gustavo falou que pode ser no mesmo navegador sem antidetect por enquanto, so nao cria no navegador do teu insta/face de venda, pq aqui a conta do muse apareceu na central de contas da meta
+e essa copy que vc repetiu, era de qual tema? se puder me passa o @ do perfil de onde vc tirou
+```
