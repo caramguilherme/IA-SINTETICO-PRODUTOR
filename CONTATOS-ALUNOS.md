@@ -3564,3 +3564,25 @@ interessante isso do insta vender mais com menos clique
 esse pre hook que mudou teu jogo é como? so imagem com texto e som antes dela falar, ou ja tem voz junto? dura uns quantos segundos?
 e quando vc modela com video do tiktok e youtube, vc pega conteudo de que tipo de video? de tarot/espiritualidade mesmo ou de outros nichos?
 ```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~23h40; Ane & Clécia, a continuação da conversa salva em 13/12 ~16h (linhas 1 a 13 iguais); colada pelo aluno, o texto novo)
+```
+14. Guilherme [MVM],  — 15:34
+obrigado meninas
+15. aqui tb caiu o face hj na onda de ban, mas voltou na apelacao
+16. se forem testar o muse, a dica que mais me ajudou foi mandar o video inteiro numa msg so
+17. Ane & Clécia [MVM],  — 17:34
+Tipo manda um prompt com a copy inteira numa msg só?
+```
+- **O que tirar:** só Insta hoje (os 3 Faces caíram); a restrição do Insta delas é a do link nos comentários e a de não responder DM (a Nora não põe link nos comentários do Insta: `FATOS`, 27/10). Estão começando no Muse.
+- **A resposta tem que ser certa** (o que aprendemos no nora99, 13/12): a ativação primeiro, num chat novo; a imagem e a copy inteira em blocos de até ~20 palavras, com as travas da cena, da voz e das mãos; sem segundos por take; 6 clipes por mensagem e o "continue"; conferir cada clipe e refazer só o errado. O material do Vinicius B que ele mandou por DM não se repassa sem o ok dele; o guia dele é o do fórum.
+- **Falta delas (a lista em aberto):** o item 2 (o funil alternando) e o item 5 (como escolhem o viral).
+- **Sugerido:**
+```
+isso, a imagem da avatar + a copy inteira dividida em takes de ate umas 20 palavras, numa msg so
+antes, num chat novo do muse, eu mando um prompt de ativação (tem o guia do vinicius b no forum, foi o que usei)
+ele gera 6 takes por msg e ai vc manda "continue"
+2 coisas que aprendi apanhando: nao coloca tempo fixo por take (se sobra tempo ela inventa, baixa objeto, repete palavra) e confere take por take antes de juntar, pq as vezes o olho ou a mão muda, ai refaz so aquele
+e vcs, rodam manifestation? viram que o link ta alternando entre o tarot e um de numerologia? mudaram algo na copy por isso?
+e pra escolher o viral que vcs vão modelar, olham so as views ou o engajamento tb? ate quantos dias de postado?
+```
