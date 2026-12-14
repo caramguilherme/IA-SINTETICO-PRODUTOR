@@ -4249,3 +4249,80 @@ Sim, umas duas semanas
 nessas 2 semanas sem dm as vendas cairam? o clique vinha mais da dm ou do link no comentario?
 e a copy no face vai com a ameaça igual a do insta?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~10h56; th, a continuação da conversa de 13/12 02h07 em diante, colada pelo aluno; o novo são as linhas 44 a 50, de 13/12 23h38 a 14/12 10h33)
+```
+1. fechou irmao
+2. se eu conseguir nois troca uma ideia durante o dia
+3. senao so mais a tarde mesmo
+4. começo da noite
+5. mas vamo se falando sim
+6. agora vou baixar os 11 videos e mandar pro claude
+7. pra ele analisar tudo
+8. copy, roupa, cenario, hook, tudo
+9. kkkkkkk
+10. th [MVM],  — Ontem às 02:10
+11 videos ?
+11. como assim
+12. 1 de cada perfil ?
+13. Guilherme [MVM],  — Ontem às 02:10
+os que eu te mandei ali em cima
+14. o claude aprovou 11 videos
+15. de todos que ele analisou
+16. sao os que tao desempenhando melhor
+17. nos ultimos 2 ias
+18. dias
+19. th [MVM],  — Ontem às 02:11
+carakho como q tu treinou esse skill nele
+20. mano o vitor lá q nois troca ideia ele fez um baguio q o clouds ta criando uns 30 vídeo pra ele sozinho
+21. Guilherme [MVM],  — Ontem às 02:17
+kkkk é a extensão do claude no chrome
+22. passo uma lista de perfis, ele abre um por um e anota views, curtidas, comentarios e compartilhamentos
+23. ai separa só os que fizeram 5x mais que o normal da propria conta, com ate 2 dias
+24. e ele so aprova o que passa na regra
+25. em 85 perfis, so 11 videos foi aprovao
+26. por isso tem que minerar bem
+27.  [MVM], 
+Guilherme [MVM],  — Ontem às 02:17
+e esse do vitor, o claude cria os 30 videos como?
+28. ele te passou algo ensinando?
+29. irmão, saiu a aula do nicolas
+30. eu vi uma hr ao vivo no dia, mto foda viu
+31. vou assistir ela depois
+32. te aconselho a ver, a parte que eu vi no dia fiquei surpreso
+33. achei o conteudo mt util pra nois
+34. a pensar em automatizar varias coisas
+35. th [MVM],  — Ontem às 11:56
+esse call seria das IAs
+36. mano sabe qual a fita
+37. baguio de automatizar é foda
+38. pq a gente ainda n tem muito resultado
+39. Guilherme [MVM],  — Ontem às 15:35
+ah, mas tenta automatizar com oq tem irmao
+40. ate começar os resultados
+41. um ou dois processos que vc automatizar, ja ajuda
+42. th [MVM],  — Ontem às 17:01
+pdp
+43. ele fala o q nessa call
+44. Guilherme [MVM],  — Ontem às 23:38
+mano, ele mostra como montar uma "memoria" de cada video que vc posta, pra saber exatamente pq um gancho ganhou e outro perdeu, e ai cada copy nova ja começa do que vendeu
+45. e mostrou um cara que foi de 5 mil pra 600 mil seguidores em 3 meses com video feito no claude, sem avatar
+46. a parte boa começa la pelas 1h30, por ai
+47. mas indico assistir tudo
+48. th [MVM],  — 10:33
+vou assistir
+49. preciso ver o video de muse tmb
+50. google flow ta cara demaiss
+```
+- **Enviado (13/12 23h38):** a versão curta sugerida às ~23h55 (a "memória" de cada vídeo e o caso dos 600 mil, a partir de ~1h30), com "mas indico assistir tudo" no fim.
+- **O que tirar (relato de 1 pessoa, regra 1.9):** o Flow "ta cara demaiss": é o 3º a dizer (o Marcelo, 30 créditos a cada 10 s; a Ane & Clécia, "agora tá inviável"). Ele vai ver a call do Alan Nicolas e a aula do Muse. Nada muda na Nora (o Flow pago já saiu dela em 18/11).
+- **O que cabe (ele está na mesma fase da Nora e começa as 2 contas novas):**
+  - **o que levar a ele:** a aula do Muse do Gustavo de 07/12 ("Do zero ao avançado") e a call do GS Focus Hub de hoje às 20h, que é a resposta ao Flow caro (o Gustavo pediu umas 20 contas do Muse);
+  - **o que colher dele:** como foi o aquecimento copiando a Soma Chhaya (a A1 da `FILA`, o 1º jeito do quadro do aquecimento). A medida é a 1ª que temos de alguém que fez assim.
+- **Sugerido (1 pergunta):**
+```
+o de muse que vale é o do gustavo de 07/12, "do zero ao avançado"
+e hj 20h tem a call do gustavo liberando a ferramenta dele (gs focus hub), ele pediu pra ja ir criando umas 20 contas no muse
+acho que resolve esse problema do flow caro
+e as contas novas, ja começou o aquecimento copiando a soma chhaya? como tao as views dos primeiros?
+```
