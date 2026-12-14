@@ -3533,3 +3533,34 @@ Mano
 ```
 - **O que tirar:** ~~o link alterna entre 3 funis~~ (**corrigido, o aluno: "ele nao fala sobre 3 funis, leia direito"**: ele escreve "vi aq 3 funis diferentes", mas, perguntado quais, nomeia 2: "um de numerologia e um outro de tarot, diferente"; o que se sabe é a numerologia e um tarot diferente do nosso; a lista em aberto, item 2: ele não mudou a copy ainda, vai testar a copy "direcionada pro funil"); alterna o hook animado e o hook falado e replica o que dá view e venda (2 vendas); 2 Páginas novas em shadow ban; pensa em criar Páginas no Face da mãe. **O risco:** a política de integridade da conta (colada pelo aluno em 13/12) derruba o que for "criado… para contornar uma remoção" e a "ligação próxima a uma rede de contas"; a nossa queda em cadeia de 13/12 (o Face pessoal e o Insta pessoal juntos).
 - **Falta dele (a lista em aberto):** a copy do Face (a ameaça e o 222: item 3 e 4) e o que ele chama de shadow ban.
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~23h30; DM da Joana (joanaagds, 7º do ranking, 1.015 vendas em novembro, trabalha com o pai), a resposta de 13/12 20h41 às DMs de 03/12 e 11/12; colada pelo aluno, o texto inteiro)
+```
+1. oi joana, td bem? sou o guilherme aqui do mvm
+2. vi teu post no vitorias, 1000 vendas num mes é surreal, parabens pra vc e pro teu pai!!
+3. to no começo ainda (1 venda ate agr) e fiquei com uma dúvida
+4. o que mudou no fim de outubro que fez disparar e vender tanto?
+5. Guilherme [MVM],  — 11/12/2026 12:49
+oi joana, sei que vc deve receber mt msg, entao vou direto kkk
+6. uma pergunta rapida só
+7. tuas vendas tão vindo mais do insta ou do face?
+8. to travado em ambos, com 1 venda apenas, e queria uma ajuda pra ver se pego alguns insights pra melhorar e destravar
+9. Joana — 20:41
+Olá Guilherme tudo bem ? Muito obrigada :star_struck: O que mudou muito o game foi os pre hooks tentei testar várias coisas novas que ainda ninguém estava fazendo sabe. E muita espionagem e estratégia em copy. Estudei muito as aulas e tentei modelar o que funcionava com a ajuda do Claude. Eu vejo uma copy que tenha funcionado até de pessoas que já rodam appyon e modelei a copy com vídeos do TikTok e do YouTube. Ou seja pegar naquela estrutura e trocar por conteúdo de outras copies. Mas se estudar as calls de copy vai entender melhor kkkkkkk Mas é fazer muito teste ao mesmo tempo que repete aquilo que funcionou. Mas os pre hooks mudam o jogo e em vez de copiar dos outros tenta adaptar o que funciona pq assim é que vai ter resultados mais expressivos. Eu já tive nessa fase passei com vários dias com 0 vendas. Eu tenho ambas as redes e as duas dão vendas mas o insta tu faz mais vendas com menos cliques. Espero ter ajudado
+10. Mas as redes são bem equilibradas para mim as duas vendem bem
+```
+- **Obs.:** a 2ª mensagem (11/12) saiu com uma linha a mais do aluno ("to travado em ambos…") e sem a do funil alternando.
+- **O que tirar (relato de 1 pessoa, regra 1.9; a que mais vende de todos com quem falamos):**
+  - **O que virou o jogo foram os pré-ganchos** ("pre hooks"), testando coisas que "ainda ninguém estava fazendo". Bate de frente com a 4c (sem hook visual desde 11/12, pelo tempo de geração) e com o nora92 (o mudo de 6,9 s perdeu gente). Falta saber como é o dela (a duração, se tem voz, o texto do topo).
+  - **A copy: adaptar, não copiar** ("em vez de copiar dos outros tenta adaptar o que funciona"): a estrutura de uma copy que funcionou (até de quem roda Appyon), com o conteúdo trocado por trechos de vídeos do TikTok e do YouTube e de outras copies, com o Claude e as calls de copy. Vai contra a 2.6 de hoje (copiar 100% até vender de novo) e a favor do método do Iorhan; o Vitor, o th, o gustavintrem e a Lívia disseram o contrário (copiar até vender).
+  - **Muito teste junto com a repetição do que funcionou.**
+  - **As 2 redes vendem**, equilibradas; **o Insta vende mais com menos cliques.**
+  - Passou "vários dias com 0 vendas" antes.
+- **Falta dela:** como é o pré-gancho; de que vídeos do TikTok e do YouTube vem o conteúdo.
+- **Sugerido (2 perguntas, as 2 sobre o que ela mesma disse que virou o jogo):**
+```
+mt obrigado joana, ajudou demais, de vdd
+interessante isso do insta vender mais com menos clique
+esse pre hook que mudou teu jogo é como? so imagem com texto e som antes dela falar, ou ja tem voz junto? dura uns quantos segundos?
+e quando vc modela com video do tiktok e youtube, vc pega conteudo de que tipo de video? de tarot/espiritualidade mesmo ou de outros nichos?
+```

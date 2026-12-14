@@ -891,3 +891,7 @@
 - **K6, o corpo do nora98 com outra abertura e depois com as 3 cartas no CTA (10/12 ~23h55; os vídeos 5 e 7 da análise do Muse são esse corpo):** (1) o T01 da cena ("If you're lying in bed with your phone in your hand…", a ideia do aluno) no lugar do "Keep your mouth shut"; (2) depois, o CTA "pick 3 cards" no lugar da "quick reading". Uma variável por vez, só depois do resultado do Dia 2.
 - **A régua dele:** 55% aos 3 s é bom, 70 a 80% é top (1:08:25); é de anúncio pago, serve só de referência (o nora92 fez 41%, o aq09 52%).
 
+
+## 13/12/2026 ~23h30: da DM da Joana (7º do ranking, 1.015 vendas em novembro; `CONTATOS-ALUNOS.md`, 13/12 ~23h30; esperam o ok do aluno)
+- **J1, o pré-gancho de volta, num teste:** para ela, foi o que "mudou o game". Contra a 4c (11/12) e o nora92 (o mudo de 6,9 s perdeu gente aos 3 s). Espera a resposta dela (a duração, a voz por cima ou não, o texto do topo) antes de propor o formato.
+- **J2, adaptar em vez de copiar, quando a Nora voltar a vender:** a estrutura da copy que funcionou com o conteúdo trocado por trechos de vídeos do TikTok e do YouTube (o método do Iorhan, a 4b). Vai contra a 2.6 de hoje (copiar 100% até vender); fica para quando a 2.6 voltar.
