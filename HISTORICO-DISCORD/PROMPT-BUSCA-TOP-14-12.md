@@ -21,9 +21,9 @@ As pessoas:
 - Vitor Filgueiras
 - Maraisa Pinheiro
 - Canuto
-- Paiva
+- Sergio Paiva
 - ana carolina alves
-- Paula
+- Paula: no Discord são 3 (Paula, usuário napamidia; Paula ✨, usuário paula050673; Paula Marques, usuário paula_18065). Buscar as 3, um arquivo para cada, e dizer no resumo qual fala de Appyon e de vendas
 - David Nunes
 - Ane & Clécia
 - Eric Veiga

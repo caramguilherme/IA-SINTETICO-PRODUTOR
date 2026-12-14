@@ -18,3 +18,6 @@ Do 4º ao 8º, com o ícone roxo da Appyon e um selo: gustavintrem (4º, 250K), 
 
 ## O Chubs no Discord (14/12/2026 ~00h55; o print do aluno: "o chub ta como joão")
 O nome que aparece é **João**, o usuário é **euchub** (`chubs-discord-joao-euchub.png`). É o "João Chubs" das dicas contra a Índia (11/12).
+
+## O Paiva e a Paula no Discord (14/12/2026 ~01h05; o aluno: "nao tem nenhum paiva, so sergio paiva / tem 3 paula")
+O "Paiva" do ranking deve ser o **Sergio Paiva** (o único Paiva no Discord; 109 vendas em setembro, só Facebook, no `PLANO-MVM`). A "Paula" são 3 no Discord: Paula (napamidia), Paula ✨ (paula050673) e Paula Marques (paula_18065), `paula-3-usuarios-discord.png`; a busca lê as 3.
