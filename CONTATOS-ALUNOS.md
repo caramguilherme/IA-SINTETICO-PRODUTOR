@@ -3586,3 +3586,29 @@ ele gera 6 takes por msg e ai vc manda "continue"
 e vcs, rodam manifestation? viram que o link ta alternando entre o tarot e um de numerologia? mudaram algo na copy por isso?
 e pra escolher o viral que vcs vão modelar, olham so as views ou o engajamento tb? ate quantos dias de postado?
 ```
+
+## RECEBIDO e SUGERIDO (13/12/2026 ~23h50; th, a continuação da conversa salva em 13/12 ~16h (até a linha 38 igual); colada pelo aluno, o texto novo)
+```
+39. Guilherme [MVM],  — 15:35
+ah, mas tenta automatizar com oq tem irmao
+40. ate começar os resultados
+41. um ou dois processos que vc automatizar, ja ajuda
+42. th [MVM],  — 17:01
+pdp
+43. ele fala o q nessa call
+```
+- **O que tirar:** nada de processo novo; ele pergunta da call do Alan Nicolas (08/12). A resposta sai do `MATERIAIS-CALL-ALAN-NICOLAS-08-12/LEIA.md` (seção de 13/12, com os minutos), só o que serve a quem começa.
+- **Sugerido (sem pergunta da lista: ele ainda está aquecendo as contas; uma pergunta só, sobre o aquecimento que ele ia começar):**
+```
+mano, a 1ª hora ele mostra os agentes dele (bot que liga, organiza whatsapp etc), nao é tanto pra nois
+o que achei mais util:
+1- cada video é um tiro. a rede mostra pra uma amostra e só espalha se ela interage, entao repetir a mesma copy em outro dia ou outra conta nao é erro, é outro tiro
+2- anotar cada teste: qual gancho ganhou, qual perdeu e por que. quem nao anota fica sem saber o que deu certo
+3- tirar o conhecimento de quem tem pele em jogo, quem ja vende, nunca pedir pra ia "inventar". é o copiar quem vende que o pessoal falou
+4- pasta com todas as referencias, cada uma destrinchada (o gancho, a copy, de onde veio)
+5- o muse é só pra gerar video. teve gente que tomou ban do muse pedindo pra ele cuidar de comentario
+6- da pra mandar o video de referencia pro muse e falar "cria um desse, só que pro meu app"
+7- ele mostrou um cara que foi de 5 mil pra 600 mil seguidores em 3 meses com video animado sem avatar, feito no claude
+vale ver a parte dos slides do "copy viva", la pela 1h30
+e as contas, ja começou a aquecer? vai de soma chhaya mesmo?
+```
