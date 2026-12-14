@@ -45,7 +45,7 @@ Eu não abro o link para conferir: cada abertura conta clique (o erro de 11/12).
    - O dinheiro e as dívidas aparecem nos 2 funis.
    - O CTA ("open the link in my story… I left a secret there just for you") não promete nada que um dos 2 não tenha.
    - O 11:11 e o 222 na tela batem com o Abundance ("11:11, 2:22, 3:33").
-3. **Os painéis nora94 a nora97 não casam com nenhum dos 2.** São feitos em cima das cartas do tarot: a The Fool, a The Tower e a 3ª que não vira. Não postar como estão; refazer ou aposentar fica para o aluno decidir.
+3. **Os painéis nora94 a nora97 não casam com nenhum dos 2.** São feitos em cima das cartas do tarot: a The Fool, a The Tower e a 3ª que não vira. Não postar como estão. **Aposentados pelo aluno às ~10h30 de 14/12.**
 4. **O CTA que serve aos 2 funis é a leitura grátis da data de nascimento.** Os 2 pedem a data, e os 2 são grátis até o vídeo.
    - Não servem como promessa "3 cards", "3 numbers" e "your 2027 numbers", que são só do Abundance, nem "Life Path Number", que é só do Life Path: metade dos cliques cairia num funil que não mostra aquilo.
    - Com a 2.6 suspensa (copiar 100%), isso fica como proposta: o F1 da `FILA`.

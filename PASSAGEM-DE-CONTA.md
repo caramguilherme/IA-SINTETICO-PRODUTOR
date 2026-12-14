@@ -7,7 +7,7 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra.
 ## 0-AGORA-1212 (12/12 ~09h05: a contatocaram pode sair; a conta que entrar continua daqui, antes de tudo)
 1. `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`; ler o `CLAUDE.md` inteiro (o diário de 11 e 12/12) e este arquivo.
 2. **Os links desta conta (contatocaram) só abrem logados nela.** Na conta nova, os painéis que forem usados se publicam de novo (o arquivo `PAINEL-*.html` da raiz, com `publish_files`): o nora94 ao nora97, o aq03, o aq06 ao aq08; e a página do vídeo inteiro do aq06 (`ferramentas-painel/dia-1112/noraaq06-video-inteiro.html`). O dashboard daqui (versão 60, 217 linhas) não abre lá: recriar pelo `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
-3. **O que foi ao ar:** o último post é o aq05 (11/12 16h40). O nora94 não saiu; é o próximo de venda (o story dele no painel). A decisão em aberto: voltar à copy do nora98 (a que mais se repete) até a avatar nova vender (o Allan, 12/12), ou seguir o plano do Muse.
+3. **O que foi ao ar:** o último post é o aq05 (11/12 16h40). O nora94 não saiu; em 14/12 o nora94 ao nora97 foram aposentados (as cartas do tarot não casam com os 2 funis de hoje). A decisão em aberto: voltar à copy do nora98 (a que mais se repete) até a avatar nova vender (o Allan, 12/12), ou seguir o plano do Muse.
 4. **A mineração de 11/12** (`referencias-virais/2026-12-11-mineracao/LEIA.md`): os lotes 01 a 03 rodados (9 para baixar, `RESULTADO-LOTES-01-03.md`); faltam o 04 e o 05 (`prompts/PROMPT-LOTE-04.md` e `05`), no jeito econômico (~14% do limite de 5 h por lote).
 5. **O vídeo inteiro no Muse** (`ferramentas-painel/dia-1112/LEIA.md`): o aq06 pronto para o teste; a ativação do Muse do Vinicius B (`MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/`) fica para depois (o aluno: "Depois").
 6. **Os contatos:** as voltas sugeridas de 11 e 12/12 no fim do `CONTATOS-ALUNOS.md` (o método 2b e 2c: o processo deles e o aquecimento das contas novas).
@@ -19,10 +19,10 @@ O aluno: "continuar aqui". A branch já estava em dia. Os links da tiklojinhodog
 | Painel | O quê | Link | Slug |
 |---|---|---|---|
 | nora93 | venda, copy do Muse; o lado Muse do teste do Dia 2 | https://claude.ai/artifact/EwDkvayxc8mhdTsVhFwKqR | 70d8d400-5d7f-4151-a689-0ff5e16021d0 |
-| nora94 | venda, copy do Muse | https://claude.ai/artifact/61Gbr8rZV6EMeXjafMvNPi | 28874ec1-ab35-41f0-b20c-9a10556feda1 |
-| nora95 | venda, copy do Muse | https://claude.ai/artifact/J9xzMh9pj9u89RuKQroxmT | 8aebcfd0-3ff5-48b5-8ca6-cadf9e7317ee |
-| nora96 | venda, copy do Muse | https://claude.ai/artifact/Kmj9npTuTBUnN5yo6uoED8 | 980332d5-e418-41ce-bf16-91677f6e71a3 |
-| nora97 | venda, copy do Muse | https://claude.ai/artifact/C8GgXKEoxGC1zh6ooCnjCu | 5a18654a-baf0-4560-930a-bde1c17dc412 |
+| nora94 | venda, copy do Muse (APOSENTADO em 14/12) | https://claude.ai/artifact/61Gbr8rZV6EMeXjafMvNPi | 28874ec1-ab35-41f0-b20c-9a10556feda1 |
+| nora95 | venda, copy do Muse (APOSENTADO em 14/12) | https://claude.ai/artifact/J9xzMh9pj9u89RuKQroxmT | 8aebcfd0-3ff5-48b5-8ca6-cadf9e7317ee |
+| nora96 | venda, copy do Muse (APOSENTADO em 14/12) | https://claude.ai/artifact/Kmj9npTuTBUnN5yo6uoED8 | 980332d5-e418-41ce-bf16-91677f6e71a3 |
+| nora97 | venda, copy do Muse (APOSENTADO em 14/12) | https://claude.ai/artifact/C8GgXKEoxGC1zh6ooCnjCu | 5a18654a-baf0-4560-930a-bde1c17dc412 |
 | nora98 | o controle do Dia 2 (o corpo A, com a ameaça no Insta) | https://claude.ai/artifact/AZFpP8AwB3vDjGJcUJVDCP | 4d632e09-7af9-4ef9-bf79-4e5c0bb87ad4 |
 | noraaq03 | aquecimento, copy do Muse (doc 23) | https://claude.ai/artifact/W6cYNYZYj737Ht1sDSpA9f | eba1a491-226b-4fc2-b285-22b7c8c68322 |
 | noraaq04 | aquecimento | https://claude.ai/artifact/BRDZMfXN3EitpkkMdorayq | 545cf9e4-5525-4edf-887d-33ec3e9bb90c |
@@ -59,10 +59,10 @@ O aluno, 08/12: "pode fazer os paineis novos, dos videos de venda e de aquecimen
 |---|---|---|---|
 | nora92 | venda, copy v2 do Muse (doc 20); Face A, B e C | https://claude.ai/artifact/QuGCws69PW3FBxqa9WrGYA | c18e3c79-7299-4b7a-8d7a-7b69deee8ee3 |
 | nora93 | venda, copy do Muse; o lado Muse do teste do Dia 2 | https://claude.ai/artifact/ScV7p7MP1oa34TktyLMPpd | cf68d391-ec8a-40fd-8426-4cc578012472 |
-| nora94 | venda, copy do Muse | https://claude.ai/artifact/4RbmNUpt5yGKZqJHyfJB3E | 1bbab0ef-9a97-41dd-8810-b2e32163d271 |
-| nora95 | venda, copy do Muse | https://claude.ai/artifact/Prp7hE83YqD4Xozg21yRAx | b91d87f9-79cb-4cd8-abec-0202c1955c41 |
-| nora96 | venda, copy do Muse | https://claude.ai/artifact/KNTtXkofLE3w7XzL7z1RfK | 94c3af86-9a0d-4836-a34a-8d010374ad9e |
-| nora97 | venda, copy do Muse | https://claude.ai/artifact/Ar6X6t6noraT1tijx2gjmc | 4fbd1807-bd22-4b37-b341-f86bffe9888b |
+| nora94 | venda, copy do Muse (APOSENTADO em 14/12) | https://claude.ai/artifact/4RbmNUpt5yGKZqJHyfJB3E | 1bbab0ef-9a97-41dd-8810-b2e32163d271 |
+| nora95 | venda, copy do Muse (APOSENTADO em 14/12) | https://claude.ai/artifact/Prp7hE83YqD4Xozg21yRAx | b91d87f9-79cb-4cd8-abec-0202c1955c41 |
+| nora96 | venda, copy do Muse (APOSENTADO em 14/12) | https://claude.ai/artifact/KNTtXkofLE3w7XzL7z1RfK | 94c3af86-9a0d-4836-a34a-8d010374ad9e |
+| nora97 | venda, copy do Muse (APOSENTADO em 14/12) | https://claude.ai/artifact/Ar6X6t6noraT1tijx2gjmc | 4fbd1807-bd22-4b37-b341-f86bffe9888b |
 | nora98 | o controle do Dia 2: a copy que mais se repete (o corpo A, com a ameaça no Insta) | https://claude.ai/artifact/Y9rgTZgUizaoLvq6fgHWY4 | fc47dd7d-a882-4a7d-a7e7-473fbcfba40d |
 | noraaq03 | aquecimento, copy do Muse (doc 23) | https://claude.ai/artifact/XxqRHoLeRmZewjdnQhg8jC | fabde802-712c-4f9f-88b3-13610b5c6ac3 |
 | noraaq04 | aquecimento, copy do Muse | https://claude.ai/artifact/22SaTSvSP4ooo9Jo8AWMkK | 084ca50b-b42a-4258-ba81-805a03f47218 |

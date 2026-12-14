@@ -904,5 +904,5 @@
 ## 14/12/2026 ~01h40: da 43ª leitura e da busca dos top (`COMUNIDADE-E-ESTRATEGIA.md`, 14/12; esperam o ok do aluno)
 - **D1, a Irlanda na restrição de países da Página** (o Gustavo, pelo Guilherme Affeldt, 13/12 08h48: EUA, Reino Unido, Austrália, Nova Zelândia, Irlanda e Canadá).
 - **D2, a copy casada com o funil novo:** depois do briefing e das VSLs do Content Hub (Abundance Numbers e Life Path Number), conferir a promessa, o CTA e a pergunta de escolha da copy copiada (o Lucas Dusi, o LeandroRio, o Allan e o Vinicius B ligam a conversão a isso).
-  - **14/12: os briefings chegaram (`MATERIAIS-FUNIL-BRIEFINGS-14-12/LEIA.md`):** o nora99 e a pergunta "money, love, peace or luck" casam com os 2 funis; o nora94 a nora97 (as cartas do tarot) não casam com nenhum.
+  - **14/12: os briefings chegaram (`MATERIAIS-FUNIL-BRIEFINGS-14-12/LEIA.md`):** o nora99 e a pergunta "money, love, peace or luck" casam com os 2 funis; o nora94 a nora97 (as cartas do tarot) não casam com nenhum, e o aluno os aposentou (14/12 ~10h30).
 - **D3, a Página fora do perfil principal depois de uma restrição** (o Eric Veiga, 25/11): só informação; pede outro perfil administrador, e um perfil novo cai na regra de não contornar remoção. Não proposto.
