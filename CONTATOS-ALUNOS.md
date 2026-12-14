@@ -4326,3 +4326,41 @@ e hj 20h tem a call do gustavo liberando a ferramenta dele (gs focus hub), ele p
 acho que resolve esse problema do flow caro
 e as contas novas, ja começou o aquecimento copiando a soma chhaya? como tao as views dos primeiros?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~10h58; DM da Isadora Tolentino, 14/12 10h26, a 1ª volta; colada pelo aluno com a nossa 1ª DM)
+```
+1. oi isadora, td bem? sou o guilherme do mvm
+2. vi sua primeira venda no manifestation, parabéns!!
+3. to na mesma fase aqui, com 1 venda so
+4. 2 duvidas se puder
+5. qual formato de video vc mudou?
+6. e as 2 paginas que tomaram block, como vc recuperou?
+7. Isadora Tolentino — 10:26
+oi guilherme 
+tudo joia e vc?
+8. as paginas estavam paradas, ia desistir delas. ai comecei a fazer desenho animado e melhorou todas
+9. o que eu acho que me deu block foi a automação, acho até que vou tirar sabe
+10. consegui recuperar 2
+ontem perdi um perfil que tava subindo
+11. https://www.instagram.com/sophiahartreadings?hvrq=enhrbnNrNGhxNm9y
+12. uma das páginas que vendeu depois que fiz isso
+13. no face ela tá bem indo bem tb
+14. hj saiu mais uma venda nesse formato
+```
+- **Enviado:** a DM sugerida às ~02h de 14/12, igual.
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **O formato que destravou:** as Páginas estavam paradas e ela "ia desistir delas"; passou a fazer "desenho animado", e "melhorou todas".
+  - **As vendas nesse formato:** uma Página vendeu depois da troca (o perfil @sophiahartreadings, que vai bem no Face também), e saiu mais uma venda em 14/12.
+  - **As contas:** o block, ela acha que veio da automação, e pensa em tirar; recuperou 2; em 13/12 perdeu um perfil que estava subindo.
+- **Para a Nora:**
+  - **O animado:** é o 2º relato de vídeo animado que destrava, depois do Gabriel da call do Alan Nicolas. A ideia "um teste sem avatar, com vídeo animado" da `FILA` ganhou esta fonte; espera o ok, e só depois da copy copiada rodar.
+  - **A automação:** é o 2º block por automação (o BH: ~2 semanas sem DM).
+  - **O perfil dela:** o @sophiahartreadings entrou na lista da próxima mineração (`referencias-virais/2026-12-12-mineracao/perfis-seguidos.txt`). Eu não abro o Insta daqui; o aluno pode olhar e baixar 2 ou 3 vídeos se quiser a análise antes.
+- **Falta dela (o que cabe, pelo que contou):** como é o animado (a mesma copy de venda narrada, com o desenho no lugar da avatar?) e em que ferramenta ela faz.
+- **Sugerido (2 perguntas):**
+```
+td joia, e parabens pela 2ª venda!!
+desenho animado faz sentido demais, sai do padrao de avatar que todo mundo ta usando
+o desenho é a mesma copy de venda narrada, so trocando a avatar pela animação?
+e vc gera ele em qual ferramenta?
+```
