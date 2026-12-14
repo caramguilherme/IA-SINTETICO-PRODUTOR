@@ -4868,3 +4868,20 @@ esse gancho, vc replicou em quantos ambientes/dias ate parar de pegar?
 e no insta o clique de vcs vem mais do story? vi que vcs tomaram aquela restriçao de link nos comentarios
 ```
 - **Ficou para a próxima volta:** quantos posts por dia por conta.
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h35; Ane & Clécia, 14/12 11h32, mandada pelo aluno em 2 imagens; ainda não respondida)
+- **Ela:** "O App que criei com Claude é esse HC, tudo fica aí dentro e bem organizado.. Acho que quanto mais eu organizo mais fácil fica na minha cabeça, pq é coisa demais pra gente lembrar, pra testar..", com a foto da tela do app "Hub de Copies". As imagens e a leitura estão em `MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/`.
+- **O aluno (11h35):** "achei muito foda. queria tirar mais infos e detalhes dele, pra fazermos igual". As dúvidas dele:
+  - como o agente acessa a conta (o login no navegador, com a conta americana e a VPN);
+  - o prompt do gancho: se o hook tem 5 cenas, ela gera 5 takes e corta os segundos de cada um?
+- **A minha leitura:** às 11h23 ela escreveu que ela mesma anota os números ("vou lá e anoto"), e o agente só analisa. A pergunta confirma.
+- **A sugestão de 11h30 não foi; esta a substitui** (o app, o acesso e o gancho; o R$ 8 mil fica no fim; o clique no Insta fica para depois, porque já foi sem resposta 2 vezes):
+```
+que organizaçao, o HC ficou lindo, e o "rumo a bmw" kkkk
+quero montar um parecido aqui, posso te perguntar como funciona?
+- vc fez ele no claude code? os dados de cada video vc mesma digita no app 24h depois, ou o agente puxa da conta?
+- se o agente puxa, ele entra logado no insta? como vc faz com a conta americana e a vpn pra nao dar problema?
+e no agente de ganchos: quando o hook visual tem varias cenas (tipo 5), vc gera 1 take no flow pra cada cena e corta os segundos de cada um, ou gera tudo num take so?
+e esse gancho dos 8 mil, vc replicou em quantos ambientes ate parar de pegar?
+```
+- **Ficou para a próxima volta:** de onde vem o clique no Insta; quantos posts por dia por conta.
