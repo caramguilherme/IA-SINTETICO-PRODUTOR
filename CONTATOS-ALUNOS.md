@@ -4043,3 +4043,54 @@ aqui vi que o cta tem que servir pros 2 (a leitura gratis pela data de nasciment
 e no insta, o clique de vcs vem do story ou do link nos comentarios?
 ```
 - **Ficou para a próxima volta:** quantos posts por dia por conta (no máximo 2 perguntas por mensagem: a da extensão, que serve à P2, e a do clique, que é o que mais falta saber).
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~10h45; Wendell Vieira, a conversa desde 11/12 17h10, colada pelo aluno; o novo são as linhas 16 a 24, de 12/12 21h29 a 14/12 01h25. Antes, o aluno colou o trecho de 03/12 a 11/12 14h26, que já estava salvo)
+```
+1. valeu irmão
+2. o dolphin é o que? não manjo muito dessas paradas ainda
+3. to aprendendo aos poucos
+4. e no insta, vc vai rodar no geelark com proxy? ou celular físico?
+5. quantas contas e quantos videos por dia por conta vc pensa em fazer lá?
+6. Wendell Vieira — 11/12/2026 17:24
+Mano tem conta que eu consigo fazer 10 vídeos, outra conta 3
+7. As vezes dá um limite de 429 que é um erro lá
+8. Mas o segredo é ter muitas
+9. Nunca se limitar, e essas contas estão poucas pq as vezes acaba o limite e eu tenho que ficar criando mais
+10. Guilherme [MVM],  — 11/12/2026 17:44
+saquei, entao o limite é por conta do muse, por isso as 30
+11. e no insta, vc vai rodar no geelark com proxy ou celular fisico?
+12. e quantos videos por conta por dia vc pensa em fazer la? igual ao face mesmo?
+13.  [MVM], 
+Wendell Vieira — 12/12/2026 13:09
+Isso, mas tem como comprar tokens então ajuda mt tmb
+14.  [MVM], 
+Wendell Vieira — 12/12/2026 13:10
+Estou rodando no dolphin mas estou analisando se eu coloco no celular e no tablet físico tmb
+15.  [MVM], 
+Wendell Vieira — 12/12/2026 13:10
+Vou aproveitar o mesmo vídeo em ambas redes
+16. Guilherme [MVM],  — 12/12/2026 21:29
+entendi, comprar token ajuda mesmo
+17. não sabia disso, só do pessoal usar seu código e vc ganhar 1b
+18. aqui tb uso a mesma copy nas 2 redes, só mudo o final no face
+19. essa instabilidade que te tirou do face era mais perfil caindo por atividade incomum, ou pagina tomando restrição por engajamento?
+20. e quando o video vai pro face, vc mantem o mesmo cta do insta ou muda? por conta das ameaças
+21.  [MVM], 
+Wendell Vieira — 01:25
+página caindo
+22. perfil dificilmente cai
+23.  [MVM], 
+Wendell Vieira — 01:25
+muda nada
+24. msm coisa
+```
+- **Enviado (12/12 21h29):** a volta sugerida de ~21h55, com a linha do código do Muse ("só do pessoal usar seu código e vc ganhar 1b") e o "por conta das ameaças" no fim.
+- **O que tirar (relato de 1 pessoa, regra 1.9):** a instabilidade do Face dele é a Página que cai; o perfil "dificilmente cai" (ele isola no Dolphin e usa 2FA, 03/12). No Face ele não muda nada: o mesmo vídeo e o mesmo CTA do Insta, com as ameaças, e as Páginas dele caem. É o contrário do Caio, que tirou a ameaça e caiu também.
+- **Para a Nora:** nada muda. A versão do Face segue sem a ameaça, sem os selos e sem a promessa em troca do comentário (o Maycon, a IA da Meta). Só a Página da Nora é uma, e ele "trabalha com quantidade": pode perder Página; a Nora não pode criar outra (seria contorno).
+- **Falta dele (o que cabe, pelo que ele contou: as Páginas caem e ele abre outras):** quanto tempo uma Página dura e se ela já vendeu antes de cair; e de onde vem o clique no Face (o link no comentário, o story da Página ou a DM automática).
+- **Sugerido (2 perguntas):**
+```
+saquei mano, entao o perfil aguenta e quem cai é a pagina
+em media uma pagina tua dura quantos dias ate cair? ela ja vende antes disso?
+e no face o clique vem de onde, link no comentario, story da pagina ou dm automatica?
+```
