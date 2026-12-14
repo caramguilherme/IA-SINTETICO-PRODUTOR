@@ -28,4 +28,9 @@
 - **Nesta mineração:** os vídeos da @soma_chhaya e do @mundoespiritualbrasil (os 2 no lote 04) passam pela mesma régua v3; os que passarem entram na análise da 3.1b como os outros, para a copy que se repete e para o gancho, a frase, o formato e a headline.
 - **O cuidado, na 3.1b (c), ponto a ponto:** o CTA deles vende o serviço próprio (o @mundoespiritualbrasil: "clica agora no link da BIO"); na Nora, o CTA leva ao nosso story e ao funil (a 2.1). O @mundoespiritualbrasil fala português: vale o mesmo do espanhol (a fala traduzida para o inglês).
 
+**Os 5 lotes voltaram (14/12 ~16h25; `lotes/mineracao-lote-01.md` a `05.md`) e a mineração fechou.** A lista é o `RESULTADO-FINAL.md` (a régua v3: 90 Reels lidos; **14 para baixar**, de 12 contas). Fora: 16 perfis com o destaque de mais de 2 d, 31 sem destaque e 2 que não abrem (agnestarot_ e philjones.p92), que saem da próxima mineração.
+- **A 15ª vaga, a @soma_chhaya** (https://www.instagram.com/soma_chhaya/reel/Dg4Ic38OsYx/; 2,3 mi, 15x o normal, 1 d): pela régua, ficou no "talvez" (só 1 número forte), e o "talvez" entra só se faltar vídeo; o teto é 15 e saíram 14. Entra pela correção de hoje (as autoridades do nicho contam para a copy). O CTA dela é o serviço próprio ("dm \"claim\" right now"), que não vai para a Nora.
+- **O @mundoespiritualbrasil** não teve vídeo de até 2 dias fora da curva ("sem destaque").
+- **O aluno baixa os 15** (o Instagram não abre sem login daqui) e manda pelo Drive; depois, a análise da 3.1b só com eles.
+
 **A ordem:** o aluno roda os 5 lotes em seguida, e cada `mineracao-lote-NN.md` vai para `lotes/`. Eu confiro o formato do 1º que voltar. No fim: `python3 -I ferramentas-painel/mineracao/regua_v3.py referencias-virais/2026-12-14-mineracao/lotes/*.md` (no máximo 15 para baixar, 2 por conta). Depois, a análise da 3.1b só com os vídeos desta mineração.
