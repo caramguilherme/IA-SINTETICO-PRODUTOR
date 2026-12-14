@@ -5726,3 +5726,63 @@ th04264
 boa, me conta como ela vai
 qual dos prompts do iorhan vc usou, o de modelar ou o de variações? e mudou o gancho, o corpo ou so o cta?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~12h20; Caio1094, a continuação, colada pelo aluno; o novo são as linhas 12 a 23, de 12h06 a 12h09)
+```
+1. faz sentido, vai testando assim
+2. um amigo aqui perguntou pra IA de ajuda da meta e ela disse que o problema nao é pedir pra comentar, é prometer algo em troca (tipo comenta 222 que a noticia chega)
+3. entao talvez valha pedir o comentario sem prometer nada
+4. e esse boom no insta foi com qual video? copy ou gancho diferente?
+5. no story vc escreve oq? so "link aqui" ou algo da leitura tb?
+6. vejo gente colocando um texto no story
+7. e gente que nao coloca nada, só um link
+8. no adesivo
+9.  [MVM], 
+Caio1094 — 12:01
+eu vejo quem é grande oq coloca, e vejo o dia que teve mais venda pra usar oq teve mais venda kkk
+10. seja aqui tem uma leitura
+oq vc procura ta aqui
+muita gente passa esse story mas se chegou até vc é um sinal
+seila, cada dia faço um
+fiz um word com uns 10-12 e vou analisando qual da melhor em cada perfil
+11.  [MVM], 
+Caio1094 — 12:02
+foi c mesma coisa q posto no face mas infelizmente oq dava bom no isnta n dava no face
+isso é foda pqp
+12. Guilherme [MVM],  — 12:06
+boa, o word com os textos e ir trocando é bom, vou pensar em fazer algo parecido tb
+13. e pra saber qual texto vendeu mais, vc olha a venda do dia na appyon ou os toques no link do story?
+14. Guilherme [MVM],  — 12:07
+então
+15. vc conseguiu descobrir oq sobre isso?
+16. eu ja reparei isso
+17. so que atualmente eu to pegando um video bom no insta, recente, e fazendo 100% igual
+18. ai no insta que foi aonde eu minerei, nao performa na minha conta
+19. e no face performa
+20. kkkkkk
+21.  [MVM], 
+Caio1094 — 12:08
+é assim mesmo, cada rede social tem um publico mais forte
+mas agora eu vou focar mais no insta, oq der bom la eu vou postar nos 2..
+
+pq eu tinha o face forte, ai via oq dava bom no face e refazia mais vezes
+porem o face ta perdendo mt rapido então vou focar noq der bom noinsta vou replicar mais vezes e é isso
+22.  [MVM], 
+Caio1094 — 12:09
+mas isso é normal, cada avatar se da bem com algo melhor, é minerar, testar mto e ver oq da certo em cda
+23. oq dava bom na minha 1, nao dava na 2, entao n dava pra usar mesma copy
+```
+- **Enviado (12h06 a 12h07):** o Word dos textos; como ele mede qual texto vendeu mais; e o aluno: "atualmente eu to pegando um video bom no insta, recente, e fazendo 100% igual / ai no insta que foi aonde eu minerei, nao performa na minha conta / e no face performa".
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **Cada rede tem o seu público:** "o face ta perdendo mt rapido", então ele foca no Insta. O que der bom lá ele posta nas 2 redes e replica mais vezes. Antes era o contrário: o Face era forte e ele refazia o que dava bom lá.
+  - **Cada avatar se dá com uma coisa:** "oq dava bom na minha 1, nao dava na 2, entao n dava pra usar mesma copy". O caminho: minerar, testar muito e ver o que dá certo em cada conta.
+  - **Sem resposta:** como ele mede qual texto de story vendeu mais.
+- **A conferência do que o aluno disse:** o nora99 (a cópia 100% da "Família no céu") foi editado e entregue em 13/12 ~15h35 (`BIBLIOTECA-DE-TAKES.md`, "## nora99"). Mas não achei a hora em que foi ao ar nem os números dele (o CSV e o `METRICAS-NORA-LEIA.md` não têm o nora99). Pedir ao aluno.
+- **Para a Nora:** mais 1 relato de que o mesmo vídeo vai diferente no Insta e no Face. Bate com a nossa planilha (o Face e o Insta medidos separados).
+- **Falta dele:** quantas vezes ele replica o que deu bom e como mede o texto do story (já perguntado).
+- **Sugerido:**
+```
+faz sentido, cada rede e cada avatar com o seu publico
+e quando um da bom no insta, vc replica ele quantas vezes por dia, e por quantos dias?
+e o texto do story, vc mede pela venda do dia na appyon mesmo?
+```
