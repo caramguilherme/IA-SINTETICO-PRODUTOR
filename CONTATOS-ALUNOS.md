@@ -5567,3 +5567,93 @@ ahh entendi, 1 story por dia e 5 videos, saquei errado kkk
 a do despertador pra renovar é boa, aqui ja aconteceu de vencer e ficar sem story
 e o adesivo com "ver minha mensagem", vc sentiu diferença nos cliques quando trocou do padrao pra esse texto?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~12h15; Isadora Tolentino, a conversa inteira, colada pelo aluno; o novo são as linhas 42 a 51, de 11h46 a 12h02)
+```
+1. oi isadora, td bem? sou o guilherme do mvm
+2. vi sua primeira venda no manifestation, parabéns!!
+3. to na mesma fase aqui, com 1 venda so
+4. 2 duvidas se puder
+5. qual formato de video vc mudou?
+6. e as 2 paginas que tomaram block, como vc recuperou?
+7. Isadora Tolentino — 10:26
+oi guilherme 
+tudo joia e vc?
+8. as paginas estavam paradas, ia desistir delas. ai comecei a fazer desenho animado e melhorou todas
+9. o que eu acho que me deu block foi a automação, acho até que vou tirar sabe
+10. consegui recuperar 2
+ontem perdi um perfil que tava subindo
+11. https://www.instagram.com/sophiahartreadings?hvrq=enhrbnNrNGhxNm9y
+12. uma das páginas que vendeu depois que fiz isso
+13. no face ela tá bem indo bem tb
+14. hj saiu mais uma venda nesse formato
+15. Guilherme [MVM],  — 11:01
+td bem tb, e parabens pela 2ª venda!!
+16. desenho animado faz sentido demais, sai do padrao de avatar que todo mundo ta usando
+17. o alan falou na call de ia semana passada sobre isso
+18. e eu ja tava pensando em fazer igual, pq vi mt gente vendendo outros produtos com esse formato de vídeo
+19. o desenho é a mesma copy de venda narrada, so trocando a avatar pela animação?
+20. e vc gera ele em qual ferramenta?
+21. Isadora Tolentino — 11:02
+eu me identifiquei mais com esses pro agora, a produção é mais fácil tb
+22. eu sou uma ajustada no copy 
+mas basicamente dá pra usar o mesmo do avatar
+23. to usando claude code
+24. todos os meus tenho 4 insta e 4 face 
+tudo de manifestação agora e está saindo melhor
+25. vou melhorar esse estilo e fazer pro outro app tb
+26. vou testar a ferramenta do gustavo tb 
+pq acho interessante ter a possibilidade do avatar, mas minha preferência é para desenho
+27. qual funil vc vendeu?
+28. Guilherme [MVM],  — 11:16
+foi no manifestation tb, a 1ª e única venda saiu pelo face dia 25/11
+29. ai achei que ia, mas não foi kkkkkkk
+30. minhas views no insta nao passa de 200, e no face alguns videos da 2k, 3k
+31. mas só
+32. nao passei de 200 seguidores em nenhuma das paginas, e ja tenho 100 videos postados em cada
+33. nao sei o que ta acontecendo
+34. Guilherme [MVM],  — 11:17
+o claude code monta o video inteiro (os desenhos, a animação e a narração), ou vc gera as imagens em outra ferramenta?
+35. e a voz da narração sai de onde? eleven labs?
+36. Isadora Tolentino — 11:23
+eu tb achei que ia decolar, primeira venda final de outubro. aí foram 2 vendas por mês kkkk até eu resolver trocar o funil
+mas nisso uma conta já tinha crescido bem até 3k no insta 
+só ela
+37. depois que eu mudei ela deu uma caída e as outras melhoraram 
+pelo público mesmo e tema eu acho
+38. mas vou seguir assim
+paga melhor 
+72 reais uma venda
+39. o outro tava 36
+40. voz eleven labs ou uma ferramenta nativa que eu fiz aqui com claude 
+vou achar o nome e te mando 
+aí eu tenho voz sem pagar
+41. ele faz toda animação em código 
+música de de fundo eu mando 
+efeito sonoro ele faz tb 
+se quiser um áudio muito bom é elen labs msm
+42. Guilherme [MVM],  — 11:46
+72 por venda é bom dms, aqui foi o manifestation tb
+43. acho que o que me falta é escalar mais mesmo
+44. todo mundo tem varias contas, posta 4/5 videos por dia em cada conta
+45. eu com 1 insta e 1 face, nao to conseguindo postar nem 2 videos por dia, tem dia que nao posto nada
+46. tenho que melhorar isso pra ontem
+47. Guilherme [MVM],  — 11:48
+manda sim o nome da ferramenta de voz, quero testar aqui
+48. e o desenho é uma personagem narrando (tipo uma taróloga animada) ou são cenas ilustrando o que a voz fala?
+49. quanto tempo leva pra sair 1 video assim no claude code? e como é o consumo de tokens?
+50. gasta mto do semanal?
+51. Isadora Tolentino — 12:02
+vou reunir as informações e te passar aqui
+mas eu to conseguindo fazer até bastante, pago o plano de 110 
+deixo fazendo durante a noite
+```
+- **Enviado (11h46 a 11h48):** "acho que o que me falta é escalar mais mesmo… nao to conseguindo postar nem 2 videos por dia" e a sugestão de 11h50, com 2 perguntas a mais do aluno: o consumo de tokens e se gasta muito do limite semanal.
+- **O que tirar (relato de 1 pessoa, regra 1.9):** ela "vai reunir as informações" e manda (a voz, a personagem ou as cenas, o tempo). Faz "até bastante" no "plano de 110" e deixa o Claude fazendo os vídeos durante a noite.
+- **Para a Nora:** o animado no Claude Code cabe num plano de ~110 por mês rodando à noite, pelo relato dela. Não se sabe ainda se são R$ 110 (o Pro) ou US$ 110. Anotado no item do animado na `FILA`. A conta do aluno é a "gui · Pro" (`CLAUDE.md`, seção 6).
+- **Falta dela:** o material que ela vai mandar.
+- **Sugerido (o agradecimento e 1 pergunta):**
+```
+valeu demais, fico no aguardo, sem pressa
+esse plano de 110 é o pro do claude, em reais?
+```
