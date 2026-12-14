@@ -5661,3 +5661,68 @@ esse plano de 110 é o pro do claude, em reais?
 ```
 valeu demais, fico no aguardo, sem pressa
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~12h20; th, a continuação, colada pelo aluno; o novo são as linhas 21 a 26, de 12h04 a 12h06)
+```
+1. o de 33 minutes é aquele do portal 1111, dos 3 selos e do comenta 222 ne?
+2. vc copiou igual ou mudou alguma parte?
+3.  [MVM], 
+th [MVM],  — 11:55
+isso
+4.  [MVM], 
+th [MVM],  — 11:55
+cara fiz igual igual
+5.  [MVM], 
+Guilherme [MVM],  — 11:55
+nao usa o gmail da conta de venda no muse, de jeito nenhum
+6. th [MVM],  — 11:55
+como deu bom para mim agr to mudando algumas coisas
+7. Guilherme [MVM],  — 11:55
+o muse é da meta, entao com o mesmo email as 2 contas podem se ligar na central de contas
+8.  [MVM], 
+th [MVM],  — 11:55
+podepa
+9. Guilherme [MVM],  — 11:55
+pro muse, so os gmails novos, 1 por conta, e o gmail da venda fica so no celular onde ja ta
+10. th [MVM],  — 11:56
+é q o gmail de venda ta tanto no celular quanto no meu pc
+11. Guilherme [MVM],  — 11:56
+no celular fisico, vc roda uma conta ou vai rodar as outras tb? usa o 4g ou o wifi de casa?
+12. pq falam pra usar 1 conta por celular ne
+13. sendo fisica ou geelark
+14. parece que tem como usar mais de uma conta no celular fisico, mas precisa ser android
+15. ai da pra ter varios perfis, algo assim
+16.  [MVM], 
+th [MVM],  — 11:57
+o meu é
+17. Guilherme [MVM],  — 11:57
+lembro de uma aula falando isso
+18. th [MVM],  — 11:57
+da para usar ate 4 conta aqui no celular
+19.  [MVM], 
+th [MVM],  — 11:57
+mano wifi de casa mesmo
+20. esse celular ta ate sem chip 
+21. Guilherme [MVM],  — 12:04
+boaaa
+22. eu to fazendo igual igual tb
+23. o gmail no pc pode ficar, so nunca usa ele no muse
+24. e oq vc ta mudando agora na copy que deu bom? ainda posta a igual junto?
+25.  [MVM], 
+th [MVM],  — 12:06
+ainda no postei diferente acabei de fazer vou postar hj
+26. usei aquele pormpt do iohan do creative hub
+
+﻿
+th
+th04264
+```
+- **Enviado (12h04):** "eu to fazendo igual igual tb", o Gmail no PC só fora do Muse, e a pergunta do que ele está mudando. A parte da proxy não foi (decisão do aluno).
+- **O que tirar (relato de 1 pessoa, regra 1.9):** a versão diferente ainda não foi ao ar ("acabei de fazer vou postar hj"). Ele modelou a copy que deu certo com "aquele pormpt do iohan do creative hub" (os 3 prompts do Copy Hub, os mesmos da nossa 4b).
+- **Para a Nora:** é a mesma ordem que a gente combinou: copiar 100% até vender e depois modelar com os prompts do Iorhan (a 2.6 suspensa). Quando ele postar, o resultado da versão modelada contra a igual nos serve.
+- **Falta dele:** qual dos prompts usou (a estrutura invisível, a modelagem ou as variações) e o que mudou (o gancho, o corpo ou o CTA). E o resultado de hoje.
+- **Sugerido:**
+```
+boa, me conta como ela vai
+qual dos prompts do iorhan vc usou, o de modelar ou o de variações? e mudou o gancho, o corpo ou so o cta?
+```
