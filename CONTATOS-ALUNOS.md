@@ -4582,3 +4582,49 @@ foi no manifestation tb, a 1ª saiu pelo face dia 25/11
 o claude code monta o video inteiro (os desenhos, a animação e a narração), ou vc gera as imagens em outra ferramenta?
 e a voz da narração sai de onde?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h18; gustavintrem, a continuação, colada pelo aluno; o novo são as linhas 18 a 24, de 14/12 10h52 a 11h08)
+```
+1. boa irmão
+2. o ctrl c + ctrl v to fazendo agora, minerando os perfis
+3. vc falou que no ingles da pra copiar mas é mais sofisticado, o que muda?
+4. é que a copy precisa ser mais trabalhada, ou da mais problema copiar igual (a meta pegar)?
+5. gustavintrem [MVM],  — Ontem às 16:17
+pq mta gente copia os ganchos ent satura mais rápido
+6. espanhol tá começando a ter mta gnt fazendo tb
+7. mas se ir inovando e ir criando novos da p fazer grana
+8. Guilherme [MVM],  — Ontem às 23:43
+e como vc percebe que um gancho saturou? as views caem em quantos dias mais ou menos?
+9. e quando vc cria um novo, tira a ideia de onde?
+10. de outro nicho, do tiktok, ou vc pega um gancho que deu certo e muda o ritual/objeto?
+11. desculpa tantas perguntas irmão, to querendo entender e aprender com quem ta tendo resultados
+12. gustavintrem [MVM],  — 00:22
+mano ele satura qnd para de pegar views mesmo, as vezes eu repito ele sem mudar nd, as vezes mudo so ambiente, as vezes so roupa
+13. tlgd
+14. eu tiro ideia da mineração mesmo #manifestation
+15. as vezes mudo objeto, as vezes copio na cara dura mesmo kkkkkk
+16. da p minerar de outros apps tb man, treina seu algoritmo
+17. p aparecer esses videos
+18. Guilherme [MVM],  — 10:52
+vou treinar o algoritmo em outros apps tb
+19. por enquanto uso o insta pra minerar
+20. com a extensao do claude, que faz tudo pra mim, e anota apenas os videos fora da curva em views e engajamento
+21. e o story, que é de onde vem o clique no insta
+22. quantos vc posta por dia em cada conta?
+23. e oq vc escreve nele? so "link aqui" ou algo da leitura?
+24. gustavintrem [MVM],  — 11:08
+mano posto 5 por dia, no story ali so coloco algum bgl de urgencia, tipo, essa mensagem nao vai encontrar voce mais, algo nesse sentio tlgd, e no botao do link coloco ver minha mensagem, ou revelar minha benção
+```
+- **Enviado (10h52):** a volta sugerida, com o que o aluno acrescentou (a mineração pela extensão do Claude).
+- **O que tirar (relato de 1 pessoa, o 4º do mês na Appyon, regra 1.9):**
+  - **Quantos stories:** 5 por dia em cada conta, o mesmo número dos vídeos (3 contas × 5 vídeos; 12/12).
+  - **O texto do story:** "algum bgl de urgencia", como "essa mensagem nao vai encontrar voce mais".
+  - **O texto do adesivo de link:** personalizado, "ver minha mensagem" ou "revelar minha benção" (ele vende em espanhol).
+- **Para a Nora:** vai contra a regra de 1 story só (as aulas 46 e 64) e a favor do texto do adesivo personalizado (a aula 13, "Customize sticker text"). Ficou na `FILA` (S1): 1 story por vídeo de venda, com o adesivo personalizado. Espera o ok; a urgência do texto passa pela mesma decisão da cópia 100% (a 2.6).
+- **Falta dele (o que cabe):** se os 5 vão 1 antes de cada vídeo, e o que vai na imagem do story (a avatar ou um quadro do vídeo).
+- **Sugerido (2 perguntas):**
+```
+boa, "revelar minha benção" no botao é mt bom
+esses 5 stories vc posta 1 antes de cada video, ou todos de uma vez?
+e a imagem do story é foto da avatar ou print do proprio video?
+```
