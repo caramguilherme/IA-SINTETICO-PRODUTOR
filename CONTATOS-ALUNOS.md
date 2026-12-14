@@ -4947,3 +4947,88 @@ mais 2 que ficaram aqui, pra vc responder com calma a tarde:
 - no app vi uma aba "guia de testes", como vc decide o que testar no dia? tipo 1 copy nova e o resto repetindo a que vendeu?
 boa mudança, sem pressa!!
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h50; Isadora Tolentino, a conversa inteira, colada pelo aluno; o novo são as linhas 28 a 41, de 11h16 a 11h23)
+```
+1. oi isadora, td bem? sou o guilherme do mvm
+2. vi sua primeira venda no manifestation, parabéns!!
+3. to na mesma fase aqui, com 1 venda so
+4. 2 duvidas se puder
+5. qual formato de video vc mudou?
+6. e as 2 paginas que tomaram block, como vc recuperou?
+7. Isadora Tolentino — 10:26
+oi guilherme 
+tudo joia e vc?
+8. as paginas estavam paradas, ia desistir delas. ai comecei a fazer desenho animado e melhorou todas
+9. o que eu acho que me deu block foi a automação, acho até que vou tirar sabe
+10. consegui recuperar 2
+ontem perdi um perfil que tava subindo
+11. https://www.instagram.com/sophiahartreadings?hvrq=enhrbnNrNGhxNm9y
+12. uma das páginas que vendeu depois que fiz isso
+13. no face ela tá bem indo bem tb
+14. hj saiu mais uma venda nesse formato
+15. Guilherme [MVM],  — 11:01
+td bem tb, e parabens pela 2ª venda!!
+16. desenho animado faz sentido demais, sai do padrao de avatar que todo mundo ta usando
+17. o alan falou na call de ia semana passada sobre isso
+18. e eu ja tava pensando em fazer igual, pq vi mt gente vendendo outros produtos com esse formato de vídeo
+19. o desenho é a mesma copy de venda narrada, so trocando a avatar pela animação?
+20. e vc gera ele em qual ferramenta?
+21. Isadora Tolentino — 11:02
+eu me identifiquei mais com esses pro agora, a produção é mais fácil tb
+22. eu sou uma ajustada no copy 
+mas basicamente dá pra usar o mesmo do avatar
+23. to usando claude code
+24. todos os meus tenho 4 insta e 4 face 
+tudo de manifestação agora e está saindo melhor
+25. vou melhorar esse estilo e fazer pro outro app tb
+26. vou testar a ferramenta do gustavo tb 
+pq acho interessante ter a possibilidade do avatar, mas minha preferência é para desenho
+27. qual funil vc vendeu?
+28. Guilherme [MVM],  — 11:16
+foi no manifestation tb, a 1ª e única venda saiu pelo face dia 25/11
+29. ai achei que ia, mas não foi kkkkkkk
+30. minhas views no insta nao passa de 200, e no face alguns videos da 2k, 3k
+31. mas só
+32. nao passei de 200 seguidores em nenhuma das paginas, e ja tenho 100 videos postados em cada
+33. nao sei o que ta acontecendo
+34. Guilherme [MVM],  — 11:17
+o claude code monta o video inteiro (os desenhos, a animação e a narração), ou vc gera as imagens em outra ferramenta?
+35. e a voz da narração sai de onde? eleven labs?
+36. Isadora Tolentino — 11:23
+eu tb achei que ia decolar, primeira venda final de outubro. aí foram 2 vendas por mês kkkk até eu resolver trocar o funil
+mas nisso uma conta já tinha crescido bem até 3k no insta 
+só ela
+37. depois que eu mudei ela deu uma caída e as outras melhoraram 
+pelo público mesmo e tema eu acho
+38. mas vou seguir assim
+paga melhor 
+72 reais uma venda
+39. o outro tava 36
+40. voz eleven labs ou uma ferramenta nativa que eu fiz aqui com claude 
+vou achar o nome e te mando 
+aí eu tenho voz sem pagar
+41. ele faz toda animação em código 
+música de de fundo eu mando 
+efeito sonoro ele faz tb 
+se quiser um áudio muito bom é elen labs msm
+
+﻿
+Isadora Tolentino
+asingular
+```
+- **Enviado (11h16 a 11h17):** o funil e a 1ª venda, a situação dele (o Insta até 200 views, o Face às vezes 2 a 3 mil, menos de 200 seguidores, 100 vídeos) e as 2 perguntas sugeridas (o que o Claude Code monta; de onde sai a voz).
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **A história dela:** a 1ª venda no fim de outubro, depois "2 vendas por mês" até trocar de funil. Uma conta tinha chegado a 3 mil seguidores no Insta. Depois da troca, essa caiu e as outras melhoraram ("pelo público mesmo e tema eu acho").
+  - **O Manifestation "paga melhor":** R$ 72 por venda, contra R$ 36 do outro. Bate com a nossa: US$ 13,70 de comissão em 25/11.
+  - **O animado:** o Claude Code "faz toda animação em código" e também os efeitos sonoros; a música de fundo ela manda.
+  - **A voz:** o ElevenLabs, ou uma ferramenta "nativa" que ela fez com o Claude, "aí eu tenho voz sem pagar". Para o áudio "muito bom", o ElevenLabs. Ela vai mandar o nome.
+- **Para a Nora:** o animado inteiro sai de código, e isso eu faço aqui: as cenas, a animação e os efeitos, com a música do aluno. Sem o Muse, sem os erros de mão e de olho, e com volume. Falta a voz: o ElevenLabs é pago, e a dela é de graça. Na `FILA`, no item do animado (espera o ok; só depois da copy copiada rodar).
+- **Falta dela:** o nome da ferramenta de voz (ela vai mandar), o que a animação mostra (uma personagem ou cenas que ilustram a fala) e quanto tempo leva 1 vídeo.
+- **Sugerido (o agradecimento e 2 perguntas sobre o animado):**
+```
+72 por venda é outra coisa mesmo, aqui foi o manifestation tb
+manda sim o nome da ferramenta de voz, quero testar
+e o desenho é uma personagem narrando (tipo uma taróloga animada) ou são cenas ilustrando o que a voz fala?
+quanto tempo leva pra sair 1 video assim no claude code?
+```
