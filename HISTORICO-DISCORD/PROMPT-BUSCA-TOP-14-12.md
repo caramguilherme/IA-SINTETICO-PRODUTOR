@@ -9,7 +9,7 @@ Na busca do servidor MVM Legacy, procurar todas as mensagens de cada pessoa abai
 
 As pessoas:
 - Bruno Avelino
-- Chubs
+- Chubs (no Discord aparece como "João"; o usuário é euchub)
 - Joana
 - Dudu Moletta
 - gustavintrem

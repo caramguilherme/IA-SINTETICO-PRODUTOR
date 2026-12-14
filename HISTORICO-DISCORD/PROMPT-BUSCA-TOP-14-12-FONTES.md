@@ -27,7 +27,7 @@ trecho: Vitor Kretzer (17º), Vinicius Almeida (19º)
 fonte: HISTORICO-DISCORD/avisos-appyon_colado_13-12.md
 trecho: 1 MILHÃO DE REAIS COM APPYON :crown: 
 trecho: Parabéns @Felps, brilha irmão!
-nota: a lista inteira (23 nomes) sai destes 4 trechos, na grafia do ranking.
+nota: o Chubs no Discord é o "João", usuário euchub (o print do aluno de 14/12 ~00h55, `MATERIAIS-RANKING-MVM/chubs-discord-joao-euchub.png`: "o chub ta como joão"). A lista inteira (23 nomes) sai destes 4 trechos, na grafia do ranking.
 
 ## o que copiar
 doc: De cada mensagem, copiar: o canal (ou o post do fórum), a data, a hora, o texto inteiro, a descrição de cada imagem e anexo, os links escritos por extenso, exatamente como aparecem, e, quando ela responde alguém, a mensagem respondida (autor e texto). Não resumir as mensagens.

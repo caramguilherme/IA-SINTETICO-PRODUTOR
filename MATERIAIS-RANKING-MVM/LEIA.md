@@ -15,3 +15,6 @@ Do 4º ao 8º, com o ícone roxo da Appyon e um selo: gustavintrem (4º, 250K), 
 
 ## O ranking da Appyon no total, não só do mês (colado pelo aluno em 11/12 ~17h25: "top 30 geral appyon, nao só do mes atual")
 **O aluno: 426º de 1.721** nessa aba (o 1.421º de mais cedo era outra aba). O top 30 com nome: Bruno Avelino 6º, Chubs 9º, Joana 10º, Dudu Moletta 11º, gustavintrem 12º, Allan Mayer 13º, patryck_junior 14º, Leo nogueira 16º, Vinicius B 17º, Lucas Dusi 19º, Vitor Filgueiras 20º, Maraisa Pinheiro 21º, Canuto 22º, Paiva 24º, ana carolina alves 26º, Paula 27º, David Nunes 28º, Ane & Clécia 29º, Eric Veiga 30º (os outros aparecem como "Membro MVM", sem nome).
+
+## O Chubs no Discord (14/12/2026 ~00h55; o print do aluno: "o chub ta como joão")
+O nome que aparece é **João**, o usuário é **euchub** (`chubs-discord-joao-euchub.png`). É o "João Chubs" das dicas contra a Índia (11/12).
