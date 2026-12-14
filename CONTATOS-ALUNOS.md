@@ -6100,3 +6100,145 @@ e vc ta certa, constancia é o que mais ta me faltando
 - o desenho é uma personagem narrando (tipo uma taróloga animada) ou cenas ilustrando o que a voz fala?
 - quantos videos por dia vc posta em cada conta nesse formato?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~17h30; Caio1094, a conversa desde 14/12 08h50, colada pelo aluno; o novo são as linhas 63 a 70, de 14h44 a 15h01)
+```
+1. porra mano, 12 de março é tenso
+2. tomara que volte logo
+3. e o cta no face, vc pedia pra comentar uma palavra pra disparar dm automatica, ou era outra coisa?
+4. quantos posts por dia vc fazia nessa pagina?
+5.  [MVM], 
+Caio1094 — 08:50
+Cta era story ainda
+6.  [MVM], 
+Caio1094 — 08:50
+Tava 5
+Última semana foi pra 6
+7. Não dá pra saber oq eh sinceramente
+8. Eu não acho q seja pedir pra comentar X coisa pq eu faço isso no meu perfil profissional a anos e nunca deu nada
+9. E tem mto criador grande que faz isso
+10. Eu acho que é mais a junção de tudo, pedir pra curtir, compartilhar,
+11. Guilherme [MVM],  — 10:33
+faz sentido irmão, meio que a junção de tudo
+12. aqui no face eu ja tirei os pedidos de curtir, salvar e compartilhar faz tempo, deixo so uma pergunta no fim
+13. e no insta, essa mesma copy pedindo pra curtir e compartilhar roda normal pra vc? ou ja deu algum aviso la tb?
+14. e agora vc vai subir outra pagina ou focar no insta?
+15.  [MVM], 
+Caio1094 — 11:03
+mano la nao deu nadaaaaaaaaaa
+16.  [MVM], 
+Caio1094 — 11:03
+ah eu vou subir ne, preguiça e desanimo mas como to postando no insta o video ja fica 'prointo' ne
+17. Guilherme [MVM],  — 11:10
+boa, pelo menos o insta ta de boa
+18. e na pagina nova vc vai mudar algo? tirar o link do comentario ou os pedidos de curtir e compartilhar?
+19. ou manter do jeito que smp fez
+20. e no insta, quantos stories vc posta por dia e oq escreve neles geralmente?
+21. Caio1094 — 11:36
+mano so 1 storie mesmo q posto
+22. mas insta aind fraco, tinha dado um booom mas ai parou agora (logo agora q face desativou pqp)
+23. eu vou tirar de tudo pra pedir pra curtir e compartilhar
+24. n axo q seja de comentar ou seguir
+25. e vamos ver.
+26. Guilherme [MVM],  — 11:59
+faz sentido, vai testando assim
+27. um amigo aqui perguntou pra IA de ajuda da meta e ela disse que o problema nao é pedir pra comentar, é prometer algo em troca (tipo comenta 222 que a noticia chega)
+28. entao talvez valha pedir o comentario sem prometer nada
+29. e esse boom no insta foi com qual video? copy ou gancho diferente?
+30. no story vc escreve oq? so "link aqui" ou algo da leitura tb?
+31. vejo gente colocando um texto no story
+32. e gente que nao coloca nada, só um link
+33. no adesivo
+34.  [MVM], 
+Caio1094 — 12:01
+eu vejo quem é grande oq coloca, e vejo o dia que teve mais venda pra usar oq teve mais venda kkk
+35. seja aqui tem uma leitura
+oq vc procura ta aqui
+muita gente passa esse story mas se chegou até vc é um sinal
+seila, cada dia faço um
+fiz um word com uns 10-12 e vou analisando qual da melhor em cada perfil
+36.  [MVM], 
+Caio1094 — 12:02
+foi c mesma coisa q posto no face mas infelizmente oq dava bom no isnta n dava no face
+isso é foda pqp
+37. Guilherme [MVM],  — 12:06
+boa, o word com os textos e ir trocando é bom, vou pensar em fazer algo parecido tb
+38. e pra saber qual texto vendeu mais, vc olha a venda do dia na appyon ou os toques no link do story?
+39. Guilherme [MVM],  — 12:07
+então
+40. vc conseguiu descobrir oq sobre isso?
+41. eu ja reparei isso
+42. so que atualmente eu to pegando um video bom no insta, recente, e fazendo 100% igual
+43. ai no insta que foi aonde eu minerei, nao performa na minha conta
+44. e no face performa
+45. kkkkkk
+46.  [MVM], 
+Caio1094 — 12:08
+é assim mesmo, cada rede social tem um publico mais forte
+mas agora eu vou focar mais no insta, oq der bom la eu vou postar nos 2..
+
+pq eu tinha o face forte, ai via oq dava bom no face e refazia mais vezes
+porem o face ta perdendo mt rapido então vou focar noq der bom noinsta vou replicar mais vezes e é isso
+47.  [MVM], 
+Caio1094 — 12:09
+mas isso é normal, cada avatar se da bem com algo melhor, é minerar, testar mto e ver oq da certo em cda
+48. oq dava bom na minha 1, nao dava na 2, entao n dava pra usar mesma copy
+49. Guilherme [MVM],  — 12:18
+faz sentido, cada rede e cada avatar com o seu publico
+50. mas é meio louco isso kkkkk
+51. e quando um da bom no insta, vc replica ele quantas vezes por dia, e por quantos dias?
+52. ou até parar de dar views?
+53. e o texto do story, vc mede pela venda do dia na appyon mesmo?
+54. Guilherme [MVM],  — 12:19
+como assim? tipo a copy do parente no ceu pode dar bom no avatar homem, e nao dar bom na avatar mulher?
+55. pqp
+56. achei que essas copy tava meio que validada, independente do tipo do avatar
+57.  [MVM], 
+Caio1094 — 12:22
+Claro
+58. Não mano não eh fácil assim não
+59. Copy validada eh copy que funcionou
+60. Mas não significa que funciona com todo mundo kkk
+61. Minha avatar 2 não funciona
+62. Não vai essas do heaven
+63. Guilherme [MVM],  — 14:44
+caramba, entao copy validada é so ponto de partida mesmo kkk
+64. qual a diferença da tua avatar 1 pra 2? idade, homem/mulher, estilo?
+65. e na 2, que tipo de copy funciona no lugar das do heaven?
+66. e quantas vezes vc testou a do heaven nela ate ver que nao ia?
+67. Caio1094 — 15:01
+1 morena
+2 loira 
+
+1 era cabelo liso
+2 era cabelo curto enrolado mudei pra liso deu maid bom faz uma semana
+68.  [MVM], 
+Caio1094 — 15:01
+Mais de 20 cenários / roupas
+69.  [MVM], 
+Caio1094 — 15:01
+Na minha foi de keep your mouth
+70. Tentei de signo e não foi nad duas tb
+
+﻿
+Caio1094
+caio1094_62164
+```
+- **Enviado (14h44):** a sugestão de ~14h50, igual (a diferença entre as avatares, a copy que pega na 2, quantas vezes ele testou a "do heaven").
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **A diferença das avatares:** a 1 é morena de cabelo liso; a 2 é loira, de cabelo curto enrolado. **Ele trocou o cabelo da 2 para liso, e "deu mais bom" há uma semana.**
+  2. **A "do heaven" (a família no céu) ele testou na avatar 2 em "mais de 20 cenários / roupas"** antes de largar.
+  3. **Na avatar 2, o que pegou foi a "keep your mouth"** (o corpo A, o "Keep your mouth shut", a copy que mais se repetiu nas minerações de 16/11 a 05/12 e a do nosso controle nora98).
+  4. **A de signo não pegou em nenhuma das 2** ("Tentei de signo e não foi nad duas tb").
+- **Para a Nora (proposta; espera o ok):**
+  - **A régua dele para largar uma copy numa avatar: mais de 20 cenários e roupas.** O nora99 é a 1ª vez da "Família no céu" na Nora; 1 post não decide. Os números de 24 h do nora99 ainda não vieram.
+  - **Se a "Família no céu" não pegar na Nora, o corpo A é a alternativa que já rodou nela:** o nora98 (11/12 02h28), com o Insta em 110 views no parcial de 11/12 ~10h30 (`CLAUDE.md`, diário); os números de 24 h dele também não vieram. Mas a análise dos 15 de 14/12 vem antes (a 3.1b): se o corpo A estiver entre os 15, ele conta.
+  - **O signo:** a Nora fez cópias de signo (a "Taurus, Libra, Capricorn" ficou fora em 12/12); ele não validou em nenhuma das 2 avatares.
+  - **Mudar um traço da avatar (o cabelo) em vez de trocar a avatar inteira:** uma variável só, sem perder o rosto. Entra na `FILA`, junto da régua de troca da avatar (a proposta de 13/12).
+- **Ainda sem resposta dele:** quantas vezes por dia e por quantos dias ele repete o que deu certo; como mede o texto do story.
+- **Sugerido (sobre o processo dele):**
+```
+caraca, mais de 20 cenarios antes de largar, e eu querendo resultado com 1 kkkk
+e a troca do cabelo vc fez pq? viu algo nos numeros ou foi teste mesmo?
+e quando a keep your mouth pegou na 2, vc repetiu ela quantas vezes por dia, e por quantos dias?
+```
