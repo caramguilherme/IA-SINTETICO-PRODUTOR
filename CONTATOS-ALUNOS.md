@@ -5191,3 +5191,63 @@ o muse é da meta, entao com o mesmo email as 2 contas podem se ligar na central
 pro muse, so os gmails novos, 1 por conta, e o gmail da venda fica so no celular onde ja ta
 e no celular fisico, vc roda quantas contas? usa o 4g ou o wifi de casa?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~12h; Caio1094, a continuação, colada pelo aluno; o novo são as linhas 17 a 25, de 11h10 a 11h36)
+```
+1. porra mano, 12 de março é tenso
+2. tomara que volte logo
+3. e o cta no face, vc pedia pra comentar uma palavra pra disparar dm automatica, ou era outra coisa?
+4. quantos posts por dia vc fazia nessa pagina?
+5.  [MVM], 
+Caio1094 — 08:50
+Cta era story ainda
+6.  [MVM], 
+Caio1094 — 08:50
+Tava 5
+Última semana foi pra 6
+7. Não dá pra saber oq eh sinceramente
+8. Eu não acho q seja pedir pra comentar X coisa pq eu faço isso no meu perfil profissional a anos e nunca deu nada
+9. E tem mto criador grande que faz isso
+10. Eu acho que é mais a junção de tudo, pedir pra curtir, compartilhar,
+11. Guilherme [MVM],  — 10:33
+faz sentido irmão, meio que a junção de tudo
+12. aqui no face eu ja tirei os pedidos de curtir, salvar e compartilhar faz tempo, deixo so uma pergunta no fim
+13. e no insta, essa mesma copy pedindo pra curtir e compartilhar roda normal pra vc? ou ja deu algum aviso la tb?
+14. e agora vc vai subir outra pagina ou focar no insta?
+15.  [MVM], 
+Caio1094 — 11:03
+mano la nao deu nadaaaaaaaaaa
+16.  [MVM], 
+Caio1094 — 11:03
+ah eu vou subir ne, preguiça e desanimo mas como to postando no insta o video ja fica 'prointo' ne
+17. Guilherme [MVM],  — 11:10
+boa, pelo menos o insta ta de boa
+18. e na pagina nova vc vai mudar algo? tirar o link do comentario ou os pedidos de curtir e compartilhar?
+19. ou manter do jeito que smp fez
+20. e no insta, quantos stories vc posta por dia e oq escreve neles geralmente?
+21. Caio1094 — 11:36
+mano so 1 storie mesmo q posto
+22. mas insta aind fraco, tinha dado um booom mas ai parou agora (logo agora q face desativou pqp)
+23. eu vou tirar de tudo pra pedir pra curtir e compartilhar
+24. n axo q seja de comentar ou seguir
+25. e vamos ver.
+
+﻿
+Caio1094
+caio1094_62164
+```
+- **Enviado (11h10):** a Página nova (se muda o link no comentário ou os pedidos) e os stories no Insta (quantos e o texto).
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **O story:** só 1 por dia no Insta. O texto ele não disse.
+  - **O Insta:** "tinha dado um booom mas ai parou agora".
+  - **A Página nova:** ele vai tirar os pedidos de curtir e de compartilhar e manter os de comentar e seguir ("n axo q seja de comentar ou seguir").
+- **Para a Nora:** nada muda. No Face, a Nora já vai só com a pergunta de escolha (a 4.1). É mais 1 relato que separa o pedido de comentar do de compartilhar; o Maycon ouviu da IA da Meta que o problema é prometer algo em troca da ação (`CONTATOS`, 14/12).
+- **Falta dele:** o que escreve no story e o que deu o "boom" no Insta (a copy, o gancho).
+- **Sugerido (sem citar o nome do Maycon: "um amigo"):**
+```
+faz sentido, vai testando assim
+um amigo aqui perguntou pra ia de ajuda da meta e ela disse que o problema nao é pedir pra comentar, é prometer algo em troca (tipo comenta 222 que a noticia chega)
+entao talvez valha pedir o comentario sem prometer nada
+e esse boom no insta foi com qual video? copy ou gancho diferente?
+e no story vc escreve oq? so "link aqui" ou algo da leitura?
+```
