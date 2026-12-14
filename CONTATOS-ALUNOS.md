@@ -5786,3 +5786,9 @@ faz sentido, cada rede e cada avatar com o seu publico
 e quando um da bom no insta, vc replica ele quantas vezes por dia, e por quantos dias?
 e o texto do story, vc mede pela venda do dia na appyon mesmo?
 ```
+- **Refeito (14/12 ~12h25; o aluno: "eu nao entendi mto bem o que ele falou aqui… queria entender melhor, colher mais infos / nao respondi ele ainda com sua sugestao anterior"):** a minha leitura das linhas 22 e 23: ele tinha 2 contas (a "minha 1" e a "2"), e a copy que vendia numa não vendia na outra. Então ele não podia repetir a mesma copy nas 2: cada conta precisou da sua, achada testando. O que não ficou claro: se as 2 tinham avatares diferentes (a idade, homem ou mulher), se eram 2 Páginas do Face ou um Face e um Insta, e o que pegava em cada uma. A sugestão anterior sai, e esta fica no lugar (o replicar e o texto do story ficam para a próxima volta):
+```
+pera, deixa eu entender essa da conta 1 e 2
+eram avatares diferentes? tipo uma mais nova e uma mais velha, ou homem e mulher?
+e oq dava bom na 1 e nao dava na 2, era a copy toda ou so o gancho? que tipo de copy pegava em cada uma?
+```
