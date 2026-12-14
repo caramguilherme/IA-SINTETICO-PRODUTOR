@@ -6242,3 +6242,41 @@ caraca, mais de 20 cenarios antes de largar, e eu querendo resultado com 1 kkkk
 e a troca do cabelo vc fez pq? viu algo nos numeros ou foi teste mesmo?
 e quando a keep your mouth pegou na 2, vc repetiu ela quantas vezes por dia, e por quantos dias?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~17h35; Ane & Clécia, a continuação, colada pelo aluno; o novo são as linhas 4 a 13, de 17h16 a 17h21)
+```
+1. Gosto de colocar print dos cenarios que meus avatares estão pra que tanto eu quanto o claude possa entender quais cenários funcionam melhor em cada avatar.
+2. Lembrando que isso é o jeito que trabalho melhor hoje, e cada um tem seu estilo de trabalhar.. No começo dá pra simplesmente focar em testar e testar vários avatares e contas, mas com a organizaçao fica mais fácil saber onde está errando.
+3. E aqui só usamos link nos stories mesmo e um destaque no perfil, nada de link na bio e nada de automaçao de resposta no direct
+4. Guilherme [MVM],  — 17:16
+valeu demais pela explicaçao e pelos prints, ficou mt claro
+5. genial demais kkkkk to muito em choque com tanta organização de vcs
+6. ja quero fazer igual
+7. vou montar o meu nesse modelo
+8. e faz sentido sobre ter mais contas, todo mundo que conversei falou isso, 1 conta é pouco pra testar, vou subir mais
+9. 2 duvidas rapidas sobre a tabela
+10. 1- vc posta a mesma copy nas 3 avatares no mesmo dia? (vi as colunas avatar 1, 2 e 3)
+11. 2- antes de sair venda, qual numero te diz que a copy ganhou? comentario por view, % de nao seguidor ou views mesmo?
+12. Ane & Clécia [MVM],  — 17:20
+sim, por exemplo copy 01 ingles vai nas tres avatares americanas, a copy 02 ingles tambem.. Sempre olho se deu pelo menos acima de 100 comentarios, se deu é pq dá pra melhorar ainda mais até viralizar, mas nesses dias eu estou mais usando copys virais mesmo do que testando copys novas..
+13.  [MVM], 
+Ane & Clécia [MVM],  — 17:21
+kkkkk o Claude faz tudo, basta ter uma pequena  idéia do que quer.
+```
+- **Enviado (17h16):** a sugestão de ~17h15, com 2 linhas do aluno ("genial demais… to muito em choque com tanta organização de vcs / ja quero fazer igual").
+- **O que ela respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **A mesma copy vai nas 3 avatares americanas no mesmo dia** ("copy 01 ingles vai nas tres avatares americanas, a copy 02 ingles tambem").
+  2. **O sinal antes da venda: 100 comentários ou mais.** "Sempre olho se deu pelo menos acima de 100 comentarios, se deu é pq dá pra melhorar ainda mais até viralizar."
+  3. **Hoje ela usa mais as copies virais do que copies novas** ("nesses dias eu estou mais usando copys virais mesmo do que testando copys novas"). É o mesmo caminho da Nora (a 3.1b e a 2.6 suspensa).
+  4. "o Claude faz tudo, basta ter uma pequena idéia do que quer."
+- **Para a Nora (propostas; no `PENDENCIAS-DO-ALUNO.md`, "Para mandar quando você pedir"):**
+  - **A régua dos 100 comentários** entra na leitura de 24 h, junto dos comentários por view e da % de não seguidores (o item 2). O comentário é o número que ela olha primeiro; na Nora, ele sai do CSV (a coluna `comentarios`).
+  - **A mesma copy em várias avatares no mesmo dia** confirma o item 4 (mais contas): cada copy é testada em mais de uma avatar, e a coluna de cada avatar mostra em qual ela pega.
+- **Falta dela (sobre o processo):** o que ela melhora primeiro quando uma copy passa de 100 comentários e não viraliza.
+- **Sugerido (o agradecimento e 1 pergunta; ela está de mudança):**
+```
+faz todo sentido, a mesma copy nas 3 ja mostra qual avatar pega
+e a regua dos 100 comentarios vou usar aqui
+quando passa dos 100 e nao viraliza, oq vc mexe primeiro? o gancho, o cenario ou a copy?
+valeu demais mesmo, boa mudança!!
+```

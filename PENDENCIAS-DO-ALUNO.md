@@ -7,9 +7,9 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 ## Para mandar quando você pedir (14/12/2026 ~17h20; o aluno: "coloca na lista de pendencias, pra dps vc me mandar quando eu pedir")
 **As propostas da conversa da Ane & Clécia (14/12 14h32; `CONTATOS-ALUNOS.md`, 14/12 ~17h15, e `MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/LEIA.md`). O que muda na Nora; esperam o seu ok:**
 1. **O HC da Nora seguiria o modelo do cartão dela:** cada dia com as suas copies; cada copy com de onde veio e o que foi ajustado, o tipo de teste (o quê e com qual avatar), o que olhar, o que vai na tela, a tabela de números por avatar e a copy em português e a em inglês (a `FILA`, o HC da Nora).
-2. **A % de não seguidores e os comentários por view entrariam na leitura de 24 h** (o CSV já tem views, comentários e follows; a % de não seguidores vem do print do Insights).
+2. **A % de não seguidores e os comentários por view entrariam na leitura de 24 h** (o CSV já tem views, comentários e follows; a % de não seguidores vem do print do Insights). **E a régua dela (14/12 17h20): "Sempre olho se deu pelo menos acima de 100 comentarios, se deu é pq dá pra melhorar ainda mais até viralizar."**
 3. **A mineração também leria os posts salvos e a #manifestation, além da lista de perfis:** você salva pelo celular, no Insta de mineração, os vídeos que vê ao longo do dia; o prompt da extensão lê os salvos e a hashtag e passa todos pela régua v3 (a `FILA`; a ideia também é do gustavintrem).
-4. **Subir mais contas:** a proposta de 13/12 (`COMUNIDADE-E-ESTRATEGIA.md`, 13/12 ~02h19) continua esperando a sua decisão. A Ane & Clécia é a 7ª a dizer isso ("pelo menos 3 contas… 1 conta é muito pouco pra testar").
+4. **Subir mais contas:** a proposta de 13/12 (`COMUNIDADE-E-ESTRATEGIA.md`, 13/12 ~02h19) continua esperando a sua decisão. A Ane & Clécia é a 7ª a dizer isso ("pelo menos 3 contas… 1 conta é muito pouco pra testar"). E ela põe a mesma copy nas 3 avatares americanas no mesmo dia (17h20), para ver em qual pega.
 
 ## Agora (13/12/2026 12h42, domingo; o bloco de 11/12 logo abaixo)
 - **14/12 às 20h, a call do GS Focus Hub (o acesso).** Antes, decidir como criar as ~20 contas do Muse que o Gustavo pede (o cuidado da rede de contas depois da queda de 13/12: `COMUNIDADE`, 13/12 ~23h45).
