@@ -6318,3 +6318,41 @@ valeu demais thales, ajudou mt
 essa conta nova é insta ou face?
 e o do alho no copo, tem hook visual antes da avatar falar ou ela ja começa falando? vc modelou de qual perfil, lembra?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~17h45; gustavintrem, a continuação, colada pelo aluno; o novo são as linhas 5 a 16, de 12h02 a 14h58)
+```
+1. boaaa
+2. oloco irmão, 5 storys por conta? pq tantos storys assim? kkkk
+3. achei que 1 por dia, em cada conta, tava bom
+4. esses 5 storys vc posta 1 antes de cada video, ou todos de uma vez?
+5. gustavintrem [MVM],  — 12:02
+anao, story so um po
+6. por dia
+7. td dia tenho despertador p renovar o story
+8. nas conta plus eh 2 dia de story
+9. Guilherme [MVM],  — 12:10
+ahh entendi, 1 story por dia e 5 videos
+10. tinha entendido errado
+11. a do despertador pra renovar é boa, aqui ja aconteceu de vencer e ficar sem story
+12. e o adesivo com "ver minha mensagem", vc sentiu diferença nos cliques quando trocou do padrao pra esse texto?
+13. gustavintrem [MVM],  — 14:57
+com ctz man, n pode deixar o padrao n
+14. pq mostra o link
+15. tem q ser qqr outra coisa escrita
+16.  [MVM], 
+gustavintrem [MVM],  — 14:58
+n pode acontecer nunca kkk
+```
+- **Enviado (12h10):** "ahh entendi, 1 story por dia e 5 videos / tinha entendido errado…" e a pergunta do adesivo.
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **1 story só por dia** (os 5 eram vídeos; erro de leitura meu, corrigido na conversa anterior); "td dia tenho despertador p renovar o story".
+  2. **"nas conta plus eh 2 dia de story"** (uma conta "plus" em que o story dura 2 dias; ele não disse o que é: não achei "conta plus" nos nossos arquivos).
+  3. **O adesivo de link nunca com o texto padrão,** "pq mostra o link… tem q ser qqr outra coisa escrita… n pode acontecer nunca". O que ele escreve: "ver minha mensagem" ou "revelar minha benção" (14/12 11h08).
+- **Para a Nora:** já é a regra (a 6.3: "adesivo com texto próprio"; a 6.4: eu lembro de repostar antes de vencer). Confirma as 2. O alarme diário é o que o aluno faz do lado dele.
+- **Falta dele (sobre o processo):** o que é a "conta plus" e se vale.
+- **Sugerido:**
+```
+faz sentido, o link aparecendo espanta mesmo
+aqui ja uso texto no adesivo, ainda bem kkk
+essa conta plus é a assinatura do insta? vale a pena pagar pelo story de 2 dias?
+```
