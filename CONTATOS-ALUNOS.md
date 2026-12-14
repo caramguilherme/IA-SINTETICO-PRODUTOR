@@ -3631,3 +3631,24 @@ magina
 ```
 livia, uma rapidinha: vc ta no manifestation? desde o dia 11 o link ta alternando entre o tarot e um de numerologia, vc mudou algo na copy ou no story por causa disso?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~00h; gustavintrem, a continuação da conversa salva em 13/12 ~01h53 (até a linha 33 igual); colada pelo aluno, o texto novo)
+```
+34. Guilherme [MVM],  — 01:54
+boa irmão
+35. o ctrl c + ctrl v to fazendo agora, minerando os perfis
+36. vc falou que no ingles da pra copiar mas é mais sofisticado, o que muda?
+37. é que a copy precisa ser mais trabalhada, ou da mais problema copiar igual (a meta pegar)?
+38. gustavintrem [MVM],  — 16:17
+pq mta gente copia os ganchos ent satura mais rápido
+39. espanhol tá começando a ter mta gnt fazendo tb
+40. mas se ir inovando e ir criando novos da p fazer grana
+```
+- **O que tirar (relato de 1 pessoa, regra 1.9):** o "mais sofisticado" do inglês não é a Meta pegar a cópia: é que **muita gente copia os mesmos ganchos e eles saturam mais rápido**; o espanhol vai pelo mesmo caminho; quem inova e cria ganchos novos ganha. Bate com a Joana (adaptar, os pré-ganchos novos) e com o Vitor ("replico até saturar", 3 a 4 dias). Para a Nora: o 100% igual da 2.6 segue (é o que destrava), mas um gancho copiado tem vida curta; o K5 da `FILA` (vários ganchos no mesmo corpo) é o caminho quando ele cansar.
+- **Falta dele:** como percebe que um gancho saturou; de onde tira os ganchos novos.
+- **Sugerido (2 perguntas, as 2 sobre o que ele acabou de falar):**
+```
+faz sentido, se todo mundo copia o mesmo gancho o publico ja viu
+e como vc percebe que um gancho saturou? as views caem em quantos dias mais ou menos?
+e quando vc cria um novo, tira a ideia de onde? de outro nicho, do tiktok, ou vc pega um gancho que deu certo e muda o ritual/objeto?
+```
