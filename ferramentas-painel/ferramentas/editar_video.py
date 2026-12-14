@@ -232,14 +232,31 @@ def achar_corte(arq):
     sys.exit('sons: não achei o corte do pré-gancho; ponha "pico_em" em segundos no spec')
 
 
+def riser_da_copia_limpo(arq):
+    """Regra 12.4a (exceção de 14/12/2026, o aluno: "sim" a "Libero o riser do vídeo copiado nas cópias 100%?"): na cópia 100% de um
+    vídeo da mineração, entra o riser recortado do próprio vídeo copiado, só se a galeria o marca "limpo" (10 dB ou mais acima do fundo)."""
+    if not arq.replace('\\', '/').startswith('galeria-mineracao/'):
+        return False
+    nome = os.path.basename(arq)
+    gal = os.path.join(SONS_DIR, 'galeria-mineracao', 'GALERIA.md')
+    if not os.path.exists(gal):
+        return False
+    for linha in open(gal, encoding='utf-8'):
+        if linha.startswith(f'| `{nome}`'):
+            col = [c.strip() for c in linha.split('|')]
+            return len(col) > 6 and col[6].startswith('limpo')
+    return False
+
+
 def filtros_sons(sp, idx0):
     """Entradas e filtros do ffmpeg para misturar os efeitos ao áudio do montado (entrada 0)."""
     corte = sp.get('corte'); ins, fs, labs, rel = [], [], [], []  # "corte" na spec: o segundo exato (quando o pré-gancho tem um corte interno, como o tsunami A+B)
     ref = None
     for j, s in enumerate(sp['sons']):
         arq, db_pad = SONS[s['som']] if s.get('som') in SONS else (s['arquivo'], -10)
-        if 'riser' in arq.lower() and '(aluno)' not in arq:
-            sys.exit(f'regra 12.4a: o riser {arq} não é um dos 2 do aluno (riser sound effect e Riser Metallic): troque na spec')
+        if 'riser' in arq.lower() and '(aluno)' not in arq and not riser_da_copia_limpo(arq):
+            sys.exit(f'regra 12.4a: o riser {arq} não é um dos 2 do aluno (riser sound effect e Riser Metallic) nem o riser do vídeo copiado '
+                     'marcado "limpo" na galeria da mineração: troque na spec')
         arq = arq if os.path.isabs(arq) else os.path.join(SONS_DIR, arq)
         pe = s['pico_em']
         if isinstance(pe, str) and pe.startswith('corte'):  # "corte" ou "corte-0.08" (antes do corte)
