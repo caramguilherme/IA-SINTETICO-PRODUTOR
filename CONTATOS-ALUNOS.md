@@ -4464,3 +4464,70 @@ boa, pelo menos o insta ta de boa
 e na pagina nova vc vai mudar algo? tirar o link do comentario ou os pedidos de curtir e compartilhar?
 e no insta, quantos stories vc posta por dia e oq escreve neles?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h12; th, a continuação, colada pelo aluno; o novo são as linhas 21 a 32, de 14/12 11h03 a 11h05)
+```
+1. vou assistir
+2. preciso ver o video de muse tmb
+3. google flow ta cara demaiss
+4. Guilherme [MVM],  — 10:57
+o do muse que vale é o do gustavo de 07/12
+5. e hj 20h tem a call do gustavo liberando a ferramenta dele (gs focus hub), ele pediu pra ja ir criando umas 20 contas no muse
+6. vc fez o role pra conseguir a ferramenta?
+7. de postar o story ate ontem
+8. th [MVM],  — 10:57
+então
+9. Guilherme [MVM],  — 10:57
+acho que resolve esse problema do flow caro
+10. e as contas novas, ja começou o aquecimento copiando a soma chhaya? como tao as views dos primeiros?
+11. th [MVM],  — 10:57
+postar ey postei
+12. mas n peguie conta muse
+13.  [MVM], 
+th [MVM],  — 10:57
+ainda n
+14. meus videos começaram a engrenar na conta la
+15. do nada
+16. antes de mudar o avatar
+17. os 3 ultimos videos deram a cima de 1k e maioria USA
+18. agora to replicando a copy
+19. mudando ambiete e cor de roupa
+20. como faz para ter 20 conta de muse
+21. Guilherme [MVM],  — 11:03
+boa mano, 3 acima de 1k e maioria eua é bom dms, parabens
+22. aqui os meus no insta fica em 120 views, toma no cu kkkk
+23. nao engrena
+24. mas tb eu to postando mt pouco mano, papo de 1 a 2 videos por dia
+25. teve dia que nao postei nd
+26. acho que falta constancia, pra conta começar a engrenar (nao sei se isso ajuda ou nao)
+27.  [MVM], 
+Guilherme [MVM],  — 11:04
+o que vc mudou antes de engrenar? copy nova, horario, gancho? e quantos videos tinha postado ate ali?
+28.  [MVM], 
+Guilherme [MVM],  — 11:05
+vou puxar aqui o passo a passo e te mando, guenta ai
+29. th [MVM],  — 11:05
+cara uma coisa que percebi das redes socias é que varia muito de conta para conta mas a constancia é um fator mega importante, ajude a entender que vc e um criador serio
+30. eu tava postando de 2 a 3 tbm
+31. esses que pegaram acima de 1k postei das 17h em diante
+32. deu boa
+```
+- **Enviado (11h03 a 11h05):** palavras do próprio aluno (os 120 views, a falta de constância), a pergunta sugerida do que mudou e a promessa do passo a passo das contas do Muse.
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **O que fez engrenar, para ele:** a constância ("ajuda a entender que vc é um criador sério"). Ele postava de 2 a 3 por dia, e os 3 acima de 1 mil, com a maioria dos EUA, foram postados "das 17h em diante".
+  - **O horário:** é o 2º relato das 17h. O Marcelo (12/12) ouviu de quem fez 50 mil para postar às 17h, "pq os iraniano tao dormindo". Ficou na `FILA` (H1).
+- **Para a Nora:** o aluno mesmo disse que posta 1 a 2 por dia e que teve dia sem nada. A constância e o horário das 17h entram como proposta (a H1 da `FILA`); nada muda sem o ok.
+- **O que falta mandar:** o passo a passo das contas do Muse, que o aluno prometeu (o texto abaixo, tirado da entrada de ~10h50).
+- **Sugerido (2 mensagens: o passo a passo prometido e a volta, com 2 perguntas):**
+```
+pra criar as contas do muse:
+gmail sem numero: pelo app do youtube > foto do perfil > contas > + > criar conta > uso pessoal, e no telefone toca em "pular" (tem o post do adonias no forum, no iphone funciona melhor)
+no muse, se cair na lista de espera: vpn no canada, depois troca pra eua e da ctrl+f5 (ta no post "muse criar conta" do forum, la tb tem codigo de convite)
+o gustavo falou que pode ser no mesmo navegador sem antidetect por enquanto
+so nao cria no navegador do teu insta/face de venda, pq aqui a conta do muse apareceu na central de contas da meta
+```
+```
+faz sentido, constancia aqui ta zero kkk
+esse 17h é horario de brasilia ne?
+e esses 3 que pegaram eram a mesma copy, copiada de algum viral?
+```
