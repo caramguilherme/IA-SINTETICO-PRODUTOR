@@ -3004,7 +3004,7 @@ O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergu
 1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35), ao BH Scale (13/12 ~01h26), à Lívia (13/12 ~01h38), ao Vitor Kretzer (~01h40) e ao gustavintrem (~01h53: ele disse que no inglês copiar "eh mais sofisticado um pouco").**
 2. ~~**O funil alternando**~~ **FECHADO (13/12 ~23h45; o aluno: "acho que nao precisa perguntar isso, se liga nos posts do canal avisos apyon"):** o Gustavo, #avisos-appyon 13/12 21h36: "temos 2 funis rodando simultaneamente, ambos com conversão MUITO BOA… os dois tem o mesmo contexto, então a copy que funciona para um, irá funcionar para o outro"; a call e o briefing com as VSLs "em breve" (`HISTORICO-DISCORD/avisos-appyon_colado_13-12.md`). Não perguntar mais.
 3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~01h28) e ao Caio1094 (~01h39).** **O Caio respondeu (13/12 15h42): "Eu já tinha tirado ameaça e tal pq não curtia"; a Página dele caiu mesmo assim (engajamento não autêntico).**
-4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) ao BH Scale (13/12 ~01h26) e ao Maycon (~01h48).** **O Caio (14/12 08h50): "Cta era story ainda"; de 5 a 6 posts por dia; a Página caiu mesmo assim, e ele acha que foi "a junção de tudo, pedir pra curtir, compartilhar".**
+4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) ao BH Scale (13/12 ~01h26) e ao Maycon (~01h48).** **O Caio (14/12 08h50): "Cta era story ainda"; de 5 a 6 posts por dia; a Página caiu mesmo assim, e ele acha que foi "a junção de tudo, pedir pra curtir, compartilhar".** **O Maycon (14/12 08h40): ainda pede a palavra para a DM, e vai testar sem prometer nada; a IA de ajuda da Meta lhe disse que "o problema não é pedir pra comentar e sim prometer algo em troca".**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
 7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); ~~quantos vídeos o Allan dá a uma avatar antes de trocar~~ (respondido em 13/12 16h06: "depende muito das views… se tiver 'quase engrenando' eu insisto, se não, nem", sem número; o Maycon já disse: 10, abaixo de 200).
@@ -3901,4 +3901,77 @@ faz sentido mano, a junção de tudo
 aqui no face eu ja tirei os pedidos de curtir, salvar e compartilhar faz tempo, deixo so uma pergunta no fim
 e no insta, essa mesma copy pedindo pra curtir e compartilhar roda normal pra vc? ou ja deu algum aviso la tb?
 e agora vc vai subir outra pagina ou focar no insta?
+```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~10h35; Maycon Douglas, a conversa inteira desde 11/12, colada pelo aluno; o novo são as linhas 26 a 31, de 13/12 01h52 a 14/12 08h40)
+```
+1. fala maycon, tudo certo? sou o guilherme do mvm
+2. vi teu aviso no chat sobre o rotulo de ia no face
+3. aqui tive aviso parecido dia 09/12 num video sem o rotulo, e desde entao a pagina trava em menos de 100 views, mesmo com tudo marcado agora
+4. na recomendação da pagina ta só "recomendável", sem aquele aviso que apareceu no teu print
+5. quando vc rotulou, as paginas voltaram a entregar? em quantos dias?
+6. Maycon Douglas — 11/12/2026 13:19
+Fala mano! então até o momento ta entregando normal não viralizei depois disso pq foi ontem que fiz essa alteração, mas uma delas que postei hj de manha já passou das 700views então acredito que entregue normal.
+7. mas mano aqui quando fica muito tempo pegando isso de views eu troco avatar ou formato não insisto muito no avatar, já aconteceu de uma conta ta com 20 a 50 views, e eu trocar o avatar e a conta destravar. faz o teste talvez seja seu avatar.
+8. Guilherme [MVM],  — 11/12/2026 16:51
+boa, 700 ja é outro patamar
+9. quando vc troca o avatar, cria uma pagina nova pra ele ou troca na mesma?
+10. e quantos videos vc da pro avatar antes de decidir trocar?
+11. e outra, tua avatar que mais vende é como?
+12. homem ou mulher, mais ou menos que idade, e o estilo (realista de celular, roupa, cenario)?
+13.  [MVM], 
+Maycon Douglas — 11/12/2026 20:35
+Não descarto conta até testar mais formatos e avatar geralmente é 10 videos se continuar abaixo dos 200 descarto o avatar e faço novos testes.
+14.  [MVM], 
+Maycon Douglas — 11/12/2026 20:41
+Já vendi bem com avatar mulher, homen, velha, nao tem um estilo de avatar específico que vende bem vc precisa testar a sua conta, aqui a maioria das minhas conta um avatar é muito diferente um do outro e a roupa é a coisa que eu menos me importo só vou me importar se viralizou ai eu vou fazendo testes de cenário e roupa pra ver se consigo escalar mais com aquele video
+15. É só vc perceber pelos afiliados que roda no insta ou face um avatar diferente do outro
+16. Guilherme [MVM],  — 12/12/2026 09:10
+faz sentido mano, 10 videos e a regua das 200 views
+17. vou me basear nisso
+18. quando um video viraliza, como vc escala ele?
+19. repete a mesma copy em outro cenario/roupa no mesmo dia, ou nos dias seguintes?
+20. e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta ou outros, mais curtos?
+21. desculpa tanta pergunta irmão, mas quero aprender e entender com quem ta tendo resultados pra conseguir destravar aqui
+22.  [MVM], 
+Maycon Douglas — 12/12/2026 22:07
+Mano, eu replico a mesma copy 1 vez por dia e todo dia com algumas variações de hook
+23.  [MVM], 
+Maycon Douglas — 12/12/2026 22:07
+Sim mesma copy mudando cenário roupa etc…
+24.  [MVM], 
+Maycon Douglas — 12/12/2026 22:09
+Mano só mudo CTA pra engajamento
+25.  [MVM], 
+Maycon Douglas — 12/12/2026 22:11
+Mano melhor coisa que vc faz é não ficar preso a um avatar, aqui avatar nao deu certo já parto pra outro
+26. Guilherme [MVM],  — Ontem às 01:52
+entendi mano, mesma copy todo dia mudando hook, cenario e roupa, e sem se apegar ao avatar
+27. vou fazer isso aqui
+28. lembro de vc falando no chat lá atras que 80% das tuas vendas vinham da dm automatica no face
+29. depois dessas suspensões por engajamento nao autentico, vc ainda pede pra comentar palavra pra disparar a dm, ou mudou?
+30.  [MVM], 
+Maycon Douglas — 08:37
+mesma copy sem mudar nada, ai os outros posts do dia vou variando hook etc... 
+31.  [MVM], 
+Maycon Douglas — 08:40
+ainda peço mano mas vou começar a testar não prometer nada se a pessoa comentar pq conversei com chat de ajuda da meta IA e mandei a copy, e a resposta da IA foi que minhas copy e de todo mundo no geral, prometem algo se a pessoa ter alguma atitude seja ela comentar, curtir, seguir etc... o problema não é pedir pra comentar e sim prometer algo em troca.
+```
+- **Enviado (13/12 01h52):** a volta sugerida de ~01h48, com "entendi mano" no lugar de "saquei mano".
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **Como ele repete o viral:** todo dia, 1 post com a mesma copy "sem mudar nada"; os outros posts do dia variam o gancho.
+  - **A DM automática:** ele ainda pede a palavra para disparar, mas vai testar não prometer nada a quem comentar.
+  - **O que o chat de ajuda da Meta (a IA) disse a ele:** "o problema não é pedir pra comentar e sim prometer algo em troca" (comentar, curtir ou seguir em troca de algo). Bate com o Caio ("a junção de tudo, pedir pra curtir, compartilhar") e com a nossa 4.1 no Face (a pergunta de escolha, sem nada em troca).
+- **Para a Nora:**
+  - **No Face, nada muda:** o nora99-FACE pede a escolha ("money, love, peace or luck") sem prometer nada por ela.
+  - **No Insta, o risco fica anotado para a decisão do aluno** (a cópia 100%, a 2.6): o nora99 do Insta tem o que a IA da Meta apontou. São o T11 ("Leaving this video without sharing it… you'll lose all of these blessings") e os selos do T22 ao T24 (curtir, salvar, compartilhar e comentar 222 em troca da bênção).
+- **Fechado dele:** o item 4 das PERGUNTAS EM ABERTO (ele ainda pede a palavra e vai testar sem a promessa).
+- **Falta dele (o que cabe, pelo que ele contou):** quantos posts por dia e quantas Páginas; e como é a DM automática, que é a pendência "a DM automática do Face (depois)" da Nora.
+- **Sugerido (2 perguntas):**
+```
+boa mano, isso da ia da meta faz mt sentido, bate com o que vi de quem caiu
+aqui no face eu so pergunto oq a pessoa ta buscando (dinheiro, amor, paz), sem prometer nada, e o link fica no 1º comentario
+me conta depois como foi o teste sem prometer
+e na dm automatica, a 1ª msg ja vai com o link ou vc manda uma pergunta antes?
+quantos posts por dia vc faz em cada pagina hj?
 ```
