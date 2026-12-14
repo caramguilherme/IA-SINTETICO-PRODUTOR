@@ -5960,3 +5960,143 @@ e faz sentido o das contas, todo mundo que conversei falou isso, 1 conta é pouc
 - antes de sair venda, qual numero te diz que a copy ganhou? comentario por view, % de nao seguidor ou views mesmo?
 boa mudança ai!!
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~17h25; Isadora Tolentino, a conversa inteira, colada pelo aluno; o novo são as linhas 52 a 59, de 12h13 a 15h20)
+```
+1. oi isadora, td bem? sou o guilherme do mvm
+2. vi sua primeira venda no manifestation, parabéns!!
+3. to na mesma fase aqui, com 1 venda so
+4. 2 duvidas se puder
+5. qual formato de video vc mudou?
+6. e as 2 paginas que tomaram block, como vc recuperou?
+7. Isadora Tolentino — 10:26
+oi guilherme 
+tudo joia e vc?
+8. as paginas estavam paradas, ia desistir delas. ai comecei a fazer desenho animado e melhorou todas
+9. o que eu acho que me deu block foi a automação, acho até que vou tirar sabe
+10. consegui recuperar 2
+ontem perdi um perfil que tava subindo
+11. https://www.instagram.com/sophiahartreadings?hvrq=enhrbnNrNGhxNm9y
+12. uma das páginas que vendeu depois que fiz isso
+13. no face ela tá bem indo bem tb
+14. hj saiu mais uma venda nesse formato
+15. Guilherme [MVM],  — 11:01
+td bem tb, e parabens pela 2ª venda!!
+16. desenho animado faz sentido demais, sai do padrao de avatar que todo mundo ta usando
+17. o alan falou na call de ia semana passada sobre isso
+18. e eu ja tava pensando em fazer igual, pq vi mt gente vendendo outros produtos com esse formato de vídeo
+19. o desenho é a mesma copy de venda narrada, so trocando a avatar pela animação?
+20. e vc gera ele em qual ferramenta?
+21. Isadora Tolentino — 11:02
+eu me identifiquei mais com esses pro agora, a produção é mais fácil tb
+22. eu sou uma ajustada no copy 
+mas basicamente dá pra usar o mesmo do avatar
+23. to usando claude code
+24. todos os meus tenho 4 insta e 4 face 
+tudo de manifestação agora e está saindo melhor
+25. vou melhorar esse estilo e fazer pro outro app tb
+26. vou testar a ferramenta do gustavo tb 
+pq acho interessante ter a possibilidade do avatar, mas minha preferência é para desenho
+27. qual funil vc vendeu?
+28. Guilherme [MVM],  — 11:16
+foi no manifestation tb, a 1ª e única venda saiu pelo face dia 25/11
+29. ai achei que ia, mas não foi kkkkkkk
+30. minhas views no insta nao passa de 200, e no face alguns videos da 2k, 3k
+31. mas só
+32. nao passei de 200 seguidores em nenhuma das paginas, e ja tenho 100 videos postados em cada
+33. nao sei o que ta acontecendo
+34. Guilherme [MVM],  — 11:17
+o claude code monta o video inteiro (os desenhos, a animação e a narração), ou vc gera as imagens em outra ferramenta?
+35. e a voz da narração sai de onde? eleven labs?
+36. Isadora Tolentino — 11:23
+eu tb achei que ia decolar, primeira venda final de outubro. aí foram 2 vendas por mês kkkk até eu resolver trocar o funil
+mas nisso uma conta já tinha crescido bem até 3k no insta 
+só ela
+37. depois que eu mudei ela deu uma caída e as outras melhoraram 
+pelo público mesmo e tema eu acho
+38. mas vou seguir assim
+paga melhor 
+72 reais uma venda
+39. o outro tava 36
+40. voz eleven labs ou uma ferramenta nativa que eu fiz aqui com claude 
+vou achar o nome e te mando 
+aí eu tenho voz sem pagar
+41. ele faz toda animação em código 
+música de de fundo eu mando 
+efeito sonoro ele faz tb 
+se quiser um áudio muito bom é elen labs msm
+42. Guilherme [MVM],  — 11:46
+72 por venda é bom dms, aqui foi o manifestation tb
+43. acho que o que me falta é escalar mais mesmo
+44. todo mundo tem varias contas, posta 4/5 videos por dia em cada conta
+45. eu com 1 insta e 1 face, nao to conseguindo postar nem 2 videos por dia, tem dia que nao posto nada
+46. tenho que melhorar isso pra ontem
+47. Guilherme [MVM],  — 11:48
+manda sim o nome da ferramenta de voz, quero testar aqui
+48. e o desenho é uma personagem narrando (tipo uma taróloga animada) ou são cenas ilustrando o que a voz fala?
+49. quanto tempo leva pra sair 1 video assim no claude code? e como é o consumo de tokens?
+50. gasta mto do semanal?
+51. Isadora Tolentino — 12:02
+vou reunir as informações e te passar aqui
+mas eu to conseguindo fazer até bastante, pago o plano de 110 
+deixo fazendo durante a noite
+52. Guilherme [MVM],  — 12:13
+valeu demais isa, fico no aguardo aqui
+53. vc pensa em voltar com os vídeos de avatar tb?
+54. essa ferramenta do gustavo que vai sair hj parece ser bem interessante
+55. pra quem pensa em escalar
+56. Isadora Tolentino — 12:24
+quero testar sim viu
+essa ferramenta vai ajudar demais
+ainda mais com o muse 
+viu criar uma conta de insta e face pra isso e ver
+57.  [MVM], 
+Isadora Tolentino — 14:35
+a constancia realmente muda o jogo. 
+pra vc em questao de disciplina e pra pagina em numeros.
+vc tem que fazer msm
+58. o motor de audio é o Kokoro 
+GitHub (oficial): https://github.com/hexgrad/kokoro
+eu fui pedindo o claude pra me ajudar a montar um studio de voz pra eu usar nos videos, imitando o elevenlabs e pro meu pc ele indicou esse ai, foi o que meu pc aguenta. Mas tem um clone do eleven labs de no githuub tb
+
+
+Tempo por vídeo:
+estilo do video : cartoon 2D
+Código    ≈ 5–10 min, estimativa
+Áudio    ≈ 1 min (estimativa)
+Render    6,5 min 
+Total    ≈ 13–18 min
+
+
+meus videos duram ate no MAXIMO 1:30min
+mas tem uns com menos
+GitHub
+[GitHub - hexgrad/kokoro: ](https://github.com/hexgrad/kokoro)https://hf.co/hexgrad/Kokoro-82M
+https://hf.co/hexgrad/Kokoro-82M. Contribute to hexgrad/kokoro development by creating an account on GitHub.
+59. Isadora Tolentino — 15:20
+se vc tiver um pc muito bom 
+
+VoiceStudio: https://github.com/debpalash/VoiceStudio 
+
+esse pra voz
+GitHub
+[GitHub - debpalash/VoiceStudio: VoiceStudio is the open-source, ful...](https://github.com/debpalash/VoiceStudio)
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages. - debpalash/...
+```
+- **Enviado (12h13):** o agradecimento e 3 linhas do aluno sobre a ferramenta do Gustavo ("vc pensa em voltar com os vídeos de avatar tb?").
+- **O que ela respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **A avatar:** quer testar a ferramenta do Gustavo com o Muse e vai "criar uma conta de insta e face pra isso" (uma conta nova só para a avatar, sem misturar com as de desenho).
+  2. **A constância:** "a constancia realmente muda o jogo. pra vc em questao de disciplina e pra pagina em numeros. vc tem que fazer msm" (resposta ao "nao to conseguindo postar nem 2 videos por dia").
+  3. **A voz:** o **Kokoro** (`github.com/hexgrad/kokoro`, o modelo `hf.co/hexgrad/Kokoro-82M`), que o Claude indicou a ela para montar um "studio de voz" no PC, de graça, "imitando o elevenlabs". Para PC forte, o **VoiceStudio** (`github.com/debpalash/VoiceStudio`, que clona voz). Os links não foram abertos daqui.
+  4. **O tempo por vídeo, no estilo "cartoon 2D":** o código ~5 a 10 min, o áudio ~1 min, o render 6,5 min; ~13 a 18 min por vídeo. Os vídeos têm no máximo 1:30.
+- **Ainda sem resposta dela:** se o desenho é uma personagem narrando ou cenas que ilustram a fala (a linha 48); quantos vídeos por dia por conta.
+- **Para a Nora (proposta, na `FILA`, o teste sem avatar):** o animado pode sair inteiro daqui, sem o Muse e sem crédito: o desenho e a animação em código, a voz pelo Kokoro (82M de parâmetros, roda em CPU; esta máquina tem 4 núcleos e 15 GB; o modelo vem do huggingface.co, que a rede deixa) e a edição pelo `editar_video.py`. Falta testar se o Kokoro instala e o tempo de 1 vídeo aqui. Espera o ok do aluno, e vem depois da copy copiada (a 3.1b).
+- **Sugerido (o agradecimento e as 2 que faltam, sobre o processo dela):**
+```
+valeu demais isa, salvou aqui
+13 a 18 min por video é mt rapido, vou testar o kokoro
+e vc ta certa, constancia é o que mais ta me faltando
+2 duvidas pra eu montar igual:
+- o desenho é uma personagem narrando (tipo uma taróloga animada) ou cenas ilustrando o que a voz fala?
+- quantos videos por dia vc posta em cada conta nesse formato?
+```
