@@ -5383,3 +5383,143 @@ sobre o celular: a regra que o lucas (mod) passou é 1 conta de insta por proxy,
 no wifi de casa as 4 contas saem com o mesmo ip, e do brasil. se uma cair, pode puxar as outras, entao vale a proxy
 e oq vc ta mudando agora na copy que deu bom? ainda posta a igual junto?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~12h10; Caio1094, a conversa inteira desde 04/12, colada pelo aluno; o novo são as linhas 65 a 75, de 11h59 a 12h02)
+```
+1. fechou mano, tirei a data de todos aqui e deixei a urgencia na propria copy
+2. e valeu pela dica que vc deu no chat, do engajamento nao autentico por pedir pra comentar palavra
+3. no face troquei por uma pergunta de escolha
+4. vc faz assim tb ou nem pede comentario no face?
+5. Caio1094 — 11/12/2026 13:31
+eu alterno
+6. se a galera do face toda via dm a gnt ia ficar rico ne kkkk
+mas dispara pra kct e tem mt pouco clique (perto do quanto manda ne)
+7. Guilherme [MVM],  — 11/12/2026 16:51
+faz sentido, a dm automatica entao nao vale tanto
+8. teu clique no face vem mais de onde? do comentario fixado com o link ou do story da pagina?
+9. Caio1094 — 12/12/2026 10:20
+Ambos
+10. Mas axo q fixado
+11. Guilherme [MVM],  — Ontem às 01:40
+no fixado vc poe só o link ou um texto chamando junto?
+12. tipo "sua leitura ta aqui"
+13. e a copy do face é a mesma do insta, ou vc tira as partes mais pesadas la?
+14. no caso as ameaças
+15. Caio1094 — Ontem às 06:52
+krai acordei hj com as 2 contas banidas por conteudo n autentico no face
+16. nem me leva mais como exemplo kkk
+17.  [MVM], 
+Caio1094 — Ontem às 06:52
+colocava um texto
+18. mas parece que ate link nos comentarios leva como ban isso
+19. pqp
+20. q merda
+21. Guilherme [MVM],  — Ontem às 15:33
+pqp mano, que merda
+22. aqui minha pagina caiu hj de manha tb e voltou na apelacao, logo depois de eu por link nos comentarios e responder um monte de gente levando pro link
+23. tu pediu analise?
+24. qq deu?
+25. Caio1094 — Ontem às 15:34
+Pedi sim
+26. Mas falam 7 dias
+27. Tu tomou por essa ou outra violação?
+28. Guilherme [MVM],  — Ontem às 15:38
+foi outra mano
+29. "integridade da conta", como se fosse conta falsa
+30. pedi analise e voltou em uns 10 min, entao pode ser rapido ai tb
+31. ontem eu respondi mts comentarios em pouco tempo, respondi algumas dm
+32. pode ter sido isso
+33. Guilherme [MVM],  — Ontem às 15:39
+quando voltar, vc vai tirar o link dos comentarios?
+34. ou nao decidiu ainda
+35. e no face vc deixava as ameaças na copy ou tirava?
+36.  [MVM], 
+Caio1094 — Ontem às 15:41
+Então, já deu 24h já
+As outras vinha na hora pq pedia só email, aí mandava código e voltava 
+Era coisa de 1 min
+37. Essa não deu a opção de código nem nada
+38.  [MVM], 
+Caio1094 — Ontem às 15:42
+Eu já tinha tirado ameaça e tal pq não curtia
+39.  [MVM], 
+Caio1094 — Ontem às 15:42
+Axo q não
+Mas tô c pouca esperança 
+Qm teve essa q eu tomei não voltou
+40. Guilherme [MVM],  — Ontem às 23:50
+porra mano, 12 de março é tenso
+41. tomara que volte logo
+42. e o cta no face, vc pedia pra comentar uma palavra pra disparar dm automatica, ou era outra coisa?
+43. quantos posts por dia vc fazia nessa pagina?
+44.  [MVM], 
+Caio1094 — 08:50
+Cta era story ainda
+45.  [MVM], 
+Caio1094 — 08:50
+Tava 5
+Última semana foi pra 6
+46. Não dá pra saber oq eh sinceramente
+47. Eu não acho q seja pedir pra comentar X coisa pq eu faço isso no meu perfil profissional a anos e nunca deu nada
+48. E tem mto criador grande que faz isso
+49. Eu acho que é mais a junção de tudo, pedir pra curtir, compartilhar,
+50. Guilherme [MVM],  — 10:33
+faz sentido irmão, meio que a junção de tudo
+51. aqui no face eu ja tirei os pedidos de curtir, salvar e compartilhar faz tempo, deixo so uma pergunta no fim
+52. e no insta, essa mesma copy pedindo pra curtir e compartilhar roda normal pra vc? ou ja deu algum aviso la tb?
+53. e agora vc vai subir outra pagina ou focar no insta?
+54.  [MVM], 
+Caio1094 — 11:03
+mano la nao deu nadaaaaaaaaaa
+55.  [MVM], 
+Caio1094 — 11:03
+ah eu vou subir ne, preguiça e desanimo mas como to postando no insta o video ja fica 'prointo' ne
+56. Guilherme [MVM],  — 11:10
+boa, pelo menos o insta ta de boa
+57. e na pagina nova vc vai mudar algo? tirar o link do comentario ou os pedidos de curtir e compartilhar?
+58. ou manter do jeito que smp fez
+59. e no insta, quantos stories vc posta por dia e oq escreve neles geralmente?
+60. Caio1094 — 11:36
+mano so 1 storie mesmo q posto
+61. mas insta aind fraco, tinha dado um booom mas ai parou agora (logo agora q face desativou pqp)
+62. eu vou tirar de tudo pra pedir pra curtir e compartilhar
+63. n axo q seja de comentar ou seguir
+64. e vamos ver.
+65. Guilherme [MVM],  — 11:59
+faz sentido, vai testando assim
+66. um amigo aqui perguntou pra IA de ajuda da meta e ela disse que o problema nao é pedir pra comentar, é prometer algo em troca (tipo comenta 222 que a noticia chega)
+67. entao talvez valha pedir o comentario sem prometer nada
+68. e esse boom no insta foi com qual video? copy ou gancho diferente?
+69. no story vc escreve oq? so "link aqui" ou algo da leitura tb?
+70. vejo gente colocando um texto no story
+71. e gente que nao coloca nada, só um link
+72. no adesivo
+73.  [MVM], 
+Caio1094 — 12:01
+eu vejo quem é grande oq coloca, e vejo o dia que teve mais venda pra usar oq teve mais venda kkk
+74. seja aqui tem uma leitura
+oq vc procura ta aqui
+muita gente passa esse story mas se chegou até vc é um sinal
+seila, cada dia faço um
+fiz um word com uns 10-12 e vou analisando qual da melhor em cada perfil
+75.  [MVM], 
+Caio1094 — 12:02
+foi c mesma coisa q posto no face mas infelizmente oq dava bom no isnta n dava no face
+isso é foda pqp
+
+﻿
+Caio1094
+caio1094_62164
+```
+- **Enviado (11h59):** a sugestão de 11h57 (o que a IA da Meta disse, "um amigo"; o boom no Insta; o texto do story), e o aluno acrescentou: "vejo gente colocando um texto no story / e gente que nao coloca nada, só um link / no adesivo".
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **O texto do story:** ele copia o que os grandes põem e repete o texto do dia que teve mais venda. Os exemplos: "aqui tem uma leitura", "oq vc procura ta aqui", "muita gente passa esse story mas se chegou até vc é um sinal". Tem um Word com 10 a 12 textos e vê qual dá mais em cada perfil ("cada dia faço um").
+  - **O boom no Insta** foi com o mesmo vídeo que ele posta no Face: "oq dava bom no isnta n dava no face".
+- **Para a Nora:** o banco de textos de story, trocado a cada dia e medido pela venda, entrou na S1 da `FILA` (espera o ok). Hoje a Nora tem 1 story por dia e o texto muda a cada vídeo, mas a gente não compara os textos entre si.
+- **Falta dele:** como ele sabe qual texto vendeu mais (a venda do dia no Tracker, os toques no adesivo ou outra coisa) e o que ele escreve no adesivo do link.
+- **Sugerido:**
+```
+boa, o word com os textos e ir trocando é mt bom, vou fazer igual
+e pra saber qual texto vendeu mais, vc olha a venda do dia na appyon ou os toques no link do story?
+e no adesivo do link vc escreve algo (tipo "sua leitura") ou deixa o padrao?
+```
