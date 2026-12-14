@@ -31,6 +31,7 @@ As pessoas:
 - Vitor Kretzer
 - Vinicius Almeida
 - Felps
+- Jessica Bento
 
 De cada mensagem, copiar: o canal (ou o post do fórum), a data, a hora, o texto inteiro, a descrição de cada imagem e anexo, os links escritos por extenso, exatamente como aparecem, e, quando ela responde alguém, a mensagem respondida (autor e texto). Não resumir as mensagens.
 
