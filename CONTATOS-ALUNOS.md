@@ -3736,3 +3736,28 @@ mano, tomei restrição na dm
 pô, restrição na dm. ela veio pq vc mandava dm automatica pra cada um que comentava? durou quanto tempo?
 e no face vc posta a mesma copy do insta, com a ameaça, ou tira essa parte la?
 ```
+
+## SUGERIDO (14/12/2026 ~01h50; quem responder da 43ª leitura, P44 item 6; contam como enviadas quando o aluno mandar)
+1. **Douglas Rodrigues da Costa** (#chat-appyon, responder à de 13/12 22h47: "Como faço para adicionar esse outro funil de numerologia?"; perguntou o mesmo às 16h15 e 18h02, sem resposta):
+```
+aqui nao precisei adicionar nada, o mesmo link do manifestation ja abre o de numerologia sozinho
+o gustavo postou ontem no avisos-appyon (21h36) que sao 2 funis rodando juntos, os 2 convertendo bem, e que a copy de um serve no outro
+e os briefings e as transcrições das vsl dos 2 ja tao no content hub da central
+```
+2. **Kleber** (#chat-appyon, responder à de 12/12 23h06: "Tiraram a página do ar assim que coloquei um comentário com link"):
+```
+aqui caiu tb ontem, logo depois de eu por link nos comentarios e responder um monte de gente levando pro link
+a minha foi outra violação (integridade da conta), pedi a analise e voltou em uns 10 min
+pede a analise ai, as vezes volta rapido
+```
+3. **Isadora Tolentino** (#vitórias-dólar, responder à de 13/12 13h35, a 1ª venda no Manifestation):
+```
+parabéns isadora!! ressuscitar 3 paginas e ainda vender, brabo demais
+qual formato de video vc mudou? to na mesma fase aqui
+```
+4. **Eduarda Kelly** (#vitórias-dólar, responder à de 13/12 10h54, a 1ª venda depois de quase 4 meses):
+```
+parabéns eduarda!! 4 meses e nao desistiu, merecido demais
+oq vc descobriu na call de sexta que tava errando? to tentando destravar aqui tb
+```
+- **Fontes:** os .md da 43ª leitura (`HISTORICO-DISCORD/*_11-12_01h50_a_14-12_00h20.md`); a volta da Página da Nora (13/12, `FATOS`); o funil (11/12, `FATOS`; o avisos-appyon de 13/12 21h36 e 23h44).
