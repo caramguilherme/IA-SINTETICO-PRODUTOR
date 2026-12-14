@@ -3975,3 +3975,70 @@ me conta depois como foi o teste sem prometer
 e na dm automatica, a 1ª msg ja vai com o link ou vc manda uma pergunta antes?
 quantos posts por dia vc faz em cada pagina hj?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~10h38; Ane & Clécia, a conversa inteira desde 12/12, colada pelo aluno; o novo são as linhas 18 a 26, de 13/12 23h35 a 14/12 07h50)
+```
+1. oi meninas, tudo certo? sou o guilherme do mvm
+2. vi lá atras vcs falando que destravaram com 1 conta e 1 avatar só, e que avatar falando nao dava certo no face pra vcs
+3. to nessa fase, 1 avatar, insta e face
+4. hj o que vcs postam no face, se nao é avatar falando?
+5. e a avatar que mais vende é como (idade, estilo)
+6. Ane & Clécia [MVM],  — 12/12/2026 12:00
+Oii, tudo bom... Guilherme, no inicio destravamos com texto na tela facebook, demoramos muito pra destravar avatar falando no instagram... Texto na tela no inicio vendia muito bem mas depois de um tempo viralizava muito mas vendia muito pouco, alem disso perdemos 3 facebooks e por enquanto estamos só no instagram... A nossa conta principal de instagram sofreu uma restrição de depois disso ela viraliza quase nada entao tivemos uma queda muito grande nas vendas no ultimo mes... Agora estamos testando avatares novos, validamos alguns mas sem quantidade significativa de vendas ainda... Por enquanto só conseguimos validar avatar mulher, de 30+...  Estamos na luta também, rsrs
+7. Guilherme [MVM],  — Ontem às 01:24
+poxa, obrigado por contar com tantos detalhes meninas
+8. me deu um norte
+9. aqui a minha é mulher de uns 40, bom saber que é o perfil que vcs validaram
+10. essa restrição na conta principal do insta foi por que? apareceu algum aviso no status da conta?
+11. e os 3 facebooks, caíram os perfis ou as paginas? sabem o que derrubou?
+12. força ai, to na luta tb aqui kkkkk
+13. Ane & Clécia [MVM],  — Ontem às 09:28
+de nadaa.. o do insta é uma restrição até comum que dá sem você nem ter feito nada de mais, uma de não poder responder dm sendo q não tinha nem automação de resposta na dm, e uma famosa de link nos comentários, essa já deu em quase todos os perfis.. Os facebooks mesmo que caíram em uma onda de ban que teve uns dias atrás, mas a gente não tava mais tão focada em Facebook então não foi o fim do mundo, rsrs 
+E não sei oq derrubou, mas foi uma onde de ban mesmo que teve que tava levando até Instagram pessoal junto.. 
+
+Esses dias não tá fácil aqui principalmente pq ainda estamos ajustando onde gerar os vídeos, estávamos fazendo no flow mas agora tá inviável, agora estamos no heygen mas é muito ruim o avatar que gasta menos créditos, e estamos começando a testar o muse tbm.. Mas uma hora vai dar certo, rsrs
+14. Guilherme [MVM],  — Ontem às 15:34
+obrigado meninas
+15. aqui tb caiu o face hj na onda de ban, mas voltou na apelacao
+16. se forem testar o muse, a dica que mais me ajudou foi mandar o video inteiro numa msg so
+17. Ane & Clécia [MVM],  — Ontem às 17:34
+Tipo manda um prompt com a copy inteira numa msg só?
+18. Guilherme [MVM],  — Ontem às 23:35
+isso, a imagem da avatar + a copy inteira dividida em takes de ate umas 20 palavras, numa msg so
+19. antes, num chat novo do muse, eu mando um prompt de ativação (tem o guia do vinicius no forum, foi o que usei)
+20. ele gera 6 takes por msg e ai vc manda "continue"
+21. 2 coisas que aprendi apanhando: 
+
+nao coloca tempo fixo por take (se sobra tempo ela inventa, baixa objeto, repete palavra) e confere take por take antes de juntar, pq as vezes o olho ou a mão muda, ai refaz so aquele
+22. e vcs, rodam manifestation?
+23. viram que o link ta alternando entre o tarot e um de numerologia? mudaram algo na copy por isso?
+24. e pra escolher o viral que vcs vão modelar, olham so as views ou o engajamento tb? ate quantos dias de postado?
+25. desculpa tantas perguntas, to querendo entender e aprender com quem ta tendo resultados
+26. Ane & Clécia [MVM],  — 07:50
+Ah beleza entendi, muito obrigada… 
+Aqui o Claude que tá fazendo tudo pra mim, ele que entra no muse manda o prompt, analisa se tá tudo certo e baixa..  aí com o vídeo pronto eu gosto de ver se o Claude não deixou passar nada, se tiver algo errado eu aviso ele e ele vai lá e manda o muse refazer aquele take.. quando tá tudo certo ele edita o vídeo colocando legenda, música , números, etc..  isso tá me poupando mto trabalho aqui, pq ter q ir lá colar prompt, ficar digitando continue, e etc é um tempo que não tô precisando gastar, rsrs.. o maior problema até agora com o muse foi a questão de uma hora a pele ficar lisa, outra hora a pele ficar com mts linhas de expressão, e tbm a questão de as vezes ele mudar alguns detalhes na carta, mas tô ajustando aos poucos o prompt com Claude.. mas eu preferia bem mais o Google flow.. 
+
+Estamos rodando só manifestação mesmo, em inglês e espanhol.  E ainda não olhei essa alteração nos testes, vi o aviso do Gustavo hj, vou dar uma olhada nisso. E quanto a escolher o que remodelar, eu sempre olho acima de 100 mil views, nos últimos sete dias de preferência, temos um Instagram próprio pra mineração e agora deixei um Claude responsável por fazer a mineração todo dia, aí ele traz um print do vídeo pra eu analisar o cenário, e já traz a copy transcrita e os números de views e likes, e se tem gancho visual ele já traz o prompt pra gerar aquele gancho no flow.. 
+
+E não precisa pedir desculpas não.. estamos todos aqui tentando, e nos ajudando tudo fica mais fácil. 
+```
+- **Enviado (13/12 23h35):** a explicação do vídeo inteiro numa mensagem, e 2 perguntas (o funil alternando; como escolhem o viral).
+- **O que tirar (relato de 1 dupla, regra 1.9):**
+  - **O Claude faz a produção inteira no Muse:** entra, manda o prompt, digita os "continue", confere, baixa e manda refazer o take errado. Elas só conferem o vídeo pronto, e o Claude edita (a legenda, a música, os números).
+  - **Os erros do Muse delas:** a pele ora lisa, ora com muitas linhas de expressão, e os detalhes da carta que mudam. Elas preferiam o Flow.
+  - **A mineração:** acima de 100 mil views, de preferência dos últimos 7 dias. Têm um Insta só para minerar, e um Claude faz a mineração todo dia: traz o print, a copy transcrita, as views e as curtidas, e o prompt do gancho visual no Flow.
+  - **O resto:** só o Manifestation, em inglês e em espanhol. Ainda não viram a mudança do funil.
+- **Para a Nora:**
+  - **A automação do Muse pelo Claude** entrou na `FILA` (P2; espera o ok).
+  - **A régua delas (100 mil views, até 7 dias) é mais frouxa que a nossa v3** (5x o normal da conta, até 2 dias). Fica como dado; nada muda.
+  - **A pele que muda** é a mesma família do olho que mudou no nora99: só a conferência dos clipes pega.
+- **A correção que vai na volta:** o "tarot e um de numerologia" da linha 23 era o nosso registro de 11/12. Pelo aviso do Gustavo de 13/12, os 2 funis são o Abundance Numbers e o Life Path, com os briefings no Content Hub.
+- **Falta delas (o que cabe, pelo que contaram: só Insta, a avatar falando, a conta principal restringida pelo link nos comentários):** de onde vem o clique no Insta (o story ou o link nos comentários) e quantos posts por dia por conta.
+- **Sugerido (2 perguntas):**
+```
+caraca, o claude fazendo tudo no muse é outro nivel, inclusive o continue kkk
+vcs usam a extensao do claude no chrome pra isso?
+corrigindo o que falei: pelo aviso do gustavo, os 2 funis agora sao o abundance numbers e o life path, e ele pos os briefings e as vsls dos 2 no content hub
+aqui vi que o cta tem que servir pros 2 (a leitura gratis pela data de nascimento), pq "3 cartas" so existe num deles
+e no insta, o clique de vcs vem do story ou do link nos comentarios? quantos posts por dia vcs fazem por conta?
+```
