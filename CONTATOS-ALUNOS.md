@@ -3000,7 +3000,7 @@ e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o f
 O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergunta da lista só entra na volta de quem responder se couber no que a pessoa falou (o método 2d: cada aluno é um caso; no máximo 2 por mensagem; nunca 2 DMs seguidas sem resposta).
 1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35), ao BH Scale (13/12 ~01h26), à Lívia (13/12 ~01h38), ao Vitor Kretzer (~01h40) e ao gustavintrem (~01h53: ele disse que no inglês copiar "eh mais sofisticado um pouco").**
 2. ~~**O funil alternando**~~ **FECHADO (13/12 ~23h45; o aluno: "acho que nao precisa perguntar isso, se liga nos posts do canal avisos apyon"):** o Gustavo, #avisos-appyon 13/12 21h36: "temos 2 funis rodando simultaneamente, ambos com conversão MUITO BOA… os dois tem o mesmo contexto, então a copy que funciona para um, irá funcionar para o outro"; a call e o briefing com as VSLs "em breve" (`HISTORICO-DISCORD/avisos-appyon_colado_13-12.md`). Não perguntar mais.
-3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~01h28) e ao Caio1094 (~01h39).**
+3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~01h28) e ao Caio1094 (~01h39).** **O Caio respondeu (13/12 15h42): "Eu já tinha tirado ameaça e tal pq não curtia"; a Página dele caiu mesmo assim (engajamento não autêntico).**
 4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) ao BH Scale (13/12 ~01h26) e ao Maycon (~01h48).**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
@@ -3675,4 +3675,44 @@ sem cta de venda
 fechou mano, ja to fazendo assim, copy viral igual na avatar nova, uma variavel so
 esse "quase engrenando" pra vc é o que? tipo os videos passando de quantas views?
 e no face vc posta a copy igual a do viral, com a ameaça e o 222, ou tira essas partes la?
+```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~00h10; Caio1094, a continuação da conversa salva em 13/12 ~15h35; colada pelo aluno, o texto e o print `MATERIAIS-PRINTS-DMS-13-12/caio1094-recomendacao-suspensa-1542.png`)
+```
+1. Pedi sim
+2. Mas falam 7 dias
+3. Tu tomou por essa ou outra violação?
+4. Guilherme [MVM],  — 15:38
+foi outra mano
+5. "integridade da conta", como se fosse conta falsa
+6. pedi analise e voltou em uns 10 min, entao pode ser rapido ai tb
+7. ontem eu respondi mts comentarios em pouco tempo, respondi algumas dm
+8. pode ter sido isso
+9. Guilherme [MVM],  — 15:39
+quando voltar, vc vai tirar o link dos comentarios?
+10. ou nao decidiu ainda
+11. e no face vc deixava as ameaças na copy ou tirava?
+12.  [MVM], 
+Caio1094 — 15:41
+Então, já deu 24h já
+As outras vinha na hora pq pedia só email, aí mandava código e voltava 
+Era coisa de 1 min
+13. Essa não deu a opção de código nem nada
+14.  [MVM], 
+Caio1094 — 15:42
+Eu já tinha tirado ameaça e tal pq não curtia
+15.  [MVM], 
+Caio1094 — 15:42
+Axo q não
+Mas tô c pouca esperança 
+Qm teve essa q eu tomei não voltou
+```
+- **O print (a "Recomendação da Página" dele):** "Suas recomendações foram suspensas… Sua Página mostra sinais de engajamento não autêntico… Nossa tecnologia detectou comportamento que pode indicar engajamento não autêntico. Isso está afetando suas recomendações. Termina em 12 de mar de 2027."
+- **O que tirar (relato de 1 pessoa, regra 1.9):** a Página dele caiu por engajamento não autêntico **mesmo sem a ameaça na copy** (tirou antes, "pq não curtia"); as quedas antigas voltavam em ~1 min pelo código do e-mail, esta não deu a opção e já passou de 24 h; quem tomou essa "não voltou". Não vai tirar o link dos comentários. Ele mesmo, em 13/12 06h52: "parece que ate link nos comentarios leva como ban". **Para a Nora:** o 3º caso da onda de dezembro com link no comentário ou pedido de comentário (o Caio, a Maraisa e a Página da Nora em 13/12); o nora99 do Face foi hoje com o link no 1º comentário. Conferir a Recomendação da Página antes de cada post do Face (já é a regra) e decidir com o aluno o link no comentário.
+- **Falta dele:** o CTA do Face (comentar palavra para a DM automática ou pergunta) e quantos posts por dia na Página.
+- **Sugerido (2 perguntas, sobre a queda dele):**
+```
+poxa mano, 12 de março é tenso. torço pra voltar
+e o cta no face, vc pedia pra comentar uma palavra pra disparar dm automatica, ou era outra coisa?
+quantos posts por dia vc fazia nessa pagina?
 ```
