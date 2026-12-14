@@ -34,3 +34,66 @@
 - **O aluno baixa os 15** (o Instagram não abre sem login daqui) e manda pelo Drive; depois, a análise da 3.1b só com eles.
 
 **A ordem:** o aluno roda os 5 lotes em seguida, e cada `mineracao-lote-NN.md` vai para `lotes/`. Eu confiro o formato do 1º que voltar. No fim: `python3 -I ferramentas-painel/mineracao/regua_v3.py referencias-virais/2026-12-14-mineracao/lotes/*.md` (no máximo 15 para baixar, 2 por conta). Depois, a análise da 3.1b só com os vídeos desta mineração.
+
+## A análise da regra 3.1b (14/12/2026 ~20h)
+
+**O que veio:** a pasta do Drive do aluno (14/12 ~17h) com os 15 vídeos. Baixados, transcritos e medidos pelo `minerar.py` (o registro no `processados.tsv`). As transcrições inteiras, com a conta de cada um: `TRANSCRICOES/2026-12-14-mineracao-15-videos.md`. As folhas: `folhas/folha-mNN.jpg`. O som: `som/` (um `mNN-som.md` por vídeo, o `COMPARACAO-SOM.md` e o `ONDE-ENTRAM-OS-SONS.md`); os recortes na galeria `ferramentas-painel/ferramentas/sons/galeria-mineracao/2026-12-14/`. **Só os 15 contam** (a 3.1b b).
+
+**O que não deu:**
+- **Qual dos 2 da @marlowe.reed1 é o de 204 mil e qual o de 66 mil** (o m04 e o m10), e o mesmo nos 2 da @hellenmanifest (o m06 e o m09) e nos 2 da @mystikjam (o m07 e o m11): os arquivos vieram sem o código do Reel. Na @hellenmanifest, o m09 é o "Taurus" (o mesmo vídeo de 12/12, já com 83,2 mil naquele dia), então é provável que seja o de 130 mil.
+- **6 dos 15 são os mesmos vídeos de 12/12, ainda com até 2 dias** (o m03, o m05, o m07, o m09, o m11 e o m13): a régua os pegou de novo, com mais views.
+- **Ouvir:** o som foi medido pela ferramenta, não ouvido.
+
+### (a) Cada vídeo (lido nos quadros e na transcrição)
+| | Conta · views | Língua · duração · palavras | Gancho | Na tela | Quem e cenário | Objetos e mãos | CTA |
+|---|---|---|---|---|---|---|---|
+| m01 | @dresmith001 · 153 mil | en · 1:02 · 248 | não: fala desde 0,04 s | o cartão na mão é o título ("CANCER, SCORPIO, AND PISCES · BETWEEN DECEMBER 12TH AND DECEMBER 15TH"); 12:12 e 222 | homem de ~25, tranças, jaqueta marrom de capuz | o cartão acima da cabeça, com as 2 mãos | as perguntas ao "seu número" ("Why is money always slipping through your hands?…"); o corpo A no começo ("keep your mouth shut… I don't know your name") |
+| m02 | @drjulianrosscards · 618 mil | en · 2:28 · 450 | não: fala desde 0,14 s | só a legenda | homem de ~35, barba ruiva, camisa verde-escura; fundo escuro, vela | a estátua de São Miguel numa mão, o indicador da outra para cima | "Tap my profile picture and check my frequency… frequency aligner… Your portal is about to close" |
+| m03 | @_master.wei · 37 mil | en · 2:11 · 435 | a ação com a fala junto (o sal nos dedos) | "PUT SALT ON YOUR PEE"; 333 | homem asiático de ~55, óculos, suéter bordô | o sal na palma | o mesmo do m02 (o "frequency aligner") |
+| m04 | @marlowe.reed1 · 204 ou 66 mil | en · 2:28 · 468 | não: fala desde 0,17 s | 222 e 444 | mulher negra de ~65, cabelo grisalho curto, óculos, regata preta, colar; parede bege, luz de teto | aponta para a câmera | "So open my stories before they disappear because I left a secret there just for you" (sem "follow" e sem "link") |
+| m05 | @soymercedes.rodriguez · 38 mil | es · 2:47 · 505 | não | 222 | mulher de ~30, óculos, quimono; o mesmo de 12/12 | a estátua de São Miguel | "Sígueme. Toca mi foto de perfil y abre el enlace de mi historia…" |
+| m06 | @hellenmanifest · 40 ou 130 mil | en · 2:22 · 475 | não: fala desde 0,36 s | 222 e 11:11 | mulher negra de ~28, tranças longas, blusa vinho; parede escura com luzinhas | a carta de São Miguel na mão | o mesmo do m13 ("follow me, tap my profile picture and open the link in my story…") |
+| m07 | @mystikjam · 220 ou 174 mil | en · 1:24 · 336 | a ação com a fala junto (aponta para o olho grego) | "AQUARIUS: THIS CRACKED THIS MORNING…"; 777 | a moça asiática de 12/12, na porta | aponta | "Then tap on my story" |
+| m08 | @soma_chhaya · 2,3 mi | en · 0:55 · 171 | não: fala desde 0,01 s | 7:07 | mulher de ~35, cabelo escuro, luz vermelha baixa, close | nenhum | o serviço dela ("dm claim"; não vai para a Nora) |
+| m09 | @hellenmanifest · 130 ou 40 mil | en · 1:18 · 248 | não | o papel "TAURUS, LIBRA, CAPRICORN"; 222 e 11:11 | o mesmo vídeo de 12/12 (o m07) | o papel e a palma aberta | "Tap on my profile picture and check my stories because the second part of this sign is waiting for you" |
+| m10 | @marlowe.reed1 · 66 ou 204 mil | igual ao m04 | igual | 222 do outro lado | **o m04 espelhado** (a mesma fala, a mesma música e os mesmos efeitos, nos mesmos segundos) | igual | igual ao m04 |
+| m11 | @mystikjam · 174 ou 220 mil | en · 1:33 · 319 | não | "SCORPIO: THIS IS THE LAST TIME YOU REBUILD ALONE"; 777 | o mesmo vídeo de 12/12 (o m08) | as mãos na bancada, cartas, vela, ametista | "Then tap on my story, your personal reading is there." |
+| m12 | @eleanorsoracle · 73 mil | en · 2:29 · 469 | não: fala desde 0,30 s | 111 | mulher negra de ~30, tranças, argolas, blazer preto; árvore de Natal atrás | a carta de São Miguel na mão | o "frequency aligner" (a abertura é a da "Família no céu"; o corpo é o do m02) |
+| m13 | @iamlinda.bennett · 451 mil | en · 2:47 · 476 | **sim, 8,6 s, mudo** (a tesoura no copo de sal) | "This only works once…"; 11:11 | o mesmo vídeo de 12/12 (o m06), a base do nora99 | o copo de sal com a tesoura | "follow me, tap my profile picture and open the link in my story before it vanishes…" |
+| m14 | @robincooktarot · 527 mil | en · 2:12 · 427 | a ação com a fala junto (a mão põe a chave debaixo do travesseiro; o riser antes, a fala a 1,26 s) | "PUT YOUR KEY UNDER YOUR PILLOW AND DON'T TELL ANYONE…"; 11:11 e 777 | homem asiático de ~30, camisa jeans; quarto, cama | a chave e o travesseiro (no gancho) | "Tap my profile picture and see my aligner… abundance aligner" |
+| m15 | @aurelia.vance0 · 112 mil | en · 1:31 · 286 | não | "Aries, Capricorn or Libra Sunday 13th or Sat 14th" | mulher de ~50, cabelo curto com mecha rosa, blusa preta; bancada clara, vela | aponta para a câmera | "click my profile picture and check what I left in my stories… the second part of this sign is waiting for you" |
+
+**O som** (medido, não ouvido): a fala desde o 1º segundo em 13 dos 15; o m13 abre com 8,6 s mudos (o estalo, a música subindo e o riser), e o m14 com um riser curto (0,8 a 1,3 s) antes da fala. O detalhe de cada um no `som/COMPARACAO-SOM.md`.
+
+### (b) A copy que se repete nos 15 (a semelhança das palavras, pelo `difflib` nas transcrições)
+| Copy | Vídeos | Contas | Igual | Views somadas |
+|---|---|---|---|---|
+| **"Família no céu"** ("Someone in your family who's gone on to heaven is standing right beside you now…") | **5:** m04, m10, m06, m13 (inglês) e m05 (espanhol, a mesma fala traduzida) | **4:** @marlowe.reed1 (2), @hellenmanifest, @iamlinda.bennett e @soymercedes.rodriguez | **95 a 100%** entre os 4 em inglês | **~799 mil** (204 + 66 + 40 + 451 + 38, com a dúvida das 2 contas de 2 vídeos) |
+| O "frequency aligner" (o corpo que termina no "check my frequency… Your portal is about to close") | 3: m02, m03 e m12 (e o m14 com o mesmo fim, 27 a 39%) | 3 (4 com o m14): @drjulianrosscards, @_master.wei e @eleanorsoracle (e @robincooktarot) | 79 a 89% | 728 mil (1,26 mi com o m14) |
+| Os signos "be very careful… keep this to yourself" | 2: m09 e m15 | 2: @hellenmanifest e @aurelia.vance0 | 73% | 170 ou 242 mil |
+| "A mulher deitada com o celular" | 2: m07 e m11 | 1: @mystikjam | 71% | ~394 mil |
+
+O m01 (o corpo A com as perguntas do "seu número") e o m08 (a @soma_chhaya, o 7:07) não se repetem.
+
+**A copy a repetir é a "Família no céu": a que mais se repete (5 vídeos, 4 contas, 95 a 100% igual) e a mesma do nora99.** O "aligner" tem mais views somadas com o m14, mas aparece em 3 (79 a 89%), e o CTA promete um "frequency aligner", que não é o nosso funil (a leitura do Abundance Numbers e do Life Path).
+
+**As diferenças entre as 4 versões em inglês** (o `difflib`, palavra por palavra):
+- **@hellenmanifest (m06):** igual à da Linda, só com as datas do dia do post dela.
+- **@marlowe.reed1 (m04 e m10):** igual, com as datas do dia do post dela ("12th, 13th or 14th"; "before Monday, December 14th"), e **o CTA sem o "follow me" e sem o "link"**: "So open my stories before they disappear because I left a secret there just for you." E **postou o mesmo vídeo 2 vezes, uma delas espelhada**, com a mesma fala, a mesma música e os mesmos efeitos.
+- **@iamlinda.bennett (m13):** a de 12/12, com o gancho mudo de 8,6 s.
+
+### O gancho nos 15
+- **Gancho visual mudo antes da fala: 1,** o m13 (8,6 s: a tesoura no copo de sal, com o riser no fim).
+- **Gancho visual com a fala junto (uma ação desde o 1º segundo, falando): 3,** o m03 (o sal na palma, "PUT SALT ON YOUR PEE"), o m07 (aponta para o olho grego) e o m14 (a chave debaixo do travesseiro, "PUT YOUR KEY UNDER YOUR PILLOW…", com um riser de 0,5 s antes).
+- **Fala desde o 1º segundo, sem gancho (um objeto parado na mão ou nada): 11,** o m01, o m02, o m04, o m05, o m06, o m08, o m09, o m10, o m11, o m12 e o m15. Nas 4 versões da "Família no céu" sem o gancho (m04, m05, m06 e m10), ela fala desde o 1º quadro.
+
+### (c) Os pontos de repetir a "Família no céu" que batem nas nossas regras (14/12 ~20h)
+O nora99 já foi com as 6 decisões de 13/12 (1B, 2A, 3A, 4C, 5A, 6A). O que é novo para o próximo:
+1. **A abertura repete a do post anterior do Insta** (o nora99) contra a 3.2b. As 4 contas repetem a mesma abertura; o Maycon repete a mesma copy 1 vez por dia, mudando o gancho, o cenário e a roupa. **Manter:** a abertura igual, outra roupa e outro cenário (a 3.2 e a 8.2). **Mexer:** só a 1ª frase ou uma ação no T01 com a fala junto (a 4c).
+2. **Qual versão copiar:** a da @marlowe.reed1 (a 2ª em views, fala desde o 1º quadro, o CTA "open my stories before they disappear…", sem "follow" e sem "link") ou a da Linda (a que o nora99 copiou). **A da marlowe** já cumpre a 4c e a 3.4 sem exceção; a da Linda pede de novo a exceção do "link" (a 5A de 13/12).
+3. **As datas:** as 4 contas põem as datas do dia do post (a exceção à 3.9 da 2A de 13/12). Manter a mesma decisão.
+4. **O espelhado da marlowe** (o mesmo vídeo postado 2 vezes, um espelhado: 66 mil em 20 h): contra a 3.2 (cada post gerado de novo) e a 4.4 (variação só de edição não entra no Face). **Fica como dado,** a não ser que o aluno queira testar no Insta.
+5. **O Face:** como no nora99 (a seção 4).
+6. **Os números do nora99 com 24 h** ainda não vieram (a hora e os prints do Insta e do Face): eles dizem se a copy pegou na Nora. O Caio1094 testou a "do heaven" em mais de 20 cenários e roupas antes de largar numa avatar (DM de 14/12 15h01).
+
+**O que já bate, sem decisão:** o parente no céu (a 2.4 saiu em 29/11); a fala desde o 1º quadro (a 4c); o CTA pela foto do perfil e o story (a 5.1); a cena e a roupa novas com a bandeira (a 8.3 e a 8.5).
