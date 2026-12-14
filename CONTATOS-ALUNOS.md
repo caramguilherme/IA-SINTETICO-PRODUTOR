@@ -3612,3 +3612,8 @@ o que achei mais util:
 vale ver a parte dos slides do "copy viva", la pela 1h30
 e as contas, ja começou a aquecer? vai de soma chhaya mesmo?
 ```
+- **Refeito curto (13/12 ~23h55; o aluno: "muito grande, da uma resumidinha… pra ele querer assistir e instigar ele a ver"):** o texto de baixo substitui o de cima.
+```
+mano, ele mostra como montar uma "memoria" de cada video que vc posta, pra saber exatamente pq um gancho ganhou e outro perdeu, e ai cada copy nova ja começa do que vendeu
+e mostrou um cara que foi de 5 mil pra 600 mil seguidores em 3 meses com video feito no claude, sem avatar. a parte boa começa la pela 1h30, vale mt
+```
