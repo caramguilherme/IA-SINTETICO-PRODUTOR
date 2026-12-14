@@ -4779,3 +4779,92 @@ no muse, se cair na lista de espera: vpn no canada, depois troca pra eua e da ct
 o gustavo falou que pode ser no mesmo navegador sem antidetect por enquanto, so nao cria no navegador do teu insta/face de venda, pq aqui a conta do muse apareceu na central de contas da meta
 e essa copy que vc repetiu, era de qual tema? se puder me passa o @ do perfil de onde vc tirou
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h30; Ane & Clécia, a conversa inteira desde 12/12, colada pelo aluno; o novo são as linhas 27 a 33, de 14/12 10h42 a 11h23)
+```
+1. oi meninas, tudo certo? sou o guilherme do mvm
+2. vi lá atras vcs falando que destravaram com 1 conta e 1 avatar só, e que avatar falando nao dava certo no face pra vcs
+3. to nessa fase, 1 avatar, insta e face
+4. hj o que vcs postam no face, se nao é avatar falando?
+5. e a avatar que mais vende é como (idade, estilo)
+6. Ane & Clécia [MVM],  — 12/12/2026 12:00
+Oii, tudo bom... Guilherme, no inicio destravamos com texto na tela facebook, demoramos muito pra destravar avatar falando no instagram... Texto na tela no inicio vendia muito bem mas depois de um tempo viralizava muito mas vendia muito pouco, alem disso perdemos 3 facebooks e por enquanto estamos só no instagram... A nossa conta principal de instagram sofreu uma restrição de depois disso ela viraliza quase nada entao tivemos uma queda muito grande nas vendas no ultimo mes... Agora estamos testando avatares novos, validamos alguns mas sem quantidade significativa de vendas ainda... Por enquanto só conseguimos validar avatar mulher, de 30+...  Estamos na luta também, rsrs
+7. Guilherme [MVM],  — Ontem às 01:24
+poxa, obrigado por contar com tantos detalhes meninas
+8. me deu um norte
+9. aqui a minha é mulher de uns 40, bom saber que é o perfil que vcs validaram
+10. essa restrição na conta principal do insta foi por que? apareceu algum aviso no status da conta?
+11. e os 3 facebooks, caíram os perfis ou as paginas? sabem o que derrubou?
+12. força ai, to na luta tb aqui kkkkk
+13. Ane & Clécia [MVM],  — Ontem às 09:28
+de nadaa.. o do insta é uma restrição até comum que dá sem você nem ter feito nada de mais, uma de não poder responder dm sendo q não tinha nem automação de resposta na dm, e uma famosa de link nos comentários, essa já deu em quase todos os perfis.. Os facebooks mesmo que caíram em uma onda de ban que teve uns dias atrás, mas a gente não tava mais tão focada em Facebook então não foi o fim do mundo, rsrs 
+E não sei oq derrubou, mas foi uma onde de ban mesmo que teve que tava levando até Instagram pessoal junto.. 
+
+Esses dias não tá fácil aqui principalmente pq ainda estamos ajustando onde gerar os vídeos, estávamos fazendo no flow mas agora tá inviável, agora estamos no heygen mas é muito ruim o avatar que gasta menos créditos, e estamos começando a testar o muse tbm.. Mas uma hora vai dar certo, rsrs
+14. Guilherme [MVM],  — Ontem às 15:34
+obrigado meninas
+15. aqui tb caiu o face hj na onda de ban, mas voltou na apelacao
+16. se forem testar o muse, a dica que mais me ajudou foi mandar o video inteiro numa msg so
+17. Ane & Clécia [MVM],  — Ontem às 17:34
+Tipo manda um prompt com a copy inteira numa msg só?
+18. Guilherme [MVM],  — Ontem às 23:35
+isso, a imagem da avatar + a copy inteira dividida em takes de ate umas 20 palavras, numa msg so
+19. antes, num chat novo do muse, eu mando um prompt de ativação (tem o guia do vinicius no forum, foi o que usei)
+20. ele gera 6 takes por msg e ai vc manda "continue"
+21. 2 coisas que aprendi apanhando: 
+
+nao coloca tempo fixo por take (se sobra tempo ela inventa, baixa objeto, repete palavra) e confere take por take antes de juntar, pq as vezes o olho ou a mão muda, ai refaz so aquele
+22. e vcs, rodam manifestation?
+23. viram que o link ta alternando entre o tarot e um de numerologia? mudaram algo na copy por isso?
+24. e pra escolher o viral que vcs vão modelar, olham so as views ou o engajamento tb? ate quantos dias de postado?
+25. desculpa tantas perguntas, to querendo entender e aprender com quem ta tendo resultados
+26. Ane & Clécia [MVM],  — 07:50
+Ah beleza entendi, muito obrigada… 
+Aqui o Claude que tá fazendo tudo pra mim, ele que entra no muse manda o prompt, analisa se tá tudo certo e baixa..  aí com o vídeo pronto eu gosto de ver se o Claude não deixou passar nada, se tiver algo errado eu aviso ele e ele vai lá e manda o muse refazer aquele take.. quando tá tudo certo ele edita o vídeo colocando legenda, música , números, etc..  isso tá me poupando mto trabalho aqui, pq ter q ir lá colar prompt, ficar digitando continue, e etc é um tempo que não tô precisando gastar, rsrs.. o maior problema até agora com o muse foi a questão de uma hora a pele ficar lisa, outra hora a pele ficar com mts linhas de expressão, e tbm a questão de as vezes ele mudar alguns detalhes na carta, mas tô ajustando aos poucos o prompt com Claude.. mas eu preferia bem mais o Google flow.. 
+
+Estamos rodando só manifestação mesmo, em inglês e espanhol.  E ainda não olhei essa alteração nos testes, vi o aviso do Gustavo hj, vou dar uma olhada nisso. E quanto a escolher o que remodelar, eu sempre olho acima de 100 mil views, nos últimos sete dias de preferência, temos um Instagram próprio pra mineração e agora deixei um Claude responsável por fazer a mineração todo dia, aí ele traz um print do vídeo pra eu analisar o cenário, e já traz a copy transcrita e os números de views e likes, e se tem gancho visual ele já traz o prompt pra gerar aquele gancho no flow.. 
+
+E não precisa pedir desculpas não.. estamos todos aqui tentando, e nos ajudando tudo fica mais fácil. 
+27. Guilherme [MVM],  — 10:42
+caramba, o claude fazendo tudo no muse é outro nivel, nunca tinha pensado nisso e olha que eu uso o claude bastante
+28. vcs usam a extensao do claude no chrome pra isso? na hora de minerar (comecei a fazer isso tb, ajudou mt aqui)
+29. outra duvida
+30. no insta, o clique de vcs vem do story ou do link nos comentarios?
+31. eu sou mto teimoso com hook visual, acho mt trabalho gerar, e sempre que gerei algo novo, ou copiei, nunca deu bom, ai fico com aquele preconceito sobre ele sabe
+32. vcs usam bastante o hook visual? ou os videos ja começam com a avatar falando desde o primeiro segundo?
+33. Ane & Clécia [MVM],  — 11:23
+Como ainda estamos testando o muse, só fiz 5 contas, cada uma em um perfil do chrome e todos com a extensão do Claude.. Eu fiz tipo um app que tem tudo oq uso lá dentro, as copy’s, os testes, a mineração, organização do dia, todo material que o iorhan manda, tudo separado e bem organizado, se um dia eu testo 4 copy’s tá tudo lá separado por data, 24 hrs depois vou lá e anoto tudo de cada vídeo, views, curtidas, comentários, salvos, e etc.. Criei um agente no Claude só pra analisar esses dados e me dar ideias do que fazer em cada conta. Fazendo assim eu consigo enxergar oq funciona com cada avatar, copy, cenário, roupa, tudo fica mais claro na cabeça, entende?.. 
+
+Quanto ao muse, tenho um agente editor, ele tbm tem acesso a esse app, quando termino de fazer todas as copy’s do dia ele vai no app pega a copy, vai nas pastas onde deixei as fotos de cada avatar, e vai no muse e faz todo o trabalho.. 
+
+Estou tentando ao máximo delegar trabalho pro Claude e estou gostando muito, me sobra muito tempo pra analisar oq realmente importa.
+
+
+Quanto aos ganchos eu fiz o agente de ganchos tem uma semana, ele pega aquele gancho, e já me passa o prompt pra eu mandar pro flow, e tá dando certo.. Eu não tenho mta criatividade pra gancho não, então eu copio mesmo, se um der bom aí sim eu penso em algo naquele estilo pra remodelar, inclusive o vídeo que me deu 8 mil reais foi um que eu peguei o gancho de alguém e ao invés de fazer no banheiro como era o original eu fiz na porta de casa, esse viralizou e fez mais de 8 mil reais.. então fica de olho nisso, um gancho deu bom, replica ele em outros ambientes.
+
+﻿
+Ane & Clécia
+1993_ane
+```
+- **Enviado (14/12 10h42):** a extensão do Claude, o clique no Insta (o story ou o link nos comentários) e o hook visual (o aluno: "sou mto teimoso com hook visual… nunca deu bom"). A correção dos 2 funis que eu sugeri não foi.
+- **O que tirar (relato de 1 dupla, regra 1.9):**
+  - **O Muse:** 5 contas, cada uma num perfil do Chrome, todas com a extensão do Claude. Um "agente editor" pega a copy do dia e a foto da avatar nas pastas e faz o trabalho no Muse.
+  - **O "app" delas:** as copies, os testes, a mineração, a organização do dia e o material do Iorhan, tudo separado por data. 24 h depois de cada post, anotam as views, as curtidas, os comentários e os salvos de cada vídeo, e um agente do Claude analisa e dá ideias para cada conta. "consigo enxergar oq funciona com cada avatar, copy, cenário, roupa".
+  - **O gancho:** um "agente de ganchos" (há uma semana) pega o gancho minerado e devolve o prompt para o Flow; "tá dando certo". Ela copia o gancho; se der bom, remodela no mesmo estilo.
+  - **O vídeo de R$ 8 mil:** o gancho copiado de alguém, com um só ambiente trocado (o banheiro do original virou a porta de casa); viralizou e fez mais de R$ 8 mil. A regra dela: "um gancho deu bom, replica ele em outros ambientes".
+  - **Sem resposta:** de onde vem o clique no Insta. Ela usa hook visual (o agente de ganchos); se o resto começa com a avatar falando, não disse.
+- **Para a Nora:**
+  - **A P2 da `FILA`** ganhou o jeito delas (5 contas, um perfil do Chrome por conta, o agente editor).
+  - **O registro de 24 h por vídeo** nós já temos (o CSV, o `METRICAS-NORA-LEIA.md` e o dashboard). Falta o que elas têm: a avatar, a copy, o cenário e a roupa de cada post, em colunas. Hoje isso fica no `obs`. Entrou na `FILA`, junto do "Copy Viva" (espera o ok).
+  - **O R$ 8 mil confirma o plano da copy 100%:** o que pegou se repete trocando o ambiente. É o mesmo que o Maycon e o gustavintrem fazem (a mesma copy, outro cenário ou outra roupa).
+  - **O hook visual:** é mais 1 relato a favor (ela, o Marcelo e o gustavintrem). Nos 11 da nossa mineração de 12/12, 7 falam desde o 1º segundo. A 4c segue até o aluno decidir.
+- **Falta delas:** o clique no Insta (a 2ª vez sem resposta), quantos posts por dia por conta, e quantos ambientes e dias o gancho de R$ 8 mil rodou.
+- **Sugerido (2 perguntas: o R$ 8 mil e o clique):**
+```
+que organizaçao, o app com tudo e o agente lendo as 24h é mt bom
+aqui eu anoto views, retenção e de onde veio o publico de cada video depois de 24h tb, mas ainda nao separo por avatar/cenario/roupa, vou fazer isso
+e 8 mil com um gancho copiado trocando so o banheiro pela porta, isso me deu uma luz
+esse gancho, vc replicou em quantos ambientes/dias ate parar de pegar?
+e no insta o clique de vcs vem mais do story? vi que vcs tomaram aquela restriçao de link nos comentarios
+```
+- **Ficou para a próxima volta:** quantos posts por dia por conta.
