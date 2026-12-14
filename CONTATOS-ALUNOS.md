@@ -3481,3 +3481,55 @@ Pedi sim
 17. Tu tomou por essa ou outra violação?
 ```
 - O que falta dele (a lista em aberto, item 3): se tira a ameaça da copy no Face (perguntado às ~01h40, sem resposta). A nossa foi outra violação: "integridade da conta", contas falsas, no perfil "Nora Kensley" (`MATERIAIS-PRINTS-CONTA-13-12/LEIA.md`), e voltou em ~10 min com a análise.
+
+## RECEBIDO e SUGERIDO (14/12/2026; DM do Marcus [MVM], de 11/12 a 13/12 23h13; o texto inteiro, colado pelo aluno)
+```
+1. Fala mano
+2. ou
+3. qual ferramenta ta usando p encurtar os links
+4. Guilherme [MVM],  — 11/12/2026 12:17
+fala mano, foi mal a demora
+5. dias corridos e dificeis
+6. eu nao encurto nada, uso o link inteiro do afiliado no adesivo do story e no comentario da pagina no face
+7. 5k e 4k é mt bom mano
+8. sobre nao sair venda, na aula 5 o gustavo mostrou 2 contas com a mesma oferta, uma com 3x menos clique vendendo mais, pq a copy falava a mesma coisa que o funil
+9. vc viu essa aula? vale a pena
+10. a aula 5 do sprint
+11. e se liga que o funil de manifestation ta rodando 2 versões no mesmo link agora, uma de tarot e uma de numerologia
+12. teu funil é o manifestation tb?
+13. Marcus [MVM],  — 11/12/2026 15:48
+carai
+14. n vi essa aula
+15. suave meu mano
+16. na correria aq tambem
+17. minha conta deu um salto sinistro 
+18. replicando mesmo formato
+19. mas vou fazer esse teste com copy direcionada pro funil
+20. Marcus [MVM],  — 11/12/2026 15:51
+sim
+21. na real ta o de numerologia
+22. quer dizer
+23. na real é aleatorio
+24. vi aq 3 funis diferentes
+25. Guilherme [MVM],  — 11/12/2026 16:49
+boa mano, salto sinistro é isso ai
+26. 3 funis? quais vc viu? aqui eu vi o de tarot e o de numerologia
+27. e o formato que deu o salto é qual? hook visual + copy da maioria?
+28. Marcus [MVM],  — 23:13
+Mano
+29. vi um de numerologia
+30. e um outro de tarot, diferente
+31. Entao mano
+32. vi a aula 5
+33. e esse meu perfil fica variando entre os videos com hooks animados (aquelas parada viajada)
+34. e o hook falado
+35. dai to replicando os formatos q derem views e vendas
+36. ate entao tive 2
+37. mas ta osso
+38. e ta ruim p uma outra pagina validar
+39. ja subi 2 novas as duas shadow ban
+40. vou ver se crio as paginas no fb da minha coroa
+41. acho q vai dar um gas
+```
+- **O que tirar:** o link alterna entre 3 funis (numerologia, o tarot e um tarot diferente; a lista em aberto, item 2: ele não mudou a copy ainda, vai testar a copy "direcionada pro funil"); alterna o hook animado e o hook falado e replica o que dá view e venda (2 vendas); 2 Páginas novas em shadow ban; pensa em criar Páginas no Face da mãe. **O risco:** a política de integridade da conta (colada pelo aluno em 13/12) derruba o que for "criado… para contornar uma remoção" e a "ligação próxima a uma rede de contas"; a nossa queda em cadeia de 13/12 (o Face pessoal e o Insta pessoal juntos).
+- **Falta dele (a lista em aberto):** a copy do Face (a ameaça e o 222: item 3 e 4) e o que ele chama de shadow ban.
