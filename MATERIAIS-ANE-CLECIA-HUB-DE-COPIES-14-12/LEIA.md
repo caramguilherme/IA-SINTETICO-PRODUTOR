@@ -19,3 +19,15 @@ As 2 imagens foram mandadas pelo aluno às ~11h35: o print da DM e a foto da tel
 ## O que não serve, ou não deu para ler
 - A BMW e os ícones do Dock são dela.
 - Pela foto não se leem as outras abas (testes, cartas e agentes) nem como os dados entram no app.
+
+## O "Hub de testes" (14/12 ~17h15; os prints que ela mandou às 14h32, sem nada preenchido, colados pelo aluno; a conversa no `CONTATOS-ALUNOS.md`, 14/12 ~17h15)
+- `hub-de-testes-dia-14-12.webp`: a página do dia ("14/12 · 1 aba"): "Copies para postar dia 14/12. Copy 1 e Copy 2 em inglês, Copy 3 e Copy 4 em espanhol", cada uma com o título "Copy N — Inglês: (tema da copy) + (estrutura usada)". Na lateral, os dias de 19/11 a 14/12, com 1 a 7 copies por dia, e os filtros Todas, Inglês e Espanhol. As abas de cima: Hub de testes, Copies TikTok (20), Ganchos TikTok (9), Copies Appyon (11), Ganchos Appyon (11), Rotina de produção, Guia de testes, Cartas e Agentes. No rodapé, "salvo no Mac".
+- `hub-de-testes-modelo-cartao.webp` (o print veio 2 vezes, igual): o cartão de cada copy, com:
+  - "(de onde veio a copy e o que foi ajustado: datas, frases cortadas, CTA, tamanho)";
+  - **Tipo de teste:** "(o que está sendo testado nesta copy e com qual avatar)";
+  - **O que olhar:** "(métricas que decidem se o teste funcionou: retenção, views, comentários por view, % de não seguidores, cliques no story, vendas)";
+  - **Na tela:** "(CTA do comentário · CTA final + seta · números · headline)";
+  - **a tabela, com uma coluna por avatar (Avatar 1, 2 e 3):** Horas, Postado em, Views, Retenção / tempo médio, Curtidas, Comentários, Salvos, Compartilhamentos, Seguidores ganhos, % de não seguidores, Teve venda?, Observações;
+  - **Copy em português** e **Copy em inglês pra gravar** ("texto final que a avatar vai falar").
+- **O que serve à Nora:** o modelo do cartão para o HC da Nora (a `FILA`); a "% de não seguidores" e os "comentários por view" na leitura de 24 h; a mesma copy em mais de uma avatar, numa coluna por avatar (com mais contas).
+- **O que não deu para ver:** as abas Guia de testes, Cartas e Agentes por dentro, e um cartão preenchido.

@@ -5866,3 +5866,97 @@ caraca, entao copy validada é so ponto de partida mesmo
 qual a diferença da tua avatar 1 pra 2? idade, homem/mulher, estilo?
 e na 2, que tipo de copy funciona no lugar das do heaven? e quantas vezes vc testou a do heaven nela ate ver que nao ia?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~17h15; Ane & Clécia, a conversa inteira, colada pelo aluno com 3 prints do app dela (2 iguais); o novo são as linhas 20 a 25, de 11h40 a 14h32)
+O aluno: "responder os alunos, tem coisa interessante / quero que vc salve tudo". A conversa, como veio (a colagem veio 2 vezes, igual; fica 1):
+```
+1. Como ainda estamos testando o muse, só fiz 5 contas, cada uma em um perfil do chrome e todos com a extensão do Claude.. Eu fiz tipo um app que tem tudo oq uso lá dentro, as copy’s, os testes, a mineração, organização do dia, todo material que o iorhan manda, tudo separado e bem organizado, se um dia eu testo 4 copy’s tá tudo lá separado por data, 24 hrs depois vou lá e anoto tudo de cada vídeo, views, curtidas, comentários, salvos, e etc.. Criei um agente no Claude só pra analisar esses dados e me dar ideias do que fazer em cada conta. Fazendo assim eu consigo enxergar oq funciona com cada avatar, copy, cenário, roupa, tudo fica mais claro na cabeça, entende?.. 
+
+Quanto ao muse, tenho um agente editor, ele tbm tem acesso a esse app, quando termino de fazer todas as copy’s do dia ele vai no app pega a copy, vai nas pastas onde deixei as fotos de cada avatar, e vai no muse e faz todo o trabalho.. 
+
+Estou tentando ao máximo delegar trabalho pro Claude e estou gostando muito, me sobra muito tempo pra analisar oq realmente importa.
+
+
+Quanto aos ganchos eu fiz o agente de ganchos tem uma semana, ele pega aquele gancho, e já me passa o prompt pra eu mandar pro flow, e tá dando certo.. Eu não tenho mta criatividade pra gancho não, então eu copio mesmo, se um der bom aí sim eu penso em algo naquele estilo pra remodelar, inclusive o vídeo que me deu 8 mil reais foi um que eu peguei o gancho de alguém e ao invés de fazer no banheiro como era o original eu fiz na porta de casa, esse viralizou e fez mais de 8 mil reais.. então fica de olho nisso, um gancho deu bom, replica ele em outros ambientes.
+2. Ane & Clécia [MVM],  — 11:32
+O App que criei com Claude é esse HC, tudo fica aí dentro e bem organizado.. Acho que quanto mais eu organizo mais fácil fica na minha cabeça, pq é coisa demais pra gente lembrar, pra testar..
+3. Guilherme [MVM],  — 11:37
+parabens!!!! que puta organização, de vdd
+4. achei muito foda essa linha de produção e o app
+5. o rumo a bmw é aquele incentivo ne, oq a gente pede, e visualiza todo dia, um dia vai acontecer
+6. quero montar um parecido aqui, posso te perguntar como funciona?
+7. algumas duvidas que surgiram
+8.  [MVM], 
+Ane & Clécia [MVM],  — 11:39
+Com certezaaa
+9. Guilherme [MVM],  — 11:39
+1- vc fez ele no claude code? os dados de cada video vc mesma digita no app 24h depois, ou o agente puxa da conta?
+
+2- se o agente puxa, ele entra logado no insta? como vc faz com a conta americana e a vpn pra nao dar problema?
+10. e no agente de ganchos
+11.  [MVM], 
+Ane & Clécia [MVM],  — 11:39
+Sim pode sim.. agora eu vou me ocupar aqui pq estou em processo de mudança de cidade, organizando as coisas.. mas a tarde vou trabalhar e aí eu te respondo.. pode mandar as dúvidas aê
+12. Guilherme [MVM],  — 11:40
+quando o hook visual tem varias cenas (tipo 5), vc gera 1 take no muse pra cada cena e corta os segundos de cada um, ou gera tudo num take so?
+13. e esse gancho visual dos 8 mil, vc replicou em quantos ambientes ate parar de pegar?
+14. aqui eu to com 1 insta e 1 face, e assim, foram 100 videos, mudei avatar umas 3x e nao bati nem 200 seguidores em cada conta
+15. e mesmo assim eu ainda fiz 1 venda, nao sei como kkkkkkk
+16. mas ta dificil destravar, porem acredito que uma hr vai dar certo
+17. talvez me falte criar mais contas, nao sei
+18. ou mudar a avatar pela 4ª vez
+19. meu insta nao passa de 200 views, e meu face bate 2k, 3k de views as vezes, mas tb nao vendeu mais
+20. vou aproveitar e te fazer mais duas perguntas, quando vc conseguir responde, vc responde, sem pressa e boa sorte com a mudança ai!!
+21. 1- quantos videos por dia vc posta em cada conta? e no insta o clique vem mais do story ou do link nos comentarios? ou vc nao usa link nos comentarios no insta
+
+2- no app vi uma aba "guia de testes", como vc decide o que testar no dia? tipo 1 copy nova e o resto repetindo a que vendeu? fiquei em duvida nessa aba ai. ou tem a ver com a mineração diaria?
+22.  [MVM], 
+Ane & Clécia [MVM],  — 14:32
+Sim, foi tudo no claude code, os dados sei que tem a opçao do claude entrar nos intagrans e fazer isso, mas achei melhor não arriscar por medo mesmo de dar algum problema por ser automaçao, eu gasto uns 20 minutos fazendo isso e acho bom eu mesma fazer pq ja vou tirando minhas próprias conclusões com os dados.. 
+
+
+No de ganchos eu fiz assim, tenho um perfil no chrome com a extensao do claude e com o intagram de mineraçao, o claude entra lá e analisa os videos virais do feed já que o algoritimo do perfil já está bem treinado, também faz a mineração por hastags e também pelos que eu deixo salvo (ao longo do dia acesso pelo celular e vou salvando alguns).
+
+
+Ainda não fiz com ele quando o hook visual tem varias cenas. O que te falei foi assim, já tinha uma avatar validada, peguei um hook visual viralizado e testei nela e deu bom, aí em seguida no próximo video eu só troquei o ambiente e já viralizou, e engraçado que quando um dá bom, pode fazer várias vezes só trocando a roupa que os outros vão bem também... 
+
+olha pra validar uma avatar no instagram foram beem mais de 100 videos viu kkk, oq vejo é que com cada vídeo a gente aprende algo novo até que chega uma hora que a gente realmente começa a entender melhor oq funciona. Eu acho que te falta criar mais contas, acho q seria legal ter pelo menos 3 contas, postando uns dois ou tres videos por dia em cada, depende do quanto vc consegue, 1 conta é muito pouco pra testar.
+
+Aqui como nossos dias estão muito corridos por causa de mudança, minha irmã (sócia) está em uma viagem longa, só estamos com 5 avatares, uns 2   por dia em cada por enquanto. São 3 em ingles e 2 em espanhol. A guia de testes é onde ficam as copys, vou te mandar o print sem ter nada preenchido pra voce ver.
+23. Gosto de colocar print dos cenarios que meus avatares estão pra que tanto eu quanto o claude possa entender quais cenários funcionam melhor em cada avatar.
+24. Lembrando que isso é o jeito que trabalho melhor hoje, e cada um tem seu estilo de trabalhar.. No começo dá pra simplesmente focar em testar e testar vários avatares e contas, mas com a organizaçao fica mais fácil saber onde está errando.
+25. E aqui só usamos link nos stories mesmo e um destaque no perfil, nada de link na bio e nada de automaçao de resposta no direct
+
+﻿
+Ane & Clécia
+1993_ane
+```
+- **Os prints:** `MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/hub-de-testes-dia-14-12.webp` (a página do dia) e `hub-de-testes-modelo-cartao.webp` (o cartão de cada copy, vazio); a leitura no `LEIA.md` da pasta, seção de 14/12 ~17h15.
+- **Enviado (11h40 a ~11h45):** a sugestão de 11h45 (os posts por dia, o clique no Insta, o guia de testes), com as palavras do aluno.
+- **O que ela respondeu (14h32), ponto a ponto:**
+  1. **O app foi todo no Claude Code. Os números ela mesma digita** (~20 min por dia), 24 h depois: "sei que tem a opçao do claude entrar nos intagrans… mas achei melhor não arriscar por medo mesmo de dar algum problema por ser automaçao… ja vou tirando minhas próprias conclusões com os dados". Bate com a nossa regra (o Claude nunca entra no Insta nem no Face da Nora; os números vêm dos prints).
+  2. **O agente de ganchos:** um perfil do Chrome com a extensão do Claude e o Insta de mineração; o Claude analisa os virais do feed ("o algoritimo do perfil já está bem treinado"), minera por hashtag e pelos posts que ela salva pelo celular ao longo do dia.
+  3. **O gancho dos R$ 8 mil:** com uma avatar já validada, ela copiou um hook visual que viralizou; no vídeo seguinte trocou só o ambiente e viralizou de novo; "quando um dá bom, pode fazer várias vezes só trocando a roupa que os outros vão bem também". O hook com várias cenas ela ainda não fez pelo agente.
+  4. **Validar uma avatar no Insta levou "beem mais de 100 videos".**
+  5. **O conselho ao aluno:** "te falta criar mais contas… pelo menos 3 contas, postando uns dois ou tres videos por dia em cada… 1 conta é muito pouco pra testar".
+  6. **Hoje:** 5 avatares (3 em inglês, 2 em espanhol), ~2 vídeos por dia em cada (a irmã e sócia em viagem, a mudança de cidade).
+  7. **No Insta, o link só no story e num destaque do perfil;** nada de link na bio e nada de automação no direct.
+  8. **O print do cenário de cada avatar** vai no app, para ela e o Claude verem qual cenário funciona em qual avatar.
+  9. **O "guia de testes" é onde ficam as copies** (o print do modelo vazio): cada dia com as copies (no dia 14/12, 4: 2 em inglês e 2 em espanhol), e cada copy com: de onde veio e o que foi ajustado (datas, frases cortadas, CTA, tamanho); o tipo de teste (o que se testa e com qual avatar); o que olhar (retenção, views, comentários por view, % de não seguidores, cliques no story, vendas); o que vai na tela (o CTA do comentário, o CTA final com a seta, os números, a headline); a tabela de números por avatar (Avatar 1, 2 e 3: horas, postado em, views, retenção ou tempo médio, curtidas, comentários, salvos, compartilhamentos, seguidores ganhos, % de não seguidores, teve venda?, observações); a copy em português e a copy em inglês para gravar.
+- **O que muda na Nora (propostas; esperam o ok do aluno):**
+  - **O HC da Nora ganha o modelo dela** (a `FILA`, o HC da Nora): o cartão de cada copy com os mesmos campos; o "comentários por view" e a "% de não seguidores" entram na leitura de 24 h (o CSV já tem views, comentários e follows; a % de não seguidores vem do print do Insights).
+  - **A mesma copy em várias avatares no mesmo dia** (as colunas Avatar 1, 2 e 3; a confirmar na volta): é o jeito de testar a avatar com uma variável só (o Allan Mayer, 12/12).
+  - **Mais contas:** o 7º aluno que diz isso (o Vitor, o Maycon, o Wendell, o Herick, a Maraisa, o BH Scale e agora ela). A proposta da conclusão de 13/12 (`COMUNIDADE-E-ESTRATEGIA.md`, 13/12 ~02h19) segue esperando o aluno.
+  - **A mineração também pelos posts salvos e pela hashtag** (#manifestation, como o gustavintrem): o aluno salva pelo celular no Insta de mineração, e o prompt da extensão lê os salvos além da lista de perfis (na `FILA`).
+  - **O destaque com o link no perfil:** a Nora já tem o "Part 2" (`FATOS`, 05/12); a conferir se o story com o link fica nele.
+- **O que falta perguntar a ela (sobre o processo dela):** se a mesma copy vai nas 3 avatares no mesmo dia; qual número diz que a copy ganhou antes da venda (comentário por view, % de não seguidores ou views).
+- **Sugerido:**
+```
+valeu demais pela explicaçao e pelos prints, ficou mt claro
+vou montar o meu nesse modelo
+e faz sentido o das contas, todo mundo que conversei falou isso, 1 conta é pouco pra testar, vou subir mais
+2 duvidas rapidas sobre a tabela, quando der:
+- vc posta a mesma copy nas 3 avatares no mesmo dia? (vi as colunas avatar 1, 2 e 3)
+- antes de sair venda, qual numero te diz que a copy ganhou? comentario por view, % de nao seguidor ou views mesmo?
+boa mudança ai!!
+```
