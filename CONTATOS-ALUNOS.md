@@ -5145,3 +5145,49 @@ se cair na lista de espera do muse: vpn no canada, depois troca pra eua e da ctr
 o de 33 minutes é aquele do portal 1111, dos 3 selos e do comenta 222 ne? vc copiou igual ou mudou alguma parte?
 e o insta no celular vc roda no 4g normal ou com vpn/proxy?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~12h; th, a continuação, colada pelo aluno; o novo são as linhas 11 a 20, de 11h51 a 11h54)
+```
+1. isso, 1 conta do muse por gmail
+2. so nao cria no navegador do teu insta/face de venda, pq aqui a conta do muse apareceu na central de contas da meta
+3. use o app do yt pra criar
+4.  [MVM], 
+Guilherme [MVM],  — 11:25
+e essa copy que vc repetiu, era de qual tema?
+5. vc lembra?
+6. tipo, parente falecido no ceu, começa com as letras iniciais, vai ganhar na loteria
+7. th [MVM],  — 11:26
+mano era um daquele de 33 minutes la tlg
+8.  [MVM], 
+th [MVM],  — 11:26
+puts
+9. eu uso pelo celular
+10. se eu colocar no navegador aqui sem proxy vai da ruim w
+11. Guilherme [MVM],  — 11:51
+tranquilo, o muse no navegador do pc pode
+12. o que importa é a conta do muse ser separada, gmail so dela, nunca entrar com face/insta, e nunca no aparelho onde ta seu insta de venda
+13. como o seu ta no celular, o pc ja é outro lugar
+14.  [MVM], 
+Guilherme [MVM],  — 11:52
+pra postar no insta?
+15. achei que vc usava o geelark
+16. th [MVM],  — 11:52
+sim, minhas conta de venda uso no celular fisico
+17. essa é minha duvida
+18. se eu entrar pelo gmail q esta minha conta de venda pelo navegador do pc da ruim ww
+19.  [MVM], 
+Guilherme [MVM],  — 11:54
+o de 33 minutes é aquele do portal 1111, dos 3 selos e do comenta 222 ne?
+20. vc copiou igual ou mudou alguma parte?
+```
+- **Enviado (11h51 a 11h54):** a resposta sobre o Muse no PC e a pergunta do "33 minutes" (se copiou igual). A parte da lista de espera e a do 4G não foram. O aluno perguntou se ele posta pelo GeeLark.
+- **O que tirar:** as contas de venda dele ficam num celular físico, sem o GeeLark. A dúvida nova: "se eu entrar pelo gmail q esta minha conta de venda pelo navegador do pc da ruim".
+- **A resposta:** o Gmail das contas de venda não entra no Muse. O Muse é da Meta (`FATOS`, linha 23): com o mesmo e-mail do Insta de venda, as 2 contas podem se ligar na Central de Contas, como a do Muse de conversa do aluno apareceu na dele (`FATOS`, 13/12). Para o Muse, só os Gmails novos, 1 por conta (ele já tem vários). O Gmail da venda fica onde já está, no celular.
+- **Falta dele:** a resposta do "33 minutes" (já perguntada) e como roda o Insta no celular (o 4G, o Wi-Fi de casa ou uma VPN; quantas contas por aparelho).
+- **Sugerido:**
+```
+nao usa o gmail da conta de venda no muse, de jeito nenhum
+o muse é da meta, entao com o mesmo email as 2 contas podem se ligar na central de contas, foi oq aconteceu aqui
+pro muse, so os gmails novos, 1 por conta, e o gmail da venda fica so no celular onde ja ta
+e no celular fisico, vc roda quantas contas? usa o 4g ou o wifi de casa?
+```
