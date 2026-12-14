@@ -5251,3 +5251,135 @@ entao talvez valha pedir o comentario sem prometer nada
 e esse boom no insta foi com qual video? copy ou gancho diferente?
 e no story vc escreve oq? so "link aqui" ou algo da leitura?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~12h05; th, a conversa desde 14/12 11h03, colada pelo aluno; o novo são as linhas 44 a 61, de 11h55 a 11h57)
+```
+1. boa mano, 3 acima de 1k e maioria eua é bom dms, parabens
+2. aqui os meus no insta fica em 120 views, toma no cu kkkk
+3. nao engrena
+4. mas tb eu to postando mt pouco mano, papo de 1 a 2 videos por dia
+5. teve dia que nao postei nd
+6. acho que falta constancia, pra conta começar a engrenar (nao sei se isso ajuda ou nao)
+7.  [MVM], 
+Guilherme [MVM],  — 11:04
+o que vc mudou antes de engrenar? copy nova, horario, gancho? e quantos videos tinha postado ate ali?
+8.  [MVM], 
+Guilherme [MVM],  — 11:05
+vou puxar aqui o passo a passo e te mando, guenta ai
+9. th [MVM],  — 11:05
+cara uma coisa que percebi das redes socias é que varia muito de conta para conta mas a constancia é um fator mega importante, ajude a entender que vc e um criador serio
+10. eu tava postando de 2 a 3 tbm
+11. esses que pegaram acima de 1k postei das 17h em diante
+12. deu boa
+13.  [MVM], 
+Guilherme [MVM],  — 11:13
+pra criar as contas do muse (gmail sem numero)
+
+pelo app do youtube > foto do perfil > contas > + > criar conta > uso pessoal, e no telefone toca em "pular"
+14. pique flow, que a gnt criava varias contas pra ter varios flow
+15.  [MVM], 
+Guilherme [MVM],  — 11:14
+faz sentido, constancia aqui ta zero kkkkk
+16. esses 3 que pegaram eram a mesma copy, copiada de algum viral?
+17. e vc ta postando tipo as 17h, ai dps vc posta dps de 2h ou 3h?
+18.  [MVM], 
+th [MVM],  — 11:14
+2 a mesma copy e uma copy que peguei de um perfil
+19.  [MVM], 
+th [MVM],  — 11:15
+nao tem muita regra nao
+20. ontem mesmo postei as 18hrs e depois as 23hrs
+21. postei só 2
+22.  [MVM], 
+th [MVM],  — 11:15
+eu ja tenho varios gmail aqui
+23. seria 1 conta por gmail w
+24. Guilherme [MVM],  — 11:25
+isso, 1 conta do muse por gmail
+25. so nao cria no navegador do teu insta/face de venda, pq aqui a conta do muse apareceu na central de contas da meta
+26. use o app do yt pra criar
+27.  [MVM], 
+Guilherme [MVM],  — 11:25
+e essa copy que vc repetiu, era de qual tema?
+28. vc lembra?
+29. tipo, parente falecido no ceu, começa com as letras iniciais, vai ganhar na loteria
+30. th [MVM],  — 11:26
+mano era um daquele de 33 minutes la tlg
+31.  [MVM], 
+th [MVM],  — 11:26
+puts
+32. eu uso pelo celular
+33. se eu colocar no navegador aqui sem proxy vai da ruim w
+34. Guilherme [MVM],  — 11:51
+tranquilo, o muse no navegador do pc pode
+35. o que importa é a conta do muse ser separada, gmail so dela, nunca entrar com face/insta, e nunca no aparelho onde ta seu insta de venda
+36. como o seu ta no celular, o pc ja é outro lugar
+37.  [MVM], 
+Guilherme [MVM],  — 11:52
+pra postar no insta?
+38. achei que vc usava o geelark
+39. th [MVM],  — 11:52
+sim, minhas conta de venda uso no celular fisico
+40. essa é minha duvida
+41. se eu entrar pelo gmail q esta minha conta de venda pelo navegador do pc da ruim ww
+42.  [MVM], 
+Guilherme [MVM],  — 11:54
+o de 33 minutes é aquele do portal 1111, dos 3 selos e do comenta 222 ne?
+43. vc copiou igual ou mudou alguma parte?
+44.  [MVM], 
+th [MVM],  — 11:55
+isso
+45.  [MVM], 
+th [MVM],  — 11:55
+cara fiz igual igual
+46.  [MVM], 
+Guilherme [MVM],  — 11:55
+nao usa o gmail da conta de venda no muse, de jeito nenhum
+47. th [MVM],  — 11:55
+como deu bom para mim agr to mudando algumas coisas
+48. Guilherme [MVM],  — 11:55
+o muse é da meta, entao com o mesmo email as 2 contas podem se ligar na central de contas
+49.  [MVM], 
+th [MVM],  — 11:55
+podepa
+50. Guilherme [MVM],  — 11:55
+pro muse, so os gmails novos, 1 por conta, e o gmail da venda fica so no celular onde ja ta
+51. th [MVM],  — 11:56
+é q o gmail de venda ta tanto no celular quanto no meu pc
+52. Guilherme [MVM],  — 11:56
+no celular fisico, vc roda uma conta ou vai rodar as outras tb? usa o 4g ou o wifi de casa?
+53. pq falam pra usar 1 conta por celular ne
+54. sendo fisica ou geelark
+55. parece que tem como usar mais de uma conta no celular fisico, mas precisa ser android
+56. ai da pra ter varios perfis, algo assim
+57.  [MVM], 
+th [MVM],  — 11:57
+o meu é
+58. Guilherme [MVM],  — 11:57
+lembro de uma aula falando isso
+59. th [MVM],  — 11:57
+da para usar ate 4 conta aqui no celular
+60.  [MVM], 
+th [MVM],  — 11:57
+mano wifi de casa mesmo
+61. esse celular ta ate sem chip 
+
+﻿
+th
+th04264
+```
+- **Enviado (11h55 a 11h57):** a sugestão de 11h54 (o Gmail da venda fora do Muse), e o aluno acrescentou: "falam pra usar 1 conta por celular… parece que tem como usar mais de uma conta no celular fisico, mas precisa ser android… lembro de uma aula falando isso".
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **O "33 minutes":** "fiz igual igual". Agora que deu certo, "to mudando algumas coisas".
+  - **A estrutura:** um celular Android, "da para usar ate 4 conta aqui", no Wi-Fi de casa, sem chip. O Gmail das contas de venda está no celular e no PC.
+- **A conferência do que o aluno disse:** a regra oficial é "uma conta de Insta por proxy" (o Lucas Mascarenhas, mod), com as aulas extras da proxy no celular físico (EXTRA 1.2 Android, módulo Appyon; `PLANO-MVM`, linha 1256). Não achei a aula do "precisa ser android" para várias contas; não afirmar.
+- **Para a Nora:** mais 1 caso em que a cópia 100% pegou: 3 vídeos acima de 1 mil, a maioria dos EUA. E mesmo com o IP do Brasil (o Wi-Fi de casa). Fica como dado.
+- **Falta dele:** o que ele está mudando na copy que deu certo (e se a cópia 100% continua no ar) e se as contas foram criadas aqui ou com IP dos EUA.
+- **Sugerido:**
+```
+boa, igual igual e deu bom, é isso
+o gmail no pc pode ficar, so nunca usa ele no muse
+sobre o celular: a regra que o lucas (mod) passou é 1 conta de insta por proxy, e tem as aulas extras de proxy no celular fisico no modulo appyon (a 1.2 é a do android)
+no wifi de casa as 4 contas saem com o mesmo ip, e do brasil. se uma cair, pode puxar as outras, entao vale a proxy
+e oq vc ta mudando agora na copy que deu bom? ainda posta a igual junto?
+```
