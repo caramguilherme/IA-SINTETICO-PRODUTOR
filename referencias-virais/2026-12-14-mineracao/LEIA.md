@@ -75,7 +75,7 @@
 
 O m01 (o corpo A com as perguntas do "seu número") e o m08 (a @soma_chhaya, o 7:07) não se repetem.
 
-**A copy a repetir é a "Família no céu": a que mais se repete (5 vídeos, 4 contas, 95 a 100% igual) e a mesma do nora99.** O "aligner" tem mais views somadas com o m14, mas aparece em 3 (79 a 89%), e o CTA promete um "frequency aligner", que não é o nosso funil (a leitura do Abundance Numbers e do Life Path).
+**A copy a repetir é a "Família no céu": a que mais se repete (5 vídeos, 4 contas, 95 a 100% igual) e a mesma do nora99.** O "aligner" tem mais views somadas com o m14, mas aparece em 3 (79 a 89%). ~~e o CTA promete um "frequency aligner", que não é o nosso funil~~ **Erro meu, corrigido em 14/12 ~20h10 (o aluno: "eles vendem aurally, todos"):** as 4 contas do aligner vendem o Auraly; o "aligner" é o nome que o CTA dá ao funil. Nas VSLs de hoje (o Abundance Numbers e o Life Path, `TRANSCRICOES/2026-12-14-vsl-*`) a palavra não aparece, então, se essa copy for a escolhida um dia, o "aligner" entra na lista da (c) (a promessa sobre o produto); o "frequency activator… limited time" e o "portal is about to close" já foram liberados pelo aluno em 29/11.
 
 **As diferenças entre as 4 versões em inglês** (o `difflib`, palavra por palavra):
 - **@hellenmanifest (m06):** igual à da Linda, só com as datas do dia do post dela.
