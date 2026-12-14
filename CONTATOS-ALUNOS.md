@@ -3617,3 +3617,17 @@ e as contas, ja começou a aquecer? vai de soma chhaya mesmo?
 mano, ele mostra como montar uma "memoria" de cada video que vc posta, pra saber exatamente pq um gancho ganhou e outro perdeu, e ai cada copy nova ja começa do que vendeu
 e mostrou um cara que foi de 5 mil pra 600 mil seguidores em 3 meses com video feito no claude, sem avatar. a parte boa começa la pela 1h30, vale mt
 ```
+
+## RECEBIDO (13/12/2026 ~23h58; Lívia, a continuação da conversa salva em 13/12 ~16h (linhas 1 a 6 iguais); colada pelo aluno, o texto novo)
+```
+7. Guilherme [MVM],  — 15:34
+valeu livia! vou fazer igual entao, so data e cta
+8. Lívia — 16:22
+magina
+```
+- **O que tirar:** nada novo; a conversa fechou no "magina". Dela já temos: copiar a fala igual, mudando só a data, o que estiver errado ou muito repetido e o CTA (o comentário que não é da automação dela), "pra mim nn deu nd"; o viral de até 2 dias; "dar bom é vender"; trocar a avatar se nada sair copiando os virais.
+- **Falta dela (a lista em aberto):** o item 2 (o funil alternando). Ela disse "pode perguntar"; a volta é opcional, uma pergunta só.
+- **Sugerido (opcional, uma pergunta):**
+```
+livia, uma rapidinha: vc ta no manifestation? desde o dia 11 o link ta alternando entre o tarot e um de numerologia, vc mudou algo na copy ou no story por causa disso?
+```
