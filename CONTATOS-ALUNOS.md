@@ -2996,6 +2996,9 @@ aqui no face, a minha (uns 40) puxou 85% de publico 45+, então a mais velha con
 e a ref do pinterest bem natural, com cara de foto de iphone, foi a dica que o felps me deu tb
 ```
 
+## REGRA (14/12/2026 ~02h; o aluno: "vc fica sugerindo perguntas nas msg do vitorias dolar, mas la é mais parabenizaçao e expor as conquistas. se for pra perguntar algo, a gente chama na dm, ok?")
+- **2e. No #vitórias-dólar, só parabéns** (sem pergunta). A pergunta vai numa DM à pessoa, no método de sempre (no máximo 2 perguntas, sobre o processo dela; nunca 2 DMs seguidas sem resposta).
+
 ## PERGUNTAS EM ABERTO para a decisão da copy (12/12/2026 ~21h15; o aluno: "ja pode ir perguntando agora, pq a mineraçao vai ficar pronta ainda hj / entao se faltar alguma info, a gente ja pergunta")
 O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergunta da lista só entra na volta de quem responder se couber no que a pessoa falou (o método 2d: cada aluno é um caso; no máximo 2 por mensagem; nunca 2 DMs seguidas sem resposta).
 1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35), ao BH Scale (13/12 ~01h26), à Lívia (13/12 ~01h38), ao Vitor Kretzer (~01h40) e ao gustavintrem (~01h53: ele disse que no inglês copiar "eh mais sofisticado um pouco").**
@@ -3761,3 +3764,43 @@ parabéns eduarda!! 4 meses e nao desistiu, merecido demais
 oq vc descobriu na call de sexta que tava errando? to tentando destravar aqui tb
 ```
 - **Fontes:** os .md da 43ª leitura (`HISTORICO-DISCORD/*_11-12_01h50_a_14-12_00h20.md`); a volta da Página da Nora (13/12, `FATOS`); o funil (11/12, `FATOS`; o avisos-appyon de 13/12 21h36 e 23h44).
+
+## SUGERIDO (14/12/2026 ~02h; a regra 2e: os parabéns no #vitórias sem pergunta, e as DMs para colher o processo; o aluno: "quem eu devo chamar, e o que falar? pra colhermos mais coisas, perguntas, dicas, etc.")
+**Os parabéns no #vitórias-dólar (substituem os 2 de ~01h50, que tinham pergunta):**
+- Isadora Tolentino (13/12 13h35): `parabéns isadora!! ressuscitar 3 paginas e ainda vender, brabo demais`
+- Eduarda Kelly (13/12 10h54): `parabéns eduarda!! 4 meses sem desistir, merecido demais`
+
+**As DMs (4 pessoas da 43ª leitura que acabaram de destravar, na fase da Nora; nenhuma delas tem conversa aberta com o aluno):**
+1. **Isadora Tolentino** (1ª venda no Manifestation em 13/12; migrou os perfis para o funil novo no fim de novembro, mudou o formato, aumentou os posts, ressuscitou 3 Páginas e recuperou 2 do block):
+```
+oi isadora, td bem? sou o guilherme do mvm
+vi tua primeira venda no manifestation, parabéns!!
+to na mesma fase aqui, com 1 venda so
+2 duvidas, se puder:
+qual formato de video vc mudou?
+e as 2 paginas que tomaram block, como vc recuperou?
+```
+2. **Eduarda Kelly** (1ª venda em 13/12, depois de quase 4 meses; o público com 70% EUA; "a call de sexta eu sai sabendo onde tava errando"; antes, um vídeo de 16 mil views com 103 cliques, 9 checkouts e 0 venda):
+```
+oi eduarda, td bem? sou o guilherme do mvm
+parabéns pela primeira venda!! 4 meses sem desistir, merecido demais
+to na mesma fase aqui, com 1 venda so
+na call de sexta, oq vc descobriu que tava errando? e oq mudou nos videos depois dela?
+```
+3. **Thales Cruz** (1ª venda em 12/12, no 2º vídeo da conta: 15 cliques, 1 checkout, 1 venda):
+```
+fala thales, td bem? sou o guilherme do mvm
+parabéns pela primeira venda, e logo no 2º video da conta, brabo demais
+como foi o aquecimento dessa conta antes do 1º video?
+e a copy desse video vc modelou de algum viral ou escreveu a tua?
+```
+4. **Danielfeitoza** (1ª venda em 13/12, da turma da Black Friday: 194 cliques, 6 checkouts, 1 venda; o Gustavo: 6 checkouts para 1 venda "é coisa fina"):
+```
+fala daniel, td bem? sou o guilherme do mvm
+parabéns pela primeira venda!! 6 checkout pra 1 venda é mt bom
+to na mesma fase aqui
+quantos videos por dia vc ta postando, e em quantas contas?
+e a copy vc copia de algum viral ou modela?
+```
+- **Fora desta volta:** o Lucas Dusi (a DM de 11/12 sem resposta registrada; não mandar outra); o Felps (DM de 03/11, a última dele foi uma pergunta, respondida pelo aluno em 05/11; sem resposta dele desde então).
+- **Fontes:** os .md da 43ª leitura (`HISTORICO-DISCORD/vitorias-dolar_11-12_01h50_a_14-12_00h20.md` e o resumo).
