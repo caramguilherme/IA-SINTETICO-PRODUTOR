@@ -84,7 +84,7 @@ A linha que valia de 10/12 a 14/12:
 
 4a. **O riser é sempre um dos 2 do aluno** (cobrança dele, 10/12 ~01h: "vc nao ta usando o som do riser certo, ja falei isso mais de uma vez"): o `riser sound effect (aluno).mp3` (o lento, que sobe pelo hook e termina no corte para a fala) e o `Riser Metallic Sound Effect shorts (aluno).mp3` (o metálico, na revelação: o dinheiro aparecendo, a carta virando), os 2 em `ferramentas-painel/ferramentas/sons/`, como ele usava desde outubro ("um lento no pré-gancho e um metálico na revelação"). **Nunca o `riser-nora.wav`** (o Mixkit 632 de 12/11), nem o riser de um pack ou da galeria da mineração no lugar deles; os outros sons do mapa (o whoosh, o impact, o som que sobe, os da galeria) seguem. **Erro meu:** o hook do nora92 e o 1º do nora93 levaram o `riser-nora.wav`. **[trava: `montar_hook_*.py` e `editar_video.py` param com erro se um riser que não é do aluno entrar]**
 
-## 14/12/2026 ~20h20: a 3.2b muda (a abertura pode repetir quando a copy repete)
+## 14/12/2026 ~20h05: a 3.2b muda (a abertura pode repetir quando a copy repete)
 A linha que valia de 25/11 a 14/12:
 
 2b. **No Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior.** **[trava]** (aprovada em 25/11; a canela no copo d'água foi 3 vezes e o skip subiu a cada uma: 55,9%, 64,0% e 67,8%)
