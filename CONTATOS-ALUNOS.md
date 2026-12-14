@@ -4364,3 +4364,59 @@ desenho animado faz sentido demais, sai do padrao de avatar que todo mundo ta us
 o desenho é a mesma copy de venda narrada, so trocando a avatar pela animação?
 e vc gera ele em qual ferramenta?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~11h02; th, a continuação, colada pelo aluno; o novo são as linhas 8 a 24, de 14/12 10h57)
+```
+1. mano, ele mostra como montar uma "memoria" de cada video que vc posta, pra saber exatamente pq um gancho ganhou e outro perdeu, e ai cada copy nova ja começa do que vendeu
+2. e mostrou um cara que foi de 5 mil pra 600 mil seguidores em 3 meses com video feito no claude, sem avatar
+3. a parte boa começa la pelas 1h30, por ai
+4. mas indico assistir tudo
+5. th [MVM],  — 10:33
+vou assistir
+6. preciso ver o video de muse tmb
+7. google flow ta cara demaiss
+8. Guilherme [MVM],  — 10:57
+o do muse que vale é o do gustavo de 07/12
+9. e hj 20h tem a call do gustavo liberando a ferramenta dele (gs focus hub), ele pediu pra ja ir criando umas 20 contas no muse
+10. vc fez o role pra conseguir a ferramenta?
+11. de postar o story ate ontem
+12. th [MVM],  — 10:57
+então
+13. Guilherme [MVM],  — 10:57
+acho que resolve esse problema do flow caro
+14. e as contas novas, ja começou o aquecimento copiando a soma chhaya? como tao as views dos primeiros?
+15. th [MVM],  — 10:57
+postar ey postei
+16. mas n peguie conta muse
+17.  [MVM], 
+th [MVM],  — 10:57
+ainda n
+18. meus videos começaram a engrenar na conta la
+19. do nada
+20. antes de mudar o avatar
+21. os 3 ultimos videos deram a cima de 1k e maioria USA
+22. agora to replicando a copy
+23. mudando ambiete e cor de roupa
+24. como faz para ter 20 conta de muse
+```
+- **Enviado (10h57):** a volta sugerida, com a pergunta a mais do aluno ("vc fez o role pra conseguir a ferramenta? de postar o story ate ontem").
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **A ferramenta do Gustavo:** ele postou o story, mas ainda não criou as contas do Muse.
+  - **A conta que engrenou:** a conta antiga dele "engrenou do nada" antes de trocar a avatar. Os 3 últimos vídeos passaram de 1 mil views, com a maioria dos EUA.
+  - **Como ele repete:** replica a copy mudando o ambiente e a cor da roupa (o mesmo do Maycon e do gustavintrem).
+- **Para a Nora:** é o 1º da mesma fase da Nora (~100 views em ~40 vídeos, `CONTATOS` 12/12) que destrava sem trocar a avatar. O que mudou antes é a pergunta que mais pesa para nós.
+- **A resposta à pergunta dele (as 20 contas do Muse), do que o curso e o fórum já disseram:**
+  - **o Gmail sem número:** o guia do Adonias (`COMUNIDADE`, a leitura de 18 e 19/11);
+  - **o Muse na lista de espera:** a VPN no Canadá, depois os EUA e o CTRL+F5 (o Marcelo Domingues, no post "MUSE: criar conta", 02/12; os códigos de convite no mesmo post);
+  - **o navegador:** o Gustavo libera o mesmo navegador, "sem antidetect por enquanto";
+  - **o nosso cuidado:** a conta do Muse apareceu na Central de Contas da Meta do aluno (`FATOS`, 13/12), então nada de criar no navegador do Insta ou do Face de venda.
+- **Sugerido (1 pergunta):**
+```
+boa mano, 3 acima de 1k e maioria eua é outro patamar, parabens
+o que vc mudou antes de engrenar? copy nova, horario, gancho? e quantos videos tinha postado ate ali?
+pra criar as contas do muse:
+gmail sem numero: pelo app do youtube > foto do perfil > contas > + > criar conta > uso pessoal, e no telefone toca em "pular" (tem o post do adonias no forum, no iphone funciona melhor)
+no muse, se cair na lista de espera: vpn no canada, depois troca pra eua e da ctrl+f5 (ta no post "muse criar conta" do forum, la tb tem codigo de convite)
+o gustavo falou que pode ser no mesmo navegador sem antidetect por enquanto
+so nao cria no navegador do teu insta/face de venda, pq aqui a conta do muse apareceu na central de contas da meta
+```
