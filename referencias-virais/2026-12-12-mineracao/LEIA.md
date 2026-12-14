@@ -66,7 +66,7 @@
 - **A fala desde o 1º quadro: 7 de 9** (o m03 com a ação junto). **O gancho visual mudo: 2 de 9** (o m04 e o m06, os 2 de ~8 s).
 - **Duração:** de 1:04 a 2:47; de 246 a 505 palavras.
 
-**O @mundoespiritualbrasil não entra na escolha:** parece uma mulher real, e vende o próprio serviço ("clica agora no link da BIO… últimas vagas para o portal do 12 do 12"), não a Appyon.
+~~**O @mundoespiritualbrasil não entra na escolha:** parece uma mulher real, e vende o próprio serviço ("clica agora no link da BIO… últimas vagas para o portal do 12 do 12"), não a Appyon.~~ **Erro meu, corrigido em 14/12 ~16h10** (o aluno: "pq sao perfis do nicho, e o gustavo ja falou pra modelarmos a copy desses perfis tb, nao ficar copiando só copy de quem ja vende auraly"; o Sprint 5, 21:40 a 23:19): as autoridades do nicho contam para a copy como os outros; só o CTA deles (o serviço próprio) não vai para a Nora. Nesta mineração não muda a escolha: o m05 e o m10 não são a mesma fala (24%), e nenhuma copy deles se repete. O detalhe: `referencias-virais/2026-12-14-mineracao/LEIA.md`.
 
 ### (b) A copy que se repete nos 11 (só os 11 desta mineração; o aluno, 13/12 ~02h50: "sua analise tem que ser com base nos 11 videos que mandei agora. esquece todos os outros que eu mandei antes, pq ja faz tempo e passou dos 2 dias")
 **Nenhuma copy aparece mais de 2 vezes nos 11.** As que aparecem 2 vezes (a semelhança das palavras, pelo `difflib` nas transcrições):
