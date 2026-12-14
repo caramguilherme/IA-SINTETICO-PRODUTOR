@@ -44,3 +44,9 @@ pedido: os arquivos.
 ## o doc
 doc: Não mexer no doc do MVM.
 pedido: o mesmo das leituras.
+
+## as Paulas
+doc: Paula: no Discord tem estas (Paula, usuário napamidia; Paula ✨, usuário paula050673; Paula Marques, usuário paula_18065). Buscar todas, um arquivo para cada, e dizer no resumo qual fala de Appyon e de vendas
+fonte: MATERIAIS-RANKING-MVM/LEIA.md
+trecho: Paula (napamidia), Paula ✨ (paula050673) e Paula Marques (paula_18065)
+nota: copiados do print do aluno (`MATERIAIS-RANKING-MVM/paula-3-usuarios-discord.png`), a lista "Do usuário" da busca do Discord.

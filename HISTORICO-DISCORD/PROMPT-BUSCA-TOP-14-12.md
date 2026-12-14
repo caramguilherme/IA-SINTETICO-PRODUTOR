@@ -23,7 +23,7 @@ As pessoas:
 - Canuto
 - Sergio Paiva
 - ana carolina alves
-- Paula: no Discord são 3 (Paula, usuário napamidia; Paula ✨, usuário paula050673; Paula Marques, usuário paula_18065). Buscar as 3, um arquivo para cada, e dizer no resumo qual fala de Appyon e de vendas
+- Paula: no Discord tem estas (Paula, usuário napamidia; Paula ✨, usuário paula050673; Paula Marques, usuário paula_18065). Buscar todas, um arquivo para cada, e dizer no resumo qual fala de Appyon e de vendas
 - David Nunes
 - Ane & Clécia
 - Eric Veiga
