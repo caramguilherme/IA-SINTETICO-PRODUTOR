@@ -4183,3 +4183,69 @@ vou treinar o algoritmo em outros apps tb
 e o story, que é de onde vem o clique no insta: quantos vc posta por dia em cada conta?
 e oq vc escreve nele? so "link aqui" ou algo da leitura?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~10h53; BH Scale, a conversa inteira desde 12/12, colada pelo aluno; o novo são as linhas 27 a 31, de 13/12 23h52 a 14/12 00h06)
+```
+1. fala irmão, tudo certo? sou o guilherme do mvm
+2. vi teu dia de 10 vendas, brabo demais, ainda mais na 2ª semana postando
+3. to tentando entender o que separa quem vende de quem trava, e vc destravou rapido
+4. 3 dúvidas se puder me responder
+5. quantas paginas/contas vc roda e quantos videos por dia?
+6. a copy vc modela de algum viral ou escreveu a tua?
+7. e no começo, os videos de aquecimento eram os de venda trocando só o cta, ou outros, mais curtos?
+8. BH Scale — 12/12/2026 11:28
+opa, salve
+9.  [MVM], 
+BH Scale — 12/12/2026 11:29
+mano foquei em uma pagina nesse começo, postando de 4 a 6 videos
+10.  [MVM], 
+BH Scale — 12/12/2026 11:29
+minero no insta, vejo como a galera ta fazendo e aplico nos meus videos
+11. modelando
+12.  [MVM], 
+BH Scale — 12/12/2026 11:29
+isso, so trocando o cta
+13. Guilherme [MVM],  — Ontem às 01:26
+valeu irmão, ajudou demais
+14. aqui to fazendo igual, minerando no insta agora pra modelar
+15. quando vc modela, mantem a fala do viral quase igual ou muda bastante?
+16. pergunto pq o gustavo avisou que a meta ta pegando video copiado mesmo trocando avatar e cenario
+17. e o cta na pagina, vc pede pra comentar palavra ou é outra coisa?
+18.  [MVM], 
+BH Scale — Ontem às 14:29
+depende, tem video que deixo igual, tem video que faço frankstein das copys, e tem video que eu mudo so o hook
+19.  [MVM], 
+BH Scale — Ontem às 14:29
+será?
+20.  [MVM], 
+BH Scale — Ontem às 14:29
+comentar 222 msm, padrao
+21. Guilherme [MVM],  — Ontem às 15:32
+valeu mano
+22. o 222 na pagina nao te deu problema?
+23. aqui um aluno tomou ban hj no face e acha que foi o link nos comentarios
+24.  [MVM], 
+BH Scale — Ontem às 15:41
+mano, tomei restrição na dm
+25. vi um cara falando pra trocar o pedido pra comentar, tipo "comente amem" "comente 777"
+26. pra ir alternando
+27. Guilherme [MVM],  — Ontem às 23:52
+po, restrição na dm é foda
+28. ela veio pq vc mandava dm automatica pra cada um que comentava? durou quanto tempo?
+29. e no face vc posta a mesma copy do insta, com a ameaça, ou tira essa parte la?
+30. Guilherme [MVM],  — Ontem às 23:52
+eu vi falarem pra fazer uma pergunta, invés pedir o comentário x
+31.  [MVM], 
+BH Scale — 00:06
+Sim, umas duas semanas
+```
+- **Enviado (13/12 23h52):** a volta sugerida de ~00h15 (a causa e a duração da restrição; a ameaça no Face), com a linha a mais do aluno sobre a pergunta no lugar da palavra.
+- **O que tirar (relato de 1 pessoa, regra 1.9):** o "Sim" responde à 1ª pergunta. A restrição na DM veio da DM automática para cada um que comentava a palavra, e durou "umas duas semanas". Ele não respondeu se a copy do Face leva a ameaça.
+- **Para a Nora:** nada muda hoje. A Nora não usa a DM automática, que é a pendência "a DM automática do Face (depois)". **Quando o aluno decidir sobre ela, pesa isto:** a do BH custou ~2 semanas de restrição na DM. O Caio já tinha dito, em 11/12, que a DM "dispara pra kct e tem mt pouco clique". E o Maycon (14/12) vai testar sem prometer nada em troca do comentário.
+- **Falta dele (o que cabe):** se as vendas caíram nas 2 semanas sem a DM, e de onde vinha o clique (a DM, o link no comentário ou o story); a ameaça no Face (perguntada e não respondida; vai de novo, curta).
+- **Sugerido (2 perguntas):**
+```
+2 semanas é tenso mano
+nessas 2 semanas sem dm as vendas cairam? o clique vinha mais da dm ou do link no comentario?
+e a copy no face vai com a ameaça igual a do insta?
+```
