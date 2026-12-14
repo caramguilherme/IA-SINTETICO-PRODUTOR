@@ -3716,3 +3716,23 @@ poxa mano, 12 de março é tenso. torço pra voltar
 e o cta no face, vc pedia pra comentar uma palavra pra disparar dm automatica, ou era outra coisa?
 quantos posts por dia vc fazia nessa pagina?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~00h15; BH Scale, a continuação da conversa salva em 13/12 ~16h (até a linha 20 igual); colada pelo aluno, o texto novo)
+```
+21. Guilherme [MVM],  — 15:32
+valeu mano
+22. o 222 na pagina nao te deu problema?
+23. aqui um aluno tomou ban hj no face e acha que foi o link nos comentarios
+24.  [MVM], 
+BH Scale — 15:41
+mano, tomei restrição na dm
+25. vi um cara falando pra trocar o pedido pra comentar, tipo "comente amem" "comente 777"
+26. pra ir alternando
+```
+- **O que tirar (relato de 1 pessoa, regra 1.9):** o "comente 222" na Página deu **restrição na DM** (não a Página inteira); a saída que ele ouviu é alternar a palavra pedida ("comente amém", "comente 777"). Na Nora, o Face não pede palavra desde 11/12 (a 4.1: a pergunta de escolha); nada muda.
+- **Falta dele (a lista em aberto):** se a restrição veio da DM automática a cada comentário; a copy do Face (a ameaça; a mesma do Insta ou não: itens 3 e 6).
+- **Sugerido (2 perguntas):**
+```
+pô, restrição na dm. ela veio pq vc mandava dm automatica pra cada um que comentava? durou quanto tempo?
+e no face vc posta a mesma copy do insta, com a ameaça, ou tira essa parte la?
+```
