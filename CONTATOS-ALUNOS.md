@@ -3004,7 +3004,7 @@ O que ainda não sabemos e pesa na decisão ponto a ponto da 3.1b (d). Uma pergu
 1. **Copiar a fala igual × o aviso da Meta:** o Gustavo, 03/12 11h12 (#avisos-appyon), disse que a Meta "está aprimorando a tecnologia para identificar conteúdos que copiam vídeos de outros criadores, mesmo quando substituímos o personagem e o cenário por IA… evitando replicar as falas integralmente"; e o aviso da Appyon de 22/09 é "não copiar vídeo de quem vende Appyon" (`PLANO-MVM-LEGACY-APPYON.md`, Garimpo). O Vitor Kretzer (pelo th) e o Evair copiam igual. **Falta:** alguém tomou alguma coisa por copiar a fala igual? Para quem: o th (perguntar ao Vitor), o Evair, o Maycon, o BH, o Bruno. **Perguntado ao Vinicius B (12/12 ~21h35), ao BH Scale (13/12 ~01h26), à Lívia (13/12 ~01h38), ao Vitor Kretzer (~01h40) e ao gustavintrem (~01h53: ele disse que no inglês copiar "eh mais sofisticado um pouco").**
 2. ~~**O funil alternando**~~ **FECHADO (13/12 ~23h45; o aluno: "acho que nao precisa perguntar isso, se liga nos posts do canal avisos apyon"):** o Gustavo, #avisos-appyon 13/12 21h36: "temos 2 funis rodando simultaneamente, ambos com conversão MUITO BOA… os dois tem o mesmo contexto, então a copy que funciona para um, irá funcionar para o outro"; a call e o briefing com as VSLs "em breve" (`HISTORICO-DISCORD/avisos-appyon_colado_13-12.md`). Não perguntar mais.
 3. **A ameaça na copy copiada:** deixam no Insta e no Face, ou tiram no Face? Para quem vende no Face: o Evair, a Maraisa, o BH, o Bruno. **Perguntado à Maraisa (13/12 ~01h28) e ao Caio1094 (~01h39).** **O Caio respondeu (13/12 15h42): "Eu já tinha tirado ameaça e tal pq não curtia"; a Página dele caiu mesmo assim (engajamento não autêntico).**
-4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) ao BH Scale (13/12 ~01h26) e ao Maycon (~01h48).**
+4. **O CTA do Face depois das suspensões:** ~~a pergunta à Maraisa (12/12 ~10h05) espera~~ (respondida em 12/12 10h57: uma pergunta sobre o conteúdo da copy, no começo, pedindo para escrever nos comentários; começou em 12/12); também para o BH e o Evair. **Perguntado ao Vinicius B (12/12 ~21h35) ao BH Scale (13/12 ~01h26) e ao Maycon (~01h48).** **O Caio (14/12 08h50): "Cta era story ainda"; de 5 a 6 posts por dia; a Página caiu mesmo assim, e ele acha que foi "a junção de tudo, pedir pra curtir, compartilhar".**
 5. **Como escolhem o viral para copiar:** só as views, ou os comentários e os compartilhamentos? Até quantos dias? (confere a régua v3). Para o th (o Vitor) e o Evair.
 6. **A mesma copy no Insta e no Face, ou uma versão do Face?** Para o BH e o Bruno. **O Wendell (12/12 13h10): "Vou aproveitar o mesmo vídeo em ambas redes"; o CTA do Face perguntado a ele (~21h55).**
 7. **Esperando resposta (já perguntado):** ~~o gancho visual do gustavintrem~~ (respondido em 12/12 19h33: até 7 s, acelerado e cortado); ~~quantos vídeos o Allan dá a uma avatar antes de trocar~~ (respondido em 13/12 16h06: "depende muito das views… se tiver 'quase engrenando' eu insisto, se não, nem", sem número; o Maycon já disse: 10, abaixo de 200).
@@ -3804,3 +3804,101 @@ e a copy vc copia de algum viral ou modela?
 ```
 - **Fora desta volta:** o Lucas Dusi (a DM de 11/12 sem resposta registrada; não mandar outra); o Felps (DM de 03/11, a última dele foi uma pergunta, respondida pelo aluno em 05/11; sem resposta dele desde então).
 - **Fontes:** os .md da 43ª leitura (`HISTORICO-DISCORD/vitorias-dolar_11-12_01h50_a_14-12_00h20.md` e o resumo).
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~10h32; Caio1094, a conversa inteira desde 11/12, colada pelo aluno; o novo são as linhas 40 a 49, de 13/12 23h50 a 14/12 08h50)
+```
+1. fechou mano, tirei a data de todos aqui e deixei a urgencia na propria copy
+2. e valeu pela dica que vc deu no chat, do engajamento nao autentico por pedir pra comentar palavra
+3. no face troquei por uma pergunta de escolha
+4. vc faz assim tb ou nem pede comentario no face?
+5. Caio1094 — 11/12/2026 13:31
+eu alterno
+6. se a galera do face toda via dm a gnt ia ficar rico ne kkkk
+mas dispara pra kct e tem mt pouco clique (perto do quanto manda ne)
+7. Guilherme [MVM],  — 11/12/2026 16:51
+faz sentido, a dm automatica entao nao vale tanto
+8. teu clique no face vem mais de onde? do comentario fixado com o link ou do story da pagina?
+9. Caio1094 — 12/12/2026 10:20
+Ambos
+10. Mas axo q fixado
+11. Guilherme [MVM],  — Ontem às 01:40
+no fixado vc poe só o link ou um texto chamando junto?
+12. tipo "sua leitura ta aqui"
+13. e a copy do face é a mesma do insta, ou vc tira as partes mais pesadas la?
+14. no caso as ameaças
+15. Caio1094 — Ontem às 06:52
+krai acordei hj com as 2 contas banidas por conteudo n autentico no face
+16. nem me leva mais como exemplo kkk
+17.  [MVM], 
+Caio1094 — Ontem às 06:52
+colocava um texto
+18. mas parece que ate link nos comentarios leva como ban isso
+19. pqp
+20. q merda
+21. Guilherme [MVM],  — Ontem às 15:33
+pqp mano, que merda
+22. aqui minha pagina caiu hj de manha tb e voltou na apelacao, logo depois de eu por link nos comentarios e responder um monte de gente levando pro link
+23. tu pediu analise?
+24. qq deu?
+25. Caio1094 — Ontem às 15:34
+Pedi sim
+26. Mas falam 7 dias
+27. Tu tomou por essa ou outra violação?
+28. Guilherme [MVM],  — Ontem às 15:38
+foi outra mano
+29. "integridade da conta", como se fosse conta falsa
+30. pedi analise e voltou em uns 10 min, entao pode ser rapido ai tb
+31. ontem eu respondi mts comentarios em pouco tempo, respondi algumas dm
+32. pode ter sido isso
+33. Guilherme [MVM],  — Ontem às 15:39
+quando voltar, vc vai tirar o link dos comentarios?
+34. ou nao decidiu ainda
+35. e no face vc deixava as ameaças na copy ou tirava?
+36.  [MVM], 
+Caio1094 — Ontem às 15:41
+Então, já deu 24h já
+As outras vinha na hora pq pedia só email, aí mandava código e voltava 
+Era coisa de 1 min
+37. Essa não deu a opção de código nem nada
+38.  [MVM], 
+Caio1094 — Ontem às 15:42
+Eu já tinha tirado ameaça e tal pq não curtia
+39.  [MVM], 
+Caio1094 — Ontem às 15:42
+Axo q não
+Mas tô c pouca esperança 
+Qm teve essa q eu tomei não voltou
+40. Guilherme [MVM],  — Ontem às 23:50
+porra mano, 12 de março é tenso
+41. tomara que volte logo
+42. e o cta no face, vc pedia pra comentar uma palavra pra disparar dm automatica, ou era outra coisa?
+43. quantos posts por dia vc fazia nessa pagina?
+44.  [MVM], 
+Caio1094 — 08:50
+Cta era story ainda
+45.  [MVM], 
+Caio1094 — 08:50
+Tava 5
+Última semana foi pra 6
+46. Não dá pra saber oq eh sinceramente
+47. Eu não acho q seja pedir pra comentar X coisa pq eu faço isso no meu perfil profissional a anos e nunca deu nada
+48. E tem mto criador grande que faz isso
+49. Eu acho que é mais a junção de tudo, pedir pra curtir, compartilhar,
+```
+- **Enviado (13/12 23h50):** a volta sugerida de ~00h10, com "porra mano" e "tomara que volte logo".
+- **O que tirar (relato de 1 pessoa, regra 1.9):** a Página dele, quando caiu, tinha:
+  - o CTA da copy mandando para o story da Página, e não para comentar palavra;
+  - o link no comentário fixado, com um texto junto;
+  - de 5 a 6 posts por dia (6 na última semana);
+  - a copy sem a ameaça e com o pedido de curtir e compartilhar.
+
+  Ele não acha que a causa é o pedido de comentar: faz isso "a anos" no perfil profissional, sem nada, e "mto criador grande" faz. Acha que é "a junção de tudo, pedir pra curtir, compartilhar". A data da suspensão (12/03/2027) está no print de 13/12.
+- **Para a Nora:** nada muda. A versão do Face já sai sem os selos (curtir, salvar, compartilhar), sem a ameaça e sem o 222 (o nora99-FACE, do T33 ao T35, não tem o T22 ao T24). No Insta, o nora99 leva os selos (a cópia 100%, a 2.6). A pergunta abaixo é para saber se o Insta aguenta isso.
+- **Fechado dele:** o CTA do Face (o item 4 das PERGUNTAS EM ABERTO) e os posts por dia.
+- **Sugerido (2 perguntas: o Insta com a mesma copy e o próximo passo dele):**
+```
+faz sentido mano, a junção de tudo
+aqui no face eu ja tirei os pedidos de curtir, salvar e compartilhar faz tempo, deixo so uma pergunta no fim
+e no insta, essa mesma copy pedindo pra curtir e compartilhar roda normal pra vc? ou ja deu algum aviso la tb?
+e agora vc vai subir outra pagina ou focar no insta?
+```
