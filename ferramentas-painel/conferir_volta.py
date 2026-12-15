@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""A trava da volta a um aluno (15/12/2026; o aluno: "se eu to mandando a conversa com ela, nem que seja um trecho, vc precisa ler a
+conversa toda com a aluna, que vc ja tem salvo, pra me sugerir a resposta. senao vou ficar falando, perguntando, coisas que ja foram
+respondidas.. consegue por regra e trava pra isso tb?"; a regra do método do `CONTATOS-ALUNOS.md`, item 2f).
+
+O que faz, antes de eu sugerir qualquer volta:
+  1. junta TUDO o que está salvo com a pessoa no `CONTATOS-ALUNOS.md` (cada seção com o nome dela no título, e as linhas de outras
+     seções que citam o nome) e a linha dela no `FATOS-DO-ALUNO.md`, e grava em TRABALHO/conversa-<nome>.md para eu ler inteiro;
+  2. confere cada pergunta da sugestão (as linhas com "?") contra o que já foi dito: as palavras de conteúdo da pergunta (o começo de
+     cada uma, para pegar "vende", "vendeu", "vendendo") procuradas linha a linha no que está salvo; a linha que tem metade ou mais
+     delas aparece como "talvez já respondida";
+  3. para (sai com erro) se alguma pergunta tiver uma linha assim, até eu ler a linha e decidir: tirar a pergunta, ou manter
+     dizendo por quê com `--manter "<pergunta>|<motivo>"`.
+
+Uso (da raiz, python3 -I):
+  python3 -I ferramentas-painel/conferir_volta.py "<nome como no Discord>" sugestao.txt [--manter "pergunta|motivo"] [--saida PASTA]
+"""
+import os, re, sys, unicodedata
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+PARADAS = set('''que qual quais como onde quando porque pra para por pelo pela com sem sobre mais menos muito mt muita isso esse essa
+este esta aqui ali voce vc voces ela ele eles elas meu minha seu sua teu tua dos das nos nas uma uns umas tem ter tava estava esta
+fazer faz fez sim nao tb tambem ainda ja so entao depois antes hoje ontem dia dias cada todo toda tudo coisa coisas gente kkk kkkk
+quer queria pode posso consegue vai vou foi era sao ser seria acha achou'''.split())
+
+
+def norm(s):
+    s = unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9 ]+', ' ', s)
+
+
+def raizes(frase):
+    return sorted({w[:4] for w in norm(frase).split() if len(w) >= 4 and w not in PARADAS})
+
+
+def secoes_da_pessoa(nome):
+    txt = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
+    partes = re.split(r'(?m)^(?=## )', txt)
+    n = norm(nome)
+    inteiras = [p for p in partes if n in norm(p.split('\n', 1)[0])]
+    soltas = []
+    for p in partes:
+        if p in inteiras:
+            continue
+        for l in p.split('\n'):
+            if n in norm(l):
+                soltas.append(l)
+    fatos = [l for l in open(os.path.join(RAIZ, 'FATOS-DO-ALUNO.md'), encoding='utf-8').read().split('\n') if n in norm(l)]
+    return inteiras, soltas, fatos
+
+
+def main():
+    a = sys.argv[1:]
+    if len(a) < 2:
+        sys.exit(__doc__)
+    nome, sug = a[0], a[1]
+    manter = {}
+    for i, x in enumerate(a):
+        if x == '--manter' and i + 1 < len(a) and '|' in a[i + 1]:
+            q, m = a[i + 1].split('|', 1)
+            manter[norm(q).strip()] = m
+    saida = a[a.index('--saida') + 1] if '--saida' in a else os.path.dirname(os.path.abspath(sug))
+    inteiras, soltas, fatos = secoes_da_pessoa(nome)
+    if not inteiras and not soltas:
+        print(f'nada salvo com "{nome}" no CONTATOS: é a 1ª conversa (confira o nome como está no Discord)')
+    tudo = '\n\n'.join(inteiras) + '\n\n## Linhas de outras seções\n' + '\n'.join(soltas) + '\n\n## FATOS\n' + '\n'.join(fatos)
+    arq = os.path.join(saida, f'conversa-{re.sub(r"[^a-z0-9]+", "-", norm(nome)).strip("-")}.md')
+    open(arq, 'w', encoding='utf-8').write(tudo)
+    print(f'conversa inteira de "{nome}": {len(inteiras)} seções, {len(soltas)} linhas soltas, {len(fatos)} no FATOS, '
+          f'{len(tudo):,} caracteres → {arq} (ler inteiro antes de sugerir)')
+    linhas = list(dict.fromkeys(l.strip() for l in tudo.split('\n') if l.strip()))  # a conversa é colada várias vezes: cada linha 1 vez
+    texto_sug = open(sug, encoding='utf-8').read()
+    perguntas = [l.strip() for l in texto_sug.split('\n') if '?' in l]
+    trava = False
+    for q in perguntas:
+        rz = raizes(q)
+        if not rz:
+            continue
+        achados = []
+        for l in linhas:
+            if norm(q).strip() in norm(l):  # a própria pergunta, já sugerida antes
+                continue
+            nl = norm(l)
+            hit = [r for r in rz if re.search(r'\b' + r, nl)]
+            if len(hit) >= max(1, (len(rz) + 1) // 2):
+                achados.append((len(hit), l[:220]))
+        achados.sort(reverse=True)
+        if achados:
+            chave = norm(q).strip()
+            if chave in manter:
+                print(f'\nMANTIDA "{q}": {manter[chave]}')
+            else:
+                trava = True
+                print(f'\nTALVEZ JÁ RESPONDIDA: "{q}" (as palavras: {", ".join(rz)})')
+                for _, l in achados[:5]:
+                    print(f'   · {l}')
+        else:
+            print(f'\nok "{q}"')
+    if trava:
+        sys.exit('\nTRAVA: leia as linhas acima. Tire a pergunta já respondida, ou mantenha com --manter "<pergunta>|<motivo>".')
+    print('\npassou: nenhuma pergunta repete o que já foi respondido')
+
+
+if __name__ == '__main__':
+    main()
