@@ -30,6 +30,10 @@ quer queria pode posso consegue vai vou foi era sao ser seria acha achou'''.spli
 OBVIAS = [
     (r'\b(brasilia|fuso|horario de br|horarios de br|hora de br)', 'o aluno do MVM é brasileiro: o horário que ele diz é o de Brasília'),
     (r'\b(voce e|vc e|e) (br|brasileir)', 'o aluno do MVM é brasileiro'),
+    # O aluno, 15/12/2026 ~17h40: "é bem difícil, né, das pessoas mandar vídeo, mandar foto das avatares que elas rodam… pra
+    # ninguém querer copiar… 5% mandou, e olhe lá. E outra, a pessoa já tá respondendo meio curta, meio seca… tenha bom senso".
+    (r'\b(me manda|me envia|me passa|me mostra|consegue me mandar|consegue mandar|pode me mandar|manda (um|uma|o|a|os|as|uns))\b.*\b(video|videos|foto|fotos|link|print|avatar)',
+     'pedir o vídeo, a foto, o link ou a avatar da pessoa: quase ninguém manda (medo de cópia) e cansa a conversa (o item 2h)'),
 ]
 
 
@@ -81,11 +85,15 @@ def main():
     texto_sug = open(sug, encoding='utf-8').read()
     perguntas = [l.strip() for l in texto_sug.split('\n') if '?' in l]
     trava = False
-    for q in perguntas:
-        obvia = next((m for pad, m in OBVIAS if re.search(pad, norm(q))), None)
+    obvias_vistas = set()
+    for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:  # todas as linhas: o pedido pode vir sem "?"
+        obvia = next((m for pad, m in OBVIAS if re.search(pad, norm(l))), None)
         if obvia:
             trava = True
-            print(f'\nPERGUNTA ÓBVIA (não se faz, nem com --manter): "{q}": {obvia}')
+            obvias_vistas.add(l)
+            print(f'\nPERGUNTA OU PEDIDO QUE NÃO SE FAZ (nem com --manter): "{l}": {obvia}')
+    for q in perguntas:
+        if q in obvias_vistas:
             continue
         rz = raizes(q)
         if not rz:

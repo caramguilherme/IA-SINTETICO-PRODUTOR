@@ -6,6 +6,8 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 
 **2g. Nada de pergunta óbvia (15/12/2026 ~16h10; o aluno: "obvio que sao os horarios de brasilia ne kkkk o cara é br, estamos no brasil, vc faz umas perguntas que pelo amor... e eu ja falei isso outra vez"; a 1ª vez foi com o th, em 13/12).** O aluno do MVM é brasileiro: o horário que ele diz é o de Brasília, sem perguntar. Antes de pôr uma pergunta, eu vejo se a resposta já sai do contexto; se sai, a pergunta não vai. **A trava:** o `conferir_volta.py` barra a pergunta do fuso ou do horário de Brasília, e o `--manter` não libera (a lista `OBVIAS` do programa; cada pergunta óbvia nova que o aluno apontar entra nela).
 
+**2h. Não pedir vídeo, foto, link ou a avatar da pessoa, e fechar quando as respostas ficam curtas (15/12/2026 ~17h40; o aluno: "é bem difícil, né, das pessoas mandar vídeo, mandar foto das avatares que elas rodam, né, pra ninguém querer copiar… 5% mandou, e olhe lá. E outra, a pessoa já tá respondendo meio curta, meio seca… tenha bom senso também").** Quase ninguém manda (medo de cópia), e o pedido cansa a conversa. Se a pessoa manda por conta própria (o Thales, 14/12), ótimo. Quando as respostas ficam curtas ou secas, a volta fecha com um obrigado, sem pergunta. **A trava:** o `conferir_volta.py` barra, em qualquer linha da sugestão, o pedido de vídeo, foto, link, print ou avatar ("me manda…", "consegue me mandar…", "manda uma…"), e o `--manter` não libera.
+
 ## Pendências (atualizado em 13/11/2026)
 - **Jessica Bento:** resposta com o resultado do teste dos corpos e a pergunta do CTA **enviada em 06/11 11h59** (texto no fim deste arquivo; a versão que saiu, no print de 10/11, começa com "oiii jé, bom dia!! td bem?" e tem "quase 20%" depois do 3 de 18). **Sem resposta até 10/11 (4 dias): não mandar outra** (nunca duas sem resposta; ela é a top 1 e recebe muita mensagem). Se ela responder, responder; se não, só agradecer em público quando sair a 1ª venda.
 - **Lívia:** conversa fechada por ela em 06/11 12h33 ("entendi"; print de 10/11 confere com o registro). Voltar só com resultado novo: o do kit do portal (~12/11), se trouxer número claro (cliques ou ida ao story).
@@ -7259,8 +7261,9 @@ Coloco a cena e um texto de curiosidade
 - **Enviado (16h32):** a sugestão de ~16h30, igual.
 - **O que ela contou (relato de 1 pessoa, regra 1.9):** o hook é a cena sem fala com **um texto de curiosidade na tela**. **Não disse quanto dura** antes da avatar falar.
 - **Para a Nora:** o hook visual com texto de curiosidade em cima é o que a 4c deixa fazer quando a referência pede (o nora93 teve o topo "DON'T TELL ANYONE WHAT FELL TODAY." por cima do hook). A duração segue sem resposta; ver um vídeo dela responde a duração e o texto juntos, sem perguntar de novo.
-- **Sugerido:**
+- **Corrigido às ~17h40 (o aluno: "é bem difícil, né, das pessoas mandar vídeo, mandar foto das avatares que elas rodam, né, pra ninguém querer copiar… 5% mandou, e olhe lá. E outra, a pessoa já tá respondendo meio curta, meio seca. Vou ficar pedindo vídeo dela pra ela, velho. Pô, tenha bom senso também"):** o pedido do link saiu; a volta fecha a conversa. Vale o item 2h do método.
+- **Sugerido (corrigido):**
 ```
 boa, a cena prende e o texto deixa curioso
-consegue me mandar o link de um desses teus pra eu ver como fica?
+valeu demais pela ajuda eduarda, vou testar aqui
 ```
