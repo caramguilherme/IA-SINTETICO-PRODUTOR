@@ -4,6 +4,8 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 
 **2f. Antes de sugerir qualquer volta, a conversa inteira com a pessoa, e a trava (15/12/2026; o aluno: "se eu to mandando a conversa com ela, nem que seja um trecho, vc precisa ler a conversa toda com a aluna, que vc ja tem salvo, pra me sugerir a resposta. senao vou ficar falando, perguntando, coisas que ja foram respondidas.. consegue por regra e trava pra isso tb?").** Rodo `python3 -I ferramentas-painel/conferir_volta.py "<nome>" <sugestão.txt>`: ele junta tudo o que está salvo com a pessoa (as seções do `CONTATOS` com o nome no título, as linhas soltas e o `FATOS`) num arquivo que eu leio inteiro, e confere cada pergunta da sugestão contra o que já foi dito; se uma pergunta parece já respondida, ele para. Tiro a pergunta, ou mantenho com `--manter "<pergunta>|<motivo>"` (ex.: foi feita e a pessoa não respondeu). Só mando a sugestão ao aluno depois que passar. O erro que deu origem: em 15/12 ~14h30 sugeri à Isadora "esse formato ja ta vendendo pra vc?", que ela tinha respondido em 14/12 ("hj saiu mais uma venda nesse formato").
 
+**2g. Nada de pergunta óbvia (15/12/2026 ~16h10; o aluno: "obvio que sao os horarios de brasilia ne kkkk o cara é br, estamos no brasil, vc faz umas perguntas que pelo amor... e eu ja falei isso outra vez"; a 1ª vez foi com o th, em 13/12).** O aluno do MVM é brasileiro: o horário que ele diz é o de Brasília, sem perguntar. Antes de pôr uma pergunta, eu vejo se a resposta já sai do contexto; se sai, a pergunta não vai. **A trava:** o `conferir_volta.py` barra a pergunta do fuso ou do horário de Brasília, e o `--manter` não libera (a lista `OBVIAS` do programa; cada pergunta óbvia nova que o aluno apontar entra nela).
+
 ## Pendências (atualizado em 13/11/2026)
 - **Jessica Bento:** resposta com o resultado do teste dos corpos e a pergunta do CTA **enviada em 06/11 11h59** (texto no fim deste arquivo; a versão que saiu, no print de 10/11, começa com "oiii jé, bom dia!! td bem?" e tem "quase 20%" depois do 3 de 18). **Sem resposta até 10/11 (4 dias): não mandar outra** (nunca duas sem resposta; ela é a top 1 e recebe muita mensagem). Se ela responder, responder; se não, só agradecer em público quando sair a 1ª venda.
 - **Lívia:** conversa fechada por ela em 06/11 12h33 ("entendi"; print de 10/11 confere com o registro). Voltar só com resultado novo: o do kit do portal (~12/11), se trouxer número claro (cliques ou ida ao story).
@@ -6979,7 +6981,7 @@ kkkk imagino, deve ter liberado um tempo enorme
 valeu demais pelas dicas isa, vou testar aqui e te conto como foi
 ```
 
-## RECEBIDO e SUGERIDO (15/12/2026 ~16h15; Thales Cruz, a conversa inteira, colada pelo aluno; o novo são as linhas 35 a 43, de 14/12 22h41 a 15/12 11h34)
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h05; Thales Cruz, a conversa inteira, colada pelo aluno; o novo são as linhas 35 a 43, de 14/12 22h41 a 15/12 11h34)
 ```
 35. Guilherme [MVM],  — Ontem às 22:41
 pqp, 28 dias é foda, e logo agora com os videos pegando comentario
@@ -6998,7 +7000,7 @@ Fala irmão, bom dia..  Eu tava postando 5 videos por página, agora vamos ver q
 - **Enviado (22h41):** a sugestão de ~22h50, com "ficou bom" no lugar de "ficou brabo".
 - **O que ele respondeu (relato de 1 pessoa, regra 1.9):** vai testar o link no comentário fixado; pergunta o texto do comentário (frase curta com o link ou só o link); **postava 5 vídeos por Página por dia** e vai ver quantos consegue com o GS Focus Hub.
 - **A resposta à pergunta dele:** o comentário fixado da Nora é uma frase curta em inglês com o link FACE inteiro ao lado, sem a prévia ("The secret I left just for you is right here 🕊️ 👉 <link>"; `copy-ia/2026-12-15-familia-no-ceu-marlowe/POSTAGEM-E-STORY.md`).
-- **A trava (16h12):** barrou "no vídeo, você manda para o story ou para o comentário?": já respondido (o CTA do vídeo do alho manda para o story, e ele disse que vai melhorar o CTA do story, a linha 34). Tirada.
+- **A trava (~16h05):** barrou "no vídeo, você manda para o story ou para o comentário?": já respondido (o CTA do vídeo do alho manda para o story, e ele disse que vai melhorar o CTA do story, a linha 34). Tirada.
 - **Para a Nora:** mais um relato de 5 vídeos por dia por conta (o volume, a conclusão das DMs de 13/12). Nada muda agora.
 - **Sugerido:**
 ```
@@ -7008,7 +7010,7 @@ uma frase curta em ingles e o link do lado, tipo: The secret I left just for you
 depois me conta como foi com ela
 ```
 
-## RECEBIDO e SUGERIDO (15/12/2026 ~16h25; Marcus, a continuação, colada pelo aluno; o novo são as linhas 24 a 44, de 14/12 20h42 a 15/12 08h45)
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h08; Marcus, a continuação, colada pelo aluno; o novo são as linhas 24 a 44, de 14/12 20h42 a 15/12 08h45)
 ```
 24. Marcus [MVM],  — Ontem às 20:42
 man
@@ -7046,7 +7048,7 @@ Bom dia mano
   5. **Perguntou:** o tempo médio de visualização dos vídeos da Nora.
   6. Não respondeu se recebeu a ferramenta nem se postou o story marcando o Gustavo.
 - **A resposta à pergunta dele (o CSV, a coluna "tempo"):** nos de venda desde 27/11, 5 a 10 s no Face e 3 a 15 s no Insta (o nora92, 3 s; o nora83 e o nora84, 15 s); os que passam dos 3 s, ~30 a 54%. O nora93, o nora98, o aq05 e o nora100 ainda sem números.
-- **A trava (16h25):** os 2 alertas eram falsos (só "quan" e "hora"): o tempo médio dele e o fuso dos horários nunca foram ditos; mantidos com o motivo.
+- **A trava (~16h08):** os 2 alertas eram falsos (só "quan" e "hora"): o tempo médio dele e o fuso dos horários nunca foram ditos; mantidos com o motivo.
 - **Para a Nora:** mais um relato de que 3 por dia rendeu mais que 4 numa conta (contra os 4 a 6 do topo); nada muda agora.
 - **Sugerido:**
 ```
@@ -7055,4 +7057,38 @@ o meu é baixo, nos de venda fica entre 5 e 10s, e uns 30 a 50% passam dos 3s
 e o teu, quanto ta?
 interessante 3 por dia dar mais que 4
 esses horarios 17h, 20h e 23h sao de brasilia?
+```
+- **Corrigido às ~16h10 (o aluno: "obvio que sao os horarios de brasilia ne kkkk o cara é br, estamos no brasil, vc faz umas perguntas que pelo amor... e eu ja falei isso outra vez"; a 1ª vez foi com o th, em 13/12, quando ele trocou a pergunta do horário de Brasília pela do intervalo):** a pergunta do fuso saiu. Vale o item 2g do método e a trava das perguntas óbvias no `conferir_volta.py`.
+- **Sugerido (corrigido):**
+```
+bom dia mano
+o meu é baixo, nos de venda fica entre 5 e 10s, e uns 30 a 50% passam dos 3s
+e o teu, quanto ta?
+interessante 3 por dia dar mais que 4, vou testar aqui
+```
+
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h10; Eduarda Kelly, a 1ª DM, colada pelo aluno; a mensagem dele é a sugerida em 14/12 na lista dos top, item 2)
+```
+1. oi eduarda, td bem? sou o guilherme do mvm
+2. parabéns pela primeira venda!! 4 meses sem desistir, merecido demais
+3. to na mesma fase aqui, com 1 venda so
+4. na call de sexta, oq vc descobriu que tava errando?
+5. e oq mudou nos videos depois dela?
+6. Eduarda Kelly — 08:15
+Bom dia
+7. Tudo bem
+8. É como Gustavo sempre fala, sa sua copy pode ser boa mais se seus hook for uma merda você nao vai vender
+9. E é tipo isso
+10. Eu percebi que meus hook tava uma mera, comecei a melhorar ai as visualizações comecou a aumentar os cliques nos stories agora tem todo dia
+```
+- **O que se sabia dela (a conversa inteira pelo `conferir_volta.py`):** a 1ª venda em 13/12, depois de quase 4 meses; o público com 70% de EUA; antes, um vídeo de 16 mil views com 103 cliques, 9 checkouts e 0 venda; as respostas públicas de 06/11 (a retenção) e de 09/11.
+- **O que ela contou (relato de 1 pessoa, regra 1.9):** o erro da call de sexta era o hook ("a copy pode ser boa, mas se o hook for ruim você não vende"); melhorou os hooks, as views subiram, e os cliques nos stories agora vêm todo dia. Não disse o que mudou no hook.
+- **Para a Nora:** mais um relato de que a abertura é o que trava (o nora92 perdeu as pessoas dentro do hook mudo; 41% aos 3 s). Nada muda agora; o que ela mudou no hook entra na `FILA` quando ela contar.
+- **Sugerido:**
+```
+bom dia eduarda
+faz mt sentido, aqui o meu tb para nos primeiros segundos
+oq vc mudou no hook? colocou uma cena antes de falar ou mudou a primeira frase?
+e esses hooks novos vc tira de video viral que minerou?
 ```

@@ -24,7 +24,7 @@ fazer faz fez sim nao tb tambem ainda ja so entao depois antes hoje ontem dia di
 quer queria pode posso consegue vai vou foi era sao ser seria acha achou'''.split())
 
 
-# As perguntas que não se fazem a um aluno do MVM, nem com --manter (o aluno, 15/12/2026 ~16h30: "obvio que sao os horarios de
+# As perguntas que não se fazem a um aluno do MVM, nem com --manter (o aluno, 15/12/2026 ~16h10: "obvio que sao os horarios de
 # brasilia ne kkkk o cara é br, estamos no brasil, vc faz umas perguntas que pelo amor... e eu ja falei isso outra vez"; a 1ª vez
 # foi em 13/12, quando ele trocou a pergunta do horário de Brasília do th pela do intervalo). Cada uma: (o padrão, o porquê).
 OBVIAS = [
