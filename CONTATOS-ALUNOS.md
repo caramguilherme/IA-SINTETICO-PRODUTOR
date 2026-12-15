@@ -6644,3 +6644,34 @@ caio1094_62164
 kkkkk infinitamente, entendi o recado
 e qnd ela começa a cair, oq te diz que é hora de trocar? as views de quantos videos seguidos?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~22h40; Thales Cruz, a conversa inteira, colada pelo aluno; o novo são as linhas 19 a 26, de 20h12 a 20h19)
+```
+19. Guilherme [MVM],  — 20:12
+valeu demais irmão, ja baixei aqui
+20. o gancho é curtinho e ja mostra a agua ficando preta, mt bom
+21. vi uns assim na mineração tb
+22. a agua escurecendo vc gerou em qual ferramenta? muse, flow?
+23. e na replica que fez 6k, vc mudou oq?
+24. cenario, roupa ou so gerou de novo igual?
+25. Thales Cruz [MVM],  — 20:19
+Gerei tudo no muse mano, só as imagens gerei no flow
+26. no video, só melhorei o gacho, resto tudo igual
+
+﻿
+Thales Cruz
+thalescruz_70226
+```
+- **As linhas 1 a 18 já estão salvas** nas seções de 14/12 (~17h40 e ~20h15); colei aqui só o novo.
+- **Enviado (20h12):** a sugestão de ~20h15, com "vi uns assim na mineração tb" do aluno.
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **A produção:** os vídeos (o hook da água escurecendo incluído) no Muse; só as imagens no Flow.
+  2. **A réplica que fez ~6 mil:** "só melhorei o gacho, resto tudo igual" (a mesma copy, o mesmo cenário e a mesma avatar).
+- **Para a Nora:** mais 1 relato da 3.2b nova (a copy que vende repete, e o que muda é uma coisa só). O hook do alho sai inteiro no Muse, a ferramenta que a Nora já usa; com a 4c nova (14/12 ~22h20), o hook visual pode entrar quando a referência pedir. O ritual do alho segue na `FILA` como ideia; nada muda sem o ok do aluno.
+- **Falta dele:** o que ele mudou no gancho (mais curto, outra ação, outro texto na tela); e, no Face, de onde vem o clique (o story da Página ou o link no comentário fixado), já que o CTA dele manda para o story.
+- **Sugerido:**
+```
+boa, entao o muse da conta do hook tb, isso me ajuda mt
+e no gancho, oq vc melhorou? deixou mais curto, mudou a açao ou o texto na tela?
+no face o clique vem mais do story da pagina ou do link no comentario fixado?
+```
