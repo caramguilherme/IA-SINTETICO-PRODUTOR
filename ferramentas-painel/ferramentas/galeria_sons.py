@@ -107,6 +107,30 @@ def segs_da_fala(trab, nome, outra=None):
     return [dict(ini=s['ini'], fim=s['fim'], txt=(s.get('texto') or s.get('txt') or '').strip()) for s in segs]
 
 
+CTA_STORY = re.compile(r"\b(stor(y|ies)|link|profile|bio|tap|click|follow)\b", re.I)
+SELOS = re.compile(r"\b(like|save|share|comment|seal|seals|type|write)\b", re.I)
+
+
+def momento(t, segs):
+    """Em que parte da copy o som entra (15/12/2026; o aluno: "entenda os momentos que entra o som dentro da copy… antes de
+    começar a falar, na hr do cta, no meio do boddy"): pela frase que está sendo dita (ou a última dita antes) no segundo t."""
+    if not segs:
+        return 'sem a fala transcrita'
+    if t < segs[0]['ini'] - 0.05:
+        return 'antes da 1ª palavra'
+    if t > segs[-1]['fim'] + 0.3:
+        return 'depois da última palavra'
+    s = [x for x in segs if x['ini'] <= t + 0.3][-1]
+    resto = ' '.join(x['txt'] for x in segs if x['ini'] >= s['ini'])
+    if CTA_STORY.search(s['txt']) or (len(resto.split()) < 40 and CTA_STORY.search(resto)):
+        return 'no CTA (story, link, perfil)'
+    if SELOS.search(s['txt']):
+        return 'nos selos / no pedido de comentário'
+    if t - segs[0]['ini'] <= 10:
+        return 'no gancho (os 10 s da fala)'
+    return 'no corpo'
+
+
 def frase_vizinha(segs, ini, fim):
     antes = [s for s in segs if s['fim'] <= ini + 0.3]
     depois = [s for s in segs if s['ini'] >= fim - 0.6]
@@ -115,9 +139,26 @@ def frase_vizinha(segs, ini, fim):
     return a, d
 
 
+def ja_na_galeria(novo, feitos, data):
+    """O mesmo som já guardado (de outra mineração, ou deste mesmo lote antes dele): o `som_igual.py`, pela onda. O aluno (15/12):
+    "se ja nao sao usados em outros videos… vc nao precisa salvar todos pq ja temos o original na galeria"."""
+    sys.path.insert(0, AQUI)
+    import som_igual
+    cands = [g for g in sorted(glob.glob(os.path.join(GAL, '*', '*.m4a'))) if os.path.basename(os.path.dirname(g)) != data] + feitos
+    melhor, s_m = None, som_igual.IGUAL
+    for g in cands:
+        if os.path.abspath(g) == os.path.abspath(novo):
+            continue
+        s = som_igual.similaridade(novo, g)
+        if s >= s_m:
+            melhor, s_m = g, s
+    return melhor, s_m
+
+
 def processar(trab, data, nomes, segs_dir=None):
     pasta = os.path.join(GAL, data)
     os.makedirs(pasta, exist_ok=True)
+    feitos = []  # os recortes novos guardados neste lote (o original de um som que se repete depois nele)
     videos = []
     for jf in sorted(glob.glob(os.path.join(trab, 'som', '*-som.json'))):
         d = json.load(open(jf))
@@ -193,10 +234,17 @@ def processar(trab, data, nomes, segs_dir=None):
                 subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', src, '-vn',
                                 '-af', f'afade=t=in:st=0:d=0.015,afade=t=out:st={b - a - fo:.3f}:d={fo:.3f}',
                                 '-ac', '2', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', os.path.join(pasta, arq)], check=True)
+                orig_igual, s_igual = ja_na_galeria(os.path.join(pasta, arq), feitos, data)
+                if orig_igual:  # o mesmo som já está guardado: não guarda de novo; o mapa aponta para o original
+                    os.remove(os.path.join(pasta, arq))
+                    arq = os.path.relpath(orig_igual, GAL)
+                    limpo += f'; o mesmo som de `{os.path.basename(orig_igual)}` ({s_igual:.2f}), já na galeria'
+                else:
+                    feitos.append(os.path.join(pasta, arq))
             antes, depois = frase_vizinha(segs, e['ini'], e['fim'])
             quando = ('(por baixo da fala) ' if baixo else '') + fmt(e['ini']) if e['fim'] - e['ini'] < 0.4 or e['tipo'] != 'riser' else f'{fmt(e["ini"])} a {fmt(e["fim"])}'
             pk_pack = f'`{e["pack"][0]}` (' + f'{e["pack"][1]:.2f}'.replace('.', ',') + ')' if e.get('pack') else '—'
-            linhas.append(dict(quando=quando, nome=e['nome'], arq=arq if arq_ok else None, antes=antes, depois=depois, limpo=limpo, delta=delta,
+            linhas.append(dict(momento=momento(e.get('pico', e['ini']), segs), quando=quando, nome=e['nome'], arq=arq if arq_ok else None, antes=antes, depois=depois, limpo=limpo, delta=delta,
                                db=dbref, pico=pico, pico_no_arq=round(max(0.0, pico - a), 2), pack=pk_pack, dur=round(b - a, 2)))
         videos.append(dict(nome=nome, dur=d['duracao'], linhas=linhas, para=nomes.get(nome, '')))
     return videos
@@ -221,12 +269,12 @@ def escrever_mapa(videos, data, destino):
         if not v['linhas']:
             L += ['Nenhum efeito (fora a música).', '']
             continue
-        L += ['| Quando | O quê | Depois de (a frase dita antes) | Antes de (a frase dita depois) | Na galeria (db; limpo?) | O mais parecido do nosso pack |',
-              '|---|---|---|---|---|---|']
+        L += ['| Quando | Na copy | O quê | Depois de (a frase dita antes) | Antes de (a frase dita depois) | Na galeria (db; limpo?) | O mais parecido do nosso pack |',
+              '|---|---|---|---|---|---|---|']
         for x in v['linhas']:
             db = '—' if x['db'] is None else f'{x["db"]:+d} dB'
             gal = f'`{x["arq"]}` ({db}; {x["limpo"]})' if x['arq'] else f'— ({x["limpo"]})'
-            L.append(f'| {x["quando"]} | **{x["nome"]}** | {x["antes"]} | {x["depois"]} | {gal} | {x["pack"]} |')
+            L.append(f'| {x["quando"]} | {x["momento"]} | **{x["nome"]}** | {x["antes"]} | {x["depois"]} | {gal} | {x["pack"]} |')
         L.append('')
     with open(destino, 'w', encoding='utf-8') as f:
         f.write('\n'.join(L) + '\n' + cauda.rstrip('\n') + '\n')
@@ -275,6 +323,37 @@ def escrever_galeria(videos, data, mineracao):
     return n
 
 
+def escrever_padroes(videos, data):
+    """O `sons/PADROES-DOS-SONS.md`: os momentos da copy em que cada tipo de som entra, somando todas as minerações (o
+    `sons/padroes.json` guarda cada uma; esta reescreve só a sua)."""
+    base = os.path.join(AQUI, 'sons')
+    js = os.path.join(base, 'padroes.json')
+    tudo = json.load(open(js, encoding='utf-8')) if os.path.exists(js) else {}
+    tudo[data] = {v['nome']: [dict(tipo=x['nome'], momento=x['momento'], quando=x['quando'], arq=x['arq'], db=x['db'])
+                              for x in v['linhas'] if x['arq']] for v in videos}
+    json.dump(tudo, open(js, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    cont, vids, exemplos = {}, {}, {}
+    nvid = sum(len(m) for m in tudo.values())
+    for d, ms in sorted(tudo.items()):
+        for nome, efs in ms.items():
+            for x in efs:
+                k = (x['tipo'], x['momento'])
+                cont[k] = cont.get(k, 0) + 1
+                vids.setdefault(k, set()).add(f'{d} {nome}')
+                exemplos.setdefault(k, []).append(f'{d[5:]} {nome}, {x["quando"]}')
+    L = ['# Os padrões dos sons das minerações (onde cada som entra na copy)', '',
+         'Feito pelo `galeria_sons.py` a cada mineração (regra 12.4b; o aluno, 15/12/2026: "analise, entenda os momentos que entra o som '
+         'dentro da copy, pra vc fazer iguals nos meus videos, usar os mesmos sons, nos mesmos momentos"). Conta os efeitos fora e por baixo '
+         'da fala, sem a música, desde a mineração de 14/12 (as anteriores só tinham os de fora da fala e não entram aqui).', '',
+         f'**{nvid} vídeos analisados** ({", ".join(sorted(tudo))}).', '',
+         '| O som | Onde entra na copy | Em quantos vídeos | Onde (mineração, vídeo, segundo) |', '|---|---|---|---|']
+    for (tp, mo), n in sorted(cont.items(), key=lambda kv: (-len(vids[kv[0]]), kv[0])):
+        L.append(f'| **{tp}** | {mo} | {len(vids[(tp, mo)])} de {nvid} | {"; ".join(exemplos[(tp, mo)][:6])}{" …" if n > 6 else ""} |')
+    L += ['', '**Como uso na edição:** na cópia 100%, os sons do vídeo copiado, nos mesmos segundos (o mapa da mineração). Fora dela, '
+          'os momentos que mais se repetem aqui, com o arquivo da galeria do mesmo tipo (a 12.4a: os da galeria valem também fora das cópias).']
+    open(os.path.join(base, 'PADROES-DOS-SONS.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+
+
 def main():
     args = [a for a in sys.argv[1:]]
     if len(args) < 2:
@@ -288,6 +367,7 @@ def main():
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     escrever_mapa(videos, data, destino)
     n = escrever_galeria(videos, data, mineracao)
+    escrever_padroes(videos, data)
     print(f'galeria: {n} sons em sons/galeria-mineracao/{data}/; mapa: {os.path.relpath(destino, RAIZ) if mineracao else destino}')
     for v in videos:
         for x in v['linhas']:
