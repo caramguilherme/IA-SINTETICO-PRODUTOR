@@ -18,7 +18,7 @@ Tell me what you are asking heaven for this week: money, love, peace or luck.
 
 **Comentário fixado (o link FACE inteiro, sem a prévia):** The secret I left just for you is right here 🕊️ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 
-**O vídeo do Face:** o `nora100-final` tem o que a seção 4 tira do Face (os selos e o "Comment 222", a promessa de dinheiro, o "I'll change my name", o "Leaving this video without sharing it… you'll lose all of these blessings", as datas e o "open my stories"). Pergunta ao aluno às ~13h55: o mesmo vídeo ou a versão cortada para o Face.
+**O vídeo do Face:** o `nora100-final` tem o que a seção 4 tira do Face (os selos e o "Comment 222", a promessa de dinheiro, o "I'll change my name", o "Leaving this video without sharing it… you'll lose all of these blessings", as datas e o "open my stories"). O aluno, ~13h55: o mesmo vídeo nas 2 redes, com a ameaça ("a gente vê como que se comporta"); exceção à seção 4 só neste vídeo.
 
 ## Story (a imagem pelo prompt abaixo; o texto eu ponho)
 **O prompt da imagem** (anexar a folha `MATERIAIS-NORA-V5/nora-v5-blueprint.png`):
