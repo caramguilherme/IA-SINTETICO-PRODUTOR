@@ -7167,3 +7167,25 @@ curti demais, ela faz quase tudo sozinha, so a legenda eu coloco depois
 mas demorou pra gerar aqui, uma cena teve que refazer 4 vezes
 por enquanto é só windows ne, o gustavo falou que o mac vem depois
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h30; Eduarda Kelly, a conversa colada pelo aluno; o novo são as linhas 11 a 16, de 16h11 a 16h12)
+```
+11. Guilherme [MVM],  — 16:11
+boa tarde eduarda
+12. faz mt sentido, aqui o meu tb para nos primeiros segundos
+13. oq vc mudou no hook? colocou uma cena antes de falar ou mudou a primeira frase?
+14. e esses hooks novos vc tira de video viral que minerou?
+15. Eduarda Kelly — 16:12
+Eu tô modelando de videos virais que vejo
+16. Hook chamativo sem fala
+```
+- **As linhas 1 a 10 já estão salvas** (15/12 ~16h10).
+- **Enviado (16h11):** a sugestão de ~16h10, com "boa tarde" no lugar de "bom dia".
+- **O que ela contou (relato de 1 pessoa, regra 1.9):** modela os hooks de vídeos virais que vê; o hook é **chamativo e sem fala** (visual, antes da avatar falar).
+- **Para a Nora:** a 4c (o hook visual depende da referência e dos alunos) ganha um relato a favor do hook visual sem fala. O contraponto é o nora92: o hook mudo de 6,9 s perdeu as pessoas dentro dele (41% aos 3 s, 7% aos 8 s). A duração dela decide se serve; por isso a pergunta.
+- **Sugerido:**
+```
+boa, modelar do viral é o caminho
+e esse hook sem fala dura uns quantos segundos antes da avatar começar a falar?
+tem texto na tela nele ou é so a cena?
+```
