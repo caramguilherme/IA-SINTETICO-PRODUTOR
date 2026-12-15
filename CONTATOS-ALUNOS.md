@@ -7092,3 +7092,29 @@ faz mt sentido, aqui o meu tb para nos primeiros segundos
 oq vc mudou no hook? colocou uma cena antes de falar ou mudou a primeira frase?
 e esses hooks novos vc tira de video viral que minerou?
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h15; Caio1094, a conversa desde 14/12, colada pelo aluno; o novo são as linhas 14 a 16, de 14/12 22h24 a 15/12 06h08)
+```
+14. Guilherme [MVM],  — Ontem às 22:24
+qnd a copy começa a cair, oq te diz que é hora de trocar?
+15. as views de quantos videos seguidos?
+16. Caio1094 — 06:08
+Aí eu mudo roupa
+Pequenos detalhes
+Quase nunca mudo a copy não
+Leva tempo pra mudar
+Se já testei 50x e não vai mais aí blz kkk
+Mas aí eu coloco algo antes da copy pra mudar
+Mudo algo no meio..
+```
+- **As linhas 1 a 13 já estão salvas** (14/12, ~17h30 e ~22h35); a conversa inteira lida pelo `conferir_volta.py`.
+- **Enviado (22h24):** a sugestão de ~22h35, na versão do aluno (sem o "infinitamente, entendi o recado").
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):** quando a copy cai, **ele troca a roupa e pequenos detalhes, e quase nunca a copy**; só larga depois de **~50 vezes** sem ir; antes de largar, **põe algo antes da copy** (um gancho novo na frente) ou **muda algo no meio**. Não deu um número de views que manda trocar.
+- **Para a Nora:** confirma a 3.2b nova (a copy que pega repete, com outra roupa e outro cenário) e o método do Kobata que está na `FILA` (o gancho novo empilhado na frente do mesmo corpo, o K5 e o K6). Para a "Família no céu": não largar por poucos posts. Nada muda agora.
+- **As respostas dele estão curtas:** a volta fecha a conversa, sem pergunta.
+- **Sugerido:**
+```
+faz mt sentido, mexe no que ta em volta e deixa a copy
+50x antes de largar, anotado kkkk
+valeu demais caio, ajudou mt
+```
