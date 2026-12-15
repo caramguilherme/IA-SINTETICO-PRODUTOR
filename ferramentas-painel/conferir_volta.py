@@ -24,6 +24,15 @@ fazer faz fez sim nao tb tambem ainda ja so entao depois antes hoje ontem dia di
 quer queria pode posso consegue vai vou foi era sao ser seria acha achou'''.split())
 
 
+# As perguntas que não se fazem a um aluno do MVM, nem com --manter (o aluno, 15/12/2026 ~16h30: "obvio que sao os horarios de
+# brasilia ne kkkk o cara é br, estamos no brasil, vc faz umas perguntas que pelo amor... e eu ja falei isso outra vez"; a 1ª vez
+# foi em 13/12, quando ele trocou a pergunta do horário de Brasília do th pela do intervalo). Cada uma: (o padrão, o porquê).
+OBVIAS = [
+    (r'\b(brasilia|fuso|horario de br|horarios de br|hora de br)', 'o aluno do MVM é brasileiro: o horário que ele diz é o de Brasília'),
+    (r'\b(voce e|vc e|e) (br|brasileir)', 'o aluno do MVM é brasileiro'),
+]
+
+
 def norm(s):
     s = unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9 ]+', ' ', s)
@@ -73,6 +82,11 @@ def main():
     perguntas = [l.strip() for l in texto_sug.split('\n') if '?' in l]
     trava = False
     for q in perguntas:
+        obvia = next((m for pad, m in OBVIAS if re.search(pad, norm(q))), None)
+        if obvia:
+            trava = True
+            print(f'\nPERGUNTA ÓBVIA (não se faz, nem com --manter): "{q}": {obvia}')
+            continue
         rz = raizes(q)
         if not rz:
             continue
@@ -97,7 +111,7 @@ def main():
         else:
             print(f'\nok "{q}"')
     if trava:
-        sys.exit('\nTRAVA: leia as linhas acima. Tire a pergunta já respondida, ou mantenha com --manter "<pergunta>|<motivo>".')
+        sys.exit('\nTRAVA: leia as linhas acima. Tire a pergunta óbvia; a já respondida, tire ou mantenha com --manter "<pergunta>|<motivo>".')
     print('\npassou: nenhuma pergunta repete o que já foi respondido')
 
 
