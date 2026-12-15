@@ -218,7 +218,8 @@ tarefas = [('Analisar o dia anterior e anotar os números', 'os prints de 24 h n
            ('Conferir e editar o vídeo', 'mandar o vídeo final ao Claude', 30, 5),
            ('Postar no Insta e no Face + story', 'rótulo de IA, link FACE no 1º comentário', 20, 2),
            ('Responder os alunos', 'colar as conversas para a resposta', 30, 6)]
-doc('rotina/modelo', dict(meta='Mais um dia rumo à BMW ✨', metaHoras=6, blocos=[dict(id='b1', inicio='14:00', horas=4,
+doc('rotina/modelo', dict(meta='', gmv=19, premios=[dict(nome='AirPods 4', meta=5000, ic='🎧'), dict(nome='Apple Watch 11', meta=10000, ic='⌚'), dict(nome='iPhone 17 Pro', meta=30000, ic='📱'), dict(nome='MacBook M4', meta=60000, ic='💻'), dict(nome='BMW 320i', meta=350000, ic='🚗')], metaHoras=6,  # a campanha Creators Start da Appyon (print de 15/12 ~18h20; MATERIAIS-APPYON-PREMIOS-15-12)
+    blocos=[dict(id='b1', inicio='14:00', horas=4,
     tasks=[dict(id='t%d' % i, nome=n, desc=d, min=m, cor=c, feito=False) for i, (n, d, m, c) in enumerate(tarefas)])]))
 
 # ---------- plano de amanhã ----------

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hub de Copies</title>
-<meta name="claude:search" content="Um hub de organização de vídeos curtos com avatar de IA: um diário de testes por dia com o cartão de cada copy e a tabela de números por rede, um banco de copies e ganchos de referência, um guia de testes, o funil, uma rotina de produção em estilo pastel e um painel de agentes com a mineração e o placar. Parece um caderno de testes de criativos, como um app de anotações com abas.">
+<meta name="claude:search" content="Um hub de organização de vídeos curtos com avatar de IA: um diário de testes por dia com o cartão de cada copy e a tabela de números por rede, um banco de copies e ganchos de referência, um guia de testes, o funil, uma rotina de produção em estilo pastel com a escada de prêmios e o quanto falta, e um painel de agentes com a mineração e o placar. Parece um caderno de testes de criativos, como um app de anotações com abas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -104,6 +104,8 @@ ol.steps,ul.lst{padding-left:22px;margin:6px 0}ol.steps li,ul.lst li{margin:6px 
 .dnav{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;font-weight:700}
 .dnav button{border:0;background:#ffffff90;border-radius:999px;min-width:40px;min-height:40px;font-weight:800}
 .prize{font-size:64px;text-align:center}
+.pz{display:block;width:min(420px,100%);margin:0 auto 10px;border:0;background:#ffffff90;border-radius:18px;padding:8px 14px;font-weight:800;font-size:15px;text-align:center}
+.pz i{display:block;height:10px;border-radius:99px;background:#ffffffc0;margin-top:6px;overflow:hidden}.pz b{display:block;height:100%;background:linear-gradient(90deg,#8f6bff,#ff8fd8);border-radius:99px}
 .ring{width:110px;height:110px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:24px;margin:0 auto}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:16px 0}
 .st{padding:16px 18px}.st b{display:block;font-size:34px;font-weight:900;line-height:1.1}
@@ -184,8 +186,9 @@ ol.steps,ul.lst{padding-left:22px;margin:6px 0}ol.steps li,ul.lst li{margin:6px 
 <div class="hero clay">
 <div class="ava" id="ava">🧑‍💻</div>
 <div><h1 id="hi">Bom dia, Guilherme!</h1><button class="meta" id="metaTxt" title="Clique para trocar">Mais um dia rumo à BMW ✨</button>
+<button class="pz" id="pz" title="Clique para atualizar o GMV"><span id="pzTxt"></span><i><b id="pzBar"></b></i></button>
 <div class="dnav"><button id="dPrev" aria-label="Dia anterior">‹</button><span id="dLbl"></span><button id="dNext" aria-label="Próximo dia">›</button><button id="dHoje" style="padding:0 14px">Voltar para hoje</button></div></div>
-<div><div class="prize">🚗</div><div class="ring" id="ring">0%</div><div class="small" style="text-align:center;font-weight:800">do dia feito</div></div>
+<div><div class="prize" id="prizeIc">🎧</div><div class="ring" id="ring">0%</div><div class="small" style="text-align:center;font-weight:800">do dia feito</div></div>
 </div>
 <div class="stats">
 <div class="st clay" style="background:var(--sage)"><span class="lbl">✅ Tarefas feitas</span><b id="sT">0/0</b><span class="small" id="sT2"></span></div>
@@ -393,7 +396,10 @@ $('#big').addEventListener('click',e=>{if(e.target.id==='big')$('#big').classLis
 
 /* ===== Rotina ===== */
 const CORES=['var(--sage)','var(--peach)','var(--butter)','var(--sky)','var(--lilac)','var(--mint)','var(--pink)','#f3e2c7','#dfe7c8','#e6e0d8'];
-const modeloBase=()=>S.modelo||{metaHoras:6,meta:'Mais um dia rumo à BMW ✨',blocos:[]};
+const PREMIOS=[{nome:'AirPods 4',meta:5000,ic:'🎧'},{nome:'Apple Watch 11',meta:10000,ic:'⌚'},{nome:'iPhone 17 Pro',meta:30000,ic:'📱'},{nome:'MacBook M4',meta:60000,ic:'💻'},{nome:'BMW 320i',meta:350000,ic:'🚗'}];
+const usd=n=>'US$ '+Number(n||0).toLocaleString('pt-BR',{minimumFractionDigits:0,maximumFractionDigits:2});
+const modeloBase=()=>S.modelo||{metaHoras:6,meta:'',blocos:[]};
+const proxPremio=M=>{const g=+M.gmv||0;const L=(M.premios&&M.premios.length?M.premios:PREMIOS);return L.find(p=>g<p.meta)||L[L.length-1]};
 const clone=o=>JSON.parse(JSON.stringify(o));
 const diaAtual=()=>S.rd[rDate]||{blocos:clone(modeloBase().blocos||[]),prior:[],notas:'',_novo:true};
 const salvaDia=async(d,push=true)=>{if(push){undoS.push(clone(diaAtual()));redoS=[]}const {_novo,id,...x}=d;await save('rotina_dias/'+rDate,x,'set')};
@@ -405,7 +411,9 @@ const blocoHTML=(b,bi,modelo)=>{let t=mins(b.inicio);const tot=(b.tasks||[]).red
  '<div class="add"><input placeholder="Nova tarefa..." data-tadd="'+bi+'" aria-label="Nova tarefa"><button class="btn" data-taddb="'+bi+'">+</button></div></div>'};
 R.rotina=()=>{
  const h=new Date().getHours();$('#hi').textContent=(h<12?'Bom dia':h<18?'Boa tarde':'Boa noite')+', Guilherme!';
- const M=modeloBase();$('#metaTxt').textContent=M.meta||'Mais um dia rumo à BMW ✨';
+ const M=modeloBase();const P=proxPremio(M);const g=+M.gmv||0;
+ $('#metaTxt').textContent=M.meta||('Mais um dia rumo aos '+P.nome+' ✨');$('#prizeIc').textContent=P.ic||'🎁';
+ $('#pzTxt').textContent=usd(g)+' de '+usd(P.meta)+' de GMV · faltam '+usd(Math.max(0,P.meta-g));$('#pzBar').style.width=Math.min(100,g/P.meta*100).toFixed(1)+'%';
  const d=diaAtual();const dt=parseYmd(rDate);
  $('#dLbl').textContent=(rDate===ymd(new Date())?'Hoje, ':'')+dt.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
  const tasks=(d.blocos||[]).flatMap(b=>b.tasks||[]);const feitas=tasks.filter(k=>k.feito).length;
@@ -442,7 +450,8 @@ $('#resetD').onclick=()=>confirmar('Recomeçar o dia a partir do modelo? As tare
 $('#saveM').onclick=()=>confirmar('Salvar os blocos de hoje como a rotina de todo dia?',()=>editMod(m=>{m.blocos=clone(diaAtual().blocos||[]).map(b=>({...b,tasks:(b.tasks||[]).map(k=>({...k,feito:false}))}))}));
 $('#notas').addEventListener('change',e=>editDia(d=>d.notas=e.target.value));
 $('#metaH').addEventListener('change',e=>editMod(m=>m.metaHoras=+e.target.value));
-$('#metaTxt').onclick=()=>modal('<h3>A frase do topo</h3><label for="mt">Rumo a quê?</label><input id="mt" value="'+esc(modeloBase().meta)+'">',()=>{const v=$('#mt').value;editMod(m=>m.meta=v)});
+$('#metaTxt').onclick=()=>modal('<h3>A frase do topo</h3><label for="mt">Deixe vazio para seguir o próximo prêmio</label><input id="mt" value="'+esc(modeloBase().meta)+'">',()=>{const v=$('#mt').value;editMod(m=>m.meta=v)});
+$('#pz').onclick=()=>modal('<h3>GMV da campanha</h3><p class="small">O valor total das vendas que a Appyon conta para os prêmios (Plano e Prêmios → Campanhas, "Seu GMV atual").</p><label for="gm">GMV atual em US$</label><input id="gm" type="number" step="0.01" min="0" value="'+esc(modeloBase().gmv||0)+'">',()=>{const v=+$('#gm').value||0;editMod(m=>m.gmv=v)});
 $('#priorAdd').onclick=()=>{const v=$('#priorIn').value.trim();if(!v)return;$('#priorIn').value='';editDia(d=>{d.prior=d.prior||[];d.prior.push({t:v,feito:false})})};
 $('#priorIn').addEventListener('keydown',e=>{if(e.key==='Enter')$('#priorAdd').click()});
 $('#prior').addEventListener('change',e=>{const i=e.target.dataset.pf;if(i!==undefined)editDia(d=>d.prior[+i].feito=e.target.checked)});

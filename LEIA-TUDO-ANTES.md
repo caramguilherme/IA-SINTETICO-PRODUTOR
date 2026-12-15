@@ -216,3 +216,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - **`ferramentas-painel/conferir_volta.py`** (15/12): a trava da volta a um aluno: junta a conversa inteira salva com a pessoa e para se uma pergunta da sugestão já foi respondida (o item 2f do `CONTATOS`).
 
 - **O Hub de Copies (15/12/2026 ~18h):** `ferramentas-painel/hub/` (a página `index.html`, o `gerar_seed.py` e os documentos de início em `seed/`), publicado em https://claude.ai/artifact/CGnhFBV7oFXPgHb9wCsGHs (só na contatocaram). **O time de agentes:** `agentes/LEIA.md` e um `CLAUDE.md` por agente.
+- **Plano e Prêmios da Appyon (15/12/2026 ~18h20):** `MATERIAIS-APPYON-PREMIOS-15-12/` (os 3 prints e o `LEIA.md`: o tier, a campanha Creators Start e a escada de prêmios).
