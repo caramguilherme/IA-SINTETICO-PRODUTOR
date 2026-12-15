@@ -7292,3 +7292,23 @@ aqui o meu tb deu fraco, com as mesmas 2 de flow e 2 de muse, e rodou
 so demorou bastante pra gerar, mas saiu
 fechou, fico no aguardo do feedback irmão
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~17h40; Ane & Clécia, o print da DM das 17h37, `MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/dm-15-12-1737.png`, mandado pelo aluno sem palavras)
+```
+Guilherme [MVM] — 17:30
+60% no pro com editor e tudo é mt bom, aqui eu estouro bem antes kkkk
+mas eu uso o opus no alto/extra
+vou testar no medio tb pra economizar
+valeu demais pela ajuda, quando montar te mostro dai
+mais alguma dica que seu claude pode me passar sobre a hub?
+Ane & Clécia [MVM] — 17:37
+Taa bom pode mandar.. eu pedi pra ele fzr o prompt explicando bem direitinho como fazer, e de forma que teu próprio Claude consiga te auxiliar.. mas se ficar dúvidas pode mandar..
+Acho q por enquanto é isso.
+```
+- **Enviado (17h30):** a sugestão de ~17h30, com o que o aluno acrescentou ("mas eu uso o opus no alto/extra" e "mais alguma dica que seu claude pode me passar sobre a hub?").
+- **O que ela contou:** o prompt já foi feito para o Claude dele ajudar a montar; se ficar dúvida, ele manda; "por enquanto é isso". A conversa do hub fecha aqui.
+- **Sugerido (fecha a conversa):**
+```
+fechou, valeu demais ane!!
+qualquer duvida te chamo
+```
