@@ -5,7 +5,7 @@ O aluno decidiu, em 08/12 ~16h10: nada do método do PDF à mão; segue a produ�
 Os minutos são da transcrição (`TRANSCRICOES/2026-12-07-aula-muse-ia-gustavo-ferramenta-gs-focus-hub.md`). O resumo que ele mesmo dá no fim (2:11:39 a 2:12:13): instalar, clicar em "Começar", entrar no Claude (ou no Antigravity), pôr as chaves do AssemblyAI, conectar as contas do Flow e do Muse, pôr o blueprint do avatar e ir na aba "Meu roteiro".
 
 ## 0-AGORA. O acesso está liberado (14/12 ~22h55) e há um termo de licença (v1.2)
-- O aluno já tem o acesso; falta a gravação da call de lançamento (14/12, 20h), que pode mudar o que está abaixo.
+- O aluno já tem o acesso. **A call de lançamento (14/12, 20h) foi lida em 15/12 ~01h05 e vale mais que o resto deste arquivo:** o passo a passo novo, tela por tela, está em `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md` (o app mudou desde 07/12: o login pelo Discord, a aba "Começar" com 7 passos, os "Ajustes" com a "Geração" e "Este computador", o "Meu roteiro" com a "Ideia visual" e a "Abertura", sem legenda).
 - **O termo proíbe entregar o app, as telas, os prompts ou os textos dele a uma IA para copiar, recriar ou desvendar** (5.1 e 5.2): eu só ajudo a configurar pelo uso normal e edito os vídeos que saem dele. O resumo em `MATERIAIS-GS-FOCUS-HUB/LEIA.md`.
 
 ## 0. Antes

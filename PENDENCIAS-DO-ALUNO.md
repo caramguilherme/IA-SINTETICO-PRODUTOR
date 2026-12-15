@@ -33,7 +33,7 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 - **A proposta da conclusão das DMs** (13/12 ~02h19, `COMUNIDADE-E-ESTRATEGIA.md`): 3 a 4 por dia com o vídeo inteiro numa mensagem ao Muse, a régua de troca da avatar e a mineração a cada 2 dias.
 - **Os números de 24 h:** o nora93, o nora98 e o aq05 (Insta e Face) e o Insta do aq04.
 - **As respostas aos alunos sugeridas em 12 e 13/12** (`CONTATOS-ALUNOS.md`), as que ainda não foram.
-- **Depois:** as ideias da call do Alan na `FILA`; o GS Focus Hub quando liberar; a DM automática do Face; a foto de perfil nova.
+- **Depois:** as ideias da call do Alan na `FILA`; o GS Focus Hub (a call de 14/12 lida em 15/12; esperam as 3 decisões do `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`, "Na Nora"); a DM automática do Face; a foto de perfil nova.
 
 ## Agora (11/12/2026 ~00h35, no pente fino; os blocos de 01/12 e 04/12 estão no histórico do git)
 - **Hoje (11/12):** o nora98 às 02h30, sem hook visual, Insta e Face (o Face como post normal); o story dele antes (o do nora93 vence ~00h07); me mande o montado das falas e eu edito.
