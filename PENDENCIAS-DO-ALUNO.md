@@ -4,6 +4,14 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 
 ---
 
+## O PC com o ladrão de senha (15/12/2026 ~03h20; o aluno: "nao vou fazer nada disso agora, nem sei fazer e nao tenho tempo agora")
+- O falso AnyDesk de 09/06 instalou um ladrão de senha ("trojanpsw"), já contido e na quarentena (`FATOS-DO-ALUNO.md`, a linha do PC). Quando ele tiver tempo, eu passo o passo a passo, um de cada vez:
+  1. O mínimo, pelo celular (~10 min): o Gmail (trocar a senha e "sair de todos os aparelhos") e a Hotmart e a Appyon (conferir os dados de saque e trocar a senha).
+  2. As outras senhas e sessões: a Meta, o Discord, o Claude, o GeeLark e o Dropbox; avisar a mãe e a Athina (o LinkedIn e o e-mail).
+  3. A Verificação Offline do Defender e o resultado da verificação completa.
+  4. Reinstalar o Windows (o backup dos arquivos antes), quando der.
+- Até lá: não entrar em conta nova pelo PC e não trocar senha por ele.
+
 ## Para mandar quando você pedir (14/12/2026 ~17h20; o aluno: "coloca na lista de pendencias, pra dps vc me mandar quando eu pedir")
 **As propostas da conversa da Ane & Clécia (14/12 14h32; `CONTATOS-ALUNOS.md`, 14/12 ~17h15, e `MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/LEIA.md`). O que muda na Nora; esperam o seu ok:**
 1. **O HC da Nora seguiria o modelo do cartão dela:** cada dia com as suas copies; cada copy com de onde veio e o que foi ajustado, o tipo de teste (o quê e com qual avatar), o que olhar, o que vai na tela, a tabela de números por avatar e a copy em português e a em inglês (a `FILA`, o HC da Nora).
