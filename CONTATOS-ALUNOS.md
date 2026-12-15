@@ -6759,3 +6759,45 @@ o pessoal que vende fala em 6 a 9 checkouts por venda, entao com 2 por dia é ti
 acho que o que falta é volume, mais cliques, e nao a copy do story
 quantos videos por dia vc ta postando em cada conta hj?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~22h50; Thales Cruz, a conversa inteira, colada pelo aluno; o novo são as linhas 27 a 34, de 22h26 a 22h32)
+```
+27. Guilherme [MVM],  — 22:26
+boa, entao o muse da conta do hook tb, isso me ajuda mt
+28. e no gancho, oq vc melhorou? deixou mais curto, mudou a açao ou o texto na tela?
+29. no face o clique vem mais do story da pagina ou do link no comentario fixado?
+30. Thales Cruz [MVM],  — 22:32
+Eu aproximei mais o take do hook, quando ela joga o alho, coloquei um take tipo um zoom sabe bem proximo do copo por uns seg enquanto o liquido preto se espalhava, e coloquei um hook falado
+31. falando em clique, hoje tive aquele problema de não poder mandar mensagem, pedia pra confirmar identidade, ai fui ver e tomei uma ban de 28 dias sem poder mandar mensagem kkkk
+32. E o pior que os videos estão tendo bastante comentários ainda, ai eu tava usando aquela automação da meta, ai agr meus cliques desandaram
+33. nunca testei comentário fixado, será q da bom? 
+34. Vou ter q melhorar meu cta para o story, tava pegando poucas views nos storys
+
+﻿
+Thales Cruz
+thalescruz_70226
+```
+- **As linhas 1 a 26 já estão salvas** nas seções de 14/12 (~17h40, ~20h15 e ~22h40); colei aqui só o novo.
+- **Enviado (22h26):** a sugestão de ~22h40, igual.
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **O gancho melhorado da réplica de ~6 mil:** um take mais perto, um zoom no copo por alguns segundos enquanto o líquido preto se espalha, depois de ela jogar o alho; e um **hook falado** por cima.
+  2. **O bloqueio de 28 dias sem mandar mensagem no Face**, com o pedido de confirmar a identidade, por causa da "automação da meta" que mandava DM a quem comentava. Os cliques "desandaram", porque o clique dele vinha da DM.
+  3. Nunca testou o link no comentário fixado; pergunta se dá bom.
+  4. O story da Página dele pega poucas views; vai mexer no CTA para o story.
+- **O que a gente sabe do comentário fixado (para a resposta; não é promessa):**
+  - A Nora usa o link FACE inteiro, sem a prévia, no 1º comentário, fixado (`REGRAS-DA-NORA.md`; o aluno, 14/12 ~02h: "sim, continua o link nos comentarios"); a única venda dela veio do Face (o nora76-FACE, o mais provável).
+  - O Caio: o clique vem dos 2, "mas axo q fixado".
+  - O risco: o Caio acha que "ate link nos comentarios leva como ban"; a Ane fala de uma restrição "famosa de link nos comentários" no Insta; a Página da Nora caiu e voltou em 13/12 logo depois de os comentários com link e as ~22 respostas apontando para eles (a causa não é certa).
+- **Para a Nora:**
+  - **A DM automática:** mais 1 relato contra (o 4º); no Face, a DM era o que mais convertia para ele, e o bloqueio levou junto os cliques. Anotado na `FILA`. Segue "depois" (o aluno, 08/12).
+  - **O hook:** o zoom no copo enquanto a revelação acontece, com a voz por cima, é o mesmo desenho que a 4c nova permite quando a referência pede. O ritual do alho segue na `FILA`.
+- **Falta dele:** quantos posts por dia na Página; o que o CTA do vídeo manda fazer hoje (o story da Página) e quantas views o story pega.
+- **Sugerido:**
+```
+pqp, 28 dias é foda, e logo agora com os videos pegando comentario
+o fixado aqui é de onde vem meu clique no face, foi de la que saiu minha venda
+coloco so 1 comentario da pagina com o link inteiro, sem aquela previa grande, e fixo
+so nao fico respondendo cada pessoa mandando pro link, pq aqui um amigo tomou ban e minha pagina caiu e voltou logo depois que fiz isso
+e o zoom no copo com a voz por cima ficou brabo, vou testar
+quantos videos vc posta por dia nessa pagina?
+```
