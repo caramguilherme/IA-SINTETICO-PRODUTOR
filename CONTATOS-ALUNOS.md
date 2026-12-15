@@ -6802,7 +6802,7 @@ e o zoom no copo com a voz por cima ficou brabo, vou testar
 quantos videos vc posta por dia nessa pagina?
 ```
 
-## SUGERIDO (15/12/2026 ~12h55; Ane & Clécia, a volta de 14/12 17h41, que ainda não teve resposta; o aluno: "eu quero fazer isso também… se você ficou com alguma dúvida… você já me sugere na mensagem para ela")
+## [SUPERADO às ~13h: o aluno mandou a conversa atualizada antes; vale a seção de 15/12 ~13h abaixo] SUGERIDO (15/12/2026 ~12h55; Ane & Clécia, a volta de 14/12 17h41, que ainda não teve resposta; o aluno: "eu quero fazer isso também… se você ficou com alguma dúvida… você já me sugere na mensagem para ela")
 - **O que já tenho dela (não precisa colar de novo):** a conversa até 14/12 17h41 (as seções de 12 a 14/12 deste arquivo) e os 3 prints do app (`MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/`: a "Rotina de produção", a página do dia e o cartão de cada copy). Se houver mensagem depois de 17h41, o aluno cola só o novo.
 - **O que falta para montar o HC da Nora:** o que fica dentro das abas "Guia de testes" e "Agentes" (pela foto, não se vê), e como os números de 24 h entram no cartão (ela digita ou o Claude preenche). A pergunta das 4 avatares (a sugestão de 14/12 ~22h30) fica para depois: 2 perguntas por vez, ela está de mudança.
 - **Sugerido:**
@@ -6813,3 +6813,30 @@ no guia de testes e na aba agentes, oq vc deixa la dentro?
 e os numeros de 24h vc mesma digita no cartao ou o claude preenche pra vc?
 sem pressa, boa mudança ai!!
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~13h; Ane & Clécia, o print da DM das 12h57, `MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/dm-15-12-1257.png`; o aluno: "antes de você sugerir uma resposta para ela, eu vou te mandar a conversa com ela")
+```
+Guilherme [MVM] — Ontem às 22:20
+nossa, de 3k pra 50k no primeiro dia é mt diferença, isso ajuda demais a decidir
+essas 4 avatares que nao pegaram, vc deu quantos videos pra cada uma antes de trocar?
+e assistiu a aula de hoje? da nova ferramenta
+Ane & Clécia [MVM] — Ontem às 22:44
+Sempre testei no mínimo uns 30 com cada avatar antes de trocar..
+pior que não consegui assistir ao vivo, vou ter que ver ela amanhã..
+```
+- **Enviado (14/12 22h20):** a sugestão de 14/12 ~22h30, com "e assistiu a aula de hoje? da nova ferramenta" do aluno.
+- **O que ela respondeu (relato de 1 pessoa, regra 1.9):** **no mínimo ~30 vídeos por avatar antes de trocar**; a aula do GS Focus Hub ela vê em 15/12.
+- **Para a Nora:** a régua de troca da avatar (a proposta de 13/12, na `FILA`) ganha o número dela: ~30 vídeos. A Nora de ~40 anos (a folha v5, desde o aq02 de 04/12 e o nora92 de 09/12) tem ~8 posts no Insta (aq02, aq09, nora92, aq04, nora93, nora98, aq05, nora99): longe dos 30. Isso pesa contra trocar a avatar agora (o aluno, 11/12: "ja troquei de avatar umas 3x").
+- **Falta dela, para o HC da Nora (o aluno, 15/12 ~12h50: "se você quiser fazer mais de 2 perguntas… pode fazer"):** o que fica dentro das abas Guia de testes, Cartas e Agentes (pela foto, não se vê); se ela digita os números de 24 h no cartão ou o Claude preenche (e de onde: os prints?); o que cada item das abas Copies e Ganchos Appyon guarda; se as tarefas da Rotina são as mesmas todo dia.
+- **Sugerido:**
+```
+30 por avatar, anotado! eu to longe disso ainda kkk
+me inspirei no seu hub e to montando um igual aqui, posso te perguntar umas coisas dele?
+1. no guia de testes, oq vc deixa la dentro?
+2. e nas abas cartas e agentes, oq tem?
+3. os numeros de 24h vc mesma digita no cartao ou o claude preenche pra vc a partir dos prints?
+4. nas abas copies e ganchos appyon, cada uma guarda oq? so a copy ou tb de onde veio e as views?
+5. as tarefas da rotina sao as mesmas todo dia ou vc monta cada dia?
+qnd ver a aula depois me fala oq achou da ferramenta
+```
+
