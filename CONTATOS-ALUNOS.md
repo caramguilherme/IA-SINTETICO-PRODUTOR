@@ -7246,3 +7246,21 @@ Ainda não peguei pra usar os agentes bem certinho, por isso não sei se vai gas
 vou testar no medio tb pra economizar
 valeu demais pela ajuda ane, quando montar te mostro
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~17h35; Eduarda Kelly, o print da DM das 16h39, `MATERIAIS-PRINTS-DMS-15-12/dm-eduarda-kelly-15-12-1639.png`, mandado pelo aluno sem palavras)
+```
+Guilherme [MVM] — 16:32
+boa, modelar do viral é o caminho
+e esse hook sem fala dura uns quantos segundos antes da avatar começar a falar?
+tem texto na tela nele ou é so a cena?
+Eduarda Kelly — 16:39
+Coloco a cena e um texto de curiosidade
+```
+- **Enviado (16h32):** a sugestão de ~16h30, igual.
+- **O que ela contou (relato de 1 pessoa, regra 1.9):** o hook é a cena sem fala com **um texto de curiosidade na tela**. **Não disse quanto dura** antes da avatar falar.
+- **Para a Nora:** o hook visual com texto de curiosidade em cima é o que a 4c deixa fazer quando a referência pede (o nora93 teve o topo "DON'T TELL ANYONE WHAT FELL TODAY." por cima do hook). A duração segue sem resposta; ver um vídeo dela responde a duração e o texto juntos, sem perguntar de novo.
+- **Sugerido:**
+```
+boa, a cena prende e o texto deixa curioso
+consegue me mandar o link de um desses teus pra eu ver como fica?
+```
