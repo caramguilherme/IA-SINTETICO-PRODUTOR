@@ -208,3 +208,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 
 - `copy-ia/2026-12-13-familia-no-ceu/` (13/12): os 4 prompts da 4b sobre a "Família no céu" (o m06), para entender a copy (a 3.1b d); e `ferramentas-painel/dia-1312/build_nora99.py`, o gerador do painel do nora99.
 - **`MATERIAIS-THALES-ALHO-14-12/`** (14/12/2026): o vídeo do alho no copo do Thales Cruz (Face, vendeu, 7,8 mil), lido nos quadros e transcrito (`TRANSCRICOES/2026-12-14-thales-cruz-alho-no-copo.md`): o gancho mudo de 4,6 s e a copy curta.
+- `HISTORICO-DISCORD/PARA-A-PROXIMA-LEITURA.md` (14/12): o que entra no próximo prompt de leitura do Discord (o canal `#gs-focus-hub` e o post do fórum "GS FOCUS HUB"); ler antes de montar o prompt.
