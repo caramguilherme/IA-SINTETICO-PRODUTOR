@@ -191,6 +191,11 @@ def textos_99(P, v):
                      'Ficam fora do Insta: T33, T34 e T35.')
 
 
+# 15/12/2026 ~13h, o aluno: "A gente não vai mais usar painel… esquece painel, não vai precisar mais, porque consumia muito token…".
+# Os painéis foram para arquivo/paineis/; este gerador não grava mais painel (fica só como biblioteca das funções).
+if __name__ == "__main__" and "--forcar-painel" not in sys.argv:
+    sys.exit("Sem painel desde 15/12/2026 (decisão do aluno). A copy sai como texto em copy-ia/ e os takes vão para o GS Focus Hub.")
+
 if __name__ == '__main__':
     seco = '--seco' in sys.argv
     B27.conferir = conferir_99

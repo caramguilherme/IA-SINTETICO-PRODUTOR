@@ -6,6 +6,7 @@
 - Regra que muda: a linha velha sai daqui e vai para o `HISTORICO-REGRAS.md`, com a data. Nunca duas versões da mesma regra.
 - Regra nova só entra com o seu ok. Eu escrevo a linha, você aprova, e ela entra aqui e na conferência do gerador do painel.
 - O gerador do painel confere as regras marcadas com **[trava]**. Se uma falhar, o painel não sai.
+- **Desde 15/12/2026 ~13h, sem painel** (o aluno: "A gente não vai mais usar painel… porque consumia muito token meu semanal, token de 5 horas, demorava para gerar… as regras, né, você ainda tem salvo, depois eu vou passar um pente fino nela… mas montar os painéis mesmo não precisa"). A copy sai como texto (`copy-ia/`) e o vídeo pelo GS Focus Hub, com a minha ajuda nos campos dele. As regras que falam do painel ficam aqui até a revisão do aluno; as do conteúdo (a copy, a fala, as imagens, a edição, os sons, o Face) seguem valendo. Os painéis foram para `arquivo/paineis/`, e os geradores param com aviso.
 - **Vale desde 26/11/2026 09h.** As decisões das seções 15 e 16 de 25 e 26/11 foram passadas para as seções certas no pente fino de 01/12, e o texto delas foi para o `HISTORICO-REGRAS.md`. As travas no gerador do painel seguem pendentes comigo, menos a 4b e a 11.9, que já estão no `conferir-painel.js`.
 
 ---

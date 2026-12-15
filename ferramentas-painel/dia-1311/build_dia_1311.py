@@ -7,7 +7,7 @@
 import json, copy, re, pathlib
 
 R = pathlib.Path(__file__).resolve().parents[2]
-MODELO = (R / 'PAINEL-MODELO.html').read_text(encoding='utf-8')
+MODELO = (R / 'arquivo' / 'paineis' / 'PAINEL-MODELO.html').read_text(encoding='utf-8')
 assert MODELO.count('const PACOTE = null;') == 1
 
 

@@ -1072,6 +1072,11 @@ def salvar(P, nn, rot):
 APOSENTADOS = {'nora94', 'nora95', 'nora96', 'nora97'}
 POSTADOS = {'nora92': '09/12 01h50', 'nora93': '10/12 23h55', 'noraaq04': '09/12 23h47', 'noraaq09': '08/12 18h08', 'nora98': '11/12 02h28', 'noraaq05': '11/12 16h40'}
 
+# 15/12/2026 ~13h, o aluno: "A gente não vai mais usar painel… esquece painel, não vai precisar mais, porque consumia muito token…".
+# Os painéis foram para arquivo/paineis/; este gerador não grava mais painel (fica só como biblioteca das funções).
+if __name__ == "__main__" and "--forcar-painel" not in sys.argv:
+    sys.exit("Sem painel desde 15/12/2026 (decisão do aluno). A copy sai como texto em copy-ia/ e os takes vão para o GS Focus Hub.")
+
 if __name__ == '__main__':
     seco = '--seco' in sys.argv
     forcar = '--forcar-postado' in sys.argv
