@@ -6978,3 +6978,32 @@ mudou a minha vida kkkkk
 kkkk imagino, deve ter liberado um tempo enorme
 valeu demais pelas dicas isa, vou testar aqui e te conto como foi
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h15; Thales Cruz, a conversa inteira, colada pelo aluno; o novo são as linhas 35 a 43, de 14/12 22h41 a 15/12 11h34)
+```
+35. Guilherme [MVM],  — Ontem às 22:41
+pqp, 28 dias é foda, e logo agora com os videos pegando comentario
+36. o fixado aqui é de onde vem meu clique no face, foi de la que saiu minha venda
+37. coloco so 1 comentario da pagina com o link inteiro, sem aquela previa grande, e fixo
+38. so nao fico respondendo cada pessoa mandando pro link, pq aqui um amigo tomou ban e minha pagina caiu e voltou logo depois que fiz isso
+39. e o zoom no copo com a voz por cima ficou bom, vou testar
+40. quantos videos vc posta por dia nessa pagina?
+41. Thales Cruz [MVM],  — Ontem às 23:08
+boa, vou testar com o comentário
+42. que tipo de cta tu coloca, uma frase curta e o link ou só o link e tal?
+43. Thales Cruz [MVM],  — 11:34
+Fala irmão, bom dia..  Eu tava postando 5 videos por página, agora vamos ver quantos vou conseguir com a ferramenta do gustavo
+```
+- **As linhas 1 a 34 já estão salvas** (14/12, ~17h40 a ~22h50); a conversa inteira lida pelo `conferir_volta.py`.
+- **Enviado (22h41):** a sugestão de ~22h50, com "ficou bom" no lugar de "ficou brabo".
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):** vai testar o link no comentário fixado; pergunta o texto do comentário (frase curta com o link ou só o link); **postava 5 vídeos por Página por dia** e vai ver quantos consegue com o GS Focus Hub.
+- **A resposta à pergunta dele:** o comentário fixado da Nora é uma frase curta em inglês com o link FACE inteiro ao lado, sem a prévia ("The secret I left just for you is right here 🕊️ 👉 <link>"; `copy-ia/2026-12-15-familia-no-ceu-marlowe/POSTAGEM-E-STORY.md`).
+- **A trava (16h12):** barrou "no vídeo, você manda para o story ou para o comentário?": já respondido (o CTA do vídeo do alho manda para o story, e ele disse que vai melhorar o CTA do story, a linha 34). Tirada.
+- **Para a Nora:** mais um relato de 5 vídeos por dia por conta (o volume, a conclusão das DMs de 13/12). Nada muda agora.
+- **Sugerido:**
+```
+bom dia irmão
+uma frase curta em ingles e o link do lado, tipo: The secret I left just for you is right here 👉 link
+5 por pagina ja é bastante, com a ferramenta acho q da pra subir bem
+depois me conta como foi com ela
+```
