@@ -32,6 +32,8 @@ O aluno: "vou precisar ir pra outra conta… deixa tudo no jeito, pra nao ter ne
 
 O aluno: "continuar aqui". A branch já estava em dia. Os links da tiklojinhodogui dão "not found" nesta conta; os 12 painéis que ainda não foram ao ar (o nora93 ao nora98 e o aq03 ao aq08) foram gerados de novo pelo `build_muse_0812.py` (sem diferença no git), passaram nas 2 travas ("ERR: nenhum" e "falha: false") e foram publicados aqui. O nora92 e o aq09 já foram ao ar e não foram republicados. Para republicar no mesmo link: `publish_files` com o slug daqui e o `base_version` do `get_artifact`. O resto do que espera o aluno segue na seção 0-AGORA-0912 abaixo.
 
+**[15/12 ~13h05: os 12 desta tabela foram apagados a pedido do aluno; os links não abrem mais.]**
+
 | Painel | O quê | Link | Slug |
 |---|---|---|---|
 | nora93 | venda, copy do Muse; o lado Muse do teste do Dia 2 | https://claude.ai/artifact/EwDkvayxc8mhdTsVhFwKqR | 70d8d400-5d7f-4151-a689-0ff5e16021d0 |
