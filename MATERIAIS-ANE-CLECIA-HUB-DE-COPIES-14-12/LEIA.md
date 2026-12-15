@@ -20,6 +20,11 @@ As 2 imagens foram mandadas pelo aluno às ~11h35: o print da DM e a foto da tel
 - A BMW e os ícones do Dock são dela.
 - Pela foto não se leem as outras abas (testes, cartas e agentes) nem como os dados entram no app.
 
+## 15/12 ~13h: o HC da Nora decidido, para montar quando tiver tudo
+- O aluno quer o hub igual ao dela, só Appyon, no lugar dos painéis, com as métricas preenchidas por ele e a mineração toda manhã; **monta só quando as respostas dela fecharem** ("a gente vai montar só quando tiver tudo").
+- **Dela, 14/12 22h44:** no mínimo ~30 vídeos por avatar antes de trocar (o print `dm-15-12-1257.png`).
+- **Perguntado em 15/12 (a sugestão do `CONTATOS`, ~13h):** o Guia de testes; as abas Cartas e Agentes; como os números de 24 h entram; o que guardam Copies e Ganchos Appyon; se a Rotina é igual todo dia. As respostas entram aqui.
+
 ## O "Hub de testes" (14/12 ~17h15; os prints que ela mandou às 14h32, sem nada preenchido, colados pelo aluno; a conversa no `CONTATOS-ALUNOS.md`, 14/12 ~17h15)
 - `hub-de-testes-dia-14-12.webp`: a página do dia ("14/12 · 1 aba"): "Copies para postar dia 14/12. Copy 1 e Copy 2 em inglês, Copy 3 e Copy 4 em espanhol", cada uma com o título "Copy N — Inglês: (tema da copy) + (estrutura usada)". Na lateral, os dias de 19/11 a 14/12, com 1 a 7 copies por dia, e os filtros Todas, Inglês e Espanhol. As abas de cima: Hub de testes, Copies TikTok (20), Ganchos TikTok (9), Copies Appyon (11), Ganchos Appyon (11), Rotina de produção, Guia de testes, Cartas e Agentes. No rodapé, "salvo no Mac".
 - `hub-de-testes-modelo-cartao.webp` (o print veio 2 vezes, igual): o cartão de cada copy, com:

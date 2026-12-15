@@ -5,6 +5,7 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 ---
 
 ## Agora (15/12/2026 ~03h20, na passagem de conta)
+- **O HC da Nora (o hub como o da Ane & Clécia):** mandar a ela as 5 perguntas (o `CONTATOS`, 15/12 ~13h) e colar aqui as respostas; monta quando tiver tudo.
 - **O 1º vídeo pelo GS Focus Hub:** mandar o vídeo final (o botão "Mostrar na pasta", na tela Produção) para eu conferir a fala, pôr a legenda e, se faltarem, os números e a seta; depois postar no Insta. O Face (as datas) você decide.
 - **O nora99 (13/12 à tarde):** a hora, as redes e os prints de 24 h do Insta e do Face.
 - **No app:** as palavras por cena (20 hoje; a minha recomendação é 24); mais 3 contas do Muse; o relato no fórum (opcional; a Muse 1 parada 24 h).
