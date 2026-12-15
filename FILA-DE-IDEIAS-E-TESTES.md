@@ -917,3 +917,5 @@
 - **D2, a copy casada com o funil novo:** depois do briefing e das VSLs do Content Hub (Abundance Numbers e Life Path Number), conferir a promessa, o CTA e a pergunta de escolha da copy copiada (o Lucas Dusi, o LeandroRio, o Allan e o Vinicius B ligam a conversão a isso).
   - **14/12: os briefings chegaram (`MATERIAIS-FUNIL-BRIEFINGS-14-12/LEIA.md`):** o nora99 e a pergunta "money, love, peace or luck" casam com os 2 funis; o nora94 a nora97 (as cartas do tarot) não casam com nenhum, e o aluno os aposentou (14/12 ~10h30).
 - **D3, a Página fora do perfil principal depois de uma restrição** (o Eric Veiga, 25/11): só informação; pede outro perfil administrador, e um perfil novo cai na regra de não contornar remoção. Não proposto.
+
+- **NB1 (15/12/2026, a skill prompt-nano-banana do Gustavo; `MATERIAIS-SKILL-NANO-BANANA-GUSTAVO/LEIA.md`):** toda imagem da Nora pelo Flow com o Nano Banana 3 e o prompt pela skill (a câmera primeiro, o bloco de pele dos 30–45 anos, os objetos contados, a 2.7 para a cena seguinte). A medida: a pele menos lisa e as mãos sem erro, contra as imagens do Muse.
