@@ -7007,3 +7007,52 @@ uma frase curta em ingles e o link do lado, tipo: The secret I left just for you
 5 por pagina ja é bastante, com a ferramenta acho q da pra subir bem
 depois me conta como foi com ela
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h25; Marcus, a continuação, colada pelo aluno; o novo são as linhas 24 a 44, de 14/12 20h42 a 15/12 08h45)
+```
+24. Marcus [MVM],  — Ontem às 20:42
+man
+25. perdi o começo da aula
+26. essa ferramenta é gratuita?
+27. Guilherme [MVM],  — Ontem às 22:29
+fiz nada demais mano, so o botao de pedir analise no proprio app, do meu celular e da internet de sempre, sem ia
+28. voltou em uns 10 min
+29. Guilherme [MVM],  — Ontem às 22:30
+sobre a ferramenta: sim, é gratuita. ele disponibilizou agora pouco. vc chegou a receber ela? postou o storie até ontem marcando ele?
+30. e olha, seus numeros nao tao ruins nao
+31. 200 no story, 20 cliques e 2 checkouts é 10% em cada passo, isso é bom
+32. o pessoal que vende fala em 6 a 9 checkouts por venda, entao com 2 por dia é tipo 1 venda a cada 3 ou 4 dias, que é mais ou menos oq vc ta tendo
+33. acho que o que falta é volume, mais cliques, e nao a copy do story
+34. quantos videos por dia vc ta postando em cada conta hj?
+35. e sua copy vc cria do zero, ou pega de algum video minerando?
+36. Marcus [MVM],  — 08:45
+Bom dia mano
+37. Pois é mano... Muita doidera isso, talvez seja realmente volume mesmo. Pq tamo seguindo apartir de um modelo validado e tudo mais, tanto de roteiro como de stories
+38. Me falaram ontem que minhas copys so atraem curiosos, mas porra kkkk é o mesmo modelo de copy que literalmente todomundo ta usando
+39. Entao. Testei durante um tempo postar 4 por dia, mas n deu bom
+40. Qnd comecei a postar so 3 por dia
+41. os resultados melhoraram muito
+42. 17hrs - 20hrs - 23hrs
+43. Algumas copys eu faço totalmente do zero. Outras eu faço tipo frankstein
+44. E como ta o tempo medio de visualização dos seus Videos?
+```
+- **As linhas 1 a 23 já estão salvas** (14/12 ~22h45); a conversa inteira lida pelo `conferir_volta.py`.
+- **Enviado (22h29 e 22h30):** a sugestão de ~22h45, com a linha da ferramenta completada pelo aluno ("é gratuita… vc chegou a receber ela? postou o storie até ontem marcando ele?") e a pergunta nova dele, "e sua copy vc cria do zero, ou pega de algum video minerando?".
+- **O que ele contou (relato de 1 pessoa, regra 1.9):**
+  1. Concorda que pode ser volume; segue um modelo validado de roteiro e de story.
+  2. Alguém disse que as copys dele "só atraem curiosos"; ele responde que é o mesmo modelo que todo mundo usa.
+  3. **4 por dia não deu bom; com 3 por dia (17h, 20h e 23h; o fuso não foi dito) os resultados melhoraram muito.**
+  4. **A copy:** umas do zero, outras "tipo frankenstein" (juntando partes).
+  5. **Perguntou:** o tempo médio de visualização dos vídeos da Nora.
+  6. Não respondeu se recebeu a ferramenta nem se postou o story marcando o Gustavo.
+- **A resposta à pergunta dele (o CSV, a coluna "tempo"):** nos de venda desde 27/11, 5 a 10 s no Face e 3 a 15 s no Insta (o nora92, 3 s; o nora83 e o nora84, 15 s); os que passam dos 3 s, ~30 a 54%. O nora93, o nora98, o aq05 e o nora100 ainda sem números.
+- **A trava (16h25):** os 2 alertas eram falsos (só "quan" e "hora"): o tempo médio dele e o fuso dos horários nunca foram ditos; mantidos com o motivo.
+- **Para a Nora:** mais um relato de que 3 por dia rendeu mais que 4 numa conta (contra os 4 a 6 do topo); nada muda agora.
+- **Sugerido:**
+```
+bom dia mano
+o meu é baixo, nos de venda fica entre 5 e 10s, e uns 30 a 50% passam dos 3s
+e o teu, quanto ta?
+interessante 3 por dia dar mais que 4
+esses horarios 17h, 20h e 23h sao de brasilia?
+```
