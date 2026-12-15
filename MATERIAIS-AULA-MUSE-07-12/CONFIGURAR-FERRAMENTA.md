@@ -4,6 +4,10 @@ O aluno decidiu, em 08/12 ~16h10: nada do método do PDF à mão; segue a produ�
 
 Os minutos são da transcrição (`TRANSCRICOES/2026-12-07-aula-muse-ia-gustavo-ferramenta-gs-focus-hub.md`). O resumo que ele mesmo dá no fim (2:11:39 a 2:12:13): instalar, clicar em "Começar", entrar no Claude (ou no Antigravity), pôr as chaves do AssemblyAI, conectar as contas do Flow e do Muse, pôr o blueprint do avatar e ir na aba "Meu roteiro".
 
+## 0-AGORA. O acesso está liberado (14/12 ~22h55) e há um termo de licença (v1.2)
+- O aluno já tem o acesso; falta a gravação da call de lançamento (14/12, 20h), que pode mudar o que está abaixo.
+- **O termo proíbe entregar o app, as telas, os prompts ou os textos dele a uma IA para copiar, recriar ou desvendar** (5.1 e 5.2): eu só ajudo a configurar pelo uso normal e edito os vídeos que saem dele. O resumo em `MATERIAIS-GS-FOCUS-HUB/LEIA.md`.
+
 ## 0. Antes
 - **O instalador** vem pelo Drive (1:05:43). Windows; o Mac sai junto, sem teste dele (1:47:42 a 1:47:58). Cria um atalho na área de trabalho (0:06:58). Roda em qualquer PC, porque tudo roda na nuvem (0:27:49 a 0:28:05).
 - **Ele abre navegadores sozinho e mexe neles:** "você não vai conseguir mexer no navegador… é ele quem está mexendo" (0:39:52 a 0:40:05). O PC fica ligado enquanto ele gera (1:13:00 a 1:13:20).
