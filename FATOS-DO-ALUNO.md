@@ -248,7 +248,7 @@ Regra (P38, 22/10/2026): tudo que o aluno confirmar fica aqui no mesmo turno. Nu
   - **O que mudou nele em 07/12:**
     - os 6 endereços que faltavam: cas-server.xethub.hf.co, www.instagram.com, i.instagram.com, muse.ai, chat-muse-vinicius-7f29c1.netlify.app e chatgpt.com;
     - agora são 27: os 26 do ambiente da caram.guilherme e o central.mvmcreators.com.br, com os gerenciadores de pacotes liberados;
-    - o setup script é `pip install -q faster-whisper gdown yt-dlp librosa scipy soundfile onnxruntime transformers matplotlib` (antes, só os 3 primeiros pacotes). Ele roda quando a máquina é criada do zero; nesta sessão, o comando foi rodado à mão.
+    - o setup script é `pip install -q faster-whisper gdown yt-dlp librosa scipy soundfile onnxruntime transformers matplotlib` (antes, só os 3 primeiros pacotes). Ele roda quando a máquina é criada do zero; nesta sessão, o comando foi rodado à mão. **15/12/2026:** a separação dos efeitos (o `separar_efeitos.py`) usa o modelo MRX, baixado do huggingface.co (já liberado) na 1ª vez; o `pyloudnorm` é opcional (`pip install -q pyloudnorm`).
   - **O teste (07/12 ~10h30):**
     - nenhum 403 do proxy: o Hugging Face e o Loom deram 200, e o drive.usercontent.google.com, 404 do próprio Google na raiz;
     - os 6 novos passam pelo proxy;

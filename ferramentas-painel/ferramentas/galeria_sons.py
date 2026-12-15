@@ -6,7 +6,12 @@ também, copiar eles… toda vez que eu te mandar esses vídeos de mineração, 
 em que momento que os sons entram, qual som é, pra gente poder ter ele na galeria… quando for fazer o vídeo, na hora da
 edição, você já sabe certinho onde colocar."
 
-Roda depois do `analisar_audio.py` (o `minerar.py` chama os 2 sozinho). Para cada efeito FORA DA FALA de cada vídeo:
+Desde 15/12/2026 (o aluno: "tendo ou nao hook visual, quero que vc entenda onde ta esses sons, quais sons são esses, e salve
+eles… (riser, e sons do mesmo grupo). musica nao"): entram também os efeitos POR BAIXO DA FALA, e o recorte sai da parte dos
+EFEITOS (o `separar_efeitos.py`: o MRX separa a música dos efeitos no fundo sem a voz), sem a música dela; a "subida da música"
+é a própria música e fica fora. Se o MRX levar o efeito para a música (12 dB ou mais abaixo do fundo), o recorte sai do fundo.
+
+Roda depois do `analisar_audio.py` (o `minerar.py` chama os 2 sozinho). Para cada efeito de cada vídeo (fora e por baixo da fala):
   - recorta o som do FUNDO SEM A VOZ (o `sons/NOME-fundo-sem-voz.m4a` do analisar_audio), para a galeria
     `sons/galeria-mineracao/<DATA>/` (sem a voz da pessoa; a música dela, se tocar junto, vem junto: a coluna "Limpo?" diz);
   - mede o volume do efeito contra a voz do vídeo copiado (o "db" para a spec do `editar_video.py`, igual ao original);
@@ -74,6 +79,25 @@ def janela(e, dur):
     return max(0.0, a), min(dur, b)
 
 
+def efeitos_de(fundo, trab, nome):
+    """A parte dos efeitos (sem a voz e sem a música) do vídeo, feita uma vez e guardada no TRABALHO."""
+    dest = os.path.join(trab, 'som', 'sons', f'{nome}-efeitos.wav')
+    if not os.path.exists(dest) and os.path.exists(fundo):
+        subprocess.run([sys.executable, '-I', os.path.join(AQUI, 'separar_efeitos.py'), fundo, dest], capture_output=True)
+    return dest if os.path.exists(dest) else None
+
+
+def fim_do_riser(src, e, b, dur):
+    """O riser pode seguir depois do fim que o detector marcou (o do m04 de 14/12 subia até 1,55 s, e o detector parou em 1,03 s):
+    estende até o som cair 10 dB abaixo do pico, no máximo 1,2 s a mais."""
+    ef = db_janelas(ler(src, e['ini'], min(dur, e['fim'] + 1.2) - e['ini'], hp=0))
+    if len(ef) < 2:
+        return b
+    k = int(np.argmax(ef))
+    cai = [i for i in range(k, len(ef)) if ef[i] < ef[k] - 10]
+    return min(dur, max(b, e['ini'] + (cai[0] if cai else len(ef)) * 0.05 + 0.15))
+
+
 def segs_da_fala(trab, nome, outra=None):
     f = os.path.join(outra or trab, f'{nome}.json')
     if not os.path.exists(f):
@@ -115,13 +139,21 @@ def processar(trab, data, nomes, segs_dir=None):
             e = e[m[:len(e)] & (e > -60)]
             ref = float(np.percentile(e, 90)) if len(e) else None
         segs = segs_da_fala(trab, nome, segs_dir)
+        efs = None if com_voz else efeitos_de(fundo, trab, nome)
         linhas = []
-        for e in [x for x in d['efeitos'] if not x.get('durante_fala')]:
+        for e in [x for x in d['efeitos'] if slug(x.get('nome', '')) != 'subida-da-musica']:  # a música fica fora (o aluno, 15/12)
             a, b = janela(e, d['duracao'])
             src, de_orig = fonte, False
+            baixo = bool(e.get('durante_fala'))
+            if efs:  # o recorte sai da parte dos efeitos, sem a música; se o MRX levou o efeito para a música, do fundo
+                w0, w1 = e['ini'], max(e['fim'], e['ini'] + 0.15)
+                if float(db_janelas(ler(efs, w0, w1 - w0)).max()) > float(db_janelas(ler(fundo, w0, w1 - w0)).max()) - 12:
+                    src = efs
+            if e['tipo'] == 'riser':
+                b = fim_do_riser(src, e, b, d['duracao'])
             # o separador de voz às vezes leva o efeito junto com a voz (o whoosh e a batida do m06: o fundo ficou 30 dB abaixo do original);
             # aí o som sai do vídeo original, só na pausa da fala (do fim da palavra de antes ao começo da de depois)
-            if not com_voz and os.path.exists(orig):
+            if not com_voz and not baixo and os.path.exists(orig):
                 w0, w1 = e['ini'], max(e['fim'], e['ini'] + 0.15)
                 p_or = float(db_janelas(ler(orig, w0, w1 - w0)).max())
                 p_fu = float(db_janelas(ler(fundo, w0, w1 - w0)).max())
@@ -138,10 +170,15 @@ def processar(trab, data, nomes, segs_dir=None):
             m0 = a if de_orig else e['ini']
             ef = db_janelas(ler(src, m0, max(0.1, (b if de_orig else min(e['fim'] + 0.3, b)) - m0)))
             pk = float(ef.max())
-            viz = ler(fundo if not com_voz else src, a - 1.5, 1.4) if a >= 1.6 else ler(fundo if not com_voz else src, b + 0.1, 1.4)
+            base = src if src == efs else (fundo if not com_voz else src)
+            viz = ler(base, a - 1.5, 1.4) if a >= 1.6 else ler(base, b + 0.1, 1.4)
             chao = float(np.median(db_janelas(viz)))
             delta = pk - chao
             limpo = 'limpo' if delta >= 10 else ('a música dela por baixo' if delta >= 4 else 'misturado na música dela')
+            if src == efs:
+                limpo += ', sem a música (MRX)'
+            if baixo:
+                limpo += '; por baixo da fala'
             if de_orig:
                 limpo = f'do vídeo original, na pausa da fala (o separador levou o som com a voz; {b - a:.2f} s)'
             if com_voz:
@@ -157,7 +194,7 @@ def processar(trab, data, nomes, segs_dir=None):
                                 '-af', f'afade=t=in:st=0:d=0.015,afade=t=out:st={b - a - fo:.3f}:d={fo:.3f}',
                                 '-ac', '2', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', os.path.join(pasta, arq)], check=True)
             antes, depois = frase_vizinha(segs, e['ini'], e['fim'])
-            quando = fmt(e['ini']) if e['fim'] - e['ini'] < 0.4 or e['tipo'] != 'riser' else f'{fmt(e["ini"])} a {fmt(e["fim"])}'
+            quando = ('(por baixo da fala) ' if baixo else '') + fmt(e['ini']) if e['fim'] - e['ini'] < 0.4 or e['tipo'] != 'riser' else f'{fmt(e["ini"])} a {fmt(e["fim"])}'
             pk_pack = f'`{e["pack"][0]}` (' + f'{e["pack"][1]:.2f}'.replace('.', ',') + ')' if e.get('pack') else '—'
             linhas.append(dict(quando=quando, nome=e['nome'], arq=arq if arq_ok else None, antes=antes, depois=depois, limpo=limpo, delta=delta,
                                db=dbref, pico=pico, pico_no_arq=round(max(0.0, pico - a), 2), pack=pk_pack, dur=round(b - a, 2)))
@@ -174,15 +211,15 @@ def escrever_mapa(videos, data, destino):
     else:
         cauda = NA_NORA
     L = [f'# Onde entram os sons nos vídeos da mineração de {data} (o mapa para a edição)', '',
-         'Feito pelo `ferramentas-painel/ferramentas/galeria_sons.py` (regra 12.4b). Cada efeito que o `analisar_audio.py` achou **fora da fala** '
+         'Feito pelo `ferramentas-painel/ferramentas/galeria_sons.py` (regra 12.4b). Cada efeito que o `analisar_audio.py` achou, **fora e por baixo da fala** '
          '(nas pausas, nos cortes e antes da 1ª palavra), com a frase dita logo antes e logo depois e o arquivo na galeria '
          f'(`ferramentas-painel/ferramentas/sons/galeria-mineracao/{data}/`, recortado do fundo sem a voz). O "db" é o pico do efeito contra a voz '
-         'do vídeo copiado: na spec do `editar_video.py`, ele deixa o som no mesmo volume do original. Os "por baixo da fala" ficam fora: '
-         'na maioria são a própria música.', '']
+         'do vídeo copiado: na spec do `editar_video.py`, ele deixa o som no mesmo volume do original. Desde 15/12 entram também os '
+         '"por baixo da fala", recortados da parte dos efeitos (o MRX tira a música); a "subida da música" é a própria música e fica fora.', '']
     for v in videos:
         L.append(f'## {v["nome"]}' + (f' → {v["para"]}' if v['para'] else '') + f' · {fmt(v["dur"])}')
         if not v['linhas']:
-            L += ['Nenhum efeito fora da fala.', '']
+            L += ['Nenhum efeito (fora a música).', '']
             continue
         L += ['| Quando | O quê | Depois de (a frase dita antes) | Antes de (a frase dita depois) | Na galeria (db; limpo?) | O mais parecido do nosso pack |',
               '|---|---|---|---|---|---|']
