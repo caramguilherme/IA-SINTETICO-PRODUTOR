@@ -225,6 +225,13 @@ def processar(trab, data, nomes, segs_dir=None):
             if com_voz:
                 limpo += ' (com a voz: faltou o fundo sem voz)'
             dbref = None if ref is None else round(pk - ref)
+            # a música não entra (o aluno, 15/12: "musica nao"): por baixo da fala, o detector também pega partes da música; só fica
+            # o que o MRX separou como efeito e está 10 dB ou mais acima do resto; fora da fala, o "misturado na música dela" (< 4 dB) sai
+            if (baixo and not (src == efs and delta >= 10)) or (not de_orig and delta < 4):
+                print(f'  {nome} {e["nome"]} {fmt(e["ini"])}: fora (é a música ou não se separa dela: {delta:.0f} dB)')
+                continue
+            while arq in {os.path.basename(f) for f in feitos}:  # 2 efeitos no mesmo décimo de segundo: o 2º não apaga o 1º
+                arq = arq.replace('.m4a', '-b.m4a')
             if dbref is not None and dbref < -25:
                 limpo = f'quase inaudível no original ({dbref} dB da voz): não vale copiar'
                 arq_ok = False
