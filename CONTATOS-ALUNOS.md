@@ -6675,3 +6675,87 @@ boa, entao o muse da conta do hook tb, isso me ajuda mt
 e no gancho, oq vc melhorou? deixou mais curto, mudou a açao ou o texto na tela?
 no face o clique vem mais do story da pagina ou do link no comentario fixado?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~22h45; Marcus, a continuação, colada pelo aluno; o novo são as linhas 18 a 49, de 13/12 23h29 a 14/12 20h42)
+```
+1. boa mano, salto sinistro é isso ai
+2. 3 funis? quais vc viu? aqui eu vi o de tarot e o de numerologia
+3. e o formato que deu o salto é qual? hook visual + copy da maioria?
+4. Marcus [MVM],  — Ontem às 23:13
+Mano
+5. vi um de numerologia
+6. e um outro de tarot, diferente
+7. Entao mano
+8. vi a aula 5
+9. e esse meu perfil fica variando entre os videos com hooks animados (aquelas parada viajada)
+10. e o hook falado
+11. dai to replicando os formatos q derem views e vendas
+12. ate entao tive 2
+13. mas ta osso
+14. e ta ruim p uma outra pagina validar
+15. ja subi 2 novas as duas shadow ban
+16. vou ver se crio as paginas no fb da minha coroa
+17. acho q vai dar um gas
+18. Guilherme [MVM],  — Ontem às 23:29
+boa mano, replicar o que da view e venda é o caminho
+19. esse outro de tarot que vc viu é diferente como? aqui o que aparece é um com 3 cartas que pede o nome
+20. e cuidado com o face da tua coroa
+21. ontem caiu meu face pessoal por "integridade da conta" e levou meu insta pessoal junto, voltou na apelação
+22. a meta liga as contas pelo aparelho e pela internet, se ela criar as paginas no mesmo pc/rede que vc usa, pode derrubar o perfil dela junto
+23. e nas paginas vc usa a mesma copy do insta, com ameaça e o 222, ou tira essas partes?
+24. Marcus [MVM],  — 19:33
+eiitaa
+25. mas qq vc fez na apelação?
+26. fez na IA?
+27. mas ta foda mano
+28. to acertando muito video agora
+29. maioria ta pegando 1k+ de views
+30. conseguindo mais videos 10k+ de views
+31. mas ainda sim, vai muito pouca interação no funil
+32. em media 200 pessoas nos stories
+33. 20 clicks
+34. 2 checkouts
+35. ja nem sei oq pensar mais... deixando claro q tem q ir nos stories
+36. testei varias copys pros stories
+37. mas n ta destravando as vendas
+38. pedi ajuda no suporte os cara ignora duvida assim.. ta osso viu 
+39. ultima venda quinta passada
+40. so q agora ja foi tanto video e tanto tempo q n da p desisitir
+41. essa semana bate os 200 videos
+42. to na esperança de ser igual o mano q ele falou na aula 5
+43. cara ficou 3 meses no zero a zero
+44. do nada 30k no mes
+45. minha conta do insta tem 1 semana e meia, ja pegei video com 5k mais la. Mas ngm clica nos stories
+46. ta osso
+47. Marcus [MVM],  — 20:42
+man
+48. perdi o começo da aula
+49. essa ferramenta é gratuita?
+
+﻿
+Marcus
+chin4503
+```
+- **As linhas 1 a 17 já estão salvas** (14/12, a seção do Marcus corrigida: 2 funis, o de numerologia e um tarot diferente); colei de novo para ter o contexto das perguntas.
+- **Enviado (13/12 23h29):** a pergunta do tarot diferente, o cuidado com o Face da mãe dele e a pergunta da copy nas Páginas. Ele não respondeu a do tarot nem a da copy.
+- **O que ele contou (relato de 1 pessoa, regra 1.9):**
+  1. **As views subiram:** a maioria dos vídeos com mais de 1 mil views, vários com mais de 10 mil; o Insta, com 1 semana e meia, já teve um de 5 mil.
+  2. **O funil por dia, em média:** ~200 pessoas no story, ~20 cliques (10%), ~2 checkouts (10% dos cliques). A última venda foi na quinta (10/12); são 2 vendas no total.
+  3. Testou "várias copys pros stories" e não destravou; o suporte não responde.
+  4. Vai bater 200 vídeos nesta semana.
+  5. **Perguntou:** o que o aluno fez na apelação ("fez na IA?") e se a ferramenta do Gustavo é gratuita.
+- **A leitura dos números dele (minha, com as réguas que temos; não é promessa):** o funil dele converte dentro do normal. 10% de clique para checkout está acima da régua de 4% a 7% (o Brendon, 09/12), e 2 checkouts por dia, na régua do Maycon (6 a 8 checkouts por venda) ou na de outubro (9,7), dão ~1 venda a cada 3 a 5 dias, que é o que ele tem. O que falta é volume de cliques, não a copy do story.
+- **As respostas que só o aluno tem:**
+  - **A apelação:** foi o botão normal de pedir análise, no app, do aparelho e da internet de sempre; sem IA e sem atendente; voltou em ~10 min (`FATOS-DO-ALUNO.md`, 13/12).
+  - **A ferramenta:** o preço não está anotado aqui. O aluno assistiu à call de hoje, 20h; ele completa a linha.
+- **Para a Nora:** a conta dele confirma a régua do funil: com ~20 cliques por dia, vende-se de tempos em tempos. A Nora tem bem menos que isso (o Tracker com 0 a 3 cliques por dia no começo de dezembro). O que trava a Nora é antes do story (as views e os cliques). Nada muda agora.
+- **Sugerido (a linha da ferramenta fica para o aluno completar):**
+```
+fiz nada demais mano, so o botao de pedir analise no proprio app, do meu celular e da internet de sempre, sem ia. voltou em uns 10 min
+sobre a ferramenta: [o aluno completa com o que o gustavo falou na call]
+e olha, teus numeros nao tao ruins nao
+200 no story, 20 cliques e 2 checkouts é 10% em cada passo, isso é bom
+o pessoal que vende fala em 6 a 9 checkouts por venda, entao com 2 por dia é tipo 1 venda a cada 3 ou 4 dias, que é mais ou menos oq vc ta tendo
+acho que o que falta é volume, mais cliques, e nao a copy do story
+quantos videos por dia vc ta postando em cada conta hj?
+```
