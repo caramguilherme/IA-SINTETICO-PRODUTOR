@@ -6606,7 +6606,7 @@ Ane & Clécia
   2. **A ordem do que mexer quando passa de 100 comentários e não viraliza:** 1º o gancho visual ou outro cenário; só depois a copy. E "tem dias que vamos na cega mesmo".
 - **Para a Nora:**
   - **A avatar:** entra na régua de troca da avatar (a proposta de 13/12, na `FILA`): a avatar nova se julga nos 1ºs posts contra os números das anteriores. A Nora com ~40 anos (desde o nora92, 09/12) ainda não teve um post que se separe das versões anteriores no Insta (o nora92 fez 112 views; o aq09, 1.221, um aquecimento). Espera o ok do aluno.
-  - **A ordem de mexer:** o cenário antes da copy bate com a 3.2b nova (a copy repete, trocam a roupa e o cenário). O gancho visual dela vai contra a 4c (a Nora fala desde o 1º quadro); fica como dado.
+  - **A ordem de mexer:** o cenário antes da copy bate com a 3.2b nova (a copy repete, trocam a roupa e o cenário). O gancho visual dela vai contra a 4c (a Nora fala desde o 1º quadro); fica como dado. **Corrigido (~22h20):** a 4c mudou (o aluno: o hook visual "depende das mineraçoes e do que os alunos falam, e nao mais regra"); o gancho visual dela não vai mais contra regra nenhuma, é um dos dados da escolha.
 - **Falta dela:** quantos vídeos cada uma das 4 avatares fracas teve antes de ela trocar. Ela está de mudança; 1 pergunta só, sem pressa.
 - **Sugerido:**
 ```

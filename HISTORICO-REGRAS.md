@@ -88,3 +88,12 @@ A linha que valia de 10/12 a 14/12:
 A linha que valia de 25/11 a 14/12:
 
 2b. **No Insta, a abertura (os 2 a 3 primeiros segundos) nunca repete a do post anterior.** **[trava]** (aprovada em 25/11; a canela no copo d'água foi 3 vezes e o skip subiu a cada uma: 55,9%, 64,0% e 67,8%)
+
+## 14/12/2026 ~22h20: a 4c muda (o hook visual deixa de ser regra)
+A linha que valia de 11/12 a 14/12:
+
+4c. **Sem hook visual: a Nora fala desde o 1º quadro** (o aluno, 11/12 ~00h05: "O NORA98 VAI SEM HOOK VISUAL, DEMORA MUITO GERAR VARIAS IMAGENS, E FAZER VIDEOS DELA / OS VIDEOS VAO COMEÇAR COM A AVATAR FALANDO DESDE O INICIO DO VIDEO, EM ALGUNS DA PRA POR ELA FAZENDO ALGO NO TAKE1 E FALANDO JUNTO, TIPO COLOCANDO WHISKY NO COPO COM SAL, OU CORTANDO UMA FOLHA DE LOURO NO MEIO, OU COLOCANDO SAL NA PRIVADA"). Vale do nora98 em diante; a 4c antiga (o hook de 4 ou 5 clipes) está no `HISTORICO-REGRAS.md`.
+   - **O T01 abre a fala no quadro 0**, sem trecho mudo antes (as minerações: 12 de 13 em 26/11 e 4 de 5 contas em 03/12; o nora92 perdeu as pessoas no hook mudo).
+   - **A ação no T01 é opcional e vai junto da fala**, com o objeto já na mão ou já na cena na imagem do take, num gesto só e contínuo (despejar o sal no copo, pôr o sal no vaso sanitário); nada de pegar, trocar de mão ou mostrar objeto pequeno, nem cortar com tesoura ou faca (a 10.15). Se a ação não está na imagem, ela não entra no take.
+   - **O texto do topo, só no Insta, vai por cima da abertura da fala** (~3 a 4 s), e não mais num hook à parte.
+   - **Os painéis que ainda têm a seção do hook** (o nora94 ao nora97): o aluno pula o hook; eu tiro a seção ao gerar cada um de novo, quando ele chegar nele.
