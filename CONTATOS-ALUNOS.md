@@ -6957,3 +6957,24 @@ deixar gerando a noite e acordar com tudo pronto é o sonho kkkk
 e a copy, vc usa a mesma nas 4 contas ou cada uma tem a sua? tira de algum viral?
 ```
 
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h05; Isadora Tolentino, a conversa colada pelo aluno, sem palavras dele; o novo são as linhas 3 a 6, de 15/12 14h30 a 15h04)
+```
+3. Guilherme [MVM],  — 14:30
+e a copy, vc usa a mesma nas 4 contas ou cada uma tem a sua?
+4. tira de algum viral?
+5. Guilherme [MVM],  — 14:30
+o sonho por tudo pra gerar e acordar os vídeos prontos
+6. Isadora Tolentino — 15:04
+nossa 
+mudou a minha vida kkkkk
+```
+- **As linhas 1 e 2 já estão salvas** (15/12 ~14h30, as linhas 16 e 17).
+- **Enviado (14:30):** a sugestão corrigida de ~14h35, com as palavras do aluno.
+- **O que ela respondeu:** só à parte do "acordar com os vídeos prontos" ("mudou a minha vida"). **A pergunta da copy nas 4 contas ficou sem resposta pela 2ª vez** (14/12 22h17 e 15/12 14h30). Pelo que já está salvo (14/12 11h02): "eu sou uma ajustada no copy / mas basicamente dá pra usar o mesmo do avatar" (a copy do desenho é a mesma que ela usava com a avatar, com um ajuste); falta só se é a mesma nas 4 contas.
+- **A trava (`conferir_volta.py`, 16h02):** barrou a pergunta da copy de novo (achou as 2 vezes em que foi feita, nenhuma resposta). Não pergunto uma 3ª vez: a volta fecha a conversa sem pergunta; se ela voltar ao assunto, retomo.
+- **Sugerido:**
+```
+kkkk imagino, deve ter liberado um tempo enorme
+valeu demais pelas dicas isa, vou testar aqui e te conto como foi
+```
