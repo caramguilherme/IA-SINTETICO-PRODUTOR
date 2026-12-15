@@ -6579,3 +6579,38 @@ vi sim, ficou mt bom, da pra ver pq a produçao fica rapida
 nesses 6, a copy é a mesma nas 4 contas no mesmo dia, ou cada conta tem a sua?
 e o começo do video, oq vc poe pra segurar nos primeiros segundos? texto na tela ou ja entra a cena com a voz?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~22h30; Ane & Clécia, a conversa inteira, colada pelo aluno; o novo são as linhas 68 a 74, de 17h24 a 17h41)
+```
+68. Guilherme [MVM],  — 17:24
+faz entido, a mesma copy nas 3 ja mostra qual avatar pega mais ne
+69. e a regua dos 100 comentarios vou usar aqui
+70. problema é ter 15 comentários primeiro
+71. um passo de cada vez kkkkk
+72. quando passa dos 100 e nao viraliza, oq vc mexe primeiro? o gancho, o cenario ou a copy?
+73. e muito obrigado mais uma vez!!! vcs são foda
+74. Ane & Clécia [MVM],  — 17:41
+Olha uma coisa que eu presto atençao em avatar, no caso da minha melhor avatar, era uma conta que eu ja tinha testado umas 4 avatares nela e nada viralizava, ficava no maximo em 3 mil views e olhe la, e nao vendia nada, no dia que mudei pra essa avatar ja pegou mais de 50k de views, eu sei que as vezes é bom insistir em avatar, mas parece que quando a avatar é boa logo de cara ela já mostra isso, nem q seja pq pega mais comentarios, ou pq ja pega mais views que as anteriores.
+
+
+Quando passa dos 100 eu testo com gancho visual ou testo em outro cenário, aí só depois penso em mudar algo na copy e assim vai, é coisa demais pra gente analisar então tem dias que vamos na cega mesmo kk sem ter mt noçao do que tá fazendo..
+
+﻿
+Ane & Clécia
+1993_ane
+```
+- **A conversa inteira, das linhas 1 a 67, já está salva** nas seções de 12/12 a 14/12 ~17h35 deste arquivo; colei aqui só o que é novo, para não duplicar 8 KB.
+- **Enviado (17h24):** a sugestão de ~17h35, com "um passo de cada vez kkkkk" e "vcs são foda" do aluno.
+- **O que ela respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **O sinal de avatar boa:** na conta da melhor avatar dela, 4 avatares antes ficavam em no máximo ~3 mil views e não vendiam; a nova "ja pegou mais de 50k" no 1º dia. "Quando a avatar é boa logo de cara ela já mostra isso", em comentários ou em views acima das anteriores.
+  2. **A ordem do que mexer quando passa de 100 comentários e não viraliza:** 1º o gancho visual ou outro cenário; só depois a copy. E "tem dias que vamos na cega mesmo".
+- **Para a Nora:**
+  - **A avatar:** entra na régua de troca da avatar (a proposta de 13/12, na `FILA`): a avatar nova se julga nos 1ºs posts contra os números das anteriores. A Nora com ~40 anos (desde o nora92, 09/12) ainda não teve um post que se separe das versões anteriores no Insta (o nora92 fez 112 views; o aq09, 1.221, um aquecimento). Espera o ok do aluno.
+  - **A ordem de mexer:** o cenário antes da copy bate com a 3.2b nova (a copy repete, trocam a roupa e o cenário). O gancho visual dela vai contra a 4c (a Nora fala desde o 1º quadro); fica como dado.
+- **Falta dela:** quantos vídeos cada uma das 4 avatares fracas teve antes de ela trocar. Ela está de mudança; 1 pergunta só, sem pressa.
+- **Sugerido:**
+```
+nossa, de 3k pra 50k no primeiro dia é mt diferença, isso ajuda demais a decidir
+essas 4 avatares que nao pegaram, vc deu quantos videos pra cada uma antes de trocar?
+sem pressa, boa mudança ai!!
+```
