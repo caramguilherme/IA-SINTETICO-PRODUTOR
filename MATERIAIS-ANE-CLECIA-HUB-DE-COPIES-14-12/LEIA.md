@@ -25,6 +25,15 @@ As 2 imagens foram mandadas pelo aluno às ~11h35: o print da DM e a foto da tel
 - **Dela, 14/12 22h44:** no mínimo ~30 vídeos por avatar antes de trocar (o print `dm-15-12-1257.png`).
 - **Perguntado em 15/12 (a sugestão do `CONTATOS`, ~13h):** o Guia de testes; as abas Cartas e Agentes; como os números de 24 h entram; o que guardam Copies e Ganchos Appyon; se a Rotina é igual todo dia. As respostas entram aqui.
 
+## 15/12 ~14h25: as 5 perguntas respondidas (a resposta dela de 14h02, escrita pelo Claude dela; o texto inteiro no `CONTATOS`, 15/12 ~14h25)
+- **Guia de testes:** o método do Iorhan: as fatias (dor, desejo, data, signo; um botão "testada" em cada), 1 coisa por vez, as 4 formas de variar (empilhar gancho, trocar gancho, novo formato, novo corpo) e a ordem das ferramentas de copy. Na Nora: sai do `AULA-03-11-TURBINANDO-CRIATIVOS-IORHAN.md` e do `MATERIAIS-AULA-27-11-IORHAN/`.
+- **Cartas:** as cartas do tarô do funil dela. Na Nora: o funil de hoje (o Abundance Numbers e o Life Path, `MATERIAIS-FUNIL-BRIEFINGS-14-12/LEIA.md`).
+- **Agentes:** o painel do time de IA (Minerador, Analista, Estrategista, Ganchos Visuais, Copy): o que cada um minerou, o placar por avatar, o plano do dia, os recados. Na Nora: a mineração, a análise, os sons e o plano do dia, por mim.
+- **Os números de 24 h:** a Ane digita na tabela de cada copy, todo dia.
+- **Copies e Ganchos Appyon:** a copy com o texto, as views e os comentários; o gancho com a origem, a frase original em inglês, por que testar e como usar.
+- **Rotina:** um modelo fixo de tarefas com o tempo de cada uma, que se repete e se ajusta.
+- **14h21:** ela oferece um prompt do Claude dela para gerar o hub. A recomendação: aceitar e montar a partir dele.
+
 ## O "Hub de testes" (14/12 ~17h15; os prints que ela mandou às 14h32, sem nada preenchido, colados pelo aluno; a conversa no `CONTATOS-ALUNOS.md`, 14/12 ~17h15)
 - `hub-de-testes-dia-14-12.webp`: a página do dia ("14/12 · 1 aba"): "Copies para postar dia 14/12. Copy 1 e Copy 2 em inglês, Copy 3 e Copy 4 em espanhol", cada uma com o título "Copy N — Inglês: (tema da copy) + (estrutura usada)". Na lateral, os dias de 19/11 a 14/12, com 1 a 7 copies por dia, e os filtros Todas, Inglês e Espanhol. As abas de cima: Hub de testes, Copies TikTok (20), Ganchos TikTok (9), Copies Appyon (11), Ganchos Appyon (11), Rotina de produção, Guia de testes, Cartas e Agentes. No rodapé, "salvo no Mac".
 - `hub-de-testes-modelo-cartao.webp` (o print veio 2 vezes, igual): o cartão de cada copy, com:

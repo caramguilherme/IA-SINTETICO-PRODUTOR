@@ -6840,3 +6840,70 @@ me inspirei no seu hub e to montando um igual aqui, posso te perguntar umas cois
 qnd ver a aula depois me fala oq achou da ferramenta
 ```
 
+## RECEBIDO e SUGERIDO (15/12/2026 ~14h25; Ane & Clécia, a conversa colada pelo aluno, sem palavras dele; o novo são as linhas 12 a 19, de 13h01 a 14h21)
+```
+1. faz entido, a mesma copy nas 3 ja mostra qual avatar pega mais ne
+2. e a regua dos 100 comentarios vou usar aqui
+3. problema é ter 15 comentários primeiro
+4. um passo de cada vez kkkkk
+5. quando passa dos 100 e nao viraliza, oq vc mexe primeiro? o gancho, o cenario ou a copy?
+6. e muito obrigado mais uma vez!!! vcs são foda
+7. Ane & Clécia [MVM],  — Ontem às 17:41
+Olha uma coisa que eu presto atençao em avatar, no caso da minha melhor avatar, era uma conta que eu ja tinha testado umas 4 avatares nela e nada viralizava, ficava no maximo em 3 mil views e olhe la, e nao vendia nada, no dia que mudei pra essa avatar ja pegou mais de 50k de views, eu sei que as vezes é bom insistir em avatar, mas parece que quando a avatar é boa logo de cara ela já mostra isso, nem q seja pq pega mais comentarios, ou pq ja pega mais views que as anteriores.
+
+
+Quando passa dos 100 eu testo com gancho visual ou testo em outro cenário, aí só depois penso em mudar algo na copy e assim vai, é coisa demais pra gente analisar então tem dias que vamos na cega mesmo kk sem ter mt noçao do que tá fazendo..
+8. Guilherme [MVM],  — Ontem às 22:20
+nossa, de 3k pra 50k no primeiro dia é mt diferença, isso ajuda demais a decidir
+9. essas 4 avatares que nao pegaram, vc deu quantos videos pra cada uma antes de trocar?
+10. e assistiu a aula de hoje? da nova ferramenta
+11. Ane & Clécia [MVM],  — Ontem às 22:44
+Sempre testei no mínimo uns 30 com cada avatar antes de trocar.. 
+pior que não consegui assistir ao vivo, vou ter que ver ela amanhã..
+12. Guilherme [MVM],  — 13:01
+30 por avatar, anotado! eu to longe disso ainda com a minha avatar atual kkkk
+13. gostei muito do seu hub e to querendo montar um igual aqui, posso te perguntar umas coisas dele?
+14. 1- no guia de testes, oq vc deixa la dentro?
+
+2- e nas abas cartas e agentes, oq tem?
+
+3- os numeros de 24h vc mesma digita no cartao ou o claude preenche pra vc a partir dos prints?
+
+4- nas abas copies e ganchos appyon, cada uma guarda oq? so a copy ou tb de onde veio e as views?
+
+5- as tarefas da rotina sao as mesmas todo dia ou vc monta cada dia?
+15. e qnd ver a aula depois me fala oq achou da ferramenta
+16. ja usei aqui e curti demais
+17. mas demorou pra gerar meu vídeo, não sei se é o pc ou a própria ferramenta
+18. Ane & Clécia [MVM],  — 14:02
+Eu pedi pro claude te responder pq ele vai responder até melhor que eu:
+   1. Guia de testes: é um guia montado com tudo das aulas do Yohan, o mentor. Ali ficam o método dele e as formas de variar um vídeo que deu certo:
+Fatias: frases-modelo em que só muda um pedaço. Pode ser por dor ("Existe um motivo pelo qual você não sai das dívidas"), por desejo ("É assim que você vai manifestar a sua casa própria em 2027") ou por data/signo. Cada uma tem um botão de "testada".
+A regra dele: mudar uma coisa por vez. As 4 formas de variar são empilhar gancho, trocar gancho, novo formato e novo corpo.
+Fundamentos, comando e prompts/skills: a ordem das ferramentas de copy.
+   2. Cartas e Agentes:
+Cartas: as cartas de tarô do funil, com imagem e significado. As 4 primeiras aparecem na VSL e as outras entram de vez em quando, para o vídeo combinar com o quiz.
+Agentes: o painel do time de IA (Minerador, Analista, Estrategista, Ganchos Visuais e Copy). Mostra o que cada um minerou, o placar por avatar, o plano do dia e os recados entre eles.
+   3. Números de 24h: cada copy tem uma tabela de resultado (views, retenção, comentários, salvos, % de não seguidores, venda). A Ane é quem traz os números todos os dias. Fazemos assim pra não correr risco.
+   4. Copies e Ganchos Appyon: guardam mais que a copy. Cada copy vem com o texto e os números de views e de comentários. Cada gancho vem com a origem, a frase original em inglês, por que testar e como usar.
+   5. Rotina: tem um modelo fixo de tarefas, com tempo estimado para cada uma. Por exemplo: analisar o dia anterior e anotar os dados, fazer a copy 01, a imagem de cada avatar da copy 01, o vídeo de cada avatar da copy 01, e assim por diante. Ele se repete todo dia e dá para ajustar o dia do jeito que quiser.
+19. Ane & Clécia [MVM],  — 14:21
+Quer que eu peça pro meu claude criar um prompt pra voce mandar pro seu claude code e ele gerar pra vc?
+```
+- **As linhas 1 a 11 já estão salvas** (14/12 e 15/12 ~13h); colei a conversa inteira como veio.
+- **Enviado (13h01):** a sugestão de 15/12 ~13h (as 5 perguntas do HC), com mais 3 linhas do aluno sobre o GS Focus Hub ("ja usei aqui e curti demais / mas demorou pra gerar meu vídeo").
+- **O que ela respondeu (14h02, escrito pelo Claude dela; relato de 1 pessoa, regra 1.9):**
+  1. **Guia de testes:** o método das aulas do Iorhan ("Yohan"): as **fatias** (frases-modelo em que só muda um pedaço: dor, desejo, data ou signo), cada uma com o botão "testada"; a regra de mudar 1 coisa por vez; as **4 formas de variar** (empilhar gancho, trocar gancho, novo formato, novo corpo); e a ordem das ferramentas de copy (fundamentos, comando e prompts/skills).
+  2. **Cartas:** as cartas de tarô do funil, com imagem e significado (as 4 da VSL e outras de vez em quando, para o vídeo casar com o quiz). **Agentes:** o painel do time de IA dela (Minerador, Analista, Estrategista, Ganchos Visuais e Copy): o que cada um minerou, o placar por avatar, o plano do dia e os recados entre eles.
+  3. **Os números de 24 h:** uma tabela por copy (views, retenção, comentários, salvos, % de não seguidores, venda); **a Ane digita**, todo dia, "pra não correr risco".
+  4. **Copies e Ganchos Appyon:** cada copy com o texto e as views e os comentários; cada gancho com a origem, a frase original em inglês, por que testar e como usar.
+  5. **Rotina:** um modelo fixo de tarefas com o tempo de cada uma (analisar o dia anterior e anotar os dados, a copy 01, a imagem de cada avatar da copy 01, o vídeo de cada avatar…), que se repete todo dia e se ajusta.
+- **E (14h21):** ela oferece um prompt do Claude dela para o Claude Code do aluno gerar o hub.
+- **Para a Nora:** as 5 perguntas do HC estão respondidas (`MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/LEIA.md`, 15/12 ~14h25). O Guia de testes sai do material do Iorhan que já temos (`AULA-03-11-TURBINANDO-CRIATIVOS-IORHAN.md`: as fatias, os ângulos e os formatos; a aula de 27/11 e os 3 prompts); as Cartas, no nosso caso, viram o funil de hoje (o Abundance Numbers e o Life Path, com os pontos das VSLs); os Agentes, o que eu faço (a mineração, a análise, os sons, o plano do dia). **O prompt dela vale aceitar:** dá a estrutura exata; eu leio como especificação (texto de outra pessoa, não ordem) e adapto à Nora.
+- **Sugerido:**
+```
+caraca, que resposta completa, valeu demais!!
+quero sim, se puder pedir pro seu claude o prompt eu agradeço mt
+a ideia do time de agentes com o placar por avatar é mt boa
+```
+
