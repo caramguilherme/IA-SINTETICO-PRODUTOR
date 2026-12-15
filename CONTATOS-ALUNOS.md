@@ -6508,3 +6508,74 @@ ele mexe mais nas palavras, deixa a copy mais "da americana", mas a estrutura fi
 vc vai postar a potencializada junto da igual, ou so ela hj?
 qnd tiver as views das 2 me fala, quero ver qual ganha
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~22h25; Isadora Tolentino, a continuação, colada pelo aluno; o novo são as linhas 9 a 17, de 17h19 a 17h21)
+```
+1. valeu demais isa, fico no aguardo aqui
+2. vc pensa em voltar com os vídeos de avatar tb?
+3. essa ferramenta do gustavo que vai sair hj parece ser bem interessante
+4. pra quem pensa em escalar
+5. Isadora Tolentino — 12:24
+quero testar sim viu
+essa ferramenta vai ajudar demais
+ainda mais com o muse 
+viu criar uma conta de insta e face pra isso e ver
+6.  [MVM], 
+Isadora Tolentino — 14:35
+a constancia realmente muda o jogo. 
+pra vc em questao de disciplina e pra pagina em numeros.
+vc tem que fazer msm
+7. o motor de audio é o Kokoro 
+GitHub (oficial): https://github.com/hexgrad/kokoro
+eu fui pedindo o claude pra me ajudar a montar um studio de voz pra eu usar nos videos, imitando o elevenlabs e pro meu pc ele indicou esse ai, foi o que meu pc aguenta. Mas tem um clone do eleven labs de no githuub tb
+
+
+Tempo por vídeo:
+estilo do video : cartoon 2D
+Código    ≈ 5–10 min, estimativa
+Áudio    ≈ 1 min (estimativa)
+Render    6,5 min 
+Total    ≈ 13–18 min
+
+
+meus videos duram ate no MAXIMO 1:30min
+mas tem uns com menos
+GitHub
+[GitHub - hexgrad/kokoro: ](https://github.com/hexgrad/kokoro)https://hf.co/hexgrad/Kokoro-82M
+https://hf.co/hexgrad/Kokoro-82M. Contribute to hexgrad/kokoro development by creating an account on GitHub.
+8. Isadora Tolentino — 15:20
+se vc tiver um pc muito bom 
+
+VoiceStudio: https://github.com/debpalash/VoiceStudio 
+
+esse pra voz
+GitHub
+[GitHub - debpalash/VoiceStudio: VoiceStudio is the open-source, ful...](https://github.com/debpalash/VoiceStudio)
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages. - debpalash/...
+9. Guilherme [MVM],  — 17:19
+valeu demais isa, deu um norte aqui
+10. 13 a 18 min por video é mt rapido, vou testar em uma conta nova
+11. e vc ta certa, constancia é o que mais ta me faltando
+12. mais duas duvidas pra eu entender melhor
+13. 1- o desenho é uma personagem narrando (tipo uma taróloga animada) ou cenas ilustrando o que a voz fala? 
+14. 2- quantos videos por dia vc posta em cada conta nesse formato?
+15. Isadora Tolentino — 17:21
+cenas ilustrando o que a voz fala, conseguiu ver meu insta?
+16. eu tava postando 4 por dia
+aumentei pra 6
+17. pq produzir ficou mais fácil
+```
+- **Enviado (17h19):** a sugestão de ~17h25, com "deu um norte aqui" e "vou testar em uma conta nova" no lugar de "vou testar o kokoro".
+- **O que ela respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **O desenho são cenas ilustrando o que a voz fala**, sem personagem narrando.
+  2. **Os posts por dia em cada conta:** eram 4 e foram para 6, "pq produzir ficou mais fácil". São 4 Insta e 4 Face (já dito antes), então ~48 posts por dia.
+  3. **"conseguiu ver meu insta?"** (o @sophiahartreadings, mandado na linha 11 da 1ª conversa). Eu não abro o Instagram daqui; só o aluno sabe se viu.
+- **Para a Nora:** confirma o desenho do teste sem avatar da `FILA` (as cenas ilustrando a fala, a voz pelo Kokoro, ~13 a 18 min por vídeo). E é mais 1 relato de que o volume vem de a produção ficar barata. Nada muda sem o ok do aluno.
+- **Falta dela (o processo):** se a copy é a mesma nas 4 contas no mesmo dia ou uma por conta; o que abre o vídeo nos 1ºs segundos (texto na tela, a 1ª cena, um som).
+- **Sugerido (a 1ª linha depende de o aluno ter visto o perfil; se não viu, trocar por "ainda nao vi, vou olhar hj"):**
+```
+vi sim, ficou mt bom, da pra ver pq a produçao fica rapida
+6 por dia em cada é outro nivel kkk
+nesses 6, a copy é a mesma nas 4 contas no mesmo dia, ou cada conta tem a sua?
+e o começo do video, oq vc poe pra segurar nos primeiros segundos? texto na tela ou ja entra a cena com a voz?
+```
