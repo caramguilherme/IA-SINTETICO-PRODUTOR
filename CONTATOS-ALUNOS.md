@@ -6948,11 +6948,10 @@ teste e eu vou ajustando até o padrão que quero e peço pra replicar tudo depo
   3. **A produção:** deixa o Claude gerando à noite e de manhã está tudo pronto; ele faz 1 teste, ela ajusta até o padrão e pede para replicar.
   4. **Não respondeu:** se a copy é a mesma nas 4 contas no mesmo dia ou uma por conta.
 - **Para a Nora:** mais um relato da fala desde o 1º quadro (a 4c) e da troca de cenário e personagem com o estilo fixo (a 3.2). O formato dela (o cartoon 2D feito por código, a voz local, ~13 a 18 min por vídeo, 6 por dia) é a ideia de um teste sem avatar, que já está na `FILA` (a linha do Gabriel Marconis, da call do Alan Nicolas); entra lá como o 2º relato. Nada muda agora.
-- **Falta dela:** a copy de cada conta (a mesma ou uma por conta, e de onde ela tira) e se esse formato já vende.
-- **Sugerido:**
+- **Falta dela:** a copy de cada conta (a mesma ou uma por conta, e de onde ela tira). **Corrigido às ~14h35 (o aluno: "acho que ela ja respondeu sobre venda nesse formato, se vc puxar vc acha"):** ela já tinha contado em 14/12 (10h26 a 11h02): a 1ª venda no Manifestation (13/12) e mais uma em 14/12 saíram "nesse formato", depois que ela trocou para o desenho animado; 4 Insta e 4 Face, todos de Manifestation, "está saindo melhor". A pergunta da venda saiu; erro meu, não procurei antes.
+- **Sugerido (corrigido):**
 ```
 deixar gerando a noite e acordar com tudo pronto é o sonho kkkk
 e a copy, vc usa a mesma nas 4 contas ou cada uma tem a sua? tira de algum viral?
-esse formato ja ta vendendo pra vc?
 ```
 
