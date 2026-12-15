@@ -35,7 +35,7 @@ Feito pelo `ferramentas-painel/ferramentas/galeria_sons.py` (regra 12.4b). Cada 
 ## m04 · 2:28,6
 | Quando | Na copy | O quê | Depois de (a frase dita antes) | Antes de (a frase dita depois) | Na galeria (db; limpo?) | O mais parecido do nosso pack |
 |---|---|---|---|---|---|---|
-| 0,03 s a 1,03 s | no gancho (os 10 s da fala) | **RISER** | — (o começo do vídeo) | “you the one thing you need to say tomorrow morning before you reach for your phone. Don't ” (5,84 s) | `2026-12-05/2026-12-05-m17-riser-0,1s.m4a` (-11 dB; limpo, sem a música (MRX); por baixo da fala; o mesmo som de `2026-12-05-m17-riser-0,1s.m4a` (0.90), já na galeria) | `Riser Metallic Sound Effect shorts (aluno).mp3` (0,41) |
+| 0,03 s a 1,03 s | no gancho (os 10 s da fala) | **RISER** | — (o começo do vídeo) | “you the one thing you need to say tomorrow morning before you reach for your phone. Don't ” (5,84 s) | `2026-12-14-m04-riser-0,0s.m4a` (a abertura inteira dela, 0 a 1,75 s, com a batida; trocado em 15/12 ~13h50: o do m17 de 05/12 bate só na 1ª metade) (-11 dB; limpo, sem a música (MRX); por baixo da fala; o mesmo som de `2026-12-05-m17-riser-0,1s.m4a` (0.90), já na galeria) | `Riser Metallic Sound Effect shorts (aluno).mp3` (0,41) |
 | (por baixo da fala) 1,00 s | no gancho (os 10 s da fala) | **CORAÇÃO** | — (o começo do vídeo) | “you the one thing you need to say tomorrow morning before you reach for your phone. Don't ” (5,84 s) | `2026-12-14-m04-coracao-1,0s.m4a` (-8 dB; limpo, sem a música (MRX); por baixo da fala) | — |
 
 ## m05 · 2:47,2
@@ -69,7 +69,7 @@ Nenhum efeito (fora a música).
 ## m10 · 2:28,6
 | Quando | Na copy | O quê | Depois de (a frase dita antes) | Antes de (a frase dita depois) | Na galeria (db; limpo?) | O mais parecido do nosso pack |
 |---|---|---|---|---|---|---|
-| 0,03 s a 1,03 s | no gancho (os 10 s da fala) | **RISER** | — (o começo do vídeo) | “you the one thing you need to say tomorrow morning before you reach for your phone. Don't ” (5,84 s) | `2026-12-05/2026-12-05-m17-riser-0,1s.m4a` (-11 dB; limpo, sem a música (MRX); por baixo da fala; o mesmo som de `2026-12-05-m17-riser-0,1s.m4a` (0.90), já na galeria) | `Riser Metallic Sound Effect shorts (aluno).mp3` (0,41) |
+| 0,03 s a 1,03 s | no gancho (os 10 s da fala) | **RISER** | — (o começo do vídeo) | “you the one thing you need to say tomorrow morning before you reach for your phone. Don't ” (5,84 s) | `2026-12-14-m04-riser-0,0s.m4a` (a abertura inteira dela, 0 a 1,75 s, com a batida; trocado em 15/12 ~13h50: o do m17 de 05/12 bate só na 1ª metade) (-11 dB; limpo, sem a música (MRX); por baixo da fala; o mesmo som de `2026-12-05-m17-riser-0,1s.m4a` (0.90), já na galeria) | `Riser Metallic Sound Effect shorts (aluno).mp3` (0,41) |
 | (por baixo da fala) 1,00 s | no gancho (os 10 s da fala) | **CORAÇÃO** | — (o começo do vídeo) | “you the one thing you need to say tomorrow morning before you reach for your phone. Don't ” (5,84 s) | `2026-12-14/2026-12-14-m04-coracao-1,0s.m4a` (-8 dB; limpo, sem a música (MRX); por baixo da fala; o mesmo som de `2026-12-14-m04-coracao-1,0s.m4a` (1.00), já na galeria) | — |
 
 ## m11 · 1:33,2
@@ -117,4 +117,4 @@ Nenhum efeito (fora a música).
 
 ## Na Nora (preencher ao montar os painéis; regra 12.4b, com trava no conferir-painel.js)
 Uma linha por painel feito desta mineração, começando pelo nome dele em negrito (por exemplo **nora98:**), com cada som da galeria no take em que entra (o arquivo, entre qual frase e qual frase, e o db). Vídeo copiado sem som no meio: "nenhum som". Aquecimento que usa o cenário de um vídeo daqui: a linha dele também.
-**GS Focus Hub, 15/12 (a "Família no céu" da @marlowe.reed1, o m04; cópia 100%; sem painel):** no começo, como no m04: o riser `2026-12-05/2026-12-05-m17-riser-0,1s.m4a` (o mesmo som do m04, 0,90), com o pico no mesmo segundo do pico dele no m04 (~1,30 s), db -11; e a batida `2026-12-14-m04-coracao-1,0s.m4a` em 1,00 s, db -8. Nada no corpo nem no CTA (o m04 não tem outro efeito). Na edição, confiro o pico do riser alinhando o arquivo ao som do m04.
+**nora100 (o 1º do GS Focus Hub, 15/12; a "Família no céu" da @marlowe.reed1, o m04; cópia 100%; sem painel):** no começo, como no m04: o `2026-12-14-m04-riser-0,0s.m4a` (o riser e a batida dela juntos, de 0 a 1,75 s), com o pico em 1,30 s, como no m04, db -11. Nada no corpo nem no CTA (o m04 não tem outro efeito). [Antes, às ~12h, esta linha pedia o riser do m17 de 05/12 e a batida em 2 arquivos; juntos, dobravam o trecho de 0,88 a 1,55 s.]
