@@ -4,13 +4,13 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
 
 ---
 
-## O PC com o ladrão de senha (15/12/2026 ~03h20; o aluno: "nao vou fazer nada disso agora, nem sei fazer e nao tenho tempo agora")
+## O PC com o ladrão de senha (15/12/2026 ~00h05; o aluno: "nao vou fazer nada disso agora, nem sei fazer e nao tenho tempo agora")
 - O falso AnyDesk de 09/06 instalou um ladrão de senha ("trojanpsw"), já contido e na quarentena (`FATOS-DO-ALUNO.md`, a linha do PC). Quando ele tiver tempo, eu passo o passo a passo, um de cada vez:
   1. O mínimo, pelo celular (~10 min): o Gmail (trocar a senha e "sair de todos os aparelhos") e a Hotmart e a Appyon (conferir os dados de saque e trocar a senha).
   2. As outras senhas e sessões: a Meta, o Discord, o Claude, o GeeLark e o Dropbox; avisar a mãe e a Athina (o LinkedIn e o e-mail).
   3. A Verificação Offline do Defender e o resultado da verificação completa.
   4. Reinstalar o Windows (o backup dos arquivos antes), quando der.
-- Feito em 15/12 ~03h45: a extensão "Não Seguidores" removida pelo aluno; o "Permitir que seu celular e o claude.ai iniciem sessões aqui" desligado.
+- Feito em 15/12 ~00h25: a extensão "Não Seguidores" removida pelo aluno; o "Permitir que seu celular e o claude.ai iniciem sessões aqui" desligado.
 - Até lá: não entrar em conta nova pelo PC e não trocar senha por ele.
 
 ## Para mandar quando você pedir (14/12/2026 ~17h20; o aluno: "coloca na lista de pendencias, pra dps vc me mandar quando eu pedir")
