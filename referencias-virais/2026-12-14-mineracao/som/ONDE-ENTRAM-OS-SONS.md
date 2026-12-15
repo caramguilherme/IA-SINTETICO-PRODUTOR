@@ -14,7 +14,7 @@ Nenhum efeito fora da fala.
 Nenhum efeito fora da fala.
 
 ## m04 · 2:28,6
-Nenhum efeito fora da fala.
+Nenhum efeito fora da fala. **Por baixo da fala (15/12 ~11h20, pela 12.4a nova):** o riser com a batida, de 0,00 s a 1,55 s (o pico a 1,30 s), recortado do fundo sem a voz: `galeria-mineracao/2026-12-14/2026-12-14-m04-riser-0,0s.m4a`. Na edição: `{"arquivo": "galeria-mineracao/2026-12-14/2026-12-14-m04-riser-0,0s.m4a", "pico_em": 1.30, "db": -12}`. Fora dele, só a música (o coro, 18 dB abaixo da voz; as 5 "subidas" são ela crescendo): o espectro do fundo inteiro não tem outro efeito.
 
 ## m05 · 2:47,2
 | Quando | O quê | Depois de (a frase dita antes) | Antes de (a frase dita depois) | Na galeria (db; limpo?) | O mais parecido do nosso pack |

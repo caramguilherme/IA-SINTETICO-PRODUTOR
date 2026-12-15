@@ -233,19 +233,12 @@ def achar_corte(arq):
 
 
 def riser_da_copia_limpo(arq):
-    """Regra 12.4a (exceção de 14/12/2026, o aluno: "sim" a "Libero o riser do vídeo copiado nas cópias 100%?"): na cópia 100% de um
-    vídeo da mineração, entra o riser recortado do próprio vídeo copiado, só se a galeria o marca "limpo" (10 dB ou mais acima do fundo)."""
+    """Regra 12.4a (15/12/2026 ~11h20, o aluno: "qlq outro som de riser, ou algo do tipo, eu quero que vc copie e cole no meu video,
+    exatamente o mesmo som no mesmo lugar do video"): na cópia 100% de um vídeo da mineração, entra o riser recortado do próprio
+    vídeo copiado (da galeria), limpo ou não. A exceção de 14/12 pedia "limpo"; o aluno tirou a condição."""
     if not arq.replace('\\', '/').startswith('galeria-mineracao/'):
         return False
-    nome = os.path.basename(arq)
-    gal = os.path.join(SONS_DIR, 'galeria-mineracao', 'GALERIA.md')
-    if not os.path.exists(gal):
-        return False
-    for linha in open(gal, encoding='utf-8'):
-        if linha.startswith(f'| `{nome}`'):
-            col = [c.strip() for c in linha.split('|')]
-            return len(col) > 6 and col[6].startswith('limpo')
-    return False
+    return os.path.exists(os.path.join(SONS_DIR, arq))
 
 
 def filtros_sons(sp, idx0):
@@ -256,7 +249,7 @@ def filtros_sons(sp, idx0):
         arq, db_pad = SONS[s['som']] if s.get('som') in SONS else (s['arquivo'], -10)
         if 'riser' in arq.lower() and '(aluno)' not in arq and not riser_da_copia_limpo(arq):
             sys.exit(f'regra 12.4a: o riser {arq} não é um dos 2 do aluno (riser sound effect e Riser Metallic) nem o riser do vídeo copiado '
-                     'marcado "limpo" na galeria da mineração: troque na spec')
+                     '(da galeria da mineração): troque na spec')
         arq = arq if os.path.isabs(arq) else os.path.join(SONS_DIR, arq)
         pe = s['pico_em']
         if isinstance(pe, str) and pe.startswith('corte'):  # "corte" ou "corte-0.08" (antes do corte)
