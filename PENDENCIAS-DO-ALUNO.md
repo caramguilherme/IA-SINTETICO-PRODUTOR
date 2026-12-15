@@ -1,8 +1,16 @@
-# O que espera você (27/11/2026 01h10; posto em dia em 29/11 10h10, no pente fino de 01/12 ~06h, na passagem de 04/12 ~15h e no pente fino de 11/12 ~00h35)
+# O que espera você (27/11/2026 01h10; posto em dia em 29/11 10h10, no pente fino de 01/12 ~06h, na passagem de 04/12 ~15h, no pente fino de 11/12 ~00h35 e na passagem de 15/12 ~03h20)
 
 A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda está aberto, numerado, para você responder pelo número (ex.: "1- sim / 2- não").
 
 ---
+
+## Agora (15/12/2026 ~03h20, na passagem de conta)
+- **O 1º vídeo pelo GS Focus Hub:** mandar o vídeo final (o botão "Mostrar na pasta", na tela Produção) para eu conferir a fala, pôr a legenda e, se faltarem, os números e a seta; depois postar no Insta. O Face (as datas) você decide.
+- **O nora99 (13/12 à tarde):** a hora, as redes e os prints de 24 h do Insta e do Face.
+- **No app:** as palavras por cena (20 hoje; a minha recomendação é 24); mais 3 contas do Muse; o relato no fórum (opcional; a Muse 1 parada 24 h).
+- **A 44ª leitura do Discord**, quando quiser (o canal `#gs-focus-hub` e os 6 posts novos entram: `HISTORICO-DISCORD/PARA-A-PROXIMA-LEITURA.md`).
+- **Os pontos 4 a 6 da (c) da mineração de 14/12** (`referencias-virais/2026-12-14-mineracao/LEIA.md`).
+- **Resolvidos do bloco de 13/12 (abaixo):** a call do GS Focus Hub (lida), a copy "Família no céu" (o nora99 foi ao ar em 13/12), o GeeLark (renovado), as decisões do GS Focus Hub (o Antigravity, "entra tudo", a conferência pelo vídeo final).
 
 ## O PC com o ladrão de senha (15/12/2026 ~00h05; o aluno: "nao vou fazer nada disso agora, nem sei fazer e nao tenho tempo agora")
 - O falso AnyDesk de 09/06 instalou um ladrão de senha ("trojanpsw"), já contido e na quarentena (`FATOS-DO-ALUNO.md`, a linha do PC). Quando ele tiver tempo, eu passo o passo a passo, um de cada vez:

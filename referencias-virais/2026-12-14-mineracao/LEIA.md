@@ -97,3 +97,6 @@ O nora99 já foi com as 6 decisões de 13/12 (1B, 2A, 3A, 4C, 5A, 6A). O que é 
 6. **Os números do nora99 com 24 h** ainda não vieram (a hora e os prints do Insta e do Face): eles dizem se a copy pegou na Nora. O Caio1094 testou a "do heaven" em mais de 20 cenários e roupas antes de largar numa avatar (DM de 14/12 15h01).
 
 **O que já bate, sem decisão:** o parente no céu (a 2.4 saiu em 29/11); a fala desde o 1º quadro (a 4c); o CTA pela foto do perfil e o story (a 5.1); a cena e a roupa novas com a bandeira (a 8.3 e a 8.5).
+
+## Os vídeos (15/12/2026 ~03h20, na passagem de conta)
+Os 15 vídeos baixados vieram do Drive do aluno (a pasta https://drive.google.com/drive/folders/1BIVn8gbjQsWuLOvnbJhIgSnLs4XfPzy1, a mesma de 12/12; mandada em 14/12). Não vão para o git pelo tamanho; ficaram no scratchpad da tiklojinhadogui. As folhas de quadros (`folhas/`), as transcrições (`TRANSCRICOES/2026-12-14-mineracao-15-videos.md`) e os sons da galeria estão no git.

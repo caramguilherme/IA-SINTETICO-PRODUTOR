@@ -4,6 +4,22 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra.
 
 **Branch com tudo:** `claude/lucid-planck-zz5ob8` do repositório `caramguilherme/ia-sintetico-produtor`. A `main` foi igualada a ela em 04/12 ~15h, com o ok do aluno; mesmo assim, a sessão nova traz a branch, como abaixo, para pegar o que veio depois. **Se o clone for raso** (`git rev-parse --is-shallow-repository` dá `true`), a `main` e a branch parecem não ter ancestral comum: antes de comparar as 2, `git fetch --unshallow origin claude/lucid-planck-zz5ob8`.
 
+## 0-AGORA-1512 (15/12 ~03h20: a tiklojinhadogui sai; a conta que entrar continua daqui, antes de tudo)
+O aluno: "vou precisar ir pra outra conta… deixa tudo no jeito, pra nao ter nenhuma surpresa na migraçao". A branch e a `main` foram igualadas no mesmo minuto, a pedido dele.
+1. `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`; ler o `CLAUDE.md` inteiro (a seção 1 e o diário de 13 a 15/12) e esta seção.
+2. **O que espera agora: o 1º vídeo pelo GS Focus Hub.** O aluno vai mandar o vídeo final (da pasta "videos-prontos" do app). A copy: `copy-ia/2026-12-15-familia-no-ceu-marlowe/` (a "Família no céu" da @marlowe.reed1, 100% igual, só as datas; os 30 takes, um por linha, no `TAKES-GS-FOCUS-HUB.txt`). A edição, pela skill `editar-video-nora`, sem painel:
+   - transcrever e conferir a fala take por take contra o `TAKES-GS-FOCUS-HUB.txt`; o que faltar ou repetir vai ao aluno antes de postar (no app: "Refazer" no clipe da cena, com "Ao terminar, remontar, legendar e substituir o vídeo final");
+   - olhar de perto as cenas 5, 24, 10 e 22 (o lipsync mais baixo no log do app: 0,441, 0,503, 0,548 e 0,549) e a cena 2 (refeita 4 vezes);
+   - conferir que o app cortou os silêncios (o log fala em "zoom nos silêncios"; a regra de cortar o silêncio segue);
+   - pôr a legenda (o app não põe: a call, 1:04:28; a 12.3: no meio da tela, branca, contorno preto de 4 px);
+   - os números 222 e 444 e a seta vermelha no CTA ("So open my stories…"), só se o app não tiver posto (o log fala em "números neon"); o vídeo da marlowe tem os 2 números e a seta no fim (`referencias-virais/2026-12-14-mineracao/folhas/folha-m04.jpg`);
+   - o Face (as datas, a 3.9) fica para o aluno decidir; o plano dele era o Insta às ~02h30 a 03h de 15/12.
+3. **O app:** o passo a passo no `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`; o que está configurado, na linha do GS Focus Hub do `FATOS-DO-ALUNO.md`. **A licença (5.1 e 5.2):** não ler, guardar nem refazer os prompts e os textos do app; ajudar só pelo uso normal e editar os vídeos que saem dele.
+4. **Os links desta conta só abrem logados nela:** o painel do nora99 (slug `9c04599c-a188-4e8e-8d82-8c71bd4fb6df`) e a página do vídeo inteiro dele (`2b40b856-c5b2-4ae5-beea-e199bb08bb49`). O nora99 já foi ao ar; não precisam ir para a conta nova. Painel que voltar a ser usado se publica de novo pelo `PAINEL-*.html` da raiz.
+5. **O que ficou no scratchpad desta conta e não vai para o git:** os 15 vídeos da mineração de 14/12 (no Drive do aluno; o link no `referencias-virais/2026-12-14-mineracao/LEIA.md`, no fim), as telas da call do app (a licença) e os finais do nora99 (o aluno tem).
+6. **Os contatos:** as conversas salvas até 14/12 ~22h50 (o Thales), no fim do `CONTATOS-ALUNOS.md`; cada aluno é um caso (a sugestão sai da conversa colada, com as perguntas sobre o processo deles).
+7. **Esperando o aluno:** o `PENDENCIAS-DO-ALUNO.md`, o bloco "Agora (15/12)" no topo.
+
 ## 0-AGORA-1212 (12/12 ~09h05: a contatocaram pode sair; a conta que entrar continua daqui, antes de tudo)
 1. `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`; ler o `CLAUDE.md` inteiro (o diário de 11 e 12/12) e este arquivo.
 2. **Os links desta conta (contatocaram) só abrem logados nela.** Na conta nova, os painéis que forem usados se publicam de novo (o arquivo `PAINEL-*.html` da raiz, com `publish_files`): o nora94 ao nora97, o aq03, o aq06 ao aq08; e a página do vídeo inteiro do aq06 (`ferramentas-painel/dia-1112/noraaq06-video-inteiro.html`). O dashboard daqui (versão 60, 217 linhas) não abre lá: recriar pelo `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
