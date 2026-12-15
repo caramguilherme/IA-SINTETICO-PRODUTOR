@@ -7146,3 +7146,24 @@ boa, entao o que pesa é a promessa de dinheiro, nao a dm em si
 faz sentido o love reading nunca ter tomado
 e o texto da dm vc escreve oq junto do link? algo curto tipo "aqui esta sua leitura"?
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h25; Isadora Tolentino, a conversa colada pelo aluno; o novo são as linhas 13 a 15, de 16h03 a 16h10)
+```
+13. Guilherme [MVM],  — 16:03
+kkkk imagino, deve ter liberado um tempo enorme
+14. valeu demais pelas dicas isa, vou testar aqui e te conto como foi
+15. Isadora Tolentino — 16:10
+conseguiu testar a ferramenta do gustavo?
+aqui uso mac não liberou ainda
+```
+- **As linhas 1 a 12 já estão salvas** (14/12 e 15/12 ~14h30 e ~16h05).
+- **Enviado (16h03):** a sugestão de ~16h05, igual.
+- **O que ela contou:** usa Mac, e o GS Focus Hub ainda não saiu para Mac. Perguntou se o aluno testou.
+- **A resposta (os fatos):** o nora100, o 1º vídeo feito no app, foi ao ar hoje às 14h20 (`CLAUDE.md`, 15/12 14h20); o app não põe legenda (o Gustavo tirou; `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`); a cena 2 foi refeita 4 vezes, e os 30 clipes ficaram prontos às 03h08; o Mac sai depois (a call de 14/12).
+- **Sugerido (sem pergunta: é a resposta à dela):**
+```
+testei sim, ja postei o 1º video feito nela hoje
+curti demais, ela faz quase tudo sozinha, so a legenda eu coloco depois
+mas demorou pra gerar aqui, uma cena teve que refazer 4 vezes
+por enquanto é só windows ne, o gustavo falou que o mac vem depois
+```
