@@ -6401,3 +6401,62 @@ o gancho é curtinho e ja mostra a agua ficando preta, mt bom
 a agua escurecendo vc gerou em qual ferramenta? muse, flow?
 e na replica que fez 6k, vc mudou oq? cenario, roupa ou so gerou de novo igual?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~22h15; Maycon Douglas, a continuação, colada pelo aluno; o novo são as linhas 15 a 23, de 14/12 11h22 a 13h03)
+```
+1. entendi mano, mesma copy todo dia mudando hook, cenario e roupa, e sem se apegar ao avatar
+2. vou fazer isso aqui
+3. lembro de vc falando no chat lá atras que 80% das tuas vendas vinham da dm automatica no face
+4. depois dessas suspensões por engajamento nao autentico, vc ainda pede pra comentar palavra pra disparar a dm, ou mudou?
+5.  [MVM], 
+Maycon Douglas — 08:37
+mesma copy sem mudar nada, ai os outros posts do dia vou variando hook etc... 
+6.  [MVM], 
+Maycon Douglas — 08:40
+ainda peço mano mas vou começar a testar não prometer nada se a pessoa comentar pq conversei com chat de ajuda da meta IA e mandei a copy, e a resposta da IA foi que minhas copy e de todo mundo no geral, prometem algo se a pessoa ter alguma atitude seja ela comentar, curtir, seguir etc... o problema não é pedir pra comentar e sim prometer algo em troca.
+7. Guilherme [MVM],  — 10:37
+boa irmão, isso da ia da meta faz mt sentido, bate com o que vi de quem caiu
+8. aqui no face eu so pergunto oq a pessoa ta buscando (dinheiro, amor, paz), sem prometer nada, e o link fica no 1º comentario
+9. me conta depois como foi o teste sem prometer
+10. e na dm automatica, a 1ª msg ja vai com o link ou vc manda uma pergunta antes?
+11. quantos posts por dia vc faz em cada pagina hj?
+12.  [MVM], 
+Maycon Douglas — 11:10
+então, aqui fiz esse teste porem, não converteu bem, DM converte muito no face.
+13.  [MVM], 
+Maycon Douglas — 11:10
+com link já
+14.  [MVM], 
+Maycon Douglas — 11:10
+3
+15. Guilherme [MVM],  — 11:22
+entendi, entao a dm ainda é o que mais converte no face
+16. vou ter que começar a usar ela, não vai ter jeito kkkk
+17. a automação vc faz pelo proprio business suite ou usa outra ferramenta?
+18. e nunca tomou restrição na dm?
+19. um amigo aqui ficou 2 semanas sem poder mandar dm por causa da automação
+20.  [MVM], 
+Maycon Douglas — 13:02
+Sim
+21. Aqui já tive dias de 17 checkout e 7 vendas mas geralmente é 6 a 8 checkout pra uma venda
+22.  [MVM], 
+Maycon Douglas — 13:03
+Sim
+23.  [MVM], 
+Maycon Douglas — 13:03
+Já mas sempre no funil de manifestação
+```
+- **Enviado (11h22):** a volta sugerida às ~11h21, com 3 linhas a mais escritas pelo aluno (as 15 e 16, "vou ter que começar a usar ela, não vai ter jeito kkkk"; e a 19 separada).
+- **O que tirar (relato de 1 pessoa, regra 1.9):**
+  - **A conversão no Face:** "geralmente é 6 a 8 checkout pra uma venda"; o melhor dia, 17 checkouts e 7 vendas. É melhor que a régua dos 16 fechamentos de outubro (9,7 checkouts por venda, `COMUNIDADE-E-ESTRATEGIA.md`). A Nora tem 1 checkout e 1 venda em novembro (`METRICAS-NORA-LEIA.md`), número pequeno demais para comparar.
+  - **A restrição na DM:** ele já tomou ("Já"), "mas sempre no funil de manifestação". Não está claro se quer dizer que só tomou quando vendia o Manifestation, ou outra coisa.
+  - **Os 2 "Sim" são ambíguos:** o 1º responde a uma pergunta de "isto ou aquilo" (o Business Suite ou outra ferramenta); o 2º, a "nunca tomou restrição?". Não dá para saber a ferramenta nem quanto durou a restrição.
+- **Para a Nora:** nada muda agora. A DM automática do Face segue como "depois" (o aluno, 08/12) e o placar dos relatos continua dividido (a favor, o Maycon; contra, o BH, a Isadora e o Caio). O dado novo é que ele também já tomou restrição, e mesmo assim segue com a DM, porque converte. A régua de 6 a 8 checkouts por venda vai para a leitura do funil quando a Nora voltar a ter checkout.
+- **Falta dele (o que cabe):** a ferramenta (desfazer o "Sim"); quanto durou a restrição e o que ele mudou depois; o porquê do "só no manifestation".
+- **Sugerido:**
+```
+caramba, 17 checkout e 7 venda num dia é mt bom
+o sim foi pro business suite ou pra outra ferramenta? kkk
+e essa restrição na dm durou quanto tempo? vc mudou algo dps pra nao tomar de novo?
+o "sempre no manifestation" é pq no outro funil vc nao usava dm, ou pq a palavra da copy do manifestation que puxava?
+```
