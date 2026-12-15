@@ -7223,3 +7223,26 @@ vou montar com calma e depois te mostro como ficou
 o time de agentes gasta mt do limite do claude? qual plano vc usa?
 e o minerador roda sozinho num horario ou vc que pede pra ele minerar?
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~17h30; Ane & Clécia, o print da DM das 17h12, `MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/dm-15-12-1712.png`, mandado pelo aluno sem palavras)
+```
+Guilherme [MVM] — 17:06
+recebi aqui, mt obrigado, de verdade!!
+vou montar com calma e depois te mostro como ficou
+o time de agentes gasta mt do limite do claude? qual plano vc usa?
+e o minerador roda sozinho num horario ou vc que pede pra ele minerar?
+Ane & Clécia [MVM] — 17:12
+Até agora eu só consegui chegar a 60% do limite semanal pq o editor gasta mais..
+o minerador eu não sei se tem como rodar sozinho, mas acredito que sim, desde que o computador esteja ligado e tenha a extensão do Claude no mesmo navegador que o insta..
+eu uso o plano mais barato mesmo e uso o Opus 5.5 médio..
+Ainda não peguei pra usar os agentes bem certinho, por isso não sei se vai gastar muito mais, mas acho muito difícil bater o limite semanal viu
+```
+- **Enviado (17h06):** a sugestão de ~16h35, sem o "ane" da 1ª linha.
+- **O que ela contou (relato de 1 pessoa, regra 1.9):** usa o plano mais barato (o Pro) com o Opus 5.5 no esforço médio; chegou no máximo a 60% do limite semanal, e o que mais gasta é o editor; ainda não usa os agentes de verdade, então não sabe quanto mais gastariam; o Minerador acha que roda sozinho se o computador estiver ligado e a extensão do Claude estiver no mesmo navegador do Insta (não testou).
+- **Para a Nora:** o limite dela dá folga no mesmo plano; o do aluno acaba (as trocas de conta). O dado útil é o esforço médio no lugar do alto, que gasta menos por resposta. Os agentes separados seguem como proposta para depois (o `LEIA.md` dela, 15/12 ~16h35); o Minerador sozinho precisaria do PC dele ligado com o Chrome logado no Insta de mineração, e ela ainda não testou.
+- **Sugerido (fecha a conversa, sem pergunta):**
+```
+60% no pro com editor e tudo é mt bom, aqui eu estouro bem antes kkkk
+vou testar no medio tb pra economizar
+valeu demais pela ajuda ane, quando montar te mostro
+```
