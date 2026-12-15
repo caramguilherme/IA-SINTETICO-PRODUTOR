@@ -6802,7 +6802,7 @@ e o zoom no copo com a voz por cima ficou brabo, vou testar
 quantos videos vc posta por dia nessa pagina?
 ```
 
-## SUGERIDO (15/12/2026 ~13h; Ane & Clécia, a volta de 14/12 17h41, que ainda não teve resposta; o aluno: "eu quero fazer isso também… se você ficou com alguma dúvida… você já me sugere na mensagem para ela")
+## SUGERIDO (15/12/2026 ~12h55; Ane & Clécia, a volta de 14/12 17h41, que ainda não teve resposta; o aluno: "eu quero fazer isso também… se você ficou com alguma dúvida… você já me sugere na mensagem para ela")
 - **O que já tenho dela (não precisa colar de novo):** a conversa até 14/12 17h41 (as seções de 12 a 14/12 deste arquivo) e os 3 prints do app (`MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/`: a "Rotina de produção", a página do dia e o cartão de cada copy). Se houver mensagem depois de 17h41, o aluno cola só o novo.
 - **O que falta para montar o HC da Nora:** o que fica dentro das abas "Guia de testes" e "Agentes" (pela foto, não se vê), e como os números de 24 h entram no cartão (ela digita ou o Claude preenche). A pergunta das 4 avatares (a sugestão de 14/12 ~22h30) fica para depois: 2 perguntas por vez, ela está de mudança.
 - **Sugerido:**
