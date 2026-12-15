@@ -6614,3 +6614,33 @@ nossa, de 3k pra 50k no primeiro dia é mt diferença, isso ajuda demais a decid
 essas 4 avatares que nao pegaram, vc deu quantos videos pra cada uma antes de trocar?
 sem pressa, boa mudança ai!!
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~22h35; Caio1094, a conversa desde 14/12 08h50, colada pelo aluno; o novo são as linhas 71 a 75, de 17h22 a 18h09)
+```
+71. Guilherme [MVM],  — 17:22
+caraca, mais de 20 cenarios antes de largar, e eu querendo resultado com 1 kkkkkkk
+72. e a troca do cabelo vc fez pq? viu algo nos numeros ou foi teste mesmo?
+73. e quando a keep your mouth pegou na 2, vc repetiu ela quantas vezes por dia, e por quantos dias?
+74.  [MVM], 
+Caio1094 — 18:08
+Testes
+75.  [MVM], 
+Caio1094 — 18:09
+Infinitamente irmão kkk
+
+﻿
+Caio1094
+caio1094_62164
+```
+- **As linhas 1 a 70 já estão salvas** nas seções de 14/12 (a última, ~17h30); colei aqui só o novo.
+- **Enviado (17h22):** a sugestão de ~17h30, com "e eu querendo resultado com 1 kkkkkkk" do aluno.
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **A troca do cabelo foi teste**, sem um número que mandasse.
+  2. **A "keep your mouth" na avatar 2 ele repete "infinitamente"**: enquanto pega, não para.
+- **Para a Nora:** confirma a 3.2b nova (a copy que pega repete, trocando a roupa e o cenário, até parar de pegar views) e a régua de não largar uma copy num post só. O corpo A (o "Keep your mouth shut") é o do nora98 e segue como alternativa se a "Família no céu" não pegar. Nada muda agora.
+- **Falta dele:** como ele percebe que a copy parou de pegar (o número que manda trocar). As respostas dele estão ficando curtas; 1 pergunta só.
+- **Sugerido:**
+```
+kkkkk infinitamente, entendi o recado
+e qnd ela começa a cair, oq te diz que é hora de trocar? as views de quantos videos seguidos?
+```
