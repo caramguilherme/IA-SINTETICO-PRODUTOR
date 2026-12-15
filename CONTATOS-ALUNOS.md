@@ -6907,3 +6907,52 @@ quero sim, se puder pedir pro seu claude o prompt eu agradeço mt
 a ideia do time de agentes com o placar por avatar é mt boa
 ```
 
+## RECEBIDO e SUGERIDO (15/12/2026 ~14h30; Isadora Tolentino, a conversa colada pelo aluno, sem palavras dele; o novo são as linhas 10 a 17, de 14/12 22h17 a 22h49)
+```
+1. valeu demais isa, deu um norte aqui
+2. 13 a 18 min por video é mt rapido, vou testar em uma conta nova
+3. e vc ta certa, constancia é o que mais ta me faltando
+4. mais duas duvidas pra eu entender melhor
+5. 1- o desenho é uma personagem narrando (tipo uma taróloga animada) ou cenas ilustrando o que a voz fala? 
+6. 2- quantos videos por dia vc posta em cada conta nesse formato?
+7. Isadora Tolentino — Ontem às 17:21
+cenas ilustrando o que a voz fala, conseguiu ver meu insta?
+8. eu tava postando 4 por dia
+aumentei pra 6
+9. pq produzir ficou mais fácil
+10. Guilherme [MVM],  — Ontem às 22:17
+vi sim, ficou mt bom, da pra ver pq a produçao fica rapida
+11. 6 por dia em cada é outro nivel kkk
+12. mas com o claude da pra farmar ne
+13. nesses 6, a copy é a mesma nas 4 contas no mesmo dia, ou cada conta tem a sua?
+14. e o começo do video, oq vc poe pra segurar nos primeiros segundos? texto na tela ou ja entra a cena com a voz?
+15. pq o formato é diferente né
+16. Isadora Tolentino — Ontem às 22:49
+já entra a copy com voz 
+não tem gancho chamativo assim não
+pode pedir tb no prompt 
+eu mudo os personagens, cenário, cor de fundo e voz 
+mas estilo sempre o mesmo
+
+como ele sabe o que tá fazendo eu coloco a regra de nunca repetir 
+
+deixo fazendo a noite e de manhã  já tá tudo pronto
+17. ele faz um
+teste e eu vou ajustando até o padrão que quero e peço pra replicar tudo depois
+```
+- **As linhas 1 a 9 já estão salvas** (14/12 ~17h25 e ~22h25).
+- **Enviado (14/12 22h17):** a sugestão de 14/12 ~22h25, com "mas com o claude da pra farmar ne" e "pq o formato é diferente né" do aluno.
+- **O que ela respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **O começo:** a copy entra com a voz desde o 1º segundo, sem gancho chamativo (dá para pedir no prompt).
+  2. **A variação:** troca os personagens, o cenário, a cor de fundo e a voz; o estilo (o cartoon 2D) é sempre o mesmo; uma regra de "nunca repetir" no Claude.
+  3. **A produção:** deixa o Claude gerando à noite e de manhã está tudo pronto; ele faz 1 teste, ela ajusta até o padrão e pede para replicar.
+  4. **Não respondeu:** se a copy é a mesma nas 4 contas no mesmo dia ou uma por conta.
+- **Para a Nora:** mais um relato da fala desde o 1º quadro (a 4c) e da troca de cenário e personagem com o estilo fixo (a 3.2). O formato dela (o cartoon 2D feito por código, a voz local, ~13 a 18 min por vídeo, 6 por dia) é a ideia de um teste sem avatar, que já está na `FILA` (a linha do Gabriel Marconis, da call do Alan Nicolas); entra lá como o 2º relato. Nada muda agora.
+- **Falta dela:** a copy de cada conta (a mesma ou uma por conta, e de onde ela tira) e se esse formato já vende.
+- **Sugerido:**
+```
+deixar gerando a noite e acordar com tudo pronto é o sonho kkkk
+e a copy, vc usa a mesma nas 4 contas ou cada uma tem a sua? tira de algum viral?
+esse formato ja ta vendendo pra vc?
+```
+
