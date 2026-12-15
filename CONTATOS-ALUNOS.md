@@ -7189,3 +7189,37 @@ boa, modelar do viral é o caminho
 e esse hook sem fala dura uns quantos segundos antes da avatar começar a falar?
 tem texto na tela nele ou é so a cena?
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h35; Ane & Clécia, a conversa colada pelo aluno, com o prompt do hub (`message.txt`) e o print dos agentes; o novo são as linhas 10 a 20, de 14h25 a ~14h35; o aluno: "nao executa nada ainda, apenas leia e me responda")
+```
+10. Guilherme [MVM],  — 14:25
+que resposta foda, valeu demais!!
+11. me fez abrir a cabeça tb, e ter algumas ideias
+12. quero sim, se puder pedir pro seu claude o prompt eu agradeço mt
+13. a ideia do time de agentes com o placar por avatar é mt boa
+14. eu ja queria implementar os agentes msm
+15. vc faz pelo openboot?
+16. ou por outra ia?
+17. Ane & Clécia [MVM],  — 14:31
+Não uso o OpenBoot nem outra IA, é tudo no Claude Code (no app do Claude pro Mac, na parte de código). Cada agente é uma conversa separada, cada um numa pasta própria. Em cada pasta tem um arquivo CLAUDE.md com a função dele e as regras que ele tem que seguir.
+
+Eles conversam entre si mandando mensagem um pro outro dentro do próprio Claude Code. E todos gravam o que fazem no mesmo arquivo de dados, que o Hub mostra na aba Agentes. Por exemplo, o Minerador grava os vídeos que achou, o Analista lê os resultados e grava o placar por avatar, e o Estrategista lê os dois e monta o plano do dia.
+
+Eu converso só com uma, a de Copy, que funciona como gerente: ela passa as tarefas pros outros, pra eu não ter que explicar tudo pra cada um. Se você colar aquele pedido no Claude Code, ele já monta a aba Agentes. Depois é só criar uma conversa pra cada agente com o CLAUDE.md, igual no print, eu conversei com o de copy e falei pra ele criar cada agente e deixar tudo assim separadinho, cada agente já sabe sua funçao, mas ainda estou organizando melhor pq essa parte eu comecei muito recentemente e estou com pouco tempo pra ajustar tudo ainda.
+18. Vou te mandar, ai o meu copy gerente é o meu agente principal, dentro dele la onde a gente coloca arquivos, tem tudo que ja foi passado nas aulas, tem transcricao de aula, transcricao de vsl, fui jogando tudo lá, mas tudo tudo somente de manifestacao, reocomendo que tu faça o mesmo pra que esse agente principal realmente entenda com o  que trabalhamos. Ai ele vai criar toda a estrutura mas tu fica responsavel por ajudar ele e explicar melhor, falar os nomes dos teus avatares, plataformas que tu usa, a forma como tu quer trabalhar, tu pode mudar a estrutura também, as cores, pode add mais coisas..
+19. Cola lá no claude code
+[o prompt, em message.txt, 13 KB: guardado inteiro em MATERIAIS-ANE-CLECIA-HUB-DE-COPIES-14-12/prompt-hub-ane-clecia-15-12.txt]
+20. Primeiro de tudo cria uma pasta no teu computador, esse vai ser o espaço de trabalho do teu claude, eu aqui criei uma com nome Claude, kkk
+```
+- **As linhas 1 a 9 já estão salvas** (15/12 ~13h e ~14h25); a conversa inteira lida pelo `conferir_volta.py`.
+- **Enviado (14h25):** a sugestão de ~14h25, com o que o aluno acrescentou (as linhas 11 e 13 a 16: "me fez abrir a cabeça", "eu ja queria implementar os agentes msm", "vc faz pelo openboot? ou por outra ia?").
+- **O que ela contou e mandou (relato de 1 pessoa, regra 1.9):** o prompt do hub (lido inteiro; o que serve e o que muda na Nora, no `LEIA.md` da pasta dela, 15/12 ~16h35); os agentes são conversas separadas do Claude Code, cada uma numa pasta com o seu `CLAUDE.md`, que trocam mensagens e gravam no mesmo arquivo; ela fala só com a gerente (a de Copy), que tem todo o material de manifestação; começou há pouco e ainda está ajustando.
+- **Nada executado** (o aluno).
+- **A trava (~16h35):** o alerta da pergunta do limite era falso (pegou o "plano do dia"); ela nunca falou do limite nem do plano.
+- **Sugerido:**
+```
+recebi aqui, mt obrigado ane, de verdade!!
+vou montar com calma e depois te mostro como ficou
+o time de agentes gasta mt do limite do claude? qual plano vc usa?
+e o minerador roda sozinho num horario ou vc que pede pra ele minerar?
+```

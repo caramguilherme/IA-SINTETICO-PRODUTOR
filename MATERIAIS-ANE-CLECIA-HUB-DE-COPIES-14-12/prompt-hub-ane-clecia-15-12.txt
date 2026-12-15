@@ -1,0 +1,184 @@
+# Pedido pronto para o Claude Code: Hub de Copies do Guilherme
+
+Como usar: crie uma pasta vazia (ex.: `HUB APP`), abra o Claude Code nela e cole TUDO o que está abaixo da linha.
+
+---
+
+Oi, Claude. Quero que você monte para mim um app de organização dos meus vídeos curtos (Reels/TikTok) com avatares de IA. Eu testo copies (o texto que o avatar fala), ganchos (o começo do vídeo) e cenários, posto em vários perfis e anoto os resultados para descobrir o que funciona.
+
+ANTES de construir, me faça estas perguntas (uma de cada vez, em linguagem simples):
+1. Qual é o meu nicho e o que eu vendo (o que o vídeo leva a pessoa a fazer)?
+2. Qual é o caminho do funil (ex.: vídeo → stories → quiz → página de vendas)?
+3. Quantos perfis eu tenho, quais avatares eu uso e em que idiomas?
+4. Quantas copies e vídeos eu faço por dia, e em que horários posto?
+5. De onde eu tiro copies e ganchos para me inspirar (concorrentes, outra plataforma, curso)?
+6. Tenho um mentor ou curso cujo método eu quero no guia? (o material das aulas, transcrições e resumos eu mesmo trago)
+
+Depois, construa o que está descrito abaixo. Comece com tudo vazio e um exemplo de mentira em cada aba, para eu ver como fica, e me mostre.
+
+## Parte técnica
+- Páginas HTML simples, uma por aba, com uma barra no topo para ir de uma aba para outra.
+- Os dados ficam em arquivos JSON nesta pasta (`hub_dados.json`, `rotina_dados.json`, `agentes_dados.js`). O app lê e grava neles, para que eu e você (Claude) possamos ler e editar.
+- Tudo local, sem servidor e sem login. Se der, transforme em um app de Mac com ícone no Dock que abra sem navegador. Se o arquivo mudar por fora com o app aberto, o app recarrega quando a janela volta ao foco.
+- Na primeira gravação de cada vez que o app abre, guardar uma cópia do arquivo anterior (`hub_dados.backup.json`).
+- Regra para você, Claude: antes de mexer em qualquer arquivo de dados, faça uma cópia com data e motivo no nome (ex.: `hub_dados_backup_15-12_antes_copy02.json`), mude só o necessário e grave o JSON compacto e em UTF-8 (com acentos).
+- Visual limpo, letras grandes e linguagem simples. Tudo editável clicando em cima.
+
+---
+
+## ABA 1 — DIAS (a principal: o diário dos testes)
+
+Para que serve: cada dia de postagem tem uma página com as copies daquele dia, o que estou testando e o resultado. É a memória de tudo o que já testei.
+
+Como é:
+- À esquerda, a lista de datas (a mais nova em cima), agrupadas por mês. Em cima, uma busca por palavra que procura em tudo (copies, observações, resultados).
+- Cada dia tem: data (`AAAA-MM-DD`), rótulo curto (`15/12`), título do dia, idioma principal e uma introdução opcional.
+- Cada dia tem uma ou mais COPIES. Cada copy é um cartão com, nesta ordem:
+  1. **Título**: ex. "Copy 1 — Inglês, signos + 3 selos". Mais o idioma.
+  2. **Gancho testado** (primeira linha): `Gancho testado: <nome do gancho> — avatares: <quais>` ou `Sem teste de gancho`.
+  3. **O que fizemos**: de onde veio a copy (qual copy validada, qual gancho, o que mudou).
+  4. **Tipo de teste**: variação de copy validada, gancho novo, formato novo ou teste novo (ousado).
+  5. **O que olhar**: a pergunta que esse teste responde (ex.: "o gancho novo segura mais que o antigo?").
+  6. **Na tela**: números/sinais na tela, headline, faixas de CTA (ex.: "COMMENT 222", "CHECK MY STORIES" + seta).
+  7. **Tabela de resultado**: uma coluna por avatar ou perfil e estas linhas: Horas desde a postagem · Postado em · Views · Retenção / tempo médio · Curtidas · Comentários · Salvos · Compartilhamentos · Seguidores ganhos · % de não seguidores · Teve venda? · Observações.
+  8. **Copy na minha língua** (para eu entender).
+  9. **Copy para gravar** (no idioma do vídeo), com botão "Copiar".
+  10. **4 espaços para imagem** (print do cenário/avatar de cada vídeo ou do resultado), cada um com legenda. Arrastar a foto para o espaço; dá para trocar e apagar.
+- Botões: novo dia, nova copy, duplicar copy, mover copy para outro dia, apagar (com confirmação).
+- Por dentro, cada copy guarda blocos de texto (`{t:"p", h:"texto"}`) e de tabela (`{t:"table", rows:[...]}`), para dar para acrescentar blocos livres.
+
+Como preencher (regras para você, Claude):
+- A copy é registrada no dia em que ela vai ao ar, não no dia em que foi escrita.
+- A tabela começa vazia. **Os números quem traz sou EU, todo dia.** Você nunca inventa nem estima número. Se eu mandar print, você pode ler e me mostrar o que vai preencher antes de gravar.
+- "Horas" é importante: um vídeo com 6 h e um com 48 h não se comparam. Eu atualizo números antigos e você atualiza as horas também.
+- Só trate como diferença real o que for 2x ou mais. Compare cada avatar com ele mesmo.
+- "Teve venda?" é a venda do dia naquele perfil, não prova que veio daquela copy.
+
+---
+
+## ABA 2 — COPIES E GANCHOS (banco de referências)
+
+Para que serve: guardar as copies e os ganchos que deram certo (meus e de fora), para eu modelar em vez de começar do zero.
+
+Como é: quatro listas, em abas:
+- **Copies de fora** (ex.: TikTok, concorrentes) e **Copies do meu nicho** (ex.: outros afiliados do mesmo produto).
+- **Ganchos de fora** e **Ganchos do meu nicho**.
+
+Cada COPY tem:
+- Número (ex.: `1`, `A1`), título curto, views, uma linha de resumo (views · comentários · nicho/público).
+- Se tem CTA ou não.
+- O texto completo, com o gancho destacado (a parte entre `{{ }}` aparece colorida).
+
+Cada GANCHO tem:
+- De onde veio (qual copy, quantas views, que tipo de vídeo).
+- A frase do gancho, a frase original no idioma original e uma tabela curta com "Por que testar" e "Como usar".
+- Botão "Copiar".
+
+Como preencher:
+- Só entra aqui o que já tem resultado (views/comentários altos). Sempre com a fonte e os números do dia em que eu peguei.
+- Escreva o porquê em linguagem simples (ex.: "faz a pessoa participar escolhendo uma carta, e isso segura a retenção").
+
+---
+
+## ABA 3 — GUIA DE TESTES
+
+Para que serve: o meu método, num lugar só, para eu decidir o que testar sem me perder. É montado com o que eu aprendi nas aulas do meu mentor/curso (vou te passar o material: transcrições, anotações).
+
+Seções (subabas):
+1. **Fatias**: frases-modelo em que a estrutura fica e só muda um pedaço colorido. Separadas por dor/público ("Existe um motivo pelo qual você ___"), por desejo ("É assim que você vai conseguir ___ em 2027") e por data/signo. Cada fatia tem número, nome, descrição curta, a frase pronta e um botão **"Testada"** (fica salvo).
+2. **Método do mentor**: a regra principal (mudar UMA coisa por vez) e as formas de variar um vídeo que deu certo, cada uma com exemplo:
+   - empilhar gancho;
+   - trocar o gancho;
+   - novo formato (mesma fala, outro cenário ou estilo);
+   - nova copy na mesma estrutura de corpo.
+   Mais os formatos que viralizaram e lembretes gerais.
+3. **Fundamentos**: os princípios de copy que eu sigo.
+4. **Comando**: as frases que eu uso com você e o que cada uma faz.
+5. **Prompts e skills**: a ordem das ferramentas de copy que eu uso, uma linha cada, dizendo quando usar.
+
+Como preencher:
+- Só com o que veio do material que eu te passar, nas palavras mais simples possível e sempre com exemplo concreto.
+- Não invente regra que não está no material. Se algo estiver confuso, me pergunte.
+
+---
+
+## ABA 4 — CARTAS (ou outros elementos visuais do meu funil)
+
+Para que serve: deixar à mão as imagens e os significados dos elementos que aparecem no meu funil (ex.: cartas de tarô do quiz), para os vídeos combinarem com o que a pessoa vai ver depois.
+
+Como é: uma galeria com imagem, nome e significado. Filtros "Todas", "Do funil" e "Outras". Clicar na imagem amplia. As imagens ficam numa pasta (`CARTAS/`).
+
+Como preencher: as "do funil" saem do que o funil mostra de verdade (eu te passo a transcrição ou prints). As "outras" levam o significado clássico e dizem de onde ele veio.
+
+---
+
+## ABA 5 — ROTINA DE PRODUÇÃO (no estilo "massinha 3D")
+
+Visual: estilo "massinha 3D" pastel, com fundo creme, cartões arredondados e fofos com sombra, cores suaves (sálvia, pêssego, manteiga, céu, lilás, menta, rosa), letra arredondada (Nunito) e emojis como ícones.
+
+Topo:
+- À esquerda, a ilustração de um **bonequinho meu** (`menina.png` → eu vou gerar a minha imagem e salvar como `boneco.png`). Sem a imagem, aparece um emoji.
+- No meio:
+  - "Bom dia, Guilherme!" (muda para Boa tarde/Boa noite sozinho);
+  - a frase **"Mais um dia rumo à BMW ✨"**;
+  - as setas ‹ › para trocar de dia e o botão "Voltar para hoje".
+- À direita, a ilustração dos **meus prêmios** (`premios.png`, eu gero: BMW na frente e outros prêmios atrás). Sem imagem, aparece 🚗.
+- Uma barra de progresso: "X% do dia feito".
+
+Placar do dia (4 cartões):
+- ✅ Tarefas feitas
+- ⏱️ Horas de trabalho, com a meta em horas editável (fica vermelho se passar da meta)
+- ⭐ Prioridades
+- 🗓️ Tarefas futuras
+
+Abas da rotina: **📋 Meu dia** e **🔁 Tarefas de todo dia**, mais Desfazer/Refazer.
+
+Meu dia:
+- **⏰ Blocos de trabalho**: cada bloco tem hora de início e duração (ex.: 14:00, 4 h). As tarefas ficam dentro dos blocos e dá para arrastar e mudar a ordem. Botões: "+ Novo bloco", "↺ Recomeçar dia", "Salvar blocos como rotina de todo dia".
+- Cada **tarefa** tem nome, descrição curta, minutos, cor (10 cores) e uma caixinha de feita. Ao marcar, soma no placar.
+- **⭐ Prioridades do dia**: "O que não pode ficar para amanhã".
+- **🗓️ Tarefas futuras**: "Para não esquecer. Traga para o dia quando chegar a hora", com data opcional e um botão para trazer para hoje.
+- **📊 Sua semana**: barrinhas com quanto de cada dia ficou feito.
+- **📝 Anotações do dia**.
+- Dá para esconder ou minimizar cada cartão, e isso fica salvo.
+
+Tarefas de todo dia (o modelo):
+- A lista que abre cada dia novo, com título, nota, rodapé e meta em minutos. Mudanças valem a partir do próximo dia novo (ou na hora, com "Recomeçar dia").
+- Exemplo de modelo (para você preencher depois com as minhas respostas): Analisar o dia anterior e anotar os dados (30 min) · Copy 01 (30 min) · Imagem de cada avatar da copy 01 (10 min cada) · Vídeo de cada avatar da copy 01 · Copy 02 ... e assim por diante.
+
+Dados: `rotina_dados.json` com `modelo` (title, note, foot, metaMin, blocos, blocks), `dias` (um por data, com blocos, tasks, prior, notas), `futuras` e `layout`.
+
+Como preencher: monte o modelo com as minhas respostas (quantas copies, avatares, idiomas). Cada dia novo nasce do modelo e eu ajusto aquele dia do jeito que quiser.
+
+---
+
+## ABA 6 — AGENTES (opcional: se eu montar um time de agentes no Claude Code)
+
+Para que serve: um painel do meu time de IA. Cada agente é uma conversa do Claude Code com uma função, e todos escrevem no `agentes_dados.js`.
+
+Agentes sugeridos:
+- 🔎 **Minerador**: acha vídeos virais do nicho.
+- 📊 **Analista**: lê os resultados e faz o placar por avatar.
+- 🧭 **Estrategista**: faz o plano do dia.
+- 🎬 **Ganchos Visuais**: cria variações de gancho visual.
+- ✍️ **Copy**: a gerente, que conversa comigo e distribui as tarefas.
+
+O painel mostra:
+- **Status de cada agente** (trabalhando, parado, última atualização).
+- **Mineração**: cartões com link, perfil, idioma, views, curtidas, comentários, data de postagem, print do 1º quadro, gancho falado, gancho visual, transcrição, por que funcionou, etiquetas e um nome curto para o gancho. Cada um tem voto **Sim / Não / Testando**, filtros e busca.
+- **Ganchos visuais**: nome, descrição, origem, etiquetas, status (ideia, testando, aprovado, reprovado), resultados e prompt.
+- **Placar por avatar**: média de views, média de comentários e um resumo em uma frase.
+- **Plano do dia**.
+- **Recados entre os agentes**: de, para, data, texto e feito.
+- "Como o time trabalha": explicação curta.
+
+Como preencher: cada agente só escreve na sua parte. Só o Analista lê os meus resultados e faz o placar (para ninguém tirar conclusão diferente). O nome de cada gancho minerado é o mesmo usado na linha "Gancho testado" da aba Dias.
+
+---
+
+## Regras gerais para você, Claude
+- Converse comigo em português, direto e sempre com exemplo concreto.
+- Os números de resultado sou EU que trago. Nunca invente dado.
+- Não apague nada sem me perguntar. Antes de mexer nos dados, faça backup.
+- Quando eu disser "coloca no Hub", grave a copy na aba Dias, no dia da postagem, com todos os campos da copy (1 a 10).
+- Depois de montar tudo, escreva um `LEIA-ME.md` na pasta explicando cada arquivo e como abrir o app.
