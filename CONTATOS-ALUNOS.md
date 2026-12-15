@@ -7118,3 +7118,31 @@ faz mt sentido, mexe no que ta em volta e deixa a copy
 50x antes de largar, anotado kkkk
 valeu demais caio, ajudou mt
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~16h20; Maycon Douglas, a continuação, colada pelo aluno; o novo são as linhas 18 a 24, de 14/12 22h13 a 23h03)
+```
+18. Guilherme [MVM],  — Ontem às 22:13
+caramba, 17 checkout e 7 venda num dia é mt bom
+19. o sim foi pro business suite ou pra outra ferramenta? kkkk
+20. e essa restrição na dm durou quanto tempo? vc mudou algo dps pra nao tomar de novo?
+21. o "sempre no manifestação" é pq no outro funil vc nao usava dm, ou pq a palavra da copy do manifestação que puxava?
+22. Maycon Douglas [MVM],  — Ontem às 23:00
+ferramenta da meta mesmo
+23. Maycon Douglas [MVM],  — Ontem às 23:01
+30 dias, mas não movimentei a conta mais.
+24. Maycon Douglas [MVM],  — Ontem às 23:03
+funil de love reading nunca levei restrição de DM e todas as contas que levei essa restrição era por enganação, golpe ou promessa de dinheiro.
+```
+- **As linhas 1 a 17 já estão salvas** (14/12, ~11h21 e ~22h15); a conversa inteira lida pelo `conferir_volta.py`.
+- **Enviado (22h13):** a sugestão de ~22h15, igual.
+- **O que ele respondeu (relato de 1 pessoa, regra 1.9):**
+  1. **A automação da DM é a ferramenta da própria Meta** (desfaz o "Sim" ambíguo).
+  2. **A restrição na DM durou 30 dias**; ele não mexeu mais naquela conta.
+  3. **No Love Reading nunca tomou restrição na DM.** Todas as restrições que tomou foram por **"enganação, golpe ou promessa de dinheiro"** (a razão que a Meta deu).
+- **Para a Nora:** junta com o que ele contou em 14/12 08h40 (a IA de ajuda da Meta: o problema é prometer algo em troca de uma ação). Se a Nora usar a DM automática um dia, o que pesa é a promessa de dinheiro na copy e na mensagem, não a DM em si; a Família no céu promete dinheiro. A DM segue "depois" (o aluno, 08/12); anotado na `FILA`, junto da DM automática.
+- **Sugerido:**
+```
+boa, entao o que pesa é a promessa de dinheiro, nao a dm em si
+faz sentido o love reading nunca ter tomado
+e o texto da dm vc escreve oq junto do link? algo curto tipo "aqui esta sua leitura"?
+```
