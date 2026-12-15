@@ -117,3 +117,4 @@ Nenhum efeito (fora a música).
 
 ## Na Nora (preencher ao montar os painéis; regra 12.4b, com trava no conferir-painel.js)
 Uma linha por painel feito desta mineração, começando pelo nome dele em negrito (por exemplo **nora98:**), com cada som da galeria no take em que entra (o arquivo, entre qual frase e qual frase, e o db). Vídeo copiado sem som no meio: "nenhum som". Aquecimento que usa o cenário de um vídeo daqui: a linha dele também.
+**GS Focus Hub, 15/12 (a "Família no céu" da @marlowe.reed1, o m04; cópia 100%; sem painel):** no começo, como no m04: o riser `2026-12-05/2026-12-05-m17-riser-0,1s.m4a` (o mesmo som do m04, 0,90), com o pico no mesmo segundo do pico dele no m04 (~1,30 s), db -11; e a batida `2026-12-14-m04-coracao-1,0s.m4a` em 1,00 s, db -8. Nada no corpo nem no CTA (o m04 não tem outro efeito). Na edição, confiro o pico do riser alinhando o arquivo ao som do m04.

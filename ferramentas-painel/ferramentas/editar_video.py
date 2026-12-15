@@ -332,10 +332,27 @@ def checar_sons_mineracao(sp):
     print(f'regra 12.4b: o {nome} leva os sons da mineração; a linha do mapa: {linha[:160]}…')
 
 
+def checar_sons_sempre(sp):
+    """Regra 12.4b (15/12/2026; o aluno: "eu vou precisar ficar te lembrando ou você já vai criar uma regra… para não errar?"): todo
+    final da Nora sai com os sons decididos, com ou sem painel (o vídeo do GS Focus Hub não tem painel). Na spec:
+      "sons": [...] e "sons_de": "<de onde: a linha do mapa da mineração (cópia 100%) ou o PADROES-DOS-SONS.md (não cópia)>", ou
+      "sem_sons": "<motivo>" (o aluno pediu sem, ou o vídeo copiado não tem efeito nenhum)."""
+    if not re.search(r'nora', os.path.basename(sp.get('saida', '')), re.I) or sp.get('sons_mineracao') or sp.get('sem_sons'):
+        return
+    if not sp.get('sons'):
+        sys.exit('regra 12.4b: a spec não tem os "sons". Cópia 100%: os da linha do vídeo copiado no ONDE-ENTRAM-OS-SONS.md da mineração; '
+                 'não cópia: os momentos que mais se repetem no ferramentas-painel/ferramentas/sons/PADROES-DOS-SONS.md, com os arquivos '
+                 'da galeria. Ou "sem_sons": "<motivo>".')
+    if not sp.get('sons_de'):
+        sys.exit('regra 12.4b: a spec tem "sons" mas não diz de onde vieram: ponha "sons_de": "<a linha do mapa (cópia) ou o PADROES-DOS-SONS.md>".')
+    print(f'regra 12.4b: {len(sp["sons"])} som(ns), de: {sp["sons_de"]}')
+
+
 def main(spec_path):
     global TEMA, COM_ESTILO
     sp = json.load(open(spec_path, encoding='utf-8'))
     checar_sons_mineracao(sp)
+    checar_sons_sempre(sp)
     if sp.get('estilo'):
         TEMA = EST.tema(sp['estilo']); COM_ESTILO = True
     W, H = sonda(sp['entrada']); k = W / 720.0
