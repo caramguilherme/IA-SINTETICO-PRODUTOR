@@ -6460,3 +6460,51 @@ o sim foi pro business suite ou pra outra ferramenta? kkk
 e essa restrição na dm durou quanto tempo? vc mudou algo dps pra nao tomar de novo?
 o "sempre no manifestation" é pq no outro funil vc nao usava dm, ou pq a palavra da copy do manifestation que puxava?
 ```
+
+## RECEBIDO e SUGERIDO (14/12/2026 ~22h20; th, a continuação, colada pelo aluno com 1 print; o novo são as linhas 17 a 21, de 12h15 a 13h21)
+```
+1. no celular fisico, vc roda uma conta ou vai rodar as outras tb? usa o 4g ou o wifi de casa?
+2. pq falam pra usar 1 conta por celular ne
+3. sendo fisica ou geelark
+4. parece que tem como usar mais de uma conta no celular fisico, mas precisa ser android
+5. ai da pra ter varios perfis, algo assim
+6.  [MVM], 
+th [MVM],  — 11:57
+o meu é
+7. Guilherme [MVM],  — 11:57
+lembro de uma aula falando isso
+8. th [MVM],  — 11:57
+da para usar ate 4 conta aqui no celular
+9.  [MVM], 
+th [MVM],  — 11:57
+mano wifi de casa mesmo
+10. esse celular ta ate sem chip 
+11. Guilherme [MVM],  — 12:04
+boaaa
+12. eu to fazendo igual igual tb
+13. o gmail no pc pode ficar, so nunca usa ele no muse
+14. e oq vc ta mudando agora na copy que deu bom? ainda posta a igual junto?
+15.  [MVM], 
+th [MVM],  — 12:06
+ainda no postei diferente acabei de fazer vou postar hj
+16. usei aquele pormpt do iohan do creative hub
+17. Guilherme [MVM],  — 12:15
+boa, me conta como ela vai
+18. qual dos prompts do iorhan vc usou, o de modelar ou o de variações?
+19. e mudou o gancho, o corpo ou so o cta?
+20. th [MVM],  — 13:21
+21. peguei esse aqui
+```
+- **O print (`MATERIAIS-RANKING-MVM/th-prompt-potencializacao-14-12.png`):** o cartão do "Arsenal de copy" com o "PROMPT — POTENCIALIZAÇÃO DE COPY COM LINGUAGEM NATIVA DO NICHO" (Prompt · Manifestação; "Revisão de uma copy pronta com a linguagem, os desejos e as cenas que o mercado de manifestação já conhece"). É o mesmo prompt que está em `MATERIAIS-COPY-HUB-MANIFESTATION-IORHAN/` desde 04/12, o 4º passo da nossa 4b.
+- **Enviado (12h15):** a volta sugerida às ~12h20.
+- **Correção da nota anterior (~12h20):** eu escrevi que ele usou "os 3 prompts do Copy Hub, os mesmos da nossa 4b". Não foi: ele usou só o de potencialização, que mexe nas palavras e mantém a estrutura (não a estrutura invisível, a modelagem nem as variações).
+- **O que tirar (relato de 1 pessoa, regra 1.9):** a copy que deu 3 vídeos acima de 1 mil views (a dos 33 minutos, copiada "igual igual") vai ao ar hoje numa versão passada pelo prompt de potencialização. O gancho e o CTA, pelo jeito do prompt, ficam; mudam as palavras e as cenas.
+- **Para a Nora:** nada muda agora. É o teste que a gente faria depois de vender de novo (a 2.6 suspensa): a copy 100% igual contra a mesma copy potencializada. O resultado dele serve de dado.
+- **Falta dele:** se a potencializada vai junto da igual (no mesmo dia, em contas diferentes ou na mesma), e as views das 2.
+- **Sugerido:**
+```
+boa, esse é bom, aqui eu passo tb
+ele mexe mais nas palavras, deixa a copy mais "da americana", mas a estrutura fica
+vc vai postar a potencializada junto da igual, ou so ela hj?
+qnd tiver as views das 2 me fala, quero ver qual ganha
+```
