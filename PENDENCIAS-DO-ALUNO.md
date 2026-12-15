@@ -10,6 +10,7 @@ A versão de 26/11 09h10 está no histórico do git. Aqui fica só o que ainda e
   2. As outras senhas e sessões: a Meta, o Discord, o Claude, o GeeLark e o Dropbox; avisar a mãe e a Athina (o LinkedIn e o e-mail).
   3. A Verificação Offline do Defender e o resultado da verificação completa.
   4. Reinstalar o Windows (o backup dos arquivos antes), quando der.
+- Feito em 15/12 ~03h45: a extensão "Não Seguidores" removida pelo aluno; o "Permitir que seu celular e o claude.ai iniciem sessões aqui" desligado.
 - Até lá: não entrar em conta nova pelo PC e não trocar senha por ele.
 
 ## Para mandar quando você pedir (14/12/2026 ~17h20; o aluno: "coloca na lista de pendencias, pra dps vc me mandar quando eu pedir")
