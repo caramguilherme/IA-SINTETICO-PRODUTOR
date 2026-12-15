@@ -7267,3 +7267,28 @@ Coloco a cena e um texto de curiosidade
 boa, a cena prende e o texto deixa curioso
 valeu demais pela ajuda eduarda, vou testar aqui
 ```
+
+## RECEBIDO e SUGERIDO (15/12/2026 ~17h40; Thales Cruz, o print da DM, `MATERIAIS-PRINTS-DMS-15-12/dm-thales-cruz-15-12-1619.png`, mandado pelo aluno sem palavras)
+```
+Guilherme [MVM] — 16:05
+uma frase curta em ingles e o link do lado, tipo: The secret I left just for you is right here
+e o link embaixo
+Guilherme [MVM] — 16:06
+5 por pagina ja é bastante, com a ferramenta acho q da pra subir bem
+depois me conta como foi com ela
+já conseguiu gerar vídeos? teve dificuldade? (editado)
+Thales Cruz [MVM] — 16:16 (resposta a "e o link embaixo")
+Blz, vou testar!!
+Thales Cruz [MVM] — 16:19 (resposta a "depois me conta como foi com ela")
+pse, vou ver se consigo pq na configuração da ferramenta diz q meu not é fraco aconselhando a rodar 2 contas de flow e 2 de muse por geração vou ter q fazer upgrade
+Quando conseguir gerar um video te dou um feedback🤙
+```
+- **Enviado (16h05 e 16h06):** a sugestão de ~16h05, com o que o aluno mudou ("e o link embaixo" e a pergunta "já conseguiu gerar vídeos? teve dificuldade?").
+- **O que ele contou (relato de 1 pessoa, regra 1.9):** vai testar o link no comentário; ainda não gerou no GS Focus Hub: a ferramenta marcou o notebook dele como fraco e aconselha 2 contas do Flow e 2 do Muse por geração; pensa em fazer upgrade; dá o retorno quando gerar.
+- **O que temos (o `FATOS`, 14/12 ~22h59):** o notebook do aluno também foi marcado "fraco" (7,8 GB) e roda as mesmas 4 contas juntas (2 do Flow e 2 do Muse); o nora100 saiu assim, com a demora (os 30 clipes às 03h08).
+- **Sugerido (sem pergunta: ele já disse que dá o retorno):**
+```
+aqui o meu tb deu fraco, com as mesmas 2 de flow e 2 de muse, e rodou
+so demorou bastante pra gerar, mas saiu
+fechou, fico no aguardo do feedback irmão
+```
