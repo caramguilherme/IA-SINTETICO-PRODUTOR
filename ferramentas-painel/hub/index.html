@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hub de Copies</title>
+<meta name="claude:search" content="Um hub de organização de vídeos curtos com avatar de IA: um diário de testes por dia com o cartão de cada copy e a tabela de números por rede, um banco de copies e ganchos de referência, um guia de testes, o funil, uma rotina de produção em estilo pastel e um painel de agentes com a mineração e o placar. Parece um caderno de testes de criativos, como um app de anotações com abas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f3ef,#15141b);--card:light-dark(#fff,#1f1e28);--ink:light-dark(#1b1a24,#ece9f5);--mut:light-dark(#6b6878,#a19eb0);
+--line:light-dark(#e4e1ea,#33313f);--side:#1f1d2e;--sideink:#e9e6f5;--pur:#7b61ff;--lav:light-dark(#f1eeff,#272340);
+--green:#1f8a4c;--orange:#df6a2c;--en:#2f6fe0;--chip:light-dark(#efedf6,#2b2939);
+--cream:light-dark(#fbf4ea,#1c1915);--sage:light-dark(#cfe9d6,#2c4434);--peach:light-dark(#f9d6c4,#4a3226);--butter:light-dark(#f8e8a8,#4a4024);--sky:light-dark(#cfe0f7,#26364c);--lilac:light-dark(#e3dbfb,#352d4e);--mint:light-dark(#d4f2ea,#234038);--pink:light-dark(#f9d9e6,#472a37)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--pur);outline-offset:2px}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 16px;background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.pill{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px;min-height:40px;display:inline-flex;gap:8px;align-items:center}
+.pill .n{background:var(--chip);border-radius:8px;padding:0 7px;font-size:13px;color:var(--pur)}
+.pill.on{background:#22202f;color:#fff;border-color:#22202f}
+.pill.g{border-color:var(--green);color:var(--green)}.pill.g.on{background:var(--green);color:#fff}
+.pill.o{border-color:var(--orange);color:var(--orange)}.pill.o.on{background:var(--orange);color:#fff}
+.sep{width:1px;height:26px;background:var(--line);margin:0 4px}
+.view{display:none}.view.on{display:block}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 14px;min-height:40px;font-weight:500}
+.btn.p{background:var(--pur);border-color:var(--pur);color:#fff}
+.btn.d{color:#c0392b}
+.wrap{max-width:1240px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0}
+h2{font-size:22px;margin:24px 0 10px}
+.mut{color:var(--mut)}
+.small{font-size:13px}
+/* Hub de testes */
+#v-testes.on{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:calc(100vh - 66px)}
+.side{background:var(--side);color:var(--sideink);padding:16px 10px;display:flex;flex-direction:column;gap:10px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;padding:4px 6px}
+.logo i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#ff8fd8,#8f6bff)}
+.side input{background:#2c2a3e;border:1px solid #3b3952;border-radius:10px;padding:10px 12px;color:#fff;font-size:16px}
+.fil{display:flex;gap:6px}.fil button{flex:1;background:#2c2a3e;border:1px solid #3b3952;border-radius:9px;color:#d8d5ea;padding:6px 4px;min-height:36px;font-size:14px}
+.fil button.on{background:var(--pur);border-color:var(--pur);color:#fff}
+.days{overflow-y:auto;display:flex;flex-direction:column;gap:2px;flex:1}
+.day{display:flex;justify-content:space-between;align-items:center;background:none;border:0;color:#fff;font-weight:800;font-size:17px;padding:12px 12px;border-radius:12px;text-align:left}
+.day span{font-weight:500;font-size:13px;color:#b9b6cc}
+.day.on{background:var(--pur)}.day.on span{color:#efeaff}
+.saved{font-size:13px;color:#aaa7bf;padding:6px}
+.main{padding:20px clamp(16px,3vw,40px) 60px}
+.mhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.intro{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut)}
+details.cp{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:12px 0;max-width:1180px}
+details.cp>summary{list-style:none;display:flex;gap:12px;align-items:center;padding:16px 20px;font-weight:700;font-size:18px;cursor:pointer}
+details.cp>summary::-webkit-details-marker{display:none}
+details.cp>summary::before{content:"▶";font-size:13px;color:var(--mut);transition:transform .15s}
+details.cp[open]>summary::before{transform:rotate(90deg)}
+.lang{background:var(--en);color:#fff;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:800}
+.cpb{padding:0 20px 20px}
+.blk{background:var(--lav);border-left:4px solid var(--pur);border-radius:8px;padding:10px 14px;margin:8px 0}
+.blk b{margin-right:4px}
+.blk textarea,.ed{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--card);font-size:16px;resize:vertical}
+.tw{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:420px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;font-size:15px;vertical-align:top}
+th{background:var(--lav);font-weight:700}
+td input{width:100%;border:0;background:transparent;font-size:15px;padding:2px}
+td input:focus{background:var(--lav)}
+.cptxt{white-space:pre-wrap;line-height:1.6}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.empty{border:2px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--mut)}
+/* refs */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px;font-size:18px}
+.hl{background:#ffe88a;color:#3b2f00;border-radius:4px;padding:0 3px}
+.tag{display:inline-block;background:var(--chip);border-radius:999px;padding:2px 10px;font-size:13px;margin:2px 4px 2px 0}
+/* guia */
+.sub{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.fat{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.fat q{display:block;font-weight:600;margin-top:6px;quotes:none}
+.fat q em{background:#ffe88a;color:#3b2f00;font-style:normal;border-radius:4px;padding:0 3px}
+.chk{border:1.5px solid var(--green);color:var(--green);background:transparent;border-radius:999px;padding:6px 12px;min-height:38px;white-space:nowrap;font-weight:600}
+.chk.on{background:var(--green);color:#fff}
+ol.steps,ul.lst{padding-left:22px;margin:6px 0}ol.steps li,ul.lst li{margin:6px 0}
+/* funil */
+.tarot{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.tc{border-radius:16px;padding:16px;min-height:200px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;background:linear-gradient(160deg,#3b2a6e,#1b1636);border:2px solid #c9a75a;cursor:pointer}
+.tc b{font-size:48px;font-family:Nunito,sans-serif;color:#f4d68a;line-height:1}
+.tc.lp{background:linear-gradient(160deg,#16405a,#0f2233)}
+.tc p{margin:0;font-size:14px}
+.big{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;padding:16px;z-index:20}
+.big.on{display:flex}.big .tc{width:min(360px,90vw);min-height:420px;cursor:default}
+/* rotina */
+#v-rotina{background:var(--cream);font-family:Nunito,Inter,sans-serif}
+.clay{border-radius:28px;box-shadow:0 10px 24px #00000014,inset 0 2px 0 #ffffff80,inset 0 -6px 12px #0000000d}
+.hero{background:var(--peach);padding:22px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center}
+.ava{font-size:72px;line-height:1;width:110px;height:110px;border-radius:50%;background:#ffffff80;display:grid;place-items:center}
+.hero h1{font-family:Nunito,sans-serif;font-weight:900;font-size:clamp(30px,4vw,44px);text-align:center}
+.meta{display:block;width:fit-content;margin:8px auto;background:var(--butter);border-radius:999px;padding:6px 16px;font-weight:800;border:0;font-size:16px}
+.dnav{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;font-weight:700}
+.dnav button{border:0;background:#ffffff90;border-radius:999px;min-width:40px;min-height:40px;font-weight:800}
+.prize{font-size:64px;text-align:center}
+.ring{width:110px;height:110px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:24px;margin:0 auto}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:16px 0}
+.st{padding:16px 18px}.st b{display:block;font-size:34px;font-weight:900;line-height:1.1}
+.st .lbl{font-weight:800}
+.st input{width:4em;border:0;border-radius:8px;padding:2px 6px;background:#ffffff90}
+.over{color:#c0392b}
+.rtabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.rtabs button{border:0;border-radius:999px;padding:8px 16px;min-height:40px;font-weight:800;background:#ffffffa0}
+.rtabs button.on{background:#2d2a3a;color:#fff}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.box{background:light-dark(#fffdf8,#24211c);padding:18px;margin-bottom:16px}
+.box h3{margin:0 0 4px;font-size:20px;font-weight:900}
+.bloco{border:2px dashed light-dark(#e9dccb,#4a4238);border-radius:20px;padding:12px;margin:10px 0}
+.bh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:800}
+.bh input{width:6.5em;border:1px solid var(--line);border-radius:10px;padding:4px 8px;background:var(--card)}
+.tk{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:8px;align-items:center;border-radius:16px;padding:10px 12px;margin:8px 0}
+.tk input[type=checkbox]{width:22px;height:22px}
+.tk .nm{font-weight:800;border:0;background:transparent;width:100%;font-size:16px}
+.tk .ds{font-size:13px;border:0;background:transparent;width:100%;color:var(--mut)}
+.tk .mn{width:3.6em;border:0;border-radius:8px;padding:2px 4px;background:#ffffff90}
+.tk.done .nm{text-decoration:line-through;opacity:.6}
+.tk .x{border:0;background:transparent;font-size:18px;min-width:32px;min-height:32px}
+.tk .hr{font-size:12px;color:var(--mut)}
+.sw{display:flex;gap:4px;flex-wrap:wrap}.sw button{width:20px;height:20px;border-radius:50%;border:2px solid #fff;padding:0}
+.li{display:flex;gap:8px;align-items:center;background:#ffffff80;border-radius:14px;padding:8px 10px;margin:6px 0}
+.li span{flex:1}
+.add{display:flex;gap:8px;margin-top:8px}.add input{flex:1;border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--card);font-size:16px}
+.week{display:flex;gap:8px;align-items:flex-end;height:120px}
+.week div{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end;font-size:13px;font-weight:700}
+.week i{display:block;width:100%;border-radius:10px 10px 4px 4px;background:var(--sage)}
+/* agentes */
+.ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.ag .card b{font-size:17px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#b9b6c6;margin-right:6px}
+.dot.w{background:#2bb673}
+.vote{display:flex;gap:6px;margin-top:8px}.vote button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;min-height:36px}
+.vote button.on{background:var(--pur);color:#fff;border-color:var(--pur)}
+.modal{position:fixed;inset:0;background:#0008;display:none;align-items:center;justify-content:center;padding:16px;z-index:30}
+.modal.on{display:flex}
+.mbox{background:var(--card);border-radius:16px;padding:20px;width:min(560px,100%);max-height:90vh;overflow:auto}
+.mbox label{display:block;font-weight:600;margin:10px 0 4px}
+.mbox input,.mbox textarea,.mbox select{width:100%;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg);font-size:16px}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#22202f;color:#fff;border-radius:12px;padding:10px 16px;display:none;z-index:40}
+.toast.on{display:block}
+@media(max-width:860px){#v-testes.on{grid-template-columns:1fr}.side{max-height:none}.days{flex-direction:row;overflow-x:auto}.day{flex:none;flex-direction:column;align-items:flex-start}.hero{grid-template-columns:1fr;text-align:center}.ava{margin:0 auto}.rgrid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="top" id="nav">
+<button class="pill on" data-v="testes">Hub de testes</button>
+<span class="sep"></span>
+<button class="pill" data-v="copies">Copies Appyon <span class="n" id="nC">0</span></button>
+<button class="pill" data-v="ganchos">Ganchos Appyon <span class="n" id="nG">0</span></button>
+<span class="sep"></span>
+<button class="pill g" data-v="rotina">Rotina de produção</button>
+<button class="pill g" data-v="guia">Guia de testes</button>
+<button class="pill g" data-v="funil">Funil</button>
+<button class="pill o" data-v="agentes">Agentes</button>
+</nav>
+
+<section class="view on" id="v-testes">
+<aside class="side">
+<div class="logo"><i></i>Hub de Copies</div>
+<input id="q" type="search" placeholder="Buscar palavra-chave..." aria-label="Buscar">
+<div class="fil" id="fil"><button class="on" data-f="">Todas</button><button data-f="venda">Venda</button><button data-f="aquecimento">Aquec.</button></div>
+<div class="days" id="days"></div>
+<div class="saved" id="saved">carregando…</div>
+</aside>
+<div class="main" id="dayMain"></div>
+</section>
+
+<section class="view" id="v-copies"><div class="wrap"><div class="mhead"><h1>Copies Appyon</h1><div class="acts"><button class="btn p" id="addC">+ Nova copy</button></div></div><p class="mut">Só entra o que já tem resultado (views e comentários altos), com a fonte e os números do dia em que foi pego. O gancho fica entre {{ }} e aparece marcado.</p><div class="grid" id="listC"></div></div></section>
+
+<section class="view" id="v-ganchos"><div class="wrap"><div class="mhead"><h1>Ganchos Appyon</h1><div class="acts"><button class="btn p" id="addG">+ Novo gancho</button></div></div><p class="mut">De onde veio, a frase, a original em inglês, por que testar e como usar.</p><div class="grid" id="listG"></div></div></section>
+
+<section class="view" id="v-rotina"><div class="wrap">
+<div class="hero clay">
+<div class="ava" id="ava">🧑‍💻</div>
+<div><h1 id="hi">Bom dia, Guilherme!</h1><button class="meta" id="metaTxt" title="Clique para trocar">Mais um dia rumo à BMW ✨</button>
+<div class="dnav"><button id="dPrev" aria-label="Dia anterior">‹</button><span id="dLbl"></span><button id="dNext" aria-label="Próximo dia">›</button><button id="dHoje" style="padding:0 14px">Voltar para hoje</button></div></div>
+<div><div class="prize">🚗</div><div class="ring" id="ring">0%</div><div class="small" style="text-align:center;font-weight:800">do dia feito</div></div>
+</div>
+<div class="stats">
+<div class="st clay" style="background:var(--sage)"><span class="lbl">✅ Tarefas feitas</span><b id="sT">0/0</b><span class="small" id="sT2"></span></div>
+<div class="st clay" style="background:var(--peach)"><span class="lbl">⏱️ Horas de trabalho</span><b id="sH">0h</b><span class="small">meta <input id="metaH" type="number" step="0.5" min="0" aria-label="Meta em horas"> h</span></div>
+<div class="st clay" style="background:var(--butter)"><span class="lbl">⭐ Prioridades</span><b id="sP">0/0</b><span class="small" id="sP2">nenhuma escolhida</span></div>
+<div class="st clay" style="background:var(--sky)"><span class="lbl">🗓️ Tarefas futuras</span><b id="sF">0</b><span class="small" id="sF2"></span></div>
+</div>
+<div class="rtabs"><button class="on" data-r="dia">📋 Meu dia</button><button data-r="modelo">🔁 Tarefas de todo dia</button><span style="flex:1"></span><button id="undo">↶ Desfazer</button><button id="redo">↷ Refazer</button></div>
+<div id="rDia" class="rgrid">
+<div><div class="box clay"><h3>⏰ Blocos de trabalho</h3><div class="small mut" id="bInfo"></div><div id="blocos"></div>
+<div class="row"><button class="btn" id="addB">+ Novo bloco</button><button class="btn" id="resetD">↺ Recomeçar dia</button><button class="btn" id="saveM">Salvar blocos como rotina de todo dia</button></div></div>
+<div class="box clay"><h3>📝 Anotações do dia</h3><textarea id="notas" class="ed" rows="5" placeholder="O que aconteceu hoje, o que ficou para amanhã…"></textarea></div></div>
+<div><div class="box clay" style="background:var(--butter)"><h3>⭐ Prioridades do dia</h3><div class="small">O que não pode ficar para amanhã. Escolha de 1 a 3.</div><div id="prior"></div><div class="add"><input id="priorIn" placeholder="Nova prioridade..."><button class="btn" id="priorAdd">+</button></div></div>
+<div class="box clay" style="background:var(--sky)"><h3>🗓️ Tarefas futuras</h3><div class="small">Para não esquecer. Traga para o dia quando chegar a hora.</div><div id="fut"></div><div class="add"><input id="futIn" placeholder="Nova tarefa futura..."><input id="futData" type="date" style="flex:0 0 9em"><button class="btn" id="futAdd">+</button></div></div>
+<div class="box clay" style="background:var(--mint)"><h3>📊 Sua semana</h3><div class="week" id="week"></div></div></div>
+</div>
+<div id="rModelo" style="display:none"><div class="box clay"><h3>🔁 Tarefas de todo dia</h3><p class="small">A lista que abre cada dia novo. A mudança vale a partir do próximo dia novo, ou na hora com "Recomeçar dia".</p><div id="mBlocos"></div><div class="row"><button class="btn" id="mAddB">+ Novo bloco</button></div></div></div>
+</div></section>
+
+<section class="view" id="v-guia"><div class="wrap"><h1>Guia de testes</h1><p class="mut">O método, num lugar só, tirado das aulas (o Iorhan, o Gustavo e o Kobata) e das nossas regras. Mudar uma coisa por vez.</p>
+<div class="sub" id="gSub"><button class="pill on" data-g="fatias">Fatias</button><button class="pill" data-g="metodo">Método do mentor</button><button class="pill" data-g="fund">Fundamentos</button><button class="pill" data-g="cmd">Comando</button><button class="pill" data-g="skills">Prompts e skills</button></div>
+<div id="gBody"></div></div></section>
+
+<section class="view" id="v-funil"><div class="wrap"><h1>Funil</h1><p class="mut">O nosso link (STORYIG no Insta, FACE no Face) alterna entre 2 funis do Manifestation (o aviso do Gustavo de 13/12). O vídeo precisa combinar com o que a pessoa vê depois: a copy que serve aos 2 fala da data de nascimento e da leitura grátis.</p>
+<div class="sub" id="fSub"><button class="pill on" data-f="todos">Todos</button><button class="pill" data-f="ab">Abundance Numbers</button><button class="pill" data-f="lp">Life Path Number</button></div>
+<div class="tarot" id="tarot"></div>
+<h2>Os 2 funis lado a lado</h2><div class="tw"><table class="stack"><thead><tr><th></th><th>Abundance Numbers</th><th>Life Path Number</th></tr></thead><tbody id="fTab"></tbody></table></div>
+<p class="small mut">Fonte: os briefings do Content Hub e as 3 VSLs, lidos em 14/12 (MATERIAIS-FUNIL-BRIEFINGS-14-12). O link não é aberto daqui: cada abertura conta clique.</p>
+</div></section>
+
+<section class="view" id="v-agentes"><div class="wrap"><h1>Agentes</h1><p class="mut">O time de IA. Cada agente tem a sua função e o seu arquivo de regras (agentes/&lt;nome&gt;/CLAUDE.md no GitHub) e grava só na sua parte daqui.</p>
+<div class="ag" id="agList"></div>
+<h2>Como o time trabalha</h2><div class="card" id="agHow"></div>
+<h2>Plano do dia</h2><div class="card"><div class="row" style="margin:0 0 8px"><input type="date" id="planoD" class="btn"></div><textarea id="plano" class="ed" rows="6" placeholder="O Estrategista escreve o plano do dia aqui."></textarea></div>
+<h2>Placar por avatar</h2><div class="tw"><table class="stack"><thead><tr><th>Avatar</th><th>Rede</th><th>Vídeos</th><th>Média de views</th><th>Média de comentários</th><th>Resumo</th></tr></thead><tbody id="placar"></tbody></table></div>
+<h2>Mineração</h2><div class="row" style="margin-bottom:10px"><input id="mq" class="btn" type="search" placeholder="Buscar..." style="flex:1;min-width:180px"><div class="vote" id="mf"><button class="on" data-m="">Todos</button><button data-m="sim">Sim</button><button data-m="nao">Não</button><button data-m="testando">Testando</button></div></div>
+<div class="grid" id="minera"></div>
+<h2>Ganchos visuais</h2><div class="grid" id="gvis"></div>
+<h2>Recados entre os agentes</h2><div class="card"><div id="recados"></div><div class="add"><input id="recDe" placeholder="De" style="flex:0 0 8em"><input id="recPara" placeholder="Para" style="flex:0 0 8em"><input id="recTxt" placeholder="Recado..."><button class="btn" id="recAdd">+</button></div></div>
+</div></section>
+
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div class="big" id="big"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parseYmd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const rot=s=>{const p=s.split('-');return p[2]+'/'+p[1]};
+const uid=()=>Math.random().toString(36).slice(2,10);
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2600)};
+const MET=['Horas desde a postagem','Postado em','Views','Retenção / tempo médio','Curtidas','Comentários','Salvos','Compartilhamentos','Seguidores ganhos','% de não seguidores','Teve venda?','Observações'];
+const S={dias:[],copies:[],refs:[],fatias:{},minera:[],gv:[],agentes:[],placar:[],recados:[],plano:{},modelo:null,rd:{},fut:[]};
+let db=null,curDay=null,editMode=false,filtro='',busca='',rDate=ymd(new Date()),undoS=[],redoS=[],mFil='',mQ='',fFil='todos',gTab='fatias';
+const pending=new Set();
+const busy=v=>{const a=document.activeElement;return a&&a.closest('#v-'+v)&&a.matches('input,textarea,select')};
+const R={};
+const draw=v=>{if(busy(v)){pending.add(v);return}R[v]&&R[v]()};
+document.addEventListener('focusout',()=>setTimeout(()=>{for(const v of [...pending]){if(!busy(v)){pending.delete(v);R[v]&&R[v]()}}},50));
+
+/* navegação */
+const showV=v=>{$$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));$$('#nav .pill').forEach(b=>b.classList.toggle('on',b.dataset.v===v));if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);draw(v)};
+$('#nav').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b)showV(b.dataset.v)});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if($('#v-'+v))showV(v)});
+
+/* modal */
+const modal=(html,onOk)=>{$('#mbox').innerHTML=html+'<div class="row"><button class="btn p" id="mOk">Salvar</button><button class="btn" id="mNo">Cancelar</button></div>';$('#modal').classList.add('on');const f=$('#mbox input,#mbox textarea');f&&f.focus();$('#mNo').onclick=()=>$('#modal').classList.remove('on');$('#mOk').onclick=async()=>{const ok=await onOk();if(ok!==false)$('#modal').classList.remove('on')}};
+const confirmar=(txt,fn)=>modal('<p>'+esc(txt)+'</p>',fn);
+const save=async(path,data,op='update')=>{if(!db){toast('Sem conexão com o banco: nada foi salvo');return false}try{await db.doc(path)[op](data);$('#saved').textContent='salvo ✓';return true}catch(e){toast(e.code==='quota_exceeded'?'O banco encheu: apague itens antigos':'Não salvou: '+(e.code||'erro'));return false}};
+const del=async path=>{if(!db)return;try{await db.doc(path).delete()}catch(e){toast('Não apagou: '+(e.code||'erro'))}};
+
+/* ===== Hub de testes ===== */
+const copiesDo=d=>S.copies.filter(c=>c.dia===d&&(!filtro||c.formato===filtro)&&(!busca||JSON.stringify(c).toLowerCase().includes(busca))).sort((a,b)=>(a.ordem||0)-(b.ordem||0));
+R.testes=()=>{
+ const dias=[...S.dias].sort((a,b)=>b.id.localeCompare(a.id)).filter(d=>!busca||copiesDo(d.id).length||JSON.stringify(d).toLowerCase().includes(busca));
+ if(!curDay&&dias.length)curDay=dias[0].id;
+ $('#days').innerHTML=dias.map(d=>{const n=copiesDo(d.id).length;return '<button class="day'+(d.id===curDay?' on':'')+'" data-d="'+esc(d.id)+'">'+esc(d.rotulo||rot(d.id))+'<span>'+n+(n===1?' copy':' copies')+'</span></button>'}).join('')||'<p class="saved">Nenhum dia ainda.</p>';
+ const d=S.dias.find(x=>x.id===curDay);const m=$('#dayMain');
+ if(!d){m.innerHTML='<div class="mhead"><h1>Hub de testes</h1><div class="acts"><button class="btn p" id="nDia">+ Novo dia</button></div></div><div class="empty">Crie o 1º dia: a data em que as copies vão ao ar.</div>';return}
+ const cs=copiesDo(d.id);
+ m.innerHTML='<div class="mhead"><h1>'+esc(d.rotulo||rot(d.id))+' · '+cs.length+(cs.length===1?' copy':' copies')+'</h1><div class="acts"><button class="btn" id="abrir">Abrir tudo</button><button class="btn'+(editMode?' p':'')+'" id="editar">'+(editMode?'Pronto':'Editar')+'</button><button class="btn" id="nDia">+ Novo dia</button><button class="btn p" id="nCopy">+ Nova copy</button></div></div>'+
+ (editMode?'<div class="blk"><b>Título do dia</b><textarea class="ed" data-dayf="titulo" rows="1">'+esc(d.titulo)+'</textarea><b>Introdução</b><textarea class="ed" data-dayf="intro" rows="2">'+esc(d.intro)+'</textarea><div class="row"><button class="btn d" id="delDia">Apagar o dia</button></div></div>':
+ '<div class="intro">'+esc(d.titulo)+'</div><p>'+esc(d.intro)+'</p>')+
+ (cs.map(cardHTML).join('')||'<div class="empty">Nenhuma copy neste dia. Use "+ Nova copy".</div>');
+};
+const F=[['gancho','Gancho testado'],['fizemos','O que fizemos'],['tipo','Tipo de teste'],['olhar','O que olhar'],['tela','Na tela']];
+const cardHTML=c=>{
+ const cols=c.cols&&c.cols.length?c.cols:['Nora · Insta','Nora · Face'];const t=c.tabela||{};
+ const blocks=F.map(([k,l])=>editMode?'<div class="blk"><b>'+l+':</b><textarea class="ed" data-cf="'+k+'" data-id="'+esc(c.id)+'" rows="2">'+esc(c[k])+'</textarea></div>':(c[k]?'<div class="blk"><b>'+l+':</b>'+esc(c[k])+'</div>':'')).join('');
+ const tab='<div class="tw"><table><thead><tr><th>Métrica</th>'+cols.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+MET.map((mt,i)=>'<tr><td>'+esc(mt)+'</td>'+cols.map((col,j)=>'<td><input id="m-'+esc(c.id)+'-'+i+'-'+j+'" data-id="'+esc(c.id)+'" data-col="'+esc(col)+'" data-met="'+esc(mt)+'" value="'+esc((t[col]||{})[mt])+'" aria-label="'+esc(mt+' '+col)+'"></td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+ const txt=(k,l)=>'<h3>'+l+'</h3>'+(editMode?'<textarea class="ed" data-cf="'+k+'" data-id="'+esc(c.id)+'" rows="8">'+esc(c[k])+'</textarea>':'<div class="cptxt">'+esc(c[k]||'(vazio)')+'</div>');
+ return '<details class="cp" data-cid="'+esc(c.id)+'"'+(open.has(c.id)?' open':'')+'><summary><span class="lang">'+esc(c.idioma||'EN')+'</span>'+(editMode?'<input class="ed" data-cf="titulo" data-id="'+esc(c.id)+'" value="'+esc(c.titulo)+'" style="font-weight:700">':esc(c.titulo))+'</summary><div class="cpb">'+blocks+tab+txt('pt','Copy em português')+txt('en','Copy em inglês pra gravar')+
+ '<div class="row"><button class="btn" data-copy="'+esc(c.id)+'">Copiar a copy em inglês</button>'+(editMode?'<label class="small">Formato <select data-cf="formato" data-id="'+esc(c.id)+'"><option value="venda"'+(c.formato==='venda'?' selected':'')+'>Venda</option><option value="aquecimento"'+(c.formato==='aquecimento'?' selected':'')+'>Aquecimento</option></select></label><label class="small">Colunas <input class="ed" style="width:16em" data-cols="'+esc(c.id)+'" value="'+esc(cols.join(', '))+'"></label><button class="btn" data-dup="'+esc(c.id)+'">Duplicar</button><button class="btn" data-mov="'+esc(c.id)+'">Mover para outro dia</button><button class="btn d" data-del="'+esc(c.id)+'">Apagar</button>':'')+'</div></div></details>';
+};
+const open=new Set();
+$('#dayMain').addEventListener('toggle',e=>{const d=e.target.closest('details.cp');if(d){d.open?open.add(d.dataset.cid):open.delete(d.dataset.cid)}},true);
+$('#days').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){curDay=b.dataset.d;R.testes()}});
+$('#q').addEventListener('input',e=>{busca=e.target.value.trim().toLowerCase();R.testes()});
+$('#fil').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filtro=b.dataset.f;$$('#fil button').forEach(x=>x.classList.toggle('on',x===b));R.testes()});
+$('#dayMain').addEventListener('click',async e=>{
+ const t=e.target;
+ if(t.id==='abrir'){S.copies.filter(c=>c.dia===curDay).forEach(c=>open.add(c.id));R.testes()}
+ else if(t.id==='editar'){editMode=!editMode;R.testes()}
+ else if(t.id==='nDia')modal('<h3>Novo dia</h3><label for="nd">Data em que as copies vão ao ar</label><input id="nd" type="date" value="'+ymd(new Date())+'"><label for="nt">Título do dia</label><input id="nt" placeholder="Ex.: Família no céu, 2ª rodada">',async()=>{const v=$('#nd').value;if(!v)return false;const ok=await save('dias/'+v,{rotulo:rot(v),titulo:$('#nt').value,intro:''},'set');if(ok)curDay=v;return ok});
+ else if(t.id==='nCopy'){const n=S.copies.filter(c=>c.dia===curDay).length+1;const id='c'+Date.now().toString(36);open.add(id);await save('copies/'+id,{dia:curDay,ordem:n,titulo:'Copy '+n+' — Inglês: (tema da copy) + (estrutura usada)',idioma:'EN',formato:'venda',gancho:'Sem teste de gancho',fizemos:'',tipo:'',olhar:'',tela:'',cols:['Nora · Insta','Nora · Face'],tabela:{},pt:'',en:''},'set');editMode=true;R.testes()}
+ else if(t.id==='delDia')confirmar('Apagar o dia '+rot(curDay)+'? As copies dele continuam guardadas, mas sem dia.',async()=>{await del('dias/'+curDay);curDay=null});
+ else if(t.dataset.copy){const c=S.copies.find(x=>x.id===t.dataset.copy);try{await navigator.clipboard.writeText(c.en||'');toast('Copiado')}catch(_){toast('O navegador não deixou copiar: selecione o texto')}}
+ else if(t.dataset.dup){const c=S.copies.find(x=>x.id===t.dataset.dup);const {id,...rest}=c;const nid='c'+Date.now().toString(36);await save('copies/'+nid,{...JSON.parse(JSON.stringify(rest)),titulo:c.titulo+' (cópia)',tabela:{},ordem:(c.ordem||0)+0.5},'set')}
+ else if(t.dataset.mov){const id=t.dataset.mov;modal('<h3>Mover a copy</h3><label for="mv">Para o dia</label><select id="mv">'+[...S.dias].sort((a,b)=>b.id.localeCompare(a.id)).map(d=>'<option value="'+esc(d.id)+'">'+esc(d.rotulo||rot(d.id))+'</option>').join('')+'</select>',()=>save('copies/'+id,{dia:$('#mv').value}))}
+ else if(t.dataset.del){const id=t.dataset.del;confirmar('Apagar esta copy de vez?',()=>del('copies/'+id))}
+});
+$('#dayMain').addEventListener('change',e=>{
+ const t=e.target;
+ if(t.dataset.met){save('copies/'+t.dataset.id,{tabela:{[t.dataset.col]:{[t.dataset.met]:t.value}}})}
+ else if(t.dataset.cf){save('copies/'+t.dataset.id,{[t.dataset.cf]:t.value})}
+ else if(t.dataset.dayf){save('dias/'+curDay,{[t.dataset.dayf]:t.value})}
+ else if(t.dataset.cols){save('copies/'+t.dataset.cols,{cols:t.value.split(',').map(x=>x.trim()).filter(Boolean)})}
+});
+
+/* ===== Copies e ganchos ===== */
+const hl=s=>esc(s).replace(/\{\{([\s\S]*?)\}\}/g,'<span class="hl">$1</span>');
+R.copies=()=>{const L=S.refs.filter(r=>r.lista==='copies').sort((a,b)=>String(a.num).localeCompare(String(b.num),'pt',{numeric:true}));$('#nC').textContent=L.length;
+ $('#listC').innerHTML=L.map(r=>'<div class="card"><h3>'+esc(r.num)+' · '+esc(r.titulo)+'</h3><div class="mut small">'+esc(r.views)+' · '+esc(r.resumo)+'</div><div><span class="tag">'+(r.cta?'com CTA':'sem CTA')+'</span>'+(r.fonte?'<span class="tag">'+esc(r.fonte)+'</span>':'')+'</div><details style="margin-top:8px"><summary>Texto completo</summary><div class="cptxt">'+hl(r.texto)+'</div></details><div class="row"><button class="btn" data-rc="'+esc(r.id)+'">Copiar</button><button class="btn" data-re="'+esc(r.id)+'">Editar</button><button class="btn d" data-rd="'+esc(r.id)+'">Apagar</button></div></div>').join('')||'<div class="empty">Nenhuma copy de referência ainda.</div>'};
+R.ganchos=()=>{const L=S.refs.filter(r=>r.lista==='ganchos').sort((a,b)=>String(a.num).localeCompare(String(b.num),'pt',{numeric:true}));$('#nG').textContent=L.length;
+ $('#listG').innerHTML=L.map(r=>'<div class="card"><h3>'+esc(r.num)+' · '+esc(r.frase)+'</h3><div class="mut small">'+esc(r.origem)+'</div><p style="margin:8px 0"><i>'+esc(r.original)+'</i></p><div class="tw"><table><tr><th>Por que testar</th><td>'+esc(r.porque)+'</td></tr><tr><th>Como usar</th><td>'+esc(r.como)+'</td></tr></table></div><div class="row"><button class="btn" data-rc="'+esc(r.id)+'">Copiar</button><button class="btn" data-re="'+esc(r.id)+'">Editar</button><button class="btn d" data-rd="'+esc(r.id)+'">Apagar</button></div></div>').join('')||'<div class="empty">Nenhum gancho ainda.</div>'};
+const refForm=(lista,r={})=>{const cf=lista==='copies'?[['num','Número'],['titulo','Título'],['views','Views'],['resumo','Resumo (views · comentários · nicho)'],['fonte','Fonte'],['texto','Texto completo (o gancho entre {{ }})',1]]:[['num','Número'],['frase','A frase do gancho'],['original','A frase original em inglês'],['origem','De onde veio'],['porque','Por que testar',1],['como','Como usar',1]];
+ modal('<h3>'+(r.id?'Editar':'Novo')+'</h3>'+cf.map(([k,l,ta])=>'<label for="rf-'+k+'">'+l+'</label>'+(ta?'<textarea id="rf-'+k+'" rows="5">'+esc(r[k])+'</textarea>':'<input id="rf-'+k+'" value="'+esc(r[k])+'">')).join('')+(lista==='copies'?'<label><input type="checkbox" id="rf-cta"'+(r.cta?' checked':'')+' style="width:auto"> Tem CTA</label>':''),()=>{const d={lista};cf.forEach(([k])=>d[k]=$('#rf-'+k).value);if(lista==='copies')d.cta=$('#rf-cta').checked;return save('refs/'+(r.id||('r'+Date.now().toString(36))),d,r.id?'update':'set')})};
+$('#addC').onclick=()=>refForm('copies');$('#addG').onclick=()=>refForm('ganchos');
+['#listC','#listG'].forEach(s=>$(s).addEventListener('click',async e=>{const t=e.target;const id=t.dataset.rc||t.dataset.re||t.dataset.rd;if(!id)return;const r=S.refs.find(x=>x.id===id);
+ if(t.dataset.rc){try{await navigator.clipboard.writeText(r.lista==='copies'?String(r.texto||'').replace(/\{\{|\}\}/g,''):r.original||r.frase);toast('Copiado')}catch(_){toast('O navegador não deixou copiar')}}
+ else if(t.dataset.re)refForm(r.lista,r);else confirmar('Apagar?',()=>del('refs/'+id))}));
+
+/* ===== Guia ===== */
+const FAT=[
+ ['dor','f1','A que trabalha muito e nunca sai do lugar','Fatia Auraly de prosperidade (aula de 03/11).','If you work harder than anyone you know and <em>your bank account still never moves</em>, this is for you.'],
+ ['dor','f2','A que manifesta e nada chega','Fatia Auraly de prosperidade (aula de 03/11).','If you\'ve been doing <em>the 369 method for months</em> and nothing came, it\'s not your energy.'],
+ ['dor','f3','Sair das dívidas','Dinheiro, a maior fatia (aula de 03/11).','There\'s a reason why <em>you still can\'t get out of debt</em>.'],
+ ['dor','f4','A forte para todo mundo','O espelho do Life Path ("She\'s strong") e o T21 da Família no céu.','You\'ve been the strong one for everybody for years. <em>Now it\'s your turn.</em>'],
+ ['desejo','f5','Dinheiro inesperado','A promessa mais forte do nicho (aula de 03/11).','This is how <em>unexpected money</em> finds you before 2027.'],
+ ['desejo','f6','O pior já passou','O ângulo mais forte em inglês (aula de 03/11).','If this video found you today, <em>the worst is over</em>.'],
+ ['desejo','f7','Sorte','"Lucky girl syndrome" (aula de 03/11).','How to be <em>so lucky it feels illegal</em> in 2027.'],
+ ['desejo','f8','A família no céu','A copy que mais se repete na mineração de 14/12.','Someone in your family who\'s gone on to heaven is <em>standing right beside you now</em>.'],
+ ['data','f9','Data do post','Todas as contas da Família no céu põem as datas do dia (a decisão 2A de 13/12).','If this video came to you on <em>December 15th, 16th or 17th</em>, it didn\'t happen by chance.'],
+ ['data','f10','Signos','Os signos da mineração (m09, m11, m15).','<em>Taurus, Libra, Capricorn</em>, be very careful.'],
+ ['data','f11','Número na hora','O 7:07 da @soma_chhaya (m08, 2,3 mi).','If you see this video today, look at the time. <em>If it\'s before 7pm</em>, this message is for you.'],
+ ['data','f12','Portal 2027','O Abundance Numbers: 2027 soma 11, o "portal" que só volta em 2036.','<em>2027</em> is not a normal year for you.']];
+const G={
+ metodo:'<div class="card"><h3>A regra principal</h3><p><b>Mudar UMA coisa por vez.</b> Se mudar o gancho e o cenário juntos, não dá para saber o que funcionou. Diferença real é a de 2x ou mais, e cada avatar se compara com ela mesma.</p></div><div class="grid" style="margin-top:14px">'+
+ [['Empilhar gancho','Pôr um gancho novo na frente do mesmo corpo que já pegou (o Kobata: "90% das vezes é 1 gancho que valida"; o Caio: "eu coloco algo antes da copy").','O corpo da Família no céu com "Why do you think I put my house key under my pillow?" na frente (o m14).'],
+  ['Trocar o gancho','Mesmo corpo, outro começo, 1 por post (o Kobata, #059).','A 1ª frase da Família no céu trocada por uma da fatia "a forte para todo mundo".'],
+  ['Novo formato','A mesma fala com outro cenário, roupa ou estilo (a 3.2; o Maycon: "mesma copy mudando cenário, roupa").','A Família no céu com a Nora na cozinha, depois no carro.'],
+  ['Novo corpo','Outra copy na mesma estrutura de corpo (gancho, prova, selos, CTA).','O "frequency aligner" (m02) no lugar da Família no céu.']].map(x=>'<div class="card"><h3>'+x[0]+'</h3><p>'+x[1]+'</p><p class="small mut">Exemplo: '+x[2]+'</p></div>').join('')+
+ '</div><div class="card" style="margin-top:14px"><h3>Lembretes</h3><ul class="lst"><li>Na cópia 100%, a fala vai igual; só muda o que você mandar (as datas).</li><li>Não largar uma copy em poucos posts: o Caio testa ~50 vezes, a Ane ~30 vídeos por avatar.</li><li>Quando a copy cai, mexer primeiro no que está em volta (roupa, cenário, gancho visual) e só depois na copy (a Ane).</li><li>Ganchos com data têm validade: parar depois do evento.</li></ul></div>',
+ fund:'<div class="grid">'+[
+  ['O vídeo é um anúncio','Gancho ("isso é pra mim?") → corpo ("quero esse resultado") → CTA ("sei onde clicar"). O viral costuma vencer o gancho e parar aí. (Iorhan, 03/11)'],
+  ['Curiosidade + qualificação','Curiosidade sozinha é clickbait. Manter o mistério e acrescentar uma situação de quem é o público. (Iorhan, 03/11)'],
+  ['Uma ideia só','Fala, texto na tela e imagem dizem a mesma coisa. Texto de até 2 linhas por ~3 s. (Iorhan, 03/11)'],
+  ['Cena, não rótulo','Descrever a cena ("deitada com o celular na mão") em vez do rótulo ("mulher solitária").'],
+  ['Prometer só o que o funil entrega','Os 2 funis pedem a data de nascimento e são grátis até o vídeo; nada de "3 cards" ou "Life Path" no CTA, que são só de um funil.'],
+  ['Frase inteira por take','Cada take termina numa frase inteira, sem vírgula pendurada (a 10.13).'],
+  ['No Face','O mesmo vídeo do Insta (15/12). Rótulo de IA, link FACE no 1º comentário fixado, legenda sem pedido de palavra, nada de DM automática nem respostas em série com o link.'],
+  ['Honestidade','A Nora não repete promessa de resultado do produto das VSLs (os US$ 10 mil por mês, as "48,217 women").']].map(x=>'<div class="card"><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div>').join('')+'</div>',
+ cmd:'<div class="tw"><table class="stack"><thead><tr><th>Você diz</th><th>O que acontece</th></tr></thead><tbody>'+[
+  ['coloca no Hub','A copy vai para a aba Hub de testes, no dia em que vai ao ar, com os 10 campos.'],
+  ['faz a mineração','O Minerador manda os lotes da extensão; você roda e cola; sai a lista do que baixar (régua v3, até 15).'],
+  ['analisa os vídeos','Os vídeos do Drive são transcritos, a copy que mais se repete é escolhida, e os sons vão para a galeria.'],
+  ['edita o vídeo','O Editor confere a fala take por take, põe a legenda, os números, a seta e os sons do vídeo copiado.'],
+  ['lê as métricas','O Analista lê os números que você preencheu aqui e atualiza o placar por avatar.'],
+  ['responde o aluno','A conversa inteira com a pessoa é lida e a resposta passa pela trava (nada já respondido, nada óbvio, nada de pedir vídeo).'],
+  ['plano de amanhã','O Estrategista escreve o plano do dia na aba Agentes.']].map(x=>'<tr><td><b>'+x[0]+'</b></td><td>'+x[1]+'</td></tr>').join('')+'</tbody></table></div>',
+ skills:'<ol class="steps">'+[
+  ['Mineração (minerar.py + régua v3)','Os vídeos de até 2 dias, 5x o normal da conta, no máximo 2 por conta e 15 no total.'],
+  ['A copy que mais se repete (a 3.1b)','Escolhida só entre os vídeos da mineração do dia; na cópia 100%, a fala vai igual.'],
+  ['estrutura-invisivel-copy (Iorhan, prompt 1)','Para entender por que a copy funciona, frase por frase.'],
+  ['modelar-copy-vencedora (Iorhan, prompt 2)','Para modelar quando voltar a modelar (a 2.6 está suspensa: copiamos 100% até vender de novo).'],
+  ['variacoes-copy (Iorhan, prompt 3)','20 ganchos × 5 corpos × 2 CTAs para escolher o próximo teste.'],
+  ['hooks-hormozi','De 5 a 10 ganchos ranqueados, para o gancho e o texto do topo.'],
+  ['GS Focus Hub','Os takes no app do Gustavo; a legenda e a conferência ficam com o Editor.']].map(x=>'<li><b>'+x[0]+'</b>: '+x[1]+'</li>').join('')+'</ol>'};
+R.guia=()=>{if(gTab!=='fatias'){$('#gBody').innerHTML=G[gTab];return}
+ $('#gBody').innerHTML=[['dor','Por dor'],['desejo','Por desejo'],['data','Por data e signo']].map(([k,l])=>'<h2>'+l+'</h2><div class="grid">'+FAT.filter(f=>f[0]===k).map(f=>{const on=S.fatias[f[1]]&&S.fatias[f[1]].testada;return '<div class="card fat"><div><b>'+f[1].toUpperCase()+' · '+f[2]+'</b><div class="small mut">'+f[3]+'</div><q>'+f[4]+'</q></div><button class="chk'+(on?' on':'')+'" data-fat="'+f[1]+'">'+(on?'Testada ✓':'Testada')+'</button></div>'}).join('')+'</div>').join('')};
+$('#gSub').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;gTab=b.dataset.g;$$('#gSub .pill').forEach(x=>x.classList.toggle('on',x===b));R.guia()});
+$('#gBody').addEventListener('click',e=>{const b=e.target.closest('[data-fat]');if(!b)return;const on=!(S.fatias[b.dataset.fat]&&S.fatias[b.dataset.fat].testada);save('fatias/'+b.dataset.fat,{testada:on},'set')});
+
+/* ===== Funil ===== */
+const CARTAS=[
+ ['ab','11','A 1ª carta','O 11: 2027 soma 11, o "portal" que só volta em 2036. Combina com o 11:11 na tela.'],
+ ['ab','13','A 2ª carta','O 13, revelado pela 2ª carta do quiz.'],
+ ['ab','8','A 3ª carta','O 8, revelado pela 3ª carta do quiz.'],
+ ['ab','20:35','O botão','Na VSL v1.5 da Aurelia (27 anos de numerologia), o botão aparece aos 20:35.'],
+ ['lp','LP','Life Path Number','"What\'s Your Life Path Number?": Woman ou Man e a data em 4 toques; o 1º nome no quiz.'],
+ ['lp','⛓','O freio herdado','O "freio" no sobrenome da família, dos antepassados: conversa com a família no céu.'],
+ ['lp','3:53','Nome e e-mail','Aos 3:53 do 1º vídeo, o nome completo e o e-mail; sem eles, a pessoa não vê a oferta.'],
+ ['lp','21:27','O botão','No 2º vídeo da Elena Vega (15 anos, ex-enfermeira), de 21:27 a 22:14.']];
+R.funil=()=>{$('#tarot').innerHTML=CARTAS.filter(c=>fFil==='todos'||c[0]===fFil).map((c,i)=>'<div class="tc'+(c[0]==='lp'?' lp':'')+'" data-ci="'+CARTAS.indexOf(c)+'" tabindex="0"><b>'+esc(c[1])+'</b><div><p><strong>'+esc(c[2])+'</strong></p><p>'+(c[0]==='ab'?'Abundance':'Life Path')+'</p></div></div>').join('');
+ $('#fTab').innerHTML=[['Entrada','3 cartas revelam 11, 13 e 8','"What\'s Your Life Path Number?", Woman ou Man, a data'],['Especialista','Aurelia, 27 anos de numerologia','Elena Vega, 15 anos, ex-enfermeira'],['Mecanismo','2027 soma 11, o portal até 2036','O freio herdado no sobrenome da família'],['Opções do quiz','Money, Love, Luck, A whole new life','Money, Love, Health and energy, Inner peace'],['O que pede','Só a data','O 1º nome; o nome completo e o e-mail aos 3:53'],['Botão','20:35 (v1.5)','21:27 a 22:14 do 2º vídeo'],['Preço','US$ 19, depois US$ 29 a cada 30 dias','O mesmo'],['Garantia','30 dias','7 dias'],['Público','Mulher de 45 a 60, EUA','45+, mulher e homem, EUA']].map(r=>'<tr><td><b>'+r[0]+'</b></td><td>'+esc(r[1])+'</td><td>'+esc(r[2])+'</td></tr>').join('')};
+$('#fSub').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;fFil=b.dataset.f;$$('#fSub .pill').forEach(x=>x.classList.toggle('on',x===b));R.funil()});
+const bigCard=i=>{const c=CARTAS[i];$('#big').innerHTML='<div class="tc'+(c[0]==='lp'?' lp':'')+'"><b>'+esc(c[1])+'</b><div><p><strong>'+esc(c[2])+'</strong></p><p>'+esc(c[3])+'</p></div><button class="btn" id="bigX">Fechar</button></div>';$('#big').classList.add('on');$('#bigX').onclick=()=>$('#big').classList.remove('on')};
+$('#tarot').addEventListener('click',e=>{const c=e.target.closest('[data-ci]');if(c)bigCard(+c.dataset.ci)});
+$('#tarot').addEventListener('keydown',e=>{const c=e.target.closest('[data-ci]');if(c&&e.key==='Enter')bigCard(+c.dataset.ci)});
+$('#big').addEventListener('click',e=>{if(e.target.id==='big')$('#big').classList.remove('on')});
+
+/* ===== Rotina ===== */
+const CORES=['var(--sage)','var(--peach)','var(--butter)','var(--sky)','var(--lilac)','var(--mint)','var(--pink)','#f3e2c7','#dfe7c8','#e6e0d8'];
+const modeloBase=()=>S.modelo||{metaHoras:6,meta:'Mais um dia rumo à BMW ✨',blocos:[]};
+const clone=o=>JSON.parse(JSON.stringify(o));
+const diaAtual=()=>S.rd[rDate]||{blocos:clone(modeloBase().blocos||[]),prior:[],notas:'',_novo:true};
+const salvaDia=async(d,push=true)=>{if(push){undoS.push(clone(diaAtual()));redoS=[]}const {_novo,id,...x}=d;await save('rotina_dias/'+rDate,x,'set')};
+const mins=hm=>{const [h,m]=String(hm||'0:0').split(':').map(Number);return h*60+(m||0)};
+const hm=m=>pad(Math.floor(m/60)%24)+':'+pad(m%60);
+const blocoHTML=(b,bi,modelo)=>{let t=mins(b.inicio);const tot=(b.tasks||[]).reduce((s,k)=>s+(+k.min||0),0);
+ return '<div class="bloco"><div class="bh">Início <input type="time" value="'+esc(b.inicio||'14:00')+'" data-bf="inicio" data-bi="'+bi+'" aria-label="Início do bloco"> · <input type="number" step="0.5" min="0" value="'+esc(b.horas||4)+'" data-bf="horas" data-bi="'+bi+'" style="width:4.5em" aria-label="Horas do bloco"> h <span class="small mut">'+esc(hm(mins(b.inicio))+' → '+hm(mins(b.inicio)+(+b.horas||0)*60))+(tot>(+b.horas||0)*60?' · <span class="over">tarefas somam '+Math.floor(tot/60)+'h'+pad(tot%60)+', passou da duração</span>':'')+'</span><span style="flex:1"></span><button class="btn" data-bdel="'+bi+'">Apagar bloco</button></div>'+
+ (b.tasks||[]).map((k,ki)=>{const ini=t;t+=(+k.min||0);return '<div class="tk'+(k.feito&&!modelo?' done':'')+'" style="background:'+(CORES[k.cor||0]||CORES[0])+'">'+(modelo?'<span></span>':'<input type="checkbox" '+(k.feito?'checked':'')+' data-tf="feito" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Feita">')+'<div><input class="nm" value="'+esc(k.nome)+'" data-tf="nome" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Tarefa"><input class="ds" value="'+esc(k.desc)+'" placeholder="descrição curta" data-tf="desc" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Descrição"><span class="hr">'+hm(ini)+' – '+hm(t)+'</span> <span class="sw">'+CORES.map((c,ci)=>'<button style="background:'+c+'" data-cor="'+ci+'" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Cor '+(ci+1)+'"></button>').join('')+'</span></div><span><input class="mn" type="number" min="0" value="'+esc(k.min)+'" data-tf="min" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Minutos"> min</span><button class="x" data-tdel="'+ki+'" data-bi="'+bi+'" aria-label="Apagar tarefa">×</button></div>'}).join('')+
+ '<div class="add"><input placeholder="Nova tarefa..." data-tadd="'+bi+'" aria-label="Nova tarefa"><button class="btn" data-taddb="'+bi+'">+</button></div></div>'};
+R.rotina=()=>{
+ const h=new Date().getHours();$('#hi').textContent=(h<12?'Bom dia':h<18?'Boa tarde':'Boa noite')+', Guilherme!';
+ const M=modeloBase();$('#metaTxt').textContent=M.meta||'Mais um dia rumo à BMW ✨';
+ const d=diaAtual();const dt=parseYmd(rDate);
+ $('#dLbl').textContent=(rDate===ymd(new Date())?'Hoje, ':'')+dt.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
+ const tasks=(d.blocos||[]).flatMap(b=>b.tasks||[]);const feitas=tasks.filter(k=>k.feito).length;
+ const totMin=tasks.reduce((s,k)=>s+(+k.min||0),0);const meta=+M.metaHoras||0;
+ $('#sT').textContent=feitas+'/'+tasks.length;$('#sT2').textContent=tasks.length?'faltam '+(tasks.length-feitas):'';
+ $('#sH').textContent=(Math.round(totMin/6)/10).toString().replace('.',',')+'h';$('#sH').classList.toggle('over',meta>0&&totMin>meta*60);
+ if(document.activeElement!==$('#metaH'))$('#metaH').value=meta;
+ const pr=d.prior||[];$('#sP').textContent=pr.filter(p=>p.feito).length+'/'+pr.length;$('#sP2').textContent=pr.length?'':'nenhuma escolhida';
+ $('#sF').textContent=S.fut.length;const perto=S.fut.filter(f=>f.data&&f.data<=ymd(new Date(Date.now()+3*864e5))).length;$('#sF2').textContent=perto?perto+' com data perto':'nenhuma com data perto';
+ const pc=tasks.length?Math.round(feitas/tasks.length*100):0;$('#ring').textContent=pc+'%';$('#ring').style.background='conic-gradient(#2bb673 '+pc+'%, #ffffffb0 0)';
+ $('#bInfo').textContent=(Math.round(totMin/6)/10)+' h planejadas · meta '+meta+' h'+(d._novo?' · o dia nasce do modelo; a 1ª mudança salva':'');
+ $('#blocos').innerHTML=(d.blocos||[]).map((b,i)=>blocoHTML(b,i,false)).join('')||'<div class="empty">Sem blocos. Use "+ Novo bloco".</div>';
+ if(document.activeElement!==$('#notas'))$('#notas').value=d.notas||'';
+ $('#prior').innerHTML=pr.map((p,i)=>'<div class="li"><input type="checkbox" '+(p.feito?'checked':'')+' data-pf="'+i+'" aria-label="Feita"><span>'+esc(p.t)+'</span><button class="x" data-pdel="'+i+'" aria-label="Apagar">×</button></div>').join('');
+ $('#fut').innerHTML=[...S.fut].sort((a,b)=>(a.data||'9').localeCompare(b.data||'9')).map(f=>'<div class="li"><span>'+esc(f.t)+(f.data?' <span class="small mut">· '+esc(rot(f.data))+'</span>':'')+'</span><button class="btn" data-fhoje="'+esc(f.id)+'">Trazer para hoje</button><button class="x" data-fdel="'+esc(f.id)+'" aria-label="Apagar">×</button></div>').join('');
+ const ws=[...Array(7)].map((_,i)=>{const x=new Date(dt);x.setDate(dt.getDate()-6+i);const k=ymd(x);const dd=S.rd[k];const ts=dd?(dd.blocos||[]).flatMap(b=>b.tasks||[]):[];const p=ts.length?Math.round(ts.filter(t=>t.feito).length/ts.length*100):0;return '<div><span>'+p+'%</span><i style="height:'+Math.max(4,p)+'%"></i>'+x.toLocaleDateString('pt-BR',{weekday:'short'}).slice(0,3)+'</div>'});$('#week').innerHTML=ws.join('');
+ $('#mBlocos').innerHTML=(M.blocos||[]).map((b,i)=>blocoHTML(b,i,true)).join('')||'<div class="empty">Sem modelo ainda.</div>';
+};
+const editDia=fn=>{const d=clone(diaAtual());fn(d);salvaDia(d)};
+const editMod=fn=>{const m=clone(modeloBase());fn(m);save('rotina/modelo',m,'set')};
+const ondeM=e=>!!e.target.closest('#rModelo');
+const rotClick=e=>{const t=e.target,ds=t.dataset,M=ondeM(e),ed=M?editMod:editDia;
+ if(ds.bdel!==undefined)confirmar('Apagar este bloco e as tarefas dele?',()=>ed(d=>d.blocos.splice(+ds.bdel,1)));
+ else if(ds.tdel!==undefined)ed(d=>d.blocos[+ds.bi].tasks.splice(+ds.tdel,1));
+ else if(ds.cor!==undefined)ed(d=>d.blocos[+ds.bi].tasks[+ds.ki].cor=+ds.cor);
+ else if(ds.taddb!==undefined){const i=t.previousElementSibling;if(!i.value.trim())return;const v=i.value.trim();ed(d=>{d.blocos[+ds.taddb].tasks=d.blocos[+ds.taddb].tasks||[];d.blocos[+ds.taddb].tasks.push({id:uid(),nome:v,desc:'',min:30,cor:d.blocos[+ds.taddb].tasks.length%10})})}};
+const rotChange=e=>{const t=e.target,ds=t.dataset,M=ondeM(e),ed=M?editMod:editDia;
+ if(ds.tf){const v=ds.tf==='feito'?t.checked:ds.tf==='min'?+t.value:t.value;ed(d=>d.blocos[+ds.bi].tasks[+ds.ki][ds.tf]=v)}
+ else if(ds.bf){const v=ds.bf==='horas'?+t.value:t.value;ed(d=>d.blocos[+ds.bi][ds.bf]=v)}};
+['#blocos','#mBlocos'].forEach(s=>{$(s).addEventListener('click',rotClick);$(s).addEventListener('change',rotChange);$(s).addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.tadd!==undefined)e.target.nextElementSibling.click()})});
+$('#addB').onclick=()=>editDia(d=>d.blocos.push({id:uid(),inicio:'14:00',horas:2,tasks:[]}));
+$('#mAddB').onclick=()=>editMod(m=>{m.blocos=m.blocos||[];m.blocos.push({id:uid(),inicio:'14:00',horas:2,tasks:[]})});
+$('#resetD').onclick=()=>confirmar('Recomeçar o dia a partir do modelo? As tarefas marcadas de hoje voltam a desmarcadas.',()=>editDia(d=>{d.blocos=clone(modeloBase().blocos||[])}));
+$('#saveM').onclick=()=>confirmar('Salvar os blocos de hoje como a rotina de todo dia?',()=>editMod(m=>{m.blocos=clone(diaAtual().blocos||[]).map(b=>({...b,tasks:(b.tasks||[]).map(k=>({...k,feito:false}))}))}));
+$('#notas').addEventListener('change',e=>editDia(d=>d.notas=e.target.value));
+$('#metaH').addEventListener('change',e=>editMod(m=>m.metaHoras=+e.target.value));
+$('#metaTxt').onclick=()=>modal('<h3>A frase do topo</h3><label for="mt">Rumo a quê?</label><input id="mt" value="'+esc(modeloBase().meta)+'">',()=>{const v=$('#mt').value;editMod(m=>m.meta=v)});
+$('#priorAdd').onclick=()=>{const v=$('#priorIn').value.trim();if(!v)return;$('#priorIn').value='';editDia(d=>{d.prior=d.prior||[];d.prior.push({t:v,feito:false})})};
+$('#priorIn').addEventListener('keydown',e=>{if(e.key==='Enter')$('#priorAdd').click()});
+$('#prior').addEventListener('change',e=>{const i=e.target.dataset.pf;if(i!==undefined)editDia(d=>d.prior[+i].feito=e.target.checked)});
+$('#prior').addEventListener('click',e=>{const i=e.target.dataset.pdel;if(i!==undefined)editDia(d=>d.prior.splice(+i,1))});
+$('#futAdd').onclick=()=>{const v=$('#futIn').value.trim();if(!v)return;const id='f'+Date.now().toString(36);save('futuras/'+id,{t:v,data:$('#futData').value||''},'set');$('#futIn').value='';$('#futData').value=''};
+$('#fut').addEventListener('click',e=>{const t=e.target;if(t.dataset.fdel)del('futuras/'+t.dataset.fdel);else if(t.dataset.fhoje){const f=S.fut.find(x=>x.id===t.dataset.fhoje);editDia(d=>{if(!d.blocos.length)d.blocos.push({id:uid(),inicio:'14:00',horas:2,tasks:[]});d.blocos[0].tasks=d.blocos[0].tasks||[];d.blocos[0].tasks.push({id:uid(),nome:f.t,desc:'',min:30,cor:3})});del('futuras/'+f.id)}});
+const mvDia=n=>{const d=parseYmd(rDate);d.setDate(d.getDate()+n);rDate=ymd(d);undoS=[];redoS=[];R.rotina()};
+$('#dPrev').onclick=()=>mvDia(-1);$('#dNext').onclick=()=>mvDia(1);$('#dHoje').onclick=()=>{rDate=ymd(new Date());R.rotina()};
+$('#undo').onclick=()=>{const p=undoS.pop();if(!p)return toast('Nada para desfazer');redoS.push(clone(diaAtual()));salvaDia(p,false)};
+$('#redo').onclick=()=>{const p=redoS.pop();if(!p)return toast('Nada para refazer');undoS.push(clone(diaAtual()));salvaDia(p,false)};
+$$('.rtabs [data-r]').forEach(b=>b.onclick=()=>{$$('.rtabs [data-r]').forEach(x=>x.classList.toggle('on',x===b));$('#rDia').style.display=b.dataset.r==='dia'?'':'none';$('#rModelo').style.display=b.dataset.r==='modelo'?'':'none'});
+
+/* ===== Agentes ===== */
+R.agentes=()=>{
+ $('#agList').innerHTML=S.agentes.sort((a,b)=>(a.ordem||0)-(b.ordem||0)).map(a=>'<div class="card"><b>'+esc(a.icone)+' '+esc(a.nome)+'</b><div class="small"><span class="dot'+(a.status==='trabalhando'?' w':'')+'"></span>'+esc(a.status||'parado')+(a.atualizado?' · '+esc(a.atualizado):'')+'</div><p class="small" style="margin:6px 0 0">'+esc(a.funcao)+'</p>'+(a.nota?'<p class="small mut" style="margin:4px 0 0">'+esc(a.nota)+'</p>':'')+'</div>').join('')||'<div class="empty">Nenhum agente ainda.</div>';
+ $('#agHow').innerHTML='<p>Cada agente é uma conversa separada do Claude Code neste repositório, com o seu arquivo de regras em <b>agentes/&lt;nome&gt;/CLAUDE.md</b> e só o material de manifestação. Você fala com o <b>Copy (Gerente)</b>, que passa as tarefas aos outros. Cada um grava só na sua parte daqui: o Minerador na Mineração, o Analista no Placar, o Estrategista no Plano do dia, o Ganchos Visuais nos Ganchos visuais. Só o Analista lê os seus números e faz o placar, para ninguém tirar conclusão diferente. O nome de cada gancho minerado é o mesmo da linha "Gancho testado" do Hub de testes.</p><p class="small mut">Cada conversa a mais gasta o seu limite do Claude: abra um agente só quando a tarefa dele chegar.</p>';
+ if(document.activeElement!==$('#plano')){if(!$('#planoD').value)$('#planoD').value=ymd(new Date());$('#plano').value=(S.plano[$('#planoD').value]||{}).texto||''}
+ $('#placar').innerHTML=S.placar.map(p=>'<tr><td>'+esc(p.avatar)+'</td><td>'+esc(p.rede)+'</td><td>'+esc(p.videos)+'</td><td>'+esc(p.views)+'</td><td>'+esc(p.coment)+'</td><td>'+esc(p.resumo)+'</td></tr>').join('')||'<tr><td colspan="6">O Analista preenche quando houver números.</td></tr>';
+ const ml=S.minera.filter(m=>(!mFil||m.voto===mFil)&&(!mQ||JSON.stringify(m).toLowerCase().includes(mQ))).sort((a,b)=>String(b.data).localeCompare(String(a.data))||String(a.id).localeCompare(String(b.id)));
+ $('#minera').innerHTML=ml.map(m=>'<div class="card"><h3>'+esc(m.nome||m.id)+'</h3><div class="small mut">'+esc(m.perfil)+' · '+esc(m.idioma)+' · '+esc(m.views)+' · '+esc(m.postado)+'</div><p class="small" style="margin:6px 0">'+esc(m.metricas)+'</p><div class="blk"><b>Gancho falado:</b>'+esc(m.gancho_falado)+'</div><div class="blk"><b>Gancho visual:</b>'+esc(m.gancho_visual)+'</div><p class="small"><b>Por que funcionou:</b> '+esc(m.porque)+'</p><div>'+(m.etiquetas||[]).map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'</div>'+(m.links||[]).filter(u=>/^https:\/\//.test(u)).map(u=>'<a href="'+esc(u)+'" target="_blank" rel="noopener" class="small">'+esc(u.replace('https://www.instagram.com/',''))+'</a> ').join('')+'<div class="vote">'+[['sim','Sim'],['nao','Não'],['testando','Testando']].map(([k,l])=>'<button data-mv="'+k+'" data-mid="'+esc(m.id)+'" class="'+(m.voto===k?'on':'')+'">'+l+'</button>').join('')+'</div></div>').join('')||'<div class="empty">Nada minerado com esse filtro.</div>';
+ $('#gvis').innerHTML=S.gv.map(g=>'<div class="card"><h3>'+esc(g.nome)+'</h3><p class="small">'+esc(g.descricao)+'</p><div class="small mut">Origem: '+esc(g.origem)+'</div><div>'+(g.etiquetas||[]).map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'</div><label class="small">Status <select data-gv="'+esc(g.id)+'">'+['ideia','testando','aprovado','reprovado'].map(s=>'<option'+(g.status===s?' selected':'')+'>'+s+'</option>').join('')+'</select></label>'+(g.resultados?'<p class="small"><b>Resultados:</b> '+esc(g.resultados)+'</p>':'')+'</div>').join('')||'<div class="empty">Nenhum gancho visual ainda.</div>';
+ $('#recados').innerHTML=[...S.recados].sort((a,b)=>String(b.data).localeCompare(String(a.data))).map(r=>'<div class="li"><input type="checkbox" '+(r.feito?'checked':'')+' data-rf="'+esc(r.id)+'" aria-label="Feito"><span><b>'+esc(r.de)+' → '+esc(r.para)+'</b> <span class="small mut">'+esc(r.data)+'</span><br>'+esc(r.texto)+'</span></div>').join('')||'<p class="small mut">Nenhum recado.</p>';
+};
+$('#minera').addEventListener('click',e=>{const b=e.target.closest('[data-mv]');if(!b)return;const m=S.minera.find(x=>x.id===b.dataset.mid);save('mineracao/'+b.dataset.mid,{voto:m.voto===b.dataset.mv?'':b.dataset.mv})});
+$('#mf').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;mFil=b.dataset.m;$$('#mf button').forEach(x=>x.classList.toggle('on',x===b));R.agentes()});
+$('#mq').addEventListener('input',e=>{mQ=e.target.value.trim().toLowerCase();R.agentes()});
+$('#gvis').addEventListener('change',e=>{const id=e.target.dataset.gv;if(id)save('ganchos_visuais/'+id,{status:e.target.value})});
+$('#planoD').addEventListener('change',()=>{$('#plano').value=(S.plano[$('#planoD').value]||{}).texto||''});
+$('#plano').addEventListener('change',e=>save('plano/'+$('#planoD').value,{texto:e.target.value},'set'));
+$('#recAdd').onclick=()=>{const t=$('#recTxt').value.trim();if(!t)return;const n=new Date();save('recados/r'+Date.now().toString(36),{de:$('#recDe').value||'Guilherme',para:$('#recPara').value||'Copy (Gerente)',texto:t,data:ymd(n)+' '+pad(n.getHours())+':'+pad(n.getMinutes()),feito:false},'set');$('#recTxt').value=''};
+$('#recados').addEventListener('change',e=>{const id=e.target.dataset.rf;if(id)save('recados/'+id,{feito:e.target.checked})});
+
+/* ===== Dados ===== */
+const list=snap=>snap.docs.map(d=>({id:d.id,...d.data()}));
+const all=()=>['testes','copies','ganchos','rotina','guia','funil','agentes'].forEach(draw);
+const start=async()=>{
+ const v=location.hash.slice(1);if(v&&$('#v-'+v))showV(v);
+ all();
+ db=await claude.use('db').catch(()=>null);
+ if(!db){$('#saved').textContent='sem conexão com o banco: entre na sua conta do Claude';return}
+ let ok=false;const tm=setTimeout(()=>{if(!ok)$('#saved').textContent='o banco ainda não respondeu'},10000);
+ const sub=(col,fn,views)=>db.collection(col).onSnapshot(s=>{fn(s);if(!s.metadata.fromCache){ok=true;clearTimeout(tm);$('#saved').textContent='salvo na sua conta do Claude ✓'}views.forEach(draw)},e=>{clearTimeout(tm);$('#saved').textContent='erro no banco: '+e.code});
+ sub('dias',s=>S.dias=list(s),['testes']);
+ sub('copies',s=>S.copies=list(s),['testes']);
+ sub('refs',s=>S.refs=list(s),['copies','ganchos']);
+ sub('fatias',s=>{S.fatias={};list(s).forEach(f=>S.fatias[f.id]=f)},['guia']);
+ sub('mineracao',s=>S.minera=list(s),['agentes']);
+ sub('ganchos_visuais',s=>S.gv=list(s),['agentes']);
+ sub('agentes',s=>S.agentes=list(s),['agentes']);
+ sub('placar',s=>S.placar=list(s),['agentes']);
+ sub('recados',s=>S.recados=list(s),['agentes']);
+ sub('plano',s=>{S.plano={};list(s).forEach(p=>S.plano[p.id]=p)},['agentes']);
+ sub('futuras',s=>S.fut=list(s),['rotina']);
+ sub('rotina_dias',s=>{S.rd={};list(s).forEach(d=>S.rd[d.id]=d)},['rotina']);
+ db.doc('rotina/modelo').onSnapshot(s=>{S.modelo=s.exists?s.data():null;draw('rotina')},()=>{});
+};
+start();
+}
+</script>
+</body>
+</html>
