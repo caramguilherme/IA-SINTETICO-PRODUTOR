@@ -8372,3 +8372,20 @@ mano nao sei dizer
 tranquilo mano
 e a copy, vc roda a mesma em todas as paginas ou cada uma tem a sua?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h40; Raissa Cedro, a continuação, colada pelo aluno; o novo são as linhas 19 a 22, de 16/12 17h02 a 17h21)
+```
+19. Guilherme [MVM],  — 17:02
+boa, entao o segredo ta mais no horario do que na copy, ja que todo mundo posta a mesma
+20. e esse viral vc acha como? fica de olho em alguns perfis ou pelo explorar mesmo?
+21. Raissa Cedro — 17:21
+Peguei dos mais viralizados mesmo rs
+22. Todo mundo copia mesmo
+```
+- **O que fica:** a mineração dela é pegar "dos mais viralizados" ("todo mundo copia mesmo"); não disse como acha.
+- **Os 10 assuntos (o 2j):** respondidos a Índia, o aquecimento, a copy e a mineração (vago). Cabe 1: as datas na copy (o 10), que ninguém respondeu.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+kkkk verdade, todo mundo copia
+e qnd o viral tem data na fala (tipo "if you see this on december 15th"), vc troca pra data do dia que vai postar?
+```
