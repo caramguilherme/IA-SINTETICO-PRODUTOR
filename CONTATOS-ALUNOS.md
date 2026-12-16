@@ -8353,3 +8353,22 @@ boa, beneficio no lugar de promessa ainda deixa o video menos com cara de golpe 
 aproveitando, uma duvida de aquecimento: qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
 e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h35; Herick, a continuação, colada pelo aluno; o novo são as linhas 11 a 16, de 16/12 17h10 e 17h11)
+```
+11. Guilherme [MVM],  — 17:10
+valeu irmão
+12. aqui minha unica venda saiu do link no comentario fixado da pagina
+13. nas suas paginas o clique vem mais do comentario fixado, do story da pagina ou de dm?
+14. Herick [MVM],  — 17:11
+mano nao sei dizer
+15. nao tenho traqueado
+16. mas so uso story e dm mesmo
+```
+- **O que fica (relato de 1 pessoa, regra 1.9):** não rastreia de onde vem o clique; **usa só o story e a DM**, sem o link no comentário.
+- **O 2l:** volta a da copy (a mesma em todas as Páginas?, de 12/12 21h32, sem resposta). A da Página nova (no mesmo perfil?) fica para a próxima.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l):**
+```
+tranquilo mano
+e a copy, vc roda a mesma em todas as paginas ou cada uma tem a sua?
+```
