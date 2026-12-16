@@ -8404,7 +8404,7 @@ Oiiii, que leeeegal feliz por você :pray_tone1::pray_tone1::pray_tone1::hearts:
   1. **As vendas:** "tá saindo vendinha agora", **umas 3 por dia**, às vezes menos, às vezes 5; por isso está **subindo uma 2ª conta**.
   2. **O aquecimento da conta nova (2 dias até agora, pouca view):** **vídeos com texto na tela**, as copies feitas pelo Claude **com um fundo americano**, "para a pessoa se identificar e já direcionar para o público certo"; a 1ª etapa é entrar e curtir; entra nas 2 contas para interagir, e **com a proxy o algoritmo entrega contas para modelar e copiar**.
   3. **A copy:** "eu mais copio do que modelo"; faz uma ou outra dela, mas a maioria é cópia.
-- **Para a Nora:** o fundo americano no vídeo de aquecimento (a bandeira, a cena dos EUA) é o C3 da `FILA` contra a Índia; e o feed aquecido como fonte de contas para minerar.
+- **Para a Nora:** ~~o fundo americano… é o C3 da `FILA`~~ (**erro meu, corrigido em 16/12 ~17h45; o aluno: "a gente ja fez video com bandeira dos eua no fundo, com quadro, com broche, pq ta nos testes?"**): a bandeira dos EUA já é a regra 8.3, em toda cena; o C3 é outra coisa, as bandeiras da Austrália e do Reino Unido junto da dos EUA (o João Chubs), ainda não testado. O que é da Mary: o vídeo de aquecimento com texto na tela por cima de um fundo americano; e o feed aquecido como fonte de contas para minerar.
 - **Sugerido (passou no `conferir_volta.py`, com o `--manter`: em 31/10 eram 2 por dia, antes de vender):**
 ```
 kkkk relaxa com as crianças
