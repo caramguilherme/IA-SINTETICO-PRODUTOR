@@ -7390,3 +7390,29 @@ Eu usei muito ganchos com fogo sal queimando
 kkkk boa, fogo com sal prende o olho mesmo
 vou testar aqui, valeu eduarda!
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~01h50; Wendell Vieira, a conversa desde 11/12 17h44, colada pelo aluno; o novo são as linhas 20 a 24, de 15/12 17h47)
+```
+16. Guilherme [MVM],  — 14/12/2026 10:47
+entendi mano, entao o perfil aguenta e quem cai é a pagina
+17. pensei que o perfil caia tb
+18. em media uma pagina tua dura quantos dias ate cair? ela ja vende antes disso?
+19. e no face o clique vem de onde, link no comentario, story da pagina ou dm automatica?
+20. Wendell Vieira — Ontem às 17:47
+Mals a demora
+21. O perfil cai sim
+22. Inclusive aqui tá complicado to começando a focar mais no insta agr
+23.  [MVM], 
+Wendell Vieira — Ontem às 17:47
+Geralmente stories apenas
+24. Dm eu n to usando mais não
+```
+- **Enviado (14/12 10h47):** a volta sugerida de 14/12 ~10h45, igual.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o perfil cai também** (corrige o "perfil dificilmente cai" de 14/12 01h25), e por isso ele está indo para o Insta; **no Face, o clique dele vem "geralmente" do story da Página**, e ele **parou com a DM automática**. A pergunta de quanto uma Página dura e se vende antes de cair ficou sem resposta (não repetir).
+- **Para a Nora:** o contrário do que temos: o clique da Nora no Face vem do comentário fixado (a única venda; o Thales, 15/12, igual), e o story da Página tem de 2 a 8 views (`METRICAS-NORA-LEIA.md`, 13/12 ~05h). Na `FILA`, o W1 (espera o ok). A DM automática: o Maycon diz que converte muito; o Wendell parou; segue "depois" (a decisão de 08/12).
+- **Sugerido (uma mensagem só; conta como enviada; passou no `conferir_volta.py`):**
+```
+entendi mano, entao cai os dois, e o insta ta mais tranquilo
+aqui o story da pagina quase nao tem view, por isso o meu clique vem do link no comentario fixado
+o teu story no face vai com oq? so o adesivo do link com uma frase, ou um print do video junto?
+```
