@@ -7720,3 +7720,11 @@ pelas contas do gustavo, uma conta gratis do muse da uns 3 videos de 30 e poucos
 entao pra fazer varios por dia tem que ter varias contas do muse, cada uma com um gmail novo
 pela aula parece complicado, mas configurando uma vez depois é so colar o roteiro e esperar
 ```
+
+## PERGUNTAS DO PROCESSO PARA DESTRAVAR (16/12/2026 ~12h55; o aluno: "mandei msg pra mais alguns contatos que eu ja havia conversado antes, pra perguntar do aquecimento e as duas duvidas. quando eu for mandar a conversa pra vc, vc olha no historico nosso tudo que foi falado com essa pessoa, passa pela regra/trava pra nao repetir pergunta e assunto, e ai vamos tentar tirar mais algumas duvidas do nosso processo pra destravar e começar a ter resultado")
+Como usar: em cada conversa colada, primeiro o `conferir_volta.py` (a conversa inteira salva com a pessoa; o 2f, o 2g e o 2h); depois, no máximo 2 perguntas desta lista, só as que cabem no que a pessoa contou e que ela nunca respondeu. Riscar o item quando 3 ou mais pessoas responderem.
+1. **O aquecimento (as 2 dúvidas do aluno, em curso):** fez as 72 h sem foto e sem bio? Usa a conta antes e depois de postar? Respostas até aqui: o Thales (sim, ~4 dias, ~30 min; interage antes de postar) e o BH Scale (~2 dias; acha indiferente; "postagem já deve agregar"). O resumo no `MATERIAIS-PROTOCOLO-AQUECIMENTO/LEIA.md`.
+2. **A conta presa entre 100 e 200 views** (a zona cinza do protocolo; o Insta da Nora vive nela): quanto tempo insistem antes de trocar a conta ou a avatar, e o que mudou quando saiu da faixa.
+3. **O hook prende e o corpo não segura** (o Thales, 100% aos 3 s e o corpo caindo): o que mudam primeiro, o corpo inteiro ou só o começo dele?
+4. **O dinheiro na copy do Face** (o Maycon, 16/12: um aluno perdeu a operação inteira): tiram o dinheiro da fala e da imagem no Face? A entrega ou as vendas mudaram depois?
+5. **O CTA para o comentário fixado × para o story** (o Marcus testa a partir de 16/12; o Thales e a venda da Nora vieram do fixado; o Wendell, do story): de onde vem o clique de cada um no Face e no Insta.
