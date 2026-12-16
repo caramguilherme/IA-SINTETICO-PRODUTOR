@@ -8389,3 +8389,26 @@ Peguei dos mais viralizados mesmo rs
 kkkk verdade, todo mundo copia
 e qnd o viral tem data na fala (tipo "if you see this on december 15th"), vc troca pra data do dia que vai postar?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h45; Mary, a resposta à volta de ~17h25, colada pelo aluno com a transcrição do áudio de 1:30)
+```
+7. Mary — 17:23
+Oiiii, que leeeegal feliz por você :pray_tone1::pray_tone1::pray_tone1::hearts::hearts::hearts:
+8. Que bom que deu certooo
+9. 
+10. Desculpa a gritaria das crianças no fundo rs
+[áudio de 1:30, transcrito pelo aluno:] Guilherme, então, aquecimento, na verdade eu tô começando agora minha segunda batalha. Eu tava acomodada com a minha, sabe? Porque tá saindo bendinha agora. Mas comecei agora, recentemente, tá? Tô saindo umas 3 por dia, assim. Aí tem dia que sai menos, tem dia que sai umas 5. Por isso que eu vou começar a fazer com outra. Mas tô no fase de aquecimento agora também. Ainda pra mim, eu não fui porque eu tava acomodada, né? Então pra mim também é uma novidade. Mas faz com texto na tela. Aquecimento, porque aí manda tuas cópias lá pro Claude e fala pra ele fazer, sabe, no fundo, ou colocar fundo americano, para a pessoa se identificar e já direcionar direto para o público certo. Eu ainda não consegui pegar muita visualização. Faz 2 dias que eu estou aquecendo, né? E é isso. A primeira etapa, né, de aquecimento é entrar, ficar curtindo. Mas eu entro nela assim, tá? Tanto na outra que eu tenho, como nessa. Que eu já tinha, né? Como nessa que eu estou aquecendo. Porque é necessário a gente ter, né, uma interação ali, até porque, como a gente tem a proxy, a gente consegue ver mais contas e principalmente o algoritmo já entrega pra gente, né, algumas contas pra gente modelar, pra gente copiar, né, porque eu mais copio do que modelo, a verdade é essa. A hora que eu estiver entendendo 100% mesmo, entender sobre cópia, aí eu vou fazer as minhas, mas por enquanto eu vou ficar nessa. Brinco ainda com umas cópias, faço umas ou outras, mas a maioria eu copio sim.
+```
+- **Enviado:** a volta de ~17h25, com a pergunta das vendas (o aluno).
+- **O que fica (relato de 1 pessoa, regra 1.9):**
+  1. **As vendas:** "tá saindo vendinha agora", **umas 3 por dia**, às vezes menos, às vezes 5; por isso está **subindo uma 2ª conta**.
+  2. **O aquecimento da conta nova (2 dias até agora, pouca view):** **vídeos com texto na tela**, as copies feitas pelo Claude **com um fundo americano**, "para a pessoa se identificar e já direcionar para o público certo"; a 1ª etapa é entrar e curtir; entra nas 2 contas para interagir, e **com a proxy o algoritmo entrega contas para modelar e copiar**.
+  3. **A copy:** "eu mais copio do que modelo"; faz uma ou outra dela, mas a maioria é cópia.
+- **Para a Nora:** o fundo americano no vídeo de aquecimento (a bandeira, a cena dos EUA) é o C3 da `FILA` contra a Índia; e o feed aquecido como fonte de contas para minerar.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter`: em 31/10 eram 2 por dia, antes de vender):**
+```
+kkkk relaxa com as crianças
+3 por dia, e dia de 5, que foda mary, merecido demais
+essa do fundo americano no aquecimento eu vou testar
+nessa conta que ta vendendo, quantos videos por dia vc posta e é no insta ou no face?
+```
