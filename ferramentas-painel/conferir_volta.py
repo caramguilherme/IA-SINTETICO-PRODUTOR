@@ -123,14 +123,14 @@ def main():
     # FAZEM" do COMUNIDADE. O marcador diz quantas entradas RECEBIDO já passaram; se o CONTATOS tem mais, trava, até eu
     # atualizar o quadro e rodar com --quadro-em-dia "<o que entrou no quadro, ou 'nada novo'>", que sobe o marcador.
     cont = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
-    recebidas = [l for l in cont.split('\n') if l.startswith('## ') and 'RECEBIDO' in l]
+    recebidas = [l for l in cont.split('\n') if l.startswith('## ') and re.search(r'RECEBIDO|SUGERIDO|ENVIADO', l)]  # toda entrada de conversa (16/12: a do vitórias entrou como SUGERIDO e escapou)
     cpath = os.path.join(RAIZ, 'COMUNIDADE-E-ESTRATEGIA.md')
     com = open(cpath, encoding='utf-8').read()
-    m = re.search(r'Quadro em dia com o CONTATOS: (\d+) entradas RECEBIDO', com)
+    m = re.search(r'Quadro em dia com o CONTATOS: (\d+) entradas', com)
     feitas = int(m.group(1)) if m else 0
     if '--quadro-em-dia' in a:
         motivo = a[a.index('--quadro-em-dia') + 1]
-        novo = f'Quadro em dia com o CONTATOS: {len(recebidas)} entradas RECEBIDO'
+        novo = f'Quadro em dia com o CONTATOS: {len(recebidas)} entradas'
         com = com.replace(m.group(0), novo) if m else com + f'\n- **{novo}** (o marcador do `conferir_volta.py`).\n'
         open(cpath, 'w', encoding='utf-8').write(com)
         print(f'\nquadro vivo: marcador de {feitas} para {len(recebidas)} ({motivo})')
