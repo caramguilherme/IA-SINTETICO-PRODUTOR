@@ -7449,3 +7449,47 @@ processador intel antigo
 kkkk o meu tb é fraco, vamos sofrer juntos
 boa, sucesso com a conta da risely!
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~01h50; Marcus, a continuação, colada pelo aluno; o novo são as linhas 14 a 31, de 15/12 23h12)
+```
+10. Guilherme [MVM],  — Ontem às 16:07
+boa mano
+11. o meu é baixo, nos de venda fica entre 5 e 10s, e uns 30 a 50% passam dos 3s
+12. e o seu, quanto ta?
+13. Guilherme [MVM],  — Ontem às 16:08
+interessante 3 por dia dar bom mais que 4 por dia
+14. Marcus [MVM],  — Ontem às 23:12
+fala meu bom
+15. entao
+16. em media entre 15 a 30s
+17. o melhor q consegui até agora foi 40s
+18. To testando umas paradas diferentes essa semana
+19. tipo fazer o CTA logo nos primeiros 15 segundos
+20. onde a maioria da galera ta saindo
+21. e tipo
+22. as minhas 2 vendas, sairam do comentario fixado
+23. entao amanha vou testar em vez de fazer CTA pros stories, falar do comentario fixado
+24. Nao só as vendas, como a maioria dos clicks pro funil, vem tudo do comentario fixado
+25. dps ve essa conta... maluco começou ela ontem
+26. https://www.facebook.com/alice.monroe.301945
+27. tem uns cara q é mt abençoado
+28. Perguntei ontem na call... To tendo mt views mas n sai venda, ai o maluco fala, melhora sua copy kkkk mas caralhos todo mundo usa a mesma copy
+29. tem alguma coisa q a gente n ta fazendo mano
+30. e ta invisivel pra gente
+31. sem brava
+```
+- **Enviado (15/12 16h07 e 16h08):** a volta sugerida de ~16h08 (o tempo médio da Nora e a pergunta do dele) e a linha do aluno sobre os 3 por dia.
+- **O que fica (relato de 1 pessoa, regra 1.9):**
+  1. **O tempo médio dele: 15 a 30 s** (o melhor, 40 s); o da Nora nos de venda, 5 a 10 s.
+  2. **Testando esta semana o CTA nos primeiros 15 s**, onde a maioria sai (o mesmo do K3 do Kobata, o CTA mais cedo).
+  3. **As 2 vendas e a maioria dos cliques vêm do comentário fixado**, não do story; vai testar o CTA falado mandando para o comentário fixado no lugar do story. É o 3º relato (o Thales, 15/12; a Nora, 25/11) e o contrário do Wendell (o story da Página, 15/12). Entrou na `FILA` como fonte do item do CTA falado no Face (o R83, 22/11).
+  4. Na call, ouviu "melhora sua copy", e ele usa a mesma copy de todo mundo; acha que falta algo "invisível".
+  5. **A conta alice.monroe.301945** (Facebook, começou em 14/12, segundo ele "abençoada"): o link do Face só abre logado; daqui não abre. O aluno pode ver e, se servir, entra na mineração.
+- **Sugerido (uma mensagem só; conta como enviada; passou no `conferir_volta.py`, a pergunta do fixado mantida: o alerta era das palavras soltas de outra conversa, a dos funis):**
+```
+fala mano
+15 a 30s ta bem acima do meu, tua copy segura sim
+aqui tb, minha unica venda saiu do comentario fixado no face
+me conta depois como foi o teste do cta falando do fixado
+no fixado vc escreve uma frase junto do link ou vai so o link?
+```
