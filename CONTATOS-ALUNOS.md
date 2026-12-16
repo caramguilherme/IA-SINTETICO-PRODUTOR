@@ -7816,3 +7816,31 @@ e nem precisa assinar o claude: da pra usar o antigravity, que é do google, so 
 eu uso o antigravity como principal aqui, pra nao gastar meu limite do claude
 se quiser, deixa os 2 ligados, ai quando o limite de um acaba ele passa pro outro sozinho
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~15h05; Kaike de Lima, a conversa inteira desde 03/11, colada pelo aluno; o novo são as linhas 43 a 51, de 16/12 13h01 a 14h55)
+```
+43. Guilherme [MVM],  — 13:01
+opa irmão, blz?
+44. uma duvida se não for atrapalhar vc
+45. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+46. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+47. Kaike de Lima
+ — 14:53
+fala mano
+48. na verdade eu passo mais dias rolando a tela
+49. minha esteira de aquecimento faço de 15 dias
+50. por segurança
+51.  [MVM], 
+Kaike de Lima
+ — 14:55
+agora que eu tomei apavoro do insta kkk to aquecendo 10 minutos depois de postar
+```
+- **O que já estava salvo:** de 03/11 a 17/11 (os pré-hooks do nicho, com a avatar fazendo algo com objetos; replicar o pré-hook que dá certo até saturar). **Ficou sem resposta** a de 17/11 ("insiste na conta ou abre outra?", o assunto 2): não repetir agora.
+- **O que fica (relato de 1 pessoa, regra 1.9; 349 vendas em outubro):** o aquecimento dele é **uma esteira de 15 dias** rolando a tela, "por segurança" (bem mais que as 72 h do protocolo); **depois de tomar um "apavoro do Insta"**, passou a ficar **10 min na conta depois de postar**.
+- **Os 10 assuntos (o 2j):** com ele, só o gancho (os pré-hooks) e o aquecimento; nada da mineração, da copy, do clique, da legenda e das datas. Nesta volta, o que cabe no que ele contou: o GeeLark automático (a 3ª pergunta do aquecimento) e o que foi o "apavoro" (a perda de conta).
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` no alerta de palavras soltas):**
+```
+15 dias, caraca, ai a conta entra bem mais confiavel ne
+esse aquecimento vc faz na mão ou usa o automatico do geelark?
+e esse apavoro do insta foi o que, restrição, queda de views ou pediu verificação?
+```

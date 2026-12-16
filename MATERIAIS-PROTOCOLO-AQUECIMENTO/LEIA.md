@@ -21,3 +21,4 @@ O aluno colou o texto inteiro do documento "Mind • Values • Money / Protocol
 ## As respostas dos alunos às 2 dúvidas (o detalhe no `CONTATOS`)
 - **Thales Cruz (16/12 12h33):** seguiu o protocolo, uns 4 dias de aquecimento, rolando o feed ~30 min; antes de postar, interage, assiste e curte alguns vídeos, e posta.
 - **BH Scale (16/12 12h36):** ~2 dias rolando o feed, curtindo e comentando; hoje às vezes rola o feed, mas acha "indiferente": "Postagem já deve agregar muito na conta".
+- **Kaike de Lima (16/12 14h53 e 14h55):** uma esteira de aquecimento de 15 dias rolando a tela, "por segurança"; depois de um "apavoro do Insta", fica 10 min na conta depois de postar.
