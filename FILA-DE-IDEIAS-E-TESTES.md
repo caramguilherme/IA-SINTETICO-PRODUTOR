@@ -930,6 +930,7 @@
 - **LP5 (formato):** a mini-novela do freio (a Debbie Miller, 56, ou a própria Elena), começando no meio do conflito.
 
 ### T1: o hook da tesoura no copo de sal na frente da Família no céu (16/12/2026; o Thales Cruz, DM de 15/12 23h18; espera o ok)
+- **O resultado do Thales (16/12 12h31):** 1 mil e pouco de views, sem decolar, mas **100% de retenção aos 3 s**, a maior dos vídeos dele; o que não segurou foi o corpo dele (outra copy). O hook prende; falta o corpo que segura, e a Família no céu é a que mais se repete nas minerações.
 - O Thales postou na Página dele o hook da tesoura no copo de sal ("bem viral essa semana") e fez 300 views, com comentários e curtidas, em 10 min. É o gancho do m13 de 14/12 (@iamlinda.bennett, 451 mil), que o nora99 tirou (a decisão 1B, 13/12). O teste: o nora da Família no céu com o hook da tesoura curto (o mudo do nora92 perdeu gente em 6,9 s; o K1, até ~3 s), contra o nora100 sem hook. Espera o número de 24 h do Thales e o ok. Fonte: `CONTATOS-ALUNOS.md`, 16/12 ~01h40.
 - **T2 (16/12/2026; a Eduarda Kelly, DM de 15/12 17h59):** o hook visual do **sal queimando no fogo**, sem fala, com um texto de curiosidade na tela; ela usou "muito" e os cliques no story vieram todo dia depois que melhorou os hooks. Junto do T1, para testar curto (até ~3 s) na frente da copy do dia. Fonte: `CONTATOS-ALUNOS.md`, 16/12 ~01h45.
 

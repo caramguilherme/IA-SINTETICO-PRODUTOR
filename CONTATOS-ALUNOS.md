@@ -7632,3 +7632,28 @@ e vc, ja ta usando?
 aproveitando, uma duvida de aquecimento: nas contas novas que vc subiu, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
 e qnd posta, vc fica uns minutos nos reels antes e depois, ou so entra, posta e sai?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~12h45; Thales Cruz, a continuação, colada pelo aluno; o novo são as linhas 11 e 12, de 16/12 12h31 e 12h33)
+```
+9. Guilherme [MVM],  — 12:26
+outra coisa, quando vc subiu essa conta de manifestação, antes dos 8 de aquecimento vc fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+10. e hj, vc usa a conta um pouco antes e depois de postar (tipo 5 a 10 min nos reels) ou so entra, posta e sai?
+11. Thales Cruz [MVM],  — 12:31
+E ai irmão, video que postei 1k e pouco de views, teve alguns comentários mas não decolou. Mas o fator positivo foi o hook, analisei as métricas do video e tive uma retenção de 100% nos 3s, foi o hook q mais teve retenção dos meus videos. Oq não segurou foi o meu body mesmo.
+12.  [MVM], 
+Thales Cruz [MVM],  — 12:33
+Isso, segui o protocolo, acho q até fiz 4 dia de aquecimento, tipo escrolava mesmo, papo de meia hora. Antes de postar dou uma interagida, assisto, curto alguns videos e post
+```
+- **Enviado:** a volta de 16/12 01h38 (a sugerida de ~01h40) e as 2 dúvidas do aquecimento (12h26).
+- **O que fica (relato de 1 pessoa, regra 1.9):**
+  1. **O hook da tesoura no copo de sal:** o vídeo fez 1 mil e pouco de views, sem decolar, mas **100% de retenção aos 3 s**, a maior dos vídeos dele; o que não segurou foi o corpo dele (não a Família no céu). Ficou sem resposta se o hook era mudo (não repetir).
+  2. **O aquecimento:** seguiu o protocolo, uns 4 dias, rolando o feed ~30 min por dia.
+  3. **Antes de postar:** interage, assiste e curte alguns vídeos, e posta.
+- **Para a Nora:** o T1 da `FILA` (o hook da tesoura na frente da Família no céu) ganha o número: 100% aos 3 s com outro corpo. As 2 dúvidas do aquecimento, a 1ª resposta: sim ao protocolo (mais de 3 dias) e o uso antes de postar.
+- **Sugerido (sem pergunta: ele respondeu tudo; passou no `conferir_volta.py`):**
+```
+100% nos 3s é absurdo, entao o hook da tesoura prende mesmo
+vou testar ele na frente da familia no ceu, que é a copy que mais ta rodando nas minhas minerações
+e valeu pelo aquecimento, 4 dias rolando meia hora e interagindo antes de postar, anotado
+tmj irmão
+```
