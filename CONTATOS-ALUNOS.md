@@ -7735,3 +7735,43 @@ Como usar: em cada conversa colada, primeiro o `conferir_volta.py` (a conversa i
 8. **O story** (o que vai nele e quantos por dia). **Já sabemos:** o gustavintrem, 1 por dia, com o despertador para renovar e o texto do adesivo próprio ("ver minha mensagem"); o Wendell, uma imagem com uma copy simples e o link; o Marcus, ~200 pessoas, 20 cliques, 2 checkouts por dia. **Falta:** se a foto do story muda todo dia; se o texto acompanha a copy do vídeo do dia.
 9. **A legenda e as hashtags:** quase ninguém respondeu (só o C2 da `FILA`, do João Chubs, contra a Índia). **Falta:** o que vai na legenda do vídeo de venda e se ela muda a entrega.
 10. **As datas na copy** (a escassez com o dia; a Família no céu tem 2): quem usa, se trocam todo dia, e se vídeo com data velha para de entregar.
+
+## SUGERIDO (16/12/2026 ~14h15; o #vitórias-dólar de 14/12 11h17 a 16/12 13h56, colado pelo aluno: "tem alguns alunos pra gente chamar, com resultados no canal vitorias"; o texto em `HISTORICO-DISCORD/vitorias-dolar_colado_16-12.md`)
+- **Os resultados:** o Khalil, 4 vendas e US$ 734 com a recorrência (315 do front; 14/12); o Sergay Popov, a 1ª venda (14/12); o Daniel Passos, a 1ª (14/12); a **Raissa Cedro**, a 1ª, depois de um viral com **90% da Índia**, que ela recuperou com as dicas do Felps (e subiu mais contas; 15/12 02h28); o **Diego Lima**, **5 vendas com 17 checkouts** (15/12; agradece ao Gustavo, ao Baran e ao Caio); o Chefinho, a 1ª, pelo jeito (15/12 21h16); o **Davi Pitzr**, o recorde de **US$ 1 mil no dia** (16/12 08h37). Uma pessoa sem nome (a linha 29) perdeu o Insta e o Face de quase 20 anos no fim de semana.
+- **No canal (a regra 2e: só os parabéns, sem pergunta):**
+```
+parabéns raissa!! virar o jogo depois da india é brabo demais
+parabéns diego!! 5 vendas com 17 checkout, absurdo
+parabéns davi!! 1k no dia, referencia
+```
+- **As DMs (passaram no `conferir_volta.py`; os alertas da Raissa e do Khalil eram a saudação, com o `--manter`; a pergunta do Diego "insta, face ou os 2" saiu: em 30/11 ele já perguntou das variações para as 2 redes, então roda nas 2):**
+  - **Raissa Cedro (a Índia é o problema do Insta da Nora; a 1ª DM):**
+```
+oi raissa, td bem? sou o guilherme do mvm
+parabéns pela primeira venda!! vi seu post no vitorias
+aqui to na mesma luta com a india, meu insta vive com metade das views de la
+o que o felps te falou pra tentar que fez a conta voltar a entregar pros eua?
+e as contas novas que vc subiu, fez os 3 dias só rolando o feed, sem foto e sem bio, ou ja foi postando?
+```
+  - **Diego Lima (a 1ª DM; antes, só as respostas públicas de 24/11 e 01/12):**
+```
+fala diego, td bem? sou o guilherme do mvm
+parabéns pelas 5 vendas!! 17 checkout pra 5 venda é absurdo
+o que mudou nos ultimos videos pra destravar? a copy vc pegou de algum viral ou criou a sua?
+e qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, ou ja vai postando?
+```
+  - **Khalil (falamos em 18 e 19/11, os 1ºs cliques):**
+```
+fala khalil, td bem? parabéns pelas 4 vendas, e a recorrencia ja entrando!!
+lembro de vc la em novembro com os primeiros cliques, que evolução
+o que mais mudou de la pra ca pra começar a vender? a copy, o gancho ou o volume?
+```
+  - **Davi Pitzr (a 1ª conversa):**
+```
+fala davi, td bem? sou o guilherme do mvm
+parabéns pelos 1k no dia!! referencia demais
+to começando a escalar aqui e queria entender teu processo
+quantas contas vc roda hj e quantos videos por dia em cada?
+e a copy, vc pega de viral que minerou ou cria a sua?
+```
+- **Sem DM agora:** o Sergay, o Daniel e o Chefinho (a 1ª venda, só os parabéns se o aluno quiser).
