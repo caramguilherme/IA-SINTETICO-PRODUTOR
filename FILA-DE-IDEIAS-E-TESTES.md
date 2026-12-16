@@ -949,3 +949,8 @@
 ### I2: o post das 16h às 16h15 exatas, contra a Índia (16/12/2026; a Raissa Cedro, DM de 16/12 14h28, pela dica do Felps; espera o ok)
 - **O relato:** o vídeo dela passou de 100 mil com 90% da Índia; o Felps mandou postar às 16h15 exato (madrugada na Índia); ~3 dias nesse horário e a conta voltou a entregar nos EUA; outro post ~2 h depois.
 - **Na Nora:** o vídeo das 16h do plano de 4 por dia vai às 16h15 por ~3 dias; a medida é a % dos EUA e da Índia no Insta, contra o aq09 (18h08, 39% Índia) e a madrugada (00h20 a 02h40, 24 a 54% EUA).
+
+### H1: o hook mudo do viral copiado quadro a quadro (16/12/2026; o th, na call com o aluno, pelo jeito do BH Scale; espera o ok)
+- **O jeito:** no vídeo da mineração com o hook mudo (3 ou 4 cortes antes da fala), um print de cada corte; no Flow, cada print + o blueprint da avatar (a `MATERIAIS-NORA-V5/nora-v5-blueprint.png`), pela skill `prompt-nano-banana`; um clipe de cada imagem; a montagem e os sons do original na edição (a 12.4b).
+- **O que eu faço:** os prints de cada corte saem do vídeo baixado pelos cortes de cena e o começo da fala (o `analisar_audio.py` já acha os 2); o prompt de cada imagem pela skill; a montagem com os mesmos tempos e os mesmos sons do original.
+- **Junto do G2** (a imagem própria no 1º take do GS Focus Hub) e da 4c (o hook visual quando a referência pede).

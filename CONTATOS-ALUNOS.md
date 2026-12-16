@@ -7870,3 +7870,8 @@ faz sentido, la é madrugada nesse horario
 vou testar aqui, aproveito que um dos meus horarios ja é 16h
 e o video que vendeu, a copy vc pegou de algum viral ou escreveu a sua?
 ```
+
+## RECEBIDO (16/12/2026 ~16h40; a call do aluno com o th, contada pelo aluno: "eu tava numa call com o TH… ensinando ele a usar a ferramenta do Gustavo… ele me ensinou… como que ele faz")
+- **O jeito do th de copiar o hook mudo (o BH Scale contou a ele que usa o hook mudo):** pega o vídeo da mineração com o hook visual mudo (em geral **3 ou 4 cortes antes da avatar falar**); tira um **print de cada corte**; no Flow, manda **o print do corte + o blueprint da avatar dele**, um corte por vez, e gera as imagens iguais com a avatar dele; depois gera os vídeos de cada imagem; o corte e a montagem ficam para a edição (o aluno: "daí seria você").
+- **O que fica (relato de 1 pessoa, de 2ª mão do BH, regra 1.9):** o hook mudo copiado quadro a quadro do viral, com a referência visual do próprio vídeo, e não descrito em texto.
+- **Para a Nora:** a 4c deixa o hook visual quando a referência pede (14/12); o app do Gustavo segue o vídeo com a imagem da cena seguinte se o hook mudo não gerar (a correção 17 de 15/12); e a imagem própria no 1º take (o G2). Na `FILA`, o H1.
