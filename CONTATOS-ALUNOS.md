@@ -2,6 +2,8 @@
 
 Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e colher estratégias e dicas, como os outros alunos fazem: destravam e depois agradecem publicamente; tirar o máximo de quem vende, aplicar e agradecer". Detalhe de cada conversa em `FATOS-DO-ALUNO.md` (linha de cada pessoa); decisões em `COMUNIDADE-E-ESTRATEGIA.md`. Atualizar esta tabela a cada resposta.
 
+**2k. Nada de linha que só repete ou confirma o que a pessoa disse (16/12/2026, com trava; o aluno: "respostas assim, meio que confirmando o que a pessoa ja falou, nao faz sentido pra mim mandar, acho que fica mto cara de IA"):** sem "anotado", "faz sentido" e "boa, então X" recapitulando a fala dela; a volta reage com algo nosso (o nosso caso, o resultado) ou vai direto à pergunta. A trava no `conferir_volta.py` (a lista `OBVIAS`) barra essas linhas, sem `--manter`.
+
 **2j. Os 10 assuntos por aluno (16/12/2026; o aluno: "verificar nos 10 assuntos, o que falta saber desse aluno em especifico ainda"):** o `conferir_volta.py` lista, para a pessoa, quais dos 10 assuntos a conversa salva já tocou (pista por palavras); a pergunta da volta sai dos que ela ainda não respondeu, conferidos na conversa inteira e no "O QUE FALTA, POR ASSUNTO" do quadro vivo.
 
 **2i. O quadro vivo (16/12/2026, com trava):** toda conversa recebida passa pelo "QUADRO VIVO DO QUE OS ALUNOS FAZEM" do `COMUNIDADE-E-ESTRATEGIA.md` (a linha do assunto); o `conferir_volta.py` trava a próxima volta enquanto o quadro estiver atrás das entradas RECEBIDO daqui; depois de pôr em dia, `--quadro-em-dia "<o que entrou, ou nada novo>"`.
@@ -7995,6 +7997,7 @@ tudo na mão kkkkk
 - **Enviado (15h04), na versão do aluno:** a sugestão de ~15h05 com "acho que to pecando nisso", a verificação facial e as 2 verificações da conta da Nora (`FATOS`: 13/10 e a selfie em vídeo de 17/11), os ~100 vídeos e os ~190 seguidores.
 - **O que fica (relato de 1 pessoa, regra 1.9):** o "apavoro" foi **perder uma conta do Insta de mais de 100 mil seguidores**; ele também fez a verificação facial e de ID, e a conta "voltou algumas vezes"; **acha que a entrega baixa não tem a ver com a verificação**, mas "aquecer bem ajuda"; **o aquecimento é todo na mão**: vê vídeos, curte e comenta.
 - **Os 10 assuntos (o 2j):** respondidos agora o aquecimento (as 3 perguntas) e a perda de conta. Cabe 1: o 2 (a conta presa abaixo de 200), já feita em 17/11 sem resposta; vai de novo com o caso da Nora (a 2ª vez; se ficar sem resposta, não repetir).
+- **Enviado pelo aluno sem as 2 linhas do meio** ("boa, entao a verificação nao derruba, anotado" e "e vendo vídeo, curtindo e comentando na mão, faz sentido"; o aluno: "fica mto cara de IA"; virou o item 2k).
 - **Sugerido (passou no `conferir_volta.py`, com o `--manter`):**
 ```
 perder uma de 100k é foda demais, imagino o susto

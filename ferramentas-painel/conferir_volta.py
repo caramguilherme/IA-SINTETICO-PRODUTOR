@@ -34,6 +34,11 @@ OBVIAS = [
     # ninguém querer copiar… 5% mandou, e olhe lá. E outra, a pessoa já tá respondendo meio curta, meio seca… tenha bom senso".
     (r'\b(me manda|me envia|me passa|me mostra|consegue me mandar|consegue mandar|pode me mandar|manda (um|uma|o|a|os|as|uns))\b.*\b(video|videos|foto|fotos|link|print|avatar)',
      'pedir o vídeo, a foto, o link ou a avatar da pessoa: quase ninguém manda (medo de cópia) e cansa a conversa (o item 2h)'),
+    # O aluno, 16/12/2026 ~17h10: "respostas assim, meio que confirmando o que a pessoa ja falou, nao faz sentido pra mim
+    # mandar, acho que fica mto cara de IA" (as linhas "boa, entao a verificação nao derruba, anotado" e "e vendo vídeo,
+    # curtindo e comentando na mão, faz sentido", que ele tirou da volta ao Kaike).
+    (r'\banotad|\bfaz (total |todo )?sentido\b|^\s*(boa|show|ok|beleza|massa|saquei|entendi|caraca|po|ah)\s+(\w+\s+)?(entao|ou seja)\b',
+     'linha que só repete ou confirma o que a pessoa disse ("anotado", "faz sentido", "entao X"): soa como IA (o item 2k)'),
 ]
 
 
