@@ -7875,3 +7875,27 @@ e o video que vendeu, a copy vc pegou de algum viral ou escreveu a sua?
 - **O jeito do th de copiar o hook mudo (o BH Scale contou a ele que usa o hook mudo):** pega o vídeo da mineração com o hook visual mudo (em geral **3 ou 4 cortes antes da avatar falar**); tira um **print de cada corte**; no Flow, manda **o print do corte + o blueprint da avatar dele**, um corte por vez, e gera as imagens iguais com a avatar dele; depois gera os vídeos de cada imagem; o corte e a montagem ficam para a edição (o aluno: "daí seria você").
 - **O que fica (relato de 1 pessoa, de 2ª mão do BH, regra 1.9):** o hook mudo copiado quadro a quadro do viral, com a referência visual do próprio vídeo, e não descrito em texto.
 - **Para a Nora:** a 4c deixa o hook visual quando a referência pede (14/12); o app do Gustavo segue o vídeo com a imagem da cena seguinte se o hook mudo não gerar (a correção 17 de 15/12); e a imagem própria no 1º take (o G2). Na `FILA`, o H1.
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h; Wendell Vieira, a continuação, colada pelo aluno; o novo são as linhas 5 a 11, de 16/12 12h39 a 16h30)
+```
+5. Guilherme [MVM],  — 12:39
+faz sentido mano, o clique vem do video que viraliza, nao do story
+6. e essas contas novas que vc ta subindo no insta, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+7. e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+8.  [MVM], 
+Wendell Vieira — 12:53
+Sim, crio e vou fazendo as coisas aos poucos. E costumo aquecer bem
+9. Guilherme [MVM],  — 13:22
+e vc automatiza esse aquecimento pelo geelark? sabe se da algum problema?
+10. Wendell Vieira — 16:30
+Eu evitaria
+11. aquece na moral
+```
+- **Enviado:** a sugestão de ~12h40, igual; e às 13h22, do aluno, a 3ª pergunta (o GeeLark automático).
+- **O que fica (relato de 1 pessoa, regra 1.9):** sim ao protocolo: cria a conta e "vai fazendo as coisas aos poucos", e "costumo aquecer bem"; **o aquecimento automático do GeeLark: "Eu evitaria / aquece na moral"** (na mão). É a 1ª resposta à 3ª pergunta.
+- **Os 10 assuntos (o 2j):** com ele, falta a copy (de onde vêm as 5 copys que ele roda nos 13 avatares; em 07/12 ele disse só "da uma olhada nos vídeos em alta desse nicho para ir tendo ideias"), a conta presa entre 100 e 200, o dinheiro no Face, a legenda e as datas. Cabe 1: a copy.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+valeu mano, entao na mão mesmo, anotado
+e essas 5 copys que vc roda nos avatares, vc tira de viral que minerou ou escreve as suas?
+```
