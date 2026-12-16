@@ -8131,3 +8131,30 @@ e aquelas 3 que te mandei antes, se puder:
 qnd a conta nao reage nos 3/4 primeiros videos, é ficar abaixo de quantas views?
 e qnd um video pega, vc repete ele igual nos dias seguintes ou faz variação?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h20; Vinicius B, a conversa desde 12/12, colada pelo aluno; o novo são as linhas 17 a 24, de 16/12 12h59 a 13h22)
+```
+17. Guilherme [MVM],  — 12:59
+irmão, mais uma duvida se não for atrapalhar vc
+18. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+19. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+20. Vinicius B — 12:59
+é bem isso ai
+21. mas aq eu reduzi por pura teimosia na vdd
+22. ent sla
+23. crio a conta em 1 dia, mexo uns 15 min e saio
+dia 2 mexo um tico mais uns 20 mins, curto e pesquiso algumas hashtags, favorito, sigo algumas contas e comento
+dia 3  faço dnv o msm do dia 2 e ja posto o video 1
+24. Guilherme [MVM],  — 13:22
+e vc automatiza esse aquecimento pelo geelark? sabe se da algum problema?
+```
+- **Enviado (12/12 21h22):** a volta de ~21h35 (a copy da referência e o CTA de engajamento no Face), **sem resposta** (o 2l: puxar de novo).
+- **O que fica (relato de 1 pessoa, regra 1.9):** o protocolo "é bem isso", mas ele **encurtou**: dia 1, ~15 min; dia 2, ~20 min (curte, pesquisa hashtags, favorita, segue contas, comenta); **dia 3, o mesmo e já posta o 1º vídeo**. **Espera:** a do GeeLark automático (13h22).
+- **Os 10 assuntos (o 2j):** com ele, o aquecimento (os vídeos e agora o protocolo), a produção (o vídeo inteiro numa mensagem ao Muse), a copy (a pergunta de 12/12 sem resposta) e o CTA do Face (sem resposta).
+- **Sugerido (para mandar depois da resposta do GeeLark; as 2 de 12/12 voltam pelo 2l, com o `--manter`):**
+```
+3 dias com 15, 20 min e ja postando no 3º, bem mais rapido que o meu
+e aquelas 2 de antes, se puder:
+qnd vc modela a copy da ref, mantem a fala quase igual ou reescreve?
+e o cta de engajamento nas paginas do face, vc pede o que? pergunto pq vi pagina caindo por pedir pra comentar palavra
+```
