@@ -7312,3 +7312,25 @@ Acho q por enquanto é isso.
 fechou, valeu demais ane!!
 qualquer duvida te chamo
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~01h40; Lito.Miguelito, a conversa inteira desde 25/11, colada pelo aluno; o novo são as linhas 62 a 65, de 16/12 00h37)
+```
+62. Lito.Miguelito — 00:37
+cara, desculpa, tava meio ausente aqui no chat
+63. como tao indo as coisas ai?
+64. ta foda agr a ferramenta do gustavo, hein?
+65. ja ta testando?
+```
+- **As linhas 1 a 61 já estão salvas** (de 26/11 a 03/12); a conversa inteira lida pelo `conferir_volta.py`.
+- **Enviado (03/12 11h19):** a sugestão de 03/12 ~11h40, em linhas separadas.
+- **O que ele contou:** sumiu do chat por uns dias; acha a ferramenta do Gustavo "foda" (boa); pergunta como estão as coisas e se o aluno já testa a ferramenta. **Não respondeu** se o CTA de comentar e ir ao story traz clique (perguntado em 03/12).
+- **O que mudou aqui desde a última conversa (para a volta):** a cópia 100% da mineração (a 2.6 suspensa, 13/12), no lugar dos 3 prompts do Iorhan que contamos em 03/12; o 1º vídeo pelo GS Focus Hub, o nora100, foi ao ar em 15/12 às 14h20; o app não põe a legenda (o Gustavo tirou).
+- **A trava (~01h40):** a pergunta do CTA mantida com o motivo (feita em 03/12 e sem resposta; a linha achada é a própria pergunta).
+- **Sugerido:**
+```
+fala mano, de boa por aqui!
+mudei a estrategia: agora copio 100% o video que mais se repete na mineraçao, so troco as datas
+a ferramenta do gustavo eu ja testei, postei o 1º video dela ontem. demora pra gerar e a legenda nao sai, eu coloco depois, mas ajuda demais
+e vc, ja ta usando ela?
+e aquele cta de comentar e ir pro story ta trazendo clique pra vc?
+```
