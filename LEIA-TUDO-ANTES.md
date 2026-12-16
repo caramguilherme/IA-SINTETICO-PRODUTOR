@@ -219,3 +219,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - **Plano e Prêmios da Appyon (15/12/2026 ~18h20):** `MATERIAIS-APPYON-PREMIOS-15-12/` (os 3 prints e o `LEIA.md`: o tier, a campanha Creators Start e a escada de prêmios).
 - **O debriefing do Life Path (16/12/2026):** `MATERIAIS-DEBRIEFING-LIFE-PATH-IORHAN-15-12/` (o material da aula do Iorhan de 15/12, que não aconteceu; o original e o `LEIA.md`).
 - **Os outros funis saíram da raiz (16/12/2026 ~01h20):** o `BRIEFING-LOVE-READING.md`, o `BRIEFING-LOVE-READING-AURALY.pdf` e a `MATERIAIS-RISELY/` foram para `arquivo/outros-funis/` (o aluno: "vc ja tirou as infos dos outros funis… que nao sejam da manifestaçao…?"). As referências antigas a esses caminhos ficam como histórico.
+- **A cópia do Hub para outra conta (16/12/2026):** `ferramentas-painel/hub/backup_para_seed.py` (o passo a passo no `PASSAGEM-DE-CONTA.md`, a seção do Hub).
