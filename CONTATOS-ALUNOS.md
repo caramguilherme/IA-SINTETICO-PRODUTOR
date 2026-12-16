@@ -7962,3 +7962,43 @@ kkkk valeu ane!!
 entao 2 dias sem nada, foto no 3º e a bio quando der, anotado
 e na legenda dos videos, vcs colocam o que? so hashtag, uma frase com cta, ou deixam vazia?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h05; Kaike de Lima, a continuação, colada pelo aluno; o novo são as linhas 52 a 64, de 16/12 15h04 a 15h22)
+```
+52. Guilherme [MVM],  — 15:04
+15 dias de aquecimento, caramba kkkk
+53. a conta entra bem mais confiavel ne, acho que to pecando nisso
+54. esse aquecimento vc faz na mão ou usa o automatico do geelark?
+55. e esse apavoro do insta foi o que, restrição, queda de views ou pediu verificação fcial?
+56. minha conta ja precisei fazer 2 verificação facial, de mandar meu rosto, e passou
+57. sera que isso fudeu ela? pq as entregas estão muito baixas (menos de 200 views) e ja postei uns 100 videos nela
+58. nao tem nem 190 seguidores
+59.  [MVM], 
+Kaike de Lima
+ — 15:21
+perdi uma conta de mais de 100k de seguidores no insta kkk
+60.  [MVM], 
+Kaike de Lima
+ — 15:21
+também fiz aqui, e voltou algumas vezes
+61.  [MVM], 
+Kaike de Lima
+ — 15:22
+mano, acho que o fato de não entregar não tem haver com verificação de facial e id
+62. mas aquecer bem ajuda
+63.  [MVM], 
+Kaike de Lima
+ — 15:22
+tudo na mão kkkkk
+64. aqueco vendo vídeos, curtindo, comentando
+```
+- **Enviado (15h04), na versão do aluno:** a sugestão de ~15h05 com "acho que to pecando nisso", a verificação facial e as 2 verificações da conta da Nora (`FATOS`: 13/10 e a selfie em vídeo de 17/11), os ~100 vídeos e os ~190 seguidores.
+- **O que fica (relato de 1 pessoa, regra 1.9):** o "apavoro" foi **perder uma conta do Insta de mais de 100 mil seguidores**; ele também fez a verificação facial e de ID, e a conta "voltou algumas vezes"; **acha que a entrega baixa não tem a ver com a verificação**, mas "aquecer bem ajuda"; **o aquecimento é todo na mão**: vê vídeos, curte e comenta.
+- **Os 10 assuntos (o 2j):** respondidos agora o aquecimento (as 3 perguntas) e a perda de conta. Cabe 1: o 2 (a conta presa abaixo de 200), já feita em 17/11 sem resposta; vai de novo com o caso da Nora (a 2ª vez; se ficar sem resposta, não repetir).
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter`):**
+```
+perder uma de 100k é foda demais, imagino o susto
+boa, entao a verificação nao derruba, anotado
+e vendo vídeo, curtindo e comentando na mão, faz sentido
+no meu caso, com uns 100 videos e menos de 200 views, vc insistiria nessa conta ou abriria outra aquecendo os 15 dias?
+```
