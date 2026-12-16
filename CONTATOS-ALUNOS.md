@@ -8053,3 +8053,25 @@ valeu irmão
 aqui minha unica venda saiu do link no comentario fixado da pagina
 nas tuas paginas o clique vem mais do comentario fixado, do story da pagina ou de dm?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h15; briza, a conversa desde 12/12, colada pelo aluno; o novo são as linhas 8 a 16, de 16/12 12h34 a 13h40)
+```
+8. Guilherme [MVM],  — 12:34
+salve irmão, me surgiu mais uma duvida
+9. foi mal encher de pergunta mano, só quero entender pra destravar
+10. e ver onde posso estar errando
+11. qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+12. e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+13. briza — 13:40
+salve
+14. nesse modelo msm
+15. de aquecimento
+16. e sim só entra posta e sai
+```
+- **Enviado (12h34), na versão do aluno:** com "foi mal encher de pergunta mano, só quero entender pra destravar / e ver onde posso estar errando".
+- **O que fica (relato de 1 pessoa, regra 1.9; 147 vendas em novembro):** **o aquecimento "nesse modelo" do protocolo**; no dia a dia, **só entra, posta e sai**.
+- **Os 10 assuntos (o 2j):** ele responde curto, e o aluno já disse "a última" 2 vezes antes (13/12). A volta fecha, sem pergunta (a 2h).
+- **Sugerido (fecha; passou no `conferir_volta.py`):**
+```
+valeu irmão, tmj
+```
