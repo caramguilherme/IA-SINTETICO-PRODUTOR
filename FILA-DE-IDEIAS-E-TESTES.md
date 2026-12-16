@@ -935,7 +935,7 @@
 
 ### W1: o story da Página do Face como fonte do clique (16/12/2026; o Wendell Vieira, DM de 15/12 17h47; espera o ok)
 - **O relato:** no Face, o clique dele vem "geralmente" do story da Página; parou com a DM automática. O Thales (15/12) e a Nora: o clique vem do comentário fixado.
-- **Na Nora:** o story da Página tem de 2 a 8 views (13/12). O teste seria um story no Face junto de cada post de venda, com o comentário fixado mantido, e o Tracker separando os 2 (o link FACE no comentário; um link próprio no botão "Saiba mais" do story; o story do Face não tem adesivo). Espera a resposta dele sobre o que vai no story.
+- **Na Nora:** o story da Página tem de 2 a 8 views (13/12). O teste seria um story no Face junto de cada post de venda, com o comentário fixado mantido, e o Tracker separando os 2 (o link FACE no comentário; um link próprio no botão "Saiba mais" do story; o story do Face não tem adesivo). **A resposta dele (16/12 02h26):** "só uma imagem com uma copy simples e o link"; "pra ter mt clique vc precisa viralizar algum video com copy boa". O story só converte o que o vídeo traz: o teste só mede algo num vídeo que distribuir.
 
 ### G2: a imagem da Nora no 1º take do GS Focus Hub, na cópia 100% (16/12/2026; as atualizações do app de 15/12, item 1; `MATERIAIS-GS-FOCUS-HUB/LEIA.md`; espera o ok)
 - O app aceita uma imagem própria no 1º take ("Meu roteiro"), e a roupa e o cenário do vídeo inteiro seguem ela (precisa ser da avatar selecionada, a "Nora Kensley").

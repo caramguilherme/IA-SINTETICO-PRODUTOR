@@ -7586,3 +7586,24 @@ aproveitando, me surgiu uma duvida de aquecimento
 qnd vc abre pagina nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo, ou ja começa postando?
 e no dia a dia, vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~12h40; Wendell Vieira, a conversa desde 12/12, colada pelo aluno; o novo são as linhas 19 a 25, de 16/12 01h43 a 02h26)
+```
+19. Guilherme [MVM],  — 01:43
+aqui o story da pagina quase nao tem view, por isso o meu clique vem do link no comentario fixado
+20. o teu story no face vai com oq?
+21. um texto na imagem mais grande, ou algo curto?
+22. Wendell Vieira — 02:26
+Mano só uma imagem com uma copy simples e o link do stories
+23. Pra ter mt clique vc precisa viralizar algum video com copy boa
+24. Parece q não, mas quando viralizar vc vai entender
+25. Vai ter bastante clique
+```
+- **Enviado (01h43), na versão do aluno:** sem o "entao cai os dois…" da 1ª linha, e a pergunta do adesivo trocada por "um texto na imagem mais grande, ou algo curto?" (o Face não tem adesivo).
+- **O que fica (relato de 1 pessoa, regra 1.9):** o story do Face dele é só uma imagem com uma copy simples e o link; **o clique vem do vídeo que viraliza com uma copy boa**, não do story em si ("quando viralizar vc vai entender… vai ter bastante clique"). Para a Nora, o W1 da `FILA` ganha isto: o story só converte o que o vídeo traz; o teste do story no Face só mede algo num vídeo que distribuir.
+- **Sugerido (as 2 dúvidas do aquecimento, nas contas novas do Insta dele; passou no `conferir_volta.py`, com o `--manter` no alerta de palavras soltas):**
+```
+faz sentido mano, o clique vem do video que viraliza, nao do story
+e essas contas novas que vc ta subindo no insta, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+```
