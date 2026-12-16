@@ -7371,3 +7371,22 @@ entendi, simples e direto, sem enfeitar
 e o cuidado maior é na copy, anotado
 valeu demais maycon, ajudou mt
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~01h45; Eduarda Kelly, a conversa inteira, colada pelo aluno; o novo são as linhas 21 a 23, de 15/12 17h38 a 17h59)
+```
+21. Guilherme [MVM],  — Ontem às 17:38
+valeu demais pela ajuda eduarda, vou testar aqui
+22. Eduarda Kelly — Ontem às 17:59
+Eu usei muito ganchos com fogo sal queimando
+23. Kkkk
+```
+- **As linhas 1 a 20 já estão salvas** (15/12 ~16h10, ~16h30 e ~17h35); a conversa inteira lida pelo `conferir_volta.py`.
+- **Enviado (17h38):** a sugestão corrigida de ~17h40 (o fechamento, sem o pedido do link).
+- **O que ela contou (relato de 1 pessoa, regra 1.9):** usou muito **hooks com fogo e sal queimando** (a cena sem fala com o texto de curiosidade, como ela disse antes).
+- **Para a Nora:** o hook visual do sal queimando vai para a `FILA` (T2), junto do T1 (a tesoura no copo de sal, o Thales). O nora99 já teve o fogo do m06 no fim do T07.
+- **A conversa segue fechada:** só um obrigado, sem pergunta (a regra 2h; ela responde curto).
+- **Sugerido:**
+```
+kkkk boa, fogo com sal prende o olho mesmo
+vou testar aqui, valeu eduarda!
+```
