@@ -940,3 +940,7 @@
 ### G2: a imagem da Nora no 1º take do GS Focus Hub, na cópia 100% (16/12/2026; as atualizações do app de 15/12, item 1; `MATERIAIS-GS-FOCUS-HUB/LEIA.md`; espera o ok)
 - O app aceita uma imagem própria no 1º take ("Meu roteiro"), e a roupa e o cenário do vídeo inteiro seguem ela (precisa ser da avatar selecionada, a "Nora Kensley").
 - **Na Nora:** na cópia 100%, a imagem da Nora com a roupa e o cenário do vídeo copiado, pela skill `prompt-nano-banana` (a folha `MATERIAIS-NORA-V5/nora-v5-blueprint.png` como referência), conferida por mim antes de ir para o app. Compara com o nora100 (a Ideia visual só em texto): a roupa e o cenário iguais ao viral, e se o app aceita a imagem.
+
+### PA: o Protocolo de Aquecimento do MVM nas contas novas (16/12/2026; `MATERIAIS-PROTOCOLO-AQUECIMENTO/LEIA.md`; espera o ok e as respostas dos alunos)
+- As 4 fases (a preparação; 72 h sem foto, bio, link e post, só consumindo 30 min por dia; o lançamento seguro; 10 Reels em 3 dias, com a régua de 100 e 200 views) para toda conta nova da Nora, se o aluno subir mais contas (`PENDENCIAS`, "Para mandar quando você pedir", item 4).
+- Junta as respostas de 16/12 (o `CONTATOS`, ~12h25): quem fez as 72 h sem foto e bio, e quem usa a conta antes e depois de postar.

@@ -224,3 +224,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `referencias-virais/2026-12-16-mineracao/` (16/12: a exportação do Insta de mineração, 175 seguidos → 142 na lista, e os 5 prompts da extensão; o `LEIA.md` diz quem saiu e por quê).
 - `referencias-virais/HISTORICO-PERFIS.md` (16/12: cada perfil nas minerações de 11, 12 e 14/12 e o veredito: deixar de seguir, olhar ou manter; gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`, que se roda de novo a cada mineração).
 - `MATERIAIS-GS-FOCUS-HUB/ATUALIZACOES-15-12-ORIGINAL.md` (16/12: as 22 atualizações do app de 15/12, o aviso do Gustavo inteiro; o que serve à Nora no `LEIA.md` da pasta, e o G2 na `FILA`).
+- `MATERIAIS-PROTOCOLO-AQUECIMENTO/` (16/12: o Protocolo de Aquecimento do MVM, Insta e Face, inteiro no `ORIGINAL.md`; o que serve no `LEIA.md`; o PA na `FILA`).

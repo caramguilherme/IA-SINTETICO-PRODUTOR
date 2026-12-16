@@ -7493,3 +7493,36 @@ aqui tb, minha unica venda saiu do comentario fixado no face
 me conta depois como foi o teste do cta falando do fixado
 no fixado vc escreve uma frase junto do link ou vai so o link?
 ```
+
+## SUGERIDO (16/12/2026 ~12h25; as 2 dúvidas do aluno sobre o aquecimento: "como eles fizeram o aquecimento ou nao fizeram? se sim, fizeram igual é ensinado" (o Protocolo de Aquecimento do MVM, `MATERIAIS-PROTOCOLO-AQUECIMENTO/`) "e se eles usam a conta antes e depois de postar algum reels, tipo usar ali 5/10 min nos reels… ou so entra posta e sai"; "quais alunos vc recomenda eu mandar msg?")
+- **O que já sabemos:** o que postar no aquecimento (6 relatos, a `FILA`, A1: o Evair, a Lívia, o gustavintrem, o Vinicius B, o BH Scale, o Maycon, o briza, o Thales). A Lívia fez "os 3 dias aquecendo sem postar" (12/12). **Nunca perguntado a ninguém:** se ficaram sem foto e sem bio nas 72 h, e se usam a conta antes e depois de postar.
+- **Os 5 escolhidos** (conta nova recente ou várias contas, respondem bem, nada de pergunta repetida; o `conferir_volta.py` passou nos 5, com o `--manter` nos alertas falsos do Maycon e do th, de palavras soltas e do nome curto):
+  - **Thales Cruz (subiu a conta de manifestação há pouco e fez 8 de aquecimento; a pergunta de 16/12 ~01h40 ainda espera, vai junto):**
+```
+outra coisa, quando vc subiu essa conta de manifestação, antes dos 8 de aquecimento vc fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e hj, vc usa a conta um pouco antes e depois de postar (tipo 5 a 10 min nos reels) ou so entra, posta e sai?
+```
+  - **Maycon Douglas (várias Páginas; a conversa fechada em 15/12, volta com "só mais uma"):**
+```
+salve maycon, só mais uma que fiquei na duvida
+qnd vc abre pagina nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo, ou ja começa postando?
+e no dia a dia, vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+```
+  - **Lívia (fez os 3 dias sem postar):**
+```
+livia, uma duvida rapida sobre aquele aquecimento de 3 dias que vcs fizeram
+nesses 3 dias a conta ficou sem foto e sem bio, igual o protocolo do gustavo, ou ja tava com tudo?
+e hj vcs usam a conta um pouco antes e depois de postar (rolando os reels uns minutos) ou so entram, postam e saem?
+```
+  - **gustavintrem (4º do mês; 3 contas, 2 por dia por 5 dias no aquecimento; a pergunta dos horários de 14/12 ainda espera):**
+```
+mano, sobre o aquecimento dos 5 dias com 2 videos por dia
+antes de começar a postar, vc fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e hj, vc usa as contas um pouco antes e depois de postar (uns minutos nos reels) ou so entra, posta e sai?
+```
+  - **th (aquecendo contas novas agora):**
+```
+e as contas novas que vc ta aquecendo, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e qnd posta, vc fica uns minutos nos reels antes e depois, ou so entra, posta e sai?
+```
+- **Fora desta vez:** o Wendell (a pergunta do story de 16/12 ~01h50 espera); a Eduarda e o Caio (respondem curto, a 2h); a Isadora (a conversa fechou em 16/12).
