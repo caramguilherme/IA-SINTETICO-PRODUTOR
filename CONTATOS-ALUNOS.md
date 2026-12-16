@@ -7416,3 +7416,4 @@ entendi mano, entao cai os dois, e o insta ta mais tranquilo
 aqui o story da pagina quase nao tem view, por isso o meu clique vem do link no comentario fixado
 o teu story no face vai com oq? so o adesivo do link com uma frase, ou um print do video junto?
 ```
+- **Corrigido e enviado pelo aluno (16/12 ~01h43):** "face nao tem adesivo no story, ja vem o botao do face de veja mais, saiba mais. corrigi na msg e mandei". **Erro meu:** isso já estava no `FATOS-DO-ALUNO.md` desde 11/11 (o botão "Ver mais", depois "Saiba mais", fixo embaixo) e eu não procurei antes de escrever a pergunta.
