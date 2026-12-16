@@ -945,3 +945,7 @@
 ### PA: o Protocolo de Aquecimento do MVM nas contas novas (16/12/2026; `MATERIAIS-PROTOCOLO-AQUECIMENTO/LEIA.md`; espera o ok e as respostas dos alunos)
 - As 4 fases (a preparação; 72 h sem foto, bio, link e post, só consumindo 30 min por dia; o lançamento seguro; 10 Reels em 3 dias, com a régua de 100 e 200 views) para toda conta nova da Nora, se o aluno subir mais contas (`PENDENCIAS`, "Para mandar quando você pedir", item 4).
 - Junta as respostas de 16/12 (o `CONTATOS`, ~12h25): quem fez as 72 h sem foto e bio, e quem usa a conta antes e depois de postar.
+
+### I2: o post das 16h às 16h15 exatas, contra a Índia (16/12/2026; a Raissa Cedro, DM de 16/12 14h28, pela dica do Felps; espera o ok)
+- **O relato:** o vídeo dela passou de 100 mil com 90% da Índia; o Felps mandou postar às 16h15 exato (madrugada na Índia); ~3 dias nesse horário e a conta voltou a entregar nos EUA; outro post ~2 h depois.
+- **Na Nora:** o vídeo das 16h do plano de 4 por dia vai às 16h15 por ~3 dias; a medida é a % dos EUA e da Índia no Insta, contra o aq09 (18h08, 39% Índia) e a madrugada (00h20 a 02h40, 24 a 54% EUA).

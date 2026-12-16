@@ -7844,3 +7844,29 @@ agora que eu tomei apavoro do insta kkk to aquecendo 10 minutos depois de postar
 esse aquecimento vc faz na mão ou usa o automatico do geelark?
 e esse apavoro do insta foi o que, restrição, queda de views ou pediu verificação?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~15h10; Raissa Cedro, a 1ª DM (a sugerida de ~14h15) e a resposta dela, colada pelo aluno; o novo são as linhas 6 a 12, de 16/12 14h28 a 14h35)
+```
+6. Raissa Cedro — 14:28
+Oi tudo bem e vc? Muito obrigada
+7. Então única forma de fugir dos indianos é postar no horário que eles estão dormindo mesmo
+8. Meu vídeo por exemplo tinha pegado mais de 100k e tava 90% pra india
+9. Ai Felps falou pra eu postar tipo 16:15 exato. Pq essa hr lá já é de madrugada, que aí dá pra ter uma noção se dá pra recuperar a conta ou não. Mas eu insisti uns 3 dias postando nesse horário. Ai voltou a entregar nos eua
+10. Ai eu postava mais um tipo 2 hrs depois desse
+11. Raissa Cedro — 14:35
+E as outras contas eu fiz e fui rolando o feed e tals. E no segundo dia já coloquei foto, e fui postando vídeo de aquecimento
+12. E aí quando postei uns 10 vídeos de aquecimento eu comecei a postar os de venda
+```
+- **Enviado:** a 1ª DM sugerida às ~14h15, igual.
+- **O que fica (relato de 1 pessoa, regra 1.9):**
+  1. **Contra a Índia, o horário:** "a única forma de fugir dos indianos é postar no horário que eles estão dormindo"; o vídeo dela passou de 100 mil com 90% da Índia; **o Felps mandou postar às 16h15 exato** (de madrugada na Índia); ela insistiu ~3 dias nesse horário e **a conta voltou a entregar nos EUA**; e postava outro ~2 h depois.
+  2. **O aquecimento das contas novas:** rolou o feed; **no 2º dia já pôs a foto** e foi postando vídeos de aquecimento; **depois de ~10 de aquecimento**, os de venda.
+- **Para a Nora:** o horário do aluno já tem as 16h (o plano de 16/12: 12h, 16h, 19h e depois das 23h); a proposta é o I2 da `FILA` (o das 16h às 16h15 exatas, ~3 dias, e medir a % dos EUA e da Índia no Insta). Os nossos números: a madrugada (00h20 a 02h40) deu 24 a 54% de EUA; o aq09 às 18h08, 39% de Índia; o aq02 às 14h45, 14,9% de EUA, sem a Índia no top 5.
+- **Os 10 assuntos (o 2j):** é a 1ª conversa; ela respondeu o aquecimento e a Índia. A pergunta que cabe: a copy do vídeo que vendeu (o 7).
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+nossa, valeu demais raissa, essa do 16:15 eu nao sabia
+faz sentido, la é madrugada nesse horario
+vou testar aqui, aproveito que um dos meus horarios ja é 16h
+e o video que vendeu, a copy vc pegou de algum viral ou escreveu a sua?
+```
