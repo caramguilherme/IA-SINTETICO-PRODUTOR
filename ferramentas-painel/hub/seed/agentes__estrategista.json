@@ -1,1 +1,1 @@
-{"ordem": 5, "icone": "🧭", "nome": "Estrategista", "funcao": "Lê a mineração e o placar e escreve o Plano do dia.", "status": "parado", "atualizado": "15/12", "nota": "Regras em agentes/estrategista/CLAUDE.md. Ainda sem conversa própria aberta."}
+{"ordem": 5, "icone": "🧭", "nome": "Estrategista", "funcao": "Lê a mineração e o placar e escreve o Plano do dia.", "status": "parado", "atualizado": "16/12", "nota": "Regras em agentes/estrategista/CLAUDE.md. A conversa \"🧭 Estrategista\" está aberta na lista de conversas do Claude Code (etiqueta agentes)."}

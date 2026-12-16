@@ -17,3 +17,13 @@ Uma conversa nova do Claude Code neste repositório, na branch `claude/lucid-pla
 ## Os cuidados
 - Cada conversa gasta o limite do Claude do aluno: abrir um agente só quando a tarefa dele chegar.
 - O Hub só abre na conta que o publicou (contatocaram); na troca de conta, a conta nova publica de novo a página (`ferramentas-painel/hub/index.html`) e copia os dados (os documentos de `ferramentas-painel/hub/seed/` e o que o aluno preencheu, que o Analista leva para o git).
+
+## As conversas (16/12/2026 ~01h10, criadas pelo Copy (Gerente) a pedido do aluno: "quero que os agentes estejam aqui do lado, igual ao dela, com o titulo agentes, como se fosse um grupo, e embaixo a conversa com cada agente")
+Cada agente é uma conversa do Claude Code na nuvem, com o nome dele, a etiqueta `agentes`, este repositório e esta branch; o papel vai no início de cada uma (lê o `CLAUDE.md` da pasta dele antes da 1ª resposta). Elas nascem paradas: só gastam o limite quando o aluno escreve nelas.
+- `copy`: session_015pPHpCXAdfUE4BHAhAEe88 (esta conversa, renomeada)
+- `editor`: session_015pPHpErq81PfCZQenmvLAH
+- `minerador`: session_015pPHpCBzDt1JuNwpL8FPCi
+- `analista`: session_015pPHpBXo3se8CAhbEPcith
+- `estrategista`: session_015pPHpB3Fq4vc4Zs9R7MuDS
+- `ganchos`: session_015pPHpDLjM9WnMVFjuip6et
+- **Só uma conversa por vez grava na branch:** antes do commit, cada agente faz o `git fetch` e o `merge --ff-only`; se não der, para e avisa.

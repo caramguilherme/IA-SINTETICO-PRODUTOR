@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hub de Copies</title>
-<meta name="claude:search" content="Um hub de organização de vídeos curtos com avatar de IA: um diário de testes por dia com o cartão de cada copy e a tabela de números por rede, um banco de copies e ganchos de referência, um guia de testes, o funil, uma rotina de produção em estilo pastel com a escada de prêmios e o quanto falta, e um painel de agentes com a mineração e o placar. Parece um caderno de testes de criativos, como um app de anotações com abas.">
+<meta name="claude:search" content="Um hub de organização de vídeos curtos com avatar de IA: um diário de testes por dia com o cartão de cada copy, a tabela de números por rede e os prints de cada vídeo, um banco de copies e ganchos de referência, um guia de testes, o funil, uma rotina de produção em estilo pastel com a escada de prêmios e o quanto falta, e um painel de agentes com a mineração e o placar. Parece um caderno de testes de criativos, como um app de anotações com abas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -60,6 +60,15 @@ details.cp>summary::before{content:"▶";font-size:13px;color:var(--mut);transit
 details.cp[open]>summary::before{transform:rotate(90deg)}
 .lang{background:var(--en);color:#fff;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:800}
 .cpb{padding:0 20px 20px}
+.imgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:12px 0}
+.slot{border:2px dashed var(--line);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
+.slot.over{border-color:var(--pur)}
+.slot img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;cursor:zoom-in}
+.slot label{flex:1;min-height:160px;display:grid;place-items:center;text-align:center;font-size:13px;color:var(--mut);cursor:pointer;padding:8px}
+.slot input[type=text]{border:1px solid var(--line);border-radius:8px;padding:6px;font-size:14px;background:var(--card);width:100%}
+.slot .x{align-self:flex-end;border:0;background:transparent;font-size:13px;color:#c0392b;min-height:32px}
+.ava img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+#bigImg{max-width:min(92vw,600px);max-height:90vh;border-radius:12px}
 .blk{background:var(--lav);border-left:4px solid var(--pur);border-radius:8px;padding:10px 14px;margin:8px 0}
 .blk b{margin-right:4px}
 .blk textarea,.ed{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--card);font-size:16px;resize:vertical}
@@ -184,7 +193,7 @@ ol.steps,ul.lst{padding-left:22px;margin:6px 0}ol.steps li,ul.lst li{margin:6px 
 
 <section class="view" id="v-rotina"><div class="wrap">
 <div class="hero clay">
-<div class="ava" id="ava">🧑‍💻</div>
+<button class="ava" id="ava" title="Trocar a imagem" style="border:0;padding:0;cursor:pointer"><img id="avaImg" src="boneco.webp" alt="Guilherme"></button><input type="file" id="avaIn" accept="image/*" hidden>
 <div><h1 id="hi">Bom dia, Guilherme!</h1><button class="meta" id="metaTxt" title="Clique para trocar">Mais um dia rumo à BMW ✨</button>
 <button class="pz" id="pz" title="Clique para atualizar o GMV"><span id="pzTxt"></span><i><b id="pzBar"></b></i></button>
 <div class="dnav"><button id="dPrev" aria-label="Dia anterior">‹</button><span id="dLbl"></span><button id="dNext" aria-label="Próximo dia">›</button><button id="dHoje" style="padding:0 14px">Voltar para hoje</button></div></div>
@@ -284,11 +293,18 @@ const cardHTML=c=>{
  const blocks=F.map(([k,l])=>editMode?'<div class="blk"><b>'+l+':</b><textarea class="ed" data-cf="'+k+'" data-id="'+esc(c.id)+'" rows="2">'+esc(c[k])+'</textarea></div>':(c[k]?'<div class="blk"><b>'+l+':</b>'+esc(c[k])+'</div>':'')).join('');
  const tab='<div class="tw"><table><thead><tr><th>Métrica</th>'+cols.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+MET.map((mt,i)=>'<tr><td>'+esc(mt)+'</td>'+cols.map((col,j)=>'<td><input id="m-'+esc(c.id)+'-'+i+'-'+j+'" data-id="'+esc(c.id)+'" data-col="'+esc(col)+'" data-met="'+esc(mt)+'" value="'+esc((t[col]||{})[mt])+'" aria-label="'+esc(mt+' '+col)+'"></td>').join('')+'</tr>').join('')+'</tbody></table></div>';
  const txt=(k,l)=>'<h3>'+l+'</h3>'+(editMode?'<textarea class="ed" data-cf="'+k+'" data-id="'+esc(c.id)+'" rows="8">'+esc(c[k])+'</textarea>':'<div class="cptxt">'+esc(c[k]||'(vazio)')+'</div>');
- return '<details class="cp" data-cid="'+esc(c.id)+'"'+(open.has(c.id)?' open':'')+'><summary><span class="lang">'+esc(c.idioma||'EN')+'</span>'+(editMode?'<input class="ed" data-cf="titulo" data-id="'+esc(c.id)+'" value="'+esc(c.titulo)+'" style="font-weight:700">':esc(c.titulo))+'</summary><div class="cpb">'+blocks+tab+txt('pt','Copy em português')+txt('en','Copy em inglês pra gravar')+
+ return '<details class="cp" data-cid="'+esc(c.id)+'"'+(open.has(c.id)?' open':'')+'><summary><span class="lang">'+esc(c.idioma||'EN')+'</span>'+(editMode?'<input class="ed" data-cf="titulo" data-id="'+esc(c.id)+'" value="'+esc(c.titulo)+'" style="font-weight:700">':esc(c.titulo))+'</summary><div class="cpb">'+blocks+tab+imgsHTML(c)+txt('pt','Copy em português')+txt('en','Copy em inglês pra gravar')+
  '<div class="row"><button class="btn" data-copy="'+esc(c.id)+'">Copiar a copy em inglês</button>'+(editMode?'<label class="small">Formato <select data-cf="formato" data-id="'+esc(c.id)+'"><option value="venda"'+(c.formato==='venda'?' selected':'')+'>Venda</option><option value="aquecimento"'+(c.formato==='aquecimento'?' selected':'')+'>Aquecimento</option></select></label><label class="small">Colunas <input class="ed" style="width:16em" data-cols="'+esc(c.id)+'" value="'+esc(cols.join(', '))+'"></label><button class="btn" data-dup="'+esc(c.id)+'">Duplicar</button><button class="btn" data-mov="'+esc(c.id)+'">Mover para outro dia</button><button class="btn d" data-del="'+esc(c.id)+'">Apagar</button>':'')+'</div></div></details>';
 };
 const open=new Set();
+const imgsHTML=c=>{const L=c.imgs||[];return '<h3>Prints (cenário, avatar ou resultado)</h3><div class="imgs">'+[0,1,2,3].map(i=>{const m=L[i];return '<div class="slot" data-slot="'+i+'" data-id="'+esc(c.id)+'">'+(m&&m.id?'<img src="/_blob/'+esc(m.id)+'" alt="'+esc(m.legenda||'print')+'" data-big="'+esc(m.id)+'"><input type="text" placeholder="Legenda" value="'+esc(m.legenda)+'" data-icap="'+i+'" data-id="'+esc(c.id)+'" aria-label="Legenda"><button class="x" data-idel="'+i+'" data-id="'+esc(c.id)+'">Tirar</button>':'<label>Arraste um print aqui ou toque para escolher<input type="file" accept="image/*" hidden data-iup="'+i+'" data-id="'+esc(c.id)+'"></label>')+'</div>'}).join('')+'</div>'};
+let assetsApi=null;const getAssets=async()=>{if(!assetsApi)assetsApi=await claude.use('assets').catch(()=>null);return assetsApi};
+const subir=async file=>{const a=await getAssets();if(!a){toast('Sem permissão para guardar imagens aqui');return null}if(!file||!/^image\//.test(file.type)){toast('Só imagem');return null}toast('Enviando…');try{const r=await a.upload(file);return r.id}catch(e){toast(e.code==='unsupported_type'?e.message:'Não subiu: '+(e.code||'erro'));return null}};
+const poeImg=async(cid,i,file)=>{const id=await subir(file);if(!id)return;const c=S.copies.find(x=>x.id===cid);const L=JSON.parse(JSON.stringify(c.imgs||[]));while(L.length<4)L.push(null);L[i]={id,legenda:(L[i]&&L[i].legenda)||''};await save('copies/'+cid,{imgs:L});toast('Imagem guardada')};
 $('#dayMain').addEventListener('toggle',e=>{const d=e.target.closest('details.cp');if(d){d.open?open.add(d.dataset.cid):open.delete(d.dataset.cid)}},true);
+$('#dayMain').addEventListener('dragover',e=>{const s=e.target.closest('.slot');if(s&&!s.querySelector('img')){e.preventDefault();s.classList.add('over')}});
+$('#dayMain').addEventListener('dragleave',e=>{const s=e.target.closest('.slot');if(s)s.classList.remove('over')});
+$('#dayMain').addEventListener('drop',e=>{const s=e.target.closest('.slot');if(!s||s.querySelector('img'))return;e.preventDefault();s.classList.remove('over');const f=e.dataTransfer.files&&e.dataTransfer.files[0];if(f)poeImg(s.dataset.id,+s.dataset.slot,f)});
 $('#days').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){curDay=b.dataset.d;R.testes()}});
 $('#q').addEventListener('input',e=>{busca=e.target.value.trim().toLowerCase();R.testes()});
 $('#fil').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filtro=b.dataset.f;$$('#fil button').forEach(x=>x.classList.toggle('on',x===b));R.testes()});
@@ -296,6 +312,8 @@ $('#dayMain').addEventListener('click',async e=>{
  const t=e.target;
  if(t.id==='abrir'){S.copies.filter(c=>c.dia===curDay).forEach(c=>open.add(c.id));R.testes()}
  else if(t.id==='editar'){editMode=!editMode;R.testes()}
+ else if(t.dataset.idel!==undefined){const cid=t.dataset.id,i=+t.dataset.idel;confirmar('Tirar esta imagem da copy?',()=>{const c=S.copies.find(x=>x.id===cid);const L=JSON.parse(JSON.stringify(c.imgs||[]));L[i]=null;return save('copies/'+cid,{imgs:L})})}
+ else if(t.dataset.big){$('#big').innerHTML='<img id="bigImg" src="/_blob/'+esc(t.dataset.big)+'" alt="print">';$('#big').classList.add('on')}
  else if(t.id==='nDia')modal('<h3>Novo dia</h3><label for="nd">Data em que as copies vão ao ar</label><input id="nd" type="date" value="'+ymd(new Date())+'"><label for="nt">Título do dia</label><input id="nt" placeholder="Ex.: Família no céu, 2ª rodada">',async()=>{const v=$('#nd').value;if(!v)return false;const ok=await save('dias/'+v,{rotulo:rot(v),titulo:$('#nt').value,intro:''},'set');if(ok)curDay=v;return ok});
  else if(t.id==='nCopy'){const n=S.copies.filter(c=>c.dia===curDay).length+1;const id='c'+Date.now().toString(36);open.add(id);await save('copies/'+id,{dia:curDay,ordem:n,titulo:'Copy '+n+' — Inglês: (tema da copy) + (estrutura usada)',idioma:'EN',formato:'venda',gancho:'Sem teste de gancho',fizemos:'',tipo:'',olhar:'',tela:'',cols:['Nora · Insta','Nora · Face'],tabela:{},pt:'',en:''},'set');editMode=true;R.testes()}
  else if(t.id==='delDia')confirmar('Apagar o dia '+rot(curDay)+'? As copies dele continuam guardadas, mas sem dia.',async()=>{await del('dias/'+curDay);curDay=null});
@@ -306,7 +324,9 @@ $('#dayMain').addEventListener('click',async e=>{
 });
 $('#dayMain').addEventListener('change',e=>{
  const t=e.target;
- if(t.dataset.met){save('copies/'+t.dataset.id,{tabela:{[t.dataset.col]:{[t.dataset.met]:t.value}}})}
+ if(t.dataset.iup!==undefined&&t.files&&t.files[0]){poeImg(t.dataset.id,+t.dataset.iup,t.files[0])}
+ else if(t.dataset.icap!==undefined){const c=S.copies.find(x=>x.id===t.dataset.id);const L=JSON.parse(JSON.stringify(c.imgs||[]));if(L[+t.dataset.icap]){L[+t.dataset.icap].legenda=t.value;save('copies/'+t.dataset.id,{imgs:L})}}
+ else if(t.dataset.met){save('copies/'+t.dataset.id,{tabela:{[t.dataset.col]:{[t.dataset.met]:t.value}}})}
  else if(t.dataset.cf){save('copies/'+t.dataset.id,{[t.dataset.cf]:t.value})}
  else if(t.dataset.dayf){save('dias/'+curDay,{[t.dataset.dayf]:t.value})}
  else if(t.dataset.cols){save('copies/'+t.dataset.cols,{cols:t.value.split(',').map(x=>x.trim()).filter(Boolean)})}
@@ -410,6 +430,7 @@ const blocoHTML=(b,bi,modelo)=>{let t=mins(b.inicio);const tot=(b.tasks||[]).red
  (b.tasks||[]).map((k,ki)=>{const ini=t;t+=(+k.min||0);return '<div class="tk'+(k.feito&&!modelo?' done':'')+'" style="background:'+(CORES[k.cor||0]||CORES[0])+'">'+(modelo?'<span></span>':'<input type="checkbox" '+(k.feito?'checked':'')+' data-tf="feito" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Feita">')+'<div><input class="nm" value="'+esc(k.nome)+'" data-tf="nome" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Tarefa"><input class="ds" value="'+esc(k.desc)+'" placeholder="descrição curta" data-tf="desc" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Descrição"><span class="hr">'+hm(ini)+' – '+hm(t)+'</span> <span class="sw">'+CORES.map((c,ci)=>'<button style="background:'+c+'" data-cor="'+ci+'" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Cor '+(ci+1)+'"></button>').join('')+'</span></div><span><input class="mn" type="number" min="0" value="'+esc(k.min)+'" data-tf="min" data-bi="'+bi+'" data-ki="'+ki+'" aria-label="Minutos"> min</span><button class="x" data-tdel="'+ki+'" data-bi="'+bi+'" aria-label="Apagar tarefa">×</button></div>'}).join('')+
  '<div class="add"><input placeholder="Nova tarefa..." data-tadd="'+bi+'" aria-label="Nova tarefa"><button class="btn" data-taddb="'+bi+'">+</button></div></div>'};
 R.rotina=()=>{
+ {const b=(S.modelo||{}).boneco;const im=$('#avaImg');if(im){const want=b?'/_blob/'+b:'boneco.webp';if(im.getAttribute('src')!==want)im.setAttribute('src',want)}}
  const h=new Date().getHours();$('#hi').textContent=(h<12?'Bom dia':h<18?'Boa tarde':'Boa noite')+', Guilherme!';
  const M=modeloBase();const P=proxPremio(M);const g=+M.gmv||0;
  $('#metaTxt').textContent=M.meta||('Mais um dia rumo aos '+P.nome+' ✨');$('#prizeIc').textContent=P.ic||'🎁';
@@ -449,6 +470,9 @@ $('#mAddB').onclick=()=>editMod(m=>{m.blocos=m.blocos||[];m.blocos.push({id:uid(
 $('#resetD').onclick=()=>confirmar('Recomeçar o dia a partir do modelo? As tarefas marcadas de hoje voltam a desmarcadas.',()=>editDia(d=>{d.blocos=clone(modeloBase().blocos||[])}));
 $('#saveM').onclick=()=>confirmar('Salvar os blocos de hoje como a rotina de todo dia?',()=>editMod(m=>{m.blocos=clone(diaAtual().blocos||[]).map(b=>({...b,tasks:(b.tasks||[]).map(k=>({...k,feito:false}))}))}));
 $('#notas').addEventListener('change',e=>editDia(d=>d.notas=e.target.value));
+$('#ava').onclick=()=>$('#avaIn').click();
+$('#avaIn').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const id=await subir(f);if(id)editMod(m=>m.boneco=id);e.target.value=''});
+$('#avaImg').addEventListener('error',()=>{$('#ava').textContent='🧑‍💻'});
 $('#metaH').addEventListener('change',e=>editMod(m=>m.metaHoras=+e.target.value));
 $('#metaTxt').onclick=()=>modal('<h3>A frase do topo</h3><label for="mt">Deixe vazio para seguir o próximo prêmio</label><input id="mt" value="'+esc(modeloBase().meta)+'">',()=>{const v=$('#mt').value;editMod(m=>m.meta=v)});
 $('#pz').onclick=()=>modal('<h3>GMV da campanha</h3><p class="small">O valor total das vendas que a Appyon conta para os prêmios: o front, o upsell e a recorrência, e não a comissão (Plano e Prêmios → Campanhas, "Seu GMV atual").</p><label for="gm">GMV atual em US$</label><input id="gm" type="number" step="0.01" min="0" value="'+esc(modeloBase().gmv||0)+'">',()=>{const v=+$('#gm').value||0;editMod(m=>m.gmv=v)});
