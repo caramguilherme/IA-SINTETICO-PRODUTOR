@@ -8220,3 +8220,35 @@ qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, ig
 e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
 ```
 - **(16/12 ~17h25, o aluno: "como faz tempo que nao falo com ela, temos que perguntar como ta as vendas dela tb")** A volta à Mary ganhou "e ai, como tão as vendas por ai?" (3 perguntas, a pedido do aluno). **Para mim:** quem não fala com a gente há semanas recebe, antes das dúvidas, a pergunta de como estão as vendas.
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h25; Lito.Miguelito, a conversa inteira desde 25/11, colada pelo aluno; o novo são as linhas 66 a 78, de 16/12 01h36 a 17h03)
+```
+66. Guilherme [MVM],  — 01:36
+fala mano, de boa por aqui
+67. mudei a estrategia
+68. agora copio 100% o video que mais se repete na mineraçao, so troco as datas
+69. a ferramenta do gustavo eu ja testei, postei o 1º video dela ontem
+70. demora pra gerar e a legenda nao sai, eu coloco depois, mas ajuda demais
+71. e vc, ja ta usando ela?
+72. e aquele cta de comentar e ir pro story ta trazendo clique pra vc?
+73. Lito.Miguelito — 17:03
+Man, a legenda não vai sair mesmo! O Gustavo falou que tirou. Pra não ficar tudo igual
+74. Vc tá copiando integralmente? E como estão os resultados?
+75. Cara, aqui tá mto inconsistente ainda
+76. Ainda tentando entender onde tô errando
+77. Vc tá conseguindo ter consistência nos vídeos do muse?
+78. To com esse problema aqui. Do nada vem um sotaque britânico ou então, muda o rosto
+```
+- **Enviado (01h36):** a sugestão de ~01h40.
+- **O que fica (relato de 1 pessoa, regra 1.9):** a legenda o Gustavo tirou do app "pra não ficar tudo igual"; ele está inconsistente; no Muse, **o sotaque britânico e o rosto mudando** (o mesmo que ele contou no fórum em 19 e 22/11). **Sem resposta pela 2ª vez:** o CTA de comentar e ir ao story traz clique? (o 2l: volta).
+- **A resposta (os fatos):** a cópia 100% só com as datas (a 3.1b); o nora100 saiu em 15/12, a régua de 24 h ainda não veio; no Muse, a mesma imagem da avatar em todo take e o bloco de voz igual em todo prompt ("Natural General American accent"; `COMUNIDADE`, 26/11, e o VOICE CONSISTENCY do nora99), até ~20 palavras por take (a decisão de 14/12: ~20 a 26), e o tom variou entre mensagens separadas (`LICOES`, 26/11 00h37).
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l):**
+```
+to copiando integral sim, so troco as datas. o 1º assim saiu ontem, ainda to medindo
+no muse o que segurou aqui foi:
+1- mandar a mesma imagem da avatar em todo take, nunca gerar sem ela
+2- escrever em todo prompt "Natural General American accent" e a mesma descrição da voz, igualzinho
+3- no maximo umas 20 palavras por take
+a voz variava mais quando eu gerava cada take numa mensagem separada
+e aquele cta de comentar e ir pro story, ta trazendo clique ai?
+```
