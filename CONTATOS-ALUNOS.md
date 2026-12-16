@@ -8158,3 +8158,4 @@ e aquelas 2 de antes, se puder:
 qnd vc modela a copy da ref, mantem a fala quase igual ou reescreve?
 e o cta de engajamento nas paginas do face, vc pede o que? pergunto pq vi pagina caindo por pedir pra comentar palavra
 ```
+- **(16/12 ~17h20, o aluno, sobre o Felps e o Vinicius B: "se o felps e o vinicius nao responder, ai a gnt manda a msg que vc sugeriu novamente")** Se a do GeeLark (13h31 e 13h22) ficar sem resposta, as 2 sugestões de ~17h15 e ~17h20 vão assim mesmo; a do GeeLark entra na volta seguinte (o 2l).
