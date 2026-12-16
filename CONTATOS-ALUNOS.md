@@ -8252,3 +8252,13 @@ no muse o que segurou aqui foi:
 a voz variava mais quando eu gerava cada take numa mensagem separada
 e aquele cta de comentar e ir pro story, ta trazendo clique ai?
 ```
+- **Corrigido (16/12 ~17h30, o aluno: "na vdd a voz da nora, no video gerado pela ferramenta do gustavo, saiu uma inconsistencia na voz dela sim, mas o gustavo falou que isso nao atrapalha, porem nao saiu a mesma voz 100% do video nao"):** a volta ao Lito diz que no app a voz variou um pouco (e que o Gustavo diz que não atrapalha); as 3 dicas ficam como o que segurou quando a Nora era gerada direto no Muse. A versão nova:
+```
+to copiando integral sim, so troco as datas. o 1º assim saiu ontem, ainda to medindo
+na ferramenta do gustavo a voz da minha avatar tb variou um pouco no video, mas o gustavo falou que isso nao atrapalha
+quando eu gerava direto no muse, o que segurou foi:
+1- mandar a mesma imagem da avatar em todo take, nunca gerar sem ela
+2- escrever em todo prompt "Natural General American accent" e a mesma descrição da voz, igualzinho
+3- no maximo umas 20 palavras por take
+e aquele cta de comentar e ir pro story, ta trazendo clique ai?
+```
