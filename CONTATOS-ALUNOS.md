@@ -8288,3 +8288,21 @@ sempre aqueço de 5 a 10 minutos antes e depois
 boa, o video longo rodando é uma boa, vou fazer isso aqui
 e vc ja tirou o dinheiro das tuas copys tb, ou ainda usa nas paginas que tao rodando?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h30; Ane & Clécia, a continuação, colada pelo aluno; o novo são as linhas 5 a 8, de 16/12 17h04 e 17h07)
+```
+5. Guilherme [MVM],  — 17:04
+kkkk valeu ane!!
+6. e na legenda dos videos, vcs colocam o que?
+7. so hashtag, uma frase com cta, ou deixam vazia?
+8. Ane & Clécia [MVM],  — 17:07
+Vazia.. nunca coloco nada não
+```
+- **Enviado (17h04):** a sugestão de ~17h05, sem a linha "entao 2 dias sem nada, foto no 3º e a bio quando der, anotado" (o 2k).
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a legenda dela é vazia**, sempre.
+- **Os 10 assuntos (o 2j):** a pergunta da conta presa entre 100 e 200 saiu: ela já contou (14/12) que testou 4 avatares na mesma conta antes da que pegou 50 mil, ou seja, troca a avatar na mesma conta. Nenhuma pendente. A volta fecha.
+- **Sugerido (fecha; passou no `conferir_volta.py`):**
+```
+kkkk mais pratico ainda
+valeu ane!!
+```
