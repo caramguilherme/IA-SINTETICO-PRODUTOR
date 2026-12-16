@@ -13,7 +13,7 @@ O que faz, antes de eu sugerir qualquer volta:
      dizendo por quê com `--manter "<pergunta>|<motivo>"`.
 
 Uso (da raiz, python3 -I):
-  python3 -I ferramentas-painel/conferir_volta.py "<nome como no Discord>" sugestao.txt [--manter "pergunta|motivo"] [--saida PASTA]
+  python3 -I ferramentas-painel/conferir_volta.py "<nome como no Discord>" sugestao.txt [--manter "pergunta|motivo"] [--saida PASTA] [--quadro-em-dia "o que entrou no quadro vivo"]
 """
 import os, re, sys, unicodedata
 
@@ -118,6 +118,28 @@ def main():
                     print(f'   · {l}')
         else:
             print(f'\nok "{q}"')
+    # O quadro vivo (16/12/2026; o aluno: "vc nao ta atualizando aquele documento sobre as infos que a gente ta tirando dos
+    # alunos?" e "vc vai errar novamente isso?"): toda conversa RECEBIDA no CONTATOS passa pelo "QUADRO VIVO DO QUE OS ALUNOS
+    # FAZEM" do COMUNIDADE. O marcador diz quantas entradas RECEBIDO já passaram; se o CONTATOS tem mais, trava, até eu
+    # atualizar o quadro e rodar com --quadro-em-dia "<o que entrou no quadro, ou 'nada novo'>", que sobe o marcador.
+    cont = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
+    recebidas = [l for l in cont.split('\n') if l.startswith('## ') and 'RECEBIDO' in l]
+    cpath = os.path.join(RAIZ, 'COMUNIDADE-E-ESTRATEGIA.md')
+    com = open(cpath, encoding='utf-8').read()
+    m = re.search(r'Quadro em dia com o CONTATOS: (\d+) entradas RECEBIDO', com)
+    feitas = int(m.group(1)) if m else 0
+    if '--quadro-em-dia' in a:
+        motivo = a[a.index('--quadro-em-dia') + 1]
+        novo = f'Quadro em dia com o CONTATOS: {len(recebidas)} entradas RECEBIDO'
+        com = com.replace(m.group(0), novo) if m else com + f'\n- **{novo}** (o marcador do `conferir_volta.py`).\n'
+        open(cpath, 'w', encoding='utf-8').write(com)
+        print(f'\nquadro vivo: marcador de {feitas} para {len(recebidas)} ({motivo})')
+    elif len(recebidas) > feitas:
+        trava = True
+        print(f'\nQUADRO VIVO ATRÁS: {len(recebidas) - feitas} conversa(s) recebida(s) no CONTATOS sem passar pelo quadro do COMUNIDADE:')
+        for l in recebidas[feitas:]:
+            print(f'   · {l[3:160]}')
+        print('   Atualize a linha do assunto no "QUADRO VIVO DO QUE OS ALUNOS FAZEM" e rode de novo com --quadro-em-dia "<o que entrou, ou nada novo>".')
     if trava:
         sys.exit('\nTRAVA: leia as linhas acima. Tire a pergunta óbvia; a já respondida, tire ou mantenha com --manter "<pergunta>|<motivo>".')
     print('\npassou: nenhuma pergunta repete o que já foi respondido')
