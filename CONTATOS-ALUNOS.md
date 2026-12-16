@@ -7352,3 +7352,22 @@ valeu demais pela dica, vou aproveitar o embalo
 vc usou so o hook da tesoura ou a copy inteira junto (aquela da familia no ceu)?
 e o hook ficou mudo, so a cena, ou com a fala por cima?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~01h45; Maycon Douglas, a continuação, colada pelo aluno; o novo são as linhas 35 e 36, de 15/12 21h56 a 21h58)
+```
+35. Maycon Douglas [MVM] — Ontem às 21:56
+Não só na DM na copy principalmente.
+36. Maycon Douglas [MVM] — Ontem às 21:58
+Mano algo simples só falando pra pessoa que é algo temporário que pode não funcionar por muito tempo etc… e que se ela quer uma leitura completa tem que clicar no link, e o básico não enfeito muito
+```
+- **As linhas 1 a 34 já estão salvas** (14/12 e 15/12 ~16h20); a conversa inteira lida pelo `conferir_volta.py`.
+- **Enviado (15/12 16h21):** a sugestão de ~16h20, com a última linha separada em 2.
+- **O que ele contou (relato de 1 pessoa, regra 1.9):** a promessa de dinheiro pesa **"não só na DM, na copy principalmente"**; o texto da DM é simples: diz que é algo temporário, que pode não ficar no ar por muito tempo, e que, para a leitura completa, a pessoa clica no link; "o básico, não enfeito muito".
+- **Para a Nora:** o D2 da `FILA` ganha o texto da DM dele (quando a DM voltar). E o cuidado maior é a promessa de dinheiro na copy, que a cópia 100% da Família no céu tem (a 2.6 suspensa); fica como dado para a regra que volta quando a Nora vender de novo.
+- **Fecha a conversa** (já foram 4 voltas de perguntas; ele respondeu tudo).
+- **Sugerido:**
+```
+entendi, simples e direto, sem enfeitar
+e o cuidado maior é na copy, anotado
+valeu demais maycon, ajudou mt
+```
