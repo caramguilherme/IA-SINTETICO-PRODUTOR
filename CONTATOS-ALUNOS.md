@@ -7526,3 +7526,38 @@ e as contas novas que vc ta aquecendo, fez os 3 dias só rolando o feed, sem fot
 e qnd posta, vc fica uns minutos nos reels antes e depois, ou so entra, posta e sai?
 ```
 - **Fora desta vez:** o Wendell (a pergunta do story de 16/12 ~01h50 espera); a Eduarda e o Caio (respondem curto, a 2h); a Isadora (a conversa fechou em 16/12).
+
+## SUGERIDO (16/12/2026 ~12h30; o aluno: "maycon e th nao mandei, pq tem msg nova deles pra responder / vou te mandar o trecho, ai vc sugere a resposta e ja coloca a duvida no meio / pq o caio, o bh scale, o vitor kretzer, a ane e clecia, o briza, vc nao sugeriu perguntas pra eles dessas duas duvidas minhas?")
+- **Enviadas (a sugestão de ~12h25):** Thales, Lívia e gustavintrem. **O Maycon e o th esperam o trecho novo deles;** as 2 perguntas do aquecimento entram no meio da volta.
+- **Por que os 5 ficaram de fora às ~12h25 (erro de critério meu: o aluno queria mais gente):** o Caio, a Ane & Clécia e o briza tinham a conversa fechada (o Caio pela 2h, respostas curtas; o briza depois de "a última" 2 vezes; a Ane fechou o hub em 15/12); o BH Scale e o Vitor Kretzer têm perguntas nossas sem resposta salva (o BH de 14/12; o Vitor de 12/12). Reabrir com "só mais uma" é o jeito.
+- **Sugeridas agora (as 5 passaram no `conferir_volta.py`, com o `--manter` nos alertas de palavras soltas):**
+  - **Caio1094:**
+```
+caio, só mais uma rapidinha
+qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+```
+  - **BH Scale (vai junto das 2 perguntas de 14/12, se ainda não respondeu):**
+```
+e mais uma que fiquei na duvida
+qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+```
+  - **Vitor Kretzer (vai junto das de 12/12, se ainda não respondeu):**
+```
+e mais uma que fiquei na duvida
+nas contas novas vc faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e no dia a dia, usa as contas uns minutos antes e depois de postar, ou so entra, posta e sai?
+```
+  - **Ane & Clécia:**
+```
+ane, me surgiu mais uma duvida, de aquecimento
+qnd vcs sobem conta nova, fazem os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e no dia a dia, vcs usam a conta uns minutos antes e depois de postar, ou so entram, postam e saem?
+```
+  - **briza:**
+```
+salve irmão, me surgiu mais uma duvida
+qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+```
