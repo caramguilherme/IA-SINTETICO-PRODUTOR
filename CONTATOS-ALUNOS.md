@@ -8026,3 +8026,30 @@ mas checkout ja saindo é sinal que ta perto, logo vem
 aqui to tentando a mesma coisa, o funil agora alterna entre o abundance e o life path
 o que vc mudou na copy pra ficar congruente? tirou promessa ou mudou o cta pra falar da leitura pela data de nascimento?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h10; Herick, a conversa desde 12/12, colada pelo aluno; o novo são as linhas 5 a 14, de 16/12 12h58 a 13h42)
+```
+5. Guilherme [MVM],  — 12:58
+irmão, mais uma duvida se não for atrapalhar vc
+6. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+7. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+8. Herick [MVM],  — 13:22
+opa fala irmão tranquilo
+9. pia eu faço igual o protocolo mesmo, aquecimento de 3 dias, sem nada
+10. depois eu configuro
+11. depois que eu aqueço eu só abro, posto direto e saio
+12. Guilherme [MVM],  — 13:30
+e vc automatiza esse aquecimento pelo geelark? sabe se da algum problema?
+13. Herick [MVM],  — 13:42
+faço tudo na mão
+14. só que no facebook não precisa de geelark nãop
+```
+- **O que já estava salvo:** de 11 e 12/12 (a Página abaixo de 100 em 3 vídeos se descarta; 6 Páginas; todos os avatares, etnias e gêneros vendem). **Ficaram sem resposta** as 2 de 12/12 21h32 (a copy, a mesma em todas as Páginas?; a Página nova, no mesmo perfil do Face ou num novo?): não repetir agora.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o protocolo igual: 3 dias de aquecimento sem nada**, depois configura; **depois de aquecer, só abre, posta e sai**; **tudo na mão**; no Face não precisa do GeeLark.
+- **Os 10 assuntos (o 2j):** com ele, a troca de Página (a régua dos 100) e o aquecimento; nunca o clique, a mineração, o dinheiro no Face, o story, a legenda e as datas. Cabe 1: de onde vem o clique no Face.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+valeu irmão
+aqui minha unica venda saiu do link no comentario fixado da pagina
+nas tuas paginas o clique vem mais do comentario fixado, do story da pagina ou de dm?
+```

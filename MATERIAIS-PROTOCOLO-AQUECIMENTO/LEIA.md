@@ -26,3 +26,4 @@ O aluno colou o texto inteiro do documento "Mind • Values • Money / Protocol
 - **Wendell Vieira (16/12 12h53 e 16h30):** cria a conta e vai fazendo "aos poucos", "costumo aquecer bem"; o aquecimento automático do GeeLark: "Eu evitaria / aquece na moral".
 - **joao Sargento (16/12 15h46):** aquece 2 dias seguidos; no 3º aquece e começa a postar; depois só entra para postar e sai; o link no story só depois do 10º vídeo.
 - **Ane (16/12 15h25):** 3 dias rolando o feed, ~2 sem foto e bio, a foto no 3º, a bio às vezes nunca; não aquece antes nem depois de postar (não dá tempo), mas o Felps manda aquecer e a IA da Meta disse que é bom, principalmente depois de postar.
+- **Herick (16/12 13h22 e 13h42):** o protocolo igual, 3 dias de aquecimento sem nada, depois configura; depois só abre, posta e sai; tudo na mão; no Face não precisa do GeeLark.
