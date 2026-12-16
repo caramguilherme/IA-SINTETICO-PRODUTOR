@@ -7741,7 +7741,7 @@ Como usar: em cada conversa colada, primeiro o `conferir_volta.py` (a conversa i
 10. **As datas na copy** (a escassez com o dia; a Família no céu tem 2): quem usa, se trocam todo dia, e se vídeo com data velha para de entregar.
 
 ## SUGERIDO (16/12/2026 ~14h15; o #vitórias-dólar de 14/12 11h17 a 16/12 13h56, colado pelo aluno: "tem alguns alunos pra gente chamar, com resultados no canal vitorias"; o texto em `HISTORICO-DISCORD/vitorias-dolar_colado_16-12.md`)
-- **Os resultados:** o Khalil, 4 vendas e US$ 734 com a recorrência (315 do front; 14/12); o Sergay Popov, a 1ª venda (14/12); o Daniel Passos, a 1ª (14/12); a **Raissa Cedro**, a 1ª, depois de um viral com **90% da Índia**, que ela recuperou com as dicas do Felps (e subiu mais contas; 15/12 02h28); o **Diego Lima**, **5 vendas com 17 checkouts** (15/12; agradece ao Gustavo, ao Baran e ao Caio); o Chefinho, a 1ª, pelo jeito (15/12 21h16); o **Davi Pitzr**, o recorde de **US$ 1 mil no dia** (16/12 08h37). Uma pessoa sem nome (a linha 29) perdeu o Insta e o Face de quase 20 anos no fim de semana.
+- **Os resultados:** ~~o Khalil, 4 vendas e US$ 734~~ (**erro meu, 16/12 ~17h10:** a linha 1 veio sem o autor; o Khalil só respondeu "315, o resto foi recorrência", e ainda não vendeu); o Sergay Popov, a 1ª venda (14/12); o Daniel Passos, a 1ª (14/12); a **Raissa Cedro**, a 1ª, depois de um viral com **90% da Índia**, que ela recuperou com as dicas do Felps (e subiu mais contas; 15/12 02h28); o **Diego Lima**, **5 vendas com 17 checkouts** (15/12; agradece ao Gustavo, ao Baran e ao Caio); o Chefinho, a 1ª, pelo jeito (15/12 21h16); o **Davi Pitzr**, o recorde de **US$ 1 mil no dia** (16/12 08h37). Uma pessoa sem nome (a linha 29) perdeu o Insta e o Face de quase 20 anos no fim de semana.
 - **No canal (a regra 2e: só os parabéns, sem pergunta):**
 ```
 parabéns raissa!! virar o jogo depois da india é brabo demais
@@ -8004,4 +8004,25 @@ perder uma de 100k é foda demais, imagino o susto
 boa, entao a verificação nao derruba, anotado
 e vendo vídeo, curtindo e comentando na mão, faz sentido
 no meu caso, com uns 100 videos e menos de 200 views, vc insistiria nessa conta ou abriria outra aquecendo os 15 dias?
+```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h10; Khalil, a 1ª DM (a sugerida de ~14h15) e a resposta, colada pelo aluno; o novo são as linhas 4 a 6, de 16/12 14h20)
+```
+1. fala khalil, td bem? parabéns pelas 4 vendas, e a recorrencia ja fazendo parte da operação
+2. lembro de vc la em novembro com os primeiros cliques, que evolução foda irmão
+3. o que mais mudou de la pra ca pra começar a vender? a copy, o gancho ou o volume?
+4. Khalil⛩️ [MVM],  — 14:20
+Salve irmão, tudo sim e por aí ?
+5. Ainda não tive venda na appyon não irmão, mas tá quase, até o momento só checkout
+6. Mas o que ajustei aqui pra tentar melhorar a conversão foi na questão da copy, deixando mais congruente com o que o funil entrega
+```
+- **Erro meu:** no #vitórias colado (16/12 ~14h10), a linha 1 ("Foi só 4 vendas e deu 734?") veio **sem o autor**, e eu a dei ao Khalil, que só respondeu a ela ("315, o resto foi recorrência"). **O Khalil ainda não vendeu na Appyon**: tem checkouts. As 4 vendas são de outra pessoa, sem o nome no colado. Corrigido no quadro vivo.
+- **O que fica (relato de 1 pessoa, regra 1.9):** sem venda ainda, só checkouts; ajustou a **copy para ficar mais congruente com o que o funil entrega**.
+- **Os 10 assuntos (o 2j):** a conversa com ele é curta (a de 18 e 19/11: o rótulo de IA e os 1ºs cliques). Cabe 1: o que ele mudou na copy (o 7, e o funil que alterna).
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+po, foi mal irmão, confundi com outro post do vitorias kkkk
+mas checkout ja saindo é sinal que ta perto, logo vem
+aqui to tentando a mesma coisa, o funil agora alterna entre o abundance e o life path
+o que vc mudou na copy pra ficar congruente? tirou promessa ou mudou o cta pra falar da leitura pela data de nascimento?
 ```
