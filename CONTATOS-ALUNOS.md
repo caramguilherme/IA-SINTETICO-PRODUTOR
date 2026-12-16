@@ -7561,3 +7561,28 @@ salve irmão, me surgiu mais uma duvida
 qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
 e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~12h35; Maycon Douglas, a conversa desde 14/12, colada pelo aluno; o novo são as linhas 23 a 28, de 16/12 01h39 a 08h54)
+```
+23. Guilherme [MVM],  — 01:39
+entendi, simples e direto, sem enfeitar
+24. e o cuidado maior é na copy
+25. anotei tudo aqui kkkk
+26. valeu demais irmão, ajudou mt
+27. Maycon Douglas — 08:53
+mas mano essa parada da copy de dinheiro é real mesmo conversei com alguns mano que ta escalando manifestação no face e teve um que perdeu toda a operação, ai ele não fala mais de dinheiro ou coloca elementos no vídeo que representem dinheiro.
+28.  [MVM], 
+Maycon Douglas — 08:54
+tmj mano, noix:rocket:
+```
+- **Enviado (16/12 01h39):** a volta sugerida de ~01h45, igual.
+- **O que fica (relato de 1 pessoa, regra 1.9, de 2ª mão):** um aluno que escalava manifestação no Face **perdeu a operação inteira** pela copy de dinheiro; agora **não fala de dinheiro nem põe no vídeo elementos que representem dinheiro**. Reforça o que o Maycon disse em 15/12 21h56 ("na copy principalmente").
+- **Para a Nora (o risco, a decisão é do aluno):** a copy no ar (a Família no céu, `copy-ia/2026-12-15-familia-no-ceu-marlowe/TAKES-GS-FOCUS-HUB.txt`, a linha 7) diz "If your bank account doesn't receive a shocking sum of money before Thursday, December 17th, I'll change my name", e desde 15/12 o mesmo vídeo vai ao Face (a seção 4). A seção 4 de antes tirava do Face o dinheiro, os selos e a ameaça. Vai para o `PENDENCIAS`, "Agora".
+- **Sugerido (as 2 dúvidas do aquecimento no meio; passou no `conferir_volta.py`, com o `--manter` nos 2 alertas: um era a minha sugestão de 12h25, não mandada):**
+```
+caraca, perder a operação inteira é pesado
+valeu pelo aviso mano, aqui minha copy ainda fala de dinheiro, vou rever isso no face
+aproveitando, me surgiu uma duvida de aquecimento
+qnd vc abre pagina nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo, ou ja começa postando?
+e no dia a dia, vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+```
