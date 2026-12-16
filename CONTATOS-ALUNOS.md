@@ -7607,3 +7607,28 @@ faz sentido mano, o clique vem do video que viraliza, nao do story
 e essas contas novas que vc ta subindo no insta, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
 e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~12h45; th, a conversa desde 14/12 11h52, colada pelo aluno; o novo são as linhas 40 a 46, de 14/12 22h15 a 16/12 12h18)
+```
+40. Guilherme [MVM],  — 14/12/2026 22:15
+boa, esse é bom, aqui eu passo tb
+41. ele mexe mais nas palavras, deixa a copy mais "de americana", mas a estrutura fica
+42. vc vai postar a potencializada junto da igual, ou so ela hj?
+43. qnd tiver as views das 2 me fala, quero ver o resultado
+44. e assistiu a aula de hj? com a ferramenta nova
+45. th [MVM],  — 12:18
+boa irmao
+46. ta usadno a ferramenta nova w
+```
+- **Enviado (14/12 22h15):** a volta sugerida de ~22h20, com a linha a mais do aluno sobre a aula da ferramenta nova.
+- **O que fica:** ele perguntou se o aluno usa o GS Focus Hub. Não respondeu se postou a copy potencializada junto da igual nem as views (não repetir; ele conta quando tiver).
+- **A resposta (os fatos):** o nora100, o 1º vídeo feito no app, foi ao ar em 15/12 14h20; o app não põe a legenda; o notebook dele, marcado "fraco", roda 2 contas do Flow e 2 do Muse (`FATOS`, a linha do PC).
+- **Sugerido (as 2 dúvidas do aquecimento no meio; passou no `conferir_volta.py`, com o `--manter` nos 3 alertas: em 12/12 ele disse que ia aquecer copiando a soma, mas nunca se fez os 3 dias sem foto e bio; os outros, do nome curto):**
+```
+to sim, ja postei o 1º video feito nela ontem
+ela faz quase tudo sozinha, so a legenda eu coloco depois
+meu note é fraco, ai ela so roda 2 contas do flow e 2 do muse, demora mas sai
+e vc, ja ta usando?
+aproveitando, uma duvida de aquecimento: nas contas novas que vc subiu, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e qnd posta, vc fica uns minutos nos reels antes e depois, ou so entra, posta e sai?
+```
