@@ -12,3 +12,5 @@
 - O si_lucia.92 (seguido em 03/11) não estava em nenhuma lista antes; entrou agora. Se for conta pessoal, a régua não acha destaque.
 
 **Os prompts (`prompts/`):** 5 lotes (29, 29, 29, 29 e 26), pelo `ferramentas-painel/mineracao/montar_lotes.py --por 29`, a partir do `PROMPT-EXTENSAO-CHROME.md` (o mesmo texto de 12 e 14/12). Os 5 passaram na 1.9b (`conferir_fatos.py`, com o `-FONTES.md` de cada um). Os lotes são maiores que os de 14/12 (19): cada um gasta mais do limite de 5 h da extensão.
+
+**Os 21 perfis fracos ficam nesta mineração (16/12 ~12h15; o aluno, à pergunta "Refaço os lotes sem os 21?": "nao / vou rodar os 142, ai depois com a mineração feita e o histórico de cada perfil atualizado, ai conseguimos ter uma base e dados melhor").** Depois do lote 05, rodar o `ferramentas-painel/mineracao/historico_perfis.py --saida referencias-virais/HISTORICO-PERFIS.md` com a de 16/12 e mostrar ao aluno quem fica em "deixar de seguir" com 4 minerações.
