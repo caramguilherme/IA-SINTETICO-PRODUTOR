@@ -8214,7 +8214,9 @@ e na legenda dos videos, vcs colocam o que? so hashtag ou uma frase com cta?
 ```
 oii mary, td bem? quanto tempo
 passando pra te contar que saiu minha primeira venda dia 25/11, pelo face, pelo jeito veio do link no comentario da pagina, como vc me falou
-me surgiu uma duvida de aquecimento, se puder
+e ai, como tão as vendas por ai?
+me surgiu uma duvida de aquecimento tb, se puder
 qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
 e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
 ```
+- **(16/12 ~17h25, o aluno: "como faz tempo que nao falo com ela, temos que perguntar como ta as vendas dela tb")** A volta à Mary ganhou "e ai, como tão as vendas por ai?" (3 perguntas, a pedido do aluno). **Para mim:** quem não fala com a gente há semanas recebe, antes das dúvidas, a pergunta de como estão as vendas.
