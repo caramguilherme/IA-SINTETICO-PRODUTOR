@@ -451,7 +451,7 @@ $('#saveM').onclick=()=>confirmar('Salvar os blocos de hoje como a rotina de tod
 $('#notas').addEventListener('change',e=>editDia(d=>d.notas=e.target.value));
 $('#metaH').addEventListener('change',e=>editMod(m=>m.metaHoras=+e.target.value));
 $('#metaTxt').onclick=()=>modal('<h3>A frase do topo</h3><label for="mt">Deixe vazio para seguir o próximo prêmio</label><input id="mt" value="'+esc(modeloBase().meta)+'">',()=>{const v=$('#mt').value;editMod(m=>m.meta=v)});
-$('#pz').onclick=()=>modal('<h3>GMV da campanha</h3><p class="small">O valor total das vendas que a Appyon conta para os prêmios (Plano e Prêmios → Campanhas, "Seu GMV atual").</p><label for="gm">GMV atual em US$</label><input id="gm" type="number" step="0.01" min="0" value="'+esc(modeloBase().gmv||0)+'">',()=>{const v=+$('#gm').value||0;editMod(m=>m.gmv=v)});
+$('#pz').onclick=()=>modal('<h3>GMV da campanha</h3><p class="small">O valor total das vendas que a Appyon conta para os prêmios: o front, o upsell e a recorrência, e não a comissão (Plano e Prêmios → Campanhas, "Seu GMV atual").</p><label for="gm">GMV atual em US$</label><input id="gm" type="number" step="0.01" min="0" value="'+esc(modeloBase().gmv||0)+'">',()=>{const v=+$('#gm').value||0;editMod(m=>m.gmv=v)});
 $('#priorAdd').onclick=()=>{const v=$('#priorIn').value.trim();if(!v)return;$('#priorIn').value='';editDia(d=>{d.prior=d.prior||[];d.prior.push({t:v,feito:false})})};
 $('#priorIn').addEventListener('keydown',e=>{if(e.key==='Enter')$('#priorAdd').click()});
 $('#prior').addEventListener('change',e=>{const i=e.target.dataset.pf;if(i!==undefined)editDia(d=>d.prior[+i].feito=e.target.checked)});

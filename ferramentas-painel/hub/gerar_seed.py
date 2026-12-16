@@ -222,6 +222,9 @@ doc('rotina/modelo', dict(meta='', gmv=19, premios=[dict(nome='AirPods 4', meta=
     blocos=[dict(id='b1', inicio='14:00', horas=4,
     tasks=[dict(id='t%d' % i, nome=n, desc=d, min=m, cor=c, feito=False) for i, (n, d, m, c) in enumerate(tarefas)])]))
 
+# o modelo de verdade (o aluno, 16/12 ~00h55: "das 9h ate umas 19h, ai eu saio treinar, e depois consigo continuar das 23h em diante"; 3 ou 4 vídeos às 12h, 16h, 19h e depois das 23h)
+docs['rotina/modelo'].update(json.load(open(os.path.join(RAIZ, 'ferramentas-painel', 'hub', 'rotina-1612.json'), encoding='utf-8')))
+
 # ---------- plano de amanhã ----------
 doc('plano/2026-12-16', dict(texto='Por volta das 14h20: os prints de 24 h do nora100 no Insta e no Face (views, retenção aos 3 e 8 s, países, comentários, salvos, compartilhamentos, seguidores) e os toques no story; o story vence às 14h20.\nNo Face, a Recomendação da Página, para ver se a ameaça mudou algo.\nOs números do nora99 (a hora e as redes) também.\nMineração da manhã, se for repetir a copy com o vídeo de até 2 dias.'))
 

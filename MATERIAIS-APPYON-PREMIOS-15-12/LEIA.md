@@ -7,3 +7,5 @@ O aluno: "comissão + recorrencia / porem conta o valor total e nao o que eu rec
 - `painel-appyon.png` (a Central do MVM, aba Appyon): GMV na Appyon R$ 111,77; **1 venda nos últimos 30 dias**, faltam 99 para o autoeditor; @norakensleytarot Facebook US$ 19,00 e Instagram US$ 0,00; "GMV FRONT + UPSELL US$ 19,00 · Valor que a Appyon usa para campanhas"; GMV recorrência US$ 0,00; comissão US$ 13,73; 1 venda.
 
 **Para o Hub:** o topo da Rotina mostra o próximo prêmio da escada e quanto falta (hoje: os AirPods 4, US$ 19 de US$ 5.000, faltam US$ 4.981); o GMV se atualiza clicando na barra. **A conferir com o aluno:** o painel diz que a campanha usa o GMV front + upsell; o aluno disse "comissão + recorrência… o valor total". Se a recorrência conta, o número da campanha muda quando houver renovação.
+
+- **Confirmado pelo aluno (16/12 ~00h55): "a recorrencia conta sim".** O GMV da campanha soma o front, o upsell e a recorrência; o texto do Hub foi posto em dia.
