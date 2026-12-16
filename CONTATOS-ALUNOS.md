@@ -8306,3 +8306,25 @@ Vazia.. nunca coloco nada não
 kkkk mais pratico ainda
 valeu ane!!
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h30; Kaike de Lima, a continuação, colada pelo aluno; o novo são as linhas 23 a 27, de 16/12 17h05 a 17h08)
+```
+23. Guilherme [MVM],  — 17:05
+perder uma de 100k é foda demais, pqp
+24. no meu caso, com uns 100 videos e menos de 200 views, vc insistiria nessa conta ou abriria outra aquecendo os 15 dias?
+25.  [MVM], 
+Kaike de Lima
+ — 17:08
+mano, hoje eu tenho uma cabeça que conta é um ativo
+26. se não entregou deixe na gaveta mas não descarte
+27. insista em outra, mas eu também continuaria postando nessa
+```
+- **Enviado (17h05):** a sugestão sem as 2 linhas de eco (o 2k), com "pqp".
+- **O que fica (relato de 1 pessoa, regra 1.9; 349 vendas em outubro):** a resposta ao assunto 2 (a conta presa abaixo de 200): **"conta é um ativo"**; a que não entrega vai "para a gaveta", mas **não se descarta**; **insistir numa conta nova e seguir postando na antiga também**.
+- **Para a Nora (a decisão é do aluno):** pesa na proposta de subir mais contas (`PENDENCIAS`, "Para mandar quando você pedir", item 4): uma conta nova do Insta, aquecida, com a Nora seguindo no ar. No Face, nada de Página nova (seria contorno, 13/12).
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter`):**
+```
+conta como ativo, nunca tinha pensado assim
+vou pensar em subir outra e seguir postando nessa
+nessa conta nova vc colocaria a mesma avatar ou testaria outra?
+```
