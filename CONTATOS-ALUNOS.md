@@ -8206,3 +8206,15 @@ valeu pela oferta livia
 mas aqui to usando a ferramenta do gustavo, ela faz as imagens no flow gratis e os videos no muse, ai nem to precisando do ultra
 e na legenda dos videos, vcs colocam o que? so hashtag ou uma frase com cta?
 ```
+
+## SUGERIDO (16/12/2026 ~17h25; Mary, a conversa inteira de 31/10 e 01/11, colada pelo aluno, sem mensagem nova dela; a volta depois de ~6 semanas)
+- **O que já está salvo dela:** a 1ª venda em 29/10 com 18 vídeos; "no começo é copiar… depois você modela"; o texto na tela ou o UGC; o link no comentário da Página como autora ("já fica salvo lá em cima"); 2 vídeos por dia; o story feito pelo Claude ou copiado de quem ela copiou.
+- **Os 10 assuntos (o 2j):** com ela, a copy, o clique (o comentário), o story e o volume; nunca o aquecimento (ela travou 2 semanas no proxy e no emulador). Cabe: as 2 do aquecimento, com a notícia da 1ª venda da Nora (25/11, do Face, pelo jeito pelo comentário fixado, como ela falou em 31/10).
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na saudação e num alerta de palavras soltas):**
+```
+oii mary, td bem? quanto tempo
+passando pra te contar que saiu minha primeira venda dia 25/11, pelo face, pelo jeito veio do link no comentario da pagina, como vc me falou
+me surgiu uma duvida de aquecimento, se puder
+qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+```
