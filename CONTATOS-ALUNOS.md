@@ -7777,3 +7777,42 @@ quantas contas vc roda hj e quantos videos por dia em cada?
 e a copy, vc pega de viral que minerou ou cria a sua?
 ```
 - **Sem DM agora:** o Sergay, o Daniel e o Chefinho (a 1ª venda, só os parabéns se o aluno quiser).
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~15h; th, a continuação, colada pelo aluno; o novo são as linhas 23 a 32, de 16/12 12h50 a 14h19)
+```
+23. Guilherme [MVM],  — 12:50
+o flow que ela usa é o gratis, so pra fazer as imagens, vc entra com um gmail e pronto, nao precisa pagar
+
+os clipes quem faz é o muse
+
+quantos por dia depende das contas do muse que vc colocar
+
+pelas contas do gustavo, uma conta gratis do muse da uns 3 videos de 30 e poucos segundos por semana
+
+entao pra fazer varios por dia tem que ter varias contas do muse, cada uma com um gmail novo, porém contabiliza os bilhões de tokens que vc ganha quando alguem usa seu codigo tlg
+
+pela aula parece complicado, mas configurando uma vez depois é so colar o roteiro e esperar
+24. eu achei bem tranquilo de usar irmão, papo10 kkkkkk
+25. th [MVM],  — 12:51
+preciso assinar o claude la e tals
+26. vou tenta fazer essa parada
+27. eu vou ter umas 8 contas de muse
+28. th [MVM],  — 14:19
+irmão
+29. na hora de conectar o claude la
+30. tipo o meu não vai ter nada de conversa
+31. pq vou assinar zero
+32. mesmo ja conectando ele vai fazer todo o processo ja
+```
+- **Enviado (12h50):** a sugestão de ~12h50, com o acréscimo do aluno sobre os bilhões de tokens do código de indicação e "eu achei bem tranquilo de usar irmão, papo10".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o th vai montar o GS Focus Hub com **~8 contas do Muse** e pensa em assinar o Claude do zero; a dúvida é se o Claude sem conversa nenhuma faz o processo.
+- **A resposta (os fatos, `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`):** o app precisa do Claude Pro ou Max **ou** de uma conta Google no Antigravity (0:03:50 a 0:04:16); o Claude se conecta pelo "Entrar no Claude" e "Autorizar" (0:05:08); com os 2 ligados, quando o limite de um acaba, passa para o outro sozinho (0:34:36 a 0:34:44). O aluno usa o Antigravity como principal (`FATOS`, a linha do GS Focus Hub). A conversa antiga não importa: o app tem as instruções dele.
+- **Os 10 assuntos (o 2j):** as contas dele estão paradas; as perguntas do processo (a conta presa entre 100 e 200, a legenda) não cabem agora. Sem pergunta.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+vai sim, nao precisa ter conversa nenhuma
+o app tem as instruções dele, ele so usa o claude pra pensar as cenas e conferir os videos
+e nem precisa assinar o claude: da pra usar o antigravity, que é do google, so entrar com um gmail
+eu uso o antigravity como principal aqui, pra nao gastar meu limite do claude
+se quiser, deixa os 2 ligados, ai quando o limite de um acaba ele passa pro outro sozinho
+```
