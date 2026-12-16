@@ -7923,3 +7923,23 @@ valeu irmão, ajudou mt
 o link so depois do 10º video eu nao sabia, faz sentido
 e a copy desses videos, vc pega de algum viral que minerou ou escreve a sua?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h05; Raissa Cedro, a continuação, colada pelo aluno; o novo são as linhas 13 a 18, de 16/12 15h08 a 15h26)
+```
+13. Guilherme [MVM],  — 15:08
+nossa, valeu demais raissa, essa do 16:15 eu nao sabia
+14. faz sentido, la é madrugada nesse horario né
+15. vou testar aqui, aproveito que um dos meus horarios ja é 16h, vou postar 15 min depois
+16. e o video que vendeu, a copy vc pegou de algum viral ou escreveu a sua?
+17. Raissa Cedro — 15:26
+Peguei do viral
+18. Tanto que eu vejo várias pessoas postando o dia inteiro assim. Mas eu só posto no horário que eles estão dormindo pra evitar
+```
+- **Enviado (15h08):** a sugestão de ~15h10, com "né" e "vou postar 15 min depois".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a copy do vídeo que vendeu veio do viral**; ela vê muita gente postando a mesma o dia inteiro, e o que ela faz diferente é **postar só no horário em que a Índia dorme**.
+- **Os 10 assuntos (o 2j):** respondidos a Índia, o aquecimento e a copy. A pergunta do GeeLark automático saiu (ela já disse "fui rolando o feed", na mão). Cabe 1: a mineração (como acha o viral).
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+boa, entao o segredo ta mais no horario do que na copy, ja que todo mundo posta a mesma
+e esse viral vc acha como? fica de olho em alguns perfis ou pelo explorar mesmo?
+```
