@@ -7417,3 +7417,34 @@ aqui o story da pagina quase nao tem view, por isso o meu clique vem do link no 
 o teu story no face vai com oq? so o adesivo do link com uma frase, ou um print do video junto?
 ```
 - **Corrigido e enviado pelo aluno (16/12 ~01h43):** "face nao tem adesivo no story, ja vem o botao do face de veja mais, saiba mais. corrigi na msg e mandei". **Erro meu:** isso já estava no `FATOS-DO-ALUNO.md` desde 11/11 (o botão "Ver mais", depois "Saiba mais", fixo embaixo) e eu não procurei antes de escrever a pergunta.
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~01h50; Isadora Tolentino, a conversa desde 15/12 14h30, colada pelo aluno; o novo são as linhas 12 a 19, de 15/12 16h27 e 16h28)
+```
+8. Guilherme [MVM],  — Ontem às 16:27
+testei sim, ja postei o 1º video feito nela hoje
+9. curti demais, ela faz quase tudo sozinha, so a legenda eu coloco depois
+10. mas demorou pra gerar aqui, uma cena teve que refazer 4 vezes
+11. por enquanto é só windows ne, o gustavo falou que o mac vem depois
+12. Isadora Tolentino — Ontem às 16:27
+que demais!!!
+13. Guilherme [MVM],  — Ontem às 16:27
+olha, queria ter esse seu problema... kkkkkkkk
+14. Isadora Tolentino — Ontem às 16:28
+vou subir uma  conta hj da risely
+15. Guilherme [MVM],  — Ontem às 16:28
+a ferramenta identificou meu note como fraco
+16. pra ajudar
+17. ela so consegue usar 2 conta flow e 2 muse
+18. Isadora Tolentino — Ontem às 16:28
+meu tb não é dos melhores
+processador intel antigo
+19. vamos ver
+```
+- **Enviado (16h27):** a sugestão de 15/12 ~16h05, igual; depois o aluno escreveu as linhas 13 e 15 a 17 por conta dele (o notebook fraco no GS Focus Hub, 2 contas do Flow e 2 do Muse).
+- **O que fica (relato de 1 pessoa, regra 1.9):** ela vai abrir **uma conta nova da Risely** (outro funil; o nosso material da Risely está em `arquivo/outros-funis/MATERIAIS-RISELY/`, fora da Nora); o notebook dela também é fraco (Intel antigo). A pergunta da copy nas 4 contas segue sem resposta (2 vezes; não perguntar de novo) e o nome da ferramenta de voz ela ficou de mandar (não cobrar).
+- **Para a Nora:** nada muda.
+- **Sugerido (uma mensagem só; conta como enviada; passou no `conferir_volta.py`):**
+```
+kkkk o meu tb é fraco, vamos sofrer juntos
+boa, conta nova na risely vai no mesmo estilo desenhado?
+```
