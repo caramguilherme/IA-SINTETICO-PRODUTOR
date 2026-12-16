@@ -7676,3 +7676,47 @@ Fiz uns dois dias rolando feed, curtindo, comentando e esses trem
 boa, entao o que pesa mesmo é postar
 valeu irmão, ajudou mt
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~12h50; th, a continuação, colada pelo aluno; o novo são as linhas 3 a 22, de 16/12 12h42 a 12h44)
+```
+3. Guilherme [MVM],  — 12:42
+to sim, ja postei o 1º video feito nela ontem
+4. ficou bem foda
+5. th [MVM],  — 12:42
+mano nao entendi direito
+6. Guilherme [MVM],  — 12:42
+ela faz quase tudo sozinha, so a legenda eu coloco depois
+7. th [MVM],  — 12:42
+demora para fazer os videos w
+8. Guilherme [MVM],  — 12:42
+meu note é fraco, ai ela so roda 2 contas do flow e 2 do muse, demora mas sai
+9. th [MVM],  — 12:42
+quantos video por dia da para fazer w
+10. Guilherme [MVM],  — 12:42
+aproveitando, uma duvida de aquecimento
+11. pq acho que o erro ta nisso
+12. nas contas novas que vc subiu, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+13. e qnd posta, vc fica uns minutos nos reels antes e depois, ou so entra, posta e sai?
+14. tem um mano no face, que com 4 videos fez 22k de seguidor, e video e meio milhao de views
+15. alguma coisa nois ta errando
+16. nao é possivel
+17. e eu to achando que foi o aquecimento das conta
+18. th [MVM],  — 12:44
+cara fala pra vc q ainda as contas estao paradas totalmente
+19. nao fiz pq to sem flow para fazer video
+20. to querendo aprender essa gs hub ai
+21. achei bem complicado pela aula
+22. da para fazer quantos videos por dia
+```
+- **Enviado (12h42), na versão do aluno:** a sugestão de ~12h45 com "ficou bem foda" e, no fim, "pq acho que o erro ta nisso / tem um mano no face, que com 4 videos fez 22k de seguidor, e video e meio milhao de views / alguma coisa nois ta errando… e eu to achando que foi o aquecimento das conta" (o mano do Face: a conta alice.monroe.301945 do Marcus, 15/12, pelo jeito). O "e vc, ja ta usando?" saiu.
+- **O que fica:** as contas novas dele estão **paradas** (não aqueceu, sem o Flow para os vídeos); quer aprender o GS Focus Hub (achou "bem complicado pela aula"); perguntou 2 vezes quantos vídeos por dia dá para fazer. As 2 dúvidas do aquecimento não se aplicam a ele ainda.
+- **A resposta (os fatos):** o app usa o Flow grátis, só para as imagens, com um Gmail (`MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`, o passo 7, 0:12:56); os clipes saem no Muse; pelos números do Gustavo (1:21:10 a 1:21:34), 15 vídeos = 113 clipes = 519% do limite semanal de uma conta grátis, ~35% de uma conta por vídeo de ~37 s (~3 vídeos por semana por conta).
+- **Sugerido (responde as 2 perguntas dele; sem pergunta nova; passou no `conferir_volta.py`):**
+```
+o flow que ela usa é o gratis, so pra fazer as imagens, vc entra com um gmail e pronto, nao precisa pagar
+os clipes quem faz é o muse
+quantos por dia depende das contas do muse que vc colocar
+pelas contas do gustavo, uma conta gratis do muse da uns 3 videos de 30 e poucos segundos por semana
+entao pra fazer varios por dia tem que ter varias contas do muse, cada uma com um gmail novo
+pela aula parece complicado, mas configurando uma vez depois é so colar o roteiro e esperar
+```
