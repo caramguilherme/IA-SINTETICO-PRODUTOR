@@ -7956,7 +7956,7 @@ meninasss (nunca sei se to falando com a Ane, ou a Clécia kkkk), me surgiu mais
 - **Enviado (12h33), na versão do aluno:** "meninasss (nunca sei se to falando com a Ane, ou a Clécia kkkk)…" e as 2 dúvidas do aquecimento.
 - **O que fica (relato de 1 pessoa, regra 1.9):** quem responde é a **Ane**. O aquecimento: **3 dias rolando o feed, ~2 sem foto e sem bio; no 3º, a foto**; a bio fica para depois, às vezes nem põe. **Não aquece antes nem depois de postar** (não dá tempo), mas o **Felps fala para aquecer**, e a **IA da Meta disse que é bom, principalmente depois de postar**.
 - **Os 10 assuntos (o 2j):** com ela, a mineração, a copy (a mesma nas 3 avatares), o story, o gancho e as datas (o guia de testes dela anota "o que foi ajustado: datas, frases cortadas, CTA, tamanho", 14/12; não perguntar). Nunca a legenda e as hashtags: cabe 1.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter`: o alerta da legenda era de palavras soltas, a do Claude dela que confere os vídeos, 14/12):**
 ```
 kkkk valeu ane!!
 entao 2 dias sem nada, foto no 3º e a bio quando der, anotado
