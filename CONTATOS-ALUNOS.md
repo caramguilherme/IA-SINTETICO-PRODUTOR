@@ -8262,3 +8262,29 @@ quando eu gerava direto no muse, o que segurou foi:
 3- no maximo umas 20 palavras por take
 e aquele cta de comentar e ir pro story, ta trazendo clique ai?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h30; Maycon Douglas, a continuação, colada pelo aluno; o novo são as linhas 7 a 15, de 16/12 12h37 a 17h06)
+```
+7. Guilherme [MVM],  — 12:37
+pqp, perder a operação inteira é complicado irmão
+8. o trampo que deve dar, seloco
+9. mas valeu pelo aviso mano, aqui minha copy ainda fala de dinheiro, vou rever isso no face
+10. aproveitando, me surgiu uma duvida de aquecimento
+11. qnd vc abre pagina nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo, ou ja começa postando?
+12. e no dia a dia, vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+13.  [MVM], 
+Maycon Douglas — 17:06
+Mano eu faço os 3 dias de aquecimento como o Gustavo fala, querendo ou nao se vc já sai postando a chance de pegar zero views é grande.
+14.  [MVM], 
+Maycon Douglas — 17:06
+sempre aqueço de 5 a 10 minutos antes e depois
+15. geralmente deixo um video longo rodando e vou fazer outra coisa
+```
+- **Enviado (12h37), na versão do aluno:** "pqp… o trampo que deve dar, seloco" no lugar da 1ª linha.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **os 3 dias de aquecimento como o Gustavo fala** ("se vc já sai postando a chance de pegar zero views é grande"); **sempre aquece 5 a 10 min antes e depois de postar**; o jeito: **deixa um vídeo longo rodando** e vai fazer outra coisa.
+- **Os 10 assuntos (o 2j):** com ele, quase todos (a copy, o volume, a DM, o clique, o aquecimento). Cabe 1: o dinheiro na copy dele (o 4), depois do aviso de hoje.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+boa, o video longo rodando é uma boa, vou fazer isso aqui
+e vc ja tirou o dinheiro das tuas copys tb, ou ainda usa nas paginas que tao rodando?
+```

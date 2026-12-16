@@ -32,3 +32,4 @@ O aluno colou o texto inteiro do documento "Mind • Values • Money / Protocol
 - **Felps (16/12 13h28, áudio):** a criação da conta parecida com o que o Gustavo ensina; sempre aquece antes e depois de postar, "pra não ter risco de perder a conta".
 - **Vinicius B (16/12 12h59):** "é bem isso", mas encurtou: dia 1, ~15 min; dia 2, ~20 min (curte, pesquisa hashtags, favorita, segue contas, comenta); dia 3, o mesmo e já posta o 1º vídeo.
 - **Lívia (16/12 12h47):** os 3 dias sem foto e sem bio ("isso"); no dia a dia, "a gnt só posta mesmo".
+- **Maycon Douglas (16/12 17h06):** os 3 dias como o Gustavo fala ("se vc já sai postando a chance de pegar zero views é grande"); sempre 5 a 10 min antes e depois de postar, deixando um vídeo longo rodando enquanto faz outra coisa.
