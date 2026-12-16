@@ -28,3 +28,4 @@ O aluno colou o texto inteiro do documento "Mind • Values • Money / Protocol
 - **Ane (16/12 15h25):** 3 dias rolando o feed, ~2 sem foto e bio, a foto no 3º, a bio às vezes nunca; não aquece antes nem depois de postar (não dá tempo), mas o Felps manda aquecer e a IA da Meta disse que é bom, principalmente depois de postar.
 - **Herick (16/12 13h22 e 13h42):** o protocolo igual, 3 dias de aquecimento sem nada, depois configura; depois só abre, posta e sai; tudo na mão; no Face não precisa do GeeLark.
 - **briza (16/12 13h40):** o aquecimento "nesse modelo" do protocolo; no dia a dia, só entra, posta e sai.
+- **Caio1094 (16/12 13h33):** o protocolo igual ("nunca perdi conta por isso"): 30 min por dia nos 3 primeiros dias, depois 3 dias de posts de aquecimento, seguindo com 30 min ou mais; 20 min antes de postar ("então dá 1h"); "torra minuto no GeeLark".

@@ -8075,3 +8075,32 @@ salve
 ```
 valeu irmão, tmj
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h15; Caio1094, a conversa desde 15/12, colada pelo aluno; o novo são as linhas 4 a 13, de 16/12 12h31 a 13h33)
+```
+4. Guilherme [MVM],  — 12:31
+irmão, só mais uma rapidinha
+5. qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+6. e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+7.  [MVM], 
+Caio1094 — 13:33
+Mano faço igual ele fala sim 
+Nunca perdi conta por isso não
+8.  [MVM], 
+Caio1094 — 13:33
+No começo faço 30 min hein ?
+9. No começo faça 30 min dia
+10. 30 min nos 3 primeiros dias
+11. Depois começo os posts de aquecimento por 3 dias
+Continuo fazendo 30 min oh até mais
+12. Favo 20 min antes de postar então dá 1h
+13. Torra minuto no geelark? Torra kkkkk
+```
+- **Enviado (15/12 16h18 e 16/12 12h31):** o fechamento de 15/12 e as 2 dúvidas do aquecimento ("irmão, só mais uma rapidinha").
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o protocolo igual** ("nunca perdi conta por isso"): **30 min por dia nos 3 primeiros dias**; depois **3 dias de posts de aquecimento**, seguindo com 30 min ou mais; **20 min antes de postar** ("então dá 1h"); e "torra minuto no GeeLark" (ele roda o Insta no GeeLark). É o 2º, com o Thales, que usa a conta antes de postar.
+- **Os 10 assuntos (o 2j):** com ele, a copy (quase nunca muda, ~50 vezes), a avatar, o Face e agora o aquecimento. Cabe 1: o GeeLark automático (ele usa o GeeLark).
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+kkkk torra mesmo
+esses 30 min vc faz na mão ou deixa o aquecimento automatico do geelark rodando?
+```
