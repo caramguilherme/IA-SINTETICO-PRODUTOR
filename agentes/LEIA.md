@@ -6,7 +6,7 @@ Pedido do aluno (15/12): "na questão dos agentes também eu vou querer fazer ig
 |---|---|---|
 | ✍️ Copy (Gerente) | `agentes/copy/` | `dias`, `copies`, `recados` |
 | 🎞️ Editor | `agentes/editor/` | o campo "Na tela" da copy |
-| 🔎 Minerador | `agentes/minerador/` | `mineracao` |
+| 🔎 Minerador | `agentes/minerador/` | `mineracao` e `refs` (as abas Copies e Ganchos Appyon) |
 | 📊 Analista | `agentes/analista/` | `placar` (e o CSV) |
 | 🧭 Estrategista | `agentes/estrategista/` | `plano` |
 | 🎬 Ganchos Visuais | `agentes/ganchos/` | `ganchos_visuais` |
