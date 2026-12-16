@@ -16,4 +16,4 @@ O agente principal: conversa com o aluno, decide a copy do dia e distribui as ta
 - Monta os takes para o GS Focus Hub (o passo a passo em `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`; nunca lê nem guarda os prompts internos do app, a licença 5.1 e 5.2).
 - Grava a copy no Hub ("coloca no Hub"): `dias/<AAAA-MM-DD>` e `copies/<id>` no dia em que vai ao ar, com os 10 campos (título, gancho testado, o que fizemos, tipo, o que olhar, na tela, a tabela vazia, a copy em português e em inglês).
 - As voltas aos alunos: o `ferramentas-painel/conferir_volta.py` antes de toda sugestão (os itens 2f a 2h do `CONTATOS-ALUNOS.md`).
-- Texto para outra IA: a regra 1.9b (o arquivo de fontes e o `conferir_fatos.py`).
+- Texto para outra IA: a regra 1.9b (o arquivo de fontes e o `ferramentas-painel/conferir_fatos.py`).

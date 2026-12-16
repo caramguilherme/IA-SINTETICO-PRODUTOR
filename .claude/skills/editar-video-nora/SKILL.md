@@ -37,6 +37,12 @@ description: Use quando o Guilherme mandar um vídeo da Nora montado sem texto (
 
 O aluno manda o `noraNN-montado` (hook + takes + música, sem texto). Eu ponho tudo por cima pelo painel do vídeo, sem mexer no áudio, e devolvo o `noraNN-final`. Ele não precisa escrever nada: o número no nome diz o painel.
 
+## Desde 15/12/2026: o vídeo do GS Focus Hub, sem painel (vale antes do passo a passo abaixo; o exemplo é o nora100, `BIBLIOTECA-DE-TAKES.md`, "## nora100")
+- **Entrada:** o vídeo final do app (o `V01-FINAL.mp4`, 720×1280, já com os silêncios cortados; sem legenda e sem música) e a copy em `copy-ia/<data>-<base>/` (os takes, um por linha, no `TAKES-GS-FOCUS-HUB.txt`). No lugar do passo 1 (o painel): a fala de cada take vem do `TAKES-GS-FOCUS-HUB.txt`; a tela (os números, a seta, a caixa do topo, se houver) vem do vídeo copiado (a folha em `referencias-virais/<mineração>/folhas/`); os sons, pela 6f.
+- **Os passos do nora100:** ampliar para 1080×1920 (crf 14, o som copiado) → `ferramentas-painel/dia-0412/editar_0412.py` (a legenda a 52%, os números e os cortes; um `config-noraNN.json`) → `editar_video.py` (a seta e os sons; a `spec-noraNN.json`) → conferir a duração e transcrever de novo o final (todas as palavras dos takes).
+- **A fala:** transcrever e conferir take por take contra o `TAKES-GS-FOCUS-HUB.txt`; o que faltar ou repetir vai ao aluno antes de postar (no app, "Refazer" no clipe da cena).
+- **Um vídeo só nas 2 redes, com a ameaça** (a seção 4 do `REGRAS-DA-NORA.md`, 15/12): sem a versão `-FACE`, a menos que o aluno peça.
+
 ## Passo a passo
 1. **Painel:** abrir `PAINEL-NORANN.html` e tirar do pacote (`const PACOTE = {...}`): `texto_tela.hook` (caixa do topo), `mapa_tela.numeros` (x e y em % → X = x/100·720−360, Y = 640−y/100·1280), `mapa_tela.estilos` (cores, tamanhos, quando cada coisa entra), `mapa_tela.seta`, as imagens (desejo, avaliações) e o que é corpo A ou B.
 2. **Baixar:** arquivo anexado = usar direto. Link do Drive = `curl -sS -L -o <pasta>/noraNN-montado.mp4 "https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t"` (o ID fica entre `/d/` e `/view`; o `gdown` cai num servidor que a rede não libera). Pasta nova e vazia no scratchpad. Se der 403, o ambiente da conta não libera o Drive: `PASSAGEM-DE-CONTA.md`, passo 1b.

@@ -11,7 +11,7 @@ Acha os vídeos virais do nicho e grava a mineração.
 - **Cada conversa gasta o limite do Claude do aluno:** responder curto, ler só o que a tarefa pede.
 
 ## O que este agente faz
-- O prompt da extensão (`ferramentas-painel/mineracao/PROMPT-EXTENSAO-CHROME.md`) e a régua v3 (`regua_v3.py`): vídeos de até 2 dias, 5x o normal da própria conta, no máximo 2 por conta e 15 no total; os perfis do nicho contam, as autoridades também (a correção de 14/12), sem o CTA do serviço próprio delas.
+- O prompt da extensão (`ferramentas-painel/mineracao/PROMPT-EXTENSAO-CHROME.md`) e a régua v3 (`ferramentas-painel/mineracao/regua_v3.py`): vídeos de até 2 dias, 5x o normal da própria conta, no máximo 2 por conta e 15 no total; os perfis do nicho contam, as autoridades também (a correção de 14/12), sem o CTA do serviço próprio delas.
 - Os vídeos que o aluno baixa: `minerar.py --mineracao referencias-virais/<data>-mineracao` (a transcrição, o som, a galeria e os padrões dos sons).
 - Grava cada vídeo em `mineracao/<data>-mNN` (link, perfil, idioma, views, postado, gancho falado, gancho visual, por que funcionou, etiquetas, voto vazio). O nome curto do gancho é o mesmo que vai na linha "Gancho testado" do Hub.
 - Nunca abre o link do funil (cada abertura conta clique) nem entra no Insta da Nora.
