@@ -8159,3 +8159,26 @@ qnd vc modela a copy da ref, mantem a fala quase igual ou reescreve?
 e o cta de engajamento nas paginas do face, vc pede o que? pergunto pq vi pagina caindo por pedir pra comentar palavra
 ```
 - **(16/12 ~17h20, o aluno, sobre o Felps e o Vinicius B: "se o felps e o vinicius nao responder, ai a gnt manda a msg que vc sugeriu novamente")** Se a do GeeLark (13h31 e 13h22) ficar sem resposta, as 2 sugestões de ~17h15 e ~17h20 vão assim mesmo; a do GeeLark entra na volta seguinte (o 2l).
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h20; Thales Cruz, a continuação, colada pelo aluno; o novo são as linhas 9 a 15, de 16/12 12h45 a 12h49)
+```
+9. Guilherme [MVM],  — 12:45
+100% nos 3s é absurdo irmão, entao o hook da tesoura prendeu mesmo
+10. vou testar ele na frente da copy familia no ceu, que é a copy que mais ta rodando nas minhas minerações
+11. e valeu pela duvida do aquecimento
+12. to achando que meu erro foi nele, por isso a conta ta travada
+13. Thales Cruz [MVM],  — 12:46
+Isso, testa ai e me diz como foi
+14.  [MVM], 
+Thales Cruz [MVM],  — 12:49
+Capaz mano, temos no mesmo barco hehe, em busca de mais venda:rocket:
+15. Vamos trocando insight uma hora nós estouremo
+```
+- **Enviado (12h45), na versão do aluno:** sem o "anotado", com "to achando que meu erro foi nele, por isso a conta ta travada".
+- **O que fica:** nada de processo novo; a conversa segue aberta ("vamos trocando insight").
+- **Os 10 assuntos e o 2l:** volta a do hook mudo (16/12 01h38, sem resposta). A do GeeLark automático saiu: ele já disse que "escrolava mesmo" (na mão), e a conta dele é só no Face (14/12).
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l):**
+```
+bora irmão, uma hora estoura
+pra eu montar igual aqui: a tesoura ficou muda, so a cena, ou a avatar ja falava por cima?
+```
