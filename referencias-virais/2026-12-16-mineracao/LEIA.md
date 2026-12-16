@@ -36,3 +36,5 @@
 1. A próxima copy: seguir com a Família no céu (2 de 15 hoje, 5 de 15 em 14/12) ou trocar pelo corpo do "parente que já partiu" (5 de 15 hoje), com o nosso CTA no lugar do "aligner".
 2. O gancho: o hook mudo dos virais de hoje (a chave, o sal, a água) pelo modelo do H1, com a Nora.
 3. O dinheiro no Face (a pendência de 16/12, o aviso do Maycon): a copy 1 fala de "abundance"; a Família no céu tem a linha do dinheiro.
+
+**No Hub (16/12 ~17h50; o pedido do aluno: "as copys vao entrar no hub?", e o Minerador):** a ficha A1 (a Família no céu) ganhou a mineração de 16/12 (m03 e m07) ao lado da de 14/12, sem apagar nada; a ficha nova **A5, "O parente que já partiu"** (o texto do m01, com o gancho marcado); o G2 (a chave debaixo do travesseiro) ganhou a versão em hook mudo de hoje; os ganchos novos **G8** (o sal que fica preto), **G9** (a água que fica preta) e **G10** (o dinheiro caindo do teto, em espanhol; no Face, não, pelo aviso do dinheiro).
