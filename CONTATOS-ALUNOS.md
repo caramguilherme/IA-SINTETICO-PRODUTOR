@@ -7657,3 +7657,22 @@ vou testar ele na frente da familia no ceu, que é a copy que mais ta rodando na
 e valeu pelo aquecimento, 4 dias rolando meia hora e interagindo antes de postar, anotado
 tmj irmão
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~12h50; BH Scale, a conversa desde 13/12, colada pelo aluno; o novo são as linhas 19 a 21, de 16/12 12h36)
+```
+16. Guilherme [MVM],  — 12:32
+irmão, mais uma duvida se não for atrapalhar vc
+17. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+18. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+19. BH Scale — 12:36
+Fiz uns dois dias rolando feed, curtindo, comentando e esses trem
+20. Hoje as vezes rolo mas acho isso indiferente irmão
+21. Postagem já deve agregar muito na conta
+```
+- **Enviado (16/12 12h32):** as 2 dúvidas do aquecimento, na versão do aluno ("irmão, mais uma duvida se não for atrapalhar vc"). A volta de 14/12 10h55 (as vendas nas 2 semanas sem DM, a origem do clique, a ameaça no Face) foi enviada e **ficou sem resposta**; a da ameaça, pela 2ª vez. Não repetir.
+- **O que fica (relato de 1 pessoa, regra 1.9):** o aquecimento dele foi de **~2 dias** rolando o feed, curtindo e comentando (menos que as 72 h do protocolo); hoje, às vezes rola o feed, mas acha "indiferente": **o que pesa é postar**.
+- **Sugerido (fecha a conversa, sem pergunta; passou no `conferir_volta.py`):**
+```
+boa, entao o que pesa mesmo é postar
+valeu irmão, ajudou mt
+```
