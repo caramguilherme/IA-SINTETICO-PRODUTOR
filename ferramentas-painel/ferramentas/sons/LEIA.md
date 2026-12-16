@@ -35,3 +35,8 @@ Regras: Clone R34 e R13 (`CLONE-DO-GUSTAVO-RESPOSTAS.md`); mapa de momentos em `
 - Os efeitos que as contas da mineração usam, recortados do fundo sem a voz pelo `../galeria_sons.py` (que o `minerar.py` roda sozinho), com o vídeo de onde vieram, onde entram na fala e o volume contra a voz: o índice é o `galeria-mineracao/GALERIA.md`.
 - Na spec: `{"arquivo": "galeria-mineracao/<data>/<arquivo>", "pico_em": <s>, "db": <o db da galeria>}`. Onde cada um entra em cada painel: a seção "Na Nora" do `referencias-virais/<mineração>/som/ONDE-ENTRAM-OS-SONS.md`.
 - **A batida de coração e o sino**, que estavam fora desde 12/11 (R13), entram quando o vídeo copiado tiver (decisão do aluno de 04/12: copiar os sons do vídeo copiado).
+
+## Os 2 risers do aluno contra a galeria (16/12/2026 ~17h50; o aluno: "quantos sons da galeria são iguais aos dois que eu vou te mandar")
+- Os 2 arquivos mandados são os mesmos já salvos aqui (o md5 igual): o `Riser Metallic Sound Effect shorts (aluno).mp3` e o `riser sound effect (aluno).mp3`.
+- **A galeria: 251 sons. Iguais ao metálico: 0. Iguais ao lento: 0.** Pelo `som_parecido_espectro.py`: o mais parecido com o metálico deu 0,50 (o riser do m15 de 05/12 e o do m15 de 14/12); com o lento, 0,74 a 0,77, mas só com recortes curtos de outro tipo (whoosh, impacto, coração, fogo): o ruído parecido, não o mesmo som.
+- **Erro meu no caminho, achado no controle:** a 1ª conta (a onda amostra por amostra, a do `som_igual.py`) deu "1 igual" ao metálico, mas um trecho do próprio riser recomprimido dava só 0,25 a 0,65: a medida não serve contra arquivo de fora; trocada pelo espectro, com os controles no docstring.
