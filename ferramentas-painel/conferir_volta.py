@@ -118,6 +118,26 @@ def main():
                     print(f'   · {l}')
         else:
             print(f'\nok "{q}"')
+    # Os 10 assuntos do processo (16/12/2026; o aluno: "verificar nos 10 assuntos, o que falta saber desse aluno em
+    # especifico ainda"): o que a conversa salva com a pessoa já toca de cada um. É uma pista por palavras, não a resposta:
+    # a decisão de perguntar sai da leitura da conversa inteira e do "O QUE FALTA, POR ASSUNTO" do quadro vivo.
+    ASSUNTOS = [
+        ('1. aquecimento (72 h sem foto e bio; usar antes e depois de postar; GeeLark automático)', r'aquec|72 ?h|rolando o feed|geelark'),
+        ('2. conta presa entre 100 e 200 views', r'100 e 200|zona cinz|trava(va)? (em|nos) 1\d\d|presa'),
+        ('3. hook prende e o corpo não segura', r'corpo|body|reten'),
+        ('4. dinheiro na copy do Face', r'dinheiro|money|promessa'),
+        ('5. de onde vem o clique (fixado, story, DM)', r'fixad|clique|click'),
+        ('6. mineração', r'miner|viral de|48 ?h|swipe|espion'),
+        ('7. a copy: do zero ou do viral', r'do zero|igual igual|copia|modela|frank'),
+        ('8. o story', r'story|stories|adesivo'),
+        ('9. a legenda e as hashtags', r'legenda|hashtag|#'),
+        ('10. as datas na copy', r'data|december|dezembro'),
+    ]
+    falas = [l for l in linhas if not l.startswith('- **') and not l.startswith('|')]
+    print('\nos 10 assuntos na conversa salva (pista por palavras; ler a conversa e o "O QUE FALTA" do quadro):')
+    for nome_a, pad in ASSUNTOS:
+        n_hits = sum(1 for l in falas if re.search(pad, norm(l)))
+        print(f'   {"já tocou" if n_hits else "nada ainda"} ({n_hits:2d}) · {nome_a}')
     # O quadro vivo (16/12/2026; o aluno: "vc nao ta atualizando aquele documento sobre as infos que a gente ta tirando dos
     # alunos?" e "vc vai errar novamente isso?"): toda conversa RECEBIDA no CONTATOS passa pelo "QUADRO VIVO DO QUE OS ALUNOS
     # FAZEM" do COMUNIDADE. O marcador diz quantas entradas RECEBIDO já passaram; se o CONTATOS tem mais, trava, até eu
