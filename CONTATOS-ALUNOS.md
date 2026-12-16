@@ -7943,3 +7943,22 @@ Peguei do viral
 boa, entao o segredo ta mais no horario do que na copy, ja que todo mundo posta a mesma
 e esse viral vc acha como? fica de olho em alguns perfis ou pelo explorar mesmo?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h05; Ane & Clécia, a conversa desde 15/12, colada pelo aluno; o novo são as linhas 18 a 21, de 16/12 12h33 a 15h25)
+```
+18. Guilherme [MVM],  — 12:33
+meninasss (nunca sei se to falando com a Ane, ou a Clécia kkkk), me surgiu mais uma duvida, de aquecimento
+19. qnd vcs sobem conta nova, fazem os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+20. e no dia a dia, vcs usam a conta uns minutos antes e depois de postar, ou so entram, postam e saem?
+21. Ane & Clécia [MVM],  — 15:25
+É a Ane.. sim 3 dias rolando o feed, na verdade uns 2 dias sem foto e bio, no terceiro já coloco a foto, a bio eu deixo pra depois, as vezes nem coloco.. E quanto a aquecer antes de postar, não, nem depois, só posto mesmo, mas já vi o Felps falando pra dar uma aquecida e tbm já até perguntei pra IA da meta e ela disse que é bom sim aquecer, principalmente depois de postar, mas sempre faço tudo correndo então não dá tempo não kkk
+```
+- **Enviado (12h33), na versão do aluno:** "meninasss (nunca sei se to falando com a Ane, ou a Clécia kkkk)…" e as 2 dúvidas do aquecimento.
+- **O que fica (relato de 1 pessoa, regra 1.9):** quem responde é a **Ane**. O aquecimento: **3 dias rolando o feed, ~2 sem foto e sem bio; no 3º, a foto**; a bio fica para depois, às vezes nem põe. **Não aquece antes nem depois de postar** (não dá tempo), mas o **Felps fala para aquecer**, e a **IA da Meta disse que é bom, principalmente depois de postar**.
+- **Os 10 assuntos (o 2j):** com ela, a mineração, a copy (a mesma nas 3 avatares), o story, o gancho e as datas (o guia de testes dela anota "o que foi ajustado: datas, frases cortadas, CTA, tamanho", 14/12; não perguntar). Nunca a legenda e as hashtags: cabe 1.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+kkkk valeu ane!!
+entao 2 dias sem nada, foto no 3º e a bio quando der, anotado
+e na legenda dos videos, vcs colocam o que? so hashtag, uma frase com cta, ou deixam vazia?
+```
