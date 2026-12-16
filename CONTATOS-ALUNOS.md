@@ -8106,3 +8106,28 @@ Continuo fazendo 30 min oh até mais
 kkkk torra mesmo
 esses 30 min vc faz na mão ou deixa o aquecimento automatico do geelark rodando?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h15; Felps, a conversa desde 11/12, colada pelo aluno com a transcrição do áudio de 13h28; o novo são as linhas 7 a 11)
+```
+3. 3 coisas rapidas, pra eu entender teu processo
+4. as 3 contas sao com a mesma avatar, ou cada uma tem a sua?
+5. quando vc fala que a conta nao reagiu nos 3/4 primeiros vídeos, é ficar abaixo de quantas views?
+6. e quando um video pega, vc repete ele igual nos dias seguintes e nas outras contas, ou faz variação?
+7. Guilherme [MVM],  — 12:55
+irmão, mais uma duvida se não for atrapalhar vc
+8. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+9. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+10. Felps — 13:28
+[áudio, transcrito pelo aluno:] slalve mano blz sim cara o processo de criacao de conta e parecido com o que o gustavo ensina ne. sempre aqueço ne, antes e dps de postar. e importante ta sempre aquecendo sim, pra nao ter risco de perder a conta
+11. Guilherme [MVM],  — 13:31
+e vc automatiza esse aquecimento pelo geelark? sabe se da algum problema?
+```
+- **O que fica (relato de 1 pessoa, regra 1.9; um dos top 3 em comissão):** cria a conta parecido com o que o Gustavo ensina; **sempre aquece antes e depois de postar**, "pra não ter risco de perder a conta". **Sem resposta (o 2l, puxar de novo):** as 3 de 11/12 (a mesma avatar nas 3 contas?; abaixo de quantas views a conta "não reagiu"?; o vídeo que pega se repete igual ou com variação?). **Espera:** a do GeeLark automático (13h31).
+- **Os 10 assuntos (o 2j):** com ele, a avatar, a troca de conta (3 a 4 vídeos), o volume e agora o aquecimento. Cuidado: **nunca citar a @soyalma_navarro a ele** (`FATOS`).
+- **Sugerido (para mandar depois que ele responder a do GeeLark; as 2 que voltam pelo 2l, com o `--manter`):**
+```
+valeu felps, entao vou começar a aquecer antes e depois tb, aqui eu so entrava e postava
+e aquelas 3 que te mandei antes, se puder:
+qnd a conta nao reage nos 3/4 primeiros videos, é ficar abaixo de quantas views?
+e qnd um video pega, vc repete ele igual nos dias seguintes ou faz variação?
+```
