@@ -7443,8 +7443,9 @@ processador intel antigo
 - **Enviado (16h27):** a sugestão de 15/12 ~16h05, igual; depois o aluno escreveu as linhas 13 e 15 a 17 por conta dele (o notebook fraco no GS Focus Hub, 2 contas do Flow e 2 do Muse).
 - **O que fica (relato de 1 pessoa, regra 1.9):** ela vai abrir **uma conta nova da Risely** (outro funil; o nosso material da Risely está em `arquivo/outros-funis/MATERIAIS-RISELY/`, fora da Nora); o notebook dela também é fraco (Intel antigo). A pergunta da copy nas 4 contas segue sem resposta (2 vezes; não perguntar de novo) e o nome da ferramenta de voz ela ficou de mandar (não cobrar).
 - **Para a Nora:** nada muda.
-- **Sugerido (uma mensagem só; conta como enviada; passou no `conferir_volta.py`):**
+- **A trava barrou a 1ª sugestão** ("conta nova na risely vai no mesmo estilo desenhado?"): em 14/12 11h02 ela já tinha dito "vou melhorar esse estilo e fazer pro outro app tb". **Erro meu:** gravei a entrada antes de rodar a trava; a ordem certa é a trava antes.
+- **Sugerido (sem pergunta; conta como enviada):**
 ```
 kkkk o meu tb é fraco, vamos sofrer juntos
-boa, conta nova na risely vai no mesmo estilo desenhado?
+boa, sucesso com a conta da risely!
 ```
