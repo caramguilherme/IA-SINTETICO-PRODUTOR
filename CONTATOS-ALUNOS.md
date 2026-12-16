@@ -8182,3 +8182,27 @@ Capaz mano, temos no mesmo barco hehe, em busca de mais venda:rocket:
 bora irmão, uma hora estoura
 pra eu montar igual aqui: a tesoura ficou muda, so a cena, ou a avatar ja falava por cima?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h20; Lívia, a conversa inteira desde 06/11, colada pelo aluno; o novo são as linhas 94 a 99, de 16/12 12h27 a 12h47)
+```
+94. Guilherme [MVM],  — 12:27
+livia, uma duvida rapida sobre aquele aquecimento de 3 dias que vcs fizeram
+95. nesses 3 dias a conta ficou sem foto e sem bio, igual o protocolo do gustavo, ou ja tava com tudo?
+96. e hj vcs usam a conta um pouco antes e depois de postar (rolando os reels alguns minutos) ou so entram, postam e saem?
+97.  [MVM], 
+Lívia — 12:47
+isso
+98.  [MVM], 
+Lívia — 12:47
+a gnt só posta mesmo
+99. inclusive, vc teria interesse em dividir o plano ultra do flow pra usar low priority?
+```
+- **O que fica (relato de 1 pessoa, regra 1.9):** os 3 dias **sem foto e sem bio** ("isso"); no dia a dia, **"a gnt só posta mesmo"**. Ela ofereceu dividir o plano Ultra do Flow (o "low priority").
+- **A oferta do Flow Ultra (a decisão é do aluno):** a minha recomendação é recusar: no GS Focus Hub o Flow é o grátis, só para as imagens (a aula, 0:12:56 e 1:23:01), e os vídeos saem no Muse; o Ultra pago do aluno caiu em 18/11 (`FATOS`).
+- **Os 10 assuntos (o 2j):** com ela, a mineração (até 2 dias, no Insta), a copy (só a data, os erros e o CTA), o clique (a DM automática no Face, o story no Insta), a avatar, o aquecimento. Nunca a legenda: cabe 1.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+valeu pela oferta livia
+mas aqui to usando a ferramenta do gustavo, ela faz as imagens no flow gratis e os videos no muse, ai nem to precisando do ultra
+e na legenda dos videos, vcs colocam o que? so hashtag ou uma frase com cta?
+```
