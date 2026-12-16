@@ -954,3 +954,5 @@
 - **O jeito:** no vídeo da mineração com o hook mudo (3 ou 4 cortes antes da fala), um print de cada corte; no Flow, cada print + o blueprint da avatar (a `MATERIAIS-NORA-V5/nora-v5-blueprint.png`), pela skill `prompt-nano-banana`; um clipe de cada imagem; a montagem e os sons do original na edição (a 12.4b).
 - **O que eu faço:** os prints de cada corte saem do vídeo baixado pelos cortes de cena e o começo da fala (o `analisar_audio.py` já acha os 2); o prompt de cada imagem pela skill; a montagem com os mesmos tempos e os mesmos sons do original.
 - **Junto do G2** (a imagem própria no 1º take do GS Focus Hub) e da 4c (o hook visual quando a referência pede).
+
+- **(16/12/2026, mais fonte para o F1, o CTA comum aos 2 funis)** O Khalil (Love Reading, áudio de 16/12): tirou das copys o excesso de promessa e passou a empilhar benefícios do que o funil entrega; com o aviso do Maycon (16/12: a copy de dinheiro derrubou a operação de um aluno no Face). Na Nora: a promessa de dinheiro trocada pelos benefícios do Abundance e do Life Path (a leitura pela data de nascimento), se o aluno decidir (o `PENDENCIAS`, o dinheiro na copy do Face).

@@ -8328,3 +8328,28 @@ conta como ativo, nunca tinha pensado assim
 vou pensar em subir outra e seguir postando nessa
 nessa conta nova vc colocaria a mesma avatar ou testaria outra?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h35; Khalil, a continuação, colada pelo aluno com a transcrição do áudio de 22 s; o novo são as linhas 7 a 13 e o áudio)
+```
+7. Guilherme [MVM],  — 17:09
+po, foi mal irmão, confundi com outro post do vitorias então kkkk
+8. mas checkout ja saindo é sinal que ta perto, logo vem
+9. aqui to tentando a mesma coisa, o funil agora alterna entre o abundance e o life path
+10. o que vc mudou na copy pra ficar congruente?
+11. tirou promessa ou mudou o cta pra falar da leitura pela data de nascimento?
+12.  [MVM], 
+Khalil⛩️ [MVM],  — 17:09
+Rlx irmão kkkkk
+13. Logo logo vou tá postando um de venda kkkk
+[áudio de 22 s, transcrito pelo aluno:] Cara, aqui eu tô rodando mesmo o funil de labor-vídeo, mas o que eu cheguei a fazer mesmo foi pegar as fotos que eu tava falando de muita promessa, umas essas coisas, tipo, só focando nisso, tipo, fazendo empilhamento, e comecei a acrescentar mais benefícios para tentar ficar mais congruente a promessa do funil.
+```
+- **Enviado (17h09):** a sugestão de ~17h10, com "então".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **ele roda o Love Reading** (o "labor-vídeo" da transcrição, pelo jeito), não o Manifestation; pegou as copys que **falavam de promessa demais**, que "só focavam nisso", e **passou a empilhar benefícios** para ficar mais congruente com a promessa do funil. Diz que logo vai postar uma venda no #vitórias.
+- **Para a Nora:** o mesmo caminho do aviso do Maycon (a promessa de dinheiro na copy derruba no Face): trocar a promessa por benefícios do que o funil entrega (o Abundance e o Life Path: a leitura pela data de nascimento). Na `FILA`, o F1 (o CTA comum aos 2 funis) ganha esta fonte.
+- **Os 10 assuntos (o 2j):** com ele, a copy (agora); nunca o aquecimento, a mineração, o clique, a legenda. Cabem as 2 do aquecimento.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+boa, beneficio no lugar de promessa ainda deixa o video menos com cara de golpe pra meta
+aproveitando, uma duvida de aquecimento: qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+e no dia a dia, usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+```
