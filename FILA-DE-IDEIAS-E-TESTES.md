@@ -927,3 +927,6 @@
 - **LP3 (urgência real):** o Personal Year que vira em 1º de janeiro ("you're entering a new cycle"), de agora até meados de janeiro; serve aos 2 funis se não citar o Life Path.
 - **LP4 (gancho de print):** a "frase da filha" num print de mensagem ("Mom, do you two still talk?").
 - **LP5 (formato):** a mini-novela do freio (a Debbie Miller, 56, ou a própria Elena), começando no meio do conflito.
+
+### T1: o hook da tesoura no copo de sal na frente da Família no céu (16/12/2026; o Thales Cruz, DM de 15/12 23h18; espera o ok)
+- O Thales postou na Página dele o hook da tesoura no copo de sal ("bem viral essa semana") e fez 300 views, com comentários e curtidas, em 10 min. É o gancho do m13 de 14/12 (@iamlinda.bennett, 451 mil), que o nora99 tirou (a decisão 1B, 13/12). O teste: o nora da Família no céu com o hook da tesoura curto (o mudo do nora92 perdeu gente em 6,9 s; o K1, até ~3 s), contra o nora100 sem hook. Espera o número de 24 h do Thales e o ok. Fonte: `CONTATOS-ALUNOS.md`, 16/12 ~01h40.

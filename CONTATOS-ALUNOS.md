@@ -7334,3 +7334,21 @@ a ferramenta do gustavo eu ja testei, postei o 1º video dela ontem. demora pra 
 e vc, ja ta usando ela?
 e aquele cta de comentar e ir pro story ta trazendo clique pra vc?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~01h40; Thales Cruz, a conversa inteira, colada pelo aluno; o novo é a linha 56, de 15/12 23h18)
+```
+56. Thales Cruz [MVM],  — Ontem às 23:18
+Ae pae, postei um video a 10min atrás e tá tracionando bem fora do normal, ta com 300 views já, e ta rolando comentários e curtida já. Sei que é cedo pra tirar uma base, mas pra tu aproveitar, modelei aquele hook da tesoura no copo de sal que tá bem viral essa semana, aproveita o embalo e mete ficha. Amanhã te digo se deu bom o video...tmj
+```
+- **As linhas 1 a 55 já estão salvas** (14/12 e 15/12 ~16h05 e ~17h40).
+- **Enviado (17h39):** a sugestão de ~17h40, igual.
+- **O que ele contou (relato de 1 pessoa, regra 1.9; com 10 min de post, cedo para a régua):** um vídeo novo na Página dele (o Face) com o **hook da tesoura no copo de sal**, "bem viral essa semana": 300 views, comentários e curtidas em 10 min, "fora do normal". Amanhã ele conta o resultado.
+- **Para a Nora:** o hook da tesoura é o do m13 da mineração de 14/12 (@iamlinda.bennett, 451 mil), o mesmo da base do nora99, que foi **sem** o gancho mudo (a decisão 1B de 13/12). O relato dele pesa a favor de testar o hook da tesoura na frente da Família no céu (a 4c deixa, pela referência e pelos alunos; o gv1 do Hub, "A tesoura no copo de sal"). Na `FILA` (o T1, espera o ok e o número de 24 h dele).
+- **A trava (~01h40):** a pergunta do hook mudo mantida com o motivo (a resposta achada é do vídeo do alho, 14/12).
+- **Sugerido:**
+```
+que massa irmão, 300 em 10 min é sinal forte
+valeu demais pela dica, vou aproveitar o embalo
+vc usou so o hook da tesoura ou a copy inteira junto (aquela da familia no ceu)?
+e o hook ficou mudo, so a cena, ou com a fala por cima?
+```
