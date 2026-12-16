@@ -24,3 +24,4 @@ O aluno colou o texto inteiro do documento "Mind • Values • Money / Protocol
 - **Kaike de Lima (16/12 14h53 e 14h55):** uma esteira de aquecimento de 15 dias rolando a tela, "por segurança"; depois de um "apavoro do Insta", fica 10 min na conta depois de postar.
 - **Raissa Cedro (16/12 14h35):** rolou o feed; no 2º dia pôs a foto e foi postando vídeos de aquecimento; depois de ~10 de aquecimento, os de venda.
 - **Wendell Vieira (16/12 12h53 e 16h30):** cria a conta e vai fazendo "aos poucos", "costumo aquecer bem"; o aquecimento automático do GeeLark: "Eu evitaria / aquece na moral".
+- **joao Sargento (16/12 15h46):** aquece 2 dias seguidos; no 3º aquece e começa a postar; depois só entra para postar e sai; o link no story só depois do 10º vídeo.

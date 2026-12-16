@@ -7899,3 +7899,27 @@ Eu evitaria
 valeu mano, entao na mão mesmo, anotado
 e essas 5 copys que vc roda nos avatares, vc tira de viral que minerou ou escreve as suas?
 ```
+
+## RECEBIDO e SUGERIDO (16/12/2026 ~17h05; joao (Sargento; 347 vendas no Manifestation em outubro), a conversa inteira desde 04/11, colada pelo aluno; o novo são as linhas 48 a 56, de 16/12 13h02 a 15h46)
+```
+48. Guilherme [MVM],  — 13:02
+opa irmão, blz?
+49. uma duvida se não for atrapalhar vc
+50. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+51. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+52. joao — 15:46
+Salve irmão
+53. Aqueço dois dias seguidos
+54. no terceiro eu aqueço e começo a postar
+55. depois eu só entro pra postar e saio
+56. mas só coloco o link nos storys depos do decimo video
+```
+- **O que já estava salvo:** de 04/11 a 13/11 (destravou pelos ganchos, com fala e sem fala; o story com um texto básico, "Essa mensagem não chegou pra você por acaso…"; o CTA do story só no fim, a última frase; sempre pede comentário antes do story). **Cuidado:** o `conferir_volta.py "joao"` também junta o João Chubs (8º do ranking, as dicas contra a Índia de 11/12), outra pessoa.
+- **O que fica (relato de 1 pessoa, regra 1.9):** o aquecimento dele é **2 dias seguidos**; **no 3º, aquece e começa a postar**; depois **só entra para postar e sai**; e **o link no story só depois do 10º vídeo**.
+- **Os 10 assuntos (o 2j):** com ele, o gancho, o story, o clique (o story no fim) e agora o aquecimento; nunca a copy (do zero ou do viral), a mineração, o dinheiro no Face, a legenda e as datas. Cabe 1: a copy.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter`: o alerta era a pergunta ao João Chubs):**
+```
+valeu irmão, ajudou mt
+o link so depois do 10º video eu nao sabia, faz sentido
+e a copy desses videos, vc pega de algum viral que minerou ou escreve a sua?
+```
