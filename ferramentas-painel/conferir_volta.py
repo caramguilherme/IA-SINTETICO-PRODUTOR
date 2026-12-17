@@ -39,6 +39,15 @@ OBVIAS = [
     # curtindo e comentando na mão, faz sentido", que ele tirou da volta ao Kaike).
     (r'\banotad|\bfaz (total |todo )?sentido\b|^\s*(boa|show|ok|beleza|massa|saquei|entendi|caraca|po|ah)\s+(\w+\s+)?(entao|ou seja)\b',
      'linha que só repete ou confirma o que a pessoa disse ("anotado", "faz sentido", "entao X"): soa como IA (o item 2k)'),
+    # O aluno, 17/12/2026 ~12h30 (o 11º assunto): "ferramenta do gustavo ja é um flow + muse ne… limite do claude nao preciso
+    # saber"; "nao precisa saber o preço que paga por mes, so perguntar qual plano é que a gente ve o valor no site"; "tudo
+    # isso entra nas travas".
+    (r'\b(quanto|qto|qnt)\b.*\b(paga|pagando|gasta|gastando|custa|sai|investe)\b|\bpreco\b|\bvalor do plano\b|\bpor mes\b.*\b(paga|gasta)',
+     'perguntar quanto a pessoa paga: só o nome do plano; o valor a gente vê no site da ferramenta (o 11º assunto)'),
+    (r'\b(limite|plano|assinatura)\b.*\bclaude\b|\bclaude\b.*\b(limite|plano|assin|pro|max)\b',
+     'perguntar do limite ou do plano do Claude: não entra (o 11º assunto é só imagem e vídeo)'),
+    (r'\b(gs focus|focus hub|ferramenta do gustavo)\b.*\b(usa|gera|faz)\b.*\b(flow|muse)\b|\b(flow|muse)\b.*\b(gs focus|focus hub|ferramenta do gustavo)\b.*\?',
+     'perguntar se a ferramenta do Gustavo usa o Flow ou o Muse: ela é o Flow + o Muse (só aceita os 2)'),
 ]
 
 
