@@ -8435,7 +8435,7 @@ eu colocaria a avatar que já deu certo
 - **O que fica (relato de 1 pessoa, regra 1.9; 349 vendas em outubro):** **deixar a operação com contas reservas**; na conta nova, **a avatar que já deu certo**; **se ela já roda numa conta, testar avatares novas** nas outras.
 - **Para a Nora (a decisão é do aluno):** bate com o plano dele de 5 avatares (`FATOS`, 17/12): a Nora segue na conta dela e as 4 contas novas testam avatares novas. No Face, a regra de 13/12 segue: nada de Página nova da Nora (seria contorno); Página de outra avatar é outra coisa.
 - **Os 11 assuntos (o 2j):** com ele, já respondidos o gancho, o aquecimento, a perda de conta, a conta presa (o 2) e a copy (a validada de todo mundo, o `FATOS`); faltam o clique (5), a mineração (6), o story (8), a legenda (9), as datas (10) e as ferramentas (11). Nesta volta, o 11 (cabe no plano das 5 contas) e o 5.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 pode crer, vou deixar as reservas prontas
 e hj vc gera as avatares e os videos em qual ferramenta e qual plano? com esse limite novo do muse to vendo como vou dar conta de 5 contas
