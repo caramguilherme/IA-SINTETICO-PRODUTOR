@@ -9028,3 +9028,29 @@ se nao for pedir muito, vc consegue me passar o prompt que vc usa?
 caraca, 2:50 saindo pronto
 esse saiu numa conta so, sem travar no limite?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~15h05; Adão Gomes, a continuação, colada pelo aluno; o novo são as linhas 7 a 16, de 17/12 13h47 a 14h48)
+```
+7. Guilherme [MVM],  — 13:47
+pode cre mano, valeu
+8. e o teu hook visual hj tem quantos segundos? a avatar ja aparece nele ou é so a açao com o objeto?
+9. outra duvida
+10. e os videos vc gera em qual ferramenta e qual plano?
+11. com esse limite novo do muse ta osso
+12. Adão Gomes — 14:48
+mano como falei nao se apega a regras de tempo e duração, o hook tem a função de chamar a atenção mas de publico qualificado, entao alguns sao mais longos e outros curtos, importante é que ele faça a função dele, independente do tempo
+13. oque ta dando certo aqui são hooks de ritual no formato pov, ai transiciona para o avatar
+14. hook visual +  falado
+15. faço os hooks no Flow e os videos no Heygen com audios do minimax
+16. As ferramentas são o meio, oque realmente vai fazer a diferença é a estrategia que você está usando
+```
+- **Enviado (13h47), na versão do aluno:** com "outra duvida" no meio.
+- **O que fica (relato de 1 pessoa, regra 1.9; 23º no ranking):** **o hook sem tempo fixo**, o que importa é chamar a atenção do público qualificado; **o que está dando certo: hook de ritual em POV, que passa para a avatar; o hook visual + falado**; **os hooks no Flow e os vídeos no HeyGen, com as vozes do MiniMax**; "as ferramentas são o meio… a diferença é a estratégia".
+- **Para a Nora:** o hook de ritual em POV casa com a `hooks-visuais` (os closes das mãos) e com o touro do Thales (visual + falado). Na `FILA`, o T4.
+- **Os 11 assuntos (o 2j):** o hook (3, a do 2l, respondida) e a ferramenta (11; sem o plano, quantas contas e como cria). Ele já disse que a ferramenta não importa: não puxar o resto do 11 agora (o 2h); a pergunta que cabe é a do POV.
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`):**
+```
+valeu demais mano, ajudou mt
+esse pov do ritual é so a mao fazendo, sem aparecer o rosto, e dps corta pra avatar falando?
+```
