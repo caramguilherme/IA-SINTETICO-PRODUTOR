@@ -7,7 +7,6 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 ## Da 44ª leitura (17/12/2026 ~10h40)
 - **Os links dos funis:** na dash, conferir os 2 funis separados (o "Tarot Manifest" e o de numerologia) e criar o link novo do numerologia para o STORYIG e o FACE (o Gustavo, 16/12: "vai ter que atualizar"). Me manda os links novos que eu ponho no `FATOS`.
 - **O rótulo de IA:** marcar o perfil e **cada post** como IA, no Insta e no Face (o Gustavo, 14 e 16/12: contas caindo e pedindo documento por falta disso).
-- **O zip das imagens da 44ª:** os links vencem ~18/12.
 
 ## Agora (16/12/2026 ~02h, no pente fino)
 - **O nora100 (15/12 14h20, Insta e Face):** os números de 24 h (~14h20 de 16/12) no Hub, no cartão dele; os prints nos 4 espaços do cartão.
