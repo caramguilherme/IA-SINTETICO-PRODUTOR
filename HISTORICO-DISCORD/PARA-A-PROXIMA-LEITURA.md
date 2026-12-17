@@ -18,3 +18,5 @@ Ler este arquivo antes de montar o prompt da próxima leitura. Cada item fica aq
 - **[ENTROU NA 44ª]** **(16/12/2026 ~12h10) O aviso "GS Focus Hub: atualizações do dia de ontem" (15/12, @everyone) já chegou colado pelo aluno** e está lido em `MATERIAIS-GS-FOCUS-HUB/ATUALIZACOES-15-12-ORIGINAL.md`: na leitura, só confirmar que é o mesmo texto e seguir; as respostas embaixo dele entram normalmente.
 
 - **(17/12/2026 ~09h30, o aluno: "Pode cortar os 2")** O #apresente-se e o #contabilidade saem de todas as leituras. As imagens sem texto nem número ganham só 3 palavras (a economia de 17/12; o prompt da 44ª).
+
+- **(17/12/2026, da 44ª)** (1) **A skill pulava mensagens:** o jeito antigo achou ~1.800 mensagens no chat-appyon, e a conferência achou ~2.300; o Claude da leitura trocou por uma conferência que vê cada mensagem colada na anterior na tela. Atualizar a skill `leitura-discord-mvm` com isso (v5) e mandar ao aluno. (2) O #sprint-legacy sumiu da barra lateral: na próxima, só procurar uma vez e dizer se voltou. (3) O post do Mapa de Páginas: só ver se o Beto pôs o mapa novo. (4) Os 6 posts novos entram nos posts fixos, a partir dos marcadores do `CLAUDE.md`.
