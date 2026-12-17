@@ -59,11 +59,11 @@ CAMERA POSITION: EYE-LEVEL STATIC SHOT: Locked-off tripod camera at the woman's 
 - O hook de 6 s e a fala do app logo depois; o texto do topo por cima do hook; o 11:11 no canto de cima, a legenda, o 222 e a seta do CTA, como no m03.
 - Os sons do m03 (`referencias-virais/2026-12-16-mineracao/som/ONDE-ENTRAM-OS-SONS.md`, a linha do m03): no hook, os brilhos em 0,28 s e 0,98 s, os estalos em 2,04 s, 3,54 s e 4,36 s e o whoosh em 2,41 s (o original tem 8,75 s de hook; nos 6 s nossos, nos mesmos segundos, e o que passar de 6 s sai); no corpo, os da linha, nas mesmas frases.
 
-## PLANO C (17/12 ~14h56): o vídeo inteiro no Muse direto, numa conversa só (o teste N4 (4) da `FILA`; o jeito do Wendell Vieira)
-O aluno: "sim" a "Monto a mensagem do vídeo da tesoura para você testar nessa conta?" (a conta do Muse de VPN americana, com os 5 bi de tokens, sem uso desde o vídeo no GS Focus Hub).
+## PLANO C (17/12; refeito às ~15h02): o vídeo inteiro no Muse direto, numa conversa só (o teste N4 (4) da `FILA`)
+O aluno: "sim" a montar a mensagem; depois, "nao precisa mandar algum prompt quando abre uma conversa nova? / lembro de algo disso". **Erro meu (o mesmo de 13/12):** a 1ª versão saiu sem a ativação do Vinicius B e com "10 seconds each" em todo clipe (a lição do nora99: take curto no tempo parado, o Muse baixa o objeto e repete palavras). Refeita no molde do Vinicius (`ferramentas-painel/dia-1112/muse_video_inteiro.py`), pelo `ferramentas-painel/muse/build_video_inteiro.py`: 23 blocos de 12 a 25 palavras, sem segundos escritos, o "2 2 2" falado "two, two, two".
 1. **No Muse direto (não no GS Focus Hub), na conta de VPN americana, uma conversa nova.**
-2. **Anexar a imagem do 1º take** (a de cima: a blusa azul-marinho, o copo de sal com a tesoura na mão esquerda). Se ela ainda não foi gerada, gerar antes no Flow com o prompt de cima e a folha v5.
-3. **Colar a mensagem** de `MENSAGEM-MUSE-VIDEO-INTEIRO.md` (só o que está entre os marcadores; passou no `conferir_fatos.py`, com o `--mutar`: 0 pontos fracos; as 30 falas iguais às do `TAKES-GS-FOCUS-HUB.txt`).
-4. **Se ele parar em 6 clipes, responder "continue"** até os 30; no fim, ele junta.
-5. **O que anotar (o resultado do teste):** quantos clipes saíram antes de qualquer aviso de limite ("weekly video generation limit" ou "isn't available for this account right now", que é a trava de minutos); se ele juntou sozinho; o tempo do vídeo final.
+2. **Colar a ativação inteira** (`MATERIAIS-MUSE/vinicius-b-video-inteiro-11-12/original/ativacao-muse-zerada-v3.txt`) e **responder a entrevista** com o bloco de `ATIVACAO-MUSE-RESPOSTAS.md` (passou no `conferir_fatos.py`). Esperar o relatório da ativação.
+3. **Na mesma conversa: anexar a imagem do 1º take** (a de cima; gerada antes no Flow com a folha v5), com o nome `nora-tesoura-1o-take.png`, e **colar a `MENSAGEM-MUSE-VIDEO-INTEIRO.md`** (passou no `conferir_fatos.py`, com o `--mutar`: 0 pontos fracos; as palavras dos 23 blocos iguais às do `TAKES-GS-FOCUS-HUB.txt`).
+4. **Se ele parar no lote de 6, mandar qualquer mensagem ("ok")**: a ativação retoma do ponto (a seção 11).
+5. **O que anotar:** quantos takes saíram antes de qualquer aviso de limite ("weekly video generation limit"; o "isn't available for this account right now" é a trava de minutos); se ele juntou e conferiu sozinho; o tempo do vídeo final.
 6. **A edição comigo:** o hook do Flow (o PLANO A) antes, a legenda, o 222, a seta e os sons do m03.

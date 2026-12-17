@@ -1,22 +1,18 @@
-# As fontes da mensagem do vídeo inteiro ao Muse (regra 1.9b; 17/12/2026)
+# As fontes da mensagem do vídeo inteiro ao Muse (regra 1.9b; 17/12/2026; refeita às ~15h40 no molde do Vinicius B)
 
-O texto entre os marcadores COLAR de `MENSAGEM-MUSE-VIDEO-INTEIRO.md`. O pedido (o que eu peço ao Muse) vem do jeito do Wendell Vieira (`CONTATOS-ALUNOS.md`, 17/12 ~15h10) e do limite de 6 clipes por mensagem (`BIBLIOTECA-DE-TAKES.md`, o nora99); a voz e as 30 falas saem inteiras do gerador (a voz do `voz_consistencia.py`; as falas do `TAKES-GS-FOCUS-HUB.txt`, a fala do m03 de 16/12, 100% igual, com as datas de 17/12).
-
-A conferência:
+O texto entre os marcadores COLAR de `MENSAGEM-MUSE-VIDEO-INTEIRO.md`. O molde (os locks, a direção, a execução) é o do `ferramentas-painel/dia-1112/muse_video_inteiro.py` (o modelo do Vinicius B, 11/12); a voz sai do `voz_consistencia.py`; os blocos são a fala do `TAKES-GS-FOCUS-HUB.txt` (a fala do m03 de 16/12, 100% igual, com as datas de 17/12), juntos em blocos de até 25 palavras, com o "2 2 2" falado "two, two, two" (a regra 43 da ativação).
 
     python3 -I ferramentas-painel/conferir_fatos.py copy-ia/2026-12-17-familia-tesoura/MENSAGEM-MUSE-VIDEO-INTEIRO.md --fontes copy-ia/2026-12-17-familia-tesoura/MENSAGEM-MUSE-VIDEO-INTEIRO-FONTES.md --entre "<!-- COLAR: início -->" "<!-- COLAR: fim -->" --mutar
 
 ## regioes
-pedido: I am attaching 1 photo. || VOICE (the same in every clip)
-gerado: VOICE (the same in every clip) || FIM || ferramentas-painel/muse/build_video_inteiro.py (a voz do voz_consistencia.py e as 30 falas do TAKES-GS-FOCUS-HUB.txt, iguais)
+pedido: Character: the woman || VOICE LOCK (the same in every take
+gerado: VOICE LOCK (the same in every take || FIM || ferramentas-painel/muse/build_video_inteiro.py (a voz do voz_consistencia.py, o molde do muse_video_inteiro.py e os blocos do TAKES-GS-FOCUS-HUB.txt)
 
-## o pedido, a 1ª linha
-doc: I am attaching 1 photo. Make 1 complete talking video of the woman in this photo: 30 clips of 10 seconds each, one clip for each line below, in this order. When all 30 clips are ready, join them in order with straight cuts into 1 final vertical 9:16 video and send me the final file.
-pedido: 1, 30, 10, 9:16
-nota: 30 = as 30 linhas do TAKES-GS-FOCUS-HUB.txt; 10 s por clipe e juntar no fim, o jeito do Wendell (`CONTATOS-ALUNOS.md`, 17/12 ~15h10); 9:16, o vertical do Reels.
+## o pedido: a saída
+doc: Output: one complete vertical 9:16 video with all 23 takes in order, assembled into one file.
+pedido: 9:16, 23
+nota: 23 = os blocos que o gerador fez das 30 linhas do TAKES (até 25 palavras cada).
 
-## o pedido, os 6 por mensagem
-doc: If you can only make 6 clips per message, make them in order and I will reply "continue" until all 30 are done; then join them all into the final video.
-pedido: 6, 30
-fonte: BIBLIOTECA-DE-TAKES.md
-trecho: "A ferramenta de vídeo só permite gerar 6 clipes por mensagem"
+## o pedido: o first frame
+doc: First Frame: the attached image (nora-tesoura-1o-take.png), the first frame of EVERY take.
+pedido: 1
