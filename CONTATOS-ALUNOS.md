@@ -9362,3 +9362,27 @@ qual plano vc assina e quantos videos por dia ele aguenta?
 quantas contas de heygen vc tem e como vc cria elas?
 te pergunto pq o muse agr so deixa uns 12 takes por semana e travou minha produção
 ```
+- **DESCARTADA (~15h57, o aluno: "o Phelps nós já sabe que ele usa o Reidin, que ele gasta 4.000 por mês. Ele já falou, eu já te mandei"):** o Felps não recebe esta volta. **Erro meu:** eu disse que não achava de onde vinha; o dado é do aluno (a DM com o th, 17/12 10h04: "o felps queima 4k por mes / com heygen"), e devia valer sem eu pedir de novo.
+
+
+## SUGERIDO (17/12/2026 ~15h57; BH Scale; a pergunta do HeyGen, a pedido do aluno: "quero saber dos outros alunos que falaram de Reidin, que usam Reidin"; no Discord, 16/12 13h16, o Yago disse que o BH escala com o Avatar 3)
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com o `--manter`: as páginas e os vídeos por dia de 12/12 eram do Face, não do HeyGen)):**
+```
+fala irmão, blz?
+vi no chat que vc ta escalando com o avatar 3 do heygen
+qual plano vc assina? da pra fazer quantos videos por dia nele?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq o muse agr so deixa uns 12 takes por semana e travou minha produção
+```
+
+
+## SUGERIDO (17/12/2026 ~15h57; Yago Huann; a pergunta do HeyGen, a pedido do aluno: "quero saber dos outros alunos que falaram de Reidin, que usam Reidin"; a 1ª DM: no Discord, 16/12 13h14, foi para o HeyGen Pro)
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`)):**
+```
+fala yago, blz? sou o guilherme do mvm
+vi no chat que vc foi pro heygen pro depois do b.o do muse
+quantos videos por dia vc ta conseguindo fazer nele?
+qual avatar vc usa, o 3 ou o 4?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq to travado no muse e pensando em ir pro heygen tb
+```
