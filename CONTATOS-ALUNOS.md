@@ -9206,3 +9206,54 @@ Mas n tem uma regra, já teve vez que eu criei 18 videos em um dia com muse
 valeu demais irmão, ajudou mt
 vou testar aqui e te conto como foi
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~16h20; th, a continuação da DM, colada pelo aluno; o novo é de 17/12 14h41 a 15h09; as linhas de 14h02 a 14h40 já estão no arquivo de `MATERIAIS-PRINTS-DMS-17-12/`)
+```
+20. th [MVM],  — 14:41
+como assim
+21. mas ele gasta limite de take
+22. ele nao gasta esse limite de token
+23. Guilherme [MVM],  — 14:46
+pera ai viado
+24. to falando com um mano aqui
+25. se ele me mandar o promtp
+26. estoramo
+27. th [MVM],  — 14:46
+dmr
+28. Guilherme [MVM],  — 14:51
+irmao
+29. vai dar bom sepa
+30. vou testar aqui
+31. e nois vai em cal
+32. assinou o claude?
+33. th [MVM],  — 15:05
+mano
+34. vou sair logo menos
+35. tenho medico hj
+36. vc so consgue depois as 22h
+37. Guilherme [MVM],  — 15:07
+hj eu tenho um churras
+38. kkkkkk
+39. consigo ate umas 18h
+40. th [MVM],  — 15:09
+mano
+41. sabe se da para eu usar 2 gs hub em 2 pc
+42. pq eu to com o notbook aqui e tem aquele pc mais forte em casa
+43. aquele de casa aguenta 10 conta flow e 15 do muse
+44. mas eai
+45. deu bom
+46. que prompt que se pegou
+```
+- **O que fica (relato de 1 pessoa, regra 1.9):** o th entendeu que a ferramenta do Gustavo gasta o limite de takes, não o de tokens; **o PC de casa dele aguenta 10 contas do Flow e 15 do Muse no GS Focus Hub**; quer rodar 2 GS Focus Hub (o notebook e o PC); hoje tem médico e só depois das 22h. Perguntou se dá para usar 2 GS Focus Hub e que prompt o aluno pegou.
+- **O aluno (o `FATOS`):** hoje tem um churrasco; consegue até umas 18h.
+- **As respostas (os fatos):** 2 computadores com contas diferentes, "pode" (o Gustavo ao Mukai, o fórum de 17/12 13h11; `MATERIAIS-GS-FOCUS-HUB/LEIA.md`, 17/12); o jeito do Wendell (o `CONTATOS`, 17/12 ~15h10) e o print dele com a queda em 16/12 (~16h).
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`; sem pergunta, respondendo as dele; a trava do 2h barrou "manda a imagem…", que soava como pedido, e virou "o jeito é anexar…"):**
+```
+pode sim, o gu respondeu no forum hj que da pra usar em 2 pc, com contas diferentes em cada
+o prompt o cara nao mandou, mas falou o jeito
+o jeito é anexar a imagem da avatar + a copy dividida em takes de 10s, a voz americana e a consistencia no prompt, e pede pro muse juntar no final e entregar o video pronto
+to testando agr numa conta minha com vpn americana
+mas o print dele mostra que a produção dele caiu tb no dia do limite, entao nao sei se o token resolve
+dps te falo
+```
