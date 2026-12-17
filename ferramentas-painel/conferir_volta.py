@@ -182,7 +182,7 @@ def main():
     sug_n = norm(texto_sug)
     pede_ferr = any(re.search(r'\b(muse|flow|heygen|ferramenta|gs hub|focus hub)\b', norm(q)) for q in perguntas)
     tem_qtas = re.search(r'quant[ao]s? contas?|quantas conta\b', sug_n)
-    tem_como = re.search(r'como (vc |voce |tu )?(ta |esta |faz |fez |cria|criou|criar|consegue|conseguiu)[^?]*conta|cria(r|ou|ndo)? (as |essas |tuas |suas )?contas?', sug_n)
+    tem_como = re.search(r'como (vcs? |voces? |tu |ele |ela |eles |elas )?(ta |tao |esta |estao |faz |fazem |fez |fizeram |cria\w* |consegu\w* )[^?]*(conta|elas\b|eles\b)|cria\w* (as |essas |tuas |suas )?contas?', sug_n)
     if pede_ferr and not (tem_qtas and tem_como):
         if 'assunto 11' in manter:
             print(f'\nMANTIDA a pergunta da ferramenta sem as 2 do 11º: {manter["assunto 11"]}')

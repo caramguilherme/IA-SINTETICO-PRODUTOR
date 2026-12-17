@@ -8667,3 +8667,26 @@ e com esse limite novo do muse, como vc ta fazendo pra gerar? quantas contas do 
 ```
 - **~13h58, o aluno: "ele gera no muse, mas como ele fez pra criar as contas? quantas contas ele tem?… vira regra e trava isso tambem":** a última linha trocada; passou na trava nova do 11º, com o `--manter` (o alerta era a versão anterior desta pergunta e o "2 de flow e 2 de muse por geração", o conselho da ferramenta, não as contas dele).
 - **~14h, o aluno: "pq pro tales vc nao mandou perguntar das ferramentas?"** Erro meu: dei o 11 por respondido (o Muse e o Flow, 14/12; o GS Focus Hub, 15/12), mas isso é de antes do limite novo do Muse (16/12); entrou a pergunta de como ele gera agora (passou na trava).
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h10; Lívia, a continuação, colada pelo aluno; o novo são as linhas 7 a 12, de 16/12 17h19 a 17/12 09h43)
+```
+7. Guilherme [MVM],  — Ontem às 17:19
+valeu pela oferta livia
+8. mas aqui to usando a ferramenta do gustavo, ela faz as imagens no flow gratis e os videos no muse, ai nem to precisando do ultra
+9. e na legenda dos videos, vcs colocam o que?
+10. so hashtag ou uma frase com cta?
+11.  [MVM], 
+Lívia — 09:43
+repitimos a cta de comentário no face e no insta nn colocamos nada
+12. e nn colocamos hashtag
+```
+- **Enviado (16/12 17h19):** a recusa da oferta do Flow Ultra e a pergunta da legenda.
+- **O que fica (relato de 1 pessoa, regra 1.9; 42º no ranking):** **na legenda do Face, repetem o CTA de comentário; no Insta, a legenda vazia; nenhuma hashtag.** É a 2ª a dizer legenda vazia no Insta (a Ane & Clécia, 16/12).
+- **Para a Nora:** no Face, a seção 4 do `REGRAS-DA-NORA.md` segue com a legenda sem pedido de palavra (o pedido de comentar palavra ou número é o que os relatos ligam à queda da Página, 15/12); o relato dela não muda a regra (a decisão é do aluno).
+- **Os 11 assuntos (o 2j):** respondido o 9 (a legenda). Cabe o 11 inteiro (a trava nova): ela tem o Flow Ultra (a oferta de 16/12); falta se usa o Muse, quantas contas e como cria.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter`: o alerta era a minha nota; a trava nova do 11º pegou "como vcs criam elas" só depois do conserto do padrão, ~14h15):**
+```
+valeu livia
+e os videos vcs geram so no flow ultra ou usam o muse tb? quantas contas de cada vcs tem e como vcs criam elas?
+```
