@@ -8746,7 +8746,7 @@ Ta um merda, to com 3 páginas, to conseguindo postar 2 videos por páginas, os 
 Thales Cruz [MVM],  — 14:09
 eu to cm 18 conta logada na ferramenta, mas acho q já começou a dar ruim.... fui fazer uns hooks manual e de 10 contas 2 eu consegui gerar, nao sei oq ta dando
 ```
-- **Enviado (13h55), na versão do aluno:** sem a 1ª linha ("caraca, 8k…"), a pergunta do 11 da versão antiga (sem quantas contas e como cria) e, por conta do aluno, as linhas 9 e 10 (as 4 contas do Muse dele; vai para o `FATOS`).
+- **Enviado (13h55), na versão do aluno:** sem a 1ª linha ("caraca, 8k…"), a pergunta do 11 da versão antiga (sem quantas contas e como cria) e, por conta do aluno, as linhas 9 e 10 (as 4 contas do Muse dele; na verdade são 3, o aluno, ~14h12; o `FATOS`).
 - **O que fica (relato de 1 pessoa, regra 1.9; só no Face):**
   1. **O que segura o vídeo do touro (~8 mil) é o corpo, não o hook**, pelas métricas dele; **o público é 50+**, comentando e interagindo muito.
   2. **O corpo (o texto inteiro acima):** a família do "I don't know your name" (o corpo A da Nora, outubro e novembro; o `COMUNIDADE`, 06/11), no ângulo da família e da falta de dinheiro de geração em geração; **fala de dinheiro direto no Face** ("count the money twice", "the last credit card paid off", "your money story"); o CTA para o comentário fixado e "choose your three cards" (o funil das cartas).
