@@ -45,3 +45,17 @@
 **O que não serve:** a pergunta da consistência do avatar (12h46) ficou sem resposta no trecho.
 
 **O que não deu para ler:** a 1ª mensagem veio sem o autor e sem a hora; os prints citados (o da Tatíani, o da Cassia, o da Cristiane) não vieram.
+
+## 17/12/2026 ~14h28: o aviso da v1.0.38 (o original em `ATUALIZACOES-17-12-ORIGINAL.md`; colado pelo aluno, sem palavras)
+**O que muda para a Nora:**
+1. **Atualizar:** fechar o app e abrir de novo; no topo, **v1.0.38**. Fechar a janela agora fecha tudo (os Chromes): para seguir trabalhando, minimizar.
+2. **"Avatares → a Nora → Ler da foto"** com a folha `MATERIAIS-NORA-V5/nora-v5-blueprint.png`: o app lê os olhos, o cabelo, a idade e as pintas (as sardas) e refaz o clipe que envelhece o rosto (o problema do rosto que muda, a 44ª leitura).
+3. **Cada take ganha a própria imagem** (outra ação e outro ângulo, no mesmo lugar e roupa). **Conferir com a 4d:** quando o objeto do hook fica na mão da Nora durante a fala (o vídeo 2 de 17/12, o copo com a tesoura), ver na edição se ele continua nas mãos dela nos takes; se sumir, eu aviso o aluno antes do corte final.
+4. **O sotaque travado** em todas as cenas (a voz da Nora que mudou no nora100, `FATOS`, 16/12).
+5. **A palavra cortada no fim da frase** (a sílaba "sir" do nora100): no vídeo já pronto, **Produção → Remontar**; e o CTA de roteiro longo em "Meu roteiro" não é mais cortado.
+6. **Os clipes ficam no Muse; o Flow só entra se nenhuma conta do Muse puder trabalhar ou se o aluno mandar.** É o caminho do teste N4 da `FILA` (o Flow grátis, diário, para os clipes).
+7. **O mesmo roteiro com o mesmo avatar** só volta à fila com a confirmação; **"Produzir até o fim"** continua sozinho.
+
+**O que não serve:** a receita (fora do nicho).
+
+**O que não deu para ler:** nada; veio inteiro em texto.
