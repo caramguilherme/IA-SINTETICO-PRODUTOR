@@ -1,5 +1,7 @@
 # Vídeo 2 (madrugada de 17/12, quinta, 3 a 4 h depois do vídeo 1): a "Família no céu" da @iamlinda.bennett, com o hook mudo da tesoura no copo de sal
 
+**17/12 ~01h31, erro meu na troca pelo m03 (a decisão do aluno: "Trocar pelo m03").** Eu disse que o hook do m03 "não tem armário" e que ela "fala segurando o mesmo copo, assim tudo bate". Olhando o hook inteiro (0 a 9 s, `quadros-m03/folha-m03-0a9s.jpg`), não é verdade: no m03 ela também esconde o copo, **debaixo da cama**, e depois aparece falando com ele na mão, igual ao armário do m13. Na 1ª vez eu tinha olhado só os quadros de 0 a 5 s. Os 2 virais (451 mil e 106 mil) fazem o mesmo: a tesoura no sal, o copo escondido, a fala com o copo na mão. A troca volta para o aluno decidir, com isso dito.
+
 O aluno, 16/12 ~22h50 (o mesmo pedido do vídeo 1).
 
 - **A copy:** a fala do m13 da mineração de 14/12 (@iamlinda.bennett, 451 mil; `TRANSCRICOES/2026-12-14-mineracao-15-videos.md`), 100% igual; o vídeo do hook é o mesmo da fala. Diferente do nora100 (a da @marlowe.reed1) só no CTA: "So follow me, tap my profile picture and open the link in my story before it vanishes". As datas para o dia do post (17/12): **"December 17th, 18th or 19th"** e **"before Saturday, December 19th"** (nos 2 prazos). Conferido palavra por palavra: igual (só o 222 escrito "2 2 2"). Os takes: `TAKES-GS-FOCUS-HUB.txt` (30 linhas, a divisão do nora100).
