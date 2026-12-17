@@ -8463,3 +8463,23 @@ Muse ta um saco pra gerar vídeo
 aqui ta igual, caiu pra uns 12 takes por conta na semana, um video meu ja come quase 2 contas
 vc ta gerando so no muse ou ja ta usando outra ferramenta pros videos? qual plano?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~13h00; Herick, a continuação, colada pelo aluno; o novo são as linhas 7 a 9, de 16/12 17h37 a 22h20)
+```
+7. Guilherme [MVM],  — Ontem às 17:37
+tranquilo mano
+8. e a copy, vc roda a mesma em todas as paginas ou cada uma tem a sua?
+9.  [MVM], 
+Herick [MVM],  — Ontem às 22:20
+rodo a mesma
+```
+- **Enviado (16/12 17h37):** a sugestão de ~17h35, igual.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a mesma copy em todas as Páginas** (a 12/12 21h32, respondida agora).
+- **O 2l:** volta a da Página nova (no mesmo perfil do Face ou num novo?, de 12/12 21h32, sem resposta).
+- **Os 11 assuntos (o 2j):** com ele, a troca de Página, o aquecimento, o clique (só story e DM, sem rastrear) e a copy (a mesma em todas); faltam a mineração, o dinheiro no Face, a legenda, as datas e as ferramentas. Nesta volta, o 11.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l na da Página nova):**
+```
+e quando vc larga uma pagina e abre outra, cria no mesmo perfil do face ou num perfil novo?
+e os videos dessas paginas todas vc gera em qual ferramenta? so no muse ou usa outra tb? qual plano?
+```
