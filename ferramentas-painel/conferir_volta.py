@@ -175,6 +175,22 @@ def main():
         for l in recebidas[feitas:]:
             print(f'   · {l[3:160]}')
         print('   Atualize a linha do assunto no "QUADRO VIVO DO QUE OS ALUNOS FAZEM" e rode de novo com --quadro-em-dia "<o que entrou, ou nada novo>".')
+    # O 11º assunto inteiro (17/12/2026 ~14h05; o aluno: "ele gera no muse, mas como ele fez pra criar as contas? quantas
+    # contas ele tem? é isso que precisamos saber tb, nao so saber qual ferramenta ele usa. vira regra e trava isso tambem"):
+    # a pergunta da ferramenta não sai sozinha; vai com quantas contas e como a pessoa cria as contas, a menos que a conversa
+    # já tenha a resposta (então --manter "assunto 11|<o que ela já disse, com a data>").
+    sug_n = norm(texto_sug)
+    pede_ferr = any(re.search(r'\b(muse|flow|heygen|ferramenta|gs hub|focus hub)\b', norm(q)) for q in perguntas)
+    tem_qtas = re.search(r'quant[ao]s? contas?|quantas conta\b', sug_n)
+    tem_como = re.search(r'como (vc |voce |tu )?(ta |esta |faz |fez |cria|criou|criar|consegue|conseguiu)[^?]*conta|cria(r|ou|ndo)? (as |essas |tuas |suas )?contas?', sug_n)
+    if pede_ferr and not (tem_qtas and tem_como):
+        if 'assunto 11' in manter:
+            print(f'\nMANTIDA a pergunta da ferramenta sem as 2 do 11º: {manter["assunto 11"]}')
+        else:
+            trava = True
+            falta = ' e '.join(x for x, ok in (('quantas contas', tem_qtas), ('como cria as contas', tem_como)) if not ok)
+            print(f'\nO 11º ASSUNTO PELA METADE: a pergunta da ferramenta vai junto de quantas contas e de como a pessoa cria as contas; falta: {falta} '
+                  '(se a conversa já tem a resposta, --manter "assunto 11|<o que ela já disse, com a data>")')
     if trava:
         sys.exit('\nTRAVA: leia as linhas acima. Tire a pergunta óbvia; a já respondida, tire ou mantenha com --manter "<pergunta>|<motivo>".')
     print('\npassou: nenhuma pergunta repete o que já foi respondido')
