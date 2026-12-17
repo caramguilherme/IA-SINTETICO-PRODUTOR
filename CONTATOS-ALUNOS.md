@@ -8537,3 +8537,49 @@ Assina uma
 ```
 e o upgrade do muse vc pegou qual plano? so pra eu nao cair nele tb
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~13h45; João Chubs [MVM], a conversa desde 11/12, colada pelo aluno; o novo são as linhas 6 a 16, de 11/12 16h48 a 17/12 11h39)
+```
+1. valeu demais joão, vou testar o bloqueio e as hashtags
+2. pra eu entender teu processo
+3. quantos videos por dia vc posta e em quantas contas?
+4. e a copy vc escreve do zero ou modela dos virais?
+5. João [MVM],  — 11/12/2026 16:21
+Cara vendendo mesmo to c 1 conta só, mas ela é bem forte (+300k seguidores). Eu tava com outra do insta mas caiu…to terminando de aquecer a nova e +1.
+3-4 videos por dia no maximo
+Cara n escrevo do zero não, eu modelo todas, a parada eh fazer grana e se quiser ficar inventando roda eu particularmente acho perda de tempo…eu faço bastante espionagem e ai modifico algumas coisas e posto
+6. Guilherme [MVM],  — 11/12/2026 16:48
+po, valeu demais irmão
+7. essa de 300k é foda kk
+8. a minha tem 180 seguidores com 100 posts
+9. quanto tempo ela levou até a primeira venda? e nesse começo vc postava quantos por dia?
+10. e na nova que vc ta aquecendo, vc faz o que antes de postar os de venda?
+11. Guilherme [MVM],  — 11/12/2026 16:57
+e outra, tua avatar que mais vende é como?
+12. homem ou mulher, mais ou menos que idade, e o estilo (realista de celular, roupa, cenario)?
+13. Guilherme [MVM],  — Ontem às 13:00
+irmão, mais uma duvida se não for atrapalhar vc
+14. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+15. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+16. João [MVM],  — 11:39
+Fala irmão desculpa a demora, as notificações do discord ficam desligadas aqui no meu celular :man_facepalming: 
+
+Mano pra primeira venda foi umas 2 semanas, mas pingava e parava por varios dias, pra ter mais constância foi 1 mes! Sempre 2-4 videos por dia.
+Nas contas novas posto mesma copy validada mas sem cta de story.
+
+Cara a minha eh mulher mais velha, mas pessoal faz de tudo e da certo também.
+
+Sim fiz o aquecimento normal que o Gustavo passa, e hoje nao aqueco tanto, só enquanto ta subindo o video mesmo
+```
+- **O que já estava salvo:** a 1ª DM e o bloqueio dos indianos (11/12 13h06); a resposta de 11/12 16h21 (1 conta forte, +300 mil; 3 a 4 por dia; modela todas, "bastante espionagem").
+- **Enviado (11/12 16h48 e 16h57; 16/12 13h00):** as perguntas do 1º resultado, da conta nova, da avatar e do aquecimento.
+- **O que fica (relato de 1 pessoa, regra 1.9; 8º no ranking):** **a 1ª venda em ~2 semanas, mas pingando; a constância em ~1 mês, sempre 2 a 4 vídeos por dia**; **nas contas novas, a mesma copy validada sem o CTA do story** (o aquecimento com o vídeo de venda, sem o pedido); **a avatar que mais vende: mulher mais velha** ("pessoal faz de tudo e da certo também"); **fez o aquecimento do Gustavo e hoje só fica na conta enquanto o vídeo sobe**. As notificações do Discord ficam desligadas: a resposta demora.
+- **Para a Nora:** a Nora (mulher, ~40 anos, a v5) bate com o que ele diz; a régua de tempo dele (~1 mês até a constância, com 2 a 4 por dia) é maior que o volume da Nora até aqui (~1 por dia desde 02/12).
+- **Os 11 assuntos (o 2j):** com ele, a copy (modela todas), a legenda (as hashtags e o bloqueio, de 11/12), o aquecimento e a avatar; faltam o clique, a mineração (como espiona), o story, as datas e as ferramentas. Nesta volta, o 6 e o 11.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+tranquilo mano, valeu demais
+essa espionagem que vc faz é seguindo uns perfis ou pelo explorar? de quanto em quanto tempo vc olha?
+e os videos vc gera em qual ferramenta e qual plano? com esse limite novo do muse to apanhando aqui
+```
