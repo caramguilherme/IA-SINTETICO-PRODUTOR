@@ -60,3 +60,4 @@ Só ficam aqui as ferramentas em uso. Os scripts antigos (painéis de 22/10 a 10
 
 ## `voz_consistencia.py` (19/11/2026)
 O campo novo "Prompt de consistência de voz (opcional)" do gerador de animação da Central. **Todo builder de painel novo chama `VC.adicionar(config)`** na lista de seções da Central: o campo entra na seção 5, logo depois do "Perfil de voz", com o texto da Nora (`VC.NORA`) e o botão de copiar. Nos avatares novos, passar o texto de cada um (`VC.adicionar(config, texto)`).
+- `muse/build_video_inteiro.py` (17/12/2026): a mensagem do vídeo inteiro ao Muse, a partir do `TAKES-GS-FOCUS-HUB.txt` de uma copy (uso no topo do arquivo); a ativação V3 vai antes, numa conversa nova; a saída passa pelo `conferir_fatos.py` com o FONTES ao lado (a 1.9b).

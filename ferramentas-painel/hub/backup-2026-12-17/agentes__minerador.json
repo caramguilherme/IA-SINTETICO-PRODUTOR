@@ -1,0 +1,1 @@
+{"atualizado": "16/12", "funcao": "Monta os lotes da extensão, aplica a régua v3, transcreve os vídeos e grava a Mineração.", "icone": "🔎", "nome": "Minerador", "nota": "Regras em agentes/minerador/CLAUDE.md. A conversa \"🔎 Minerador\" está aberta na lista de conversas do Claude Code (etiqueta agentes).", "ordem": 3, "status": "parado"}

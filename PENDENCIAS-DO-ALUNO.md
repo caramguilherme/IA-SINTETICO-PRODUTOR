@@ -4,6 +4,13 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 
 ---
 
+## Agora (17/12/2026 ~15h33, na troca de conta)
+- **O vídeo 2 (a tesoura):** pedir ao Muse os 12 takes prontos e o montado parcial ("Send me now the 12 finished takes, T01 to T12…"); me dizer se alguma das outras 2 contas do Muse está com o limite da semana livre, para os 11 que faltam (o T13 ao T23); gerar o hook no Flow (o PLANO A do roteiro).
+- **O vídeo 1 (a chave):** se foi gerado ou não.
+- **Os números de 24 h do nora100 e do nora99** (no Hub, quando ele estiver na conta nova).
+- **As voltas aos alunos:** as sugeridas no fim do `CONTATOS-ALUNOS.md` (17/12).
+- **Os testes que rendem mais vídeo sem conta nova (a `FILA`, N4):** o clipe de 30 s do Muse 2 e o Flow grátis de todo dia para os clipes (a v1.0.38 do GS Focus Hub deixa mandar o Flow fazer os clipes).
+
 ## Da 44ª leitura (17/12/2026 ~10h40)
 - **Os links dos funis:** na dash, conferir os 2 funis separados (o "Tarot Manifest" e o de numerologia) e criar o link novo do numerologia para o STORYIG e o FACE (o Gustavo, 16/12: "vai ter que atualizar"). Me manda os links novos que eu ponho no `FATOS`.
 - **O rótulo de IA:** marcar o perfil e **cada post** como IA, no Insta e no Face (o Gustavo, 14 e 16/12: contas caindo e pedindo documento por falta disso).

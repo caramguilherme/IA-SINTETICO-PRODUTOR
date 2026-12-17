@@ -1,0 +1,247 @@
+[
+ {
+  "op": "set",
+  "path": "dias/2026-12-13",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/dias__2026-12-13.json"
+ },
+ {
+  "op": "set",
+  "path": "dias/2026-12-15",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/dias__2026-12-15.json"
+ },
+ {
+  "op": "set",
+  "path": "copies/nora100",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/copies__nora100.json"
+ },
+ {
+  "op": "set",
+  "path": "copies/nora99",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/copies__nora99.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/a1",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__a1.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/a2",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__a2.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/a3",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__a3.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/a4",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__a4.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/a5",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__a5.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g1",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g1.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g10",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g10.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g2",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g2.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g3",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g3.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g4",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g4.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g5",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g5.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g6",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g6.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g7",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g7.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g8",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g8.json"
+ },
+ {
+  "op": "set",
+  "path": "refs/g9",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/refs__g9.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m01",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m01.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m02",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m02.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m03",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m03.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m04",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m04.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m05",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m05.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m06",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m06.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m07",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m07.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m08",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m08.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m09",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m09.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m10",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m10.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m11",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m11.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m12",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m12.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m13",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m13.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m14",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m14.json"
+ },
+ {
+  "op": "set",
+  "path": "mineracao/2026-12-14-m15",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/mineracao__2026-12-14-m15.json"
+ },
+ {
+  "op": "set",
+  "path": "ganchos_visuais/gv1",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/ganchos_visuais__gv1.json"
+ },
+ {
+  "op": "set",
+  "path": "ganchos_visuais/gv2",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/ganchos_visuais__gv2.json"
+ },
+ {
+  "op": "set",
+  "path": "ganchos_visuais/gv3",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/ganchos_visuais__gv3.json"
+ },
+ {
+  "op": "set",
+  "path": "ganchos_visuais/gv4",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/ganchos_visuais__gv4.json"
+ },
+ {
+  "op": "set",
+  "path": "agentes/analista",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/agentes__analista.json"
+ },
+ {
+  "op": "set",
+  "path": "agentes/copy",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/agentes__copy.json"
+ },
+ {
+  "op": "set",
+  "path": "agentes/editor",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/agentes__editor.json"
+ },
+ {
+  "op": "set",
+  "path": "agentes/estrategista",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/agentes__estrategista.json"
+ },
+ {
+  "op": "set",
+  "path": "agentes/ganchos",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/agentes__ganchos.json"
+ },
+ {
+  "op": "set",
+  "path": "agentes/minerador",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/agentes__minerador.json"
+ },
+ {
+  "op": "set",
+  "path": "placar/nora-v5-face",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/placar__nora-v5-face.json"
+ },
+ {
+  "op": "set",
+  "path": "placar/nora-v5-insta",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/placar__nora-v5-insta.json"
+ },
+ {
+  "op": "set",
+  "path": "plano/2026-12-16",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/plano__2026-12-16.json"
+ },
+ {
+  "op": "set",
+  "path": "rotina_dias/2026-12-16",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/rotina_dias__2026-12-16.json"
+ },
+ {
+  "op": "set",
+  "path": "rotina/modelo",
+  "file_path": "/home/user/IA-SINTETICO-PRODUTOR/ferramentas-painel/hub/backup-2026-12-17/rotina__modelo.json"
+ }
+]

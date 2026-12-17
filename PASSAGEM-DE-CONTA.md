@@ -2,6 +2,22 @@
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
+## 0-AGORA-1712 (a troca de 17/12/2026 ~15h33: da contatocaram para a próxima conta; o aluno: "vou precisar trocar de conta em breve… tudo vai pra outra conta")
+**Feito na contatocaram antes de sair:**
+- **O banco do Hub copiado para o git:** `ferramentas-painel/hub/backup-2026-12-17/` (49 documentos: dias 2, copies 2, refs 15, mineracao 15, ganchos_visuais 4, agentes 6, placar 2, plano 1, rotina_dias 1, rotina 1; as coleções fatias, recados e futuras estavam vazias) e o `ARQUIVOS.json` para o `db_write_files`. **O único arquivo da página** é a imagem do aluno (o boneco, que ele trocou na página): `asset__54926d0d12ee1ff50ac2c2f45145ef3f__boneco-do-aluno.jpg`; no `rotina__modelo.json`, o campo `boneco` aponta para esse id.
+- A seção 1 do `CLAUDE.md` e o topo do `PENDENCIAS-DO-ALUNO.md` em dia; a `main` igualada à branch (o pedido do aluno).
+
+**Na conta nova:**
+1. `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`; ler o `CLAUDE.md` inteiro, esta seção, a "O Hub de Copies…" e o topo do `PENDENCIAS-DO-ALUNO.md`.
+2. **O ambiente:** testar a rede (o passo 3 de baixo).
+3. **O Hub:** publicar de novo o `ferramentas-painel/hub/index.html` (com o `boneco.webp`), declarar o banco como na 1ª vez, gravar os documentos de `backup-2026-12-17/ARQUIVOS.json` com o `db_write_files`; **subir a imagem do aluno** (`asset__…__boneco-do-aluno.jpg`) com o `upload_asset` e trocar o id no campo `boneco` do `rotina/modelo` pelo id novo; trocar o link na seção 1 do `CLAUDE.md` e no `agentes/LEIA.md`.
+4. **Os agentes:** as 5 conversas (Editor, Minerador, Analista, Estrategista, Ganchos Visuais) são desta conta e não vão; criar de novo com o `create_session` (o modelo no `agentes/LEIA.md`) só quando o aluno quiser usar um, e anotar os ids novos lá. As regras de cada um estão em `agentes/<pasta>/CLAUDE.md`.
+5. **O que estava em andamento (17/12):**
+   - **O vídeo 2 (a tesoura, `copy-ia/2026-12-17-familia-tesoura/`):** 12 dos 23 takes prontos numa conversa do Muse (a conta de VPN americana, "Ativação do Muse de vídeo V3"); o T13 ao T23 travaram no limite da semana. Pedi ao aluno os 12 takes (o T01 ao T12) e o montado parcial; os 11 que faltam saem noutra conta do Muse com o limite livre (a mensagem só do T13 ao T23, a mesma imagem `nora-tesoura-1o-take.png`, com a ativação antes) ou quando o limite voltar (7 dias). O hook pelo PLANO A (Omni no Flow) ainda não foi gerado. Depois, a edição comigo (a legenda, o 222, a seta, os sons do m03).
+   - **O vídeo 1 (a chave, `copy-ia/2026-12-16-parente-chave/`):** sem notícia de que foi gerado; a data é "before Saturday, December 19th".
+   - **O limite do Muse:** ~12 takes por conta a cada 7 dias, confirmado no teste da conta americana com 5 bi de tokens (o `FATOS` e a `FILA`, N4); o aluno tem 3 contas do Muse.
+   - **As voltas aos alunos:** a última sugestão de cada um está no fim do `CONTATOS-ALUNOS.md` (17/12): Wendell (o resultado do teste), Thales Cruz, th, Lívia, Kaike, Raissa, Herick, João Chubs, joao (Sargento), Adão, Garbellotto, Castanho, Lito; o quadro vivo do `COMUNIDADE` em dia (o marcador do `conferir_volta.py`).
+
 ## 0-AGORA (a próxima troca, da contatocaram para outra conta, antes de 21/12 02h)
 **Antes de sair (na contatocaram), quando o aluno avisar que o limite está no fim:**
 1. Copiar o banco do Hub para o git: o `db_list` (`as_file`) de cada coleção e o `ferramentas-painel/hub/backup_para_seed.py` (abaixo, "O Hub de Copies…"); os prints enviados pela página, com o `read_asset`, para a pasta do backup.
