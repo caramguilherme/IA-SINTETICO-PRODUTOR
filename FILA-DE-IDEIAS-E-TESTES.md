@@ -950,7 +950,7 @@
 - **O relato:** o vídeo dela passou de 100 mil com 90% da Índia; o Felps mandou postar às 16h15 exato (madrugada na Índia); ~3 dias nesse horário e a conta voltou a entregar nos EUA; outro post ~2 h depois.
 - **Na Nora:** o vídeo das 16h do plano de 4 por dia vai às 16h15 por ~3 dias; a medida é a % dos EUA e da Índia no Insta, contra o aq09 (18h08, 39% Índia) e a madrugada (00h20 a 02h40, 24 a 54% EUA).
 
-### N1: a continuidade do hook e a copy de numerologia (17/12/2026; a call do Gustavo de 16/12, `MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/LEIA.md`)
+### N1: a continuidade do hook e a copy de numerologia (17/12/2026; a call do Gustavo de 16/12, `MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/LEIA.md`) **[a continuidade virou a regra 4d em 17/12, do jeito do aluno: a fala explica o objeto ou o objeto fica na mão dela]**
 - **A continuidade:** a fala que vem depois do hook mudo explica o que o hook mostrou ("¿Por qué la sal se puso completamente negra?"); sem isso, "vai bagunçar a mente do espectador e ele vai embora" (0:25 a 0:31). Na escolha da próxima cópia 100%, preferir o viral em que a fala explica o hook (o m01 de 16/12, a chave, explica; o m13 de 14/12, a tesoura, não).
 - **A copy:** "numerologia e manifestação na mesma copy… você não para de ver 2:22, 1:11, 11:11" (0:24); o numerologia converteu muito mais no A/B (0:25). Bate com o F1 e o F2.
 - **Os links vão se separar:** "manifestação com cartas, love reading e numerologia" (0:22); quando mudar, o `FATOS` e o story mudam.
