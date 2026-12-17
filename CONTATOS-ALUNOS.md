@@ -9323,3 +9323,42 @@ pode deixar, valeu irmão
 quando vc rodar esse lote daqui uns 2 dias, me fala se passou dos 12 takes por conta?
 te pergunto pq aqui na minha travou no 13 e quero saber se é geral
 ```
+
+
+## SUGERIDO (17/12/2026 ~15h54; briza; a pergunta do HeyGen, a pedido do aluno: "quem são os alunos, eu mando mensagem para eles perguntando… quantos vídeos eles conseguem fazer, qual plano eles assinam")
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com os `--manter` de cada pergunta: os alertas eram respostas de antes de 16/12, de outro assunto, ou as próprias perguntas antigas):**
+```
+fala irmão, blz?
+lembro que vc rodava o heygen com o avatar III ilimitado nas 10 contas
+hj ainda usa o heygen?
+qual plano vc assina? o avatar III ainda é ilimitado nele?
+e hj quantos videos por dia vc consegue fazer nele?
+quantas contas vc roda hj, e como vc cria elas?
+te pergunto pq o muse agr so deixa uns 12 takes por semana, ai to pensando em ir pro heygen
+```
+
+
+## SUGERIDO (17/12/2026 ~15h54; Marcus; a pergunta do HeyGen, a pedido do aluno: "quem são os alunos, eu mando mensagem para eles perguntando… quantos vídeos eles conseguem fazer, qual plano eles assinam")
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com os `--manter` de cada pergunta: os alertas eram respostas de antes de 16/12, de outro assunto, ou as próprias perguntas antigas):**
+- **O "esqueminha" do Marcus já respondido em 02/12 23h06:** não é o Avatar III ilimitado do plano; é gerar a prévia gratuita no editor e baixar pelo "inspecionar página" (contorna o pagamento; fora para a Nora, 03/12). Por isso a pergunta saiu desta volta.
+```
+fala mano, blz?
+e aquele teste do cta mandando pro fixado, trouxe mais clique?
+outra duvida kkk
+vc ainda usa o heygen? qual plano vc assina hj?
+quantos videos por dia vc consegue fazer nele?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq o muse agr so deixa uns 12 takes por semana, ai to pensando em ir pro heygen
+```
+
+
+## SUGERIDO (17/12/2026 ~15h54; Felps; a pergunta do HeyGen, a pedido do aluno: "quem são os alunos, eu mando mensagem para eles perguntando… quantos vídeos eles conseguem fazer, qual plano eles assinam")
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com os `--manter` de cada pergunta: os alertas eram respostas de antes de 16/12, de outro assunto, ou as próprias perguntas antigas):**
+```
+fala irmão, blz?
+outra duvida kkk
+os videos vc gera em qual ferramenta? heygen?
+qual plano vc assina e quantos videos por dia ele aguenta?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq o muse agr so deixa uns 12 takes por semana e travou minha produção
+```
