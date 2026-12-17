@@ -9054,3 +9054,41 @@ mano como falei nao se apega a regras de tempo e duração, o hook tem a funçã
 valeu demais mano, ajudou mt
 esse pov do ritual é so a mao fazendo, sem aparecer o rosto, e dps corta pra avatar falando?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~15h10; Wendell Vieira, a continuação, colada pelo aluno; o novo são as linhas 5 a 18, de 17/12 14h48 a 14h51)
+```
+5. Guilherme [MVM],  — 14:48
+porra, 2:50 saindo pronto
+6. isso é ouro kkkkk
+7. eu tava gerando em blocos no muse
+8. a cada resposta ele me dava 6 takes tlg
+9. ai tinha que baixar cada um, juntar no fusionz
+10.  [MVM], 
+Wendell Vieira — 14:49
+Mano mas é pq é algo no prompt automático que o gustavo configurou no programa q ele fez, é algum ajuste fino
+11. Mas n tem segredo
+12. Guilherme [MVM],  — 14:50
+eu achei estranho a ferramenta dele nao usar os tokens adicionais tlg
+13. e so trabalhar com esses takes semanais
+14. que é o limite semanal
+15. Wendell Vieira — 14:51
+Pega uma imagem de referência + a copy,
+
+Pede pro Claude criar um prompt para o muse manter a voz com sotaque americano e no prompt pedir pra manter consistência, pede para dividir olá copy em takes de 10 segundos. Se sua copy der 2 min seriam 12 takes de 10
+16. Literalmente n tem segredo nenhum kk
+17.  [MVM], 
+Wendell Vieira — 14:51
+O muse junta automático
+18. Só pedir pra ele juntar no final e entregar o vídeo pronto 100%
+```
+- **Enviado (14h48 e 14h50), por conta do aluno.**
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o jeito dele no Muse direto:** a imagem de referência + a copy; o Claude escreve um prompt para o Muse com a voz de sotaque americano e a consistência, a copy dividida em takes de 10 s (2 min = 12 takes); **o Muse junta sozinho: "só pedir pra ele juntar no final e entregar o vídeo pronto 100%"**. Para ele, o limite que o pessoal encontra é "algo no prompt automático que o gustavo configurou", um "ajuste fino". **Ainda sem resposta:** se a conta do vídeo de 2:50 já tinha gerado outros na semana (o que separa o prompt da conta; o Murilo travou no Muse direto, fora do app).
+- **Para a Nora:** é o jeito do nora99 (13/12; a mensagem inteira ao Muse), com o pedido de juntar no fim. Na `FILA`, o N4 (4), com o pedido de juntar.
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com o `--manter` do 2l):**
+```
+valeu demais irmão, vou testar hoje e te falo
+so uma ultima kkk
+essa conta do video de 2:50 ja tinha gerado outros videos na semana?
+te pergunto pq aqui no muse direto tb travou, ai quero ver se é o prompt mesmo ou a conta
+```
