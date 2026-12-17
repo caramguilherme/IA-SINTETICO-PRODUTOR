@@ -1,4 +1,4 @@
-# A call de 16/12/2026 com o Gustavo: os 2 funis novos e os hooks visuais (lida inteira em 17/12 ~01h20)
+# A call de 16/12/2026 com o Gustavo: os 2 funis novos e os hooks visuais (lida inteira em 17/12 ~01h10)
 
 O aluno mandou só o link do Loom (17/12 ~01h00): https://www.loom.com/share/cb23a8365332452cb56bc24031726c1b, "(16/12) OS 2 NOVOS FUNIS c/ @gstalves", 1:32:05.
 - **A transcrição inteira:** `TRANSCRICOES/2026-12-16-call-2-novos-funis-hooks-gustavo.md`.

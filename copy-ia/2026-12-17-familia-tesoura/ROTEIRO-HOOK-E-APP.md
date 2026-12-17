@@ -7,7 +7,7 @@ O aluno, 16/12 ~22h50 (o mesmo pedido do vídeo 1).
 - **A sala e a roupa:** as da imagem do nora99 (`1o-take-nora99.webp`, a Nora com a blusa vinho, o copo de sal e a tesoura; 13/12), que já é a do m13. Ela entra nos cortes 1 e 2 como a 2ª referência, e **é a imagem do 1º take no app** (não precisa gerar outra).
 
 
-## PLANO A (17/12 ~01h30): o hook inteiro numa geração só do Flow, pela skill "Hooks Visuais" (a call do Gustavo de 16/12)
+## PLANO A (17/12 ~01h10): o hook inteiro numa geração só do Flow, pela skill "Hooks Visuais" (a call do Gustavo de 16/12)
 O jeito novo (`MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/LEIA.md`): um vídeo de 6 s com os cortes, no Omni, em vez de uma imagem e um clipe do Muse por corte (o plano de cima vira o PLANO B). **No Flow:** o agente do Flow, o modelo Omni 1.2 Flash (6 s = 18 créditos em 720p, pelo `FATOS`; se no Flow grátis não aparecer o Omni, fica o PLANO B), anexar **só a folha** `MATERIAIS-NORA-V5/nora-v5-blueprint.png`, e colar:
 
 ```
