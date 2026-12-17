@@ -8711,3 +8711,52 @@ tudo certo tb irmão
 e nos 3 primeiros dias da pagina nova vc deixa sem foto e sem bio, ou ja sobe com tudo?
 e os videos vc gera em qual ferramenta? quantas contas vc tem e como vc cria elas?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h15; Thales Cruz, a continuação, colada pelo aluno; o novo são as linhas 5 a 16, de 17/12 13h55 a 14h09)
+```
+5. Guilherme [MVM],  — 13:55
+aqui ainda nao postei o da tesoura, vai hoje, ai te falo
+6. e a copy desse do touro fala de dinheiro direto ou fica so na cena?
+7. e com esse limite novo do muse, como vc ta fazendo pra gerar?
+8. ta so no gs hub ou ja usa outra ferramenta, tipo heygen?
+9. to com 4 contas muse, apenas
+10. nao consigo criar mais, por causa de ip sepa
+11.  [MVM], 
+Thales Cruz [MVM],  — 14:00
+blz
+12.  [MVM], 
+Thales Cruz [MVM],  — 14:05
+Cara, eu tava achando que era o hook q tava salvando, mas não... pelo menos é oq as métricas mostram. Oq ta segurando e ganhando views é o corpo... pegou um publico 50+  sabe e tão comentando e interagindo bastante... testei aquele angulo que fala de familia, escassez  de dinheiro de geração pra geração e tal
+13. vou te mandar o corpo, pera ai
+14. "I don't know your name, but I know what it's like to count the money twice before you get to the register.
+Your mother did it, you do it, and you've been terrified your kids will have to do it too.
+That pattern stops with you.
+I can see the last credit card paid off, and you at dinner with the people you love, picking up the check without even looking at the total.
+In the next seven minutes, something in your money story starts to shift, so send this to yourself and come back to it.
+Save it, that's your first seal. Double tap, that's your second.
+Now uncross your fingers and comment I receive.
+What's coming to your house first? The money, the love, or the news you've been waiting for?
+I left you a free reading that shows you.
+Tap the link in the pinned comment, choose your three cards, and find out right now."
+15.  [MVM], 
+Thales Cruz [MVM],  — 14:08
+Ta um merda, to com 3 páginas, to conseguindo postar 2 videos por páginas, os hooks visuais to fazendo manual
+16.  [MVM], 
+Thales Cruz [MVM],  — 14:09
+eu to cm 18 conta logada na ferramenta, mas acho q já começou a dar ruim.... fui fazer uns hooks manual e de 10 contas 2 eu consegui gerar, nao sei oq ta dando
+```
+- **Enviado (13h55), na versão do aluno:** sem a 1ª linha ("caraca, 8k…"), a pergunta do 11 da versão antiga (sem quantas contas e como cria) e, por conta do aluno, as linhas 9 e 10 (as 4 contas do Muse dele; vai para o `FATOS`).
+- **O que fica (relato de 1 pessoa, regra 1.9; só no Face):**
+  1. **O que segura o vídeo do touro (~8 mil) é o corpo, não o hook**, pelas métricas dele; **o público é 50+**, comentando e interagindo muito.
+  2. **O corpo (o texto inteiro acima):** a família do "I don't know your name" (o corpo A da Nora, outubro e novembro; o `COMUNIDADE`, 06/11), no ângulo da família e da falta de dinheiro de geração em geração; **fala de dinheiro direto no Face** ("count the money twice", "the last credit card paid off", "your money story"); o CTA para o comentário fixado e "choose your three cards" (o funil das cartas).
+  3. **3 Páginas, 2 vídeos por Página por dia**; os hooks visuais, à mão.
+  4. **18 contas logadas no GS Focus Hub** (as do Muse), mas "já começou a dar ruim": à mão, de 10 contas só 2 geraram.
+- **Para a Nora (a decisão é do aluno):** o corpo dele é a família do corpo A da Nora, com dinheiro na fala, e a Página dele entrega; o Face da Nora segue a seção 4 (sem a decisão do aluno, nada muda). Na `FILA`, o T3.
+- **Os 11 assuntos (o 2j):** respondidos o 3 (o corpo segura) e o 4 (fala de dinheiro direto no Face) e, do 11, a ferramenta e quantas contas; falta como ele cria as contas, e se a Página já tomou restrição pelo dinheiro.
+- **Sugerido (passou no `conferir_volta.py`, com 2 `--manter`: os alertas eram o aquecimento de 16/12 e a minha nota dos assuntos):**
+```
+pqp, de 10 contas so 2 gerando é tenso
+essas 18 vc criou como? tudo no mesmo pc e na mesma internet?
+e falando de dinheiro direto assim no face, a pagina nunca tomou restricao?
+```
