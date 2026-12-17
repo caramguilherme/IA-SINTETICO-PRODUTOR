@@ -9425,3 +9425,64 @@ vc paga os creditos ou usa aquele esquema de gerar a previa gratuita e baixar pe
 quantas contas de heygen vc tem e como vc cria elas?
 te pergunto pq to travado no muse e pensando em ir pro heygen tb
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~16h02; Marcus, a continuação, mandada pelo aluno em 3 prints, `MATERIAIS-PRINTS-DMS-17-12/dm-marcus-16-12-*.png`; o novo é de 16/12 19h53 a 21h10; o aluno: "ele tinha respondido, eu não tinha te mandado ainda")
+```
+(do aluno, antes; a hora não aparece no print)
+500k seguidores com 50 videos e eu com 100 videos e 180 seguidores
+Da mt raiva kkkkkk
+Marcus — 16/12 19:53
+Fala mano
+To tentando colocar a frase de acordo com a copy do video
+pra ter coerencia
+Pois é mano
+sinceramente viu...
+Marcus — 16/12 19:54 (respondendo a "nao sei se esses cara paga trafego")
+só pode viu....
+https://www.facebook.com/NahuelRiioss/reels/
+essa conta aq ta fazendo a msm coisa do livro
+to qse fazendo isso tbm
+pq n tem logica
+ta pegando esse tanto de view
+n sei venda nenhuma
+mal mal a galera vai pra pagina
+ontem e hj n tive nenhum checkout
+e ainda vou bater nessa tecla q ngm diferencia as copys
+vejo varias contas com literalmente as mesmas copys
+mesmos hooks
+n é possivel q é da msm pessoa
+ja n sei ate q ponto o avatar influencia na venda
+Marcus — 16/12 19:59 (respondendo a "me conta depois como foi o teste do cta falando do fixado")
+vou rodar pelo menos 1 semana esse teste
+ai te falo com mais certeza
+mas ontem e hj 80% dos clicks vieram do comentario fixado
+Insta to tendo até muitas views pros 50 seguidores. Teve video q peguei 5k, outro 4k, o de hj pegou 1k
+mas n teve nenhum click nos stories
+Marcus — 16/12 21:10
+MANO KAKKAKAKAK
+pega visão
+https://www.facebook.com/share/v/1UFtDhfHFq/?mibextid=wwXIfr
+Video completamente bugado
+o maluco fez 1m de view
+aueuaaehuuhaeuhaeuhuheauheauheahuhueahu aeuhaueuhae
+tem condição nao
+```
+- **O que fica (relato de 1 pessoa, regra 1.9):**
+  1. **O texto do comentário fixado:** a frase muda conforme a copy do vídeo, "pra ter coerencia" (a de 15/12, respondida).
+  2. **O clique (o 5):** **80% dos cliques de 15 e 16/12 vieram do comentário fixado**; vai rodar o teste do CTA para o fixado por 1 semana. **No Insta, views altas para 50 seguidores (5 mil, 4 mil, 1 mil) e nenhum clique no story.**
+  3. **A copy (o 7):** "ngm diferencia as copys": várias contas com as mesmas copys e os mesmos hooks; não sabe até que ponto o avatar pesa na venda. 15 e 16/12 sem checkout.
+  4. **2 contas do Face** com views enormes (NahuelRiioss, "a msm coisa do livro", e o vídeo de 1 milhão do link share/v): os links só abrem logado; daqui não abrem.
+- **Para a Nora:** o clique pelo fixado é o 4º relato (a Nora, 25/11; o Thales; o Herick só story e DM, o contrário). O avatar não decide: é o que o Herick, o briza e o Maycon disseram (o quadro vivo).
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`; entra a pergunta do HeyGen com o esquema da prévia, a de ~15h59; sai a do teste do fixado, respondida):**
+```
+kkkkkk 1m de view nesse video é sacanagem
+fechou, me fala dps da semana de teste do fixado
+sobre a avatar, o pessoal do top que eu conversei fala que avatar nao decide, que todo tipo vende
+outra duvida kkk
+aquele esquema do heygen que vc me falou, de gerar a previa gratuita e baixar pelo inspecionar pagina, ainda ta funcionando?
+precisa ter plano pago pra fazer ou da na conta gratis?
+quantos videos por dia vc consegue fazer assim?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq o muse agr so deixa uns 12 takes por semana, ai to pensando em ir pro heygen
+```
