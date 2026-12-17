@@ -31,3 +31,17 @@
 **O que não serve:** (2) a trava de tatuagem (a Nora não tem tatuagem; o campo fica vazio); (5) a barriga que muda (gravidez, fora do nicho); (7) os 6 idiomas (a Nora é só em inglês); (12, 14, 15, 16, 19, 20) correções de erro que não aconteceram aqui.
 
 **O que não deu para ler:** nada; o aviso veio inteiro em texto (o emoji do título é um código do Discord, `:1309389620781514772:`, sem imagem).
+
+## 17/12/2026 ~14h26: o fórum de bugs (10h59 a 14h18) e a versão 1.0.38 (colado pelo aluno; o original em `HISTORICO-DISCORD/forum-gs-focus-hub-bugs_17-12_10h59_a_14h18_colado.md`)
+**O que serve (o Gustavo, 14h05):**
+- **Os vídeos prontos no Muse que não chegavam ao app** (o "3/12 gerados" com os 12 no Muse) e **a mesma cena pedida em várias contas, pagando de novo**: o Muse dizia "estou fazendo" e só mostrava o vídeo 30 a 50 min depois; o app desistia antes. **A 1.0.38 espera até 10 min e pergunta ao Muse pelo vídeo antes de pedir outro.** Os que ficaram só no Muse não voltam: **em Produção, no vídeo, "Produzir até o fim"** faz as cenas que faltam.
+- **"Video generation isn't available for this account right now" não é o limite da semana:** é o Muse travando vídeo naquela conta por um tempo (de minutos a mais de meia hora); depois sai normal. A 1.0.38 deixa a conta descansar 30 min e segue nas outras; **Ajustes → Contas do Muse** mostra "travada pelo Muse até" e a hora. (Pode ser o "de 10 contas só 2 geraram" do Thales Cruz, 17/12.)
+- **O PC:** 8 GB de memória ou mais (o Windows usa ~3 GB; cada Chrome do Flow e do Muse, ~0,8 GB); fechar os outros programas; **pelo menos 10 GB livres no disco** (o app ~2 GB, cada vídeo ~150 MB de trabalho); **Ajustes → Este computador** mede o PC e diz quantas contas aguenta. O notebook do aluno tem 7,8 GB e ~1 GB livre no print de 14/12 (o `FATOS`): fechar tudo enquanto o app trabalha.
+- **A pasta "rejeitados"** guarda os takes que a conferência do app reprovou e os prints de erro; pode apagar com o vídeo pronto.
+- **A atualização é automática** (13h10, a pergunta do Alexandre Rocha); **dá para rodar em 2 computadores** com contas diferentes (13h11, "pode", à pergunta do Mukai).
+
+**O limite do Muse:** o Murilo Miranda, numa conta fora do app: 13 cenas de 10 s (copy de 1 min+) e o aviso "You've reached your weekly video generation limit. Upgrade now to create more videos."; o Muse gera até 6 blocos por mensagem. A Lorena Nunes criou 9 contas e assinou o plano "meio que no escuro" (o Muse não informa o limite do pago). **O "s" do Gustavo às 13h11** respondia a uma mensagem da Lorena (o print do aluno), mas ela tinha feito 2 perguntas (12h22, "9 contas dá pra fazer uns 6 vídeos por dia?", e 12h59, "se assinar o plano o limite aumenta?"): não dá para saber a qual. Contra o "assinar aumenta", a Raissa Cedro (o plano mais barato, de 29, e a trava continuou).
+
+**O que não serve:** a pergunta da consistência do avatar (12h46) ficou sem resposta no trecho.
+
+**O que não deu para ler:** a 1ª mensagem veio sem o autor e sem a hora; os prints citados (o da Tatíani, o da Cassia, o da Cristiane) não vieram.
