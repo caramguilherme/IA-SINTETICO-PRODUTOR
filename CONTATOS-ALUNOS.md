@@ -8600,3 +8600,38 @@ e os videos vc gera em qual ferramenta e qual plano? com esse limite novo do mus
 a mina que eu te falei pagou o upgrade do muse e a trava continuou igual, entao nao cai nessa
 e essa venda no face, o clique veio do comentario fixado, do story da pagina ou de dm?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~13h50; Adão Gomes, a conversa desde 11/12, colada pelo aluno; o novo são as linhas 13 a 28, de 11/12 13h11 a 17/12 10h44)
+```
+13. Guilherme [MVM],  — 11/12/2026 13:11
+boa, vou ficar de olho no forum entao
+14. pra eu entender teu processo
+15. 1- nas contas novas vc aquece quantos dias ou videos antes de voltar com os de venda?
+16. 2- teu hook visual hj tem quantos segundos? a avatar ja aparece nele ou é só a ação/objeto?
+17. tentei replicar alguns, mas nossa, nao vai sabe
+18. nao destrava kkkk
+19. aquele da passagem secreta embaixo da cama que ela vai pra um cofre
+20. o do dinheiro saindo do ar condicionado
+21. canela no tapete do carro
+22. nada destrava essa conta kkkkk
+23. Guilherme [MVM],  — Ontem às 13:00
+irmão, mais uma duvida se não for atrapalhar vc
+24. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+25. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+26. Adão Gomes — 10:44
+então aqui eu crias as paginas e sigo o aquecimento que o Gustavo passa,  em seguida já começo a postar os videos até destravar as views, ai sim coloco story e automação
+27. não me apego a horario e quantidades de videos pra postar, já postei mais de 20 por dia em uma mesma pagina, hoje posto menos por conta do volume de paginas, vou postando em um intervalo ali de duas horas mais ou menos
+28. não fica se apegando a essas regras senão voce vai ficar muito amarrado
+```
+- **Enviado (11/12 13h11, na versão do aluno, com as linhas 17 a 22: os hooks que ele tentou e "nada destrava essa conta"; 16/12 13h00, as 2 do aquecimento).**
+- **O que fica (relato de 1 pessoa, regra 1.9; 23º no ranking, 484 vendas em outubro):** **cria as Páginas, faz o aquecimento do Gustavo e já posta os vídeos até destravar as views; só então põe o story e a automação**; **não se apega a horário nem a quantidade**: já postou mais de 20 por dia numa Página; hoje, pelo volume de Páginas, posta menos, **com ~2 h de intervalo**; "não fica se apegando a essas regras senão você vai ficar muito amarrado".
+- **Para a Nora (a decisão é do aluno):** o volume e o intervalo de ~2 h batem com o plano de 4 por dia; a "automação" dele (a DM automática) segue fora da Nora no Face (a seção 4 do `REGRAS-DA-NORA.md`).
+- **O 2l:** volta a do hook visual (quantos segundos, a avatar aparece ou só a ação; de 11/12 13h11, sem resposta).
+- **Os 11 assuntos (o 2j):** com ele, a view antes do clique, o hook, a mineração (o feed treinado), a copy e o aquecimento; faltam a conta presa, o dinheiro no Face, o story, a legenda, as datas e as ferramentas. Nesta volta, o hook (2l) e o 11.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l no hook):**
+```
+pode crer mano, valeu
+e o teu hook visual hj tem quantos segundos? a avatar ja aparece nele ou é so a açao com o objeto?
+e os videos vc gera em qual ferramenta e qual plano? com esse limite novo do muse ta osso
+```
