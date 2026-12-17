@@ -9,7 +9,8 @@ Vou trocar de conta agora. Antes, deixa tudo pronto para a conta nova:
 1. Copia o banco do Hub para o git (todas as coleções e as imagens da página), num backup com a data de hoje.
 2. Escreve no PASSAGEM-DE-CONTA.md um bloco 0-AGORA novo, com a data de hoje: o que foi feito desde a última troca, o que ficou em andamento e o passo a passo da conta nova.
 3. Põe em dia a seção 1 do CLAUDE.md, o topo do PENDENCIAS-DO-ALUNO.md, as conversas dos alunos no CONTATOS e o quadro vivo do COMUNIDADE.
-4. Confere que os .py e os .js funcionam, faz commit e push na branch e iguala a main.
+4. Confere que está salvo no git tudo o que conversamos desde a última troca: as copies e os roteiros (copy-ia/), as minerações e os sons (referencias-virais/ e a galeria), os hooks e os prompts de imagem, as métricas (o METRICAS-NORA.csv e o METRICAS-NORA-LEIA.md), a FILA, o FATOS, as LICOES, as regras, as travas e as skills. O que estiver só na conversa, salva agora.
+5. Confere que os .py e os .js funcionam, faz commit e push na branch e iguala a main.
 Me diz em 3 linhas o que ficou feito e o que só a conta nova consegue fazer.
 ```
 **Na conta nova, a 1ª mensagem:**
