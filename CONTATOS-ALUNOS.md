@@ -8787,3 +8787,28 @@ Uso Heygen e Flow
 ```
 heygen e flow em qual plano? quantas contas vc tem de cada, e se for varias, como vc cria elas?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h20; Thales Cruz, a continuação, colada pelo aluno; o novo é de 14h12 a 14h16)
+```
+Guilherme [MVM],  — 14:12
+pqp, de 10 contas so 2 gerando é tenso
+essas 18 vc criou como? tudo no mesmo pc e na mesma internet?
+outra duvida kkk
+falando de dinheiro direto assim no face, a pagina nunca tomou restricao?
+Thales Cruz [MVM],  — 14:15
+criei numa noite kkkk, mesmo pc e net.. vi q o pessoal tava comentando q não está conseguindo criar no mesmo ip e tal, qual é o b.o disso?
+Thales Cruz [MVM],  — 14:16
+por enquanto não, paga o bizu ai kkk.  Tu já tomou?
+```
+- **Enviado (14h12), na versão do aluno:** com "outra duvida kkk".
+- **O que fica (relato de 1 pessoa, regra 1.9; só no Face):** **as 18 contas do Muse, criadas numa noite só, no mesmo PC e na mesma internet** (antes do bloqueio de 16/12); **a Página dele nunca tomou restrição falando de dinheiro direto**. Ele perguntou o que é o problema do mesmo IP e se a Página do aluno já tomou restrição.
+- **As respostas (os fatos):** o bloqueio do aluno na 4ª conta do Muse ("Você não pode criar uma nova conta no momento", 17/12; o `FATOS`) e o que a turma diz no Discord (a 44ª leitura, o `COMUNIDADE`, 17/12 ~10h40); a Página da Nora caiu em 13/12 por "integridade da conta" (contas falsas), não pela copy, e voltou pela apelação (o `FATOS`, 13/12; o aluno ao th: "voltou em 5 minutos").
+- **Os 11 assuntos (o 2j):** com ele, o 11 completo (o Muse no GS Focus Hub, 18 contas, criadas numa noite no mesmo PC e internet) e o 4 (nunca tomou restrição pelo dinheiro). Sem pergunta nova: é a vez de responder as dele.
+- **Sugerido (passou no `conferir_volta.py`; sem pergunta):**
+```
+aqui criei 3 no note e na 4ª apareceu "voce nao pode criar uma nova conta no momento"
+o pessoal no chat ta falando que desde ontem a meta travou criar varias no mesmo ip e no mesmo aparelho, por isso
+restricao por dinheiro eu nunca tomei
+minha pagina caiu dia 13 por "integridade da conta", contas falsas, nada a ver com a copy, entrei com apelaçao e voltou em 5 min
+```
