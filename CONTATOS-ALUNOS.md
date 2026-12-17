@@ -8441,3 +8441,25 @@ pode crer, vou deixar as reservas prontas
 e hj vc gera as avatares e os videos em qual ferramenta e qual plano? com esse limite novo do muse to vendo como vou dar conta de 5 contas
 e o clique nas tuas contas vem mais do story ou do link fixado?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~12h50; Raissa Cedro, a continuação, colada pelo aluno; o novo são as linhas 5 a 10, de 16/12 17h38 a 17/12 12h45)
+```
+5. Guilherme [MVM],  — Ontem às 17:38
+kkkk verdade, todo mundo copia
+6. e qnd o viral tem data na fala, vc troca pra data do dia que vai postar?
+7. ou não costuma usar copy com datas?
+8. Raissa Cedro — 00:32
+Sim eu troco a data
+9. Eu testo tudo
+10. Raissa Cedro — 12:45
+Muse ta um saco pra gerar vídeo
+```
+- **Enviado (16/12 17h38), na versão do aluno:** a sugestão de ~17h40 sem o exemplo da data e com "ou não costuma usar copy com datas?".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **quando o viral tem data na fala, ela troca para a data do dia do post** ("Eu testo tudo"); e o Muse está difícil para gerar vídeo (17/12 12h45), o mesmo limite novo de 16/12.
+- **Os 11 assuntos (o 2j):** respondidos a Índia, o aquecimento, a copy, a mineração (vago) e as datas (o 10). Cabe o 11 (as ferramentas), que ela mesma abriu com o Muse.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+aqui ta igual, caiu pra uns 12 takes por conta na semana, um video meu ja come quase 2 contas
+vc ta gerando so no muse ou ja ta usando outra ferramenta pros videos? qual plano?
+```
