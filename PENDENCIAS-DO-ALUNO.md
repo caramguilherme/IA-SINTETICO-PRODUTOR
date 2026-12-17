@@ -5,7 +5,7 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 ---
 
 ## Agora (17/12/2026 ~15h33, na troca de conta)
-- **O vídeo 2 (a tesoura):** pedir ao Muse os 12 takes prontos e o montado parcial ("Send me now the 12 finished takes, T01 to T12…"); me dizer se alguma das outras 2 contas do Muse está com o limite da semana livre, para os 11 que faltam (o T13 ao T23); gerar o hook no Flow (o PLANO A do roteiro).
+- **O vídeo 2 (a tesoura):** os 12 takes do Muse foram só o teste do limite (o aluno, 17/12 ~15h35: "deixa esses takes, foi so teste"; os 12 takes do Muse não serão usados); falta decidir como gerar o vídeo (o GS Focus Hub ou o Muse, com o limite da semana) e o hook no Flow (o PLANO A do roteiro).
 - **O vídeo 1 (a chave):** se foi gerado ou não.
 - **Os números de 24 h do nora100 e do nora99** (no Hub, quando ele estiver na conta nova).
 - **As voltas aos alunos:** as sugeridas no fim do `CONTATOS-ALUNOS.md` (17/12).
