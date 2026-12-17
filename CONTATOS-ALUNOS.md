@@ -8483,3 +8483,27 @@ rodo a mesma
 e quando vc larga uma pagina e abre outra, cria no mesmo perfil do face ou num perfil novo?
 e os videos dessas paginas todas vc gera em qual ferramenta? so no muse ou usa outra tb? qual plano?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~13h05; Raissa Cedro, a continuação, colada pelo aluno; o novo são as linhas 4 a 11, de 17/12 12h48 a 12h49)
+```
+4. Guilherme [MVM],  — 12:48
+aqui ta igual, caiu pra uns 12 takes por conta na semana, um video meu ja come quase 2 contas
+5. vc ta gerando so no muse ou ja ta usando outra ferramenta pros videos? qual plano?
+6. nao sei o que fazer kkk
+7. Raissa Cedro — 12:49
+Aqui tb
+8. Antes eu gerava vídeo pra caramba. Ai depois começou com trava diária. Ai agora semanal
+9. Eu até fiz o upgrade dele. Mas a trava continua.
+10. Ai to com umas outras contas aí faço um vídeo em cada. Mas as contas estão acabando kkkk
+11. Acho que vou fazer o heygen mesmo
+```
+- **Enviado (12h48):** a sugestão de ~12h50, igual, com "nao sei o que fazer kkk".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **fez o upgrade do Muse (pago) e a trava semanal continua**; o limite veio em 2 passos (primeiro diário, agora semanal); hoje faz 1 vídeo em cada conta e as contas estão acabando; **pensa em ir para o HeyGen**.
+- **Para a Nora:** o 1º relato de que o Muse pago não tira a trava de vídeo (bate com o "tokens extras e convites não furam" do Delian, a 44ª leitura). Pesa contra pagar o Muse; o HeyGen segue como a opção paga em estudo (`FATOS`, 17/12).
+- **Os 11 assuntos (o 2j):** respondido o 11 em parte (só o Muse, com upgrade, e outras contas); falta o nome do plano. Cabem o plano e o HeyGen.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+qual plano do muse vc pegou no upgrade? e mesmo assim ficou nos 12 takes por semana?
+se for pro heygen me conta como fica, to pensando nele tb
+```
