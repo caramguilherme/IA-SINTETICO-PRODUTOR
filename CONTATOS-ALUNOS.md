@@ -8997,3 +8997,34 @@ com os bilhoes de token, a mesma conta passa dos 12 takes na semana?
 te pergunto pq aqui tenho uma conta com 5b de token e travou igual
 e um cara no forum testou no muse direto e travou nos 13 takes
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~15h; Wendell Vieira, a continuação, colada pelo aluno com o print, `MATERIAIS-PRINTS-DMS-17-12/dm-wendell-17-12-1445-video-250.png`; o novo são as linhas 1 a 14, de 17/12 14h4x a 14h45)
+```
+1. esse spy é muito brabo mano
+2. eu minero pela extensao do claude
+3. com os bilhoes de token, a mesma conta passa dos 12 takes na semana?
+4. te pergunto pq aqui tenho uma conta com 5b de token e travou igual
+5. e um cara no forum testou no muse direto e travou nos 13 takes
+6. usando a ferramenta do gu
+7. vc usa ela?
+8. Wendell Vieira — 14:44
+Não cheguei a usar ainda, mas é algum detalhe de prompt
+9. Da pra criar bem mais q 12-13 takes
+10. Aqui o vídeo sai pronto no muse
+11. Guilherme [MVM],  — 14:45
+se nao for pedir muito, vc consegue me passar o prompt que vc usa?
+12. pra eu jogar no claude e ver aqui
+13. Wendell Vieira — 14:45
+(o print)
+14. Vídeo de 2:50
+```
+- **O print:** a resposta do Muse ("os 17 takes unidos com corte seco, final verificado com 170 segundos. O arquivo vai anexado aqui, e o link eu gero quando você pedir aqui no chat") e o vídeo (2:50) de um avatar homem careca, de bigode branco, cachecol preto, segurando uma carteira; embaixo, "E amanhã, 17/12, à…" (cortado).
+- **Enviado (14h4x), na versão do aluno:** com "eu minero pela extensao do claude" e "usando a ferramenta do gu / vc usa ela?"; às 14h45, o pedido do prompt dele.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **não usa o GS Focus Hub**; para ele, passar dos 12 a 13 takes "é algum detalhe de prompt": **o vídeo sai pronto no próprio Muse** (17 takes de 10 s unidos pelo Muse, 170 s). Não disse se esse saiu de uma conta só nem se é conta criada com a proxy americana (a hipótese do limite só no Brasil, o `COMUNIDADE`, 17/12). **O prompt:** pedido pelo aluno às 14h45; ele mandou o print, não o prompt (esperar, sem pedir de novo agora).
+- **Para a Nora:** o nora99 (13/12) foi o vídeo inteiro numa mensagem ao Muse, antes do limite (o Muse fez 6 clipes por mensagem e seguiu com "continue"; a `BIBLIOTECA-DE-TAKES.md`). Na `FILA`, o N4 (4).
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com o `--manter`; saiu a pergunta da proxy: ele já disse em 14h40 que cria com a proxy americana):**
+```
+caraca, 2:50 saindo pronto
+esse saiu numa conta so, sem travar no limite?
+```
