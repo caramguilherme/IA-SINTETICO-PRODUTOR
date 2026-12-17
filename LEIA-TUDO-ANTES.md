@@ -227,3 +227,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `MATERIAIS-PROTOCOLO-AQUECIMENTO/` (16/12: o Protocolo de Aquecimento do MVM, Insta e Face, inteiro no `ORIGINAL.md`; o que serve no `LEIA.md`; o PA na `FILA`).
 - `copy-ia/2026-12-16-parente-chave/` e `copy-ia/2026-12-17-familia-tesoura/` (16/12): os 2 vídeos com o hook mudo copiado (os takes, os quadros dos cortes e o `ROTEIRO-HOOK-E-APP.md`).
 - `ferramentas-painel/ferramentas/som_impressao_digital.py` (16/12): achar um som de fora dentro de um vídeo misturado.
+- `MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/` (17/12): a call de 16/12 (os 2 funis novos, a continuidade do hook, as ideias de hook e a skill "Hooks Visuais" original); a transcrição em `TRANSCRICOES/2026-12-16-call-2-novos-funis-hooks-gustavo.md`.

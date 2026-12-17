@@ -950,6 +950,15 @@
 - **O relato:** o vídeo dela passou de 100 mil com 90% da Índia; o Felps mandou postar às 16h15 exato (madrugada na Índia); ~3 dias nesse horário e a conta voltou a entregar nos EUA; outro post ~2 h depois.
 - **Na Nora:** o vídeo das 16h do plano de 4 por dia vai às 16h15 por ~3 dias; a medida é a % dos EUA e da Índia no Insta, contra o aq09 (18h08, 39% Índia) e a madrugada (00h20 a 02h40, 24 a 54% EUA).
 
+### N1: a continuidade do hook e a copy de numerologia (17/12/2026; a call do Gustavo de 16/12, `MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/LEIA.md`)
+- **A continuidade:** a fala que vem depois do hook mudo explica o que o hook mostrou ("¿Por qué la sal se puso completamente negra?"); sem isso, "vai bagunçar a mente do espectador e ele vai embora" (0:25 a 0:31). Na escolha da próxima cópia 100%, preferir o viral em que a fala explica o hook (o m01 de 16/12, a chave, explica; o m13 de 14/12, a tesoura, não).
+- **A copy:** "numerologia e manifestação na mesma copy… você não para de ver 2:22, 1:11, 11:11" (0:24); o numerologia converteu muito mais no A/B (0:25). Bate com o F1 e o F2.
+- **Os links vão se separar:** "manifestação com cartas, love reading e numerologia" (0:22); quando mudar, o `FATOS` e o story mudam.
+
+### N2: as ideias de hook da call de 16/12 (para a escolha dos próximos)
+- "Tudo que você fala de pé funciona" (perfume, vaselina, canela, a nota de dólar, a folha de louro na meia); o limão na meia debaixo do travesseiro; as moedas debaixo do tapete do carro; as 11 moedas na soleira da janela; a linha de sal na soleira da porta; as 11 velas acendendo em sequência; os 8 grãos de arroz no infinito; o relógio com hora repetida (11:11, 22:22, 3:33, 4:44; até inventada, o 12:34).
+- **O jeito de gerar:** a skill "Hooks Visuais" (o hook inteiro numa geração do Flow, Omni, de 2 a 4 cortes; a original em `MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/skill-hooks-visuais-ORIGINAL/`); quando a ação não sai num take, 2 takes de ~3 s. Instalar como skill do projeto: espera o ok do aluno. **A conferir:** se o Omni aparece no Flow grátis dele.
+
 ### H1: o hook mudo do viral copiado quadro a quadro (16/12/2026; o th, na call com o aluno, pelo jeito do BH Scale) **[DECIDIDO 16/12 ~16h40, o aluno: "fica como sugestão… para quando a gente for usar os hooks, fazer desse modelo"; sem mandar os prints a ele: "Não precisa me mandar os prints"]**
 - **O jeito:** no vídeo da mineração com o hook mudo (3 ou 4 cortes antes da fala), um print de cada corte; no Flow, cada print + o blueprint da avatar (a `MATERIAIS-NORA-V5/nora-v5-blueprint.png`), pela skill `prompt-nano-banana`; um clipe de cada imagem; a montagem e os sons do original na edição (a 12.4b).
 - **O que eu faço:** os prints de cada corte saem do vídeo baixado pelos cortes de cena e o começo da fala (o `analisar_audio.py` já acha os 2); o prompt de cada imagem pela skill; a montagem com os mesmos tempos e os mesmos sons do original.

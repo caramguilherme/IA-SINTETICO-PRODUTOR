@@ -1,0 +1,27 @@
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Omni 1.1". NÃO USE NENHUM OUTRO MODELO.
+OBRIGATÓRIO: USE A IMAGEM ANEXADA COMO FRAME INICIAL. O VÍDEO COMEÇA EXATAMENTE NELA E TERMINA DE VOLTA NA MESMA POSE.
+
+1 video: 6s, vertical 9:16, one single video with 4 fast cuts, silent.
+Character: the woman in the attached image, 45 years old, long wavy dark brown hair, small hoop earrings, wearing a black V-neck top. No ring, no watch. Keep her face identical in every shot.
+Place: a wooden dining table with two lit candles and three face-down cards, warm late-afternoon light from the window behind her.
+Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
+FRAMING (VERY IMPORTANT): tight, close framing in every shot. The camera is very close to the action and to her face. Hands and objects fill most of the frame in the close-ups, and the face is large in the frame (head and shoulders only) whenever it appears. No wide shots, no full-body shots, no empty space around her.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+SHOT 1 (0-1.5s)
+Starts exactly on the attached image: she sits at the table with her arms crossed in front of her, looking into the camera. One hand starts to move toward the three cards.
+
+SHOT 2 (1.5-3s)
+Extreme close-up of the middle face-down card: her fingertip taps the back of the card once, softly. The card stays face down.
+
+SHOT 3 (3-4.5s)
+Extreme close-up of the two candle flames: both flames lean to the same side at once, with no wind, and then stand straight again.
+
+SHOT 4 (4.5-6s)
+Back to the exact framing and pose of the attached image: arms crossed on the table, the three cards face down in the same place. She looks straight into the camera, calm, mouth closed. She holds this pose still until the end.
+
+AUDIO
+No dialogue: she never speaks, mouth closed. Only the soft tap on the card, the faint crackle of the candle wicks and quiet room sound. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para hook-visual.

@@ -6,6 +6,40 @@ O aluno, 16/12 ~22h50 (o mesmo pedido do vídeo 1).
 - **O hook:** os 3 cortes mudos do m13 (de 0 a 8,24 s), um quadro de cada em `quadros/`. Na tela do original, "This only works once…".
 - **A sala e a roupa:** as da imagem do nora99 (`1o-take-nora99.webp`, a Nora com a blusa vinho, o copo de sal e a tesoura; 13/12), que já é a do m13. Ela entra nos cortes 1 e 2 como a 2ª referência, e **é a imagem do 1º take no app** (não precisa gerar outra).
 
+
+## PLANO A (17/12 ~01h30): o hook inteiro numa geração só do Flow, pela skill "Hooks Visuais" (a call do Gustavo de 16/12)
+O jeito novo (`MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/LEIA.md`): um vídeo de 6 s com os cortes, no Omni, em vez de uma imagem e um clipe do Muse por corte (o plano de cima vira o PLANO B). **No Flow:** o agente do Flow, o modelo Omni 1.2 Flash (6 s = 18 créditos em 720p, pelo `FATOS`; se no Flow grátis não aparecer o Omni, fica o PLANO B), anexar **só a folha** `MATERIAIS-NORA-V5/nora-v5-blueprint.png`, e colar:
+
+```
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Omni 1.2 Flash". NÃO USE NENHUM OUTRO MODELO.
+A IMAGEM ANEXADA É SÓ A REFERÊNCIA DE IDENTIDADE DA MULHER (ROSTO, CABELO, SARDAS E TATUAGENS DOS ANTEBRAÇOS). NÃO USE COMO FRAME INICIAL.
+
+1 video: 6s, vertical 9:16, one single video with 3 fast cuts, silent.
+Character: the woman in the attached image, about 40 years old, shoulder-length wavy blonde hair, freckles, small gold hoop earrings, wearing a fitted burgundy long-sleeve ribbed knit top and a thin gold chain with a small gold coin pendant. No ring, no watch. Keep her face identical in every shot.
+Place: a bright home in soft daylight: a light wooden table with a round dark wooden tray, a white wall with trailing green pothos plants behind it, and a knotty-pine wall cabinet nearby with shelves full of empty clear crystal tumblers.
+Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
+FRAMING (VERY IMPORTANT): tight, close framing in every shot. The camera is very close to the action and to her face. Hands and objects fill most of the frame in the close-ups, and the face is large in the frame (head and shoulders only) whenever it appears. No wide shots, no full-body shots, no empty space around her.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+SHOT 1 (0-2s)
+Extreme close-up at table height: a cut-crystal tumbler filled to the brim with coarse white salt stands on the round dark wooden tray; her two hands, burgundy sleeves at the wrists, open a pair of white-handled scissors wide in a V and push the blades straight down into the salt.
+
+SHOT 2 (2-4s)
+Extreme close-up into the open knotty-pine cabinet: her right hand sets the tumbler of salt, the white scissors standing open in it, on the middle shelf in front of the empty crystal glasses, and lets go.
+
+SHOT 3 (4-6s)
+Close-up of the cabinet: her right hand pushes the pine door closed from the right; through the last narrow gap the tumbler with the white scissors is still just visible, then the door shuts.
+
+AUDIO
+No dialogue: she never speaks. Only the crunch of the blades sinking into the coarse salt, the soft clink of the glass on the wooden shelf and the click of the cabinet door. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para hook-visual.
+```
+Os 3 cortes do original (8,2 s) em 6 s, 2 s cada. **A continuidade (a call de 16/12):** a fala da Família no céu não explica a tesoura; o Gustavo diz que isso confunde quem assiste. O original da @iamlinda.bennett fez assim e chegou a 451 mil. Manter ou trocar o hook é decisão do aluno.
+
+# PLANO B (o de 16/12 ~23h15): uma imagem e um clipe por corte
+
 ## As imagens do hook
 ### Corte 1 (0,00 a 3,93 s): as 2 mãos abrem a tesoura e enfiam no copo de sal
 **No Flow (Nano Banana 3, 9:16), anexar nesta ordem:** 1º o print `quadros/corte1.jpg`, 2º a imagem `1o-take-nora99.webp`, 3º a folha `MATERIAIS-NORA-V5/nora-v5-blueprint.png`.

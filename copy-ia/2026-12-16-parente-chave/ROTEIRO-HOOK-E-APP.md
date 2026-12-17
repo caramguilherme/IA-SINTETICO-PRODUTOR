@@ -8,6 +8,43 @@ O aluno, 16/12 ~22h50: "Pode ser esses 2 vídeos que você sugeriu… um vai ser
 - **Para poupar o Muse (opcional):** os cortes 1 e 5 duram 0,47 s e 1 s; podem ficar como imagem parada (eu ponho um zoom leve na edição). Assim são 4 clipes no lugar de 6.
 - **O que muda nas travas da skill, e por quê:** nos cortes só de mãos (2, 3 e 4) sai o "olha para a lente" e entra "só as mãos e os antebraços no quadro"; no corte 1 ela olha para o travesseiro, como no original.
 
+
+## PLANO A (17/12 ~01h30): o hook inteiro numa geração só do Flow, pela skill "Hooks Visuais" (a call do Gustavo de 16/12)
+O jeito novo (`MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/LEIA.md`): um vídeo de 6 s com os cortes, no Omni, em vez de uma imagem e um clipe do Muse por corte (o plano de cima vira o PLANO B). **No Flow:** o agente do Flow, o modelo Omni 1.2 Flash (6 s = 18 créditos em 720p, pelo `FATOS`; se no Flow grátis não aparecer o Omni, fica o PLANO B), anexar **só a folha** `MATERIAIS-NORA-V5/nora-v5-blueprint.png`, e colar:
+
+```
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Omni 1.2 Flash". NÃO USE NENHUM OUTRO MODELO.
+A IMAGEM ANEXADA É SÓ A REFERÊNCIA DE IDENTIDADE DA MULHER (ROSTO, CABELO, SARDAS E TATUAGENS DOS ANTEBRAÇOS). NÃO USE COMO FRAME INICIAL.
+
+1 video: 6s, vertical 9:16, one single video with 4 fast cuts, silent.
+Character: the woman in the attached image, about 40 years old, shoulder-length wavy blonde hair, freckles, small gold hoop earrings, fine-line tattoos on her forearms, wearing a plain fitted black crew-neck short-sleeve cotton T-shirt. No ring, no watch. Keep her face identical in every shot.
+Place: a cozy American bedroom at night: a walnut bed with a sage-green quilted coverlet over a white fitted sheet, one white pillow lying across the near end of the bed, a walnut nightstand with a glowing brass desk lamp and a small United States desk flag on a short pole, warm lamp light.
+Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
+FRAMING (VERY IMPORTANT): tight, close framing in every shot. The camera is very close to the action and to her face. Hands and objects fill most of the frame in the close-ups, and the face is large in the frame (head and shoulders only) whenever it appears. No wide shots, no full-body shots, no empty space around her.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+SHOT 1 (0-1.5s)
+Extreme close-up at mattress height: her right hand grips the top edge of the white pillow and lifts it up, showing the white sheet under it; her left hand holds a ring of 3 silver house keys at the edge of the frame.
+
+SHOT 2 (1.5-3s)
+Extreme close-up looking down at the sheet: her left hand keeps the pillow lifted while her right hand lays the ring of 3 silver house keys flat on the white sheet and lets go.
+
+SHOT 3 (3-4.5s)
+Extreme close-up looking down: the pillow lies flat back in place over the keys; her right hand presses it down gently once, palm flat. The keys are hidden and not visible.
+
+SHOT 4 (4.5-6s)
+Close-up, phone about 50 cm from her face, at eye level: head and shoulders, the face large in the frame, the glowing brass lamp and the small flag softly behind. She raises her right index finger to her closed lips in a silent hush gesture, without saying "shh", looks straight into the camera with a discreet closed-mouth half smile, no teeth, and holds this pose still until the end.
+
+AUDIO
+No dialogue: she never speaks, mouth closed. Only the soft rustle of the pillow, the light jingle of the keys on the sheet and quiet room sound. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para hook-visual.
+```
+No original são 6 cortes em 7,2 s (com 2 planos abertos); a skill pede de 2 a 4 cortes, só closes: ficaram 4 (o travesseiro, as chaves, a mão apertando e o "psiu"), 6 s. A fala do app entra logo depois, como no original (a 7,2 s).
+
+# PLANO B (o de 16/12 ~23h15): uma imagem e um clipe por corte
+
 ## As imagens do hook
 ### Corte 1 (0,00 a 0,47 s): ela agachada ao lado da cama, levantando a ponta do travesseiro
 **No Flow (Nano Banana 3, 9:16), anexar nesta ordem:** 1º o print `quadros/corte1.jpg`, 2º a folha `MATERIAIS-NORA-V5/nora-v5-blueprint.png`.
