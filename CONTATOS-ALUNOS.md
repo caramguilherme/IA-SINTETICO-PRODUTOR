@@ -9143,3 +9143,31 @@ so uma ultima kkk
 essa conta do video de 2:50 ja tinha gerado outros videos na semana?
 te pergunto pq quero ver se o limite é por conta ou se o token resolve mesmo
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~16h; Wendell Vieira, a continuação, colada pelo aluno com o print, `MATERIAIS-PRINTS-DMS-17-12/dm-wendell-17-12-1506-takes-por-dia.webp`; o novo são as linhas 10 a 21, de 17/12 15h05 a 15h06; o colado veio repetido)
+```
+10. Guilherme [MVM],  — 15:05
+show, valeu irmão
+11. so mais uma kkkkk
+12. essa conta do video de 2:50 ja tinha gerado outros videos na semana?
+13. ou hoje mesmo
+14. te pergunto pq quero ver se o limite é por conta ou se o token resolve mesmo
+15. Wendell Vieira — 15:06
+Mano essa geração acho q faz uns dias q fiz kkk
+16. Eu tinha feito tanto video pra deixar de estoque
+17. Deixa eu conferir aqui
+18. (o print)
+19. Videos feitos por dia, eu crio e deixo de estoque para ir postando 
+20. Aí tem dia que eu posto 4, tem dia que posto 5
+21. N tem uma regra, nessa conta específico eu tenho ctz que eu criei bem mais. É pq eu rodo no automático kk
+```
+- **O print (a saída do banco da automação dele):** "fala ok por dia": 10/12 39, 11/12 29, 12/12 43, 13/12 7, 14/12 83, 15/12 28, **16/12 3, 17/12 17**; "vídeos prontos (criados) por dia": 14/12 150, 15/12 48. Não diz quantas contas.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o vídeo de 2:50 foi feito "uns dias" atrás**, para estoque; ele faz muitos vídeos de uma vez e posta 4 ou 5 por dia; "nessa conta específica eu tenho ctz que eu criei bem mais".
+- **O que o print mostra (a minha leitura):** **a produção dele também caiu depois de 16/12** (de 83 takes com a fala certa em 14/12 para 3 em 16/12 e 17 em 17/12), o mesmo dia do limite novo. O vídeo de 2:50 é de antes do limite: **não prova que os tokens furam o limite**. Fica em aberto quantas contas fizeram os 17 de hoje.
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com o `--manter`; a trava do 2k barrou a 1ª linha, "po, entao o de 2:50 foi de antes do limite", e ela saiu):**
+```
+olhando teu print, dia 14 foram 83 takes e dia 16 caiu pra 3, hj 17
+esses 17 de hj saíram em quantas contas?
+te pergunto pq ai da pra ver quanto cada conta ta rendendo com o token
+```
