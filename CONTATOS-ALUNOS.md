@@ -8663,4 +8663,6 @@ Fala irmão, bom dia
 caraca, 8k com clique, ta voando
 aqui ainda nao postei o da tesoura, vai hoje, ai te falo
 e a copy desse do touro fala de dinheiro direto ou fica so na cena?
+e com esse limite novo do muse, como vc ta fazendo pra gerar? ta so no gs hub ou ja usa outra ferramenta, tipo heygen?
 ```
+- **~14h, o aluno: "pq pro tales vc nao mandou perguntar das ferramentas?"** Erro meu: dei o 11 por respondido (o Muse e o Flow, 14/12; o GS Focus Hub, 15/12), mas isso é de antes do limite novo do Muse (16/12); entrou a pergunta de como ele gera agora (passou na trava).
