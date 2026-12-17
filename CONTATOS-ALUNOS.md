@@ -9286,3 +9286,40 @@ saiu 12 takes e no 13 travou: "your video limit for the last 7 days has been rea
 entao aqui o token nao furou o limite
 tuas contas tao conseguindo passar de 12 takes na semana depois de ontem?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~17h; Wendell Vieira, a continuação, colada pelo aluno; o novo são as linhas 5 a 19, de 17/12 15h29 a 15h31)
+```
+5. Guilherme [MVM],  — 15:29
+testei aqui
+6. na conta com vpn americana e 5b de token, pedindo o video inteiro igual vc falou
+saiu 12 takes e no 13 travou
+7. "your video limit for the last 7 days has been reached"
+8. entao aqui o token nao furou o limite semanal de 12 takes
+9. que começou pós atualização ontem
+10.  [MVM], 
+Wendell Vieira — 15:30
+Eu criei uma automação pelo Claude mesmo que ele abre o chrome no proxy americano q eu tenho
+11.  [MVM], 
+Wendell Vieira — 15:30
+Sim, eu tenho vários proxys comprado pela webshare
+12.  [MVM], 
+Wendell Vieira — 15:31
+Não de apega a conta não, cria outras e vai testando
+13. Eu vi um pessoal falando no forum sobre usar Firefox e proxy no Firefox
+14. Algo assim
+15. Da uma pesquisada que vai servir igual
+16. A não ser q o muse mudou algo de uns 2 dias para ca
+17. De colocar limite na criação de takes
+18. Pq os últimos videos q criei foi dia 15
+19. Daqui uns 2 dias eu crio mais um lote de uma porrada de videos
+```
+- **Enviado (15h29), na versão do aluno:** a sugestão de ~16h50, sem a pergunta das contas dele, com "que começou pós atualização ontem".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **os últimos vídeos dele são de 15/12, antes do limite** ("A não ser q o muse mudou algo de uns 2 dias para ca"): tudo o que ele contou de tokens e de passar dos 12 takes é de antes de 16/12; vai gerar outro lote em ~2 dias. A automação dele, feita com o Claude, abre o Chrome numa proxy americana comprada na Webshare; o conselho: "Não se apega a conta não, cria outras e vai testando".
+- **Para a Nora:** fecha a dúvida dos tokens: o relato dele não vale para depois de 16/12; o teste do aluno (12 takes e o 429) é o único dado de depois. **O que decide:** o lote dele de ~19/12.
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com o `--manter`: o alerta era a minha nota; o lote é futuro):**
+```
+pode deixar, valeu irmão
+quando vc rodar esse lote daqui uns 2 dias, me fala se passou dos 12 takes por conta?
+te pergunto pq aqui na minha travou no 13 e quero saber se é geral
+```
