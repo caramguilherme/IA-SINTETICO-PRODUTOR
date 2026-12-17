@@ -35,7 +35,7 @@ SHOT 4 (4.5-6s)
 Close-up, phone about 70 cm from her, at eye level: from the chest up, the face large in the frame, seated at the light wooden table, the white wall with green pothos, a small wooden shelf with a red-and-gold archangel statue and a small framed United States flag softly behind. Her right hand holds the same cut-crystal tumbler of coarse white salt with the white-handled scissors standing open in it, raised at chest height on the left side of the frame; her left hand is raised open, palm toward the camera, on the right side of the frame. She looks straight into the camera, calm and serious, mouth closed. She holds this pose still until the end.
 
 AUDIO
-No dialogue: she never speaks. Only the crunch of the blades sinking into the coarse salt, the soft clink of the glass on the wooden shelf and the click of the cabinet door. No music, no captions, no voice.
+No dialogue: she never speaks, mouth closed. Only the crunch of the blades sinking into the coarse salt, the soft clink of the glass on the wooden shelf and the click of the cabinet door. No music, no captions, no voice.
 
 Depois de gerar, renomeie o vídeo para hook-visual.
 ```
