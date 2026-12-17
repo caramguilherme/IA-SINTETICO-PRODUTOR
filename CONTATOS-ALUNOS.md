@@ -8873,3 +8873,26 @@ e o kobata fala pra mirar do nivel 2 ao 4 no video curto
 dos copiados ainda nao saiu venda, a unica segue sendo a de novembro, to medindo os cliques
 e no muse, quantas contas vc tem e como vc ta criando elas? aqui travou na 4ª
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h45; Wendell Vieira, a continuação, colada pelo aluno; o novo são as linhas 15 a 21, de 16/12 17h00 a 17/12 00h18)
+```
+15. Guilherme [MVM],  — Ontem às 17:00
+valeu irmão
+16. e essas 5 copys que vc roda nos avatares, vc tira de viral que minerou ou escreve as suas?
+17. Wendell Vieira — 00:18
+Isso
+18. O meu Spy roda automático
+19. E pega copy que viralizou no dia de vários perfis de referência que já tenho salvo
+20. Mas n tem uma regra não, eu pego até mais copy
+21. De mais vídeos q viralizou e modelo
+```
+- **Enviado (16/12 17h00):** a sugestão de ~17h, igual.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a copy vem dos virais e é modelada**; **o "Spy" dele roda sozinho e pega a copy que viralizou no dia, de vários perfis de referência salvos**; sem regra de quantas: "pego até mais copy".
+- **Para a Nora:** o mesmo da nossa mineração (os perfis salvos, os virais do dia), só que automática; a nossa roda pela extensão e pelo `minerar.py` quando o aluno manda.
+- **Os 11 assuntos (o 2j):** respondidos a copy (7) e a mineração (6). Do 11, já se sabia ~30 contas do Muse numa automação própria (o `CONTATOS`, 11 e 14/12); falta como está com o limite novo (16/12), quantas contas hoje e como cria.
+- **Sugerido (passou no `conferir_volta.py`, com 2 `--manter`: o alerta do spy era o GeeLark e a automação dos vídeos, não a mineração; o do 11, as ~30 contas de antes do limite novo):**
+```
+esse spy automatico tb é da tua automação, ou é alguma ferramenta?
+e com esse limite novo do muse, de uns 12 takes por semana, como ta ai? quantas contas vc tem hj e como vc ta criando elas?
+```
