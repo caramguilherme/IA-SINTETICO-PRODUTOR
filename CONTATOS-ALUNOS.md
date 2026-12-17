@@ -8988,7 +8988,8 @@ Mano eu to com as mesmas contas mas to comprando bilhões de tokens e abastecend
   2. **O Muse: as mesmas contas, abastecidas com bilhões de tokens comprados, "pra evitar ficar criando toda hr".** **Contra 3 relatos e a conta do aluno** (o Delian, 16/12: "tokens extras e convites não furam"; o Murilo, 17/12, 13 takes no Muse direto e o aviso do limite semanal; a Raissa, o plano pago e a trava; a conta do aluno com 5 bi de tokens, travada): em aberto até ele dizer se a mesma conta passa dos 12 takes na semana.
   3. **Como ele diz que cria contas:** a proxy americana, uma conta da Meta com e-mail temporário e, com ela, a do Muse; "conta infinitas desse jeito". (O contorno do bloqueio: a decisão é do aluno, o `FATOS`, 17/12; eu não monto o passo a passo.)
 - **Os 11 assuntos (o 2j):** o 6 (a mineração automática) e o 11 (as contas, como cria, os tokens) respondidos; fica a dúvida dos tokens.
-- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`):**
+- **O aluno (~14h55): "nao sei se ele usa a ferramenta, mas ele compra token, abastece e usa"** (fora do GS Focus Hub, pela automação dele). O teste do Murilo também foi no Muse direto, fora do app, e travou nos 13 takes: a pergunta de baixo segue sendo a que decide.
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com o `--manter`: ele disse que abastece, não se a mesma conta passa do limite):**
 ```
 esse spy é muito brabo mano
 outra duvida irmão kkk
