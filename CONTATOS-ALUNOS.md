@@ -8760,3 +8760,29 @@ pqp, de 10 contas so 2 gerando é tenso
 essas 18 vc criou como? tudo no mesmo pc e na mesma internet?
 e falando de dinheiro direto assim no face, a pagina nunca tomou restricao?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h20; Guilherme Garbellotto, a continuação, colada pelo aluno; o novo são as linhas 7 a 15, de 17/12 14h08 a 14h11)
+```
+7. Guilherme [MVM],  — 14:08
+tudo certo tb irmão
+8. e nos 3 primeiros dias da pagina nova vc deixa sem foto e sem bio, ou ja sobe com tudo?
+9. além de ir aquecendo todo dia, e antes e dps de postar o vídeo
+10. outra duvida kk
+11. e os videos vc gera em qual ferramenta? quantas contas vc tem e como vc cria elas?
+12. to tendo dificuldade com muse aqui
+13. nao consigo mais criar conta
+14.  [MVM], 
+Guilherme Garbellotto — 14:10
+sem nada
+15.  [MVM], 
+Guilherme Garbellotto — 14:11
+Uso Heygen e Flow
+```
+- **Enviado (14h08), na versão do aluno:** com "além de ir aquecendo todo dia, e antes e dps de postar o vídeo" e "to tendo dificuldade com muse aqui / nao consigo mais criar conta".
+- **O que fica (relato de 1 pessoa, regra 1.9; Tenente R$ 250 mil):** **os 3 primeiros dias da Página nova sem foto e sem bio ("sem nada")**; **gera os vídeos no HeyGen e no Flow, sem o Muse**.
+- **Os 11 assuntos (o 2j):** o aquecimento fechado; do 11, a ferramenta; falta o plano, quantas contas e como cria. Ele responde curto: uma linha só.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter`: o alerta era a minha nota dos assuntos):**
+```
+heygen e flow em qual plano? quantas contas vc tem de cada, e se for varias, como vc cria elas?
+```
