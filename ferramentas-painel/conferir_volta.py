@@ -137,7 +137,7 @@ def main():
         ('8. o story', r'story|stories|adesivo'),
         ('9. a legenda e as hashtags', r'legenda|hashtag|#'),
         ('10. as datas na copy', r'data|december|dezembro'),
-        ('11. as ferramentas de imagem e de vídeo (quais, o plano e quanto paga, quantas contas, vídeos por dia; o GS Focus Hub já é o Flow + o Muse)', r'muse|flow|heygen|nano banana|kling|veo|higgsfield|hedra|midjourney|ferramenta|plano|assin|credito|token|quantas contas|videos por dia|por dia em cada'),
+        ('11. as ferramentas de imagem e de vídeo (quais e qual plano, quantas contas, vídeos por dia; o GS Focus Hub já é o Flow + o Muse)', r'muse|flow|heygen|nano banana|kling|veo|higgsfield|hedra|midjourney|ferramenta|plano|assin|credito|token|quantas contas|videos por dia|por dia em cada'),
     ]
     falas = [l for l in linhas if not l.startswith('- **') and not l.startswith('|')]
     print('\nos 11 assuntos na conversa salva (pista por palavras; ler a conversa e o "O QUE FALTA" do quadro):')
