@@ -225,3 +225,5 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `referencias-virais/HISTORICO-PERFIS.md` (16/12: cada perfil nas minerações de 11, 12 e 14/12 e o veredito: deixar de seguir, olhar ou manter; gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`, que se roda de novo a cada mineração).
 - `MATERIAIS-GS-FOCUS-HUB/ATUALIZACOES-15-12-ORIGINAL.md` (16/12: as 22 atualizações do app de 15/12, o aviso do Gustavo inteiro; o que serve à Nora no `LEIA.md` da pasta, e o G2 na `FILA`).
 - `MATERIAIS-PROTOCOLO-AQUECIMENTO/` (16/12: o Protocolo de Aquecimento do MVM, Insta e Face, inteiro no `ORIGINAL.md`; o que serve no `LEIA.md`; o PA na `FILA`).
+- `copy-ia/2026-12-16-parente-chave/` e `copy-ia/2026-12-17-familia-tesoura/` (16/12): os 2 vídeos com o hook mudo copiado (os takes, os quadros dos cortes e o `ROTEIRO-HOOK-E-APP.md`).
+- `ferramentas-painel/ferramentas/som_impressao_digital.py` (16/12): achar um som de fora dentro de um vídeo misturado.

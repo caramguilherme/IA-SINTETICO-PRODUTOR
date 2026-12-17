@@ -1,0 +1,49 @@
+# Vídeo 2 (madrugada de 17/12, quinta, 3 a 4 h depois do vídeo 1): a "Família no céu" da @iamlinda.bennett, com o hook mudo da tesoura no copo de sal
+
+O aluno, 16/12 ~22h50 (o mesmo pedido do vídeo 1).
+
+- **A copy:** a fala do m13 da mineração de 14/12 (@iamlinda.bennett, 451 mil; `TRANSCRICOES/2026-12-14-mineracao-15-videos.md`), 100% igual; o vídeo do hook é o mesmo da fala. Diferente do nora100 (a da @marlowe.reed1) só no CTA: "So follow me, tap my profile picture and open the link in my story before it vanishes". As datas para o dia do post (17/12): **"December 17th, 18th or 19th"** e **"before Saturday, December 19th"** (nos 2 prazos). Conferido palavra por palavra: igual (só o 222 escrito "2 2 2"). Os takes: `TAKES-GS-FOCUS-HUB.txt` (30 linhas, a divisão do nora100).
+- **O hook:** os 3 cortes mudos do m13 (de 0 a 8,24 s), um quadro de cada em `quadros/`. Na tela do original, "This only works once…".
+- **A sala e a roupa:** as da imagem do nora99 (`1o-take-nora99.webp`, a Nora com a blusa vinho, o copo de sal e a tesoura; 13/12), que já é a do m13. Ela entra nos cortes 1 e 2 como a 2ª referência, e **é a imagem do 1º take no app** (não precisa gerar outra).
+
+## As imagens do hook
+### Corte 1 (0,00 a 3,93 s): as 2 mãos abrem a tesoura e enfiam no copo de sal
+**No Flow (Nano Banana 3, 9:16), anexar nesta ordem:** 1º o print `quadros/corte1.jpg`, 2º a imagem `1o-take-nora99.webp`, 3º a folha `MATERIAIS-NORA-V5/nora-v5-blueprint.png`.
+
+```
+THE ATTACHED IMAGES: the first attached image is a frame from another video and is ONLY the composition reference: copy its camera position, framing, the action of the hands and the placement of the objects, never the person in it, and none of its on-screen text. The second attached image sets the room, the light and her outfit: keep them exactly. The third attached image is the identity reference for the woman. CAMERA POSITION: TABLETOP CLOSE-UP: camera at table height about 40 cm from the glass, straight-on, normal lens; 1 cut-crystal tumbler filled to the brim with coarse white salt stands on 1 round dark wooden tray in the lower center of the frame; behind it, softly out of focus, the same room as the second attached image: a white wall with trailing green pothos plants, a small wooden wall shelf with a red-and-gold archangel statue and a small framed United States flag, a light wooden table. Vertical 9:16 smartphone-realistic photo, soft daylight. The same woman from the reference photo, wearing the same fitted burgundy long-sleeve ribbed top as the second attached image. Her two hands come in from the top of the frame: they hold 1 pair of white-handled scissors with the blades open wide in a V and push the blades straight down into the salt, the white handles above the rim. Only her hands and forearms are in the frame; her face is not visible. SKIN REALISM ON THE HANDS AND FOREARMS: real unretouched skin exactly as in the reference photo: faint freckles, fine knuckle creases, slightly visible veins, natural short nails, the fine-line tattoos on her forearms where the sleeves leave them visible. No smoothing, no plastic skin, no glow. The person is the same woman from the reference photo. Preserve the exact face, hair, skin tone and accessories from the reference photo. Photorealistic raw candid iPhone photo, vertical 9:16, natural skin texture with visible pores, slight lens grain, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold only what this description names.
+```
+**No Muse (o clipe, sem fala):** `Static camera. Her two hands open the white scissors wide and push the blades down into the salt, then let go. No face in frame. Slow, natural movement.`
+
+### Corte 2 (3,93 a 6,70 s): a mão guarda o copo no armário
+**No Flow (Nano Banana 3, 9:16), anexar nesta ordem:** 1º o print `quadros/corte2.jpg`, 2º a imagem `1o-take-nora99.webp`, 3º a folha `MATERIAIS-NORA-V5/nora-v5-blueprint.png`.
+
+```
+THE ATTACHED IMAGES: the first attached image is a frame from another video and is ONLY the composition reference: copy its camera position, framing, the action of the hands and the placement of the objects, never the person in it, and none of its on-screen text. The second attached image sets the room, the light and her outfit: keep them exactly. The third attached image is the identity reference for the woman. CAMERA POSITION: CLOSE-UP INTO AN OPEN CABINET: camera at eye level about 50 cm from an open knotty-pine wall cabinet, straight-on; its shelves hold neat rows of empty clear crystal tumblers on the left and at the back; the open pine door at the right edge of the frame. Vertical 9:16 smartphone-realistic photo, soft daylight. The same woman from the reference photo, wearing the same burgundy long-sleeve ribbed top as the second attached image. Her right hand sets the crystal tumbler of coarse white salt, with the white-handled scissors standing open in it, onto the middle shelf in front of the empty glasses; her left hand is out of the frame. Only her hands and forearms are in the frame; her face is not visible. SKIN REALISM ON THE HANDS AND FOREARMS: real unretouched skin exactly as in the reference photo: faint freckles, fine knuckle creases, slightly visible veins, natural short nails, the fine-line tattoos on her forearms where the sleeves leave them visible. No smoothing, no plastic skin, no glow. The person is the same woman from the reference photo. Preserve the exact face, hair, skin tone and accessories from the reference photo. Photorealistic raw candid iPhone photo, vertical 9:16, natural skin texture with visible pores, slight lens grain, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold only what this description names.
+```
+**No Muse (o clipe, sem fala):** `Static camera. Her right hand sets the glass of salt with the scissors on the shelf and pulls away. No face in frame. Slow, natural movement.`
+
+### Corte 3 (6,70 a 8,24 s): a mão fecha a porta do armário (a fala começa logo depois)
+**No Flow (Nano Banana 3, 9:16), anexar nesta ordem:** 1º o print `quadros/corte3.jpg`, 2º a imagem do corte 2 que você gerou, 3º a folha `MATERIAIS-NORA-V5/nora-v5-blueprint.png`.
+
+```
+THE ATTACHED IMAGES: the first attached image is a frame from another video and is ONLY the composition reference: copy its camera position, framing, the action of the hands and the placement of the objects, never the person in it, and none of its on-screen text. The second attached image sets the room, the light and her outfit: keep them exactly. The third attached image is the identity reference for the woman. CAMERA POSITION: the same position as the second attached image, a little further back. Vertical 9:16 smartphone-realistic photo, the same light. The same knotty-pine wall cabinet: her right hand, in the same burgundy long sleeve, pushes the pine door closed from the right, the door almost shut; through the last narrow gap the crystal tumbler of salt with the white scissors is still just visible on the middle shelf. Only her hands and forearms are in the frame; her face is not visible. SKIN REALISM ON THE HANDS AND FOREARMS: real unretouched skin exactly as in the reference photo: faint freckles, fine knuckle creases, slightly visible veins, natural short nails, the fine-line tattoos on her forearms where the sleeves leave them visible. No smoothing, no plastic skin, no glow. The person is the same woman from the reference photo. Preserve the exact face, hair, skin tone and accessories from the reference photo. Photorealistic raw candid iPhone photo, vertical 9:16, natural skin texture with visible pores, slight lens grain, no AI glow. No text. No logos. BODY AND HANDS: realistic human anatomy, the person has exactly two arms and two hands, each hand clearly attached to its own arm and shoulder, natural proportions and finger count. The hands hold only what this description names.
+```
+**No Muse (o clipe, sem fala):** `Static camera. Her right hand pushes the pine cabinet door closed. No face in frame. Natural movement.`
+
+
+## No GS Focus Hub ("Meu roteiro")
+1. **"1. Seu roteiro":** o `TAKES-GS-FOCUS-HUB.txt` inteiro.
+2. **"Pré hook": desligado.**
+3. **"Analisar com a IA"** → conferir: 30 takes, nenhuma frase cortada, o CTA no último; a "Palavra para comentar" vazia; o objeto na mão: o copo de sal com a tesoura.
+4. **"3. Abertura": desligada** ("This only works once…" eu ponho por cima do hook).
+5. **"4. Animação": "Padrão do estilo".**
+6. **A imagem do 1º take:** `1o-take-nora99.webp`.
+7. **"Ideia visual":** `Every take: same room and same burgundy top as the first-take image; she sits at the wooden table holding the crystal glass of salt with the white scissors standing in it in one hand, calm and serious, talking to the camera.`
+8. **"Ângulos de câmera":** nenhum.
+9. **"5. Avatares":** a Nora → aprovar e produzir → a Fila de lotes; os ajustes de sempre.
+
+## Na edição (comigo)
+- O hook nos tempos do original (0,00 / 3,93 / 6,70 s) e a fala a partir de 8,24 s.
+- Os sons do m13 (o `referencias-virais/2026-12-14-mineracao/som/ONDE-ENTRAM-OS-SONS.md`): o estalo em 1,42 s e o riser de 7,09 a 8,59 s.
+- O texto do topo, a legenda, o 222, o 11:11 e a seta do CTA.
