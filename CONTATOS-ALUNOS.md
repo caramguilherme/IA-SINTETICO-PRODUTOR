@@ -9,6 +9,16 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 **2i. O quadro vivo (16/12/2026, com trava):** toda conversa recebida passa pelo "QUADRO VIVO DO QUE OS ALUNOS FAZEM" do `COMUNIDADE-E-ESTRATEGIA.md` (a linha do assunto); o `conferir_volta.py` trava a próxima volta enquanto o quadro estiver atrás das entradas RECEBIDO daqui; depois de pôr em dia, `--quadro-em-dia "<o que entrou, ou nada novo>"`.
 
 **2l. A pergunta sem resposta volta (16/12/2026 ~17h15; o aluno: "se um aluno nao respondeu algo que ja foi perguntado pra ele, estou autorizando a puxar essa duvida/pergunta, pra nao ficar sem resposta o assunto no documento nosso"):** em cada volta, olhar no "O QUE FALTA, POR ASSUNTO" do quadro vivo e na conversa da pessoa as perguntas feitas e sem resposta, e puxar de novo a que couber, reformulada e encaixada no que ela acabou de falar; a trava vai pedir o `--manter` com o motivo "feita em <data>, sem resposta; o 2l". Isso vale por cima do "não repetir depois de 2 vezes" de antes; a 2h segue (sem pedir vídeo, foto ou link) e no máximo 2 perguntas por volta.
+**2m. O jeito do aluno de escrever a volta (17/12/2026 ~14h38; o aluno, com a volta ao Castanho reescrita: "é nesse estilo que eu gosto de responder"):** uma ideia por linha, curta; **uma pergunta por linha** (nada de 2 perguntas na mesma linha); entre um assunto e outro, a ponte dele ("outra duvida irmão kkk"); **depois da pergunta, o porquê, com o caso dele** ("te pergunto por conta do b.o do muse que agr só deixa 12 takes por semana / isso me quebrou / e nao consigo criar mais contas, so consegui criar 3"). O exemplo inteiro:
+```
+e depois de aquecida, vc usa a conta uns minutos antes e depois de postar ou so posta e sai?
+outra duvida irmão kkk
+e os videos das 4 paginas vc gera em qual ferramenta?
+quantas contas vc tem e como vc cria elas?
+te pergunto por conta do b.o do muse que agr só deixa 12 takes por semana
+isso me quebrou
+e nao consigo criar mais contas, so consegui criar 3
+```
 
 **2f. Antes de sugerir qualquer volta, a conversa inteira com a pessoa, e a trava (15/12/2026; o aluno: "se eu to mandando a conversa com ela, nem que seja um trecho, vc precisa ler a conversa toda com a aluna, que vc ja tem salvo, pra me sugerir a resposta. senao vou ficar falando, perguntando, coisas que ja foram respondidas.. consegue por regra e trava pra isso tb?").** Rodo `python3 -I ferramentas-painel/conferir_volta.py "<nome>" <sugestão.txt>`: ele junta tudo o que está salvo com a pessoa (as seções do `CONTATOS` com o nome no título, as linhas soltas e o `FATOS`) num arquivo que eu leio inteiro, e confere cada pergunta da sugestão contra o que já foi dito; se uma pergunta parece já respondida, ele para. Tiro a pergunta, ou mantenho com `--manter "<pergunta>|<motivo>"` (ex.: foi feita e a pessoa não respondeu). Só mando a sugestão ao aluno depois que passar. O erro que deu origem: em 15/12 ~14h30 sugeri à Isadora "esse formato ja ta vendendo pra vc?", que ela tinha respondido em 14/12 ("hj saiu mais uma venda nesse formato").
 
@@ -8920,6 +8930,7 @@ opa
 - **O que fica (relato de 1 pessoa, regra 1.9; ~111 vendas em ~30 dias):** **seguiu o aquecimento do protocolo "certinho"** (16/12 23h17). **Ficou sem resposta** o uso da conta antes e depois de postar (o 2l).
 - **Para a Nora:** o clique pela DM é a DM automática, que segue fora da Nora no Face (a seção 4).
 - **Os 11 assuntos (o 2j):** respondidos o aquecimento (em parte), o clique (DM) e o volume; cabem a do 2l e o 11 inteiro. Ele responde curto: 2 linhas.
+- **A versão do aluno (~14h38, "é nesse estilo que eu gosto de responder"; virou o item 2m):** a de baixo em 7 linhas, uma pergunta por linha, com "outra duvida irmão kkk" e o porquê (o limite do Muse, as 3 contas).
 - **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l e outro no 11: o alerta era a linha do GS Focus Hub do aluno no FATOS):**
 ```
 e depois de aquecida, vc usa a conta uns minutos antes e depois de postar ou so posta e sai?
