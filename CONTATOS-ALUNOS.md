@@ -8937,3 +8937,25 @@ opa
 e depois de aquecida, vc usa a conta uns minutos antes e depois de postar ou so posta e sai?
 e os videos das 4 paginas vc gera em qual ferramenta? quantas contas vc tem e como vc cria elas?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h45; joao (Sargento; 347 vendas no Manifestation em outubro), a continuação, colada pelo aluno; o novo são as linhas 10 a 12, de 16/12 17h01 a 19h31)
+```
+10. Guilherme [MVM],  — Ontem às 17:01
+valeu irmão, ajudou mt
+11. e a copy desses videos, vc pega de algum viral que minerou ou escreve a sua?
+12. joao — Ontem às 19:31
+sempre uso copy que ja viralizou, só melhoro elas com oque eu acho melhor mano
+```
+- **Enviado (16/12 17h01), na versão do aluno:** sem a linha "o link so depois do 10º video eu nao sabia, faz sentido" (o 2k).
+- **O que fica (relato de 1 pessoa, regra 1.9):** **sempre a copy que já viralizou, melhorada do jeito dele**.
+- **Os 11 assuntos (o 2j):** respondidos o aquecimento, o story (o link só depois do 10º vídeo) e a copy; cabe o 11 inteiro.
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com 2 `--manter`: os alertas eram a lista de quem chamar de 03/11 e a própria sugestão salva):**
+```
+boa mano
+outra duvida irmão kkk
+e os videos vc gera em qual ferramenta?
+quantas contas vc tem e como vc cria elas?
+te pergunto por conta do b.o do muse, que agr so deixa uns 12 takes por semana
+e aqui nao consigo criar mais conta, so consegui 3
+```
