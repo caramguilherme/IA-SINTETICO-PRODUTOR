@@ -9486,3 +9486,51 @@ quantos videos por dia vc consegue fazer assim?
 quantas contas de heygen vc tem e como vc cria elas?
 te pergunto pq o muse agr so deixa uns 12 takes por semana, ai to pensando em ir pro heygen
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~16h19; Adão Gomes, a continuação, o print `MATERIAIS-PRINTS-DMS-17-12/dm-adao-17-12-1453.png`; o novo são 14h52 e 14h53)
+```
+Guilherme [MVM] — 14:52
+valeu demais mano, ajudou mt
+esse pov do ritual é so a mao fazendo, sem aparecer o rosto, e dps corta pra avatar falando?
+Adão Gomes — 14:53
+isso, focando apenas no ritual
+ai o avatar eu vou colocando ele em cenários conforme a copy que vou testar
+sempre o cenário complementa a copy falada
+```
+- **Enviado (14h52):** a sugestão de ~15h05, igual.
+- **O que fica (relato de 1 pessoa, regra 1.9; 23º no ranking):** **o hook em POV mostra só o ritual (as mãos), sem o rosto**, e corta para a avatar falando; **o cenário da avatar muda conforme a copy testada: "sempre o cenário complementa a copy falada"**.
+- **Erro meu (o aluno, ~16h19: "O Adão também usa o Reidin. Você não falou nada de mandar mensagem pra ele… Qual vai ser a desculpa agora dessa vez?"):** não há desculpa. Na lista de quem usa o HeyGen, deixei o Adão de fora porque ele disse que "as ferramentas são o meio" (um critério meu, que o aluno não pediu), e também o gustavintrem e a Ane & Clécia, que eu nem procurei. **O conserto:** o `ferramentas-painel/quem_falou.py "<termo>"` lista todo mundo que falou de um assunto nas conversas salvas; rodar sempre que o aluno pedir "quem usa / quem falou de X", sem tirar ninguém por critério meu.
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com o `--manter`: o alerta era a minha nota de 17/12):**
+```
+outra duvida irmão kkk
+no heygen vc assina qual plano? quantos videos por dia ele aguenta?
+vc paga os creditos ou usa aquele esquema de gerar a previa gratuita e baixar pelo inspecionar pagina?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq o muse agr so deixa uns 12 takes por semana e travou minha produção
+```
+
+
+## SUGERIDO (17/12/2026 ~16h19; gustavintrem; a pergunta do HeyGen: ele faz o gancho no Muse e a fala no HeyGen, "a qualidade eh inferior, mas como ta dando certo eu to mantendo", 12/12)
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com os `--manter`: as 3 contas de antes eram as do Insta, não as do HeyGen):**
+```
+fala irmão, blz?
+lembro que vc falou que fazia o gancho no muse e a fala no heygen
+com esse limite novo do muse, de uns 12 takes por semana, mudou algo ai?
+no heygen vc assina qual plano? quantos videos por dia ele aguenta?
+vc paga os creditos ou usa aquele esquema de gerar a previa gratuita e baixar pelo inspecionar pagina?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq to travado no muse e pensando em ir pro heygen
+```
+
+
+## SUGERIDO (17/12/2026 ~16h19; Ane & Clécia; a pergunta do HeyGen: "agora estamos no heygen mas é muito ruim o avatar que gasta menos créditos")
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com os `--manter`: o plano delas que está salvo é o do Claude, não o do HeyGen):**
+```
+meninasss, blz?
+vi que vcs foram pro heygen quando o flow ficou inviavel
+qual plano vcs assinam e quantos videos por dia da pra fazer nele?
+vcs pagam os creditos ou usam aquele esquema de gerar a previa gratuita e baixar pelo inspecionar pagina?
+quantas contas de heygen vcs tem e como vcs criam elas?
+te pergunto pq o muse agr so deixa uns 12 takes por semana e travou minha produção
+```
