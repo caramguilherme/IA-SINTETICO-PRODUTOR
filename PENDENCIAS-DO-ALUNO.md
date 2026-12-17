@@ -4,6 +4,10 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 
 ---
 
+## Na troca de conta (17/12/2026 ~16h27)
+- **Na conta nova:** a 1ª mensagem é o prompt "Na conta nova" do `PASSAGEM-DE-CONTA.md`; eu publico o Hub de novo e te mando o link.
+- **As voltas do HeyGen** para mandar (o fim do `CONTATOS-ALUNOS.md`): Marcus, BH Scale, Yago Huann, Adão Gomes, gustavintrem e Ane & Clécia; e ao Wendell, o resultado do teste. Quando responderem, me manda que eu faço a conta de quanto sai.
+
 ## Agora (17/12/2026 ~15h33, na troca de conta)
 - **O vídeo 2 (a tesoura):** os 12 takes do Muse foram só o teste do limite (o aluno, 17/12 ~15h35: "deixa esses takes, foi so teste"; os 12 takes do Muse não serão usados); falta decidir como gerar o vídeo (o GS Focus Hub ou o Muse, com o limite da semana) e o hook no Flow (o PLANO A do roteiro).
 - **O vídeo 1 (a chave):** se foi gerado ou não.

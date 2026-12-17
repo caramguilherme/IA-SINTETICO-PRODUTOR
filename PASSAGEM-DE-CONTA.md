@@ -2,6 +2,19 @@
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
+## 0-AGORA-1712b (a troca de verdade, 17/12/2026 ~16h27; o aluno, com o prompt da conta velha: "Vou trocar de conta agora")
+**Feito na contatocaram antes de sair:**
+- **O banco do Hub copiado de novo** em `ferramentas-painel/hub/backup-2026-12-17/` (49 documentos e a imagem do aluno): igual, arquivo por arquivo, à cópia das ~15h40 (o Hub não mudou desde então). Na conta nova, o passo a passo é o do 0-AGORA-1712, logo abaixo (o 3 e o 4).
+- **O que aconteceu desde as ~15h33:**
+  - os 12 takes do Muse foram só o teste do limite (o aluno: "deixa esses takes, foi so teste"); o vídeo 2 (a tesoura) ainda vai ser gerado de verdade;
+  - **o HeyGen** (o `FATOS`, 17/12): as contas da API (Avatar 3, ~R$ 3.900 por mês de foto ou ~R$ 2.360 de vídeo próprio, para 15 vídeos por dia de ~1 min 45 s); pelo Discord (a 44ª), o Avatar 3 ilimitado só para quem assinou antes de maio, ~20 créditos por vídeo de 2 min; o Felps gasta ~R$ 4 mil por mês (o dado é do aluno); **o esquema da prévia grátis (baixar pelo "inspecionar página") é decisão do aluno**: as voltas perguntam se funciona;
+  - **as voltas do HeyGen sugeridas** (o fim do `CONTATOS-ALUNOS.md`): Marcus (com o que ele contou de 16/12: 80% dos cliques do fixado), BH Scale, Yago Huann (a 1ª DM), Adão Gomes (o POV só do ritual, o cenário com a copy), gustavintrem, Ane & Clécia; e ao Wendell, o resultado do teste (os vídeos dele eram de antes do limite);
+  - **a ferramenta nova `ferramentas-painel/quem_falou.py "<termo>"`**: lista todo mundo que falou de um assunto nas conversas salvas; rodar sempre que o aluno pedir "quem usa / quem falou de X" (o erro de 17/12: deixei o Adão, o gustavintrem e a Ane de fora);
+  - **os 2 prompts da troca** (logo abaixo), para usar em qualquer dia.
+- A seção 1 do `CLAUDE.md`, o topo do `PENDENCIAS-DO-ALUNO.md`, o `CONTATOS` e o quadro vivo do `COMUNIDADE` em dia; os 207 `.py` e os 10 `.js` conferidos; a `main` igualada à branch.
+
+**Na conta nova:** o prompt "Na conta nova, a 1ª mensagem" (logo abaixo) e o passo a passo do 0-AGORA-1712.
+
 ## Os 2 prompts da troca (17/12/2026 ~15h36; o aluno: "que prompt eu posso usar pra te mandar quando eu for trocar de conta? que seja algo que eu possa usar, independente do dia")
 **Na conta velha, antes de sair (aos ~98% do limite semanal):**
 ```
