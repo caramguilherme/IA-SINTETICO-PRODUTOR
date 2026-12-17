@@ -8507,3 +8507,34 @@ Aqui tb
 qual plano do muse vc pegou no upgrade? e mesmo assim ficou nos 12 takes por semana?
 se for pro heygen me conta como fica, to pensando nele tb
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~13h15; Raissa Cedro, a continuação, colada pelo aluno; o novo são as linhas 12 a 24, de 17/12 13h01 a 13h09; a linha 14 veio vazia no colado, talvez um áudio ou uma imagem)
+```
+12. Guilherme [MVM],  — 13:01
+qual plano do muse vc pegou no upgrade? e mesmo assim ficou nos 12 takes por semana?
+13. se for pro heygen me conta como fica, to pensando nele tb
+14. Raissa Cedro — 13:02
+15. No heygen to pensando em pegar umas 2 3 contas com 1000 créditos
+16. Guilherme [MVM],  — 13:08
+mas ai ce vai gastar um notinha ne
+17. ou vai comprar desses bot de telegram?
+18. Raissa Cedro — 13:09
+$150 dólares
+19. Guilherme [MVM],  — 13:09
+sim
+20. 750 conto kkkkk
+21. nao to podendo
+22. ainda mais sem resultado
+23. Raissa Cedro — 13:09
+Assina uma
+24. E aí vc fica com ela e com o muse e vai tentando
+```
+- **Enviado (13h01):** a sugestão de ~13h05, igual; às 13h08, por conta do aluno, as linhas 16 e 17 e, às 13h09, as 19 a 22.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **no HeyGen, pensa em 2 ou 3 contas de 1.000 créditos; US$ 150** (não ficou claro se é cada uma ou o total); o conselho dela ao aluno: **assinar 1 e seguir com ela e com o Muse**. **Ficou sem resposta** o nome do plano do upgrade do Muse (13h01; o 2l).
+- **O aluno (o que ele contou de si):** "750 conto… nao to podendo, ainda mais sem resultado" (vai para o `FATOS`).
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l no plano do Muse e outro nos US$ 150: a linha 15 diz as contas, não se o valor é de cada uma):**
+```
+esses $150 é cada conta de 1000 creditos ou as 3 juntas?
+e o upgrade do muse vc pegou qual plano? so pra eu nao cair nele tb
+```
