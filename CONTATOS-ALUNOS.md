@@ -8413,3 +8413,31 @@ kkkk relaxa com as crianças
 essa do fundo americano no aquecimento eu vou testar
 nessa conta que ta vendendo, quantos videos por dia vc posta e é no insta ou no face?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~12h35; Kaike de Lima, a continuação, colada pelo aluno; o novo são as linhas 6 a 11, de 16/12 17h31 a 17/12 12h20)
+```
+6. Guilherme [MVM],  — Ontem às 17:31
+conta como ativo, nunca tinha pensado assim
+7. tanto que só estou com ela hj, mas pretendo criar mais 4 e usar os 5 celular no geelark, e consequentemente criar no face tb as paginas
+8. nessa conta nova vc colocaria a mesma avatar ou testaria outra?
+9.  [MVM], 
+Kaike de Lima
+ — 12:19
+faz isso mesmo mano, deixa sua operação com essas contas reservas
+10.  [MVM], 
+Kaike de Lima
+ — 12:20
+eu colocaria a avatar que já deu certo
+11. mas caso já tenha em uma conta, testaria novos avatares
+```
+- **Enviado (16/12 17h31), na versão do aluno:** a sugestão de ~17h30, trocando "vou pensar em subir outra e seguir postando nessa" pelo plano dele: mais 4 contas, os 5 celulares do GeeLark e as Páginas no Face.
+- **O que fica (relato de 1 pessoa, regra 1.9; 349 vendas em outubro):** **deixar a operação com contas reservas**; na conta nova, **a avatar que já deu certo**; **se ela já roda numa conta, testar avatares novas** nas outras.
+- **Para a Nora (a decisão é do aluno):** bate com o plano dele de 5 avatares (`FATOS`, 17/12): a Nora segue na conta dela e as 4 contas novas testam avatares novas. No Face, a regra de 13/12 segue: nada de Página nova da Nora (seria contorno); Página de outra avatar é outra coisa.
+- **Os 11 assuntos (o 2j):** com ele, já respondidos o gancho, o aquecimento, a perda de conta, a conta presa (o 2) e a copy (a validada de todo mundo, o `FATOS`); faltam o clique (5), a mineração (6), o story (8), a legenda (9), as datas (10) e as ferramentas (11). Nesta volta, o 11 (cabe no plano das 5 contas) e o 5.
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+pode crer, vou deixar as reservas prontas
+e hj vc gera as avatares e os videos em qual ferramenta e qual plano? com esse limite novo do muse to vendo como vou dar conta de 5 contas
+e o clique nas tuas contas vem mais do story ou do link fixado?
+```
