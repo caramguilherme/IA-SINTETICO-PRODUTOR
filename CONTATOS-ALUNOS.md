@@ -9257,3 +9257,32 @@ to testando agr numa conta minha com vpn americana
 mas o print dele mostra que a produção dele caiu tb no dia do limite, entao nao sei se o token resolve
 dps te falo
 ```
+
+
+## ENVIADO e SUGERIDO (17/12/2026 ~16h50; Wendell Vieira, a continuação, colada pelo aluno; o novo são as linhas 19 a 31, de 17/12 15h20, todas do aluno; sem resposta dele ainda)
+```
+19. Guilherme [MVM],  — 15:20
+valeu demais irmão, ajudou mt
+20. vou testar aqui e te conto como foi
+21. ah, mais uma duvida
+22. essa proxy vc compra, e ai usa em qual navegador especifico?
+23. como funciona?
+24. pq nessa conta americana que te falei que eu tenho
+25. é uma extensao de vpn que eu uso
+26. mas vai acabando os mega dela tlg
+27. 
+28. ai no teu caso ai, vc criou a conta usando a proxy como? em algum navegador especifico?
+29. e ai sempre vc precisa entrar nesse navegador, com essa proxy pra poder usar o muse?
+30. sou mt leigo irmao kkkkk
+31. dsclp o tanto de pergunta e duvida
+```
+- **Enviado (15h20), por conta do aluno:** a sugestão de ~16h15 e as perguntas da proxy (como ele usa e em que navegador). A conta americana do aluno usa uma extensão de VPN, com franquia de dados.
+- **O resultado do teste do aluno (o `FATOS`, 17/12):** na conta de VPN americana com 5 bi de tokens, o vídeo inteiro numa conversa travou no 13º take (o 429 do limite de 7 dias).
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com o `--manter` do 2l: a pergunta dos 12 takes nunca foi respondida de frente; o resultado, que ele prometeu contar):**
+```
+testei aqui
+na conta com vpn americana e 5b de token, pedindo o video inteiro igual vc falou
+saiu 12 takes e no 13 travou: "your video limit for the last 7 days has been reached"
+entao aqui o token nao furou o limite
+tuas contas tao conseguindo passar de 12 takes na semana depois de ontem?
+```
