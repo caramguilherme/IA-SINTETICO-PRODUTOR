@@ -2,10 +2,28 @@
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
+## Os 2 prompts da troca (17/12/2026 ~15h36; o aluno: "que prompt eu posso usar pra te mandar quando eu for trocar de conta? que seja algo que eu possa usar, independente do dia")
+**Na conta velha, antes de sair (aos ~98% do limite semanal):**
+```
+Vou trocar de conta agora. Antes, deixa tudo pronto para a conta nova:
+1. Copia o banco do Hub para o git (todas as coleções e as imagens da página), num backup com a data de hoje.
+2. Escreve no PASSAGEM-DE-CONTA.md um bloco 0-AGORA novo, com a data de hoje: o que foi feito desde a última troca, o que ficou em andamento e o passo a passo da conta nova.
+3. Põe em dia a seção 1 do CLAUDE.md, o topo do PENDENCIAS-DO-ALUNO.md, as conversas dos alunos no CONTATOS e o quadro vivo do COMUNIDADE.
+4. Confere que os .py e os .js funcionam, faz commit e push na branch e iguala a main.
+Me diz em 3 linhas o que ficou feito e o que só a conta nova consegue fazer.
+```
+**Na conta nova, a 1ª mensagem:**
+```
+Continuar o projeto da Nora, que vem de outra conta do Claude.
+1. Use a branch claude/lucid-planck-zz5ob8: faça git fetch origin claude/lucid-planck-zz5ob8 e git merge --ff-only FETCH_HEAD antes de tudo.
+2. Leia o CLAUDE.md inteiro e o PASSAGEM-DE-CONTA.md, o bloco 0-AGORA mais recente, e siga a ordem dele: o ambiente, o Hub (publicar de novo com o backup mais novo e a minha imagem), os agentes (só quando eu pedir) e o PENDENCIAS-DO-ALUNO.md.
+3. Me responda em até 5 linhas: onde estamos, o que foi ao ar por último, o que ficou em andamento e qual é o próximo passo. E me manda o link novo do Hub.
+```
+
 ## 0-AGORA-1712 (a troca de 17/12/2026 ~15h33: da contatocaram para a próxima conta; o aluno: "vou precisar trocar de conta em breve… tudo vai pra outra conta")
 **Feito na contatocaram antes de sair:**
 - **O banco do Hub copiado para o git:** `ferramentas-painel/hub/backup-2026-12-17/` (49 documentos: dias 2, copies 2, refs 15, mineracao 15, ganchos_visuais 4, agentes 6, placar 2, plano 1, rotina_dias 1, rotina 1; as coleções fatias, recados e futuras estavam vazias) e o `ARQUIVOS.json` para o `db_write_files`. **O único arquivo da página** é a imagem do aluno (o boneco, que ele trocou na página): `asset__54926d0d12ee1ff50ac2c2f45145ef3f__boneco-do-aluno.jpg`; no `rotina__modelo.json`, o campo `boneco` aponta para esse id.
-- A seção 1 do `CLAUDE.md` e o topo do `PENDENCIAS-DO-ALUNO.md` em dia; a `main` igualada à branch (o pedido do aluno).
+- A seção 1 do `CLAUDE.md` e o topo do `PENDENCIAS-DO-ALUNO.md` em dia; a `main` igualada à branch (o pedido do aluno). **Conferido de novo às ~15h36** (o 2º pedido do aluno): o banco do Hub igual ao backup (nada mudou desde as ~15h40); as conversas dos alunos até o Wendell de 17/12 ~17h no `CONTATOS`.
 
 **A troca de verdade (o aluno, 17/12 ~15h35: "ainda vou usar aqui, falta 5% do semanal / quando der 98% do semanal, ai eu paro e vou pra outra conta e peço pra vc atualizar com o que veio de agora ate o momento de para"):** quando ele avisar, copiar de novo o banco do Hub (se mudou), pôr em dia este bloco, a seção 1 e o `PENDENCIAS`, e igualar a `main`.
 
