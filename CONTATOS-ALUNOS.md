@@ -8812,3 +8812,29 @@ o pessoal no chat ta falando que desde ontem a meta travou criar varias no mesmo
 restricao por dinheiro eu nunca tomei
 minha pagina caiu dia 13 por "integridade da conta", contas falsas, nada a ver com a copy, entrei com apelaçao e voltou em 5 min
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h25; Guilherme Garbellotto, a continuação, colada pelo aluno; o novo são as linhas 10 a 19, de 17/12 14h14)
+```
+10. Guilherme [MVM],  — 14:14
+heygen e flow em qual plano?
+11. quantas contas vc tem de cada, e se for varias, como vc cria elas?
+12. te pergunto pq quero entender
+13. Guilherme Garbellotto — 14:14
+flow eu tenho umas 50 contas daquela pro
+14. Guilherme [MVM],  — 14:14
+pra conseguir escalar aqui
+15. qual ferramenta compensa mais etc
+16. Guilherme Garbellotto — 14:14
+da epoca que tava 1 dolar
+17. heygen eu tenho 2 contas pro tambem
+18. mas n se prende nisso nao
+19. vai com o que tem em maos hoje
+```
+- **Enviado (14h14), na versão do aluno:** a sugestão de ~14h20 em 2 linhas, com "te pergunto pq quero entender / pra conseguir escalar aqui / qual ferramenta compensa mais etc".
+- **O que fica (relato de 1 pessoa, regra 1.9; Tenente R$ 250 mil):** **~50 contas do Flow Pro, compradas na época em que o Pro saía a US$ 1**; **2 contas do HeyGen Pro**; o conselho: **"n se prende nisso nao / vai com o que tem em maos hoje"**.
+- **Os 11 assuntos (o 2j):** o 11 fechado com ele (a ferramenta, o plano, quantas contas e como conseguiu). Ele responde curto e já deu o conselho: fechar, sem pergunta (o 2h).
+- **Sugerido (passou no `conferir_volta.py`; sem pergunta):**
+```
+valeu demais irmão, ajudou mt
+```
