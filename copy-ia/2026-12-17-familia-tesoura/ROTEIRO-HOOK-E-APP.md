@@ -15,28 +15,31 @@ MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
 OBRIGATÓRIO: USE O MODELO "Omni 1.2 Flash". NÃO USE NENHUM OUTRO MODELO.
 A IMAGEM ANEXADA É SÓ A REFERÊNCIA DE IDENTIDADE DA MULHER (ROSTO, CABELO, SARDAS E TATUAGENS DOS ANTEBRAÇOS). NÃO USE COMO FRAME INICIAL.
 
-1 video: 6s, vertical 9:16, one single video with 3 fast cuts, silent.
+1 video: 6s, vertical 9:16, one single video with 4 fast cuts, silent.
 Character: the woman in the attached image, about 40 years old, shoulder-length wavy blonde hair, freckles, small gold hoop earrings, wearing a fitted burgundy long-sleeve ribbed knit top and a thin gold chain with a small gold coin pendant. No ring, no watch. Keep her face identical in every shot.
 Place: a bright home in soft daylight: a light wooden table with a round dark wooden tray, a white wall with trailing green pothos plants behind it, and a knotty-pine wall cabinet nearby with shelves full of empty clear crystal tumblers.
 Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
 FRAMING (VERY IMPORTANT): tight, close framing in every shot. The camera is very close to the action and to her face. Hands and objects fill most of the frame in the close-ups, and the face is large in the frame (head and shoulders only) whenever it appears. No wide shots, no full-body shots, no empty space around her.
 No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
 
-SHOT 1 (0-2s)
+SHOT 1 (0-1.5s)
 Extreme close-up at table height: a cut-crystal tumbler filled to the brim with coarse white salt stands on the round dark wooden tray; her two hands, burgundy sleeves at the wrists, open a pair of white-handled scissors wide in a V and push the blades straight down into the salt.
 
-SHOT 2 (2-4s)
+SHOT 2 (1.5-3s)
 Extreme close-up into the open knotty-pine cabinet: her right hand sets the tumbler of salt, the white scissors standing open in it, on the middle shelf in front of the empty crystal glasses, and lets go.
 
-SHOT 3 (4-6s)
+SHOT 3 (3-4.5s)
 Close-up of the cabinet: her right hand pushes the pine door closed from the right; through the last narrow gap the tumbler with the white scissors is still just visible, then the door shuts.
+
+SHOT 4 (4.5-6s)
+Close-up, phone about 70 cm from her, at eye level: from the chest up, the face large in the frame, seated at the light wooden table, the white wall with green pothos, a small wooden shelf with a red-and-gold archangel statue and a small framed United States flag softly behind. Her right hand holds the same cut-crystal tumbler of coarse white salt with the white-handled scissors standing open in it, raised at chest height on the left side of the frame; her left hand is raised open, palm toward the camera, on the right side of the frame. She looks straight into the camera, calm and serious, mouth closed. She holds this pose still until the end.
 
 AUDIO
 No dialogue: she never speaks. Only the crunch of the blades sinking into the coarse salt, the soft clink of the glass on the wooden shelf and the click of the cabinet door. No music, no captions, no voice.
 
 Depois de gerar, renomeie o vídeo para hook-visual.
 ```
-Os 3 cortes do original (8,2 s) em 6 s, 2 s cada. **A continuidade (a call de 16/12):** a fala da Família no céu não explica a tesoura; o Gustavo diz que isso confunde quem assiste. O original da @iamlinda.bennett fez assim e chegou a 451 mil. Manter ou trocar o hook é decisão do aluno.
+Os 3 cortes do original (8,2 s) em 4,5 s, mais um 4º corte que é a imagem do 1º take (a do nora99, a Nora com o copo e a mão levantada), como manda o tipo 2 da skill ("o último corte é a cena do vídeo falado"; a regra "05 Liga na fala"). No original, ela também aparece segurando o copo logo depois do armário. **A continuidade (a call de 16/12):** a fala da Família no céu não explica a tesoura; o Gustavo diz que isso confunde quem assiste. O original da @iamlinda.bennett fez assim e chegou a 451 mil. Manter ou trocar o hook é decisão do aluno.
 
 # PLANO B (o de 16/12 ~23h15): uma imagem e um clipe por corte
 
