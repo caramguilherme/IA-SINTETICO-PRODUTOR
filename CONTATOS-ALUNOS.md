@@ -9171,3 +9171,38 @@ olhando teu print, dia 14 foram 83 takes e dia 16 caiu pra 3, hj 17
 esses 17 de hj saíram em quantas contas?
 te pergunto pq ai da pra ver quanto cada conta ta rendendo com o token
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~16h15; Wendell Vieira, a continuação, colada pelo aluno; o novo são as linhas 4 a 21, de 17/12 15h10 a 15h12)
+```
+4. Guilherme [MVM],  — 15:10
+olhando teu print, dia 14 foram 83 takes e dia 16 caiu pra 3, hj 17
+5. esses 17 de hj saíram em quantas contas?
+6. te pergunto pq ai da pra ver quanto cada conta ta rendendo com o token
+7. e a atualização do muse foi ontem
+8. vc nao gerou video dps que atualizou ne?
+9. Wendell Vieira — 15:10
+É pq cada video criado eu transformo em 2 videos
+10. Espelhando e colocando outra música de fundo, aumentando a velocidade em 1.03x
+11. Então se eu to com 10 avatares. E crio 10 videos para cada, então quer dizer que eu vou ter 20 videos para cada no final da produção
+12.  [MVM], 
+Wendell Vieira — 15:12
+Mas n tem uma regra, já teve vez que eu criei 18 videos em um dia com muse
+13. Outra conta eu consegui so 3
+14. Mas todas as contas eu abasteco com bilhões de tokens
+15. E nem fico contando, so foco em produzir
+16. Se uma conta entrar com limite diário de produção. Minha automação pula aquela conta e pula para outra do muse 
+17. Acho q a automação que o gustavo criou deve ser igual a isso
+18. Mas pelo eu observei, aproveita para criar o máximo de contas possível no muse
+19. Sem dó
+20. E se finger abastece ela tmb
+21. Se não, so trabalha com volume de contas.
+```
+- **Enviado (15h10), na versão do aluno:** com "e a atualização do muse foi ontem / vc nao gerou video dps que atualizou ne?".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **cada vídeo vira 2** (espelhado, outra música, 1,03x); 10 avatares × 10 vídeos = 20 por avatar; **uma conta já fez 18 vídeos num dia, outra só 3**; abastece todas com tokens e não conta; **a automação dele pula a conta que bate no limite e passa para outra** (como o GS Focus Hub); o conselho: **o máximo de contas possível, abastecidas com tokens, ou só volume de contas**. **Sem resposta:** quantas contas fizeram os 17 de hoje e se gerou depois de 16/12 (ele não diz; o print mostra a queda).
+- **Para a Nora:** o "18 num dia, 3 noutra" é de quando, ele não diz (o print mostra a queda em 16/12). Nada muda até o teste da conta de VPN americana (o N4 (4)).
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`; sem pergunta: ele já deu o conselho, fechar):**
+```
+valeu demais irmão, ajudou mt
+vou testar aqui e te conto como foi
+```
