@@ -8838,3 +8838,38 @@ da epoca que tava 1 dolar
 ```
 valeu demais irmão, ajudou mt
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h40; Lito.Miguelito, a continuação, colada pelo aluno; o novo são as linhas 14 a 24, de 16/12 17h25 a 17/12 01h17)
+```
+14. Guilherme [MVM],  — Ontem às 17:25
+to copiando integral sim, so troco as datas
+15. o 1º assim saiu ontem, ainda to medindo
+16. na ferramenta do gustavo a voz da minha avatar tb variou um pouco no video, mas o gustavo falou que isso nao atrapalha
+17. quando eu gerava direto no muse, o que segurou foi:
+
+1- mandar a mesma imagem da avatar em todo take, nunca gerar sem ela
+
+2- escrever em todo prompt "Natural General American accent" e a mesma descrição da voz, igualzinho
+
+3- no maximo umas 20 palavras por take
+18. e aquele cta de comentar e ir pro story, ta trazendo clique ai?
+19. Lito.Miguelito — 01:17
+Então, eu rodei vários testes e não tão muito bons. Não tá trazendo mais cliques que o q já tava. Mas eu acho q hoje eu meio q entendi q eu tava ficando na etapa errada de consciência do lead
+20. Eu acho q tava focando na etapa 2 e acredito q deveria estar escrevendo pra etapa 3
+21. Vc chegou a ver algo no material do Iorhan?
+22. Eu dei uma estudada nisso 
+23. Vou tentar aplicar essa semana a mudança pra ver se rola 
+24. Como q tão os resultados desses q vc tá copiando integral? Tá tendo clique? Converteu?
+```
+- **Enviado (16/12 17h25):** a sugestão de ~17h25, com a voz que variou no GS Focus Hub (o `FATOS`, 16/12).
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o CTA de comentar e ir ao story não trouxe mais clique** nos testes dele (a do 2l, de 03/12, respondida); acha que escrevia para o **nível 2 de consciência** (sabe do problema) e devia escrever para o **3** (procura a solução); vai testar nesta semana. Perguntou se vimos algo do Iorhan sobre isso e como vão os resultados das cópias 100%.
+- **As respostas (os fatos):** a aula do Iorhan de 03/11 (`AULA-03-11-TURBINANDO-CRIATIVOS-IORHAN.md`): quem não entende o que acontece → investigativa (observação → situação familiar → explicação); quem já tentou tudo → direto ao que é diferente. O Kobata (`AULAS-COPY-KOBATA-MISSAO-3.md`, 8:49 a 9:56): num vídeo curto, do nível 2 ao 4. Das cópias 100% (o nora99, 13/12; o nora100, 15/12), sem venda; os números de 24 h ainda não estão no CSV (o aluno confere antes de mandar: se tiver número de clique, troca a 3ª linha).
+- **Os 11 assuntos (o 2j):** respondidos o clique (o CTA do story não muda) e a copy (o nível de consciência); cabe o 11 inteiro (ele gera no Muse e tem o sotaque e o rosto mudando).
+- **Sugerido (passou no `conferir_volta.py`):**
+```
+o do iorhan que eu vi foi na aula de 03/11: pra quem nao entende o que ta acontecendo, ir investigando (mostra algo, liga numa situação da vida da pessoa e depois explica). pra quem ja tentou de tudo, direto no que é diferente
+e o kobata fala pra mirar do nivel 2 ao 4 no video curto
+dos copiados ainda nao saiu venda, a unica segue sendo a de novembro, to medindo os cliques
+e no muse, quantas contas vc tem e como vc ta criando elas? aqui travou na 4ª
+```
