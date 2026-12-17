@@ -4,6 +4,7 @@ O aluno mandou só o link do Loom (17/12 ~01h00): https://www.loom.com/share/cb2
 - **A transcrição inteira:** `TRANSCRICOES/2026-12-16-call-2-novos-funis-hooks-gustavo.md`.
 - **As telas:** de 30 em 30 s, em 12 folhas com a hora, em `telas/`.
 - **A skill que ele publicou na call, a original, inteira** (o `SKILL.md`, os 3 exemplos, o script e o zip, tirados da página pública https://gstalves.com/skills/hooks-visuais/): `skill-hooks-visuais-ORIGINAL/`.
+- **A página inteira da skill** (com as fotos de cada corte dos exemplos), salva em 17/12 ~01h20 depois que o aluno mandou o link da seção "tipos": `skill-hooks-visuais-ORIGINAL/pagina-hooks-visuais.html`. O texto dos 5 tipos e os 3 prompts de exemplo são os mesmos do zip; o que a página tem a mais são as fotos de cada corte, que ilustram os exemplos: tipo 1, a carta e a vela; tipo 2, o ovo na aveia; tipo 3, a raiz na água.
 - **O que não deu para ler:** o chat da call (não aparece no vídeo; ele lê umas perguntas em voz alta) e as falas que o Whisper ouviu mal (as palavras soltas entre 0:36 e 0:56 e entre 1:04 e 1:13, quando ele mexe no Flow em silêncio). As telas cobrem essas partes.
 
 ## O que ele disse, pela ordem
