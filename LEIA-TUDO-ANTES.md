@@ -228,3 +228,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `copy-ia/2026-12-16-parente-chave/` e `copy-ia/2026-12-17-familia-tesoura/` (16/12): os 2 vídeos com o hook mudo copiado (os takes, os quadros dos cortes e o `ROTEIRO-HOOK-E-APP.md`).
 - `ferramentas-painel/ferramentas/som_impressao_digital.py` (16/12): achar um som de fora dentro de um vídeo misturado.
 - `MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/` (17/12): a call de 16/12 (os 2 funis novos, a continuidade do hook, as ideias de hook e a skill "Hooks Visuais" original); a transcrição em `TRANSCRICOES/2026-12-16-call-2-novos-funis-hooks-gustavo.md`.
+- `MATERIAIS-PRINTS-DMS-17-12/` (17/12/2026): a DM inteira com o th de 16/12 15h37 a 17/12 13h32 (392 mensagens, o arquivo mandado pelo aluno); o resumo no `CONTATOS-ALUNOS.md`, 17/12 ~13h50.

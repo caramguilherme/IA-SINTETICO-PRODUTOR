@@ -8583,3 +8583,20 @@ tranquilo mano, valeu demais
 essa espionagem que vc faz é seguindo uns perfis ou pelo explorar? de quanto em quanto tempo vc olha?
 e os videos vc gera em qual ferramenta e qual plano? com esse limite novo do muse to apanhando aqui
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~13h50; th, a DM de 16/12 15h37 a 17/12 13h32, 392 mensagens, mandada pelo aluno em arquivo; o original inteiro em `MATERIAIS-PRINTS-DMS-17-12/conversa-th_16-12_15h30_a_17-12.md`)
+- **O que é novo (relato de 1 pessoa, regra 1.9):**
+  - **A venda do th (16/12 ~23h34), pelo Face**: "deu um boa viraliza nos últimos 2 vídeos" no Face ("o bom é que lá vai pro público certo"); não sabe de qual vídeo; **a comissão veio US$ 7 com o link do Manifestation** e ele não entendeu (o aluno disse que já viu outro caso de US$ 7 e mandou procurar no chat-appyon).
+  - **O Face pediu verificação** na conta dele, que é de um amigo; ele vai pedir ao amigo (o aluno: "acho melhor… pra nao dar b.o depois").
+  - **As ferramentas (o 11):** está sem o Flow pago; achou um Google Pro de 3 meses por ~R$ 15 no ggsoma; **1 vídeo de 21 takes (a remodelagem de um de 400 mil no Face) gastou 2 contas do Muse**; quer 10 vídeos por dia; **vai assinar o HeyGen** ("vai ser o jeito"), com uma dica do Victor para baixar alguns vídeos de prévia sem gastar crédito (o Victor ainda vai confirmar se funciona); acha que dá o mês com 2 avatares; "praticamente só tem HeyGen, Muse e Flow".
+  - **As contas do Muse vendidas num bot do Telegram** (o print do th, 12h35: "Conta Pronta ($0.09 · 1B)"): segundo o aluno, duram 15 dias, ~R$ 30 a 40 o lote, 5 mil em estoque às 13h21; o th: "o cara falou que cai rápido"; no ggsoma, esgotado.
+  - **O th sugeriu a VPN (Proton, extensão grátis) para criar mais contas do Muse** (o contorno do bloqueio: não oriento; o `FATOS`, 17/12).
+  - **O fórum do GS Focus Hub (o print do aluno, 13h28):** a Lorena Nunes perguntou se assinar o plano do Muse aumenta o limite, e **o Gustavo respondeu "s"** (13h11). **Contra o relato da Raissa Cedro (17/12 12h49): ela fez o upgrade e a trava continuou.** Fica em aberto.
+- **O aluno (o que ele contou de si; vai para o `FATOS`):** não vai assinar o plano do Muse nem gastar com ferramenta "até dar resultado"; o Gustavo não respondeu as mensagens dele sobre os 12 takes; mandou ao th o link de um site de ferramentas premium compartilhadas (13h32) e o print da minha conta das 94 contas.
+- **Os 11 assuntos (o 2j):** com o th, o 11 respondido (o Muse, o HeyGen a assinar, ~8 contas); o 5 (o clique) tocou só "foi pelo Facebook". Cabe o 5: de onde veio o clique da venda no Face.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter`: o alerta era da conversa do Thales Cruz, que o nome "th" também pega):**
+```
+a mina que eu te falei pagou o upgrade do muse e a trava continuou igual, entao nao cai nessa
+e essa venda no face, o clique veio do comentario fixado, do story da pagina ou de dm?
+```
