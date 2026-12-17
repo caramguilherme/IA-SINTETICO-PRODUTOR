@@ -950,6 +950,9 @@
 - **O relato:** o vídeo dela passou de 100 mil com 90% da Índia; o Felps mandou postar às 16h15 exato (madrugada na Índia); ~3 dias nesse horário e a conta voltou a entregar nos EUA; outro post ~2 h depois.
 - **Na Nora:** o vídeo das 16h do plano de 4 por dia vai às 16h15 por ~3 dias; a medida é a % dos EUA e da Índia no Insta, contra o aq09 (18h08, 39% Índia) e a madrugada (00h20 a 02h40, 24 a 54% EUA).
 
+### N3: menos clipes do Muse por vídeo (17/12/2026; a 44ª leitura, o estudo do Delian de 16/12 e o limite novo do Muse)
+- Com ~12 a ~23 clipes por conta a cada 7 dias, um vídeo de 30 takes não cabe numa conta. **A ideia:** o Muse só nos takes em que a Nora fala de frente (a abertura, o pedido de comentário e o CTA), e o meio com imagens que o Flow anima ou com imagens paradas com zoom (a mão, o objeto, o cenário), com a voz dela por cima. Precisa de um jeito de ter a voz da Nora sem o Muse no meio (a decidir com o aluno: o próprio app, o Flow com voz, ou outra voz). Espera o aluno.
+
 ### N1: a continuidade do hook e a copy de numerologia (17/12/2026; a call do Gustavo de 16/12, `MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/LEIA.md`) **[a continuidade virou a regra 4d em 17/12, do jeito do aluno: a fala explica o objeto ou o objeto fica na mão dela]**
 - **A continuidade:** a fala que vem depois do hook mudo explica o que o hook mostrou ("¿Por qué la sal se puso completamente negra?"); sem isso, "vai bagunçar a mente do espectador e ele vai embora" (0:25 a 0:31). Na escolha da próxima cópia 100%, preferir o viral em que a fala explica o hook (o m01 de 16/12, a chave, explica; o m13 de 14/12, a tesoura, não).
 - **A copy:** "numerologia e manifestação na mesma copy… você não para de ver 2:22, 1:11, 11:11" (0:24); o numerologia converteu muito mais no A/B (0:25). Bate com o F1 e o F2.
