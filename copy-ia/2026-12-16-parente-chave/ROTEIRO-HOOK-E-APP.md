@@ -2,6 +2,7 @@
 
 O aluno, 16/12 ~22h50: "Pode ser esses 2 vídeos que você sugeriu… um vai ser entre 10 e 10h30 e o outro… 3 a 4 horas depois… Me guia certinho na montagem desses hooks visuais… Não precisa criar painel".
 
+- **17/12 ~01h28, a data muda: o vídeo vai ao ar em 17/12, não em 16/12** (o aluno: "nao fiz e nem postei nd dia 16"). Pela mesma conta (+2 dias do post), **"It arrives before Saturday, December 19th."** O `TAKES-GS-FOCUS-HUB.txt` já está assim; a linha de baixo ficou como histórico.
 - **A copy:** a fala do m01 da mineração de 16/12 (`referencias-virais/2026-12-16-mineracao/transcricoes/m01.txt`), 100% igual (a 3.1b); só a data: "before Wednesday, December 16th" → **"before Friday, December 18th"** (+2 dias do post, como no nora100). Os números escritos como a voz deve dizer ("eleven eleven", "Seal one", "2 2 2"). Conferido palavra por palavra contra a transcrição: igual. Os takes: `TAKES-GS-FOCUS-HUB.txt` (29 linhas = 29 takes).
 - **O hook (o H1 da `FILA`, o jeito do BH):** os 6 cortes mudos do m01 (de 0 a 7,22 s, quando começa a fala), um quadro de cada em `quadros/`. Cada corte vira uma imagem da Nora pelo print + a folha (pela skill `prompt-nano-banana`), e um clipe sem fala no Muse. A roupa do hook é a do original (a camiseta preta); a da fala também (a camisa jeans azul-clara).
 - **A ordem:** gerar o corte 1 primeiro; os cortes 2 a 6 levam a imagem do corte 1 como a 2ª referência (a sala, a luz e a roupa iguais).
