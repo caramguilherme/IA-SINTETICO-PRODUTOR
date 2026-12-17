@@ -77,7 +77,7 @@ O que ele tira disso:
   - O custo pelo `FATOS`, no Omni 1.2 Flash em 720p: 6 s = 18 créditos; o Flow grátis dá 50 por dia, por conta.
   - **Falta saber se o Omni aparece no Flow grátis do aluno** (as notas de 09/11 e 18/11 são do Flow pago, que caiu em 18/11).
   - Os prompts dos 2 vídeos de hoje, por ela, estão em `copy-ia/2026-12-16-parente-chave/` e `copy-ia/2026-12-17-familia-tesoura/` (o "PLANO A").
-  - Instalar como skill do projeto (`.claude/skills/hooks-visuais/`, com uma seção "NO PROJETO DA NORA") espera o ok do aluno, como as outras skills.
+  - **Instalada em 17/12 ~01h18** em `.claude/skills/hooks-visuais/`, com a seção "NO PROJETO DA NORA", quando o aluno mandou o zip (igual ao da página, byte a byte).
 - **Um ponto da skill contra a nossa regra:** ela manda trocar a pessoa, a roupa, o cenário e o objeto do vídeo de referência ("é para modelar a estrutura, não para copiar o vídeo"). A Nora hoje faz a cópia 100% (a 3.1b, decisão do aluno). No hook, eu sigo a 3.1b e aviso.
 - **A copy numerologia + manifestação, e as horas repetidas:** batem com o F1 e o F2 da `FILA` (14/12) e com o que a Nora já faz (o 11:11, o 222, o 444). Na `FILA`, o N1.
 - **Os pés e as ideias de hook:** vão para a `FILA` (o N2), para a escolha dos próximos hooks.
