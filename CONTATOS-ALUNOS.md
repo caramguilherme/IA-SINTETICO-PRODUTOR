@@ -8531,10 +8531,9 @@ Assina uma
 24. E aí vc fica com ela e com o muse e vai tentando
 ```
 - **Enviado (13h01):** a sugestão de ~13h05, igual; às 13h08, por conta do aluno, as linhas 16 e 17 e, às 13h09, as 19 a 22.
-- **O que fica (relato de 1 pessoa, regra 1.9):** **no HeyGen, pensa em 2 ou 3 contas de 1.000 créditos; US$ 150** (não ficou claro se é cada uma ou o total); o conselho dela ao aluno: **assinar 1 e seguir com ela e com o Muse**. **Ficou sem resposta** o nome do plano do upgrade do Muse (13h01; o 2l).
+- **O que fica (relato de 1 pessoa, regra 1.9):** **no HeyGen, pensa em 2 ou 3 contas de 1.000 créditos; US$ 150 pelos 3.000 créditos, as 3 juntas** (o aluno, ~13h38: "150 dol é 3k de credito no heygen"); o conselho dela ao aluno: **assinar 1 e seguir com ela e com o Muse**. **Ficou sem resposta** o nome do plano do upgrade do Muse (13h01; o 2l).
 - **O aluno (o que ele contou de si):** "750 conto… nao to podendo, ainda mais sem resultado" (vai para o `FATOS`).
-- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l no plano do Muse e outro nos US$ 150: a linha 15 diz as contas, não se o valor é de cada uma):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l no plano do Muse; a dos US$ 150 saiu às ~13h38: o aluno respondeu, são os 3.000 créditos):**
 ```
-esses $150 é cada conta de 1000 creditos ou as 3 juntas?
 e o upgrade do muse vc pegou qual plano? so pra eu nao cair nele tb
 ```
