@@ -8896,3 +8896,32 @@ Isso
 esse spy automatico tb é da tua automação, ou é alguma ferramenta?
 e com esse limite novo do muse, de uns 12 takes por semana, como ta ai? quantas contas vc tem hj e como vc ta criando elas?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h50; Castanho, a conversa inteira desde 03/11, colada pelo aluno; o novo são as linhas 14 a 23, de 07/11 10h40 a 16/12 23h17)
+```
+14. Castanho — 07/11/2026 10:40
+3 a 6 por página
+15. Guilherme [MVM],  — 10/11/2026 13:52
+valeu mano!! foi mal a demora, só vi agora
+16. e o clique no face vem mais de onde? story, link no comentário ou dm?
+17. Castanho — 11/11/2026 08:23
+Dm
+18. Guilherme [MVM],  — Ontem às 13:02
+opa irmão, blz?
+19. uma duvida se não for atrapalhar vc
+20. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+21. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+22. Castanho — Ontem às 23:17
+opa
+23. fiz o processo certinho do aquecimento
+```
+- **O que já estava salvo:** de 03 a 10/11 (avatares diferenciados; só no Face, o Insta não destravou; as 100 vendas de 2 Páginas, hoje 4). **Novo para o registro:** 3 a 6 vídeos por Página por dia (07/11) e **o clique do Face vem da DM** (11/11).
+- **O que fica (relato de 1 pessoa, regra 1.9; ~111 vendas em ~30 dias):** **seguiu o aquecimento do protocolo "certinho"** (16/12 23h17). **Ficou sem resposta** o uso da conta antes e depois de postar (o 2l).
+- **Para a Nora:** o clique pela DM é a DM automática, que segue fora da Nora no Face (a seção 4).
+- **Os 11 assuntos (o 2j):** respondidos o aquecimento (em parte), o clique (DM) e o volume; cabem a do 2l e o 11 inteiro. Ele responde curto: 2 linhas.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l e outro no 11: o alerta era a linha do GS Focus Hub do aluno no FATOS):**
+```
+e depois de aquecida, vc usa a conta uns minutos antes e depois de postar ou so posta e sai?
+e os videos das 4 paginas vc gera em qual ferramenta? quantas contas vc tem e como vc cria elas?
+```
