@@ -7813,7 +7813,7 @@ irmão
 - **O que fica (relato de 1 pessoa, regra 1.9):** o th vai montar o GS Focus Hub com **~8 contas do Muse** e pensa em assinar o Claude do zero; a dúvida é se o Claude sem conversa nenhuma faz o processo.
 - **A resposta (os fatos, `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`):** o app precisa do Claude Pro ou Max **ou** de uma conta Google no Antigravity (0:03:50 a 0:04:16); o Claude se conecta pelo "Entrar no Claude" e "Autorizar" (0:05:08); com os 2 ligados, quando o limite de um acaba, passa para o outro sozinho (0:34:36 a 0:34:44). O aluno usa o Antigravity como principal (`FATOS`, a linha do GS Focus Hub). A conversa antiga não importa: o app tem as instruções dele.
 - **Os 10 assuntos (o 2j):** as contas dele estão paradas; as perguntas do processo (a conta presa entre 100 e 200, a legenda) não cabem agora. Sem pergunta.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 vai sim, nao precisa ter conversa nenhuma
 o app tem as instruções dele, ele so usa o claude pra pensar as cenas e conferir os videos
@@ -7868,7 +7868,7 @@ E as outras contas eu fiz e fui rolando o feed e tals. E no segundo dia já colo
   2. **O aquecimento das contas novas:** rolou o feed; **no 2º dia já pôs a foto** e foi postando vídeos de aquecimento; **depois de ~10 de aquecimento**, os de venda.
 - **Para a Nora:** o horário do aluno já tem as 16h (o plano de 16/12: 12h, 16h, 19h e depois das 23h); a proposta é o I2 da `FILA` (o das 16h às 16h15 exatas, ~3 dias, e medir a % dos EUA e da Índia no Insta). Os nossos números: a madrugada (00h20 a 02h40) deu 24 a 54% de EUA; o aq09 às 18h08, 39% de Índia; o aq02 às 14h45, 14,9% de EUA, sem a Índia no top 5.
 - **Os 10 assuntos (o 2j):** é a 1ª conversa; ela respondeu o aquecimento e a Índia. A pergunta que cabe: a copy do vídeo que vendeu (o 7).
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 nossa, valeu demais raissa, essa do 16:15 eu nao sabia
 faz sentido, la é madrugada nesse horario
@@ -7899,7 +7899,7 @@ Eu evitaria
 - **Enviado:** a sugestão de ~12h40, igual; e às 13h22, do aluno, a 3ª pergunta (o GeeLark automático).
 - **O que fica (relato de 1 pessoa, regra 1.9):** sim ao protocolo: cria a conta e "vai fazendo as coisas aos poucos", e "costumo aquecer bem"; **o aquecimento automático do GeeLark: "Eu evitaria / aquece na moral"** (na mão). É a 1ª resposta à 3ª pergunta.
 - **Os 10 assuntos (o 2j):** com ele, falta a copy (de onde vêm as 5 copys que ele roda nos 13 avatares; em 07/12 ele disse só "da uma olhada nos vídeos em alta desse nicho para ir tendo ideias"), a conta presa entre 100 e 200, o dinheiro no Face, a legenda e as datas. Cabe 1: a copy.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 valeu mano, entao na mão mesmo, anotado
 e essas 5 copys que vc roda nos avatares, vc tira de viral que minerou ou escreve as suas?
@@ -7943,7 +7943,7 @@ Peguei do viral
 - **Enviado (15h08):** a sugestão de ~15h10, com "né" e "vou postar 15 min depois".
 - **O que fica (relato de 1 pessoa, regra 1.9):** **a copy do vídeo que vendeu veio do viral**; ela vê muita gente postando a mesma o dia inteiro, e o que ela faz diferente é **postar só no horário em que a Índia dorme**.
 - **Os 10 assuntos (o 2j):** respondidos a Índia, o aquecimento e a copy. A pergunta do GeeLark automático saiu (ela já disse "fui rolando o feed", na mão). Cabe 1: a mineração (como acha o viral).
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 boa, entao o segredo ta mais no horario do que na copy, ja que todo mundo posta a mesma
 e esse viral vc acha como? fica de olho em alguns perfis ou pelo explorar mesmo?
@@ -8022,7 +8022,7 @@ Salve irmão, tudo sim e por aí ?
 - **Erro meu:** no #vitórias colado (16/12 ~14h10), a linha 1 ("Foi só 4 vendas e deu 734?") veio **sem o autor**, e eu a dei ao Khalil, que só respondeu a ela ("315, o resto foi recorrência"). **O Khalil ainda não vendeu na Appyon**: tem checkouts. As 4 vendas são de outra pessoa, sem o nome no colado. Corrigido no quadro vivo.
 - **O que fica (relato de 1 pessoa, regra 1.9):** sem venda ainda, só checkouts; ajustou a **copy para ficar mais congruente com o que o funil entrega**.
 - **Os 10 assuntos (o 2j):** a conversa com ele é curta (a de 18 e 19/11: o rótulo de IA e os 1ºs cliques). Cabe 1: o que ele mudou na copy (o 7, e o funil que alterna).
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 po, foi mal irmão, confundi com outro post do vitorias kkkk
 mas checkout ja saindo é sinal que ta perto, logo vem
@@ -8050,7 +8050,7 @@ faço tudo na mão
 - **O que já estava salvo:** de 11 e 12/12 (a Página abaixo de 100 em 3 vídeos se descarta; 6 Páginas; todos os avatares, etnias e gêneros vendem). **Ficaram sem resposta** as 2 de 12/12 21h32 (a copy, a mesma em todas as Páginas?; a Página nova, no mesmo perfil do Face ou num novo?): não repetir agora.
 - **O que fica (relato de 1 pessoa, regra 1.9):** **o protocolo igual: 3 dias de aquecimento sem nada**, depois configura; **depois de aquecer, só abre, posta e sai**; **tudo na mão**; no Face não precisa do GeeLark.
 - **Os 10 assuntos (o 2j):** com ele, a troca de Página (a régua dos 100) e o aquecimento; nunca o clique, a mineração, o dinheiro no Face, o story, a legenda e as datas. Cabe 1: de onde vem o clique no Face.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 valeu irmão
 aqui minha unica venda saiu do link no comentario fixado da pagina
@@ -8102,7 +8102,7 @@ Continuo fazendo 30 min oh até mais
 - **Enviado (15/12 16h18 e 16/12 12h31):** o fechamento de 15/12 e as 2 dúvidas do aquecimento ("irmão, só mais uma rapidinha").
 - **O que fica (relato de 1 pessoa, regra 1.9):** **o protocolo igual** ("nunca perdi conta por isso"): **30 min por dia nos 3 primeiros dias**; depois **3 dias de posts de aquecimento**, seguindo com 30 min ou mais; **20 min antes de postar** ("então dá 1h"); e "torra minuto no GeeLark" (ele roda o Insta no GeeLark). É o 2º, com o Thales, que usa a conta antes de postar.
 - **Os 10 assuntos (o 2j):** com ele, a copy (quase nunca muda, ~50 vezes), a avatar, o Face e agora o aquecimento. Cabe 1: o GeeLark automático (ele usa o GeeLark).
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 kkkk torra mesmo
 esses 30 min vc faz na mão ou deixa o aquecimento automatico do geelark rodando?
@@ -8201,7 +8201,7 @@ a gnt só posta mesmo
 - **O que fica (relato de 1 pessoa, regra 1.9):** os 3 dias **sem foto e sem bio** ("isso"); no dia a dia, **"a gnt só posta mesmo"**. Ela ofereceu dividir o plano Ultra do Flow (o "low priority").
 - **A oferta do Flow Ultra (a decisão é do aluno):** a minha recomendação é recusar: no GS Focus Hub o Flow é o grátis, só para as imagens (a aula, 0:12:56 e 1:23:01), e os vídeos saem no Muse; o Ultra pago do aluno caiu em 18/11 (`FATOS`).
 - **Os 10 assuntos (o 2j):** com ela, a mineração (até 2 dias, no Insta), a copy (só a data, os erros e o CTA), o clique (a DM automática no Face, o story no Insta), a avatar, o aquecimento. Nunca a legenda: cabe 1.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 valeu pela oferta livia
 mas aqui to usando a ferramenta do gustavo, ela faz as imagens no flow gratis e os videos no muse, ai nem to precisando do ultra
@@ -8284,7 +8284,7 @@ sempre aqueço de 5 a 10 minutos antes e depois
 - **Enviado (12h37), na versão do aluno:** "pqp… o trampo que deve dar, seloco" no lugar da 1ª linha.
 - **O que fica (relato de 1 pessoa, regra 1.9):** **os 3 dias de aquecimento como o Gustavo fala** ("se vc já sai postando a chance de pegar zero views é grande"); **sempre aquece 5 a 10 min antes e depois de postar**; o jeito: **deixa um vídeo longo rodando** e vai fazer outra coisa.
 - **Os 10 assuntos (o 2j):** com ele, quase todos (a copy, o volume, a DM, o clique, o aquecimento). Cabe 1: o dinheiro na copy dele (o 4), depois do aviso de hoje.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 boa, o video longo rodando é uma boa, vou fazer isso aqui
 e vc ja tirou o dinheiro das tuas copys tb, ou ainda usa nas paginas que tao rodando?
@@ -8348,7 +8348,7 @@ Rlx irmão kkkkk
 - **O que fica (relato de 1 pessoa, regra 1.9):** **ele roda o Love Reading** (confirmado pelo aluno, 16/12 ~17h35), não o Manifestation; pegou as copys que **falavam de promessa demais**, que "só focavam nisso", e **passou a empilhar benefícios** para ficar mais congruente com a promessa do funil. Diz que logo vai postar uma venda no #vitórias.
 - **Para a Nora:** o mesmo caminho do aviso do Maycon (a promessa de dinheiro na copy derruba no Face): trocar a promessa por benefícios do que o funil entrega (o Abundance e o Life Path: a leitura pela data de nascimento). Na `FILA`, o F1 (o CTA comum aos 2 funis) ganha esta fonte.
 - **Os 10 assuntos (o 2j):** com ele, a copy (agora); nunca o aquecimento, a mineração, o clique, a legenda. Cabem as 2 do aquecimento.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 boa, beneficio no lugar de promessa ainda deixa o video menos com cara de golpe pra meta
 aproveitando, uma duvida de aquecimento: qnd vc sobe conta nova, faz os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
@@ -8385,7 +8385,7 @@ Peguei dos mais viralizados mesmo rs
 ```
 - **O que fica:** a mineração dela é pegar "dos mais viralizados" ("todo mundo copia mesmo"); não disse como acha.
 - **Os 10 assuntos (o 2j):** respondidos a Índia, o aquecimento, a copy e a mineração (vago). Cabe 1: as datas na copy (o 10), que ninguém respondeu.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 kkkk verdade, todo mundo copia
 e qnd o viral tem data na fala (tipo "if you see this on december 15th"), vc troca pra data do dia que vai postar?
@@ -8435,7 +8435,7 @@ eu colocaria a avatar que já deu certo
 - **O que fica (relato de 1 pessoa, regra 1.9; 349 vendas em outubro):** **deixar a operação com contas reservas**; na conta nova, **a avatar que já deu certo**; **se ela já roda numa conta, testar avatares novas** nas outras.
 - **Para a Nora (a decisão é do aluno):** bate com o plano dele de 5 avatares (`FATOS`, 17/12): a Nora segue na conta dela e as 4 contas novas testam avatares novas. No Face, a regra de 13/12 segue: nada de Página nova da Nora (seria contorno); Página de outra avatar é outra coisa.
 - **Os 11 assuntos (o 2j):** com ele, já respondidos o gancho, o aquecimento, a perda de conta, a conta presa (o 2) e a copy (a validada de todo mundo, o `FATOS`); faltam o clique (5), a mineração (6), o story (8), a legenda (9), as datas (10) e as ferramentas (11). Nesta volta, o 11 (cabe no plano das 5 contas) e o 5.
-- **Sugerido (passou no `conferir_volta.py`):**
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` na pergunta do clique: o alerta vinha da minha nota dos 11 assuntos, e ele nunca respondeu de onde vem o clique):**
 ```
 pode crer, vou deixar as reservas prontas
 e hj vc gera as avatares e os videos em qual ferramenta e qual plano? com esse limite novo do muse to vendo como vou dar conta de 5 contas
