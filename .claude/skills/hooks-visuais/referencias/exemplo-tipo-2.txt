@@ -1,0 +1,24 @@
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Omni 1.1". NÃO USE NENHUM OUTRO MODELO.
+A IMAGEM ANEXADA É SÓ A REFERÊNCIA DE IDENTIDADE DO HOMEM (ROSTO, CABELO E BARBA). NÃO USE COMO FRAME INICIAL.
+
+1 video: 6s, vertical 9:16, one single video with 3 fast cuts, silent.
+Character: the man in the attached image, 70 years old, long white beard, white hair, tan corduroy hat, wearing a dark green jacket over a pink shirt with a colourful patterned tie. No ring, no watch. Keep his face identical in every shot.
+Place: a bright white home kitchen with a white stone counter, soft daylight from a side window.
+Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
+FRAMING (VERY IMPORTANT): tight, close framing in every shot. The camera is very close to the action and to his face. Hands and objects fill most of the frame in the close-ups, and the face is large in the frame (head and shoulders only) whenever it appears. No wide shots, no full-body shots, no empty space around him.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+SHOT 1 (0-2s)
+Extreme close-up, the phone almost touching a clear glass bowl full of dry rolled oats on the white counter: his fingers, with the dark green sleeve in view, dig into the oats, and something round and brown starts to show under the flakes.
+
+SHOT 2 (2-4s)
+Extreme close-up: his fingertips lift one whole brown egg out of the oats, and loose flakes fall off the shell back into the bowl.
+
+SHOT 3 (4-6s)
+Close-up selfie at arm's length, slightly above eye level: hat, face, shoulders and chest, the face large in the frame, the white kitchen softly behind. He holds the same brown egg in his left hand, raised beside the face on the right side of the frame, the smooth side toward the camera. He looks straight into the camera with a small, discreet half smile, mouth closed. He holds this pose still until the end.
+
+AUDIO
+No dialogue: he never speaks, mouth closed. Only the dry rustle of the oats, flakes falling into the glass bowl and quiet kitchen sound. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para hook-visual.

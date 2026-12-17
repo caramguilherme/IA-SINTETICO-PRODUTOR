@@ -1,0 +1,45 @@
+PROMPT A: TAKES FALADOS (anexe a imagem base)
+
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Veo 3.1 - Lite". NÃO USE NENHUM OUTRO MODELO.
+OBRIGATÓRIO: USE A IMAGEM ANEXADA COMO FRAME INICIAL E COMO FRAME FINAL DE CADA VÍDEO.
+
+VOICE (the same in every video): man in his sixties, warm, low and calm, steady pace, natural accent.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+VIDEO 1: take-1 (8s)
+CAMERA: fixed, same framing as the attached image. He slowly lowers the big ginger root toward the glass pitcher of water while he speaks, lifts it again, and ends in the exact pose of the attached image.
+After a short pause, he says: "I dip this root in water every night before bed, and nobody in town believes me."
+
+VIDEO 2: take-2 (6s)
+CAMERA: fixed, same framing as the attached image. He keeps the ginger root raised and tilts it a little toward the camera while he speaks, and ends in the exact pose of the attached image.
+After a short pause, he says: "Stay with me, because I will show you why."
+
+Depois de gerar, renomeie os vídeos para take-1 e take-2.
+
+
+PROMPT B: CLOSE MUDO (anexe só o character sheet)
+
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Omni 1.1". NÃO USE NENHUM OUTRO MODELO.
+A IMAGEM ANEXADA É SÓ A REFERÊNCIA DE IDENTIDADE DO HOMEM (ROSTO, CABELO E BARBA). NÃO USE COMO FRAME INICIAL.
+
+1 video: 4s, vertical 9:16, one single video with 2 fast cuts, silent.
+Character: the man in the attached image, 65 years old, dark skin, short grey beard, wearing a light grey shirt. No ring, no watch. Keep his hands and skin tone identical in every shot.
+Place: a bright home kitchen with a pale counter and a steel sink, soft daylight.
+Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
+FRAMING (VERY IMPORTANT): tight, close framing in every shot. Hands and objects fill most of the frame. No wide shots, no full-body shots, no empty space.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+SHOT 1 (0-2s)
+Extreme close-up: his hand lowers the big ginger root into the clear glass pitcher until half of it is under the water.
+
+SHOT 2 (2-4s)
+Extreme close-up: his hand lifts the same ginger root out of the water, dripping back into the pitcher.
+
+AUDIO
+No dialogue, nobody speaks. Only the splash, the drops falling into the water and quiet kitchen sound. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para close-1.
+
+MONTAGEM: take-1, close-1, take-2.
