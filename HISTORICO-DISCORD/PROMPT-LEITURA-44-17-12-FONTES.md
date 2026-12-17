@@ -12,7 +12,9 @@ doc: Use a skill leitura-discord-mvm.
 sem-fato: o nome da skill, a mesma das leituras anteriores.
 
 ## a leitura
-doc: Esta é a 44ª leitura. A anterior, a 43ª, foi feita em 14/12 às 00h20. São os mesmos 8 canais e os mesmos 7 posts do fórum da 43ª, mais 1 canal novo e 6 posts novos do fórum.
+doc: Esta é a 44ª leitura. A anterior, a 43ª, foi feita em 14/12 às 00h20. São os canais da 43ª menos o apresente-se e o contabilidade (6 canais), os mesmos 7 posts do fórum, mais 1 canal novo e 6 posts novos do fórum.
+conta: 8 - 2 = 6
+nota: o aluno, 17/12: "Pode cortar os 2".
 fonte: HISTORICO-DISCORD/resumo-leitura_11-12_01h50_a_14-12_00h20.md
 trecho: # Resumo da leitura — Discord MVM Legacy — 11/12 01h50 a 14/12 00h20 (43ª leitura)
 conta: 43 + 1 = 44
@@ -27,7 +29,8 @@ conta: 7 + 1 = 8
 nota: os 7 canais da skill e o contabilidade, os mesmos da 43ª.
 
 ## os 8 canais
-doc: Nos 8 canais, ler a partir da mensagem logo depois da última já lida até agora, sem pular mensagem (a última já lida fica de fora):
+doc: Nos 6 canais, ler a partir da mensagem logo depois da última já lida até agora, sem pular mensagem (a última já lida fica de fora):
+conta: 8 - 2 = 6
 pedido: o jeito de ler, o mesmo da 43ª; "sem pular imagem" saiu daqui porque as imagens têm o parágrafo próprio, mais abaixo.
 fonte: CLAUDE.md
 trecho: `leitura-discord-mvm` **v4 (02/12: 7 canais, com o sprint-legacy, e os 7 posts do fórum
@@ -43,11 +46,6 @@ trecho:   - chat-appyon: depois de 14/12 00h20 (Marcia);
 doc: chat-geral: depois de 14/12 00h19 (Laise Peixoto)
 fonte: HISTORICO-DISCORD/resumo-leitura_11-12_01h50_a_14-12_00h20.md
 trecho:   - chat-geral: depois de 14/12 00h19 (Laise Peixoto);
-
-## apresente-se
-doc: apresente-se: depois de 11/12 07h21 (Paulo Infante)
-fonte: HISTORICO-DISCORD/resumo-leitura_11-12_01h50_a_14-12_00h20.md
-trecho:   - apresente-se: depois de 11/12 07h21 (Paulo Infante);
 
 ## vitórias
 doc: vitórias-dólar: 2 trechos só. (1) depois de 13/12 22h41 (a última das mensagens do Gustavo Alves às 22h41) até 14/12 11h17 (Khalil, "315, o resto foi recorrência"), com ela; (2) depois de 16/12 13h56 (a última das mensagens do Gustavo Alves às 13h56). O meio eu já tenho.
@@ -79,13 +77,6 @@ fonte: HISTORICO-DISCORD/resumo-leitura_11-12_01h50_a_14-12_00h20.md
 trecho:   - sprint-legacy: depois de 07/12 08h55 (zellmerjoao);
 fonte: HISTORICO-DISCORD/PROMPT-LEITURA-43-13-12.md
 trecho: se a thread "Missão dia 5" tiver mensagens, ler todas
-
-## contabilidade
-doc: contabilidade: depois de 06/12 20h44 (Gustavo Alves); o canal não tem posts, só mensagens soltas
-fonte: HISTORICO-DISCORD/resumo-leitura_11-12_01h50_a_14-12_00h20.md
-trecho:   - contabilidade: depois de 06/12 20h44 (Gustavo Alves).
-fonte: HISTORICO-DISCORD/PROMPT-LEITURA-43-13-12.md
-trecho: o canal não tem posts, só mensagens soltas
 
 ## canal novo
 doc: Canal novo, ler inteiro, desde a 1ª mensagem:
@@ -204,13 +195,14 @@ busca: sem pular | nenhuma | zip
 pedido: a economia pedida pelo aluno em 17/12 ("tem alguma maneira de economizar meus creditos semanais na leitura?"); o "3 palavras" é o tamanho pedido.
 
 ## a entrega
-doc: - 9 arquivos .md, um por canal (os 8 e o #gs-focus-hub), com a conversa completa do período (autor, data, hora, texto e a descrição das imagens como acima);
+doc: - 7 arquivos .md, um por canal (os 6 e o #gs-focus-hub), com a conversa completa do período (autor, data, hora, texto e a descrição das imagens como acima);
 pedido: os arquivos pedidos.
 fonte: CLAUDE.md
 trecho: `leitura-discord-mvm` **v4 (02/12: 7 canais, com o sprint-legacy, e os 7 posts do fórum
 conta: 7 + 1 = 8
 nota: os 7 canais da skill e o contabilidade, os mesmos da 43ª.
-conta: 8 + 1 = 9
+conta: 8 - 2 = 6
+conta: 6 + 1 = 7
 
 doc: - 13 arquivos .md, um por post do fórum (os 7 só com o que é novo; os 6 novos inteiros);
 pedido: os arquivos pedidos.
@@ -220,9 +212,10 @@ ocorrencias: HISTORICO-DISCORD/resumo-leitura_11-12_01h50_a_14-12_00h20.md || \|
 conta: 6 + 1 = 7
 conta: 7 + 6 = 13
 
-doc: - um arquivo .zip com as imagens e anexos novos dos 9 canais e dos 13 posts;
+doc: - um arquivo .zip com as imagens e anexos novos dos 7 canais e dos 13 posts;
 pedido: o zip pedido.
-conta: 8 + 1 = 9
+conta: 8 - 2 = 6
+conta: 6 + 1 = 7
 conta: 7 + 6 = 13
 
 ## o fim

@@ -16,3 +16,5 @@ Ler este arquivo antes de montar o prompt da próxima leitura. Cada item fica aq
   - O resto segue como na 43ª (`PROMPT-LEITURA-43-13-12.md`): os mesmos canais e os mesmos posts do fórum, cada um a partir do marcador "Discord lido até" do `CLAUDE.md`, seção 1.
 
 - **[ENTROU NA 44ª]** **(16/12/2026 ~12h10) O aviso "GS Focus Hub: atualizações do dia de ontem" (15/12, @everyone) já chegou colado pelo aluno** e está lido em `MATERIAIS-GS-FOCUS-HUB/ATUALIZACOES-15-12-ORIGINAL.md`: na leitura, só confirmar que é o mesmo texto e seguir; as respostas embaixo dele entram normalmente.
+
+- **(17/12/2026 ~09h30, o aluno: "Pode cortar os 2")** O #apresente-se e o #contabilidade saem de todas as leituras. As imagens sem texto nem número ganham só 3 palavras (a economia de 17/12; o prompt da 44ª).
