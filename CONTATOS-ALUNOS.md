@@ -8959,3 +8959,40 @@ quantas contas vc tem e como vc cria elas?
 te pergunto por conta do b.o do muse, que agr so deixa uns 12 takes por semana
 e aqui nao consigo criar mais conta, so consegui 3
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h50; Wendell Vieira, a continuação, colada pelo aluno com o print da DM, `MATERIAIS-PRINTS-DMS-17-12/dm-wendell-17-12-1439-spy-tokens.png`; o novo são as linhas 6 a 18, de 17/12 14h36 a 14h40)
+```
+6. Guilherme [MVM],  — 14:36
+esse spy automatico tb é da tua automação, ou é alguma ferramenta?
+7. nao entendi oq é ele kkkkk
+8. e com esse limite novo do muse, de uns 12 takes por semana, como ta ai?
+9. quantas contas vc tem hj e como vc ta criando elas?
+10. Wendell Vieira — 14:39
+Isso
+11. Ele roda na vps
+12. De forma automática eu q criei
+13. (o print)
+14. Pega os perfis do nicho e os vídeos que estão viralizando e eu modelo de forma automática
+15.  [MVM], 
+Wendell Vieira — 14:40
+Mano eu to com as mesmas contas mas to comprando bilhões de tokens e abastecendo kkk
+16. Pra evitar ficar criando toda hr
+17. Mas se quiser criar, usa proxy americano e cria uma conta na meta antes com email temporário e depois vc usa a conta da meta pra criar o muse
+18. Consegue criar conta infinitas desse jeito
+```
+- **O print (o bot "APPYON" dele no Telegram, 16/12):** "Viral Spy — 16/12: 6 vídeo(s) passaram no filtro · 3 analisado(s) · 3 falharam"; 3 Reels com a nota de cada um: @claire_mayaus ("decolando: 11× mais rápido que o normal · adaptável 9.0/10"), **@iamlinda.bennett** (24×, 8.0/10; o perfil da nossa mineração) e @takedanaomi_ (10×, 7.5/10); "As copies sugeridas aparecem no Orion (Referências virais)". Acima, um aviso de estoque: "Ruby's Divine Abundance: estoque baixo de longos: 2 pronto(s)… Precisa de roteiro novo para manter 4 à frente".
+- **Enviado (14h36), na versão do aluno:** com "nao entendi oq é ele kkkkk".
+- **O que fica (relato de 1 pessoa, regra 1.9):**
+  1. **O Spy é dele, roda numa VPS, sozinho**: pega os perfis do nicho e os vídeos que estão viralizando, dá a nota (quantas vezes mais rápido que o normal e quanto é adaptável) e manda pelo Telegram; a modelagem também é automática; um estoque de vídeos longos por avatar ("4 à frente").
+  2. **O Muse: as mesmas contas, abastecidas com bilhões de tokens comprados, "pra evitar ficar criando toda hr".** **Contra 3 relatos e a conta do aluno** (o Delian, 16/12: "tokens extras e convites não furam"; o Murilo, 17/12, 13 takes no Muse direto e o aviso do limite semanal; a Raissa, o plano pago e a trava; a conta do aluno com 5 bi de tokens, travada): em aberto até ele dizer se a mesma conta passa dos 12 takes na semana.
+  3. **Como ele diz que cria contas:** a proxy americana, uma conta da Meta com e-mail temporário e, com ela, a do Muse; "conta infinitas desse jeito". (O contorno do bloqueio: a decisão é do aluno, o `FATOS`, 17/12; eu não monto o passo a passo.)
+- **Os 11 assuntos (o 2j):** o 6 (a mineração automática) e o 11 (as contas, como cria, os tokens) respondidos; fica a dúvida dos tokens.
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`):**
+```
+esse spy é muito brabo mano
+outra duvida irmão kkk
+com os bilhoes de token, a mesma conta passa dos 12 takes na semana?
+te pergunto pq aqui tenho uma conta com 5b de token e travou igual
+e um cara no forum testou no muse direto e travou nos 13 takes
+```
