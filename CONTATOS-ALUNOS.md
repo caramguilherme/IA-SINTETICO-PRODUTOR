@@ -8690,3 +8690,24 @@ repitimos a cta de comentário no face e no insta nn colocamos nada
 valeu livia
 e os videos vcs geram so no flow ultra ou usam o muse tb? quantas contas de cada vcs tem e como vcs criam elas?
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~14h10; Guilherme Garbellotto, a DM de 16/12 (as 2 dúvidas do aquecimento) e a resposta de 17/12 09h27, colada pelo aluno)
+```
+1. opa irmão, blz?
+2. uma duvida se não for atrapalhar vc
+3. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+4. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+5. Guilherme Garbellotto — 09:27
+Opa fala Guilherme! Blz e vc?
+6. mano é bom sempre dar uma aquecida
+```
+- **O que já estava salvo:** de 03/11 (334 vendas em outubro; a punição por "engajamento fake" na melhor conta, o recurso perdido; o Insta e o Face vinculados caíram juntos; foi direto para ativos novos; "não tem regra" para um ativo novo pegar). No quadro de 03/11, "fechado (só voltar com resultado)"; o aluno voltou a ele em 16/12 com as dúvidas do aquecimento.
+- **O que fica (relato de 1 pessoa, regra 1.9; Tenente R$ 250 mil):** "é bom sempre dar uma aquecida" (o uso da conta antes e depois de postar; sem detalhe). **Ficou sem resposta** a dos 3 dias sem foto e sem bio (16/12; o 2l).
+- **Os 11 assuntos (o 2j):** com ele, a perda de conta e o aquecimento (em parte). Nesta volta, a do 2l e o 11 inteiro.
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter` do 2l e outro no 11: o alerta era das contas novas de 03/11, o Insta e o Face, não da ferramenta de vídeo):**
+```
+tudo certo tb irmão
+e nos 3 primeiros dias da pagina nova vc deixa sem foto e sem bio, ou ja sobe com tudo?
+e os videos vc gera em qual ferramenta? quantas contas vc tem e como vc cria elas?
+```
