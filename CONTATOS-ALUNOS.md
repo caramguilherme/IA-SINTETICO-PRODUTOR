@@ -9092,3 +9092,54 @@ so uma ultima kkk
 essa conta do video de 2:50 ja tinha gerado outros videos na semana?
 te pergunto pq aqui no muse direto tb travou, ai quero ver se é o prompt mesmo ou a conta
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~15h50; Wendell Vieira, a continuação, colada pelo aluno; o novo são as linhas 16 a 41, de 17/12 14h55 a 14h59)
+```
+16. Guilherme [MVM],  — 14:55
+valeu demais irmão, vou testar hoje e te falo
+17. testar agora kkk
+18. essa conta sua é com vpn americano entao?
+19. pq eu tenho uma aqui, que eu criei de la vendo um video no yt
+20. semanas atras
+21. ta com 5b de tokens
+22. ai eu consigo abastecer ela de boa?
+23. Wendell Vieira — 14:56
+Isso, todas as minhas contas no muse eu uso proxy us
+24. Mas o proxy não é segredo ja q liberou no Brasil 
+25. Guilherme [MVM],  — 14:57
+vou testar aqui
+26. vc compra por onde os tokens?
+27. gg2?
+28. ou o site do gg soma?
+29. Wendell Vieira — 14:57
+Vou testar esse programa do gustavo tmb
+30. Vou te mandar o bot
+31. Guilherme [MVM],  — 14:57
+boa
+32. Wendell Vieira — 14:57
+Sai 0.03 de dólar por bilhão
+33. Guilherme [MVM],  — 14:58
+caralho kkkkk
+34. e vc usa uma conta só? com a proxy americana
+35. ou usa as tres que vc tem?
+36. Wendell Vieira — 14:58
+(o link de indicação de um bot do Telegram que vende tokens do Muse; não guardado aqui)
+37.  [MVM], 
+Wendell Vieira — 14:59
+Como assim?
+38. Praticamente todas minhas conta do muse eu criei com proxy Americana
+39. Pq eu usava antes de liberar aqui no Brasil
+40. Esse link acima se eu NAO me engano vc já Ganha 4bi de tokens
+41. So de entrar
+```
+- **Enviado (14h55 a 14h58), por conta do aluno:** sem a pergunta de se a conta do vídeo de 2:50 já tinha gerado outros na semana (a de ~15h10).
+- **O que fica (relato de 1 pessoa, regra 1.9):** **todas as contas do Muse dele foram criadas com proxy americana, porque ele usava o Muse antes de ser liberado no Brasil** ("o proxy não é segredo ja q liberou no Brasil"); **compra os tokens num bot do Telegram, a US$ 0,03 por bilhão**; vai testar o GS Focus Hub.
+- **Para a Nora:** se a hipótese do limite só nas contas do Brasil for certa, ela casa com isso (as dele, de proxy americana desde antes); o teste da conta do aluno de VPN americana (o N4 (4), em andamento) decide. **Sem resposta:** se a mesma conta passa do limite da semana com os tokens (o 2l).
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com o `--manter` do 2l):**
+```
+show, valeu irmão
+so uma ultima kkk
+essa conta do video de 2:50 ja tinha gerado outros videos na semana?
+te pergunto pq quero ver se o limite é por conta ou se o token resolve mesmo
+```
