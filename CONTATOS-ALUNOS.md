@@ -9386,3 +9386,42 @@ qual avatar vc usa, o 3 ou o 4?
 quantas contas de heygen vc tem e como vc cria elas?
 te pergunto pq to travado no muse e pensando em ir pro heygen tb
 ```
+
+
+## SUGERIDO (17/12/2026 ~15h59; Marcus; a volta do HeyGen refeita, no lugar da de ~15h5x; o aluno: "Se é um esquema, se é um macete, se é uma brecha, a gente vai usar… atualiza aí a pergunta do Marcos, comentando desse esquema aí de baixar o vídeo de graça. E aí já me sugere as perguntas aí pro BH e pro Iago também")
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com os `--manter` de cada pergunta: os alertas eram as minhas notas e as perguntas salvas, não respostas de hoje); o Marcus contou o esquema em 02/12 23h06 ("tem no forum o passo a passo"); a volta pergunta se ainda funciona, se precisa de plano e quantos vídeos por dia:**
+```
+fala mano, blz?
+e aquele teste do cta mandando pro fixado, trouxe mais clique?
+outra duvida kkk
+aquele esquema do heygen que vc me falou, de gerar a previa gratuita e baixar pelo inspecionar pagina, ainda ta funcionando?
+precisa ter plano pago pra fazer ou da na conta gratis?
+quantos videos por dia vc consegue fazer assim?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq o muse agr so deixa uns 12 takes por semana, ai to pensando em ir pro heygen
+```
+
+
+## SUGERIDO (17/12/2026 ~15h59; BH Scale; a volta do HeyGen refeita, no lugar da de ~15h5x; o aluno: "Se é um esquema, se é um macete, se é uma brecha, a gente vai usar… atualiza aí a pergunta do Marcos, comentando desse esquema aí de baixar o vídeo de graça. E aí já me sugere as perguntas aí pro BH e pro Iago também")
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com os `--manter` de cada pergunta: os alertas eram as minhas notas e as perguntas salvas, não respostas de hoje):**
+```
+fala irmão, blz?
+vi no chat que vc ta escalando com o avatar 3 do heygen
+qual plano vc assina? da pra fazer quantos videos por dia nele?
+vc paga os creditos ou usa aquele esquema de gerar a previa gratuita e baixar pelo inspecionar pagina?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq o muse agr so deixa uns 12 takes por semana e travou minha produção
+```
+
+
+## SUGERIDO (17/12/2026 ~15h59; Yago Huann; a volta do HeyGen refeita, no lugar da de ~15h5x; o aluno: "Se é um esquema, se é um macete, se é uma brecha, a gente vai usar… atualiza aí a pergunta do Marcos, comentando desse esquema aí de baixar o vídeo de graça. E aí já me sugere as perguntas aí pro BH e pro Iago também")
+- **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com os `--manter` de cada pergunta: os alertas eram as minhas notas e as perguntas salvas, não respostas de hoje):**
+```
+fala yago, blz? sou o guilherme do mvm
+vi no chat que vc foi pro heygen pro depois do b.o do muse
+quantos videos por dia vc ta conseguindo fazer nele?
+qual avatar vc usa, o 3 ou o 4?
+vc paga os creditos ou usa aquele esquema de gerar a previa gratuita e baixar pelo inspecionar pagina?
+quantas contas de heygen vc tem e como vc cria elas?
+te pergunto pq to travado no muse e pensando em ir pro heygen tb
+```
