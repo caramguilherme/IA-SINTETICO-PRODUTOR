@@ -8635,3 +8635,32 @@ pode crer mano, valeu
 e o teu hook visual hj tem quantos segundos? a avatar ja aparece nele ou é so a açao com o objeto?
 e os videos vc gera em qual ferramenta e qual plano? com esse limite novo do muse ta osso
 ```
+
+
+## RECEBIDO e SUGERIDO (17/12/2026 ~13h55; Thales Cruz, a continuação, colada pelo aluno com o print da DM, `MATERIAIS-PRINTS-DMS-17-12/dm-thales-cruz-17-12-1021-touro.png`; o novo são as linhas 8 a 15, de 16/12 17h18 a 17/12 10h21)
+```
+8. Guilherme [MVM],  — Ontem às 17:18
+bora irmão, uma hora estoura
+9. pra eu montar igual aqui
+10. a tesoura ficou muda, so a cena, ou a avatar ja falava por cima?
+11. Thales Cruz [MVM],  — Ontem às 20:03
+A tesoura ficou só com o som ASMR, depois entrava a avatar falando
+12. Thales Cruz [MVM],  — 10:21
+Fala irmão, bom dia
+13. e ai, como foi nos testes?
+14. Cara, testei um hook visual+falado, modelei aquele video que começa com a avatar falando com uma estátua de touro de costas, com os bagos lá ele kkkk tipo bem destacado, postei ontem, e ta com 8k de views e ta pegando bastante comentários e alguns cliques
+15. vale o teste kkkkk
+```
+- **O print (a imagem do vídeo dele):** a avatar dele (mulher negra de ~50 a 60 anos, tranças longas, suéter claro) sentada no sofá, segurando uma estátua de touro de bronze de costas para a câmera, com o saco do touro em destaque; na mesa, cartas de tarot e notas de dólar; ao fundo, quadros de família, a bandeira dos EUA e a árvore de Natal.
+- **Enviado (16/12 17h18):** a sugestão de ~17h20, em 3 linhas.
+- **O que fica (relato de 1 pessoa, regra 1.9; a conta dele é só no Face, 14/12):**
+  1. **O hook da tesoura (o de 100% aos 3 s) era mudo, só com o som ASMR, e depois entrava a avatar falando** (a do 2l, respondida).
+  2. **O teste novo: hook visual + falado** (a avatar fala desde o início, com a estátua do touro de costas na mão), modelado de um viral; postado em 16/12, **~8 mil views em ~1 dia, bastantes comentários e alguns cliques**.
+- **Para a Nora (a decisão é do aluno):** o vídeo 2 de 17/12 (a tesoura do m03) já segue o jeito do 1º (mudo, com o som, depois a fala); o do touro é outro formato (o objeto na mão desde o 1º segundo, falando), que bate com a 4d (o objeto do hook na mão da Nora). Na `FILA`, o T2.
+- **Os 11 assuntos (o 2j):** cabe o 4 (o dinheiro na copy do Face: o touro e as notas na mesa).
+- **Sugerido (passou no `conferir_volta.py`, com o `--manter`: o alerta era a minha nota dos assuntos; saiu o "foi no face?", óbvio: a conta dele é só no Face desde 14/12; a 2ª linha, o aluno confere: se o vídeo da tesoura já foi ao ar, troca pelo resultado):**
+```
+caraca, 8k com clique, ta voando
+aqui ainda nao postei o da tesoura, vai hoje, ai te falo
+e a copy desse do touro fala de dinheiro direto ou fica so na cena?
+```
