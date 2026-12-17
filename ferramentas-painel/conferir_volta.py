@@ -123,7 +123,7 @@ def main():
                     print(f'   · {l}')
         else:
             print(f'\nok "{q}"')
-    # Os 10 assuntos do processo (16/12/2026; o aluno: "verificar nos 10 assuntos, o que falta saber desse aluno em
+    # Os 11 assuntos do processo (16/12/2026; o 11º, ferramentas e plano, em 17/12: "essa duvida de ferramenta, plano que a pessoa usa, videos por dia… entra como mais um assunto… ai vc coloca a trava tb"; o aluno: "verificar nos 10 assuntos, o que falta saber desse aluno em
     # especifico ainda"): o que a conversa salva com a pessoa já toca de cada um. É uma pista por palavras, não a resposta:
     # a decisão de perguntar sai da leitura da conversa inteira e do "O QUE FALTA, POR ASSUNTO" do quadro vivo.
     ASSUNTOS = [
@@ -137,9 +137,10 @@ def main():
         ('8. o story', r'story|stories|adesivo'),
         ('9. a legenda e as hashtags', r'legenda|hashtag|#'),
         ('10. as datas na copy', r'data|december|dezembro'),
+        ('11. ferramentas e plano (o que gera os vídeos, o plano e quanto paga, quantas contas, vídeos por dia)', r'muse|flow|heygen|focus hub|gs focus|ferramenta|plano|assin|credito|token|limite|quantas contas|videos por dia|por dia em cada'),
     ]
     falas = [l for l in linhas if not l.startswith('- **') and not l.startswith('|')]
-    print('\nos 10 assuntos na conversa salva (pista por palavras; ler a conversa e o "O QUE FALTA" do quadro):')
+    print('\nos 11 assuntos na conversa salva (pista por palavras; ler a conversa e o "O QUE FALTA" do quadro):')
     for nome_a, pad in ASSUNTOS:
         n_hits = sum(1 for l in falas if re.search(pad, norm(l)))
         print(f'   {"já tocou" if n_hits else "nada ainda"} ({n_hits:2d}) · {nome_a}')
