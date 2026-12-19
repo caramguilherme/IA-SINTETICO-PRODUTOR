@@ -4,7 +4,7 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra,
 
 ## 0-AGORA-1912 (a conta nova, tiklojinhadogui, 19/12/2026 ~15h15)
 - **Feito:** a branch em dia (nada novo desde o 0-AGORA-1712b); **o Hub publicado de novo**: https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F (slug `18073f19-e7cc-4e5d-b7a7-de416cb4221e`), o banco declarado (`db` com leitura `view` e gravação `admin`; `assets`), os 49 documentos do `backup-2026-12-17/` gravados e a imagem do aluno subida de novo (o asset `9d484653d69abd73c7fad11b05b0f800`; o `rotina/modelo` com o id novo em `ferramentas-painel/hub/conta-nova-1912/`). O link trocado na seção 1 do `CLAUDE.md` e no `agentes/LEIA.md`.
-- **O ambiente:** o Drive (drive.usercontent.google.com) e o huggingface.co deram 403 na rede desta conta; pedido ao aluno pelo cartão do ambiente.
+- **O ambiente:** esta sessão abriu no ambiente "Default" (sem os hosts do projeto): o Drive e o huggingface.co dão 403. O ambiente certo, "ia-sintetico-produtor", existe nesta conta (com o Drive, o HF, o Loom, o Muse e o setup), mas a troca daqui foi recusada (a lista de hosts é longa demais para o cartão). **Na próxima conversa, abrir já no "ia-sintetico-produtor".**
 - **Os agentes:** não criados (só quando o aluno pedir).
 
 ## 0-AGORA-1712b (a troca de verdade, 17/12/2026 ~16h27; o aluno, com o prompt da conta velha: "Vou trocar de conta agora")
