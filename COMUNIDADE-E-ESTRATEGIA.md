@@ -1779,6 +1779,12 @@ Relatos (regra 1.9: cada um é 1 pessoa; vale o que se repete em muitos). As fon
 
 
 
+## 19/12/2026 ~18h25 - A LegacyTalk #12 (18/12, o Luigi, de Bali) e o PDF "Banho de água fria" (`MATERIAIS-LEGACYTALK-18-12/LEIA.md`; a transcrição em `TRANSCRICOES/2026-12-18-legacytalk-12-bali.md`)
+- **O que foi:** sem convidado e sem parte técnica; os números de 1.386 alunos (junho contra novembro e dezembro): 7 h ou mais por dia, 62% vendem (menos de 2 h, 17%); 8 ou mais vídeos por dia, 52% (até 2, 14%; 3 a 7, 35%). A enquete (247 votos): 15% não postaram, 47% postam e não venderam, 29% venderam e pararam, 10% vendem toda semana. O faturamento da Appyon "estagnado um pouquinho".
+- **As vendas por rede:** o Face caiu de 60% (há 45 dias) para ~24 a 34%; o Insta está em ~60%; o YouTube Shorts foi de 1% para 10 a 15%. O conselho: pivotar para o Insta e o Shorts; nunca só uma conta.
+- **O PDF:** "Copiar não é modelar… Quem mais cresceu pegou a estrutura e colocou ângulo e copy próprios"; o plano de 7 dias por letra (A a D), a planilha de 7 dias e o dia hora a hora. A próxima call: 24/12, ~meio-dia.
+- **Para a Nora (esperam o aluno):** as ideias L1 a L5 da `FILA` (voltar a modelar; de 3 a 7 vídeos por dia, que esbarra no limite do Muse; o Shorts; a planilha no Hub; mais contas).
+
 ## O QUADRO VIVO DO QUE OS ALUNOS FAZEM (começado em 16/12/2026 ~13h10; o aluno: "vc nao ta atualizando aquele documento sobre as infos que a gente ta tirando dos alunos?")
 **Erro meu:** de 13/12 ~02h19 (a conclusão das DMs) a 16/12, as conversas foram salvas só no `CONTATOS-ALUNOS.md`, sem passar para cá. Daqui em diante, **toda conversa com algo novo atualiza a linha do assunto neste quadro no mesmo turno** (o item 7 da seção 0 do `CLAUDE.md`). Relatos de 1 pessoa (a 1.9): vale o que se repete. A conclusão de 13/12 (logo acima) segue valendo; aqui entra o que veio de 13 a 16/12. As fontes: as entradas desses dias no `CONTATOS`.
 
