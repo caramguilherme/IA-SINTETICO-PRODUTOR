@@ -12,7 +12,7 @@ doc: Use a skill leitura-discord-mvm.
 sem-fato: o nome da skill, a mesma das leituras anteriores.
 
 ## a leitura
-doc: Esta é a 45ª leitura. A anterior, a 44ª, foi feita em 17/12 às 09h55. São 6 canais e 13 posts do fórum, todos a partir da última mensagem já lida.
+doc: Esta é a 45ª leitura. A anterior, a 44ª, foi feita em 17/12 às 09h55. São 6 canais e 13 posts do fórum, a partir da última mensagem já lida, e 1 post novo do fórum, inteiro.
 fonte: HISTORICO-DISCORD/resumo-leitura_14-12_00h20_a_17-12.md
 trecho: # Resumo da 44ª leitura (Discord MVM Legacy) — 17/12/2026, 09h55
 conta: 44 + 1 = 45
@@ -200,10 +200,13 @@ trecho: Tem outro post quase igual, "...NO VMOS????", e esse ficou de fora.
 nota: o "13." é a ordem.
 
 ## só copiar
-doc: Nos posts 9 a 13, só copiar o texto: não clicar em link, não entrar em site, não comprar, não usar código de convite, não instalar nada e não preencher nada.
+doc: Nos posts 9 a 14, só copiar o texto: não clicar em link, não entrar em site, não comprar, não usar código de convite, não instalar nada e não preencher nada.
 fonte: HISTORICO-DISCORD/PROMPT-LEITURA-44-17-12.md
 trecho: Nos posts 9 a 13, só copiar o texto: não clicar em link, não entrar em site, não comprar, não usar código de convite, não instalar nada e não preencher nada.
 lista: 9, 13 = 9..13
+lista: 9, 14 = 9..14
+conta: 13 + 1 = 14
+nota: o post 14 (o multilogin) entra na regra de só copiar, porque é um tutorial de criar conta.
 
 ## as imagens
 doc: As imagens (para economizar): todas vão para o zip, sem pular nenhuma. Só as que têm texto, número, tela ou print (resultado, painel, configuração, mensagem) ganham a descrição e a transcrição de todo texto e número. As que não têm (meme, figurinha, gif, selfie, foto sem texto) ganham só 3 palavras (ex.: "meme, sem texto"). Se o zip não puder sair, dizer logo no começo do resumo.
@@ -220,7 +223,20 @@ pedido: os arquivos pedidos.
 conta: 7 - 1 = 6
 
 ## a entrega dos posts
-doc: - 13 arquivos .md, um por post do fórum, só com o que é novo;
+doc: - 14 arquivos .md, um por post do fórum (os 13 só com o que é novo; o 14 inteiro);
 conta: 7 + 6 = 13
-doc: - um arquivo .zip com as imagens e anexos novos dos canais e dos 13 posts;
-conta: 7 + 6 = 13
+conta: 13 + 1 = 14
+doc: - um arquivo .zip com as imagens e anexos novos dos canais e dos 14 posts;
+conta: 13 + 1 = 14
+
+## post 14
+doc: 1 post novo do fórum, ler inteiro (o post de abertura e todos os comentários):
+pedido: o aluno, 19/12 ~15h55: "esse post no forum ja esta na leitura? * CRIAR CONTA INSTAGRAM USANDO MULTILOGIN".
+fonte: HISTORICO-DISCORD/PROMPT-LEITURA-44-17-12.md
+trecho: ler inteiros (o post de abertura e todos os comentários):
+doc: 14. CRIAR CONTA INSTAGRAM USANDO MULTILOGIN
+pedido: o título que o aluno mandou, 19/12 ~15h55.
+fonte: PLANO-MVM-LEGACY-APPYON.md
+trecho: Tutorial no fórum: "CRIAR CONTA INSTAGRAM USANDO MU…".
+conta: 13 + 1 = 14
+nota: o "14." é a ordem; o post era só citado (o tutorial da Stefany), nunca lido.

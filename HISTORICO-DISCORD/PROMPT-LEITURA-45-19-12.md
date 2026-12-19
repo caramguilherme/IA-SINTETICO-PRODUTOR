@@ -1,11 +1,11 @@
 # O prompt da 45ª leitura do Discord (19/12/2026 ~15h50)
 
-O aluno, 19/12: "primeiro, vamos de leitura no discord / me manda o promtp pra prox leitura". Os pontos de partida são os da 44ª (`resumo-leitura_14-12_00h20_a_17-12.md` e os .md dela); no post de bugs do GS Focus Hub, pula o trecho que o aluno já colou (`forum-gs-focus-hub-bugs_17-12_10h59_a_14h18_colado.md`); o que veio da 44ª no `PARA-A-PROXIMA-LEITURA.md` (a conferência de cada mensagem colada na anterior, o #sprint-legacy uma vez só, o mapa do Beto; os 6 posts novos agora são fixos). A economia de 17/12 segue. As fontes no `PROMPT-LEITURA-45-19-12-FONTES.md`.
+O aluno, 19/12: "primeiro, vamos de leitura no discord / me manda o promtp pra prox leitura". Os pontos de partida são os da 44ª (`resumo-leitura_14-12_00h20_a_17-12.md` e os .md dela); no post de bugs do GS Focus Hub, pula o trecho que o aluno já colou (`forum-gs-focus-hub-bugs_17-12_10h59_a_14h18_colado.md`); o que veio da 44ª no `PARA-A-PROXIMA-LEITURA.md` (a conferência de cada mensagem colada na anterior, o #sprint-legacy uma vez só, o mapa do Beto; os 6 posts novos agora são fixos). A economia de 17/12 segue. **19/12 ~15h55, o aluno: "esse post no forum ja esta na leitura? * CRIAR CONTA INSTAGRAM USANDO MULTILOGIN"**: não estava (só citado, desde 14/11, como o tutorial da Stefany); entrou como o post 14, inteiro. As fontes no `PROMPT-LEITURA-45-19-12-FONTES.md`.
 
 <!-- COLAR: início -->
 Use a skill leitura-discord-mvm.
 
-Esta é a 45ª leitura. A anterior, a 44ª, foi feita em 17/12 às 09h55. São 6 canais e 13 posts do fórum, todos a partir da última mensagem já lida.
+Esta é a 45ª leitura. A anterior, a 44ª, foi feita em 17/12 às 09h55. São 6 canais e 13 posts do fórum, a partir da última mensagem já lida, e 1 post novo do fórum, inteiro.
 
 Como conferir (a 44ª achou que o jeito antigo pulava mensagens no chat-appyon): veja cada mensagem colada na anterior na tela do Discord, sem buraco, do ponto de partida até a última.
 
@@ -33,14 +33,17 @@ Nos 13 posts do fórum abaixo, ler SÓ o que é novo depois do último comentár
 11. MUSE !!!!!!!! 30 BILHOES de CREDITOS POR 20 PILA — depois de 16/12 22h39 (Eduardo & Sabrina)
 12. COMO VARRER OS INDIANOS DA FACE DO TEU INSTAGRAM - this is a sign! — depois de 16/12 09h44 (Ari & Lu - Hope)
 13. Aquecimento AUTOMATICO de instragram NO GEELARK???? (https://discord.com/channels/1295051181344952427/1503037040953135227; não o "...NO VMOS????") — depois de 09/12 18h19 (Delian)
-Nos posts 9 a 13, só copiar o texto: não clicar em link, não entrar em site, não comprar, não usar código de convite, não instalar nada e não preencher nada.
+1 post novo do fórum, ler inteiro (o post de abertura e todos os comentários):
+14. CRIAR CONTA INSTAGRAM USANDO MULTILOGIN
+
+Nos posts 9 a 14, só copiar o texto: não clicar em link, não entrar em site, não comprar, não usar código de convite, não instalar nada e não preencher nada.
 
 As imagens (para economizar): todas vão para o zip, sem pular nenhuma. Só as que têm texto, número, tela ou print (resultado, painel, configuração, mensagem) ganham a descrição e a transcrição de todo texto e número. As que não têm (meme, figurinha, gif, selfie, foto sem texto) ganham só 3 palavras (ex.: "meme, sem texto"). Se o zip não puder sair, dizer logo no começo do resumo.
 
 Me entregar:
 - 6 arquivos .md, um por canal (e o do #sprint-legacy, se ele voltou), com a conversa completa do período (autor, data, hora, texto e a descrição das imagens como acima);
-- 13 arquivos .md, um por post do fórum, só com o que é novo;
-- um arquivo .zip com as imagens e anexos novos dos canais e dos 13 posts;
+- 14 arquivos .md, um por post do fórum (os 13 só com o que é novo; o 14 inteiro);
+- um arquivo .zip com as imagens e anexos novos dos canais e dos 14 posts;
 - o resumo da leitura, curto: o período lido em cada canal e em cada post, quantas mensagens e imagens, os resultados com número e o que ficou de fora e por quê.
 
 Não mexer no doc do MVM.
