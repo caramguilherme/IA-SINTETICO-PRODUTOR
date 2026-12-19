@@ -5,7 +5,7 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 ---
 
 ## Na troca de conta (17/12/2026 ~16h27)
-- **[FEITO em 19/12 ~15h15] O Hub na conta nova:** https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F. Falta você: o que foi ao ar de 17 a 19/12 (o vídeo 1, a chave, e o vídeo 2, a tesoura) e os números de 24 h no Hub.
+- **[FEITO em 19/12 ~15h15] O Hub na conta nova:** https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F. **19/12 ~15h25, o aluno: "Nenhum foi ao ar"** (nem a chave nem a tesoura, de 17 a 19/12); o último no ar segue o nora100 (15/12). As datas dos 2 roteiros vencem e trocam pelas do dia do post. Falta você: os números de 24 h do nora100 e do nora99 no Hub.
 - **As voltas do HeyGen** para mandar (o fim do `CONTATOS-ALUNOS.md`): Marcus, BH Scale, Yago Huann, Adão Gomes, gustavintrem e Ane & Clécia; e ao Wendell, o resultado do teste. Quando responderem, me manda que eu faço a conta de quanto sai.
 
 ## Agora (17/12/2026 ~15h33, na troca de conta)
