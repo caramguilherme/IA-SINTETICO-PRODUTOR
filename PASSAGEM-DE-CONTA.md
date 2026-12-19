@@ -2,6 +2,11 @@
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
+## 0-AGORA-1912 (a conta nova, tiklojinhadogui, 19/12/2026 ~15h15)
+- **Feito:** a branch em dia (nada novo desde o 0-AGORA-1712b); **o Hub publicado de novo**: https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F (slug `18073f19-e7cc-4e5d-b7a7-de416cb4221e`), o banco declarado (`db` com leitura `view` e gravação `admin`; `assets`), os 49 documentos do `backup-2026-12-17/` gravados e a imagem do aluno subida de novo (o asset `9d484653d69abd73c7fad11b05b0f800`; o `rotina/modelo` com o id novo em `ferramentas-painel/hub/conta-nova-1912/`). O link trocado na seção 1 do `CLAUDE.md` e no `agentes/LEIA.md`.
+- **O ambiente:** o Drive (drive.usercontent.google.com) e o huggingface.co deram 403 na rede desta conta; pedido ao aluno pelo cartão do ambiente.
+- **Os agentes:** não criados (só quando o aluno pedir).
+
 ## 0-AGORA-1712b (a troca de verdade, 17/12/2026 ~16h27; o aluno, com o prompt da conta velha: "Vou trocar de conta agora")
 **Feito na contatocaram antes de sair:**
 - **O banco do Hub copiado de novo** em `ferramentas-painel/hub/backup-2026-12-17/` (49 documentos e a imagem do aluno): igual, arquivo por arquivo, à cópia das ~15h40 (o Hub não mudou desde então). Na conta nova, o passo a passo é o do 0-AGORA-1712, logo abaixo (o 3 e o 4).

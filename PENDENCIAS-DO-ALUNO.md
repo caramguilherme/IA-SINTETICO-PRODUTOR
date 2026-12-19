@@ -5,7 +5,7 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 ---
 
 ## Na troca de conta (17/12/2026 ~16h27)
-- **Na conta nova:** a 1ª mensagem é o prompt "Na conta nova" do `PASSAGEM-DE-CONTA.md`; eu publico o Hub de novo e te mando o link.
+- **[FEITO em 19/12 ~15h15] O Hub na conta nova:** https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F. Falta você: o que foi ao ar de 17 a 19/12 (o vídeo 1, a chave, e o vídeo 2, a tesoura) e os números de 24 h no Hub.
 - **As voltas do HeyGen** para mandar (o fim do `CONTATOS-ALUNOS.md`): Marcus, BH Scale, Yago Huann, Adão Gomes, gustavintrem e Ane & Clécia; e ao Wendell, o resultado do teste. Quando responderem, me manda que eu faço a conta de quanto sai.
 
 ## Agora (17/12/2026 ~15h33, na troca de conta)
