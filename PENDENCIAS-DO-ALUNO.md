@@ -4,6 +4,10 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 
 ---
 
+## Da 45ª leitura (19/12/2026 ~19h30)
+- **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12 20h17: os saques vão sair cada vez mais por ela e menos pela Stripe; "é importante cadastrem pra continuarem sacando suas comissões normalmente").
+- **Os links dos funis:** mesmo os links novos seguem caindo no A/B (relatos de 17/12); quando criar o do numerologia, me manda para o `FATOS`.
+
 ## Na troca de conta (17/12/2026 ~16h27)
 - **[FEITO em 19/12 ~15h15] O Hub na conta nova:** https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F. **19/12 ~15h25, o aluno: "Nenhum foi ao ar"** (nem a chave nem a tesoura, de 17 a 19/12); o último no ar segue o nora100 (15/12). À pergunta de qual gerar primeiro, o aluno: "nenhum" (19/12 ~15h30): os 2 roteiros ficam parados. Falta você: os números de 24 h do nora100 e do nora99 no Hub.
 - **As voltas do HeyGen** para mandar (o fim do `CONTATOS-ALUNOS.md`): Marcus, BH Scale, Yago Huann, Adão Gomes, gustavintrem e Ane & Clécia; e ao Wendell, o resultado do teste. Quando responderem, me manda que eu faço a conta de quanto sai.

@@ -1,0 +1,168 @@
+William, encontrei uma informação muito importante: **realmente está acontecendo uma onda de banimentos de contas do Claude, e a própria equipe da Anthropic reconheceu que usuários legítimos estão sendo banidos por engano.**
+
+Não é um problema isolado seu.
+
+## **1. A Anthropic reconheceu o problema em 16 de dezembro de 2026**
+
+[Lydia Hallie](https://images.openai.com/static-rsc-4/1nmdPrjdFWh2lcuwJS0tsh3LKn8qOfJosmgBLNv4thOmyUxqQpw-AWTDaHP8RSZXhAq73JRFkmXYaSJC4j-NRNecAs0rvV8Rl5H7-uPE5FUQLnyajqq6n5TYGPZyiUp08VldjSC1a21ssKEpdy10vLD66pKpekpe7Aqa1loOIas?purpose=inline)
+
+**Lydia Hallie**
+
+Integrante da equipe técnica do Claude Code na Anthropic.
+
+Manifestou-se publicamente no X em 16/12/2026, anteontem.
+
+Ela reconheceu que contas legítimas foram atingidas durante as recentes suspensões e explicou que o aumento dos banimentos está relacionado à intensificação das medidas de combate ao abuso da plataforma.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.tokenpost.com\&sz=32)
+
+tokenpost.com+1
+
+
+
+Ou seja, **existem falsos positivos reconhecidos publicamente por uma integrante da própria Anthropic.**
+
+[Veja a publicação original de Lydia Hallie no X](https://x.com/lydiahallie/status/2133283399297298466?utm_source=chatgpt.com).
+
+## **2. Por que a Anthropic está banindo tantas contas?**
+
+Segundo o pronunciamento de Lydia, a Anthropic intensificou a fiscalização para combater:
+
+- **Fazendas de contas:** criação de numerosas contas para revender acesso ao Claude.
+- **Destilação de modelos:** utilização em larga escala das respostas do Claude para treinar outras IAs.
+- **Ataques cibernéticos:** utilização maliciosa dos seus modelos.
+- **Acessos de países não autorizados.**
+- **Criação de novas contas para contornar banimentos anteriores.**
+
+O problema é que usuários legítimos também estão sendo atingidos por essas medidas.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sotwe.com\&sz=32)
+
+Sotwe+1
+
+
+
+## **3. Encontrei outros usuários na mesma situação que você**
+
+Pesquisei relatos recentes no GitHub oficial do Claude Code, no Reddit e em notícias internacionais.
+
+| Data       | Relato                                                                                            |
+| ---------- | ------------------------------------------------------------------------------------------------- |
+| 07/12/2026 | Assinante Max banido menos de 24 horas após o pagamento.                                          |
+| 10/12/2026 | Usuário relata que vários amigos foram banidos no intervalo de uma hora.                          |
+| 14/12/2026 | Usuário relata três contas pagas banidas em uma única semana.                                     |
+| 15/12/2026 | Assinante Ultra banido durante testes que descreveu como rotineiros.                              |
+| 17/12/2026 | Desenvolvedor relata banimento sem entender o motivo e dificuldades na verificação de identidade. |
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub+2
+
+O caso de 14 de dezembro é particularmente parecido com o seu. O usuário tinha duas assinaturas Max e uma Pro. Segundo ele, todas foram banidas sem aviso prévio.
+
+[Veja os relatos dos usuários no GitHub oficial do Claude Code](https://github.com/anthropics/claude-code/issues/5088?timeline_page=2\&utm_source=chatgpt.com).
+
+## **4. Será que é por causa do Claude Code?**
+
+Lembro que você me informou anteriormente que utilizava:
+
+- Plano Claude Max de US$ 100 mensais.
+- Claude Code instalado pelo PowerShell oficial.
+- Auto Mode.
+- Dois terminais simultaneamente, inclusive durante a madrugada.
+- Produção de prompts de imagens e vídeos para seu projeto de novelas brasileiras.
+- Nenhum plugin ou MCP de terceiros.
+
+Analisei esses pontos:
+
+| Possível motivo                           | Resultado da investigação                                                            |
+| ----------------------------------------- | ------------------------------------------------------------------------------------ |
+| Usar o Claude Code                        | Ferramenta oficial da Anthropic.                                                     |
+| Usar o Auto Mode                          | Funcionalidade oficialmente disponibilizada.                                         |
+| Utilizar sessões simultâneas              | Funcionalidade prevista na documentação.                                             |
+| Morar no Brasil                           | O Brasil é oficialmente autorizado.                                                  |
+| Atingir os limites do Max                 | Não encontrei evidência de que atingir a franquia normal seja motivo para banimento. |
+| Utilizar uma segunda conta após suspensão | Pode ser interpretado como tentativa de contornar o primeiro banimento.              |
+| Falso positivo do sistema                 | Possibilidade reconhecida pela própria equipe do Claude.                             |
+
+[image](https://www.google.com/s2/favicons?domain=https://code.claude.com\&sz=32)
+
+Claude Code Docs+3
+
+Não encontrei nenhuma confirmação de que manter dois terminais do Claude Code trabalhando durante a madrugada, por si só, seja motivo de suspensão.
+
+Também não encontrei evidências de que essa onda seja causada especificamente pelo Auto Mode.
+
+## **5. Algumas contas estão sendo recuperadas!**
+
+Encontrei um relato publicado **ontem, 17 de dezembro de 2026**, no GitHub oficial do Claude Code.
+
+Um usuário chamado VasiliyDev publicou uma resposta que afirma ter recebido da equipe de segurança da Anthropic, informando que, após analisar o recurso, sua conta havia sido reativada.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+[Veja o relato de recuperação da conta](https://github.com/anthropics/claude-code/issues/110379?utm_source=chatgpt.com).
+
+Isso demonstra que existem relatos recentes de reversão de banimentos, embora não exista garantia de recuperação para todos os usuários.
+
+## **6. É uma instabilidade geral do Claude?**
+
+**Status oficial dos serviços**
+
+Operacional
+
+Claude.ai
+
+Claude Code
+
+Claude API
+
+Claude Console
+
+Última informação consultada: 17/12/2026.[Monitoramento oficial da Anthropic](https://status.claude.com/?utm_source=chatgpt.com)
+
+A página oficial de status não registrou incidentes entre 12 e 17 de dezembro. Tudo indica que estamos diante de medidas de fiscalização de contas, e não simplesmente de uma instabilidade nos servidores.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://status.claude.com\&sz=32)
+
+status.claude.com
+
+
+
+## **7. Minha recomendação para o seu caso**
+
+Eu evitaria pagar por uma terceira conta neste momento, pois ela também poderá ser suspensa em razão das anteriores.
+
+Em vez disso, utilizaria o pronunciamento de Lydia Hallie como argumento para solicitar uma revisão manual do seu caso.
+
+**Formulário oficial de recurso:** [claude.ai/restricted](https://claude.ai/restricted?utm_source=chatgpt.com)
+
+**Mensagem em inglês para enviar:**
+
+Hello Anthropic Safeguards Team,
+
+My accounts were recently suspended, and I believe I may have been affected by a false positive during the recent increase in account enforcement.
+
+I saw Lydia Hallie's public statement on December 16, 2026, acknowledging that some legitimate accounts were mistakenly caught in the recent bans.
+
+I use Claude for legitimate professional work, primarily for creating audiovisual content, developing creative projects, and working with Claude Code.
+
+I respectfully request a manual review of my account suspensions and clarification regarding the specific activity that triggered these decisions.
+
+I rely on Claude for my daily work and would sincerely appreciate your assistance in resolving this situation.
+
+Thank you.
+
+## **Minha conclusão**
+
+**Existem evidências concretas de uma intensificação dos banimentos do Claude em dezembro de 2026, inclusive com suspensões indevidas reconhecidas publicamente.**
+
+É plausível que sua primeira conta tenha sido atingida por um falso positivo e que a segunda tenha sido posteriormente associada à suspensão anterior.
+
+Entretanto, essa é uma hipótese sobre seu caso particular. Não temos acesso aos registros internos da Anthropic para confirmar o motivo exato, e a empresa ainda não divulgou quantas contas legítimas foram afetadas. A publicação original no X também não abriu diretamente pela ferramenta de pesquisa, mas consegui cruzar seu conteúdo com reproduções e reportagens recentes.
+
+**O fato mais importante é que você não está sozinho nessa situação.**
