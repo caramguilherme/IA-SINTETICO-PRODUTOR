@@ -82,5 +82,5 @@ O que ele tira disso:
 - **Um ponto da skill contra a nossa regra:** ela manda trocar a pessoa, a roupa, o cenário e o objeto do vídeo de referência ("é para modelar a estrutura, não para copiar o vídeo"). A Nora hoje faz a cópia 100% (a 3.1b, decisão do aluno). No hook, eu sigo a 3.1b e aviso.
 - **A copy numerologia + manifestação, e as horas repetidas:** batem com o F1 e o F2 da `FILA` (14/12) e com o que a Nora já faz (o 11:11, o 222, o 444). Na `FILA`, o N1.
 - **Os pés e as ideias de hook:** vão para a `FILA` (o N2), para a escolha dos próximos hooks.
-- **As contas do Muse por proxy ou 4G:** é decisão do aluno. O aviso de sempre: cada conta do Muse é uma conta da Meta; o aluno tem a Nora e a Página dele no mesmo ecossistema (o `FATOS`, a linha do GS Focus Hub).
+- **As contas do Muse por proxy ou 4G:** é decisão do aluno. **(19/12 ~19h05) O Gustavo diz que a proxy pode ser a mesma de uma conta de Facebook ou Instagram em uso (1:27:17 a 1:27:30); o aluno segue isso; o aviso abaixo não se repete (o `FATOS`).** O aviso de sempre: cada conta do Muse é uma conta da Meta; o aluno tem a Nora e a Página dele no mesmo ecossistema (o `FATOS`, a linha do GS Focus Hub).
 - **Não serve:** a parte do funil que abriu errado; as piadas; o pedido dele de focar na call.
