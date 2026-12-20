@@ -9566,4 +9566,16 @@ quantas contas vc usa e como vc ta criando elas? aqui criei 3 no muse e na 4ª t
   - **18/10/2026 19h47:** "Basicamente foram uns 60 vídeos em cada conta até destravar. Não teve segredo, o foco foi postar!" (19h46: "Obrigado a todos, vocês são demais!").
   - **21/10/2026 18h00:** "Registro das 100 vendas! Que venham muito mais!…". O print, de 14/10 a 20/10: comissão US$ 1.381,41 (US$ 13,41 por venda front), 20.107 cliques, 16.905 views, 795 checkouts, 103 vendas (0,51% de clique para venda; 3,95% de clique para checkout; 13,0% de checkout para venda).
   - O resto (26/05 a 13/11): parabéns a outros alunos (Diego, Kaike, Felps 2 vezes, Baran…); nenhum outro resultado dele.
-- **A volta:** nenhuma, pelo item 2 ("Sem resposta = não mandar outra DM… interagir em público"). Os 11 assuntos e o 2n: nada com ele em DM; do público, o 2 (a conta presa: ~60 vídeos em cada conta até destravar, mais de uma conta) e um pouco do 11 (o volume).
+- **A volta (20/12, decisão do aluno: "Mandar retomada", contra o item 2, só neste caso):** uma retomada, depois de 2 meses sem resposta. Antes, a recomendação era nenhuma, pelo item 2 ("Sem resposta = não mandar outra DM… interagir em público"). Os 11 assuntos e o 2n: nada com ele em DM; do público, o 2 (a conta presa: ~60 vídeos em cada conta até destravar, mais de uma conta) e um pouco do 11 (o volume).
+
+## SUGERIDO (20/12/2026; Lucen (udluc); a retomada, decisão do aluno contra o item 2; passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`)
+- **Os 11 assuntos (o 2j), o 2b e o 2n:** a pergunta é do processo dele (um top): quantas contas, a ferramenta e como cria as contas do Muse, com o porquê do caso do aluno (3 contas, travou na 4ª). Sem repetir o pedido de 22/10 de olhar um vídeo (o 2h).
+```
+fala lucen, tudo certo mano?
+vi teu post das 100 vendas, brabo demais
+to no manifestation agora, ja saiu a primeira venda e to tentando subir o volume
+hoje vc roda quantas contas?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+se for no muse, como vc ta criando as contas de la? aqui criei 3 e na 4ª travou
+```
