@@ -9607,3 +9607,19 @@ outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc roda e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
+
+## RECEBIDO (20/12/2026; Thiago (thiagomachado7196), a DM de 29 e 30/10/2026 inteira, colada pelo aluno com o print do perfil; o original em `MATERIAIS-DMS-COLADAS/2026-12-20-thiago-thiagomachado7196.txt`)
+- **Quem é:** no Discord aparece só "Thiago" (às vezes "Thiago [MVM]"); o usuário thiagomachado7196 vem do print. **Não confundir** com o Thiago Correa, o Thiago S e o Thiaguin. As leituras guardam só o nome de exibição: as mensagens "Thiago" certas dele são a 1ª venda (#vitórias, 29/10 07h53, agradecendo ao Herick, ao Kaike e ao Gustavo) e o fechamento (#vitórias, 01/12 20h02: R$ 2.189,23 de 29/10 a 30/11, 30 vendas, 7.121 cliques, 355 checkouts, "apenas dois perfis… falta de tempo para produzir os vídeos"; em dezembro, a meta de "mais contas para rodar"). **Incertas** (outro "Thiago" pode ter o mesmo nome): a apresentação de 14/11 ("38 anos… Pereira Barreto/SP… marketplace"), o sprint de 30/11 (o Tarot Manifest) e as outras.
+- **A DM:** 29/10 13h34, o que destravou: a copy mais completa ("não só prometendo") e o hook chamativo; depois das 17h; um vídeo do meio-dia de 28/10 de 1 mil (18h) a 12 mil (23h) e 100 mil no dia seguinte; constância, 2 a 3 vídeos por dia. **O aluno, 30/10 01h30:** pediu o link do vídeo de 100 mil, o funil e a duração; **sem resposta**. Depois, em 02/12, o parabéns no #vitórias com "os 2 são insta ou face?" (a 39ª leitura), também sem resposta.
+
+## SUGERIDO (20/12/2026; Thiago (thiagomachado7196); a retomada, 18 dias depois do parabéns de 02/12 sem resposta (o item 2); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 02/12/2026)
+- **Sem post velho (o 2q):** o fechamento de 01/12 tem 19 dias; a volta não o cita. **Sem pedido de link (o 2h):** o link do vídeo de 100 mil, pedido em 30/10, não volta.
+- **As perguntas sem resposta (o 2l):** o funil (30/10) e o Insta ou Face (02/12), juntas. **O 11 e o 2n**, com o caso do aluno.
+```
+fala thiago, tudo certo mano?
+voltando aqui, segui tua dica da copy mais completa e ja saiu a primeira venda por aqui
+hoje vc ta rodando mais no insta ou no face? e qual funil?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hoje e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```

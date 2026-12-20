@@ -55,10 +55,23 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', norm(s)).strip('-')
 
 
+def casa(n, texto, titulo=False):
+    """O nome bate? Nome de 2 ou mais palavras: pedaço do texto. Nome de 1 palavra (20/12, o Thiago: "thiago" pegava
+    o Thiago Correa, o Thiago S e o Thiaguin): no autor, só o nome inteiro, sem as etiquetas ([MVM], a patente, o emoji);
+    no título do CONTATOS e na marcação (@), só seguido de fim, pontuação, parêntese ou etiqueta, nunca de outra palavra."""
+    if ' ' in n.strip():
+        return n in texto
+    if titulo:
+        return re.search(r'(?<![a-z0-9])' + re.escape(n) + r'(?![a-z0-9])(?! [a-z0-9])', texto) is not None
+    base = re.sub(r'\[[^\]]*\]|\([^)]*\)', ' ', texto)
+    base = re.sub(r'[^a-z0-9 ]', ' ', base).split()
+    return base == [n]
+
+
 def secoes(nomes):
     txt = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
     partes = re.split(r'(?m)^(?=## )', txt)
-    return [p for p in partes if p.startswith('## ') and any(n in norm(p.split('\n', 1)[0]) for n in nomes)]
+    return [p for p in partes if p.startswith('## ') and any(casa(n, norm(p.split('\n', 1)[0]), titulo=True) for n in nomes)]
 
 
 def impressao(nomes):
@@ -120,13 +133,13 @@ def main():
                 continue
             autor = norm(m.group(2))
             corpo = m.group(3).strip()
-            if any(n in autor for n in nomes):
+            if any(casa(n, autor) for n in nomes):
                 chave = (dia, m.group(1), corpo[:60])
                 if chave in vistas:
                     continue
                 vistas.add(chave)
                 msgs.append((nome_arq, dia, m.group(1), m.group(2).strip(), corpo))
-            elif any('@' + n in norm(corpo) for n in nomes):
+            elif any(casa('@' + n, norm(corpo), titulo=True) if ' ' not in n else '@' + n in norm(corpo) for n in nomes):
                 marcada.append((nome_arq, dia, m.group(1), m.group(2).strip(), corpo))
         # Os outros 2 formatos das leituras: o de 29/10 a 02/11 ("- **11:00 Nome [MVM] (Major R$1M)** (resp. X): texto")
         # e o colado numerado ("2. Nome [MVM],  — 14:53" ou "— 21/10/2026 15:14", com o texto nas linhas de baixo).
@@ -153,12 +166,12 @@ def main():
                 corpo = ' / '.join(x.strip() for x in L[i + 1:i + 8] if x.strip() and not re.match(r'\s*\d+\.\s*[^—]{1,60}—', x))[:700]
             else:
                 continue
-            if any(n in norm(autor) for n in nomes):
+            if any(casa(n, norm(autor)) for n in nomes):
                 chave = (d, hora, corpo[:60])
                 if chave not in vistas:
                     vistas.add(chave)
                     msgs.append((nome_arq, d, hora, autor.strip(), corpo))
-            elif any(n in norm(corpo) for n in nomes):
+            elif any(casa(n, norm(corpo), titulo=True) for n in nomes):
                 marcada.append((nome_arq, d, hora, autor.strip(), corpo))
 
     def quando(x):
