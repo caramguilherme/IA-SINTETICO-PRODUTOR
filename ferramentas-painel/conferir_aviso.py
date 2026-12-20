@@ -148,6 +148,8 @@ def main():
                 total += 1
                 print(f'  {os.path.basename(f)}:{i + 1}: {marca(jan)}{" ".join(x.strip() for x in L[i:i + 6])[:600]}')
 
+    os.makedirs(os.path.join(RAIZ, 'ferramentas-painel', 'fichas'), exist_ok=True)
+    open(os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.ultimo_aviso'), 'w').write(' '.join(sys.argv[1:]))  # a marca que a trava automática (trava_aviso_hook.py) confere
     print('\n' + '-' * 100)
     if total == 0:
         print('NADA ACHADO. Se for dar o aviso, diga que é opinião minha, sem fonte de professor nem decisão do aluno, e só uma vez.')
