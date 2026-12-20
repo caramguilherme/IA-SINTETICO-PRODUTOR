@@ -9557,3 +9557,8 @@ outra duvida irmão kkk
 hoje vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc usa e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
+
+## ENVIADO, SEM RESPOSTA (20/12/2026; Lucen (udluc); o print da DM mandado pelo aluno: `MATERIAIS-DMS-COLADAS/2026-12-20-lucen-udluc.png`, transcrito ao lado)
+- **A DM:** o aluno, 22/10/2026 01h04: "opa irmao, blz?? / sou o Guilherme, da Appyon / consigo tirar algumas duvidas com vc?… tô há 29 vídeos e não passo de uns 100 a 150 views… o tempo médio de quem assiste é de 3 segundos / vc se importaria de olhar um vídeo meu e dizer o que vc faria diferente no começo?… tmjjj". **O Lucen nunca respondeu** (o print é a conversa inteira). **A última mensagem: Guilherme, 22/10/2026 01h04, "tmjjj".**
+- **Do Discord (a ficha):** em ~19/10 ele postou no #vitórias "o meu resultado de ontem. Faz apenas 4 dias que minha conta destravou" (a citação na resposta do Serginho Groove, 19/10 19h55; o post dele não está nos arquivos). Depois, só mensagens curtas: 30/10 ("Sim", sobre o funil da manifestação liberado), parabéns ao Baran (30/10) e ao Felps (13/11), boas-vindas no #apresente-se (16/11).
+- **A volta:** nenhuma, pelo item 2 ("Sem resposta = não mandar outra DM… interagir em público"). Os 11 assuntos e o 2n: nada com ele.
