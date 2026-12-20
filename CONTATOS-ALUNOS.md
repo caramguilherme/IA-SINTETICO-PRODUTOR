@@ -9654,3 +9654,18 @@ outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc roda e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
+
+## RECEBIDO (20/12/2026; Gabriel (gabriellps7), o Gabriel (Cabo) de outubro, a DM de 03/11/2026 inteira, colada pelo aluno com o print do perfil e a imagem de uma avatar (a mulher de gorro cinza com a carta The Empress); o original em `MATERIAIS-DMS-COLADAS/2026-12-20-gabriel-gabriellps7.txt`)
+- **A DM:** já registrada em 03/11 (`COMUNIDADE`, 03/11): 79 vendas em outubro com 1 conta, 3 a 4 vídeos por dia; conta e avatar boas dão sinal cedo; aquecimento certinho; avatar bem realista; nos 10 de aquecimento, copy validada sem o CTA do story; o sinal, ~1 mil views. A avatar a partir de uma pessoa real alterada: não seguimos (03/11). A última da DM é nossa, 03/11 19h37.
+- **Quem é no Discord:** nas leituras de 29/10 a 02/11 ele aparece "Gabriel (Cabo R$25k)" (o outubro: R$ 5.857,72, 79 vendas, 13.721 cliques). **A confirmar com o aluno:** se o "gabriel" de minúscula é ele (o post de 26/11 12h43: 20 dias sem vender depois de 2 Páginas restritas, 2 Páginas e 2 Insta novos, 10 vendas em 2 dias; o parabéns do aluno em 27/11 e o "valeu mano"; em 15/12 a RAM e o sotaque britânico nos clipes; 17/12 o Face suspendendo várias vezes; 19/12 o HeyGen). Não confundir com o Gabriel soares, o gabrielbfrota, o Gabriel & Mari e os outros Gabriel.
+
+## SUGERIDO (20/12/2026; Gabriel (gabriellps7); a retomada, 47 dias depois da última nossa na DM (03/11 19h37); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 03/11/2026)
+- **Serve se o "gabriel" de minúscula for ou não ele:** não cita post nenhum. **O 11 e o 2n**, com o caso do aluno; quantas contas hoje (em outubro era 1, e ele ia escalar).
+```
+fala ga, tudo certo mano?
+voltando aqui, to no manifestation ainda, ja saiu a primeira venda e to tentando subir o volume
+hoje vc ta rodando quantas contas?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+se for no muse, como vc ta criando as contas de la? aqui criei 3 e na 4ª travou
+```
