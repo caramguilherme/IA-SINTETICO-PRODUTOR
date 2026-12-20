@@ -45,8 +45,39 @@ def gravar_marcas(m):
     json.dump(m, open(fa.MARCAS, 'w'), ensure_ascii=False, indent=1)
 
 
+NUM = re.compile(r'^\s*(\d+)\.\s?(.*)$')
+
+
+def achar_numerado(L):
+    """O colado numerado do Discord ("7. " sozinho = um anexo: áudio, imagem, vídeo ou figurinha; o "45.  [MVM], " que
+    vem logo antes de um cabeçalho é só o selo do cargo, não um anexo)."""
+    quem, quando, cabs, achados = '?', '?', [], []
+    for i, l in enumerate(L):
+        n = NUM.match(l)
+        resto = n.group(2).strip() if n else l.strip()
+        m = CAB.match(resto)
+        if m:
+            quem, quando = m.group('nome').strip().rstrip(','), m.group('hora').strip()
+            cabs.append((i, m, ''))
+            continue
+        if not n:
+            continue
+        prox = next((x for x in L[i + 1:] if x.strip()), '')
+        so_selo = re.fullmatch(r'\[?[A-Za-z0-9 ]*\]?\s*,?', resto or '') is not None
+        if (not resto or so_selo) and CAB.match((NUM.match(prox).group(2) if NUM.match(prox) else prox).strip()):
+            continue  # o selo do cargo antes do cabeçalho
+        if not resto:
+            achados.append({'linha': i + 1, 'quem': quem, 'quando': quando + ' (mensagem nº ' + n.group(1) + ', depois desta hora)',
+                            'o_que': 'sem texto: anexo (áudio, vídeo, imagem ou figurinha)'})
+        elif DURACAO.match(resto):
+            achados.append({'linha': i + 1, 'quem': quem, 'quando': quando + ' (mensagem nº ' + n.group(1) + ')', 'o_que': f'áudio de {resto}'})
+    return cabs, achados
+
+
 def achar(texto):
     L = texto.split('\n')
+    if sum(1 for l in L if NUM.match(l)) >= max(3, len([l for l in L if l.strip()]) // 2):
+        return achar_numerado(L)
     dia = ''
     cabs = []
     for i, l in enumerate(L):

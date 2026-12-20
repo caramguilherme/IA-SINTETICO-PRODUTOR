@@ -9540,3 +9540,20 @@ vcs pagam os creditos ou usam aquele esquema de gerar a previa gratuita e baixar
 quantas contas de heygen vcs tem e como vcs criam elas?
 te pergunto pq o muse agr so deixa uns 12 takes por semana e travou minha produção
 ```
+
+## RECEBIDO (20/12/2026; Eduardo Pinaffi, a conversa de 21/10/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-20-eduardo-pinaffi.txt`)
+- **A conversa (21/10, 15h14 a 17h10):** o aluno abriu pedindo uma olhada no começo de um vídeo (29 vídeos, 100 a 150 views, retenção de ~3 s). Mandou o melhor depois da troca de avatar (a mensagem nº 7, sem texto: o vídeo), 224 views e 58% passando dos 3 s (os outros, 23 a 33%); 29 vídeos com média de ~300 views, 2 acima de 1 mil, 1 acima de 2 mil, 43 seguidores.
+- **O que o Eduardo disse:** "ao meu ver é gancho e copy. o criativo e video estão bons"; garimpar e modelar o que já funciona; nos próximos 5 vídeos, testar 2 com texto na tela "garimpados de perfis reais UGC do nicho", com a avatar, sem abusar ("No começo é bom para só engajar msm... Dps que engaja a conta entrega literalmente qualquer video"); garimpar pela #manifestation (#soulmate, #love) numa outra conta, não na da avatar ("Pra nao ficar movimentando muito o IG e cair… E n gastar credito do geelark atoa"); na conta da avatar, só postar, "depois de beeem aquecida"; "pega oque ja funciona e modifica um pouco… Seu problema nao é avatar Nem qualidade de video"; postar com intervalo de 3 h no mínimo; "29 videos é pouco… questão de ajuste e tempo"; 2 vídeos por dia ("Safe"). Fechou com 🚀 às 17h10, depois do obrigado do aluno às 17h07. **A última mensagem: Eduardo Pinaffi, 21/10/2026 17h10, ":rocket: :rocket: :rocket:".**
+
+## SUGERIDO (20/12/2026; Eduardo Pinaffi; a volta depois de 2 meses; passou no `ficha_aluno.py`, no `achar_audios.py` (a nº 7 era o vídeo do próprio aluno, não áudio) e no `conferir_volta.py`)
+- **Do Discord (a ficha):** 29/10, um vídeo de 30 mil views com 11 views no story (2,5 mil seguidores); 09/11, o Face pedindo documento; 12/11, a Página "não é mais recomendada" até 09/02/2027; 19/11, perguntou de perfis comprados do Face com verificação. Usa GeeLark e AdsPower (28/09).
+- **Os 11 assuntos (o 2j) e o 2n:** com ele, só o aquecimento, a mineração e a copy (21/10). A pergunta desta volta: o 11 inteiro (a ferramenta, quantas contas e como cria), com o porquê do caso do aluno (3 contas do Muse, travou na 4ª).
+```
+fala eduardo, tudo certo mano?
+voltando aqui depois de um tempao kkk
+segui tua dica, fui pro manifestation, garimpo numa conta separada e pego o que ta viralizando, ja saiu a primeira venda
+e ai, como ta a operação por ai? ta mais no insta ou no face?
+outra duvida irmão kkk
+hoje vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc usa e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```
