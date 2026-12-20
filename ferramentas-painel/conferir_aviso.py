@@ -102,6 +102,31 @@ def main():
             vistos.add(chave)
             total += 1
             print(f'  {nome} · {dia} {m.group(1)} · {m.group(2).strip()}: {marca(corpo)}{" / ".join(corpo.splitlines())[:600]}')
+        # Os outros 2 formatos das leituras (20/12/2026, o mesmo furo achado na ficha_aluno.py): o de 29/10 a 02/11
+        # ("- **11:00 Gustavo Alves (Gerente Appyon)** (resp. X): texto") e o colado numerado ("2. Nome,  — 14:53").
+        dia2, L2 = '', txt.split('\n')
+        for k, l in enumerate(L2):
+            h = re.match(r'## (\d\d/\d\d)', l)
+            if h:
+                dia2 = h.group(1)
+                continue
+            mb = re.match(r'- \*\*(\d{1,2}):(\d\d) ([^*]+?)\*\*(.*)', l)
+            mc = re.match(r'\s*\d+\.\s*([^—\n]{1,60}?)\s*,?\s*—\s*(?:(\d\d)/(\d\d)/\d{4}\s+)?(\d{1,2}):(\d\d)\s*$', l)
+            if mb:
+                autor2, hora2, corpo2 = mb.group(3), f'{int(mb.group(1)):02d}h{mb.group(2)}', mb.group(4)
+            elif mc:
+                autor2, hora2 = mc.group(1), f'{int(mc.group(4)):02d}h{mc.group(5)}'
+                corpo2 = ' / '.join(x.strip() for x in L2[k + 1:k + 8] if x.strip() and not re.match(r'\s*\d+\.\s*[^—]{1,60}—', x))
+            else:
+                continue
+            if not any(p in autor2 for p in PROFS) or acha(corpo2, termos) < minimo:
+                continue
+            chave = (dia2, hora2, autor2.strip(), corpo2[:80])
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            total += 1
+            print(f'  {nome} · {dia2} {hora2} · {autor2.strip()}: {marca(corpo2)}{corpo2[:600]}')
 
     print('\n' + '=' * 100)
     print('3. AS AULAS E CALLS (TRANSCRICOES/), com o minuto')
