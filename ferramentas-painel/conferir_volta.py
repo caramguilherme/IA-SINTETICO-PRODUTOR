@@ -148,6 +148,23 @@ def main():
     perguntas = [l.strip() for l in texto_sug.split('\n') if '?' in l]
     trava = False
     obvias_vistas = set()
+    # A trava do post velho (20/12/2026; o 2q do CONTATOS; o aluno: "puxar assunto de posts feito em canal… tem que ser
+    # algo recente, e nao um post de 60 dias atras"): citar post ou resultado público da pessoa só com
+    # --post-recente dd/mm/aaaa de até 7 dias.
+    import datetime as _dt
+    POST = r'\bvi (teu|seu|o teu|o seu|aquele|aquele teu|aquele seu) (post|resultado|print|video|vídeo)|\bvi que (vc|voce|você|tu) (postou|fez|bateu|vendeu)|\bvi (la|lá) no (vitorias|vitórias|chat|canal)|\bteu post\b|\bseu post\b'
+    for l in [x.strip() for x in open(sug, encoding='utf-8').read().split('\n') if x.strip()]:
+        if re.search(POST, l.lower()):
+            if '--post-recente' in a:
+                d, mth, y = a[a.index('--post-recente') + 1].split('/')
+                idade = (_dt.date.today() - _dt.date(int(y), int(mth), int(d))).days
+                if idade <= 7:
+                    print(f'\nok o post citado é de {idade} dia(s): "{l}"')
+                    continue
+                print(f'\nPOST VELHO ({idade} dias), o 2q: "{l}". Tire a linha: a volta abre pelo que é nosso.')
+            else:
+                print(f'\nCITA POST OU RESULTADO PÚBLICO, o 2q: "{l}". Só com --post-recente dd/mm/aaaa de até 7 dias; senão, tire.')
+            trava = True
     for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:  # todas as linhas: o pedido pode vir sem "?"
         obvia = next((m for pad, m in OBVIAS if re.search(pad, norm(l))), None)
         if obvia:

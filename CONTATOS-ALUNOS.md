@@ -12,6 +12,8 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 
 **2p. Os áudios na conversa colada, com trava (20/12/2026; o aluno: "eu te mando a conversa, vc vai analisar os momentos que tem audio meu e da outra pessoa, e vai me devolver com um prompt pra eu colar no claude.ai acessar o discord e baixar os arquivos… ele baixando, eu te mando aqui e ai vc conclui a leitura… se nao tiver audios… vc ja responde… e na resposta me sugere a msg pra mandar de volta… isso tem que virar regra, e passar por alguma trava"):** a ordem, sempre: (1) salvar a conversa colada no `CONTATOS` (RECEBIDO) e num arquivo; (2) `ficha_aluno.py "<nome>"`; (3) `achar_audios.py <arquivo> --pessoa "<nome>"`, que acha as mensagens sem texto do aluno e da pessoa (áudio, imagem, figurinha, GIF; ou só a duração); **(4a) se achou:** mando ao aluno só o prompt que a ferramenta gera (para o claude.ai abrir a DM e baixar os arquivos) e NÃO respondo sobre a conversa ainda; quando os arquivos chegam, transcrevo, salvo o áudio e a transcrição no `CONTATOS`, rodo `achar_audios.py --transcritos "<nome>" "<o que foi transcrito>"` e aí respondo e sugiro a volta; **(4b) se não achou:** respondo sobre a conversa na hora, com a volta sugerida. **A trava:** o `conferir_volta.py` para a volta se o `achar_audios.py` não rodou depois da última conversa salva da pessoa ou se há áudio pendente (testada nos 5 casos em 20/12).
 
+**2q. Nada de puxar assunto de post velho (20/12/2026; o aluno, sobre a retomada ao Lucen: "vai fazer 2 meses que ele postou que fez 100 vendas, ai eu vou falar que vi agora? mto cara de IA, puxar assunto de posts feito em canal, etc, tem que ser algo recente, e nao um post de 60 dias atras"):** a volta só cita um post ou resultado público da pessoa se ele for recente (até 7 dias); senão, a conversa abre pelo que é nosso (o que mudou com o aluno) e vai direto às perguntas. **Com trava no `conferir_volta.py`:** "vi teu post", "vi seu resultado", "vi que vc postou"… só passam com `--post-recente dd/mm/aaaa` de até 7 dias.
+
 **2i. O quadro vivo (16/12/2026, com trava):** toda conversa recebida passa pelo "QUADRO VIVO DO QUE OS ALUNOS FAZEM" do `COMUNIDADE-E-ESTRATEGIA.md` (a linha do assunto); o `conferir_volta.py` trava a próxima volta enquanto o quadro estiver atrás das entradas RECEBIDO daqui; depois de pôr em dia, `--quadro-em-dia "<o que entrou, ou nada novo>"`.
 
 **2l. A pergunta sem resposta volta (16/12/2026 ~17h15; o aluno: "se um aluno nao respondeu algo que ja foi perguntado pra ele, estou autorizando a puxar essa duvida/pergunta, pra nao ficar sem resposta o assunto no documento nosso"):** em cada volta, olhar no "O QUE FALTA, POR ASSUNTO" do quadro vivo e na conversa da pessoa as perguntas feitas e sem resposta, e puxar de novo a que couber, reformulada e encaixada no que ela acabou de falar; a trava vai pedir o `--manter` com o motivo "feita em <data>, sem resposta; o 2l". Isso vale por cima do "não repetir depois de 2 vezes" de antes; a 2h segue (sem pedir vídeo, foto ou link) e no máximo 2 perguntas por volta.
@@ -9568,12 +9570,22 @@ quantas contas vc usa e como vc ta criando elas? aqui criei 3 no muse e na 4ª t
   - O resto (26/05 a 13/11): parabéns a outros alunos (Diego, Kaike, Felps 2 vezes, Baran…); nenhum outro resultado dele.
 - **A volta (20/12, decisão do aluno: "Mandar retomada"; logo depois ele mudou o item 2: retomada liberada depois de 14 dias sem resposta):** uma retomada, depois de 2 meses sem resposta. Antes, a recomendação era nenhuma, pelo item 2 ("Sem resposta = não mandar outra DM… interagir em público"). Os 11 assuntos e o 2n: nada com ele em DM; do público, o 2 (a conta presa: ~60 vídeos em cada conta até destravar, mais de uma conta) e um pouco do 11 (o volume).
 
-## SUGERIDO (20/12/2026; Lucen (udluc); a retomada, decisão do aluno (59 dias sem resposta; o item 2 novo de 20/12 libera depois de 14); passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`)
+## TROCADO, NÃO ENVIADO (20/12/2026; Lucen (udluc); o aluno: "nao gostei da sua sugestao de msg pra ele, vai fazer 2 meses que ele postou que fez 100 vendas, ai eu vou falar que vi agora? mto cara de IA"; a 1ª retomada, decisão do aluno (59 dias sem resposta; o item 2 novo de 20/12 libera depois de 14); passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`)
 - **Os 11 assuntos (o 2j), o 2b e o 2n:** a pergunta é do processo dele (um top): quantas contas, a ferramenta e como cria as contas do Muse, com o porquê do caso do aluno (3 contas, travou na 4ª). Sem repetir o pedido de 22/10 de olhar um vídeo (o 2h).
 ```
 fala lucen, tudo certo mano?
 vi teu post das 100 vendas, brabo demais
 to no manifestation agora, ja saiu a primeira venda e to tentando subir o volume
+hoje vc roda quantas contas?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+se for no muse, como vc ta criando as contas de la? aqui criei 3 e na 4ª travou
+```
+
+## SUGERIDO (20/12/2026; Lucen (udluc); a retomada refeita sem o post velho (o 2q); passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py` com --ultima-nossa 22/10/2026 (59 dias))
+```
+fala lucen, tudo certo mano?
+voltando aqui, to no manifestation agora, ja saiu a primeira venda e to tentando subir o volume
 hoje vc roda quantas contas?
 outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
