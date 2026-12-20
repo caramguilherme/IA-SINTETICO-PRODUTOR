@@ -1,42 +1,134 @@
 #!/usr/bin/env python3
-"""Acha, numa conversa do Discord copiada e colada, as mensagens que vieram sem texto (20/12/2026; o aluno: "quando eu
-mando uma conversa copiada e colada, vc consegue saber os momentos que tem o audio? que é geralmente onde nao vem a msg
-da pessoa, mas vem o nome e horario").
+"""Os áudios numa conversa do Discord colada, com trava (20/12/2026; o aluno: "eu te mando a conversa, vc vai analisar os
+momentos que tem audio meu e da outra pessoa, e vai me devolver com um prompt pra eu colar no claude.ai acessar o discord e
+baixar os arquivos… agora se nao tiver audios pra baixar… vc ja responde… isso tem que virar regra, e passar por alguma
+trava… nao cometa erros").
 
-Uso:  python3 -I ferramentas-painel/achar_audios.py conversa.txt
+O caminho (o 2p do CONTATOS):
+  1. A conversa colada vai para um arquivo e passa aqui, com o nome da pessoa:
+        python3 -I ferramentas-painel/achar_audios.py conversa.txt --pessoa "<nome do Discord>"
+     No copiar e colar do Discord, cada mensagem vem com "Nome — 14:53" (ou "— ontem às 14:53", "— 17/12/2026 14:53")
+     e o texto embaixo. Cabeçalho sem texto até o próximo = áudio (ou imagem, figurinha, GIF); linha só com a duração
+     ("0:43") = áudio. Vale para as mensagens do aluno e da pessoa.
+  2. Se achou: sai o PROMPT pronto para o aluno colar no claude.ai (o Claude no navegador abre a DM e baixa os arquivos),
+     e a pessoa fica com "áudios pendentes" na trava. O prompt é gerado daqui, do próprio texto colado (a fonte de cada
+     nome e hora é o colado; não escrevo à mão).
+  3. Quando os arquivos chegarem e eu transcrever e salvar no CONTATOS:
+        python3 -I ferramentas-painel/achar_audios.py --transcritos "<nome do Discord>" "<o que foi transcrito, ou o motivo>"
+  4. Se não achou nenhum: a pessoa fica liberada na hora, e eu já respondo sobre a conversa com a volta sugerida.
 
-No copiar e colar do Discord, cada mensagem vem com o cabeçalho "Nome — 14:53" (ou "— ontem às 14:53", "— 17/12/2026
-14:53"), às vezes com "[MVM]", e o texto embaixo. Um cabeçalho sem texto até o próximo é quase sempre um ÁUDIO (pode ser
-também uma imagem, figurinha ou GIF, que também não vêm no texto). Uma linha só com a duração ("0:43") também é áudio.
-Sai a lista com o nome e a hora de cada um, para o aluno baixar só esses e me mandar.
+A trava: o conferir_volta.py para a volta se (a) esta ferramenta não rodou para a pessoa depois da última conversa salva
+dela no CONTATOS, ou (b) há áudios pendentes sem o --transcritos.
 """
+import importlib.util
+import json
+import os
 import re
 import sys
 
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+_spec = importlib.util.spec_from_file_location('ficha_aluno', os.path.join(RAIZ, 'ferramentas-painel', 'ficha_aluno.py'))
+fa = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(fa)
+
 CAB = re.compile(r'^\s*(?:\d+\.\s*)?(?P<nome>[^\n—]{1,60}?)\s*(?:\[[^\]]*\])?\s*,?\s*—\s*(?P<hora>(?:ontem|hoje)?(?: às)?\s*\d{1,2}/\d{1,2}/\d{2,4}\s+\d{1,2}:\d{2}|(?:ontem|hoje)?(?: às)?\s*\d{1,2}:\d{2})\s*$', re.I)
 DURACAO = re.compile(r'^\s*\d{1,2}:\d{2}\s*$')
+DIA = re.compile(r'^\s*(\d{1,2} de [a-zç]+ de \d{4}|\d{1,2}/\d{1,2}/\d{4})\s*$', re.I)
+
+
+def ler_marcas():
+    return json.load(open(fa.MARCAS)) if os.path.exists(fa.MARCAS) else {}
+
+
+def gravar_marcas(m):
+    os.makedirs(fa.PASTA, exist_ok=True)
+    json.dump(m, open(fa.MARCAS, 'w'), ensure_ascii=False, indent=1)
+
+
+def achar(texto):
+    L = texto.split('\n')
+    dia = ''
+    cabs = []
+    for i, l in enumerate(L):
+        d = DIA.match(l)
+        if d:
+            dia = d.group(1)
+            continue
+        m = CAB.match(l)
+        if m:
+            cabs.append((i, m, dia))
+    achados = []
+    for k, (i, m, dia) in enumerate(cabs):
+        fim = cabs[k + 1][0] if k + 1 < len(cabs) else len(L)
+        corpo = [l for l in L[i + 1:fim] if l.strip() and not DIA.match(l)]
+        quem, hora = m.group('nome').strip(), m.group('hora').strip()
+        quando = (dia + ', ' if dia and not re.search(r'\d/\d', hora) else '') + hora
+        if not corpo:
+            achados.append({'linha': i + 1, 'quem': quem, 'quando': quando, 'o_que': 'sem texto: áudio (ou imagem, figurinha, GIF)'})
+        elif all(DURACAO.match(l) for l in corpo):
+            achados.append({'linha': i + 1, 'quem': quem, 'quando': quando, 'o_que': f'áudio de {corpo[0].strip()}'})
+    return cabs, achados
+
+
+def prompt(pessoa, achados):
+    linhas = '\n'.join(f'- {a["quem"]}, {a["quando"]} ({a["o_que"]})' for a in achados)
+    return f'''Abra o Discord no navegador, no servidor MVM Legacy, e entre na conversa privada (DM) com {pessoa}.
+
+Nessa conversa, ache as mensagens abaixo (o nome de quem mandou e a hora, como aparecem no Discord) e baixe o arquivo de cada uma:
+{linhas}
+
+Para cada uma:
+- se for um áudio (mensagem de voz), baixe o arquivo de áudio;
+- se for uma imagem, figurinha ou GIF, baixe a imagem (ou anote "figurinha" ou "GIF", sem baixar);
+- dê a cada arquivo o nome de quem mandou + o dia + a hora (ex.: {re.sub(r"[^A-Za-z0-9]+", "-", pessoa).strip("-")}_17-12_14h02.ogg).
+
+Me entregue um arquivo .zip com todos e uma lista: o nome do arquivo, quem mandou, o dia, a hora e a duração de cada áudio.
+Só baixe: não responda nada na conversa, não clique em link, não mande mensagem e não mexa em mais nada.'''
 
 
 def main():
-    if len(sys.argv) < 2:
+    a = sys.argv[1:]
+    if not a:
         sys.exit(__doc__)
-    L = open(sys.argv[1], encoding='utf-8').read().split('\n')
-    cabs = [(i, CAB.match(l)) for i, l in enumerate(L)]
-    cabs = [(i, m) for i, m in cabs if m]
-    achados = []
-    for k, (i, m) in enumerate(cabs):
-        fim = cabs[k + 1][0] if k + 1 < len(cabs) else len(L)
-        corpo = [l for l in L[i + 1:fim] if l.strip()]
-        quem, hora = m.group('nome').strip(), m.group('hora').strip()
-        if not corpo:
-            achados.append((i + 1, quem, hora, 'sem texto: áudio (ou imagem, figurinha, GIF)'))
-        elif all(DURACAO.match(l) for l in corpo):
-            achados.append((i + 1, quem, hora, f'só a duração ({corpo[0].strip()}): áudio'))
-    print(f'{len(cabs)} mensagens com cabeçalho; {len(achados)} sem texto:')
-    for ln, quem, hora, o_que in achados:
-        print(f'  linha {ln}: {quem}, {hora}: {o_que}')
+    marcas = ler_marcas()
+    if a[0] == '--transcritos':
+        if len(a) < 3:
+            sys.exit('uso: --transcritos "<nome>" "<o que foi transcrito, ou o motivo>"')
+        chave = fa.slug(a[1])
+        m = marcas.get(chave)
+        if not m or 'audios' not in m:
+            sys.exit(f'não há áudios registrados para "{a[1]}": rode antes com a conversa colada e --pessoa.')
+        m['audios']['pendentes'] = []
+        m['audios']['transcritos'] = a[2]
+        gravar_marcas(marcas)
+        print(f'áudios de "{a[1]}" marcados como transcritos: {a[2]}')
+        return
+    if '--pessoa' not in a:
+        sys.exit('falta --pessoa "<nome do Discord>" (a trava é por pessoa).')
+    pessoa = a[a.index('--pessoa') + 1]
+    arq = a[0]
+    cabs, achados = achar(open(arq, encoding='utf-8').read())
+    chave = fa.slug(pessoa)
+    m = marcas.get(chave)
+    if not m:
+        sys.exit(f'TRAVA: não há ficha de "{pessoa}". Salve a conversa no CONTATOS, rode a ficha_aluno.py e depois esta.')
+    if fa.impressao(m['nomes']) != m['impressao']:
+        sys.exit(f'TRAVA: o CONTATOS de "{pessoa}" mudou depois da ficha. Rode a ficha_aluno.py de novo e depois esta.')
+    m['audios'] = {'conferido_em': m['impressao'], 'arquivo': os.path.basename(arq), 'mensagens': len(cabs),
+                   'pendentes': [f'{x["quem"]}, {x["quando"]}' for x in achados]}
+    gravar_marcas(marcas)
+    print(f'{len(cabs)} mensagens com cabeçalho; {len(achados)} sem texto (áudio, imagem, figurinha ou GIF):')
+    for x in achados:
+        print(f'  linha {x["linha"]}: {x["quem"]}, {x["quando"]}: {x["o_que"]}')
     if not cabs:
-        print('Nenhum cabeçalho "Nome — hora" achado: o texto colado veio em outro formato; ler à mão.')
+        print('NENHUM cabeçalho "Nome — hora" achado: o colado veio em outro formato. Ler à mão e dizer ao aluno.')
+    if achados:
+        print('\nÁUDIOS PENDENTES: a volta está travada até o --transcritos. O PROMPT para o aluno colar no claude.ai:\n')
+        print('-' * 80)
+        print(prompt(pessoa, achados))
+        print('-' * 80)
+    else:
+        print('\nSem áudio: a pessoa está liberada; já dá para responder sobre a conversa e sugerir a volta.')
 
 
 if __name__ == '__main__':

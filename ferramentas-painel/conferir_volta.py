@@ -97,6 +97,17 @@ def main():
         sys.exit(f'TRAVA DA FICHA: as conversas de "{nome}" no CONTATOS mudaram depois da ficha (a continuação foi salva depois). '
                  f'Rode de novo: python3 -I ferramentas-painel/ficha_aluno.py {" ".join(chr(34) + n + chr(34) for n in marca["nomes"])} e leia a ficha.')
     print(f'ficha de "{nome}" em dia (ferramentas-painel/fichas/{fa.slug(nome)}.md)')
+    # A trava dos áudios (20/12/2026; o 2p do CONTATOS): o achar_audios.py rodou na conversa colada depois da última
+    # conversa salva, e não há áudio pendente sem transcrição.
+    au = marca.get('audios')
+    if not au or au.get('conferido_em') != marca['impressao']:
+        sys.exit(f'TRAVA DOS ÁUDIOS: a conversa colada de "{nome}" não passou pelo achar_audios.py depois da última conversa salva. '
+                 f'Rode: python3 -I ferramentas-painel/achar_audios.py <conversa colada> --pessoa "{nome}"')
+    if au.get('pendentes'):
+        sys.exit(f'TRAVA DOS ÁUDIOS: {len(au["pendentes"])} áudio(s) de "{nome}" sem transcrição ({"; ".join(au["pendentes"])}). '
+                 'Mande ao aluno o prompt do achar_audios.py; quando os arquivos chegarem, transcreva, salve no CONTATOS e rode '
+                 f'python3 -I ferramentas-painel/achar_audios.py --transcritos "{nome}" "<o que foi transcrito>"')
+    print(f'áudios de "{nome}": nenhum pendente' + (f' (transcritos: {au["transcritos"]})' if au.get('transcritos') else ''))
     manter = {}
     for i, x in enumerate(a):
         if x == '--manter' and i + 1 < len(a) and '|' in a[i + 1]:
