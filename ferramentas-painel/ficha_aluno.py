@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""A ficha do aluno: os 4 passos antes de toda volta (20/12/2026; o aluno: "essas 4 regras ai, quero que vire uma trava,
+pra vc nao esquecer e nao passar batido. nao cometa erros").
+
+Uso:  python3 -I ferramentas-painel/ficha_aluno.py "<nome como no Discord>" ["<outro jeito de escrever o nome>" ...]
+
+Os 4 passos, todos de uma vez:
+  1. AS CONVERSAS: as seções do CONTATOS-ALUNOS.md com a pessoa e a ÚLTIMA (o dia, a hora e o fim do texto), para dizer
+     ao aluno de onde mandar a continuação.
+  2. OS FATOS: as linhas do FATOS-DO-ALUNO.md e do QUADRO VIVO do COMUNIDADE (e o "O QUE FALTA") com a pessoa.
+  3. O DISCORD: todas as mensagens escritas pela pessoa nas 45+ leituras (HISTORICO-DISCORD/), com o arquivo, o dia e
+     a hora, sem repetir a mesma mensagem de 2 leituras; e as vezes em que alguém a marcou (@nome).
+  4. O QUE FALTA: os 11 assuntos e o 2n (como cria e mantém várias contas do Muse), já tocados ou não, pela conversa
+     salva e pelo que ela escreveu no Discord.
+A ficha inteira vai para ferramentas-painel/fichas/<nome>.md (ler inteira antes de sugerir); na tela sai o resumo.
+
+A trava: a ficha grava a impressão digital das seções da pessoa no CONTATOS (fichas/.marcas.json). O conferir_volta.py
+não deixa passar a volta se a ficha não existe ou se o CONTATOS da pessoa mudou depois dela (a continuação salva depois
+da ficha): aí roda de novo a ficha.
+"""
+import glob
+import hashlib
+import json
+import os
+import re
+import sys
+import unicodedata
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+PASTA = os.path.join(RAIZ, 'ferramentas-painel', 'fichas')
+MARCAS = os.path.join(PASTA, '.marcas.json')
+
+ASSUNTOS = [
+    ('1. aquecimento', r'aquec|72 ?h|rolando o feed'),
+    ('2. conta presa entre 100 e 200 views', r'100 e 200|zona cinz|presa|trava(va)? (em|nos) 1\d\d'),
+    ('3. hook prende e o corpo não segura', r'\bcorpo\b|\bbody\b|reten'),
+    ('4. dinheiro na copy do Face', r'dinheiro|money|promessa'),
+    ('5. de onde vem o clique (fixado, story, DM)', r'fixad|clique|click'),
+    ('6. mineração', r'miner|swipe|espion|viral de'),
+    ('7. a copy: do zero ou do viral', r'do zero|igual igual|copia|modela'),
+    ('8. o story', r'story|stories|adesivo'),
+    ('9. a legenda e as hashtags', r'legenda|hashtag'),
+    ('10. as datas na copy', r'\bdata\b|december|dezembro'),
+    ('11. ferramentas de imagem e vídeo (quais, plano, quantas contas, vídeos por dia)', r'muse|flow|heygen|kling|veo|higgsfield|hedra|ferramenta|focus hub|assin|token|quantas contas|videos por dia'),
+    ('2n. como cria e mantém várias contas do Muse (e-mail, IP/proxy, aparelho, quantas por dia, se compra)', r'contas? (do|no) muse|muse.{0,40}(cria|conta)|(cria|criar|criando|farm|compr).{0,40}muse|firemail|telegram'),
+]
+
+
+def norm(s):
+    s = unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
+    return re.sub(r'\s+', ' ', s)
+
+
+def slug(s):
+    return re.sub(r'[^a-z0-9]+', '-', norm(s)).strip('-')
+
+
+def secoes(nomes):
+    txt = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
+    partes = re.split(r'(?m)^(?=## )', txt)
+    return [p for p in partes if p.startswith('## ') and any(n in norm(p.split('\n', 1)[0]) for n in nomes)]
+
+
+def impressao(nomes):
+    return hashlib.sha256(''.join(secoes(nomes)).encode()).hexdigest()
+
+
+def main():
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    nomes = [norm(n).strip() for n in sys.argv[1:]]
+    principal = sys.argv[1]
+    out = []
+    P = out.append
+
+    # 1. as conversas
+    sec = secoes(nomes)
+    P(f'# A ficha de {principal} ({", ".join(sys.argv[1:])})\n')
+    P('## 1. AS CONVERSAS (CONTATOS-ALUNOS.md)\n')
+    if not sec:
+        P('Nenhuma seção com o nome no título: é a 1ª conversa (ou o nome está escrito de outro jeito; tente outro).\n')
+    else:
+        P(f'{len(sec)} seção(ões). Os títulos, em ordem:')
+        for s in sec:
+            P('- ' + s.split('\n', 1)[0][3:].strip()[:300])
+        ult = sec[-1]
+        P('\n### A ÚLTIMA SEÇÃO, inteira (de onde o aluno manda a continuação)\n')
+        P(ult.strip())
+        P('\n### As conversas inteiras, da 1ª à penúltima\n')
+        for s in sec[:-1]:
+            P(s.strip() + '\n')
+
+    # 2. os fatos
+    P('\n## 2. OS FATOS (FATOS-DO-ALUNO.md e o QUADRO VIVO do COMUNIDADE)\n')
+    for l in open(os.path.join(RAIZ, 'FATOS-DO-ALUNO.md'), encoding='utf-8'):
+        if any(n in norm(l) for n in nomes):
+            P('- FATOS: ' + l.strip())
+    com = open(os.path.join(RAIZ, 'COMUNIDADE-E-ESTRATEGIA.md'), encoding='utf-8').read()
+    i = com.find('## O QUADRO VIVO DO QUE OS ALUNOS FAZEM')
+    quadro = com[i:] if i >= 0 else ''
+    for l in quadro.split('\n'):
+        if any(n in norm(l) for n in nomes):
+            P('- QUADRO: ' + l.strip())
+
+    # 3. o discord
+    P('\n## 3. O DISCORD (as mensagens escritas pela pessoa nas leituras; HISTORICO-DISCORD/)\n')
+    msgs, vistas, marcada = [], set(), []
+    for f in sorted(glob.glob(os.path.join(RAIZ, 'HISTORICO-DISCORD', '*.md'))):
+        nome_arq = os.path.basename(f)
+        if nome_arq.startswith(('resumo-', 'PROMPT-', 'PARA-A-')):
+            continue
+        txt = open(f, encoding='utf-8', errors='ignore').read()
+        dia = ''
+        for b in re.split(r'\n(?=\*\*\d\dh\d\d\s·\s|## \d\d/\d\d)', txt):
+            if b.startswith('## '):
+                dia = b[3:8]
+                continue
+            m = re.match(r'\*\*(\d\dh\d\d)\s·\s([^*]+)\*\*\n(.*)', b, re.S)
+            if not m:
+                continue
+            autor = norm(m.group(2))
+            corpo = m.group(3).strip()
+            if any(n in autor for n in nomes):
+                chave = (dia, m.group(1), corpo[:60])
+                if chave in vistas:
+                    continue
+                vistas.add(chave)
+                msgs.append((nome_arq, dia, m.group(1), m.group(2).strip(), corpo))
+            elif any('@' + n in norm(corpo) for n in nomes):
+                marcada.append((nome_arq, dia, m.group(1), m.group(2).strip(), corpo))
+    def quando(x):
+        d = x[1] if re.match(r'\d\d/\d\d', x[1] or '') else '00/00'
+        return (d[3:5], d[0:2], x[2])
+    msgs.sort(key=quando)
+    marcada.sort(key=quando)
+    if not msgs:
+        P('Nenhuma mensagem com esse nome de autor nos arquivos das leituras (tente o nome do Discord exato, ou um pedaço).')
+    else:
+        P(f'{len(msgs)} mensagem(ns) dela; a 1ª em {msgs[0][1]} {msgs[0][2]} ({msgs[0][0]}); a última em {msgs[-1][1]} {msgs[-1][2]} ({msgs[-1][0]}). Pela data:')
+        for a, d, h, au, c in msgs:
+            P(f'- {d} {h} · {a}: ' + ' / '.join(x for x in c.splitlines() if x.strip())[:700])
+    if marcada:
+        P(f'\nMarcada por outros ({len(marcada)}):')
+        for a, d, h, au, c in marcada[-30:]:
+            P(f'- {d} {h} · {au} ({a}): ' + ' / '.join(x for x in c.splitlines() if x.strip())[:300])
+
+    # 4. o que falta
+    P('\n## 4. O QUE FALTA (os 11 assuntos e o 2n; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
+    falas = '\n'.join(sec) + '\n' + '\n'.join(c for *_, c in msgs)
+    linhas = [norm(l) for l in falas.split('\n') if l.strip()]
+    for nome_a, pad in ASSUNTOS:
+        n = sum(1 for l in linhas if re.search(pad, l))
+        P(f'- {"já tocou" if n else "NADA AINDA"} ({n}) · {nome_a}')
+    i = com.find('O QUE FALTA, POR ASSUNTO')
+    if i >= 0:
+        P('\nNo "O QUE FALTA, POR ASSUNTO" do COMUNIDADE, as linhas com a pessoa:')
+        bloco = com[i:i + 40000]
+        for l in bloco.split('\n'):
+            if any(n in norm(l) for n in nomes):
+                P('- ' + l.strip()[:600])
+
+    os.makedirs(PASTA, exist_ok=True)
+    arq = os.path.join(PASTA, slug(principal) + '.md')
+    open(arq, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    marcas = json.load(open(MARCAS)) if os.path.exists(MARCAS) else {}
+    marcas[slug(principal)] = {'nomes': nomes, 'impressao': impressao(nomes)}
+    json.dump(marcas, open(MARCAS, 'w'), ensure_ascii=False, indent=1)
+
+    # na tela, o resumo
+    print(f'FICHA: {arq} ({len(out)} linhas). LER INTEIRA antes de sugerir.')
+    if sec:
+        cab = sec[-1].split('\n', 1)[0][3:].strip()
+        corpo = [l for l in sec[-1].split('\n')[1:] if l.strip()]
+        print(f'\n1. ÚLTIMA CONVERSA SALVA ({len(sec)} seções): {cab[:300]}')
+        print('   o fim dela:')
+        for l in corpo[-8:]:
+            print('   | ' + l[:300])
+    else:
+        print('\n1. NENHUMA CONVERSA SALVA com esse nome no CONTATOS.')
+    print(f'\n2. FATOS e QUADRO: {sum(1 for l in out if l.startswith(("- FATOS", "- QUADRO")))} linha(s) (na ficha).')
+    print(f'\n3. DISCORD: {len(msgs)} mensagem(ns) dela' + (f'; a última {msgs[-1][1]} {msgs[-1][2]}: ' + ' / '.join(msgs[-1][4].splitlines())[:250] if msgs else '') + f'; marcada {len(marcada)} vez(es).')
+    print('\n4. O QUE FALTA:')
+    i4 = next(k for k, l in enumerate(out) if l.lstrip().startswith('## 4. O QUE FALTA'))
+    for l in out[i4 + 1:]:
+        if l.startswith('- ') and ('NADA AINDA' in l or 'já tocou' in l):
+            print('   ' + l)
+
+
+if __name__ == '__main__':
+    main()

@@ -81,6 +81,22 @@ def main():
     if len(a) < 2:
         sys.exit(__doc__)
     nome, sug = a[0], a[1]
+    # A trava da ficha (20/12/2026; o aluno: "essas 4 regras ai, quero que vire uma trava, pra vc nao esquecer e nao passar
+    # batido"): a volta só passa se a ficha_aluno.py rodou para a pessoa DEPOIS da última mudança das conversas dela no CONTATOS.
+    import importlib.util, json
+    spec = importlib.util.spec_from_file_location('ficha_aluno', os.path.join(RAIZ, 'ferramentas-painel', 'ficha_aluno.py'))
+    fa = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(fa)
+    marcas = json.load(open(fa.MARCAS)) if os.path.exists(fa.MARCAS) else {}
+    alvo = fa.norm(nome).strip()
+    marca = marcas.get(fa.slug(nome)) or next((m for m in marcas.values() if alvo in m['nomes']), None)
+    if not marca:
+        sys.exit(f'TRAVA DA FICHA: não há ficha de "{nome}". Rode antes: python3 -I ferramentas-painel/ficha_aluno.py "{nome}" '
+                 '(e outros jeitos do nome), leia a ficha inteira (as conversas, os fatos e o quadro, o Discord, o que falta) e rode de novo.')
+    if fa.impressao(marca['nomes']) != marca['impressao']:
+        sys.exit(f'TRAVA DA FICHA: as conversas de "{nome}" no CONTATOS mudaram depois da ficha (a continuação foi salva depois). '
+                 f'Rode de novo: python3 -I ferramentas-painel/ficha_aluno.py {" ".join(chr(34) + n + chr(34) for n in marca["nomes"])} e leia a ficha.')
+    print(f'ficha de "{nome}" em dia (ferramentas-painel/fichas/{fa.slug(nome)}.md)')
     manter = {}
     for i, x in enumerate(a):
         if x == '--manter' and i + 1 < len(a) and '|' in a[i + 1]:
