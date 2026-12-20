@@ -128,6 +128,34 @@ def main():
                 msgs.append((nome_arq, dia, m.group(1), m.group(2).strip(), corpo))
             elif any('@' + n in norm(corpo) for n in nomes):
                 marcada.append((nome_arq, dia, m.group(1), m.group(2).strip(), corpo))
+        # Os outros 2 formatos das leituras: o de 29/10 a 02/11 ("- **11:00 Nome [MVM] (Major R$1M)** (resp. X): texto")
+        # e o colado numerado ("2. Nome [MVM],  — 14:53" ou "— 21/10/2026 15:14", com o texto nas linhas de baixo).
+        dia = ''
+        L = txt.split('\n')
+        for i, l in enumerate(L):
+            h = re.match(r'## (\d\d/\d\d)', l)
+            if h:
+                dia = h.group(1)
+                continue
+            mb = re.match(r'- \*\*(\d{1,2}):(\d\d) ([^*]+?)\*\*(.*)', l)
+            mc = re.match(r'\s*\d+\.\s*([^—\n]{1,60}?)\s*,?\s*—\s*(?:(\d\d)/(\d\d)/\d{4}\s+)?(\d{1,2}):(\d\d)\s*$', l)
+            if mb:
+                autor, hora, corpo = mb.group(3), f'{int(mb.group(1)):02d}h{mb.group(2)}', mb.group(4).lstrip(': ')
+                d = dia
+            elif mc:
+                autor, hora = mc.group(1), f'{int(mc.group(4)):02d}h{mc.group(5)}'
+                d = f'{mc.group(2)}/{mc.group(3)}' if mc.group(2) else dia
+                corpo = ' / '.join(x.strip() for x in L[i + 1:i + 8] if x.strip() and not re.match(r'\s*\d+\.\s*[^—]{1,60}—', x))[:700]
+            else:
+                continue
+            if any(n in norm(autor) for n in nomes):
+                chave = (d, hora, corpo[:60])
+                if chave not in vistas:
+                    vistas.add(chave)
+                    msgs.append((nome_arq, d, hora, autor.strip(), corpo))
+            elif any(n in norm(corpo) for n in nomes):
+                marcada.append((nome_arq, d, hora, autor.strip(), corpo))
+
     def quando(x):
         d = x[1] if re.match(r'\d\d/\d\d', x[1] or '') else '00/00'
         return (d[3:5], d[0:2], x[2])
