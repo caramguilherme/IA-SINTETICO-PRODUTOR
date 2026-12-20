@@ -139,7 +139,12 @@ def main():
                 continue
             mb = re.match(r'- \*\*(\d{1,2}):(\d\d) ([^*]+?)\*\*(.*)', l)
             mc = re.match(r'\s*\d+\.\s*([^—\n]{1,60}?)\s*,?\s*—\s*(?:(\d\d)/(\d\d)/\d{4}\s+)?(\d{1,2}):(\d\d)\s*$', l)
-            if mb:
+            md = re.match(r'## Mensagem \d+ · (\d\d)/(\d\d)/\d{4} (\d\d)h(\d\d) · (.+)', l)
+            if md:
+                fim = next((j for j in range(i + 1, len(L)) if L[j].startswith('## ')), len(L))
+                autor, hora, d = md.group(5), f'{md.group(3)}h{md.group(4)}', f'{md.group(1)}/{md.group(2)}'
+                corpo = ' / '.join(x.strip() for x in L[i + 1:fim] if x.strip())[:700]
+            elif mb:
                 autor, hora, corpo = mb.group(3), f'{int(mb.group(1)):02d}h{mb.group(2)}', mb.group(4).lstrip(': ')
                 d = dia
             elif mc:
