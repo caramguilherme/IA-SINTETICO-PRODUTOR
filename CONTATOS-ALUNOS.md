@@ -9638,3 +9638,19 @@ vc ainda gera os videos no muse?
 quantas contas vc tem la e como vc ta criando elas? aqui criei 3 e na 4ª travou
 aqueles ips da iproyal que vc comentou sao pra isso?
 ```
+
+## ENVIADO, SEM RESPOSTA (20/12/2026; Rodrigo Rechmann (rodrigorechmann); o print da DM mandado pelo aluno: `MATERIAIS-DMS-COLADAS/2026-12-20-rodrigo-rechmann.png`, transcrito ao lado)
+- **A DM inteira:** só a do aluno, 03/11/2026 15h01 (o parabéns do 1º mês; Insta ou Face e o formato; quantos vídeos por dia), sem resposta. Depois, 18/11, o parabéns no #vitórias ("tá vindo mais do insta ou do face?"), também sem resposta.
+- **Do Discord (a ficha):** vendas desde 17/10; o prêmio dos AirPods (US$ 5.048,28 de GMV) 32 dias depois da 1ª venda (18/11); cria as contas do Insta pelo AdsPower, um navegador novo por conta, e o SMS pelo Center SMS e número virtual (o post da Stefany, 01 e 02/10); procurou fornecedor de Gmail (04 e 05/11). Nada dele depois de 18/11.
+
+## SUGERIDO (20/12/2026; Rodrigo Rechmann (rodrigorechmann); a retomada, 32 dias depois do parabéns de 18/11 sem resposta (o item 2); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 18/11/2026)
+- **Sem post velho (o 2q):** nada dele depois de 18/11. **As 2 perguntas de 03/11 (o 2l)** voltam; **o 11 e o 2n**, com o caso do aluno.
+```
+fala rodrigo, tudo certo mano?
+voltando aqui, to no manifestation ainda, ja saiu a primeira venda e to tentando subir o volume
+hoje o que mais te traz clique, insta ou face?
+e quantos videos por dia vc posta?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```
