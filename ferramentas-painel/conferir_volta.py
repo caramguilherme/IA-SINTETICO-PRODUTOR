@@ -97,6 +97,27 @@ def main():
         sys.exit(f'TRAVA DA FICHA: as conversas de "{nome}" no CONTATOS mudaram depois da ficha (a continuação foi salva depois). '
                  f'Rode de novo: python3 -I ferramentas-painel/ficha_aluno.py {" ".join(chr(34) + n + chr(34) for n in marca["nomes"])} e leia a ficha.')
     print(f'ficha de "{nome}" em dia (ferramentas-painel/fichas/{fa.slug(nome)}.md)')
+    # A trava dos 14 dias (20/12/2026; o aluno: "se faz mais de 14 dias (2 semanas), pode mandar uma msg de retomada sim"):
+    # se a última seção da pessoa no CONTATOS é nossa (SUGERIDO ou ENVIADO, sem RECEBIDO depois) e tem menos de 14 dias,
+    # a volta não passa. A data é a do título da seção, ou a de --ultima-nossa dd/mm/aaaa (a conversa colada que termina
+    # numa mensagem nossa antiga).
+    import datetime
+    secs = fa.secoes(marca['nomes'])
+    if secs:
+        cab = secs[-1].split('\n', 1)[0]
+        nossa = re.match(r'## (SUGERIDO|ENVIADO)', cab) is not None
+        if nossa:
+            if '--ultima-nossa' in a:
+                d, mth, y = a[a.index('--ultima-nossa') + 1].split('/')
+            else:
+                mm = re.search(r'(\d{2})/(\d{2})/(\d{4})', cab)
+                d, mth, y = mm.groups() if mm else ('01', '01', '1970')
+            dias = (datetime.date.today() - datetime.date(int(y), int(mth), int(d))).days
+            if dias < 14:
+                sys.exit(f'TRAVA DOS 14 DIAS: a última mensagem com "{nome}" é nossa e tem {dias} dia(s) ({cab[3:120]}). '
+                         'Sem resposta, só depois de 14 dias (o item 2 do CONTATOS). Se a conversa colada termina numa mensagem '
+                         'nossa mais antiga, rode com --ultima-nossa dd/mm/aaaa.')
+            print(f'a última mensagem é nossa, de {dias} dias atrás: a retomada está liberada (mais de 14 dias, o item 2)')
     # A trava dos áudios (20/12/2026; o 2p do CONTATOS): o achar_audios.py rodou na conversa colada depois da última
     # conversa salva, e não há áudio pendente sem transcrição.
     au = marca.get('audios')
