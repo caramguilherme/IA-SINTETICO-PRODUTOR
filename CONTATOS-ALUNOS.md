@@ -9591,3 +9591,19 @@ outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 se for no muse, como vc ta criando as contas de la? aqui criei 3 e na 4ª travou
 ```
+
+## RECEBIDO (20/12/2026; Matheus baffa, a conversa de 23/10 a 29/10/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-20-matheus-baffa.txt`)
+- **Os áudios dele (as nº 2, 8 e 25/26) já estavam transcritos pelo aluno em outubro:** 23/10 00h50 (o pedido das dúvidas; `FATOS`); 23/10 13h12, 2:19 (as 3 respostas: destravou com ~15 vídeos, no 11º já fazia 500 a 1000; não se apega ao horário; hashtag, localização e bandeira dos EUA; os signos no texto da tela; CTA: story pela foto do perfil e link na bio; `arquivo/HISTORICO-COMUNIDADE.md`, 23/10); 28/10 17h14, 2 áudios (o Love Chart com conversão bem baixa; a copy de combinação de signos; o de 9 s não foi transcrito; `COMUNIDADE`, 29/10 ~12h30). A resposta escrita de 23/10 17h20 (o reel DerfxdfPHdK, o minério, os signos no começo, os cenários da soma_chhaya) em `arquivo/HISTORICO-COMUNIDADE.md`, 25/10.
+- **A última:** o aluno, 29/10/2026 12h18, "esses seus do minério com os signos no começo tão rodando no manifestation tb?", sem resposta (52 dias: a retomada está liberada pelo item 2).
+
+## SUGERIDO (20/12/2026; Matheus baffa; a retomada depois de 52 dias sem resposta (o item 2); passou no `ficha_aluno.py`, no `achar_audios.py` (os 3 áudios dele já transcritos em outubro) e no `conferir_volta.py` com --ultima-nossa 29/10/2026)
+- **Do Discord (a ficha):** 217 vendas em outubro; o fechamento de 01/11 ("mais um mês melhor que o anterior"); os prêmios (AirPods e Apple Watch, 25/11; o iPhone a caminho em 29/10). Nada dele de até 7 dias: a volta não cita post (o 2q).
+- **A pergunta de 29/10 sem resposta (o 2l):** volta reformulada (o funil de hoje). **O 11 e o 2n:** a ferramenta, quantas contas e como cria, com o caso do aluno.
+```
+fala matheus, tudo certo mano?
+voltando aqui, to no manifestation desde o fim de outubro, ja saiu a primeira venda e to tentando subir o volume
+hoje vc ta rodando qual funil? ainda o manifestation ou o de numerologia?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```

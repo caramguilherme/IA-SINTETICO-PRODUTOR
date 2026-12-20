@@ -196,7 +196,9 @@ def main():
     arq = os.path.join(PASTA, slug(principal) + '.md')
     open(arq, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
     marcas = json.load(open(MARCAS)) if os.path.exists(MARCAS) else {}
-    marcas[slug(principal)] = {'nomes': nomes, 'impressao': impressao(nomes)}
+    # guarda as outras marcas da pessoa (a dos áudios, 20/12: rodar a ficha de novo apagava o achar_audios.py e travava à toa;
+    # a marca velha não engana, porque o conferir_volta.py confere a hora dela contra a última conversa salva)
+    marcas[slug(principal)] = {**marcas.get(slug(principal), {}), 'nomes': nomes, 'impressao': impressao(nomes)}
     json.dump(marcas, open(MARCAS, 'w'), ensure_ascii=False, indent=1)
 
     # na tela, o resumo

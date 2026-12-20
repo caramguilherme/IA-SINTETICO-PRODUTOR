@@ -50,27 +50,42 @@ NUM = re.compile(r'^\s*(\d+)\.\s?(.*)$')
 
 def achar_numerado(L):
     """O colado numerado do Discord ("7. " sozinho = um anexo: áudio, imagem, vídeo ou figurinha; o "45.  [MVM], " que
-    vem logo antes de um cabeçalho é só o selo do cargo, não um anexo)."""
+    vem logo antes de um cabeçalho é só o selo do cargo, não um anexo; um cabeçalho seguido direto de outro cabeçalho,
+    sem nenhuma linha de texto, também é um anexo, como o "2. Matheus baffa — 23/10/2026 00:50" de 20/12)."""
     quem, quando, cabs, achados = '?', '?', [], []
+    aberto = None  # o cabeçalho que ainda não teve texto: (linha, quem, quando, nº)
+    def fecha():
+        if aberto:
+            achados.append({'linha': aberto[0], 'quem': aberto[1], 'quando': aberto[2] + ' (mensagem nº ' + aberto[3] + ', o cabeçalho sem texto)',
+                            'o_que': 'sem texto: anexo (áudio, vídeo, imagem ou figurinha)'})
     for i, l in enumerate(L):
+        if not l.strip():
+            continue
         n = NUM.match(l)
         resto = n.group(2).strip() if n else l.strip()
         m = CAB.match(resto)
         if m:
+            fecha()
             quem, quando = m.group('nome').strip().rstrip(','), m.group('hora').strip()
             cabs.append((i, m, ''))
+            aberto = (i + 1, quem, quando, n.group(1) if n else '?')
             continue
-        if not n:
-            continue
-        prox = next((x for x in L[i + 1:] if x.strip()), '')
-        so_selo = re.fullmatch(r'\[?[A-Za-z0-9 ]*\]?\s*,?', resto or '') is not None
-        if (not resto or so_selo) and CAB.match((NUM.match(prox).group(2) if NUM.match(prox) else prox).strip()):
+        so_selo = bool(resto) and re.fullmatch(r'\[[^\]]*\]\s*,?', resto) is not None  # só o "[MVM], ", com colchetes (sem eles, "Boa irmao" passava por selo)
+        if so_selo:
             continue  # o selo do cargo antes do cabeçalho
+        if not n:
+            aberto = None  # texto do cabeçalho na linha de baixo
+            continue
         if not resto:
+            aberto = None
             achados.append({'linha': i + 1, 'quem': quem, 'quando': quando + ' (mensagem nº ' + n.group(1) + ', depois desta hora)',
                             'o_que': 'sem texto: anexo (áudio, vídeo, imagem ou figurinha)'})
         elif DURACAO.match(resto):
+            aberto = None
             achados.append({'linha': i + 1, 'quem': quem, 'quando': quando + ' (mensagem nº ' + n.group(1) + ')', 'o_que': f'áudio de {resto}'})
+        else:
+            aberto = None
+    fecha()
     return cabs, achados
 
 
