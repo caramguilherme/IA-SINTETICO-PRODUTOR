@@ -9623,3 +9623,18 @@ outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc roda hoje e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
+
+## RECEBIDO (20/12/2026; Eduarda Fernandes (eduardafernandes022), a DM de 29 e 30/10/2026 inteira, colada pelo aluno com o print do perfil; o original em `MATERIAIS-DMS-COLADAS/2026-12-20-eduarda-fernandes.txt`; não confundir com a Eduarda Kelly)
+- **A DM:** o que mais vendeu, hook visual + copy longa, e "também ja viralizei perfil de texto"; o que mudou da 1ª venda às 100: mais vídeos por dia, criatividade e testar vários formatos (29/10 22h44). **30/10 07h03:** "De 4 a 5 vídeos" por conta por dia; "O perfil de texto é separado". O aluno fechou às 23h56 ("valeu duda… sucesso aii"); a última nossa depois foi a resposta pública de 09/11 sobre o story.
+- **Do Discord (a ficha), o recente:** 15/12 09h09, a promoção de 5 IPs da IPRoyal ("presta?"; o Felipe silva: marcar a opção de score alto, e o suporte troca); 16/12 17h52, **2 contas do Face suspensas por "engajamento não autêntico"**. Antes: 03/12, o Muse bloqueado por região mesmo com VPN; 19/11, o Face pessoal suspenso (a Página ficou); 10/11, a venda de US$ 7.
+
+## SUGERIDO (20/12/2026; Eduarda Fernandes (eduardafernandes022); a retomada, mais de 14 dias depois da última nossa (09/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 09/11/2026 e --post-recente 16/12/2026)
+- **O gancho recente (o 2q):** o post dela de 16/12 (4 dias), as 2 contas do Face suspensas. **O 11 e o 2n:** o Muse (ela já falou dele em 03/12), quantas contas e como cria, ligando aos 5 IPs da IPRoyal de 15/12. Não volta o que ela já respondeu (4 a 5 por conta, o texto em conta separada).
+```
+oii duda, tudo bem?
+vi teu post das 2 contas do face caindo por engajamento nao autentico, conseguiu resolver?
+outra duvida kkk
+vc ainda gera os videos no muse?
+quantas contas vc tem la e como vc ta criando elas? aqui criei 3 e na 4ª travou
+aqueles ips da iproyal que vc comentou sao pra isso?
+```
