@@ -11237,3 +11237,15 @@ outra duvida chará kkk
 o hook visual desses 12 videos por dia vc monta como? copia o gancho do viral igual ou muda o objeto/ritual?
 e a copy, vc pega do viral 100% ou muda alguma coisa?
 ```
+
+## RECEBIDO (21/12/2026 ~16h45; Larissa vilaca, a continuação colada pelo aluno com os 3 áudios de 13h34, `MATERIAIS-DMS-COLADAS/2026-12-21-larissa-vilaca-b.txt` e `MATERIAIS-DMS-COLADAS/larissa-vilaca-21-12-13h34/TRANSCRICOES-AUDIOS.md`; o novo são as linhas 25 a 30)
+- **Enviado (13h33):** a sugestão de ~13h40 (a restrição do Face; as 68 do Muse), igual.
+- **Recebido (13h34, 3 áudios; relato de 1 pessoa, regra 1.9):** o perfil do Face voltou, "com as páginas que tinham caído" (3 Páginas), e ela ficou com medo de postar nelas; as 68 do Muse: "nem loguei… nenhuma tava dando, tava tudo pedindo verificação… se não é humano, aí depois pedia… identidade"; "vamos ver o que o Gustavo vai arrumar pra gente hoje, ele mandou um aviso".
+- **No quadro vivo:** a produção. Faltam (★, o 2h3): a mineração, o vídeo congruente; o hook visual e a copy só tocados.
+- **Sugerido (o 2m3, dando em troca o aviso do Gustavo de 21/12 13h14; o ★ 12; passou no `conferir_volta.py` às ~16h48; conta como enviada, o 2r):**
+```
+que bom que voltou o perfil com as paginas!!
+o aviso do gustavo é que o focus vai gerar pelo flow tb, com conta gratis de 50 creditos por dia, ai da pra fugir um pouco do muse
+outra duvida lari kkk
+teus ganchos visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto/ritual?
+```
