@@ -11408,6 +11408,25 @@ lembro que vc tinha trocado o hook visual pelos hooks de copy do tiktok
 hj ainda é assim, ou voltou pro hook visual? se voltou, gera ele no flow?
 ```
 
+## RECEBIDO (21/12/2026 ~18h36; Lucas Guitel (lucasg28), a DM do ranking (sugerida em 21/12 ~04h) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-guitel.txt`)
+```
+5. Lucas Guitel — 21/12/2026 15:19
+Fala bro!
+6. No momento tenho 14 muse, mas preciso de mais haha
+7. Lucas Guitel — 21/12/2026 15:20
+Tava postando nos 2, mas caiu tudo minhas contas, mas o ideal é face e insta, aproveitar o mesmo vídeo
+```
+- **Enviado (20/12 22h51):** a DM do ranking.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **14 contas do Muse**, "preciso de mais"; postava no Face e no Insta, **"caiu tudo minhas contas"**; o ideal, os 2 com o mesmo vídeo. **Sem resposta (o 2l):** como cria as contas do Muse.
+
+## SUGERIDO (21/12/2026 ~18h36; DM ao Lucas Guitel, a volta à de 15h20 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (as contas que caíram; o 2l e o 2n: como cria as 14; em troca, os jeitos de criar que outros contaram; passou no `conferir_volta.py`):**
+```
+po, caiu tudo é foda, caiu do nada ou veio algum aviso antes?
+e essas 14 do muse vc criou como? gmail normal, email temporario, ou comprou?
+se precisar de mais, o pessoal ta criando com email do firemail, um perfil do firefox por conta, ou mudando de lugar
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
