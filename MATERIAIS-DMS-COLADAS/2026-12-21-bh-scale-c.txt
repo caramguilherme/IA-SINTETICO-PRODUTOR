@@ -1,0 +1,16 @@
+(colada pelo aluno em 21/12 ~19h05; até 14h49 igual às já salvas; as linhas novas:)
+31. Guilherme [MVM],  — 21/12/2026 18:28
+po, que pena
+32. achei o passo a passo que o vitor passou no chat, se quiser tentar de novo
+33. qnd a previa tiver pronta, botao direito > inspecionar > aba network > filtro "media"
+34. recarrega a pagina, pega o arquivo de maior tamanho, botao direito > abrir em nova guia, e baixa
+35. so que é de outubro, pode ser que o heygen ja tenha fechado isso
+36. outra duvida kkk
+37. teus hooks visuais vc gera onde? no flow? e uns quantos cortes mais ou menos?
+38. BH Scale — 21/12/2026 18:37
+gero no flow mano
+39. como assim quantos cortes w
+
+
+BH Scale
+bhscale
