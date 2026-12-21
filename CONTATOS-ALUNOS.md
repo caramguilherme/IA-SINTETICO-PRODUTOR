@@ -9935,3 +9935,18 @@ e a conta da risely, subiu? como ta indo?
 outra duvida kkk
 nas 4 contas, a copy é a mesma no mesmo dia ou cada uma tem a sua? vc tira de algum viral?
 ```
+
+## RECEBIDO (21/12/2026; Lucas Mascarenhas (lkz1212), a DM de 24/10 a 16/12/2026, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-mascarenhas.txt`)
+- **Já salvo** de 24/10 a 28/10 (o `FATOS` e o `COMUNIDADE` de 26/10 e 28/10), com os áudios transcritos pelo aluno (25/10 11h39 e 11h49; 26/10 18h00). **O novo:** a nossa de 16/12 13h03 (o protocolo de 3 dias e o uso antes e depois de postar), sem resposta. Ele já conversou: a trava dos 14 dias não vale. 276 vendas em outubro.
+- **O que ele já disse (outubro):** Face com volume (6 variações por Página: acelera, filtro, espelho), cada Página com uma avatar; 2 a 3 h entre os posts; o mesmo vídeo no Face e no Insta; vídeos longos (~2 min) com hook; não trocar a avatar antes de ~100 vídeos.
+
+## SUGERIDO (21/12/2026; Lucas Mascarenhas (lkz1212); a volta, 5 dias depois da de 16/12 (ele já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (os anexos de outubro já transcritos) e no `conferir_volta.py`)
+- **As 2 de 16/12 (o 2l):** o protocolo de 3 dias e o uso antes e depois de postar. **O 11 e o 2n** (o fecho do 2m1). Nada dele no Discord nos últimos 7 dias.
+```
+fala lucas, tudo certo mano?
+voltando naquela do aquecimento: qnd vc abriu as paginas, fez os 3 dias só rolando o feed, sem foto e sem bio?
+e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+outra duvida irmão kkk
+vc gera os videos em que hj? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
