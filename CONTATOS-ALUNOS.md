@@ -20,6 +20,9 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 
 **2l. A pergunta sem resposta volta (16/12/2026 ~17h15; o aluno: "se um aluno nao respondeu algo que ja foi perguntado pra ele, estou autorizando a puxar essa duvida/pergunta, pra nao ficar sem resposta o assunto no documento nosso"):** em cada volta, olhar no "O QUE FALTA, POR ASSUNTO" do quadro vivo e na conversa da pessoa as perguntas feitas e sem resposta, e puxar de novo a que couber, reformulada e encaixada no que ela acabou de falar; a trava vai pedir o `--manter` com o motivo "feita em <data>, sem resposta; o 2l". Isso vale por cima do "não repetir depois de 2 vezes" de antes; a 2h segue (sem pedir vídeo, foto ou link) e no máximo 2 perguntas por volta.
 **2m. O jeito do aluno de escrever a volta (17/12/2026 ~14h38; o aluno, com a volta ao Castanho reescrita: "é nesse estilo que eu gosto de responder"):** uma ideia por linha, curta; **uma pergunta por linha** (nada de 2 perguntas na mesma linha); entre um assunto e outro, a ponte dele ("outra duvida irmão kkk"); **depois da pergunta, o porquê, com o caso dele** ("te pergunto por conta do b.o do muse que agr só deixa 12 takes por semana / isso me quebrou / e nao consigo criar mais contas, so consegui criar 3"). O exemplo inteiro:
+
+**2m1. O fecho do caso do aluno, do jeito dele (21/12/2026; o aluno: "a ultima linha prefiro assim… mudei na do david e mandei assim"):** "aqui criei 3 no muse e na 4ª travou, nao consegui criar mais" (e não só "…na 4ª travou").
+
 ```
 e depois de aquecida, vc usa a conta uns minutos antes e depois de postar ou so posta e sai?
 outra duvida irmão kkk
@@ -9847,5 +9850,5 @@ fala david, tudo certo mano?
 voltando aqui, quando vc perdeu as contas no dia 19, vc ja tinha conta reserva aquecida ou criou tudo do zero?
 outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
-quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
