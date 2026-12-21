@@ -10108,3 +10108,15 @@ e vc cria elas como? gmail novo, email temporario, ou compra pronta?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
+
+## SUGERIDO (21/12/2026 ~15h25; Guilherme Garbellotto, a conversa de 03/11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-garbellotto.txt`)
+- **O novo:** nada; a última é a nossa de 17/12 14h22 ("valeu demais irmão"). Ele usa o HeyGen (2 contas Pro) e o Flow (~50 contas Pro, "da epoca que tava 1 dolar"), sem o Muse; o "como vc cria elas" de 17/12 14h14 ficou sem resposta (o 2l).
+- **Sugerido (o 2l e o 2n, pelas contas do Flow; passou no `conferir_volta.py` às ~15h25; conta como enviada, o 2r):**
+```
+fala chará, blz?
+voltando numa duvida kkk
+aquelas 50 contas do flow, vc criou como? um gmail por perfil do chrome, com numero diferente em cada?
+e no ip, criou tudo da rede de casa ou usou proxy?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo, se puder me ajudar, agradeço dms
+```
