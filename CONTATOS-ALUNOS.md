@@ -11707,6 +11707,21 @@ só mais uma kkkk
 qnd vc minera no insta, escolhe o viral só pelas views ou olha os comentarios tb? e ate quantos dias de postado?
 ```
 
+## RECEBIDO (21/12/2026 ~19h24; Eduarda Fernandes, a resposta de 15h48 à retomada de 20/12 10h59, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes-b.txt`)
+- **Enviado (20/12 10h59):** a retomada (as 2 contas do Face, o Muse, quantas contas e como cria, os IPs da IPRoyal).
+- **Recebido (21/12 15h48; relato de 1 pessoa, regra 1.9):** "as contas do fb com esse bloqueio de engajamento nao autentico, n consegui resolver / to bloqueada por 3 meses em duas contas"; "os ip (proxy) uso só para os celulares virtuais do geelark mesmo"; "eu devo estar com umas 50 contas no muse kkkkkk / mas agora eles limitaram bastante a criação de video / ta beeeeem pouco agora, foi bom enquanto durou".
+- **O que fica:** **2 contas do Face bloqueadas por 3 meses (engajamento não autêntico), sem solução**; **a proxy da IPRoyal só nos celulares virtuais do GeeLark**; **~50 contas do Muse, que com o limite novo rendem "beeeeem pouco"**. **Sem resposta (o 2l):** como ela criou as ~50 contas.
+
+## SUGERIDO (21/12/2026 ~19h27; DM à Eduarda Fernandes, a volta à de 15h48 (3,5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2n, como criou as ~50 contas, sem resposta desde 20/12 (o 2l); o ★ 12, onde gera o hook visual, que ela disse em 29/10 ser o que mais vendeu; passou no `conferir_volta.py`):**
+```
+pqp, 3 meses é foda demais
+50 contas é coisa demais kkkk, aqui com 4 ja nao fecha a conta
+vc criou essas 50 como? gmail novo, email temporario, ou comprou pronta?
+outra duvida kkk
+teus hooks visuais vc gera onde? no flow ou no muse mesmo?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
