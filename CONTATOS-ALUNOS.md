@@ -11609,6 +11609,21 @@ só mais uma kkkk
 e a copy vc pega de viral que minerou e copia igual, ou muda alguma coisa?
 ```
 
+## RECEBIDO (21/12/2026 ~19h07; Chefinho, as respostas de 16h59, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-chefinho-c.txt`)
+- **Enviado (15h45):** "aqui vou usar assim que terminar de criar as contas" e a pergunta dos ganchos visuais.
+- **Recebido (16h59):** **"voce ta conseguindo criar conta do muse? aqui parece que marcou o ip"**; aos ganchos: "faço de tudo um pouco / copio, mudo objetivo, tiro da cabeça, pesquiso".
+- **O que fica (relato de 1 pessoa, regra 1.9):** a criação de contas do Muse travou para ele também ("marcou o ip"); os ganchos visuais vêm de todo lado: copia, muda o objetivo, inventa, pesquisa. **Ele pergunta** se o aluno está conseguindo criar.
+
+## SUGERIDO (21/12/2026 ~19h07; DM ao Chefinho, a volta à de 16h59; conta como enviada, o 2r)
+- **Sugerido (responde ao "voce ta conseguindo criar conta do muse?" com os números do aluno (3 e a 4ª travou; 1 no 5G, 17/12); em troca, o jeito do Thales Cruz (o Outlook do GGMax, outro lugar, o celular) e o do marcos costa (outro celular quando barra), sem os nomes; o ★ 6; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+aqui tb nao, travou na 4ª e so consegui mais 1 no 5g do celular
+um aluno conseguiu assim: comprou email outlook no ggmax, foi pra outro lugar, outro wifi, e criou 1 por 1 no celular
+e outro, quando barra, troca de celular e cria no outro
+outra duvida kkk
+e os virais que vc copia, vc minera por onde? segue uns perfis ou vai pelo explorar?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
