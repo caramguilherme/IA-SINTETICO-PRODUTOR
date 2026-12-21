@@ -10000,3 +10000,17 @@ e aquelas de antes, se puder:
 qnd a conta nao reage nos 3/4 primeiros videos, é ficar abaixo de quantas views?
 e qnd um video pega, vc repete ele igual nos dias seguintes ou faz variação?
 ```
+
+## RECEBIDO (21/12/2026 ~13h40; Khalil, a conversa de 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-khalil-khalil_olive.txt`; o novo são as linhas 15 a 20, de 16/12 17h34 e 17h42)
+- **Enviado (17h34):** a sugestão de ~17h35, igual, em 3 linhas.
+- **Recebido (17h42):** "Isso"; "Geralmente assisto uns vídeos antes de depois de postar os vídeos de aquecimento e quando vou para os de vendas, faço isso mais uma semana e depois só acesso a conta pra postar".
+- **O que fica (relato de 1 pessoa, regra 1.9; roda o Love Reading, sem venda até 16/12):** o protocolo dos 3 dias; o uso antes e depois de postar só no aquecimento e na 1ª semana de venda. No quadro vivo (o aquecimento), com as contas dele do chat (13 do Flow, uma por perfil do Google; o e-mail temporário não serve para o Muse).
+- **Sugerido (o 2n; o post do chat de 15/12, dentro dos 7 dias; conta como enviada, o 2r):**
+```
+valeu irmão, aqui eu so entrava e postava, vou mudar isso
+outra duvida irmão kkk
+vi no chat que vc ta com 13 contas no flow, uma por perfil do google
+pra criar esses gmails vc usa um numero diferente em cada, ou faz tudo com 1 só?
+e no muse, vc tem quantas contas e como cria? pq o email temporario pede codigo depois
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
