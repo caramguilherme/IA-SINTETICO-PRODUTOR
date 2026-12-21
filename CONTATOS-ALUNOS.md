@@ -11505,6 +11505,18 @@ só mais uma kkkk
 e minera onde? no insta ou no tiktok?
 ```
 
+## RECEBIDO (21/12/2026 ~18h50; joao (Sargento), a resposta de 16h32, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joao-sargento-b.txt`)
+- **Recebido (16h32):** "Mano nem peguei / testei a ferramenta / e nao curti a qualidade dos videos / dai fiquei no heygen mesmo / consegui criar umas 8 aqui com email que ja tinha / mas nao cheguei a bater limite / fiz 2 videos so".
+- **O que fica (relato de 1 pessoa, regra 1.9; 347 vendas em outubro):** não comprou as contas do bot; **testou o GS Focus Hub e não gostou da qualidade: ficou no HeyGen**; criou ~8 contas do Muse com e-mails que já tinha, fez só 2 vídeos, sem bater o limite.
+
+## SUGERIDO (21/12/2026 ~18h50; DM ao joao (Sargento), a volta à de 16h32 (2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma pergunta, o 2h2: do topo; o ★ 12; passou no `conferir_volta.py`):**
+```
+pode cre, heygen é mais pratico mesmo
+só uma duvida kkk
+teus videos tem hook visual antes da fala? se tiver, vc gera ele onde? e copia o gancho do viral igual ou muda o objeto?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
