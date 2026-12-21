@@ -9761,3 +9761,64 @@ oq vc coloca no story pra puxar o clique?
 outra duvida irmão kkk
 vc gera tudo no focus hub? quantas contas do muse vc tem hj? fora as 50 que vc comprou, como vc ta criando elas? aqui criei 3 e na 4ª travou
 ```
+
+## SUGERIDO (21/12/2026 ~04h; as 7 DMs novas do ranking, a pedido do aluno: "quais outros alunos do ranking podemos chamar na dm?" e "pode escrever as 7"; 1ª conversa com cada um; todas passaram no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`; contam como enviadas, o 2r)
+**marcos costa:**
+```
+fala marcos, tudo certo mano?
+vi tua msg no chat das 67 contas do muse, brabo demais
+aqui criei 3 e na 4ª travou no "não pode criar conta no momento"
+no celular vc usa vpn ou proxy pra criar? ou é o 4g normal mesmo?
+outra duvida irmão kkk
+com as 67 contas vc ta fazendo quantos videos por dia?
+```
+**Lucas Guitel (59º no mês):**
+```
+fala lucas, tudo certo mano?
+vi que vc ta no focus hub pelo mac, conseguiu fazer rodar liso depois da 1.0.42?
+quantas contas do muse vc tem nele hj? e como vc ta criando elas? aqui criei 3 e na 4ª travou
+outra duvida irmão kkk
+tu posta no face, no insta ou nos dois?
+```
+**joaozmp (78º):**
+```
+fala joao, tudo certo mano?
+vi tua dica do celular formatado pra criar o insta, vou testar aqui
+e os videos, vc gera em que? heygen, muse ou a ferramenta do gustavo?
+se for muse, quantas contas vc tem e como vc cria elas? aqui criei 3 e na 4ª travou
+outra duvida irmão kkk
+das 3 contas que vc falou, a que vende ta no face ou no insta?
+```
+**Davi Lopes (67º):**
+```
+fala davi, tudo certo mano?
+vi tua dica do drive pra subir o video no geelark, boa demais
+e as views no face voltaram ai?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```
+**LeandroRio (26º):**
+```
+fala leandro, tudo certo mano?
+vi que vc assina 3 contas do heygen e nem assim dura o mes kkk
+hj vc faz quantos videos por dia com elas?
+outra duvida irmão kkk
+chegou a testar o muse ou a ferramenta do gustavo? aqui to no muse, criei 3 contas e na 4ª travou
+```
+**Juliana Kli (81º):**
+```
+oii juliana, tudo bem?
+vi teu post do premio, parabéns!!
+hj vc roda quantas contas? no face, no insta ou nos dois?
+outra duvida kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+e como vc ta criando as contas? aqui criei 3 no muse e na 4ª travou
+```
+**Joao Paulo (94º no total):**
+```
+fala joao paulo, tudo certo mano?
+vi que vc ta subindo 10 avatares no insta de uma vez, a selfie aprovou no fim?
+vc gera os videos dos 10 em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```
