@@ -11545,6 +11545,18 @@ teus videos tem algum gancho visual antes da fala? ou ja começa direto na copy?
 ```
 - **Mandada assim pelo aluno (~18h57: "eu ja mandei a msg agora ne / do jeito que vc sugeriu").** **Erro meu:** a pergunta do gancho saiu sem eu ler a conversa inteira; o formato dela é o desenho animado no Claude Code (cenas ilustrando a fala, a voz pelo Kokoro, ~13 a 18 min por vídeo, 6 por dia; 14 e 15/12), e a fala dela começa desde o 1º quadro (15/12). A resposta dela ao gancho deve repetir isso; na próxima volta, perguntar outra coisa (ex.: se os desenhos seguem pegando view ou se caiu a view também).
 
+## RECEBIDO (21/12/2026 ~18h59; Lucas Dusi, as respostas de 18h36 a 18h55, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi-d.txt`)
+- **Enviado (18h35), na versão do aluno:** a sugestão de ~18h32, com "foi a conta que eu fiz / cada video com uns 20/22 takes" e "gera ele no flow mesmo?".
+- **O que fica (relato de 1 pessoa, regra 1.9):** as compradas deram "F" (bateu o limite, mesmo comprando) e depois "ta logando dnv"; **testa os 2, mas os hooks visuais "tão dando mto bom"**; **o hook falado validado (ex.: "You're gonna win the lottery") para de funcionar num formato (as cartas) e continua em outro, com hook visual**: vai validando outros; **o hook visual gera no Flow e no Muse, "os dois são mto bom"**; o bot é o **@GGsoma2bot** (t.me/GGsoma2bot).
+
+## SUGERIDO (21/12/2026 ~18h59; DM ao Lucas Dusi, a volta à de 18h55 (sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma pergunta, o 2h2: do topo; o ★ 12; o bot o aluno já tem no Telegram ("esse bot que ele mandou eu ja tenho no meu telegram"); a conversa inteira lida, a trava da leitura; passou no `conferir_volta.py`):**
+```
+boa, esse bot eu ja tenho aqui tb
+só uma duvida kkk
+esses hooks visuais que tao dando bom, vc tira a ideia de onde? copia de algum viral ou cria do zero? e é mudo ou ja com a fala por cima?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
