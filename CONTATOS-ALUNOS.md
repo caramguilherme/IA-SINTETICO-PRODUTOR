@@ -10262,3 +10262,20 @@ e no muse, essa do cartão da sua esposa, vc coloca onde? na conta da meta antes
 hj vc ta com quantas contas? continua criando na unha ou testou a proxy desde a criação?
 aqui segue travado nas 4, nao consigo criar mais
 ```
+
+## RECEBIDO (21/12/2026 ~18h55; Larissa vilaca (larissavilaca), a DM inteira de 17/12 10h57 a 18/12 12h04, lida pelo claude.ai pelo prompt de `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-LARISSA-21-12.md`; 75 mensagens, 19 áudios (12 dela, 7 do aluno) transcritos, 1 imagem; `MATERIAIS-DMS-COLADAS/larissa-vilaca-17-12_a_18-12/`; a 1ª seção dela aqui)
+- **O que o aluno mandou (texto e áudios):** como funcionam as contas compradas; se duram 15 dias; a conta das ~350 contas do Muse para 20 vídeos por dia (5 avatares × 4, vídeos de 2 min 30 s, ~30 takes); "so o claude msm que eu pago"; que só criou 3 contas no notebook ("Acho que por causa de IP"); que "um cara conseguiu criar 30 contas do Muse… com a proxy dos Estados Unidos pelo Firefox"; o Loom da call de 16/12; "anota quantos takes vc gerou"; em 18/12, que um aluno comprou 30 e só 3 funcionavam.
+- **Recebido (relato de 1 pessoa, regra 1.9):**
+  - **As compradas no KeyCraft:** cada conta vem com o e-mail e um "Link Webmail" onde chega o código de entrada (a imagem do bot, com os e-mails riscados por ela); comprou **68** para fazer rodízio; antes, só tinha conseguido criar **4**. "dura 15 dias" ela ouviu no chat, sem certeza.
+  - **O rendimento:** 4 vídeos (de 16 a 24 takes; um de só 3 takes, para pegar a voz) comeram ~3 contas e parte de outras; o limite renova "só dia 22".
+  - **18/12 09h35:** "as minhas tão funcionando normal / Estou até colocando mais"; **09h47:** "agora que travou… As contas de ontem que eu tinha logado… parece que saiu o login. Eu tô achando que vai durar só um dia essas contas… tem que colocar ela, logar e já usar"; **12h04:** "tá achando que não vai compensar… voltei aqui pro [HeyGen] e pro Flow".
+  - **O HeyGen:** usa só para a sincronização labial (põe o take e sincroniza), no plano mais barato. **A conta:** 2 avatares, perdeu 1 no Insta; views de 12 a 30, só 2 vídeos de 600 a 800; vai trocar a avatar.
+- **No quadro vivo:** a produção (as compradas no KeyCraft: o webmail, o rodízio, o login caindo em 1 dia).
+- **Sugerido (o 2n1; passou no `conferir_volta.py` às ~19h; conta como enviada, o 2r):**
+```
+salve lari, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+e ai, das 68 que vc comprou, quantas ainda tao logando?
+e no fim vc voltou de vez pro heygen e pro flow, ou ainda usa o muse em alguma coisa?
+aqui segue travado nas 4 do muse, nao consigo criar mais
+precisava resolver esse gargalo ai
+```
