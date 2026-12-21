@@ -10161,3 +10161,15 @@ quantas contas do muse vc tem hj? e cria elas como? gmail novo, email temporario
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
+
+## RECEBIDO (21/12/2026 ~16h20; Marcus, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcus-chin4503-b.txt`; o novo são as linhas 10 a 60, de 17/12 16h04 a 19h58)
+- **Enviado (17/12 16h04):** a sugestão de ~16h02 (o HeyGen e o esquema da prévia), igual; às 19h38 e 19h44, por conta do aluno: "Mas ai eh qlq plano pago? / E a qualidade como fica?", "Queria fazer 15 videos dia / Sera que guenta?", "Mano agr nao consigo, to pelo celular… Vc consegue que hrs geralmente? Se for amanhã".
+- **Recebido (17/12 19h32 a 19h58):** testou copiar a mesma copy de contas grandes "e mesmo assim n da nada"; acha que "o algoritimo fixou para um publico ruim"; **o HeyGen: "Da p fazer videos infinitos / Mas vc precisa ter uma conta paga la" — o Creator, "acho q é 29 dol"; 600 créditos, ~10 vídeos no "Avatar 6" (o melhor); depois o Avatar 3, "Fica bom tbm", em 720p; aguenta os 15 por dia ("sim mano")**; ofereceu uma call para mostrar na tela, no dia 18/12 (livre, menos das 14h30 às 15h30); 3 dias sem checkout; pensa em vender um produto próprio (um PDF); desconfia que a Appyon só libera a comissão depois de um certo número de vendas ("eu n duvido n").
+- **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (a produção). **A desconfiança da comissão** é dele, sem prova; não entra como fato. **Sem resposta (o 2l):** quantas contas do HeyGen e como cria. **Não sei** se a call de 18/12 aconteceu (nada salvo).
+- **Sugerido (a call e o 2l, no jeito do 2m2; passou no `conferir_volta.py` às ~16h25; conta como enviada, o 2r; se a call já aconteceu, o aluno tira a linha 2):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+aquela call pra me mostrar o esquema do heygen ainda ta de pé? qual horario fica bom pra vc essa semana?
+e vc roda numa conta só de heygen ou em varias? se for varias, como vc cria elas?
+e ai, voltou algum checkout?
+```
