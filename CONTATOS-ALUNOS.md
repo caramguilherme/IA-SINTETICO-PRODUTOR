@@ -11204,3 +11204,11 @@ valeu felps, ajudou demais
 só uma, que é a que mais me pega hj
 qnd um video pega, vc repete ele igual nos dias seguintes ou faz variação?
 ```
+
+## ENVIADO (21/12/2026 15h17; Felps; o print em `MATERIAIS-DMS-COLADAS/2026-12-21-felps-enviado.png`)
+```
+valeu felps, ajudou demais
+só mais uma, que é a que mais me pega hj
+qnd um video desempenha bem, vc repete ele igual nos dias seguintes ou faz variação?
+```
+- **O que o aluno mudou:** "só mais uma" (no lugar de "só uma"); "desempenha bem" (no lugar de "pega").
