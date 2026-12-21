@@ -9962,6 +9962,29 @@ e no flow, vc e teu irmao tao usando qual plano? quantas contas?
 ```
 - **Por quê:** o bot de US$ 0,12 que ele achou (20/12) e, em troca (o 2m3), o que outros contaram: as compradas no bot caindo (o Caio1094, a Ari & Lu), a Cassia Y trocando o e-mail pelo Firemail (o fórum, 19 e 20/12), o Ricardo Santana no Firefox com o Firemail, sem proxy, 28 de pé (19/12); o mudar de bairro saiu (ele já testou outro IP: "só deu 3 contas"); e o 11º do Flow (o plano e quantas contas).
 
+## RECEBIDO (21/12/2026 ~13h; joaozmp 💢 (joaozxn), a DM do ranking (sugerida em 21/12 ~04h) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joaozmp.txt`)
+```
+7. joaozmp 💢 — 20/12/2026 22:54
+boa irmão na paz
+8. joaozmp 💢 — 20/12/2026 22:55
+to usando o heygen nos video e flow pra hook visual
+9. joaozmp 💢 — 20/12/2026 22:55
+as venda ta mais ou menos asui kkkkkk
+10. mas to rodando só insta por agora
+11. perdi todos os perfis do face
+```
+- **Enviado (20/12 22h52):** a DM do ranking (78º), quase igual à sugerida ("quando for criar uma nova conta").
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o HeyGen nos vídeos e o Flow no hook visual**; as vendas "mais ou menos"; **só o Insta agora: perdeu todos os perfis do Face** (no Discord, 17/12: 3 contas, só uma vendendo; perdeu a que mais vendia; "foca em umas 5 contas no máximo"). Falta: o plano do HeyGen e quantas contas (o 2j1); o que derrubou o Face.
+
+## SUGERIDO (21/12/2026 ~13h; DM ao joaozmp 💢, a volta à de 20/12 22h55; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+po, perder todos do face é foda
+no heygen vc assina qual plano? quantas contas?
+e os do face cairam de uma vez ou um por um? sabe o que derrubou?
+```
+- **Por quê:** o 11º no HeyGen (o plano e quantas contas; nunca "como cria", o 2j1) e a perda do Face (o que derrubou), que serve à Página da Nora.
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
