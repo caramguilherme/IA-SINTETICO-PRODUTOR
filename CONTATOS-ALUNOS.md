@@ -11517,6 +11517,18 @@ só uma duvida kkk
 teus videos tem hook visual antes da fala? se tiver, vc gera ele onde? e copia o gancho do viral igual ou muda o objeto?
 ```
 
+## RECEBIDO (21/12/2026 ~18h52; briza, o áudio de 16h46 (0:14), a resposta à volta de 15h20; `MATERIAIS-DMS-COLADAS/2026-12-21-briza-c.txt` e `MATERIAIS-DMS-COLADAS/briza-21-12-16h46/TRANSCRICAO.md`)
+- **O áudio (transcrito):** "Mano, perca nem estou fazendo muito gancho visual não, tá legal, eu fazia, já fiz muito, já vende muito com gancho visual e alguns hoje eu faço, mas a maioria eu estou fazendo cem, estou criando tipo roteiro, cenários e tal, tá legal."
+- **O que fica (relato de 1 pessoa, regra 1.9):** **quase não faz mais hook visual**: já fez muito e vendeu muito com ele, faz em alguns hoje, mas **a maioria sai sem, "criando tipo roteiro, cenários"**.
+
+## SUGERIDO (21/12/2026 ~18h52; DM ao briza, a volta ao áudio de 16h46 (2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 13, partindo do "acertar um cenário e abraçar ao máximo" dele de 31/10, com as 2 opções do 2m4; uma pergunta só, ele responde curto; passou no `conferir_volta.py`):**
+```
+entendi irmao
+lembro que vc falou de acertar um cenario e abraçar ao maximo
+nesses roteiros novos, o video troca de cenario no meio da copy, ou continua 1 so do começo ao fim?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
