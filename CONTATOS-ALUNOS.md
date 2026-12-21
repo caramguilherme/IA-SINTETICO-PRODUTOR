@@ -10094,3 +10094,17 @@ e vc cria elas como? gmail novo, email temporario, ou compra pronta?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
+
+## SUGERIDO (21/12/2026 ~15h15; João Chubs (euchub), a conversa de 11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joao-euchub.txt`)
+- **O novo:** nada dele depois de 17/12 11h39; a nossa de 17/12 13h42 (a espionagem e a ferramenta) sem resposta. Ele deixa as notificações do Discord desligadas no celular (17/12).
+- **Sugerido (o 2l e o 2n; passou no `conferir_volta.py` às ~15h15; conta como enviada, o 2r):**
+```
+fala joão, blz?
+voltando naquelas duvidas kkk
+a espionagem vc faz seguindo uns perfis ou pelo explorar?
+e os videos vc gera em qual ferramenta hj? muse, heygen ou flow?
+quantas contas vc roda dela?
+e vc cria elas como? gmail novo, email temporario, ou compra pronta?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo, se puder me ajudar, agradeço dms
+```
