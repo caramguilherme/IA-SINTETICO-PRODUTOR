@@ -11152,3 +11152,13 @@ pqp, caiu tudo mesmo
 aqui um aluno troca o email de cada conta pelo do firemail assim que compra, e as dele ficaram de pé
 qual foi esse fornecedor novo? me conta se as 10 seguram
 ```
+
+## RECEBIDO (21/12/2026 ~15h35; joaozmp, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joaozmp-b.txt`; o novo são as linhas 12 a 18, de 21/12 12h59 a 13h05)
+- **Enviado (12h59):** a sugestão de hoje (o plano do HeyGen e quantas contas; o Face), igual.
+- **Recebido (13h05; relato de 1 pessoa, regra 1.9):** "eu tenho o avatar 3 ilimitado no heygen / ai da pra faze suave"; o Face, "tudo de uma vez e n sei o pq nao / agora to focado no insta".
+- **O que fica:** no quadro vivo (a produção). Ele não usa o Muse; o 11 fica respondido (o HeyGen ilimitado, o Flow no hook).
+- **Sugerido (o fechamento, o 2h: respostas curtas; passou no `conferir_volta.py` às ~15h37; conta como enviada, o 2r):**
+```
+o ilimitado é ouro hj em dia kkk
+valeu irmão, sucesso no insta
+```
