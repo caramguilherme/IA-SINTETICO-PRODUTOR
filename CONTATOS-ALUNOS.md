@@ -11089,3 +11089,14 @@ o claude passa pra 4k como? por algum programa ou ferramenta especifica?
 e vc chegou a usar o muse? sabe como o pessoal ta fazendo pra ter varias contas dele?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## RECEBIDO (21/12/2026 ~14h55; Ane & Clécia, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-ane-clecia-1993_ane-b.txt`; o novo são as linhas 24 a 30, de 21/12 10h48 e 11h32)
+- **Enviado (21/12 10h48):** a sugestão de hoje (o HeyGen e as contas do Muse), igual, com "oiii".
+- **Recebido (11h32):** "passei pro heygen, foi o jeito.. No muse criei 5 ou 6 contas, não tentei criar mais, e criava tudo com gmail novo, tenho uns 40 gmails desde a epoca que trabalhava com Google Ads, rsrs".
+- **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (a produção). O 2n com ela fica respondido (5 ou 6 contas, Gmail novo; não tentou mais).
+- **Sugerido (o 2m3, dando em troca o jeito do Ricardo Santana; o 11 do HeyGen sem "como cria", o 2j1; passou no `conferir_volta.py` às ~14h58; conta como enviada, o 2r):**
+```
+boa ane, 40 gmail é um estoque kkkk
+aqui o pessoal que ta conseguindo farmar no muse usa um perfil do firefox pra cada conta, com email do firemail, sem proxy
+e no heygen, com as contas de 1000 creditos, ta saindo quantos videos por dia?
+```
