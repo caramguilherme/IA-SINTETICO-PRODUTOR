@@ -11659,6 +11659,21 @@ pode crer irmao, valeu demais
 tmj
 ```
 
+## RECEBIDO (21/12/2026 ~19h15; Diego Lima, a resposta de 18h44, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-diego-lima-d.txt`)
+- **Enviado (18h43):** o LumiStore e a pergunta do ★ 7 (copia um viral igual ou junta pedaços de vários).
+- **Recebido (18h44):** "a minha lógica é (nem digo que é a certa, foi só o que eu entendi junto com IA etc)"; "nos concorrentes da appyon tem inúmeros vídeos com gancho de um jeito, copy de outro"; "Um deles daria MUITO bom na sua conta com seu avatar"; "Basta você testar todas variações possíveis até achar a que viraliza, dai a partir daí é variações"; "As vezes gancho e um com corpo de outro com cenário de outro... cada teste com o que já fazem, é um bilhete que pode ser o premiado".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **junta peças de vários vídeos dos concorrentes da Appyon (o gancho de um, o corpo de outro, o cenário de outro) e testa as combinações até uma viralizar; depois, variações dela.** A mineração (o ★ 6) é nos concorrentes da Appyon; não disse se a copy entra igual (o 7, em parte).
+
+## SUGERIDO (21/12/2026 ~19h20; DM ao Diego Lima, a volta à de 18h44 (35 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 12, o hook visual: a ferramenta e se é mudo; dando em troca a cópia 100% do aluno; o 11 já respondido, a compra; passou no `conferir_volta.py`):**
+```
+aqui eu to copiando 100% igual, só troco as datas
+vou testar misturar umas peças tb
+outra duvida kkk
+os hooks visuais vc gera onde? flow ou muse?
+e monta mudo antes da fala, ou ja com ela falando por cima?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
