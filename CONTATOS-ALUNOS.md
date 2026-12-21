@@ -11339,6 +11339,33 @@ outra duvida kkk
 teus hooks visuais vc gera onde? no flow? e uns quantos cortes mais ou menos?
 ```
 
+## RECEBIDO (21/12/2026 ~18h29; Thales Cruz, a volta de 21/12 11h24 e as respostas, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-thales-b.txt`; o novo são as linhas 16 a 30, de 21/12 11h24 a 14h48)
+```
+22. Thales Cruz [MVM],  — 21/12/2026 11:43
+Salve mano
+23. Thales Cruz [MVM],  — 21/12/2026 11:44
+Falei com uma galera aqui, diz q não compensa comprar, ta caindo todas
+24. Thales Cruz [MVM],  — 21/12/2026 11:46
+as 18 q eu criei estão funcionando porem estão atingindo o limite semanal rapido
+25. to com 37 conta logada no muse
+26. Peguei o bizu com o caio, ele conseguiu criar umas em outro ambiente sabe, tipo fora do teu wifi, fora do teu bairro
+27. mas fui testar hj e não passou
+28. ai, vou testar outro método, baixar o navegador opera e ligar vpn, se der bom te aviso
+29. Thales Cruz [MVM],  — 21/12/2026 14:48
+Fala gui, consegui um método q ta funcionando pra mim...
+30. Comprei 20 emails outlook no ggmax, ai loguei todos no outlook... Peguei o celular fisico, em outro local, outro wifi, ai criei conta 1 por 1.... Pós isso, fui no GS focus e logava o código ia direto pro email q tava logado no outlook..
+```
+- **Enviado (21/12 11h24):** a volta sugerida (as compradas, as 18).
+- **O que fica (relato de 1 pessoa, regra 1.9):** **comprar não compensa, "ta caindo todas"** (o que a turma disse a ele); **as 18 que criou funcionam, mas batem o limite semanal rápido; 37 contas logadas no Muse**; o jeito do Caio (outro lugar) não passou para ele hoje; ia testar o Opera com VPN. **O método que funcionou para ele (14h48): 20 e-mails do Outlook comprados no GGMax, todos logados no Outlook; no celular físico, em outro lugar e outro Wi-Fi, criou as contas do Muse 1 por 1; depois, no GS Focus Hub, o código do login chega no e-mail já logado no Outlook.**
+
+## SUGERIDO (21/12/2026 ~18h29; DM ao Thales Cruz, a volta à de 14h48 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2n: quantas por lugar e o navegador ou o app; passou no `conferir_volta.py`):**
+```
+caralho, bizu de ouro esse
+das 20 do outlook, quantas vc conseguiu criar no mesmo lugar antes de barrar?
+e no celular vc criou pelo navegador ou pelo app do muse?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
