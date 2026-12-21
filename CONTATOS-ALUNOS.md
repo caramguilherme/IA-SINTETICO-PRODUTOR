@@ -9691,3 +9691,18 @@ chegou a testar o flow ou o grok no lugar do muse?
 outra duvida kkk
 aquele teu vídeo que começou a pegar view era de qual formato? avatar falando, texto na tela, ritual?
 ```
+
+## RECEBIDO (21/12/2026; carloscs, a DM de 03/11 a 18/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-carloscs.txt`)
+- **Já salvo:** a resposta dele de 17/11 15h20 (hoje começa pelo Facebook; a esteira de aquecimento e depois a automação; copy de vendas com ou sem hook visual, mesclando; 4 a 6 vídeos por dia, a cada 2 horas) e a volta de 18/11 00h43. **A última é nossa:** 18/11, "hj vc posta só no face ou ainda usa o insta junto com a mesma avatar?", sem resposta (33 dias: a retomada está liberada; a pergunta volta, o 2l). Sem áudio.
+- **Do Discord (a ficha):** 1.012 vendas em outubro (R$ 71,6 mil); R$ 52,4 mil em novembro; as 2 Páginas de Soulmate suspensas e de volta no mesmo dia (19 e 20/11); **15/12 09h45 (6 dias), ao Adão: "Tem pagina nova que libera [a automação] somente depois de algumas semanas"**.
+
+## SUGERIDO (21/12/2026; carloscs; a retomada, 33 dias depois da última nossa (18/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 18/11/2026)
+- **A 1ª venda pelo Face** (25/11, o `FATOS`) liga com a dica dele de começar pelo Face. **A pergunta de 18/11 (o 2l)**; **o 11 e o 2n**, com o caso do aluno. A msg dele de 15/12 (a automação em Página nova) ficou fora: já dizia "algumas semanas".
+```
+fala carlos, tudo certo mano?
+voltando aqui, ja saiu a primeira venda e foi pelo face
+hj vc ta só no face ou usa o insta junto com a mesma avatar?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```
