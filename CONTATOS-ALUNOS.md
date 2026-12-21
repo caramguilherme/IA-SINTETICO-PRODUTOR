@@ -10010,6 +10010,34 @@ e no face, ta devagar desde quando? mudou algo ou caiu do nada?
 ```
 - **Por quê:** a resposta ao "Só o ouro e você?"; o 11º no HeyGen (o plano e quantas contas; o 2j1); e o Face devagar (desde quando e se mudou algo), que serve à Página da Nora.
 
+## RECEBIDO (21/12/2026 ~13h05; Lari (larialmeida1201), a retomada sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lari-b.txt`; o novo são as linhas 70 a 84, de 20/12 22h25 a 21/12 00h04)
+```
+76. Lari — 21/12/2026 00:04
+Oii
+77. Tudo bem?
+78. Boa noite
+79. Por aqui voltou a geração nas contas que não tavam gerando
+80. Daí comprei muitos e-mails
+81. E to fazendo muitas contas
+82. Mas me travaram aqui de criar mais contas lkkkk
+83. Tô procurando uma solução
+84. Criei umas 40
+```
+- **Enviado (20/12 22h25):** a retomada sugerida, igual.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **voltou a gerar nas contas que não geravam**; **comprou muitos e-mails e criou umas 40 contas do Muse**, até travarem a criação; procura uma solução. **Sem resposta (o 2l):** o Flow ou o Grok no lugar do Muse; o formato do vídeo que começou a pegar.
+
+## SUGERIDO (21/12/2026 ~13h10; DM à Lari, a volta à de 21/12 00h04 (13 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+40 é coisa demais kkkk
+aqui o pessoal ta destravando a criação de 3 jeitos, se te ajudar:
+mudando de lugar (outro bairro, casa de alguem), um aluno criou umas 10 em cada
+no firefox, um perfil pra cada conta, com email do firemail
+e em outro aparelho, celular ou pc de alguem
+esses emails que vc comprou sao gmail? comprou onde?
+e aquele teu video que começou a pegar view era de qual formato?
+```
+- **Por quê:** ela procura uma solução para criar mais: em troca (o 2m3), os 3 jeitos que outros contaram (o Caio1094, mudar de lugar; o Ricardo Santana, o Firefox e o Firemail; a Cassia Y, outro aparelho); o 2n (de onde vêm os e-mails comprados); e o formato do vídeo (o 2l, feita 2 vezes).
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
