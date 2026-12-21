@@ -11141,3 +11141,14 @@ qual o nome desse bot? é do keycraft shop?
 e quando vc comprou, trocou o email delas ou ta usando com o que veio?
 ```
 - **O que o aluno mudou:** a linha do bot ganhou "é do keycraft shop?" (já dá o nome provável, para ele só confirmar).
+
+## RECEBIDO (21/12/2026 ~15h30; Diego Lima, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-diego-lima-b.txt`; o novo são as linhas 10 a 21, de 21/12 11h27 a 13h01)
+- **Enviado (11h27):** a sugestão de hoje (as 60 contas compradas), igual.
+- **Recebido (13h00 e 13h01; relato de 1 pessoa, regra 1.9):** "dessas tipo nenhuma, estou com umas 15 ainda pra cadastrar mas caiu tudo / Eu peguei de outro fornecedor dessa vez, peguei 10 e estou tentando"; os takes por conta, "a IA disse que entre 10 e 12 mas não sei não… disso eu sei bem pouco".
+- **O que fica:** no quadro vivo (a produção). As do KeyCraft caíram também com ele (o 4º relato). Falta: qual o fornecedor novo.
+- **Sugerido (o 2m3, dando em troca a troca do e-mail do Caio1094; o fornecedor novo; passou no `conferir_volta.py` às ~15h33; conta como enviada, o 2r):**
+```
+pqp, caiu tudo mesmo
+aqui um aluno troca o email de cada conta pelo do firemail assim que compra, e as dele ficaram de pé
+qual foi esse fornecedor novo? me conta se as 10 seguram
+```
