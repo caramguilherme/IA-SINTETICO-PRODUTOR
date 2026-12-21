@@ -11490,6 +11490,21 @@ outra duvida kkk
 esses perfis que vc analisa os ultimos 7 dias, vc acha eles como? segue uma lista fixa ou pega do explorar?
 ```
 
+## RECEBIDO (21/12/2026 ~18h49; Marcelo, a resposta de 15h42 e 15h43, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcelo-c.txt`)
+- **Enviado (13h23):** a sugestão de ~13h22, igual (os números do aluno e as 2 perguntas).
+- **O que fica (relato de 1 pessoa, regra 1.9):** **14 contas do Flow, ~1 vídeo de 10 s por conta (por dia), só para o gancho**; **no HeyGen, o Avatar 3 gasta ~13 créditos por vídeo (os 600 dão ~46) e o Avatar 6, ~40, com qualidade melhor**; o público do Face "nao e tao qualificado igual o do insta"; "nao e bom se limitar ao muse… melhor investir no heygen mesmo, ou no flow"; vai ver a call do Gustavo de hoje.
+
+## SUGERIDO (21/12/2026 ~18h49; DM ao Marcelo, a volta à de 15h43 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ 7 e 6, com as 2 opções do 2m4 e a ponte do 3º; passou no `conferir_volta.py`):**
+```
+13 por video da uns 46 videos com os 600, bom demais
+vamos ver a call hj sim
+outra duvida kkk
+a copy dos teus videos vc pega de algum viral que minerou e copia igual, ou muda alguma coisa?
+só mais uma kkkk
+e minera onde? no insta ou no tiktok?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
