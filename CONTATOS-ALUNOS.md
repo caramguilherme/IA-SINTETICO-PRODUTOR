@@ -11798,6 +11798,19 @@ só mais uma
 qnd vc minera, escolhe o viral só pelas views ou olha os comentarios tb? e ate quantos dias de postado?
 ```
 
+## RECEBIDO (21/12/2026 ~19h37; Lucas Dusi, as respostas de 19h07 e 19h08, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi-e.txt`)
+- **Enviado (19h00):** a sugestão de ~18h59, igual.
+- **Recebido (19h07 e 19h08; relato de 1 pessoa, regra 1.9):** "Tem uns q eu copio e outros q eu crio do zero / Quando eu crio do zero eu smp modelo algo q deu certo"; "as vezes q eu fiz mais dinheiro, qnd fiz 10k em dois dias eu metia o louco msm… uns hook doido… Pra chamar atenção… Tem q pensar fora da caixa… to mto simples eu acho"; "Já testei com a fala, n viralizou mto, os q mais deram certo foram mudo… depende de perfil e avatar… tem perfil q faz bastante nesse formatinho com fala e dá bom".
+- **O que fica (o ★ 12):** **o hook visual ele copia ou cria modelando algo que deu certo; os de mais dinheiro (R$ 10 mil em 2 dias) eram "hook doido", fora da caixa; os que mais viralizaram foram mudos** (com a fala não viralizou muito, mas depende do perfil e da avatar).
+
+## SUGERIDO (21/12/2026 ~19h37; DM ao Lucas Dusi, a volta às de 19h07 e 19h08 (~30 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma pergunta, o 2h2: do topo; o ★ 6, onde acha os virais que copia (o TikTok de 13/11 era o Creator Search Insights para os hooks de copy); passou no `conferir_volta.py`):**
+```
+10k em dois dias com hook doido kkkk, vou tentar sair do simples tb
+só mais uma
+pra achar os virais que vc copia, vc minera mais no insta ou no tiktok?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
