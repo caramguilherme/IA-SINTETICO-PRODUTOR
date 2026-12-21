@@ -9852,3 +9852,6 @@ outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## ENVIADO, SEM RESPOSTA (21/12/2026; Rafael Maia (rafamaia1); a DM colada pelo aluno, só a nossa de 11/12/2026 12h43, igual à SUGERIDO de 11/12 ~12h40; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-rafael-maia.txt`)
+- **Sem resposta há 10 dias:** a retomada só a partir de 25/12 (o item 2, 14 dias; a trava do `conferir_volta.py`). Nada dele no Discord depois de 25/11 (a conta do Face suspensa de novo); fora do top 100 do ranking de 21/12.
