@@ -161,6 +161,9 @@ def achar_encaminhadas(texto, cabs):
 
 
 def prompt(pessoa, achados):
+    # O "Como baixar" (21/12/2026; o aluno: "o claude fica abrindo minha pasta de downloads e eu tenho que clicar pra salvar…
+    # o claude que tem que baixar e salvar no zip, e nao depender de mim"): o jeito da skill leitura-discord-mvm (a URL
+    # assinada, o Python da sandbox ou o fetch em base64), nunca o botão de baixar nem a janela de salvar.
     linhas = '\n'.join(f'- {a["quem"]}, {a["quando"]} ({a["o_que"]})' for a in achados)
     return f'''Abra o Discord no navegador, no servidor MVM Legacy, e entre na conversa privada (DM) com {pessoa}.
 
@@ -171,6 +174,8 @@ Para cada uma:
 - se for um áudio (mensagem de voz), baixe o arquivo de áudio;
 - se for uma imagem, figurinha ou GIF, baixe a imagem (ou anote "figurinha" ou "GIF", sem baixar);
 - dê a cada arquivo o nome de quem mandou + o dia + a hora (ex.: {re.sub(r"[^A-Za-z0-9]+", "-", pessoa).strip("-")}_17-12_14h02.ogg).
+
+Como baixar, sem depender de mim: não use o botão de baixar do Discord nem a janela "Salvar como" do computador (eu não vou estar aqui para clicar em salvar). Pegue o endereço de cada arquivo na própria página do Discord (o link do anexo, inteiro, com o "?ex=...&is=...&hm=..."), baixe pelo seu ambiente (Python na sua sandbox) ou, se não der, leia o arquivo na própria página com fetch e passe o conteúdo em base64 para a sandbox; junte tudo no .zip lá e me entregue o .zip pronto. Se a janela de salvar do computador abrir, feche e use esse caminho.
 
 Me entregue um arquivo .zip com todos e uma lista: o nome do arquivo, quem mandou, o dia, a hora e a duração de cada áudio.
 Só baixe: não responda nada na conversa, não clique em link, não mande mensagem e não mexa em mais nada.'''

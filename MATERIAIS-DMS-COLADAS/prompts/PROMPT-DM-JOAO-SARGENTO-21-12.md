@@ -15,6 +15,9 @@ Me entregue:
 2. Os áudios: baixe o arquivo de cada mensagem de voz (dos dois lados). No .md, no lugar da mensagem, escreva "Áudio: <nome do arquivo> (<duração>)". Dê a cada arquivo um nome com a data, a hora e o autor da mensagem.
 3. As imagens e os outros anexos: baixe cada um e, no .md, descreva o que mostra e transcreva todo texto e número que aparecer.
 4. Um arquivo .zip com todos os áudios, imagens e anexos baixados.
+
+Como baixar, sem depender de mim: não use o botão de baixar do Discord nem a janela "Salvar como" do computador (eu não vou estar aqui para clicar em salvar). Pegue o endereço de cada arquivo na própria página do Discord (o link do anexo, inteiro, com o "?ex=...&is=...&hm=..."), baixe pelo seu ambiente (Python na sua sandbox) ou, se não der, leia o arquivo na própria página com fetch e passe o conteúdo em base64 para a sandbox; junte tudo no .zip lá e me entregue o .zip pronto. Se a janela de salvar do computador abrir, feche e use esse caminho.
+
 5. Um resumo curto: o período lido, quantas mensagens, quantos áudios (com a duração de cada) e quantas imagens, e o que não deu para baixar e por quê.
 
 Só copiar: não responder, não mandar nenhuma mensagem, não reagir, não clicar em link nem entrar em site.
