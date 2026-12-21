@@ -11427,6 +11427,19 @@ e essas 14 do muse vc criou como? gmail normal, email temporario, ou comprou?
 se precisar de mais, o pessoal ta criando com email do firemail, um perfil do firefox por conta, ou mudando de lugar
 ```
 
+## RECEBIDO (21/12/2026 ~18h38; Lari, as respostas de 15h05 a 15h07 e o áudio de 15h23 (0:43), colados pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lari-c.txt` e `MATERIAIS-DMS-COLADAS/lari-21-12-15h23/TRANSCRICAO.md`)
+- **Enviado (13h03), na versão do aluno:** a sugestão de ~13h10, com os 3 jeitos numerados.
+- **Recebido:** "siim, mas pra minha operação acho que é pouco viu"; "eu vi isso tbm, pensei em fazer isso"; **os e-mails são do Outlook, do GGMax, "16 email por 2 reais"**, comprou vários; **o vídeo que começou a pegar view "era ugc sem hook visual"**. **O áudio (15h23):** "Ogui, outra coisa que eu vou fazer é eu já vi no forum um pessoal falando como criar conta do Gmail pelo YouTube e aí tem como criar várias e aí como o Gustavo vai trocar agora, vai fazer as atualizações lá no hobby, eu vou criar muitas contas, é muito difícil também, sabe? Pra eu poder ter conta Google e aí se as minhas contas flow não, minhas contas musica não aguentar, eu vou ter conta do flow, entendeu? Então aí vai dar certo."
+- **O que fica (relato de 1 pessoa, regra 1.9):** os e-mails do Outlook do GGMax (16 por R$ 2) para as contas do Muse (o mesmo caminho do Thales Cruz); o vídeo que pegou foi UGC sem hook visual; **vai criar muitas contas do Google pelo jeito do fórum (o Gmail pelo app do YouTube, o post do Adonias Dantas de 23/09) para usar o Flow quando o GS Focus Hub gerar por ele**. Os 3 jeitos de destravar, "pouco" para a operação dela.
+
+## SUGERIDO (21/12/2026 ~18h38; DM à Lari, a volta ao áudio de 15h23 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 7, com as 2 opções do 2m4; o "onde minera" saiu: ela disse em 16/11 "em todos os lugares possíveis"; passou no `conferir_volta.py`):**
+```
+16 por 2 reais ta barato demais kkk
+outra duvida kkk
+nesses teus ugc, a copy vc pega de viral que minerou e copia igual, ou muda alguma coisa?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
