@@ -9934,6 +9934,18 @@ te pergunto pq o muse travou em 12 takes por conta na semana aqui, ai to vendo p
 ```
 - **Por quê:** a vaga no rateio (feita em 20/12 12h49, sem resposta; o 2l) e o 11º (quantos vídeos por dia o Low Priority dá); o porquê com o caso do aluno.
 
+## RECEBIDO (21/12/2026 ~12h50; BH Scale, a conversa desde 13/12, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-bh-scale.txt` (só as linhas novas; o começo igual ao salvo aqui); o novo são as linhas 35 a 110, de 18/12 13h46 a 20/12 15h35)
+- **Enviado (17/12 16h03 e 18/12 13h58 a 18h59; 20/12 15h35):** as 3 do HeyGen (o plano, a prévia grátis, quantas contas) e a conversa do aluno (1 venda em 2 meses, 1 avatar, o Insta "bugado", o Face melhor); em 20/12: "Nao assinei / Mas tem um hack no avatar 3 / Eh que nao uso, entao nao sei como fazer".
+- **O que fica (relato de 1 pessoa, regra 1.9; já fez ~10 mil de vendas, o 16/12):** **o plano mais barato do HeyGen**, com o Avatar 3; **já está na 3ª conta** porque "Cabo credito" (em menos de 1 mês fazendo vídeo); alternava o Muse e o HeyGen e agora fica só no HeyGen ("tenho paciencia pra ter 100 contas de muse n"); o Avatar 3 é "meio paia… comparando com o muse e flow", mas **vendeu bem com ele no Face**; **o mesmo vídeo no Face e no Insta**, o hook visual e a copy ("Tudo igual"). Não sabia da prévia grátis: "passa esse hackzin ai". **O aluno prometeu (18/12 13h59): "Vou tentar descobrir e te passo sim"**; em 20/12 14h47 ele perguntou se o aluno testou.
+
+## SUGERIDO (21/12/2026 ~12h55; DM ao BH Scale, o "te passo" do aluno de 18/12 13h59; passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+descobri o hack irmao
+o marcus que me passou: abre o editor do heygen, gera a previa gratuita e baixa ela pelo inspecionar pagina
+tem o passo a passo no forum tb
+```
+- **Por quê:** o aluno prometeu passar o hack e o BH cobrou (20/12 14h47); o jeito é o do Marcus (02/12 23h06: "abrir o editor la, gerar a previa gratuita, e baixar pelo inspecionar pagina / tem no forum o passo a passo"). Usar o esquema é decisão do aluno (o `FATOS`, 17/12 ~15h59). Sem pergunta nova: o "quantos vídeos" ele já respondeu ("n sei mano, comecei esse mes").
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
