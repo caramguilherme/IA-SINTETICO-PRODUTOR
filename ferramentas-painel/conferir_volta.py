@@ -110,6 +110,8 @@ def main():
         # dos dias. Agora a conta roda também com --ultima-nossa e quando o último cabeçalho da conversa colada (a que passou
         # pelo achar_audios.py) é do aluno (Guilherme).
         ult_colado = None
+        arq = None
+        cabs_c = []
         try:
             arq = (marca.get('audios') or {}).get('arquivo')
             if arq and os.path.exists(arq):
@@ -123,12 +125,26 @@ def main():
                         ult_colado = hd.groups()
         except Exception:
             ult_colado = None
-        if nossa or '--ultima-nossa' in a or ult_colado:
+        # 21/12/2026 (o aluno: "a trava dos 14 dias é pra quem a gente mandou uma msg e nao responderam / se ja teve uma
+        # conversa antes, ai pode enviar uma msg sim"): se a pessoa já respondeu alguma vez (um cabeçalho dela na conversa
+        # colada, ou uma seção RECEBIDO com a fala dela), a trava não vale.
+        ja_conversou = False
+        try:
+            if arq and os.path.exists(arq) and any('guilherme' not in c[1].group('nome').lower() for c in cabs_c):
+                ja_conversou = True
+        except Exception:
+            pass
+        if any(re.match(r'## RECEBIDO', x) and not re.search(r'sem resposta|só a nossa|só a mensagem do aluno', x.split('\n', 1)[0], re.I)
+               for x in secs):
+            ja_conversou = True
+        if ja_conversou and (nossa or '--ultima-nossa' in a or ult_colado):
+            print(f'"{nome}" já respondeu antes: a trava dos 14 dias não vale (o item 2, 21/12)')
+        elif nossa or '--ultima-nossa' in a or ult_colado:
             if not nossa:
                 cab = '## a conversa colada termina numa mensagem nossa'
             if '--ultima-nossa' in a:
                 d, mth, y = a[a.index('--ultima-nossa') + 1].split('/')
-            elif ult_colado and not nossa:
+            elif ult_colado and (not nossa or 'SEM RESPOSTA' in cab):  # a seção "ENVIADO, SEM RESPOSTA" tem a data do dia em que salvei, não a da mensagem
                 d, mth, y = ult_colado
             else:
                 mm = re.search(r'(\d{2})/(\d{2})/(\d{4})', cab)
