@@ -12,17 +12,28 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 
 ---
 
+## Do pente fino do projeto (21/12/2026 ~20h02; o aluno: "corrija o que você tem certeza e liste o restante para eu revisar")
+1. **As horas de 21/12 escritas pela outra conta saíram erradas** (pelo commit, ~25 entradas do diário do `CLAUDE.md` e os títulos do `CONTATOS`, do `FATOS` e do `COMUNIDADE`): várias marcadas "21/12 ~01h10 a ~04h" foram escritas em **20/12, de 22h11 a 23h38**, e as de "~14h50 a ~17h35" foram escritas entre **10h21 e 15h42**. Corrigi só a do futuro ("~20h50" → ~11h37). Em 21/12 ~15h40 ficou decidido deixar as horas antigas como estão: **corrijo todas pela hora do commit, ou deixo?**
+2. **A trava da leitura faz reler a conversa inteira cada vez que eu mesmo salvo algo** (a da Ane, 77 KB, foi lida 3 vezes em 20 min): **proposta:** o código de leitura mudar só quando entra fala nova da pessoa (o RECEBIDO), e não com as minhas SUGERIDO e ENVIADO.
+3. **O `CONTATOS-ALUNOS.md` tem 1 MB (11.900 linhas):** a proposta de 16/12, um `CONTATOS-ATIVO.md` só com as conversas abertas, segue parada.
+4. **O repositório tem 816 MB, e o histórico do git mais 818 MB;** ~150 MB são vídeos (.mp4/.mov) das leituras do Discord e dos materiais. **Proposta:** os vídeos novos fora do git (no `.gitignore`, guardados no Drive); encolher o histórico exige reescrever o git, só com o seu ok.
+5. **O `REGRAS-DA-NORA.md` ainda tem as regras dos painéis** (que saíram em 15/12), à espera da sua revisão; e as travas que só rodavam no `conferir-painel.js` seguem sem nada que as rode (a proposta do `conferir_copy.py` e do `conferir_entrega.py`, de 15/12).
+6. **10 pastas de prints** (`MATERIAIS-PRINTS-DMS-*` e `MATERIAIS-PRINTS-METRICAS-*`) não estão no `LEIA-TUDO-ANTES.md`: registro ou deixo de fora (são só prints, já lidos nas conversas)?
+7. **O `ferramentas-painel/ferramentas/som_impressao_digital_rodar.py`** foi feito para uma vez (os caminhos dele apontam para o scratchpad de 16/12) e não roda mais: apago?
+8. **O dashboard "Métricas da Nora" está na contatocaram e parado em 11/12; o Hub está na tiklojinhadogui;** os 5 agentes de 16/12 eram da contatocaram e estão parados.
+9. **Os blocos antigos daqui** ("Da 44ª leitura", "Agora (16/12)", "Para você decidir") têm itens que talvez já tenham sido feitos (os links dos funis, o rótulo de IA): você confirma e eu passo para o histórico.
+
 ## Da 45ª leitura (19/12/2026 ~19h30)
 - **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12 20h17: os saques vão sair cada vez mais por ela e menos pela Stripe; "é importante cadastrem pra continuarem sacando suas comissões normalmente").
 - **Os links dos funis:** mesmo os links novos seguem caindo no A/B (relatos de 17/12); quando criar o do numerologia, me manda para o `FATOS`.
 
 ## Na troca de conta (17/12/2026 ~16h27)
 - **[FEITO em 19/12 ~15h15] O Hub na conta nova:** https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F. **19/12 ~15h25, o aluno: "Nenhum foi ao ar"** (nem a chave nem a tesoura, de 17 a 19/12); o último no ar segue o nora100 (15/12). À pergunta de qual gerar primeiro, o aluno: "nenhum" (19/12 ~15h30): os 2 roteiros ficam parados. Falta você: os números de 24 h do nora100 e do nora99 no Hub.
-- **As voltas do HeyGen** para mandar (o fim do `CONTATOS-ALUNOS.md`): Marcus, BH Scale, Yago Huann, Adão Gomes, gustavintrem e Ane & Clécia; e ao Wendell, o resultado do teste. Quando responderem, me manda que eu faço a conta de quanto sai.
+- **[ENVIADAS em 17/12; respondidas em 21/12 pelo BH Scale, o Yago Huann e a Ane & Clécia, o resto no `CONTATOS`] As voltas do HeyGen** para mandar (o fim do `CONTATOS-ALUNOS.md`): Marcus, BH Scale, Yago Huann, Adão Gomes, gustavintrem e Ane & Clécia; e ao Wendell, o resultado do teste. Quando responderem, me manda que eu faço a conta de quanto sai.
 
 ## Agora (17/12/2026 ~15h33, na troca de conta)
 - **O vídeo 2 (a tesoura):** os 12 takes do Muse foram só o teste do limite (o aluno, 17/12 ~15h35: "deixa esses takes, foi so teste"; os 12 takes do Muse não serão usados); falta decidir como gerar o vídeo (o GS Focus Hub ou o Muse, com o limite da semana) e o hook no Flow (o PLANO A do roteiro).
-- **O vídeo 1 (a chave):** se foi gerado ou não.
+- **[RESPONDIDO em 19/12 ~15h30: nenhum dos 2 foi gerado nem vai ao ar; em 21/12 ~11h44, "quero resolver o muse agora"] O vídeo 1 (a chave):** se foi gerado ou não.
 - **Os números de 24 h do nora100 e do nora99** (no Hub, quando ele estiver na conta nova).
 - **As voltas aos alunos:** as sugeridas no fim do `CONTATOS-ALUNOS.md` (17/12).
 - **Os testes que rendem mais vídeo sem conta nova (a `FILA`, N4):** o clipe de 30 s do Muse 2 e o Flow grátis de todo dia para os clipes (a v1.0.38 do GS Focus Hub deixa mandar o Flow fazer os clipes).

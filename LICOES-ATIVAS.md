@@ -1,6 +1,6 @@
 # LIÇÕES ATIVAS (a versão de leitura das lições: só o que vale hoje)
 
-**O que é:** tudo o que ainda vale das `LICOES-FLOW-E-PROMPTS.md` (de 18/10 a 01/12; posta em dia no pente fino de 01/12), sem o histórico. Cada linha traz a data da lição; o caso inteiro (o que aconteceu, o print, a tentativa) está lá, pela data.
+**O que é:** tudo o que ainda vale das `LICOES-FLOW-E-PROMPTS.md` (de 18/10 a 17/12; posta em dia no pente fino de 01/12 e, com as 2 lições de 16 e 17/12, no de 21/12), sem o histórico. Cada linha traz a data da lição; o caso inteiro (o que aconteceu, o print, a tentativa) está lá, pela data.
 - **Leitura fixa e inteira** antes de todo roteiro, prompt e painel (pedido do aluno, 26/11 09h20: "são 6 documentos pra leitura obrigatoria").
 - **Lição nova:** o caso inteiro entra nas `LICOES-FLOW-E-PROMPTS.md`, e a regra entra aqui, em 1 linha, na seção certa, no mesmo turno. Regra que caiu sai daqui.
 - **Feita em 26/11/2026 09h27.** O que ficou de fora, por ser só histórico:
@@ -60,6 +60,8 @@
 
     (20/10, P32)
 - **"Notamos uma atividade incomum"** no Flow é extensão no navegador: abrir o Flow num navegador sem extensão nenhuma antes de mexer no prompt. (01/12, 38ª leitura)
+
+- **Na cópia 100% com o cenário do viral, a Nora escrita por inteiro no prompt da imagem** (17/12, o 1º take do vídeo 2 saiu outra mulher): o cabelo, os olhos, as sardas, as argolas e as tatuagens (o texto da v5), com a folha e a foto da v5 anexadas; "the same woman from the reference photo" sozinho deixa o Nano Banana puxar a pessoa do vídeo copiado.
 
 ## 3. A fala (o texto falado de cada take)
 1. Inglês dos EUA, **no máximo 22 palavras por take**, datas e anos por extenso ("November twenty-seventh", "twenty twenty-seven"). A data da fala é conferida pelo horário da costa leste dos EUA (Brasília −2 h em novembro): depois das 02h de Brasília, já é o dia seguinte lá. (20/10; 19/11 01h50)
@@ -166,6 +168,7 @@
 - **Toda republicação passa o `url` do painel** (sem ele, depois do resumo da conversa, saiu um link novo). (28/11 ~19h20)
 
 ## 10. Buscar, conferir e registrar
+- **Antes de dizer que uma copy da mineração vende outro produto, ler o `LEIA.md` da mineração anterior** (16/12, o "abundance aligner" de novo): as contas da lista vendem o Auraly; o "aligner" é o nome que a copy dá ao funil (também no `agentes/minerador/CLAUDE.md`).
 1. **Antes de afirmar que algo não existe, ou de pedir ao aluno:** `python3 -I ferramentas-painel/buscar.py` com 3 termos ou mais (português e inglês, o nome do menu, um valor provável), e a seção do `FATOS` sobre o assunto. Se não achar, digo "não achei" e onde procurei. (07/11, P47)
 2. **Número se procura também com vírgula, com espaço e por extenso** ("30 a 40%", "30, 40%", "trinta"). **Aula se procura pelo assunto e pela data**, não só pelo número. (25/11; 18/11 23h55)
 3. **Todo link que o aluno manda entra no documento no mesmo turno.** Antes de dizer que algo é "novo", procurar. (09/11)

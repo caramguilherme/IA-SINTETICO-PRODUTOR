@@ -11894,7 +11894,7 @@ valeu demais ane, ajudou mt
 ```
 
 ## RECEBIDO (21/12/2026 ~19h51; Lívia, as respostas de 19h36, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-livia-c.txt`)
-- **Enviado (19h35), na versão do aluno:** a sugestão de ~19h3x, sem o "só mais uma kkkk".
+- **Enviado (19h35), na versão do aluno:** a sugestão de ~19h34, sem o "só mais uma kkkk".
 - **Recebido (19h36; relato de 1 pessoa, regra 1.9):** "a gnt gera em outras 2 contas pro estudante que temos"; "depende do hook" (mudo ou com a fala).
 - **O que fica (o ★ 12):** **o hook visual sai de outras 2 contas, de plano de estudante**, fora do Ultra; mudo ou com a fala, "depende do hook". Qual é o plano de estudante, não disse.
 
@@ -11918,7 +11918,7 @@ nesses de paisagem que venderam 3 meses, a copy vc pegava de viral e copiava igu
 ```
 
 ## RECEBIDO (21/12/2026 ~19h58; Lucas Dusi, as respostas de 19h43 e 19h44, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi-f.txt`)
-- **Enviado (19h38), na versão do aluno:** a sugestão de ~19h3x, com "meu sonho / ta foda destravar irmao, pqp / vai que".
+- **Enviado (19h38), na versão do aluno:** a sugestão de ~19h37, com "meu sonho / ta foda destravar irmao, pqp / vai que".
 - **Recebido (relato de 1 pessoa, regra 1.9; o ★ 6 e o 7):** "Eu minero pelo insta e pelo tiktok / Às vezes eu copio, às vezes eu crio / Mas crio modelando sempre"; **o último que fez, num perfil novo em espanhol, veio do nicho crente** ("Deus está te alertando"), adaptado para "o universo", e está dando boas views; **o hook "if your name starts with the letter a, j…" ele minerou no TikTok** ("acho até q fui eu q trouxe esse HOOK pro insta"); **no TikTok, minera os vídeos das cartomantes** ("aqueles vídeo q usava pra crescer conta no tiktok").
 - **O que fica:** **minera no Insta e no TikTok (lá, as cartomantes); às vezes copia, às vezes cria modelando; traz ideia de outro nicho (o crente) e adapta ao universo; tem um perfil novo em espanhol.**
 

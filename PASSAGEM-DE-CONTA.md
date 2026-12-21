@@ -28,7 +28,7 @@ O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra,
 
 **Na tiklojinhadogui:** `git fetch` e `git merge --ff-only` antes de tudo. Não publicar o Hub (ele já é de lá) e não criar agentes, a não ser que o aluno peça.
 
-## 0-AGORA-2112 (a ida à contatocaram só para as conversas, 21/12/2026 ~20h50; o aluno: "meu limite de 5h ta em 95% nessa conta (tiklojinhadogui)… quero ir pra ela pra continuar te mandando as conversas… do mesmo jeito que esta sendo feito aqui")
+## 0-AGORA-2112 (a ida à contatocaram só para as conversas, 21/12/2026 ~11h37 (a hora pelo commit; estava "~20h50"); o aluno: "meu limite de 5h ta em 95% nessa conta (tiklojinhadogui)… quero ir pra ela pra continuar te mandando as conversas… do mesmo jeito que esta sendo feito aqui")
 **É uma pausa do limite de 5 horas, não a troca de semana:** na contatocaram, só as conversas com os alunos. **Não publicar o Hub de novo** (ele vive na tiklojinhadogui: https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F) e não criar agentes. Abrir a sessão no ambiente "ia-sintetico-produtor" (o Drive, o huggingface.co e o Loom).
 
 **O jeito das conversas (o mesmo de hoje; as regras no topo do `CONTATOS-ALUNOS.md`, os itens 2 a 2s):**
