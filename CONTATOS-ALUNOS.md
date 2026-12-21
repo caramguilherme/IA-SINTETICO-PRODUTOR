@@ -11647,6 +11647,18 @@ outra duvida kkk
 qnd um gancho pega, vc repete ele mudando a roupa e o cenario, ou deixa igual?
 ```
 
+## RECEBIDO (21/12/2026 ~19h11; briza, o áudio de 19h08 (0:16), a resposta à volta de 18h53; `MATERIAIS-DMS-COLADAS/2026-12-21-briza-d.txt` e `MATERIAIS-DMS-COLADAS/briza-21-12-19h08/TRANSCRICAO.md`)
+- **Enviado (18h53), na versão do aluno:** no lugar da sugestão, "nesses roteiros novos, o video começa e termina no mesmo cenario ne? / sempre com ela de frente pra camera? / ou vc varia os angulos da camera, igual o gu mostrou com aquele senhor que ele criou / onde ele muda o angulo da camera a cada 2/3 takes".
+- **O áudio (transcrito):** "Perg não sei não, mano, tende não. Eu sei lá, eu gero novas imagens, eu faço uma mistureba ali louca, tá ligado? E vou indo. Se o cenário tá validado, eu pego variações dele e vou fazendo e vou repetindo o cenário e tal."
+- **O que fica (relato de 1 pessoa, regra 1.9):** não tem regra ("sei lá… faço uma mistureba"): gera imagens novas; **com o cenário validado, faz variações dele e vai repetindo**. Respondeu curto: fechar (o 2h).
+
+## SUGERIDO (21/12/2026 ~19h11; DM ao briza, o fechamento ao áudio de 19h08; conta como enviada, o 2r)
+- **Sugerido (o 2h: responde curto e sem regra; a conversa inteira lida; passou no `conferir_volta.py` com o `--manter "fechar|…"`):**
+```
+pode crer irmao, valeu demais
+tmj
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
