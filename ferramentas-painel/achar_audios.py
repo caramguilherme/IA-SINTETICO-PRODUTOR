@@ -90,8 +90,33 @@ def achar_numerado(L):
     return cabs, achados
 
 
+def achar_leitura(L):
+    """O formato das leituras e das DMs que o claude.ai entrega (21/12, a DM do th): "## dd/mm/aaaa", depois
+    "**HHhMM · Nome**" e o texto; o áudio vem como "Áudio: <arquivo> (<duração>)" e a imagem como "Imagem: …"."""
+    dia, cabs, achados = '', [], []
+    for i, l in enumerate(L):
+        d = re.match(r'##\s+(\d{1,2}/\d{1,2}/\d{4})', l)
+        if d:
+            dia = d.group(1)
+            continue
+        h = re.match(r'\*\*(\d{1,2})h(\d{2})\s+·\s+(.+?)\*\*\s*$', l)
+        if h:
+            m = CAB.match(f'{h.group(3)} — {dia} {h.group(1)}:{h.group(2)}' if dia else f'{h.group(3)} — {h.group(1)}:{h.group(2)}')
+            if m:
+                cabs.append((i, m, dia))
+            continue
+        a = re.match(r'\s*Áudio:\s*(\S+)\s*\(([\d:]+)\)', l)
+        if a and cabs:
+            m = cabs[-1][1]
+            achados.append({'linha': i + 1, 'quem': m.group('nome').strip(), 'quando': m.group('hora').strip(),
+                            'o_que': f'áudio de {a.group(2)} ({a.group(1)})'})
+    return cabs, achados
+
+
 def achar(texto):
     L = texto.split('\n')
+    if sum(1 for l in L if re.match(r'\*\*\d{1,2}h\d{2}\s+·\s+', l)) >= 2:
+        return achar_leitura(L)
     if sum(1 for l in L if NUM.match(l)) >= max(3, len([l for l in L if l.strip()]) // 2):
         return achar_numerado(L)
     dia = ''
