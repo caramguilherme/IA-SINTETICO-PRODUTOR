@@ -10215,3 +10215,22 @@ se for no muse, quantas contas vc tem? e cria elas como? gmail novo, email tempo
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
+
+## RECEBIDO (21/12/2026 ~17h50; joao (Sargento), joao00527, a DM de 17/12 14h40 a 18/12 11h31, lida pelo claude.ai pelo prompt de `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-JOAO-SARGENTO-21-12.md`; 263 mensagens, sem áudio, 2 imagens; `MATERIAIS-DMS-COLADAS/joao-sargento-17-12_a_18-12/`)
+- **Enviado (17/12 14h40):** a sugestão de 17/12 ~14h45 (a ferramenta, quantas contas e como cria, o Muse). A volta de hoje ~17h15 (que supunha a conversa parada em 16/12) fica sem valer.
+- **Recebido (17/12 21h08 a 18/12 11h31; relato de 1 pessoa, regra 1.9; 12º da Appyon no mês):**
+  - **A produção:** paga o HeyGen, **3 contas**, "Só compro a conta com os creditos" (o plano tanto faz); compra no marketplace, **o Market Game ("1000 creditos la por 150")**, mais barato que a GGMax; o Avatar 3, ~5 créditos por minuto, "quase 100 videos"; **"to pagando 280 de heygen a cada 5 dias"** e "faço o dobro na maioria dos dias"; antes, o 1º mês de **24k** foi com o HeyGen de graça: o Creator e as 100 gerações grátis do Avatar 3, baixadas "com uma extensão" ("nao sei se ainda eles dão isso"); hoje não faz "pq gosto da qualiade". **3 contas, 4 vídeos** por dia em cada. Gera no HeyGen e edita no CapCut.
+  - **O hook visual:** "Só depois que comecei usar hook visual começou a viraliza"; gera no **Omni Flash / Veo 3**, **2 takes de 8 s** ("ja é o suficiente"), ganchos de 8 s ou menos; paga a ferramenta e tem contas do Flow "pro, ultra, free"; usa o riser ("Riser metalic", o do chat-appyon).
+  - **A legenda:** "usa as legendas que ta viralizando… senti muita diferença nisso quando acertei uma / uso até hoje a mesma": uma do CapCut, letra branca grossa com serifa e sombra (a imagem `anexos/2026-12-17_23h14_joao.png`, "I know it"), "Funcionou tanto pra avatar masculino quanto feminino"; o nome o CapCut "nem diz".
+  - **A copy:** "pego as virais dou uma editada e é isso"; não diminui ("mais facil e aumentar"); "as vezes ate literalmente a mesma".
+  - **A conta e o começo:** "Começa com duas mano / Faz alguma virar primeiro… depois tu so replica / nao adianta tu replicar em um monte de conta se tu ainda nao tem ctz"; a 1ª venda em ~15 dias, no funil de amor; no Manifestation "bagulho só estourou". O vídeo do aluno (o nora100): "Ta até bom mano, só melhoraria o cenario". Os metadados: "acredito que nao influencia nada".
+  - **O Muse (o 2n):** não usa; estava instalando a ferramenta do Gustavo em 17/12; do bot das contas do Muse que o aluno mostrou: "ta linda essa opção ai / vou fazer isso / tem o bot ai?".
+- **No quadro vivo:** a produção, o gancho e a legenda. **O que o aluno contou de si** (o bot das contas do Muse, 0,54 cada, ~R$ 80 a 85 por ciclo, duram ~15 dias) foi para o `FATOS`.
+- **Sugerido (o 2n1, pelo bot que ele ia usar; passou no `conferir_volta.py` às ~17h55; conta como enviada, o 2r):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+valeu demais pela conversa aquele dia, ajudou mt
+e ai, chegou a pegar as contas do muse no bot e rodar na ferramenta do gu?
+se pegou, quantos takes cada conta ta fazendo antes de travar? e ta durando quantos dias?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
