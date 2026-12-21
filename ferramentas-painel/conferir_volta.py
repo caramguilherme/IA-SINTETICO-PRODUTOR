@@ -29,7 +29,7 @@ quer queria pode posso consegue vai vou foi era sao ser seria acha achou'''.spli
 # foi em 13/12, quando ele trocou a pergunta do horário de Brasília do th pela do intervalo). Cada uma: (o padrão, o porquê).
 OBVIAS = [
     (r'\b(brasilia|fuso|horario de br|horarios de br|hora de br)', 'o aluno do MVM é brasileiro: o horário que ele diz é o de Brasília'),
-    (r'\b(voce e|vc e|e) (br|brasileir)', 'o aluno do MVM é brasileiro'),
+    (r'\b(voce e|vc e|e) (br\b|brasileir)', 'o aluno do MVM é brasileiro'),  # 21/12: o \b depois do br, senão 'é brabo' travava
     # O aluno, 15/12/2026 ~17h40: "é bem difícil, né, das pessoas mandar vídeo, mandar foto das avatares que elas rodam… pra
     # ninguém querer copiar… 5% mandou, e olhe lá. E outra, a pessoa já tá respondendo meio curta, meio seca… tenha bom senso".
     (r'\b(me manda|me envia|me passa|me mostra|consegue me mandar|consegue mandar|pode me mandar|manda (um|uma|o|a|os|as|uns))\b.*\b(video|videos|foto|fotos|link|print|avatar)',

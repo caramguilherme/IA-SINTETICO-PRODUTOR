@@ -11759,6 +11759,19 @@ o hook visual vc gera no flow mesmo? e monta mudo antes da fala, ou ja com ela f
 e hj vc ta rodando mais no insta ou no face?
 ```
 
+## RECEBIDO (21/12/2026 ~19h30; Maraisa Pinheiro, as respostas de 17h16 e 17h17, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-maraisa-c.txt`)
+- **Enviado (13h20 e 13h21):** a sugestão de ~13h25 (o formato dos vídeos sem avatar) e, do aluno, "se for pro avatar, ja pensou em qual ferramenta vai gerar?".
+- **Recebido (17h16 e 17h17; relato de 1 pessoa, regra 1.9):** o formato era **"paisagem"**; "vou ter que fazer o que o gustavo ta ensinando..."; **pergunta ao aluno se ele sabe fazer a "ID fake"** ("tentei pelo chatgpt mas ele não aceita").
+- **O que fica:** os vídeos que venderam por 3 meses eram de paisagem (sem avatar); vai para a avatar pelo que o Gustavo ensina. A ferramenta da avatar, sem resposta.
+- **A pergunta da ID:** é documento falso; pelo `FATOS` (14/12), eu não monto nem oriento. A resposta a ela, nesse ponto, é do aluno; a minha sugestão não toca nele.
+
+## SUGERIDO (21/12/2026 ~19h31; DM à Maraisa Pinheiro, a volta às de 17h16 e 17h17 (2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 7, a copy nos vídeos de paisagem que venderam 3 meses; a pergunta da ID fake fica de fora, é do aluno (o `FATOS`, 14/12); passou no `conferir_volta.py`):**
+```
+paisagem vendendo 3 meses é brabo
+e nesses de paisagem, a copy vc pegava de viral e copiava igual, ou escrevia a sua com o claude?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
