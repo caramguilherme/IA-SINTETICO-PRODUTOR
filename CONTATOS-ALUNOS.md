@@ -10319,3 +10319,19 @@ e das tuas 18, quantas ainda tao gerando?
 aqui segue travado nas 4, nao consigo criar mais
 precisava resolver esse gargalo ai
 ```
+
+## RECEBIDO (21/12/2026 ~19h50; Diego Lima, diegolima_53120, a DM de 16 a 18/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-diego-lima-diegolima_53120.txt`; a 1ª seção dele aqui)
+- **Enviado (16/12 14h16):** os parabéns pelas 5 vendas (17 checkouts) e as perguntas da copy e do aquecimento.
+- **Recebido (18/12 14h46):** "o aquecimento é exatamente igual o que foi ensinado mesmo / 3 dias rolando e no quarto rola feed e posta / Questão de video, fiz absolutamente nada de diferente / O que eu entendi é que você tem que achar o que funciona na sua conta / Então é fazer junção de copy, formato e gancho eai vai variando até encontrar o que dá bom".
+- **No chat-appyon (17/12, a leitura):** comprou 60 contas do Muse no KeyCraft por R$ 32; "os 10 que coloquei, fez". **No quadro vivo:** o aquecimento e a produção.
+- **Sugerido (o 2n1; o chat de 17/12, dentro dos 7 dias; passou no `conferir_volta.py` às ~19h55; conta como enviada, o 2r):**
+```
+salve diego, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+valeu demais, ajudou mt
+outra duvida kkk
+vi no chat que vc comprou 60 contas do muse no bot
+quantas delas ainda tao funcionando? aqui o pessoal ta falando que algumas perdem o login em 1 dia
+e cada uma ta gerando quantos takes antes de travar?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo ai
+```
