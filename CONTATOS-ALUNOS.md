@@ -9720,3 +9720,16 @@ outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
+
+## RECEBIDO (21/12/2026; Pedro⚡ (pspedro.br), a DM de 16/11 a 27/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-pedro-pspedro.br.txt`)
+- **Tudo já estava salvo** (as seções do Pedro⚡ de 17/11 a 27/11). A última da DM é nossa (27/11 12h37, "show mano, vou testar"); depois, no #chat-appyon de 27/11, a resposta sugerida à Página dele suspensa ("caiu do nada ou depois de algum video especifico?… tinha 1 adm so?"). Sem áudio.
+
+## SUGERIDO (21/12/2026; Pedro⚡ (pspedro.br); a retomada, 24 dias depois da última nossa (27/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 27/11/2026 e --post-recente 17/12/2026)
+- **O gancho recente (o 2q):** as 40 contas do Muse no chat de 17/12 (4 dias). **O 2n** (como cria), com o caso do aluno; o 11 já respondido (o Focus Hub, 40 contas). **A pergunta de 27/11 (o 2l):** a Página suspensa.
+```
+fala pedro, tudo certo mano?
+vi tua msg no chat que vc ta com 40 contas no muse, como vc ta criando elas? aqui criei 3 e na 4ª travou
+cria uma por uma no teu pc mesmo ou usa proxy, multilogin?
+outra duvida irmão kkk
+aquela pagina que mais vendia voltou? caiu do nada ou depois de algum video?
+```
