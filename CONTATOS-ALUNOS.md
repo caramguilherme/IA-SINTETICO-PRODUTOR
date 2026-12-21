@@ -11674,6 +11674,20 @@ os hooks visuais vc gera onde? flow ou muse?
 e monta mudo antes da fala, ou ja com ela falando por cima?
 ```
 
+## RECEBIDO (21/12/2026 ~19h17; Ane & Clécia, a resposta de 16h58, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-ane-clecia-1993_ane-c.txt`)
+- **Enviado (14h54):** o jeito do Firefox com o Firemail e a pergunta de quantos vídeos por dia no HeyGen.
+- **Recebido (16h58; relato de 1 pessoa, regra 1.9):** "Os vídeos gastam numa média de 15 créditos.. Se não me engano, são 7 créditos por minuto no avatar 3"; "Mil créditos vai fazer uns 65 vídeos que dá uns 2 vídeos por dia"; "depende muito do tamanho da copy, estou tentando diminuir um pouco pra gastar menos"; "Teria que ter pelo menos 4 contas de mil créditos (300,00 cada), pra ter 4 avatares"; "Meu plano é quando tiver muito puxado ir fazendo umas com prévia gratuita mesmo, ainda vou testar"; **a pergunta dela: "O muse ta gerando quantos vídeos por semana?"**
+- **O que fica:** **o HeyGen Avatar 3, ~15 créditos por vídeo (~7 por minuto); 1.000 créditos ≈ 65 vídeos ≈ 2 por dia; o plano de 1.000 créditos a R$ 300 por conta; 4 contas para 4 avatares; encurta a copy para gastar menos; vai testar a prévia grátis.** (O Marcelo, 21/12: o Avatar 3 ~13 créditos.)
+
+## SUGERIDO (21/12/2026 ~19h22; DM à Ane & Clécia, a volta à de 16h58 (2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (a resposta à pergunta dela do Muse, com os números do aluno, o FATOS de 17 e 19/12; o ★ 12, onde gera o hook depois do HeyGen; passou no `conferir_volta.py`):**
+```
+aqui o muse trava em uns 12 takes por conta a cada 7 dias
+com as 3 contas que tenho da uns 2 videos de 18 takes por semana, ai nao fecha a conta kkk
+outra duvida kkk
+e os hooks visuais, agora com o heygen vc continua gerando eles no flow?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
