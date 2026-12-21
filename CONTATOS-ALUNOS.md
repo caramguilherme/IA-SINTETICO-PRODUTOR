@@ -9894,6 +9894,46 @@ hoje vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc usa e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
 
+## RECEBIDO (21/12/2026 ~12h45; Thiago (thiagomachado7196), a conversa inteira desde 29/10, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-thiago-thiagomachado7196.txt`; o novo são as linhas 18 a 41, de 20/12 10h57 a 13h56)
+```
+24. Thiago — 20/12/2026 11:39
+fala mano, bom dia tudo certo e ai?
+25. Thiago — 20/12/2026 11:39
+flow, low priority
+26. não cheguei a testar ainda a ferramenta do gustavo mano
+27. Guilherme [MVM],  — 20/12/2026 11:48
+td certo irmao
+28. como funciona esse low priority? é rateio?
+29. e a qualidade é boa?
+30. Thiago — 20/12/2026 12:29
+sim mano, rateio com uns parceiros aqui
+31. ai usamos a mesma conta
+32. e cada um separa seus projetos
+33. Thiago — 20/12/2026 12:30
+sim mano
+34. so deixar o prompt certo
+35. q fica top
+36. Guilherme [MVM],  — 20/12/2026 12:49
+boaaa, entendi irmao
+37. e quanto sai esse rateio geralmente?
+38. se tiver vagas no caso
+39. Thiago — 20/12/2026 13:56
+mano depende em quantas pessoas ne
+40. mas eu pago 250,00 por mês
+41. e usa ilimitado ne
+```
+- **Enviado (20/12 10h57, 11h48 e 12h49):** a retomada sugerida (sem a linha das contas do Muse por conta), e as do aluno: como funciona o low priority, a qualidade, quanto sai o rateio, "se tiver vagas".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o Flow no Low Priority, em rateio**: uma conta só com uns parceiros, cada um separa os projetos; a qualidade "top" com o prompt certo; **ele paga R$ 250 por mês**, "e usa ilimitado"; não testou a ferramenta do Gustavo. **Sem resposta (o 2l):** se tem vaga no rateio; o Insta ou o Face e o funil (20/12 10h57).
+
+## SUGERIDO (21/12/2026 ~12h50; DM ao Thiago (thiagomachado7196), a volta à de 20/12 13h56; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+nesse rateio de vcs ainda tem vaga?
+e quantos videos por dia vc consegue tirar nele, com a fila do low priority?
+te pergunto pq o muse travou em 12 takes por conta na semana aqui, ai to vendo pra onde ir
+```
+- **Por quê:** a vaga no rateio (feita em 20/12 12h49, sem resposta; o 2l) e o 11º (quantos vídeos por dia o Low Priority dá); o porquê com o caso do aluno.
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
