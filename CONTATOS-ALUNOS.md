@@ -8139,6 +8139,71 @@ kkkk torra mesmo
 esses 30 min vc faz na mão ou deixa o aquecimento automatico do geelark rodando?
 ```
 
+## RECEBIDO (21/12/2026 ~11h50; Caio1094, a conversa desde 14/12, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-caio1094.txt`; o novo são as linhas 58 a 90, de 16/12 17h13 a 18/12 21h05)
+```
+58. Guilherme [MVM],  — 16/12/2026 17:13
+kkkk torra mesmo, nem me fale
+59. esses 30 min vc faz na mão ou deixa o aquecimento automatico do geelark rodando?
+60. Caio1094 — 16/12/2026 17:56
+Mano nunca fiz no automático não
+61. Perde conta fácil
+62. Esses dias comprei o ip
+Botei no geelark
+Abri a conta do insta pra criar e já nem aceitou jkkkjj
+63. Imagina automatizar
+64. Tô preferindo aquecer pelo ads power
+65. Dps colocar lá
+66. Guilherme [MVM],  — 18/12/2026 20:36
+Irmão
+67. Passa a senha
+68. Como vc ta criando as conta no muse? Kkkkkk
+69. Aqui so consegui 3
+70. Depois barrou
+71. Caio1094 — 18/12/2026 20:49
+Vai em outro bairro q vai da bom
+72. Fui no médico hj, fiz 6
+73. Na minha empresa ontem fiz 10
+74. Hj em casa mais 1 aí barrou
+75. Guilherme [MVM],  — 18/12/2026 20:50
+Mas com os emails temporarios?
+76. Caio1094 — 18/12/2026 20:50
+Já pude ver q não tem a ver com máquina, ip, pq tentei em casa c mais computador: não foi
+Tentei outro ip: não foi
+77. Mudando de raio foi
+78.  [MVM], 
+Caio1094 — 18/12/2026 20:50
+Sim
+79. Guilherme [MVM],  — 18/12/2026 20:51
+Hmmmmmm
+80. Vou fazer uns testes aqui
+81. Tudo no msm navegador mesmo?
+82. Sem proxy sem nada?
+83. Caio1094 — 18/12/2026 20:51
+Anônimo
+84. Diferente
+85. Cada conta em um
+86. Primeiro crio
+Dps boto no app do Gus
+87. Sem proxy
+88. Guilherme [MVM],  — 18/12/2026 21:05
+Entendiii
+89. Vou tentar aqui irmão
+90. Qlq duvida eu te chamo
+```
+- **Enviado (16/12 17h13 a 18/12 21h05):** a do GeeLark e, em 18/12, a do Muse ("Passa a senha").
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o aquecimento:** nunca automático ("perde conta fácil"); um IP comprado no GeeLark nem deixou criar o Insta; aquece pelo AdsPower e depois põe no GeeLark. **As contas do Muse (o 2n):** mudar de lugar: 6 no médico, 10 na empresa, em casa 1 e barrou; trocar a máquina e o IP em casa não foi ("Mudando de raio foi"); o e-mail temporário, cada conta numa janela anônima, sem proxy, e depois no app do Gustavo. No Discord (20/12, fórum do GS Focus Hub): de 60 a 70 contas, 10 em cada bairro de SP no mesmo note, "Vai pra casa da mãe, pai, amigo"; as 30 compradas caíram (sem trocar o e-mail), e ia testar comprar e trocar o e-mail; o app do Gustavo em 1 ou 2 avatares (de 4 a 8 vídeos por dia), os outros 2 perfis no HeyGen e no Flow.
+
+## SUGERIDO (21/12/2026 ~11h55; DM ao Caio1094, a volta à conversa de 18/12; passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+salve irmao, voltando aqui kkk
+nesses lugares diferentes vc cria no wifi de la ou roteia do celular?
+te pergunto pq quero entender se é a rede ou o lugar mesmo
+outra duvida irmão kkk
+e aquele teste de comprar conta e ja trocar o email, ficou de pé ou caiu tb?
+aqui testei a conta com vpn americana e 5b de token e travou nos 12 takes igual, entao é volume de conta mesmo
+```
+- **Por quê:** o Muse primeiro (o 2n1): se o "raio" é a rede do lugar ou o lugar, e o teste das compradas com o e-mail trocado (o fórum de 20/12 21h17, 1 dia; mantida pelo 2l). Em troca (o 2m3): a conta de VPN americana com 5 bi de tokens travou nos 12 takes (17/12).
+
 ## RECEBIDO e SUGERIDO (16/12/2026 ~17h15; Felps, a conversa desde 11/12, colada pelo aluno com a transcrição do áudio de 13h28; o novo são as linhas 7 a 11)
 ```
 3. 3 coisas rapidas, pra eu entender teu processo
