@@ -1462,6 +1462,31 @@ e vc, vai começar em qual, manifestation ou risely?
 
 **Fechamento sugerido (conversa encerrada; conta como enviado):** reagir com 🙏 e, se quiser, uma linha: `valeu cassia!! ajudou demais`. Para a decisão do 2º administrador: `PENDENCIAS-DO-ALUNO.md`, item 9.
 
+## RECEBIDO (21/12/2026 ~12h35; Cassia Y, a conversa inteira desde 26/11, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-cassia-y.txt`; o novo são as linhas 16 a 21, de 19/12 16h36 a 20/12 10h32)
+```
+16. Guilherme [MVM],  — 19/12/2026 16:36
+Oiiii Cassia, td bem?
+17. Cassia, vc pode me ajudar com dicas de como farmou as contas no muse?
+18. To meio perdido, não sei como fazer
+19. Se quiser pode mandar audio, se for mais facil pra explicar
+20. Cassia Y — 20/12/2026 10:32
+Não tem muito segredo, só tentei fazer as contas mesmo! Faz no seu PC, tenta no seu celular, no da namorada, da mãe, de quem for, rs... da para fazer no Firefox com proxy tb. Se tiver dúvida, pergunta pro gpt como usar proxy do Firefox que ele te ajuda
+21. Mas chega uma hora que bloqueia td, ao tem que comprar
+```
+- **Enviado (19/12 16h36, por conta do aluno):** o pedido das dicas de farmar contas do Muse.
+- **O que fica (relato de 1 pessoa, regra 1.9; no Discord, "algumas dezenas" de contas, 16/12):** **tentar em todo aparelho**: o PC, o celular, o da namorada, o da mãe; **o Firefox com proxy** (o ChatGPT ensina a pôr a proxy); "chega uma hora que bloqueia tudo" e **aí tem que comprar** (no Discord, 16/12: comprou no bot do Telegram, US$ 0,12, "só dura 15 dias"; e troca o e-mail das compradas por um do Firemail, o quadro vivo).
+
+## SUGERIDO (21/12/2026 ~12h45; DM à Cassia Y, a volta à de 20/12 10h32; passou no `conferir_volta.py` com a trava da demora e o `--post-recente 19/12/2026`; conta como enviada, o 2r)
+```
+salve cassia, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+valeu demais, vou testar no firefox com proxy
+vi no forum que as tuas compradas ficaram quase todas de pé trocando o email logo que compra
+vc compra em qual bot ou site?
+pq aqui o pessoal ta comprando no bot do telegram e caindo tudo
+e um aluno contou que mudando de bairro criou umas 10 por lugar, se te ajudar
+```
+- **Por quê:** o Muse (o 2n, "se compra"): ela já disse no fórum de bugs do GS Focus Hub (19/12 13h44) que as compradas "a maioria está de pé" porque troca os e-mails na hora; falta onde compra. Em troca (o 2m3), a dica do Caio1094 (mudar de bairro, o fórum de 20/12).
+
 ## SUGERIDO (26/11/2026 ~16h10; DM do th [MVM], resposta aos 2 áudios dele de 12h36 e 12h54, transcritos pelo aluno; uma mensagem só; conta como enviada, P44)
 **O que ele perguntou:** o Muse dele gera só 5 clipes por vez; se o aluno gera prompt por prompt (anexando a imagem a cada clipe), porque achou "muito demorado"; o que foi mandado ao Muse para travar a voz; se dá para fazer uma call para mostrar; os créditos do Flow dele vão acabar.
 **O texto:** não é prompt por prompt, são 4 passos:
