@@ -64,15 +64,20 @@ def secoes_da_pessoa(nome):
     txt = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
     partes = re.split(r'(?m)^(?=## )', txt)
     n = norm(nome)
-    inteiras = [p for p in partes if n in norm(p.split('\n', 1)[0])]
+    # O nome de 1 palavra (21/12/2026, o joao (Sargento) e o João Chubs juntos na "conversa inteira"): bate como na ficha
+    # (o casa do ficha_aluno.py, titulo=True), só o nome seguido de fim, pontuação, parêntese ou etiqueta, nunca de outra palavra.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from ficha_aluno import casa
+    bate = lambda t: casa(n, norm(t), titulo=True)
+    inteiras = [p for p in partes if bate(p.split('\n', 1)[0])]
     soltas = []
     for p in partes:
         if p in inteiras:
             continue
         for l in p.split('\n'):
-            if n in norm(l):
+            if bate(l):
                 soltas.append(l)
-    fatos = [l for l in open(os.path.join(RAIZ, 'FATOS-DO-ALUNO.md'), encoding='utf-8').read().split('\n') if n in norm(l)]
+    fatos = [l for l in open(os.path.join(RAIZ, 'FATOS-DO-ALUNO.md'), encoding='utf-8').read().split('\n') if bate(l)]
     return inteiras, soltas, fatos
 
 

@@ -10200,3 +10200,16 @@ outra duvida kkk
 qnd vc tava no muse, chegou a ter quantas contas? e criava como? gmail novo, email temporario, ou comprava pronta?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## SUGERIDO (21/12/2026 ~17h15; joao (Sargento; 347 vendas no Manifestation em outubro), a conversa de 16/12 colada pelo aluno, sem o cabeçalho do perfil, `MATERIAIS-DMS-COLADAS/2026-12-21-joao-sargento.txt`)
+- **O novo:** nada; a última é dele, 16/12 19h31. A sugestão de 17/12 ~14h45 não aparece no colado: não foi mandada; esta fica no lugar dela, com o Muse primeiro (o 2n1) e o fecho do 2m2.
+- **Para as travas:** o nome dele é "joao (Sargento" (com o parêntese aberto); "joao" sozinho juntava as do João Chubs no `conferir_volta.py` (o furo corrigido às ~17h10).
+- **Sugerido (passou no `conferir_volta.py` às ~17h15; conta como enviada, o 2r):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+outra duvida kkk
+os videos vc gera em qual ferramenta hj?
+se for no muse, quantas contas vc tem? e cria elas como? gmail novo, email temporario, ou compra pronta?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo, se puder me ajudar, agradeço dms
+```
