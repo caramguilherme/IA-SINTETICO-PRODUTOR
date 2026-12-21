@@ -11315,3 +11315,19 @@ nao sei se ficou claro kkkkk
 ```
 - **O que o aluno acrescentou (o 2m5):** a pergunta ganhou o exemplo concreto do que ele quer saber (4 cortes = 4 vídeos gerados, 2 s de cada, ~8 s de hook) e o "nao sei se ficou claro kkkkk".
 - **No print:** os "Isso!" e "Só posto dai" respondem às 2 do aquecimento (as respostas marcadas), e o "Tranquilo haha" ao "enchendo seu saco ne?".
+
+## SUGERIDO (21/12/2026 ~15h42; 47ª leitura, quem responder no #chat-appyon; contam como enviadas, o 2r)
+**1. Ivana** (responder à mensagem de 21/12 13h27, "Que restrições são essas do muse que Gustavo colocou nos avisos?"; as fontes: o aviso da 1.0.46, 21/12 15h12, e o teste de 17/12 com 12 takes, o `FATOS`; passou no `conferir_volta.py`):
+- **Sugerido:**
+```
+o muse gratis agora tem um limite de video por semana, uns 12 takes por conta, separado da % de uso
+por isso a conta para antes dos 100%
+o gustavo ja pos no focus hub a opção de gerar pelo flow, so atualizar pra 1.0.46 e trocar a prioridade em ajustes > geração
+```
+**2. gabriel** (responder à mensagem de 21/12 15h11, "qual funil ta melhor aí pra vcs? Numerologia ou Tarot manifestation?"; a fonte: a call do Gustavo de 16/12, 0:25:13 a 0:25:26, `MATERIAIS-AULA-16-12-FUNIS-HOOKS-GUSTAVO/LEIA.md`; passou no `conferir_volta.py`):
+- **Sugerido:**
+```
+na call de 16/12 o gustavo falou que no teste a/b os que caiam no numerologia tavam convertendo muito mais
+foi por volta dos 25 min da call
+```
+**Ficam sem resposta nossa:** a página de contingência com o mesmo avatar ou outro (a Larissa vilaca; não sabemos), a Página que o Face não entrega com hook visual (o Douglas; não sabemos), a categoria da Página nova (o Gleidson; não temos a aula aberta), o Instagram pelo AdsPower (a Eduarda Kelly; não testamos).
