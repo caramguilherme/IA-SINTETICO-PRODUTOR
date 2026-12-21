@@ -369,6 +369,18 @@ def main():
             falta = ' e '.join(x for x, ok in (('quantas contas', tem_qtas), ('como cria as contas', tem_como)) if not ok)
             print(f'\nO 11º ASSUNTO PELA METADE: a pergunta da ferramenta vai junto de quantas contas e de como a pessoa cria as contas; falta: {falta} '
                   '(se a conversa já tem a resposta, --manter "assunto 11|<o que ela já disse, com a data>")')
+    # A trava do fechamento (21/12/2026; o aluno, sobre o fechamento ao joaozmp: "nao tem mais nada pra perguntar pra ele?
+    # daqueles 11/12 assuntos que é obrigatorio sabermos dos alunos?"): a volta sem nenhuma pergunta não passa enquanto a
+    # ficha da pessoa tiver assunto "NADA AINDA"; fechar mesmo assim, só com --manter "fechar|<motivo>".
+    if '?' not in texto_sug:
+        fpath = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md')
+        faltam = [l.split('·', 1)[1].strip() for l in open(fpath, encoding='utf-8').read().split('\n') if 'NADA AINDA' in l and '·' in l] if os.path.exists(fpath) else []
+        if faltam and 'fechar' not in manter:
+            trava = True
+            print('\nFECHAMENTO COM ASSUNTO FALTANDO (o 2h1): a volta não tem pergunta e a ficha ainda tem: ' + '; '.join(faltam) +
+                  '. Ponha as perguntas que faltam, no jeito do aluno, ou --manter "fechar|<motivo>".')
+        elif faltam:
+            print(f'\nMANTIDO o fechamento com assunto faltando: {manter["fechar"]}')
     if trava:
         sys.exit('\nTRAVA: leia as linhas acima. Tire a pergunta óbvia; a já respondida, tire ou mantenha com --manter "<pergunta>|<motivo>".')
     print('\npassou: nenhuma pergunta repete o que já foi respondido')
