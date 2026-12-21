@@ -11307,6 +11307,21 @@ só mais uma kkkk
 esses hooks que vc troca, vc tira de onde? minera dos virais e copia o hook igual, ou cria do zero?
 ```
 
+## RECEBIDO (21/12/2026 ~18h24; Herick (herick1186), a resposta de 14h35, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-herick-c.txt`)
+- **Enviado (13h29), na versão do aluno:** a sugestão de ~13h35, com "a ferramenta que ele criou" e "da pra começar a usar ela, caso vc nao use ainda".
+- **Recebido (14h35):** "eu tenho plano ultra mano, daí rodo sem limite".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o Flow Ultra, "sem limite"**, nas 6 Páginas. Não disse quantas contas (o "eu tenho plano ultra" sugere uma).
+
+## SUGERIDO (21/12/2026 ~18h24; DM ao Herick, a volta à de 14h35 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ 12 e 7, o 2h3; o 2m4: a ponte antes da 2ª pergunta; passou no `conferir_volta.py`):**
+```
+ultra sem limite é outro nivel kkk
+outra duvida kkk
+teus videos tem hook visual antes da fala? se tiver, vc gera ele no flow tb? quantos cortes mais ou menos?
+só mais uma kkkk
+e a copy, vc pega de algum viral que minerou e copia igual, ou muda alguma coisa?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
