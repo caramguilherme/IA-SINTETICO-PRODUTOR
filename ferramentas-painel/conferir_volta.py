@@ -241,9 +241,28 @@ def main():
         print(f'nada salvo com "{nome}" no CONTATOS: é a 1ª conversa (confira o nome como está no Discord)')
     tudo = '\n\n'.join(inteiras) + '\n\n## Linhas de outras seções\n' + '\n'.join(soltas) + '\n\n## FATOS\n' + '\n'.join(fatos)
     arq = os.path.join(saida, f'conversa-{re.sub(r"[^a-z0-9]+", "-", norm(nome)).strip("-")}.md')
-    open(arq, 'w', encoding='utf-8').write(tudo)
+    # A trava da leitura (21/12/2026; o aluno, depois da volta à Isadora Tolentino que perguntou o que a conversa já
+    # dizia: "mas vc precisa ler a conversa toda, isso é trava/regra"): o arquivo da conversa inteira leva um código de
+    # leitura em 3 partes, uma no 1º terço, uma no 2º e uma no fim; a volta só passa com --li <as 3 partes juntas>.
+    # O código muda quando a conversa muda (é tirado do próprio texto), então só sai lendo o arquivo de novo, inteiro.
+    import hashlib as _hl
+    cod = _hl.sha1(tudo.encode()).hexdigest()[:9]
+    partes = [cod[0:3], cod[3:6], cod[6:9]]
+    ls_ = tudo.split('\n')
+    n_ = len(ls_)
+    i1, i2 = max(1, n_ // 3), max(2, (2 * n_) // 3)
+    ls_.insert(i2, f'\n[CÓDIGO DE LEITURA, parte 2 de 3: {partes[1]}]\n')
+    ls_.insert(i1, f'\n[CÓDIGO DE LEITURA, parte 1 de 3: {partes[0]}]\n')
+    ls_.append(f'\n[CÓDIGO DE LEITURA, parte 3 de 3: {partes[2]}] (a volta passa com --li <parte1><parte2><parte3>)')
+    open(arq, 'w', encoding='utf-8').write('\n'.join(ls_))
     print(f'conversa inteira de "{nome}": {len(inteiras)} seções, {len(soltas)} linhas soltas, {len(fatos)} no FATOS, '
           f'{len(tudo):,} caracteres → {arq} (ler inteiro antes de sugerir)')
+    li = a[a.index('--li') + 1] if '--li' in a and a.index('--li') + 1 < len(a) else ''
+    if li.strip().lower() != cod:
+        sys.exit(f'TRAVA DA LEITURA: leia a conversa inteira de "{nome}" ({arq}), do começo ao fim, com o Read (não grep, não tail): '
+                 'ela tem um código de leitura em 3 partes espalhadas pelo texto. Rode de novo com --li <parte1><parte2><parte3>. '
+                 + ('O código dado não confere (a conversa mudou ou faltou uma parte).' if li else ''))
+    print('leitura: a conversa inteira foi lida (o código confere)')
     linhas = list(dict.fromkeys(l.strip() for l in tudo.split('\n') if l.strip()))  # a conversa é colada várias vezes: cada linha 1 vez
     texto_sug = open(sug, encoding='utf-8').read()
     perguntas = [l.strip() for l in texto_sug.split('\n') if '?' in l]
