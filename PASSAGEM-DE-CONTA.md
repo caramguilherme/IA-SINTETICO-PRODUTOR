@@ -2,6 +2,18 @@
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
+## 0-AGORA-2112c (a ida de novo à contatocaram, só para as conversas, 21/12/2026 ~15h46; o aluno: "meu limite de 5h ta em 99% nessa conta (tiklojinhadogui)")
+**O mesmo jeito do 0-AGORA-2112 (os passos 1 a 7) e do 2112b, com o que mudou na tiklojinhadogui de ~15h a ~15h46:**
+- **A prioridade das perguntas (o 2h3):** o hook visual (o 12), a mineração (o 6), copiar 100% ou mudar (o 7), o vídeo congruente (o 13) e as contas do Muse (o 2n), marcados com ★ na ficha; o 2h1 do `conferir_volta.py` só cobra os ★; **a data na copy (o 10) só se a pessoa tocar.**
+- **Com os do topo (o 2h2):** uma pergunta por volta, a que mais destrava (o Felps, a Joana, o Chubs, o gustavintrem, o Vitor Kretzer).
+- **O jeito do aluno (o 2m4 e o 2m5):** a pergunta de escolha com as 2 opções que fazem sentido; uma ponte antes da 3ª pergunta ("só mais uma kkkk"); a pergunta de processo com o exemplo concreto ("4 cortes, gera 4 videos, corta 2s de cada?") e o "nao sei se ficou claro kkkkk".
+- **A ficha conta só o que a pessoa falou** (as nossas perguntas não contam mais como "já tocou").
+- **As 2 travas do commit** (`ferramentas-painel/trava_contatos_commit.py`, o hook PreToolUse): a SUGERIDO só entra com a marca do "passou" do texto exato (a marca fica em `fichas/.passou.json`, que é local: na conta nova, rodar o `conferir_volta.py` de novo antes de salvar); a hora do título pelo relógio (`TZ=America/Sao_Paulo date`). **Cuidado ao escrever com heredoc sem aspas:** a crase vira comando (o erro de ~15h45 com 3 títulos); usar `<<'EOF'`.
+- **As decisões do aluno de hoje:** a DM automática no Face entra (a seção 4 do `REGRAS-DA-NORA.md` mudou); a F3 depois dela; o Veo 3.1 Lite sem teste à parte.
+- **A 47ª leitura registrada** (o `COMUNIDADE`, 21/12 ~16h45): o GS Focus Hub 1.0.46 (a prioridade no Flow), a cota de vídeo do Muse separada, a aula de hoje às 20h; quem responder: a Ivana e o gabriel. A próxima parte dos marcadores da seção 1 do `CLAUDE.md`.
+- **As conversas desde ~15h (as voltas no fim do `CONTATOS`):** Ane & Clécia, Vinicius B, Caio1094, Lucas Dusi (mandada), Diego Lima, joaozmp (refeita pelo 2h1), Mary (mandada), Felps (o áudio das 200 views e o da variação mínima; mandada), briza (os 2 áudios; refeita pelo 2h3), Garbellotto, Larissa vilaca (os 3 áudios), Maycon Douglas, th (a call depois das 16h), Thiago, Vitor Kretzer (mandada), Khalil, Yago Huann, Chefinho.
+- **Esperam o aluno:** o documento do Muse e o passo a passo (quando ele avisar); a DM automática para configurar (o guia, quando ele pedir); a V1 da `FILA` (a variação mínima do Felps).
+
 ## 0-AGORA-2112b (a volta à tiklojinhadogui, só para as conversas, 21/12/2026 ~13h35; o aluno: "meu limite de 5h ta em 99% nessa conta (contatocaram)… quero ir pra ela pra continuar te mandando as conversas, respondendo, etc. como se fosse aqui")
 **O mesmo jeito do 0-AGORA-2112 abaixo (os passos 1 a 7), com o que mudou hoje na contatocaram (de ~11h46 a ~13h35):**
 - **A trava da demora (o 2m2, no `conferir_volta.py`), em horas:** última mensagem da pessoa com **24 h ou mais**, a volta abre com "salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias"; **com menos de 24 h, a desculpa é barrada** (o aluno, ~13h05). A última nossa: a trava não vale.
