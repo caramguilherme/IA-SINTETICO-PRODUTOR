@@ -10187,3 +10187,16 @@ antes de ir pro heygen, quantas contas do muse vc tinha? e como vc criava elas? 
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 - **O Marcus e o Muse (a pergunta do aluno, ~16h40: "mas ele falou de muse?"):** não. Na DM, o Muse só aparece nas nossas mensagens; nas 11 mensagens dele nas leituras do Discord (26/10 a 20/12), nenhuma fala do Muse (o `quem_falou.py "muse"` e a ficha).
+
+## RECEBIDO (21/12/2026 ~16h55; Ane & Clécia, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-ane-clecia-1993_ane.txt`; o novo são as linhas 30 a 50, de 17/12 16h24 a 22h56)
+- **Enviado (16h24):** a sugestão de ~16h19 (as 3 do HeyGen); às 17h24 e 22h56, por conta do aluno: os US$ 49 por conta de 1.000 créditos, "só tive uma venda, não tenho como pagar", "Fiquei bem desanimado / Não sei oq fazer de vdd".
+- **Recebido (17h01 e 18h12):** o Flow inviável, o Muse impossível; tudo para o HeyGen, ~5 contas de 1.000 créditos, 5 avatares × 3 vídeos; o Avatar 3 mesmo "horrível"; não usa a prévia grátis; "uns 2k só de heygen"; "Tbm não vi ninguém dando solução.. é pra desanimar qualquer um".
+- **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (a produção). **Sem resposta (o 2n1):** quantas contas do Muse ela tinha e como criava.
+- **Sugerido (o 2n1; passou no `conferir_volta.py` às ~17h; conta como enviada, o 2r):**
+```
+oi ane, blz?
+e ai, conseguiu passar tudo pro heygen?
+outra duvida kkk
+qnd vc tava no muse, chegou a ter quantas contas? e criava como? gmail novo, email temporario, ou comprava pronta?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
