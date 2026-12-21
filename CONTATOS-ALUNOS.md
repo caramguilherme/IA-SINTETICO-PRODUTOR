@@ -10488,6 +10488,31 @@ e os videos, vc gera em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 
+## RECEBIDO (21/12/2026 ~13h20; Maraisa Pinheiro, a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-maraisa-b.txt`)
+```
+4. Maraisa Pinheiro — 21/12/2026 09:51
+Oi Guilherme, tudo e vc ?
+5. do jeito que eu testei não funcionou...os videos não tavam dando nem 100 views
+6. voltei pro CTA de engajamento que usava antes das suspensões (o original digamos assim)...como to no face, passei a programar a postagem sem o link no comentario, pro face achar que era so conteudo...o link passei a colocar so depois de 1 a 3h depois de postado, e só nos videos que mostravam potencial nessas primeiras horas
+7. depois disso meus videos voltaram a entregar
+8. mas as vendas não acompanharam ainda...
+9. Maraisa Pinheiro — 21/12/2026 09:56
+no scoped eu testei com os creditos gratis...passei as copys dele pelo meu claude, tive que fazer algumas adaptações....então, não achei interessante pra mim não
+10. Maraisa Pinheiro — 21/12/2026 09:58
+meus videos não são com avatar, fiz um bom faturamento desse jeito por 3 meses, mas esse mes despencou de vez...to testando outros formatos, mas pelo visto, terei que criar um perfil para avatar
+```
+- **Enviado (20/12 23h17):** a volta sugerida em 21/12.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a pergunta no começo da copy não funcionou** (menos de 100 views); voltou ao CTA de engajamento de antes das suspensões; **no Face, programa o post sem o link no comentário, "pro face achar que era so conteudo", e põe o link 1 a 3 h depois, só nos vídeos que mostram potencial**: os vídeos voltaram a entregar, as vendas ainda não; **o Scoped** (os créditos grátis) não serviu; **os vídeos dela não têm avatar** (3 meses de bom faturamento, e em dezembro "despencou de vez"); vai criar um perfil de avatar. **Sem resposta:** a ferramenta e as contas (o 11; ela não usa avatar).
+
+## SUGERIDO (21/12/2026 ~13h25; DM à Maraisa Pinheiro, a volta à de 21/12 09h58 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+tudo certo tb maraisa
+essa de por o link so 1 a 3h depois, so nos que mostram potencial, vou testar aqui na minha pagina
+e os teus videos sem avatar eram em qual formato? texto na tela?
+se for pro avatar, ja pensou em qual ferramenta vai gerar?
+```
+- **Por quê:** o link do Face depois (a F3 da `FILA`, decisão do aluno); o formato dos vídeos sem avatar; o 11 pelo perfil de avatar que ela vai criar. Fora: o CTA original, que ela já contou ("comente 222 pra quebrar esse bloqueio", 12/12).
+
 ## RECEBIDO (21/12/2026; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
 - **Já salvo** até a dela de 15/12 17h59. **O novo:** a nossa de 16/12 01h40, com uma linha a mais do aluno ("ja vi varios assim, mas na minha conta nao vai hook visual nenhum"). Ela já conversou; sem áudio.
 - **Do Discord (a ficha), o recente:** o notebook de 4 GB não roda bem o GS Focus Hub ("gerou 9 clipes" em quase 2 h, 15/12); "pra 2 contas precisa cerca de 70 contas de muse… fica trabalhoso demais"; "12 takes de limite semanal me deixou perdida… Não tenho muito recurso para investimento"; perguntou o custo do HeyGen; de 18 a 20/12, criando Insta novo pelo AdsPower e pelo Multilogin, com a selfie indo para análise ("Mais um dia tentando criar instagram e só vai para essa página").
