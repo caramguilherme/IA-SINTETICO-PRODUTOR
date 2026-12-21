@@ -11892,6 +11892,18 @@ de 60 pra 10, cai rapido mesmo kkk
 valeu demais ane, ajudou mt
 ```
 
+## RECEBIDO (21/12/2026 ~19h51; Lívia, as respostas de 19h36, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-livia-c.txt`)
+- **Enviado (19h35), na versão do aluno:** a sugestão de ~19h3x, sem o "só mais uma kkkk".
+- **Recebido (19h36; relato de 1 pessoa, regra 1.9):** "a gnt gera em outras 2 contas pro estudante que temos"; "depende do hook" (mudo ou com a fala).
+- **O que fica (o ★ 12):** **o hook visual sai de outras 2 contas, de plano de estudante**, fora do Ultra; mudo ou com a fala, "depende do hook". Qual é o plano de estudante, não disse.
+
+## SUGERIDO (21/12/2026 ~19h50; DM à Lívia, a volta às de 19h36 (~15 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 11 do hook: qual é a conta de estudante, com a opção que se imagina, o plano do Google para universitário; os ★ todos respondidos; passou no `conferir_volta.py`):**
+```
+aaa entendi
+essa conta de estudante é aquele plano do google que libera pra universitario?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
