@@ -10513,6 +10513,22 @@ se for pro avatar, ja pensou em qual ferramenta vai gerar?
 ```
 - **Por quê:** o link do Face depois (a F3 da `FILA`, decisão do aluno); o formato dos vídeos sem avatar; o 11 pelo perfil de avatar que ela vai criar. Fora: o CTA original, que ela já contou ("comente 222 pra quebrar esse bloqueio", 12/12).
 
+## RECEBIDO (21/12/2026 ~13h25; Marcelo (marcelomasters), a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcelo-b.txt`; o novo são as linhas 12 a 60, de 20/12 23h14 a 21/12 09h57)
+- **Enviado (20/12 23h14):** a volta sugerida, com "como ta a operaçao por ai?".
+- **O que fica (relato de 1 pessoa, regra 1.9; o colega no mesmo nível desde 23/10):** **nenhuma venda ainda**; a conta que pegava o Irã mudou de personagem e posta 1 a 2 por dia; foca numa 2ª conta, com 50+ vídeos, **20 a 40% dos EUA postando das 20h em diante**, até 1 mil views; **o Flow: dividia uma conta de R$ 160 com 25 mil créditos em 5 pessoas, plano que acabou; agora o HeyGen (o Avatar 3, 600 créditos por R$ 140 no GGMax) nos vídeos e os ganchos no Flow em várias contas do Google, 50 créditos por dia cada**; o custo, mais de R$ 250 por mês (2 proxies, os minutos e o plano do GeeLark, o HeyGen); **no Face, abandonou as Páginas que caíram mais de 3 vezes; sobrou uma, onde reposta os vídeos do Insta: ontem 4 mil views e 15 cliques, 0 checkout**; a conta dele: precisa viralizar (50 a 100 mil) para ter os mil cliques que dão 10 a 14 vendas. **Ele pergunta:** como está a operação do aluno (as views e os cliques) e se o aluno está só no Face.
+
+## SUGERIDO (21/12/2026 ~13h30; DM ao Marcelo, a volta à de 21/12 09h57 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+aqui ta parecido mano
+1 venda so, em 25/11, pelo face
+no face os videos param em uns 4, 5k de views, no insta 100 a 200
+to nos 2, mas o face rende mais
+e to uns dias sem postar por causa do muse
+e esses 600 creditos do heygen dão quantos videos pra vc?
+e pros ganchos no flow, vc usa quantas contas do google?
+```
+- **Por quê:** responde ao que ele perguntou (as views, o clique, só o Face?) com os números do aluno: 1 venda (25/11, o Face); o Face para em 4 a 5 mil (o áudio do aluno à Mary, 19/12); o Insta, menos de 200 (o aluno ao Kaike, 16/12); dias sem postar (o Muse). E o 11 (os vídeos dos 600 créditos do HeyGen; quantas contas do Google).
+
 ## RECEBIDO (21/12/2026; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
 - **Já salvo** até a dela de 15/12 17h59. **O novo:** a nossa de 16/12 01h40, com uma linha a mais do aluno ("ja vi varios assim, mas na minha conta nao vai hook visual nenhum"). Ela já conversou; sem áudio.
 - **Do Discord (a ficha), o recente:** o notebook de 4 GB não roda bem o GS Focus Hub ("gerou 9 clipes" em quase 2 h, 15/12); "pra 2 contas precisa cerca de 70 contas de muse… fica trabalhoso demais"; "12 takes de limite semanal me deixou perdida… Não tenho muito recurso para investimento"; perguntou o custo do HeyGen; de 18 a 20/12, criando Insta novo pelo AdsPower e pelo Multilogin, com a selfie indo para análise ("Mais um dia tentando criar instagram e só vai para essa página").
