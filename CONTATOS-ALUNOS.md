@@ -11191,3 +11191,18 @@ só mais uma kkkk
 qnd o gancho segura mas o povo sai no meio, vc mexe no corpo da copy ou deixa?
 ```
 - **O que o aluno mudou (o 2m4):** a pergunta da data ganhou a 2ª opção ("ou pra data do dia seguinte?"); antes da 3ª pergunta, a ponte "só mais uma kkkk" (no lugar de pôr 3 seguidas).
+
+## RECEBIDO (21/12/2026 ~16h; Felps, a continuação colada pelo aluno com o áudio de 13h14, `MATERIAIS-DMS-COLADAS/2026-12-21-felps-b.txt` e `MATERIAIS-DMS-COLADAS/felps-21-12/TRANSCRICAO.md`; o novo são as linhas 25 a 30, de 21/12 10h07 a 13h14)
+- **Enviado (10h07):** a sugestão de 21/12 (o GeeLark, a régua dos 3/4 vídeos, repetir ou variar), igual, sem a 1ª linha.
+- **Recebido (13h14, áudio de 33 s; relato de 1 pessoa, regra 1.9):** o aquecimento "tudo na mão… não deixe nada na mão de automação"; achou a pergunta da régua "muito por cima"; "você posta três, quatro vídeos ali, tem que passar das [duas?]… se não passar… a conta tá zoada, ou você muda de avatar pra testar com outro avatar, ou se descarta a conta, faz outro". **Sem resposta (o 2l):** repetir igual ou variar.
+- **No quadro vivo:** o aquecimento. Faltam (a ficha): o 4, o 6, o 7, o 9 e o 2n.
+- **Sugerido (o número do áudio a confirmar; o 2l; o 6, o 7 e o 2n pelo 2h1; as pontes do 2m4; passou no `conferir_volta.py` às ~16h05; conta como enviada, o 2r):**
+```
+valeu felps
+esse "passar das duas" é 2 mil views nos 3/4 primeiros?
+outra duvida kkk
+qnd um video pega, vc repete ele igual nos dias seguintes ou faz variação?
+e a copy, vc pega de viral que minerou ou escreve a sua? se minera, é por onde?
+só mais uma kkkk
+vc chegou a usar o muse ou sempre foi heygen?
+```
