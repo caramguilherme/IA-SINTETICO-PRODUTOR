@@ -11917,6 +11917,19 @@ outra duvida kkk
 nesses de paisagem que venderam 3 meses, a copy vc pegava de viral e copiava igual, ou escrevia a sua com o claude?
 ```
 
+## RECEBIDO (21/12/2026 ~19h58; Lucas Dusi, as respostas de 19h43 e 19h44, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi-f.txt`)
+- **Enviado (19h38), na versão do aluno:** a sugestão de ~19h3x, com "meu sonho / ta foda destravar irmao, pqp / vai que".
+- **Recebido (relato de 1 pessoa, regra 1.9; o ★ 6 e o 7):** "Eu minero pelo insta e pelo tiktok / Às vezes eu copio, às vezes eu crio / Mas crio modelando sempre"; **o último que fez, num perfil novo em espanhol, veio do nicho crente** ("Deus está te alertando"), adaptado para "o universo", e está dando boas views; **o hook "if your name starts with the letter a, j…" ele minerou no TikTok** ("acho até q fui eu q trouxe esse HOOK pro insta"); **no TikTok, minera os vídeos das cartomantes** ("aqueles vídeo q usava pra crescer conta no tiktok").
+- **O que fica:** **minera no Insta e no TikTok (lá, as cartomantes); às vezes copia, às vezes cria modelando; traz ideia de outro nicho (o crente) e adapta ao universo; tem um perfil novo em espanhol.**
+
+## SUGERIDO (21/12/2026 ~19h54; DM ao Lucas Dusi, a volta às de 19h43 e 19h44 (~15 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma pergunta, o 2h2: do topo; o ★ 13, o gancho que pega repetido com outra roupa e outro cenário; passou no `conferir_volta.py`):**
+```
+pegar das cartomantes do tiktok é mt bom, vou fazer isso
+só mais uma kkkk
+qnd um hook visual pega, vc repete ele mudando a roupa e o cenario, ou deixa igual nos outros videos?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
