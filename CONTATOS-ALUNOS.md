@@ -10045,3 +10045,19 @@ precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns en
 se puder me ajudar, agradeço dms
 ```
 - **O jeito do aluno (o 2m):** quando a resposta da pessoa tem dias, ele abre pedindo desculpa pela demora ("desculpa a demora kkk acabei ficando meio off"); no pedido grande, fecha dizendo o porquê e agradecendo ("precisava resolver esse gargalo… se puder me ajudar, agradeço dms").
+
+## RECEBIDO (21/12/2026 ~14h10; Maycon Douglas, a conversa de 11 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-maycon-douglas.txt`; o novo são as linhas 77 a 79, de 16/12 17h29 e 19h09)
+- **Enviado (17h29):** a sugestão de ~17h30 ("boa, o video longo rodando é uma boa… / e vc ja tirou o dinheiro das tuas copys tb, ou ainda usa nas paginas que tao rodando?").
+- **Recebido (19h09):** "mano não cito mais dinheiro loteria etc... tudo que envolve melhoria financeira eu estou evitando".
+- **O que fica (relato de 1 pessoa, regra 1.9):** a copy sem dinheiro, loteria nem "melhoria financeira" (o assunto 4). No quadro vivo (o Face), com as 8 contas juntas dele no GS Focus Hub (o fórum, 15/12).
+- **Sugerido (o 2n, no jeito do 2m2; o post do fórum de 15/12, dentro dos 7 dias; conta como enviada, o 2r):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+outra duvida kkk
+vi no forum do gs focus hub que vc roda até 8 contas juntas nele
+quantas contas do muse vc tem no total hj?
+e vc cria elas como? gmail novo, email temporario, ou compra pronta?
+e no ip, vc usa proxy ou cria tudo da tua rede de casa?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo, se puder me ajudar, agradeço dms
+```
