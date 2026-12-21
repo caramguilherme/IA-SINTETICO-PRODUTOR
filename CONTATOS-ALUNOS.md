@@ -9706,3 +9706,17 @@ outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
+
+## ENVIADO, SEM RESPOSTA (21/12/2026; Inaldo (inaldo_86234); a DM colada pelo aluno, só a nossa de 26/11/2026 09h18, a aula de contingência; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-inaldo.txt`)
+- **A DM:** só a do aluno (o texto do SUGERIDO de 25/11), sem resposta. **Do Discord (a ficha):** 2 mensagens, 24/11 (criar perfil do Face do zero ou comprar; a aula de contingência do Gustavo). Fora do top 100 do ranking. **A aula, achada por nós:** muito provavelmente a 35, "Protegendo seus maiores ativos" (o Ricardo com o Gustavo, 03/08; `TRANSCRICOES/2026-08-03-aula-35-contingencia-facebook-ricardo.md`).
+
+## SUGERIDO (21/12/2026; Inaldo (inaldo_86234); a retomada, 25 dias depois da DM de 26/11 sem resposta; passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 26/11/2026)
+- A pergunta de 26/11 (qual é a aula) não volta: achamos (a 35). Pergunta o canal (Face ou Insta), **o 11 e o 2n**, com o caso do aluno.
+```
+salve inaldo, tudo certo?
+voltando aqui, achei aquela aula da contingência, é a 35 do ricardo com o gustavo kkk
+e ai, como ta a operação ai? ta rodando mais no face ou no insta?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```
