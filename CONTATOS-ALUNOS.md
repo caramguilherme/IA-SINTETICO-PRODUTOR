@@ -24,6 +24,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 **2m. O jeito do aluno de escrever a volta (17/12/2026 ~14h38; o aluno, com a volta ao Castanho reescrita: "é nesse estilo que eu gosto de responder"):** uma ideia por linha, curta; **uma pergunta por linha** (nada de 2 perguntas na mesma linha); entre um assunto e outro, a ponte dele ("outra duvida irmão kkk"); **depois da pergunta, o porquê, com o caso dele** ("te pergunto por conta do b.o do muse que agr só deixa 12 takes por semana / isso me quebrou / e nao consigo criar mais contas, so consegui criar 3"). O exemplo inteiro:
 
 **2m1. O fecho do caso do aluno, do jeito dele (21/12/2026; o aluno: "a ultima linha prefiro assim… mudei na do david e mandei assim"):** "aqui criei 3 no muse e na 4ª travou, nao consegui criar mais" (e não só "…na 4ª travou").
+- **2m2 (21/12/2026, a volta ao Mattias, "mandei assim"):** quando a resposta da pessoa tem dias, a volta abre pedindo desculpa pela demora ("salve irmao, desculpa a demora kkk acabei ficando meio off daqui esses ultimos dias"); no pedido grande (o 2n), fecha com o porquê e o agradecimento ("precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns ensinamentos / se puder me ajudar, agradeço dms").
 
 ```
 e depois de aquecida, vc usa a conta uns minutos antes e depois de postar ou so posta e sai?
@@ -10029,3 +10030,18 @@ e no ip, vc usa proxy ou vpn, ou cria tudo da tua rede de casa?
 quantas vc consegue criar por dia sem travar?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## ENVIADO (21/12/2026 10h12 e 10h14; Mattias; o print em `MATERIAIS-DMS-COLADAS/2026-12-21-mattias-enviado.png`; o aluno: "mandei assim")
+- **Mandado (a sugestão de ~13h55, com o começo e o fim do aluno):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off daqui esses ultimos dias
+outra duvida kkk
+vi no chat que vc ta com quase 200 contas do muse
+vc cria elas como? gmail novo, email temporario, ou compra pronta?
+e no ip, vc usa proxy ou vpn, ou cria tudo da tua rede de casa?
+quantas vc consegue criar por dia sem travar?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns ensinamentos
+se puder me ajudar, agradeço dms
+```
+- **O jeito do aluno (o 2m):** quando a resposta da pessoa tem dias, ele abre pedindo desculpa pela demora ("desculpa a demora kkk acabei ficando meio off"); no pedido grande, fecha dizendo o porquê e agradecendo ("precisava resolver esse gargalo… se puder me ajudar, agradeço dms").
