@@ -11639,7 +11639,7 @@ fechou irmao, valeu demais pela ajuda
 tmj
 ```
 
-## SUGERIDO (21/12/2026 ~{H}; DM ao BH Scale, a volta à de 19h05; conta como enviada, o 2r)
+## SUGERIDO (21/12/2026 ~19h08; DM ao BH Scale, a volta à de 19h05; conta como enviada, o 2r)
 - **Sugerido (o ★ 13, com as 2 opções do 2m4; a conversa inteira lida; passou no `conferir_volta.py`):**
 ```
 entendi, depende da ideia mesmo
@@ -11692,6 +11692,19 @@ cada take tem 10s, entao seria um video de 2 min por conta
 ```
 outra duvida kkk
 e os hooks visuais, agora com o heygen vc continua gerando eles no flow?
+```
+
+## RECEBIDO (21/12/2026 ~19h22; BH Scale, a resposta de 19h19, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-bh-scale-e.txt`)
+- **Enviado (19h09):** a sugestão de ~19h08, sem o "outra duvida kkk", e com "nos outros vídeos" no fim.
+- **Recebido (19h19):** "gosto de alterar sempre".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **quando um gancho pega, ele repete mudando sempre a roupa e o cenário** (o ★ 13).
+
+## SUGERIDO (21/12/2026 ~19h25; DM ao BH Scale, a volta à de 19h19 (6 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 6, a mineração: o que separa o viral e até quantos dias; os outros ★ ele já respondeu: o hook no Flow com 0 a 4 cortes, a copy igual, frankenstein ou só o hook, o gancho repetido com outra roupa e outro cenário, e o Muse largado pelo HeyGen; passou no `conferir_volta.py`):**
+```
+boa, vou fazer isso tb
+só mais uma kkkk
+qnd vc minera no insta, escolhe o viral só pelas views ou olha os comentarios tb? e ate quantos dias de postado?
 ```
 
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
