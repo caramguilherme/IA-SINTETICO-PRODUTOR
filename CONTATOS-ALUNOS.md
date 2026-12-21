@@ -11212,3 +11212,15 @@ só mais uma, que é a que mais me pega hj
 qnd um video desempenha bem, vc repete ele igual nos dias seguintes ou faz variação?
 ```
 - **O que o aluno mudou:** "só mais uma" (no lugar de "só uma"); "desempenha bem" (no lugar de "pega").
+
+## RECEBIDO (21/12/2026 ~16h20; briza, a continuação colada pelo aluno com os 2 áudios de 13h20, `MATERIAIS-DMS-COLADAS/2026-12-21-briza-b.txt` e `MATERIAIS-DMS-COLADAS/briza-21-12/TRANSCRICOES-AUDIOS.md`; o novo são as linhas 23 a 30)
+- **Enviado (11h32):** a sugestão de 21/12 (o Muse), igual.
+- **Recebido (13h20, 2 áudios; relato de 1 pessoa, regra 1.9):** criou o Muse e baixou o GS Focus Hub na call do Gustavo, mas não usou ("a galera deu uns B.O."); usaria se tivesse um MacBook para automatizar a criação com o ChatGPT (a OpenAI não liberou para Windows); "não dá pra criar tanta conta assim não"; "qualquer automação [não deixa] criar conta… seja de Muse, Instagram, Facebook, Hotmail".
+- **No quadro vivo:** a produção. Faltam (a ficha): o 2 (a conta presa em 100 a 200) e o 10 (as datas).
+- **Sugerido (o 10 e o 2, pelo 2h1; a ponte do 2m4; passou no `conferir_volta.py` às ~16h25; conta como enviada, o 2r):**
+```
+pois é, criar uma por uma é osso
+outra duvida irmão kkk
+qnd a copy tem data na fala, vc troca pra data do dia que posta? ou pra do dia seguinte?
+e quando uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
+```
