@@ -9894,6 +9894,10 @@ hoje vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc usa e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
 
+## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
+- **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
+- **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h45; Matheus baffa, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-matheus-baffa.txt`; o novo são as linhas 31 a 36)
 - **A mensagem (20/12 10h53):** a retomada sugerida em 20/12, mandada (o funil, a ferramenta, quantas contas e como cria). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** nada dele sobre o Muse, o HeyGen ou o Flow; só a premiação da Appyon (20/10), as 100 vendas (29/10), o fechamento de outubro e os AirPods e o Apple Watch que chegaram (25/11). A ferramenta dele só pela resposta desta DM.
