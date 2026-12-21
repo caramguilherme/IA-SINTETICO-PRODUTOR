@@ -10529,6 +10529,27 @@ e pros ganchos no flow, vc usa quantas contas do google?
 ```
 - **Por quê:** responde ao que ele perguntou (as views, o clique, só o Face?) com os números do aluno: 1 venda (25/11, o Face); o Face para em 4 a 5 mil (o áudio do aluno à Mary, 19/12); o Insta, menos de 200 (o aluno ao Kaike, 16/12); dias sem postar (o Muse). E o 11 (os vídeos dos 600 créditos do HeyGen; quantas contas do Google).
 
+## RECEBIDO (21/12/2026 ~13h25; th, a continuação da DM lida pelo claude.ai, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-th-b.txt`; o novo são as linhas 24 a 30, 21/12 10h36)
+```
+24. th [MVM],  — 21/12/2026 10:36
+eae
+25. parou de vender
+26. vendi aqueles 1k
+27. mais uns 200
+28. e parou
+29. mano acho q vou comprar as conta muse
+30. descobri um metodo para n cair
+```
+- **O que fica (relato de 1 pessoa, regra 1.9):** **as vendas pararam** depois do pico ("vendi aqueles 1k / mais uns 200 / e parou"); vai comprar contas do Muse e **diz ter descoberto "um metodo para n cair"** (não disse qual). A call proposta pelo aluno para hoje (20/12 15h37, "Vamo de call amanhã") sem resposta dele.
+
+## SUGERIDO (21/12/2026 ~13h30; DM ao th, a volta à de 21/12 10h36 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+po, parou do nada? mudou algo nos videos ou na conta?
+e que metodo é esse pra nao cair? kkkk
+bora na call hj? que horas fica bom pra vc?
+```
+- **Por quê:** por que as vendas pararam (serve à Nora); o método para as compradas não caírem (o 2n, "se compra"); e a call que o aluno propôs para hoje (20/12 15h37), sem resposta (o 2l).
+
 ## RECEBIDO (21/12/2026; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
 - **Já salvo** até a dela de 15/12 17h59. **O novo:** a nossa de 16/12 01h40, com uma linha a mais do aluno ("ja vi varios assim, mas na minha conta nao vai hook visual nenhum"). Ela já conversou; sem áudio.
 - **Do Discord (a ficha), o recente:** o notebook de 4 GB não roda bem o GS Focus Hub ("gerou 9 clipes" em quase 2 h, 15/12); "pra 2 contas precisa cerca de 70 contas de muse… fica trabalhoso demais"; "12 takes de limite semanal me deixou perdida… Não tenho muito recurso para investimento"; perguntou o custo do HeyGen; de 18 a 20/12, criando Insta novo pelo AdsPower e pelo Multilogin, com a selfie indo para análise ("Mais um dia tentando criar instagram e só vai para essa página").
