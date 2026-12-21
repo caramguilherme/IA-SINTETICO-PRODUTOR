@@ -10305,3 +10305,17 @@ e os gmails delas vc cria como? um por perfil do chrome, com numero diferente em
 aqui o muse travou nas 4 contas, nao consigo criar mais
 precisava resolver esse gargalo ai
 ```
+
+## RECEBIDO (21/12/2026 ~19h35; Thales Cruz, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-thales-cruz.txt`; o novo são as linhas 98 a 120, de 17/12 14h20 a 18/12 14h46)
+- **Enviado (17/12 14h20 e 14h21):** a sugestão de ~14h20 (as 3 contas no note e a trava do mesmo IP; a Página caída em 13/12 por "integridade da conta"); depois, por conta do aluno: se ele comprou no bot (22h57); que a ferramenta do Gustavo não usa os tokens, a conta de 5 bi gerou só 12 takes (18/12 13h35); "Era uns 20 take diario / Agora eh 12 take semanal" (14h44).
+- **Recebido (relato de 1 pessoa, regra 1.9):** (17/12 15h13) "eu criei essas minhas contas sabádo, por isso q passou 18 contas então… to afim de comprar no bot"; (18/12 09h53) "to pensando em comprar hj, tem aquele bot no telegram, ta 0,09 dolar cada conta com 1b de tokens"; (14h17) "tem o limite semanal do muse.... isso q ta quebrando"; (14h46) "to com 1 video com 30k de views e egajamento, mas não to conseguindo replicar / o jeito é comprar umas trocentas conta do muse ou tentar outra ferramenta".
+- **No quadro vivo:** a produção (as 18 contas criadas antes da trava; o bot; o vídeo de 30 mil sem replicar).
+- **Sugerido (o 2n1 e o 2m3, dando em troca o que a Larissa e o Lito contaram das compradas; passou no `conferir_volta.py` às ~19h40; conta como enviada, o 2r):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+e ai, chegou a comprar as contas no bot?
+se comprou, quantas tao funcionando? o pessoal ta falando que algumas caem em 1 dia, perde o login
+e das tuas 18, quantas ainda tao gerando?
+aqui segue travado nas 4, nao consigo criar mais
+precisava resolver esse gargalo ai
+```
