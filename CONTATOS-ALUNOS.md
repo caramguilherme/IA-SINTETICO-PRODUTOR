@@ -10341,3 +10341,16 @@ precisava resolver esse gargalo ai
 - **Enviado (19/12, por conta do aluno):** o áudio (11h44, transcrito): se ele tem fornecedor de conta do HeyGen com o Avatar 3 ilimitado; "To com a operação travada / Por causa do muse"; "E nao sei farmar conta no muse"; as 150 contas para 15 vídeos por dia; "Nao entendo mto desses ngc de proxy / Vpn"; (20/12 15h39) "Vou começar a farmar hj e amanhã… qlq duvida posso te perguntar aqui?… essas contas do muse que vc comprou… Elas duram 30 dias? Ou são até 'nao cair'?" (sem resposta até a colagem).
 - **Recebido (19/12 12h03 a 13h13; relato de 1 pessoa, regra 1.9):** não tem fornecedor de HeyGen; "Compra pow / Eu comprei… Umas 15… em outro lugar" (no bot do Telegram, "Aqui não" caiu); o GameMarket, o fornecedor do produto 44711, as de 1 bi, "Ainda tão de pé / Faz 5 dias / Eu não vou comprar mais / Vou farmar mesmo"; **"é fácil pra farmar cara / Até com email temporário / Eu tô com 28 contas muse"; "Vou farmar sem proxy mesmo / Tô usando o navegador / Mozila Firefox / Tô jogando nele as contas / Criando novos usuários e tals / Na call que o Gustavo mostra a ferramenta / Ele mostra como que farma / Com e mail temporário… É de graça / Só o tempo pra criar mesmo"; "Uma por perfil mano / Usa o firemail / O Gustavo indica ele / Eu não uso proxy / Até o momento as minhas 28 contas estão de pé"**; "O heygen tá uma bosta / O avatar 3 / Foca no muse".
 - **O que fica:** o passo a passo mais claro de farmar até hoje (o Firefox, um perfil por conta, o Firemail, sem proxy), que bate com a call do Gustavo de 14/12 (0:20:40, `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`: o firemail.com.br, "Gerar aleatório"). No quadro vivo (a produção). **A volta:** a pergunta de 20/12 15h39 está esperando; nenhuma mensagem nova agora.
+
+## RECEBIDO (21/12/2026 ~20h25; briza, a conversa de 03 a 18/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-briza-briza_95028.txt`; o novo são as linhas 52 a 60, de 18/12 19h27 a 19h29)
+- **Enviado (18/12 19h27, por conta do aluno):** o fornecedor do HeyGen com o Avatar 3 ilimitado ("Tava querendo uma conta antiga"). A sugestão de 17/12 ~15h54 (as perguntas do HeyGen) não aparece no colado: não foi mandada.
+- **Recebido (18/12 19h29):** "consigo não, é de um conhecido, ele apenas me repassa / e n posso passar o numero dele / se tu procurar e botar o chatgpt pra procurar pra ti tu acha". No quadro vivo (a produção).
+- **Sugerido (o 2n1; passou no `conferir_volta.py` às ~20h30; conta como enviada, o 2r):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+tranquilo, vou procurar aqui
+outra duvida kkk
+vc chegou a usar o muse? sabe como o pessoal ta fazendo pra ter varias contas dele?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo ai
+```
