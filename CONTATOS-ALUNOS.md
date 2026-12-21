@@ -9973,3 +9973,17 @@ e o cta de engajamento das tuas paginas do face, vc pede o que hj?
 - **O que o aluno contou (para o `FATOS`):** um contato vende contas do Muse a R$ 4,20 cada, "nao caiu nenhuma ainda" (19/12 12h44); 3 dias sem postar (19/12); vai passar os vídeos num limpador de metadados para testar; pensa no HeyGen, mas "não estou podendo gastar"; marcou call com o th para 21/12.
 - **Correção (21/12 ~03h, o aluno: "ele comprou as contas? que dia e horario ele falou isso?"):** as 68 contas do Muse compradas (11 conectadas, ~4 vídeos) **não são do th**: o áudio de 17/12 15h49 é **encaminhado** ("(encaminhada)" no .md), e a voz é a da **Larissa vilaca**, que escreveu no chat de 17/12 10h50 "Comprei 68 contas muse" (`HISTORICO-DISCORD/chat-appyon_17-12_a_19-12.md`); o aluno às 22h54: "Foi essa mina que eu tava falando". Eu tinha posto na conta do th.
 - **A última é nossa, 20/12 15h38** ("E por ai? Ta vendendo ou parou? / Vamo de call amanhã"), respondendo ao áudio dele de 10h50. Sem volta nova agora: a resposta e a call estão marcadas.
+
+## SUGERIDO (21/12/2026 ~13h10; Vitor Kretzer, a conversa de 23/10 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-vitor6019.txt`)
+- **Enviado e sem resposta:** 13/12 15h34 (a automação gera o vídeo inteiro ou confere take por take?) e 16/12 12h32 (as 2 do aquecimento). Ele já conversou: a trava dos 14 dias não vale.
+- **Do Discord (11/12):** "Usa e-mail temporário" (o tempmail.ninja, que guarda o histórico para o login de novo); 2 contas do Muse por avatar, no limite antigo de 40 a 50 takes por 24 h; cada perfil do Face num proxy no AdsPower; 20/12 15h55: conta do Face comprada.
+- **Sugerido (o 2n e a da automação puxada de novo; o aquecimento fica para a próxima; conta como enviada, o 2r):**
+```
+fala vitor, blz?
+outra duvida irmão kkk
+com o muse agora em 12 takes por semana em cada conta, como vc ta segurando os 50 e poucos videos por dia?
+quantas contas do muse vc roda hj em cada avatar?
+e vc cria elas como? ainda no email temporario, com proxy no ads power, ou compra pronta?
+tua automação com o claude ja cria as contas tb, ou isso vc faz na mão?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
