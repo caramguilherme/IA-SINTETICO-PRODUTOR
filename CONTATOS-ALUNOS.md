@@ -11294,6 +11294,19 @@ só mais uma kkkk
 e o corpo da copy nesses repetidos, vc deixa igual ou muda alguma coisa tb?
 ```
 
+## RECEBIDO (21/12/2026 ~18h22; Felps, o áudio de 21/12 15h46 (0:57), a resposta à volta das 15h33; `MATERIAIS-DMS-COLADAS/2026-12-21-felps-d.txt` e `MATERIAIS-DMS-COLADAS/felps-21-12-15h46/TRANSCRICAO.md`)
+- **Enviado (15h33), na versão do aluno:** a sugestão de ~15h50, com "alguma palavra, sei la / pra nao sair 100% igual ao video que foi bem no caso, e dar como ''video duplicado''".
+- **O áudio (transcrito):** "Não, não, no hook de fala assim, no hook não usa nada, mano, tá ligado? É até uma maneira de se economizar, né? Se o hook for diferente, aí você aplica alguns efeitoszinhos, tá ligado? É, a mais ali na... Você pode ter que usar o mesmo vídeo, né? Se não for datado, né? Se for datado, ele vai ter uma vida útil ali, né? Mas, tipo, é... E aí na hora da edição, você faz essa pequena mudança no hook só, usa o mesmo corpo, e aí coloca umas figurinhas a mais, tá ligado? Ligado, 11, 11, 4, 4, 4, espalhado pela tela. Deixa a figurinha mais animadinha. Coloca um efeito ali, tá ligado? Um filtrozinho diferente ali em cima. Dá um zoom, o vídeo, um leve zoom, sim, só pra ficar diferente, tá ligado? Você consegue ter com um vídeo só, dois, três, tá ligado? Só que eu não faço isso sempre. Eu faço isso de vez em quando, né? Só quando realmente um hook vale muito a pena, assim. E eu sei que dá um trabalhinho pra fazer. E aí, gente, eu faço isso."
+- **O que fica (relato de 1 pessoa, regra 1.9; top 3 em comissão):** **no repetido, o corpo (a fala) fica igual: "usa o mesmo corpo"**; muda só o hook ("é até uma maneira de se economizar"); o vídeo sem data dá para reusar, o datado "vai ter uma vida útil"; **na edição, para ficar diferente: figurinhas a mais (o 11, o 444 espalhados pela tela, animadas), um efeito, um filtro diferente, um leve zoom**: "com um vídeo só, dois, três"; faz só de vez em quando, "quando realmente um hook vale muito a pena". A do ★ 7 (o corpo da copy nos repetidos), respondida.
+
+## SUGERIDO (21/12/2026 ~18h22; DM ao Felps, a volta ao áudio de 15h46 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma pergunta, o 2h2; os ★ 12 e 6; passou no `conferir_volta.py`):**
+```
+valeu demais felps, vou fazer assim
+só mais uma kkkk
+esses hooks que vc troca, vc tira de onde? minera dos virais e copia o hook igual, ou cria do zero?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".

@@ -1,0 +1,5 @@
+# O áudio do Felps de 21/12/2026 15h46 (0:57), a resposta à volta das 15h33
+
+Transcrito aqui em 21/12 ~18h25 com o faster-whisper (`ferramentas-painel/transcrever_audios_dm.py`), do jeito que saiu.
+
+- **Felps_21-12_15h46.ogg**: Não, não, no hook de fala assim, no hook não usa nada, mano, tá ligado? É até uma maneira de se economizar, né? Se o hook for diferente, aí você aplica alguns efeitoszinhos, tá ligado? É, a mais ali na... Você pode ter que usar o mesmo vídeo, né? Se não for datado, né? Se for datado, ele vai ter uma vida útil ali, né? Mas, tipo, é... E aí na hora da edição, você faz essa pequena mudança no hook só, usa o mesmo corpo, e aí coloca umas figurinhas a mais, tá ligado? Ligado, 11, 11, 4, 4, 4, espalhado pela tela. Deixa a figurinha mais animadinha. Coloca um efeito ali, tá ligado? Um filtrozinho diferente ali em cima. Dá um zoom, o vídeo, um leve zoom, sim, só pra ficar diferente, tá ligado? Você consegue ter com um vídeo só, dois, três, tá ligado? Só que eu não faço isso sempre. Eu faço isso de vez em quando, né? Só quando realmente um hook vale muito a pena, assim. E eu sei que dá um trabalhinho pra fazer. E aí, gente, eu faço isso.
