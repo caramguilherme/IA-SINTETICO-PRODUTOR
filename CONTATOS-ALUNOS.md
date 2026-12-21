@@ -9894,3 +9894,18 @@ quantas contas de video vc tem hj e como vc ta criando elas? aqui criei 3 no mus
 outra duvida irmão kkk
 e no face, o publico ta vindo certo? quantas views ta pegando la?
 ```
+
+## RECEBIDO (21/12/2026; Maraisa Pinheiro (maraisapinheiro_57115), a DM de 12/12 09h23 a 13/12 15h34, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-maraisa-pinheiro.txt`)
+- **Já salvo** até a dela de 13/12 07h31 ("tirei apenas o CTA e o que estava condicionado a ele"). **O novo:** a nossa de 13/12 15h34, "boa! me conta depois se a pergunta no inicio engajou e como foi", sem resposta. Ela já conversou: a trava dos 14 dias não vale. Sem áudio. 20º no total e 24º no mês do ranking.
+- **Do Discord (a ficha), o recente:** 19/12 10h46, "alguem ta usando a modelagem de copy do scoped ?? ta gostando ? ts tendo resultado ?".
+
+## SUGERIDO (21/12/2026; Maraisa Pinheiro; a volta, 8 dias depois da de 13/12 sem resposta (ela já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 19/12/2026)
+- **A pergunta de 13/12 (o 2l):** o resultado da pergunta no começo da copy. **O gancho recente (o 2q):** a dela no chat de 19/12 (a modelagem do Scoped). **O 11 e o 2n** (o fecho do 2m1). Fora da volta: o pedido de ID fake dela no chat de 20/12.
+```
+oii maraisa, tudo bem?
+e a pergunta no inicio da copy, engajou? as paginas voltaram a distribuir?
+outra duvida kkk
+vi tua pergunta no chat da modelagem de copy do scoped, chegou a testar?
+e os videos, vc gera em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
