@@ -11225,3 +11225,15 @@ outra duvida irmão kkk
 teus ganchos visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto/ritual?
 e monta como: quantos cortes e segundos, mudo ou ja com a fala por cima?
 ```
+
+## RECEBIDO (21/12/2026 ~16h40; Guilherme Garbellotto, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-garbellotto-c.txt`; o novo são as linhas 24 a 30, de 21/12 13h27 e 13h28)
+- **Enviado (13h27):** a sugestão de ~13h30 (o aviso do Gustavo, o Flow no Focus; quantos vídeos o HeyGen dá), igual.
+- **Recebido (13h28; relato de 1 pessoa, regra 1.9):** "de heygen eu to gastando mto mais com credito do que com contas rs / so de credito vai uns 4 mil por mes / e gero 3 videos por dia pra 4 contas".
+- **No quadro vivo:** a produção. Faltam (★, o 2h3): o hook visual, a mineração, a copy (copiar ou mudar), o vídeo congruente.
+- **Sugerido (os ★ 12 e 7, o 2h3; passou no `conferir_volta.py` às ~16h42; conta como enviada, o 2r):**
+```
+4 mil só de credito, é operação grande kkk
+outra duvida chará kkk
+o hook visual desses 12 videos por dia vc monta como? copia o gancho do viral igual ou muda o objeto/ritual?
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
