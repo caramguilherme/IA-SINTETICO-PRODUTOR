@@ -11595,6 +11595,19 @@ o teu tem uns quantos assim, e dura uns quantos segundos no total?
 nao sei se ficou claro kkkkk
 ```
 
+## RECEBIDO (21/12/2026 ~19h04; marcos costa, a resposta de 18h33, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcos-costa-c.txt`)
+- **O que fica (relato de 1 pessoa, regra 1.9):** **criando 10 por dia, "as vezes da uma barrada, mais no outro dia fica de boa"; quando barra, cria em outro celular**; nos vídeos, **muda só o cenário e a headline; a roupa, não**.
+
+## SUGERIDO (21/12/2026 ~19h05; DM ao marcos costa, a volta à de 18h33; conta como enviada, o 2r)
+- **Sugerido (os ★ 12 e 7, o 2h1; a ponte do 2m4; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+trocar de celular quando barra é bizu, nao tinha pensado nisso
+outra duvida kkk
+teus videos tem hook visual antes da fala? se tiver, vc gera onde?
+só mais uma kkkk
+e a copy vc pega de viral que minerou e copia igual, ou muda alguma coisa?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
