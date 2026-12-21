@@ -1,0 +1,105 @@
+Guilherme
+caramguilherme
+Invisível
+
+1. Guilherme [MVM],  — 03/11/2026 15:19
+fala allan, parabéns mano
+2. me chamou atenção vc falar que fez esse resultado sem estourar de view
+3. é bem meu caso, os vídeos da minha avatar ficam entre 150 e 3k de view
+4. o que faz um vídeo de pouca view ainda gerar venda pra vc?
+5. tem alguma dica/conselho pra me dar e eu conseguir destravar a conta?
+6. Allan Mayer
+ — 03/11/2026 22:53
+Opa, Guilherme. Tudo bom irmão?
+7.  [MVM], 
+Allan Mayer
+ — 03/11/2026 22:53
+Nesse caso você já validou o avatar? (vendeu com ele)
+8. Aqui eu digo "poucas views" os videos ficarem em 20k - 50k de views. Nunca tive um video que bateu 500k ou 1M que muita gente já bateu
+9. E acredito que o maior fator por estar vendendo mesmo sem viralizar muito é puramente uma boa copy e um bom avatar (fugir da manada) 
+10.  [MVM], 
+Allan Mayer
+ — 03/11/2026 22:57
+Se tu ainda não validou um avatar, pode ir pegando as copys mais virais e postando com ele, até gerar as primeiras vendas. (não vai ser isso que vai te fazer estourar)
+
+Depois que tu validou o avatar, agora a variavel vai passar a ser copy, então teste de copys diferentes pra daí sim estourar uma conta.
+
+Tu nunca pode ter 2 variaveis sendo testadas ao mesmo tempo. Exemplo: Querer validar um avatar com uma copy nova
+
+Ou tu valida um avatar com uma copy já validada, ou tu valida uma copy com um avatar já validado (já vendeu, tem bastante comentarios no geral)
+11. Guilherme [MVM],  — 03/11/2026 23:09
+ainda nao validei nao, 0 venda ate agora kkkk
+12. faz mt sentido isso de nao testar 2 coisas juntas, eu tava testando copy nova com avatar sem venda
+13. vou voltar pras copys virais ate sair as primeiras
+14. vc pega essas copys virais de onde? dos perfis grandes do nicho?
+15. minerando na mão ou usando o scoped?
+16.  [MVM], 
+Allan Mayer
+ — 04/11/2026 14:46
+Quando eu validava avatar eu pegava as copys tudo do facebook mesmo
+17.  [MVM], 
+Allan Mayer
+ — 04/11/2026 14:46
+sempre na mão
+18. Guilherme [MVM],  — 05/11/2026 01:43
+valeu demais irmão, vou minerar no face na mão então
+19. volto aqui com o resultado quando sair
+20. Guilherme [MVM],  — 11/12/2026 12:34
+fala allan, voltando com o resultado como prometi
+21. a primeira venda saiu dia 25/11, pelo face, com copy modelada dos virais como vc falou
+22. depois disso deixei a avatar mais velha (uns 40 anos), pra conversar mais com o publico 45+, e comecei a testar copy nova junto
+23. ai lembrei do teu esquema das 2 variaveis kkkk
+24. mudar a avatar zera a validação? devia ter voltado pras copys virais com ela antes de testar copy nova?
+25. e quantos videos vc dá pra uma avatar nova antes de decidir se ela validou?
+26.  [MVM], 
+Allan Mayer
+ — 12/12/2026 00:15
+sim mano, é isso. Uma variavel por vez. Primeiro valida o avatar pra depois testar copy nova. Não qeu seja impossivel acertar assim, mas é mais dificil
+27.  [MVM], 
+Allan Mayer
+ — 12/12/2026 00:15
+sempre com venda mano
+28. Ja tive avatar que viralizava muito mas não vendia
+29. Guilherme [MVM],  — 12/12/2026 08:54
+faz total sentido, vou voltar com a copy viral na avatar nova até sair venda
+30. e se ela não vender, quantos videos (ou dias) vc dá antes de trocar?
+31. e quando vc abre conta nova, os videos de aquecimento sao os de venda trocando só o cta (seguir/comentar/salvar) ou sao outros, mais curtos?
+32.  [MVM], 
+Allan Mayer
+ — 13/12/2026 16:06
+depende muito das views mano, se tiver "quase engrenando" eu insisto, se não, nem
+33.  [MVM], 
+Allan Mayer
+ — 13/12/2026 16:06
+sem cta de venda
+34. Guilherme [MVM],  — 13/12/2026 23:49
+fechou mano, ja to fazendo assim, copy viral igual na avatar nova, uma variavel so
+35. esse "quase engrenando" pra vc é o que? tipo os videos passando de quantas views?
+36. e no face vc posta a copy igual a do viral, com a ameaça e o 222, ou tira essas partes la?
+37. Guilherme [MVM],  — 16/12/2026 12:57
+irmão, mais uma duvida se não for atrapalhar vc
+38. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+39. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+40. Allan Mayer
+ — 18/12/2026 17:31
+salve manooo
+41. desculpa a demora
+42. sim mano, aquecimento igual do gustavo
+43. não precisa aquecer de novo depois
+44.  [MVM], 
+Allan Mayer
+ — 18/12/2026 17:32
+pega 500 pra 1000...
+45.  [MVM], 
+Allan Mayer
+ — 18/12/2026 17:32
+pode por mano, sempre coloco
+46. Guilherme [MVM],  — 19/12/2026 13:10
+Boa irmao
+47. E vc usa qual ferramenta pra gerar os videos?
+48. Heygen? Muse?
+
+
+Allan Mayer
+allan_mayer
++1

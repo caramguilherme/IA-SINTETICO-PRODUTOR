@@ -3725,6 +3725,47 @@ esse "quase engrenando" pra vc é o que? tipo os videos passando de quantas view
 e no face vc posta a copy igual a do viral, com a ameaça e o 222, ou tira essas partes la?
 ```
 
+## RECEBIDO (21/12/2026 ~11h55; Allan Mayer, a conversa inteira desde 03/11, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-allan-mayer.txt`; o novo são as linhas 34 a 48, de 13/12 23h49 a 19/12 13h10)
+```
+34. Guilherme [MVM],  — 13/12/2026 23:49
+fechou mano, ja to fazendo assim, copy viral igual na avatar nova, uma variavel so
+35. esse "quase engrenando" pra vc é o que? tipo os videos passando de quantas views?
+36. e no face vc posta a copy igual a do viral, com a ameaça e o 222, ou tira essas partes la?
+37. Guilherme [MVM],  — 16/12/2026 12:57
+irmão, mais uma duvida se não for atrapalhar vc
+38. qnd vc abriu a pagina, fez os 3 dias só rolando o feed, sem foto e sem bio, igual o protocolo do gustavo?
+39. e hj vc usa a conta uns minutos antes e depois de postar, ou so entra, posta e sai?
+40. Allan Mayer
+ — 18/12/2026 17:31
+salve manooo
+41. desculpa a demora
+42. sim mano, aquecimento igual do gustavo
+43. não precisa aquecer de novo depois
+44.  [MVM], 
+Allan Mayer
+ — 18/12/2026 17:32
+pega 500 pra 1000...
+45.  [MVM], 
+Allan Mayer
+ — 18/12/2026 17:32
+pode por mano, sempre coloco
+46. Guilherme [MVM],  — 19/12/2026 13:10
+Boa irmao
+47. E vc usa qual ferramenta pra gerar os videos?
+48. Heygen? Muse?
+```
+- **Enviado (13/12 23h49, 16/12 12h57 e 19/12 13h10):** as 2 de 13/12, as 2 do aquecimento e a da ferramenta (sem quantas contas e como cria; o 11º).
+- **O que fica (relato de 1 pessoa, regra 1.9; do top 100 em 11/12):** o aquecimento igual ao do Gustavo e "não precisa aquecer de novo depois"; o "quase engrenando" é "500 pra 1000" views; **no Face, a ameaça e o 222: "pode por mano, sempre coloco"**. **Sem resposta (o 2l):** a ferramenta (19/12 13h10, 2 dias).
+
+## SUGERIDO (21/12/2026 ~12h; DM ao Allan Mayer, o complemento da pergunta de 19/12 13h10, sem resposta; passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+te pergunto pq o muse travou em 12 takes por conta na semana e isso me quebrou
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+se for muse, quantas contas vc tem e como vc cria elas?
+se for heygen, qual plano e quantas contas vc assina?
+```
+- **Por quê:** a de 19/12 só perguntava a ferramenta; o 11º pede junto quantas contas e como cria (e, no HeyGen, o plano e quantas contas assinadas, o 2j1). Vai logo abaixo da de 19/12, sem cumprimento, como complemento.
+
 ## RECEBIDO e SUGERIDO (14/12/2026 ~00h10; Caio1094, a continuação da conversa salva em 13/12 ~15h35; colada pelo aluno, o texto e o print `MATERIAIS-PRINTS-DMS-13-12/caio1094-recomendacao-suspensa-1542.png`)
 ```
 1. Pedi sim
