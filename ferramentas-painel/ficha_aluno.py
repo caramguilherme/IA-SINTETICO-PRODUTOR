@@ -216,7 +216,35 @@ def main():
 
     # 4. o que falta
     P('\n## 4. O QUE FALTA (os assuntos; ★ = a prioridade do aluno, 21/12: o hook visual, a mineração, copiar 100% ou mudar, o vídeo congruente e as contas do Muse; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
-    falas = '\n'.join(sec) + '\n' + '\n'.join(c for *_, c in msgs)
+    # Só o que a pessoa falou (21/12/2026, o furo achado no pente fino das travas: as nossas perguntas, as SUGERIDO e as
+    # ENVIADO, contavam como "já tocou", e o 2h1 não cobrava o assunto perguntado e nunca respondido): das seções do
+    # CONTATOS, só as linhas de "Recebido" e as falas da pessoa dentro das conversas coladas (depois do cabeçalho dela,
+    # até o próximo cabeçalho de outra pessoa); fora as SUGERIDO, as ENVIADO, os "Enviado" e as falas do aluno.
+    def so_dela(secao):
+        saida, bloco, autor_dela, em_sug = [], False, False, False
+        cab = re.compile(r'^\s*(\d+\.\s+)?(?P<n>[^—\n]{2,60}?)\s*(\[[^\]]*\])?,?\s*—\s*(\d{2}/\d{2}|ontem|hoje|\d{1,2}:\d{2})', re.I)
+        for l in secao.split('\n'):
+            ln = norm(l)
+            if l.startswith('```'):
+                bloco = not bloco
+                if bloco:
+                    autor_dela = False
+                continue
+            if bloco:
+                if em_sug:
+                    continue
+                m = cab.match(l)
+                if m:
+                    autor_dela = any(casa(n, norm(m.group('n')).strip()) for n in nomes) and 'guilherme' not in norm(m.group('n'))
+                    continue
+                if autor_dela:
+                    saida.append(l)
+                continue
+            em_sug = bool(re.match(r'\s*- \*\*(sugerid|enviad|por que|o que o aluno|\(~)', ln)) or ln.startswith('## sugerido') or ln.startswith('## enviado')
+            if re.match(r'\s*- \*\*recebid', ln):
+                saida.append(l)
+        return '\n'.join(saida)
+    falas = '\n'.join(so_dela(x) for x in sec) + '\n' + '\n'.join(c for *_, c in msgs)
     linhas = [norm(l) for l in falas.split('\n') if l.strip()]
     for nome_a, pad in ASSUNTOS:
         n = sum(1 for l in linhas if re.search(pad, l))
