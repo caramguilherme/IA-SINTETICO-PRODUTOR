@@ -9750,3 +9750,14 @@ ele disse que dps disso os indianos sumiram em uns 3 dias de post
 brabo demais chefinho, 14 num dia 🚀🚀
 ```
 **Ficam sem resposta nossa:** o funil de numerologia desativado (o Vitor Oliveira; não sabemos), o low priority (o th; não testamos), as contas do Muse pagas (o Gyro, o ASAF; não sabemos o limite do plano), criar mais contas do Muse (o Leocimar sx; o que a turma contou está no `COMUNIDADE`, sem teste nosso), a ID fake (a Maraisa Pinheiro; fica de fora).
+
+## SUGERIDO (21/12/2026; Chefinho, a 1ª DM; o aluno: "o que mandar pro chefinho na dm? é um aluno que podemos chamar?"; passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py` com --post-recente 19/12/2026)
+- **Por que chamar:** começou no fim de outubro, perguntando o básico (03/11: "To consumindo as primeiras aulas ainda"), e em 19/12 fez R$ 1.007,88 e 14 vendas num dia; 98º no mês. Responde muita gente no chat. **Já se sabe (não perguntar):** Face e Insta (03/11: 4 Páginas e 2 Insta; 17/12, o Insta), 100% story, 50 contas do Muse compradas no Telegram (várias bugaram), o rótulo de IA na Página. **A DM vai no lugar do parabéns do #vitórias** (o parabéns entrou nela).
+```
+fala chefinho, tudo certo mano?
+vi teu print de 14 vendas no dia, brabo demais
+vc começou quase junto comigo, la pra outubro, e ja ta nesse nivel kkk
+oq vc coloca no story pra puxar o clique?
+outra duvida irmão kkk
+vc gera tudo no focus hub? quantas contas do muse vc tem hj? fora as 50 que vc comprou, como vc ta criando elas? aqui criei 3 e na 4ª travou
+```
