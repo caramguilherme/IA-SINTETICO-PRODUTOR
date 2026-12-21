@@ -10079,3 +10079,18 @@ e vc cria elas como? gmail novo, email temporario, ou compra pronta?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
+
+## RECEBIDO (21/12/2026 ~15h; Vinicius Almeida, os 2 áudios de 16/12 22h27 e 22h28, baixados pelo claude.ai e transcritos aqui, `MATERIAIS-DMS-COLADAS/vinicius-almeida-16-12/TRANSCRICOES-AUDIOS.md`)
+- **Recebido (18 s):** "foi mal aí, [esqueci] de responder… o negócio dos horários… eu não tinha horário fixo não… postava de manhã ou à tarde, à noite". **(22 s):** "três, quatro dias só rolando, só aquecendo, só assistindo, sem nada. Aí eu só coloco foto, bio… no terceiro ou no quarto dia. E [depois] eu só entro, posto… não aqueço mais".
+- **O que fica (relato de 1 pessoa, regra 1.9; 19º do ranking em 11/12):** o horário não é fixo; o aquecimento de 3 a 4 dias, a foto e a bio no último; depois, só postar. A de 04/12 (quantos dias espera antes de trocar a Página) segue sem resposta. No quadro vivo (o aquecimento).
+- **Sugerido (o 11 e o 2n, no jeito do 2m2; passou no `conferir_volta.py` às ~15h05; conta como enviada, o 2r):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+valeu pelos audios mano
+outra duvida kkk
+os videos das tuas paginas vc gera em qual ferramenta? muse, heygen ou flow?
+quantas contas vc roda dela?
+e vc cria elas como? gmail novo, email temporario, ou compra pronta?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo, se puder me ajudar, agradeço dms
+```
