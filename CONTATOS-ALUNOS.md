@@ -25,6 +25,8 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 
 **2m1. O fecho do caso do aluno, do jeito dele (21/12/2026; o aluno: "a ultima linha prefiro assim… mudei na do david e mandei assim"):** "aqui criei 3 no muse e na 4ª travou, nao consegui criar mais" (e não só "…na 4ª travou").
 - **2m2 (21/12/2026, a volta ao Mattias, "mandei assim"):** quando a resposta da pessoa tem dias, a volta abre pedindo desculpa pela demora ("salve irmao, desculpa a demora kkk acabei ficando meio off daqui esses ultimos dias"); no pedido grande (o 2n), fecha com o porquê e o agradecimento ("precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns ensinamentos / se puder me ajudar, agradeço dms").
+- **2j1 (21/12/2026, com trava; o aluno: "o heygen vc nao precisa ficar criando conta ne, vc assina os planos… nao tem macetes pra criar igual flow e muse, que no flow precisa criar gmail e no muse precisa ter emails disponiveis (gmail, hotmail, temporario etc)"):** no HeyGen, a pergunta é o plano e quantas contas assinadas, **nunca como cria**; o "como cria" (e-mail, IP, aparelho) é só do Muse e do Flow. O `conferir_volta.py` trava a linha que junta o HeyGen e o "cria" e não pede o "como cria" quando a volta só fala do HeyGen.
+- **2n1 (21/12/2026, a prioridade; o aluno: "mas meu foco é farmar muse"):** em toda volta, **o Muse vem primeiro**: quantas contas, como cria, com que e-mail, com que IP, quantas por dia, se compra. O HeyGen e o resto só entram como anotação, ou depois do Muse, se a pessoa só usa o HeyGen.
 
 ```
 e depois de aquecida, vc usa a conta uns minutos antes e depois de postar ou so posta e sai?
@@ -10166,10 +10168,22 @@ precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 - **Enviado (17/12 16h04):** a sugestão de ~16h02 (o HeyGen e o esquema da prévia), igual; às 19h38 e 19h44, por conta do aluno: "Mas ai eh qlq plano pago? / E a qualidade como fica?", "Queria fazer 15 videos dia / Sera que guenta?", "Mano agr nao consigo, to pelo celular… Vc consegue que hrs geralmente? Se for amanhã".
 - **Recebido (17/12 19h32 a 19h58):** testou copiar a mesma copy de contas grandes "e mesmo assim n da nada"; acha que "o algoritimo fixou para um publico ruim"; **o HeyGen: "Da p fazer videos infinitos / Mas vc precisa ter uma conta paga la" — o Creator, "acho q é 29 dol"; 600 créditos, ~10 vídeos no "Avatar 6" (o melhor); depois o Avatar 3, "Fica bom tbm", em 720p; aguenta os 15 por dia ("sim mano")**; ofereceu uma call para mostrar na tela, no dia 18/12 (livre, menos das 14h30 às 15h30); 3 dias sem checkout; pensa em vender um produto próprio (um PDF); desconfia que a Appyon só libera a comissão depois de um certo número de vendas ("eu n duvido n").
 - **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (a produção). **A desconfiança da comissão** é dele, sem prova; não entra como fato. **Sem resposta (o 2l):** quantas contas do HeyGen e como cria. **Não sei** se a call de 18/12 aconteceu (nada salvo).
-- **Sugerido (a call e o 2l, no jeito do 2m2; passou no `conferir_volta.py` às ~16h25; conta como enviada, o 2r; se a call já aconteceu, o aluno tira a linha 2):**
+- **(21/12 ~16h35) A volta de ~16h25 saiu do ar antes de ir:** o aluno: "e a call nao rolou" e "mas meu foco é farmar muse"; e o HeyGen não tem "como cria" (o 2j1). Refeita abaixo.
+- **Sugerido (a call de novo e o Muse, o 2n1; passou no `conferir_volta.py` às ~16h40; conta como enviada, o 2r):**
 ```
 salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
-aquela call pra me mostrar o esquema do heygen ainda ta de pé? qual horario fica bom pra vc essa semana?
-e vc roda numa conta só de heygen ou em varias? se for varias, como vc cria elas?
-e ai, voltou algum checkout?
+acabou que nao deu pra gente fazer a call, bora marcar essa semana? qual horario fica bom pra vc?
+outra duvida kkk
+vc chegou a usar o muse? sabe como o pessoal ta fazendo pra ter varias contas dele?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
+
+## SUGERIDO (21/12/2026 ~16h45; Yago Huann, a volta de ~15h55 refeita pelo 2j1 e pelo 2n1: a linha "se for varias, como vc cria elas?" era do HeyGen, que se assina; no lugar, as contas do Muse que ele tinha antes de ir para o HeyGen; passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+valeu pelo audio irmão, ajudou demais
+a dos 2 ganchos no mesmo video é boa, 100 vira 200
+antes de ir pro heygen, quantas contas do muse vc tinha? e como vc criava elas? gmail novo, email temporario, ou comprava pronta?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
+- **O Marcus e o Muse (a pergunta do aluno, ~16h40: "mas ele falou de muse?"):** não. Na DM, o Muse só aparece nas nossas mensagens; nas 11 mensagens dele nas leituras do Discord (26/10 a 20/12), nenhuma fala do Muse (o `quem_falou.py "muse"` e a ficha).

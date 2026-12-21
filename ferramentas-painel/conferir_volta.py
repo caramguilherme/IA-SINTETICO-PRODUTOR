@@ -294,6 +294,18 @@ def main():
     pede_ferr = any(re.search(r'\b(muse|flow|heygen|ferramenta|gs hub|focus hub)\b', norm(q)) for q in perguntas)
     tem_qtas = re.search(r'quant[ao]s? contas?|quantas conta\b', sug_n)
     tem_como = re.search(r'como (vcs? |voces? |tu |ele |ela |eles |elas )?(ta |tao |esta |estao |faz |fazem |fez |fizeram |cria\w* |consegu\w* )[^?]*(conta|elas\b|eles\b)|cria\w* (as |essas |tuas |suas )?contas?', sug_n)
+    # O HeyGen não tem "como cria" (21/12/2026; o aluno: "o heygen vc nao precisa ficar criando conta ne, vc assina os
+    # planos… nao tem macetes pra criar igual flow e muse, que no flow precisa criar gmail e no muse precisa ter emails
+    # disponiveis"): no HeyGen pergunta-se o plano e quantas contas assinadas, nunca como cria; a pergunta do "como cria"
+    # só é pedida quando a volta fala do Muse, do Flow ou do GS Focus Hub, e a linha que junta o HeyGen e o "cria" trava.
+    for q in perguntas:
+        qn = norm(q)
+        if 'heygen' in qn and re.search(r'\bcria\w*', qn) and not re.search(r'\b(muse|flow)\b', qn) and q not in manter:
+            trava = True
+            print(f'\nHEYGEN NÃO SE CRIA, SE ASSINA: "{q}" (o item 2j1 do CONTATOS: no HeyGen, o plano e quantas contas assinadas, sem o "como cria")')
+    pede_criar = any(re.search(r'\b(muse|flow|gs hub|focus hub)\b', norm(q)) for q in perguntas)
+    if pede_ferr and not pede_criar:
+        tem_como = True
     if pede_ferr and not (tem_qtas and tem_como):
         if 'assunto 11' in manter:
             print(f'\nMANTIDA a pergunta da ferramenta sem as 2 do 11º: {manter["assunto 11"]}')
