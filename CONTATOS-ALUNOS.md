@@ -11880,6 +11880,18 @@ e os virais que vc copia, vc minera onde? segue uns perfis no insta ou vai pelo 
 ```
 - **O que o aluno mudou:** tirou o "vou testar" e o "outra duvida kkk"; pôs o conselho dele (minerar e replicar o que vem dando certo, ou mudar um objeto, como o sal na água). O áudio dela de 18h45 tem 0:28 (o print).
 
+## RECEBIDO (21/12/2026 ~19h48; Ane & Clécia, a resposta de 19h40, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-ane-clecia-1993_ane-f.txt`)
+- **Enviado (19h27), na versão do aluno:** a sugestão de ~19h35, com "nao vende mais essas contas ne?".
+- **Recebido (19h40; relato de 1 pessoa, regra 1.9):** "Na época compramos umas 60 contas.. pq somos duas aqui.. sobraram só umas dez"; "Mas já já acaba, pq todo dia cai uma"; "Era no ggsoma, mas parece que não tem mais".
+- **O que fica:** **das ~60 contas do Flow compradas no GGsoma (Telegram), sobram ~10, e cai uma por dia**; o GGsoma parece que não vende mais.
+
+## SUGERIDO (21/12/2026 ~19h48; DM à Ane & Clécia, o fechamento à de 19h40; conta como enviada, o 2r)
+- **Sugerido (os ★ todos respondidos; passou no `conferir_volta.py`):**
+```
+de 60 pra 10, cai rapido mesmo kkk
+valeu demais ane, ajudou mt
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
