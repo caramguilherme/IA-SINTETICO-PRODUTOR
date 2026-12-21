@@ -9985,6 +9985,31 @@ e os do face cairam de uma vez ou um por um? sabe o que derrubou?
 - **~13h10, sem a desculpa da 1ª linha** (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que os alunos responderam a menos de 24h"); passou de novo no `conferir_volta.py`.
 - **Por quê:** o 11º no HeyGen (o plano e quantas contas; nunca "como cria", o 2j1) e a perda do Face (o que derrubou), que serve à Página da Nora.
 
+## RECEBIDO (21/12/2026 ~13h; Davi Lopes (d_l_0), a DM do ranking (sugerida em 21/12 ~04h) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-davi-lopes.txt`)
+```
+7. Davi Lopes — 20/12/2026 23:10
+Fala meu amigo, boa noite
+8. Só o ouro e você?
+9. Davi Lopes — 20/12/2026 23:11
+Boa
+10. Davi Lopes — 20/12/2026 23:11
+Tá devagar em um face mano
+11. Mano, no momento, eu tô gerando só heygen
+12. O muse é bem bom, mas essa questão das contas quebra um pouco
+13. Testei aqui e não me adequei
+14. Heygen tô pegando o jeito, avatar 3
+```
+- **Enviado (20/12 22h54):** a DM do ranking (67º), igual à sugerida.
+- **O que fica (relato de 1 pessoa, regra 1.9):** o Face "tá devagar"; **só o HeyGen, o Avatar 3** ("tô pegando o jeito"); o Muse "é bem bom, mas essa questão das contas quebra um pouco… não me adequei". Falta: o plano e quantas contas do HeyGen (o 2j1).
+
+## SUGERIDO (21/12/2026 ~13h05; DM ao Davi Lopes, a volta à de 20/12 23h11 (14 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+aqui ta tudo certo tb irmao
+no heygen vc assina qual plano? quantas contas?
+e no face, ta devagar desde quando? mudou algo ou caiu do nada?
+```
+- **Por quê:** a resposta ao "Só o ouro e você?"; o 11º no HeyGen (o plano e quantas contas; o 2j1); e o Face devagar (desde quando e se mudou algo), que serve à Página da Nora.
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
