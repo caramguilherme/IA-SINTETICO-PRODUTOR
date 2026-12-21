@@ -383,6 +383,15 @@ def main():
             print(f'\nMANTIDO o fechamento com assunto faltando: {manter["fechar"]}')
     if trava:
         sys.exit('\nTRAVA: leia as linhas acima. Tire a pergunta óbvia; a já respondida, tire ou mantenha com --manter "<pergunta>|<motivo>".')
+    # A marca do "passou" (21/12/2026, a trava de salvar só depois de passar; o aluno: "Pôr as duas travas"): grava a
+    # impressão do texto exato que passou; o trava_contatos_commit.py não deixa o commit levar uma SUGERIDO sem ela.
+    import hashlib
+    marca_p = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.passou.json')
+    feitas = json.load(open(marca_p)) if os.path.exists(marca_p) else {}
+    imp = hashlib.sha256('\n'.join(l.rstrip() for l in texto_sug.strip().split('\n')).encode()).hexdigest()
+    feitas[imp] = {'nome': nome, 'quando': __import__('time').strftime('%Y-%m-%d %H:%M')}
+    os.makedirs(os.path.dirname(marca_p), exist_ok=True)
+    json.dump(feitas, open(marca_p, 'w'), ensure_ascii=False, indent=1)
     print('\npassou: nenhuma pergunta repete o que já foi respondido')
 
 

@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""As 2 travas do commit do CONTATOS (21/12/2026; o aluno: "Pôr as duas travas", sobre os 2 furos do pente fino:
+salvar a SUGERIDO antes de o conferir_volta.py passar, e as horas dos títulos escritas de cabeça).
+
+Roda sozinha pelo hook PreToolUse do Claude Code (.claude/settings.json) antes de todo comando Bash que tenha
+"git commit". Olha o que mudou no CONTATOS-ALUNOS.md em relação ao último commit (git diff HEAD) e barra (exit 2) se:
+1. um bloco de texto (``` … ```) logo depois de uma linha "- **Sugerido…" não tiver a marca do "passou" do
+   conferir_volta.py com aquele texto exato (ferramentas-painel/fichas/.passou.json);
+2. um título "## … (dd/mm/aaaa ~HHhMM…" novo tiver a data de hoje e a hora longe da do relógio (mais de 10 min no
+   futuro ou mais de 90 min no passado, horário de Brasília), ou uma data no futuro.
+Teste: echo '{"tool_input": {"command": "git commit -m x"}}' | python3 -I ferramentas-painel/trava_contatos_commit.py
+"""
+import datetime
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+MARCA = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.passou.json')
+
+
+def agora():
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.now(ZoneInfo('America/Sao_Paulo')).replace(tzinfo=None)
+    except Exception:
+        return datetime.datetime.utcnow() - datetime.timedelta(hours=3)
+
+
+def main():
+    try:
+        d = json.load(sys.stdin)
+    except Exception:
+        return 0
+    cmd = (d.get('tool_input') or {}).get('command', '')
+    if 'git commit' not in cmd:
+        return 0
+    diff = subprocess.run(['git', '-C', RAIZ, 'diff', 'HEAD', '-U0', '--', 'CONTATOS-ALUNOS.md'],
+                          capture_output=True, text=True).stdout
+    novas = [l[1:] for l in diff.split('\n') if l.startswith('+') and not l.startswith('+++')]
+    erros = []
+    feitas = json.load(open(MARCA)) if os.path.exists(MARCA) else {}
+    # 1. as SUGERIDO sem o "passou"
+    i = 0
+    while i < len(novas):
+        if re.match(r'\s*- \*\*Sugerido', novas[i]) and i + 1 < len(novas) and novas[i + 1].startswith('```'):
+            j = i + 2
+            bloco = []
+            while j < len(novas) and not novas[j].startswith('```'):
+                bloco.append(novas[j].rstrip())
+                j += 1
+            imp = hashlib.sha256('\n'.join(bloco).strip().encode()).hexdigest()
+            if imp not in feitas:
+                erros.append('SUGERIDO SEM O "PASSOU": o bloco que começa por "' + (bloco[0] if bloco else '')[:70] +
+                             '" não passou no conferir_volta.py com este texto exato. Rode o conferir_volta.py com ele e só salve depois de ler "passou".')
+            i = j
+        i += 1
+    # 2. a hora dos títulos
+    now = agora()
+    for l in novas:
+        m = re.match(r'## .*?\((\d{2})/(\d{2})/(\d{4})[^)]*?~?\s*(\d{1,2})h(\d{2})', l)
+        if not m:
+            m2 = re.match(r'## .*?\((\d{2})/(\d{2})/(\d{4})', l)
+            if m2:
+                dt = datetime.date(int(m2.group(3)), int(m2.group(2)), int(m2.group(1)))
+                if dt > now.date():
+                    erros.append(f'TÍTULO COM DATA NO FUTURO: "{l[:100]}"')
+            continue
+        dd, mm, aa, hh, mi = (int(x) for x in m.groups())
+        try:
+            t = datetime.datetime(aa, mm, dd, hh, mi)
+        except ValueError:
+            continue
+        if t.date() > now.date():
+            erros.append(f'TÍTULO COM DATA NO FUTURO: "{l[:100]}"')
+        elif t.date() == now.date():
+            dif = (t - now).total_seconds() / 60
+            if dif > 10 or dif < -90:
+                erros.append(f'HORA DO TÍTULO LONGE DO RELÓGIO ({now:%H}h{now:%M} em Brasília): "{l[:100]}". Rode o date e use a hora certa.')
+    if erros:
+        print('TRAVA DO COMMIT DO CONTATOS (21/12/2026):\n- ' + '\n- '.join(erros), file=sys.stderr)
+        return 2
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
