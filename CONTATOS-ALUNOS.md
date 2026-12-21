@@ -11261,3 +11261,12 @@ outra duvida irmão kkk
 teus hooks visuais vc tira de onde e monta como? mudo ou ja com a fala, quantos segundos?
 e os virais pra replicar, vc minera por onde? segue uns perfis ou vai pelo explorar?
 ```
+
+## RECEBIDO (21/12/2026 ~15h30; th, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-th-c.txt`; o novo são as linhas 29 e 30, de 21/12 14h50)
+- **Enviado (13h25):** a sugestão de ~13h24 (o que mudou; o método; a call), igual.
+- **Recebido (14h50; relato de 1 pessoa, regra 1.9):** a call "depois das 16h"; o método para as contas compradas não caírem: "comprar e mudar o email" (o mesmo do Caio1094 e da Cassia Y). No quadro vivo (a produção).
+- **Sugerido (a call e o 2n1, o como da troca do e-mail; passou no `conferir_volta.py` às ~15h33; conta como enviada, o 2r):**
+```
+fechou, depois das 16h to on, me chama aqui que eu entro
+e esse de mudar o email, vc troca pra um firemail pelo proprio muse logo que compra?
+```
