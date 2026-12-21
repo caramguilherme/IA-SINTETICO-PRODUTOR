@@ -10513,11 +10513,11 @@ se for pro avatar, ja pensou em qual ferramenta vai gerar?
 ```
 - **Por quê:** o link do Face depois (a F3 da `FILA`, decisão do aluno); o formato dos vídeos sem avatar; o 11 pelo perfil de avatar que ela vai criar. Fora: o CTA original, que ela já contou ("comente 222 pra quebrar esse bloqueio", 12/12).
 
-## RECEBIDO (21/12/2026 ~13h25; Marcelo (marcelomasters), a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcelo-b.txt`; o novo são as linhas 12 a 60, de 20/12 23h14 a 21/12 09h57)
+## RECEBIDO (21/12/2026 ~13h21; Marcelo (marcelomasters), a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcelo-b.txt`; o novo são as linhas 12 a 60, de 20/12 23h14 a 21/12 09h57)
 - **Enviado (20/12 23h14):** a volta sugerida, com "como ta a operaçao por ai?".
 - **O que fica (relato de 1 pessoa, regra 1.9; o colega no mesmo nível desde 23/10):** **nenhuma venda ainda**; a conta que pegava o Irã mudou de personagem e posta 1 a 2 por dia; foca numa 2ª conta, com 50+ vídeos, **20 a 40% dos EUA postando das 20h em diante**, até 1 mil views; **o Flow: dividia uma conta de R$ 160 com 25 mil créditos em 5 pessoas, plano que acabou; agora o HeyGen (o Avatar 3, 600 créditos por R$ 140 no GGMax) nos vídeos e os ganchos no Flow em várias contas do Google, 50 créditos por dia cada**; o custo, mais de R$ 250 por mês (2 proxies, os minutos e o plano do GeeLark, o HeyGen); **no Face, abandonou as Páginas que caíram mais de 3 vezes; sobrou uma, onde reposta os vídeos do Insta: ontem 4 mil views e 15 cliques, 0 checkout**; a conta dele: precisa viralizar (50 a 100 mil) para ter os mil cliques que dão 10 a 14 vendas. **Ele pergunta:** como está a operação do aluno (as views e os cliques) e se o aluno está só no Face.
 
-## SUGERIDO (21/12/2026 ~13h30; DM ao Marcelo, a volta à de 21/12 09h57 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+## SUGERIDO (21/12/2026 ~13h22; DM ao Marcelo, a volta à de 21/12 09h57 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
 ```
 aqui ta parecido mano
 1 venda so, em 25/11, pelo face
@@ -10529,7 +10529,7 @@ e pros ganchos no flow, vc usa quantas contas do google?
 ```
 - **Por quê:** responde ao que ele perguntou (as views, o clique, só o Face?) com os números do aluno: 1 venda (25/11, o Face); o Face para em 4 a 5 mil (o áudio do aluno à Mary, 19/12); o Insta, menos de 200 (o aluno ao Kaike, 16/12); dias sem postar (o Muse). E o 11 (os vídeos dos 600 créditos do HeyGen; quantas contas do Google).
 
-## RECEBIDO (21/12/2026 ~13h25; th, a continuação da DM lida pelo claude.ai, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-th-b.txt`; o novo são as linhas 24 a 30, 21/12 10h36)
+## RECEBIDO (21/12/2026 ~13h23; th, a continuação da DM lida pelo claude.ai, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-th-b.txt`; o novo são as linhas 24 a 30, 21/12 10h36)
 ```
 24. th [MVM],  — 21/12/2026 10:36
 eae
@@ -10542,13 +10542,33 @@ eae
 ```
 - **O que fica (relato de 1 pessoa, regra 1.9):** **as vendas pararam** depois do pico ("vendi aqueles 1k / mais uns 200 / e parou"); vai comprar contas do Muse e **diz ter descoberto "um metodo para n cair"** (não disse qual). A call proposta pelo aluno para hoje (20/12 15h37, "Vamo de call amanhã") sem resposta dele.
 
-## SUGERIDO (21/12/2026 ~13h30; DM ao th, a volta à de 21/12 10h36 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+## SUGERIDO (21/12/2026 ~13h24; DM ao th, a volta à de 21/12 10h36 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
 ```
 po, parou do nada? mudou algo nos videos ou na conta?
 e que metodo é esse pra nao cair? kkkk
 bora na call hj? que horas fica bom pra vc?
 ```
 - **Por quê:** por que as vendas pararam (serve à Nora); o método para as compradas não caírem (o 2n, "se compra"); e a call que o aluno propôs para hoje (20/12 15h37), sem resposta (o 2l).
+
+## RECEBIDO (21/12/2026 ~13h25; Guilherme Garbellotto, a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-garbellotto-b.txt`)
+```
+52. Guilherme Garbellotto — 21/12/2026 10:41
+eu criei na epoca que dava pra pegar dos indianos por 1 USD
+53. hj nao da mis
+54. mais
+55. mas é 1 perfil por cada no chrome, só isso
+```
+- **Enviado (21/12 10h30):** a volta sugerida em 21/12 (como criou as 50 do Flow, o IP).
+- **O que fica (relato de 1 pessoa, regra 1.9):** **as 50 contas Pro do Flow vieram da época em que dava para comprar dos indianos por US$ 1** ("hj nao da mais"); **um perfil do Chrome por conta, "só isso"** (o IP, não disse).
+
+## SUGERIDO (21/12/2026 ~13h30; DM ao Guilherme Garbellotto, a volta à de 21/12 10h41 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+valeu chará
+o gustavo avisou hoje que o focus hub vai gerar pelo flow tb, da pra logar quantas contas quiser
+com tuas 50 contas pro ia voar kkk
+e no heygen, essas 2 pro te dão quantos videos por mes?
+```
+- **Por quê:** em troca (o 2m3), o aviso do Gustavo de hoje (21/12 13h14: o GS Focus Hub gerando pelo Flow, quantas contas quiser), que serve às 50 contas Pro dele; e o 11 (quantos vídeos por mês as 2 contas Pro do HeyGen dão).
 
 ## RECEBIDO (21/12/2026; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
 - **Já salvo** até a dela de 15/12 17h59. **O novo:** a nossa de 16/12 01h40, com uma linha a mais do aluno ("ja vi varios assim, mas na minha conta nao vai hook visual nenhum"). Ela já conversou; sem áudio.

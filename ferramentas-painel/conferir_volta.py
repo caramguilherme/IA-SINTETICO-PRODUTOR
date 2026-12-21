@@ -51,6 +51,13 @@ OBVIAS = [
 ]
 
 
+
+def e_o_aluno(nome):
+    """21/12/2026 ~13h30 (o furo do Guilherme Garbellotto): o aluno é o "Guilherme" sozinho (o [MVM] e a vírgula já saem no
+    cabeçalho); "Guilherme Garbellotto" é outra pessoa. Antes, qualquer nome com "guilherme" contava como o aluno."""
+    n = re.sub(r'\[[^\]]*\]', '', nome).strip().strip(',').strip().lower()
+    return n in ('guilherme', 'caramguilherme')
+
 def norm(s):
     s = unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9 ]+', ' ', s)
@@ -126,7 +133,7 @@ def main():
                 if cabs_c:
                     mlast = cabs_c[-1][1]
                     hd = re.search(r'(\d{1,2})/(\d{1,2})/(\d{4})', mlast.group('hora'))
-                    if 'guilherme' in mlast.group('nome').lower() and hd:
+                    if e_o_aluno(mlast.group('nome')) and hd:
                         ult_colado = hd.groups()
         except Exception:
             ult_colado = None
@@ -135,7 +142,7 @@ def main():
         # colada, ou uma seção RECEBIDO com a fala dela), a trava não vale.
         ja_conversou = False
         try:
-            if arq and os.path.exists(arq) and any('guilherme' not in c[1].group('nome').lower() for c in cabs_c):
+            if arq and os.path.exists(arq) and any(not e_o_aluno(c[1].group('nome')) for c in cabs_c):
                 ja_conversou = True
         except Exception:
             pass
@@ -193,7 +200,7 @@ def main():
             if cabs_d:
                 ml = cabs_d[-1][1]
                 hd = re.search(r'(\d{1,2})/(\d{1,2})/(\d{4})\s+(\d{1,2}):(\d{2})', ml.group('hora'))
-                if hd and 'guilherme' not in ml.group('nome').lower():
+                if hd and not e_o_aluno(ml.group('nome')):
                     # 21/12/2026 ~13h05 (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que
                     # os alunos responderam a menos de 24h"): conta em horas (no horário de Brasília), não em dia de calendário.
                     d_, m_, y_, hh_, mi_ = (int(x) for x in hd.groups())
