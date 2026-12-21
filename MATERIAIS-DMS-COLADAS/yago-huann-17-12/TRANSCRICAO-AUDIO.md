@@ -1,0 +1,5 @@
+# O áudio do Yago Huann de 17/12/2026 16h52 (41 s; baixado pelo claude.ai a pedido do aluno; transcrito aqui em 21/12 ~15h50, faster-whisper small, pt)
+
+"Aí Guilherme, mano, o [HeyGen] Pro é muito bom, porque você vai conseguir fazer o Avatar 4. E eu troco ideia com o Felps direto, o Avatar 4 ele tá usando para escalar. Uma [copy], um vídeo de 1 minuto e meio, você vai gastar 20 a 25 créditos por vídeo, entendeu? Só que lá tem uma [sacada], mano, a gente tem uma [sacada] que a gente faz 2 ganchos visuais, entendeu? 2 ganchos visuais para utilizar o mesmo vídeo, então 100 criativos vai virar 200 criativos, tá ligado? E com o meu link que eu vou te mandar aqui abaixo, você vai [assinar] com [?] e [cada um de nós] vai ganhar 200 créditos a mais, tá ligado? Todo mês, para renovar, com o meu link."
+
+(Entre colchetes, o que o Whisper ouviu torto e eu arrumei pelo sentido; "[?]" não deu para entender: o Whisper ouviu "9 e meio". O link de convite é de indicação: ele e quem assina ganham 200 créditos, pela página do HeyGen que veio junto.)

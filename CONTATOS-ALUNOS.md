@@ -10136,3 +10136,14 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 - **Enviado (17/12 16h02):** a volta do HeyGen refeita de ~15h59 (quantos vídeos por dia, o Avatar 3 ou o 4, créditos ou a prévia grátis, quantas contas e como cria).
 - **Recebido (17/12 16h52):** "Vou explicar em áudio" + 1 áudio (não transcrito) + o link de convite do HeyGen (app.heygen.com/invite/…) + "Escute o áudio até o final". Antes (11h34), o link do rateio que o aluno pediu (Ferramentas Guru, com o código de afiliado dele).
 - **A volta espera:** o áudio de 17/12 16h52, pelo prompt do claude.ai mandado ao aluno.
+
+## RECEBIDO (21/12/2026 ~15h50; Yago Huann, o áudio de 17/12 16h52, baixado pelo claude.ai e transcrito aqui, `MATERIAIS-DMS-COLADAS/yago-huann-17-12/TRANSCRICAO-AUDIO.md`)
+- **Recebido (41 s):** o HeyGen Pro "é muito bom" pelo Avatar 4; o Felps escala com o Avatar 4 (o Yago "troca ideia com o Felps direto"); 1 vídeo de 1 min 30 s gasta **20 a 25 créditos**; a sacada: **2 ganchos visuais no mesmo vídeo**, "100 criativos vai virar 200"; o link dele é de indicação (200 créditos a mais).
+- **O que fica (relato de 1 pessoa, regra 1.9; o do Felps é de 2ª mão):** no quadro vivo (a produção). **Sem resposta (o 2l):** quantos vídeos por dia; os créditos pagos ou a prévia grátis; quantas contas e como cria.
+- **Sugerido (o 2l e o 11; passou no `conferir_volta.py` às ~15h55; conta como enviada, o 2r):**
+```
+valeu pelo audio irmão, ajudou demais
+a dos 2 ganchos no mesmo video é boa, 100 vira 200
+no pro, quantos videos de 1min30 vc ta conseguindo fazer por mes?
+e vc roda numa conta só de heygen ou em varias? se for varias, como vc cria elas?
+```
