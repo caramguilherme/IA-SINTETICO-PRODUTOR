@@ -180,6 +180,36 @@ def main():
     if au.get('encaminhadas'):
         print(f'encaminhadas conferidas: {a[a.index("--encaminhadas") + 1]}')
     print(f'áudios de "{nome}": nenhum pendente' + (f' (transcritos: {au["transcritos"]})' if au.get('transcritos') else ''))
+    # A trava da demora (21/12/2026; o 2m2 do CONTATOS; o aluno, sobre a volta à Mary: "vc esqueceu que ela foi a ultima
+    # pessoa a falar dia 19, hj é dia 21, tem que voltar pedindo desculpas pela demora"): se a última mensagem da conversa
+    # colada é da pessoa e tem 1 dia ou mais, a volta abre pedindo desculpa pela demora. --sem-demora "<motivo>" só se
+    # a conversa colada não é a de agora.
+    try:
+        arq_c = au.get('arquivo')
+        if arq_c and os.path.exists(arq_c):
+            spec_d = importlib.util.spec_from_file_location('achar_audios', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'achar_audios.py'))
+            ad = importlib.util.module_from_spec(spec_d); spec_d.loader.exec_module(ad)
+            cabs_d, _ = ad.achar(open(arq_c, encoding='utf-8').read())
+            if cabs_d:
+                ml = cabs_d[-1][1]
+                hd = re.search(r'(\d{1,2})/(\d{1,2})/(\d{4})', ml.group('hora'))
+                if hd and 'guilherme' not in ml.group('nome').lower():
+                    d_, m_, y_ = (int(x) for x in hd.groups())
+                    dias_d = (datetime.date.today() - datetime.date(y_, m_, d_)).days
+                    abertura = norm(' '.join(l for l in open(sug, encoding='utf-8').read().split('\n')[:3]))
+                    if dias_d >= 1 and not re.search(r'desculp|demora', abertura):
+                        if '--sem-demora' in a:
+                            print(f'demora: {a[a.index("--sem-demora") + 1]}')
+                        else:
+                            sys.exit(f'TRAVA DA DEMORA: a última mensagem da conversa colada é de "{ml.group("nome").strip()}" e tem '
+                                     f'{dias_d} dia(s) ({"/".join(hd.groups())}). A volta abre pedindo desculpa pela demora (o 2m2: '
+                                     '"salve, desculpa a demora kkk acabei ficando meio off esses ultimos dias"), nas 3 primeiras linhas.')
+                    elif dias_d >= 1:
+                        print(f'demora: a última mensagem da pessoa tem {dias_d} dia(s), e a volta abre pedindo desculpa')
+    except SystemExit:
+        raise
+    except Exception:
+        pass
     manter = {}
     for i, x in enumerate(a):
         if x == '--manter' and i + 1 < len(a) and '|' in a[i + 1]:
