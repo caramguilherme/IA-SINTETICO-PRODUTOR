@@ -9909,3 +9909,17 @@ vi tua pergunta no chat da modelagem de copy do scoped, chegou a testar?
 e os videos, vc gera em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## RECEBIDO (21/12/2026; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
+- **Já salvo** até a dela de 15/12 17h59. **O novo:** a nossa de 16/12 01h40, com uma linha a mais do aluno ("ja vi varios assim, mas na minha conta nao vai hook visual nenhum"). Ela já conversou; sem áudio.
+- **Do Discord (a ficha), o recente:** o notebook de 4 GB não roda bem o GS Focus Hub ("gerou 9 clipes" em quase 2 h, 15/12); "pra 2 contas precisa cerca de 70 contas de muse… fica trabalhoso demais"; "12 takes de limite semanal me deixou perdida… Não tenho muito recurso para investimento"; perguntou o custo do HeyGen; de 18 a 20/12, criando Insta novo pelo AdsPower e pelo Multilogin, com a selfie indo para análise ("Mais um dia tentando criar instagram e só vai para essa página").
+
+## SUGERIDO (21/12/2026; Eduarda Kelly; a volta, 5 dias depois da de 16/12 (ela já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 20/12/2026)
+- **O gancho recente (o 2q):** o Insta novo indo para análise (o chat de 20/12, 1 dia). **O 11 e o 2n**, pelo que ela contou (os 12 takes, as 70 contas, o HeyGen), com o fecho do 2m1.
+```
+oii eduarda, tudo bem?
+vi no chat que vc ta brigando pra criar insta novo kkk, conseguiu passar daquela tela de analise?
+outra duvida kkk
+com o limite de 12 takes do muse, vc foi pro heygen no fim? ou ta criando mais conta do muse?
+se for muse, quantas vc tem hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
