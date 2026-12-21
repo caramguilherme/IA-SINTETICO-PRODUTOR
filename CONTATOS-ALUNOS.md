@@ -11465,6 +11465,19 @@ outra duvida kkk
 nessa junção de copy, formato e gancho que vc falou, a copy vc pega de um viral e copia igual, ou junta pedaço de varias?
 ```
 
+## RECEBIDO (21/12/2026 ~18h44; Caio1094, a resposta de 15h32, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-caio1094-c.txt`)
+- **Enviado (14h58):** onde comprou, se troca o e-mail pelo Muse e quantas roda assim.
+- **Recebido (15h32):** "Simm, entra numa outra página da meta / Adiciona 1 e-mail novo / Depois apaga o antigo"; "Nossa já tô c umas 30 q foi assim mudando email".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a troca do e-mail das compradas é numa página da Meta (a conta da Meta do Muse): adiciona um e-mail novo e apaga o antigo**; **~30 contas assim, de pé** (12h56: no Wi-Fi do lugar e no 4G). **Sem resposta (o 2l):** onde comprou.
+
+## SUGERIDO (21/12/2026 ~18h44; DM ao Caio1094, a volta à de 15h32 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2n: onde comprou (o 2l) e que e-mail põe no lugar, com as 2 opções do 2m4; passou no `conferir_volta.py`):**
+```
+30 assim é coisa demais kkk
+e essas vc comprou em qual bot ou site?
+e o email novo que vc coloca é temporario, tipo firemail, ou gmail?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
