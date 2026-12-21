@@ -21,3 +21,12 @@ O nome que aparece é **João**, o usuário é **euchub** (`chubs-discord-joao-e
 
 ## O Paiva e a Paula no Discord (14/12/2026 ~01h05; o aluno: "nao tem nenhum paiva, so sergio paiva / tem 3 paula")
 O "Paiva" do ranking deve ser o **Sergio Paiva** (o único Paiva no Discord; 109 vendas em setembro, só Facebook, no `PLANO-MVM`). A "Paula" são 3 no Discord: Paula (napamidia), Paula ✨ (paula050673) e Paula Marques (paula_18065), `paula-3-usuarios-discord.png`; a busca lê as 3.
+
+## O ranking da Appyon de 21/12/2026 (colado pelo aluno em 21/12 ~02h: "a lista atualizada, pra sabermos alguns alunos que podemos conversar, e tb as vezes ja estamos falando com eles quando vamos responder algum aluno")
+**Original:** `ranking-appyon-21-12.json` (as 2 abas da Appyon: Total e Mês atual, do 4º ao 100º no total e do 3º ao 100º no mês, como vieram no texto). **O aluno: 452º de 1.757 no total** (era 426º de 1.721 em 11/12) **e 1.439º de 1.757 no mês.** **A ficha de cada aluno (`ficha_aluno.py`) mostra agora a posição dele no ranking mais novo** (a seção 0).
+
+**Já conversamos (seção no `CONTATOS`), no top 100:** Joana (total 6º, mês 3º), Chubs (10º, 10º; o "João" euchub), gustavintrem (11º, 4º), Allan Mayer (13º, 22º), Vinicius B (18º, 51º), Lucas Dusi (19º, 23º), Maraisa Pinheiro (20º, 24º), Ane & Clécia (29º, 44º), Vitor Kretzer (30º, 17º), Herick (32º, 58º), joao (33º, 12º; o nome repete), Eduardo Pinaffi (35º, 49º), Adão Gomes (47º, 34º), Matheus baffa (63º, 85º), Vinicius Almeida (70º, 36º), Maycon Douglas (78º, 69º), Gabriel (83º no total; o nome repete), briza (92º, 33º), Lívia (98º, 21º), BH SCALE (mês 47º), Mary (mês 55º), wendell.vieira. (mês 82º; o Wendell), Cassia Y (mês 100º), rodrigo (mês 90º; o nome repete).
+
+**Nunca conversamos, os mais altos no mês (para chamar, o aluno decide):** Leo nogueira (6º), Eric & Marcos (8º), Bruno Avelino (14º), TallisonRS (18º), David Nunes (19º), Rundouglas (25º), LeandroRio (26º), Jeferson Bieger (29º), MJ COMPANY (30º), Bruno Dornellas (32º), ana carolina alves (35º), Davi Pitzr (37º), patryck_junior (40º), Paula (42º; 3 no Discord), Lucas Carvalho (43º), Gabriel Xavier (45º), Dudu Moletta (48º), João & Jéssica (52º), Paiva (53º; o Sergio Paiva), Canuto (54º), Eric Veiga (56º), Lucas Guitel (59º), Vitor Filgueiras (60º; o que ajudou o Lucen).
+
+**O que não serve:** o ranking não diz o funil, a rede nem o valor; os "Membro MVM" vêm sem nome; o carloscs não aparece com esse nome no top 100 de nenhuma das 2 abas.

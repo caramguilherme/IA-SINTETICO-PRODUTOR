@@ -89,6 +89,22 @@ def main():
     # 1. as conversas
     sec = secoes(nomes)
     P(f'# A ficha de {principal} ({", ".join(sys.argv[1:])})\n')
+    # 0. o ranking da Appyon (21/12/2026; o aluno: "a lista atualizada, pra sabermos alguns alunos que podemos conversar,
+    # e tb as vezes ja estamos falando com eles quando vamos responder algum aluno"): o mais novo em MATERIAIS-RANKING-MVM/
+    import glob
+    rk = sorted(glob.glob(os.path.join(RAIZ, 'MATERIAIS-RANKING-MVM', 'ranking-appyon-*.json')),
+                key=lambda f: (f[-10:-8], f[-13:-11]))
+    if rk:
+        R = json.load(open(rk[-1], encoding='utf-8'))
+        achou = []
+        for aba, rot in (('total', 'Appyon total'), ('mes', 'Appyon mês atual')):
+            for pos, nm in R[aba]['lista'].items():
+                if nm != 'Membro MVM' and any(casa(n, norm(re.sub(r'[^\w &.\-]', '', nm)).strip()) for n in nomes):
+                    achou.append(f'{rot}: {pos}º ("{nm}")')
+        P(f'## 0. NO RANKING ({R["data"]}, `{os.path.relpath(rk[-1], RAIZ)}`; o aluno: {R["total"]["aluno"]} no total, {R["mes"]["aluno"]} no mês)\n')
+        P(('- ' + '; '.join(achou) + ' (nome repetido como "joao", "Pedro", "Gabriel" ou "Paula" pode ser outra pessoa)') if achou
+          else '- Fora do top 100 (ou com outro nome; os "Membro MVM" vêm sem nome).')
+        P('')
     P('## 1. AS CONVERSAS (CONTATOS-ALUNOS.md)\n')
     if not sec:
         P('Nenhuma seção com o nome no título: é a 1ª conversa (ou o nome está escrito de outro jeito; tente outro).\n')
