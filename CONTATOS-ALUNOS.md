@@ -11569,6 +11569,17 @@ só mais uma kkkk
 esses virais que vc pega, vc acha como? segue uns perfis fixos ou pega do explorar?
 ```
 
+## RECEBIDO (21/12/2026 ~19h01; Vitor Kretzer, a resposta de 18h38 e 18h39, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-c.txt`)
+- **O que fica (relato de 1 pessoa, regra 1.9; 17º do mês):** **o hook visual sempre no Flow, o Omni 1.2, com o vídeo do gancho original como referência: "peço pra fazer igual colocar o meu avatar no lugar"**; os ganchos têm no máximo 10 s, então **o Flow faz numa geração só**. **Sem resposta (o 2l):** se o gancho fica mudo ou com a fala por cima.
+
+## SUGERIDO (21/12/2026 ~19h01; DM ao Vitor Kretzer, a volta à de 18h39; conta como enviada, o 2r)
+- **Sugerido (uma pergunta, o 2h2; o 2l: mudo ou com a fala, sem resposta de 15h34; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+bizu de ouro esse de usar o gancho como referencia
+só mais uma kkkk
+esse gancho de ate 10s fica mudo, so com o som, ou ja entra a fala da avatar por cima?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
