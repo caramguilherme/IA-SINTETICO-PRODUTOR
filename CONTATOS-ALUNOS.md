@@ -10091,6 +10091,26 @@ uma aluna troca o email de cada uma por um do firemail assim que compra, e as de
 ```
 - **Por quê:** em troca (o 2m3), o "make it u can" do Caio1094 (o fórum de bugs do GS Focus Hub, 18/12 05h18: a conta com 0% usado que o Muse dizia que não dava, e gerou) e a troca do e-mail da Cassia Y (19 e 20/12); o 2n (onde comprou e se ficaram de pé).
 
+## RECEBIDO (21/12/2026 ~13h10; marcos costa (marcoscosta0814), a DM do ranking (sugerida em 21/12 ~04h) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcos-costa.txt`)
+```
+7. marcos costa [MVM],  — 21/12/2026 08:37
+fala irmãooo bom dia
+8. eu to usando proxy no celular
+9. o limite bate rapido ai eu tenho que criar 10 contas por dia mais dps de uma semana deve ficar suave
+10. a cada 10 contas eu crio uns 4/5 videos
+```
+- **Enviado (20/12 22h50):** a DM do ranking, igual à sugerida.
+- **O que fica (relato de 1 pessoa, regra 1.9; 67 contas do Muse, o chat):** **cria as contas do Muse no celular com proxy**; o limite bate rápido, então **cria 10 contas por dia** (depois de uma semana "deve ficar suave", quando as primeiras renovam); **a cada 10 contas, 4 a 5 vídeos** (no Discord, 16/12: as contas "só vão renovar 23 de dezembro"). Falta: de onde é a proxy e com que e-mail.
+
+## SUGERIDO (21/12/2026 ~13h15; DM ao marcos costa, a volta à de 21/12 08h37 (5 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+valeu irmao, bom dia
+essa proxy do celular vc comprou onde? é a mesma que vc usa no insta?
+e cria pelo navegador do celular mesmo? com qual email?
+e criando 10 por dia nao barra? aqui na 4ª ja travou
+```
+- **Por quê:** o 2n inteiro: de onde é a proxy (e se é a do Insta), o aparelho e o e-mail, e se 10 por dia não barram; o porquê com o caso do aluno.
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
