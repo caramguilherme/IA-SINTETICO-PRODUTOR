@@ -9946,6 +9946,21 @@ tem o passo a passo no forum tb
 ```
 - **Por quê:** o aluno prometeu passar o hack e o BH cobrou (20/12 14h47); o jeito é o do Marcus (02/12 23h06: "abrir o editor la, gerar a previa gratuita, e baixar pelo inspecionar pagina / tem no forum o passo a passo"). Usar o esquema é decisão do aluno (o `FATOS`, 17/12 ~15h59). Sem pergunta nova: o "quantos vídeos" ele já respondeu ("n sei mano, comecei esse mes").
 
+## RECEBIDO (21/12/2026 ~12h55; Lucas Dusi, a conversa desde 13/11, colada pelo aluno, com o print de 18/12, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi.txt` e `2026-12-21-lucas-dusi-print-18-12.png`; o novo é de 17/12 18h57 a 18/12 09h29)
+- **Enviado (11/12 12h31, sem resposta; 17/12 18h57 a 19h06; 18/12 01h56):** a volta com o resultado; o Muse (como farma); o "antidetect"; os bots do Telegram; a conta das 150 contas; o story do Gustavo com o "autofarm" ("Sera que vem novidades? Kkkk").
+- **O que fica (relato de 1 pessoa, regra 1.9):** **usou todas as contas do Muse que dava e excedeu o limite; agora só tem conta do Flow**; testou "alguns" antidetect (um navegador isolado, "talvez com um IP diferente") e não deu certo; espera o do Gustavo ("ele tem o próprio dele"); se não vier, volta para o Flow; **o irmão dele faz os vídeos no Flow**. Ao autofarm do Gustavo: "tomara q dure bastante". **Sem resposta (o 2l):** as 2 de 11/12 (o CTA com as 2 versões do funil; o nome das cartas no tarot), que ficaram velhas (o funil separou os links em 16/12): não puxar.
+- **O print:** acima do 18/12 há o fim de um link do KeyCraft Shop (tokens do Muse), sem o autor visível; e um divisor "20 de dezembro de 2026" sem mensagem embaixo.
+
+## SUGERIDO (21/12/2026 ~13h; DM ao Lucas Dusi, a volta à de 18/12 09h29; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+enquanto o autofarm do gu nao sai, descobri 2 jeitos que o pessoal ta usando pra criar conta no muse, se te ajudar
+um cria no firefox, um perfil pra cada conta, com email do firemail e sem proxy, ta com 28 de pé
+outro muda de bairro e cria umas 10 por lugar, no mesmo note
+e no flow, vc e teu irmao tao usando qual plano? quantas contas?
+```
+- **Por quê:** em troca (o 2m3), os 2 jeitos de farmar o Muse que outros contaram (o Ricardo Santana, 19/12: o Firefox, um perfil por conta, o Firemail, sem proxy, 28 de pé; o Caio1094, 18 e 20/12: mudar de bairro, ~10 por lugar no mesmo note); e o 11º do Flow (o plano e quantas contas). **Falta conferir:** o divisor "20 de dezembro" no print sem mensagem embaixo (se tem mensagem dele de 20/12, o aluno manda antes).
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
