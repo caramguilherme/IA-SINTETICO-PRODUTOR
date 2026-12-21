@@ -11166,3 +11166,16 @@ no insta, as copys vc pega de viral que minerou ou escreve as suas? se minera, �
 e qnd a copy tem data na fala, vc troca pra data do dia que posta?
 quando uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
 ```
+
+## RECEBIDO (21/12/2026 ~15h50; Mary, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-mary-b.txt`; o novo são as linhas 2 a 9, de 21/12 12h22 a 13h13)
+- **Enviado (12h22):** a sugestão de hoje (o prompt da mineração, em bloco e em arquivo, e o HeyGen dividido), igual.
+- **Recebido (13h13; relato de 1 pessoa, regra 1.9):** "Eu divido com uma pessoa só, não tem limite no 3, mais a pessoa tem muitos avatares. então demora um pouco pra fazer os vídeos viu. / Nada que impeça de deixar lá e ir fazendo o restante (gancho) agendamento e tal".
+- **O que fica:** no quadro vivo (a produção). Faltam (a ficha): o 2 (a conta presa em 100 a 200), o 3 (o hook prende e o corpo não) e o 10 (as datas).
+- **Sugerido (os que faltam na ficha: o 10, o 2 e o 3, pelo 2h1; passou no `conferir_volta.py` às ~15h55; conta como enviada, o 2r):**
+```
+dividir com 1 pessoa so ja ajuda demais
+outra duvida mary kkk
+qnd a copy tem data na fala, vc troca pra data do dia que posta?
+e quando uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
+e qnd o gancho segura mas o povo sai no meio, vc mexe no corpo da copy ou deixa?
+```
