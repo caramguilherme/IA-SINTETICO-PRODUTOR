@@ -10626,6 +10626,19 @@ se eu for pro heygen te chamo
 ```
 - **Por quê:** ele respondeu o que sabia ("n tenho noção" dos vídeos por mês; as contas é só assinar com o convite e e-mail novo); sem pergunta nova, só o fechamento.
 
+## RECEBIDO (21/12/2026 ~13h35; Larissa vilaca, o print da DM e o áudio dela de 21/12 11h22, mandados pelo aluno, `MATERIAIS-DMS-COLADAS/larissa-vilaca-21-12/`)
+- **Enviado (21/12 11h18):** a volta sugerida em 21/12 (as 68 compradas, o HeyGen e o Flow).
+- **O áudio dela (11h22, 0:22, transcrito):** "Oi Guilherme, então eu tô no Reidinho e tô no Flow, mas acabei de perder minha página do Facebook aqui, caiu, meu perfil foi restringido por um ano aqui em duas coisas e restringido até janeiro em outra. Aí eu tô vendo o que que eu vou arrumar, porque eu acabei de sair do aquecimento, acabei de postar um vídeo de venda, eu tô muito puta."
+- **O que fica (relato de 1 pessoa, regra 1.9):** **está no HeyGen e no Flow** (o Muse, não disse); **perdeu a Página do Face logo depois de sair do aquecimento e postar 1 vídeo de venda; o perfil restringido por 1 ano em 2 coisas e até janeiro em outra.** **Sem resposta (o 2l):** das 68 compradas, quantas ainda logam.
+
+## SUGERIDO (21/12/2026 ~13h40; DM à Larissa vilaca, a volta ao áudio dela de 21/12 11h22 (2 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+po lari, que bosta, logo depois do aquecimento
+a restrição veio do nada ou deu algum aviso antes?
+e das 68 do muse, ainda tem alguma logando?
+```
+- **Por quê:** a Página que caiu logo depois do aquecimento (o que derrubou serve à Nora) e as 68 compradas (feita em 21/12 11h18, sem resposta; o 2l).
+
 ## RECEBIDO (21/12/2026; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
 - **Já salvo** até a dela de 15/12 17h59. **O novo:** a nossa de 16/12 01h40, com uma linha a mais do aluno ("ja vi varios assim, mas na minha conta nao vai hook visual nenhum"). Ela já conversou; sem áudio.
 - **Do Discord (a ficha), o recente:** o notebook de 4 GB não roda bem o GS Focus Hub ("gerou 9 clipes" em quase 2 h, 15/12); "pra 2 contas precisa cerca de 70 contas de muse… fica trabalhoso demais"; "12 takes de limite semanal me deixou perdida… Não tenho muito recurso para investimento"; perguntou o custo do HeyGen; de 18 a 20/12, criando Insta novo pelo AdsPower e pelo Multilogin, com a selfie indo para análise ("Mais um dia tentando criar instagram e só vai para essa página").
