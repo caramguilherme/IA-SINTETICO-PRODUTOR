@@ -10147,3 +10147,17 @@ a dos 2 ganchos no mesmo video é boa, 100 vira 200
 no pro, quantos videos de 1min30 vc ta conseguindo fazer por mes?
 e vc roda numa conta só de heygen ou em varias? se for varias, como vc cria elas?
 ```
+
+## RECEBIDO (21/12/2026 ~16h; Raissa Cedro, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-raissa-cedro-rahcedro.txt`; o novo são as linhas 52 a 56, de 17/12 14h16 a 18h03)
+- **Enviado (14h16, por conta do aluno):** "ue / aqui o mais barato é 109 por mes / reais no caso".
+- **Recebido (18h03):** "Da a mesma coisa então / Se o semanal do muse tá 12, o do dia tá oq? 2? Kkk".
+- **O que fica:** o plano dela (o de 29) e o do aluno (R$ 109) dão o mesmo; no pago a trava semanal segue. Nada novo para o quadro. **Sem resposta (o 2n):** como ela cria as "outras contas" do Muse (17/12 12h49: "faço um vídeo em cada. Mas as contas estão acabando"); se foi para o HeyGen.
+- **Sugerido (o 2n, no jeito do 2m2; passou no `conferir_volta.py` às ~16h05; conta como enviada, o 2r):**
+```
+salve raissa, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+kkkk pois é, da menos de 2 por dia
+e vc acabou indo pro heygen ou ta segurando no muse?
+quantas contas do muse vc tem hj? e cria elas como? gmail novo, email temporario, ou compra pronta?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo, se puder me ajudar, agradeço dms
+```
