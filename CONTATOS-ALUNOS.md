@@ -11745,6 +11745,20 @@ kkkk sao muitas mesmo
 esses flow de 1000 creditos que vc comprou no telegram ficaram de pé, ou algum caiu?
 ```
 
+## RECEBIDO (21/12/2026 ~19h29; Thiago (thiagomachado7196), a resposta de 17h03, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-thiago-c.txt`)
+- **Enviado (15h31):** a sugestão de ~15h42, igual.
+- **Recebido (17h03; relato de 1 pessoa, regra 1.9):** "dos 6 videos que posto por dia por conta, gosto sempre de seguir com 4 com base no que tenho validado, e 2 vou fazendo testes, ai assim faço sempre um novo teste todo dia"; "geralmente pega ideia dos perfis do insta, ou ate no scopped / e faço, mudo algumas coisas as vezes / outra vezes faço exatamente igual / tudo é teste".
+- **O que fica:** **6 vídeos por dia por conta: 4 do que está validado e 2 de teste**; **a mineração nos perfis do Insta e no Scoped** (o ★ 6); **às vezes muda algumas coisas, às vezes faz exatamente igual** (o ★ 7; não separou o hook da copy). Falta (★ 12): onde gera o hook visual e se é mudo.
+
+## SUGERIDO (21/12/2026 ~19h32; DM ao Thiago (thiagomachado7196), a volta à de 17h03 (2,5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 12, onde gera o hook e se é mudo; o 2l, o Insta ou o Face, feita em 02/12 e 20/12 sem resposta; o 11 já respondido, o rateio; passou no `conferir_volta.py`):**
+```
+4 validados e 2 de teste todo dia é mt bom, vou fazer assim tb
+outra duvida kkk
+o hook visual vc gera no flow mesmo? e monta mudo antes da fala, ou ja com ela falando por cima?
+e hj vc ta rodando mais no insta ou no face?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
