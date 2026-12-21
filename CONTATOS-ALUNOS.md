@@ -11557,6 +11557,18 @@ só uma duvida kkk
 esses hooks visuais que tao dando bom, vc tira a ideia de onde? copia de algum viral ou cria do zero? e é mudo ou ja com a fala por cima?
 ```
 
+## RECEBIDO (21/12/2026 ~19h00; joao (Sargento), a resposta de 18h51, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joao-sargento-c.txt`)
+- **Enviado (18h51), na versão do aluno:** a sugestão de ~18h51, dividida em 2 linhas.
+- **O que fica (relato de 1 pessoa, regra 1.9; 347 vendas em outubro):** **"a grande esmagadora maioria" dos vídeos tem hook visual**; gera **no Omni Flash e no Veo 3** (o Flow); **copia o gancho do viral e muda só a roupa e o cenário**, "sempre uso a mesma ideia do gancho que ta funcionando".
+
+## SUGERIDO (21/12/2026 ~19h01; DM ao joao (Sargento), a volta à de 18h51; conta como enviada, o 2r)
+- **Sugerido (uma pergunta, o 2h2; o ★ 6: de onde vêm os virais; o hook, a copy e a legenda já contados (17 e 18/12); a 1ª linha sem eco, o 2k; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+valeu irmao, ajudou mt
+só mais uma kkkk
+esses virais que vc pega, vc acha como? segue uns perfis fixos ou pega do explorar?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
