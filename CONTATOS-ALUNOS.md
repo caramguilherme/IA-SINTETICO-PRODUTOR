@@ -11765,11 +11765,12 @@ e hj vc ta rodando mais no insta ou no face?
 - **O que fica:** os vídeos que venderam por 3 meses eram de paisagem (sem avatar); vai para a avatar pelo que o Gustavo ensina. A ferramenta da avatar, sem resposta.
 - **A pergunta da ID:** é documento falso; pelo `FATOS` (14/12), eu não monto nem oriento. A resposta a ela, nesse ponto, é do aluno; a minha sugestão não toca nele.
 
-## SUGERIDO (21/12/2026 ~19h31; DM à Maraisa Pinheiro, a volta às de 17h16 e 17h17 (2 h, sem a desculpa); conta como enviada, o 2r)
-- **Sugerido (o ★ 7, a copy nos vídeos de paisagem que venderam 3 meses; a pergunta da ID fake fica de fora, é do aluno (o `FATOS`, 14/12); passou no `conferir_volta.py`):**
+## ENVIADO (21/12/2026 19h32 e 19h33; DM à Maraisa Pinheiro, mandada pelo aluno por conta dele, no lugar da minha sugestão (a copy dos vídeos de paisagem), que não foi; `MATERIAIS-DMS-COLADAS/2026-12-21-maraisa-d.txt`)
 ```
-paisagem vendendo 3 meses é brabo
-e nesses de paisagem, a copy vc pegava de viral e copiava igual, ou escrevia a sua com o claude?
+essa da id eu nao sei te passar
+nunca precisei usar ela
+vc vai usar pra que? deu algum b.o?
+criar varias contas do muse/flow?
 ```
 
 ## RECEBIDO (21/12/2026 ~19h35; Lívia, a resposta de 18h47, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-livia-b.txt`)
@@ -11902,6 +11903,18 @@ valeu demais ane, ajudou mt
 ```
 aaa entendi
 essa conta de estudante é aquele plano do google que libera pra universitario?
+```
+
+## RECEBIDO (21/12/2026 ~19h53; Maraisa Pinheiro, as respostas de 19h38 e 19h39, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-maraisa-d.txt`)
+- **Recebido (relato de 1 pessoa, regra 1.9):** "meus envio de DM estão pedindo confirmação de identidade pra liberar o envio"; "pelo visto vai ser isso....vou esperar essa ferramenta do gustavo dar uma estabilizada pra ver qual caminho vou seguir".
+- **O que fica:** **o envio de DM (a automação do Face) dela pede confirmação de identidade para liberar**; vai esperar o GS Focus Hub estabilizar para decidir o caminho (a avatar). O assunto da ID fica com o aluno (o `FATOS`, 14/12); a minha volta não toca nele.
+
+## SUGERIDO (21/12/2026 ~19h51; DM à Maraisa Pinheiro, a volta às de 19h38 e 19h39 (~15 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o GS Focus Hub pelo Flow, o aviso do Gustavo de 21/12 13h14; o ★ 7, a copy dos vídeos de paisagem, que não foi às 19h32; a ID fica de fora; passou no `conferir_volta.py`):**
+```
+pode crer, com ela gerando pelo flow tb deve ajudar bastante
+outra duvida kkk
+nesses de paisagem que venderam 3 meses, a copy vc pegava de viral e copiava igual, ou escrevia a sua com o claude?
 ```
 
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
