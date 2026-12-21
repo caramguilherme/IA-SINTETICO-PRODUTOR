@@ -52,6 +52,18 @@ def achar_numerado(L):
     """O colado numerado do Discord ("7. " sozinho = um anexo: áudio, imagem, vídeo ou figurinha; o "45.  [MVM], " que
     vem logo antes de um cabeçalho é só o selo do cargo, não um anexo; um cabeçalho seguido direto de outro cabeçalho,
     sem nenhuma linha de texto, também é um anexo, como o "2. Matheus baffa — 23/10/2026 00:50" de 20/12)."""
+    # 21/12/2026 (o Kaike de Lima e o Allan Mayer): o Discord cola às vezes o nome numa linha e o " — 20/12/2026 07:43" na
+    # de baixo; sem juntar, o cabeçalho sumia e a última mensagem parecia ser do aluno (a trava da demora e a dos 14 dias
+    # liam errado). Junta o nome com a hora na linha do nome e deixa a linha da hora vazia (os números das linhas ficam).
+    L = list(L)
+    for i in range(1, len(L)):
+        if re.match(r'^\s*—\s*(?:ontem|hoje)?(?: às)?\s*\d', L[i], re.I):
+            j = i - 1
+            while j >= 0 and not L[j].strip():
+                j -= 1
+            if j >= 0 and not CAB.match((NUM.match(L[j]).group(2) if NUM.match(L[j]) else L[j]).strip()):
+                L[j] = L[j].rstrip() + ' ' + L[i].strip()
+                L[i] = ''
     quem, quando, cabs, achados = '?', '?', [], []
     aberto = None  # o cabeçalho que ainda não teve texto: (linha, quem, quando, nº)
     def fecha():

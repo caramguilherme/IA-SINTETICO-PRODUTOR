@@ -8679,6 +8679,40 @@ e o clique nas tuas contas vem mais do story ou do link fixado?
 ```
 
 
+## RECEBIDO (21/12/2026 ~12h35; Kaike de Lima, a conversa inteira desde 03/11, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-kaike-de-lima.txt` (só as linhas novas; as de antes iguais às salvas aqui); o novo são as linhas 76 a 93, de 17/12 12h36 a 20/12 07h43)
+```
+79. Kaike de Lima — 18/12/2026 07:12
+mano aqui uso só o flow mesmo
+80. me acostumei mais kkkkk
+81. Guilherme [MVM],  — 18/12/2026 08:16
+ahhhhhhh
+82. mas vc tem aquelas contas de 1 dol ainda?
+83. Kaike de Lima — 18/12/2026 09:44
+não mano, eu preferi pagar o flow ultra por conta mesmo pra não ter problemas e ter várias contas de google kkkk
+84. Guilherme [MVM],  — 18/12/2026 13:38
+Ahhhh
+85. Pode creee
+86. Eu nao sei oq eu faço pq nao to tendo retorno tlg
+87. Pra investir em IA agora
+88. Tem nem como gastar tanto assim por mês
+89. Kaike de Lima — 20/12/2026 07:43
+kkkkk
+90. é complicado mano
+91. talvez achar sites de geração de vídeo e testar gratuitamente
+92. no ggmax eu soube que tem gente que vende acesso de heygen, flow
+93. será que se não testar eles não daria certo pra tu?
+```
+- **Enviado (17/12 12h36, 18/12 08h16 e 13h38):** a sugestão de ~12h35 (a ferramenta e o plano), a das contas de 1 dólar e o desabafo do aluno (sem retorno para investir em IA).
+- **O que fica (relato de 1 pessoa, regra 1.9; 349 vendas em outubro):** **só o Flow** ("me acostumei mais"); largou as contas de 1 dólar e **paga o Flow Ultra por conta**, em várias contas do Google, "pra não ter problemas". A dica: testar sites de vídeo grátis e o **GGMax, onde vendem acesso ao HeyGen e ao Flow**. Falta: quantas contas do Ultra.
+
+## SUGERIDO (21/12/2026 ~12h40; DM ao Kaike de Lima, a volta à de 20/12 07h43; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+vou dar uma olhada no ggmax sim, valeu pela dica
+e hj vc ta com quantas contas do ultra rodando?
+te pergunto pq quero fazer a conta se compensa o ultra ou ficar farmando conta no muse
+```
+- **Por quê:** o 11º: a ferramenta e o plano ele disse (o Flow Ultra por conta); falta quantas contas. O porquê com o caso do aluno (o Ultra × farmar o Muse).
 ## RECEBIDO e SUGERIDO (17/12/2026 ~12h50; Raissa Cedro, a continuação, colada pelo aluno; o novo são as linhas 5 a 10, de 16/12 17h38 a 17/12 12h45)
 ```
 5. Guilherme [MVM],  — Ontem às 17:38
