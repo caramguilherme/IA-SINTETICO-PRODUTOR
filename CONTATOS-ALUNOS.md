@@ -11687,10 +11687,8 @@ cada take tem 10s, entao seria um video de 2 min por conta
 ```
 - **A minha sugestão (~19h22, com as 4 contas do aluno e a pergunta de onde ela gera o hook depois do HeyGen) não foi.** A pergunta do hook visual (o ★ 12) entra na próxima volta, depois que ela responder.
 
-## SUGERIDO (21/12/2026 ~19h30; DM à Ane & Clécia, a continuação da mensagem do aluno de 19h18 (o aluno: "o que mais eu falo pra ane?"); conta como enviada, o 2r)
-- **Sugerido (o ★ 12: onde ela gera o hook depois que foi pro HeyGen; os outros ★ ela já respondeu: a mineração, a cópia dos virais, o gancho dos R$ 8 mil replicado em outro ambiente, as contas do Muse; passou no `conferir_volta.py`):**
+## ENVIADO (21/12/2026 19h18; DM à Ane & Clécia, a sugestão de ~19h30 (o hook visual), mandada pelo aluno sem o "outra duvida kkk", logo depois da mensagem dele de 19h18)
 ```
-outra duvida kkk
 e os hooks visuais, agora com o heygen vc continua gerando eles no flow?
 ```
 
@@ -11734,6 +11732,17 @@ pqp, trocar de funil é quase começar do zero
 e nessa reestruturação no manifestation, a copy vc ta pegando de viral e copiando igual, ou adaptando a que vendia no love reading?
 só mais uma kkkk
 as contas que vc comprou nos bots tao ficando de pé?
+```
+
+## RECEBIDO (21/12/2026 ~19h31; Ane & Clécia, a resposta de 19h21, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-ane-clecia-1993_ane-e.txt`)
+- **Recebido (19h21; relato de 1 pessoa, regra 1.9):** "Então realmente são muitaaaas contas né?"; "Eu vou ver as prévias gratuitas do heygen, peguei só duas contas por agora e as duas tem essa opção"; **"Os hooks visuais sempre no flow"**; "Ainda sobraram uns 5 flow com 1000 créditos que eu tinha comprado no telegram".
+- **O que fica:** **o hook visual sempre no Flow (o ★ 12)**; **contas do Flow com 1.000 créditos compradas no Telegram (sobram ~5)**; no HeyGen, **2 contas por agora, e as 2 têm a prévia grátis**; vai testá-la.
+
+## SUGERIDO (21/12/2026 ~19h35; DM à Ane & Clécia, a volta à de 19h21 (15 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2n do Flow: se as contas compradas no Telegram ficaram de pé, porque o GS Focus Hub vai gerar pelo Flow; os ★ todos já respondidos; passou no `conferir_volta.py`):**
+```
+kkkk sao muitas mesmo
+esses flow de 1000 creditos que vc comprou no telegram ficaram de pé, ou algum caiu?
 ```
 
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
