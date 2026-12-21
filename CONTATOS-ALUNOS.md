@@ -9894,6 +9894,10 @@ hoje vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc usa e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
 
+## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h45; Matheus baffa, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-matheus-baffa.txt`; o novo são as linhas 31 a 36)
+- **A mensagem (20/12 10h53):** a retomada sugerida em 20/12, mandada (o funil, a ferramenta, quantas contas e como cria). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
+- **No Discord (a ficha, 21/12):** nada dele sobre o Muse, o HeyGen ou o Flow; só a premiação da Appyon (20/10), as 100 vendas (29/10), o fechamento de outubro e os AirPods e o Apple Watch que chegaram (25/11). A ferramenta dele só pela resposta desta DM.
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h40; Eduardo Pinaffi, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduardo-pinaffi.txt`; o novo são as linhas 87 a 93)
 - **A mensagem (20/12 10h32):** a volta sugerida em 20/12, mandada quase igual (com "ja saiu a primeira venda dia 25/11 e mais nada dps"). **Sem resposta dele até a colagem** (1 dia).
 - **Sem volta nova:** a última mensagem é nossa e não tem resposta; outra agora seria cobrar. Esperar a resposta dele (o 2l: a pergunta do 11º volta na próxima, se ficar sem resposta).
