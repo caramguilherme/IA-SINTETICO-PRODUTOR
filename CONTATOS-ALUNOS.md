@@ -10038,6 +10038,27 @@ e aquele teu video que começou a pegar view era de qual formato?
 ```
 - **Por quê:** ela procura uma solução para criar mais: em troca (o 2m3), os 3 jeitos que outros contaram (o Caio1094, mudar de lugar; o Ricardo Santana, o Firefox e o Firemail; a Cassia Y, outro aparelho); o 2n (de onde vêm os e-mails comprados); e o formato do vídeo (o 2l, feita 2 vezes).
 
+## RECEBIDO (21/12/2026 ~13h10; Evair (evairmkt), a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-evair-b.txt`; o novo são as linhas 25 a 30, de 20/12 23h11 a 21/12 06h03)
+```
+30. Evair — 21/12/2026 06:03
+Fala mano blz?
+Foi mal não responder antes, minha conta do face caiu, aí estava na correria comprando outra e criando os insta
+Muse estou com umas 25, mas não criei ainda essa semana, então não sei como tá… criei todas essa logo no segundo dia que liberou aqui no Br 
+
+Os outros perfils não tava salvo na minha planilha, tinha salvo só no meu Instagram, como caiu preciso ver se aparece de novo no feed pra mim
+```
+- **Enviado (20/12 23h11):** a volta sugerida em 21/12 (o aluno mandou antes da data da retomada, 26/12; ele já tinha conversado, o item 2 de 21/12).
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a conta do Face caiu**; comprou outra e está criando os Insta; **~25 contas do Muse, todas criadas no 2º dia em que o Muse liberou no Brasil** (antes das travas), e não criou nesta semana; as 2 influencers ele salvou só no Insta, que caiu (vai ver se aparecem no feed).
+
+## SUGERIDO (21/12/2026 ~13h10; DM ao Evair, a volta à de 21/12 06h03 (7 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+tranquilo irmao, de boa
+po, perder o face é foda, caiu do nada ou veio algum aviso antes?
+e essas 25 do muse vc criou como, gmail normal no mesmo pc?
+se precisar criar mais, o pessoal ta destravando mudando de lugar (outro bairro) ou no firefox com email do firemail, um perfil por conta
+```
+- **Por quê:** o "foi mal" dele; o Face que caiu (o que derrubou); o 2n (como criou as 25, no 2º dia); em troca (o 2m3), os jeitos de destravar (o Caio1094, o Ricardo Santana).
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
