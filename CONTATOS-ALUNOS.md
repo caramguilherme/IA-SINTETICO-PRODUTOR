@@ -24,7 +24,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 **2m. O jeito do aluno de escrever a volta (17/12/2026 ~14h38; o aluno, com a volta ao Castanho reescrita: "é nesse estilo que eu gosto de responder"):** uma ideia por linha, curta; **uma pergunta por linha** (nada de 2 perguntas na mesma linha); entre um assunto e outro, a ponte dele ("outra duvida irmão kkk"); **depois da pergunta, o porquê, com o caso dele** ("te pergunto por conta do b.o do muse que agr só deixa 12 takes por semana / isso me quebrou / e nao consigo criar mais contas, so consegui criar 3"). O exemplo inteiro:
 
 **2m1. O fecho do caso do aluno, do jeito dele (21/12/2026; o aluno: "a ultima linha prefiro assim… mudei na do david e mandei assim"):** "aqui criei 3 no muse e na 4ª travou, nao consegui criar mais" (e não só "…na 4ª travou").
-- **2m2 (21/12/2026, a volta ao Mattias, "mandei assim"):** **Com trava desde 21/12 ~12h20 (a volta à Mary):** se a última mensagem da conversa colada é da pessoa e tem 1 dia ou mais, o `conferir_volta.py` não passa sem "desculpa" ou "demora" nas 3 primeiras linhas (`--sem-demora "<motivo>"` só se a conversa colada não é a de agora). quando a resposta da pessoa tem dias, a volta abre pedindo desculpa pela demora ("salve irmao, desculpa a demora kkk acabei ficando meio off daqui esses ultimos dias"); no pedido grande (o 2n), fecha com o porquê e o agradecimento ("precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns ensinamentos / se puder me ajudar, agradeço dms").
+- **2m2 (21/12/2026, a volta ao Mattias, "mandei assim"):** **Com trava desde 21/12 ~12h20 (a volta à Mary); em horas desde ~13h10 (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que os alunos responderam a menos de 24h"):** com menos de 24 h desde a última mensagem da pessoa, a volta não abre com a desculpa (a trava barra); com 24 h ou mais, o `conferir_volta.py` não passa sem "desculpa" ou "demora" nas 3 primeiras linhas (`--sem-demora "<motivo>"` só se a conversa colada não é a de agora). quando a resposta da pessoa tem dias, a volta abre pedindo desculpa pela demora ("salve irmao, desculpa a demora kkk acabei ficando meio off daqui esses ultimos dias"); no pedido grande (o 2n), fecha com o porquê e o agradecimento ("precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns ensinamentos / se puder me ajudar, agradeço dms").
 - **2m3 (21/12/2026; o aluno, depois de mandar a volta do joao (Sargento) com 2 linhas a mais: "pra vc ir entendendo o jeito que eu respondo/escrevo"):** o que ele muda nas minhas sugestões é a regra do jeito dele. (1) **Dá algo em troca, não só pergunta:** põe uma informação que serve à pessoa, tirada do que ele viu (ao joao: "pessoal tava comentando que essas contas do muse no bot keycraft shop que te mandei, tava caindo varias", ligada ao bot que ele mesmo tinha passado); (2) **o fecho do pedido grande**, curto ou longo conforme a conversa ("precisava resolver esse gargalo ai"; ao Mattias, a versão longa, com o "se puder me ajudar, agradeço dms"); (3) **a abertura com desculpa** quando a resposta da pessoa tem dias (o 2m2). **Antes de sugerir, eu comparo as voltas ENVIADO com as SUGERIDO dele** (os prints "mandei assim") e escrevo já no jeito final.
 - **2j1 (21/12/2026, com trava; o aluno: "o heygen vc nao precisa ficar criando conta ne, vc assina os planos… nao tem macetes pra criar igual flow e muse, que no flow precisa criar gmail e no muse precisa ter emails disponiveis (gmail, hotmail, temporario etc)"):** no HeyGen, a pergunta é o plano e quantas contas assinadas, **nunca como cria**; o "como cria" (e-mail, IP, aparelho) é só do Muse e do Flow. O `conferir_volta.py` trava a linha que junta o HeyGen e o "cria" e não pede o "como cria" quando a volta só fala do HeyGen.
 - **2n1 (21/12/2026, a prioridade; o aluno: "mas meu foco é farmar muse"):** em toda volta, **o Muse vem primeiro**: quantas contas, como cria, com que e-mail, com que IP, quantas por dia, se compra. O HeyGen e o resto só entram como anotação, ou depois do Muse, se a pessoa só usa o HeyGen.
@@ -9927,11 +9927,11 @@ mano depende em quantas pessoas ne
 
 ## SUGERIDO (21/12/2026 ~12h50; DM ao Thiago (thiagomachado7196), a volta à de 20/12 13h56; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
 ```
-salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
 nesse rateio de vcs ainda tem vaga?
 e quantos videos por dia vc consegue tirar nele, com a fila do low priority?
 te pergunto pq o muse travou em 12 takes por conta na semana aqui, ai to vendo pra onde ir
 ```
+- **~13h10, sem a desculpa da 1ª linha** (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que os alunos responderam a menos de 24h"); passou de novo no `conferir_volta.py`.
 - **Por quê:** a vaga no rateio (feita em 20/12 12h49, sem resposta; o 2l) e o 11º (quantos vídeos por dia o Low Priority dá); o porquê com o caso do aluno.
 
 ## RECEBIDO (21/12/2026 ~12h50; BH Scale, a conversa desde 13/12, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-bh-scale.txt` (só as linhas novas; o começo igual ao salvo aqui); o novo são as linhas 35 a 110, de 18/12 13h46 a 20/12 15h35)
@@ -9953,13 +9953,13 @@ tem o passo a passo no forum tb
 
 ## SUGERIDO (21/12/2026 ~12h55, refeito ~13h05 com a continuação; DM ao Lucas Dusi, a volta à de 20/12 18h56; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
 ```
-salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
 chegou a comprar nesse bot de 0,12? ta de pé?
 pq o pessoal comprou no bot do telegram e caiu quase tudo em poucos dias
 mas uma aluna troca o email de cada conta por um do firemail assim que compra, e as dela quase todas ficaram de pé
 e outro cria no firefox, um perfil por conta, com firemail e sem proxy, ta com 28 de pé
 e no flow, vc e teu irmao tao usando qual plano? quantas contas?
 ```
+- **~13h10, sem a desculpa da 1ª linha** (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que os alunos responderam a menos de 24h"); passou de novo no `conferir_volta.py`.
 - **Por quê:** o bot de US$ 0,12 que ele achou (20/12) e, em troca (o 2m3), o que outros contaram: as compradas no bot caindo (o Caio1094, a Ari & Lu), a Cassia Y trocando o e-mail pelo Firemail (o fórum, 19 e 20/12), o Ricardo Santana no Firefox com o Firemail, sem proxy, 28 de pé (19/12); o mudar de bairro saiu (ele já testou outro IP: "só deu 3 contas"); e o 11º do Flow (o plano e quantas contas).
 
 ## RECEBIDO (21/12/2026 ~13h; joaozmp 💢 (joaozxn), a DM do ranking (sugerida em 21/12 ~04h) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joaozmp.txt`)
@@ -9978,11 +9978,11 @@ as venda ta mais ou menos asui kkkkkk
 
 ## SUGERIDO (21/12/2026 ~13h; DM ao joaozmp 💢, a volta à de 20/12 22h55; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
 ```
-salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
 po, perder todos do face é foda
 no heygen vc assina qual plano? quantas contas?
 e os do face cairam de uma vez ou um por um? sabe o que derrubou?
 ```
+- **~13h10, sem a desculpa da 1ª linha** (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que os alunos responderam a menos de 24h"); passou de novo no `conferir_volta.py`.
 - **Por quê:** o 11º no HeyGen (o plano e quantas contas; nunca "como cria", o 2j1) e a perda do Face (o que derrubou), que serve à Página da Nora.
 
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)

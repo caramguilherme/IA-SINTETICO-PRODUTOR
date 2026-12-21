@@ -192,20 +192,33 @@ def main():
             cabs_d, _ = ad.achar(open(arq_c, encoding='utf-8').read())
             if cabs_d:
                 ml = cabs_d[-1][1]
-                hd = re.search(r'(\d{1,2})/(\d{1,2})/(\d{4})', ml.group('hora'))
+                hd = re.search(r'(\d{1,2})/(\d{1,2})/(\d{4})\s+(\d{1,2}):(\d{2})', ml.group('hora'))
                 if hd and 'guilherme' not in ml.group('nome').lower():
-                    d_, m_, y_ = (int(x) for x in hd.groups())
-                    dias_d = (datetime.date.today() - datetime.date(y_, m_, d_)).days
+                    # 21/12/2026 ~13h05 (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que
+                    # os alunos responderam a menos de 24h"): conta em horas (no horário de Brasília), não em dia de calendário.
+                    d_, m_, y_, hh_, mi_ = (int(x) for x in hd.groups())
+                    try:
+                        from zoneinfo import ZoneInfo
+                        agora = datetime.datetime.now(ZoneInfo('America/Sao_Paulo')).replace(tzinfo=None)
+                    except Exception:
+                        agora = datetime.datetime.utcnow() - datetime.timedelta(hours=3)
+                    horas_d = (agora - datetime.datetime(y_, m_, d_, hh_, mi_)).total_seconds() / 3600
+                    dias_d = int(horas_d // 24)
                     abertura = norm(' '.join(l for l in open(sug, encoding='utf-8').read().split('\n')[:3]))
-                    if dias_d >= 1 and not re.search(r'desculp|demora', abertura):
+                    if horas_d < 24 and re.search(r'desculp|demora', abertura):
+                        sys.exit(f'TRAVA DA DEMORA: a última mensagem de "{ml.group("nome").strip()}" tem {horas_d:.0f} h, menos de 24 h: '
+                                 'sem a desculpa pela demora na abertura (o aluno, 21/12 ~13h05).')
+                    if horas_d >= 24 and not re.search(r'desculp|demora', abertura):
                         if '--sem-demora' in a:
                             print(f'demora: {a[a.index("--sem-demora") + 1]}')
                         else:
                             sys.exit(f'TRAVA DA DEMORA: a última mensagem da conversa colada é de "{ml.group("nome").strip()}" e tem '
-                                     f'{dias_d} dia(s) ({"/".join(hd.groups())}). A volta abre pedindo desculpa pela demora (o 2m2: '
+                                     f'{horas_d:.0f} h ({hd.group(1)}/{hd.group(2)}/{hd.group(3)} {hd.group(4)}:{hd.group(5)}). A volta abre pedindo desculpa pela demora (o 2m2: '
                                      '"salve, desculpa a demora kkk acabei ficando meio off esses ultimos dias"), nas 3 primeiras linhas.')
-                    elif dias_d >= 1:
-                        print(f'demora: a última mensagem da pessoa tem {dias_d} dia(s), e a volta abre pedindo desculpa')
+                    elif horas_d >= 24:
+                        print(f'demora: a última mensagem da pessoa tem {horas_d:.0f} h, e a volta abre pedindo desculpa')
+                    else:
+                        print(f'demora: a última mensagem da pessoa tem {horas_d:.0f} h (menos de 24 h), sem a desculpa')
     except SystemExit:
         raise
     except Exception:
