@@ -8552,6 +8552,103 @@ nessa conta que ta vendendo, quantos videos por dia vc posta e é no insta ou no
 ```
 
 
+## RECEBIDO (21/12/2026 ~12h15; Mary, a conversa inteira desde 31/10, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-mary-marielliwada.txt`, com os 17 áudios de 16/12 17h46 a 19/12 16h17 baixados pelo claude.ai e transcritos aqui, `MATERIAIS-DMS-COLADAS/mary-16-12_a_19-12/TRANSCRICOES-AUDIOS.md`; o novo são as linhas 49 a 119)
+```
+49. Guilherme [MVM],  — 16/12/2026 17:42
+kkkk relaxa com as crianças
+50. deu pra entender o audio sem problemas
+51. 3 por dia, e dia de 5, que foda mary, merecido demais
+52. essa do fundo americano no aquecimento eu nao entendi mt bem, consegue explicar melhor?
+53. nessa conta que ta vendendo, quantos videos por dia vc posta e é no insta ou no face?
+54. Mary — 16/12/2026 17:46  [áudio 1:30]
+55. Guilherme [MVM],  — 19/12/2026 01:53
+Oiiii mary
+56. Parabens pelo 1k dia!!!!!
+57. Muito foda
+58. Isso realmente acontece?
+59. Parece tão longe pra mim :pensive:
+60. Esse lance do muse com problema de limite ta foda
+61. To pensando de ir pro heygen
+62. Vc usa o avatar 3?
+63. Mary — 19/12/2026 08:33  [áudio 1:43]
+64. [áudio 0:06]
+65. Mary — 19/12/2026 08:41  [áudio 0:24]
+66. Guilherme [MVM],  — 19/12/2026 11:41  [áudio 0:44]
+67. [áudio 0:39]
+68. [áudio 0:38]
+69. Mary — 19/12/2026 11:43
+Isso, exatamente do jeito que eu faço
+70. Cara, manda msg pro Gustavo, pede pra ele, ele tem contato dos cara do heygen ilimitado
+71. Não entendo pq ele não passa o fornecedor pra dentro da mentoria
+72. Guilherme [MVM],  — 19/12/2026 11:43  [áudio 0:37]
+73. Mary — 19/12/2026 11:43
+Na verdade, é o Ricardo, o sócio dele do M2M
+74. Mais nem fala que eu ti falei kkk
+75. Guilherme [MVM],  — 19/12/2026 11:45  [áudio 0:35]
+76. Mary — 19/12/2026 11:45  [áudio 1:17]
+77. Guilherme [MVM],  — 19/12/2026 12:14
+Eu vendi uma vez
+78. Em um video de 4k
+79. Mas nem lembro qual copy era nem se tinha hook
+80. Faz um tempinho
+81. Preciso postar mais e testar
+82. E o ricardo santana disse que nao tem o fornecedor
+83. Nao sei se era ele que vc falou
+84. E começar a usar hooks visuais, isso que ta travando eu acho
+85. Pq nao chama atenção a avatar falando de cara
+86. Ai as pessoas saem do video mto rapido
+87. Mary — 19/12/2026 12:18  [áudios 0:40, 0:35 e 0:31]
+90. Guilherme [MVM],  — 19/12/2026 12:25
+Eu era assim igual vc sobre o hook visual kkkkkkkk
+91. Ficava com nojo de fazer de tao nada a ver que era
+92. Mas eh o que da certo ne
+93. E o ricardo disse que nao tem, ou nao quer passar
+94. Mary — 19/12/2026 12:26  [áudio 0:17]
+95. Guilherme [MVM],  — 19/12/2026 12:29
+Sim sim
+96. Eu vou postar
+97. Problema eh a ferramenta kkkkk
+98. Ricardo nao passou
+99. E nao acho fornecedor nos sites
+100. Vc assina o heygen pro entao?
+101. Com quantos creditos?
+102. Guilherme [MVM],  — 19/12/2026 12:43
+E esse lance de usar a copy que vendeu
+103. Nao tem problema repetir a copy varios videos seguidos?
+104. O face nao fode o alcance?
+105. Mary — 19/12/2026 13:33
+Naooo, você deve usar até não vender mais essa copy, muda só gancho, roupa, essas coisas
+106. Analisa perfis, o q eles fazem durante os últimos 7 dias
+107. O q eles mudaram
+108. Qual copy deu certo no perfil deles
+109. Qual copy reaproveitou
+110. O próprio claude pode ti trazer isso, mais se você fizer esse estudo, seu repertório muda muitoooo
+111. Você vai começar a entender o game
+112. Mary — 19/12/2026 13:34
+Manda pro suporte
+113. Manda no grupo do appyon se alguém tem contato do heygen ilimitado
+114. Alguém vai ti responder
+115. Guilherme [MVM],  — 19/12/2026 16:17  [áudios 0:33, 1:07 e 0:54]
+118. Mary — 19/12/2026 16:26
+as vezes pode ser avatar, ou gancho
+119. Mary — 19/12/2026 16:27
+opa, me manda esse prompt kkkk
+```
+- **Os áudios dela, em resumo (a transcrição inteira no arquivo):** **16/12 17h46:** "não me apego à quantidade"; no começo fazia tudo no Flow e 1 vídeo por dia; **hoje o gancho no Flow e o resto no HeyGen**, ~6 por dia; no começo postava das 17h até meia-noite, contra os indianos; hoje por volta das 17h, 19h e 22h, à 00h02 a 00h05 ("pra sempre fazer uma venda na madrugada") e de novo às 6h. **19/12 08h33:** o Face vendeu desde o começo, **com uns 8 vídeos**; o Insta "não vai"; ~1 mês e meio depois da 1ª venda, 1 mil num dia, mas não é todo dia (dias com 0, 1, 3, 5 vendas); **não copiar tudo de um perfil** (o Felps): pegar o gancho que viralizou e pôr a copy que vende no seu. **08h41:** usa o HeyGen ("aquele é limitado"); não foi para o Muse ("trocar um problema pelo outro"). **11h45:** ver se vendeu pela copy ou pelo gancho; **muito comentário = assistiram até o fim**; "o funil é o quiz". **12h18:** com o HeyGen do Ricardo "vai melhorar bastante a sua operação"; **não ficar um dia sem postar** (faz o vídeo antes do churrasco); **a copy que converteu em uns 3 dos vídeos do dia e os outros 2 com copy nova e hook novo**, "fazer bastante hook"; achava os hooks "tontos", mas dão certo; **o HeyGen ilimitado é caro: ela divide** com outras pessoas (um grupo fechado de WhatsApp do começo), "nem eu tô pagando R$ 150 por mês". **12h26:** num sábado, 3 vendas em 5 minutos depois de postar um vídeo: "não desiste de fazer vídeo".
+- **Os áudios do aluno (19/12):** 3 dias sem postar pelo limite do Muse; pensando no HeyGen, sem fornecedor do Avatar 3 ilimitado; 1 venda pelo Face, vídeos param em 4 a 5 mil; sem DM automática no Face, por medo; a copy do parente no céu, sem hook visual; não fala com o Gustavo (só amigos no Discord); perguntou ao Ricardo Santana (sem falar dela); repetia a copy e os vídeos pararam, e trocou; a mineração pelo Claude na extensão, os 15 melhores, 5 ou 6 com o parente no céu e 2 ou 3 com a loteria; o Ricardo não passou o fornecedor do HeyGen, mas deu dicas de farmar contas do Muse e o contato de quem vende contas que não caem, mais caras.
+- **Sem resposta dela (o 2l):** a do fundo americano (16/12 17h42) e a do plano do HeyGen ("Vc assina o heygen pro entao? Com quantos creditos?", 19/12 12h29; os áudios dizem o ilimitado dividido).
+
+## SUGERIDO (21/12/2026 ~12h25; DM à Mary, a resposta ao "opa, me manda esse prompt kkkk" de 19/12 16h27; passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+kkkk mando sim, ta ai embaixo
+eu colo ele na extensao do claude no chrome com os perfis que eu sigo, e ele me devolve uma tabela so com os reels de ate 2 dias que passaram de 3x o normal da conta
+dai eu pego os mais fortes, baixo e vejo qual copy mais se repete
+outra duvida mary kkk
+esse heygen ilimitado que vc divide, sao quantas pessoas e quantas contas?
+```
+- **Junto, logo abaixo:** o prompt da extensão do Chrome, igual ao que o aluno usa (`ferramentas-painel/mineracao/PROMPT-EXTENSAO-CHROME.md`, o texto entre os marcadores, que passa no `conferir_fatos.py`), pronto em `MATERIAIS-DMS-COLADAS/mary-16-12_a_19-12/PROMPT-MINERACAO-PARA-A-MARY.txt`. A régua depois da tabela (o `regua_v3.py`) fica com a gente; a "tabela dos mais fortes" ela pede ao Claude dela.
+- **Por quê:** o "esse prompt" é o da mineração (o áudio do aluno de 19/12 16h18); em troca (o 2m3), e a ferramenta dela pelo 2j1 (no HeyGen, quantas pessoas e quantas contas; nunca "como cria").
+
 ## RECEBIDO e SUGERIDO (17/12/2026 ~12h35; Kaike de Lima, a continuação, colada pelo aluno; o novo são as linhas 6 a 11, de 16/12 17h31 a 17/12 12h20)
 ```
 6. Guilherme [MVM],  — Ontem às 17:31
