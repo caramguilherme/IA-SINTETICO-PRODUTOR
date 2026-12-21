@@ -9987,3 +9987,16 @@ e vc cria elas como? ainda no email temporario, com proxy no ads power, ou compr
 tua automação com o claude ja cria as contas tb, ou isso vc faz na mão?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## SUGERIDO (21/12/2026 ~13h25; Felps, a conversa de 03/11 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-felps-felps_hori.txt`)
+- **O novo:** nada dele depois do áudio de 16/12 13h28; a nossa do GeeLark (16/12 13h31) sem resposta. Os 9 anexos já transcritos (marcados no `achar_audios.py`). A sugestão de 16/12 ~17h15 não tinha ido (esperava a do GeeLark); pelo combinado de 16/12 ("se o felps… nao responder, ai a gnt manda a msg que vc sugeriu novamente"), vai agora, com a do GeeLark junto.
+- **Sugerido (o 2l; conta como enviada, o 2r):**
+```
+fala felps, blz?
+valeu pelo audio do aquecimento, vou começar a aquecer antes e depois tb, aqui eu so entrava e postava
+outra duvida irmão kkk
+o aquecimento vc faz na mão ou automatiza pelo geelark?
+e aquelas de antes, se puder:
+qnd a conta nao reage nos 3/4 primeiros videos, é ficar abaixo de quantas views?
+e qnd um video pega, vc repete ele igual nos dias seguintes ou faz variação?
+```
