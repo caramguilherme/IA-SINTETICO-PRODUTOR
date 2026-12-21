@@ -10354,3 +10354,16 @@ vc chegou a usar o muse? sabe como o pessoal ta fazendo pra ter varias contas de
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo ai
 ```
+
+## RECEBIDO (21/12/2026 ~20h40; Joana (joanaagds), a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joana-joanaagds.txt`; o novo são as linhas 11 a 44, de 13/12 23h32 a 18/12 20h40)
+- **Enviado:** a sugestão de 13/12 ~23h30 (o pré-hook e de onde modela); em 18/12, por conta do aluno, as ferramentas, a qualidade do Avatar 3, os créditos, o fornecedor, quantos avatares e "E tudo isso vc faz pelo avatar 3 ilimitado? Caramba / Ele da conta então" (20h40, sem resposta).
+- **Recebido (18/12 19h09 a 19h28; relato de 1 pessoa, regra 1.9; 7ª do ranking):** o pré-hook de **7 a 8 s, mudo**; modela do nicho; **o Flow (Omni) nos pré-hooks e o HeyGen no resto, o Avatar 3**, "Eu não acho nada ruim"; **"exporto tudo em 4k ajuda muito na qualidade / Mas eu peço ao Claude para passar para 4k"**; uma conta antiga do HeyGen, **US$ 20 e o Avatar 3 ilimitado** ("para utilizadores novos já não tem"); nunca comprou conta; **3 avatares no Face e ~10 no Insta**, "estou a começar a escalar agora".
+- **No quadro vivo:** a produção e o gancho. **Para a Nora (ideia, espera o aluno):** o 4K na exportação (a edição da Nora sai em 1080; testar se subir para 4K muda a entrega).
+- **Sugerido (o 4K e o 2n1; passou no `conferir_volta.py` às ~20h45; conta como enviada, o 2r):**
+```
+oi joana, blz?
+essa do 4k fiquei curioso kkk
+o claude passa pra 4k como? por algum programa ou ferramenta especifica?
+e vc chegou a usar o muse? sabe como o pessoal ta fazendo pra ter varias contas dele?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
