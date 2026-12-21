@@ -10247,3 +10247,18 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo ai
 ```
 - **O que o aluno acrescentou:** a linha das contas do KeyCraft caindo (o que a turma contou na 45ª leitura: as contas compradas no Telegram caindo em dias) e o fecho "precisava resolver esse gargalo ai" (o 2m2, mais curto).
+
+## RECEBIDO (21/12/2026 ~18h25; Lito.Miguelito, a DM de 17/12 14h34 a 18/12 11h36, lida pelo claude.ai pelo prompt de `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-LITO-21-12.md`; 138 mensagens, 2 áudios do aluno (transcritos), 1 imagem; `MATERIAIS-DMS-COLADAS/lito-17-12_a_18-12/`)
+- **Enviado (17/12 14h34 e 14h35):** a sugestão de 17/12 ~14h40, igual, com "nao me deixa criar mais". Depois, por conta do aluno: 4 contas do Muse e não cria mais; o bot KeyCraft ("Se durarem vou comprar"); o Gustavo "nao fala nada", "Ele criou um antidetecty… Mas nao disponibiliza"; o esquema é copiar (mudar 3 ou 4 palavras e a roupa), "com 5 contas tenho 5x mais chances"; os 2 áudios (copiar os virais; o prompt do Iorhan da Central para outros ângulos depois de um vídeo pegar); o print do story do gstalves com "autofarm" (18/12 01h56).
+- **Recebido (17/12 15h07 a 18/12 11h36; relato de 1 pessoa, regra 1.9):**
+  - **O Muse (o 2n):** "O muse ta sendo um problema criar conta. Eu tô tentando de vários computadores diferentes / Alguns momentos vai, outros não / Mesmo com vpn ligada"; tentou comprar e-mails na GGMax; **"Uma coisa q eu fiz q deu bom foi pegar o cartão da minha esposa pra colocar no lugar do meu / Consegui criar 3 contas com o dela"**; espera um tempo entre as criações; **10 contas até 17/12**; acha pouco pelo limite semanal. Do KeyCraft (18/12 00h51): **"Caíram várias aqui / Acho q o jeito é criar na unha… Talvez colocar na proxy desde a criação"**. (No fórum, 18/12 01h30: "de 30 ficaram 3".)
+  - **O resto:** irritado ("sem entender o q tô errando… Meio q sem ajuda / Mas desistir não é opção pra mim"); "escalar algo q não tá vendendo? Por isso não escalei ainda"; a dica que recebeu: avatar típica dos EUA, procurando americanos no Pinterest; "Vou dar um gás amanhã"; **18/12 02h06: "Cê já pensou em se juntar cm alguém?… Só lançando a ideia"; 11h36: "De rodar junto a operação msm"** (sem resposta do aluno ainda: a decisão é dele).
+- **No quadro vivo:** a criação das contas do Muse (o cartão, o tempo entre as criações, a VPN, as compradas caindo) e o "autofarm" do Gustavo.
+- **Sugerido (o 2n1 e a ideia dele de rodar junto, sem decidir nada: só pergunta como seria; passou no `conferir_volta.py` às ~18h30; conta como enviada, o 2r):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+sobre rodar junto, como vc pensou? dividir as contas, a produção, os custos?
+e no muse, essa do cartão da sua esposa, vc coloca onde? na conta da meta antes de criar o muse?
+hj vc ta com quantas contas? continua criando na unha ou testou a proxy desde a criação?
+aqui segue travado nas 4, nao consigo criar mais
+```
