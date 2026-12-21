@@ -11133,3 +11133,11 @@ boa, 20 de pé é um bom sinal
 qual o nome desse bot? quero testar tb
 e quando vc comprou, trocou o email delas ou ta usando com o que veio?
 ```
+
+## ENVIADO (21/12/2026 15h03; Lucas Dusi; o print em `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi-enviado.png`)
+```
+boa, 20 de pé é um bom sinal
+qual o nome desse bot? é do keycraft shop?
+e quando vc comprou, trocou o email delas ou ta usando com o que veio?
+```
+- **O que o aluno mudou:** a linha do bot ganhou "é do keycraft shop?" (já dá o nome provável, para ele só confirmar).
