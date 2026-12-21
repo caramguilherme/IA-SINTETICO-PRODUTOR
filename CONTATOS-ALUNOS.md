@@ -10589,6 +10589,23 @@ e o avatar 3 la ta saindo bom?
 ```
 - **Por quê:** o 11 no HeyGen (o plano e quantas contas, o 2j1; em 17/12 ela pensava em 2 ou 3 de 1.000 créditos) e a qualidade do Avatar 3, que pesa na escolha do aluno.
 
+## RECEBIDO (21/12/2026 ~13h30; Herick (herick1186), a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-herick-b.txt`)
+```
+51. Herick [MVM],  — 21/12/2026 10:44
+opa mano
+52. cara eu gero no flow tudo
+```
+- **Enviado (21/12 10h23):** a volta sugerida em 21/12.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **gera tudo no Flow** (as 6 Páginas). Falta: o plano, quantas contas e como cria.
+
+## SUGERIDO (21/12/2026 ~13h35; DM ao Herick, a volta à de 21/12 10h44 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+boa, e no flow vc ta em qual plano? ultra, pro ou as gratis?
+quantas contas vc roda dele pras 6 paginas? e como vc cria elas?
+o gustavo avisou hoje que o focus hub vai gerar pelo flow tb, se te ajudar
+```
+- **Por quê:** o 11 inteiro no Flow (o plano, quantas contas, como cria); em troca (o 2m3), o aviso do Gustavo de hoje (o GS Focus Hub gerando pelo Flow).
+
 ## RECEBIDO (21/12/2026; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
 - **Já salvo** até a dela de 15/12 17h59. **O novo:** a nossa de 16/12 01h40, com uma linha a mais do aluno ("ja vi varios assim, mas na minha conta nao vai hook visual nenhum"). Ela já conversou; sem áudio.
 - **Do Discord (a ficha), o recente:** o notebook de 4 GB não roda bem o GS Focus Hub ("gerou 9 clipes" em quase 2 h, 15/12); "pra 2 contas precisa cerca de 70 contas de muse… fica trabalhoso demais"; "12 takes de limite semanal me deixou perdida… Não tenho muito recurso para investimento"; perguntou o custo do HeyGen; de 18 a 20/12, criando Insta novo pelo AdsPower e pelo Multilogin, com a selfie indo para análise ("Mais um dia tentando criar instagram e só vai para essa página").
