@@ -77,6 +77,7 @@ def achar_numerado(L):
             aberto = None  # texto do cabeçalho na linha de baixo
             continue
         if not resto:
+            fecha()  # o cabeçalho sem texto logo antes já é o 1º anexo (a Lari, 12/11: 3 áudios = o cabeçalho e os 2 itens vazios)
             aberto = None
             achados.append({'linha': i + 1, 'quem': quem, 'quando': quando + ' (mensagem nº ' + n.group(1) + ', depois desta hora)',
                             'o_que': 'sem texto: anexo (áudio, vídeo, imagem ou figurinha)'})

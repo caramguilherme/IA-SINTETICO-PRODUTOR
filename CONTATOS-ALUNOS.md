@@ -9677,3 +9677,17 @@ se for no muse, como vc ta criando as contas de la? aqui criei 3 e na 4ª travou
 ## RECEBIDO (21/12/2026; Gabriel (gabriellps7): as 2 respostas do aluno às dúvidas de 20/12)
 - **O "gabriel" de minúscula é ele** (o aluno: "o gabriel eu mandei print do nome e user dele, junto com a conversa com ele"). As leituras não guardam o usuário, só o nome de exibição, que muda de maiúscula de uma leitura para outra; batem também o GGMax (27/11 "no ggmax tem", minúscula; 02/12 "GGMax saiu do ar?", maiúscula) e o parabéns do aluno de 27/11. **Então são dele:** 26/11, 20 dias sem vender depois de 2 Páginas restritas, 2 Páginas e 2 Insta novos e 10 vendas em 2 dias (R$ 817,41, 986 cliques, 63 checkouts); 10/12, o perfil do Face "Maeve" em análise; 11/12, a Meta pedindo identidade para mandar mensagem, os cliques caindo; 15/12, a RAM (i7, quer mais 16 GB) e os clipes saindo com sotaque britânico; 17/12, o vídeo baixado em 480p e o Face suspendendo várias vezes (a Página já marcada como IA); 19/12, o HeyGen só compensa com o avatar 3 ilimitado.
 - **A imagem da avatar** veio da mesma DM (o aluno): é a avatar dele, a mulher negra de gorro cinza e regata branca, no quarto com a fita de LED, segurando a carta The Empress e fazendo o "ok" com a mão (`MATERIAIS-DMS-COLADAS/2026-12-20-gabriel-avatar.webp`). O anexo não veio no texto colado (a conversa colada perde as imagens): o `achar_audios.py` não tinha como vê-lo.
+
+## RECEBIDO (21/12/2026; Lari (larialmeida1201), a DM de 04/11 a 17/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-lari-larialmeida1201.txt`)
+- **Tudo já estava salvo** (de 05/11 a 17/11, as seções ENVIADO da Lari e o `FATOS`), com os áudios: os 3 de 12/11 16h30 (o conteúdo passado pelo aluno em 13/11) e o de 16/11 12h55 (transcrito pelo aluno em 17/11). **A última é nossa:** 17/11 11h47, "o teu vídeo que começou a pegar era de qual formato? avatar falando, texto na tela, ritual?", sem resposta (34 dias: a retomada está liberada, o item 2; a pergunta volta, o 2l).
+
+## SUGERIDO (21/12/2026; Lari (larialmeida1201); a retomada, 34 dias depois da última nossa (17/11); passou no `ficha_aluno.py`, no `achar_audios.py` (os 4 áudios já transcritos) e no `conferir_volta.py` com --ultima-nossa 17/11/2026 e --post-recente 17/12/2026)
+- **O gancho recente (o 2q):** a mensagem dela no post de bugs do GS Focus Hub (17/12, 4 dias): as contas do Muse não vão dar, o HeyGen cancelado, o Flow ou o Grok no lugar. **O 11 e o 2n**, com o caso do aluno; **a pergunta de 17/11 (o 2l)**.
+```
+oii lari, td bem?
+vi tua msg no post do focus hub sobre o limite do muse, to na mesma kkk
+quantas contas do muse vc tem hj? e como vc ta criando elas? aqui criei 3 e na 4ª travou
+chegou a testar o flow ou o grok no lugar do muse?
+outra duvida kkk
+aquele teu vídeo que começou a pegar view era de qual formato? avatar falando, texto na tela, ritual?
+```
