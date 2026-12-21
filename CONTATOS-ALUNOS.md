@@ -11836,6 +11836,19 @@ pode crer irmao, valeu demais pela ajuda
 tmj
 ```
 
+## RECEBIDO (21/12/2026 ~19h42; Chefinho, as respostas de 19h25 e 19h26, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-chefinho-d.txt`)
+- **Enviado (19h08):** a sugestão de ~19h07, igual.
+- **Recebido (19h25 e 19h26; relato de 1 pessoa, regra 1.9):** "não vira ficar no muse / Infelizmente, mas é inviável / Tô pensando ir pro heygen já amanhã"; "Isso. Sigo perfil e uso o scopped gratuito".
+- **O que fica:** **larga o Muse ("inviável") e pensa ir para o HeyGen amanhã**; **minera seguindo perfis e pelo Scoped grátis** (o ★ 6).
+
+## SUGERIDO (21/12/2026 ~19h42; DM ao Chefinho, a volta às de 19h25 e 19h26 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 7, a copy falada dos virais (o "copio, mudo objetivo" de 16h59 era dos ganchos visuais); passou no `conferir_volta.py`):**
+```
+pqp, o muse ta foda pra todo mundo
+outra duvida kkk
+e a copy desses virais que vc copia, vc deixa 100% igual ou muda alguma coisa?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
