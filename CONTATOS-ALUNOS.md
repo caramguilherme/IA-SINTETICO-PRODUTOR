@@ -11772,6 +11772,19 @@ paisagem vendendo 3 meses é brabo
 e nesses de paisagem, a copy vc pegava de viral e copiava igual, ou escrevia a sua com o claude?
 ```
 
+## RECEBIDO (21/12/2026 ~19h35; Lívia, a resposta de 18h47, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-livia-b.txt`)
+- **Enviado (12h24):** a sugestão de ~12h30 (se os créditos de um Ultra mantêm 5 por dia em cada perfil), com a desculpa da demora.
+- **Recebido (18h47; relato de 1 pessoa, regra 1.9):** "é pq vamos mesclar o ultra e o low priority"; "entendii".
+- **O que fica:** **cada uma com o seu Flow Ultra, e vão mesclar os créditos com o Low Priority** para manter o volume.
+
+## SUGERIDO (21/12/2026 ~19h34; DM à Lívia, a volta à de 18h47 (~50 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 12: onde gera o hook visual e se é mudo; os outros ★ ela já respondeu: o viral de até 2 dias no Insta, a cópia só com a data e o CTA, a variação de figurino e cenário; o Muse ela não usa; passou no `conferir_volta.py`):**
+```
+boa, mesclando ja da pra segurar mais
+só mais uma kkkk
+o hook visual vcs geram no ultra mesmo? e monta mudo antes da fala, ou ja com ela falando por cima?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
