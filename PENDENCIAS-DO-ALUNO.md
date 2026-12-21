@@ -1,6 +1,8 @@
 # O que espera você (16/12/2026 ~02h, no pente fino; a versão anterior inteira, de 27/11 a 15/12, está no `HISTORICO-CLAUDE-MD.md`, "Movido do PENDENCIAS")
 
 
+**As respostas de 21/12/2026 ~11h44:** o Lito, não ("ainda"); o documento do Muse, quando você avisar; a legenda do joao (Sargento), sim (a Merriweather Black, a mais parecida pela imagem); o 4K da Joana, sim, depois de ela dizer como faz; os vídeos de 17/12, esquecidos ("quero resolver o muse agora"); os números de 24 h, depois.
+
 **Parou em 20/12/2026 (as conversas antigas com os alunos):** enviadas as voltas ao Eduardo Pinaffi, ao Lucen, ao Matheus baffa, ao Thiago (thiagomachado7196), à Eduarda Fernandes, ao Rodrigo Rechmann e ao Gabriel (gabriellps7) (toda sugestão conta como enviada; o aluno, 21/12). As 2 dúvidas do Gabriel respondidas em 21/12 (o "gabriel" de minúscula é ele; a avatar veio da DM). Próximo: os próximos nomes.
 
 **Retomadas com data (o item 2, 14 dias):** o Rafael Maia a partir de 25/12 (a DM de 11/12). O aluno avisa no dia, e eu escrevo pelas travas.
