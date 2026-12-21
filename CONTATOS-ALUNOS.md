@@ -9880,3 +9880,17 @@ oii jé, td bem?
 sei que vc é bem corrida kkk, então só uma se puder
 hj vc roda quantas contas/avatares, e quantos videos por dia em cada?
 ```
+
+## RECEBIDO (21/12/2026; Marcelo (marcelomasters), a DM de 11/12 12h14 a 12/12 21h27, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-marcelo.txt`)
+- **Já salvo** (11/12 ~13h10 e 12/12 ~21h50). A nossa de 12/12 saiu às 21h27, igual à sugerida. **Sem resposta** (o Face: o público e as views). Ele já conversou: a trava dos 14 dias não vale. Sem áudio.
+- **Do Discord (a ficha), o recente:** 17/12 17h45 e 18/12 07h31, oferecendo vagas no plano Ultra do Flow ("Via Adspower + proxy"); 18/12 19h01, qual ISP escolher na Proxy-Cheap.
+
+## SUGERIDO (21/12/2026; Marcelo (marcelomasters); a volta, 9 dias depois da de 12/12 sem resposta (ele já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 17/12/2026)
+- **O gancho recente (o 2q):** as vagas do Flow Ultra no chat de 17 e 18/12. **O 11 e o 2n** (o fecho do 2m1); **a pergunta de 12/12 (o 2l)**: o Face.
+```
+fala marcelo, tudo certo mano?
+vi que vc fechou o flow ultra e ta com vaga, ta compensando o custo?
+quantas contas de video vc tem hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+outra duvida irmão kkk
+e no face, o publico ta vindo certo? quantas views ta pegando la?
+```
