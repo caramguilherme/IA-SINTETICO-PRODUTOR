@@ -11849,6 +11849,20 @@ outra duvida kkk
 e a copy desses virais que vc copia, vc deixa 100% igual ou muda alguma coisa?
 ```
 
+## RECEBIDO (21/12/2026 ~19h43; Lito.Miguelito, a resposta de 19h23, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lito-b.txt`)
+- **Enviado (11h10), na versão do aluno:** a sugestão de ~18h30 **sem a linha de rodar junto** ("sobre rodar junto, como vc pensou?…"), com "to meio perdido kkkk".
+- **Recebido (19h23; relato de 1 pessoa, regra 1.9):** "eu tô postando 4 por conta tbm / To com 3 de manifestação agr"; "Testando aquela ideia de pessoa do Pinterest, mas tô aquecendo"; **"Crio na unha e aquecimento no GeeLark / Automático"**; **"Não tô mais rodando Facebook / To estudando pra rodar YouTube / Como fazer o aquecimento certinho"**; **a pergunta dele: "Cê já pensou em rodar yt?"**; **o Muse: "O negócio do muse é pra validar a idade / Ele pede um meio de validação e eu tô colocando o cartão de toda a minha família… Isolando a criação / Tem uma hora q trava, mas se insistir mais, ele acaba indo"**.
+- **O que fica:** **3 contas do Manifestation, 4 vídeos por conta; cria as contas na mão e aquece pelo GeeLark no automático; largou o Face e estuda o YouTube**; **o cartão no Muse é a validação de idade; ele usa os cartões da família, "isolando a criação", e insiste quando trava**.
+
+## SUGERIDO (21/12/2026 ~19h43; DM ao Lito.Miguelito, a volta à de 19h23 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (a pergunta dele do YouTube, pela decisão do aluno de 19/12 (a L3 da `FILA`: o Shorts é uma boa ideia, falta abrir o canal); o ★ 12, o hook visual; passou no `conferir_volta.py`):**
+```
+pensei sim, quero subir o mesmo video no shorts tb, mas ainda nao abri o canal
+se descobrir o aquecimento certinho de la me fala kkk
+outra duvida kkk
+teus videos tem hook visual antes da fala? se tiver, vc gera ele onde?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
