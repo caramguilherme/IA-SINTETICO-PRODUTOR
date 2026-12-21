@@ -9836,3 +9836,16 @@ outra duvida irmão kkk
 vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
+
+## ENVIADO, SEM RESPOSTA (21/12/2026; David Nunes (davidnunes2502); a DM colada pelo aluno, só a nossa de 03/12/2026 11h26; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-david-nunes.txt`)
+- **A DM:** o parabéns pelo fechamento de novembro (perdeu todas as contas em 19/11) e a pergunta: "já tinha contas reserva aquecidas ou criou do zero?", sem resposta. **Do Discord (a ficha):** 19º no mês e 28º no total do ranking; o "quase 4% de conversão no funil" (05/11); as contas perdidas no começo de outubro, sem proxy; o encurtador dando block (07/12). Nada dele depois de 07/12.
+
+## SUGERIDO (21/12/2026; David Nunes (davidnunes2502); a retomada, 18 dias depois da DM de 03/12 sem resposta; passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 03/12/2026)
+- Sem post recente (o último dele é de 07/12): a volta não cita post. **A pergunta de 03/12 (o 2l)**; **o 11 e o 2n**, com o caso do aluno.
+```
+fala david, tudo certo mano?
+voltando aqui, quando vc perdeu as contas no dia 19, vc ja tinha conta reserva aquecida ou criou tudo do zero?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```
