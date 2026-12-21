@@ -11282,3 +11282,13 @@ outra duvida irmão kkk
 teus hooks visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto/ritual?
 e a copy, vc pega do viral 100% ou muda alguma coisa?
 ```
+
+## RECEBIDO (21/12/2026 ~15h45; Felps, o áudio de 21/12 15h22, a resposta à volta das 15h17; `MATERIAIS-DMS-COLADAS/2026-12-21-felps-c.txt` e `MATERIAIS-DMS-COLADAS/felps-21-12-15h22/TRANSCRICAO.md`)
+- **Recebido (39 s; relato de 1 pessoa, regra 1.9; top 3 em comissão):** repete o vídeo que pegou com variação, mas "a variação tem que ser mínima, cara, mínima, mínima, mínima, coisinha besta": o sal grosso no copo d'água e, na 2ª, o mesmo sal mexido com o dedo; "não pode mudar muito… é uma variação pequenininha… só pra de fato mostrar que é um vídeo diferente".
+- **No quadro vivo (o gancho) e na `FILA` (V1).** A do 2l (repetir ou variar), respondida.
+- **Sugerido (uma pergunta, o 2h2; o ★ 7; passou no `conferir_volta.py` às ~15h50; conta como enviada, o 2r):**
+```
+valeu demais felps, isso clareou mt
+só mais uma kkkk
+e o corpo da copy nesses repetidos, vc deixa igual ou muda alguma coisa tb?
+```
