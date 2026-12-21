@@ -65,7 +65,7 @@ def casa(n, texto, titulo=False):
         return re.search(r'(?<![a-z0-9])' + re.escape(n) + r'(?![a-z0-9])(?! [a-z0-9])', texto) is not None
     base = re.sub(r'\[[^\]]*\]|\([^)]*\)', ' ', texto)
     base = re.sub(r'[^a-z0-9 ]', ' ', base).split()
-    return base == [n]
+    return base == re.sub(r'[^a-z0-9 ]', ' ', n).split()  # o nome com ponto ("Cardoso.eth", 21/12) limpo do mesmo jeito que o autor
 
 
 def secoes(nomes):

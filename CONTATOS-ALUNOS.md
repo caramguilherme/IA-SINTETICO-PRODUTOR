@@ -9822,3 +9822,17 @@ vi que vc ta subindo 10 avatares no insta de uma vez, a selfie aprovou no fim?
 vc gera os videos dos 10 em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
+
+## RECEBIDO (21/12/2026; Cardoso.eth (cardoso.eth), a DM de 25/11 a 30/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-cardoso-eth.txt`)
+- **Tudo já estava salvo** (as seções do Cardoso.eth de 25/11 a 30/11): 4 Páginas no Face (2 no Manifestation e 2 no Risely), todas no perfil pessoal; sem Insta. **A última é nossa:** 30/11 13h02, "vc tem outro adm nas paginas ou 2fa ligado?", sem resposta (21 dias: retomada liberada; a pergunta volta, o 2l). Sem áudio. No Discord, o "Cardoso" de 08/11 a 09/12 não é certo que seja ele (ele disse em 25/11 que tinha acabado de entrar): não usado.
+
+## SUGERIDO (21/12/2026; Cardoso.eth (cardoso.eth); a retomada, 21 dias depois da última nossa (30/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 30/11/2026)
+- **A pergunta de 30/11 (o 2l):** o 2º adm ou o 2FA. **O 11 e o 2n**, com o caso do aluno. O quadro vivo ganhou as 4 Páginas no perfil pessoal (na correção de hoje: eu tinha dito que já estava lá, e não estava).
+```
+fala cardoso, tudo certo mano?
+voltando aqui, e as 4 paginas, ta indo bem? alguma caiu?
+vc chegou a por outro adm nelas ou ligou o 2fa?
+outra duvida irmão kkk
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+```
