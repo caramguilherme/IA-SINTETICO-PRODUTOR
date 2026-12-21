@@ -10120,3 +10120,14 @@ e no ip, criou tudo da rede de casa ou usou proxy?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
+
+## SUGERIDO (21/12/2026 ~15h35; gustavintrem, a conversa de 11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-gustavintrem-drunkzzzzz.txt`)
+- **O novo:** nada dele depois de 14/12 14h58; 3 nossas seguidas sem resposta (14/12 19h53, 16/12 12h28 e 17/12 16h22, a do HeyGen). Por isso a volta é curta, uma pergunta só (as contas do Muse dos ganchos), e diz que ele pode responder só ela.
+- **Sugerido (o 2n; passou no `conferir_volta.py` às ~15h35; conta como enviada, o 2r):**
+```
+fala irmão, blz?
+sei que te mandei bastante coisa kkk, se puder responde só essa
+com o muse em 12 takes por semana, quantas contas vc ta usando pros ganchos?
+e vc cria elas como? gmail novo, email temporario, ou compra pronta?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
