@@ -11869,14 +11869,16 @@ teus videos tem hook visual antes da fala? se tiver, vc gera ele onde?
 - **Recebido (19h33):** o link do perfil novo no Insta (`sebsparker01`, mandado por ela, sem pedido; não aberto por mim); "nao consigo manda video aq"; "esse e o perfil novo que fiz acho q esse vai pra frente o outro caiu".
 - **O que fica (relato de 1 pessoa, regra 1.9; o ★ 12):** **o gancho visual: às vezes copia o do viral, às vezes pede ao Claude um gancho "mais inusitado" que chame atenção**; ainda sem venda; perdeu o Insta e abriu um perfil novo.
 
-## SUGERIDO (21/12/2026 ~19h46; DM à Larissa vilaca, a volta às de 18h45 e 19h33 (~15 min, sem a desculpa); conta como enviada, o 2r)
-- **Sugerido (o perfil novo, sem prometer abrir o link nem pedir vídeo (o 2h); o ★ 6, onde minera; passou no `conferir_volta.py`):**
+## ENVIADO (21/12/2026 19h46; DM à Larissa vilaca, a volta às de 18h45 e 19h33, na versão do aluno; o print em `MATERIAIS-DMS-COLADAS/2026-12-21-larissa-vilaca-enviado-19h46.png`)
 ```
 boa lari, perfil novo é recomeço mesmo, vai dar certo
-pedir o gancho mais doido pro claude é uma boa, vou testar
-outra duvida kkk
-os virais que vc copia, vc minera onde? segue uns perfis no insta ou vai pelo explorar?
+pedir o gancho mais doido pro claude é uma boa
+mas procura minerar, e replica oq vem dando certo
+ou tenta mudar algo no que ja deu certo, sabe?
+tipo sal na agua, tenta sei la, colocar outra coisa no lugar do sal, sabe?
+e os virais que vc copia, vc minera onde? segue uns perfis no insta ou vai pelo explorar?
 ```
+- **O que o aluno mudou:** tirou o "vou testar" e o "outra duvida kkk"; pôs o conselho dele (minerar e replicar o que vem dando certo, ou mudar um objeto, como o sal na água). O áudio dela de 18h45 tem 0:28 (o print).
 
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
