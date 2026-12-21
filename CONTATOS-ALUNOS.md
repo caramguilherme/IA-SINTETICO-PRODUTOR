@@ -10131,3 +10131,8 @@ com o muse em 12 takes por semana, quantas contas vc ta usando pros ganchos?
 e vc cria elas como? gmail novo, email temporario, ou compra pronta?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## RECEBIDO, ESPERA O ÁUDIO (21/12/2026 ~15h40; Yago Huann, a conversa de 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-yago-huann-yagohuann.txt`)
+- **Enviado (17/12 16h02):** a volta do HeyGen refeita de ~15h59 (quantos vídeos por dia, o Avatar 3 ou o 4, créditos ou a prévia grátis, quantas contas e como cria).
+- **Recebido (17/12 16h52):** "Vou explicar em áudio" + 1 áudio (não transcrito) + o link de convite do HeyGen (app.heygen.com/invite/…) + "Escute o áudio até o final". Antes (11h34), o link do rateio que o aluno pediu (Ferramentas Guru, com o código de afiliado dele).
+- **A volta espera:** o áudio de 17/12 16h52, pelo prompt do claude.ai mandado ao aluno.
