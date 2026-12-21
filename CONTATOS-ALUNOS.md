@@ -10570,6 +10570,25 @@ e no heygen, essas 2 pro te dão quantos videos por mes?
 ```
 - **Por quê:** em troca (o 2m3), o aviso do Gustavo de hoje (21/12 13h14: o GS Focus Hub gerando pelo Flow, quantas contas quiser), que serve às 50 contas Pro dele; e o 11 (quantos vídeos por mês as 2 contas Pro do HeyGen dão).
 
+## RECEBIDO (21/12/2026 ~13h30; Raissa Cedro (rahcedro), a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-raissa-b.txt`)
+```
+57. Raissa Cedro — 21/12/2026 10:40
+De boa haha
+58. Raissa Cedro — 21/12/2026 10:41
+Fui pro heygen
+59. 10 kkkk
+60. Eu tinha um tanto de e-mail que eu já tinha criado aí fiz com eles
+```
+- **Enviado (21/12 10h39):** a volta sugerida em 21/12.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **foi para o HeyGen**; **tem 10 contas do Muse, criadas com e-mails que ela já tinha**. Falta: o plano do HeyGen e quantas contas (em 17/12 pensava em 2 ou 3 de 1.000 créditos, US$ 150).
+
+## SUGERIDO (21/12/2026 ~13h30; DM à Raissa Cedro, a volta à de 21/12 10h41 (3 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+e no heygen ficou com qual plano? pegou aquelas 2, 3 contas de 1000 creditos?
+e o avatar 3 la ta saindo bom?
+```
+- **Por quê:** o 11 no HeyGen (o plano e quantas contas, o 2j1; em 17/12 ela pensava em 2 ou 3 de 1.000 créditos) e a qualidade do Avatar 3, que pesa na escolha do aluno.
+
 ## RECEBIDO (21/12/2026; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
 - **Já salvo** até a dela de 15/12 17h59. **O novo:** a nossa de 16/12 01h40, com uma linha a mais do aluno ("ja vi varios assim, mas na minha conta nao vai hook visual nenhum"). Ela já conversou; sem áudio.
 - **Do Discord (a ficha), o recente:** o notebook de 4 GB não roda bem o GS Focus Hub ("gerou 9 clipes" em quase 2 h, 15/12); "pra 2 contas precisa cerca de 70 contas de muse… fica trabalhoso demais"; "12 takes de limite semanal me deixou perdida… Não tenho muito recurso para investimento"; perguntou o custo do HeyGen; de 18 a 20/12, criando Insta novo pelo AdsPower e pelo Multilogin, com a selfie indo para análise ("Mais um dia tentando criar instagram e só vai para essa página").
