@@ -11529,6 +11529,21 @@ lembro que vc falou de acertar um cenario e abraçar ao maximo
 nesses roteiros novos, o video troca de cenario no meio da copy, ou continua 1 so do começo ao fim?
 ```
 
+## RECEBIDO (21/12/2026 ~18h55; Isadora Tolentino (asingular), a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-isadora-b.txt`)
+- **Enviado (20/12 23h20):** a volta sugerida (a conta do Risely; a copy nas 4 contas).
+- **Recebido (14h12 e 17h16):** "subi nada menino, enrolei! / dessa semana não passa"; "aqui tá devagar viu / não saiu nenhuma venda mais afff"; **"mesma copy nos perfis com vídeos diferentes"**; **"eu vou filtrando pelo meu insta pessoal e tb no scoped"**; **ela pergunta: "e por aí, como tá a operação?"**
+- **O que fica (relato de 1 pessoa, regra 1.9):** a mesma copy nas 4 contas, com vídeos diferentes; a mineração pelo Insta pessoal e pelo Scoped; sem venda nova; o Risely ainda não subiu.
+
+## SUGERIDO (21/12/2026 ~18h55; DM à Isadora Tolentino, a volta à de 17h16 (2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (responde ao "como tá a operação?" com os números do aluno: 1 venda, 25/11, o Face; dias sem postar pelo Muse; o ★ 12, com as 2 opções do 2m4; passou no `conferir_volta.py`):**
+```
+aqui ta devagar tb isa kkk
+1 venda so ate agora, em 25/11, pelo face
+e to uns dias sem postar, travado no limite do muse
+outra duvida kkk
+teus videos tem algum gancho visual antes da fala? ou ja começa direto na copy?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
