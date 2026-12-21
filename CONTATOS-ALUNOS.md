@@ -1474,7 +1474,7 @@ Não tem muito segredo, só tentei fazer as contas mesmo! Faz no seu PC, tenta n
 21. Mas chega uma hora que bloqueia td, ao tem que comprar
 ```
 - **Enviado (19/12 16h36, por conta do aluno):** o pedido das dicas de farmar contas do Muse.
-- **O que fica (relato de 1 pessoa, regra 1.9; no Discord, "algumas dezenas" de contas, 16/12):** **tentar em todo aparelho**: o PC, o celular, o da namorada, o da mãe; **o Firefox com proxy** (o ChatGPT ensina a pôr a proxy); "chega uma hora que bloqueia tudo" e **aí tem que comprar** (no Discord, 16/12: comprou no bot do Telegram, US$ 0,12, "só dura 15 dias"; e troca o e-mail das compradas por um do Firemail, o quadro vivo).
+- **O que fica (relato de 1 pessoa, regra 1.9; no Discord, "algumas dezenas" de contas, 16/12):** **tentar em todo aparelho**: o PC, o celular, o da namorada, o da mãe; **o Firefox com proxy** (o ChatGPT ensina a pôr a proxy); "chega uma hora que bloqueia tudo" e **aí tem que comprar** (no Discord, 16/12: comprou no bot do Telegram, US$ 0,12, "só dura 15 dias"; e troca o e-mail das compradas por um temporário do Firemail, um em cada conta da Meta: à pergunta do Marcelo Tamanini no fórum do GS Focus Hub, "você troca por um email temporario do firemail em cada conta da Meta?", ela: "sim", 20/12 01h08). **O aluno (21/12 ~12h45): "ela coloca qual email? algum temporario? ou ela cria um?"** Já respondido no fórum (o "sim" acima): não entra na volta.
 
 ## SUGERIDO (21/12/2026 ~12h45; DM à Cassia Y, a volta à de 20/12 10h32; passou no `conferir_volta.py` com a trava da demora e o `--post-recente 19/12/2026`; conta como enviada, o 2r)
 ```
