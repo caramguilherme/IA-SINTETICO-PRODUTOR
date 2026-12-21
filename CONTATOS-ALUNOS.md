@@ -11270,3 +11270,15 @@ e os virais pra replicar, vc minera por onde? segue uns perfis ou vai pelo explo
 fechou, depois das 16h to on, me chama aqui que eu entro
 e esse de mudar o email, vc troca pra um firemail pelo proprio muse logo que compra?
 ```
+
+## RECEBIDO (21/12/2026 ~15h40; Thiago (thiagomachado7196), a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-thiago-b.txt`; o novo são as linhas 20 a 30, de 21/12 12h43 a 13h47)
+- **Enviado (12h43):** a sugestão de 21/12 (a vaga no rateio; quantos vídeos por dia no low priority), igual.
+- **Recebido (13h46 e 13h47; relato de 1 pessoa, regra 1.9):** "preciso ver com a rapaziada, mas estamos em 4 ja"; "aqui consigo bastante, por ser ilimitado consigo gerar bem de boa"; "tem o heygen tbm ne / bom se conseguisse uma conta antiga, com o avatar 3 ilimitado".
+- **No quadro vivo:** a produção. Faltam (★, o 2h3): o hook visual, a mineração, a copy (copiar ou mudar), o vídeo congruente.
+- **Sugerido (os ★ 12 e 7, o 2h3; passou no `conferir_volta.py` às ~15h42; conta como enviada, o 2r):**
+```
+fechou, se abrir vaga me avisa
+outra duvida irmão kkk
+teus hooks visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto/ritual?
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
