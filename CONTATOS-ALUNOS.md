@@ -10292,3 +10292,16 @@ qual o nome daquele teu post no forum das variações? quero ler com calma
 e o muse, vc chegou a usar? sabe como o pessoal ta fazendo pra ter varias contas dele?
 aqui travou nas 4 contas, nao consigo criar mais
 ```
+
+## RECEBIDO (21/12/2026 ~19h20; Castanho, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-castanho-cvstv8624.txt`; o novo são as linhas 31 a 33, de 18/12 13h47)
+- **Enviado (17/12 14h37):** a sugestão de ~14h50 (o aquecimento depois de aquecida; a ferramenta, quantas contas e como cria; o Muse).
+- **Recebido (18/12 13h47):** "só posto, nd de mexe antes ou depois kkkk / 100% flow aqui / gancho no omni 1.2 e body no lower priority".
+- **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (o aquecimento e a produção). **Sem resposta (o 2l):** quantas contas do Flow e como cria.
+- **Sugerido (o 2l e o 11, pelas contas do Flow; passou no `conferir_volta.py` às ~19h25; conta como enviada, o 2r):**
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+no flow vc roda com quantas contas? e qual plano, o ultra?
+e os gmails delas vc cria como? um por perfil do chrome, com numero diferente em cada?
+aqui o muse travou nas 4 contas, nao consigo criar mais
+precisava resolver esse gargalo ai
+```
