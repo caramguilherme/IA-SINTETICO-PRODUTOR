@@ -11249,3 +11249,15 @@ o aviso do gustavo é que o focus vai gerar pelo flow tb, com conta gratis de 50
 outra duvida lari kkk
 teus ganchos visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto/ritual?
 ```
+
+## RECEBIDO (21/12/2026 ~16h50; Maycon Douglas, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-maycon-douglas-b.txt`; o novo são as linhas 21 a 30, de 21/12 10h17 a 13h46)
+- **Enviado (10h17):** a sugestão de 21/12 (as contas do Muse), igual.
+- **Recebido (13h45 e 13h46; relato de 1 pessoa, regra 1.9):** "nem to rodando mais muse to só no heygen, muse pra quantia de video que eu faço tem que ter muita conta papo de 40 a 50 pq os videos que faço é de 1,30 a 2 minutos ai um video consome umas 2 a 3 contas. ai só edito com o muse agora"; "criava com email novo e usava proxy ou nos dados moveis em uma aba anonima / eu tinha alguns emails que comprei a um tempo que tem entre 4 a 6 meses cada um".
+- **No quadro vivo:** a produção. O 2n respondido. Faltam (★): a mineração; o hook visual só tocado.
+- **Sugerido (os ★ 12 e 6, o 2h3; passou no `conferir_volta.py` às ~16h52; conta como enviada, o 2r):**
+```
+pqp, 2 a 3 contas por video nao tem como mesmo
+outra duvida irmão kkk
+teus hooks visuais vc tira de onde e monta como? mudo ou ja com a fala, quantos segundos?
+e os virais pra replicar, vc minera por onde? segue uns perfis ou vai pelo explorar?
+```
