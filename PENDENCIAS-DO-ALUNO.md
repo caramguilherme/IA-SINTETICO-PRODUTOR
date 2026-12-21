@@ -1,7 +1,7 @@
 # O que espera você (16/12/2026 ~02h, no pente fino; a versão anterior inteira, de 27/11 a 15/12, está no `HISTORICO-CLAUDE-MD.md`, "Movido do PENDENCIAS")
 
 
-**Parou em 20/12/2026 (as conversas antigas com os alunos):** feitas as voltas do Eduardo Pinaffi, do Lucen, do Matheus baffa, do Thiago (thiagomachado7196), da Eduarda Fernandes, do Rodrigo Rechmann e do Gabriel (gabriellps7), todas salvas no `CONTATOS` como SUGERIDO. **Falta o aluno dizer:** se o "gabriel" de minúscula do #vitórias (26/11, as 10 vendas em 2 dias) é o gabriellps7, e de onde é a imagem da avatar com a carta The Empress. Depois, seguir com os próximos nomes.
+**Parou em 20/12/2026 (as conversas antigas com os alunos):** enviadas as voltas ao Eduardo Pinaffi, ao Lucen, ao Matheus baffa, ao Thiago (thiagomachado7196), à Eduarda Fernandes, ao Rodrigo Rechmann e ao Gabriel (gabriellps7) (toda sugestão conta como enviada; o aluno, 21/12). **Falta o aluno dizer:** se o "gabriel" de minúscula do #vitórias (26/11, as 10 vendas em 2 dias) é o gabriellps7, e de onde é a imagem da avatar com a carta The Empress. Depois, seguir com os próximos nomes.
 Aqui fica só o que ainda está aberto, para você responder pelo número ou pelo nome do item.
 
 ---
