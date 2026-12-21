@@ -11386,6 +11386,28 @@ outra duvida kkk
 nos teus videos, vc troca o cenario e a roupa da avatar pra combinar com a copy, ou deixa sempre o mesmo?
 ```
 
+## RECEBIDO (21/12/2026 ~18h33; Lucas Dusi, a resposta de 15h05, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi-c.txt`)
+```
+24. Lucas Dusi — 21/12/2026 15:05
+É do gg2 bot
+25. Só q eles tem pouco estoque
+26. Tipo umas 150 contas
+27. Eu uso umas 2 contas pra fazer 1 vídeo só
+28. Kkk
+29. É o msm email
+30. É de um site la q loga no email
+```
+- **O que fica (relato de 1 pessoa, regra 1.9):** **o bot é o "gg2 bot"**, com pouco estoque (~150 contas); **usa ~2 contas do Muse por vídeo**; **não troca o e-mail das compradas** ("É o msm email… de um site la q loga no email"); as 20 compradas de pé (13h00), de 15 dias.
+
+## SUGERIDO (21/12/2026 ~18h33; DM ao Lucas Dusi, a volta à de 15h05 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 12, partindo do que ele disse em 13/11: trocou o hook visual pelos hooks de copy do TikTok; passou no `conferir_volta.py`):**
+```
+2 contas por video ja ajuda bastante
+outra duvida kkk
+lembro que vc tinha trocado o hook visual pelos hooks de copy do tiktok
+hj ainda é assim, ou voltou pro hook visual? se voltou, gera ele no flow?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
