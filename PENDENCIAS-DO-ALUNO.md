@@ -111,3 +111,5 @@ O `CONTATOS-ALUNOS.md` tinha 168 KB em 01/12 e **tem 662 KB em 16/12**; é lido 
 - **O post da astróloga** (as fotos ou os prints das cores e dos cristais de cada signo), para a série do item 1.
 - A missão 08 ("Dúvidas frequentes") da área de membros.
 - O PDF "Muse IA: o workflow completo" (faltam as páginas 5 e 6) e os arquivos dos materiais do sprint (a Central pede o seu login).
+
+- **(21/12/2026 ~20h10) O passo a passo para farmar contas do Muse, para depois** (o aluno: "agora nao, mas vamos usar esse passo a passo depois, ainda nao terminei de mandar as conversas"): montar quando ele pedir, com o jeito do Ricardo Santana (o Firefox, um perfil por conta, o Firemail, sem proxy; 28 contas de pé), a call do Gustavo de 14/12 (0:20:40) e o que a turma contou no quadro vivo (a produção) e no `COMUNIDADE` (21/12, o item 4: o IP, o Opera com VPN, o lugar diferente, o código de convite, o tmailor, o cartão trocado do Lito).
