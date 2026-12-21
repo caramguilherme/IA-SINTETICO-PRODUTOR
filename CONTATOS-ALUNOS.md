@@ -10069,7 +10069,7 @@ precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 
 ## SUGERIDO (21/12/2026 ~14h45; Herick, a conversa de 11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-herick-herick1186.txt`)
 - **O novo:** nada dele depois de 16/12 22h20 ("rodo a mesma"); a nossa da ferramenta (17/12 13h00) sem resposta. No chat de 17/12 13h47, perguntou quantos vídeos sai do HeyGen de R$ 181,26 por mês ("Lembro que teve um dia que assinei, deu 1 dia de produção e acabou").
-- **Sugerido (o 2l e o 2n; conta como enviada, o 2r):**
+- **Sugerido (o 2l e o 2n; passou no `conferir_volta.py` às ~14h50; conta como enviada, o 2r):**
 ```
 fala herick, blz?
 voltando naquela duvida kkk
