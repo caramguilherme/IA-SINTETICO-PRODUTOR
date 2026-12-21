@@ -9869,3 +9869,14 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 outra duvida irmão kkk
 quais sao aquelas 2 influencers que vc acompanha? quero por na minha mineração
 ```
+
+## RECEBIDO (21/12/2026; Jessica Bento (jessica.bento), a DM de 03/11 a 11/12/2026 inteira, colada pelo aluno; o resumo dos cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-jessica-bento.txt`)
+- **Já salvo** (03/11 e 06/11; a de 11/12 na SUGERIDO de 11/12 ~17h25). **Ela respondeu só em 03/11** (volume = mais contas e depois mais volume na que acertar; o Auto editor, sem CapCut; o CTA "batidão" caiu, "tem que qualificar mais"; o texto na tela converte menos que a avatar; o ângulo positivo do Iorhan). **Sem resposta:** a de 06/11 (a frase do CTA novo) e a de 11/12 (contas, vídeos por dia, a avatar que mais vende). Ela já conversou: a trava dos 14 dias não vale (o item 2, 21/12). Sem áudio. R$ 81,8 mil em novembro (o #vitórias de 01/12); fora do top 100 do ranking com esse nome.
+
+## SUGERIDO (21/12/2026; Jessica Bento (jessica.bento); a volta curta, 10 dias depois da de 11/12 sem resposta (ela já conversou, o item 2 de 21/12); passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`)
+- **Uma pergunta só (o 2l):** ela é das maiores e não respondeu às 2 últimas; volta só a de 11/12 que mais serve (contas e vídeos por dia). A da avatar e a do CTA ficam para se ela responder.
+```
+oii jé, td bem?
+sei que vc é bem corrida kkk, então só uma se puder
+hj vc roda quantas contas/avatares, e quantos videos por dia em cada?
+```
