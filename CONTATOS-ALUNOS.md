@@ -11322,6 +11322,23 @@ só mais uma kkkk
 e a copy, vc pega de algum viral que minerou e copia igual, ou muda alguma coisa?
 ```
 
+## RECEBIDO (21/12/2026 ~18h26; BH Scale, a resposta ao hack do HeyGen, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-bh-scale-b.txt`)
+- **Enviado (12h46):** a sugestão de ~12h55 (o hack da prévia grátis), igual.
+- **Recebido (12h59 e 14h49):** "vou dar uma olhada nisso aq hj"; **"tentei fazer aqui, mas n deu certo n"**.
+- **O passo a passo achado no Discord (o Vitor Kretzer, #chat-appyon, 20/10 10h12):** "Clica em inspecionar a página quando a prévia estiver pronta, vai em network, seleciona o botão de filtro ali 'media', ai recarrega a página e vão aparecer alguns arquivos do tipo media ali, aí voce verifica o que tem o maior tamanho, clica com o botão direito nele e seleciona 'abrir em uma nova guia'. Vai baixar o vídeo sem gastar créditos e sem marca dagua". É de 2 meses atrás: pode ter sido fechado.
+
+## SUGERIDO (21/12/2026 ~18h27; DM ao BH Scale, a volta à de 14h49 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o passo a passo do Vitor Kretzer, de 20/10, com o aviso de que pode ter sido fechado; o ★ 12; passou no `conferir_volta.py`):**
+```
+po, que pena
+achei o passo a passo que o vitor kretzer passou no chat, se quiser tentar de novo:
+qnd a previa tiver pronta, botao direito > inspecionar > aba network > filtro "media"
+recarrega a pagina, pega o arquivo de maior tamanho, botao direito > abrir em nova guia, e baixa
+so que é de outubro, pode ser que o heygen ja tenha fechado isso
+outra duvida kkk
+teus hooks visuais vc gera onde? no flow? e uns quantos cortes mais ou menos?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
