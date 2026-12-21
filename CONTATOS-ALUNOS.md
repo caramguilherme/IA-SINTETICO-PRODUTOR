@@ -10203,6 +10203,7 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 
 ## SUGERIDO (21/12/2026 ~17h15; joao (Sargento; 347 vendas no Manifestation em outubro), a conversa de 16/12 colada pelo aluno, sem o cabeçalho do perfil, `MATERIAIS-DMS-COLADAS/2026-12-21-joao-sargento.txt`)
 - **O novo:** nada; a última é dele, 16/12 19h31. A sugestão de 17/12 ~14h45 não aparece no colado: não foi mandada; esta fica no lugar dela, com o Muse primeiro (o 2n1) e o fecho do 2m2.
+- **(~17h20) A volta abaixo espera:** o aluno: "tem bastante msg, audio, imagem, links etc" depois de 16/12 19h31; o colado parava ali. O prompt do claude.ai em `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-JOAO-SARGENTO-21-12.md`; a volta se refaz depois da leitura.
 - **Para as travas:** o nome dele é "joao (Sargento" (com o parêntese aberto); "joao" sozinho juntava as do João Chubs no `conferir_volta.py` (o furo corrigido às ~17h10).
 - **Sugerido (passou no `conferir_volta.py` às ~17h15; conta como enviada, o 2r):**
 ```
