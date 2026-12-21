@@ -10234,3 +10234,15 @@ e ai, chegou a pegar as contas do muse no bot e rodar na ferramenta do gu?
 se pegou, quantos takes cada conta ta fazendo antes de travar? e ta durando quantos dias?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## ENVIADO (21/12/2026 10h59; joao (Sargento); o print em `MATERIAIS-DMS-COLADAS/2026-12-21-joao-sargento-enviado.png`; o aluno: "mandei assim")
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+valeu demais pela conversa aquele dia, ajudou mt
+e ai, chegou a pegar as contas do muse no bot e rodar na ferramenta do gu?
+se pegou, quantos takes cada conta ta fazendo antes de travar? e ta durando quantos dias?
+pessoal tava comentando que essas contas do muse no bot keycraft shop que te mandei, tava caindo varias
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+precisava resolver esse gargalo ai
+```
+- **O que o aluno acrescentou:** a linha das contas do KeyCraft caindo (o que a turma contou na 45ª leitura: as contas compradas no Telegram caindo em dias) e o fecho "precisava resolver esse gargalo ai" (o 2m2, mais curto).
