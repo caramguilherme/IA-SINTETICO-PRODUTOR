@@ -9949,17 +9949,18 @@ tem o passo a passo no forum tb
 ## RECEBIDO (21/12/2026 ~12h55; Lucas Dusi, a conversa desde 13/11, colada pelo aluno, com o print de 18/12, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi.txt` e `2026-12-21-lucas-dusi-print-18-12.png`; o novo é de 17/12 18h57 a 18/12 09h29)
 - **Enviado (11/12 12h31, sem resposta; 17/12 18h57 a 19h06; 18/12 01h56):** a volta com o resultado; o Muse (como farma); o "antidetect"; os bots do Telegram; a conta das 150 contas; o story do Gustavo com o "autofarm" ("Sera que vem novidades? Kkkk").
 - **O que fica (relato de 1 pessoa, regra 1.9):** **usou todas as contas do Muse que dava e excedeu o limite; agora só tem conta do Flow**; testou "alguns" antidetect (um navegador isolado, "talvez com um IP diferente") e não deu certo; espera o do Gustavo ("ele tem o próprio dele"); se não vier, volta para o Flow; **o irmão dele faz os vídeos no Flow**. Ao autofarm do Gustavo: "tomara q dure bastante". **Sem resposta (o 2l):** as 2 de 11/12 (o CTA com as 2 versões do funil; o nome das cartas no tarot), que ficaram velhas (o funil separou os links em 16/12): não puxar.
-- **O print:** acima do 18/12 há o fim de um link do KeyCraft Shop (tokens do Muse), sem o autor visível; e um divisor "20 de dezembro de 2026" sem mensagem embaixo.
+- **A continuação (colada ~13h05, de 17/12 19h06 a 20/12 18h56):** o KeyCraft Shop era o link do bot mandado pelo aluno (17/12 22h53, à pergunta dele "vc tem o ctt de comprar as contas do muse la?"). **Ele:** o Gustavo disse na call que lança o antidetect "se a gnt for levar a sério… e tiver gnt produzindo bastante"; **criou conta no Safari, mas o Muse "barra a produção"**; o antidetect com IP diferente não foi; **na casa de um amigo (outro IP e outro PC) "só deu 3 contas"**; "o limite das minhas contas deu td 100%"; **20/12 17h38 e 18h56: achou um bot de conta do Muse a US$ 0,12, "o mesmo do Google flow la q usavam antes"**. **O aluno:** 8 Gmails (8 Flow) e 3 Muse; um Gmail que já tinha não criou conta do Muse; criou 1 no 5G (17/12 22h35); não fala com o Gustavo (não está adicionado). **A volta de ~13h fica sem valer:** a de baixo a substitui.
 
-## SUGERIDO (21/12/2026 ~13h; DM ao Lucas Dusi, a volta à de 18/12 09h29; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
+## SUGERIDO (21/12/2026 ~12h55, refeito ~13h05 com a continuação; DM ao Lucas Dusi, a volta à de 20/12 18h56; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
 ```
 salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
-enquanto o autofarm do gu nao sai, descobri 2 jeitos que o pessoal ta usando pra criar conta no muse, se te ajudar
-um cria no firefox, um perfil pra cada conta, com email do firemail e sem proxy, ta com 28 de pé
-outro muda de bairro e cria umas 10 por lugar, no mesmo note
+chegou a comprar nesse bot de 0,12? ta de pé?
+pq o pessoal comprou no bot do telegram e caiu quase tudo em poucos dias
+mas uma aluna troca o email de cada conta por um do firemail assim que compra, e as dela quase todas ficaram de pé
+e outro cria no firefox, um perfil por conta, com firemail e sem proxy, ta com 28 de pé
 e no flow, vc e teu irmao tao usando qual plano? quantas contas?
 ```
-- **Por quê:** em troca (o 2m3), os 2 jeitos de farmar o Muse que outros contaram (o Ricardo Santana, 19/12: o Firefox, um perfil por conta, o Firemail, sem proxy, 28 de pé; o Caio1094, 18 e 20/12: mudar de bairro, ~10 por lugar no mesmo note); e o 11º do Flow (o plano e quantas contas). **Falta conferir:** o divisor "20 de dezembro" no print sem mensagem embaixo (se tem mensagem dele de 20/12, o aluno manda antes).
+- **Por quê:** o bot de US$ 0,12 que ele achou (20/12) e, em troca (o 2m3), o que outros contaram: as compradas no bot caindo (o Caio1094, a Ari & Lu), a Cassia Y trocando o e-mail pelo Firemail (o fórum, 19 e 20/12), o Ricardo Santana no Firefox com o Firemail, sem proxy, 28 de pé (19/12); o mudar de bairro saiu (ele já testou outro IP: "só deu 3 contas"); e o 11º do Flow (o plano e quantas contas).
 
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
