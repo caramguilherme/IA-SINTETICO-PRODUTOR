@@ -10059,6 +10059,38 @@ se precisar criar mais, o pessoal ta destravando mudando de lugar (outro bairro)
 ```
 - **Por quê:** o "foi mal" dele; o Face que caiu (o que derrubou); o 2n (como criou as 25, no 2º dia); em troca (o 2m3), os jeitos de destravar (o Caio1094, o Ricardo Santana).
 
+## RECEBIDO (21/12/2026 ~13h10; Chefinho (cecconnn), a 1ª DM (sugerida em 21/12) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-chefinho.txt`)
+```
+8. Chefinho — 21/12/2026 07:07
+Fala, meu caro
+9. Como vai?
+10. Quem dera eu estivesse fazendo 1k/dia já rs
+11. Aquele dia foi um cisne negro
+12. Sobre o story, eu só falo pra pessoa que ela ta próxima de conseguir algo - vida boa, dinheiro ou algo assim
+aí o link fica como 'clique aqui para continuar'
+13. Chefinho — 21/12/2026 07:12
+Nao, eu ainda nao gero no focus pq quando gerei, nao gostei do resultado
+Eu nao tinha explorado a ferramenta, entao nao sei se tinha como mudar a config, mas ficou criando vários objetos que eu nao tinha pedido
+14. Como o Gustavo atualizou, vou voltar a usar
+15. E sobre muse, mano kkk, teoricamente eu tenho umas 65, mas eu comprei várias e nao tinha conseguido usar
+Teve um cara que falou que é só insistir que o muse gera vídeo, mesmo quando ele manda que a conta nao tem disponível. Vou testar isso hoje
+16. Chefinho — 21/12/2026 07:13
+eu consegui criar com os 15 emails que eu tinha, aí quando acabou eu comprei
+17. Mas falaram que criar no firefox com proxy e firemail tem dado bom. Vou testar hoje tb
+```
+- **Enviado (20/12 22h43):** a 1ª DM, igual à sugerida.
+- **O que fica (relato de 1 pessoa, regra 1.9; as 14 vendas de 19/12 foram "um cisne negro"):** **o story: diz à pessoa que ela está perto de conseguir algo (vida boa, dinheiro) e o adesivo de link "clique aqui para continuar"**; não usa o GS Focus Hub (o resultado criava objetos que ele não pediu), vai voltar com a atualização; **~65 contas do Muse, muitas compradas e sem conseguir usar**; criou com os 15 e-mails que tinha e, quando acabaram, comprou; vai testar insistir no Muse quando diz que a conta não está disponível e o Firefox com proxy e o Firemail.
+
+## SUGERIDO (21/12/2026 ~13h15; DM ao Chefinho, a volta à de 21/12 07h13 (6 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+aqui ta tudo certo tb irmao
+essa de insistir funciona, um aluno escreveu "make it u can" no chat do muse quando ele falou que nao dava pra gerar, e ele gerou kkk
+essas que vc comprou foi onde? alguma ta de pé?
+pq o pessoal ta comprando no bot do telegram e caindo tudo
+uma aluna troca o email de cada uma por um do firemail assim que compra, e as dela quase todas ficaram de pé
+```
+- **Por quê:** em troca (o 2m3), o "make it u can" do Caio1094 (o fórum de bugs do GS Focus Hub, 18/12 05h18: a conta com 0% usado que o Muse dizia que não dava, e gerou) e a troca do e-mail da Cassia Y (19 e 20/12); o 2n (onde comprou e se ficaram de pé).
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
