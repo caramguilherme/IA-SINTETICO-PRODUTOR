@@ -285,6 +285,14 @@ def main():
             else:
                 print(f'\nCITA POST OU RESULTADO PÚBLICO, o 2q: "{l}". Só com --post-recente dd/mm/aaaa de até 7 dias; senão, tire.')
             trava = True
+    # As palavras que o aluno não usa (21/12/2026 ~19h05; o aluno: "para de usar bizu cara, eu nao falo assim"): a volta sai
+    # no jeito dele (o 2m); a palavra da lista trava a linha, sem --manter. Para crescer a lista, só com o que ele disser.
+    NAO_FALA = [r'\bbizus?\b']
+    for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:
+        ruim = next((pad for pad in NAO_FALA if re.search(pad, norm(l))), None)
+        if ruim:
+            trava = True
+            print(f'\nPALAVRA QUE O ALUNO NÃO USA (o 2m6): "{l}". Reescreva a linha no jeito dele, sem "bizu".')
     for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:  # todas as linhas: o pedido pode vir sem "?"
         obvia = next((m for pad, m in OBVIAS if re.search(pad, norm(l))), None)
         if obvia:
