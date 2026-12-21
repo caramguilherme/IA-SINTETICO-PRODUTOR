@@ -11100,3 +11100,14 @@ boa ane, 40 gmail é um estoque kkkk
 aqui o pessoal que ta conseguindo farmar no muse usa um perfil do firefox pra cada conta, com email do firemail, sem proxy
 e no heygen, com as contas de 1000 creditos, ta saindo quantos videos por dia?
 ```
+
+## RECEBIDO (21/12/2026 ~15h; Vinicius B (douthzs), a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vinicius-b-b.txt`; o novo são as linhas 15 a 30, de 20/12 23h28 a 21/12 12h00)
+- **Enviado (20/12 23h28):** a sugestão de 21/12 (o vídeo inteiro no modelo dele gerou 12 takes e bateu o limite; as contas do Muse; o GeeLark; o CTA do Face), igual.
+- **Recebido (21/12 11h59 e 12h00; relato de 1 pessoa, regra 1.9):** "te falar q eu migrei 100% do muse / mt fora do possivel ter q criar 328689123894632 contas pra fazer videos / ai agr eu to gerando os hooks no flow e por eu ter uma conta legacy do heygen q da avatar3 ilimitado to fazendo so por ela"; o aquecimento "na mao msm / 15-30 minutin"; o CTA de engajamento do Face, "geralmente pra seguir/curtir/comentar so".
+- **O que fica:** no quadro vivo (a produção e o aquecimento). As 3 do 2l (o GeeLark, o CTA, as contas do Muse) respondidas.
+- **Sugerido (o 2m3, dando em troca o jeito do Ricardo Santana; o 2j1; passou no `conferir_volta.py` às ~15h02; conta como enviada, o 2r):**
+```
+kkkkk 328689123894632 contas é foda
+aqui to tentando criar pelo firefox, um perfil pra cada conta com o email do firemail, que foi o jeito que um mano ta conseguindo
+e nessa conta legacy do heygen, quantos videos por dia vc consegue tirar dela?
+```
