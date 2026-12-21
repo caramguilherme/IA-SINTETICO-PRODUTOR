@@ -11543,6 +11543,7 @@ e to uns dias sem postar, travado no limite do muse
 outra duvida kkk
 teus videos tem algum gancho visual antes da fala? ou ja começa direto na copy?
 ```
+- **Mandada assim pelo aluno (~18h57: "eu ja mandei a msg agora ne / do jeito que vc sugeriu").** **Erro meu:** a pergunta do gancho saiu sem eu ler a conversa inteira; o formato dela é o desenho animado no Claude Code (cenas ilustrando a fala, a voz pelo Kokoro, ~13 a 18 min por vídeo, 6 por dia; 14 e 15/12), e a fala dela começa desde o 1º quadro (15/12). A resposta dela ao gancho deve repetir isso; na próxima volta, perguntar outra coisa (ex.: se os desenhos seguem pegando view ou se caiu a view também).
 
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
