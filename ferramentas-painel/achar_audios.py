@@ -142,6 +142,24 @@ def achar(texto):
     return cabs, achados
 
 
+def achar_encaminhadas(texto, cabs):
+    """As mensagens encaminhadas (21/12/2026, o erro do th: o áudio das 68 contas era da Larissa vilaca, encaminhado
+    por ele, e eu pus na conta dele). No .md do claude.ai vêm como "(encaminhada)"; no colado do Discord, como uma
+    linha "Encaminhada" (ou "Encaminhado"/"Forwarded"). Devolve quem mandou, a hora e o começo do que vem depois."""
+    L = texto.split('\n')
+    linhas_cab = sorted(c[0] for c in cabs)
+    achadas = []
+    for i, l in enumerate(L):
+        x = re.sub(r'^\s*\d+\.\s*', '', l).strip().lower()
+        if x in ('(encaminhada)', '(encaminhado)', 'encaminhada', 'encaminhado', 'forwarded', '(forwarded)'):
+            ant = [c for c in cabs if c[0] < i]
+            quem = ant[-1][1].group('nome').strip() if ant else '?'
+            hora = ant[-1][1].group('hora').strip() if ant else '?'
+            depois = ' / '.join(y.strip() for y in L[i + 1:i + 3] if y.strip())[:160]
+            achadas.append(f'{quem}, {hora}: {depois}')
+    return achadas
+
+
 def prompt(pessoa, achados):
     linhas = '\n'.join(f'- {a["quem"]}, {a["quando"]} ({a["o_que"]})' for a in achados)
     return f'''Abra o Discord no navegador, no servidor MVM Legacy, e entre na conversa privada (DM) com {pessoa}.
@@ -188,7 +206,15 @@ def main():
         sys.exit(f'TRAVA: o CONTATOS de "{pessoa}" mudou depois da ficha. Rode a ficha_aluno.py de novo e depois esta.')
     m['audios'] = {'conferido_em': m['impressao'], 'arquivo': os.path.abspath(arq), 'mensagens': len(cabs),
                    'pendentes': [f'{x["quem"]}, {x["quando"]}' for x in achados]}
+    enc = achar_encaminhadas(open(arq, encoding='utf-8').read(), cabs)
+    m['audios']['encaminhadas'] = enc
     gravar_marcas(marcas)
+    if enc:
+        print(f'ENCAMINHADAS ({len(enc)}): a mensagem NÃO é de quem mandou (o 2s do CONTATOS). Ache o autor de cada uma '
+              '(a fonte que o Discord mostra embaixo, o chat da leitura, a voz) e rode o conferir_volta.py com '
+              '--encaminhadas "<de quem é cada uma>":')
+        for e in enc:
+            print('  ·', e)
     print(f'{len(cabs)} mensagens com cabeçalho; {len(achados)} sem texto (áudio, imagem, figurinha ou GIF):')
     for x in achados:
         print(f'  linha {x["linha"]}: {x["quem"]}, {x["quando"]}: {x["o_que"]}')

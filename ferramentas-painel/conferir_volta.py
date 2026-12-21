@@ -165,6 +165,15 @@ def main():
         sys.exit(f'TRAVA DOS ÁUDIOS: {len(au["pendentes"])} áudio(s) de "{nome}" sem transcrição ({"; ".join(au["pendentes"])}). '
                  'Mande ao aluno o prompt do achar_audios.py; quando os arquivos chegarem, transcreva, salve no CONTATOS e rode '
                  f'python3 -I ferramentas-painel/achar_audios.py --transcritos "{nome}" "<o que foi transcrito>"')
+    # A trava das encaminhadas (21/12/2026; o aluno: "olha ai vc errando, achando que era o th mas era a larissa / isso
+    # nao pode acontecer e precisa virar regra/trava"): a conversa com mensagem encaminhada só passa com o autor de cada
+    # uma escrito em --encaminhadas, e o que ela diz vai para o autor, não para quem encaminhou (o 2s do CONTATOS).
+    if au.get('encaminhadas') and '--encaminhadas' not in a:
+        sys.exit(f'TRAVA DAS ENCAMINHADAS: a conversa de "{nome}" tem {len(au["encaminhadas"])} mensagem(ns) encaminhada(s) '
+                 f'({"; ".join(au["encaminhadas"])[:300]}). Ache o autor de cada uma e rode com '
+                 '--encaminhadas "<de quem é cada uma e onde conferi>"; no CONTATOS e no quadro, o que ela diz vai para o autor.')
+    if au.get('encaminhadas'):
+        print(f'encaminhadas conferidas: {a[a.index("--encaminhadas") + 1]}')
     print(f'áudios de "{nome}": nenhum pendente' + (f' (transcritos: {au["transcritos"]})' if au.get('transcritos') else ''))
     manter = {}
     for i, x in enumerate(a):
