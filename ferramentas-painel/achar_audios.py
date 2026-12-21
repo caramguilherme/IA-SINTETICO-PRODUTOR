@@ -161,7 +161,7 @@ def main():
         sys.exit(f'TRAVA: não há ficha de "{pessoa}". Salve a conversa no CONTATOS, rode a ficha_aluno.py e depois esta.')
     if fa.impressao(m['nomes']) != m['impressao']:
         sys.exit(f'TRAVA: o CONTATOS de "{pessoa}" mudou depois da ficha. Rode a ficha_aluno.py de novo e depois esta.')
-    m['audios'] = {'conferido_em': m['impressao'], 'arquivo': os.path.basename(arq), 'mensagens': len(cabs),
+    m['audios'] = {'conferido_em': m['impressao'], 'arquivo': os.path.abspath(arq), 'mensagens': len(cabs),
                    'pendentes': [f'{x["quem"]}, {x["quando"]}' for x in achados]}
     gravar_marcas(marcas)
     print(f'{len(cabs)} mensagens com cabeçalho; {len(achados)} sem texto (áudio, imagem, figurinha ou GIF):')

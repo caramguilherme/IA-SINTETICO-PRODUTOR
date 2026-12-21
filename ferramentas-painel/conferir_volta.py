@@ -106,9 +106,30 @@ def main():
     if secs:
         cab = secs[-1].split('\n', 1)[0]
         nossa = re.match(r'## (SUGERIDO|ENVIADO)', cab) is not None
-        if nossa:
+        # o furo de 21/12 (o Evair): a seção RECEBIDO da conversa colada que termina numa mensagem NOSSA passava sem a conta
+        # dos dias. Agora a conta roda também com --ultima-nossa e quando o último cabeçalho da conversa colada (a que passou
+        # pelo achar_audios.py) é do aluno (Guilherme).
+        ult_colado = None
+        try:
+            arq = (marca.get('audios') or {}).get('arquivo')
+            if arq and os.path.exists(arq):
+                spec_a = importlib.util.spec_from_file_location('achar_audios', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'achar_audios.py'))
+                aa = importlib.util.module_from_spec(spec_a); spec_a.loader.exec_module(aa)
+                cabs_c, _ = aa.achar(open(arq, encoding='utf-8').read())
+                if cabs_c:
+                    mlast = cabs_c[-1][1]
+                    hd = re.search(r'(\d{1,2})/(\d{1,2})/(\d{4})', mlast.group('hora'))
+                    if 'guilherme' in mlast.group('nome').lower() and hd:
+                        ult_colado = hd.groups()
+        except Exception:
+            ult_colado = None
+        if nossa or '--ultima-nossa' in a or ult_colado:
+            if not nossa:
+                cab = '## a conversa colada termina numa mensagem nossa'
             if '--ultima-nossa' in a:
                 d, mth, y = a[a.index('--ultima-nossa') + 1].split('/')
+            elif ult_colado and not nossa:
+                d, mth, y = ult_colado
             else:
                 mm = re.search(r'(\d{2})/(\d{2})/(\d{4})', cab)
                 d, mth, y = mm.groups() if mm else ('01', '01', '1970')

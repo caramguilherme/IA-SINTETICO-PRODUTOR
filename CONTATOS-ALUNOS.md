@@ -9855,3 +9855,7 @@ quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4
 
 ## ENVIADO, SEM RESPOSTA (21/12/2026; Rafael Maia (rafamaia1); a DM colada pelo aluno, só a nossa de 11/12/2026 12h43, igual à SUGERIDO de 11/12 ~12h40; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-rafael-maia.txt`)
 - **Sem resposta há 10 dias:** a retomada só a partir de 25/12 (o item 2, 14 dias; a trava do `conferir_volta.py`). Nada dele no Discord depois de 25/11 (a conta do Face suspensa de novo); fora do top 100 do ranking de 21/12.
+
+## RECEBIDO (21/12/2026; Evair (evairmkt), a DM de 11/12 17h07 a 12/12 09h15, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-evair.txt`)
+- **Já salvo até 12/12 09h25** (as seções do Evair de 11 e 12/12). **O novo:** o aluno mandou, depois da sugerida, 4 linhas dele ("tem uma brasileira de cabelo preto, mundo espiritual, algo assim / conhece ela? / os alunos copiaram mt coisa dela, ou ela ta copiando dos alunos / mas ambos usam o arcanjo miguel nos vídeos kkkkkk"). **A última é nossa, 12/12 09h15, sem resposta** (as 2 influencers que ele acompanha e se conhece a brasileira): 9 dias, a retomada só a partir de 26/12 (o item 2). Sem áudio.
+- **Do Discord (a ficha), 16/12:** ao Mattias ("quase 200 contas"), "coloca só 1bi e vai pra proxima? Ta ativando tudo com cartão mesmo?"; e "partiu farmar conta então né". Em 11/12 ele tinha ~20 contas do Muse, usando ~6.
