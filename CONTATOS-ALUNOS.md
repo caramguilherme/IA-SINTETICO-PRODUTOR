@@ -9733,3 +9733,20 @@ cria uma por uma no teu pc mesmo ou usa proxy, multilogin?
 outra duvida irmão kkk
 aquela pagina que mais vendia voltou? caiu do nada ou depois de algum video?
 ```
+
+## RECEBIDO (21/12/2026; Marcus, no #chat-appyon de 20/12, pela 46ª leitura; o texto em `HISTORICO-DISCORD/chat-appyon_19-12_16h50_a_20-12_22h20.md`)
+- **20h11:** "Estou com essa conta nova no IG, to com 100 seguidores, teve video que bateu mais 5k de views nesse começo, e tava entregando so pros EUA, agora do nada começou a vir só Indiano". O Ricardo Miguel: a bandeira dos EUA; o Marcus: "eu faço todos os videos com bandeira dos EUA… nos ultimos 5 videos do nada começou a brotar os Indianos"; ao Caio1094, o horário: "17 - 20 - 23 / Horario de Brasilia". Sem solução no chat. Sem áudio (o colado é a leitura).
+
+## SUGERIDO (21/12/2026 ~03h; 46ª leitura, quem responder; contam como enviadas, o 2r)
+**1. Marcus, no #chat-appyon** (responder à mensagem dele de 20/12 20h11, a conta nova com os indianos; a fonte é o post do Luccas Rosa, "Varrer os indianos", 04/12 e 18/12; passou no `conferir_volta.py`):
+```
+mano, tenta isso do post do luccas rosa no forum (varrer os indianos)
+na ultima tela antes de publicar tem o "translation settings" em azul, miudinho
+abre e desmarca todos os paises da traducao automatica, la costuma vir a india marcada
+ele disse que dps disso os indianos sumiram em uns 3 dias de post
+```
+**2. Chefinho, no #vitórias-dólar** (responder ao print de 19/12 23h49; só parabéns, a regra de 14/12; passou no `conferir_volta.py`):
+```
+brabo demais chefinho, 14 num dia 🚀🚀
+```
+**Ficam sem resposta nossa:** o funil de numerologia desativado (o Vitor Oliveira; não sabemos), o low priority (o th; não testamos), as contas do Muse pagas (o Gyro, o ASAF; não sabemos o limite do plano), criar mais contas do Muse (o Leocimar sx; o que a turma contou está no `COMUNIDADE`, sem teste nosso), a ID fake (a Maraisa Pinheiro; fica de fora).
