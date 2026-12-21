@@ -11122,3 +11122,14 @@ que massa, isso pode resolver aqui
 vc comprou em qual lugar? e o email vc troca pelo proprio muse, nas configurações da conta?
 quantas vc ta rodando assim hj?
 ```
+
+## RECEBIDO (21/12/2026 ~15h20; Lucas Dusi, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi-b.txt`; o novo são as linhas 18 a 30, de 21/12 12h53 a 13h01)
+- **Enviado (12h53):** a volta refeita de hoje (o bot de US$ 0,12, a Cassia Y trocando o e-mail pelo Firemail, o Ricardo com 28 pelo Firefox; o Flow dele e do irmão), igual.
+- **Recebido (13h00 e 13h01; relato de 1 pessoa, regra 1.9):** "Eu tava pensando em criar pelos celulares do Geelark, pra testar tbm"; "O bot tá de pé sim, eu comprei umas 20 contas e tão tds funcionando / Só q é de 15 dias só"; "A gnt tem umas 30/40, q renova 1k de créditos todo mês / Daquele plano antigo lá" (o Flow).
+- **O que fica:** no quadro vivo (a produção). Falta: qual bot (o "mesmo do Google flow… q usavam antes", 20/12) e se ele trocou o e-mail das compradas.
+- **Sugerido (o 2n1: o bot e a troca do e-mail; passou no `conferir_volta.py` às ~15h25; conta como enviada, o 2r):**
+```
+boa, 20 de pé é um bom sinal
+qual o nome desse bot? quero testar tb
+e quando vc comprou, trocou o email delas ou ta usando com o que veio?
+```
