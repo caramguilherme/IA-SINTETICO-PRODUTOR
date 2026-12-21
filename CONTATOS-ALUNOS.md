@@ -11111,3 +11111,14 @@ kkkkk 328689123894632 contas é foda
 aqui to tentando criar pelo firefox, um perfil pra cada conta com o email do firemail, que foi o jeito que um mano ta conseguindo
 e nessa conta legacy do heygen, quantos videos por dia vc consegue tirar dela?
 ```
+
+## RECEBIDO (21/12/2026 ~15h05; Caio1094, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-caio1094-b.txt`; o novo são as linhas 22 a 30, de 21/12 11h50 a 12h56)
+- **Enviado (11h50):** a sugestão de ~11h55, igual.
+- **Recebido (12h56; relato de 1 pessoa, regra 1.9):** do teste de comprar a conta e trocar o e-mail: "Ficou de pé :pray::eyes:"; nos lugares diferentes, "No Wi-Fi de lá mesmo"; "Axo q eh ambos / Pq fiz no 4g tb".
+- **O que fica:** no quadro vivo (a produção). Falta (o 2n): onde comprou, como troca o e-mail e quantas roda assim.
+- **Sugerido (o 2n1: onde compra, como troca o e-mail, quantas; passou no `conferir_volta.py` às ~15h08; conta como enviada, o 2r):**
+```
+que massa, isso pode resolver aqui
+vc comprou em qual lugar? e o email vc troca pelo proprio muse, nas configurações da conta?
+quantas vc ta rodando assim hj?
+```
