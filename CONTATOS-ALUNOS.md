@@ -9950,3 +9950,17 @@ outra duvida irmão kkk
 vc gera os videos em que hj? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## RECEBIDO (21/12/2026; Vinicius B (douthzs), a DM de 11/12 a 16/12/2026, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-vinicius-b.txt`)
+- **Já salvo** até 16/12 ~17h20. **A última é nossa:** 16/12 13h22, "e vc automatiza esse aquecimento pelo geelark? sabe se da algum problema?", sem resposta. **Sem resposta também (12/12 21h22):** se modela a copy quase igual e o que pede no CTA de engajamento das 6 Páginas. Ele já conversou; sem áudio. 18º no total e 51º no mês do ranking.
+
+## SUGERIDO (21/12/2026; Vinicius B (douthzs); a volta, 5 dias depois da de 16/12 (ele já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py`)
+- **O resultado do modelo dele:** o vídeo inteiro numa mensagem gerou 12 takes e bateu o limite (17/12, o `FATOS`). **O 2n** com as 15 contas de 11/12 (o fecho do 2m1); **o 2l:** o aquecimento no GeeLark (16/12) e o CTA de engajamento (12/12).
+```
+fala vini, tudo certo mano?
+rodei o video inteiro numa msg no teu modelo, gerou 12 takes e bateu o limite da semana kkk
+vc tinha 15 contas do muse, com esse limite novo quantas vc ta usando hj e como vc ta criando elas? aqui criei 3 e na 4ª travou, nao consegui criar mais
+outra duvida irmão kkk
+o aquecimento vc automatiza pelo geelark ou faz na mão?
+e o cta de engajamento das tuas paginas do face, vc pede o que hj?
+```
