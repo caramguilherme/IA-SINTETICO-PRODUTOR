@@ -11478,6 +11478,18 @@ e essas vc comprou em qual bot ou site?
 e o email novo que vc coloca é temporario, tipo firemail, ou gmail?
 ```
 
+## RECEBIDO (21/12/2026 ~18h46; Mary, os 3 áudios de 15h37 (0:42, 0:34, 0:12), a resposta à volta de 15h10; `MATERIAIS-DMS-COLADAS/2026-12-21-mary-c.txt` e `MATERIAIS-DMS-COLADAS/mary-21-12-15h37/TRANSCRICAO.md`)
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a data na copy: postando antes das 15h, a data do dia; depois das 15h, a do dia seguinte** ("mais ou menos"); **o Insta dela também está travado**: vai trocar de avatar no Insta (a avatar validada no Face não pegou lá: "outro público… outro tipo de consumo"); **quando o gancho prende e o povo sai no meio: replicar o vídeo, mudando o cenário do corpo ou a avatar** ("no gancho não dá pra ver direito a avatar… na hora que chegou no seu avatar não passou confiança"), "é tudo teste"; **o Felps contou no grupo de um "esqueminha" do HeyGen** (no #chat-appyon de 21/12 14h06: ativar o Avatar IV de novo, "chama no pv"): "manda uma mensagem pra ele… pede pra ele te passar".
+
+## SUGERIDO (21/12/2026 ~18h46; DM à Mary, a volta aos áudios de 15h37 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 6, partindo do "analisa perfis… últimos 7 dias" dela de 19/12, com as 2 opções do 2m4; o Felps, decisão do aluno; passou no `conferir_volta.py`):**
+```
+valeu demais mary, essa das 15h pra data eu nao sabia
+vou chamar o felps sim
+outra duvida kkk
+esses perfis que vc analisa os ultimos 7 dias, vc acha eles como? segue uma lista fixa ou pega do explorar?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
