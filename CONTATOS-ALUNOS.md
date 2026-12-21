@@ -11331,3 +11331,37 @@ na call de 16/12 o gustavo falou que no teste a/b os que caiam no numerologia ta
 foi por volta dos 25 min da call
 ```
 **Ficam sem resposta nossa:** a página de contingência com o mesmo avatar ou outro (a Larissa vilaca; não sabemos), a Página que o Face não entrega com hook visual (o Douglas; não sabemos), a categoria da Página nova (o Gleidson; não temos a aula aberta), o Instagram pelo AdsPower (a Eduarda Kelly; não testamos).
+
+## RECEBIDO (21/12/2026 ~15h43; Khalil, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-khalil-b.txt`; o novo são as linhas 19 a 30, de 21/12 10h10 a 13h55)
+- **Enviado (10h10):** a sugestão de 21/12 (os Gmails do Flow, as contas do Muse), com "desculpa a demora" e "conseguiu criar com email temporario ou proxy?".
+- **Recebido (13h53 e 13h55; relato de 1 pessoa, regra 1.9):** "As que criei aqui, quando pedia número e colocava o meu mesmo ou de familiar e depois colocava o meu como forma de recuperação pra caso precise"; "Aqui eu crio com os gmails que já tenho e faço verificação de facial / Criei normal, sem proxy". No quadro vivo (a produção).
+
+## RECEBIDO (21/12/2026 ~15h43; Yago Huann, a continuação colada pelo aluno com o áudio de 13h43, `MATERIAIS-DMS-COLADAS/2026-12-21-yago-huann-c.txt` e `MATERIAIS-DMS-COLADAS/yago-huann-21-12/TRANSCRICAO.md`; o novo são as linhas 28 a 30)
+- **Enviado (13h31):** o fechamento de ~13h35 ("se eu for pro heygen te chamo").
+- **Recebido (13h43 e 13h59):** "é noiz pitbull"; o áudio: recomenda o HeyGen Pro, assinar pelo link dele com um e-mail que nunca foi cadastrado, para ganhar os créditos do convite; "mas antes de assinar me mande msg". Nada novo para o quadro (o convite é a indicação dele).
+
+## RECEBIDO (21/12/2026 ~15h43; Chefinho, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-chefinho-b.txt`; o novo são as linhas 18 a 28, de 21/12 13h07 a 13h59)
+- **Enviado (13h07 e 13h08):** a sugestão de ~13h15 (o "make it u can" do Caio1094; onde comprou; a Cassia Y trocando o e-mail), com "eu vou testar tudo hoje tb".
+- **Recebido (13h59; relato de 1 pessoa, regra 1.9):** "Oh, não sabia dessa / Vou fazer isso com o resto que comprei / Tô querendo usar o focus amanhã pra acelerar produção / Tá usando hoje?" (a pergunta ao aluno). No quadro vivo (a produção, com o que ele contou às 07h13).
+
+
+## SUGERIDO (21/12/2026 ~15h43; as voltas ao Khalil, ao Yago Huann e ao Chefinho; passaram no `conferir_volta.py`; contam como enviadas, o 2r)
+- **Sugerido, Khalil** (os ★ 12 e 6):
+```
+valeu irmão
+outra duvida kkk
+teus ganchos visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto/ritual?
+e os virais vc minera por onde? segue uns perfis ou vai pelo explorar?
+```
+- **Sugerido, Yago Huann** (o ★ 12, os 2 ganchos que ele contou em 17/12):
+```
+fechou, qnd for assinar te chamo
+outra duvida kkk
+esses 2 ganchos visuais que vc faz pro mesmo video, vc gera onde e monta como? mudo ou ja com a fala?
+```
+- **Sugerido, Chefinho** (a pergunta dele, "Tá usando hoje?", pelo que o aluno disse em 20/12, "Vou começar a farmar hj e amanhã"; o aluno ajusta a 1ª linha se já estiver usando; o ★ 12):
+```
+aqui vou usar assim que terminar de criar as contas
+outra duvida kkk
+teus ganchos visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto/ritual?
+```
