@@ -11922,12 +11922,12 @@ nesses de paisagem que venderam 3 meses, a copy vc pegava de viral e copiava igu
 - **Recebido (relato de 1 pessoa, regra 1.9; o ★ 6 e o 7):** "Eu minero pelo insta e pelo tiktok / Às vezes eu copio, às vezes eu crio / Mas crio modelando sempre"; **o último que fez, num perfil novo em espanhol, veio do nicho crente** ("Deus está te alertando"), adaptado para "o universo", e está dando boas views; **o hook "if your name starts with the letter a, j…" ele minerou no TikTok** ("acho até q fui eu q trouxe esse HOOK pro insta"); **no TikTok, minera os vídeos das cartomantes** ("aqueles vídeo q usava pra crescer conta no tiktok").
 - **O que fica:** **minera no Insta e no TikTok (lá, as cartomantes); às vezes copia, às vezes cria modelando; traz ideia de outro nicho (o crente) e adapta ao universo; tem um perfil novo em espanhol.**
 
-## SUGERIDO (21/12/2026 ~19h54; DM ao Lucas Dusi, a volta às de 19h43 e 19h44 (~15 min, sem a desculpa); conta como enviada, o 2r)
-- **Sugerido (uma pergunta, o 2h2: do topo; o ★ 13, o gancho que pega repetido com outra roupa e outro cenário; passou no `conferir_volta.py`):**
+## SUGERIDO (21/12/2026 ~19h56; DM ao Lucas Dusi, a volta às de 19h43 e 19h44 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma pergunta, o 2h2: do topo; o ★ 6: quais são os "vídeos pra crescer conta" das cartomantes (o aluno: "nao sei do que ele ta falando… compensa acrescentar"); a pergunta do gancho repetido, a de ~20h, sai e fica para a próxima; passou no `conferir_volta.py`):**
 ```
-pegar das cartomantes do tiktok é mt bom, vou fazer isso
-só mais uma kkkk
-qnd um hook visual pega, vc repete ele mudando a roupa e o cenario, ou deixa igual nos outros videos?
+pegar das cartomantes do tiktok é boa
+mas nao sei quais sao esses videos pra crescer conta que vc falou kkk
+sao aqueles de tirar carta ao vivo, tipo "escolha 1, 2 ou 3", ou outro estilo?
 ```
 
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
