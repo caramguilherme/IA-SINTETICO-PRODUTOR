@@ -10111,6 +10111,26 @@ e criando 10 por dia nao barra? aqui na 4ª ja travou
 ```
 - **Por quê:** o 2n inteiro: de onde é a proxy (e se é a do Insta), o aparelho e o e-mail, e se 10 por dia não barram; o porquê com o caso do aluno.
 
+## RECEBIDO (21/12/2026 ~13h15; Pedro⚡ (pspedro.br), a volta sugerida em 21/12 e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-pedro-b.txt`)
+```
+28. Pedro⚡ — 21/12/2026 09:31
+mano, eu to comprando contas nos bots q o pessoal indica lá
+29. compro 10 em um, 10 em outro
+30. e minha conta voltou sim, mas as vendas cairam muito
+```
+- **Enviado (20/12 22h41):** a volta sugerida, igual.
+- **O que fica (relato de 1 pessoa, regra 1.9; 40 contas do Muse, o chat):** **compra as contas do Muse nos bots que a turma indica, 10 num e 10 noutro**; a Página que mais vendia voltou, **mas as vendas caíram muito**. Falta: se as compradas ficam de pé; se as views caíram junto.
+
+## SUGERIDO (21/12/2026 ~13h15; DM ao Pedro⚡, a volta à de 21/12 09h31 (4 h, sem a desculpa); passou no `conferir_volta.py`; conta como enviada, o 2r)
+```
+po, voltou mas as vendas cairam, foda
+e essas que vc compra tao ficando de pé?
+pq o pessoal fala que as do bot do telegram caem em poucos dias
+uma aluna troca o email de cada uma por um do firemail assim que compra, e as dela quase todas ficaram de pé
+e na pagina, depois que voltou, as views cairam tb ou so as vendas?
+```
+- **Por quê:** o 2n (se as compradas ficam de pé), com a troca do e-mail da Cassia Y em troca (o 2m3); e a Página que voltou (as views ou só as vendas), que serve à Página da Nora.
+
 ## ENVIADO, SEM RESPOSTA (21/12/2026 ~12h50; Eduarda Fernandes, a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-fernandes.txt`; o novo são as linhas 21 a 27)
 - **A mensagem (20/12 10h59):** a retomada sugerida em 20/12 (o Face caindo por engajamento não autêntico, o Muse, quantas contas e como cria, os IPs da IPRoyal). **Sem resposta até a colagem** (1 dia). Sem volta nova: a última é nossa.
 - **No Discord (a ficha, 21/12):** 03/12, o Muse bloqueado "de região mesmo com vpn ligada" e pedia indicação de VPN; 15/12, a promoção da IPRoyal (5 IPs; o Felipe silva: "marcar a opção de vir com score alto"); 16/12, o bloqueio de engajamento não autêntico no Face. Não disse quantas contas do Muse nem como cria.
