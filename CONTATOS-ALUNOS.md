@@ -9573,6 +9573,41 @@ te pergunto pq aqui na minha travou no 13 e quero saber se é geral
 ```
 
 
+## RECEBIDO (21/12/2026 ~12h30; Wendell Vieira, a conversa desde 17/12 14h59, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-wendell-vieira.txt`; o novo são as linhas 53 a 70, de 17/12 15h31 a 20/12 01h44)
+```
+53. Eu vi um pessoal falando no forum sobre usar Firefox e proxy no Firefox
+54. Algo assim
+55. Da uma pesquisada que vai servir igual
+56. A não ser q o muse mudou algo de uns 2 dias para ca
+57. De colocar limite na criação de takes
+58. Pq os últimos videos q criei foi dia 15
+59. Daqui uns 2 dias eu crio mais um lote de uma porrada de videos
+60. Guilherme [MVM],  — 17/12/2026 15:36
+pode deixar, valeu irmão
+61. quando vc rodar esse lote daqui uns 2 dias, me fala se passou dos 12 takes por conta?
+62. pq aqui na minha travou no 13 e quero saber se é geral
+63. todo mundo ta falando que agora so faz 12 takes semanais
+64. por conta
+65. pra manter 15 videos por dia, com uma copy de 1 min e 30 seg
+66. por ai
+67. seriam umas 150 contas do muse kkkk
+68. Wendell Vieira — 20/12/2026 01:44
+Realmente
+69. Muse diminui tá osso kkkkkk
+70. Tem q gerar muitos muse para suprir
+```
+- **Enviado (17/12 15h36):** a sugestão de ~17h, com a conta das 150 contas para 15 vídeos por dia.
+- **O que fica (relato de 1 pessoa, regra 1.9):** **ele também bateu no limite novo** ("Muse diminui tá osso"; "Tem q gerar muitos muse para suprir"): com os bilhões de tokens e a automação, depois de 16/12 a saída dele é o volume de contas, como a de todo mundo. Não disse se o lote de ~19/12 passou dos 12 takes por conta.
+
+## SUGERIDO (21/12/2026 ~12h35; DM ao Wendell Vieira, a volta à de 20/12 01h44; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
+```
+salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+e aquelas tuas 30 contas do muse ainda dao conta ou vc ta criando mais?
+com a proxy da webshare e o email temporario, consegue criar quantas por dia antes de barrar?
+o pessoal no forum ta falando que mudando de bairro cria mais umas 10 por lugar, aqui vou testar isso
+```
+- **Por quê:** o Muse primeiro (o 2n1): se as ~30 contas ainda bastam depois do limite e quantas ele cria por dia; em troca (o 2m3), a dica do Caio1094 no fórum (20/12 21h15, mudar de bairro; dentro dos 7 dias).
+
 ## SUGERIDO (17/12/2026 ~15h54; briza; a pergunta do HeyGen, a pedido do aluno: "quem são os alunos, eu mando mensagem para eles perguntando… quantos vídeos eles conseguem fazer, qual plano eles assinam")
 - **Sugerido (no jeito do aluno, o 2m; passou no `conferir_volta.py`, com os `--manter` de cada pergunta: os alertas eram respostas de antes de 16/12, de outro assunto, ou as próprias perguntas antigas):**
 ```
