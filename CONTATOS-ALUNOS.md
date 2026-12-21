@@ -11366,6 +11366,26 @@ das 20 do outlook, quantas vc conseguiu criar no mesmo lugar antes de barrar?
 e no celular vc criou pelo navegador ou pelo app do muse?
 ```
 
+## RECEBIDO (21/12/2026 ~18h31; marcos costa, a resposta de 14h58, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcos-costa-b.txt`)
+```
+15. marcos costa [MVM],  — 21/12/2026 14:58
+eu uso a mesma irmãooo
+16. eu   usoo celular
+17. e o gmail é temporario
+18. pego no firemail
+```
+- **Enviado (13h11), na versão do aluno:** a sugestão de ~13h15, com "pra rodar sua avatar".
+- **O que fica (relato de 1 pessoa, regra 1.9):** **a proxy do Muse é a mesma do Insta**; cria no celular; **o e-mail é temporário, do Firemail**. **Sem resposta (o 2l):** se criar 10 por dia não barra; onde comprou a proxy.
+
+## SUGERIDO (21/12/2026 ~18h31; DM ao marcos costa, a volta à de 14h58 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2l: se 10 por dia barra; o ★ 13, com as 2 opções do 2m4; passou no `conferir_volta.py`):**
+```
+firemail ta todo mundo usando, boa
+e criando 10 por dia no mesmo celular, nunca barrou?
+outra duvida kkk
+nos teus videos, vc troca o cenario e a roupa da avatar pra combinar com a copy, ou deixa sempre o mesmo?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
