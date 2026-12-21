@@ -9923,3 +9923,15 @@ outra duvida kkk
 com o limite de 12 takes do muse, vc foi pro heygen no fim? ou ta criando mais conta do muse?
 se for muse, quantas vc tem hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## RECEBIDO (21/12/2026; Isadora Tolentino (asingular), a DM de 14/12 22h17 a 16/12 01h45, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-isadora-tolentino.txt`)
+- **Já salvo** até 16/12 ~01h50. **A última é nossa, 16/12 01h45:** a conta do Risely e os resultados no formato novo, sem resposta. **Sem resposta desde 14/12 e 15/12:** se a copy é a mesma nas 4 contas e se vem de viral (ela respondeu só "nossa / mudou a minha vida"). Ela já conversou; sem áudio. Nada dela no Discord depois de 15/12.
+
+## SUGERIDO (21/12/2026; Isadora Tolentino; a volta, 5 dias depois da de 16/12 (ela já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py`)
+- **As 2 perguntas sem resposta (o 2l):** a conta do Risely (16/12) e a copy nas 4 contas (14 e 15/12). **O 11 já sabido** (o desenho animado no Claude Code, 4 contas, 6 por dia; o Mac sem o Focus Hub): não volta.
+```
+oii isa, tudo bem?
+e a conta da risely, subiu? como ta indo?
+outra duvida kkk
+nas 4 contas, a copy é a mesma no mesmo dia ou cada uma tem a sua? vc tira de algum viral?
+```
