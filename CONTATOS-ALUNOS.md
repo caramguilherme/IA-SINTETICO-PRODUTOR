@@ -10279,3 +10279,16 @@ e no fim vc voltou de vez pro heygen e pro flow, ou ainda usa o muse em alguma c
 aqui segue travado nas 4 do muse, nao consigo criar mais
 precisava resolver esse gargalo ai
 ```
+
+## RECEBIDO (21/12/2026 ~19h05; Adão Gomes, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-adao-gomes-adaogs.txt`; o novo são as linhas 90 a 95, de 18/12 09h18 a 13h39)
+- **Enviado (17/12 16h21):** a sugestão de ~16h19 (as 3 do HeyGen); em 18/12 13h39, por conta do aluno: "Pq nao to tendo retorno pra investir em IA / O heygen vc usa a conta de 600 creditos e gera os videos de graça? / No esquema que uma galera faz" (sem resposta).
+- **Recebido (18/12 09h18):** "aqui tenho duas contas no plano pago mano, ai fazo as variações de videos conforme publiquei no forum / mas como falei voce tem que ver oque se encaixa pra sua realidade, Heygen o custo é mais alto".
+- **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (a produção). O post dele no fórum sobre as variações não está nas leituras (procurei nos posts de 20/11 a 20/12): pedir à próxima leitura.
+- **Sugerido (o post do fórum que ele mesmo citou em 18/12, e o 2n1; passou no `conferir_volta.py` às ~19h10; conta como enviada, o 2r):**
+```
+fala adão, blz?
+outra duvida kkk
+qual o nome daquele teu post no forum das variações? quero ler com calma
+e o muse, vc chegou a usar? sabe como o pessoal ta fazendo pra ter varias contas dele?
+aqui travou nas 4 contas, nao consigo criar mais
+```
