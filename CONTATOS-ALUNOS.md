@@ -10014,3 +10014,18 @@ pra criar esses gmails vc usa um numero diferente em cada, ou faz tudo com 1 só
 e no muse, vc tem quantas contas e como cria? pq o email temporario pede codigo depois
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
+
+## RECEBIDO (21/12/2026 ~13h55; Mattias, mattiaszx_, a conversa de 22/10 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-mattias-mattiaszx_.txt`; a 1ª seção dele aqui: o de 22/10 estava só no `FATOS`)
+- **Já no `FATOS` (22/10):** 30 vídeos é pouco; o aluno repetia o gancho; trocar a avatar, o formato (POV, texto na tela, sem hook visual), a copy curta ou longa. **Depois (24 e 26/10):** o POV "é aquele q aparece so as maos e a pessoa segurando uma carta", "voz por cima po, claro".
+- **Enviado (16/12 13h03):** as 2 do aquecimento. **Recebido (16/12 17h45):** "isso igual o gustavo passa"; "nao, so entro posto e saio".
+- **O que fica (relato de 1 pessoa, regra 1.9):** o protocolo dos 3 dias; no dia a dia, não usa a conta antes nem depois de postar. **No chat (14 e 16/12):** 37 contas do Muse para 871 clipes (78 vídeos); quase 200 contas do Muse com o limite semanal. No quadro vivo (o aquecimento e a produção).
+- **Sugerido (o 2n; o post do chat de 16/12, dentro dos 7 dias; conta como enviada, o 2r):**
+```
+valeu irmão
+outra duvida kkk
+vi no chat que vc ta com quase 200 contas do muse
+vc cria elas como? gmail novo, email temporario, ou compra pronta?
+e no ip, vc usa proxy ou vpn, ou cria tudo da tua rede de casa?
+quantas vc consegue criar por dia sem travar?
+aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
+```
