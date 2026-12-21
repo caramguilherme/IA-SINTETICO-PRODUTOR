@@ -2,6 +2,19 @@
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
+## 0-AGORA-2112b (a volta à tiklojinhadogui, só para as conversas, 21/12/2026 ~13h35; o aluno: "meu limite de 5h ta em 99% nessa conta (contatocaram)… quero ir pra ela pra continuar te mandando as conversas, respondendo, etc. como se fosse aqui")
+**O mesmo jeito do 0-AGORA-2112 abaixo (os passos 1 a 7), com o que mudou hoje na contatocaram (de ~11h46 a ~13h35):**
+- **A trava da demora (o 2m2, no `conferir_volta.py`), em horas:** última mensagem da pessoa com **24 h ou mais**, a volta abre com "salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias"; **com menos de 24 h, a desculpa é barrada** (o aluno, ~13h05). A última nossa: a trava não vale.
+- **O aluno nas travas é só "Guilherme"** (o "Guilherme Garbellotto" passava por ele; corrigido ~13h30).
+- **O `achar_audios.py` lê o cabeçalho em 2 linhas** (o nome numa e o " — dd/mm/aaaa hh:mm" na de baixo; o Kaike, ~12h40).
+- **O prompt dos áudios** já diz ao claude.ai para pedir a liberação do cdn.discordapp.com nos Sites permitidos (Configurações > Capacidades > Sites permitidos > Gerenciar), que o aluno já fez na conta dele.
+- **Erro meu repetido hoje (o Lucas Dusi):** salvar antes de a trava passar. **O salvar é sempre um comando separado, depois de ler "passou".**
+- **As conversas de hoje (as voltas no fim do `CONTATOS`):** Caio1094, Allan Mayer, Mary (17 áudios transcritos; o prompt da mineração mandado), Lívia, Wendell, Kaike, Cassia Y, Thiago (thiagomachado7196), Lucas Dusi, joaozmp, Davi Lopes, Lari, Evair, Chefinho, marcos costa, Pedro⚡, Maraisa (a F3 da `FILA`: o link do Face 1 a 3 h depois, decisão do aluno), Marcelo, th, Garbellotto, Raissa, Herick, Yago (o fechamento), BH Scale (o hack do HeyGen que o aluno prometeu), Larissa vilaca (o áudio de 11h22). **Sem resposta, sem volta:** o Eduardo Pinaffi, o Matheus baffa, a Eduarda Fernandes, o Ricardo Santana.
+- **O aviso do Gustavo de 21/12 13h14** (o GS Focus Hub gerando pelo Flow; as contas grátis com 50 créditos por dia) e os custos do Flow pelos prints do aluno (o Omni 1.2 Flash 720p, 24 créditos por 8 s; o Veo 3.1 Lite, 10 por 8 s): o `COMUNIDADE` 21/12 ~13h15 e a `FILA` N4. O teste que decide: 1 take da Nora no Veo 3.1 Lite.
+- **As decisões que esperam o aluno:** as do 0-AGORA-2112; a F3 (o link do Face depois); o teste do Veo 3.1 Lite.
+
+**Na tiklojinhadogui:** `git fetch` e `git merge --ff-only` antes de tudo. Não publicar o Hub (ele já é de lá) e não criar agentes, a não ser que o aluno peça.
+
 ## 0-AGORA-2112 (a ida à contatocaram só para as conversas, 21/12/2026 ~20h50; o aluno: "meu limite de 5h ta em 95% nessa conta (tiklojinhadogui)… quero ir pra ela pra continuar te mandando as conversas… do mesmo jeito que esta sendo feito aqui")
 **É uma pausa do limite de 5 horas, não a troca de semana:** na contatocaram, só as conversas com os alunos. **Não publicar o Hub de novo** (ele vive na tiklojinhadogui: https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F) e não criar agentes. Abrir a sessão no ambiente "ia-sintetico-produtor" (o Drive, o huggingface.co e o Loom).
 
