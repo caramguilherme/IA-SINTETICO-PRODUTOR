@@ -43,7 +43,15 @@ ASSUNTOS = [
     ('10. as datas na copy', r'\bdata\b|december|dezembro'),
     ('11. ferramentas de imagem e vídeo (quais, plano, quantas contas, vídeos por dia)', r'muse|flow|heygen|kling|veo|higgsfield|hedra|ferramenta|focus hub|assin|token|quantas contas|videos por dia'),
     ('2n. como cria e mantém várias contas do Muse (e-mail, IP/proxy, aparelho, quantas por dia, se compra)', r'contas? (do|no) muse|muse.{0,40}(cria|conta)|(cria|criar|criando|farm|compr).{0,40}muse|firemail|telegram'),
+    ('12. o hook visual: como montam (de onde tiram a ideia, a ferramenta, quantos cortes e segundos, mudo ou com fala, o som)', r'hook visual|gancho visual|pre ?hook|pre-gancho|omni|cortes?\b|asmr|riser'),
+    ('13. o vídeo congruente: o cenário, a roupa e o formato ligados à copy (o que trocam e o que mantêm)', r'cenari|formato|congru|roupa'),
 ]
+
+# A prioridade (21/12/2026; o aluno: "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia
+# 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o
+# hook chamar atençao, os cenarios, o formato, etc"): só estes entram na cobrança da volta (o 2h1 do conferir_volta.py);
+# os outros vão quando cabem no que a pessoa contou, e o 10 (as datas) só se ela tocar no assunto.
+PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.')
 
 
 def norm(s):
@@ -207,12 +215,12 @@ def main():
             P(f'- {d} {h} · {au} ({a}): ' + ' / '.join(x for x in c.splitlines() if x.strip())[:300])
 
     # 4. o que falta
-    P('\n## 4. O QUE FALTA (os 11 assuntos e o 2n; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
+    P('\n## 4. O QUE FALTA (os assuntos; ★ = a prioridade do aluno, 21/12: o hook visual, a mineração, copiar 100% ou mudar, o vídeo congruente e as contas do Muse; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
     falas = '\n'.join(sec) + '\n' + '\n'.join(c for *_, c in msgs)
     linhas = [norm(l) for l in falas.split('\n') if l.strip()]
     for nome_a, pad in ASSUNTOS:
         n = sum(1 for l in linhas if re.search(pad, l))
-        P(f'- {"já tocou" if n else "NADA AINDA"} ({n}) · {nome_a}')
+        P(f'- {"★ " if nome_a.startswith(PRIORIDADE) else ""}{"já tocou" if n else "NADA AINDA"} ({n}) · {nome_a}')
     i = com.find('O QUE FALTA, POR ASSUNTO')
     if i >= 0:
         P('\nNo "O QUE FALTA, POR ASSUNTO" do COMUNIDADE, as linhas com a pessoa:')

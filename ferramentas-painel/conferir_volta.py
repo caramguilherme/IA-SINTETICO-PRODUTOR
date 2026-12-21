@@ -374,10 +374,10 @@ def main():
     # ficha da pessoa tiver assunto "NADA AINDA"; fechar mesmo assim, só com --manter "fechar|<motivo>".
     if '?' not in texto_sug:
         fpath = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md')
-        faltam = [l.split('·', 1)[1].strip() for l in open(fpath, encoding='utf-8').read().split('\n') if 'NADA AINDA' in l and '·' in l] if os.path.exists(fpath) else []
+        faltam = [l.split('·', 1)[1].strip() for l in open(fpath, encoding='utf-8').read().split('\n') if '★ NADA AINDA' in l and '·' in l] if os.path.exists(fpath) else []  # só a prioridade do aluno (21/12: o ★ da ficha)
         if faltam and 'fechar' not in manter:
             trava = True
-            print('\nFECHAMENTO COM ASSUNTO FALTANDO (o 2h1): a volta não tem pergunta e a ficha ainda tem: ' + '; '.join(faltam) +
+            print('\nFECHAMENTO COM ASSUNTO DA PRIORIDADE FALTANDO (o 2h1): a volta não tem pergunta e a ficha ainda tem (★): ' + '; '.join(faltam) +
                   '. Ponha as perguntas que faltam, no jeito do aluno, ou --manter "fechar|<motivo>".')
         elif faltam:
             print(f'\nMANTIDO o fechamento com assunto faltando: {manter["fechar"]}')
