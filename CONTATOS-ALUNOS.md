@@ -11440,6 +11440,18 @@ outra duvida kkk
 nesses teus ugc, a copy vc pega de viral que minerou e copia igual, ou muda alguma coisa?
 ```
 
+## RECEBIDO (21/12/2026 ~18h40; Larissa vilaca, o áudio de 15h28 (0:22), a resposta à volta de 15h26; `MATERIAIS-DMS-COLADAS/2026-12-21-larissa-vilaca-c.txt` e `MATERIAIS-DMS-COLADAS/larissa-vilaca-21-12-15h28/TRANSCRICAO.md`)
+- **Enviado (15h26):** o perfil com as Páginas de volta, o aviso do Gustavo (o Flow no GS Focus Hub), "quero aprender a farmar muse no automatico", e a dos ganchos visuais.
+- **O áudio (transcrito):** "Ah, então não adiantou tanta coisa assim não, porque vai precisar de conta do Flow também. Eu tenho Flow assinado, eu tava até olhando aí com os meninos que estavam assinando um plano aí de 250 dividir por mês, né, pra cada de 250 reais. Ah, eu vou esperar ver se alguém mais vai abrir isso aí pra me juntar. Eu já tenho um assinado, mas lá tava com vídeo limitado."
+- **O que fica (relato de 1 pessoa, regra 1.9):** o Flow no GS Focus Hub "não adiantou tanta coisa", porque também precisa de conta do Flow; **ela tem um Flow assinado, mas "com vídeo limitado"**; pensa em entrar num rateio de **R$ 250 por mês** que "os meninos" estão montando, se abrir vaga. **Sem resposta (o 2l):** de onde tira os ganchos visuais.
+
+## SUGERIDO (21/12/2026 ~18h40; DM à Larissa vilaca, a volta ao áudio de 15h28 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o rateio do Thiago (thiagomachado7196), sem o nome: R$ 250, o Low Priority, "ilimitado"; o 2l: os ganchos; passou no `conferir_volta.py`):**
+```
+um aluno que conversei ta num rateio desses, 250 por mes, flow low priority e diz que roda ilimitado
+e teus ganchos visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto?
+```
+
 ## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
