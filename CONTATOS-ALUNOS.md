@@ -24,7 +24,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 **2m. O jeito do aluno de escrever a volta (17/12/2026 ~14h38; o aluno, com a volta ao Castanho reescrita: "é nesse estilo que eu gosto de responder"):** uma ideia por linha, curta; **uma pergunta por linha** (nada de 2 perguntas na mesma linha); entre um assunto e outro, a ponte dele ("outra duvida irmão kkk"); **depois da pergunta, o porquê, com o caso dele** ("te pergunto por conta do b.o do muse que agr só deixa 12 takes por semana / isso me quebrou / e nao consigo criar mais contas, so consegui criar 3"). O exemplo inteiro:
 
 **2m1. O fecho do caso do aluno, do jeito dele (21/12/2026; o aluno: "a ultima linha prefiro assim… mudei na do david e mandei assim"):** "aqui criei 3 no muse e na 4ª travou, nao consegui criar mais" (e não só "…na 4ª travou").
-- **2m2 (21/12/2026, a volta ao Mattias, "mandei assim"):** **Com trava desde 21/12 ~12h35 (a volta à Mary):** se a última mensagem da conversa colada é da pessoa e tem 1 dia ou mais, o `conferir_volta.py` não passa sem "desculpa" ou "demora" nas 3 primeiras linhas (`--sem-demora "<motivo>"` só se a conversa colada não é a de agora). quando a resposta da pessoa tem dias, a volta abre pedindo desculpa pela demora ("salve irmao, desculpa a demora kkk acabei ficando meio off daqui esses ultimos dias"); no pedido grande (o 2n), fecha com o porquê e o agradecimento ("precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns ensinamentos / se puder me ajudar, agradeço dms").
+- **2m2 (21/12/2026, a volta ao Mattias, "mandei assim"):** **Com trava desde 21/12 ~12h20 (a volta à Mary):** se a última mensagem da conversa colada é da pessoa e tem 1 dia ou mais, o `conferir_volta.py` não passa sem "desculpa" ou "demora" nas 3 primeiras linhas (`--sem-demora "<motivo>"` só se a conversa colada não é a de agora). quando a resposta da pessoa tem dias, a volta abre pedindo desculpa pela demora ("salve irmao, desculpa a demora kkk acabei ficando meio off daqui esses ultimos dias"); no pedido grande (o 2n), fecha com o porquê e o agradecimento ("precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns ensinamentos / se puder me ajudar, agradeço dms").
 - **2m3 (21/12/2026; o aluno, depois de mandar a volta do joao (Sargento) com 2 linhas a mais: "pra vc ir entendendo o jeito que eu respondo/escrevo"):** o que ele muda nas minhas sugestões é a regra do jeito dele. (1) **Dá algo em troca, não só pergunta:** põe uma informação que serve à pessoa, tirada do que ele viu (ao joao: "pessoal tava comentando que essas contas do muse no bot keycraft shop que te mandei, tava caindo varias", ligada ao bot que ele mesmo tinha passado); (2) **o fecho do pedido grande**, curto ou longo conforme a conversa ("precisava resolver esse gargalo ai"; ao Mattias, a versão longa, com o "se puder me ajudar, agradeço dms"); (3) **a abertura com desculpa** quando a resposta da pessoa tem dias (o 2m2). **Antes de sugerir, eu comparo as voltas ENVIADO com as SUGERIDO dele** (os prints "mandei assim") e escrevo já no jeito final.
 - **2j1 (21/12/2026, com trava; o aluno: "o heygen vc nao precisa ficar criando conta ne, vc assina os planos… nao tem macetes pra criar igual flow e muse, que no flow precisa criar gmail e no muse precisa ter emails disponiveis (gmail, hotmail, temporario etc)"):** no HeyGen, a pergunta é o plano e quantas contas assinadas, **nunca como cria**; o "como cria" (e-mail, IP, aparelho) é só do Muse e do Flow. O `conferir_volta.py` trava a linha que junta o HeyGen e o "cria" e não pede o "como cria" quando a volta só fala do HeyGen.
 - **2n1 (21/12/2026, a prioridade; o aluno: "mas meu foco é farmar muse"):** em toda volta, **o Muse vem primeiro**: quantas contas, como cria, com que e-mail, com que IP, quantas por dia, se compra. O HeyGen e o resto só entram como anotação, ou depois do Muse, se a pessoa só usa o HeyGen.
@@ -8638,7 +8638,7 @@ opa, me manda esse prompt kkkk
 - **Os áudios do aluno (19/12):** 3 dias sem postar pelo limite do Muse; pensando no HeyGen, sem fornecedor do Avatar 3 ilimitado; 1 venda pelo Face, vídeos param em 4 a 5 mil; sem DM automática no Face, por medo; a copy do parente no céu, sem hook visual; não fala com o Gustavo (só amigos no Discord); perguntou ao Ricardo Santana (sem falar dela); repetia a copy e os vídeos pararam, e trocou; a mineração pelo Claude na extensão, os 15 melhores, 5 ou 6 com o parente no céu e 2 ou 3 com a loteria; o Ricardo não passou o fornecedor do HeyGen, mas deu dicas de farmar contas do Muse e o contato de quem vende contas que não caem, mais caras.
 - **Sem resposta dela (o 2l):** a do fundo americano (16/12 17h42) e a do plano do HeyGen ("Vc assina o heygen pro entao? Com quantos creditos?", 19/12 12h29; os áudios dizem o ilimitado dividido).
 
-## SUGERIDO (21/12/2026 ~12h25, refeito ~12h35 com a desculpa pela demora; DM à Mary, a resposta ao "opa, me manda esse prompt kkkk" de 19/12 16h27; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
+## SUGERIDO (21/12/2026 ~12h15, refeito ~12h20 com a desculpa pela demora; DM à Mary, a resposta ao "opa, me manda esse prompt kkkk" de 19/12 16h27; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
 ```
 salve mary, desculpa a demora kkk acabei ficando meio off esses ultimos dias
 e o prompt mando sim, ta ai embaixo
@@ -8647,7 +8647,7 @@ dai eu pego os mais fortes, baixo e vejo qual copy mais se repete
 outra duvida mary kkk
 esse heygen ilimitado que vc divide, sao quantas pessoas e quantas contas?
 ```
-- **Erro meu (o aluno, ~12h30: "vc esqueceu que ela foi a ultima pessoa a falar dia 19, hj é dia 21, tem que voltar pedindo desculpas pela demora"):** a 1ª versão abria com "kkkk mando sim", sem a desculpa do 2m2. Agora o `conferir_volta.py` tem a trava da demora.
+- **Erro meu (o aluno, ~12h18: "vc esqueceu que ela foi a ultima pessoa a falar dia 19, hj é dia 21, tem que voltar pedindo desculpas pela demora"):** a 1ª versão abria com "kkkk mando sim", sem a desculpa do 2m2. Agora o `conferir_volta.py` tem a trava da demora.
 - **Junto, logo abaixo:** o prompt da extensão do Chrome, igual ao que o aluno usa (`ferramentas-painel/mineracao/PROMPT-EXTENSAO-CHROME.md`, o texto entre os marcadores, que passa no `conferir_fatos.py`), pronto em `MATERIAIS-DMS-COLADAS/mary-16-12_a_19-12/PROMPT-MINERACAO-PARA-A-MARY.txt`. A régua depois da tabela (o `regua_v3.py`) fica com a gente; a "tabela dos mais fortes" ela pede ao Claude dela.
 - **Por quê:** o "esse prompt" é o da mineração (o áudio do aluno de 19/12 16h18); em troca (o 2m3), e a ferramenta dela pelo 2j1 (no HeyGen, quantas pessoas e quantas contas; nunca "como cria").
 
@@ -8928,6 +8928,29 @@ valeu livia
 e os videos vcs geram so no flow ultra ou usam o muse tb? quantas contas de cada vcs tem e como vcs criam elas?
 ```
 
+
+## RECEBIDO (21/12/2026 ~12h25; Lívia, a conversa inteira desde 11/12, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-livia-lm180423.txt`; o novo são as linhas 45 a 50, de 17/12 14h00 a 19/12 22h37)
+```
+45. Guilherme [MVM],  — 17/12/2026 14:00
+valeu livia
+46. e os videos vcs geram so no flow ultra ou usam o muse tb?
+47. quantas contas de cada vcs tem e como vcs criam elas?
+48. esse limite de take semanal no muse me fudeu de verde e amarelo kkkk
+49.  [MVM], 
+Lívia — 19/12/2026 22:37
+a gnt só usa ultra
+50. mas resolvemos assinar individual pra usarmos os créditos
+```
+- **Enviado (17/12 14h00):** a do 11º (a ferramenta, quantas contas e como cria), com a linha do limite do Muse.
+- **O que fica (relato de 1 pessoa, regra 1.9; 42º no ranking):** **só o Flow Ultra, sem o Muse**; antes dividiam o Ultra (a oferta de 16/12), agora **cada uma assina o seu, "pra usarmos os créditos"**. Falta: quantos vídeos por dia cada Ultra dá.
+
+## SUGERIDO (21/12/2026 ~12h30; DM à Lívia, a volta à de 19/12 22h37; passou no `conferir_volta.py` com a trava da demora; conta como enviada, o 2r)
+```
+salve livia, desculpa a demora kkk acabei ficando meio off esses ultimos dias
+e so com os creditos de um ultra da pra manter aqueles 5 por dia em cada perfil, ou acaba antes do mes?
+te pergunto pq o muse travou em 12 takes por conta na semana aqui, ai to vendo pra onde ir
+```
+- **Por quê:** o 11º pela metade: a ferramenta e as contas ela disse (1 Ultra cada); falta se os créditos de um Ultra aguentam os ~5 por dia em cada perfil (o "mais ou menos isso" dela). O porquê com o caso dele (o 2m).
 
 ## RECEBIDO e SUGERIDO (17/12/2026 ~14h10; Guilherme Garbellotto, a DM de 16/12 (as 2 dúvidas do aquecimento) e a resposta de 17/12 09h27, colada pelo aluno)
 ```
