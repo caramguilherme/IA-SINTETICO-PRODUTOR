@@ -12220,3 +12220,17 @@ outra duvida kkk
 nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
 e esses perfis validados que vc modela, vc acha como? segue uma lista ou vai pelo explorar?
 ```
+
+## RECEBIDO (22/12/2026 ~02h13; Raissa Cedro, as respostas de 22/12 01h44, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-raissa-c.txt`)
+- **Enviado (21/12 13h28):** a sugestão de ~13h30 (o plano do HeyGen; o Avatar 3), igual.
+- **Recebido (01h44; relato de 1 pessoa, regra 1.9):** "Peguei so uma conta por enquanto que era a que eu ja tinha / Mas peguei de 1000"; do Avatar 3: "Tá ruim não".
+- **O que fica:** **no HeyGen, 1 conta por enquanto (a que ela já tinha), com o plano de 1.000 créditos; o Avatar 3 "tá ruim não"**. No quadro vivo (a produção).
+
+## SUGERIDO (22/12/2026 ~02h13; DM à Raissa Cedro, a volta à de 22/12 01h44 (~30 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ 12, o hook visual, e 4, o dinheiro na copy (sem "face": a conversa dela é do Insta, a Índia e o 16h15); as respostas dela são curtas, então 2 perguntas curtas; o 11 respondido: o HeyGen com 1 conta de 1.000 créditos, o Muse com 10 contas; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+boa, 1000 creditos ja da pra rodar bem
+outra duvida kkk
+teus hooks visuais vc gera onde? no flow ou no proprio heygen?
+e nas copys vc deixa as promessas de dinheiro igual ao viral, ou tira?
+```
