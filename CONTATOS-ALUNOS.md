@@ -12178,3 +12178,18 @@ outra duvida kkk
 esse gancho de 8 a 10s no muse vc faz mudo ou ja com ela falando?
 e nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
 ```
+
+## RECEBIDO (22/12/2026 ~02h04; Mary, as respostas de 21/12 21h55 e 21h56, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-mary-d.txt`)
+- **Enviado (18h47), na versão do aluno:** a sugestão de ~18h46, com "vou esperar a live de hj, pra ver oq o gu vai falar sobre a produção (muse, flow, etc)".
+- **Recebido (relato de 1 pessoa, regra 1.9):** à das 15h na data: "como assim? é só uma ideia minha mesmo, nao é regra não"; ao "vou chamar o felps": "deu bom?"; à mineração: "ah tem perfis que eu vejo que sempre viraliza, priorizo eles / mais nao foco em 1 so nao, analiso no dia mesmo, e faço".
+- **O que fica (o ★ 6):** **a mineração dela: prioriza os perfis que sempre viralizam, sem focar num só, e analisa no próprio dia.** A data das 15h é "só uma ideia" dela. No quadro vivo (a mineração).
+
+## SUGERIDO (22/12/2026 ~02h04; DM à Mary, a volta às de 21/12 21h55 e 21h56 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (ao "deu bom?" do Felps: a conversa com ele em 21/12 foi do hook repetido com uma variação mínima (15h22 e 15h46), e o "esqueminha" do HeyGen que ela citou não foi perguntado a ele (nada no `CONTATOS`): se o aluno já perguntou, ele troca a 3ª linha; o ★ 4, o dinheiro na copy, com o Face que vende dela; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+kkkk de boa, ajudou mesmo assim
+chamei o felps sim, ele me explicou como repete o hook que vai bem, mudando so um detalhe pequeno
+o esquema do heygen ainda vou perguntar pra ele
+outra duvida kkk
+nas tuas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira? ja tomou restrição por isso?
+```
