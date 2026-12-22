@@ -12462,3 +12462,18 @@ se foi esse de 0,54 cents ou outro?
 valeu demais irmao, ajudou mt
 qnd eu validar a avatar aqui te conto como foi
 ```
+
+## RECEBIDO (22/12/2026 ~09h33; Lucas Guitel, as respostas de 22/12 09h12 e 09h13, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-lucas-guitel-b.txt`; o novo são as linhas 8 a 13)
+- **Enviado (21/12 18h37):** a sugestão de ~18h36 (se as contas caíram do nada ou com aviso; como criou as 14 do Muse; o Firemail, o Firefox e mudar de lugar).
+- **Recebido (09h12, à pergunta de como as contas do Face e do Insta caíram; relato de 1 pessoa, regra 1.9):** "Dizia que não seguia as diretrizes".
+- **Recebido (09h13, à pergunta de como criou as 14 contas do Muse; o 2n):** "Criei pelo firemail mesmo, aba anônima hehe / Outros e-mails eu já tinha".
+- **O que fica:** **as contas do Face e do Insta caíram com o aviso de que não seguiam as diretrizes** (qual diretriz, ele não disse); **as 14 do Muse: parte pelo Firemail, numa aba anônima, e parte com e-mails que ele já tinha**. No quadro vivo (o Face, o que derruba; o 4, criar conta do Muse).
+
+## SUGERIDO (22/12/2026 ~09h34; DM ao Lucas Guitel, a volta às de 22/12 09h12 e 09h13 (~25 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 4 ligado às contas que caíram por "não seguia as diretrizes": se as copys tinham promessa de dinheiro; o ★ 12, de onde tira o hook visual; ficam o 6 e o 14 para a próxima; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+diretrizes é foda, nunca diz oq foi kkk
+outra duvida kkk
+as copys dessas contas que cairam tinham promessa de dinheiro? vc deixava igual ao viral ou tirava?
+e teus hooks visuais vc tira de onde? copia o do viral ou muda o objeto/ritual?
+```
