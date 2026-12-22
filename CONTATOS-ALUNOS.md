@@ -12264,3 +12264,19 @@ aqui to deixando igual o viral tb
 outra duvida kkk
 esses virais que vc copia, vc acha onde? no explorar, nos perfis que vc segue ou no scoped?
 ```
+
+## RECEBIDO (22/12/2026 ~08h05; Chefinho, a resposta de 22/12 06h59, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-chefinho-e.png` e `2026-12-22-chefinho-e.txt`)
+- **Enviado (21/12 19h42):** a sugestão de ~19h42, em 2 mensagens, sem o "outra duvida kkk".
+- **Recebido (06h59, à pergunta da copy do viral; relato de 1 pessoa, regra 1.9; o ★ 7):** "honestamente, antes eu copiava quase 100% pq nao manjo mto de copy"; "So que ontem o dia foi péssimo aqui, aí vou dedicar um tempo a mais na produçao da copy agora".
+- **Recebido (06h59, a pergunta dele):** "O que você faz aí?"
+- **O que fica:** **copiava a copy do viral quase 100% ("nao manjo mto de copy"); depois de um dia "péssimo" (21/12), vai dedicar mais tempo a produzir a copy**. No quadro vivo (a copy).
+
+## SUGERIDO (22/12/2026 ~08h06; DM ao Chefinho, a volta à de 22/12 06h59 (~1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dele, "O que você faz aí?": a cópia 100% do viral, só as datas trocadas (a 3.1b; o aluno, 22/12 ~01h09: "vamos continuar usando 100% as copys dos minerados"); a mineração pela extensão do Claude, ~140 perfis (a de 16/12: 142), a copy que mais se repete; modelar fica para depois (o aluno, 22/12 ~00h35: "por enquanto to copiando os virais"); o ★ 4, o dinheiro na copy (ele roda Páginas no Face, 03/11); a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+aqui to copiando 100% igual o viral, so troco as datas
+minero uns 140 perfis com a extensao do claude e pego a copy que mais se repete entre os virais
+modelar eu deixei pra mais pra frente
+outra duvida kkk
+nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
+```
