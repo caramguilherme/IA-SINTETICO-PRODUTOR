@@ -2,6 +2,10 @@
 
 Quando uma regra muda, a linha velha vem para cá, com a data e o motivo. A regra em vigor fica só no `REGRAS-DA-NORA.md`.
 
+## 22/12/2026 ~00h23: a 5.6 (as respostas aos comentários)
+- **5.6 (era):** "Respostas aos comentários: em público, à mão, nunca o mesmo texto duas vezes seguidas, apontando para o story (Insta) ou para o comentário da Página (Face). "Scam" e ataque: ocultar. (03/11)"
+- **Por que mudou:** o aluno: "nao vamos mais responder comentarios, vou configurar a dm automatica pra quem comentar receber dm". Resolve também a briga com a seção 4 de 15/12 ("sem respostas em série no público apontando para o link"), que estava nas pendências desde 16/12.
+
 ## 21/12/2026 ~23h09: as regras do painel (o aluno, no pente fino: "pode tirar, nao tem mais painel"; os painéis saíram em 15/12)
 - **Por que saíram:** desde 15/12 a copy sai como texto em `copy-ia/` e o vídeo pelo GS Focus Hub; não há painel para montar, republicar nem conferir. A checagem do Take 1 (a 11.10) ficou, como a 3.10.
 - **Como estavam:**
