@@ -12653,3 +12653,15 @@ outra duvida kkk
 nos teus videos, vc troca o cenario e a roupa da avatar pra combinar com a copy, ou deixa sempre o mesmo?
 ```
 - **A trava, ajustada aqui:** as falas originais traziam as descrições das imagens que o claude.ai escreveu no .md (e um e-mail de conta comprada); agora ficam fora (a Larissa: de 60 para 34 falas).
+
+## RECEBIDO (22/12/2026 ~10h18; th, as respostas de 22/12 10h00, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-th-h.txt`; o novo são as linhas 44 a 51)
+- **Enviado (09h58), na versão do aluno:** a sugestão de ~09h57 sem o "outra duvida kkk", com "vou configurar ela hj aqui" (a DM automática do Face do aluno, hoje; o `FATOS`).
+- **Recebido (10h00, à pergunta se já tomou restrição de mensagem pela DM automática do Face; relato de 1 pessoa, regra 1.9; o ★ 14):** "nao tomei restrição / mas ja pediu verificação"; e, à fala do aluno: "bora gay poe para rodar logo isso dai".
+- **O que fica:** **a DM automática do Face dele nunca levou restrição, mas já pediu verificação** (de identidade, como a do Insta em 19/12). **Sem resposta (o 2l):** se faz pelo Business Suite. No quadro vivo (o "O QUE FALTA", o 14).
+
+## SUGERIDO (22/12/2026 ~10h18; DM ao th, a volta à de 22/12 10h00 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2l: por onde ele faz a DM do Face, sem resposta às 09h58; a pergunta de como resolveu a verificação saiu: em 17/12 09h19 ele já contou que o Face é de um amigo, pediu foto do documento, e ia pedir ao amigo (as falas originais); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py` (rodado sem `--manter`, o alarme das minhas notas, o `--manter` citando a fala dele)):**
+```
+kkkk bora, hj configuro
+a do face vc faz pelo business suite mesmo?
+```
