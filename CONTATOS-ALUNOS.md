@@ -12369,3 +12369,19 @@ essa restriçao de mensagem vinha logo que vc ativava a automaçao, ou depois de
 vc usava o manychat ou a automaçao do proprio meta?
 te pergunto pq vou configurar a dm automatica aqui no face
 ```
+
+## RECEBIDO (22/12/2026 ~09h13; marcos costa, as respostas de 22/12 08h46, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-marcos-costa-d.txt`; o novo são as linhas 24 a 30)
+- **Enviado (21/12 19h06), na versão do aluno:** a sugestão de ~19h05, sem o "só mais uma kkkk" (as 2 perguntas juntas).
+- **Recebido (08h46, à pergunta do hook visual antes da fala; relato de 1 pessoa, regra 1.9; o ★ 12):** "eu coloco em alguns irmão / gero pelo flow mesmo".
+- **Recebido (08h46, à pergunta da copy, de viral minerado, igual ou mudando; o ★ 6):** "eu pego de video viral, la no scooped".
+- **O que fica:** **o hook visual em alguns vídeos, gerado no Flow**; **a copy sai de vídeo viral minerado no Scoped**. **Sem resposta (o ★ 7):** se deixa a copy igual ao viral ou muda (ele já tinha dito que muda o cenário e a headline, não a roupa, 21/12 18h33). No quadro vivo (o gancho; a mineração).
+
+## SUGERIDO (22/12/2026 ~09h16; DM ao marcos costa, a volta à de 22/12 08h46 (~30 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 7 de novo, reformulado: ele disse de onde tira a copy, não se deixa igual; o ★ 4, o dinheiro na copy, sem "face": ele roda o Insta pelo GeeLark e não disse se roda Face; o ★ 14, a automação de DM, com o story como a outra opção; a conversa inteira lida; passou no `conferir_volta.py`, com os `--manter` das 2 primeiras, que o alerta tirou das minhas notas):**
+```
+boa, vou dar uma olhada no scooped
+outra duvida kkk
+a copy desses virais vc deixa igual ou muda alguma coisa?
+as promessas de dinheiro da copy vc deixa igual ao viral ou tira?
+e vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
+```
