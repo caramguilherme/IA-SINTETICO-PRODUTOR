@@ -12903,3 +12903,18 @@ outra duvida irmão kkk
 aquela dm que te da o clique no face é automaçao pelo business suite ou pelo manychat?
 e as promessas de dinheiro da copy, vc deixa igual ao viral ou tira?
 ```
+
+## RECEBIDO (22/12/2026 ~14h35; Thiago (thiagomachado7196), as respostas de 22/12 11h00 e 11h01, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-thiago-d.png` e `2026-12-22-thiago-d.txt`)
+- **Enviado (21/12 19h29), na versão do aluno:** a sugestão de ~19h32, sem o "outra duvida kkk", com "como ta a operaçao por ai?".
+- **Recebido (11h00, à pergunta do hook visual; relato de 1 pessoa, regra 1.9; o ★ 12):** "mano nem sempre faço hook visual, mas quando faço eu gero pelo Flow no omni mesmo".
+- **Recebido (11h01, à pergunta do Insta ou do Face):** "mais face por enquanto, no insta ainda não engrenou".
+- **O que fica:** **o hook visual nem sempre; quando faz, no Flow, no Omni**; mudo ou com a fala, não disse; **roda mais no Face, o Insta "ainda não engrenou"**. No quadro vivo (o gancho).
+
+## SUGERIDO (22/12/2026 ~14h35; DM ao Thiago (thiagomachado7196), a volta às de 22/12 11h00 e 11h01 (~4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o caso do aluno: a única venda veio do Face (25/11); ele roda mais no Face, então o ★ 14 (de onde vem o clique: a DM automática ou o story) e o ★ 4 (o dinheiro na copy); o ★ 7 ele respondeu em 21/12 ("mudo algumas coisas as vezes / outra vezes faço exatamente igual"); o 2n não vale (o Flow no Low Priority, em rateio); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+aqui tb, minha unica venda veio do face
+outra duvida kkk
+no face o clique vem mais da dm automatica pra quem comenta ou do story?
+e as promessas de dinheiro da copy, vc deixa igual ao viral ou tira?
+```
