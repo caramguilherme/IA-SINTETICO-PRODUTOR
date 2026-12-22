@@ -12055,3 +12055,17 @@ outra duvida kkk
 qnd a copy do viral promete dinheiro, vc deixa igual ou tira?
 ja tomou alguma restrição por causa disso?
 ```
+
+## RECEBIDO (22/12/2026 ~01h32; Larissa vilaca, o áudio de 21/12 19h51 (0:35), a resposta à volta de 19h46; colado pelo aluno com o arquivo, `MATERIAIS-DMS-COLADAS/2026-12-22-larissa-vilaca-e.txt` e `MATERIAIS-DMS-COLADAS/larissa-vilaca-21-12-19h51/TRANSCRICAO.md`)
+- **Enviado (19h46):** a versão do aluno (o perfil novo; minerar e replicar o que dá certo, mudando algo, "tipo sal na agua… colocar outra coisa no lugar do sal"; onde ela minera).
+- **Recebido (o áudio, transcrito):** "do perfil que eu te mandei aí, um vídeo deles viralizou no Facebook, mas viralizou um pouquinho, porque era CTA de aquecimento… Aí eu fiz outro pro CTA de venda, mas **geralmente eu pego no TikTok também, eu salvo alguns perfis também no Instagram**, mas **essa parte do pré-hook mais complicada, não sei como que eles conseguem fazer o vídeo bem feito daquele jeito**… Eu tento aqui, mas às vezes não dá conversão… Igual de uma outra [conta?] que eu tinha, que eu tentei fazer aquela escondendo o [a tesoura?] debaixo do travesseiro… Mas deu não."
+- **O que fica (relato de 1 pessoa, regra 1.9):** **minera no TikTok e em perfis salvos no Insta** (o ★ 6); no perfil novo, um vídeo de aquecimento "viralizou um pouquinho" no Face, e ela fez outro com o CTA de venda; **acha o pré-hook (o hook visual) o mais difícil de fazer bem feito**, e o de esconder [a tesoura?] debaixo do travesseiro não converteu. No quadro vivo (a mineração; o gancho).
+
+## SUGERIDO (22/12/2026 ~01h33; DM à Larissa vilaca, a volta ao áudio de 21/12 19h51 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o 2m3: a skill Hooks Visuais do Gustavo, no site dele, para o pré-hook que ela acha difícil (`MATERIAIS-SITE-GSTALVES-22-12/LEIA.md`); o ★ 4, o dinheiro na copy do Face, ligado à Página que ela perdeu em 21/12; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+o hook é a parte mais chata mesmo kkk
+o gustavo pos no site dele uma skill de hook visual, vc conta a ideia e ela monta o prompt corte a corte pro flow: gstalves.com/skills
+outra duvida lari kkk
+no face vc deixa as promessas de dinheiro da copy igual ao viral, ou tira?
+```
