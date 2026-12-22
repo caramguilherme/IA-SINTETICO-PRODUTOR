@@ -67,6 +67,19 @@ def raizes(frase):
     return sorted({w[:4] for w in norm(frase).split() if len(w) >= 4 and w not in PARADAS})
 
 
+def tem_fala(secao):
+    # 22/12/2026 (o aluno: "aprovado o 3 e o 4 com as salvaguardas"): uma seção de conversa traz algo da pessoa quando o
+    # título diz RECEBIDO ou quando o conteúdo tem a fala dela ("- **Recebido…", "relato de 1 pessoa", "O que fica",
+    # "O que tirar", "O que ele/ela contou/respondeu/disse"), venha salva com o título que for (a do #vitórias de 16/12
+    # entrou como SUGERIDO); a seção só com a minha sugestão ou com o que o aluno mandou não conta.
+    cab = secao.split('\n', 1)[0]
+    if not re.match(r'## .*(RECEBIDO|SUGERIDO|ENVIADO)', cab):
+        return False
+    if 'RECEBIDO' in cab or re.search(r'colad|print|áudio|audio|transcrit', cab, re.I):  # o que o aluno colou ou mandou em print traz a fala
+        return True
+    return bool(re.search(r'(?m)^- \*\*(Recebid|O que fica|O que tirar|O que el[ea] (contou|respondeu|disse))|relato de 1 pessoa', secao))
+
+
 def secoes_da_pessoa(nome):
     txt = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
     partes = re.split(r'(?m)^(?=## )', txt)
@@ -249,7 +262,10 @@ def main():
     # As seções SUGERIDO e ENVIADO (o que eu sugeri e o que o aluno mandou) ficam fora da conta, para salvar a minha
     # volta não obrigar a reler a conversa inteira; o arquivo continua com tudo.
     import hashlib as _hl
-    base_cod = '\n\n'.join(p for p in inteiras if not re.match(r'## (SUGERIDO|ENVIADO)', p)) + '\n' + '\n'.join(soltas) + '\n' + '\n'.join(fatos)
+    # 22/12/2026 (o 4 do pente fino, aprovado com a salvaguarda): o código sai só das seções com a fala da pessoa; as
+    # linhas de fora da conversa (as outras seções e o FATOS) não mudam o código, mas as novas desde a última leitura
+    # aparecem inteiras na saída, logo abaixo, para eu ler (o .leitura.json das fichas guarda o que já foi visto).
+    base_cod = '\n\n'.join(p for p in inteiras if tem_fala(p))
     cod = _hl.sha1(base_cod.encode()).hexdigest()[:9]
     partes = [cod[0:3], cod[3:6], cod[6:9]]
     ls_ = tudo.split('\n')
@@ -267,6 +283,25 @@ def main():
                  'ela tem um código de leitura em 3 partes espalhadas pelo texto. Rode de novo com --li <parte1><parte2><parte3>. '
                  + ('O código dado não confere (a conversa mudou ou faltou uma parte).' if li else ''))
     print('leitura: a conversa inteira foi lida (o código confere)')
+    lpath = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.leitura.json')
+    try:
+        vistos = json.load(open(lpath, encoding='utf-8'))
+    except Exception:
+        vistos = {}
+    chave_p = norm(nome).strip()
+    fora = list(dict.fromkeys(l for l in soltas + fatos if l.strip()))
+    h = lambda l: _hl.sha1(l.strip().encode()).hexdigest()[:12]
+    ja = set(vistos.get(chave_p, []))
+    novas = [l for l in fora if h(l) not in ja]
+    if novas:
+        print(f'\nFORA DA CONVERSA, NOVO DESDE A ÚLTIMA LEITURA ({len(novas)} linha(s), do FATOS e de outras seções; ler cada uma, inteira):')
+        for l in novas:
+            print(f'   » {l.strip()}')
+    else:
+        print('fora da conversa: nada novo desde a última leitura')
+    vistos[chave_p] = sorted({h(l) for l in fora})
+    os.makedirs(os.path.dirname(lpath), exist_ok=True)
+    json.dump(vistos, open(lpath, 'w', encoding='utf-8'), ensure_ascii=False)
     linhas = list(dict.fromkeys(l.strip() for l in tudo.split('\n') if l.strip()))  # a conversa é colada várias vezes: cada linha 1 vez
     # 22/12/2026, o falso alerta achado no Yago Huann e na Maraisa: a linha do assunto 4 nas "PERGUNTAS DO PROCESSO" do CONTATOS
     # cita os nomes de quem tem pista e traz a pergunta pronta ("**A pergunta, no jeito do aluno:** …"), que é a minha nota, não
@@ -380,14 +415,16 @@ def main():
     # FAZEM" do COMUNIDADE. O marcador diz quantas entradas RECEBIDO já passaram; se o CONTATOS tem mais, trava, até eu
     # atualizar o quadro e rodar com --quadro-em-dia "<o que entrou no quadro, ou 'nada novo'>", que sobe o marcador.
     cont = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
-    recebidas = [l for l in cont.split('\n') if l.startswith('## ') and re.search(r'RECEBIDO|SUGERIDO|ENVIADO', l)]  # toda entrada de conversa (16/12: a do vitórias entrou como SUGERIDO e escapou)
+    # 22/12/2026 (o 3 do pente fino, aprovado com a salvaguarda): contam só as seções que trazem a fala da pessoa, pelo
+    # conteúdo (o tem_fala); a minha sugestão e o que o aluno mandou não trazem nada novo para o quadro.
+    recebidas = [s.split('\n', 1)[0] for s in re.split(r'(?m)^(?=## )', cont) if tem_fala(s)]
     cpath = os.path.join(RAIZ, 'COMUNIDADE-E-ESTRATEGIA.md')
     com = open(cpath, encoding='utf-8').read()
-    m = re.search(r'Quadro em dia com o CONTATOS: (\d+) entradas', com)
+    m = re.search(r'Quadro em dia com o CONTATOS: (\d+) entradas com fala da pessoa', com)
     feitas = int(m.group(1)) if m else 0
     if '--quadro-em-dia' in a:
         motivo = a[a.index('--quadro-em-dia') + 1]
-        novo = f'Quadro em dia com o CONTATOS: {len(recebidas)} entradas'
+        novo = f'Quadro em dia com o CONTATOS: {len(recebidas)} entradas com fala da pessoa'
         com = com.replace(m.group(0), novo) if m else com + f'\n- **{novo}** (o marcador do `conferir_volta.py`).\n'
         open(cpath, 'w', encoding='utf-8').write(com)
         print(f'\nquadro vivo: marcador de {feitas} para {len(recebidas)} ({motivo})')
