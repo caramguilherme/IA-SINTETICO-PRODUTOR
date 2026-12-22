@@ -12193,3 +12193,19 @@ o esquema do heygen ainda vou perguntar pra ele
 outra duvida kkk
 nas tuas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira? ja tomou restrição por isso?
 ```
+
+## RECEBIDO (22/12/2026 ~02h07; Marcus, as respostas de 21/12 23h11, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-marcus-chin4503-c.txt`)
+- **Enviado (10h46):** a sugestão de ~10h44 (a call; as contas do Muse), igual.
+- **Recebido (23h11; relato de 1 pessoa, regra 1.9):** **a call: "Podemos fazer amanha" (22/12), qualquer horário antes das 14h30 ou depois das 17h**; o Muse: "até curti a ideia… Mas no Flow + Heygen to produzindo qse q no automatico / pra mim tem sido melhor"; **o aquecimento da Página do Face: "to largando mal de aquecer pagina de facebook… Perde mt tempo / hj fiz uma avatar novo / criei a pagina e ja subi video de cara / Primeiros videos ja passou de 200 views / So segui o passo a passo do facebook la qnd vc cria a pagina e fui preenchendo / Depois fiz o esquema de restrição de pais / ai ja postei / Os 2 ultimos q fiz, fiz aquecimento certinho e n passou de 30 views"**.
+- **O que fica:** **a Página nova sem aquecimento (o passo a passo do próprio Face e a restrição de país, e o vídeo já no 1º dia) passou de 200 views nos 1ºs vídeos; as 2 anteriores, aquecidas "certinho", não passaram de 30**; a produção no Flow + HeyGen "quase no automático". Não respondeu como o pessoal tem várias contas do Muse (ele não usa). No quadro vivo (o aquecimento; as ferramentas).
+
+## SUGERIDO (22/12/2026 ~02h08; DM ao Marcus, a volta à de 21/12 23h11 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (a call de hoje, 22/12: o horário "11h" é sugestão minha dentro do que ele pode (antes das 14h30 ou depois das 17h); o aluno troca pelo que der para ele; os ★ 4, o dinheiro na copy do Face, e 6, como ele acha os perfis validados que modela (04/12: "achei uns cara validado aq e modelei"); o ★ 12 saiu: o Flow para os hooks (01/12), o hook de 6 s do sal e da canela (04/12), o animado e o falado (13/12); a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+fechou, bora hj entao, pode ser as 11h? se nao der, depois das 17h
+essa da pagina sem aquecer passando de 200 e as aquecidas em 30 é doida kkk
+outra duvida kkk
+nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
+e esses perfis validados que vc modela, vc acha como? segue uma lista ou vai pelo explorar?
+```
+- **Para a Nora, sobre a Página sem aquecer:** a Página da Nora é uma só, no perfil pessoal do aluno, e Página nova da Nora fica de fora (seria contorno pela política; a seção 1 do `CLAUDE.md`); o relato fica como dado.
