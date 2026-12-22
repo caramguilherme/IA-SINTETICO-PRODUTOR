@@ -53,13 +53,18 @@ ASSUNTOS = [
     # quem não usa hook visual responde sem dizer "hook visual"; entra o começar direto na copy e o sem gancho.
     ('12. o hook visual: como montam (de onde tiram a ideia, a ferramenta, quantos cortes e segundos, mudo ou com fala, o som)', r'hook visual|gancho visual|pre ?hook|pre-gancho|omni|cortes?\b|asmr|riser|direto na copy|gancho chamativo|sem (hook|gancho)'),
     ('13. o vídeo congruente: o cenário, a roupa e o formato ligados à copy (o que trocam e o que mantêm)', r'cenari|formato|congru|roupa'),
+    # 22/12/2026 (o aluno, depois do Chefinho: "sempre que eu configurava automaçao de DM a pagina tomava restriçao de
+    # mensagem"): "a automaçao de dm é um assunto interessante pra entrar nos assuntos prioritarios". Como o 4, só conta a
+    # resposta dela nas nossas DMs, sem as linhas com "?" (no Discord, a pergunta dela ou a citação de outro davam o falso
+    # "já tocou" e escondiam o que falta).
+    ('14. a automação de DM (usam? qual ferramenta, o ManyChat ou a do Meta? tomaram restrição de mensagem, e quanto tempo depois? quanto converte?)', r'(\bdm\b|direct|mensage\w*|inbox)\s+automat|automa\w*\s+(de|da|do|no|na|pra|para)\s+(dm|direct|mensage\w*|resposta|coment)|many\s?chat|resposta\w*\s+automat|\bdm\b.{0,40}(coment|palavra|link|convert)|coment\w*.{0,40}\bdm\b'),
 ]
 
 # A prioridade (21/12/2026; o aluno: "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia
 # 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o
 # hook chamar atençao, os cenarios, o formato, etc"): só estes entram na cobrança da volta (o 2h1 do conferir_volta.py);
 # os outros vão quando cabem no que a pessoa contou, e o 10 (as datas) só se ela tocar no assunto.
-PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.')  # o 4 desde 22/12/2026
+PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.')  # o 4 e o 14 desde 22/12/2026
 
 
 def norm(s):
@@ -223,7 +228,7 @@ def main():
             P(f'- {d} {h} · {au} ({a}): ' + ' / '.join(x for x in c.splitlines() if x.strip())[:300])
 
     # 4. o que falta
-    P('\n## 4. O QUE FALTA (os assuntos; ★ = a prioridade do aluno, 21/12: o hook visual, a mineração, copiar 100% ou mudar, o vídeo congruente e as contas do Muse; e, desde 22/12, o dinheiro na copy do Face; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
+    P('\n## 4. O QUE FALTA (os assuntos; ★ = a prioridade do aluno, 21/12: o hook visual, a mineração, copiar 100% ou mudar, o vídeo congruente e as contas do Muse; e, desde 22/12, o dinheiro na copy do Face e a automação de DM; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
     # Só o que a pessoa falou (21/12/2026, o furo achado no pente fino das travas: as nossas perguntas, as SUGERIDO e as
     # ENVIADO, contavam como "já tocou", e o 2h1 não cobrava o assunto perguntado e nunca respondido): das seções do
     # CONTATOS, só as linhas de "Recebido" e as falas da pessoa dentro das conversas coladas (depois do cabeçalho dela,
@@ -259,8 +264,9 @@ def main():
     # Chefinho, o joao e o Yago apareciam como "já tocou" sem ter respondido).
     linhas_dm = [norm(l) for l in '\n'.join(so_dela(x) for x in sec).split('\n') if l.strip()]
     for nome_a, pad in ASSUNTOS:
-        base = linhas_dm if nome_a.startswith('4.') else linhas
-        n = sum(1 for l in base if re.search(pad, l) and not (nome_a.startswith('4.') and '?' in l))
+        so_dm = nome_a.startswith(('4.', '14.'))
+        base = linhas_dm if so_dm else linhas
+        n = sum(1 for l in base if re.search(pad, l) and not (so_dm and '?' in l))
         P(f'- {"★ " if nome_a.startswith(PRIORIDADE) else ""}{"já tocou" if n else "NADA AINDA"} ({n}) · {nome_a}')
     i = com.find('O QUE FALTA, POR ASSUNTO')
     if i >= 0:
