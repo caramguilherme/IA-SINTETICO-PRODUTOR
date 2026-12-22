@@ -12418,3 +12418,34 @@ aqui entrei em outubro
 outra duvida kkk
 vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
 ```
+
+## RECEBIDO (22/12/2026 ~09h28; th, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-th-d.txt`; o novo são as linhas 8 a 30, de 21/12 15h29 a 22/12 09h09)
+- **Enviado (21/12 15h29), na versão do aluno:** a sugestão de ~15h33 ("me chama aqui e manda o link"; "chegou a testar?"); às 15h48, por conta do aluno: viu o Caio falando, "a cassia tb faz isso", "quero testar / mas vou tentar farmar algumas antes"; **às 08h18 (22/12), por conta do aluno:** "salve zik / como ta as coisas por ai? / decidiu se vai de heygen ou farmar contas no muse? / ta sumido po".
+- **Recebido (21/12 15h45, à troca do e-mail das contas compradas do Muse; relato de 1 pessoa, regra 1.9; o 2n):** "nao testei / falei com aquele caio / ele me disse que ta funcionando para ele / email do firemail mesmo".
+- **Recebido (22/12 08h35 e 08h46; o 11, as ferramentas):** "to online / to fazendo tupo pelo rateio ainda"; "muse ta 10 real a conta / no ggsoma / slc".
+- **A pergunta dele (09h09):** "assistiu a call de ontem" (a aula do Gustavo de 21/12, às 20h; na 48ª leitura, 22/12 00h58, a gravação ainda não tinha saído).
+- **O que fica:** **a troca do e-mail ele não testou; ouviu do Caio1094 que funciona, com o Firemail**; **segue fazendo tudo pelo rateio** (o de ~R$ 149, 3 contas do Muse e 2 do Flow, 29/11); **as contas do Muse a R$ 10 no GGsoma**. A call de 21/12 com o aluno não aparece na conversa. No quadro vivo (a produção).
+
+## SUGERIDO (22/12/2026 ~09h29; DM ao th, a volta à de 22/12 09h09 (~30 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dele, "assistiu a call de ontem": a gravação da aula de 21/12 não tinha saído até a 48ª leitura, 22/12 00h58; se o aluno viu ao vivo, troca a 1ª linha; as copies da aula, que o aluno guardou para depois (o S2 de 22/12); o ★ 14: a DM do Insta ele faz pela ferramenta do Gustavo (19/12), a do Face não disse, nem a restrição; a conversa inteira lida; passou no `conferir_volta.py`, com os `--manter` dos 3 alertas e do 11):**
+```
+ainda nao, ate de madrugada a gravaçao nao tinha saido
+vc viu ao vivo? oq achou das copys que ele passou?
+10 conto a conta ta salgado kkk
+outra duvida kkk
+a dm automatica do face vc faz pela ferramenta do gustavo tb, ou pela do proprio meta?
+ja tomou restriçao de mensagem por ela?
+```
+
+## ENVIADO (22/12/2026 09h28; DM ao th, mandada pelo aluno do jeito dele, no lugar da sugestão de ~09h3x, que não foi; `MATERIAIS-DMS-COLADAS/2026-12-22-th-e.txt`)
+```
+assisti o começo irmao, ai fui treinar dps
+esperando sair a gravação
+mano tem muse a 4,20
+que uns cara ai pegou e nao caiu ainda
+e tem aqueles de 0,54 cents
+os que o caio comprou e trocou o email, vc sabe qual ele pegou?
+se foi esse de 0,54 cents ou outro?
+```
+- **A minha sugestão de ~09h3x não foi:** a pergunta do ★ 14 (a DM automática do Face, com qual ferramenta, e a restrição de mensagem) fica para a próxima volta dele.
+- **O aluno (o `FATOS`):** viu o começo da aula de 21/12 ao vivo e saiu para treinar; espera a gravação.
