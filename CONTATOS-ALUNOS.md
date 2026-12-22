@@ -12790,3 +12790,17 @@ boa, me conta depois se tirando o dinheiro muda algo
 outra duvida kkk
 qnd o hook prende mas o pessoal sai no meio do video, vc mexe no corpo da copy ou troca o video todo?
 ```
+
+## RECEBIDO (22/12/2026 ~13h39; Kaike de Lima, a resposta de 22/12 10h18, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-kaike-de-lima-c.png` e `2026-12-22-kaike-de-lima-c.txt`)
+- **Enviado (21/12 19h39), na versão do aluno:** a sugestão de ~19h39, sem o "só mais uma", com "eu fiz as contas quando pensei em escalar, nao da conta" e a pergunta em 2 linhas.
+- **Recebido (10h18, à pergunta de onde tira os pré-hooks da avatar mexendo nos objetos; relato de 1 pessoa, regra 1.9; o ★ 12 e o ★ 6):** "ah mano, eu testo tudo de loucura que vem a minha cabeça / consumo bastante pra ter ideias / mas crio qualquer asneira / é o que a galera faz kkkkkkkkkk / minero, e crio do zero".
+- **O que fica:** **o hook visual: minera e também cria do zero; consome bastante conteúdo para ter ideias e testa "tudo de loucura que vem a minha cabeça"**. No quadro vivo (o gancho; a mineração).
+
+## SUGERIDO (22/12/2026 ~13h40; DM ao Kaike de Lima, a volta à de 22/12 10h18 (~3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (com ele, já respondidos o ★ 12 (os pré-hooks do nicho, replicados até saturar; "minero, e crio do zero"), o ★ 6 (minera e consome bastante) e o ★ 7 (a copy validada de todo mundo, 04/11); o 2n não vale (só o Flow Ultra, sem o Muse); nesta volta, os ★ 4 (o dinheiro na copy do Face) e 14 (a automação de DM, que cobre o clique perguntado em 17/12 sem resposta); o ★ 13 fica para a próxima (ele responde curto); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` da pergunta da DM depois do alarme: as linhas achadas eram do FATOS, a DM do aluno de 03/11 e o tsunami da Nora):**
+```
+kkkk boa irmão
+outra duvida kkk
+no face vc deixa as promessas de dinheiro da copy igual ao viral, ou tira?
+e vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
+```
