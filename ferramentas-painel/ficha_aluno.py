@@ -49,7 +49,9 @@ ASSUNTOS = [
     ('10. as datas na copy', r'\bdata\b|december|dezembro'),
     ('11. ferramentas de imagem e vídeo (quais, plano, quantas contas, vídeos por dia)', r'muse|flow|heygen|kling|veo|higgsfield|hedra|ferramenta|focus hub|assin|token|quantas contas|videos por dia'),
     ('2n. como cria e mantém várias contas do Muse (e-mail, IP/proxy, aparelho, quantas por dia, se compra)', r'contas? (do|no) muse|muse.{0,40}(cria|conta)|(cria|criar|criando|farm|compr).{0,40}muse|firemail|telegram'),
-    ('12. o hook visual: como montam (de onde tiram a ideia, a ferramenta, quantos cortes e segundos, mudo ou com fala, o som)', r'hook visual|gancho visual|pre ?hook|pre-gancho|omni|cortes?\b|asmr|riser'),
+    # 22/12/2026, o furo achado na Isadora Tolentino ("começando direto na copy msm"; "não tem gancho chamativo assim não"):
+    # quem não usa hook visual responde sem dizer "hook visual"; entra o começar direto na copy e o sem gancho.
+    ('12. o hook visual: como montam (de onde tiram a ideia, a ferramenta, quantos cortes e segundos, mudo ou com fala, o som)', r'hook visual|gancho visual|pre ?hook|pre-gancho|omni|cortes?\b|asmr|riser|direto na copy|gancho chamativo|sem (hook|gancho)'),
     ('13. o vídeo congruente: o cenário, a roupa e o formato ligados à copy (o que trocam e o que mantêm)', r'cenari|formato|congru|roupa'),
 ]
 

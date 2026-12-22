@@ -12135,3 +12135,18 @@ e a copy desses virais que vc replica, vai igual ou vc muda alguma coisa?
 e o hook mudo fica uns quantos segundos antes dela começar a falar?
 ```
 - **O furo da ficha, achado aqui e corrigido:** a pista da mineração (o assunto 6) só via "minera"; a resposta dele ("Vou seguindo todos os perfis do nicho") dava "NADA AINDA". Agora entram o seguir os perfis do nicho, o Scoped e o explorar (testado: o Maycon e o Chefinho passam a "já tocou"; o Thales, que ainda não respondeu, segue "NADA AINDA").
+
+## RECEBIDO (22/12/2026 ~01h54; Isadora Tolentino, as respostas de 21/12 20h26 e 20h43, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-isadora-c.txt`)
+- **Enviado (18h55):** a sugestão de ~18h55, igual (sem o "outra duvida kkk").
+- **Recebido (20h26 e 20h43):** "começando direto na copy msm" (o que a conversa já dizia desde 14/12: "já entra a copy com voz / não tem gancho chamativo assim não"); **ela pergunta: "ta com quantas contas de muse que travou?"**
+- **O que fica:** nada novo para o quadro (o desenho animado começa direto na copy, já anotado). A volta responde à pergunta dela: o aluno tem 4 contas do Muse (o `FATOS`, 21/12: "na vdd tenho 4"), cada uma travando em ~12 takes a cada 7 dias (o teste de 17/12).
+
+## SUGERIDO (22/12/2026 ~01h55; DM à Isadora Tolentino, a volta às de 21/12 20h26 e 20h43 (5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (responde à pergunta dela: as 4 contas do Muse do aluno, ~12 takes de 10 s cada a cada 7 dias (o teste de 17/12; a resposta dele à Ane de 21/12 19h18); o ★ 4, o dinheiro na copy, com as 4 Páginas dela no Face; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+tenho 4, e cada uma trava em uns 12 takes a cada 7 dias
+cada take tem 10s, entao da uns 2 min de video por conta na semana kkk
+outra duvida kkk
+nas tuas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira? ja tomou alguma restrição por isso?
+```
+- **O furo da ficha, achado aqui e corrigido:** a pista do hook visual (o assunto 12) dava "NADA AINDA" para quem começa direto na copy ("começando direto na copy msm"; "não tem gancho chamativo"). Agora entram o "direto na copy", o "gancho chamativo" e o "sem hook/gancho" (testado: a Isadora e o Thales passam a "já tocou").
