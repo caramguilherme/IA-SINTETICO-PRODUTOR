@@ -1002,4 +1002,4 @@
 
 ## 22/12/2026 ~01h41: do Lucas Dusi (a DM de 21/12 20h00; `MATERIAIS-DMS-COLADAS/lucas-dusi-21-12-20h00/LEIA.md`; esperam o ok do aluno)
 - **A2. O aquecimento no formato "crescer conta" do TikTok:** a avatar falando direto a bênção do dinheiro, curta, só com os pedidos de engajamento (seguir pelo "+" da foto, comentar um número, salvar, mandar para alguém), como os 2 que ele mandou (1,2 mi e 3,3 mi, em português). Para a Nora, em inglês, no aquecimento de conta nova.
-- **M2. O perfil @miriamlewistarot na lista da mineração:** o mesmo corredor escuro com as bandeiras, a mesma avatar, o ritual com a estátua variando; 16 mi e 2,2 mi no print.
+- **[JÁ ESTAVA: o @miriamlewistarot está na lista da mineração desde 11/12 (`referencias-virais/HISTORICO-PERFIS.md`: avaliado em 12/12 e 14/12; em 16/12 sem Reel novo de até 2 dias); o aluno, 22/12: "se nao me engano a @miriamlewistarot ja esta na lista de perfis da mineração"]** ~~M2. O perfil @miriamlewistarot na lista da mineração:** o mesmo corredor escuro com as bandeiras, a mesma avatar, o ritual com a estátua variando; 16 mi e 2,2 mi no print.

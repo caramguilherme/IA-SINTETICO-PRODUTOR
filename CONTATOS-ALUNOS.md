@@ -12095,3 +12095,16 @@ vou ver esses 2 do tiktok com calma, valeu
 outra duvida kkk
 qnd a copy fala de dinheiro, vc deixa igual o viral ou tira? ja tomou restrição por causa disso?
 ```
+
+## RECEBIDO (22/12/2026 ~01h44; Maraisa Pinheiro, a resposta de 21/12 20h02, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-maraisa-e.txt`)
+- **Enviado (19h52):** a sugestão de ~19h51, igual (a ferramenta do Gustavo gerando pelo Flow; a copy dos vídeos de paisagem: copiava igual ou escrevia com IA).
+- **Recebido (20h02; relato de 1 pessoa, regra 1.9):** "fiz de tudo um pouco... ja postei igual, ja mudei gancho, adaptei corpo, modelei...enfim"; **"copy é meu principal desafio"**. No quadro vivo (a copy).
+
+## SUGERIDO (22/12/2026 ~01h45; DM à Maraisa Pinheiro, a volta à de 21/12 20h02 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o 2m3: as 4 copies da aula do Gustavo de 21/12 no site dele, para o "copy é meu principal desafio" (`MATERIAIS-SITE-GSTALVES-22-12/LEIA.md`); uma pergunta, o 2h2: do topo (20º no ranking); o ★ 4, o dinheiro na copy do Face, ligado às Páginas suspensas dela; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+copy é o desafio de todo mundo kkk
+o gustavo soltou as 4 copies da aula de ontem no site dele, prontas pra gravar: gstalves.com/copies
+outra duvida kkk
+nas tuas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
+```

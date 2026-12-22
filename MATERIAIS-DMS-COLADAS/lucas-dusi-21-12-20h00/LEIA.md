@@ -10,5 +10,5 @@ Baixados com o yt-dlp (os arquivos aqui), as falas transcritas pelo faster-whisp
 A aba de Reels: a mesma avatar (mulher negra de turbante e cafetã roxos com bordado dourado), sempre o mesmo corredor escuro com as bandeiras dos EUA e do Reino Unido, e o ritual com uma estátua diferente em cada vídeo (o duende de bandeja, a cobra dourada, o anjo, a águia sobre um círculo de notas de dólar, o touro dourado com um pote de pedras no fogo, o gato de olhos brilhando no fogo, a coruja), às vezes a garrafa de cachaça "51" sendo derramada; o texto "If you are seeing this on Oct 4, 5 or 6, It's a Sign." com 11:11 e 222. As views no print: 450 mil, 107 mil, 40,5 mil, **2,2 mi**, 155 mil, 177 mil, **16 mi**, 41,1 mil e 88,3 mil. Não sei se o perfil é dele: ele mandou como exemplo de "mesmo cenário, mesma ideia de ritual, só muda as variantes".
 
 ## O que serve para a Nora
-- **O perfil @miriamlewistarot** entra na lista de perfis da mineração (o aluno decide; o cenário fixo com o ritual variando é o que o Lucas descreve).
+- **O perfil @miriamlewistarot já está na lista da mineração desde 11/12** (`referencias-virais/HISTORICO-PERFIS.md`; o aluno lembrou em 22/12); o cenário fixo com o ritual variando é o que o Lucas descreve.
 - **O formato de crescer conta** como ideia de aquecimento (a `FILA`, o A2): espera o ok do aluno.
