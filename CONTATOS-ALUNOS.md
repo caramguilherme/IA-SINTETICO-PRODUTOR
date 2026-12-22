@@ -12301,3 +12301,16 @@ só mais uma
 aquela dos 2 hooks no mesmo video: vc usa o mesmo corpo com 2 hooks diferentes e posta como 2 videos?
 na mesma conta ou em contas diferentes?
 ```
+
+## RECEBIDO (22/12/2026 ~08h42; Diego Lima, as respostas de 22/12 08h33, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-diego-lima-f.png` e `2026-12-22-diego-lima-f.txt`)
+- **Enviado (01h29), na versão do aluno:** a sugestão de 22/12 (o dinheiro na copy), em 2 linhas.
+- **Recebido (08h33, à pergunta se deixa a promessa de dinheiro da copy do viral igual ou tira; relato de 1 pessoa, regra 1.9; o ★ 4):** "Mantenho" (o dinheiro na copy fica igual ao viral).
+- **Recebido (08h33, à pergunta se já tomou restrição por causa do dinheiro na copy):** "Não nao".
+- **O que fica:** **mantém a promessa de dinheiro igual ao viral e nunca tomou restrição por isso**. No quadro vivo (o Face, o que pesa; o "O QUE FALTA", o 4).
+
+## SUGERIDO (22/12/2026 ~08h43; DM ao Diego Lima, o fechamento às de 22/12 08h33; conta como enviada, o 2r)
+- **Sugerido (os ★ todos tocados; ele responde curto ("Mantenho", "Não nao"): o 2h, fechar; a Nora também vai com o dinheiro igual ao viral, a decisão do aluno de 22/12 ~00h38; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+boa, aqui tb to deixando igual o viral
+valeu diego!!
+```
