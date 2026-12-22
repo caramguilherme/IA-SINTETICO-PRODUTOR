@@ -12209,3 +12209,14 @@ nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
 e esses perfis validados que vc modela, vc acha como? segue uma lista ou vai pelo explorar?
 ```
 - **Para a Nora, sobre a Página sem aquecer:** a Página da Nora é uma só, no perfil pessoal do aluno, e Página nova da Nora fica de fora (seria contorno pela política; a seção 1 do `CLAUDE.md`); o relato fica como dado.
+
+## SUGERIDO (22/12/2026 ~02h10; DM ao Marcus, a volta refeita no lugar da de ~02h08, que não vale; conta como enviada, o 2r)
+- **Por quê (o aluno, ~02h10: "eu tenho compromisso hj (22/12) / tenho compromisso durante a tarde, e uma confra a noite"):** a call sai de hoje e vai para 23/12, com o horário que der para o Marcus; o resto igual (os ★ 4 e 6). Passou no `conferir_volta.py`.
+```
+hj nao vou conseguir, tenho compromisso a tarde e uma confra a noite
+amanha (23) vc consegue? que horario fica bom pra vc?
+essa da pagina sem aquecer passando de 200 e as aquecidas em 30 é doida kkk
+outra duvida kkk
+nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
+e esses perfis validados que vc modela, vc acha como? segue uma lista ou vai pelo explorar?
+```
