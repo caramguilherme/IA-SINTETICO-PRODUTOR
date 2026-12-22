@@ -12234,3 +12234,16 @@ outra duvida kkk
 teus hooks visuais vc gera onde? no flow ou no proprio heygen?
 e nas copys vc deixa as promessas de dinheiro igual ao viral, ou tira?
 ```
+
+## RECEBIDO (22/12/2026 ~07h57; Yago Huann, a resposta de 22/12 07h12, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-yago-huann-e.png` e `2026-12-22-yago-huann-e.txt`)
+- **Enviado (02h02), na versão do aluno:** a sugestão de ~02h01 sem o "outra duvida kkk", com "ja tomou alguma restrição por isso?" numa linha a mais.
+- **Recebido (07h12; relato de 1 pessoa, regra 1.9; o ★ 4):** "Sou malandro de marketing mano / N boto promessa de dinheiro de forma explícita igual vcs fazem🤣 / É restrição na hora..." (editada).
+- **O que fica:** **ele não põe promessa de dinheiro explícita na copy; para ele, "é restrição na hora"**. Não disse como fala no lugar, nem se tomou restrição. **Sem resposta, pela 2ª vez (o 2l):** se o gancho de 8 a 10 s no Muse é mudo ou com a fala. No quadro vivo (o Face, o que pesa; o "O QUE FALTA", o 4).
+
+## SUGERIDO (22/12/2026 ~07h57; DM ao Yago Huann, a volta à de 22/12 07h12 (~45 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (ao "igual vcs fazem": a Nora vai com o dinheiro igual ao viral, a decisão do aluno de 22/12 ~00h38; o ★ 4 mais fundo, como ele fala no lugar do dinheiro; o 2l, o mudo ou com a fala, sem resposta 2 vezes, reformulado; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+kkkk aqui to copiando o viral igual, com o dinheiro e tudo
+e no lugar do dinheiro vc fala oq? bencao, abundancia, ou deixa so subentendido?
+esse gancho de 8 a 10s sai mudo ou ja com ela falando?
+```
