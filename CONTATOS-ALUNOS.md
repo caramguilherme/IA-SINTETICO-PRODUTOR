@@ -12512,3 +12512,16 @@ um aluno que conversei tomou restriçao de dm assim, promessa de dinheiro e prom
 outra duvida kkk
 essa automaçao vc faz pelo manychat ou pela do proprio meta?
 ```
+
+## RECEBIDO (22/12/2026 ~09h44; Yago Huann, as respostas de 22/12 09h29, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-yago-huann-i.txt`; o novo são as linhas 31 a 37)
+- **Enviado (09h27), na versão do aluno:** a sugestão de ~09h27 sem o "100 contas é outro nivel kkk…" e sem o "outra duvida kkk", com "vc vai subir quantas contas? / nao entendi mt bem pelo audio".
+- **Recebido (09h29, à automação de DM; relato de 1 pessoa, regra 1.9; o ★ 14):** "só story" (sem DM automática; o clique vem só do story).
+- **Recebido (09h29, a régua de trocar a conta; o 2):** "cara se eu sentir que a conta não performar em uns 15 videos vou pular pra outra / pra adiantar o corre".
+- **O que fica:** **o clique só pelo story, sem automação de DM**; **a conta que não performa em ~15 vídeos, ele larga e sobe outra**. **Sem resposta (o 2l):** quantas contas vai subir (o áudio de 09h04 parecia dizer 100; a transcrição ficou incerta). No quadro vivo (o "O QUE FALTA", o 2 e o 14).
+
+## SUGERIDO (22/12/2026 ~09h44; DM ao Yago Huann, a volta às de 22/12 09h29 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (todos os assuntos respondidos; as respostas dele estão curtas (o 2h), então fecha com 1 pergunta só, a que o aluno fez às 09h27 e ficou sem resposta (o 2l): quantas contas, já que o "100" do áudio saiu incerto; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter`):**
+```
+fechou, valeu irmao kkk
+e no fim vao ser quantas contas? 100 mesmo?
+```
