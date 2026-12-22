@@ -202,7 +202,14 @@ CAMERA POSITION: EYE-LEVEL STATIC SHOT: Locked-off tripod camera at the woman's 
 - [ ] A entrega diz o que anexar no Flow e em que ordem?
 - [ ] Ficou só no prompt da imagem, sem roteiro nem prompt de vídeo?
 
+## 7. Mais exemplos reais
+
+Em `referencias/20-exemplos.md` há 20 prompts reais aprovados (sem o bloco de pele, que entrou depois) para copiar o nível de detalhe.
+
+*(A seção 7 e a pasta `referencias/` (o `20-exemplos.md` e o `formato.md`) vieram do zip da página do Gustavo, gstalves.com/skills/nano-banana-3/, de 09/12; postas aqui em 22/12/2026 ~01h09, com o ok do aluno: "pode colocar sim". O resto acima é igual ao do zip. O `formato.md` descreve o GS Grind Hub, o nome antigo do app: serve de referência para o prompt de imagem, não para recriar o app (a licença do GS Focus Hub, 5.1).)*
+
 ## NO PROJETO DA NORA (acrescentado na instalação, 15/12/2026; não muda nada acima)
+- **Os exemplos (22/12/2026 ~01h09):** para a Nora, os de tarot do `referencias/20-exemplos.md` (16 a 20: a mulher de 40+ na mesa, a câmera no tripé na altura dos olhos, a carta na altura do ombro com a face para a lente, os objetos contados, a cena 2 editando a cena 1); os de cozinha (1 a 15) só pelo nível de detalhe. A conferência da imagem depois de gerar segue o checklist da seção 6 e a seção 6 do `formato.md` (pessoa diferente, mão a mais, objeto faltando ou duplicado, lugar ou roupa que mudou: gera de novo com a correção).
 - **A referência:** a folha da avatar, `MATERIAIS-NORA-V5/nora-v5-blueprint.png` (a folha diz "AGE MID-30S"; loira ondulada na altura dos ombros, sardas, olhos castanho-esverdeados, argolinhas douradas, tatuagens finas no antebraço). O bloco de pele é o de 30–45. Nunca o nome "Nora" no prompt (a 2.8 desta skill).
 - **A bandeira (a regra 8.3 da Nora):** sim, com o texto da 2.6 daqui, sem trocar.
 - **As mãos e os objetos (as regras 10.15 e 10.16 do `REGRAS-DA-NORA.md`):** batem com a 2.8 e a 5.4 daqui; objeto pequeno parado na mão, nunca "tocar de leve"; em cima de móvel, onde ficam os pés.
