@@ -12918,3 +12918,20 @@ outra duvida kkk
 no face o clique vem mais da dm automatica pra quem comenta ou do story?
 e as promessas de dinheiro da copy, vc deixa igual ao viral ou tira?
 ```
+
+## RECEBIDO (22/12/2026 ~14h37; Chefinho, as respostas de 22/12 11h03 a 11h05, mandadas pelo aluno em 2 prints, `MATERIAIS-DMS-COLADAS/2026-12-22-chefinho-g-1.png`, `-g-2.png` e `2026-12-22-chefinho-g.txt`)
+- **Enviado (09h10 e 09h11), na versão do aluno:** a sugestão de ~09h12, com "conversando com a galera e decidindo oq compensa mais fazer / pagar heygen, farmar muse, comprar muse e trocar email, etc" e sem o "outra duvida kkk".
+- **Recebido (11h03, ao dia ruim; relato de 1 pessoa, regra 1.9):** "pois é, nao da pra reclamar. é um fato que ontem e hoje nao estao como semana passada, mas ainda to mto no início".
+- **Recebido (11h03, a quanto tempo depois vinha a restrição e com qual ferramenta; o ★ 14):** "eu usava a da meta, mesmo / isso aconteceu em todos os perfis, tanto que vou comprar um hoje pra aquecer página e nem vou configurar automacao de mensagem / e foi batata, mano. eu tinha uma pagina abençoada. qualquer vídeo que eu postasse pegava +1k de views rapido, ja na fase de aquecimento. Foi eu configurar a automaçao que o perfil e a pagina caíram / E mesmo eu recuperando ambos, eu nao consegui reverter a restriçao de enviar DM e a conta flopou".
+- **Recebido (11h05, à fala do aluno do que compensa: o HeyGen; o 11):** "eu acabei de assinar o heygen / pelas minhas contas da pra fazer de 2 a 3 vídeos por dia / No início, pra um avatar, ta ótimo. Se postar em face e insta dao 4 a 6 vídeos por dia".
+- **O que fica:** **a automação de DM era a da própria Meta; deu restrição em todos os perfis; na Página que pegava +1k já no aquecimento, foi configurar a automação e o perfil e a Página caíram; recuperou os 2, mas a restrição de enviar DM ficou e a conta flopou**; o próximo perfil (comprado, para aquecer Página) vai sem automação de mensagem; **assinou o HeyGen hoje: 2 a 3 vídeos por dia, pela conta dele; para 1 avatar no Face e no Insta, 4 a 6 posts por dia**. Quanto tempo depois de ativar vinha a restrição, não disse ("foi batata"). No quadro vivo (o "O QUE FALTA", o 14; a produção).
+
+## SUGERIDO (22/12/2026 ~14h37; DM ao Chefinho, a volta às de 22/12 11h03 a 11h05 (~3,5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 12 mais fundo: com o HeyGen assinado hoje, onde ele gera o hook visual (de onde tira a ideia ele disse em 21/12: "copio, mudo objetivo, tiro da cabeça, pesquiso"); o 2, a conta presa entre 100 e 200 views, vazio; o 14 ele respondeu agora (a da Meta, restrição em todos os perfis); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois dos alarmes: a regra 2h3 e uma sugestão minha; o 11 já respondido):**
+```
+pqp, perder uma pagina boa assim é foda
+e 2 a 3 por dia no heygen ja da pra rodar bem
+outra duvida kkk
+agora com o heygen, o hook visual vc gera nele mesmo ou no flow?
+e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
+```
