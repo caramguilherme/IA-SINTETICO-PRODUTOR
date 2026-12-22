@@ -12695,3 +12695,85 @@ os virais que vc adapta, vc minera como? segue perfis, explorar ou alguma ferram
 e as promessas de dinheiro da copy, vc deixa igual ao viral ou tira?
 ```
 - **A trava, ajustada aqui:** as falas originais dele não entravam (os arquivos se chamam "garbellotto-…"); agora cada parte do nome com 4 letras ou mais conta (o Garbellotto: de 0 para 23).
+
+## SUGERIDO (22/12/2026 ~10h34; as 9 DMs novas do ranking de 22/12, a pedido do aluno: "desses alunos que subiram… ou apareceram assim de novo… a gente vai chamar eles para começar uma nova conversa também"; 1ª conversa com cada um; o Muse primeiro (o 2n1) e 1 ★ (o hook visual ou a copy); todas passaram no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`; contam como enviadas, o 2r)
+**Adriano** (mês 94º→92º, total 58º; o Discord: as sugestões ao Gustavo no fórum do GS Focus Hub (16/12), sem certeza de que é o mesmo Adriano, por isso fora da DM):
+```
+fala adriano, tudo certo mano?
+vi que vc ta subindo no ranking do mes, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+**Bruno Dornellas** (mês 32º→30º, total 46º→45º; no Discord só a apresentação de 14/11):
+```
+fala bruno, tudo certo mano?
+vi que vc ta subindo no ranking do mes, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+**Dudu Moletta** (total 12º, mês 48º→46º; um dos grandes (o 21/12 os deixava por último; o aluno, 22/12: chamar quem subiu)):
+```
+fala dudu, tudo certo mano?
+vi que vc ta no top 15 do ranking geral, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+outra duvida irmão kkk
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
+**Gabriel Xavier** (mês 45º→43º, total 53º; nada no Discord):
+```
+fala gabriel, tudo certo mano?
+vi que vc ta subindo no ranking do mes, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+**Kassio Nunes** (entrou no mês, 99º, total 64º; usa o Muse: 17/12 15h10, "Acabei de criar uma conta aqui e falou que o serviço de vídeo não esta disponível para a conta" (5 dias, dentro dos 7 do 2q)):
+```
+fala kassio, tudo certo mano?
+vi tua msg no chat da conta nova do muse dando "serviço de video nao disponivel", conseguiu resolver?
+quantas contas vc tem hj e como vc ta criando elas? aqui criei 3 e na 4ª travou
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+**Paula** (mês 42º→37º, total 27º; são 3 Paulas no Discord (napamidia, paula050673, paula_18065): mandar à do ranking):
+```
+fala paula, tudo certo?
+vi que vc ta subindo no ranking do mes, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+**Rafael Carneiro** (mês 72º→69º; 16/12 15h35: "compensa mais comprar pack de gmails e ir criando várias contas do que comprar uma conta do muse com muitos tokens, porque o que trava mesmo é o limite diário e semanal" (6 dias, dentro dos 7 do 2q)):
+```
+fala rafael, tudo certo mano?
+vi tua msg no chat que compensa mais pack de gmail e criar varias contas do muse do que comprar conta com token
+aqui criei 3 e na 4ª travou
+quantas contas vc ta criando por dia com esses gmails? e no ip, cria tudo da rede de casa ou usa proxy?
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+**Rundouglas** (total 71º→69º, mês 25º→23º; o parabéns público de 10/11 no #vitórias, sem resposta; nunca DM):
+```
+fala rundouglas, tudo certo mano?
+vi que vc ta subindo no ranking do mes, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+outra duvida irmão kkk
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
+**dudspm** (entrou no mês, 84º; nada no Discord):
+```
+fala mano, tudo certo?
+vi que vc entrou no top 100 do mes, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
