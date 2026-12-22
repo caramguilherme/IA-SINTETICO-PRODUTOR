@@ -12889,3 +12889,17 @@ esse agente vc montou no claude ou em outra ferramenta?
 outra duvida
 e o clique hj vem mais do story, do comentario fixado ou da dm automatica?
 ```
+
+## RECEBIDO (22/12/2026 ~14h33; Castanho, a resposta de 22/12 10h58, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-castanho-b.png` e `2026-12-22-castanho-b.txt`)
+- **Enviado (21/12 11h22):** a sugestão de 21/12 ~11h2x, igual.
+- **Recebido (10h58, às perguntas de quantas contas do Flow, qual plano e como cria os Gmails; relato de 1 pessoa, regra 1.9; o 11):** "salve! / cara eu tenho varios gmails aqui... peguei varias contas ultras quando rolava aquelas contas do ggsoma / mas muitas ja caíram / o que salva é o rateio com lower priority / da p fazer os bodys por lá de boa / e gancho no omni flash".
+- **O que fica:** **as contas Ultra do Flow ele comprou no GGsoma, quando vendiam, e muitas já caíram; o que segura hoje é o rateio do Ultra com o Lower Priority: o corpo do vídeo sai por lá, e o gancho no Omni Flash** (em 18/12 ele disse "gancho no omni 1.2 e body no lower priority"). Quantas contas, não disse ("varios gmails"). No quadro vivo (a produção).
+
+## SUGERIDO (22/12/2026 ~14h33; DM ao Castanho, a volta à de 22/12 10h58 (~4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 11 respondido: as Ultras do GGsoma e o rateio com o Lower Priority; o ★ 14 mais fundo: a ferramenta da DM que dá o clique no Face (o "Dm" de 11/11); o ★ 4, o dinheiro na copy (ele vende só pelo Face); ele responde curto, 2 perguntas; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` da pergunta da DM depois do alarme: as linhas eram a minha nota, o quadro e as nossas perguntas de novembro):**
+```
+boa, esse rateio ta sendo a saida de mt gente que eu converso
+outra duvida irmão kkk
+aquela dm que te da o clique no face é automaçao pelo business suite ou pelo manychat?
+e as promessas de dinheiro da copy, vc deixa igual ao viral ou tira?
+```
