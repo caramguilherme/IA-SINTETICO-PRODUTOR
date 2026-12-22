@@ -12314,3 +12314,12 @@ na mesma conta ou em contas diferentes?
 boa, aqui tb to deixando igual o viral
 valeu diego!!
 ```
+
+## SUGERIDO (22/12/2026 ~08h44; DM ao Diego Lima, no lugar do fechamento de ~08h45, que não vale; conta como enviada, o 2r)
+- **Por quê (o aluno: "Nao tem nada pra perguntar dos assuntos não prioritários?"):** com os ★ tocados, ficaram "NADA AINDA" na ficha o 5 (de onde vem o clique), o 2 (a conta presa entre 100 e 200) e o 9 (a legenda); vão o 5 e o 2, os que mais pesam para a Nora (5 vendas com 17 checkouts dele; o Insta da Nora preso em ~100 a 200); o 9 fica para depois (2 perguntas por volta, ele responde curto). **Erro meu:** fechei a conversa olhando só os ★. Passou no `conferir_volta.py`.
+```
+boa, aqui tb to deixando igual o viral
+outra duvida kkk
+teu clique vem mais de onde? story, comentario fixado ou dm automatica?
+e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
+```
