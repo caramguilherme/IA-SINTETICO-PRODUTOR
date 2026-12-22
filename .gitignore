@@ -5,3 +5,12 @@ __pycache__/
 MATERIAIS-ANALISE-COPY-MUSE/RASCUNHO-NAO-MANDAR-*
 entregas/
 ferramentas-painel/fichas/
+
+# 22/12/2026 ~00h35 (o aluno, ao item 4 do pente fino: "aprovado"): os vídeos novos das leituras do Discord ficam fora do git;
+# a descrição de cada um fica no .md da leitura. Os 22 que já estavam no git (147 MB) ficam.
+HISTORICO-DISCORD/**/*.mp4
+HISTORICO-DISCORD/**/*.MP4
+HISTORICO-DISCORD/**/*.mov
+HISTORICO-DISCORD/**/*.MOV
+HISTORICO-DISCORD/**/*.webm
+HISTORICO-DISCORD/**/*.m4v

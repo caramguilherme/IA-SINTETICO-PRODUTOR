@@ -21,6 +21,12 @@
             "command": "python3 -I \"$CLAUDE_PROJECT_DIR/ferramentas-painel/trava_contatos_commit.py\"",
             "timeout": 30,
             "statusMessage": "Trava do commit do CONTATOS: a SUGERIDO com o passou e a hora do título"
+          },
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/ferramentas-painel/trava_copy_commit.py\"",
+            "timeout": 30,
+            "statusMessage": "Trava do commit da copy: os takes com o CONFERIDO.json do conferir_copy.py"
           }
         ]
       }

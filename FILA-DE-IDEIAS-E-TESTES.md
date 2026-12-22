@@ -923,6 +923,7 @@
 - **NB1 (15/12/2026, a skill prompt-nano-banana do Gustavo; `MATERIAIS-SKILL-NANO-BANANA-GUSTAVO/LEIA.md`):** toda imagem da Nora pelo Flow com o Nano Banana 3 e o prompt pela skill (a câmera primeiro, o bloco de pele dos 30–45 anos, os objetos contados, a 2.7 para a cena seguinte). A medida: a pele menos lisa e as mãos sem erro, contra as imagens do Muse.
 
 ### LP: o debriefing do Life Path (16/12/2026; `MATERIAIS-DEBRIEFING-LIFE-PATH-IORHAN-15-12/LEIA.md`; esperam o ok)
+- **[GUARDADOS em 22/12/2026 ~00h35, o LP1 a LP5 (o aluno: "por enquanto to copiando os virais, entao guarda isso. quando for modelar, a gente vai passar pelos prompts que sao regras, os prompts do iorhan"): voltam quando a Nora voltar a modelar (a 2.6)]**
 - **LP1 (gancho):** as perguntas das 3 da manhã das 8 personas como 1ª frase ("Until when will I have to handle everything alone?"), uma por post, sobre o mesmo corpo (o método do Kobata).
 - **LP2 (fatia nova):** o homem 45+ que sustenta a casa ("quase não é trabalhado por ninguém"), num teste.
 - **LP3 (urgência real):** o Personal Year que vira em 1º de janeiro ("you're entering a new cycle"), de agora até meados de janeiro; serve aos 2 funis se não citar o Life Path.

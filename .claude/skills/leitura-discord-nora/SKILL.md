@@ -6,7 +6,7 @@ description: Use quando o Guilherme mandar a leitura do Discord do MVM Legacy (o
 # Registrar uma leitura do Discord
 
 1. **Conferir se é novo:** comparar com `HISTORICO-DISCORD/` (md5) e com o marcador "Discord lido até" da seção 1 do `CLAUDE.md`. Arquivo igual a um já salvo: dizer que já está registrado e parar.
-2. **Salvar:** os .md em `HISTORICO-DISCORD/` com o nome original sem o prefixo do upload; as imagens do zip em `HISTORICO-DISCORD/imagens/<período>/`. Conferir buracos: o 1º horário de cada arquivo tem de vir logo depois do marcador anterior.
+2. **Salvar:** os .md em `HISTORICO-DISCORD/` com o nome original sem o prefixo do upload; as imagens do zip em `HISTORICO-DISCORD/imagens/<período>/`. **Os vídeos do zip (.mp4, .mov, .webm) ficam fora do git desde 22/12/2026 ~00h35** (o `.gitignore`; o aluno: "aprovado"): eu assisto e escrevo o que cada um mostra no .md da leitura, com o nome do arquivo; o original fica no zip do aluno. Conferir buracos: o 1º horário de cada arquivo tem de vir logo depois do marcador anterior.
 3. **Ler tudo:** os .md inteiros (desde a 20ª leitura, 14/11, são 6 canais, um .md por canal: chat-appyon, chat-geral, apresente-se, vitórias-dólar, anúncios e avisos-appyon; desde a 38ª, 01/12, também o #sprint-legacy enquanto o sprint durar, e os posts do fórum que vierem, lidos só a partir do marcador) e o resumo; abrir as imagens com número (painéis de venda, Tracker, prints de configuração ou de copy).
 4. **Antes de decidir, ler:** as últimas entradas do `COMUNIDADE-E-ESTRATEGIA.md`, o `CONTATOS-ALUNOS.md` inteiro e a seção do assunto no `PLANO-MVM-LEGACY-APPYON.md`.
 5. **Registrar:**

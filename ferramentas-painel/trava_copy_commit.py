@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""A trava do commit da copy (22/12/2026; o aluno: "aprovado a trava da copy").
+
+Roda sozinha pelo hook PreToolUse do Claude Code (.claude/settings.json) antes de todo comando Bash que tenha
+"git commit". Barra (exit 2) se um `copy-ia/<AAAA-MM-DD>-…/TAKES-GS-FOCUS-HUB.txt` de 22/12/2026 em diante, novo ou
+mudado (git status), não tiver ao lado o `CONFERIDO.json` do `conferir_copy.py` com a impressão daqueles takes exatos
+(a copy mudou depois da conferência, ou nunca foi conferida). As pastas de antes de 22/12 ficam como estão.
+Teste: echo '{"tool_input": {"command": "git commit -m x"}}' | python3 -I ferramentas-painel/trava_copy_commit.py
+"""
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+DESDE = '2026-12-22'
+
+
+def main():
+    try:
+        d = json.load(sys.stdin)
+    except Exception:
+        return 0
+    cmd = (d.get('tool_input') or {}).get('command', '')
+    if 'git commit' not in cmd:
+        return 0
+    try:
+        st = subprocess.run(['git', 'status', '--porcelain', '-uall', '--', 'copy-ia'], cwd=RAIZ,
+                            capture_output=True, text=True, timeout=20).stdout
+    except Exception:
+        return 0
+    erros = []
+    for l in st.splitlines():
+        caminho = l[3:].strip().strip('"')
+        if ' -> ' in caminho:
+            caminho = caminho.split(' -> ', 1)[1]
+        m = re.match(r'copy-ia/(\d{4}-\d{2}-\d{2})-[^/]+/TAKES-GS-FOCUS-HUB\.txt$', caminho)
+        if not m or m.group(1) < DESDE or l[:2].strip() == 'D':
+            continue
+        arq = os.path.join(RAIZ, caminho)
+        sha = hashlib.sha1(open(arq, 'rb').read()).hexdigest()
+        conf = os.path.join(os.path.dirname(arq), 'CONFERIDO.json')
+        if not os.path.exists(conf):
+            erros.append(f'{caminho}: sem o CONFERIDO.json (rode o conferir_copy.py e leia o "passou")')
+            continue
+        try:
+            marca = json.load(open(conf, encoding='utf-8')).get('takes_sha1')
+        except Exception:
+            marca = None
+        if marca != sha:
+            erros.append(f'{caminho}: os takes mudaram depois da conferência (rode o conferir_copy.py de novo)')
+    if erros:
+        print('TRAVA DO COMMIT DA COPY (22/12/2026):\n- ' + '\n- '.join(erros), file=sys.stderr)
+        return 2
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
