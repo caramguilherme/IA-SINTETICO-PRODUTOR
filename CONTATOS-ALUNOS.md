@@ -12935,3 +12935,19 @@ outra duvida kkk
 agora com o heygen, o hook visual vc gera nele mesmo ou no flow?
 e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
 ```
+
+## RECEBIDO (22/12/2026 ~14h40; joaozmp, as respostas de 22/12 11h07 e 11h08, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-joaozmp-c.png` e `2026-12-22-joaozmp-c.txt`)
+- **Enviado (21/12):** a sugestão de ~15h45, com "e mais uma kk" e "ou pra data do dia seguinte?" na das datas.
+- **Recebido (11h07, à pergunta de onde vem a copy; relato de 1 pessoa, regra 1.9; o ★ 6 e o ★ 7):** "mano eu pego bastante minerando no insta normal mm / no feed".
+- **Recebido (11h07, às datas; o 10):** "os dois kkkkkk / coloco uns 3 dias na data".
+- **Recebido (11h08, à conta presa em 100 a 200 views; o 2):** "se for muitos videos assim eu vo mudando os hooks visuais ou o avatar mrm".
+- **O que fica:** **minera no feed do Insta e pega a copy de lá**; **na data da fala, ora o dia do post, ora o seguinte, "uns 3 dias"**; **com muitos vídeos presos em 100 a 200, muda os hooks visuais ou a avatar**. No quadro vivo (a mineração; o "O QUE FALTA", o 2).
+
+## SUGERIDO (22/12/2026 ~14h40; DM ao joaozmp, a volta às de 22/12 11h07 e 11h08 (~3,5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os 2 ★ que faltam na ficha: o 14, de onde vem o clique no Insta (o story ou a DM automática), e o 4, ligado aos perfis do Face que caíram "tudo de uma vez" sem ele saber por quê (21/12); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` da pergunta do dinheiro depois do alarme: a linha era o texto da regra 2h3):**
+```
+boa irmao kkk
+outra duvida
+no insta o clique vem do story ou vc usa dm automatica pra quem comenta?
+e nos perfis do face que cairam, as copys tinham promessa de dinheiro igual ao viral?
+```
