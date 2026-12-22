@@ -12571,3 +12571,41 @@ outra duvida kkk
 no face vc tb usa a dm automatica, pelo business suite?
 ja tomou restriçao de mensagem por ela?
 ```
+
+## RECEBIDO (22/12/2026 ~09h56; th, a resposta de 22/12 09h55, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-th-g.txt`; o novo são as linhas 40 a 43)
+- **Enviado (09h53), na versão do aluno:** só a 1ª linha da volta ("2 dol ta salgado pra conta de muse, aqui vou tentar farmar antes"); as perguntas da DM automática do Face não foram.
+- **Recebido (09h55; relato de 1 pessoa, regra 1.9; o 2n):** "vou tenta tbm / pelo firemail".
+- **A pergunta dele (09h55):** "é 1 video para cada 2 conta muse né".
+- **O que fica:** **ele também vai tentar farmar as contas do Muse pelo Firemail**. No quadro vivo (o 4, criar conta do Muse).
+
+## SUGERIDO (22/12/2026 ~09h56; DM ao th, a volta à de 22/12 09h55 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dele, "é 1 video para cada 2 conta muse né": o limite de ~12 takes por conta a cada 7 dias (`FATOS`, 17/12, confirmado na conta de VPN americana) e o caso dele mesmo, o vídeo de 21 takes que comeu 2 contas (17/12); o ★ 14, que não foi às 09h53; a conversa inteira lida; passou no `conferir_volta.py`, com os `--manter` das 2 perguntas e do 11):**
+```
+depende de quantos takes, cada conta da uns 12 por semana
+ai video de 20 e poucos takes come 2 contas mesmo
+outra duvida kkk
+no face vc tb usa a dm automatica, pelo business suite?
+ja tomou restriçao de mensagem por ela?
+```
+
+## SUGERIDO (22/12/2026 ~09h57; DM ao th, no lugar da volta de ~09h57, que não vale; conta como enviada, o 2r)
+- **Por quê (o aluno: "confere na conversa toda do th, mas acho que ele ja falou sobre dm no face"):** falou. Em 19/12 11h34 (`MATERIAIS-DMS-COLADAS/th-17-12_a_20-12/conversa-th_17-12_a_20-12.md`, linhas 403 a 466), à pergunta de como levou o pessoal para o funil depois do vídeo de 500 mil no Face, ele disse "tenho os 3 / story / comentario / e dm" e "coloquei ate dm no insta". **Erro meu:** a volta de ~09h57 perguntava "no face vc tb usa a dm automatica", o que ele já tinha respondido. Agora a pergunta parte disso: por onde ele faz a do Face e se tomou restrição. A conversa inteira lida; passou no `conferir_volta.py`, com os `--manter` das 2 perguntas e do 11.
+```
+depende de quantos takes, cada conta da uns 12 por semana
+ai video de 20 e poucos takes come 2 contas mesmo
+outra duvida kkk
+a dm do face vc faz pelo business suite?
+ja tomou restriçao de mensagem por ela?
+```
+
+## RECEBIDO (22/12/2026 ~09h59; Yago Huann, a resposta de 22/12 09h47, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-yago-huann-j.txt`; o novo são as linhas 38 a 44)
+- **Enviado (09h45), na versão do aluno:** a sugestão de ~09h46, com "que vc vai subir" e 4 linhas dele: "eu to com uma avatar (insta e face) / queria subir mais 4 avatares / e ficar com 5 / mas preciso resolver a produção antes".
+- **Recebido (09h47, à pergunta de quantas contas vai subir; relato de 1 pessoa, regra 1.9):** "sei lá kkk".
+- **O que fica:** nada novo para o quadro (ele não sabe quantas contas). As respostas ficaram curtas (o 2h): a conversa fecha.
+
+## SUGERIDO (22/12/2026 ~09h59; DM ao Yago Huann, o fechamento à de 22/12 09h47 (~15 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (todos os assuntos respondidos e as respostas curtas, "sei lá kkk": o 2h, fechar; a conversa inteira lida, linha por linha; passou no `conferir_volta.py`):**
+```
+kkkk tmj irmao
+qualquer coisa nois se fala
+```
