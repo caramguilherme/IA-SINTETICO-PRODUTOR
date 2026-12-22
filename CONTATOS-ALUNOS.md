@@ -12108,3 +12108,15 @@ o gustavo soltou as 4 copies da aula de ontem no site dele, prontas pra gravar: 
 outra duvida kkk
 nas tuas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
 ```
+
+## RECEBIDO (22/12/2026 ~01h48; Ane & Clécia, a resposta de 21/12 20h09, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-ane-clecia-1993_ane-g.txt`)
+- **Enviado (19h49):** o fechamento sugerido de ~19h48, com a linha do aluno "espero que a gente consiga achar alternativas".
+- **Recebido (20h09):** "kkk, muito, de muita gente foi caindo também, mas tudo bem, a gente vai se virando, a gente sempre encontra uma solução.. vamos achar logo logo". Nada novo para o quadro (as contas do Flow compradas caindo, já anotado às 19h40).
+
+## SUGERIDO (22/12/2026 ~01h49; DM à Ane & Clécia, a volta à de 21/12 20h09 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 4, o único sem nada com ela: o dinheiro na copy; elas estão só no Insta desde que os 3 Faces caíram, então a pergunta vai sem "face", com a restrição; uma pergunta; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+tmj ane kkk
+só mais uma
+vcs deixam as promessas de dinheiro da copy igual ao viral, ou tiram? ja tomaram alguma restrição por isso?
+```
