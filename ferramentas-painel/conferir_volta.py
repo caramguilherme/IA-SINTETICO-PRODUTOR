@@ -245,8 +245,12 @@ def main():
     # dizia: "mas vc precisa ler a conversa toda, isso é trava/regra"): o arquivo da conversa inteira leva um código de
     # leitura em 3 partes, uma no 1º terço, uma no 2º e uma no fim; a volta só passa com --li <as 3 partes juntas>.
     # O código muda quando a conversa muda (é tirado do próprio texto), então só sai lendo o arquivo de novo, inteiro.
+    # 21/12/2026 ~23h (o aluno, "concordo", ao item 2 do pente fino): o código só muda quando entra fala nova da pessoa.
+    # As seções SUGERIDO e ENVIADO (o que eu sugeri e o que o aluno mandou) ficam fora da conta, para salvar a minha
+    # volta não obrigar a reler a conversa inteira; o arquivo continua com tudo.
     import hashlib as _hl
-    cod = _hl.sha1(tudo.encode()).hexdigest()[:9]
+    base_cod = '\n\n'.join(p for p in inteiras if not re.match(r'## (SUGERIDO|ENVIADO)', p)) + '\n' + '\n'.join(soltas) + '\n' + '\n'.join(fatos)
+    cod = _hl.sha1(base_cod.encode()).hexdigest()[:9]
     partes = [cod[0:3], cod[3:6], cod[6:9]]
     ls_ = tudo.split('\n')
     n_ = len(ls_)

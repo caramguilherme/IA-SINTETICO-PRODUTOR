@@ -2,6 +2,28 @@
 
 Quando uma regra muda, a linha velha vem para cá, com a data e o motivo. A regra em vigor fica só no `REGRAS-DA-NORA.md`.
 
+## 21/12/2026 ~23h09: as regras do painel (o aluno, no pente fino: "pode tirar, nao tem mais painel"; os painéis saíram em 15/12)
+- **Por que saíram:** desde 15/12 a copy sai como texto em `copy-ia/` e o vídeo pelo GS Focus Hub; não há painel para montar, republicar nem conferir. A checagem do Take 1 (a 11.10) ficou, como a 3.10.
+- **Como estavam:**
+  ## 11. Painel
+  1. Sempre do `PAINEL-MODELO.html`, enxuto, conferido com o `conferir-painel.js` e com a conferência das regras. **[trava]** (11/11; 24/11)
+  2. Republicar sempre no mesmo link (o do `CLAUDE.md`, seção 1); nunca criar um 2º. **[trava]** (24/11 17h46)
+  3. O passo a passo é uma ordem só, de cima para baixo; cada passo diz o take que gera, a imagem a anexar e o nome para salvar; nenhuma 2ª numeração. (24/11 18h20)
+  4. A lista de renomear diz as primeiras palavras de cada take. (24/11 18h27)
+  5. Seção "Montar no CapCut": a linha "O que vai em cada vídeo" (os takes do Insta, os do Face e os que ficam fora, com o motivo). **[trava]** (24/11 18h30)
+  6. O Resumo diz o que o vídeo testa e como se mede. (24/11)
+  7. Tudo pelo painel: prompts, imagens, montagem, legendas, story. No chat, só o link e o que mudou. Prompt sempre inteiro, nunca "troque a linha X". (30/10, 10/11)
+  8. Antes de dizer que está pronto: varrer o pacote por palavras de outros vídeos (cena antiga, nomes de arquivo, horários vencidos). (23/11)
+  9. **Painel com mais de uma colagem (a Central usada mais de uma vez) segue o formato do nora88 e do nora89. [trava no `conferir-painel.js`]** (decisão do aluno, 30/11 ~23h35: "o painel virou regra agora… quando tiver mais de uma colagem… separado por partes, com prompts de aviso separados, e por ai vai")
+     - uma colagem por imagem de 1º quadro: cada "Colagem N de M" tem só os takes que começam na mesma imagem, e o título diz quais takes e qual imagem;
+     - **um aviso do Muse por colagem** (`agente.avisos`), cada um com a imagem a anexar e os nomes dos arquivos só dos takes dela, colado antes do bloco da Central daquela colagem; nunca o aviso de uma colagem com os prompts de outra;
+     - os campos da Central ("Cole sua copy aqui", "Movimentação" e "Conferir") dizem quantos takes tem cada colagem, nunca "1 colagem só";
+     - o passo a passo numa ordem só, por partes: a imagem → a colagem 1 (Central + Muse com o aviso 1) → as peças sem fala (as etapas da seção das imagens, pelo número e pelo nome) → a colagem 2 (Central + Muse com o aviso 2) → a conferência de 0,1 em 0,1 s → os nomes; cada passo diz a seção, a imagem, o aviso e os nomes dos arquivos, nunca "item N" de outro lugar;
+     - numa colagem com 2 takes de falas diferentes, a 1ª frase do 2º não pode caber no 1º (a Central junta): escrever com vírgula ("Oops, okay, …").
+
+  (seção 1) 5. Painel só depois de um "pode montar" seu. Pergunta sobre o painel não é liberação. (13/11)
+  (seção 1) 7. Painel vivo: se o post muda de dia ou de horário, releio o painel inteiro (o "tonight", o "today" e o mês pela costa leste dos EUA, Brasília −2 h; desde 04/12 a fala não leva data com prazo, regra 3.9) e republico sozinho. (19/11)
+
 ## 29/11/2026 10h26
 - **12.4 (era):** "Riser e impact postos por mim, alternando os sons entre posts seguidos. (12/11)"
 - **Por que mudou:** a linha não dizia quando o riser entra. Desde 17/11 a Nora fala desde o 1º quadro e nenhum vídeo levou som (nora69 a nora85). O aluno viu nas contas do nicho o riser só quando há um gancho de ação antes da fala, e aprovou o texto novo ("pode ser").
