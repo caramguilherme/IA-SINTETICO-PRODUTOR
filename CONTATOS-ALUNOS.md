@@ -12777,3 +12777,16 @@ quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4
 outra duvida irmão kkk
 teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
 ```
+
+## RECEBIDO (22/12/2026 ~13h35; Larissa vilaca, a resposta de 22/12 10h18, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-larissa-vilaca-i.png` e `2026-12-22-larissa-vilaca-i.txt`)
+- **Enviado (10h17), na versão do aluno:** a sugestão de ~10h14, com "e nos teus videos" no lugar do "outra duvida kkk".
+- **Recebido (10h18, ao "o maycon depois disso tirou o dinheiro da copy" e à pergunta se troca o cenário e a roupa da avatar pela copy; relato de 1 pessoa, regra 1.9; o ★ 4 e o ★ 13):** "Vou começar a tirar então / Eu troco / De acordo cm a copy / Peço o claude pra trocar nos roteiros de prompt de imagem".
+- **O que fica:** **o vídeo congruente: ela troca o cenário e a roupa da avatar de acordo com a copy, pedindo ao Claude que troque nos roteiros de prompt de imagem**; **o dinheiro na copy: até aqui deixava (o roteiro do "Comente CLAIM"), e vai começar a tirar** depois da queda da Página. No quadro vivo (o 13, a produção; o "O QUE FALTA", o 4).
+
+## SUGERIDO (22/12/2026 ~13h36; DM à Larissa vilaca, a volta à de 22/12 10h18 (~3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ estão todos tocados com ela; dos não prioritários, o 3 (o hook prende e o corpo não segura), ligado ao que ela disse em 21/12 19h51, "às vezes não dá conversão"; o 2 (a conta presa) ela já respondeu em 17 e 18/12: troca a avatar, e abriu um perfil novo no Insta; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+boa, me conta depois se tirando o dinheiro muda algo
+outra duvida kkk
+qnd o hook prende mas o pessoal sai no meio do video, vc mexe no corpo da copy ou troca o video todo?
+```
