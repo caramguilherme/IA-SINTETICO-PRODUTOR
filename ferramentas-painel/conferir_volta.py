@@ -469,11 +469,16 @@ def main():
     # ficha da pessoa tiver assunto "NADA AINDA"; fechar mesmo assim, só com --manter "fechar|<motivo>".
     if '?' not in texto_sug:
         fpath = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md')
-        faltam = [l.split('·', 1)[1].strip() for l in open(fpath, encoding='utf-8').read().split('\n') if '★ NADA AINDA' in l and '·' in l] if os.path.exists(fpath) else []  # só a prioridade do aluno (21/12: o ★ da ficha)
+        # 22/12/2026 (o aluno, sobre o fechamento ao Diego Lima: "Nao tem nada pra perguntar dos assuntos não prioritários?"
+        # e "sim, cobra os não prioritários tambem"): o fechamento também trava com assunto não prioritário vazio; os ★ vêm
+        # primeiro na lista e nas perguntas. Fica de fora só o 10 (as datas), que só entra se a pessoa tocar (21/12).
+        lf = open(fpath, encoding='utf-8').read().split('\n') if os.path.exists(fpath) else []
+        vazias = [l for l in lf if 'NADA AINDA' in l and '·' in l and not l.split('·', 1)[1].strip().startswith('10.')]
+        faltam = [l.split('·', 1)[1].strip() for l in vazias if '★' in l] + [l.split('·', 1)[1].strip() for l in vazias if '★' not in l]
         if faltam and 'fechar' not in manter:
             trava = True
-            print('\nFECHAMENTO COM ASSUNTO DA PRIORIDADE FALTANDO (o 2h1): a volta não tem pergunta e a ficha ainda tem (★): ' + '; '.join(faltam) +
-                  '. Ponha as perguntas que faltam, no jeito do aluno, ou --manter "fechar|<motivo>".')
+            print('\nFECHAMENTO COM ASSUNTO FALTANDO (o 2h1): a volta não tem pergunta e a ficha ainda tem, os ★ primeiro: ' + '; '.join(x[:90] for x in faltam) +
+                  '. Ponha as perguntas que faltam (os ★ antes), no jeito do aluno, ou --manter "fechar|<motivo>".')
         elif faltam:
             print(f'\nMANTIDO o fechamento com assunto faltando: {manter["fechar"]}')
     if trava:
