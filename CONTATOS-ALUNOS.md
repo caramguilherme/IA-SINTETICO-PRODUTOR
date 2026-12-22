@@ -12401,3 +12401,20 @@ outra duvida kkk
 aquele video de venda que vc postou logo antes da pagina cair, tinha promessa de dinheiro na copy?
 e vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
 ```
+
+## RECEBIDO (22/12/2026 ~09h25; Yago Huann, a resposta de 22/12 09h04 e 09h06, com 2 áudios (0:31 e 0:20), colada pelo aluno com os arquivos, `MATERIAIS-DMS-COLADAS/2026-12-22-yago-huann-h.txt` e `MATERIAIS-DMS-COLADAS/yago-huann-22-12-09h04/TRANSCRICAO.md`)
+- **Enviado (09h01), na versão do aluno:** a sugestão de ~08h50, sem o "só mais uma kkk", com "nao sei se ja passou por isso".
+- **Recebido (09h04, à pergunta da conta presa entre 100 e 200 views; relato de 1 pessoa, regra 1.9; o 2):** "to testando tudo mano / avatar / formato / se n der / subo outra conta".
+- **Recebido (os 2 áudios, transcritos):** "o 80 a 90 [%] aqui é mais conta do que tudo"; viu "essa semana no TikTok" a Jessica [Bento?] dizer que "testou mais de 50 contas para poder [viralizar] 10 [ou] 15"; "hoje eu vou [subir] 100 contas"; "avatar [você sabe] fazer, [a copy] fazer, gancho visual… dá pra melhorar mais, mas eu sei fazer. Então a parada é conta mesmo: pega uma conta que [destrava] rápido".
+- **Recebido (09h06):** "e eu troquei ideia com felps, ele concordou".
+- **A pergunta dele (no áudio):** "[você está] desde qual mês aqui no [MVM]?" (ele entrou "o mês passado").
+- **O que fica:** **a conta presa: testa a avatar, depois o formato e, se não der, sobe outra conta**; **para ele, 80 a 90% é conta (volume de contas), e vai subir 100 contas**; a Jessica [Bento?], num vídeo do TikTok, testou mais de 50 contas para viralizar 10 a 15; **o Felps concordou** (de 2ª mão). No quadro vivo (o "O QUE FALTA", o 2).
+
+## SUGERIDO (22/12/2026 ~09h26; DM ao Yago Huann, a volta às de 22/12 09h04 e 09h06 (~25 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dele no áudio, "desde qual mês aqui no MVM": outubro, como o aluno escreveu ao Chefinho em 20/12; as 100 contas; o ★ 14, a automação de DM, o único vazio na ficha; a conversa inteira lida; os áudios transcritos; passou no `conferir_volta.py`):**
+```
+aqui entrei em outubro
+100 contas é outro nivel kkk, me conta depois como foi
+outra duvida kkk
+vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
+```
