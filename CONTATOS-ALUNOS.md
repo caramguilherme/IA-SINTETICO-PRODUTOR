@@ -12385,3 +12385,19 @@ a copy desses virais vc deixa igual ou muda alguma coisa?
 as promessas de dinheiro da copy vc deixa igual ao viral ou tira?
 e vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
 ```
+
+## RECEBIDO (22/12/2026 ~09h21; Larissa vilaca, o áudio de 22/12 08h50 (0:16), a resposta à volta de 01h33; colado pelo aluno com o arquivo, `MATERIAIS-DMS-COLADAS/2026-12-22-larissa-vilaca-f.txt` e `MATERIAIS-DMS-COLADAS/larissa-vilaca-22-12-08h50/TRANSCRICAO.md`)
+- **Enviado (01h33), na versão do aluno:** a sugestão de ~01h33, sem o link do site e sem o "outra duvida lari kkk" ("e no face vc deixa as promessas de dinheiro da copy igual ao viral, ou tira?").
+- **Recebido (o áudio, à pergunta do dinheiro na copy; relato de 1 pessoa, regra 1.9; o ★ 4 e o ★ 7):** "Geralmente eu modelo no Scoped lá e deixo a [copy] que eles fizeram, mas eu vejo que tem gente que altera."
+- **Recebido (o áudio, à skill de hook visual do Gustavo; o ★ 12):** "essa skill dele que ele colocou lá, eu joguei ela no [Claude], aí eu faço tudo pelo [Claude] também."
+- **O que fica:** **minera no Scoped e deixa a copy do viral como veio, com o dinheiro e tudo** (a resposta veio pela copy inteira, não pelo dinheiro em si; a restrição ela não disse); **já usa a skill de hook visual do Gustavo no Claude e faz tudo pelo Claude**. No quadro vivo (a copy; o gancho; o "O QUE FALTA", o 4).
+
+## SUGERIDO (22/12/2026 ~09h22; DM à Larissa vilaca, a volta ao áudio de 22/12 08h50 (~35 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 4 mais fundo: a Página caiu logo depois do 1º vídeo de venda, 21/12, e ela não disse o que a copy dele tinha; o ★ 14, a automação de DM, com o story como a outra opção; a conversa inteira lida; os áudios transcritos; passou no `conferir_volta.py`, com o `--manter` da 1ª pergunta):**
+```
+boa, aqui tb to deixando a copy igual o viral
+que bom que a skill ta servindo
+outra duvida kkk
+aquele video de venda que vc postou logo antes da pagina cair, tinha promessa de dinheiro na copy?
+e vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
+```
