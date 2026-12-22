@@ -12069,3 +12069,16 @@ o gustavo pos no site dele uma skill de hook visual, vc conta a ideia e ela mont
 outra duvida lari kkk
 no face vc deixa as promessas de dinheiro da copy igual ao viral, ou tira?
 ```
+
+## RECEBIDO (22/12/2026 ~01h34; Thales Cruz, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-thales-c.txt`; o novo são as linhas 67 a 70, de 21/12 19h58 a 20h00)
+- **Enviado (18h30):** a versão do aluno da sugestão de ~18h29 ("caralho, bizu de ouro esse"; quantas das 20 do Outlook antes de barrar; navegador ou app; quanto custou; se o limite é de 12 takes ou menos).
+- **Recebido (19h58 e 20h00; relato de 1 pessoa, regra 1.9):** **das 20 do Outlook, criou ~15 e depois "negou fogo"**; criou no trabalho, vai testar em casa e, se não der, outro celular; **pelo navegador do celular**; **20 e-mails do Outlook por R$ 2,90 no GGMax**. **Sem resposta (o 2l):** se o "limite semanal rápido" é de 12 takes ou menos. No quadro vivo (criar conta do Muse).
+
+## SUGERIDO (22/12/2026 ~01h35; DM ao Thales Cruz, a volta às de 21/12 19h58 e 20h00 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 6, a mineração, o único ★ sem nada, partindo do vídeo do touro que ele modelou; o 2l, os 12 takes, feita em 21/12 18h30 e sem resposta, reformulada; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` do 2l):**
+```
+po, isso ja salva mt
+outra duvida kkk
+aquele video do touro que vc modelou, vc achou onde? segue uns perfis no insta ou vai pelo explorar/scoped?
+e o limite rapido que vc falou ta sendo os 12 takes da semana ou menos?
+```
