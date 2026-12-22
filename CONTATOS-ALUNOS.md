@@ -12817,3 +12817,19 @@ e vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
 pode crer kkk
 valeu demais diego, ajudou mt!!
 ```
+
+## RECEBIDO (22/12/2026 ~13h59; Lucas Dusi, as respostas de 22/12 10h19 a 10h21, mandadas pelo aluno em 2 prints, `MATERIAIS-DMS-COLADAS/2026-12-22-lucas-dusi-h-1.png`, `-h-2.png` e `2026-12-22-lucas-dusi-h.txt`)
+- **Enviado (01h43), na versão do aluno:** a sugestão de ~01h41, com "eu ja sigo esse perfil faz um tempo / a dona miriam kkkkkkkkk", "valeu irmao" e as 2 perguntas em linhas separadas.
+- **Recebido (10h19, ao "esse perfil do print é absurdo, 16 mi num deles"):** **"Esse é um dos meus perfis kkk"**: o perfil do print de 18/12, a @miriamlewistarot, é dele.
+- **Recebido (10h20, à pergunta se deixa a promessa de dinheiro da copy igual ao viral; relato de 1 pessoa, regra 1.9; o ★ 4):** "Eu deixo igual o viral, às vezes eu pego a frase, jogo na IA, da pra ser gemini ou Claude, e fazer algo parecido / Algo com a mesma ideia / Exemplo / “Você ganhará tanto dinheiro que todos ao teu redor ficarão espantados” / Daí eu mudo pra / “Você ganhará tanto dinheiro que até o seu gerente do banco vai perguntar da onde tá vindo”".
+- **Recebido (10h21, à pergunta se já tomou restrição por isso):** "Tomo toda hora man kkk / Mas pelo menos os perfis n tão caindo mais aqui".
+- **O que fica:** **o dinheiro fica na copy, igual ao viral; às vezes ele passa a frase pela IA (o Gemini ou o Claude) e escreve outra com a mesma ideia (o exemplo do gerente do banco)**; **toma restrição "toda hora"**, mas os perfis não caem mais (que restrição, não disse). **A @miriamlewistarot é um dos perfis dele** (está na lista de mineração desde 06/11: `referencias-virais/HISTORICO-PERFIS.md`; o aviso de 22/09 no `PLANO-MVM`: "Não copiar vídeo de quem vende Appyon"). No quadro vivo (a copy; o "O QUE FALTA", o 4).
+
+## SUGERIDO (22/12/2026 ~14h00; DM ao Lucas Dusi, a volta às de 22/12 10h19 a 10h21 (~4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 4 mais fundo: de que é a restrição que ele toma "toda hora" (não disse); o ★ 14, a automação de DM, que ele nunca tocou (a de 03/11 era o story ou o fim do vídeo, e ele respondeu com o filtro no body); com ele, o 12, o 6, o 7 e o 2n já respondidos de sobra (as pistas da ficha não os veem); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois dos alarmes: as linhas eram o meu resumo de hoje, o quadro de 03/11 e o FATOS):**
+```
+kkkk caraca, a miriam é tua, brabo demais
+essa restrição que vc toma toda hora é de que? de alcance, de dm, ou outra?
+outra duvida irmão kkk
+vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
+```

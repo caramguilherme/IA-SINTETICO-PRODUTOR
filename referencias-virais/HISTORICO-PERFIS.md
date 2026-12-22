@@ -146,7 +146,7 @@ Gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`. O veredito está
 | geandessonlins | 39,9 mil | 17.100 | 16/12 talvez |
 | mystikjam | 20,6 mil | 18.150 | 11/12 BAIXAR · 12/12 BAIXAR · 14/12 BAIXAR · 16/12 avaliado |
 | richardhaletarot | 5.588 | 18.400 | 16/12 BAIXAR |
-| miriamlewistarot | 192 mil | 19.805 | 12/12 avaliado · 14/12 avaliado · 16/12 +2d |
+| miriamlewistarot | 192 mil | 19.805 | 12/12 avaliado · 14/12 avaliado · 16/12 +2d · **do Lucas Dusi (nota no fim)** |
 | clarkruffus | 196 mil | 20.500 | 11/12 avaliado · 12/12 avaliado · 14/12 +2d · 16/12 +2d |
 | niloseffo | 81 mil | 21.100 | 16/12 talvez |
 | mymarthablack | 30,7 mil | 21.300 | 14/12 talvez · 16/12 avaliado |
@@ -171,3 +171,5 @@ Gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`. O veredito está
 | soma_chhaya | 3,5 mi | 152.500 | 12/12 sem destaque · 14/12 talvez · 16/12 talvez |
 | soyalma_navarro | 2 mi | 162.500 | 11/12 talvez · 12/12 talvez · 14/12 talvez · 16/12 talvez |
 | pagetkagy | 1,5 mi | 268.000 | 16/12 +2d |
+
+> **A @miriamlewistarot é um dos perfis do Lucas Dusi** (aluno da Appyon; DM de 22/12/2026 10h19: "Esse é um dos meus perfis kkk", `CONTATOS-ALUNOS.md`). O aviso de 22/09 (`PLANO-MVM-LEGACY-APPYON.md`, Avisos): "Não copiar vídeo de quem vende Appyon". Ficar ou sair da mineração: a decisão é do aluno.
