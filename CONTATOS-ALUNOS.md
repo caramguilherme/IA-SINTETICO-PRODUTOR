@@ -12029,3 +12029,16 @@ no muse gratis aqui travou em uns 12 takes por conta a cada 7 dias
 e o gustavo avisou hoje que o muse tem um limite de video separado que nao aparece, entao vale deixar umas contas de folga
 ```
 **Ficam sem resposta nossa:** o saque da Appyon Pay (a Marcia Poletto), a voz do HeyGen no GS Focus (o sonic), o Avatar 4 do HeyGen (a Larissa vilaca), o Abundance Numbers (a Liz), as 6 contas do Flow no Hub (o marcos costa), o documento pedido pela conta (o Wendell Vieira): não sabemos.
+
+## RECEBIDO (22/12/2026 ~01h26; Evair (evairmkt), a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-evair-c.txt`; o novo são as linhas 80 a 82, de 21/12 19h44 a 19h46)
+- **Enviado (21/12 13h05):** a sugestão de ~13h10, igual (o Face que caiu, como criou as 25 do Muse, os jeitos de destravar).
+- **Recebido (19h44 a 19h46; relato de 1 pessoa, regra 1.9):** a Página "tinha caído e voltado umas duas vezes" antes de cair de vez; **as 25 contas do Muse criadas com os Gmails que ele já tinha do Flow** (no 2º dia que liberou no Brasil, a mensagem de 06h03); "to empenhado na criação, mas preciso desenrolar isso também" (as contas novas do Insta). No quadro vivo (perder a conta; criar conta do Muse).
+
+## SUGERIDO (22/12/2026 ~01h26; DM ao Evair, a volta às de 21/12 19h44 a 19h46 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 4, o dinheiro na copy do Face, ligado à Página dele que caiu; uma pergunta só, ele está no top 70; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` no alerta: a linha achada era a lista de perguntas em aberto de 12/12, nunca feita a ele):**
+```
+pqp, o face ta osso esses dias kkk
+outra duvida irmão kkk
+no face vc deixa as promessas de dinheiro da copy igual ao viral, ou tira?
+fiquei pensando se foi isso que derrubou a tua
+```
