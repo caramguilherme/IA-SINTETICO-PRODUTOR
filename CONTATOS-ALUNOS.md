@@ -12292,3 +12292,12 @@ nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
 ```
 fechou, valeu irmao kkk
 ```
+
+## SUGERIDO (22/12/2026 ~08h12; DM ao Yago Huann, no lugar do fechamento de ~08h09 se ele ainda não foi; se já foi, as 3 últimas linhas vão sozinhas; conta como enviada, o 2r)
+- **Por quê (o aluno: "dos demais assuntos, o que tá faltando? O que você acha que é importante da gente saber"):** os ★ dele estão tocados, mas o que ele tem de único é a sacada dos 2 ganchos visuais no mesmo vídeo ("100 criativos vai virar 200", o áudio de 17/12), perguntada em 21/12 15h45 ("monta como?") e sem resposta: é o que mais serve ao gargalo do aluno (mais vídeos com os mesmos takes do Muse). Uma pergunta, em 2 linhas curtas (as respostas dele estão curtas). A conversa inteira lida; passou no `conferir_volta.py`.
+```
+fechou, valeu irmao kkk
+só mais uma
+aquela dos 2 hooks no mesmo video: vc usa o mesmo corpo com 2 hooks diferentes e posta como 2 videos?
+na mesma conta ou em contas diferentes?
+```

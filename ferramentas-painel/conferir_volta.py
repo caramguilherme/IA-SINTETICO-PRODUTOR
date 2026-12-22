@@ -265,7 +265,9 @@ def main():
     # 22/12/2026 (o 4 do pente fino, aprovado com a salvaguarda): o código sai só das seções com a fala da pessoa; as
     # linhas de fora da conversa (as outras seções e o FATOS) não mudam o código, mas as novas desde a última leitura
     # aparecem inteiras na saída, logo abaixo, para eu ler (o .leitura.json das fichas guarda o que já foi visto).
-    base_cod = '\n\n'.join(p for p in inteiras if tem_fala(p))
+    # 22/12/2026 ~08h20, o furo achado no Yago: a seção que era a última do CONTATOS terminava em 1 quebra de linha, e
+    # com a minha SUGERIDO salva depois dela passava a terminar em 2; o código mudava sem fala nova. Agora sem as bordas.
+    base_cod = '\n\n'.join(p.strip() for p in inteiras if tem_fala(p))
     cod = _hl.sha1(base_cod.encode()).hexdigest()[:9]
     partes = [cod[0:3], cod[3:6], cod[6:9]]
     ls_ = tudo.split('\n')
