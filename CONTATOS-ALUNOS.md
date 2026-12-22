@@ -12804,3 +12804,16 @@ outra duvida kkk
 no face vc deixa as promessas de dinheiro da copy igual ao viral, ou tira?
 e vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
 ```
+
+## RECEBIDO (22/12/2026 ~13h42; Diego Lima, as respostas de 22/12 10h18 e 10h19, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-diego-lima-h.png` e `2026-12-22-diego-lima-h.txt`)
+- **Enviado (09h51), na versão do aluno:** "essa conta dos 450 eu ja tinha feito / na vdd cheguei nos 900, pq contei o face / 900 bilhetes, um precisa ser o premiado", e a pergunta da legenda igual.
+- **Recebido (10h18, à conta dos 900; relato de 1 pessoa, regra 1.9):** "E pior que é verdade essa conta / É meio que assim, vídeo com 200... 500.. 1000... 1200... 500... e do nada 200k sem motivo nenhum".
+- **Recebido (10h19, à legenda; o 9):** "Isso muda nada nao, eu ponho só pra desencargo de consciência mas tanto faz / Copia de qualquer um nem bota legenda também, tanto faz".
+- **O que fica:** **as views vêm em degraus pequenos (200, 500, 1.000) e "do nada 200k sem motivo nenhum"**; **a legenda não muda nada para ele: põe só por desencargo de consciência, copiando a de qualquer um, ou nem põe**. No quadro vivo (a legenda; o volume).
+
+## SUGERIDO (22/12/2026 ~13h43; DM ao Diego Lima, o fechamento às de 22/12 10h18 e 10h19 (~3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o fechamento: na ficha, todos os assuntos tocados, os ★ e os não prioritários (o 9, a legenda, respondido agora); o 10 (as datas) só se ele tocar; ele responde curto; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+pode crer kkk
+valeu demais diego, ajudou mt!!
+```
