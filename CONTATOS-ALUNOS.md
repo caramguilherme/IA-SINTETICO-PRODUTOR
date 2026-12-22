@@ -12525,3 +12525,17 @@ essa automaçao vc faz pelo manychat ou pela do proprio meta?
 fechou, valeu irmao kkk
 e no fim vao ser quantas contas? 100 mesmo?
 ```
+
+## RECEBIDO (22/12/2026 ~09h46; Diego Lima, as respostas de 22/12 09h28 e 09h29, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-diego-lima-g.txt`; o novo são as linhas 22 a 30)
+- **Enviado (08h45), na versão do aluno:** a sugestão de ~08h45 (o clique; a conta presa), com "nao sei se ja passou por isso".
+- **Recebido (09h28, à pergunta de onde vem o clique, story, comentário fixado ou DM automática; relato de 1 pessoa, regra 1.9; o 5 e o ★ 14):** "Story".
+- **Recebido (09h29, à pergunta da conta presa entre 100 e 200 views; o 2):** "Meu processo é: 30 vídeos, se nada vitalizar, troco avatar e continuo fazendo vídeo / Tipo, quanto mais contas tiver, mais chances de algo dar certo / Se tiver 5 contas no Instagram e postar 3 vídeos por dia, em 30 dias sao 450 oportunidades de algo dar bom / Se voce postar no Facebook também, sao 900".
+- **O que fica:** **o clique vem do story (sem DM automática nem fixado)**; **a régua: 30 vídeos; se nada viraliza, troca a avatar e segue postando**; **o volume: 5 contas no Insta × 3 vídeos por dia × 30 dias = 450 chances; com o Face, 900**. No quadro vivo (o "O QUE FALTA", o 2, o 5 e o 14).
+
+## SUGERIDO (22/12/2026 ~09h47; DM ao Diego Lima, a volta às de 22/12 09h28 e 09h29 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2h1 com os não prioritários: o 9, a legenda e as hashtags, o único vazio na ficha; ele responde curto, então 1 pergunta só; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+essa conta dos 450 me abriu a cabeça kkk
+só mais uma
+e na legenda dos videos vc coloca oq? so hashtag, uma frase, ou deixa vazia?
+```
