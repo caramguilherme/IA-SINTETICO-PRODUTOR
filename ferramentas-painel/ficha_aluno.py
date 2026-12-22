@@ -57,7 +57,7 @@ ASSUNTOS = [
     # mensagem"): "a automaçao de dm é um assunto interessante pra entrar nos assuntos prioritarios". Como o 4, só conta a
     # resposta dela nas nossas DMs, sem as linhas com "?" (no Discord, a pergunta dela ou a citação de outro davam o falso
     # "já tocou" e escondiam o que falta).
-    ('14. a automação de DM (usam? qual ferramenta, o ManyChat ou a do Meta? tomaram restrição de mensagem, e quanto tempo depois? quanto converte?)', r'(\bdm\b|direct|mensage\w*|inbox)\s+automat|automa\w*\s+(de|da|do|no|na|pra|para)\s+(dm|direct|mensage\w*|resposta|coment)|many\s?chat|resposta\w*\s+automat|\bdm\b.{0,40}(coment|palavra|link|convert)|coment\w*.{0,40}\bdm\b'),
+    ('14. a automação de DM (usam? qual ferramenta, o ManyChat ou a do Meta? tomaram restrição de mensagem, e quanto tempo depois? quanto converte?)', r'(\bdm\b|direct|mensage\w*|inbox)\s+automat|automa\w*\s+(de|da|do|no|na|pra|para)\s+(dm|direct|mensage\w*|resposta|coment)|many\s?chat|resposta\w*\s+automat|\bdm\b.{0,40}(coment|palavra|link|convert)|coment\w*.{0,40}\bdm\b|automa\w* da meta|sem poder mandar mensage\w*|restri\w* de mensage\w*'),  # 22/12: o Thales ("aquela automação da meta", 14/12) não batia
 ]
 
 # A prioridade (21/12/2026; o aluno: "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia

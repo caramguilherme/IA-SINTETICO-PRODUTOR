@@ -140,7 +140,10 @@ def falas_originais(nome):
     slug = re.sub(r'[^a-z0-9]+', '-', norm(nome)).strip('-')
     if not slug:
         return []
-    pad = re.compile(r'(^|[-_/])' + re.escape(slug) + r'([-_./]|$)')
+    # O 1º nome também (os colados do Thales Cruz se chamam "thales-b", "thales-c"…), com 4 letras ou mais; a fala segue
+    # filtrada pelo autor (o casa do falas_do_texto), então o arquivo de outra pessoa com o mesmo 1º nome não traz nada.
+    nomes_arq = [slug] + ([slug.split('-')[0]] if '-' in slug and len(slug.split('-')[0]) >= 4 else [])
+    pad = re.compile(r'(^|[-_/])(' + '|'.join(re.escape(x) for x in nomes_arq) + r')([-_./]|$)')
     import glob
     bases = [os.path.join(RAIZ, 'MATERIAIS-DMS-COLADAS')] + sorted(glob.glob(os.path.join(RAIZ, 'MATERIAIS-PRINTS-DMS-*')))
     linhas = []
