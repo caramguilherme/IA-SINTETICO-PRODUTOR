@@ -12082,3 +12082,16 @@ outra duvida kkk
 aquele video do touro que vc modelou, vc achou onde? segue uns perfis no insta ou vai pelo explorar/scoped?
 e o limite rapido que vc falou ta sendo os 12 takes da semana ou menos?
 ```
+
+## RECEBIDO (22/12/2026 ~01h41; Lucas Dusi, as respostas de 21/12 20h00, coladas pelo aluno com o print, `MATERIAIS-DMS-COLADAS/2026-12-22-lucas-dusi-g.txt` e `MATERIAIS-DMS-COLADAS/lucas-dusi-21-12-20h00/LEIA.md`)
+- **Enviado (19h56):** a versão do aluno, com "vai bem" (as cartomantes do TikTok; que vídeos são os "pra crescer conta"; se repete o hook visual que vai bem, mudando a roupa e o cenário).
+- **Recebido (20h00; relato de 1 pessoa, regra 1.9):** **os "vídeos pra crescer conta" são 2 links do TikTok** ("Isso é ouro dms pra viralizar"): baixados e lidos, são avatares de IA falando direto para a câmera, em português (uma indígena na mata, 15 s, ~1,2 mi; uma senhora do sertão, 62 s, ~3,3 mi), com a bênção do dinheiro e só pedidos de engajamento (seguir pelo "+" da foto, comentar um número, salvar o áudio, mandar para o "segundo contato"); **quando um hook vai bem, ele repete o que deu certo: o cenário (o corredor escuro) e a ideia do ritual, mudando as variantes** (o louro, o sal grosso, a estátua: o Arcanjo Miguel, o duende, o anjo); o print (a linha 49) é o perfil @miriamlewistarot, "mesmo cenário, mesma ideia de ritual, só muda as variantes" (16 mi e 2,2 mi em 2 vídeos; não sei se o perfil é dele). No quadro vivo (o gancho; o vídeo congruente; a mineração).
+
+## SUGERIDO (22/12/2026 ~01h41; DM ao Lucas Dusi, a volta às de 21/12 20h00 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma pergunta, o 2h2: do topo; o ★ 4, o dinheiro na copy, o único ★ sem nada; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+esse perfil do print é absurdo, 16 mi num deles kkk
+vou ver esses 2 do tiktok com calma, valeu
+outra duvida kkk
+qnd a copy fala de dinheiro, vc deixa igual o viral ou tira? ja tomou restrição por causa disso?
+```

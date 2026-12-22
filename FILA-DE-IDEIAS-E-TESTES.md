@@ -999,3 +999,7 @@
 ## 22/12/2026 ~01h18: da 48ª leitura (`COMUNIDADE`, 22/12/2026 ~01h18; esperam o ok do aluno)
 - **N5. O Google Vids para os clipes (o gargalo do Muse):** outro app do Google (não o Flow), "25 vídeos de 10s por dia em cada conta" (o Vítor Franke, 21/12 17h35, relato de 1 pessoa; o Eusounepo gera cena por cena e baixa take a take). A testar: se a Nora sai fiel (a folha v5 como referência), a voz e a boca, e se o GS Focus Hub aceita os clipes de fora.
 - **M1. Trocar a avatar na mesma conta do Insta (o Maycon Douglas, 21/12 23h10 a 23h24):** depois de 15 a 20 posts sem passar de 200, ele troca a avatar na mesma conta, sem arquivar os vídeos antigos (só a foto do perfil e a avatar nova); uma conta destravou depois de 2 trocas. O Insta da Nora vive em 100 a 200 desde 11/11. **A regra 8.1:** a avatar só troca com a decisão do aluno.
+
+## 22/12/2026 ~01h41: do Lucas Dusi (a DM de 21/12 20h00; `MATERIAIS-DMS-COLADAS/lucas-dusi-21-12-20h00/LEIA.md`; esperam o ok do aluno)
+- **A2. O aquecimento no formato "crescer conta" do TikTok:** a avatar falando direto a bênção do dinheiro, curta, só com os pedidos de engajamento (seguir pelo "+" da foto, comentar um número, salvar, mandar para alguém), como os 2 que ele mandou (1,2 mi e 3,3 mi, em português). Para a Nora, em inglês, no aquecimento de conta nova.
+- **M2. O perfil @miriamlewistarot na lista da mineração:** o mesmo corredor escuro com as bandeiras, a mesma avatar, o ritual com a estátua variando; 16 mi e 2,2 mi no print.
