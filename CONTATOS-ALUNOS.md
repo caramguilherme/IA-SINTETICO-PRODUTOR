@@ -12150,3 +12150,17 @@ outra duvida kkk
 nas tuas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira? ja tomou alguma restrição por isso?
 ```
 - **O furo da ficha, achado aqui e corrigido:** a pista do hook visual (o assunto 12) dava "NADA AINDA" para quem começa direto na copy ("começando direto na copy msm"; "não tem gancho chamativo"). Agora entram o "direto na copy", o "gancho chamativo" e o "sem hook/gancho" (testado: a Isadora e o Thales passam a "já tocou").
+
+## RECEBIDO (22/12/2026 ~01h57; Wendell Vieira, as respostas de 21/12 21h41, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-wendell-vieira-b.txt`)
+- **Enviado (12h27):** a sugestão de ~12h35 (as 30 contas do Muse; quantas por dia antes de barrar; o mudar de bairro), igual.
+- **Recebido (21h41; relato de 1 pessoa, regra 1.9):** "Eu to criando todo dia toda hr / Mas ta inviável / Preciso ver uma forma mais fácil / Provavelmente migrar para o flow / N sei ainda".
+- **O que fica:** **cria conta do Muse todo dia, toda hora, e acha inviável; deve migrar para o Flow**, sem decidir ainda. Não disse quantas por dia antes de barrar. No quadro vivo (o 2n).
+
+## SUGERIDO (22/12/2026 ~01h58; DM ao Wendell Vieira, a volta à de 21/12 21h41 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o 2m3, para o "Provavelmente migrar para o flow": o GS Focus Hub gerando pelo Flow com as contas grátis de 50 créditos por dia (o aviso do Gustavo que o aluno passou à Larissa, 21/12 15h26) e o Lower Priority só para o Ultra (a página oficial do Flow, conferida em 22/12 ~01h09); o ★ 4, o dinheiro na copy, com as Páginas que caem dele; o ★ 12 saiu da volta: o pré-hook dele é o clipe curto antes da fala, tirado dos vídeos em alta do nicho, e tudo no Muse (04/12, 07/12 e 11/12); a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+o gustavo avisou que o focus vai gerar pelo flow tb, com as contas gratis de 50 creditos por dia, ai da pra fugir um pouco do muse
+e o low priority sem gastar credito é so pra quem assina o ultra, conferi no site do flow
+outra duvida irmão kkk
+nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira? ja tomou restrição por isso?
+```
