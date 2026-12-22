@@ -12833,3 +12833,17 @@ essa restrição que vc toma toda hora é de que? de alcance, de dm, ou outra?
 outra duvida irmão kkk
 vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
 ```
+
+## RECEBIDO (22/12/2026 ~14h04; BH Scale, a de 22/12 12h12 a 12h20, mandada pelo aluno em print (fora do git: tem o número de telefone do aluno), `MATERIAIS-DMS-COLADAS/2026-12-22-bh-scale-g.txt`)
+- **Enviado (21/12 19h41):** o fechamento de ~19h40, com "tmj!!!".
+- **Recebido (12h12, sem pergunta nossa antes):** "salve Guilherme / mano, tem um grupo no wpp de uns players q rodam appyon / uma galera q entrou nessa ultima turma / felps e briza ta la tb / se vc quiser entrar pra trocar ideia la, me manda seu numero".
+- **O aluno respondeu sozinho (12h13):** "Opa / Me coloca la irmao / Quero sim" e o número; **o BH Scale (12h20): "invitei la"** (o aluno reagiu com ❤️).
+- **O que fica:** **o BH Scale pôs o aluno num grupo do WhatsApp de alunos que rodam a Appyon, da última turma; o aluno entrou** (o aluno, ~14h04: "Tem varios nomes ali / Felps, briza, yago, th"). O registro do grupo no `FATOS` e em `MATERIAIS-GRUPO-WPP-APPYON/LEIA.md`.
+
+## SUGERIDO (22/12/2026 ~14h05; DM ao BH Scale, a volta à de 22/12 12h20 (o convite do grupo; ~2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o agradecimento pelo grupo; o ★ 4, o dinheiro na copy, o único ★ sem resposta: o 13 ele respondeu em 21/12 ("gosto de alterar sempre") e o 14 em 13 e 14/12 (a DM automática a cada comentário deu ~2 semanas de restrição); a pergunta de se voltou à DM automática saiu: é perto da de 14/12, "de onde vinha o clique", que ficou sem resposta (o 2l); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` da pergunta do dinheiro depois do alarme: o "Tudo igual" de 18/12 é a mesma copy no Face e no Insta, e a copy "depende… frankstein", sem dizer do dinheiro):**
+```
+valeu demais pelo convite irmao, ja entrei
+outra duvida kkk
+no face vc deixa as promessas de dinheiro da copy igual ao viral, ou tira?
+```

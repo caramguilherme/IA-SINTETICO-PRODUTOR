@@ -172,4 +172,4 @@ Gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`. O veredito está
 | soyalma_navarro | 2 mi | 162.500 | 11/12 talvez · 12/12 talvez · 14/12 talvez · 16/12 talvez |
 | pagetkagy | 1,5 mi | 268.000 | 16/12 +2d |
 
-> **A @miriamlewistarot é um dos perfis do Lucas Dusi** (aluno da Appyon; DM de 22/12/2026 10h19: "Esse é um dos meus perfis kkk", `CONTATOS-ALUNOS.md`). O aviso de 22/09 (`PLANO-MVM-LEGACY-APPYON.md`, Avisos): "Não copiar vídeo de quem vende Appyon". Ficar ou sair da mineração: a decisão é do aluno.
+> **A @miriamlewistarot é um dos perfis do Lucas Dusi** (aluno da Appyon; DM de 22/12/2026 10h19: "Esse é um dos meus perfis kkk", `CONTATOS-ALUNOS.md`). O aviso de 22/09 (`PLANO-MVM-LEGACY-APPYON.md`, Avisos): "Não copiar vídeo de quem vende Appyon". **Fica na mineração** (o aluno, 22/12/2026 ~14h04: "A miriam continua na lista de mineração").
