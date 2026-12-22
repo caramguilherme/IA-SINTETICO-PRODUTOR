@@ -12002,3 +12002,30 @@ aqui vou usar assim que terminar de criar as contas
 outra duvida kkk
 teus ganchos visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto/ritual?
 ```
+
+## SUGERIDO (22/12/2026 ~01h18; 48ª leitura, quem responder; contam como enviadas, o 2r)
+**1. briza** (no #vitórias-dólar, responder à mensagem de 22/12 00h51, o painel de 21/12 com R$ 1.136,10; só parabéns, a regra 2e; passou no `conferir_volta.py`):
+- **Sugerido:**
+```
+parabéns briza!! 1.1k num dia, monstro demais
+```
+**2. Pedro⚡** (no #chat-appyon, responder à mensagem de 21/12 23h44, "alguém que usa o flow plus… esta criando no omni, mesmo quando marco a versão 3.1"; as fontes: a página oficial do Flow, "Manage your Google Flow credits": "Lower Priority mode · Ultra 20x subscribers & family plan managers only"; o texto do app no print dele: "Quando ele não der mais… passa sozinho para o outro"; passou no `conferir_volta.py`):
+- **Sugerido:**
+```
+o low priority nao vem no plus, só no ultra 20x e na conta de quem paga a familia (ta na pagina de creditos do flow, no suporte do google)
+ai o focus nao acha ele na tua conta e passa pro omni sozinho, por isso ta gastando credito
+```
+**3. Ari & Lu - Hope** (no #chat-appyon, responder à mensagem de 21/12 22h12, "como o pessoal tem feito nos rateios pra todo mundo acessar?"; as fontes: a mesma página oficial e o que a turma contou no chat, o Lower Priority só na conta de quem paga; passou no `conferir_volta.py`):
+- **Sugerido:**
+```
+pelo que o pessoal contou aqui no chat, no rateio todo mundo usa a conta de quem paga, pq o low priority só aparece pra ela
+na pagina de creditos do flow (suporte do google) ta escrito "ultra 20x subscribers & family plan managers only"
+```
+**4. beabonezo** (no #chat-appyon, responder à mensagem de 21/12 17h13, "quantas contas de flow e muse… pra uma média de 6 vídeos por dia?"; as fontes: o teste de 17/12, 12 takes por conta a cada 7 dias (`FATOS`), a conta de 19/12 com 18 takes por vídeo, e o aviso do Gustavo de 21/12 23h51, o limite de vídeo separado; passou no `conferir_volta.py`):
+- **Sugerido:**
+```
+no muse gratis aqui travou em uns 12 takes por conta a cada 7 dias
+6 videos por dia com uns 18 takes cada da uns 756 takes na semana, entao umas 63 contas
+e o gustavo avisou hoje que o muse tem um limite de video separado que nao aparece, entao vale deixar umas contas de folga
+```
+**Ficam sem resposta nossa:** o saque da Appyon Pay (a Marcia Poletto), a voz do HeyGen no GS Focus (o sonic), o Avatar 4 do HeyGen (a Larissa vilaca), o Abundance Numbers (a Liz), as 6 contas do Flow no Hub (o marcos costa), o documento pedido pela conta (o Wendell Vieira): não sabemos.

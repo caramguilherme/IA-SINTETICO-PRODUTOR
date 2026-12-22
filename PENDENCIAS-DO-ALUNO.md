@@ -23,6 +23,11 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 8. **O dashboard "Métricas da Nora" está na contatocaram e parado em 11/12; o Hub está na tiklojinhadogui;** os 5 agentes de 16/12 eram da contatocaram e estão parados.
 9. **Os blocos antigos daqui** ("Da 44ª leitura", "Agora (16/12)", "Para você decidir") têm itens que talvez já tenham sido feitos (os links dos funis, o rótulo de IA): você confirma e eu passo para o histórico.
 
+## Da 48ª leitura (22/12/2026 ~01h18)
+- **Os briefings novos do Content Hub** (o Gustavo, 21/12 19h12: os 3 funis, "saíram os materiais antigos"): baixar o do Tarot Manifest (o do link da Nora) e o do Life Path e me mandar, como em 14/12.
+- **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia que renova de cada uma).
+- **O N5 (o Google Vids) e o M1 (trocar a avatar na mesma conta do Insta)** na `FILA`, esperando o seu ok.
+
 ## Da 45ª leitura (19/12/2026 ~18h56)
 - **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12 20h17: os saques vão sair cada vez mais por ela e menos pela Stripe; "é importante cadastrem pra continuarem sacando suas comissões normalmente").
 - **Os links dos funis:** mesmo os links novos seguem caindo no A/B (relatos de 17/12); quando criar o do numerologia, me manda para o `FATOS`.
