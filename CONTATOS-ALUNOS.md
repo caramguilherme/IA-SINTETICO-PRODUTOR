@@ -12638,3 +12638,18 @@ e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre
 outra duvida kkk
 qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
 ```
+
+## RECEBIDO (22/12/2026 ~10h13; Larissa vilaca, as respostas de 22/12 09h55, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-larissa-vilaca-h.txt`; o novo são as linhas 39 a 43)
+- **Enviado (09h43), na versão do aluno:** a sugestão de ~09h4x, com o nome: "o maycon que conversei tomou restriçao de dm assim…", sem o "outra duvida kkk".
+- **Recebido (09h55, à pergunta de qual ferramenta faz a automação de DM; relato de 1 pessoa, regra 1.9; o ★ 14):** "Vixe será que caiu foi por causa disso então eu faço pela meta / No Facebook é a meta no Instagram eu uso youze".
+- **O que fica:** **a automação de DM no Face é a da própria Meta (o Business Suite); no Insta, a Youze**; ela se pergunta se a Página caiu por causa disso (a promessa de dinheiro com o "Comente CLAIM"). No quadro vivo (o "O QUE FALTA", o 14).
+
+## SUGERIDO (22/12/2026 ~10h14; DM à Larissa vilaca, a volta às de 22/12 09h55 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à dúvida dela, "será que caiu foi por causa disso": não dá para cravar (a causa da queda de 21/12 ela não sabe, e eu também não); o Maycon, depois da restrição, tirou o dinheiro da copy (16/12 19h09: "não cito mais dinheiro loteria etc"); o ★ 13, o vídeo congruente, o único ★ vazio; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+nao da pra cravar, mas pode ter pesado sim
+o maycon depois disso tirou o dinheiro da copy
+outra duvida kkk
+nos teus videos, vc troca o cenario e a roupa da avatar pra combinar com a copy, ou deixa sempre o mesmo?
+```
+- **A trava, ajustada aqui:** as falas originais traziam as descrições das imagens que o claude.ai escreveu no .md (e um e-mail de conta comprada); agora ficam fora (a Larissa: de 60 para 34 falas).

@@ -128,6 +128,9 @@ def falas_do_texto(texto, nome):
         if norm(s).strip() == n:
             dela = False
             continue
+        # O que o claude.ai descreve no .md (a imagem, o áudio, a reação, os itens da descrição) não é fala da pessoa.
+        if s.startswith(('Imagem:', 'Áudio:', 'Audio:', '*(rea', 'Captura de tela', 'Texto e números', '- ')):
+            continue
         if dela:
             saida.append((hora.strip(), re.sub(r'^\d+\.\s+', '', s)))
     return saida
