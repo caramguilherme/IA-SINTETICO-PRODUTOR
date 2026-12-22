@@ -1,0 +1,38 @@
+[0:00.6] A baseada, melhor upgrade do Fusion Z, da história, pra quem já usa, é o mesmo estilo,
+[0:05.8] porém agora você consegue usar vídeo do low priority, todo mundo sabe que o low priority
+[0:09.1] tem uma voz horrorosa.
+[0:10.6] E agora cara, a gente resolveu esse problema, vou mostrar aqui um vídeo que eu fiz no Omni
+[0:14.2] mesmo, porque eu não vou criar um vídeo agora, não tô com muito tempo não, tô
+[0:17.2] corrida.
+[0:18.2] Eu tinha isso aqui do Omni já feito no PC, então cara, beleza, fiz o upload
+[0:21.6] aqui já ordenando automaticamente, como você sabe né, e agora cara, vou deixar
+[0:25.3] marcado aqui, você consegue fazer o vice mirror, o que é o vice mirror?
+[0:29.1] Você vai manter a entonação, a velocidade, toda a fala original, a internet vai manter
+[0:34.9] a fala sincronizada com a fala original, e aí você vai trocar pra voz que você quiser.
+[0:40.0] Como que você vai fazer isso?
+[0:41.1] Você vai vim aqui adicionar chave e vai pegar uma chave API do 11 Labs, você consegue
+[0:45.3] colocar chaves infinitas, ou seja, se você criar 10 contas, você vai ter 100 mil
+[0:49.9] créditos, porque cada conta é grátis, te dá 10 mil créditos, você também
+[0:53.6] tem a opção de assinar e usar uma conta assinada.
+[0:56.1] Cliquei em obter minha chave API aqui, logicamente eu tenho que ter a conta
+[0:59.7] alogada já, vou clicar em create key e sempre tirar isso aqui, de restrict key, beleza?
+[1:05.4] Criei aqui, vou copiar ela e vou colar aqui, colei a chave, ele vai salvar, e vai
+[1:11.0] desejar quantos créditos eu tenho e quantos créditos eu tenho no total também pra
+[1:14.3] usar, beleza?
+[1:15.3] Cara, aqui eu vou escolher uma voz, tem voz padrão que você usa em contas
+[1:19.2] grátis, e aqui tá separado por vozes que só tem em plano pago, beleza?
+[1:23.7] Vou pegar uma voz aqui, vamos ver.
+[1:27.8] Beleza, uma voz diferente, e vou colocar aqui já pra cortar e ajustar, e eu tenho que
+[1:31.5] estar marcado aqui, trocar a voz no final, cortar e juntar, desculpa, primeiro ele
+[1:36.6] vai fazer os cortes do silêncio e vai fazer a junção, e agora ele tá fazendo
+[1:43.9] o voice mirror pra gente, depois eu vou mostrar pra vocês, eu vou comparar a
+[1:47.5] voz original com a voz do voice mirror, e sempre é legal, já tá pronto,
+[1:56.0] sempre é legal deixar em primeiro plano aqui o Phil Jones, porque ele vai fazer
+[2:01.5] mais rápido, vou baixar aqui pra gente, e olha aqui, já fez o voice mirror, esse
+[2:06.9] é o vídeo como o voice mirror aplicado, olha o lip sync, que perfeito, tá ligado?
+[2:17.3] Beleza, tudo perfeito, e agora olha como era o audio original.
+[2:27.8] Sentiram a diferença? Cara, o low priority, vocês sabem que a voz dele é horrorosa, então mano,
+[2:37.4] com essa ferramenta aqui, vocês conseguem usar o low priority, fazer vídeo de graça,
+[2:41.0] totalmente de graça, sem custo nenhum, tá ligado? Você só vai ter que assinar o outro ali,
+[2:45.4] mas você pode dividir entre mais pessoas e usar, porra, foda né?
+[2:49.7] Marcha rapaziada!

@@ -1,0 +1,50 @@
+MVM
+@gstalves
+@mvmcreators
+BIBLIOTECA DE SKILLS
+MINHAS SKILLS
+
+Skills de IA que eu crio. Você instala uma vez, descreve o que quer do seu jeito e a skill entrega o trabalho pronto.
+
+CAMERA POSITION: EYE-LEVEL CLOSE-UP: locked-off camera at the man's eye height, straight-on, about 60 cm from his face. FORMAT: vertical 9:16 smartphone photo. LOCATION: a rustic farmhouse kitchen, soft daylight from a side window. PERSON: the man from the reference photo, black hat, suspenders. HANDS: both hands hold one jar of homemade honey at chest height. SKIN AND FACE REALISM: real unretouched skin, visible pores…
+[imagem: /skills/assets/nb3-pasta.webp]
+[imagem: /skills/assets/nb3-tarot.webp]
+[imagem: /skills/assets/nb3-mel.webp]
+FEITO COM A SKILL
+VOCÊ ESCREVE
+ele está na cozinha da fazenda mostrando um pote de mel caseiro, de chapéu preto e suspensório
+NOVA
+PROMPT DE IMAGEM
+GOOGLE FLOW
+NANO BANANA 3
+
+Você descreve a cena em português, do seu jeito. A skill escreve o prompt completo, no padrão que gera as imagens mais realistas no Nano Banana 3.
+
+Foto vertical 9:16 com cara de celular
+Rosto fiel à sua foto de referência
+Funciona em qualquer IA: ChatGPT, Gemini, Claude…
+20 exemplos
+VER A SKILL
+1 video: 6s, vertical 9:16, one single video with 3 fast cuts, silent. FRAMING: tight, close framing in every shot. SHOT 1 (0-2s): his fingers dig into the oats, and something round and brown starts to show under the flakes. SHOT 2 (2-4s): his fingertips lift one whole brown egg out of the oats. SHOT 3 (4-6s): he holds the same egg beside the face and looks straight into the camera…
+[imagem: /skills/assets/hv-aveia.webp]
+[imagem: /skills/assets/hv-chapeu.webp]
+[imagem: /skills/assets/hv-ovo.webp]
+MUDO · 6 S
+VOCÊ ESCREVE
+ele acha um ovo escondido dentro da tigela de aveia e mostra pra câmera
+NOVA
+PROMPT DE VÍDEO
+GOOGLE FLOW
+HOOKS VISUAIS
+
+O começo do vídeo sem fala: uma ação curiosa em cortes rápidos, que leva à fala do seu avatar. Você conta a ideia e a skill escreve o prompt. Método do Adonias.
+
+5 tipos de hook, com a imagem certa para anexar
+Prompt corte a corte, ligado na sua primeira fala
+Funciona em qualquer IA: ChatGPT, Gemini, Claude…
+3 exemplos
+VER A SKILL
+PRÓXIMA SKILL
+Em breve aqui.
+© 2026 Gustavo · @gstalves
+MVM · Mind Values Money

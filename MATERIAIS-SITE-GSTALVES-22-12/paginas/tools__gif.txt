@@ -1,0 +1,29 @@
+‹ Ferramentas
+❯ FERRAMENTA GS
+GS GIF Generator
+
+Adicione imagens, defina a ordem (a 1ª é o início, a última é o fim) e quanto tempo cada uma fica na tela. Tudo aqui no navegador — nada é enviado pra lugar nenhum.
+
+@gstalves
+[dica: Instagram @gstalves]
+＋ Adicionar imagens
+Arraste pelo ⠿ para reordenar.
+Nenhuma imagem ainda.
+Clique em Adicionar imagens ou arraste os arquivos aqui.
+TEMPO
+Tempo padrão por imagem (ms)
+Aplicar a todas [dica: Aplica este tempo a todas as imagens]
+100 ms = 0,10 s  •  1000 ms = 1 segundo
+IMAGEM
+Largura (px) — 0 = largura original
+Cor de fundo (tarjas quando a proporção difere)
+Imagens são encaixadas sem cortar.
+Suavizar cores (melhor p/ fotos)
+Repetir para sempre (loop infinito)
+Repetições (se o loop não for infinito)
+SALVAR
+Nome do arquivo
+[dica do campo: gif_(data e hora)]
+0 imagens
+Duração total: 0,00 s
+Gerar GIF

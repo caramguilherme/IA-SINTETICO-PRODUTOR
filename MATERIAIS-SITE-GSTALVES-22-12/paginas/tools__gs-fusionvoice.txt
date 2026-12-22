@@ -1,0 +1,215 @@
+‹ Ferramentas
+[imagem embutida: tools__gs-fusionvoice__01.png]
+GS · FERRAMENTAS
+
+CORTAR, JUNTAR E TROCAR A VOZ
+
+GS FusionVoice
+@gstalves
+
+Corte os silêncios, junte vários vídeos e troque a voz no final. Os cortes são feitos no seu computador; só o som vai à ElevenLabs ou à MiniMax (você escolhe), e só com o Voice Mirror ligado.
+
+▶
+Tutorial da ferramenta aqui
+
+Este navegador não gera MP4 com som: os vídeos sairão em WebM, que o Instagram e o iPhone não abrem. Áudios em M4A sairão em MP3. Para MP4, use o Chrome ou o Edge no Windows, Mac ou Android.
+Este aparelho não abre vídeos HEVC (H.265): vídeos de iPhone ou exportados nesse formato podem não carregar. Exporte em H.264 (iPhone: Ajustes › Câmera › Formatos › Mais compatível).
+ARQUIVOS
+Arraste vídeos ou áudios aqui
+ou clique para escolher · MP4, MOV, WEBM, MKV, MP3, WAV, M4A, OGG, FLAC
+Adicionar
+Limpar
+Ordem A–Z [dica: Põe a fila de volta em ordem alfanumérica pelo nome]
+Nada na fila ainda
+COMO CORTAR
+01
+Remover o silêncio
+Tira os trechos calados por completo e emenda o resto. O vídeo fica mais curto e direto.
+02
+Encurtar o silêncio
+Deixa uma pausa curta no lugar de cada silêncio longo — respiro natural, sem arrastar.
+Cada silêncio fica reduzido a
+0,30 s
+DETECÇÃO
+Padrão
+Sensibilidade
+−30 dB
+
+Equilibrado: ignora o chiado da sala, mantém a fala.
+
+Só corta a partir de
+0,50 s
+Margem de respiro
+60 ms
+
+Evita cortar o finalzinho das palavras.
+
+EFEITOS NOS CORTES
+só em vídeo
+ZOOM NOS CORTES
+Desligado
+Alternado — parece troca de câmera a cada corte
+Clássico — afasta, e no corte seguinte volta
+Aproximar — fecha devagar, e no corte seguinte volta
+Suave — afasta bem de leve, e no corte seguinte volta
+Pulso — pulsa no ritmo (lento)
+Impacto — abre rápido e segura, e no corte seguinte volta
+Vai e volta — aproxima leve e volta
+Aleatório — um estilo por trecho
+Força do zoom
+100%
+
+Trecho com zoom é um recorte ampliado: perde um pouco de nitidez.
+
+SAÍDA
+QUALIDADE DO VÍDEO
+Igual à do original
+mesma resolução e fps, sem perder qualidade
+FORMATO DO ÁUDIO
+Automático (igual ao original)
+MP3
+M4A (sem AAC neste navegador)
+WAV
+NOME DO ARQUIVO
+nome
+ fusion by @gstalves
+[dica: O arquivo sai com o nome original + fusion by @gstalves]
+
+Juntar tudo num arquivo só
+corta os silêncios de cada um e emenda na ordem da fila, num arquivo só (no formato do primeiro). A fila começa em ordem alfanumérica pelo nome (1, 2, 3… 10) e você pode reordenar com as setas ou arrastando. Lotes: o "(n)" no fim do nome separa conjuntos — "1, 2, 3" saem num arquivo; "1 (2), 2 (2), 3 (2)" saem em outro, e assim por diante.
+TRANSIÇÃO ENTRE OS VÍDEOS
+TESTE
+[DICA: RECURSO EM TESTE: PODE MUDAR OU SAIR]
+Corte seco (sem transição)
+Fade — um some no outro
+Fade para preto
+Cortina — alterna o lado a cada emenda
+Círculo abrindo
+Aleatória — uma por emenda
+Duração da transição
+0,30 s
+
+A transição sobrepõe os dois vídeos: cada emenda encurta o resultado nesse tempo. Ela só aparece no arquivo juntado — a prévia ainda não mostra.
+
+Vídeos e áudios misturados: saem 2 arquivos — um com os vídeos e outro com os áudios.
+
+PRÉVIA
+ouça e ajuste antes de exportar
+
+CORTES
+0
+DURAÇÃO ORIGINAL
+0:00,0
+FICA COM
+0:00,0
+TIRA
+−0%
+0:00,0 / 0:00,0
+Resultado
+Original
+Desfazer
+[dica: Desfazer (Ctrl+Z)]
+Refazer
+[dica: Refazer (Ctrl+Shift+Z)]
+Restaurar automático
+[dica: Desfaz todos os ajustes à mão deste arquivo]
+[dica: Diminuir o zoom (−)]
+Ajustar
+[dica: Aumentar o zoom (+)]
+
+clique num corte para manter o trecho · arraste as bordas para ajustar · arraste na onda para cortar um trecho · Ctrl+roda = zoom · espaço = tocar
+
+VOICE MIRROR
+o último passo: troca a voz do arquivo pronto
+Trocar a voz no final
+Depois de cortar e juntar, só o som vai para a ElevenLabs e volta com a voz escolhida. A imagem não muda.
+ElevenLabs
+Troca a voz direto e mantém o seu jeito de falar e a boca no lugar.
+MiniMax
+Escuta a fala e fala de novo com a voz nova, no mesmo tempo.
+Chaves da ElevenLabs
++ Adicionar chave
+Salvar chave
+
+Não tem chave?
+Obtenha sua API aqui ↗
+
+Ao criar a chave, desligue o botão "Restrict Key" (Restringir Chave), que vem ligado.
+
+▶ Ouvir
+Parecido com a voz
+80%
+Estabilidade
+50%
+tirar ruído de fundo (tira também a música)
+
+Como funciona: a MiniMax não tem troca de voz direta. Ela escuta a sua fala, escreve e fala de novo com a voz escolhida, cada frase no mesmo tempo da original. O jeito de falar muda e a boca encaixa por aproximação. Música e sons de fundo saem. Para manter a sua entonação, use a ElevenLabs.
+
+Salvar chave
+
+Não tem chave?
+Obtenha sua API aqui ↗
+
+A MiniMax só libera a parte de escutar a fala para conta com saldo: faça uma recarga no site deles antes.
+
+Chave da MiniMax
+…
+✕ [dica: Apagar essa chave]
+escolha a voz…
+usar o código de uma voz…
+▶ Ouvir
+[dica do campo: código da voz (Voice ID) no site da MiniMax]
+Qualidade
+Melhor (HD)
+Mais barata (Turbo)
+Emoção
+Automática (pelo texto)
+Calma
+Alegre
+Triste
+Surpresa
+Brava
+Com medo
+
+A chave API fica salva no navegador onde você usou. Não é compartilhada com ninguém. Você precisará inseri-la novamente se:
+
+limpar os dados do navegador ou usar aba anônima;
+trocar de navegador, de aparelho ou de endereço do site;
+usar Safari (iPhone/Mac) e ficar uns 7 dias sem abrir: ele pode apagar.
+Cortar e baixar
+Adicione vídeos ou áudios para começar.
+
+Mantenha esta aba aberta e visível até terminar — em segundo plano o navegador pode pausar o trabalho.
+
+Seu celular pode apagar a tela durante a exportação — e aí ela para. Toque na tela de vez em quando ou aumente o tempo de bloqueio automático até terminar.
+
+A aba ficou oculta: a exportação pode ter pausado ou ficado mais lenta. Deixe esta aba visível.
+
+RESULTADOS
+@gstalves
+Baixar tudo (.zip)
+
+Os arquivos ficam só nesta aba até você baixar — se fechar ou recarregar a página, eles se perdem.
+
+REGISTRO
+8 linhas
+Copiar tudo
+[03:54:31] GS FusionVoice v0.1.0 — interface pronta
+[03:54:31] navegador: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.88 Safari/537.36
+[03:54:31] motor: 1.5.0
+[03:54:32] computador: 4 núcleos · memória 16 GB ou mais · placa de vídeo: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+[03:54:32] vídeo: pela placa quando o navegador usa
+[03:54:32] ambiente: warn · H.264 sim · VP9 sim · AAC nativo não · Opus sim · MP3 sim · HEVC (abrir) não · worker sim · WASM sim · download yes · compartilhar não · wake lock sim · página própria
+[03:54:32] ⚠ Este navegador não gera MP4 com som: os vídeos sairão em WebM, que o Instagram e o iPhone não abrem. Áudios em M4A sairão em MP3. Para MP4, use o Chrome ou o Edge no Windows, Mac ou Android.
+[03:54:32] ⚠ Este aparelho não abre vídeos HEVC (H.265): vídeos de iPhone ou exportados nesse formato podem não carregar. Exporte em H.264 (iPhone: Ajustes › Câmera › Formatos › Mais compatível).
+
+GS FusionVoice v0.1.0 · feito por @gstalves
+
+Seus vídeos não saem do seu computador. Só o som vai à ElevenLabs ou à MiniMax (você escolhe), e só com o Voice Mirror ligado.
+
+Solte para adicionar
+vídeos e áudios entram na fila
+Cortar e baixar
+
+Cancelar
+Limpar

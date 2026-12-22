@@ -1,0 +1,67 @@
+‹ Ferramentas
+▶
+CLIQUE AQUI PARA VER O TUTORIAL DE COMO GERAR O VÍDEO PRA LOOPAR
+→
+[imagem: /tools/assets/mvm-emblema.png — MVM]
+GS Looping Pro @gstalves
+FERRAMENTA · GS
+Navegador sem suporte. A geração de vídeo usa tecnologia moderna (WebCodecs). Abre esta página no Chrome, Edge ou Safari atualizados.
+⚡ Geração em massa ilimitada — envie ou arraste quantos vídeos quiser de uma só vez: cada um ganha seu ponto de loop automático, você define uma duração padrão pra todos, renderiza tudo de uma vez e baixa em .zip. Enviando um vídeo só, abre o editor completo com ajuste fino. Nada sai do seu navegador.
+Inicial
+→
+←
+Final
+[imagem: /tools/assets/loop-dica.jpg]
+→
+←
+[imagem: /tools/assets/loop-dica.jpg]
+Para criar com perfeição: crie o vídeo com a MESMA imagem de referência no frame inicial e no frame final. Assim o loop fecha exato, sem emenda visível — e a detecção encontra o ponto na hora.
+1
+Envie o vídeo
+Enviar vídeo
+ou solte seus arquivos MP4, MOV ou WEBM
+— vários de uma vez para o modo em massa
+↺ trocar vídeo
+Analisando Vídeo
+2
+Ponto de loop detectado
+Frame Inicial
+[imagem: null]
+▢
+Frame Final
+[imagem: null]
+▢
+Aguardando vídeo…
+Início (s)
+−1f
++1f
+Fim (s)
+−1f
++1f
+Prévia do loop (clique para pausar)
+Outros pontos detectados
+2
+Fila de vídeos
+3
+Duração Padrão — todos os vídeos
+Duração Desejada
+[campo: 1:00]
+1m 0s
+Cada vídeo fecha ciclos inteiros do próprio loop, então a duração final pode variar uns segundos.
+Manter áudio (se o vídeo tiver)
+Zoom suave em todos — vai e vem constante
+Renderizar Todos
+⬇  Baixar Todos (.zip)
+3
+Duração Final
+Duração Desejada
+[campo: 1:00]
+1m 0s
+Manter áudio (se o vídeo tiver)
+Zoom suave — vai e vem constante
+Intensidade  6% o zoom fecha o ciclo junto com o loop — sem salto na emenda
+Renderizar Vídeo
+4
+Resultado
+⬇  Baixar Vídeo
+GS TOOLS · mais ferramentas grátis

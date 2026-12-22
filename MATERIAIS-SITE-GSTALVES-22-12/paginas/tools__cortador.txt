@@ -1,0 +1,24 @@
+‹ Ferramentas
+ [imagem: /tools/assets/mvm-emblema.png — MVM]
+❯ FERRAMENTA GS
+GS Cut @gstalves
+
+Suba um vídeo, escolha o tamanho dos cortes e baixe tudo em lote — com o print inicial de cada corte.
+
+100% NO NAVEGADOR
+● Motor de vídeo pronto
+🎬
+Arraste um vídeo aqui ou clique para escolher
+
+1 vídeo por vez · MP4, MOV ou WebM · até 1,5 GB
+
+↻ Trocar vídeo
+Segundos por corte (máx. 30s)
+Quantos vídeos (máx. 50)
+Mutar os vídeos — os cortes saem sem áudio
+✂️ Cortar agora
+Preparando…
+Cancelar
+✅ 0 cortes prontos
+⬇︎ Baixar tudo (.zip)
+Tudo é processado no seu navegador — nenhum vídeo é enviado para servidor.

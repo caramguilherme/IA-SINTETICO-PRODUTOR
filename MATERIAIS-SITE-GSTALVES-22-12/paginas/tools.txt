@@ -1,0 +1,121 @@
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp] 
+[imagem: /tools/assets/mvm-metal.webp]
+❯ GS TOOLS
+Minhas ferramentas @gstalves
+
+Ferramentas que eu crio. Abra e use direto do navegador, sem instalar nada.
+
+DIRETO NO NAVEGADOR
+1
+2
+3
+VOZ ORIGINAL
+VOZ NOVA
+1 + 2 + 3 → 1 · voz nova
+❯ CORTAR, JUNTAR E TROCAR A VOZ
+GS FusionVoice
+
+Corta os silêncios, junta seus vídeos num arquivo só e troca a voz no final, pela ElevenLabs ou pela MiniMax. O vídeo não sai do seu navegador: só o som é enviado, e só com a troca de voz ligada.
+
+GRÁTIS
+SEM INSTALAR
+VOZ: COM A SUA CHAVE
+Abrir ferramenta →
+SILÊNCIO
+silêncio cortado · áudio e vídeo
+❯ CORTE DE SILÊNCIOS
+GS Razor
+
+Corta os silêncios dos seus áudios e vídeos: remove ou encurta as pausas, mostra a prévia antes de exportar e mantém a qualidade original. Nada sai do seu navegador.
+
+GRÁTIS
+SEM CADASTRO
+100% NO NAVEGADOR
+Abrir ferramenta →
+1
+2
+3
+1 + 2 + 3 → 1 · sem silêncio
+❯ CORTAR E JUNTAR
+GS FusionZ
+
+Corta os silêncios e junta vários vídeos num arquivo só, na ordem do nome, com zoom nos cortes e transição entre os vídeos. Nada sai do seu navegador.
+
+GRÁTIS
+SEM CADASTRO
+100% NO NAVEGADOR
+Abrir ferramenta →
+a mesma pessoa · todos os ângulos
+❯ CONSISTÊNCIA DE PERSONAGEM
+GS Blueprint
+
+Prompt pronto pra gerar a folha de referência do seu personagem: anexe uma foto e a IA devolve uma imagem única com todos os ângulos, expressões e detalhes (rosto, corpo, olhos, cabelo, roupa e paleta), sempre a MESMA pessoa. Use de base pra manter o personagem igual nas suas imagens e vídeos.
+
+GRÁTIS
+SEM CADASTRO
+PRONTO PRA COPIAR
+Abrir prompt →
+GIF
+100 ms / quadro
+❯ IMAGENS EM MOVIMENTO
+GS GIF Generator
+
+Junte suas imagens, escolha a ordem e o tempo exato de cada quadro (em ms) e baixe o GIF na hora. Nada sai do seu navegador.
+
+GRÁTIS
+SEM CADASTRO
+100% NO NAVEGADOR
+Abrir ferramenta →
+LOOP
+ciclo perfeito · sem emenda
+❯ VÍDEO EM LOOP
+GS Looping Pro
+
+Acha os frames idênticos no seu vídeo, corta no ponto exato e gera um loop perfeito na duração que você quiser. Nada sai do seu navegador.
+
+GRÁTIS
+SEM CADASTRO
+100% NO NAVEGADOR
+Abrir ferramenta →
+até 50 cortes · com print
+❯ CORTES EM LOTE
+GS Cut
+
+Suba um vídeo, escolha os segundos por corte e baixe até 50 cortes de uma vez em ZIP, cada um com o print do primeiro frame. Nada sai do seu navegador.
+
+GRÁTIS
+SEM CADASTRO
+100% NO NAVEGADOR
+Abrir ferramenta →
+＋
+❯ EM BREVE
+Mais ferramentas chegando
+
+As próximas ferramentas vão aparecer aqui. Salva o link e volta sempre.
+
+@gstalves
+@mvmcreators
+GSTALVES · 2026
+✦ efeitos: leves [dica: Efeitos visuais. A página escolhe sozinha nos primeiros segundos (rebaixa se não segurar o ritmo). Clique para trocar: completos ⇄ leves; em mínimos, sobe para leves. Sua escolha fica salva neste navegador.]

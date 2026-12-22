@@ -1,0 +1,376 @@
+‹ SKILL HOOKS VISUAIS [DICA: VER TODAS AS SKILLS]
+Como funciona
+Os 5 tipos
+Instalar
+Regras
+@gstalves
+@mvmcreators
+SKILL DE PROMPT · GOOGLE FLOW
+PRENDA O OLHAR
+SEM FALAR NADA.
+
+Hook visual é o começo do vídeo: uma ação curiosa, muda, em cortes rápidos, que leva à fala do seu avatar. Você conta a ideia em português e a skill escreve o prompt completo para o Google Flow.
+
+Copiar a skill
+Ver os 5 tipos
+
+Método de hooks visuais do Adonias
+
+[imagem embutida: skills__hooks-visuais__01.jpg] 
+[imagem embutida: skills__hooks-visuais__02.jpg] 
+[imagem embutida: skills__hooks-visuais__03.jpg]
+CORTE 1algo se mexe na aveia
+MUDO · 6 S
+VOCÊ ESCREVE
+ele acha um ovo escondido dentro da tigela de aveia e mostra pra câmera
+COMO FUNCIONA
+
+Três passos. Você entra com a ideia, a skill cuida dos cortes, da câmera e da ligação com a sua fala.
+
+1
+Conte a ideia
+
+Diga quem é o avatar e o que ele faz. Pode mandar a foto dele, a imagem que abre o seu vídeo ou um vídeo de referência.
+
+2
+Receba o prompt
+
+A skill escolhe o tipo de hook, escreve o prompt corte a corte e diz qual imagem anexar.
+
+3
+Gere e monte
+
+Cole no agente do Google Flow com o anexo indicado. Na edição, ponha o hook antes do primeiro take falado.
+
+VOCÊ ESCREVE
+
+ele acha um ovo escondido dentro da tigela de aveia e mostra pra câmera
+
+Anexar: só a imagem de identidade do avatar.
+Montar: hook-visual + take-1.
+
+A SKILL DEVOLVE
+Copiar
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Omni 1.1". NÃO USE NENHUM OUTRO MODELO.
+A IMAGEM ANEXADA É SÓ A REFERÊNCIA DE IDENTIDADE DO HOMEM (ROSTO, CABELO E BARBA). NÃO USE COMO FRAME INICIAL.
+
+1 video: 6s, vertical 9:16, one single video with 3 fast cuts, silent.
+Character: the man in the attached image, 70 years old, long white beard, white hair, tan corduroy hat, wearing a dark green jacket over a pink shirt with a colourful patterned tie. No ring, no watch. Keep his face identical in every shot.
+Place: a bright white home kitchen with a white stone counter, soft daylight from a side window.
+Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
+FRAMING (VERY IMPORTANT): tight, close framing in every shot. The camera is very close to the action and to his face. Hands and objects fill most of the frame in the close-ups, and the face is large in the frame (head and shoulders only) whenever it appears. No wide shots, no full-body shots, no empty space around him.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+SHOT 1 (0-2s)
+Extreme close-up, the phone almost touching a clear glass bowl full of dry rolled oats on the white counter: his fingers, with the dark green sleeve in view, dig into the oats, and something round and brown starts to show under the flakes.
+
+SHOT 2 (2-4s)
+Extreme close-up: his fingertips lift one whole brown egg out of the oats, and loose flakes fall off the shell back into the bowl.
+
+SHOT 3 (4-6s)
+Close-up selfie at arm's length, slightly above eye level: hat, face, shoulders and chest, the face large in the frame, the white kitchen softly behind. He holds the same brown egg in his left hand, raised beside the face on the right side of the frame, the smooth side toward the camera. He looks straight into the camera with a small, discreet half smile, mouth closed. He holds this pose still until the end.
+
+AUDIO
+No dialogue: he never speaks, mouth closed. Only the dry rustle of the oats, flakes falling into the glass bowl and quiet kitchen sound. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para hook-visual.
+OS 5 TIPOS
+
+A diferença está em onde entra a imagem base, que é a imagem que abre o seu vídeo falado. As fotos abaixo ilustram os cortes.
+
+TIPO 1
+SAI DA IMAGEM BASE
+
+Começa na cena do vídeo falado, corta para closes da ação e volta à mesma pose. A fala entra em seguida.
+
+Anexo: a imagem base, como frame inicial
+Montagem: hook-visual + take-1
+[imagem embutida: skills__hooks-visuais__04.jpg]
+CORTE 1
+imagem base
+[imagem embutida: skills__hooks-visuais__05.jpg]
+CORTE 2
+o dedo toca a carta
+[imagem embutida: skills__hooks-visuais__06.jpg]
+CORTE 3
+a chama dobra sozinha
+[imagem embutida: skills__hooks-visuais__04.jpg]
+CORTE 4
+volta à pose
+[imagem embutida: skills__hooks-visuais__04.jpg]
+TAKE 1
+o avatar fala
+Prompt completo deste exemplo
+Copiar
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Omni 1.1". NÃO USE NENHUM OUTRO MODELO.
+OBRIGATÓRIO: USE A IMAGEM ANEXADA COMO FRAME INICIAL. O VÍDEO COMEÇA EXATAMENTE NELA E TERMINA DE VOLTA NA MESMA POSE.
+
+1 video: 6s, vertical 9:16, one single video with 4 fast cuts, silent.
+Character: the woman in the attached image, 45 years old, long wavy dark brown hair, small hoop earrings, wearing a black V-neck top. No ring, no watch. Keep her face identical in every shot.
+Place: a wooden dining table with two lit candles and three face-down cards, warm late-afternoon light from the window behind her.
+Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
+FRAMING (VERY IMPORTANT): tight, close framing in every shot. The camera is very close to the action and to her face. Hands and objects fill most of the frame in the close-ups, and the face is large in the frame (head and shoulders only) whenever it appears. No wide shots, no full-body shots, no empty space around her.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+SHOT 1 (0-1.5s)
+Starts exactly on the attached image: she sits at the table with her arms crossed in front of her, looking into the camera. One hand starts to move toward the three cards.
+
+SHOT 2 (1.5-3s)
+Extreme close-up of the middle face-down card: her fingertip taps the back of the card once, softly. The card stays face down.
+
+SHOT 3 (3-4.5s)
+Extreme close-up of the two candle flames: both flames lean to the same side at once, with no wind, and then stand straight again.
+
+SHOT 4 (4.5-6s)
+Back to the exact framing and pose of the attached image: arms crossed on the table, the three cards face down in the same place. She looks straight into the camera, calm, mouth closed. She holds this pose still until the end.
+
+AUDIO
+No dialogue: she never speaks, mouth closed. Only the soft tap on the card, the faint crackle of the candle wicks and quiet room sound. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para hook-visual.
+TIPO 2
+CHEGA NA IMAGEM BASE
+
+Abre direto na ação e o último corte é a cena do vídeo falado. Serve também quando você ainda não tem a imagem base.
+
+Anexo: só a imagem de identidade do avatar
+Montagem: hook-visual + take-1
+[imagem embutida: skills__hooks-visuais__01.jpg]
+CORTE 1
+algo na aveia
+[imagem embutida: skills__hooks-visuais__02.jpg]
+CORTE 2
+sai um ovo
+[imagem embutida: skills__hooks-visuais__03.jpg]
+CORTE 3
+imagem base
+[imagem embutida: skills__hooks-visuais__03.jpg]
+TAKE 1
+o avatar fala
+Prompt completo deste exemplo
+Copiar
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Omni 1.1". NÃO USE NENHUM OUTRO MODELO.
+A IMAGEM ANEXADA É SÓ A REFERÊNCIA DE IDENTIDADE DO HOMEM (ROSTO, CABELO E BARBA). NÃO USE COMO FRAME INICIAL.
+
+1 video: 6s, vertical 9:16, one single video with 3 fast cuts, silent.
+Character: the man in the attached image, 70 years old, long white beard, white hair, tan corduroy hat, wearing a dark green jacket over a pink shirt with a colourful patterned tie. No ring, no watch. Keep his face identical in every shot.
+Place: a bright white home kitchen with a white stone counter, soft daylight from a side window.
+Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
+FRAMING (VERY IMPORTANT): tight, close framing in every shot. The camera is very close to the action and to his face. Hands and objects fill most of the frame in the close-ups, and the face is large in the frame (head and shoulders only) whenever it appears. No wide shots, no full-body shots, no empty space around him.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+SHOT 1 (0-2s)
+Extreme close-up, the phone almost touching a clear glass bowl full of dry rolled oats on the white counter: his fingers, with the dark green sleeve in view, dig into the oats, and something round and brown starts to show under the flakes.
+
+SHOT 2 (2-4s)
+Extreme close-up: his fingertips lift one whole brown egg out of the oats, and loose flakes fall off the shell back into the bowl.
+
+SHOT 3 (4-6s)
+Close-up selfie at arm's length, slightly above eye level: hat, face, shoulders and chest, the face large in the frame, the white kitchen softly behind. He holds the same brown egg in his left hand, raised beside the face on the right side of the frame, the smooth side toward the camera. He looks straight into the camera with a small, discreet half smile, mouth closed. He holds this pose still until the end.
+
+AUDIO
+No dialogue: he never speaks, mouth closed. Only the dry rustle of the oats, flakes falling into the glass bowl and quiet kitchen sound. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para hook-visual.
+TIPO 3
+AÇÃO DENTRO DA FALA
+
+Sem hook separado: o avatar faz a ação enquanto fala, e closes mudos entram no meio. O objeto já está na imagem base.
+
+Anexo: imagem base nos takes falados, imagem de identidade nos closes
+Montagem: take-1, close-1, take-2…
+[imagem embutida: skills__hooks-visuais__07.jpg]
+TAKE 1
+fala e age
+[imagem embutida: skills__hooks-visuais__08.jpg]
+CLOSE 1
+a raiz desce
+[imagem embutida: skills__hooks-visuais__09.jpg]
+CLOSE 1
+direto na água
+[imagem embutida: skills__hooks-visuais__07.jpg]
+TAKE 2
+continua a fala
+Prompts completos deste exemplo
+Copiar
+PROMPT A: TAKES FALADOS (anexe a imagem base)
+
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Veo 3.1 - Lite". NÃO USE NENHUM OUTRO MODELO.
+OBRIGATÓRIO: USE A IMAGEM ANEXADA COMO FRAME INICIAL E COMO FRAME FINAL DE CADA VÍDEO.
+
+VOICE (the same in every video): man in his sixties, warm, low and calm, steady pace, natural accent.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+VIDEO 1: take-1 (8s)
+CAMERA: fixed, same framing as the attached image. He slowly lowers the big ginger root toward the glass pitcher of water while he speaks, lifts it again, and ends in the exact pose of the attached image.
+After a short pause, he says: "I dip this root in water every night before bed, and nobody in town believes me."
+
+VIDEO 2: take-2 (6s)
+CAMERA: fixed, same framing as the attached image. He keeps the ginger root raised and tilts it a little toward the camera while he speaks, and ends in the exact pose of the attached image.
+After a short pause, he says: "Stay with me, because I will show you why."
+
+Depois de gerar, renomeie os vídeos para take-1 e take-2.
+
+
+PROMPT B: CLOSE MUDO (anexe só o character sheet)
+
+MUITO IMPORTANTE GERAR TODOS OS VÍDEOS SIMULTANEAMENTE PARA ECONOMIZAR TEMPO.
+OBRIGATÓRIO: USE O MODELO "Omni 1.1". NÃO USE NENHUM OUTRO MODELO.
+A IMAGEM ANEXADA É SÓ A REFERÊNCIA DE IDENTIDADE DO HOMEM (ROSTO, CABELO E BARBA). NÃO USE COMO FRAME INICIAL.
+
+1 video: 4s, vertical 9:16, one single video with 2 fast cuts, silent.
+Character: the man in the attached image, 65 years old, dark skin, short grey beard, wearing a light grey shirt. No ring, no watch. Keep his hands and skin tone identical in every shot.
+Place: a bright home kitchen with a pale counter and a steel sink, soft daylight.
+Style: filmed on a phone held very close, real home, natural colours, no cinematic look, no slow motion, fast pace.
+FRAMING (VERY IMPORTANT): tight, close framing in every shot. Hands and objects fill most of the frame. No wide shots, no full-body shots, no empty space.
+No text, words, letters, numbers, captions, subtitles, emojis or stickers appear anywhere in the image at any moment, except what is already printed on objects in the reference image.
+
+SHOT 1 (0-2s)
+Extreme close-up: his hand lowers the big ginger root into the clear glass pitcher until half of it is under the water.
+
+SHOT 2 (2-4s)
+Extreme close-up: his hand lifts the same ginger root out of the water, dripping back into the pitcher.
+
+AUDIO
+No dialogue, nobody speaks. Only the splash, the drops falling into the water and quiet kitchen sound. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para close-1.
+
+MONTAGEM: take-1, close-1, take-2.
+TIPO 4
+O SEU ROTEIRO
+
+Você descreve cena por cena. A skill mantém a sua ordem, encaixa no tipo certo e completa enquadramento, sons e a ligação com a fala.
+
+Você: "ele abre a gaveta e tira uma caixa, abre a caixa e tem uma chave"
+Corte 1: a mão puxa a gaveta e aparece a caixa
+Corte 2: os dedos abrem a tampa e a chave brilha
+Corte 3: ele de frente, com a chave ao lado do rosto
+TIPO 5
+VÍDEO DE REFERÊNCIA
+
+Você manda um vídeo que prendeu a sua atenção. A skill lê o começo em 12 quadros, conta os cortes e mantém o ritmo. Pessoa, roupa, cenário e objeto mudam.
+
+[imagem embutida: skills__hooks-visuais__10.jpg]
+
+Os primeiros 10 segundos de um vídeo em 12 quadros.
+
+INSTALE EM 1 MINUTO
+
+Funciona em qualquer IA. Escolha onde você usa:
+
+CHATGPT, GEMINI, CLAUDE, DEEPSEEK…
+Qualquer IA
+
+Abra um chat novo, cole a skill inteira e, na mensagem seguinte, conte a ideia. Para usar sempre, cole nas instruções de um GPT ou de um Gem.
+
+Copiar a skill
+SKILL OFICIAL, ATIVA SOZINHA
+Claude.ai
+
+Configurações → Capabilities → Skills → enviar o zip. Não precisa abrir o arquivo.
+
+Baixar o zip
+NO COMPUTADOR
+Claude Code
+
+Coloque a pasta hooks-visuais que está no zip dentro de ~/.claude/skills/. Com o ffmpeg instalado, ela analisa vídeos sozinha.
+
+Baixar o zip
+ARQUIVO AGENTS.MD
+Codex e agentes
+
+Cole a skill inteira no fim do AGENTS.md com o título "## Skill: hooks-visuais".
+
+Copiar a skill
+Dica de ouro: no tipo 1, experimente cortar o primeiro e o último pedaço na edição. Fica só a ação estranha, e a fala começa logo depois.
+O QUE A SKILL CUIDA POR VOCÊ
+
+Cinco coisas que entram em todo hook.
+
+01
+Abre no estranho
+
+O começo é a ação curiosa, não o rosto do avatar.
+
+02
+Cortes curtos
+
+De 2 a 4 cortes, de 1 a 2 segundos, uma coisa nova em cada um.
+
+03
+Câmera perto
+
+Mãos e objeto enchem a tela. O rosto, quando aparece, é grande.
+
+04
+Mudo e limpo
+
+Só os sons da ação. Sem fala, sem música e sem nada escrito na imagem.
+
+05
+Liga na fala
+
+Roupa, objeto, mão, fundo e pose batem com a imagem que abre o vídeo falado.
+
+📎
+Qual imagem anexar
+Tipo 1: a imagem base, como frame inicial. O vídeo começa nela e termina na mesma pose.
+Tipo 2 e closes mudos: a imagem de identidade, só como referência de rosto, cabelo e barba. Nunca como frame inicial.
+Tipo 3, takes falados: a imagem base, como frame inicial e final de cada take.
+
+Imagem de identidade, ou character sheet, é a que mostra o rosto e o corpo do avatar em vários ângulos. Se você não tem, use a melhor foto de rosto dele.
+
+🎞️
+Modelo e duração
+Hook mudo: Omni, com 4 segundos para 2 cortes e 6 segundos para 3 ou 4.
+Takes falados: Veo 3.1 Lite, com 6 segundos para 8 a 11 palavras e 8 segundos para 12 a 17.
+O nome do modelo no prompt tem de ser igual ao da lista do seu Flow. Se o seu mostra outro número, avise a skill.
+🙂
+Expressão do avatar
+
+Meio sorriso discreto, de boca fechada. A palavra laugh não entra no prompt: até uma risada leve vira gargalhada.
+
+🔤
+Texto em objeto
+
+O modelo erra letras. Se a ideia depende de uma palavra escrita numa caixa ou num papel, a skill avisa e sugere pôr a palavra no texto da edição.
+
+🔎
+Modelar um vídeo de referência
+
+No Claude Code, com o ffmpeg instalado, mande o vídeo e a skill monta a grade de quadros. Nos outros chats, mande de 4 a 8 prints dos primeiros segundos, na ordem.
+
+A estrutura fica: o ritmo e a ordem dos cortes. O resto muda: pessoa, roupa, cenário e objeto.
+
+O QUE OS TESTES MOSTRARAM
+
+Testes do Adonias no Google Flow que viraram regra na skill.
+
+Imagem base só no fim
+
+O Omni não aceitou. Por isso, no tipo 2, o último corte é descrito ponto a ponto no prompt.
+
+Duas imagens
+
+Pedir a passagem de uma imagem para outra deu um plano contínuo e lento, sem cortes.
+
+Risada leve
+
+Virou gargalhada. Agora o pedido é um meio sorriso, de boca fechada.
+
+Letras na imagem
+
+Um vídeo saiu com palavras escritas no peito do avatar. Todo prompt passou a proibir texto na imagem.
+
+SKILL HOOKS VISUAIS
+@gstalves
+@mvmcreators
+
+Desenvolvida por @gstalves
+
+Método de hooks visuais do Adonias
