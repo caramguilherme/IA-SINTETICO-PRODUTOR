@@ -145,7 +145,8 @@ def falas_originais(nome):
         return []
     # O 1º nome também (os colados do Thales Cruz se chamam "thales-b", "thales-c"…), com 4 letras ou mais; a fala segue
     # filtrada pelo autor (o casa do falas_do_texto), então o arquivo de outra pessoa com o mesmo 1º nome não traz nada.
-    nomes_arq = [slug] + ([slug.split('-')[0]] if '-' in slug and len(slug.split('-')[0]) >= 4 else [])
+    # E o sobrenome (os do Guilherme Garbellotto se chamam "garbellotto-b"…): cada parte do nome com 4 letras ou mais.
+    nomes_arq = [slug] + [x for x in slug.split('-') if '-' in slug and len(x) >= 4]
     pad = re.compile(r'(^|[-_/])(' + '|'.join(re.escape(x) for x in nomes_arq) + r')([-_./]|$)')
     import glob
     bases = [os.path.join(RAIZ, 'MATERIAIS-DMS-COLADAS')] + sorted(glob.glob(os.path.join(RAIZ, 'MATERIAIS-PRINTS-DMS-*')))

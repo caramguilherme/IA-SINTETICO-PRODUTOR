@@ -12680,3 +12680,18 @@ outra duvida kkk
 a dm automatica do face vcs fazem pelo business suite?
 e ja tomaram restriçao de mensagem por ela, ou por dinheiro na copy?
 ```
+
+## RECEBIDO (22/12/2026 ~10h24; Guilherme Garbellotto, a resposta de 22/12 10h13, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-garbellotto-d.png` e `2026-12-22-garbellotto-d.txt`)
+- **Enviado (21/12 15h25), na versão do aluno:** a sugestão de ~15h25, sem o "outra duvida chará kkk".
+- **Recebido (10h13, às perguntas de como monta o hook visual e se a copy vai igual ao viral; relato de 1 pessoa, regra 1.9; o ★ 12, o ★ 7 e o ★ 13):** "Sempre adapto pro meu perfil. Cada perfil performa diferente em formato de vídeo, copy, hooks, etc".
+- **O que fica:** **ele não copia igual: adapta o formato, a copy e o hook para cada perfil, porque cada um responde diferente**. Não disse como monta o hook nem o que muda na copy. No quadro vivo (a copy; o gancho).
+
+## SUGERIDO (22/12/2026 ~10h25; DM ao Guilherme Garbellotto, a volta à de 22/12 10h13 (~15 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ 6, a mineração, e 4, o dinheiro na copy; a da automação de DM saiu: em 03/11, no chat, ele tomou a restrição "sem automação"; ele responde curto, 2 perguntas; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` do 11 depois do alarme):**
+```
+boa chará kkk
+outra duvida
+os virais que vc adapta, vc minera como? segue perfis, explorar ou alguma ferramenta?
+e as promessas de dinheiro da copy, vc deixa igual ao viral ou tira?
+```
+- **A trava, ajustada aqui:** as falas originais dele não entravam (os arquivos se chamam "garbellotto-…"); agora cada parte do nome com 4 letras ou mais conta (o Garbellotto: de 0 para 23).
