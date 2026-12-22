@@ -12665,3 +12665,18 @@ nos teus videos, vc troca o cenario e a roupa da avatar pra combinar com a copy,
 kkkk bora, hj configuro
 a do face vc faz pelo business suite mesmo?
 ```
+
+## RECEBIDO (22/12/2026 ~10h22; Lívia, as respostas de 22/12 10h08, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-livia-d.png` e `2026-12-22-livia-d.txt`)
+- **Enviado (21/12 19h50), na versão do aluno:** a sugestão de ~19h50, com "vc sabe se tem como conseguir elas ainda?".
+- **Recebido (10h08, à pergunta se a conta de estudante é o plano do Google para universitário; relato de 1 pessoa, regra 1.9; o ★ 12 e o 11):** "isso".
+- **Recebido (10h08, à pergunta se dá para conseguir essas contas ainda):** "nn sei, a gnt tem pq fazemos facul".
+- **O que fica:** **o hook visual delas sai de 2 contas do plano do Google para universitários, que elas têm porque fazem faculdade**; se dá para conseguir hoje, ela não sabe. No quadro vivo (a produção).
+
+## SUGERIDO (22/12/2026 ~10h22; DM à Lívia, a volta às de 22/12 10h08 (~15 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 14 mais fundo: ela já usa a DM automática no Face (06/11, o clique; 13/12, "a minha automação"), falta por onde e se tomou restrição; o ★ 4 junto (a copy dela vai igual, só a data, 13/12; o dinheiro e a restrição, nunca contou); o ★ 7 e o 12 já respondidos; o 2n não vale (ela não usa o Muse); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py` (rodado sem `--manter`, os 2 alarmes das linhas do clique pela DM, o `--manter` depois)):**
+```
+boa, a facul salvando kkk
+outra duvida kkk
+a dm automatica do face vcs fazem pelo business suite?
+e ja tomaram restriçao de mensagem por ela, ou por dinheiro na copy?
+```
