@@ -12847,3 +12847,19 @@ valeu demais pelo convite irmao, ja entrei
 outra duvida kkk
 no face vc deixa as promessas de dinheiro da copy igual ao viral, ou tira?
 ```
+
+## RECEBIDO (22/12/2026 ~14h12; Raissa Cedro, as de 22/12 10h13 e 10h26, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-raissa-e.png` e `2026-12-22-raissa-e.txt`)
+- **Enviado (08h03), na versão do aluno:** a sugestão de ~08h01, em mais linhas, sem o "outra duvida kkk".
+- **Recebido (10h13, ao material oficial e à pergunta de onde acha os virais; relato de 1 pessoa, regra 1.9; o ★ 6):** "Mas no face ou insta? / Não vi esse material / No explorar"; **(10h26):** "Nao to achando esse material".
+- **O que fica:** **minera os virais no explorar**. Ela pergunta se a lista vale para o Face ou para o Insta e não acha o material. **A fonte:** o "Tarot Manifestation · Briefing para Creators", no Drive da Appyon Creators (de 16/11), no "Prompt 1 · Analisar um perfil" ("NUNCA NO VÍDEO: … promessa de dinheiro, quantia, cura, prazo ou resultado garantido; ameaça ou medo"); a lista fala do vídeo, sem dizer a rede. **Por que ela não acha:** em 21/12 o Content Hub mudou e "saíram os materiais antigos" (o Gustavo, #avisos-appyon, 19h12; a 48ª leitura). No quadro vivo (a mineração).
+
+## SUGERIDO (22/12/2026 ~14h12; DM à Raissa Cedro, a volta às de 22/12 10h13 e 10h26 (~4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dela, onde está o material e se vale para o Face ou o Insta: o "Tarot Manifestation · Briefing para Creators" do Drive da Appyon Creators (de 16/11), que pode ter saído na troca do Content Hub de 21/12 ("saíram os materiais antigos", o Gustavo); a lista fala do vídeo, sem separar a rede; a lista resumida, com o trecho do dinheiro igual ao original (a citação inteira foi barrada pela palavra "preço", a trava da pergunta do preço); o ★ 14, a automação de DM; o ★ 6 ela respondeu agora ("No explorar"); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+tava no drive da appyon creators, no briefing do tarot manifestation de novembro
+dia 21 o gustavo avisou que atualizou o content hub e sairam os materiais antigos, deve ser por isso
+a lista fala do video em geral, nao separa face e insta
+era tipo: nada de nome do app, oferta, explicar o produto, ameaça ou medo, e nada de "promessa de dinheiro, quantia, cura, prazo ou resultado garantido"
+outra duvida kkk
+vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
+```
