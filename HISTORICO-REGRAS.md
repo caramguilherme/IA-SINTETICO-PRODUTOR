@@ -2,6 +2,10 @@
 
 Quando uma regra muda, a linha velha vem para cá, com a data e o motivo. A regra em vigor fica só no `REGRAS-DA-NORA.md`.
 
+## 22/12/2026 ~00h38: a 2.13 (sem promessa de dinheiro no vídeo) saiu, 1 hora depois de entrar
+- **2.13 (era):** "**Sem promessa de dinheiro no vídeo, também na cópia 100%** (o aluno, 22/12/2026 ~00h23, sobre a linha "If your bank account doesn't receive a shocking sum of money…" da Família no céu: "sai, pra evitar puniçoes"). A fonte: a pesquisa oficial do Manifestation ("NUNCA NO VÍDEO: … promessa de dinheiro, quantia, cura, prazo ou resultado garantido"); os relatos do Maycon (15 e 16/12: um aluno que escalava manifestação no Face perdeu a operação pela copy de dinheiro). **Como eu aplico (o aluno corrige se quiser mais ou menos):** sai a frase que promete dinheiro ou uma quantia (na fala, no texto da tela, na legenda e no story) e, na imagem, as notas, as moedas e o cheque; na cópia 100%, a frase sai inteira ou troca pelo que o funil entrega (a leitura), no mesmo lugar, e o resto vai igual. O "money" como um dos desejos numa lista ("Maybe it's love. Maybe it's money.", da própria pesquisa oficial) pode ficar."
+- **Por que saiu:** o aluno: "e do negocio de tirar coisas de dinheiro do face, pode desconsiderar. a copy mineirada vai igualzinha no face e no insta, sem mudar nada. voltei atras". Vale a cópia 100% (a 3.1b): a copy minerada vai igual no Insta e no Face, com o dinheiro.
+
 ## 22/12/2026 ~00h23: a 5.6 (as respostas aos comentários)
 - **5.6 (era):** "Respostas aos comentários: em público, à mão, nunca o mesmo texto duas vezes seguidas, apontando para o story (Insta) ou para o comentário da Página (Face). "Scam" e ataque: ocultar. (03/11)"
 - **Por que mudou:** o aluno: "nao vamos mais responder comentarios, vou configurar a dm automatica pra quem comentar receber dm". Resolve também a briga com a seção 4 de 15/12 ("sem respostas em série no público apontando para o link"), que estava nas pendências desde 16/12.
