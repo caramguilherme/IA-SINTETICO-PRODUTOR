@@ -12863,3 +12863,15 @@ era tipo: nada de nome do app, oferta, explicar o produto, ameaça ou medo, e na
 outra duvida kkk
 vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
 ```
+
+## RECEBIDO (22/12/2026 ~14h19; Lívia, as respostas de 22/12 10h26, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-livia-e.png` e `2026-12-22-livia-e.txt`)
+- **Enviado (10h23):** a sugestão de ~10h22, igual.
+- **Recebido (10h26, à pergunta se a DM automática do Face é pelo Business Suite; relato de 1 pessoa, regra 1.9; o ★ 14):** "simm".
+- **Recebido (10h26, à pergunta se já tomaram restrição de mensagem pela DM automática ou pelo dinheiro na copy; o ★ 14 e o ★ 4):** "não, teve só aquilo de confirmar a ID la / mas a nossa mensagem automática nn fala de dinheiro tbm / acho q isso pode ajudar".
+- **O que fica:** **a DM automática do Face delas é pelo Business Suite, e nunca deu restrição de mensagem; só pediu a confirmação de identidade**; **a mensagem automática não fala de dinheiro**, e ela acha que isso ajuda. Da copy do vídeo (se o dinheiro fica), não disse. No quadro vivo (o "O QUE FALTA", o 14).
+
+## SUGERIDO (22/12/2026 ~14h20; DM à Lívia, o fechamento às de 22/12 10h26 (~4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o fechamento: os ★ todos respondidos; a ficha marca vazios o 7, o 2, o 10 e o 2n, mas as pistas não veem as falas: o 7 e o 10 em 13/12 ("eu só mudo a data, arrumo se tiver alguma coisa errada ou mt repetida e mudo a cta"), o 2 em 12/12 ("eu trocaria avatar"), e o 2n não vale ("a gnt só usa ultra"); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter "fechar|…"` depois do alarme):**
+```
+boa, valeu demais livia, ajudou mt!!
+```
