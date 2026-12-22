@@ -12042,3 +12042,16 @@ outra duvida irmão kkk
 no face vc deixa as promessas de dinheiro da copy igual ao viral, ou tira?
 fiquei pensando se foi isso que derrubou a tua
 ```
+
+## RECEBIDO (22/12/2026 ~01h28; Diego Lima, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-diego-lima-e.txt`; o novo são as linhas 42 a 46, de 21/12 19h49 a 19h50)
+- **Enviado (19h16):** a sugestão de ~19h20, igual (a cópia 100% do aluno; os hooks visuais no Flow ou no Muse, mudo ou com a fala).
+- **Recebido (19h49 e 19h50; relato de 1 pessoa, regra 1.9):** "Eu também kkkk" (**copia 100% igual também**); "No meu caso foi tipo 'do nada' só simplesmente resolveu viralizar e vender"; **os hooks visuais no Flow, "sempre"**; mudo ou com a fala, **"De acordo com a referência"**. No quadro vivo (o gancho; a copy).
+
+## SUGERIDO (22/12/2026 ~01h29; DM ao Diego Lima, a volta às de 21/12 19h49 e 19h50 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 4, o dinheiro na copy, o único ★ sem nada; ele responde curto: uma pergunta, com as 2 opções do 2m4; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+kkkk tamo junto
+outra duvida kkk
+qnd a copy do viral promete dinheiro, vc deixa igual ou tira?
+ja tomou alguma restrição por causa disso?
+```
