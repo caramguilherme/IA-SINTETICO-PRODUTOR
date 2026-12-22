@@ -12875,3 +12875,17 @@ vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
 ```
 boa, valeu demais livia, ajudou mt!!
 ```
+
+## RECEBIDO (22/12/2026 ~14h23; Guilherme Garbellotto, a resposta de 22/12 10h27, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-garbellotto-e.png` e `2026-12-22-garbellotto-e.txt`)
+- **Enviado (10h26), na versão do aluno:** a sugestão de ~10h25, com "boa irmao kkk" e sem o "outra duvida".
+- **Recebido (10h27, às perguntas de como minera e se a promessa de dinheiro fica igual ao viral; relato de 1 pessoa, regra 1.9; o ★ 6, o ★ 7 e o ★ 4):** "Eu criei um agente pra ficar minerando pra mim / Normalmente a estrutura da copy eu mantenho a mesma e faço adaptação quando acho que é necessário. Mas estrutura normalmente deixo a mesma."
+- **O que fica:** **a mineração é feita por um agente que ele criou**; **a copy: mantém a estrutura do viral e adapta quando acha necessário**. Do dinheiro em si, não disse (a resposta veio pela estrutura da copy). No quadro vivo (a mineração; a copy).
+
+## SUGERIDO (22/12/2026 ~14h23; DM ao Guilherme Garbellotto, a volta à de 22/12 10h27 (~4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 6 mais fundo: em que ferramenta ele montou o agente que minera (serve à mineração da Nora, feita hoje com o Claude no Chrome); o 5 e o ★ 14 juntos: de onde vem o clique hoje (story, fixado ou DM automática; o "Pedia pra comentar" e o "sem automação" são de 03/11, da conta que caiu); o ★ 4 ele respondeu pela estrutura da copy, sem dizer do dinheiro: não repetir (o 2l); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois dos alarmes: a linha do FATOS de 03/11 e o 11, que é da ferramenta de vídeo, já respondido):**
+```
+caraca, um agente minerando é outro nivel kkk
+esse agente vc montou no claude ou em outra ferramenta?
+outra duvida
+e o clique hj vem mais do story, do comentario fixado ou da dm automatica?
+```
