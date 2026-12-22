@@ -12335,3 +12335,16 @@ e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre
 boa, aqui tb to deixando igual o viral
 valeu demais ane!!
 ```
+
+## RECEBIDO (22/12/2026 ~08h49; Yago Huann, a resposta de 22/12 08h41, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-yago-huann-g.png` e `2026-12-22-yago-huann-g.txt`)
+- **Enviado (08h14), na versão do aluno:** a volta alternativa de ~08h12 (os 2 ganchos no mesmo vídeo), com "e aquela dos 2 hooks…" e "nao entendi isso mt ben".
+- **Recebido (08h41, à pergunta dos 2 hooks visuais no mesmo corpo, postados como 2 vídeos, na mesma conta ou em contas diferentes; relato de 1 pessoa, regra 1.9; o ★ 12):** "mesma conta pow / economizar heygen".
+- **O que fica:** **o mesmo corpo (a fala gerada uma vez no HeyGen) com 2 hooks visuais diferentes vira 2 vídeos, postados na mesma conta, para economizar os créditos do HeyGen**. No quadro vivo (o gancho; a produção).
+
+## SUGERIDO (22/12/2026 ~08h50; DM ao Yago Huann, a volta à de 22/12 08h41 (~10 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2h1 com os não prioritários: o 2, a conta presa entre 100 e 200, o único vazio na ficha; no Discord (01/12 12h38) ele só disse o plano de então, "aí eu excluo os vídeos e testo outro avatar", a conselho de outro aluno; a sacada dele vale para o Muse do aluno (o mesmo corpo, 2 hooks: menos takes); a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+boa, da pra fazer isso com o muse tb, economiza take
+só mais uma kkk
+qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
+```
