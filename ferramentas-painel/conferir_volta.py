@@ -63,8 +63,107 @@ def norm(s):
     return re.sub(r'[^a-z0-9 ]+', ' ', s)
 
 
+# As siglas e os sinônimos (22/12/2026, o 1 das mudanças aprovadas; o aluno: "e pq a trava nao pegou isso na conversa com
+# ele? vc perguntou algo que ele ja havia falado"; "pode fazer"): "dm" tem 2 letras e ficava fora da comparação, e o th tinha
+# respondido "tenho os 3 / story / comentario / e dm" (19/12). Cada grupo conta como 1 palavra só, nas 2 pontas.
+GRUPOS = {
+    '#dm': ['dm', 'dms', 'direct', 'directs', 'mensagem', 'mensagens', 'msg', 'msgs', 'inbox'],
+    '#face': ['face', 'facebook', 'fb', 'pagina', 'paginas'],
+    '#story': ['story', 'stories', 'storie', 'storys'],
+    '#cta': ['cta', 'ctas'],
+    '#ig': ['ig', 'insta', 'instagram'],
+}
+SINONIMO = {w: g for g, ws in GRUPOS.items() for w in ws}
+
+
 def raizes(frase):
-    return sorted({w[:4] for w in norm(frase).split() if len(w) >= 4 and w not in PARADAS})
+    out = set()
+    for w in norm(frase).split():
+        if w in SINONIMO:
+            out.add(SINONIMO[w])
+        elif len(w) >= 4 and w not in PARADAS:
+            out.add(w[:4])
+    return sorted(out)
+
+
+def tem_raiz(r, nl):
+    if r.startswith('#'):
+        return any(re.search(r'\b' + w + r'\b', nl) for w in GRUPOS[r])
+    return re.search(r'\b' + r, nl) is not None
+
+
+def bate_linha(rz, nl):
+    """A linha toca a pergunta? Metade ou mais das palavras dela, ou todas as siglas e sinônimos (2 ou mais) juntos."""
+    hit = [r for r in rz if tem_raiz(r, nl)]
+    canon = [r for r in rz if r.startswith('#')]
+    return hit if (len(hit) >= max(1, (len(rz) + 1) // 2) or (len(canon) >= 2 and all(r in hit for r in canon))) else []
+
+
+def _deacc(s):
+    return unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
+
+
+CAB_CLAUDE = re.compile(r'^\*\*(\d{1,2}h\d{2}) · (.+?)\*\*\s*$')
+CAB_COLADO = re.compile(r'^(?:\d+\.\s+)?(.+?)\s+—\s+((?:ontem|hoje)\b.*|\d{1,2}/\d{1,2}/\d{4}.*|\d{1,2}:\d{2}.*)$', re.I)
+
+
+def falas_do_texto(texto, nome):
+    """As linhas faladas pela pessoa num texto de conversa (o colado do Discord, "Nome — hora"; o .md do claude.ai,
+    "**HHhMM · Nome**"), cada uma com a hora do cabeçalho; as do aluno e as de outras pessoas ficam de fora."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from ficha_aluno import casa
+    n = norm(nome).strip()
+    saida, dela, hora = [], False, ''
+    for l in texto.split('\n'):
+        s = l.strip()
+        m = CAB_CLAUDE.match(s) or CAB_COLADO.match(s)
+        if m:
+            hora = m.group(1) if m.re is CAB_CLAUDE else m.group(2)
+            autor = m.group(2) if m.re is CAB_CLAUDE else m.group(1)
+            dela = casa(n, _deacc(autor)) and not e_o_aluno(autor)
+            continue
+        if re.match(r'^\d+\.\s*(\[mvm\],?)?\s*$', s, re.I) or not s or s.startswith(('#', '```', '> respondendo')):
+            continue
+        if dela:
+            saida.append((hora.strip(), re.sub(r'^\d+\.\s+', '', s)))
+    return saida
+
+
+def falas_originais(nome):
+    """As falas da própria pessoa nos arquivos originais das DMs (22/12/2026, o 4 das mudanças aprovadas: "a fala original
+    entra na conversa inteira"): os colados e os .md do claude.ai em MATERIAIS-DMS-COLADAS/ e MATERIAIS-PRINTS-DMS-*/ com o
+    nome dela no caminho, e as transcrições dos áudios dela; não só os meus resumos do CONTATOS."""
+    slug = re.sub(r'[^a-z0-9]+', '-', norm(nome)).strip('-')
+    if not slug:
+        return []
+    pad = re.compile(r'(^|[-_/])' + re.escape(slug) + r'([-_./]|$)')
+    import glob
+    bases = [os.path.join(RAIZ, 'MATERIAIS-DMS-COLADAS')] + sorted(glob.glob(os.path.join(RAIZ, 'MATERIAIS-PRINTS-DMS-*')))
+    linhas = []
+    for base in bases:
+        for raiz_, _, fs in sorted(os.walk(base)):
+            for f in sorted(fs):
+                rel = os.path.relpath(os.path.join(raiz_, f), RAIZ)
+                rl = rel.lower()
+                if not f.endswith(('.md', '.txt')) or 'prompt' in rl or not pad.search(rl[len('materiais-'):]):
+                    continue
+                try:
+                    tx = open(os.path.join(RAIZ, rel), encoding='utf-8').read()
+                except Exception:
+                    continue
+                curto = rel.split('/', 1)[1] if '/' in rel else rel
+                if 'transcric' in f.lower():
+                    for l in tx.split('\n'):
+                        s = l.strip()
+                        if s.startswith('> '):
+                            linhas.append(f'- [{curto}] {s[2:]}')
+                        mm = re.match(r'^- \*\*([^*]+\.(?:ogg|m4a|mp3|opus))\*\*:\s*(.+)$', s)
+                        if mm and 'guilherme' not in mm.group(1).lower():
+                            linhas.append(f'- [{curto}, {mm.group(1)}] {mm.group(2)}')
+                    continue
+                for hora, s in falas_do_texto(tx, nome):
+                    linhas.append(f'- [{curto}, {hora}] {s}')
+    return list(dict.fromkeys(linhas))
 
 
 def tem_fala(secao):
@@ -252,7 +351,9 @@ def main():
     inteiras, soltas, fatos = secoes_da_pessoa(nome)
     if not inteiras and not soltas:
         print(f'nada salvo com "{nome}" no CONTATOS: é a 1ª conversa (confira o nome como está no Discord)')
-    tudo = '\n\n'.join(inteiras) + '\n\n## Linhas de outras seções\n' + '\n'.join(soltas) + '\n\n## FATOS\n' + '\n'.join(fatos)
+    originais = falas_originais(nome)
+    tudo = ('\n\n'.join(inteiras) + '\n\n## FALAS ORIGINAIS DA PESSOA (dos arquivos das DMs, sem os meus resumos; o 4 das mudanças de 22/12)\n'
+            + '\n'.join(originais) + '\n\n## Linhas de outras seções\n' + '\n'.join(soltas) + '\n\n## FATOS\n' + '\n'.join(fatos))
     arq = os.path.join(saida, f'conversa-{re.sub(r"[^a-z0-9]+", "-", norm(nome)).strip("-")}.md')
     # A trava da leitura (21/12/2026; o aluno, depois da volta à Isadora Tolentino que perguntou o que a conversa já
     # dizia: "mas vc precisa ler a conversa toda, isso é trava/regra"): o arquivo da conversa inteira leva um código de
@@ -267,7 +368,7 @@ def main():
     # aparecem inteiras na saída, logo abaixo, para eu ler (o .leitura.json das fichas guarda o que já foi visto).
     # 22/12/2026 ~08h20, o furo achado no Yago: a seção que era a última do CONTATOS terminava em 1 quebra de linha, e
     # com a minha SUGERIDO salva depois dela passava a terminar em 2; o código mudava sem fala nova. Agora sem as bordas.
-    base_cod = '\n\n'.join(p.strip() for p in inteiras if tem_fala(p))
+    base_cod = '\n\n'.join(p.strip() for p in inteiras if tem_fala(p)) + '\n\n' + '\n'.join(originais)
     cod = _hl.sha1(base_cod.encode()).hexdigest()[:9]
     partes = [cod[0:3], cod[3:6], cod[6:9]]
     ls_ = tudo.split('\n')
@@ -277,7 +378,7 @@ def main():
     ls_.insert(i1, f'\n[CÓDIGO DE LEITURA, parte 1 de 3: {partes[0]}]\n')
     ls_.append(f'\n[CÓDIGO DE LEITURA, parte 3 de 3: {partes[2]}] (a volta passa com --li <parte1><parte2><parte3>)')
     open(arq, 'w', encoding='utf-8').write('\n'.join(ls_))
-    print(f'conversa inteira de "{nome}": {len(inteiras)} seções, {len(soltas)} linhas soltas, {len(fatos)} no FATOS, '
+    print(f'conversa inteira de "{nome}": {len(inteiras)} seções, {len(originais)} falas originais, {len(soltas)} linhas soltas, {len(fatos)} no FATOS, '
           f'{len(tudo):,} caracteres → {arq} (ler inteiro antes de sugerir)')
     li = a[a.index('--li') + 1] if '--li' in a and a.index('--li') + 1 < len(a) else ''
     if li.strip().lower() != cod:
@@ -365,6 +466,48 @@ def main():
             trava = True
             obvias_vistas.add(l)
             print(f'\nPERGUNTA OU PEDIDO QUE NÃO SE FAZ (nem com --manter): "{l}": {obvia}')
+    # O --manter só depois do alarme e o motivo com "nunca" conferido (22/12/2026, o 2 e o 3 das mudanças aprovadas; o erro
+    # no th: o --manter já na 1ª rodada, com o motivo "no Face… nunca", e ele tinha dito "tenho os 3 / story / comentario /
+    # e dm" em 19/12). Cada alarme fica guardado em fichas/.alarmes.json; um --manter sem o alarme antes, ou para uma
+    # pergunta que a trava não barra, é recusado; e o motivo com "nunca" só passa citando, entre aspas, um trecho igual de
+    # uma das falas da pessoa que a trava mostra.
+    apath = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.alarmes.json')
+    try:
+        alarmes = json.load(open(apath, encoding='utf-8'))
+    except Exception:
+        alarmes = {}
+    meus = alarmes.setdefault(norm(nome).strip(), {})
+    usados = set()
+    agora = __import__('time').strftime('%Y-%m-%d %H:%M')
+    falas = [l for l in originais]
+    for p_ in inteiras:
+        for l in p_.split('\n'):
+            if re.match(r'^- \*\*(Recebid|O que el[ea] (contou|respondeu|disse))', l.strip()):
+                falas.append(l.strip())
+        for bloco in re.findall(r'```\n(.*?)```', p_, re.S):
+            falas += [f'- [CONTATOS, {h}] {s}' for h, s in falas_do_texto(bloco, nome)]
+
+    def confere_manter(chave, rz):
+        """None se o --manter vale; senão, o motivo da recusa (e as linhas para eu ler)."""
+        usados.add(chave)
+        if chave not in meus:
+            return 'MANTER ANTES DO ALARME: rode primeiro sem o --manter; ele só vale depois de a trava barrar a pergunta.'
+        mot = manter[chave]
+        if rz and re.search(r'\bnunca\b', norm(mot)):
+            canon = [r for r in rz if r.startswith('#')]
+            fq = []
+            for r in canon:  # as linhas de cada sigla da pergunta primeiro (o "e dm" do th não pode ficar de fora da lista)
+                fq += [l for l in falas if tem_raiz(r, norm(l))][:6]
+            fq += [l for l in falas if bate_linha(rz, norm(l))]
+            fq = list(dict.fromkeys(fq))
+            if fq:
+                cits = [c for par in re.findall(r'"([^"]+)"|“([^”]+)”', mot) for c in par if c]
+                if not any(len(norm(c).split()) >= 2 and any(norm(c).strip() in norm(l) for l in fq) for c in cits):
+                    return ('MOTIVO COM "NUNCA" SEM CITAR O QUE LEU: estas falas da própria pessoa tocam a pergunta; leia cada uma e, '
+                            'se mantiver, cite entre aspas um trecho igual (2 palavras ou mais) de uma delas no motivo:\n'
+                            + '\n'.join(f'   ▸ {l[:220]}' for l in fq[:15]))
+        return None
+
     for q in perguntas:
         if q in obvias_vistas:
             continue
@@ -375,21 +518,30 @@ def main():
         for l in linhas:
             if norm(q).strip() in norm(l):  # a própria pergunta, já sugerida antes
                 continue
-            nl = norm(l)
-            hit = [r for r in rz if re.search(r'\b' + r, nl)]
-            if len(hit) >= max(1, (len(rz) + 1) // 2):
+            hit = bate_linha(rz, norm(l))
+            if hit:
                 achados.append((len(hit), l[:220]))
         achados.sort(reverse=True)
+        chave = norm(q).strip()
         if achados:
-            chave = norm(q).strip()
             if chave in manter:
-                print(f'\nMANTIDA "{q}": {manter[chave]}')
+                recusa = confere_manter(chave, rz)
+                if recusa:
+                    trava = True
+                    print(f'\n{recusa} ("{q}")')
+                else:
+                    print(f'\nMANTIDA "{q}": {manter[chave]}')
             else:
                 trava = True
+                meus[chave] = agora
                 print(f'\nTALVEZ JÁ RESPONDIDA: "{q}" (as palavras: {", ".join(rz)})')
                 for _, l in achados[:5]:
                     print(f'   · {l}')
         else:
+            if chave in manter:
+                usados.add(chave)
+                trava = True
+                print(f'\nMANTER SEM ALARME: a trava não barrou "{q}"; tire o --manter dela.')
             print(f'\nok "{q}"')
     # Os 11 assuntos do processo (16/12/2026; o 11º, ferramentas e plano, em 17/12: "essa duvida de ferramenta, plano que a pessoa usa, videos por dia… entra como mais um assunto… ai vc coloca a trava tb"; o aluno: "verificar nos 10 assuntos, o que falta saber desse aluno em
     # especifico ainda"): o que a conversa salva com a pessoa já toca de cada um. É uma pista por palavras, não a resposta:
@@ -458,9 +610,15 @@ def main():
         tem_como = True
     if pede_ferr and not (tem_qtas and tem_como):
         if 'assunto 11' in manter:
-            print(f'\nMANTIDA a pergunta da ferramenta sem as 2 do 11º: {manter["assunto 11"]}')
+            recusa = confere_manter('assunto 11', [])
+            if recusa:
+                trava = True
+                print(f'\n{recusa} (o 11º)')
+            else:
+                print(f'\nMANTIDA a pergunta da ferramenta sem as 2 do 11º: {manter["assunto 11"]}')
         else:
             trava = True
+            meus['assunto 11'] = agora
             falta = ' e '.join(x for x, ok in (('quantas contas', tem_qtas), ('como cria as contas', tem_como)) if not ok)
             print(f'\nO 11º ASSUNTO PELA METADE: a pergunta da ferramenta vai junto de quantas contas e de como a pessoa cria as contas; falta: {falta} '
                   '(se a conversa já tem a resposta, --manter "assunto 11|<o que ela já disse, com a data>")')
@@ -477,10 +635,22 @@ def main():
         faltam = [l.split('·', 1)[1].strip() for l in vazias if '★' in l] + [l.split('·', 1)[1].strip() for l in vazias if '★' not in l]
         if faltam and 'fechar' not in manter:
             trava = True
+            meus['fechar'] = agora
             print('\nFECHAMENTO COM ASSUNTO FALTANDO (o 2h1): a volta não tem pergunta e a ficha ainda tem, os ★ primeiro: ' + '; '.join(x[:90] for x in faltam) +
                   '. Ponha as perguntas que faltam (os ★ antes), no jeito do aluno, ou --manter "fechar|<motivo>".')
         elif faltam:
-            print(f'\nMANTIDO o fechamento com assunto faltando: {manter["fechar"]}')
+            recusa = confere_manter('fechar', [])
+            if recusa:
+                trava = True
+                print(f'\n{recusa} (o fechamento)')
+            else:
+                print(f'\nMANTIDO o fechamento com assunto faltando: {manter["fechar"]}')
+    sobra = [k for k in manter if k not in usados]
+    if sobra:
+        trava = True
+        print('\nMANTER SEM ALARME: a trava não barrou ' + '; '.join(f'"{k}"' for k in sobra) + '; tire esse --manter.')
+    os.makedirs(os.path.dirname(apath), exist_ok=True)
+    json.dump(alarmes, open(apath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if trava:
         sys.exit('\nTRAVA: leia as linhas acima. Tire a pergunta óbvia; a já respondida, tire ou mantenha com --manter "<pergunta>|<motivo>".')
     # A marca do "passou" (21/12/2026, a trava de salvar só depois de passar; o aluno: "Pôr as duas travas"): grava a
