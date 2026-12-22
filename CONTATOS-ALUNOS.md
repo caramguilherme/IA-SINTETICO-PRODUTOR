@@ -12477,3 +12477,23 @@ outra duvida kkk
 as copys dessas contas que cairam tinham promessa de dinheiro? vc deixava igual ao viral ou tirava?
 e teus hooks visuais vc tira de onde? copia o do viral ou muda o objeto/ritual?
 ```
+
+## RECEBIDO (22/12/2026 ~09h37; Marcus, as respostas de 22/12 09h16, coladas pelo aluno com 1 imagem, `MATERIAIS-DMS-COLADAS/2026-12-22-marcus-chin4503-d.txt` e `2026-12-22-marcus-chin4503-d-views.png`; o novo são as linhas 20 a 50)
+- **Enviado (02h11), na versão do aluno:** a sugestão de ~02h10 (a call para 23/12; os ★ 4 e 6), com "é foda kkkkk" e 3 linhas dele: "eu tb nao queria fazer aquecimento mais nao, nas proximas contas que eu abrir / mas preciso resolver o gargalo da produção, to a dias sem postar pq nao tenho muse, nao tenho flow pago, e nao quero assinar heygen / nao posso investir sem estar tendo retorno".
+- **Recebido (09h16, à call; relato de 1 pessoa, regra 1.9):** "entao pro dia 23 / mesmo horario" (antes das 14h30 ou depois das 17h).
+- **Recebido (09h16, ao gargalo do aluno; o 11):** "So investi mesmo no Heygen, acho que no começo é o unico investimento que vale a pena / Mas se te aperta financeiramente, dai tem ir no muse msm"; "Uma alternativa pra vc… É comprar conta do HeyGen no GGMAX / É uns 20 conto / Mas geralmente o acesso é 1 semana / Mas vc ja consegue gerar videos infinitos, fazendo o esqueminha" (a prévia grátis).
+- **Recebido (09h16, à copy; o ★ 7):** "Agora te tentando fazer umas copys mais explicativas, ainda agressivas, mas contextualizando pro que o cara vai ver apos clicar no link". **O dinheiro na copy (o ★ 4) ele não respondeu.**
+- **Recebido (09h16, à mineração; o ★ 6):** "Acho no explorar mesmo / Tanto nas paginas, qnt no meu insta pessoal".
+- **Recebido (09h16, ao aquecimento; o 1):** "o proprio facebook ja te incentiva a postar logo de cara msm / Os 3 videos de ontem, sem aquecer / Ja farmou uns seguidores e tal / Atingindo o publico certo" (a imagem: 253, 218 e 164 views).
+- **Recebido (09h16, o público; o 2):** "Troquei ideia com a Ju do suporte. Problema principal da minha primeira conta é que tava mandando so pros veio (homem) / e essa galera n compra muito"; "Vi a galera falando ontem sobre subir um novo avatar na mesma conta e tem dado certo pra eles / vou testar isso hj".
+- **O que fica:** **a call com o aluno em 23/12, antes das 14h30 ou depois das 17h**; **só investiu no HeyGen ("o unico investimento que vale a pena" no começo); a alternativa barata: conta do HeyGen no GGMax, ~R$ 20, ~1 semana de acesso, com a prévia grátis**; **a copy: mais explicativa, ainda agressiva, contextualizando o que a pessoa vê depois do clique**; **minera pelo explorar, nas Páginas e no Insta pessoal**; **os 3 vídeos da Página nova sem aquecer: 253, 218 e 164 views, já com seguidores e "o publico certo"**; **a 1ª conta dele ia só para homens mais velhos, que "n compra muito" (a Ju do suporte)**; vai testar a avatar nova na mesma conta. No quadro vivo (o aquecimento; a mineração; a copy; a produção; o Face, o que pesa).
+
+## SUGERIDO (22/12/2026 ~09h37; DM ao Marcus, a volta à de 22/12 09h16 (~30 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (a call de 23/12: "umas 19h" é sugestão minha dentro do que ele pode, depois das 17h, porque o aluno conversa melhor à noite (`FATOS`, 13/12); o aluno troca pela hora que der; o ★ 4 de novo, ligado às copys agressivas, porque ficou sem resposta; o ★ 14, a DM automática, ao lado do fixado que ele já contou; a conversa inteira lida; passou no `conferir_volta.py`, com os `--manter` das 3):**
+```
+fechou, amanha depois das 17h entao, pode ser umas 19h?
+253 sem aquecer é bom dms
+outra duvida kkk
+essas copys agressivas, vc deixa as promessas de dinheiro igual ao viral ou tira?
+e dm automatica pra quem comenta, vc usa tb ou fica so no fixado?
+```
