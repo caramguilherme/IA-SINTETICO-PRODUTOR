@@ -268,6 +268,31 @@ def main():
                  + ('O código dado não confere (a conversa mudou ou faltou uma parte).' if li else ''))
     print('leitura: a conversa inteira foi lida (o código confere)')
     linhas = list(dict.fromkeys(l.strip() for l in tudo.split('\n') if l.strip()))  # a conversa é colada várias vezes: cada linha 1 vez
+    # 22/12/2026, o falso alerta achado no Yago Huann e na Maraisa: a linha do assunto 4 nas "PERGUNTAS DO PROCESSO" do CONTATOS
+    # cita os nomes de quem tem pista e traz a pergunta pronta ("**A pergunta, no jeito do aluno:** …"), que é a minha nota, não
+    # uma resposta; o que vem depois desse marcador não entra na comparação.
+    # E as linhas de assunto das listas ("PERGUNTAS DO PROCESSO" do CONTATOS e "O QUE FALTA" do COMUNIDADE, as que têm
+    # "Já sabemos") resumem o assunto com os nomes de todos que têm pista: delas, só conta o trecho da própria pessoa (o nome
+    # e o parêntese que vem logo depois), senão toda pergunta do assunto parece já respondida (o Yago, 22/12).
+    def trecho_da_pessoa(l):
+        nl = ''.join(unicodedata.normalize('NFKD', ch.lower()).encode('ascii', 'ignore').decode() or ' ' for ch in l)
+        alvo = norm(nome).strip()
+        i = nl.find(alvo)
+        if i < 0:
+            return ''
+        j = l.find('(', i)
+        if j < 0 or j - i > len(alvo) + 40:
+            fim = l.find(';', i)
+            return l[i:fim if fim > 0 else i + 200]
+        d = 0
+        for k in range(j, len(l)):
+            d += {'(': 1, ')': -1}.get(l[k], 0)
+            if d == 0:
+                return l[i:k + 1]
+        return l[i:i + 300]
+    linhas = [l.split('**A pergunta, no jeito do aluno:**')[0].strip() for l in linhas]
+    linhas = [trecho_da_pessoa(l) if 'Já sabemos' in l else l for l in linhas]
+    linhas = [l for l in linhas if l]
     texto_sug = open(sug, encoding='utf-8').read()
     perguntas = [l.strip() for l in texto_sug.split('\n') if '?' in l]
     trava = False
