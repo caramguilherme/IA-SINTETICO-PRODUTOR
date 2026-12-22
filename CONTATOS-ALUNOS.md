@@ -12497,3 +12497,18 @@ outra duvida kkk
 essas copys agressivas, vc deixa as promessas de dinheiro igual ao viral ou tira?
 e dm automatica pra quem comenta, vc usa tb ou fica so no fixado?
 ```
+
+## RECEBIDO (22/12/2026 ~09h41; Larissa vilaca, as respostas de 22/12 09h26, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-larissa-vilaca-g.txt`; o novo são as linhas 31 a 38)
+- **Enviado (09h23), na versão do aluno:** a sugestão de ~09h22, sem o "outra duvida kkk".
+- **Recebido (09h26, à pergunta se o vídeo de venda de antes da Página cair tinha promessa de dinheiro; relato de 1 pessoa, regra 1.9; o ★ 4):** o roteiro dele (em português, como ela mandou): "Se isso chegou até você, o dinheiro tá prestes a te encontrar." / "Eu manifestei que este vídeo só chegasse à pessoa que tá prestes a se tornar a mais bem-sucedida de toda a sua família… você precisa ver o que tá bloqueando o seu dinheiro esse tempo todo. Eu deixei a sua leitura de manifestação pessoal esperando por você. **Comente CLAIM e eu te mando agora mesmo**… tá prestes a se tornar absurdamente bem-sucedida." / "esse foi o roteiro dele".
+- **Recebido (09h26, à automação de DM; o ★ 14):** "uso automacao tanto no insta quanto no face / porem vou comecar a mandar mais pros stories".
+- **O que fica:** **o vídeo de venda postado logo antes de a Página cair (21/12) tinha a promessa de dinheiro ("o dinheiro tá prestes a te encontrar", "o que tá bloqueando o seu dinheiro") e o "Comente CLAIM e eu te mando" (a leitura em troca do comentário, pela automação)**; **ela usa a automação de DM no Insta e no Face, mas vai mandar mais para o story**. Junta com o Maycon (a restrição de DM "por enganação, golpe ou promessa de dinheiro", 14/12; a IA da Meta: o problema é "prometer algo em troca" do comentário, 14/12). No quadro vivo (o Face, o que pesa; o "O QUE FALTA", o 4 e o 14).
+
+## SUGERIDO (22/12/2026 ~09h41; DM à Larissa vilaca, a volta às de 22/12 09h26 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o 2m3: o que o Maycon contou, sem o nome: a restrição de DM "por enganação, golpe ou promessa de dinheiro" e a IA da Meta, o problema é "prometer algo em troca" do comentário (14/12); o ★ 14 mais fundo: com qual ferramenta; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` da pergunta da ferramenta):**
+```
+po, esse tem dinheiro e o comente claim junto
+um aluno que conversei tomou restriçao de dm assim, promessa de dinheiro e prometer algo em troca do comentario
+outra duvida kkk
+essa automaçao vc faz pelo manychat ou pela do proprio meta?
+```
