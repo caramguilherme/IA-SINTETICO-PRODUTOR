@@ -23,7 +23,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 **2l. A pergunta sem resposta volta (16/12/2026 ~17h15; o aluno: "se um aluno nao respondeu algo que ja foi perguntado pra ele, estou autorizando a puxar essa duvida/pergunta, pra nao ficar sem resposta o assunto no documento nosso"):** em cada volta, olhar no "O QUE FALTA, POR ASSUNTO" do quadro vivo e na conversa da pessoa as perguntas feitas e sem resposta, e puxar de novo a que couber, reformulada e encaixada no que ela acabou de falar; a trava vai pedir o `--manter` com o motivo "feita em <data>, sem resposta; o 2l". Isso vale por cima do "não repetir depois de 2 vezes" de antes; a 2h segue (sem pedir vídeo, foto ou link) e no máximo 2 perguntas por volta.
 **2m. O jeito do aluno de escrever a volta (17/12/2026 ~14h38; o aluno, com a volta ao Castanho reescrita: "é nesse estilo que eu gosto de responder"):** uma ideia por linha, curta; **uma pergunta por linha** (nada de 2 perguntas na mesma linha); entre um assunto e outro, a ponte dele ("outra duvida irmão kkk"); **depois da pergunta, o porquê, com o caso dele** ("te pergunto por conta do b.o do muse que agr só deixa 12 takes por semana / isso me quebrou / e nao consigo criar mais contas, so consegui criar 3"). O exemplo inteiro:
 
-**2m1. O fecho do caso do aluno, do jeito dele (21/12/2026; o aluno: "a ultima linha prefiro assim… mudei na do david e mandei assim"):** "aqui criei 3 no muse e na 4ª travou, nao consegui criar mais" (e não só "…na 4ª travou").
+**2m1. O fecho do caso do aluno, do jeito dele (20/12/2026 ~23h06; o aluno: "a ultima linha prefiro assim… mudei na do david e mandei assim"):** "aqui criei 3 no muse e na 4ª travou, nao consegui criar mais" (e não só "…na 4ª travou").
 - **2m2 (21/12/2026, a volta ao Mattias, "mandei assim"):** **Com trava desde 21/12 ~12h20 (a volta à Mary); em horas desde ~13h10 (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que os alunos responderam a menos de 24h"):** com menos de 24 h desde a última mensagem da pessoa, a volta não abre com a desculpa (a trava barra); com 24 h ou mais, o `conferir_volta.py` não passa sem "desculpa" ou "demora" nas 3 primeiras linhas (`--sem-demora "<motivo>"` só se a conversa colada não é a de agora). quando a resposta da pessoa tem dias, a volta abre pedindo desculpa pela demora ("salve irmao, desculpa a demora kkk acabei ficando meio off daqui esses ultimos dias"); no pedido grande (o 2n), fecha com o porquê e o agradecimento ("precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns ensinamentos / se puder me ajudar, agradeço dms").
 - **2m3 (21/12/2026; o aluno, depois de mandar a volta do joao (Sargento) com 2 linhas a mais: "pra vc ir entendendo o jeito que eu respondo/escrevo"):** o que ele muda nas minhas sugestões é a regra do jeito dele. (1) **Dá algo em troca, não só pergunta:** põe uma informação que serve à pessoa, tirada do que ele viu (ao joao: "pessoal tava comentando que essas contas do muse no bot keycraft shop que te mandei, tava caindo varias", ligada ao bot que ele mesmo tinha passado); (2) **o fecho do pedido grande**, curto ou longo conforme a conversa ("precisava resolver esse gargalo ai"; ao Mattias, a versão longa, com o "se puder me ajudar, agradeço dms"); (3) **a abertura com desculpa** quando a resposta da pessoa tem dias (o 2m2). **Antes de sugerir, eu comparo as voltas ENVIADO com as SUGERIDO dele** (os prints "mandei assim") e escrevo já no jeito final.
 - **2h1 (21/12/2026, com trava; o aluno, sobre o fechamento ao joaozmp: "nao tem mais nada pra perguntar pra ele? daqueles 11/12 assuntos que é obrigatorio sabermos dos alunos? pra saber o que cada um faz, pra destravarmos"):** resposta curta não fecha a conversa enquanto faltar assunto: a volta leva, no jeito do aluno, as perguntas dos assuntos que a ficha marca "NADA AINDA". O `conferir_volta.py` trava a volta sem pergunta com assunto faltando; fechar mesmo assim, só com `--manter "fechar|<motivo>"`.
@@ -47,7 +47,7 @@ e nao consigo criar mais contas, so consegui criar 3
 ```
 **O jeito dele de falar, em geral** (o aluno: "pra vc entender o meu jeito de falar e perguntar/conversar"; das voltas que ele mandou na versão dele): tudo minúsculo e sem ponto final; "vc", "tb", "pq", "nao", "agr", "hj", "mt", "dps"; "mano", "irmão", "kkk"/"kkkk", "pqp", "tmj"; conta a própria situação para puxar a conversa ("aqui to…", "isso me quebrou"); agradece curto ("valeu demais irmão, ajudou mt"); nada de linha que repete o que a pessoa disse (o 2k).
 
-**2f. Antes de sugerir qualquer volta, a conversa inteira com a pessoa, e a trava (15/12/2026; o aluno: "se eu to mandando a conversa com ela, nem que seja um trecho, vc precisa ler a conversa toda com a aluna, que vc ja tem salvo, pra me sugerir a resposta. senao vou ficar falando, perguntando, coisas que ja foram respondidas.. consegue por regra e trava pra isso tb?").** Rodo `python3 -I ferramentas-painel/conferir_volta.py "<nome>" <sugestão.txt>`: ele junta tudo o que está salvo com a pessoa (as seções do `CONTATOS` com o nome no título, as linhas soltas e o `FATOS`) num arquivo que eu leio inteiro, e confere cada pergunta da sugestão contra o que já foi dito; se uma pergunta parece já respondida, ele para. Tiro a pergunta, ou mantenho com `--manter "<pergunta>|<motivo>"` (ex.: foi feita e a pessoa não respondeu). Só mando a sugestão ao aluno depois que passar. O erro que deu origem: em 15/12 ~14h30 sugeri à Isadora "esse formato ja ta vendendo pra vc?", que ela tinha respondido em 14/12 ("hj saiu mais uma venda nesse formato"). **A trava da leitura (21/12/2026 ~18h59; o aluno: "mas vc precisa ler a conversa toda, isso é trava/regra"):** o `conversa-<nome>.md` que o `conferir_volta.py` gera leva um código de leitura em 3 partes (no 1º terço, no 2º e no fim); a volta só passa com `--li <parte1><parte2><parte3>`, e o código muda quando a conversa muda. A leitura é com o Read, o arquivo inteiro, não grep nem tail.
+**2f. Antes de sugerir qualquer volta, a conversa inteira com a pessoa, e a trava (15/12/2026; o aluno: "se eu to mandando a conversa com ela, nem que seja um trecho, vc precisa ler a conversa toda com a aluna, que vc ja tem salvo, pra me sugerir a resposta. senao vou ficar falando, perguntando, coisas que ja foram respondidas.. consegue por regra e trava pra isso tb?").** Rodo `python3 -I ferramentas-painel/conferir_volta.py "<nome>" <sugestão.txt>`: ele junta tudo o que está salvo com a pessoa (as seções do `CONTATOS` com o nome no título, as linhas soltas e o `FATOS`) num arquivo que eu leio inteiro, e confere cada pergunta da sugestão contra o que já foi dito; se uma pergunta parece já respondida, ele para. Tiro a pergunta, ou mantenho com `--manter "<pergunta>|<motivo>"` (ex.: foi feita e a pessoa não respondeu). Só mando a sugestão ao aluno depois que passar. O erro que deu origem: em 15/12 ~14h30 sugeri à Isadora "esse formato ja ta vendendo pra vc?", que ela tinha respondido em 14/12 ("hj saiu mais uma venda nesse formato"). **A trava da leitura (21/12/2026 ~18h59; o aluno: "mas vc precisa ler a conversa toda, isso é trava/regra"):** o `conversa-<nome>.md` que o `conferir_volta.py` gera leva um código de leitura em 3 partes (no 1º terço, no 2º e no fim); a volta só passa com `--li <parte1><parte2><parte3>`, e o código muda quando entra fala nova da pessoa (desde 21/12/2026 ~23h11, o aluno: "concordo": as seções SUGERIDO e ENVIADO ficam fora da conta, para salvar a minha volta não obrigar a reler tudo). A leitura é com o Read, o arquivo inteiro, não grep nem tail.
 
 **2g. Nada de pergunta óbvia (15/12/2026 ~16h10; o aluno: "obvio que sao os horarios de brasilia ne kkkk o cara é br, estamos no brasil, vc faz umas perguntas que pelo amor... e eu ja falei isso outra vez"; a 1ª vez foi com o th, em 13/12).** O aluno do MVM é brasileiro: o horário que ele diz é o de Brasília, sem perguntar. Antes de pôr uma pergunta, eu vejo se a resposta já sai do contexto; se sai, a pergunta não vai. **A trava:** o `conferir_volta.py` barra a pergunta do fuso ou do horário de Brasília, e o `--manter` não libera (a lista `OBVIAS` do programa; cada pergunta óbvia nova que o aluno apontar entra nela).
 
@@ -9968,7 +9968,7 @@ e no flow, vc e teu irmao tao usando qual plano? quantas contas?
 - **~13h10, sem a desculpa da 1ª linha** (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que os alunos responderam a menos de 24h"); passou de novo no `conferir_volta.py`.
 - **Por quê:** o bot de US$ 0,12 que ele achou (20/12) e, em troca (o 2m3), o que outros contaram: as compradas no bot caindo (o Caio1094, a Ari & Lu), a Cassia Y trocando o e-mail pelo Firemail (o fórum, 19 e 20/12), o Ricardo Santana no Firefox com o Firemail, sem proxy, 28 de pé (19/12); o mudar de bairro saiu (ele já testou outro IP: "só deu 3 contas"); e o 11º do Flow (o plano e quantas contas).
 
-## RECEBIDO (21/12/2026 ~13h; joaozmp 💢 (joaozxn), a DM do ranking (sugerida em 21/12 ~04h) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joaozmp.txt`)
+## RECEBIDO (21/12/2026 ~13h; joaozmp 💢 (joaozxn), a DM do ranking (sugerida em 20/12 ~22h47) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joaozmp.txt`)
 ```
 7. joaozmp 💢 — 20/12/2026 22:54
 boa irmão na paz
@@ -9991,7 +9991,7 @@ e os do face cairam de uma vez ou um por um? sabe o que derrubou?
 - **~13h10, sem a desculpa da 1ª linha** (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que os alunos responderam a menos de 24h"); passou de novo no `conferir_volta.py`.
 - **Por quê:** o 11º no HeyGen (o plano e quantas contas; nunca "como cria", o 2j1) e a perda do Face (o que derrubou), que serve à Página da Nora.
 
-## RECEBIDO (21/12/2026 ~13h; Davi Lopes (d_l_0), a DM do ranking (sugerida em 21/12 ~04h) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-davi-lopes.txt`)
+## RECEBIDO (21/12/2026 ~13h; Davi Lopes (d_l_0), a DM do ranking (sugerida em 20/12 ~22h47) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-davi-lopes.txt`)
 ```
 7. Davi Lopes — 20/12/2026 23:10
 Fala meu amigo, boa noite
@@ -10097,7 +10097,7 @@ uma aluna troca o email de cada uma por um do firemail assim que compra, e as de
 ```
 - **Por quê:** em troca (o 2m3), o "make it u can" do Caio1094 (o fórum de bugs do GS Focus Hub, 18/12 05h18: a conta com 0% usado que o Muse dizia que não dava, e gerou) e a troca do e-mail da Cassia Y (19 e 20/12); o 2n (onde comprou e se ficaram de pé).
 
-## RECEBIDO (21/12/2026 ~13h10; marcos costa (marcoscosta0814), a DM do ranking (sugerida em 21/12 ~04h) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcos-costa.txt`)
+## RECEBIDO (21/12/2026 ~13h10; marcos costa (marcoscosta0814), a DM do ranking (sugerida em 20/12 ~22h47) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcos-costa.txt`)
 ```
 7. marcos costa [MVM],  — 21/12/2026 08:37
 fala irmãooo bom dia
@@ -10259,16 +10259,16 @@ vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 se for no muse, como vc ta criando as contas de la? aqui criei 3 e na 4ª travou
 ```
 
-## ENVIADO (20/12/2026; confirmado pelo aluno em 21/12 ~01h10, o 2r): as 7 voltas de 20/12 foram mandadas como sugeridas: o Eduardo Pinaffi, o Lucen, o Matheus baffa, o Thiago (thiagomachado7196), a Eduarda Fernandes, o Rodrigo Rechmann e o Gabriel (gabriellps7). Agora espera a resposta de cada um.
+## ENVIADO (20/12/2026; confirmado pelo aluno em 20/12 ~22h11, o 2r): as 7 voltas de 20/12 foram mandadas como sugeridas: o Eduardo Pinaffi, o Lucen, o Matheus baffa, o Thiago (thiagomachado7196), a Eduarda Fernandes, o Rodrigo Rechmann e o Gabriel (gabriellps7). Agora espera a resposta de cada um.
 
-## RECEBIDO (21/12/2026; Gabriel (gabriellps7): as 2 respostas do aluno às dúvidas de 20/12)
+## RECEBIDO (20/12/2026 ~22h12; Gabriel (gabriellps7): as 2 respostas do aluno às dúvidas de 20/12)
 - **O "gabriel" de minúscula é ele** (o aluno: "o gabriel eu mandei print do nome e user dele, junto com a conversa com ele"). As leituras não guardam o usuário, só o nome de exibição, que muda de maiúscula de uma leitura para outra; batem também o GGMax (27/11 "no ggmax tem", minúscula; 02/12 "GGMax saiu do ar?", maiúscula) e o parabéns do aluno de 27/11. **Então são dele:** 26/11, 20 dias sem vender depois de 2 Páginas restritas, 2 Páginas e 2 Insta novos e 10 vendas em 2 dias (R$ 817,41, 986 cliques, 63 checkouts); 10/12, o perfil do Face "Maeve" em análise; 11/12, a Meta pedindo identidade para mandar mensagem, os cliques caindo; 15/12, a RAM (i7, quer mais 16 GB) e os clipes saindo com sotaque britânico; 17/12, o vídeo baixado em 480p e o Face suspendendo várias vezes (a Página já marcada como IA); 19/12, o HeyGen só compensa com o avatar 3 ilimitado.
 - **A imagem da avatar** veio da mesma DM (o aluno): é a avatar dele, a mulher negra de gorro cinza e regata branca, no quarto com a fita de LED, segurando a carta The Empress e fazendo o "ok" com a mão (`MATERIAIS-DMS-COLADAS/2026-12-20-gabriel-avatar.webp`). O anexo não veio no texto colado (a conversa colada perde as imagens): o `achar_audios.py` não tinha como vê-lo.
 
-## RECEBIDO (21/12/2026; Lari (larialmeida1201), a DM de 04/11 a 17/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-lari-larialmeida1201.txt`)
+## RECEBIDO (20/12/2026 ~22h24; Lari (larialmeida1201), a DM de 04/11 a 17/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-lari-larialmeida1201.txt`)
 - **Tudo já estava salvo** (de 05/11 a 17/11, as seções ENVIADO da Lari e o `FATOS`), com os áudios: os 3 de 12/11 16h30 (o conteúdo passado pelo aluno em 13/11) e o de 16/11 12h55 (transcrito pelo aluno em 17/11). **A última é nossa:** 17/11 11h47, "o teu vídeo que começou a pegar era de qual formato? avatar falando, texto na tela, ritual?", sem resposta (34 dias: a retomada está liberada, o item 2; a pergunta volta, o 2l).
 
-## SUGERIDO (21/12/2026; Lari (larialmeida1201); a retomada, 34 dias depois da última nossa (17/11); passou no `ficha_aluno.py`, no `achar_audios.py` (os 4 áudios já transcritos) e no `conferir_volta.py` com --ultima-nossa 17/11/2026 e --post-recente 17/12/2026)
+## SUGERIDO (20/12/2026 ~22h24; Lari (larialmeida1201); a retomada, 34 dias depois da última nossa (17/11); passou no `ficha_aluno.py`, no `achar_audios.py` (os 4 áudios já transcritos) e no `conferir_volta.py` com --ultima-nossa 17/11/2026 e --post-recente 17/12/2026)
 - **O gancho recente (o 2q):** a mensagem dela no post de bugs do GS Focus Hub (17/12, 4 dias): as contas do Muse não vão dar, o HeyGen cancelado, o Flow ou o Grok no lugar. **O 11 e o 2n**, com o caso do aluno; **a pergunta de 17/11 (o 2l)**.
 ```
 oii lari, td bem?
@@ -10279,11 +10279,11 @@ outra duvida kkk
 aquele teu vídeo que começou a pegar view era de qual formato? avatar falando, texto na tela, ritual?
 ```
 
-## RECEBIDO (21/12/2026; carloscs, a DM de 03/11 a 18/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-carloscs.txt`)
+## RECEBIDO (20/12/2026 ~22h27; carloscs, a DM de 03/11 a 18/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-carloscs.txt`)
 - **Já salvo:** a resposta dele de 17/11 15h20 (hoje começa pelo Facebook; a esteira de aquecimento e depois a automação; copy de vendas com ou sem hook visual, mesclando; 4 a 6 vídeos por dia, a cada 2 horas) e a volta de 18/11 00h43. **A última é nossa:** 18/11, "hj vc posta só no face ou ainda usa o insta junto com a mesma avatar?", sem resposta (33 dias: a retomada está liberada; a pergunta volta, o 2l). Sem áudio.
 - **Do Discord (a ficha):** 1.012 vendas em outubro (R$ 71,6 mil); R$ 52,4 mil em novembro; as 2 Páginas de Soulmate suspensas e de volta no mesmo dia (19 e 20/11); **15/12 09h45 (6 dias), ao Adão: "Tem pagina nova que libera [a automação] somente depois de algumas semanas"**.
 
-## SUGERIDO (21/12/2026; carloscs; a retomada, 33 dias depois da última nossa (18/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 18/11/2026)
+## SUGERIDO (20/12/2026 ~22h27; carloscs; a retomada, 33 dias depois da última nossa (18/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 18/11/2026)
 - **A 1ª venda pelo Face** (25/11, o `FATOS`) liga com a dica dele de começar pelo Face. **A pergunta de 18/11 (o 2l)**; **o 11 e o 2n**, com o caso do aluno. A msg dele de 15/12 (a automação em Página nova) ficou fora: já dizia "algumas semanas".
 ```
 fala carlos, tudo certo mano?
@@ -10294,10 +10294,10 @@ vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
 
-## ENVIADO, SEM RESPOSTA (21/12/2026; Inaldo (inaldo_86234); a DM colada pelo aluno, só a nossa de 26/11/2026 09h18, a aula de contingência; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-inaldo.txt`)
+## ENVIADO, SEM RESPOSTA (20/12/2026 ~22h31; Inaldo (inaldo_86234); a DM colada pelo aluno, só a nossa de 26/11/2026 09h18, a aula de contingência; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-inaldo.txt`)
 - **A DM:** só a do aluno (o texto do SUGERIDO de 25/11), sem resposta. **Do Discord (a ficha):** 2 mensagens, 24/11 (criar perfil do Face do zero ou comprar; a aula de contingência do Gustavo). Fora do top 100 do ranking. **A aula, achada por nós:** muito provavelmente a 35, "Protegendo seus maiores ativos" (o Ricardo com o Gustavo, 03/08; `TRANSCRICOES/2026-08-03-aula-35-contingencia-facebook-ricardo.md`).
 
-## SUGERIDO (21/12/2026; Inaldo (inaldo_86234); a retomada, 25 dias depois da DM de 26/11 sem resposta; passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 26/11/2026)
+## SUGERIDO (20/12/2026 ~22h31; Inaldo (inaldo_86234); a retomada, 25 dias depois da DM de 26/11 sem resposta; passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 26/11/2026)
 - A pergunta de 26/11 (qual é a aula) não volta: achamos (a 35). Pergunta o canal (Face ou Insta), **o 11 e o 2n**, com o caso do aluno.
 ```
 salve inaldo, tudo certo?
@@ -10308,10 +10308,10 @@ vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
 
-## RECEBIDO (21/12/2026; Pedro⚡ (pspedro.br), a DM de 16/11 a 27/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-pedro-pspedro.br.txt`)
+## RECEBIDO (20/12/2026 ~22h34; Pedro⚡ (pspedro.br), a DM de 16/11 a 27/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-pedro-pspedro.br.txt`)
 - **Tudo já estava salvo** (as seções do Pedro⚡ de 17/11 a 27/11). A última da DM é nossa (27/11 12h37, "show mano, vou testar"); depois, no #chat-appyon de 27/11, a resposta sugerida à Página dele suspensa ("caiu do nada ou depois de algum video especifico?… tinha 1 adm so?"). Sem áudio.
 
-## SUGERIDO (21/12/2026; Pedro⚡ (pspedro.br); a retomada, 24 dias depois da última nossa (27/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 27/11/2026 e --post-recente 17/12/2026)
+## SUGERIDO (20/12/2026 ~22h34; Pedro⚡ (pspedro.br); a retomada, 24 dias depois da última nossa (27/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 27/11/2026 e --post-recente 17/12/2026)
 - **O gancho recente (o 2q):** as 40 contas do Muse no chat de 17/12 (4 dias). **O 2n** (como cria), com o caso do aluno; o 11 já respondido (o Focus Hub, 40 contas). **A pergunta de 27/11 (o 2l):** a Página suspensa.
 ```
 fala pedro, tudo certo mano?
@@ -10321,10 +10321,10 @@ outra duvida irmão kkk
 aquela pagina que mais vendia voltou? caiu do nada ou depois de algum video?
 ```
 
-## RECEBIDO (21/12/2026; Marcus, no #chat-appyon de 20/12, pela 46ª leitura; o texto em `HISTORICO-DISCORD/chat-appyon_19-12_16h50_a_20-12_22h20.md`)
+## RECEBIDO (20/12/2026 ~22h38; Marcus, no #chat-appyon de 20/12, pela 46ª leitura; o texto em `HISTORICO-DISCORD/chat-appyon_19-12_16h50_a_20-12_22h20.md`)
 - **20h11:** "Estou com essa conta nova no IG, to com 100 seguidores, teve video que bateu mais 5k de views nesse começo, e tava entregando so pros EUA, agora do nada começou a vir só Indiano". O Ricardo Miguel: a bandeira dos EUA; o Marcus: "eu faço todos os videos com bandeira dos EUA… nos ultimos 5 videos do nada começou a brotar os Indianos"; ao Caio1094, o horário: "17 - 20 - 23 / Horario de Brasilia". Sem solução no chat. Sem áudio (o colado é a leitura).
 
-## SUGERIDO (21/12/2026 ~03h; 46ª leitura, quem responder; contam como enviadas, o 2r)
+## SUGERIDO (20/12/2026 ~22h38; 46ª leitura, quem responder; contam como enviadas, o 2r)
 **1. Marcus, no #chat-appyon** (responder à mensagem dele de 20/12 20h11, a conta nova com os indianos; a fonte é o post do Luccas Rosa, "Varrer os indianos", 04/12 e 18/12; passou no `conferir_volta.py`):
 ```
 mano, tenta isso do post do luccas rosa no forum (varrer os indianos)
@@ -10338,7 +10338,7 @@ brabo demais chefinho, 14 num dia 🚀🚀
 ```
 **Ficam sem resposta nossa:** o funil de numerologia desativado (o Vitor Oliveira; não sabemos), o low priority (o th; não testamos), as contas do Muse pagas (o Gyro, o ASAF; não sabemos o limite do plano), criar mais contas do Muse (o Leocimar sx; o que a turma contou está no `COMUNIDADE`, sem teste nosso), a ID fake (a Maraisa Pinheiro; fica de fora).
 
-## SUGERIDO (21/12/2026; Chefinho, a 1ª DM; o aluno: "o que mandar pro chefinho na dm? é um aluno que podemos chamar?"; passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py` com --post-recente 19/12/2026)
+## SUGERIDO (20/12/2026 ~22h41; Chefinho, a 1ª DM; o aluno: "o que mandar pro chefinho na dm? é um aluno que podemos chamar?"; passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py` com --post-recente 19/12/2026)
 - **Por que chamar:** começou no fim de outubro, perguntando o básico (03/11: "To consumindo as primeiras aulas ainda"), e em 19/12 fez R$ 1.007,88 e 14 vendas num dia; 98º no mês. Responde muita gente no chat. **Já se sabe (não perguntar):** Face e Insta (03/11: 4 Páginas e 2 Insta; 17/12, o Insta), 100% story, 50 contas do Muse compradas no Telegram (várias bugaram), o rótulo de IA na Página. **A DM vai no lugar do parabéns do #vitórias** (o parabéns entrou nela).
 ```
 fala chefinho, tudo certo mano?
@@ -10349,7 +10349,7 @@ outra duvida irmão kkk
 vc gera tudo no focus hub? quantas contas do muse vc tem hj? fora as 50 que vc comprou, como vc ta criando elas? aqui criei 3 e na 4ª travou
 ```
 
-## SUGERIDO (21/12/2026 ~04h; as 7 DMs novas do ranking, a pedido do aluno: "quais outros alunos do ranking podemos chamar na dm?" e "pode escrever as 7"; 1ª conversa com cada um; todas passaram no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`; contam como enviadas, o 2r)
+## SUGERIDO (20/12/2026 ~22h47; as 7 DMs novas do ranking, a pedido do aluno: "quais outros alunos do ranking podemos chamar na dm?" e "pode escrever as 7"; 1ª conversa com cada um; todas passaram no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`; contam como enviadas, o 2r)
 **marcos costa:**
 ```
 fala marcos, tudo certo mano?
@@ -10410,10 +10410,10 @@ vc gera os videos dos 10 em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
 
-## RECEBIDO (21/12/2026; Cardoso.eth (cardoso.eth), a DM de 25/11 a 30/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-cardoso-eth.txt`)
+## RECEBIDO (20/12/2026 ~23h02; Cardoso.eth (cardoso.eth), a DM de 25/11 a 30/11/2026 inteira, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-cardoso-eth.txt`)
 - **Tudo já estava salvo** (as seções do Cardoso.eth de 25/11 a 30/11): 4 Páginas no Face (2 no Manifestation e 2 no Risely), todas no perfil pessoal; sem Insta. **A última é nossa:** 30/11 13h02, "vc tem outro adm nas paginas ou 2fa ligado?", sem resposta (21 dias: retomada liberada; a pergunta volta, o 2l). Sem áudio. No Discord, o "Cardoso" de 08/11 a 09/12 não é certo que seja ele (ele disse em 25/11 que tinha acabado de entrar): não usado.
 
-## SUGERIDO (21/12/2026; Cardoso.eth (cardoso.eth); a retomada, 21 dias depois da última nossa (30/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 30/11/2026)
+## SUGERIDO (20/12/2026 ~23h02; Cardoso.eth (cardoso.eth); a retomada, 21 dias depois da última nossa (30/11); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 30/11/2026)
 - **A pergunta de 30/11 (o 2l):** o 2º adm ou o 2FA. **O 11 e o 2n**, com o caso do aluno. O quadro vivo ganhou as 4 Páginas no perfil pessoal (na correção de hoje: eu tinha dito que já estava lá, e não estava).
 ```
 fala cardoso, tudo certo mano?
@@ -10424,10 +10424,10 @@ vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
 ```
 
-## ENVIADO, SEM RESPOSTA (21/12/2026; David Nunes (davidnunes2502); a DM colada pelo aluno, só a nossa de 03/12/2026 11h26; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-david-nunes.txt`)
+## ENVIADO, SEM RESPOSTA (20/12/2026 ~23h04; David Nunes (davidnunes2502); a DM colada pelo aluno, só a nossa de 03/12/2026 11h26; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-david-nunes.txt`)
 - **A DM:** o parabéns pelo fechamento de novembro (perdeu todas as contas em 19/11) e a pergunta: "já tinha contas reserva aquecidas ou criou do zero?", sem resposta. **Do Discord (a ficha):** 19º no mês e 28º no total do ranking; o "quase 4% de conversão no funil" (05/11); as contas perdidas no começo de outubro, sem proxy; o encurtador dando block (07/12). Nada dele depois de 07/12.
 
-## SUGERIDO (21/12/2026; David Nunes (davidnunes2502); a retomada, 18 dias depois da DM de 03/12 sem resposta; passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 03/12/2026)
+## SUGERIDO (20/12/2026 ~23h04; David Nunes (davidnunes2502); a retomada, 18 dias depois da DM de 03/12 sem resposta; passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --ultima-nossa 03/12/2026)
 - Sem post recente (o último dele é de 07/12): a volta não cita post. **A pergunta de 03/12 (o 2l)**; **o 11 e o 2n**, com o caso do aluno.
 ```
 fala david, tudo certo mano?
@@ -10437,14 +10437,14 @@ vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 
-## ENVIADO, SEM RESPOSTA (21/12/2026; Rafael Maia (rafamaia1); a DM colada pelo aluno, só a nossa de 11/12/2026 12h43, igual à SUGERIDO de 11/12 ~12h40; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-rafael-maia.txt`)
+## ENVIADO, SEM RESPOSTA (20/12/2026 ~23h07; Rafael Maia (rafamaia1); a DM colada pelo aluno, só a nossa de 11/12/2026 12h43, igual à SUGERIDO de 11/12 ~12h40; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-rafael-maia.txt`)
 - **Sem resposta há 10 dias:** a retomada só a partir de 25/12 (o item 2, 14 dias; a trava do `conferir_volta.py`). Nada dele no Discord depois de 25/11 (a conta do Face suspensa de novo); fora do top 100 do ranking de 21/12.
 
-## RECEBIDO (21/12/2026; Evair (evairmkt), a DM de 11/12 17h07 a 12/12 09h15, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-evair.txt`)
+## RECEBIDO (20/12/2026 ~23h09; Evair (evairmkt), a DM de 11/12 17h07 a 12/12 09h15, colada pelo aluno; o original em `MATERIAIS-DMS-COLADAS/2026-12-21-evair.txt`)
 - **Já salvo até 12/12 09h25** (as seções do Evair de 11 e 12/12). **O novo:** o aluno mandou, depois da sugerida, 4 linhas dele ("tem uma brasileira de cabelo preto, mundo espiritual, algo assim / conhece ela? / os alunos copiaram mt coisa dela, ou ela ta copiando dos alunos / mas ambos usam o arcanjo miguel nos vídeos kkkkkk"). **A última é nossa, 12/12 09h15, sem resposta** (as 2 influencers que ele acompanha e se conhece a brasileira): 9 dias, a retomada só a partir de 26/12 (o item 2). Sem áudio.
 - **Do Discord (a ficha), 16/12:** ao Mattias ("quase 200 contas"), "coloca só 1bi e vai pra proxima? Ta ativando tudo com cartão mesmo?"; e "partiu farmar conta então né". Em 11/12 ele tinha ~20 contas do Muse, usando ~6.
 
-## SUGERIDO (21/12/2026; Evair (evairmkt); a volta, liberada pelo item 2 de 21/12 (ele já tinha conversado); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 16/12/2026)
+## SUGERIDO (20/12/2026 ~23h10; Evair (evairmkt); a volta, liberada pelo item 2 de 21/12 (ele já tinha conversado); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 16/12/2026)
 - **O gancho recente (o 2q):** o "partiu farmar conta" do chat de 16/12 (5 dias). **O 2n** com o caso do aluno (o fecho do 2m1); **a pergunta de 12/12 (o 2l)**: as 2 influencers.
 ```
 fala evair, tudo certo mano?
@@ -10454,10 +10454,10 @@ outra duvida irmão kkk
 quais sao aquelas 2 influencers que vc acompanha? quero por na minha mineração
 ```
 
-## RECEBIDO (21/12/2026; Jessica Bento (jessica.bento), a DM de 03/11 a 11/12/2026 inteira, colada pelo aluno; o resumo dos cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-jessica-bento.txt`)
+## RECEBIDO (20/12/2026 ~23h12; Jessica Bento (jessica.bento), a DM de 03/11 a 11/12/2026 inteira, colada pelo aluno; o resumo dos cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-jessica-bento.txt`)
 - **Já salvo** (03/11 e 06/11; a de 11/12 na SUGERIDO de 11/12 ~17h25). **Ela respondeu só em 03/11** (volume = mais contas e depois mais volume na que acertar; o Auto editor, sem CapCut; o CTA "batidão" caiu, "tem que qualificar mais"; o texto na tela converte menos que a avatar; o ângulo positivo do Iorhan). **Sem resposta:** a de 06/11 (a frase do CTA novo) e a de 11/12 (contas, vídeos por dia, a avatar que mais vende). Ela já conversou: a trava dos 14 dias não vale (o item 2, 21/12). Sem áudio. R$ 81,8 mil em novembro (o #vitórias de 01/12); fora do top 100 do ranking com esse nome.
 
-## SUGERIDO (21/12/2026; Jessica Bento (jessica.bento); a volta curta, 10 dias depois da de 11/12 sem resposta (ela já conversou, o item 2 de 21/12); passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`)
+## SUGERIDO (20/12/2026 ~23h12; Jessica Bento (jessica.bento); a volta curta, 10 dias depois da de 11/12 sem resposta (ela já conversou, o item 2 de 21/12); passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`)
 - **Uma pergunta só (o 2l):** ela é das maiores e não respondeu às 2 últimas; volta só a de 11/12 que mais serve (contas e vídeos por dia). A da avatar e a do CTA ficam para se ela responder.
 ```
 oii jé, td bem?
@@ -10465,11 +10465,11 @@ sei que vc é bem corrida kkk, então só uma se puder
 hj vc roda quantas contas/avatares, e quantos videos por dia em cada?
 ```
 
-## RECEBIDO (21/12/2026; Marcelo (marcelomasters), a DM de 11/12 12h14 a 12/12 21h27, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-marcelo.txt`)
+## RECEBIDO (20/12/2026 ~23h14; Marcelo (marcelomasters), a DM de 11/12 12h14 a 12/12 21h27, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-marcelo.txt`)
 - **Já salvo** (11/12 ~13h10 e 12/12 ~21h50). A nossa de 12/12 saiu às 21h27, igual à sugerida. **Sem resposta** (o Face: o público e as views). Ele já conversou: a trava dos 14 dias não vale. Sem áudio.
 - **Do Discord (a ficha), o recente:** 17/12 17h45 e 18/12 07h31, oferecendo vagas no plano Ultra do Flow ("Via Adspower + proxy"); 18/12 19h01, qual ISP escolher na Proxy-Cheap.
 
-## SUGERIDO (21/12/2026; Marcelo (marcelomasters); a volta, 9 dias depois da de 12/12 sem resposta (ele já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 17/12/2026)
+## SUGERIDO (20/12/2026 ~23h14; Marcelo (marcelomasters); a volta, 9 dias depois da de 12/12 sem resposta (ele já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 17/12/2026)
 - **O gancho recente (o 2q):** as vagas do Flow Ultra no chat de 17 e 18/12. **O 11 e o 2n** (o fecho do 2m1); **a pergunta de 12/12 (o 2l)**: o Face.
 ```
 fala marcelo, tudo certo mano?
@@ -10479,11 +10479,11 @@ outra duvida irmão kkk
 e no face, o publico ta vindo certo? quantas views ta pegando la?
 ```
 
-## RECEBIDO (21/12/2026; Maraisa Pinheiro (maraisapinheiro_57115), a DM de 12/12 09h23 a 13/12 15h34, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-maraisa-pinheiro.txt`)
+## RECEBIDO (20/12/2026 ~23h16; Maraisa Pinheiro (maraisapinheiro_57115), a DM de 12/12 09h23 a 13/12 15h34, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-maraisa-pinheiro.txt`)
 - **Já salvo** até a dela de 13/12 07h31 ("tirei apenas o CTA e o que estava condicionado a ele"). **O novo:** a nossa de 13/12 15h34, "boa! me conta depois se a pergunta no inicio engajou e como foi", sem resposta. Ela já conversou: a trava dos 14 dias não vale. Sem áudio. 20º no total e 24º no mês do ranking.
 - **Do Discord (a ficha), o recente:** 19/12 10h46, "alguem ta usando a modelagem de copy do scoped ?? ta gostando ? ts tendo resultado ?".
 
-## SUGERIDO (21/12/2026; Maraisa Pinheiro; a volta, 8 dias depois da de 13/12 sem resposta (ela já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 19/12/2026)
+## SUGERIDO (20/12/2026 ~23h16; Maraisa Pinheiro; a volta, 8 dias depois da de 13/12 sem resposta (ela já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 19/12/2026)
 - **A pergunta de 13/12 (o 2l):** o resultado da pergunta no começo da copy. **O gancho recente (o 2q):** a dela no chat de 19/12 (a modelagem do Scoped). **O 11 e o 2n** (o fecho do 2m1). Fora da volta: o pedido de ID fake dela no chat de 20/12.
 ```
 oii maraisa, tudo bem?
@@ -10645,11 +10645,11 @@ e das 68 do muse, ainda tem alguma logando?
 ```
 - **Por quê:** a Página que caiu logo depois do aquecimento (o que derrubou serve à Nora) e as 68 compradas (feita em 21/12 11h18, sem resposta; o 2l).
 
-## RECEBIDO (21/12/2026; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
+## RECEBIDO (20/12/2026 ~23h18; Eduarda Kelly (eduardakelly0779), a DM de 14/12 a 16/12/2026 01h40, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-eduarda-kelly.txt`)
 - **Já salvo** até a dela de 15/12 17h59. **O novo:** a nossa de 16/12 01h40, com uma linha a mais do aluno ("ja vi varios assim, mas na minha conta nao vai hook visual nenhum"). Ela já conversou; sem áudio.
 - **Do Discord (a ficha), o recente:** o notebook de 4 GB não roda bem o GS Focus Hub ("gerou 9 clipes" em quase 2 h, 15/12); "pra 2 contas precisa cerca de 70 contas de muse… fica trabalhoso demais"; "12 takes de limite semanal me deixou perdida… Não tenho muito recurso para investimento"; perguntou o custo do HeyGen; de 18 a 20/12, criando Insta novo pelo AdsPower e pelo Multilogin, com a selfie indo para análise ("Mais um dia tentando criar instagram e só vai para essa página").
 
-## SUGERIDO (21/12/2026; Eduarda Kelly; a volta, 5 dias depois da de 16/12 (ela já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 20/12/2026)
+## SUGERIDO (20/12/2026 ~23h18; Eduarda Kelly; a volta, 5 dias depois da de 16/12 (ela já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py` com --post-recente 20/12/2026)
 - **O gancho recente (o 2q):** o Insta novo indo para análise (o chat de 20/12, 1 dia). **O 11 e o 2n**, pelo que ela contou (os 12 takes, as 70 contas, o HeyGen), com o fecho do 2m1.
 ```
 oii eduarda, tudo bem?
@@ -10659,10 +10659,10 @@ com o limite de 12 takes do muse, vc foi pro heygen no fim? ou ta criando mais c
 se for muse, quantas vc tem hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 
-## RECEBIDO (21/12/2026; Isadora Tolentino (asingular), a DM de 14/12 22h17 a 16/12 01h45, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-isadora-tolentino.txt`)
+## RECEBIDO (20/12/2026 ~23h20; Isadora Tolentino (asingular), a DM de 14/12 22h17 a 16/12 01h45, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-isadora-tolentino.txt`)
 - **Já salvo** até 16/12 ~01h50. **A última é nossa, 16/12 01h45:** a conta do Risely e os resultados no formato novo, sem resposta. **Sem resposta desde 14/12 e 15/12:** se a copy é a mesma nas 4 contas e se vem de viral (ela respondeu só "nossa / mudou a minha vida"). Ela já conversou; sem áudio. Nada dela no Discord depois de 15/12.
 
-## SUGERIDO (21/12/2026; Isadora Tolentino; a volta, 5 dias depois da de 16/12 (ela já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py`)
+## SUGERIDO (20/12/2026 ~23h20; Isadora Tolentino; a volta, 5 dias depois da de 16/12 (ela já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py`)
 - **As 2 perguntas sem resposta (o 2l):** a conta do Risely (16/12) e a copy nas 4 contas (14 e 15/12). **O 11 já sabido** (o desenho animado no Claude Code, 4 contas, 6 por dia; o Mac sem o Focus Hub): não volta.
 ```
 oii isa, tudo bem?
@@ -10671,11 +10671,11 @@ outra duvida kkk
 nas 4 contas, a copy é a mesma no mesmo dia ou cada uma tem a sua? vc tira de algum viral?
 ```
 
-## RECEBIDO (21/12/2026; Lucas Mascarenhas (lkz1212), a DM de 24/10 a 16/12/2026, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-mascarenhas.txt`)
+## RECEBIDO (20/12/2026 ~23h25; Lucas Mascarenhas (lkz1212), a DM de 24/10 a 16/12/2026, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-mascarenhas.txt`)
 - **Já salvo** de 24/10 a 28/10 (o `FATOS` e o `COMUNIDADE` de 26/10 e 28/10), com os áudios transcritos pelo aluno (25/10 11h39 e 11h49; 26/10 18h00). **O novo:** a nossa de 16/12 13h03 (o protocolo de 3 dias e o uso antes e depois de postar), sem resposta. Ele já conversou: a trava dos 14 dias não vale. 276 vendas em outubro.
 - **O que ele já disse (outubro):** Face com volume (6 variações por Página: acelera, filtro, espelho), cada Página com uma avatar; 2 a 3 h entre os posts; o mesmo vídeo no Face e no Insta; vídeos longos (~2 min) com hook; não trocar a avatar antes de ~100 vídeos.
 
-## SUGERIDO (21/12/2026; Lucas Mascarenhas (lkz1212); a volta, 5 dias depois da de 16/12 (ele já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (os anexos de outubro já transcritos) e no `conferir_volta.py`)
+## SUGERIDO (20/12/2026 ~23h25; Lucas Mascarenhas (lkz1212); a volta, 5 dias depois da de 16/12 (ele já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (os anexos de outubro já transcritos) e no `conferir_volta.py`)
 - **As 2 de 16/12 (o 2l):** o protocolo de 3 dias e o uso antes e depois de postar. **O 11 e o 2n** (o fecho do 2m1). Nada dele no Discord nos últimos 7 dias.
 ```
 fala lucas, tudo certo mano?
@@ -10686,10 +10686,10 @@ vc gera os videos em que hj? muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc tem pra isso e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 
-## RECEBIDO (21/12/2026; Vinicius B (douthzs), a DM de 11/12 a 16/12/2026, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-vinicius-b.txt`)
+## RECEBIDO (20/12/2026 ~23h27; Vinicius B (douthzs), a DM de 11/12 a 16/12/2026, colada pelo aluno; os cabeçalhos em `MATERIAIS-DMS-COLADAS/2026-12-21-vinicius-b.txt`)
 - **Já salvo** até 16/12 ~17h20. **A última é nossa:** 16/12 13h22, "e vc automatiza esse aquecimento pelo geelark? sabe se da algum problema?", sem resposta. **Sem resposta também (12/12 21h22):** se modela a copy quase igual e o que pede no CTA de engajamento das 6 Páginas. Ele já conversou; sem áudio. 18º no total e 51º no mês do ranking.
 
-## SUGERIDO (21/12/2026; Vinicius B (douthzs); a volta, 5 dias depois da de 16/12 (ele já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py`) (a 1ª passada travou no 11º pela metade e eu salvei antes de rodar de novo; rodada de novo com o `--manter "assunto 11|…"`, passou; o texto é o mesmo)
+## SUGERIDO (20/12/2026 ~23h27; Vinicius B (douthzs); a volta, 5 dias depois da de 16/12 (ele já conversou); passou no `ficha_aluno.py`, no `achar_audios.py` (sem áudio) e no `conferir_volta.py`) (a 1ª passada travou no 11º pela metade e eu salvei antes de rodar de novo; rodada de novo com o `--manter "assunto 11|…"`, passou; o texto é o mesmo)
 - **O resultado do modelo dele:** o vídeo inteiro numa mensagem gerou 12 takes e bateu o limite (17/12, o `FATOS`). **O 2n** com as 15 contas de 11/12 (o fecho do 2m1); **o 2l:** o aquecimento no GeeLark (16/12) e o CTA de engajamento (12/12).
 ```
 fala vini, tudo certo mano?
@@ -10700,14 +10700,14 @@ o aquecimento vc automatiza pelo geelark ou faz na mão?
 e o cta de engajamento das tuas paginas do face, vc pede o que hj?
 ```
 
-## RECEBIDO (21/12/2026 ~02h45; th, a DM de 17/12 15h21 a 20/12 15h38, 231 mensagens, lida pelo claude.ai a pedido do aluno; o .md, os 28 áudios e as 3 imagens em `MATERIAIS-DMS-COLADAS/th-17-12_a_20-12/`; as transcrições em `TRANSCRICOES-AUDIOS.md` da mesma pasta)
+## RECEBIDO (20/12/2026 ~23h35; th, a DM de 17/12 15h21 a 20/12 15h38, 231 mensagens, lida pelo claude.ai a pedido do aluno; o .md, os 28 áudios e as 3 imagens em `MATERIAIS-DMS-COLADAS/th-17-12_a_20-12/`; as transcrições em `TRANSCRICOES-AUDIOS.md` da mesma pasta)
 - **O ponto de partida:** o "que prompt que se pegou" é de 17/12 15h13 (o 15h09 era a hora do grupo de mensagens). A nossa de 17/12 ~16h20 saiu às 15h21 a 15h22, igual à sugerida.
 - **O que o th contou (relato de 1 pessoa, regra 1.9):** **o vídeo de 500 mil no Face** (19/12): o hook da tesoura no copo, a copy "o primeiro milionário da família", **"copy igual igual, unica coisa que faço diferente é a imagem"**; as métricas 20,9 mil curtidas, 13,6 mil comentários e 1,4 mil compartilhamentos; replicando, "deu uma flopada". **O clique:** story, comentário e DM, os 3, com o short.io; pôs a DM até no Insta pela ferramenta do Gustavo, e o Insta pediu identidade ("mas deu bom"). **Postagem:** no Face, aleatório a partir das 17h; o 22h e o 00h "deu ruim". **Produção:** pelo rateio, take por take, e vai assinar o HeyGen (o Victor: "uns 70 a 90 vídeos por mês" com uma conta, pelo botão de baixar; 20/12). **Contingência do Face (o Victor):** um perfil comprado na GGMax, aquecido 4 a 5 dias, com as Páginas nele, e o perfil forte de um amigo de reserva; o Dolphin. **A 2ª avatar:** uma senhora de ~50 anos (do Pinterest, "old woman american girl"); a folha de consistência dela.
 - **O que o aluno contou (para o `FATOS`):** um contato vende contas do Muse a R$ 4,20 cada, "nao caiu nenhuma ainda" (19/12 12h44); 3 dias sem postar (19/12); vai passar os vídeos num limpador de metadados para testar; pensa no HeyGen, mas "não estou podendo gastar"; marcou call com o th para 21/12.
-- **Correção (21/12 ~03h, o aluno: "ele comprou as contas? que dia e horario ele falou isso?"):** as 68 contas do Muse compradas (11 conectadas, ~4 vídeos) **não são do th**: o áudio de 17/12 15h49 é **encaminhado** ("(encaminhada)" no .md), e a voz é a da **Larissa vilaca**, que escreveu no chat de 17/12 10h50 "Comprei 68 contas muse" (`HISTORICO-DISCORD/chat-appyon_17-12_a_19-12.md`); o aluno às 22h54: "Foi essa mina que eu tava falando". Eu tinha posto na conta do th.
+- **Correção (20/12 ~23h36, o aluno: "ele comprou as contas? que dia e horario ele falou isso?"):** as 68 contas do Muse compradas (11 conectadas, ~4 vídeos) **não são do th**: o áudio de 17/12 15h49 é **encaminhado** ("(encaminhada)" no .md), e a voz é a da **Larissa vilaca**, que escreveu no chat de 17/12 10h50 "Comprei 68 contas muse" (`HISTORICO-DISCORD/chat-appyon_17-12_a_19-12.md`); o aluno às 22h54: "Foi essa mina que eu tava falando". Eu tinha posto na conta do th.
 - **A última é nossa, 20/12 15h38** ("E por ai? Ta vendendo ou parou? / Vamo de call amanhã"), respondendo ao áudio dele de 10h50. Sem volta nova agora: a resposta e a call estão marcadas.
 
-## SUGERIDO (21/12/2026 ~13h10; Vitor Kretzer, a conversa de 23/10 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-vitor6019.txt`)
+## SUGERIDO (21/12/2026 ~10h01; Vitor Kretzer, a conversa de 23/10 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-vitor6019.txt`)
 - **Enviado e sem resposta:** 13/12 15h34 (a automação gera o vídeo inteiro ou confere take por take?) e 16/12 12h32 (as 2 do aquecimento). Ele já conversou: a trava dos 14 dias não vale.
 - **Do Discord (11/12):** "Usa e-mail temporário" (o tempmail.ninja, que guarda o histórico para o login de novo); 2 contas do Muse por avatar, no limite antigo de 40 a 50 takes por 24 h; cada perfil do Face num proxy no AdsPower; 20/12 15h55: conta do Face comprada.
 - **Sugerido (o 2n e a da automação puxada de novo; o aquecimento fica para a próxima; conta como enviada, o 2r):**
@@ -10721,7 +10721,7 @@ tua automação com o claude ja cria as contas tb, ou isso vc faz na mão?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 
-## SUGERIDO (21/12/2026 ~13h25; Felps, a conversa de 03/11 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-felps-felps_hori.txt`)
+## SUGERIDO (21/12/2026 ~10h06; Felps, a conversa de 03/11 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-felps-felps_hori.txt`)
 - **O novo:** nada dele depois do áudio de 16/12 13h28; a nossa do GeeLark (16/12 13h31) sem resposta. Os 9 anexos já transcritos (marcados no `achar_audios.py`). A sugestão de 16/12 ~17h15 não tinha ido (esperava a do GeeLark); pelo combinado de 16/12 ("se o felps… nao responder, ai a gnt manda a msg que vc sugeriu novamente"), vai agora, com a do GeeLark junto.
 - **Sugerido (o 2l; conta como enviada, o 2r):**
 ```
@@ -10734,7 +10734,7 @@ qnd a conta nao reage nos 3/4 primeiros videos, é ficar abaixo de quantas views
 e qnd um video pega, vc repete ele igual nos dias seguintes ou faz variação?
 ```
 
-## RECEBIDO (21/12/2026 ~13h40; Khalil, a conversa de 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-khalil-khalil_olive.txt`; o novo são as linhas 15 a 20, de 16/12 17h34 e 17h42)
+## RECEBIDO (21/12/2026 ~10h09; Khalil, a conversa de 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-khalil-khalil_olive.txt`; o novo são as linhas 15 a 20, de 16/12 17h34 e 17h42)
 - **Enviado (17h34):** a sugestão de ~17h35, igual, em 3 linhas.
 - **Recebido (17h42):** "Isso"; "Geralmente assisto uns vídeos antes de depois de postar os vídeos de aquecimento e quando vou para os de vendas, faço isso mais uma semana e depois só acesso a conta pra postar".
 - **O que fica (relato de 1 pessoa, regra 1.9; roda o Love Reading, sem venda até 16/12):** o protocolo dos 3 dias; o uso antes e depois de postar só no aquecimento e na 1ª semana de venda. No quadro vivo (o aquecimento), com as contas dele do chat (13 do Flow, uma por perfil do Google; o e-mail temporário não serve para o Muse).
@@ -10748,7 +10748,7 @@ e no muse, vc tem quantas contas e como cria? pq o email temporario pede codigo 
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 
-## RECEBIDO (21/12/2026 ~13h55; Mattias, mattiaszx_, a conversa de 22/10 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-mattias-mattiaszx_.txt`; a 1ª seção dele aqui: o de 22/10 estava só no `FATOS`)
+## RECEBIDO (21/12/2026 ~10h13; Mattias, mattiaszx_, a conversa de 22/10 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-mattias-mattiaszx_.txt`; a 1ª seção dele aqui: o de 22/10 estava só no `FATOS`)
 - **Já no `FATOS` (22/10):** 30 vídeos é pouco; o aluno repetia o gancho; trocar a avatar, o formato (POV, texto na tela, sem hook visual), a copy curta ou longa. **Depois (24 e 26/10):** o POV "é aquele q aparece so as maos e a pessoa segurando uma carta", "voz por cima po, claro".
 - **Enviado (16/12 13h03):** as 2 do aquecimento. **Recebido (16/12 17h45):** "isso igual o gustavo passa"; "nao, so entro posto e saio".
 - **O que fica (relato de 1 pessoa, regra 1.9):** o protocolo dos 3 dias; no dia a dia, não usa a conta antes nem depois de postar. **No chat (14 e 16/12):** 37 contas do Muse para 871 clipes (78 vídeos); quase 200 contas do Muse com o limite semanal. No quadro vivo (o aquecimento e a produção).
@@ -10778,7 +10778,7 @@ se puder me ajudar, agradeço dms
 ```
 - **O jeito do aluno (o 2m):** quando a resposta da pessoa tem dias, ele abre pedindo desculpa pela demora ("desculpa a demora kkk acabei ficando meio off"); no pedido grande, fecha dizendo o porquê e agradecendo ("precisava resolver esse gargalo… se puder me ajudar, agradeço dms").
 
-## RECEBIDO (21/12/2026 ~14h10; Maycon Douglas, a conversa de 11 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-maycon-douglas.txt`; o novo são as linhas 77 a 79, de 16/12 17h29 e 19h09)
+## RECEBIDO (21/12/2026 ~10h16; Maycon Douglas, a conversa de 11 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-maycon-douglas.txt`; o novo são as linhas 77 a 79, de 16/12 17h29 e 19h09)
 - **Enviado (17h29):** a sugestão de ~17h30 ("boa, o video longo rodando é uma boa… / e vc ja tirou o dinheiro das tuas copys tb, ou ainda usa nas paginas que tao rodando?").
 - **Recebido (19h09):** "mano não cito mais dinheiro loteria etc... tudo que envolve melhoria financeira eu estou evitando".
 - **O que fica (relato de 1 pessoa, regra 1.9):** a copy sem dinheiro, loteria nem "melhoria financeira" (o assunto 4). No quadro vivo (o Face), com as 8 contas juntas dele no GS Focus Hub (o fórum, 15/12).
@@ -10794,12 +10794,12 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
 
-## RECEBIDO, ESPERA OS ÁUDIOS (21/12/2026 ~14h25; Vinicius Almeida, a conversa de 03/11 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vinicius-almeida-viniciusalmeida10.txt`)
+## RECEBIDO, ESPERA OS ÁUDIOS (21/12/2026 ~10h18; Vinicius Almeida, a conversa de 03/11 a 16/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vinicius-almeida-viniciusalmeida10.txt`)
 - **Enviado e sem resposta em texto:** 04/12 20h27 (quantos dias espera antes de trocar?), 11/12 12h36 (o horário dos 3 da Página) e 16/12 13h00 (as 2 do aquecimento).
 - **Recebido (16/12 22h27):** 2 anexos sem texto (áudio, provavelmente), a resposta às do aquecimento. **Os 3 áudios de 03/11 18h41 já estão transcritos no `FATOS`** (a linha dele).
 - **A volta espera:** o prompt do claude.ai para baixar só os 2 de 16/12 22h27, mandado ao aluno.
 
-## SUGERIDO (21/12/2026 ~14h45; Herick, a conversa de 11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-herick-herick1186.txt`)
+## SUGERIDO (21/12/2026 ~10h21; Herick, a conversa de 11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-herick-herick1186.txt`)
 - **O novo:** nada dele depois de 16/12 22h20 ("rodo a mesma"); a nossa da ferramenta (17/12 13h00) sem resposta. No chat de 17/12 13h47, perguntou quantos vídeos sai do HeyGen de R$ 181,26 por mês ("Lembro que teve um dia que assinei, deu 1 dia de produção e acabou").
 - **Sugerido (o 2l e o 2n; passou no `conferir_volta.py` às ~14h50; conta como enviada, o 2r):**
 ```
@@ -10812,7 +10812,7 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
 
-## RECEBIDO (21/12/2026 ~15h; Vinicius Almeida, os 2 áudios de 16/12 22h27 e 22h28, baixados pelo claude.ai e transcritos aqui, `MATERIAIS-DMS-COLADAS/vinicius-almeida-16-12/TRANSCRICOES-AUDIOS.md`)
+## RECEBIDO (21/12/2026 ~10h24; Vinicius Almeida, os 2 áudios de 16/12 22h27 e 22h28, baixados pelo claude.ai e transcritos aqui, `MATERIAIS-DMS-COLADAS/vinicius-almeida-16-12/TRANSCRICOES-AUDIOS.md`)
 - **Recebido (18 s):** "foi mal aí, [esqueci] de responder… o negócio dos horários… eu não tinha horário fixo não… postava de manhã ou à tarde, à noite". **(22 s):** "três, quatro dias só rolando, só aquecendo, só assistindo, sem nada. Aí eu só coloco foto, bio… no terceiro ou no quarto dia. E [depois] eu só entro, posto… não aqueço mais".
 - **O que fica (relato de 1 pessoa, regra 1.9; 19º do ranking em 11/12):** o horário não é fixo; o aquecimento de 3 a 4 dias, a foto e a bio no último; depois, só postar. A de 04/12 (quantos dias espera antes de trocar a Página) segue sem resposta. No quadro vivo (o aquecimento).
 - **Sugerido (o 11 e o 2n, no jeito do 2m2; passou no `conferir_volta.py` às ~15h05; conta como enviada, o 2r):**
@@ -10827,7 +10827,7 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
 
-## SUGERIDO (21/12/2026 ~15h15; João Chubs (euchub), a conversa de 11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joao-euchub.txt`)
+## SUGERIDO (21/12/2026 ~10h26; João Chubs (euchub), a conversa de 11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joao-euchub.txt`)
 - **O novo:** nada dele depois de 17/12 11h39; a nossa de 17/12 13h42 (a espionagem e a ferramenta) sem resposta. Ele deixa as notificações do Discord desligadas no celular (17/12).
 - **Sugerido (o 2l e o 2n; passou no `conferir_volta.py` às ~15h15; conta como enviada, o 2r):**
 ```
@@ -10841,7 +10841,7 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
 
-## SUGERIDO (21/12/2026 ~15h25; Guilherme Garbellotto, a conversa de 03/11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-garbellotto.txt`)
+## SUGERIDO (21/12/2026 ~10h29; Guilherme Garbellotto, a conversa de 03/11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-garbellotto.txt`)
 - **O novo:** nada; a última é a nossa de 17/12 14h22 ("valeu demais irmão"). Ele usa o HeyGen (2 contas Pro) e o Flow (~50 contas Pro, "da epoca que tava 1 dolar"), sem o Muse; o "como vc cria elas" de 17/12 14h14 ficou sem resposta (o 2l).
 - **Sugerido (o 2l e o 2n, pelas contas do Flow; passou no `conferir_volta.py` às ~15h25; conta como enviada, o 2r):**
 ```
@@ -10853,7 +10853,7 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
 
-## SUGERIDO (21/12/2026 ~15h35; gustavintrem, a conversa de 11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-gustavintrem-drunkzzzzz.txt`)
+## SUGERIDO (21/12/2026 ~10h31; gustavintrem, a conversa de 11 a 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-gustavintrem-drunkzzzzz.txt`)
 - **O novo:** nada dele depois de 14/12 14h58; 3 nossas seguidas sem resposta (14/12 19h53, 16/12 12h28 e 17/12 16h22, a do HeyGen). Por isso a volta é curta, uma pergunta só (as contas do Muse dos ganchos), e diz que ele pode responder só ela.
 - **Sugerido (o 2n; passou no `conferir_volta.py` às ~15h35; conta como enviada, o 2r):**
 ```
@@ -10864,12 +10864,12 @@ e vc cria elas como? gmail novo, email temporario, ou compra pronta?
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 
-## RECEBIDO, ESPERA O ÁUDIO (21/12/2026 ~15h40; Yago Huann, a conversa de 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-yago-huann-yagohuann.txt`)
+## RECEBIDO, ESPERA O ÁUDIO (21/12/2026 ~10h34; Yago Huann, a conversa de 17/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-yago-huann-yagohuann.txt`)
 - **Enviado (17/12 16h02):** a volta do HeyGen refeita de ~15h59 (quantos vídeos por dia, o Avatar 3 ou o 4, créditos ou a prévia grátis, quantas contas e como cria).
 - **Recebido (17/12 16h52):** "Vou explicar em áudio" + 1 áudio (não transcrito) + o link de convite do HeyGen (app.heygen.com/invite/…) + "Escute o áudio até o final". Antes (11h34), o link do rateio que o aluno pediu (Ferramentas Guru, com o código de afiliado dele).
 - **A volta espera:** o áudio de 17/12 16h52, pelo prompt do claude.ai mandado ao aluno.
 
-## RECEBIDO (21/12/2026 ~15h50; Yago Huann, o áudio de 17/12 16h52, baixado pelo claude.ai e transcrito aqui, `MATERIAIS-DMS-COLADAS/yago-huann-17-12/TRANSCRICAO-AUDIO.md`)
+## RECEBIDO (21/12/2026 ~10h36; Yago Huann, o áudio de 17/12 16h52, baixado pelo claude.ai e transcrito aqui, `MATERIAIS-DMS-COLADAS/yago-huann-17-12/TRANSCRICAO-AUDIO.md`)
 - **Recebido (41 s):** o HeyGen Pro "é muito bom" pelo Avatar 4; o Felps escala com o Avatar 4 (o Yago "troca ideia com o Felps direto"); 1 vídeo de 1 min 30 s gasta **20 a 25 créditos**; a sacada: **2 ganchos visuais no mesmo vídeo**, "100 criativos vai virar 200"; o link dele é de indicação (200 créditos a mais).
 - **O que fica (relato de 1 pessoa, regra 1.9; o do Felps é de 2ª mão):** no quadro vivo (a produção). **Sem resposta (o 2l):** quantos vídeos por dia; os créditos pagos ou a prévia grátis; quantas contas e como cria.
 - **Sugerido (o 2l e o 11; passou no `conferir_volta.py` às ~15h55; conta como enviada, o 2r):**
@@ -10880,7 +10880,7 @@ no pro, quantos videos de 1min30 vc ta conseguindo fazer por mes?
 e vc roda numa conta só de heygen ou em varias? se for varias, como vc cria elas?
 ```
 
-## RECEBIDO (21/12/2026 ~16h; Raissa Cedro, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-raissa-cedro-rahcedro.txt`; o novo são as linhas 52 a 56, de 17/12 14h16 a 18h03)
+## RECEBIDO (21/12/2026 ~10h38; Raissa Cedro, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-raissa-cedro-rahcedro.txt`; o novo são as linhas 52 a 56, de 17/12 14h16 a 18h03)
 - **Enviado (14h16, por conta do aluno):** "ue / aqui o mais barato é 109 por mes / reais no caso".
 - **Recebido (18h03):** "Da a mesma coisa então / Se o semanal do muse tá 12, o do dia tá oq? 2? Kkk".
 - **O que fica:** o plano dela (o de 29) e o do aluno (R$ 109) dão o mesmo; no pago a trava semanal segue. Nada novo para o quadro. **Sem resposta (o 2n):** como ela cria as "outras contas" do Muse (17/12 12h49: "faço um vídeo em cada. Mas as contas estão acabando"); se foi para o HeyGen.
@@ -10894,11 +10894,11 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
 
-## RECEBIDO (21/12/2026 ~16h20; Marcus, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcus-chin4503-b.txt`; o novo são as linhas 10 a 60, de 17/12 16h04 a 19h58)
+## RECEBIDO (21/12/2026 ~10h41; Marcus, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-marcus-chin4503-b.txt`; o novo são as linhas 10 a 60, de 17/12 16h04 a 19h58)
 - **Enviado (17/12 16h04):** a sugestão de ~16h02 (o HeyGen e o esquema da prévia), igual; às 19h38 e 19h44, por conta do aluno: "Mas ai eh qlq plano pago? / E a qualidade como fica?", "Queria fazer 15 videos dia / Sera que guenta?", "Mano agr nao consigo, to pelo celular… Vc consegue que hrs geralmente? Se for amanhã".
 - **Recebido (17/12 19h32 a 19h58):** testou copiar a mesma copy de contas grandes "e mesmo assim n da nada"; acha que "o algoritimo fixou para um publico ruim"; **o HeyGen: "Da p fazer videos infinitos / Mas vc precisa ter uma conta paga la" — o Creator, "acho q é 29 dol"; 600 créditos, ~10 vídeos no "Avatar 6" (o melhor); depois o Avatar 3, "Fica bom tbm", em 720p; aguenta os 15 por dia ("sim mano")**; ofereceu uma call para mostrar na tela, no dia 18/12 (livre, menos das 14h30 às 15h30); 3 dias sem checkout; pensa em vender um produto próprio (um PDF); desconfia que a Appyon só libera a comissão depois de um certo número de vendas ("eu n duvido n").
 - **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (a produção). **A desconfiança da comissão** é dele, sem prova; não entra como fato. **Sem resposta (o 2l):** quantas contas do HeyGen e como cria. **Não sei** se a call de 18/12 aconteceu (nada salvo).
-- **(21/12 ~16h35) A volta de ~16h25 saiu do ar antes de ir:** o aluno: "e a call nao rolou" e "mas meu foco é farmar muse"; e o HeyGen não tem "como cria" (o 2j1). Refeita abaixo.
+- **(21/12 ~10h44) A volta de ~16h25 saiu do ar antes de ir:** o aluno: "e a call nao rolou" e "mas meu foco é farmar muse"; e o HeyGen não tem "como cria" (o 2j1). Refeita abaixo.
 - **Sugerido (a call de novo e o Muse, o 2n1; passou no `conferir_volta.py` às ~16h40; conta como enviada, o 2r):**
 ```
 salve irmao, desculpa a demora kkk acabei ficando meio off esses ultimos dias
@@ -10909,7 +10909,7 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
 
-## SUGERIDO (21/12/2026 ~16h45; Yago Huann, a volta de ~15h55 refeita pelo 2j1 e pelo 2n1: a linha "se for varias, como vc cria elas?" era do HeyGen, que se assina; no lugar, as contas do Muse que ele tinha antes de ir para o HeyGen; passou no `conferir_volta.py`; conta como enviada, o 2r)
+## SUGERIDO (21/12/2026 ~10h44; Yago Huann, a volta de ~15h55 refeita pelo 2j1 e pelo 2n1: a linha "se for varias, como vc cria elas?" era do HeyGen, que se assina; no lugar, as contas do Muse que ele tinha antes de ir para o HeyGen; passou no `conferir_volta.py`; conta como enviada, o 2r)
 ```
 valeu pelo audio irmão, ajudou demais
 a dos 2 ganchos no mesmo video é boa, 100 vira 200
@@ -10918,7 +10918,7 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 - **O Marcus e o Muse (a pergunta do aluno, ~16h40: "mas ele falou de muse?"):** não. Na DM, o Muse só aparece nas nossas mensagens; nas 11 mensagens dele nas leituras do Discord (26/10 a 20/12), nenhuma fala do Muse (o `quem_falou.py "muse"` e a ficha).
 
-## RECEBIDO (21/12/2026 ~16h55; Ane & Clécia, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-ane-clecia-1993_ane.txt`; o novo são as linhas 30 a 50, de 17/12 16h24 a 22h56)
+## RECEBIDO (21/12/2026 ~10h47; Ane & Clécia, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-ane-clecia-1993_ane.txt`; o novo são as linhas 30 a 50, de 17/12 16h24 a 22h56)
 - **Enviado (16h24):** a sugestão de ~16h19 (as 3 do HeyGen); às 17h24 e 22h56, por conta do aluno: os US$ 49 por conta de 1.000 créditos, "só tive uma venda, não tenho como pagar", "Fiquei bem desanimado / Não sei oq fazer de vdd".
 - **Recebido (17h01 e 18h12):** o Flow inviável, o Muse impossível; tudo para o HeyGen, ~5 contas de 1.000 créditos, 5 avatares × 3 vídeos; o Avatar 3 mesmo "horrível"; não usa a prévia grátis; "uns 2k só de heygen"; "Tbm não vi ninguém dando solução.. é pra desanimar qualquer um".
 - **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (a produção). **Sem resposta (o 2n1):** quantas contas do Muse ela tinha e como criava.
@@ -10931,7 +10931,7 @@ qnd vc tava no muse, chegou a ter quantas contas? e criava como? gmail novo, ema
 aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 ```
 
-## SUGERIDO (21/12/2026 ~17h15; joao (Sargento; 347 vendas no Manifestation em outubro), a conversa de 16/12 colada pelo aluno, sem o cabeçalho do perfil, `MATERIAIS-DMS-COLADAS/2026-12-21-joao-sargento.txt`)
+## SUGERIDO (21/12/2026 ~10h51; joao (Sargento; 347 vendas no Manifestation em outubro), a conversa de 16/12 colada pelo aluno, sem o cabeçalho do perfil, `MATERIAIS-DMS-COLADAS/2026-12-21-joao-sargento.txt`)
 - **O novo:** nada; a última é dele, 16/12 19h31. A sugestão de 17/12 ~14h45 não aparece no colado: não foi mandada; esta fica no lugar dela, com o Muse primeiro (o 2n1) e o fecho do 2m2.
 - **(~17h20) A volta abaixo espera:** o aluno: "tem bastante msg, audio, imagem, links etc" depois de 16/12 19h31; o colado parava ali. O prompt do claude.ai em `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-JOAO-SARGENTO-21-12.md`; a volta se refaz depois da leitura.
 - **Para as travas:** o nome dele é "joao (Sargento" (com o parêntese aberto); "joao" sozinho juntava as do João Chubs no `conferir_volta.py` (o furo corrigido às ~17h10).
@@ -10945,7 +10945,7 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo, se puder me ajudar, agradeço dms
 ```
 
-## RECEBIDO (21/12/2026 ~17h50; joao (Sargento), joao00527, a DM de 17/12 14h40 a 18/12 11h31, lida pelo claude.ai pelo prompt de `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-JOAO-SARGENTO-21-12.md`; 263 mensagens, sem áudio, 2 imagens; `MATERIAIS-DMS-COLADAS/joao-sargento-17-12_a_18-12/`)
+## RECEBIDO (21/12/2026 ~10h59; joao (Sargento), joao00527, a DM de 17/12 14h40 a 18/12 11h31, lida pelo claude.ai pelo prompt de `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-JOAO-SARGENTO-21-12.md`; 263 mensagens, sem áudio, 2 imagens; `MATERIAIS-DMS-COLADAS/joao-sargento-17-12_a_18-12/`)
 - **Enviado (17/12 14h40):** a sugestão de 17/12 ~14h45 (a ferramenta, quantas contas e como cria, o Muse). A volta de hoje ~17h15 (que supunha a conversa parada em 16/12) fica sem valer.
 - **Recebido (17/12 21h08 a 18/12 11h31; relato de 1 pessoa, regra 1.9; 12º da Appyon no mês):**
   - **A produção:** paga o HeyGen, **3 contas**, "Só compro a conta com os creditos" (o plano tanto faz); compra no marketplace, **o Market Game ("1000 creditos la por 150")**, mais barato que a GGMax; o Avatar 3, ~5 créditos por minuto, "quase 100 videos"; **"to pagando 280 de heygen a cada 5 dias"** e "faço o dobro na maioria dos dias"; antes, o 1º mês de **24k** foi com o HeyGen de graça: o Creator e as 100 gerações grátis do Avatar 3, baixadas "com uma extensão" ("nao sei se ainda eles dão isso"); hoje não faz "pq gosto da qualiade". **3 contas, 4 vídeos** por dia em cada. Gera no HeyGen e edita no CapCut.
@@ -10976,7 +10976,7 @@ precisava resolver esse gargalo ai
 ```
 - **O que o aluno acrescentou:** a linha das contas do KeyCraft caindo (o que a turma contou na 45ª leitura: as contas compradas no Telegram caindo em dias) e o fecho "precisava resolver esse gargalo ai" (o 2m2, mais curto).
 
-## RECEBIDO (21/12/2026 ~18h25; Lito.Miguelito, a DM de 17/12 14h34 a 18/12 11h36, lida pelo claude.ai pelo prompt de `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-LITO-21-12.md`; 138 mensagens, 2 áudios do aluno (transcritos), 1 imagem; `MATERIAIS-DMS-COLADAS/lito-17-12_a_18-12/`)
+## RECEBIDO (21/12/2026 ~11h08; Lito.Miguelito, a DM de 17/12 14h34 a 18/12 11h36, lida pelo claude.ai pelo prompt de `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-LITO-21-12.md`; 138 mensagens, 2 áudios do aluno (transcritos), 1 imagem; `MATERIAIS-DMS-COLADAS/lito-17-12_a_18-12/`)
 - **Enviado (17/12 14h34 e 14h35):** a sugestão de 17/12 ~14h40, igual, com "nao me deixa criar mais". Depois, por conta do aluno: 4 contas do Muse e não cria mais; o bot KeyCraft ("Se durarem vou comprar"); o Gustavo "nao fala nada", "Ele criou um antidetecty… Mas nao disponibiliza"; o esquema é copiar (mudar 3 ou 4 palavras e a roupa), "com 5 contas tenho 5x mais chances"; os 2 áudios (copiar os virais; o prompt do Iorhan da Central para outros ângulos depois de um vídeo pegar); o print do story do gstalves com "autofarm" (18/12 01h56).
 - **Recebido (17/12 15h07 a 18/12 11h36; relato de 1 pessoa, regra 1.9):**
   - **O Muse (o 2n):** "O muse ta sendo um problema criar conta. Eu tô tentando de vários computadores diferentes / Alguns momentos vai, outros não / Mesmo com vpn ligada"; tentou comprar e-mails na GGMax; **"Uma coisa q eu fiz q deu bom foi pegar o cartão da minha esposa pra colocar no lugar do meu / Consegui criar 3 contas com o dela"**; espera um tempo entre as criações; **10 contas até 17/12**; acha pouco pelo limite semanal. Do KeyCraft (18/12 00h51): **"Caíram várias aqui / Acho q o jeito é criar na unha… Talvez colocar na proxy desde a criação"**. (No fórum, 18/12 01h30: "de 30 ficaram 3".)
@@ -10991,7 +10991,7 @@ hj vc ta com quantas contas? continua criando na unha ou testou a proxy desde a 
 aqui segue travado nas 4, nao consigo criar mais
 ```
 
-## RECEBIDO (21/12/2026 ~18h55; Larissa vilaca (larissavilaca), a DM inteira de 17/12 10h57 a 18/12 12h04, lida pelo claude.ai pelo prompt de `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-LARISSA-21-12.md`; 75 mensagens, 19 áudios (12 dela, 7 do aluno) transcritos, 1 imagem; `MATERIAIS-DMS-COLADAS/larissa-vilaca-17-12_a_18-12/`; a 1ª seção dela aqui)
+## RECEBIDO (21/12/2026 ~11h16; Larissa vilaca (larissavilaca), a DM inteira de 17/12 10h57 a 18/12 12h04, lida pelo claude.ai pelo prompt de `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-LARISSA-21-12.md`; 75 mensagens, 19 áudios (12 dela, 7 do aluno) transcritos, 1 imagem; `MATERIAIS-DMS-COLADAS/larissa-vilaca-17-12_a_18-12/`; a 1ª seção dela aqui)
 - **O que o aluno mandou (texto e áudios):** como funcionam as contas compradas; se duram 15 dias; a conta das ~350 contas do Muse para 20 vídeos por dia (5 avatares × 4, vídeos de 2 min 30 s, ~30 takes); "so o claude msm que eu pago"; que só criou 3 contas no notebook ("Acho que por causa de IP"); que "um cara conseguiu criar 30 contas do Muse… com a proxy dos Estados Unidos pelo Firefox"; o Loom da call de 16/12; "anota quantos takes vc gerou"; em 18/12, que um aluno comprou 30 e só 3 funcionavam.
 - **Recebido (relato de 1 pessoa, regra 1.9):**
   - **As compradas no KeyCraft:** cada conta vem com o e-mail e um "Link Webmail" onde chega o código de entrada (a imagem do bot, com os e-mails riscados por ela); comprou **68** para fazer rodízio; antes, só tinha conseguido criar **4**. "dura 15 dias" ela ouviu no chat, sem certeza.
@@ -11008,7 +11008,7 @@ aqui segue travado nas 4 do muse, nao consigo criar mais
 precisava resolver esse gargalo ai
 ```
 
-## RECEBIDO (21/12/2026 ~19h05; Adão Gomes, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-adao-gomes-adaogs.txt`; o novo são as linhas 90 a 95, de 18/12 09h18 a 13h39)
+## RECEBIDO (21/12/2026 ~11h20; Adão Gomes, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-adao-gomes-adaogs.txt`; o novo são as linhas 90 a 95, de 18/12 09h18 a 13h39)
 - **Enviado (17/12 16h21):** a sugestão de ~16h19 (as 3 do HeyGen); em 18/12 13h39, por conta do aluno: "Pq nao to tendo retorno pra investir em IA / O heygen vc usa a conta de 600 creditos e gera os videos de graça? / No esquema que uma galera faz" (sem resposta).
 - **Recebido (18/12 09h18):** "aqui tenho duas contas no plano pago mano, ai fazo as variações de videos conforme publiquei no forum / mas como falei voce tem que ver oque se encaixa pra sua realidade, Heygen o custo é mais alto".
 - **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (a produção). O post dele no fórum sobre as variações não está nas leituras (procurei nos posts de 20/11 a 20/12): pedir à próxima leitura.
@@ -11021,7 +11021,7 @@ e o muse, vc chegou a usar? sabe como o pessoal ta fazendo pra ter varias contas
 aqui travou nas 4 contas, nao consigo criar mais
 ```
 
-## RECEBIDO (21/12/2026 ~19h20; Castanho, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-castanho-cvstv8624.txt`; o novo são as linhas 31 a 33, de 18/12 13h47)
+## RECEBIDO (21/12/2026 ~11h21; Castanho, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-castanho-cvstv8624.txt`; o novo são as linhas 31 a 33, de 18/12 13h47)
 - **Enviado (17/12 14h37):** a sugestão de ~14h50 (o aquecimento depois de aquecida; a ferramenta, quantas contas e como cria; o Muse).
 - **Recebido (18/12 13h47):** "só posto, nd de mexe antes ou depois kkkk / 100% flow aqui / gancho no omni 1.2 e body no lower priority".
 - **O que fica (relato de 1 pessoa, regra 1.9):** no quadro vivo (o aquecimento e a produção). **Sem resposta (o 2l):** quantas contas do Flow e como cria.
@@ -11034,7 +11034,7 @@ aqui o muse travou nas 4 contas, nao consigo criar mais
 precisava resolver esse gargalo ai
 ```
 
-## RECEBIDO (21/12/2026 ~19h35; Thales Cruz, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-thales-cruz.txt`; o novo são as linhas 98 a 120, de 17/12 14h20 a 18/12 14h46)
+## RECEBIDO (21/12/2026 ~11h23; Thales Cruz, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-thales-cruz.txt`; o novo são as linhas 98 a 120, de 17/12 14h20 a 18/12 14h46)
 - **Enviado (17/12 14h20 e 14h21):** a sugestão de ~14h20 (as 3 contas no note e a trava do mesmo IP; a Página caída em 13/12 por "integridade da conta"); depois, por conta do aluno: se ele comprou no bot (22h57); que a ferramenta do Gustavo não usa os tokens, a conta de 5 bi gerou só 12 takes (18/12 13h35); "Era uns 20 take diario / Agora eh 12 take semanal" (14h44).
 - **Recebido (relato de 1 pessoa, regra 1.9):** (17/12 15h13) "eu criei essas minhas contas sabádo, por isso q passou 18 contas então… to afim de comprar no bot"; (18/12 09h53) "to pensando em comprar hj, tem aquele bot no telegram, ta 0,09 dolar cada conta com 1b de tokens"; (14h17) "tem o limite semanal do muse.... isso q ta quebrando"; (14h46) "to com 1 video com 30k de views e egajamento, mas não to conseguindo replicar / o jeito é comprar umas trocentas conta do muse ou tentar outra ferramenta".
 - **No quadro vivo:** a produção (as 18 contas criadas antes da trava; o bot; o vídeo de 30 mil sem replicar).
@@ -11048,7 +11048,7 @@ aqui segue travado nas 4, nao consigo criar mais
 precisava resolver esse gargalo ai
 ```
 
-## RECEBIDO (21/12/2026 ~19h50; Diego Lima, diegolima_53120, a DM de 16 a 18/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-diego-lima-diegolima_53120.txt`; a 1ª seção dele aqui)
+## RECEBIDO (21/12/2026 ~11h25; Diego Lima, diegolima_53120, a DM de 16 a 18/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-diego-lima-diegolima_53120.txt`; a 1ª seção dele aqui)
 - **Enviado (16/12 14h16):** os parabéns pelas 5 vendas (17 checkouts) e as perguntas da copy e do aquecimento.
 - **Recebido (18/12 14h46):** "o aquecimento é exatamente igual o que foi ensinado mesmo / 3 dias rolando e no quarto rola feed e posta / Questão de video, fiz absolutamente nada de diferente / O que eu entendi é que você tem que achar o que funciona na sua conta / Então é fazer junção de copy, formato e gancho eai vai variando até encontrar o que dá bom".
 - **No chat-appyon (17/12, a leitura):** comprou 60 contas do Muse no KeyCraft por R$ 32; "os 10 que coloquei, fez". **No quadro vivo:** o aquecimento e a produção.
@@ -11064,13 +11064,13 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo ai
 ```
 
-## RECEBIDO (21/12/2026 ~20h05; Ricardo Santana, a conversa de 05/11 a 20/12 colada pelo aluno com o áudio dele de 19/12 11h44, `MATERIAIS-DMS-COLADAS/2026-12-21-ricardo-santana.txt` e `MATERIAIS-DMS-COLADAS/ricardo-santana-19-12/`; o novo é de 04/12 a 20/12)
+## RECEBIDO (21/12/2026 ~11h27; Ricardo Santana, a conversa de 05/11 a 20/12 colada pelo aluno com o áudio dele de 19/12 11h44, `MATERIAIS-DMS-COLADAS/2026-12-21-ricardo-santana.txt` e `MATERIAIS-DMS-COLADAS/ricardo-santana-19-12/`; o novo é de 04/12 a 20/12)
 - **04/12 01h03 (dele):** o anúncio da GGMax de conta privada do Muse (1 ou 30 bi de tokens, 30 dias).
 - **Enviado (19/12, por conta do aluno):** o áudio (11h44, transcrito): se ele tem fornecedor de conta do HeyGen com o Avatar 3 ilimitado; "To com a operação travada / Por causa do muse"; "E nao sei farmar conta no muse"; as 150 contas para 15 vídeos por dia; "Nao entendo mto desses ngc de proxy / Vpn"; (20/12 15h39) "Vou começar a farmar hj e amanhã… qlq duvida posso te perguntar aqui?… essas contas do muse que vc comprou… Elas duram 30 dias? Ou são até 'nao cair'?" (sem resposta até a colagem).
 - **Recebido (19/12 12h03 a 13h13; relato de 1 pessoa, regra 1.9):** não tem fornecedor de HeyGen; "Compra pow / Eu comprei… Umas 15… em outro lugar" (no bot do Telegram, "Aqui não" caiu); o GameMarket, o fornecedor do produto 44711, as de 1 bi, "Ainda tão de pé / Faz 5 dias / Eu não vou comprar mais / Vou farmar mesmo"; **"é fácil pra farmar cara / Até com email temporário / Eu tô com 28 contas muse"; "Vou farmar sem proxy mesmo / Tô usando o navegador / Mozila Firefox / Tô jogando nele as contas / Criando novos usuários e tals / Na call que o Gustavo mostra a ferramenta / Ele mostra como que farma / Com e mail temporário… É de graça / Só o tempo pra criar mesmo"; "Uma por perfil mano / Usa o firemail / O Gustavo indica ele / Eu não uso proxy / Até o momento as minhas 28 contas estão de pé"**; "O heygen tá uma bosta / O avatar 3 / Foca no muse".
 - **O que fica:** o passo a passo mais claro de farmar até hoje (o Firefox, um perfil por conta, o Firemail, sem proxy), que bate com a call do Gustavo de 14/12 (0:20:40, `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`: o firemail.com.br, "Gerar aleatório"). No quadro vivo (a produção). **A volta:** a pergunta de 20/12 15h39 está esperando; nenhuma mensagem nova agora.
 
-## RECEBIDO (21/12/2026 ~20h25; briza, a conversa de 03 a 18/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-briza-briza_95028.txt`; o novo são as linhas 52 a 60, de 18/12 19h27 a 19h29)
+## RECEBIDO (21/12/2026 ~11h31; briza, a conversa de 03 a 18/12 colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-briza-briza_95028.txt`; o novo são as linhas 52 a 60, de 18/12 19h27 a 19h29)
 - **Enviado (18/12 19h27, por conta do aluno):** o fornecedor do HeyGen com o Avatar 3 ilimitado ("Tava querendo uma conta antiga"). A sugestão de 17/12 ~15h54 (as perguntas do HeyGen) não aparece no colado: não foi mandada.
 - **Recebido (18/12 19h29):** "consigo não, é de um conhecido, ele apenas me repassa / e n posso passar o numero dele / se tu procurar e botar o chatgpt pra procurar pra ti tu acha". No quadro vivo (a produção).
 - **Sugerido (o 2n1; passou no `conferir_volta.py` às ~20h30; conta como enviada, o 2r):**
@@ -11083,7 +11083,7 @@ aqui criei 3 no muse e na 4ª travou, nao consegui criar mais
 precisava resolver esse gargalo ai
 ```
 
-## RECEBIDO (21/12/2026 ~20h40; Joana (joanaagds), a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joana-joanaagds.txt`; o novo são as linhas 11 a 44, de 13/12 23h32 a 18/12 20h40)
+## RECEBIDO (21/12/2026 ~11h33; Joana (joanaagds), a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joana-joanaagds.txt`; o novo são as linhas 11 a 44, de 13/12 23h32 a 18/12 20h40)
 - **Enviado:** a sugestão de 13/12 ~23h30 (o pré-hook e de onde modela); em 18/12, por conta do aluno, as ferramentas, a qualidade do Avatar 3, os créditos, o fornecedor, quantos avatares e "E tudo isso vc faz pelo avatar 3 ilimitado? Caramba / Ele da conta então" (20h40, sem resposta).
 - **Recebido (18/12 19h09 a 19h28; relato de 1 pessoa, regra 1.9; 7ª do ranking):** o pré-hook de **7 a 8 s, mudo**; modela do nicho; **o Flow (Omni) nos pré-hooks e o HeyGen no resto, o Avatar 3**, "Eu não acho nada ruim"; **"exporto tudo em 4k ajuda muito na qualidade / Mas eu peço ao Claude para passar para 4k"**; uma conta antiga do HeyGen, **US$ 20 e o Avatar 3 ilimitado** ("para utilizadores novos já não tem"); nunca comprou conta; **3 avatares no Face e ~10 no Insta**, "estou a começar a escalar agora".
 - **No quadro vivo:** a produção e o gancho. **Para a Nora (ideia, espera o aluno):** o 4K na exportação (a edição da Nora sai em 1080; testar se subir para 4K muda a entrega).
@@ -11129,7 +11129,7 @@ vc comprou em qual lugar? e o email vc troca pelo proprio muse, nas configuraç�
 quantas vc ta rodando assim hj?
 ```
 
-## RECEBIDO (21/12/2026 ~15h20; Lucas Dusi, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi-b.txt`; o novo são as linhas 18 a 30, de 21/12 12h53 a 13h01)
+## RECEBIDO (21/12/2026 ~15h02; Lucas Dusi, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-dusi-b.txt`; o novo são as linhas 18 a 30, de 21/12 12h53 a 13h01)
 - **Enviado (12h53):** a volta refeita de hoje (o bot de US$ 0,12, a Cassia Y trocando o e-mail pelo Firemail, o Ricardo com 28 pelo Firefox; o Flow dele e do irmão), igual.
 - **Recebido (13h00 e 13h01; relato de 1 pessoa, regra 1.9):** "Eu tava pensando em criar pelos celulares do Geelark, pra testar tbm"; "O bot tá de pé sim, eu comprei umas 20 contas e tão tds funcionando / Só q é de 15 dias só"; "A gnt tem umas 30/40, q renova 1k de créditos todo mês / Daquele plano antigo lá" (o Flow).
 - **O que fica:** no quadro vivo (a produção). Falta: qual bot (o "mesmo do Google flow… q usavam antes", 20/12) e se ele trocou o e-mail das compradas.
@@ -11148,7 +11148,7 @@ e quando vc comprou, trocou o email delas ou ta usando com o que veio?
 ```
 - **O que o aluno mudou:** a linha do bot ganhou "é do keycraft shop?" (já dá o nome provável, para ele só confirmar).
 
-## RECEBIDO (21/12/2026 ~15h30; Diego Lima, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-diego-lima-b.txt`; o novo são as linhas 10 a 21, de 21/12 11h27 a 13h01)
+## RECEBIDO (21/12/2026 ~15h04; Diego Lima, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-diego-lima-b.txt`; o novo são as linhas 10 a 21, de 21/12 11h27 a 13h01)
 - **Enviado (11h27):** a sugestão de hoje (as 60 contas compradas), igual.
 - **Recebido (13h00 e 13h01; relato de 1 pessoa, regra 1.9):** "dessas tipo nenhuma, estou com umas 15 ainda pra cadastrar mas caiu tudo / Eu peguei de outro fornecedor dessa vez, peguei 10 e estou tentando"; os takes por conta, "a IA disse que entre 10 e 12 mas não sei não… disso eu sei bem pouco".
 - **O que fica:** no quadro vivo (a produção). As do KeyCraft caíram também com ele (o 4º relato). Falta: qual o fornecedor novo.
@@ -11159,7 +11159,7 @@ aqui um aluno troca o email de cada conta pelo do firemail assim que compra, e a
 qual foi esse fornecedor novo? me conta se as 10 seguram
 ```
 
-## RECEBIDO (21/12/2026 ~15h35; joaozmp, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joaozmp-b.txt`; o novo são as linhas 12 a 18, de 21/12 12h59 a 13h05)
+## RECEBIDO (21/12/2026 ~15h05; joaozmp, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-joaozmp-b.txt`; o novo são as linhas 12 a 18, de 21/12 12h59 a 13h05)
 - **Enviado (12h59):** a sugestão de hoje (o plano do HeyGen e quantas contas; o Face), igual.
 - **Recebido (13h05; relato de 1 pessoa, regra 1.9):** "eu tenho o avatar 3 ilimitado no heygen / ai da pra faze suave"; o Face, "tudo de uma vez e n sei o pq nao / agora to focado no insta".
 - **O que fica:** no quadro vivo (a produção). Ele não usa o Muse; o 11 fica respondido (o HeyGen ilimitado, o Flow no hook).
@@ -11172,7 +11172,7 @@ e qnd a copy tem data na fala, vc troca pra data do dia que posta?
 quando uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
 ```
 
-## RECEBIDO (21/12/2026 ~15h50; Mary, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-mary-b.txt`; o novo são as linhas 2 a 9, de 21/12 12h22 a 13h13)
+## RECEBIDO (21/12/2026 ~15h09; Mary, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-mary-b.txt`; o novo são as linhas 2 a 9, de 21/12 12h22 a 13h13)
 - **Enviado (12h22):** a sugestão de hoje (o prompt da mineração, em bloco e em arquivo, e o HeyGen dividido), igual.
 - **Recebido (13h13; relato de 1 pessoa, regra 1.9):** "Eu divido com uma pessoa só, não tem limite no 3, mais a pessoa tem muitos avatares. então demora um pouco pra fazer os vídeos viu. / Nada que impeça de deixar lá e ir fazendo o restante (gancho) agendamento e tal".
 - **O que fica:** no quadro vivo (a produção). Faltam (a ficha): o 2 (a conta presa em 100 a 200), o 3 (o hook prende e o corpo não) e o 10 (as datas).
@@ -11196,7 +11196,7 @@ qnd o gancho segura mas o povo sai no meio, vc mexe no corpo da copy ou deixa?
 ```
 - **O que o aluno mudou (o 2m4):** a pergunta da data ganhou a 2ª opção ("ou pra data do dia seguinte?"); antes da 3ª pergunta, a ponte "só mais uma kkkk" (no lugar de pôr 3 seguidas).
 
-## RECEBIDO (21/12/2026 ~16h; Felps, a continuação colada pelo aluno com o áudio de 13h14, `MATERIAIS-DMS-COLADAS/2026-12-21-felps-b.txt` e `MATERIAIS-DMS-COLADAS/felps-21-12/TRANSCRICAO.md`; o novo são as linhas 25 a 30, de 21/12 10h07 a 13h14)
+## RECEBIDO (21/12/2026 ~15h12; Felps, a continuação colada pelo aluno com o áudio de 13h14, `MATERIAIS-DMS-COLADAS/2026-12-21-felps-b.txt` e `MATERIAIS-DMS-COLADAS/felps-21-12/TRANSCRICAO.md`; o novo são as linhas 25 a 30, de 21/12 10h07 a 13h14)
 - **Enviado (10h07):** a sugestão de 21/12 (o GeeLark, a régua dos 3/4 vídeos, repetir ou variar), igual, sem a 1ª linha.
 - **Recebido (13h14, áudio de 33 s; relato de 1 pessoa, regra 1.9):** o aquecimento "tudo na mão… não deixe nada na mão de automação"; achou a pergunta da régua "muito por cima"; "você posta três, quatro vídeos ali, tem que passar das [duzentas views] (corrigido pelo aluno)… se não passar… a conta tá zoada, ou você muda de avatar pra testar com outro avatar, ou se descarta a conta, faz outro". **Sem resposta (o 2l):** repetir igual ou variar.
 - **No quadro vivo:** o aquecimento. Faltam (a ficha): o 4, o 6, o 7, o 9 e o 2n.
@@ -11216,7 +11216,7 @@ qnd um video desempenha bem, vc repete ele igual nos dias seguintes ou faz varia
 ```
 - **O que o aluno mudou:** "só mais uma" (no lugar de "só uma"); "desempenha bem" (no lugar de "pega").
 
-## RECEBIDO (21/12/2026 ~16h20; briza, a continuação colada pelo aluno com os 2 áudios de 13h20, `MATERIAIS-DMS-COLADAS/2026-12-21-briza-b.txt` e `MATERIAIS-DMS-COLADAS/briza-21-12/TRANSCRICOES-AUDIOS.md`; o novo são as linhas 23 a 30)
+## RECEBIDO (21/12/2026 ~15h19; briza, a continuação colada pelo aluno com os 2 áudios de 13h20, `MATERIAIS-DMS-COLADAS/2026-12-21-briza-b.txt` e `MATERIAIS-DMS-COLADAS/briza-21-12/TRANSCRICOES-AUDIOS.md`; o novo são as linhas 23 a 30)
 - **Enviado (11h32):** a sugestão de 21/12 (o Muse), igual.
 - **Recebido (13h20, 2 áudios; relato de 1 pessoa, regra 1.9):** criou o Muse e baixou o GS Focus Hub na call do Gustavo, mas não usou ("a galera deu uns B.O."); usaria se tivesse um MacBook para automatizar a criação com o ChatGPT (a OpenAI não liberou para Windows); "não dá pra criar tanta conta assim não"; "qualquer automação [não deixa] criar conta… seja de Muse, Instagram, Facebook, Hotmail".
 - **No quadro vivo:** a produção. Faltam (a ficha): o 2 (a conta presa em 100 a 200) e o 10 (as datas).
@@ -11228,7 +11228,7 @@ teus ganchos visuais vc tira de onde? copia o gancho do viral igual ou muda o ob
 e monta como: quantos cortes e segundos, mudo ou ja com a fala por cima?
 ```
 
-## RECEBIDO (21/12/2026 ~16h40; Guilherme Garbellotto, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-garbellotto-c.txt`; o novo são as linhas 24 a 30, de 21/12 13h27 e 13h28)
+## RECEBIDO (21/12/2026 ~15h25; Guilherme Garbellotto, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-garbellotto-c.txt`; o novo são as linhas 24 a 30, de 21/12 13h27 e 13h28)
 - **Enviado (13h27):** a sugestão de ~13h30 (o aviso do Gustavo, o Flow no Focus; quantos vídeos o HeyGen dá), igual.
 - **Recebido (13h28; relato de 1 pessoa, regra 1.9):** "de heygen eu to gastando mto mais com credito do que com contas rs / so de credito vai uns 4 mil por mes / e gero 3 videos por dia pra 4 contas".
 - **No quadro vivo:** a produção. Faltam (★, o 2h3): o hook visual, a mineração, a copy (copiar ou mudar), o vídeo congruente.
@@ -11240,7 +11240,7 @@ o hook visual desses 12 videos por dia vc monta como? copia o gancho do viral ig
 e a copy, vc pega do viral 100% ou muda alguma coisa?
 ```
 
-## RECEBIDO (21/12/2026 ~16h45; Larissa vilaca, a continuação colada pelo aluno com os 3 áudios de 13h34, `MATERIAIS-DMS-COLADAS/2026-12-21-larissa-vilaca-b.txt` e `MATERIAIS-DMS-COLADAS/larissa-vilaca-21-12-13h34/TRANSCRICOES-AUDIOS.md`; o novo são as linhas 25 a 30)
+## RECEBIDO (21/12/2026 ~15h26; Larissa vilaca, a continuação colada pelo aluno com os 3 áudios de 13h34, `MATERIAIS-DMS-COLADAS/2026-12-21-larissa-vilaca-b.txt` e `MATERIAIS-DMS-COLADAS/larissa-vilaca-21-12-13h34/TRANSCRICOES-AUDIOS.md`; o novo são as linhas 25 a 30)
 - **Enviado (13h33):** a sugestão de ~13h40 (a restrição do Face; as 68 do Muse), igual.
 - **Recebido (13h34, 3 áudios; relato de 1 pessoa, regra 1.9):** o perfil do Face voltou, "com as páginas que tinham caído" (3 Páginas), e ela ficou com medo de postar nelas; as 68 do Muse: "nem loguei… nenhuma tava dando, tava tudo pedindo verificação… se não é humano, aí depois pedia… identidade"; "vamos ver o que o Gustavo vai arrumar pra gente hoje, ele mandou um aviso".
 - **No quadro vivo:** a produção. Faltam (★, o 2h3): a mineração, o vídeo congruente; o hook visual e a copy só tocados.
@@ -11252,7 +11252,7 @@ outra duvida lari kkk
 teus ganchos visuais vc tira de onde? copia o gancho do viral igual ou muda o objeto/ritual?
 ```
 
-## RECEBIDO (21/12/2026 ~16h50; Maycon Douglas, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-maycon-douglas-b.txt`; o novo são as linhas 21 a 30, de 21/12 10h17 a 13h46)
+## RECEBIDO (21/12/2026 ~15h28; Maycon Douglas, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-maycon-douglas-b.txt`; o novo são as linhas 21 a 30, de 21/12 10h17 a 13h46)
 - **Enviado (10h17):** a sugestão de 21/12 (as contas do Muse), igual.
 - **Recebido (13h45 e 13h46; relato de 1 pessoa, regra 1.9):** "nem to rodando mais muse to só no heygen, muse pra quantia de video que eu faço tem que ter muita conta papo de 40 a 50 pq os videos que faço é de 1,30 a 2 minutos ai um video consome umas 2 a 3 contas. ai só edito com o muse agora"; "criava com email novo e usava proxy ou nos dados moveis em uma aba anonima / eu tinha alguns emails que comprei a um tempo que tem entre 4 a 6 meses cada um".
 - **No quadro vivo:** a produção. O 2n respondido. Faltam (★): a mineração; o hook visual só tocado.
@@ -11409,7 +11409,7 @@ lembro que vc tinha trocado o hook visual pelos hooks de copy do tiktok
 hj ainda é assim, ou voltou pro hook visual? se voltou, gera ele no flow?
 ```
 
-## RECEBIDO (21/12/2026 ~18h36; Lucas Guitel (lucasg28), a DM do ranking (sugerida em 21/12 ~04h) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-guitel.txt`)
+## RECEBIDO (21/12/2026 ~18h36; Lucas Guitel (lucasg28), a DM do ranking (sugerida em 20/12 ~22h47) e a resposta, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-lucas-guitel.txt`)
 ```
 5. Lucas Guitel — 21/12/2026 15:19
 Fala bro!
@@ -11931,7 +11931,7 @@ qnd um hook visual vai bem, vc repete ele mudando a roupa e o cenario, ou deixa 
 - **A pergunta dos "vídeos pra crescer conta" das cartomantes** (a sugestão trocada de ~20h05) **não foi**: entra na próxima volta, depois que ele responder.
 - **O jeito do aluno (o 2m):** ele diz que o vídeo ou o gancho "vai bem", não que "pega".
 
-## RECEBIDO (21/12/2026 ~15h55; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
+## RECEBIDO (21/12/2026 ~15h33; Vitor Kretzer, a continuação colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-21-vitor-kretzer-b.txt`; de 21/12 10h04 a 13h51)
 - **Enviado (10h04):** a sugestão de 21/12 (as contas do Muse, a automação), sem as 3 primeiras linhas.
 - **Recebido (13h49 a 13h51; relato de 1 pessoa, regra 1.9; 17º do mês):** "Opa mano, desculpa a demora"; às 2 do aquecimento de 16/12, "Isso!" e "Só posto dai"; "Com essa restrição do muse eu voltei pro heygen, ta inviável agora pro meu volume de vídeos, eu teria que criar entre 60 a 90 contas do muse por dia"; "Criar conta não, as IAs se recusam a mexer com senha, o que envolve conta e senha sou tudo eu".
 - **No quadro vivo:** a produção e o aquecimento. O 2n e a da automação, respondidos. Faltam (★): a mineração já se sabe (o Claude no Chrome); o hook visual e o vídeo congruente.
