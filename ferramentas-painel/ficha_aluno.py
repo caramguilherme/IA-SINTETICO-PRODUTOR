@@ -39,7 +39,10 @@ ASSUNTOS = [
     # qualquer "money" de uma copy colada ou "sem dinheiro pra proxy" contava como já tocou).
     ('4. dinheiro na copy do Face (deixam a promessa de dinheiro igual ao viral ou tiram? já tomaram restrição por isso?)', r'(dinheiro|money|grana|financ|\bbank\b|\bcash\b).{0,60}(copy|fala|face|video|imagem|promess|restri|cai|caiu|derrub|tir|puni|bloque|entreg)|(copy|fala|falo|falar|face|promess|tirei|tirou|tira|restri).{0,40}(dinheiro|money|grana|financ)'),
     ('5. de onde vem o clique (fixado, story, DM)', r'fixad|clique|click'),
-    ('6. mineração', r'miner|swipe|espion|viral de'),
+    # 22/12/2026, o furo achado no Maycon Douglas ("Vou seguindo todos os perfis do nicho ai automaticamente aparece a maioria
+    # dos maiores perfis"): a resposta de como minera nem sempre tem a palavra "minerar"; entram o seguir os perfis do nicho,
+    # o Scoped e o explorar.
+    ('6. mineração', r'miner|swipe|espion|viral de|perfis do nicho|seguindo (todos )?(os )?perfis|sigo (uns |os |todos os )?perfis|scop+ed|pelo explorar'),
     ('7. a copy: do zero ou do viral', r'do zero|igual igual|copia|modela'),
     ('8. o story', r'story|stories|adesivo'),
     ('9. a legenda e as hashtags', r'legenda|hashtag'),

@@ -12120,3 +12120,18 @@ tmj ane kkk
 só mais uma
 vcs deixam as promessas de dinheiro da copy igual ao viral, ou tiram? ja tomaram alguma restrição por isso?
 ```
+
+## RECEBIDO (22/12/2026 ~01h51; Maycon Douglas, as respostas de 21/12 20h16 e 20h17, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-maycon-douglas-c.txt`)
+- **Enviado (15h28):** a sugestão de ~15h28 (o hook visual e a mineração), igual.
+- **Recebido (20h16 e 20h17; relato de 1 pessoa, regra 1.9):** "Vejo oque ta dando certo no nicho e replico, uso o flow, e deixo mudo, só o barulho ambiente do hook mesmo"; "Vou seguindo todos os perfis do nicho ai automaticamente aparece a maioria dos maiores perfis".
+- **O que fica (os ★ 12 e 6):** **o hook visual ele replica do que está dando certo no nicho, gera no Flow e deixa mudo, só com o som ambiente do próprio hook**; **minera seguindo todos os perfis do nicho, e o feed passa a mostrar os maiores**. Não disse quantos segundos. No quadro vivo (o gancho; a mineração).
+
+## SUGERIDO (22/12/2026 ~01h52; DM ao Maycon Douglas, a volta às de 21/12 20h16 e 20h17 (5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o 2m3: a mineração do aluno pela extensão do Claude, ~140 perfis (a de 16/12: 142); o ★ 7, se a copy do viral de outra pessoa vai igual ou muda (o "sem mudar nada" de 14/12 era a dele); o 2l, os segundos do hook, perguntados em 21/12 e sem resposta; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+aqui faço parecido, sigo os perfis e a extensao do claude passa por uns 140 deles e me traz os virais
+outra duvida irmão kkk
+e a copy desses virais que vc replica, vai igual ou vc muda alguma coisa?
+e o hook mudo fica uns quantos segundos antes dela começar a falar?
+```
+- **O furo da ficha, achado aqui e corrigido:** a pista da mineração (o assunto 6) só via "minera"; a resposta dele ("Vou seguindo todos os perfis do nicho") dava "NADA AINDA". Agora entram o seguir os perfis do nicho, o Scoped e o explorar (testado: o Maycon e o Chefinho passam a "já tocou"; o Thales, que ainda não respondeu, segue "NADA AINDA").
