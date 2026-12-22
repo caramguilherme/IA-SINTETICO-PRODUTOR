@@ -12164,3 +12164,17 @@ e o low priority sem gastar credito é so pra quem assina o ultra, conferi no si
 outra duvida irmão kkk
 nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira? ja tomou restrição por isso?
 ```
+
+## RECEBIDO (22/12/2026 ~02h00; Yago Huann, os 2 áudios de 21/12 21h44, colados pelo aluno com a conversa, `MATERIAIS-DMS-COLADAS/2026-12-22-yago-huann-d.txt` e `MATERIAIS-DMS-COLADAS/yago-huann-21-12-21h44/TRANSCRICAO.md`)
+- **Enviado (15h45):** a sugestão de ~15h43 (os 2 ganchos visuais: onde gera, como monta, mudo ou com a fala), igual, em 3 linhas.
+- **Recebido (o áudio, transcrito):** "[Você] está perguntando para um cara que não fez venda ainda, né, mas eu estou testando os ganchos visuais pelo Muse, tá bem mais [realista] pelo Muse o gancho visual, [faz] de oito a dez segundos"; "Tem cara que faz gancho visual pelo Grok, tem cara que faz gancho visual pelo Flow, Omni Flash, low priority, mas eu acho que o Muse, o Grok e o Omni Flash são os [melhores]".
+- **O que fica (relato de 1 pessoa, regra 1.9; o ★ 12):** **ele ainda não vendeu**; **testa o gancho visual no Muse ("bem mais [realista]"), de 8 a 10 s**; para ele, os melhores para o gancho são **o Muse, o Grok e o Omni Flash**. Não disse se é mudo ou com a fala, nem como junta os 2 ganchos. No quadro vivo (o gancho).
+
+## SUGERIDO (22/12/2026 ~02h01; DM ao Yago Huann, a volta aos 2 áudios de 21/12 21h44 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (ao "um cara que não fez venda ainda", a fase do aluno: 1 venda, 25/11; o 2l, o mudo ou com a fala, perguntado em 21/12 15h45 e sem resposta no áudio; o ★ 4, o dinheiro na copy; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+tamo junto, aqui tb so 1 venda ate agora kkk
+outra duvida kkk
+esse gancho de 8 a 10s no muse vc faz mudo ou ja com ela falando?
+e nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
+```
