@@ -12280,3 +12280,15 @@ modelar eu deixei pra mais pra frente
 outra duvida kkk
 nas copys do face vc deixa as promessas de dinheiro igual ao viral, ou tira?
 ```
+
+## RECEBIDO (22/12/2026 ~08h09; Yago Huann, as respostas de 22/12 08h01 e 08h02, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-yago-huann-f.png` e `2026-12-22-yago-huann-f.txt`)
+- **Enviado (07h58 e 07h59), na versão do aluno:** a sugestão de ~07h58, com "hook visual" no lugar de "gancho".
+- **Recebido (08h01, à pergunta do hook visual mudo ou com a fala; relato de 1 pessoa, regra 1.9; o ★ 12):** "testo tudo" (o hook visual ele testa mudo e com a fala).
+- **Recebido (08h02, à pergunta do que fala no lugar do dinheiro na copy; o ★ 4):** "exato" (no lugar da promessa de dinheiro explícita, a bênção, a abundância ou o subentendido).
+- **O que fica:** **o hook visual, mudo e com a fala ("testo tudo")**; **no lugar do dinheiro explícito, a bênção, a abundância ou o subentendido ("exato")**. As respostas ficaram curtas (o 2h): a volta fecha. No quadro vivo (o gancho; o Face, o que pesa).
+
+## SUGERIDO (22/12/2026 ~08h09; DM ao Yago Huann, o fechamento às de 22/12 08h01 e 08h02; conta como enviada, o 2r)
+- **Sugerido (os ★ todos tocados; as respostas ficaram curtas, "testo tudo" e "exato": o 2h, fechar; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+fechou, valeu irmao kkk
+```
