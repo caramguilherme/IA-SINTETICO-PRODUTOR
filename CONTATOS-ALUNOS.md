@@ -12539,3 +12539,17 @@ essa conta dos 450 me abriu a cabeça kkk
 só mais uma
 e na legenda dos videos vc coloca oq? so hashtag, uma frase, ou deixa vazia?
 ```
+
+## RECEBIDO (22/12/2026 ~09h52; th, a resposta de 22/12 09h29, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-th-f.txt`; o novo são as linhas 38 e 39)
+- **Enviado (09h28):** a mensagem do próprio aluno (a aula de 21/12; as contas do Muse a R$ 4,20 e a US$ 0,54; qual o Caio comprou).
+- **Recebido (09h29, à pergunta de onde o Caio1094 comprou as contas do Muse em que trocou o e-mail; relato de 1 pessoa, regra 1.9, de 2ª mão; o 2n):** "foi no ggsoma / mas eu vi la s tem a opção de 2 dol".
+- **O que fica:** **as contas do Muse do Caio1094 (as do e-mail trocado pelo Firemail) foram compradas no GGsoma; hoje lá só tem a opção de US$ 2**. No quadro vivo (o 4, criar conta do Muse).
+
+## SUGERIDO (22/12/2026 ~09h53; DM ao th, a volta à de 22/12 09h29 (~25 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o "vou tentar farmar antes" é o do aluno, 21/12 15h48; o ★ 14, que ficou da sugestão de ~09h29 que não foi: a DM do Face com qual ferramenta e a restrição de mensagem; a conversa inteira lida; passou no `conferir_volta.py`, com os `--manter` das 2 perguntas e do 11):**
+```
+2 dol ta salgado pra conta de muse, aqui vou tentar farmar antes
+outra duvida kkk
+a dm automatica do face vc faz pela ferramenta do gustavo tb, ou pela do proprio meta?
+ja tomou restriçao de mensagem por ela?
+```
