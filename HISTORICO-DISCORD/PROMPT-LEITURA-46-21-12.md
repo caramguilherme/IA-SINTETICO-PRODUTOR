@@ -1,4 +1,4 @@
-# O prompt da 46ª leitura do Discord (21/12/2026 ~01h45)
+# O prompt da 46ª leitura do Discord (20/12/2026 ~22h18)
 
 O aluno, 21/12: "vou precisar do prompt novo da leitura". Os pontos de partida são os da 45ª (`resumo-leitura_17-12_a_19-12.md` e os .md dela, `*_17-12_a_19-12.md`); o post do Multilogin (lido inteiro na 45ª) passa a fixo; os 2 posts novos da 45ª (`PARA-A-PROXIMA-LEITURA.md`, 19/12) entram inteiros; o #sprint-legacy não se procura mais. A economia de 17/12 e a conferência de cada mensagem colada na anterior seguem. As fontes no `PROMPT-LEITURA-46-21-12-FONTES.md`.
 

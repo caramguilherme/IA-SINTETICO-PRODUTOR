@@ -13,7 +13,7 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 ---
 
 ## Do pente fino do projeto (21/12/2026 ~20h02; o aluno: "corrija o que você tem certeza e liste o restante para eu revisar")
-1. **As horas de 21/12 escritas pela outra conta saíram erradas** (pelo commit, ~25 entradas do diário do `CLAUDE.md` e os títulos do `CONTATOS`, do `FATOS` e do `COMUNIDADE`): várias marcadas "21/12 ~01h10 a ~04h" foram escritas em **20/12, de 22h11 a 23h38**, e as de "~14h50 a ~17h35" foram escritas entre **10h21 e 15h42**. Corrigi só a do futuro ("~20h50" → ~11h37). Em 21/12 ~15h40 ficou decidido deixar as horas antigas como estão: **corrijo todas pela hora do commit, ou deixo?**
+1. **As horas de 21/12 escritas pela outra conta saíram erradas** (pelo commit, ~25 entradas do diário do `CLAUDE.md` e os títulos do `CONTATOS`, do `FATOS` e do `COMUNIDADE`): várias marcadas "20/12 ~22h11 a ~04h" foram escritas em **20/12, de 22h11 a 23h38**, e as de "~14h50 a ~17h35" foram escritas entre **10h21 e 15h42**. Corrigi só a do futuro ("~20h50" → ~11h37). Em 21/12 ~15h40 ficou decidido deixar as horas antigas como estão: **corrijo todas pela hora do commit, ou deixo?**
 2. **A trava da leitura faz reler a conversa inteira cada vez que eu mesmo salvo algo** (a da Ane, 77 KB, foi lida 3 vezes em 20 min): **proposta:** o código de leitura mudar só quando entra fala nova da pessoa (o RECEBIDO), e não com as minhas SUGERIDO e ENVIADO.
 3. **O `CONTATOS-ALUNOS.md` tem 1 MB (11.900 linhas):** a proposta de 16/12, um `CONTATOS-ATIVO.md` só com as conversas abertas, segue parada.
 4. **O repositório tem 816 MB, e o histórico do git mais 818 MB;** ~150 MB são vídeos (.mp4/.mov) das leituras do Discord e dos materiais. **Proposta:** os vídeos novos fora do git (no `.gitignore`, guardados no Drive); encolher o histórico exige reescrever o git, só com o seu ok.
@@ -23,7 +23,7 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 8. **O dashboard "Métricas da Nora" está na contatocaram e parado em 11/12; o Hub está na tiklojinhadogui;** os 5 agentes de 16/12 eram da contatocaram e estão parados.
 9. **Os blocos antigos daqui** ("Da 44ª leitura", "Agora (16/12)", "Para você decidir") têm itens que talvez já tenham sido feitos (os links dos funis, o rótulo de IA): você confirma e eu passo para o histórico.
 
-## Da 45ª leitura (19/12/2026 ~19h30)
+## Da 45ª leitura (19/12/2026 ~18h56)
 - **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12 20h17: os saques vão sair cada vez mais por ela e menos pela Stripe; "é importante cadastrem pra continuarem sacando suas comissões normalmente").
 - **Os links dos funis:** mesmo os links novos seguem caindo no A/B (relatos de 17/12); quando criar o do numerologia, me manda para o `FATOS`.
 
@@ -127,5 +127,5 @@ O `CONTATOS-ALUNOS.md` tinha 168 KB em 01/12 e **tem 662 KB em 16/12**; é lido 
 - A missão 08 ("Dúvidas frequentes") da área de membros.
 - O PDF "Muse IA: o workflow completo" (faltam as páginas 5 e 6) e os arquivos dos materiais do sprint (a Central pede o seu login).
 
-- **(21/12/2026 ~20h15) Junto, o documento único do Muse** (o aluno: "junta com o passo a passo depois das conversas / irei te avisar"): tudo o que a turma contou (quem cria como, por onde, quantas, o que deu certo, o que caiu, a fonte de cada um), juntado do quadro vivo, das leituras, do `CONTATOS`, do `FATOS` e da call de 14/12; o passo a passo sai dele. **Espera o aviso do aluno.**
-- **(21/12/2026 ~20h10) O passo a passo para farmar contas do Muse, para depois** (o aluno: "agora nao, mas vamos usar esse passo a passo depois, ainda nao terminei de mandar as conversas"): montar quando ele pedir, com o jeito do Ricardo Santana (o Firefox, um perfil por conta, o Firemail, sem proxy; 28 contas de pé), a call do Gustavo de 14/12 (0:20:40) e o que a turma contou no quadro vivo (a produção) e no `COMUNIDADE` (21/12, o item 4: o IP, o Opera com VPN, o lugar diferente, o código de convite, o tmailor, o cartão trocado do Lito).
+- **(21/12/2026 ~11h30) Junto, o documento único do Muse** (o aluno: "junta com o passo a passo depois das conversas / irei te avisar"): tudo o que a turma contou (quem cria como, por onde, quantas, o que deu certo, o que caiu, a fonte de cada um), juntado do quadro vivo, das leituras, do `CONTATOS`, do `FATOS` e da call de 14/12; o passo a passo sai dele. **Espera o aviso do aluno.**
+- **(21/12/2026 ~11h29) O passo a passo para farmar contas do Muse, para depois** (o aluno: "agora nao, mas vamos usar esse passo a passo depois, ainda nao terminei de mandar as conversas"): montar quando ele pedir, com o jeito do Ricardo Santana (o Firefox, um perfil por conta, o Firemail, sem proxy; 28 contas de pé), a call do Gustavo de 14/12 (0:20:40) e o que a turma contou no quadro vivo (a produção) e no `COMUNIDADE` (21/12, o item 4: o IP, o Opera com VPN, o lugar diferente, o código de convite, o tmailor, o cartão trocado do Lito).

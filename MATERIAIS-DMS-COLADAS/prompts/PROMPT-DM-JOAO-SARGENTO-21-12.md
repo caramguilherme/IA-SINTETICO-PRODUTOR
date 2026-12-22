@@ -1,6 +1,6 @@
 # O prompt para o claude.ai ler a DM com o joao (Sargento), joao00527 (21/12/2026)
 
-O aluno, 21/12 ~17h20: "preciso de um prompt pra ler a conversa do joao (joao00527) do dia 16/12 as 19h31 em diante, pq tem bastante msg, audio, imagem, links etc". O ponto de partida é a última mensagem salva no `CONTATOS-ALUNOS.md` (a seção de 17/12 ~14h45). As fontes no `PROMPT-DM-JOAO-SARGENTO-21-12-FONTES.md`.
+O aluno, 21/12 ~10h52: "preciso de um prompt pra ler a conversa do joao (joao00527) do dia 16/12 as 19h31 em diante, pq tem bastante msg, audio, imagem, links etc". O ponto de partida é a última mensagem salva no `CONTATOS-ALUNOS.md` (a seção de 17/12 ~14h45). As fontes no `PROMPT-DM-JOAO-SARGENTO-21-12-FONTES.md`.
 
 <!-- COLAR: início -->
 Abra o Discord no navegador e entre na conversa privada (mensagem direta) com o joao (usuário joao00527; no servidor MVM Legacy ele aparece como "joao").

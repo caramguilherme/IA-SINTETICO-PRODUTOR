@@ -1,4 +1,4 @@
-# O prompt da 47ª leitura do Discord (21/12/2026 ~15h15)
+# O prompt da 47ª leitura do Discord (21/12/2026 ~14h59)
 
 O aluno, 21/12: "preciso rodar a leitura do discord / me manda o prompt da leitura 47 (acho que é 47 ne?)". É a 47ª (a 46ª foi feita em 20/12 ~22h20 e registrada em 21/12). Os pontos de partida são os da 46ª (`resumo-leitura_19-12_16h50_a_20-12_22h20.md` e os .md dela); os posts 15 e 16 passam a fixos (`PARA-A-PROXIMA-LEITURA.md`, 20/12); o post +9 BILHÕES não entra (o aluno: "Não precisa"); o aviso do Gustavo de 21/12 13h14 já foi colado (`avisos-appyon_colado_21-12.md`). As fontes no `PROMPT-LEITURA-47-21-12-FONTES.md`.
 

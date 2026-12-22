@@ -1,6 +1,6 @@
 # O prompt para o claude.ai ler a DM com o Lito.Miguelito (21/12/2026)
 
-O aluno, 21/12 ~18h: "a conversa com o lito.miguelito / preciso do prompt tb desde o dia e horario que vc tem registrado". O ponto de partida é a última mensagem dele salva no `CONTATOS-ALUNOS.md` (a seção de 17/12 ~14h40). As fontes no `PROMPT-DM-LITO-21-12-FONTES.md`.
+O aluno, 21/12 ~11h03: "a conversa com o lito.miguelito / preciso do prompt tb desde o dia e horario que vc tem registrado". O ponto de partida é a última mensagem dele salva no `CONTATOS-ALUNOS.md` (a seção de 17/12 ~14h40). As fontes no `PROMPT-DM-LITO-21-12-FONTES.md`.
 
 <!-- COLAR: início -->
 Abra o Discord no navegador e entre na conversa privada (mensagem direta) com o Lito.Miguelito (no servidor MVM Legacy ele aparece como "Lito.Miguelito").

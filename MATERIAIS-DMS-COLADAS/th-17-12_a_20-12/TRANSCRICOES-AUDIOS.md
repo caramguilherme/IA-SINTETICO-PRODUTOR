@@ -1,6 +1,6 @@
 # As transcrições dos 28 áudios da DM com o th (17/12 a 20/12/2026)
 
-Feitas aqui em 21/12 ~02h40 com o faster-whisper (small, pt), do jeito que saiu (erros de reconhecimento ficam: "Redim", "reijinho", "rei gen" = HeyGen; "mousse", "Muzzi", "moso" = Muse; "Epion" = Appyon). Os arquivos em `audios/`.
+Feitas aqui em 20/12 ~23h35 com o faster-whisper (small, pt), do jeito que saiu (erros de reconhecimento ficam: "Redim", "reijinho", "rei gen" = HeyGen; "mousse", "Muzzi", "moso" = Muse; "Epion" = Appyon). Os arquivos em `audios/`.
 
 - **2026-12-17_15h48m53_Guilherme.ogg**: Mas as contas não estão gerando vídeo, mano.
 - **2026-12-17_15h49m09_Guilherme.ogg**: Lê lá o canal da Epion, você vê os caras falando que comprou conta, que tem conta que não tá gerando vídeo. Tá tudo bugado essa merda aí de mousse também, que os do Kimberg morra lixo americano.

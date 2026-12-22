@@ -982,7 +982,7 @@
 - **[FEITO 19/12 ~18h40, o aluno: "pode colocar"; no Hub, aba Rotina: "Números do dia" e "Hora a hora"] L4. A planilha de 7 dias e o dia hora a hora no Hub** (horas, vídeos, views, cliques e vendas por dia; o que foi feito em cada hora), como no PDF, páginas 6 e 7.
 - **[19/12 ~18h40, o aluno: "sim, to vendo a questao do muse antes. ai dps eu penso em subir mais contas"] L5. Mais de uma conta** ("você nunca pode ter só uma conta"): reforça o item 4 das "propostas da Ane & Clécia" no `PENDENCIAS` (subir mais contas), que espera a decisão do aluno.
 
-## 19/12/2026 ~19h30: da 45ª leitura (`COMUNIDADE`, 19/12 ~19h30; esperam o ok do aluno)
+## 19/12/2026 ~18h56: da 45ª leitura (`COMUNIDADE`, 19/12 ~18h56; esperam o ok do aluno)
 - **D1. A conta do Muse que dá "video generation… unavailable": pôr na proxy** (a Teffynha e o Filipe Martins, 17/12: voltou a gerar na hora). Relato de 2 pessoas; a proxy do Insta pode (o Gustavo, 16 e 17/12).
 - **D2. O N4 (1), o clipe de 30 s do Muse, perde força:** pelo Emanuel (17/12 15h12), o clipe de 30 s só sai pela API ou pelo Higgsfield, não pelo app do Muse. Testar só se o aluno quiser confirmar numa conta.
 - **D3. O rótulo de IA no Face pelos metadados** (a Yasmin e Talisson, 19/12): o Face rotula sozinho o vídeo do Flow, do Muse e do HeyGen; conferir no próximo post da Nora se o rótulo aparece sem marcar (a regra de marcar segue).

@@ -1,4 +1,4 @@
-# Os 19 áudios da DM com a Larissa vilaca, 17 e 18/12/2026 (baixados pelo claude.ai; transcritos aqui em 21/12 ~18h50, faster-whisper small, pt; o texto cru do Whisper: "re-engine", "Reidin" e "reidinho" = HeyGen; "Muz"/"mose" = Muse; "TX"/"tapes" = takes)
+# Os 19 áudios da DM com a Larissa vilaca, 17 e 18/12/2026 (baixados pelo claude.ai; transcritos aqui em 21/12 ~11h16, faster-whisper small, pt; o texto cru do Whisper: "re-engine", "Reidin" e "reidinho" = HeyGen; "Muz"/"mose" = Muse; "TX"/"tapes" = takes)
 
 - **2026-12-17_10h59_Larissavilaca_2.ogg:** O Guilherme, eles mandam assim, tá vendo aí, mandar a conta, manda o e-mail pra você acessar no Muse, aí o código, tá vendo esse link webmail, o código chega nesse link, aí você aperta pra abrir esse link, o código pra entrar tá nele, aí você só conecta o código também, aí pronto, acabou hoje conectar a conta.
 - **2026-12-17_11h00_Larissavilaca.ogg:** Eu não tenho certeza, mas eu peguei do povo aí, do próprio, do chat app aí, eles tinham comentado alguma coisa assim, que dura 15 dias.

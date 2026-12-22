@@ -1,6 +1,6 @@
 # O prompt para o claude.ai ler a DM inteira com a Larissa vilaca (21/12/2026)
 
-O aluno, 21/12 ~18h35, com o print do perfil (`MATERIAIS-DMS-COLADAS/2026-12-21-larissa-vilaca-perfil.png`, "Larissa vilaca / larissavilaca"): "prompt pra ler a conversa toda com ela". Nada dela salvo no `CONTATOS-ALUNOS.md`: a conversa inteira. As fontes no `PROMPT-DM-LARISSA-21-12-FONTES.md`.
+O aluno, 21/12 ~11h11, com o print do perfil (`MATERIAIS-DMS-COLADAS/2026-12-21-larissa-vilaca-perfil.png`, "Larissa vilaca / larissavilaca"): "prompt pra ler a conversa toda com ela". Nada dela salvo no `CONTATOS-ALUNOS.md`: a conversa inteira. As fontes no `PROMPT-DM-LARISSA-21-12-FONTES.md`.
 
 <!-- COLAR: início -->
 Abra o Discord no navegador e entre na conversa privada (mensagem direta) com a Larissa vilaca (usuária larissavilaca).
