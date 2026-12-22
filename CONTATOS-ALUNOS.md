@@ -12247,3 +12247,20 @@ kkkk aqui to copiando o viral igual, com o dinheiro e tudo
 e no lugar do dinheiro vc fala oq? bencao, abundancia, ou deixa so subentendido?
 esse gancho de 8 a 10s sai mudo ou ja com ela falando?
 ```
+
+## RECEBIDO (22/12/2026 ~08h00; Raissa Cedro, as respostas de 22/12 02h30 e 02h31, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-raissa-d.png` e `2026-12-22-raissa-d.txt`)
+- **Enviado (02h14), na versão do aluno:** a sugestão de ~02h13 sem o "outra duvida kkk".
+- **Recebido (02h30, à pergunta do dinheiro na copy; relato de 1 pessoa, regra 1.9; o ★ 4):** "To fazendo igual o viral" (a promessa de dinheiro fica igual ao viral, sem tirar).
+- **Recebido (02h31, à pergunta do hook visual; o ★ 12):** "No flow. Mas tem uns que gerei no Muse e curti rs".
+- **Recebido (02h31, a pergunta dela):** "Falaram pra tirar as promessas?"
+- **O que fica:** **a copy com o dinheiro igual ao viral**; **o hook visual no Flow, alguns no Muse ("curti")**. No quadro vivo (o Face, o que pesa; o gancho).
+
+## SUGERIDO (22/12/2026 ~08h01; DM à Raissa Cedro, a volta às de 22/12 02h30 e 02h31 (5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dela, "Falaram pra tirar as promessas?": o material oficial (a lista "NUNCA NO VÍDEO" da `MATERIAIS-MANIFESTATION-OFICIAL/PESQUISA-TAROT-MANIFESTATION.md`, linha 442: "promessa de dinheiro, quantia…"); os alunos divididos (tiraram: o Maycon, pelas restrições, e o Yago, "restrição na hora"; deixam e nunca tomaram: o Thales), sem nomes; a Nora igual ao viral, a decisão do aluno de 22/12 ~00h38; o ★ 6, o onde da mineração, respondido vago em 16/12; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+no material oficial do manifestation tem uma lista do que nao por no video, e promessa de dinheiro ta nela
+e o pessoal que eu converso ta dividido: uns tiraram pq tomaram restrição, outros deixam igual e nunca tomaram
+aqui to deixando igual o viral tb
+outra duvida kkk
+esses virais que vc copia, vc acha onde? no explorar, nos perfis que vc segue ou no scoped?
+```
