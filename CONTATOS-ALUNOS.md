@@ -12609,3 +12609,18 @@ ja tomou restriçao de mensagem por ela?
 kkkk tmj irmao
 qualquer coisa nois se fala
 ```
+
+## RECEBIDO (22/12/2026 ~10h05; marcos costa, as respostas de 22/12 09h47, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-marcos-costa-e.txt`; o novo são as linhas 31 a 38)
+- **Enviado (09h17), na versão do aluno:** a sugestão de ~09h1x, com "irmao" e sem o "e" da última.
+- **Recebido (09h47, à pergunta da copy dos virais e da promessa de dinheiro; relato de 1 pessoa, regra 1.9; o ★ 7 e o ★ 4):** "eu deixo tudo, as vezes eu só mudo o começo, ta tendo muito video do sal ficando preto, as vezes eu troco o item e eu so falo o nome do item ao invez \" sal ficou preto\" eu falo que o item do video ficou preto".
+- **Recebido (09h47, à automação de DM; o ★ 14):** "to jogando tudo pro story / pq to trabalhando so com o insta".
+- **O que fica:** **a copy do viral vai igual, com o dinheiro ("eu deixo tudo"); às vezes muda só o começo: no gancho do "sal ficando preto", que está em muitos vídeos, troca o sal pelo item do vídeo dele**; **sem automação de DM: o clique vai todo para o story, e ele trabalha só com o Insta**. No quadro vivo (a copy; o gancho; o "O QUE FALTA", o 4 e o 14).
+
+## SUGERIDO (22/12/2026 ~10h06; DM ao marcos costa, a volta à de 22/12 09h47 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ todos respondidos (o 13, o cenário e a headline, em 21/12 18h33); os não prioritários que faltam: o 8, o story, já que ele joga tudo para o story, e o 2, a conta presa; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py` (a trava nova: rodada sem `--manter`, o alarme falso da minha nota e o `--manter` depois)):**
+```
+boa, o do sal ta em todo lugar mesmo kkk
+outra duvida kkk
+no story vc coloca oq pra puxar o clique? uma frase curta ou maior?
+e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
+```

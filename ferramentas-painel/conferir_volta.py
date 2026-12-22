@@ -124,6 +124,10 @@ def falas_do_texto(texto, nome):
             continue
         if re.match(r'^\d+\.\s*(\[mvm\],?)?\s*$', s, re.I) or not s or s.startswith(('#', '```', '> respondendo')):
             continue
+        # O rodapé do Discord colado (o nome e o usuário da pessoa, às vezes o status): a fala acaba no nome dela sozinho.
+        if norm(s).strip() == n:
+            dela = False
+            continue
         if dela:
             saida.append((hora.strip(), re.sub(r'^\d+\.\s+', '', s)))
     return saida
@@ -163,7 +167,14 @@ def falas_originais(nome):
                     continue
                 for hora, s in falas_do_texto(tx, nome):
                     linhas.append(f'- [{curto}, {hora}] {s}')
-    return list(dict.fromkeys(linhas))
+    # A mesma conversa é colada várias vezes (cada continuação repete o começo): cada fala entra 1 vez, a 1ª que aparece.
+    vistas, unicas = set(), []
+    for l in linhas:
+        chave = norm(l.split('] ', 1)[-1]).strip()
+        if chave and chave not in vistas:
+            vistas.add(chave)
+            unicas.append(l)
+    return unicas
 
 
 def tem_fala(secao):
