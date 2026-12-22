@@ -12323,3 +12323,15 @@ outra duvida kkk
 teu clique vem mais de onde? story, comentario fixado ou dm automatica?
 e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
 ```
+
+## RECEBIDO (22/12/2026 ~08h48; Ane & Clécia, a resposta de 22/12 08h37, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-ane-clecia-1993_ane-h.png` e `2026-12-22-ane-clecia-1993_ane-h.txt`)
+- **Enviado (01h50), na versão do aluno:** a sugestão de ~01h49, com "só mais uma duvidaaaa kkkkkk" e a restrição numa linha a mais.
+- **Recebido (08h37, à pergunta se deixam a promessa de dinheiro da copy igual ao viral e se já tomaram restrição; relato de 1 pessoa, regra 1.9; o ★ 4):** "Deixo sim, nunca tomamos restrição por isso não.. no máximo cai na moderação do heygen, mas uns 30 minutos e eles já liberam".
+- **O que fica:** **deixam o dinheiro da copy igual ao viral e nunca tomaram restrição por isso; no máximo o vídeo cai na moderação do HeyGen, que libera em ~30 min**. No quadro vivo (o Face, o que pesa; o "O QUE FALTA", o 4).
+
+## SUGERIDO (22/12/2026 ~08h48; DM à Ane & Clécia, o fechamento à de 22/12 08h37; conta como enviada, o 2r)
+- **Sugerido (todos os assuntos respondidos: os ★; e os 2 que a ficha marca vazios por falta das palavras, o 5 (o clique: o story e um destaque no perfil, 14/12 14h32) e o 2 (a conta presa: troca a avatar na mesma conta, depois de ~30 vídeos, 14/12); a Nora também vai com o dinheiro igual ao viral; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter "fechar|…"`):**
+```
+boa, aqui tb to deixando igual o viral
+valeu demais ane!!
+```
