@@ -34,7 +34,10 @@ ASSUNTOS = [
     ('1. aquecimento', r'aquec|72 ?h|rolando o feed'),
     ('2. conta presa entre 100 e 200 views', r'100 e 200|zona cinz|presa|trava(va)? (em|nos) 1\d\d'),
     ('3. hook prende e o corpo não segura', r'\bcorpo\b|\bbody\b|reten'),
-    ('4. dinheiro na copy do Face', r'dinheiro|money|promessa'),
+    # 22/12/2026 (o aluno: "esse lance do dinheiro no face, é um bom assunto pra perguntar pros alunos… os que nao responderam,
+    # vale perguntar"): o 4 vira ★, e a pista fica só no dinheiro ligado à copy, ao vídeo, ao Face ou à restrição (antes,
+    # qualquer "money" de uma copy colada ou "sem dinheiro pra proxy" contava como já tocou).
+    ('4. dinheiro na copy do Face (deixam a promessa de dinheiro igual ao viral ou tiram? já tomaram restrição por isso?)', r'(dinheiro|money|grana|financ|\bbank\b|\bcash\b).{0,60}(copy|fala|face|video|imagem|promess|restri|cai|caiu|derrub|tir|puni|bloque|entreg)|(copy|fala|falo|falar|face|promess|tirei|tirou|tira|restri).{0,40}(dinheiro|money|grana|financ)'),
     ('5. de onde vem o clique (fixado, story, DM)', r'fixad|clique|click'),
     ('6. mineração', r'miner|swipe|espion|viral de'),
     ('7. a copy: do zero ou do viral', r'do zero|igual igual|copia|modela'),
@@ -51,7 +54,7 @@ ASSUNTOS = [
 # 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o
 # hook chamar atençao, os cenarios, o formato, etc"): só estes entram na cobrança da volta (o 2h1 do conferir_volta.py);
 # os outros vão quando cabem no que a pessoa contou, e o 10 (as datas) só se ela tocar no assunto.
-PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.')
+PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.')  # o 4 desde 22/12/2026
 
 
 def norm(s):
@@ -215,7 +218,7 @@ def main():
             P(f'- {d} {h} · {au} ({a}): ' + ' / '.join(x for x in c.splitlines() if x.strip())[:300])
 
     # 4. o que falta
-    P('\n## 4. O QUE FALTA (os assuntos; ★ = a prioridade do aluno, 21/12: o hook visual, a mineração, copiar 100% ou mudar, o vídeo congruente e as contas do Muse; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
+    P('\n## 4. O QUE FALTA (os assuntos; ★ = a prioridade do aluno, 21/12: o hook visual, a mineração, copiar 100% ou mudar, o vídeo congruente e as contas do Muse; e, desde 22/12, o dinheiro na copy do Face; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
     # Só o que a pessoa falou (21/12/2026, o furo achado no pente fino das travas: as nossas perguntas, as SUGERIDO e as
     # ENVIADO, contavam como "já tocou", e o 2h1 não cobrava o assunto perguntado e nunca respondido): das seções do
     # CONTATOS, só as linhas de "Recebido" e as falas da pessoa dentro das conversas coladas (depois do cabeçalho dela,
@@ -246,8 +249,13 @@ def main():
         return '\n'.join(saida)
     falas = '\n'.join(so_dela(x) for x in sec) + '\n' + '\n'.join(c for *_, c in msgs)
     linhas = [norm(l) for l in falas.split('\n') if l.strip()]
+    # O 4 (22/12/2026) só conta a resposta dela nas nossas DMs, sem as linhas com "?": no Discord, a pista pegava a
+    # pergunta dela ("falar de dinheiro… faz cair a conta??"), a citação de outra pessoa e "o funil promete" (a Lívia, o
+    # Chefinho, o joao e o Yago apareciam como "já tocou" sem ter respondido).
+    linhas_dm = [norm(l) for l in '\n'.join(so_dela(x) for x in sec).split('\n') if l.strip()]
     for nome_a, pad in ASSUNTOS:
-        n = sum(1 for l in linhas if re.search(pad, l))
+        base = linhas_dm if nome_a.startswith('4.') else linhas
+        n = sum(1 for l in base if re.search(pad, l) and not (nome_a.startswith('4.') and '?' in l))
         P(f'- {"★ " if nome_a.startswith(PRIORIDADE) else ""}{"já tocou" if n else "NADA AINDA"} ({n}) · {nome_a}')
     i = com.find('O QUE FALTA, POR ASSUNTO')
     if i >= 0:
