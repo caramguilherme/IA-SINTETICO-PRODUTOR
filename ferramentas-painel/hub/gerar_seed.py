@@ -2,7 +2,7 @@
 
 Os dados saem do projeto, nada inventado:
 - o nora100: copy-ia/2026-12-15-familia-no-ceu-marlowe/TAKES-GS-FOCUS-HUB.txt (a fala) e o CLAUDE.md, 15/12 14h20 (o post);
-- o nora99: ferramentas-painel/dia-1312/build_nora99.py (os takes do Insta, as datas de 13/12);
+- o nora99: arquivo/paineis/scripts/dia-1312/build_nora99.py (os takes do Insta, as datas de 13/12);
 - as copies, os ganchos e a mineração: referencias-virais/2026-12-14-mineracao/ (RESULTADO-FINAL.md e LEIA.md) e
   TRANSCRICOES/2026-12-14-mineracao-15-videos.md;
 - o placar: METRICAS-NORA.csv (as linhas com views desde 04/12, a avatar v5).
@@ -26,7 +26,7 @@ def ler(p):
 
 # ---------- as falas ----------
 en100 = ler('copy-ia/2026-12-15-familia-no-ceu-marlowe/TAKES-GS-FOCUS-HUB.txt').strip()
-src99 = ler('ferramentas-painel/dia-1312/build_nora99.py')
+src99 = ler('arquivo/paineis/scripts/dia-1312/build_nora99.py')
 DATA_POST = dict(dias='December twelfth, thirteenth or fourteenth', prazo='Monday, December fourteenth')
 assert "DATA_POST = dict(dias='December twelfth, thirteenth or fourteenth', prazo='Monday, December fourteenth'" in src99
 bloco = src99[src99.index('TAKES = ['):src99.index('ORD_INSTA')]

@@ -47,7 +47,7 @@ nota: as 2 iguais estão nas linhas 71 (o nora92) e 192 (o nora97) do documento 
 
 ## 3. o topo do Dia 3
 doc: 3. O topo com dinheiro do Dia 3 já existe: é o dos painéis. O do nora95 é "THREE SIGNS. BIG MONEY. SAY NOTHING."; o do nora94 é "YOUR BEST DECEMBER. KEEP IT SECRET.", igual no seu documento, sem dinheiro. No Dia 3, o nora94 vai com o topo sem dinheiro e o nora95 com o topo do painel: não precisa escrever topo novo. Os hooks dos dois ficam como nos painéis, que mostram dinheiro: um hook sem dinheiro pede clipes novos.
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: texto='THREE SIGNS. BIG MONEY. SAY NOTHING.',
 trecho: texto='YOUR BEST DECEMBER. KEEP IT SECRET.',
 trecho: 'o close dos galhos: cada galho é feito de maços de notas de 100; a mão dela entre eles', 'a mão dela passa nos maços', dinheiro=True),

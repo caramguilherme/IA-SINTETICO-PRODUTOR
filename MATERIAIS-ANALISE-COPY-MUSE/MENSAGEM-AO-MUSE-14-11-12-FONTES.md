@@ -25,7 +25,7 @@ doc: - nora97: "Which one is your heart quietly asking for, money, love, luck or
 doc: - aq05: "Follow me for more signs, and tell me what this chapter should bring, love, luck or a whole new life."
 doc: - aq06: "Follow me for your next message, and tell me what your heart needs most, love, luck or a whole new life."
 doc: - aq07: "Follow me for more messages, and tell me which one you would welcome first, love, luck or a whole new life."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: 'nora94': 'Tell me below what your next chapter needs most, money, love, luck or a whole new life.',
 trecho: 'nora95': 'Tell me in the comments what your heart wants first, money, love, luck or a whole new life.',
 trecho: 'nora96': 'What would you make room for first, money, love, luck or a whole new life? Tell me below.',
@@ -41,7 +41,7 @@ trecho: Dia 4: nora92 às 22h + nora93 à 01h (2ª rodada). Aquecimentos: aq09 +
 doc: - nora92, no Facebook: "Tell me in the comments what you hope finds you first, money, love, luck or a whole new life."
 doc: - nora93, no Facebook: "Tell me below what your heart is hoping for most, money, love, luck or a whole new life."
 doc: - aq09, a fala do T04, nas 2 redes, sem "money": "Follow me so you do not miss your turn, and tell me what you want, love, luck or a whole new life."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: 'nora92': 'Tell me in the comments what you hope finds you first, money, love, luck or a whole new life.',
 trecho: 'nora93': 'Tell me below what your heart is hoping for most, money, love, luck or a whole new life.',
 trecho: 'noraaq09': 'Follow me so you do not miss your turn, and tell me what you want, love, luck or a whole new life.',   # a fala do T04, nas 2 redes

@@ -1,6 +1,8 @@
 # Ferramentas do projeto (atualizado no pente fino de 18/11/2026)
 Só ficam aqui as ferramentas em uso. Os scripts antigos (painéis de 22/10 a 10/11, um por dia, com caminhos de sessões antigas e que reescreveriam painéis já postados) estão em `arquivo/ferramentas-antigas/`, com o guia antigo em `arquivo/ferramentas-antigas/LEIA-ANTIGO.md`. **Não rodar nenhum deles sem ler e adaptar.**
 
+> **22/12/2026 ~07h45: as 26 pastas `dia-*` (os scripts dos painéis, de 11/11 a 13/12) estão em `arquivo/paineis/scripts/`** (o aluno, no pente fino de 22/12: "1- aprovado"). Os caminhos de dentro delas foram acertados para o lugar novo (a raiz, a pasta `ferramentas/` e as irmãs); onde este arquivo diz `dia-XXXX/…`, é `arquivo/paineis/scripts/dia-XXXX/…`. As 2 ferramentas de hoje que leem delas (o `hub/gerar_seed.py` e o `ferramentas/variacao_sem_espelho.py`) apontam para lá.
+
 ## Painéis
 - `../arquivo/paineis/PAINEL-MODELO.html` (fora de uso desde 15/12: os painéis saíram; o caminho posto em dia no pente fino de 21/12): o modelo; todo painel novo é ele com a linha `const PACOTE = …;` trocada pelo pacote do vídeo (formato do pacote: `REGRAS-DO-AGENTE.md`, P12, e o pacote de um painel recente). O script que gera os painéis de um dia é novo; os dos dias de 11 a 17/11 ficam abaixo, marcados "não rodar de novo" quando já foram postados (rodar de novo regrava os painéis na raiz).
 - **Mudanças no `PAINEL-MODELO.html` em 10/11 (`LICOES-FLOW-E-PROMPTS.md`, 10/11):** a caixa de aviso (`.tip`) quebra links longos (o painel não estica mais no celular); a frase da edição não supõe pré-gancho; seção nova `clone` ("Clone do Gustavo (antes de gerar)", campo `clone` do pacote: `nota` e `pergunta`; sem o campo, some).

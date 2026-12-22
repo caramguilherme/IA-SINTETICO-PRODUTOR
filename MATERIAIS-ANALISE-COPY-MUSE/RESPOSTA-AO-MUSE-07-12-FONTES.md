@@ -85,7 +85,7 @@ nota: o J-cut é só edição (a voz do T01 entra por baixo dos últimos planos 
 
 ## 1. o hook do nora92 no Face
 doc: No Facebook, o hook do nora92 termina na capela escondida, sem dinheiro, e vai sem texto no topo.
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: a porta do cofre aberta e, dentro, a capela escondida com São Miguel no altar e as velas acesas (chama de verdade); NENHUM dinheiro
 fonte: PAINEL-NORA92.html
 trecho: No Face, sem texto no topo (a versão A, com o hook, também).
@@ -202,7 +202,7 @@ fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/03-checklist-d
 trecho: 2 vídeos de venda à noite + 2 aquecimentos de dia.
 trecho: 1º vídeo às 22h do dia + 2º vídeo à 01h do dia seguinte.
 trecho: Ter 08/12 — Dia 2 (corrigido 06/12): vendas nora93 às 22h de 08/12 + nora97 à 01h de 09/12
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: persona='a escolhida (sem signo)', cenario='a sala de jantar, ajoelhada no chão, com São Miguel no círculo de velas na frente dela'
 trecho: persona='Touro, Gêmeos e Aquário', cenario='o quarto com a cabeceira escura e o abajur, à tarde'
 nota: os pares do Dia 2 ao Dia 6 são o nora93 e o nora97, o nora94 e o nora95, o nora92 e o nora93, o nora94 e o nora96, o nora95 e o nora97: cada vídeo tem o seu hook, a sua cena e a sua persona nos geradores e no documento 9.
@@ -268,7 +268,7 @@ trecho: Sem brilho, estrela ou luz feitos pela IA em objeto
 doc: Os seus documentos não batem entre si: o das copies diz que o hook do nora92 é "o mesmo dos painéis de 06/12", que termina com as notas no cofre, e o roteiro de hoje troca o fim pelo brilho.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/09-copies-de-venda-reescritas-nora92-a-nora97.md
 trecho: Hook visual: o mesmo dos painéis de 06/12, 5 clipes, cama que se abre até o cofre.
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: a porta do cofre aberta e, dentro, as prateleiras e os paletes com maços de notas de 100; ela na porta, meio virada para a câmera
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/07-run-sheet-hoje-a-noite-07-12.md
 trecho: Fim do hook: só brilho dourado dentro do cofre, sem mostrar notas.
@@ -286,7 +286,7 @@ doc: Proposta: no Dia 1, a variável é a voz, então o hook do Instagram termin
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-CONVERSA-3.md
 trecho: A variável do dia é só a voz.
 citacao: sim
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: a porta do cofre aberta e, dentro, as prateleiras e os paletes com maços de notas de 100; ela na porta, meio virada para a câmera
 fonte: PAINEL-NORA92.html
 trecho: No Face, sem texto no topo (a versão A, com o hook, também).
@@ -320,14 +320,14 @@ trecho: Variação só de edição (espelho, filtro, 1,1x, recorte) não entra n
 
 ## 7. o cenário de cada aquecimento
 doc: Cada aquecimento usa o cenário de um vídeo de venda, com outra roupa, e não vai no dia da venda daquele cenário.
-fonte: ferramentas-painel/dia-0312/build_aquecimento_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_aquecimento_0312.py
 trecho: O cenário e o objeto do vídeo de venda copiado, com OUTRA ROUPA
 fonte: CLAUDE.md
 trecho: e nunca o cenário das vendas do mesmo dia
 
 ## 7. os cenários
 doc: Os cenários: aq03 = nora96; aq04 e aq08 = nora94; aq05 = nora93 e nora97; aq06 = nora92; aq07 e aq09 = nora95.
-fonte: ferramentas-painel/dia-0312/build_aquecimento_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_aquecimento_0312.py
 trecho: 'noraaq03': dict(base='nora96'
 trecho: 'noraaq04': dict(base='nora94'
 trecho: 'noraaq05': dict(base='nora93'
@@ -335,7 +335,7 @@ trecho: 'noraaq06': dict(base='nora92'
 trecho: 'noraaq07': dict(base='nora95'
 trecho: 'noraaq08': dict(base='nora94'
 trecho: 'noraaq09': dict(base='nora95'
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: a mesma fala e o mesmo cenário do nora93, na versão da blusa preta
 
 ## 7. no plano
@@ -350,7 +350,7 @@ citacao: sim
 
 ## 7. hoje
 doc: Hoje vão o aq03 e o aq09, e não o aq06.
-fonte: ferramentas-painel/dia-0312/build_aquecimento_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_aquecimento_0312.py
 trecho: 'noraaq03': dict(base='nora96'
 trecho: 'noraaq06': dict(base='nora92'
 trecho: 'noraaq09': dict(base='nora95'
@@ -378,7 +378,7 @@ nota: os 3 T03 são o do nora93 (linha 95 do documento 9), o do nora95 (143) e o
 doc: O T01 do nora93 diz "tonight", e a cena dele é de dia.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/09-copies-de-venda-reescritas-nora92-a-nora97.md
 trecho: T01 (15 palavras) — Atenção: "I am kneeling before Saint Michael tonight because one prayer has not been answered yet."
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: RAW photo taken in daylight in a real lived-in American dining area
 
 ## 8. as palavras

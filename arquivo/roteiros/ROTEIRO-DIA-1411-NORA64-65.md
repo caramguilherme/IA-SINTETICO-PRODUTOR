@@ -1,7 +1,7 @@
 # Roteiro do dia 14/11/2026: nora64 (o loop) e nora65 (a carta dourada)
 
 ## Leitura obrigatória (registro)
-14/11/2026 ~19h20, depois do "pode montar" (19h15), com o aluno esperando para gerar o loop antes das 21h. **Leitura focada no painel**, como em 13/11: a lista inteira do `LEIA-TUDO-ANTES.md` não cabe numa sessão. Lido nesta sessão, inteiro ou na parte que manda no painel: `CLAUDE.md` (inteiro, recarregado a cada mensagem); `LEIA-TUDO-ANTES.md` (a lista); `ferramentas-painel/dia-1311/build_dia_1311.py` (inteiro: a Central, o LIVRE, o agente, as respostas, a edição); `ferramentas-painel/dia-1111/build_dia_1111.py` (as cenas e o prompt da imagem da Nora); o pacote do `arquivo/paineis/PAINEL-NORA41.html` (o formato do clipe único sem fala); `CLONE-DO-GUSTAVO-RESPOSTAS.md` R43 a R47 (escritas nesta sessão); `BIBLIOTECA-PRE-GANCHOS.md` (as regras do topo); `LICOES-FLOW-E-PROMPTS.md` (as lições de 13 e 14/11: sem "link" na fala, sem celular no prompt de imagem, a continuidade da cena); `PROVAS-REAIS-TRUSTPILOT.md`; `FATOS-DO-ALUNO.md` (links, story, destaques); o `METRICAS-NORA.csv` (os signos das fitas de outubro). **Não relido nesta sessão:** o `REGRAS-DO-AGENTE.md` inteiro e as aulas da lista (as regras que mandam nestes dois vídeos estão na seção 2 do `CLAUDE.md` e no Clone).
+14/11/2026 ~19h20, depois do "pode montar" (19h15), com o aluno esperando para gerar o loop antes das 21h. **Leitura focada no painel**, como em 13/11: a lista inteira do `LEIA-TUDO-ANTES.md` não cabe numa sessão. Lido nesta sessão, inteiro ou na parte que manda no painel: `CLAUDE.md` (inteiro, recarregado a cada mensagem); `LEIA-TUDO-ANTES.md` (a lista); `arquivo/paineis/scripts/dia-1311/build_dia_1311.py` (inteiro: a Central, o LIVRE, o agente, as respostas, a edição); `arquivo/paineis/scripts/dia-1111/build_dia_1111.py` (as cenas e o prompt da imagem da Nora); o pacote do `arquivo/paineis/PAINEL-NORA41.html` (o formato do clipe único sem fala); `CLONE-DO-GUSTAVO-RESPOSTAS.md` R43 a R47 (escritas nesta sessão); `BIBLIOTECA-PRE-GANCHOS.md` (as regras do topo); `LICOES-FLOW-E-PROMPTS.md` (as lições de 13 e 14/11: sem "link" na fala, sem celular no prompt de imagem, a continuidade da cena); `PROVAS-REAIS-TRUSTPILOT.md`; `FATOS-DO-ALUNO.md` (links, story, destaques); o `METRICAS-NORA.csv` (os signos das fitas de outubro). **Não relido nesta sessão:** o `REGRAS-DO-AGENTE.md` inteiro e as aulas da lista (as regras que mandam nestes dois vídeos estão na seção 2 do `CLAUDE.md` e no Clone).
 
 ## Os dois vídeos
 | Vídeo | Quando e onde | Painel |
@@ -19,4 +19,4 @@
 - Caixa: "FOR THE TIRED WOMAN: / 2027 IS FINALLY YOUR YEAR".
 - T01 a T06 da R47 (T04 e T05 só no Insta; T06 só no Face); a avaliação do Younger ou da Karina no fim do T03.
 
-Gerador: `ferramentas-painel/dia-1411/build_dia_1411.py`.
+Gerador: `arquivo/paineis/scripts/dia-1411/build_dia_1411.py`.

@@ -7,4 +7,4 @@ import variacao_face as VF
 VF.BRILHO = VF.BRILHO.replace('hflip,', '')
 assert 'hflip' not in VF.BRILHO
 sys.argv = ['editar_simples_2311.py'] + sys.argv[1:]
-runpy.run_path(os.path.join(AQUI, '..', 'dia-2311', 'editar_simples_2311.py'), run_name='__main__')
+runpy.run_path(os.path.join(AQUI, '..', '..', 'arquivo', 'paineis', 'scripts', 'dia-2311', 'editar_simples_2311.py'), run_name='__main__')

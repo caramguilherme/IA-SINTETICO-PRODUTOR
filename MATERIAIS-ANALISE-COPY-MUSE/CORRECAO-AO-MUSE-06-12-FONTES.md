@@ -172,7 +172,7 @@ nota: fora da faixa, os que não abrem com esses hooks: o nora61 (o POV), o nora
 doc: O que nunca foi ao ar é o estilo dos novos: 4 ou 5 clipes que terminam num resultado escondido (o cofre, o dinheiro).
 ocorrencias: METRICAS-NORA.csv || cofre = 0
 ocorrencias: METRICAS-NORA.csv || \b(4|5|quatro|cinco) (clipes|planos|tomadas|cortes) = 0
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: hook visual de 5 planos (a cama que se abre até o cofre; no Face A, a capela)
 trecho: hook visual de 4 planos (a árvore de notas com o topo em chamas; só no Insta)
 trecho: hook visual de 5 planos (o vaso que gira e vira cofre; no Face A, a capela)
@@ -293,7 +293,7 @@ ocorrencias: arquivo/paineis/PAINEL-NORA81.html || loter|lotter|lotto = 0
 
 ## 6. os hooks dos 6 novos
 doc: 6. Os hooks dos 6 novos: o hook mostra dinheiro em 5 dos 6 (só o do sal, o nora96, não mostra), e cada um tem 4 ou 5 clipes (o nora96, 2), não 3. No Face, o nora92 e o nora97 terminam numa capela escondida, sem dinheiro.
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: hook visual de 5 planos (a cama que se abre até o cofre; no Face A, a capela)
 trecho: hook visual de 5 planos (o ar-condicionado chovendo notas sobre São Miguel; só no Insta)
 trecho: hook visual de 4 planos (a árvore de notas com o topo em chamas; só no Insta)
@@ -312,7 +312,7 @@ trecho: o nora92 e o nora97, com o final na capela escondida, e o nora96, com o 
 nota: cada plano do gerador é 1 clipe gerado; o nora96 tem 2 (o clip1 e o clip2).
 fonte: CLAUDE.md
 trecho: Os 6 de venda (a mineração de 03/12)
-contar: ferramentas-painel/dia-0312/build_mineracao_0312.py || ^    'nora9\d': dict\(\s+ia= || dinheiro=true = 5 de 6
+contar: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py || ^    'nora9\d': dict\(\s+ia= || dinheiro=true = 5 de 6
 nota: o contar divide o HOOK3 do gerador por vídeo (do nora92 ao nora97) e acha os planos marcados com dinheiro.
 
 ## 6. a citação

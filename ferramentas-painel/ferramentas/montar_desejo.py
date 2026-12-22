@@ -2,7 +2,7 @@
 """Imagens do desejo dentro do vídeo (edição dopaminérgica), em tela cheia ou em TELA DIVIDIDA (16/11/2026).
 
 De onde vem:
-  - tela cheia: o nora66 (15/11), `ferramentas-painel/dia-1511/montar_bases_nora66.py` (aulas 12 e 14);
+  - tela cheia: o nora66 (15/11), `arquivo/paineis/scripts/dia-1511/montar_bases_nora66.py` (aulas 12 e 14);
   - tela dividida (pedido do aluno em 16/11: "pode ser um teste pra fazermos também"): a aula 12 (0:27:18 a 0:28:27,
     Iorhan): "nos primeiros 15 a 30 segundos… vai ficar mesclando entre avatar na tela e o take, a cena ocupando 100% da tela";
     "o avatar na tela, a tela dividida chamativa e o efeito sonoro… os nossos hook rates aumentaram"; "em cima da tela ou

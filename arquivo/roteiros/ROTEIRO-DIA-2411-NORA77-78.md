@@ -2,7 +2,7 @@
 
 **O pedido:** "pode montar" (o aluno, 24/11 ~11h55), depois das 4 decisões de 11h51 (`CLAUDE.md`, seção 4).
 
-**Painéis:** nora77 https://claude.ai/artifact/FhXVCqJFSBek3sU7zKjGiL · nora78 https://claude.ai/artifact/2U93pNTF6FjhExkTcUATpr (de `ferramentas-painel/dia-2411/build_dia_2411.py`).
+**Painéis:** nora77 https://claude.ai/artifact/FhXVCqJFSBek3sU7zKjGiL · nora78 https://claude.ai/artifact/2U93pNTF6FjhExkTcUATpr (de `arquivo/paineis/scripts/dia-2411/build_dia_2411.py`).
 
 ## Leitura obrigatória (registro)
 - **Lidos para este roteiro:** a Modelagem do m10, inteira (`referencias-virais/2026-11-23-mineracao/MODELAGEM-PROXIMO-FALADO.md`, o corpo leve); o gerador do nora75 e do nora76 (`build_dia_2311.py`, com as regras de prompt que ele já aplica: até 22 palavras por take, a movimentação sem as palavras da fala, a SPEECH RULE, a voz travada e o texto de consistência de voz, sem "link", "free" e cartas na fala); o quadro de testes da `FILA`; as seções 0 a 2 do `CLAUDE.md`; os trechos das aulas 64 (0:14:49 a 0:15:05), 65 (0:33:19, 0:48:25, 1:49:13) e 18 (1:20:40) conferidos na R90.
@@ -38,7 +38,7 @@
 ~26 clipes (15 do nora77 + 11 do nora78), na mesma conversa da Nora, e 4 imagens no Flow (0 crédito). O grátis da semana renova na quarta, 25/11.
 
 ## O story
-O de 24/11 01h15 vence às ~01h15 de 25/11: reposte o do "gift" (`ferramentas-painel/dia-2411/story-gift-2411.jpg`) junto com o nora78, no Insta e no Face.
+O de 24/11 01h15 vence às ~01h15 de 25/11: reposte o do "gift" (`arquivo/paineis/scripts/dia-2411/story-gift-2411.jpg`) junto com o nora78, no Insta e no Face.
 
 ## 24/11 18h30: os takes de cada vídeo e os nomes dos 2 do Face (cobrança do aluno: "pq eu gero take separado? como eu vou passar isso no fusion z? nao tem nem a explicação de quais takes usar pro video do insta, e pros videos do face")
 - **Os nomes dos 2 do Face mudaram:** no nora77, T01F → **T14** (`d2411-cinza-T14-FACE-letras`) e T12F → **T15** (`d2411-cinza-T15-FACE-cta-comentario`); no nora78, T01F → **T10** e T08F → **T11**. A FusionZ junta pela ordem do nome (P27): com "T01F" e "T12F" eles cairiam no meio, depois do T01 e do T12, e o painel dizia "no fim". Com o número depois do último take, eles ficam no fim sozinhos.

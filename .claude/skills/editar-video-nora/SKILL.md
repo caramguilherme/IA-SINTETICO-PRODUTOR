@@ -7,7 +7,7 @@ description: Use quando o Guilherme mandar um vídeo da Nora montado sem texto (
 
 > **04/12/2026 ~12h (o aluno: "o take do muse sai perfeito, mas quando chega sua versão, fica bem pior"):** nunca cortar trechos com vídeo + AAC e juntar pelo concat "-c copy": a cada corte o som sai da boca e o erro soma (+138 ms com 13 cortes). A base sai sempre pelo `ferramentas-painel/ferramentas/cortar_sincronizado.py` (`alinhar` os trechos aos quadros antes da legenda; `montar_base` com o vídeo em quadros exatos e o áudio em WAV), como já fazem o `editar_simples_2311.py` e o `editar_0412.py`. Conferir o 1º final com o take do Muse lado a lado num trecho do fim.
 
-> **02/12/2026 ~03h (a aula 2 do sprint e o ok do aluno: "sair sempre a legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"):** a legenda vai **no meio da tela (52% da altura), branca, com o contorno preto de 4 px**, em todo Reels e -FACE. É o padrão do `ferramentas-painel/dia-2311/editar_simples_2311.py` desde então (`YLEG` muda a altura; `LEGFINO=1` volta ao contorno fino só para refazer vídeo antigo). Onde abaixo disser a legenda no terço de baixo ou "contorno fino", vale esta nota (`REGRAS-DA-NORA.md`, 12.3).
+> **02/12/2026 ~03h (a aula 2 do sprint e o ok do aluno: "sair sempre a legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"):** a legenda vai **no meio da tela (52% da altura), branca, com o contorno preto de 4 px**, em todo Reels e -FACE. É o padrão do `arquivo/paineis/scripts/dia-2311/editar_simples_2311.py` desde então (`YLEG` muda a altura; `LEGFINO=1` volta ao contorno fino só para refazer vídeo antigo). Onde abaixo disser a legenda no terço de baixo ou "contorno fino", vale esta nota (`REGRAS-DA-NORA.md`, 12.3).
 
 
 > **Modelo de edição desde 15/11/2026 (Clone R50, decisão do aluno: "vamos confiar no que o clone falou… pra fazermos exatamente do jeito que o clone falou"):**
@@ -17,7 +17,7 @@ description: Use quando o Guilherme mandar um vídeo da Nora montado sem texto (
 > - **com pré-gancho, a legenda entra só quando a Nora começa a falar;** sem pré-gancho, pode começar no 0 s, com a caixa do topo curta;
 > - **modelo de spec:** `spec-nora65-v2.json` (Insta) e `spec-nora65-FACE-v2.json` (Face).
 >
-> - **imagens do desejo da edição dopaminérgica (desde 15/11, nora66; teste aprovado pelo aluno):** entram **dentro da base**, antes do texto, por `ferramentas-painel/dia-1511/montar_bases_nora66.py` (copiar e trocar os tempos):
+> - **imagens do desejo da edição dopaminérgica (desde 15/11, nora66; teste aprovado pelo aluno):** entram **dentro da base**, antes do texto, por `arquivo/paineis/scripts/dia-1511/montar_bases_nora66.py` (copiar e trocar os tempos):
 >   - tela cheia, uma imagem por frase, com a voz seguindo por baixo;
 >   - entrada de 1,10x para 1,00x em 0,25 s, depois avançando devagar até 1,05x, com fade de 0,12 s;
 >   - recortar a imagem quando o objeto principal cair na faixa da legenda (66% a 82% da altura);
@@ -39,7 +39,7 @@ O aluno manda o `noraNN-montado` (hook + takes + música, sem texto). Eu ponho t
 
 ## Desde 15/12/2026: o vídeo do GS Focus Hub, sem painel (vale antes do passo a passo abaixo; o exemplo é o nora100, `BIBLIOTECA-DE-TAKES.md`, "## nora100")
 - **Entrada:** o vídeo final do app (o `V01-FINAL.mp4`, 720×1280, já com os silêncios cortados; sem legenda e sem música) e a copy em `copy-ia/<data>-<base>/` (os takes, um por linha, no `TAKES-GS-FOCUS-HUB.txt`). No lugar do passo 1 (o painel): a fala de cada take vem do `TAKES-GS-FOCUS-HUB.txt`; a tela (os números, a seta, a caixa do topo, se houver) vem do vídeo copiado (a folha em `referencias-virais/<mineração>/folhas/`); os sons, pela 6f.
-- **Os passos do nora100:** ampliar para 1080×1920 (crf 14, o som copiado) → `ferramentas-painel/dia-0412/editar_0412.py` (a legenda a 52%, os números e os cortes; um `config-noraNN.json`) → `editar_video.py` (a seta e os sons; a `spec-noraNN.json`) → conferir a duração e transcrever de novo o final (todas as palavras dos takes).
+- **Os passos do nora100:** ampliar para 1080×1920 (crf 14, o som copiado) → `arquivo/paineis/scripts/dia-0412/editar_0412.py` (a legenda a 52%, os números e os cortes; um `config-noraNN.json`) → `editar_video.py` (a seta e os sons; a `spec-noraNN.json`) → conferir a duração e transcrever de novo o final (todas as palavras dos takes).
 - **A fala:** transcrever e conferir take por take contra o `TAKES-GS-FOCUS-HUB.txt`; o que faltar ou repetir vai ao aluno antes de postar (no app, "Refazer" no clipe da cena).
 - **Um vídeo só nas 2 redes, com a ameaça** (a seção 4 do `REGRAS-DA-NORA.md`, 15/12): sem a versão `-FACE`, a menos que o aluno peça.
 

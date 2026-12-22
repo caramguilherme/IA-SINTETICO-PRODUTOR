@@ -45,7 +45,7 @@ Save these rules and NORA_VOICE_LOCK as permanent instructions for this account.
 No painel da direita do Muse, "Ver todas as tarefas programadas": apagar o **Heartbeat** (roda o agente sozinho a cada 30 min; provavelmente gasta tokens) e o **Tour de recursos para agente** (19/11 9:39).
 
 ## Passo 2b: o teste de qualidade (pedido do aluno, 18/11 ~11h42: "quero testar o muse antes, pra ver como sai o video, quanto gasta, voz, tudo")
-A mesma imagem, a mesma fala e o mesmo prompt do T01 do nora69 (postado em 17/11, gerado no Flow), para comparar o Muse com o Flow no mesmo take. Anexar `ferramentas-painel/dia-1711/d1711-PRE-carro-IMG-C-escolhida-opcao1.jpg`. Antes, o print da tela "Utilização" (0% no grátis, 1 bi nos adicionais); depois, outro print. Colar:
+A mesma imagem, a mesma fala e o mesmo prompt do T01 do nora69 (postado em 17/11, gerado no Flow), para comparar o Muse com o Flow no mesmo take. Anexar `arquivo/paineis/scripts/dia-1711/d1711-PRE-carro-IMG-C-escolhida-opcao1.jpg`. Antes, o print da tela "Utilização" (0% no grátis, 1 bi nos adicionais); depois, outro print. Colar:
 ```
 Generate ONE video clip now. This is a quality test. Use the attached image as the first frame.
 
@@ -84,7 +84,7 @@ Casual real video in the afternoon inside a dark gray pickup truck that is drivi
 ```
 
 ## Passo 3: a imagem C do nora70 (só se o Flow grátis não gerar imagem)
-Anexar, nesta ordem: 1º `ferramentas-painel/dia-1511/d1511-PRE-sal-IMG-C-escolhida-opcao2.jpg` (a Nora aprovada), 2º a folha da Nora (1K). Colar:
+Anexar, nesta ordem: 1º `arquivo/paineis/scripts/dia-1511/d1511-PRE-sal-IMG-C-escolhida-opcao2.jpg` (a Nora aprovada), 2º a folha da Nora (1K). Colar:
 ```
 Generate 4 different options of one vertical 9:16 photo, following this description exactly. Name them d1711-PRE-alcapao-IMG-C (options 1 to 4).
 

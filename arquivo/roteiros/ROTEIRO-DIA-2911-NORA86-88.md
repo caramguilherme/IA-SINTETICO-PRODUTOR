@@ -1,6 +1,6 @@
 # Roteiro do dia 29/11/2026 (domingo): nora86 (17h), nora87 (20h30) e nora88 (0h00 de 30/11)
 
-**Desde 29/11 ~12h20, os 3 com a avatar nova (a `nora-v4-blueprint`); desde ~12h35, os cenários novos (regra 8.5).** **Aprovado pelo aluno em 29/11 ~11h45 ("aprovado"), depois do plano inteiro (roupa, cenário, cômodo, corpo). Painéis gerados pelo `ferramentas-painel/dia-2911/build_dia_2911.py`.**
+**Desde 29/11 ~12h20, os 3 com a avatar nova (a `nora-v4-blueprint`); desde ~12h35, os cenários novos (regra 8.5).** **Aprovado pelo aluno em 29/11 ~11h45 ("aprovado"), depois do plano inteiro (roupa, cenário, cômodo, corpo). Painéis gerados pelo `arquivo/paineis/scripts/dia-2911/build_dia_2911.py`.**
 
 | | Horário | O que é | A cópia de | Cena e roupa | A fala |
 |---|---|---|---|---|---|

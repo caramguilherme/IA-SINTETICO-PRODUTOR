@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """A mensagem do vídeo inteiro para o Muse, depois da ativação do Vinicius B (17/12/2026; o teste N4 (4) da FILA).
 
-O molde é o do `ferramentas-painel/dia-1112/muse_video_inteiro.py` (o modelo do Vinicius B de 11/12, que lia o painel),
+O molde é o do `arquivo/paineis/scripts/dia-1112/muse_video_inteiro.py` (o modelo do Vinicius B de 11/12, que lia o painel),
 agora lendo o TAKES do GS Focus Hub (os painéis saíram em 15/12), com as lições de 13/12 (o nora99):
   - os takes cheios de fala, sem segundos escritos (o aluno, 14/12: "sim, concordo, pq evita os suspiros e o tempo onde
     a avatar nao fala nada"): a fala inteira em blocos de até MAX_PALAVRAS, cortando no fim de frase ou na vírgula;

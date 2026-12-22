@@ -2,7 +2,7 @@
 
 **O pedido:** "Pode montar o Nora 75 e o Nora 76. O 75 eu vou postar por volta das 7h30 da noite. E o Nora 76… lá para meia-noite. Pode tirar a pintura dela para a gente fazer um teste. E o texto do topo em branco solto pode fazer também" (o aluno, 23/11 ~15h40). A base é a receita da maioria (`referencias-virais/2026-11-23-mineracao/RECEITA-DA-MAIORIA.md`, a decisão dele de 15h34).
 
-**Painéis:** nora75 https://claude.ai/artifact/VwPyLHAdXmCT5KLgW83QJs · nora76 https://claude.ai/artifact/3QpRXCCfMgxaVE6GHjnqbM (de `ferramentas-painel/dia-2311/build_dia_2311.py`).
+**Painéis:** nora75 https://claude.ai/artifact/VwPyLHAdXmCT5KLgW83QJs · nora76 https://claude.ai/artifact/3QpRXCCfMgxaVE6GHjnqbM (de `arquivo/paineis/scripts/dia-2311/build_dia_2311.py`).
 
 ## Leitura obrigatória (registro)
 - Lidos nesta sessão, por inteiro: os 58 vídeos e as falas da mineração (`TRANSCRICOES/2026-11-23-mineracao-58-videos.md`), o Copy Hub (`MATERIAIS-COPY-HUB-23-11/`), as aulas 25, 51 e 64, a `FILA` de 20/11 em diante, as seções 0 a 2 e 4 do `CLAUDE.md` e os scripts dos painéis de 17, 19 e 20/11.

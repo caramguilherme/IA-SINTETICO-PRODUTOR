@@ -4,7 +4,7 @@
 
 ## abertura
 doc: Você tem razão: o nora97 repetia o hook do nora98. Trocado.
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: o Muse viu que o nora98 já abre com o vaso no Dia 2
 trecho: o nora97 troca para o hook 10 da 4ª resposta
 

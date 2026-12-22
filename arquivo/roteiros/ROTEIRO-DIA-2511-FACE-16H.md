@@ -1,7 +1,7 @@
 # Roteiro do post extra do Face das 16h de 25/11/2026 (nora75-VAR2511-FACE)
 
 **O pedido:** o aluno, ~15h25: "Faz o painel do Face só das 16 horas… depois a gente monta os vídeos do Face e do Insta pra noite."
-**Painel:** https://claude.ai/artifact/GN647dtvWRjmYLej2NZ2aC (`PAINEL-NORA75-VAR2511-FACE.html`, de `ferramentas-painel/dia-2511/build_face_1600.py`).
+**Painel:** https://claude.ai/artifact/GN647dtvWRjmYLej2NZ2aC (`PAINEL-NORA75-VAR2511-FACE.html`, de `arquivo/paineis/scripts/dia-2511/build_face_1600.py`).
 
 ## O vídeo
 - **A regra:** o Face com 4 por dia (aprovado em 25/11 01h20; R92): às 16h, um corpo que já rodou no Face + um Take 1 novo, gerado.

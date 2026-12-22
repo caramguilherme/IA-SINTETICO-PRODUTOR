@@ -1,6 +1,6 @@
 # A conferência da auditoria e da planilha do Muse (08/12/2026 ~23h20)
 
-O que o Muse mandou está no `RESPOSTA-MUSE-08-12-AUDITORIA-E-PLANILHA.md`. Conferido contra os 14 painéis de 08/12 (`ferramentas-painel/dia-0812/build_muse_0812.py`), o `METRICAS-NORA.csv`, o `FATOS-DO-ALUNO.md` e o `CLAUDE.md`. A auditoria mexeu só nos arquivos do Muse; nos nossos, nada muda por ela.
+O que o Muse mandou está no `RESPOSTA-MUSE-08-12-AUDITORIA-E-PLANILHA.md`. Conferido contra os 14 painéis de 08/12 (`arquivo/paineis/scripts/dia-0812/build_muse_0812.py`), o `METRICAS-NORA.csv`, o `FATOS-DO-ALUNO.md` e o `CLAUDE.md`. A auditoria mexeu só nos arquivos do Muse; nos nossos, nada muda por ela.
 
 ## 1. O erro que importa: o controle do Dia 2 é o nora98, não o nora97 "como no nora81"
 - **O que o Muse tem** (na régua da auditoria, na planilha e no "verificado e certo"): o Dia 2 à 01h é o "nora97, corpo como no nora81: ameaça + 7 minutos, sem loteria", e o mesmo nora97 volta no Dia 6 com a copy nova.

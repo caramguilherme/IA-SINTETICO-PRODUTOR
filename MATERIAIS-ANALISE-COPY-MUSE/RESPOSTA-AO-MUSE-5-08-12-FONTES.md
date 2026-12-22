@@ -1,6 +1,6 @@
 # As fontes da 5ª resposta sugerida ao Muse (08/12/2026)
 
-O arquivo de conferência da regra 1.9b para o texto entre os marcadores COLAR de `RESPOSTA-AO-MUSE-5-08-12.md`. O que o Muse disse vem do que ele mandou, guardado como veio (`RESPOSTA-MUSE-08-12-AUDITORIA-E-PLANILHA.md`); o controle vem do gerador dos 14 painéis (`ferramentas-painel/dia-0812/build_muse_0812.py`) e da contagem das minerações; os números, da planilha.
+O arquivo de conferência da regra 1.9b para o texto entre os marcadores COLAR de `RESPOSTA-AO-MUSE-5-08-12.md`. O que o Muse disse vem do que ele mandou, guardado como veio (`RESPOSTA-MUSE-08-12-AUDITORIA-E-PLANILHA.md`); o controle vem do gerador dos 14 painéis (`arquivo/paineis/scripts/dia-0812/build_muse_0812.py`) e da contagem das minerações; os números, da planilha.
 
 A conferência:
 
@@ -19,7 +19,7 @@ nota: os 2 acertos são o item 1 (o controle) e o item 2 (os prints); as correç
 doc: 1. O controle do Dia 2 não é o nora97 e não é o pacote do nora81. O controle é o nora98, um vídeo separado.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-08-12-AUDITORIA-E-PLANILHA.md
 trecho: | Dia 2 | | 01h (dia seguinte) | Instagram | nora97 | venda · CONTROLE do corpo da maioria | corpo como no nora81: ameaça + 7 minutos, sem loteria — só no Dia 2, para medir |
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: 'nora98': 'Dia 2, 01h (logo depois do nora93)'
 trecho: M.V['nora98'] = v
 
@@ -34,18 +34,18 @@ nota: o 23 e o 13 são os da contagem do 0-A (lidos contra o arquivo: "23 vídeo
 
 ## 1. o Instagram e o Facebook do controle
 doc: No Instagram, o nora98 vai com a ameaça, o dinheiro, os 7 minutos, os selos e o "amanhã às onze". No Facebook, vai sem nada disso, como no nora77-FACE.
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: I2 = do corpo da maioria, só no Insta (a ameaça, o dinheiro, os 7 minutos, os selos, o "amanhã às onze")
 trecho: No Face (4.1: sem ameaça, dinheiro, selos, “mande para você”, 7 minutos e “amanhã às '
 
 ## 1. o story do controle
 doc: O Story dele: "Is this shift meant for you? A quick reading will tell you.", com o botão "SEE IF IT'S YOU".
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: M.STORY['nora98'] = ('Is this shift meant for you? A quick reading will tell you.', "SEE IF IT'S YOU")
 
 ## 1. o nora97 no Dia 6
 doc: O nora97 só vai ao ar no Dia 6, com a copy nova. Acerta isso no plano, na planilha e na régua da auditoria.
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: 'nora97': 'Dia 6, 01h'
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-08-12-AUDITORIA-E-PLANILHA.md
 trecho: **Decisões de 08/12 usadas como régua:**

@@ -2,7 +2,7 @@
 
 **A decisão do aluno (26/11 ~16h00):** 3 falados, sem curto. Os 3 com as letras do nome + o corpo da maioria (o que vem dando certo: nora76-FACE 4.516 e nora77-FACE 3.625, os 2 maiores da Página), cada um com outra roupa e outro cenário. 1 teste no dia, o resto igual. Mudança na copy só de uma palavra ou frase, pelas dicas do Robert e da maioria.
 
-**Painéis:** `ferramentas-painel/dia-2611/build_dia_2611.py`.
+**Painéis:** `arquivo/paineis/scripts/dia-2611/build_dia_2611.py`.
 
 | Vídeo | Horário | Cenário e roupa | Objeto na mão | De onde vem | Teste |
 |---|---|---|---|---|---|

@@ -6,7 +6,7 @@
 - a palavra "link" nunca vai na fala (3.4);
 - a regra 10.13 do Muse: nenhuma palavra repetida entre 2 frases do mesmo take e nenhuma abertura curta antes da vírgula.
 
-A fala final, take por take, está no gerador `ferramentas-painel/dia-0312/build_mineracao_0312.py`.
+A fala final, take por take, está no gerador `arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py`.
 
 ## R1 → nora92 (o Escorpião, a mystikjam; já em inglês)
 - **Gancho A (o original):** "There's a Scorpio woman lying in bed with her phone in her hand who is about to receive a great victory." ("There is" vira "There's" e "cell phone" vira "phone": 21 palavras, a regra 3.3.)

@@ -16,7 +16,7 @@
 
 São 14 takes e mais 2 só do Face (as letras de novo e o CTA do 1º comentário). No Face vão sem a ameaça, o dinheiro, os 7 minutos, os selos e o "amanhã às 10".
 
-**Gerador:** `ferramentas-painel/dia-2811/build_dia_2811.py`, que usa o `build_dia_2711.py`. Ele foi generalizado em 28/11 para servir a outros dias: o prefixo dos nomes, o prazo, o story e o texto do teste agora vêm de cada vídeo. Os painéis do nora82 ao nora84 saem iguais.
+**Gerador:** `arquivo/paineis/scripts/dia-2811/build_dia_2811.py`, que usa o `build_dia_2711.py`. Ele foi generalizado em 28/11 para servir a outros dias: o prefixo dos nomes, o prazo, o story e o texto do teste agora vêm de cada vídeo. Os painéis do nora82 ao nora84 saem iguais.
 
 ## Leitura obrigatória (registro)
 **Lido inteiro hoje:**

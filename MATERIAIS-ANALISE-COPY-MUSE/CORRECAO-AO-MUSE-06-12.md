@@ -172,5 +172,5 @@ Correções ao documento que te mandei. Conferi o documento linha por linha com 
 
 ## Depois
 - O aluno manda o texto 2 ao Muse (vale tenha o 1º ido ou não) e cola aqui a resposta inteira dele (a 1ª, que já veio, e a que vier depois da correção). Eu guardo em `RESPOSTA-MUSE-06-12.md`, confiro como as da outra IA e marco o que ele recomendou em cima de fato errado.
-- Eu corrijo o gerador (`ferramentas-painel/dia-0312/briefing_muse_modelo.md` e `build_briefing_muse.py`) e refaço o documento, para nenhum documento futuro sair com estes erros.
+- Eu corrijo o gerador (`arquivo/paineis/scripts/dia-0312/briefing_muse_modelo.md` e `build_briefing_muse.py`) e refaço o documento, para nenhum documento futuro sair com estes erros.
 - O texto da outra IA de 05/12 tinha o mesmo "evento visual + fala" (ali ambíguo). O item 1 acima serve para ela também, se o aluno quiser mandar.

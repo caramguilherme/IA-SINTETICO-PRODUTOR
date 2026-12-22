@@ -67,7 +67,7 @@ doc: - nora94: "Tell me below what your new chapter needs most, love, money, pea
 doc: - nora95: "Tell me in the comments what your heart wants first, love, money, peace or purpose."
 doc: - nora96: "What would you make room for first, love, money, peace or purpose? Tell me below."
 doc: - nora97: "Which one is your heart quietly asking for, love, money, peace or purpose? Tell me below."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: 'nora94': 'Tell me below what your new chapter needs most, love, money, peace or purpose.',
 trecho: 'nora95': 'Tell me in the comments what your heart wants first, love, money, peace or purpose.',
 trecho: 'nora96': 'What would you make room for first, love, money, peace or purpose? Tell me below.',
@@ -78,7 +78,7 @@ trecho: Nos aquecimentos (um vídeo só nas 2 redes), também a pergunta, sem "m
 doc: - aq05: "Follow me for more signs, and tell me what you want this new chapter to bring, love, peace or purpose."
 doc: - aq06: "Follow me for your next message, and tell me what your heart needs most, love, peace or purpose."
 doc: - aq07: "Follow me for more messages, and tell me which one you would welcome first, love, peace or purpose."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: 'Follow me for more signs, and tell me what you want this new chapter to bring, love, peace or purpose.'),
 trecho: 'Follow me for your next message, and tell me what your heart needs most, love, peace or purpose.'),
 trecho: 'Follow me for more messages, and tell me which one you would welcome first, love, peace or purpose.'),

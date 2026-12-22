@@ -1,6 +1,6 @@
 # O Muse aprova as 2 trocas dos aquecimentos (08/12/2026 ~15h50, colado pelo aluno)
 
-O texto veio colado pelo aluno, sem palavras dele em volta, como veio abaixo. Valeu como o "pode" do aluno para as 2 trocas da 4ª etapa da 4b (o aq04 T03 e o aq08 T04; `copy-ia/2026-12-08-muse/4-POTENCIALIZACAO.md`). Conferido: as contas dele batem (o T03 do aq04 tem 18 palavras, e não 17, como eu tinha escrito; o aq04 fica com 64 e o aq08 com 62, os mesmos totais do gerador). O documento 23 atualizado que ele cita não veio colado; o gerador segue lendo o 23 de antes e aplica as 2 trocas por cima (`TROCAS` no `ferramentas-painel/dia-0812/build_muse_0812.py`).
+O texto veio colado pelo aluno, sem palavras dele em volta, como veio abaixo. Valeu como o "pode" do aluno para as 2 trocas da 4ª etapa da 4b (o aq04 T03 e o aq08 T04; `copy-ia/2026-12-08-muse/4-POTENCIALIZACAO.md`). Conferido: as contas dele batem (o T03 do aq04 tem 18 palavras, e não 17, como eu tinha escrito; o aq04 fica com 64 e o aq08 com 62, os mesmos totais do gerador). O documento 23 atualizado que ele cita não veio colado; o gerador segue lendo o 23 de antes e aplica as 2 trocas por cima (`TROCAS` no `arquivo/paineis/scripts/dia-0812/build_muse_0812.py`).
 
 ---
 

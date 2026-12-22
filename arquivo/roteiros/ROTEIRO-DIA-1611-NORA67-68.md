@@ -7,10 +7,10 @@
 | nora67 (o café Folgers) | Insta e Face às 19h30 de 16/11 | https://claude.ai/artifact/MhAikpHfR9XWcMzRfPsTjr |
 | nora68 (a onda no rochedo) | Insta e Face à 0h00 de 16 para 17/11 | https://claude.ai/artifact/B64TZzZg7H2YksT8f63E6b |
 
-Gerador: `ferramentas-painel/dia-1611/build_dia_1611.py`. Pedido do aluno às 12h40: "o corpo de hj vc pode alterar com as palavras americanas… vc pode mexer no roteiro antes de eu mandar vc fazer os paineis".
+Gerador: `arquivo/paineis/scripts/dia-1611/build_dia_1611.py`. Pedido do aluno às 12h40: "o corpo de hj vc pode alterar com as palavras americanas… vc pode mexer no roteiro antes de eu mandar vc fazer os paineis".
 
 ## Leitura (registro)
-- **Lido para este rascunho (16/11, 12h00 a 12h41):** a `FILA-DE-IDEIAS-E-TESTES.md` inteira (08h45); as R49 a R58 do `CLONE-DO-GUSTAVO-RESPOSTAS.md`; o `REGRAS-DO-AGENTE.md` na P33 (fala de 19 a 21 palavras, sem palavra repetida) e na P42 (copy que converte); o `LICOES-FLOW-E-PROMPTS.md` nas lições do filtro de fala ("private", "link", "receive", "lock in", "claim", ameaça de perda, a mão descendo para o colo); as falas do nora66 (`ferramentas-painel/dia-1511/build_dia_1511.py`); as métricas do nora65 e do nora66 de hoje (`METRICAS-NORA-LEIA.md`, 12h32 e 12h34); a dica do Caio1094 (`COMUNIDADE-E-ESTRATEGIA.md`, 12h38); o `BIBLIOTECA-PRE-GANCHOS.md` nº 42 e nº 45.
+- **Lido para este rascunho (16/11, 12h00 a 12h41):** a `FILA-DE-IDEIAS-E-TESTES.md` inteira (08h45); as R49 a R58 do `CLONE-DO-GUSTAVO-RESPOSTAS.md`; o `REGRAS-DO-AGENTE.md` na P33 (fala de 19 a 21 palavras, sem palavra repetida) e na P42 (copy que converte); o `LICOES-FLOW-E-PROMPTS.md` nas lições do filtro de fala ("private", "link", "receive", "lock in", "claim", ameaça de perda, a mão descendo para o colo); as falas do nora66 (`arquivo/paineis/scripts/dia-1511/build_dia_1511.py`); as métricas do nora65 e do nora66 de hoje (`METRICAS-NORA-LEIA.md`, 12h32 e 12h34); a dica do Caio1094 (`COMUNIDADE-E-ESTRATEGIA.md`, 12h38); o `BIBLIOTECA-PRE-GANCHOS.md` nº 42 e nº 45.
 - **Antes do painel (16/11 ~15h10 a 15h20), leitura focada no painel, como em 13, 14 e 15/11 (a lista inteira do `LEIA-TUDO-ANTES.md` não cabe numa sessão):** o `REGRAS-DO-AGENTE.md` inteiro (P1 a P47); o `LICOES-FLOW-E-PROMPTS.md` (o checklist da seção 1 e as lições de 12 a 16/11); a `FILA-DE-IDEIAS-E-TESTES.md` (escrita hoje); o `LEIA-TUDO-ANTES.md`; o `build_dia_1511.py` inteiro (o molde); o `BIBLIOTECA-PRE-GANCHOS.md` nº 42 e 45; o Clone R55 a R61 e o plano do Folgers no `CLONE-ORIGINAIS/` (R55, R59); as aulas 19, 35, 40, 54 e 57 (lidas hoje, inteiras). **Não relido nesta sessão:** as aulas e bibliotecas da lista que não mandam neste painel.
 
 ## O que este par testa (uma variável entre os dois)
@@ -37,7 +37,7 @@ Gerador: `ferramentas-painel/dia-1611/build_dia_1611.py`. Pedido do aluno às 12
 As imagens são edição da `d1511-PRE-sal-IMG-C` + a folha (+ a foto real da lata do Folgers no nora67). A imagem C de cada um é a das falas (R46). As caixas do topo: "CARRYING IT ALL ALONE? / TRY THIS COFFEE RITUAL" (nora67) e "FOR TIRED WOMEN: / THE STORM ENDS TONIGHT" (nora68, do Clone R57).
 
 ## As imagens do desejo (a mesma ordem nos dois; eu monto com o `montar_desejo.py`)
-T02: a mesa servindo todos (dividida) → as contas e as tarefas, nova (dividida) → sozinha na cama (cheia). T03: o envelope com dinheiro (cheia, só no Insta) → a paz na varanda (dividida) → o casal na praia (cheia). T04: a porta abrindo (dividida) → as festas, nova (cheia). As 6 antigas são as do nora66 (`ferramentas-painel/dia-1511/`); as 2 novas saem no painel do nora67.
+T02: a mesa servindo todos (dividida) → as contas e as tarefas, nova (dividida) → sozinha na cama (cheia). T03: o envelope com dinheiro (cheia, só no Insta) → a paz na varanda (dividida) → o casal na praia (cheia). T04: a porta abrindo (dividida) → as festas, nova (cheia). As 6 antigas são as do nora66 (`arquivo/paineis/scripts/dia-1511/`); as 2 novas saem no painel do nora67.
 
 ## As falas (≤ 22 palavras; números por extenso)
 | Take | nora67, Folgers (19h30) | nora68, a onda (0h00) |
@@ -62,21 +62,21 @@ T02: a mesa servindo todos (dividida) → as contas e as tarefas, nova (dividida
 - **Face:** a mesma 1ª linha + "See what 2027 holds for you: the link is in the comments 🔮" + as hashtags, sem pedido.
 
 ## Andamento
-- **16/11 18h50, `d1611-PRE-cafe-IMG-A` escolhida: a 3ª opção** (`ferramentas-painel/dia-1611/d1611-PRE-cafe-IMG-A-escolhida-opcao3.jpg`, recorte da grade):
+- **16/11 18h50, `d1611-PRE-cafe-IMG-A` escolhida: a 3ª opção** (`arquivo/paineis/scripts/dia-1611/d1611-PRE-cafe-IMG-A-escolhida-opcao3.jpg`, recorte da grade):
   - ela está centrada e olha para a caneca;
   - a colher cheia de café está bem em cima da caneca de água, então o vídeo 1 (o café caindo) começa sem a mão andar;
   - a outra mão está apoiada no balcão, colada na moeda, como o prompt pede;
   - a lata do Folgers aparece inteira, com o rótulo legível;
   - tem o broche e a bandeira ao fundo.
   - **Por que não as outras:** a 2ª também tem a colher sobre a caneca, mas a moeda ficou longe da mão; na 1ª, a colher está ao lado da caneca, e a lata é cortada na borda; na 4ª, a colher está em cima da lata, e não da caneca.
-- **16/11 18h50, `d1611-PRE-cafe-IMG-B` escolhida: a 4ª opção** (`ferramentas-painel/dia-1611/d1611-PRE-cafe-IMG-B-escolhida-opcao4.jpg`):
+- **16/11 18h50, `d1611-PRE-cafe-IMG-B` escolhida: a 4ª opção** (`arquivo/paineis/scripts/dia-1611/d1611-PRE-cafe-IMG-B-escolhida-opcao4.jpg`):
   - a moeda está entre os dedos, a ~10 cm bem em cima do lado vazio do pires, à direita da caneca, então no vídeo 2 ela cai no pires e não dentro do café;
   - a caneca tem café escuro;
   - a lata aparece na borda direita;
   - ela tem as estrelinhas e o broche.
   - **Nenhuma das 4 saiu no close de cima que o prompt pedia** (o Flow fez plano médio). Para o corte não ficar com cara de pulo em relação à A, **eu aproximo ~1,3 a 1,5x no pires e na moeda na edição** (0 crédito).
   - **Por que não as outras:** a 2ª segura a moeda mais alta, em cima da caneca (risco de cair no café); a 3ª deixa a moeda colada na borda da caneca e a lata sem o rótulo; a 1ª já encosta a moeda no pires, sem as estrelinhas.
-- **16/11 18h51, `d1611-PRE-cafe-IMG-C` escolhida: a 4ª opção** (`ferramentas-painel/dia-1611/d1611-PRE-cafe-IMG-C-escolhida-opcao4.jpg`). É a imagem do vídeo 3 e de todas as falas:
+- **16/11 18h51, `d1611-PRE-cafe-IMG-C` escolhida: a 4ª opção** (`arquivo/paineis/scripts/dia-1611/d1611-PRE-cafe-IMG-C-escolhida-opcao4.jpg`). É a imagem do vídeo 3 e de todas as falas:
   - ela está de frente, do peito para cima, com o sorriso de quem sabe e os lábios fechados;
   - tem as estrelinhas, o broche e a bandeira ao fundo;
   - uma mão está em volta da caneca de café, e a moeda está no pires;
@@ -84,21 +84,21 @@ T02: a mesa servindo todos (dividida) → as contas e as tarefas, nova (dividida
   - a lata está ao lado, com o rótulo legível e longe do rosto.
   - **O painel não muda:** o "segura" e a movimentação não falam de lado ("a mão que segura a caneca", "na mesma posição da imagem").
   - **Por que não as outras:** a 3ª não é a Nora (outro rosto); a 2ª sorri com os dentes à mostra (a fala começa melhor de boca fechada); a 1ª está mais aberta (da cintura para cima), com a outra mão meio escondida atrás da lata.
-- **16/11 18h57, `d1611-DESEJO-8-contas-e-tarefas` escolhida: a 4ª opção** (`ferramentas-painel/dia-1611/d1611-DESEJO-8-contas-e-tarefas-escolhida-opcao4.jpg`). Vai no T02, "juggling bills and errands", na tela dividida:
+- **16/11 18h57, `d1611-DESEJO-8-contas-e-tarefas` escolhida: a 4ª opção** (`arquivo/paineis/scripts/dia-1611/d1611-DESEJO-8-contas-e-tarefas-escolhida-opcao4.jpg`). Vai no T02, "juggling bills and errands", na tela dividida:
   - é noite, com a luz quente do abajur, como o prompt pede;
   - as mãos com a pulseira dourada separam os envelopes sem texto;
   - as chaves do carro, a sacola de mercado e a caneca de café estão juntas no meio da imagem, então cabem no recorte da metade de baixo;
   - o clima é cuidadoso, sem estresse.
   - **Por que não as outras:** a 1ª tem 2 pessoas ao fundo, uma com a cabeça apagada (estranho); a 2ª é mais de dia, cheia de objetos, e tem uma letra na sacola; a 3ª ficou escura demais e mais pesada.
-- **16/11 18h57, `d1611-DESEJO-9-festas` escolhida: a 2ª opção** (`ferramentas-painel/dia-1611/d1611-DESEJO-9-festas-escolhida-opcao2.jpg`). Vai no T04, "just in time for the holidays", em tela cheia:
+- **16/11 18h57, `d1611-DESEJO-9-festas` escolhida: a 2ª opção** (`arquivo/paineis/scripts/dia-1611/d1611-DESEJO-9-festas-escolhida-opcao2.jpg`). Vai no T04, "just in time for the holidays", em tela cheia:
   - a árvore acesa, a lareira com fogo, as meias e os presentes estão no meio da imagem, então leem num relance;
   - o sofá com a manta de tricô fica no terço de baixo, onde entra a legenda;
   - a lareira fica dentro dos 92% da largura que o Face mostra no iPhone (P43).
   - **Por que não as outras:** a 3ª tem a lareira colada na borda esquerda (o Face corta); a 4ª é aberta demais, com a árvore e o fogo pequenos para 1 a 2 s; a 1ª é mais escura, com o sofá gasto em primeiro plano.
   - **As 2 imagens do desejo novas estão escolhidas;** as outras 6 vêm do nora66.
 - **Atenção para a edição (16/11 18h57):** as 6 imagens do desejo que vêm do nora66 (`d1511-DESEJO-2` a `-7`) estão aqui só como recortes pequenos (~320x570), porque as originais ficaram no contêiner da 5ª conta. **Pedido ao aluno:** mandar as 6 em tamanho original, junto com o montado. Esticar o recorte para 1080x1920 deixaria a imagem borrada na tela cheia.
-- **16/11 19h03, recebidos pelo Drive:** os 3 vídeos do pré-gancho do Folgers (1080p, 6 s cada) e as 9 imagens do desejo em 2K. As imagens foram guardadas em 1080 de largura em `ferramentas-painel/dia-1611/desejo-1080/` para a edição dos dois vídeos.
-- **16/11 19h03, hook do nora67 montado** (`ferramentas-painel/dia-1611/d1611-PRE-cafe-HOOK.mp4`, 3,67 s; `montar_hook_nora67.py`):
+- **16/11 19h03, recebidos pelo Drive:** os 3 vídeos do pré-gancho do Folgers (1080p, 6 s cada) e as 9 imagens do desejo em 2K. As imagens foram guardadas em 1080 de largura em `arquivo/paineis/scripts/dia-1611/desejo-1080/` para a edição dos dois vídeos.
+- **16/11 19h03, hook do nora67 montado** (`arquivo/paineis/scripts/dia-1611/d1611-PRE-cafe-HOOK.mp4`, 3,67 s; `montar_hook_nora67.py`):
   - **0 a 1,4 s:** o café cai da colher na água e se espalha, com a lata do Folgers legível;
   - **1,4 a 2,8 s:** aproximado 1,25x na caneca, a moeda cai no café e afunda;
   - **2,8 a 3,67 s:** ela aponta para a lente, com o gesto ainda andando.

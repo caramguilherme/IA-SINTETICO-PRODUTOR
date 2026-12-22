@@ -1,6 +1,6 @@
 # As fontes da mensagem do vídeo inteiro ao Muse (regra 1.9b; 17/12/2026; refeita às ~15h40 no molde do Vinicius B)
 
-O texto entre os marcadores COLAR de `MENSAGEM-MUSE-VIDEO-INTEIRO.md`. O molde (os locks, a direção, a execução) é o do `ferramentas-painel/dia-1112/muse_video_inteiro.py` (o modelo do Vinicius B, 11/12); a voz sai do `voz_consistencia.py`; os blocos são a fala do `TAKES-GS-FOCUS-HUB.txt` (a fala do m03 de 16/12, 100% igual, com as datas de 17/12), juntos em blocos de até 25 palavras, com o "2 2 2" falado "two, two, two" (a regra 43 da ativação).
+O texto entre os marcadores COLAR de `MENSAGEM-MUSE-VIDEO-INTEIRO.md`. O molde (os locks, a direção, a execução) é o do `arquivo/paineis/scripts/dia-1112/muse_video_inteiro.py` (o modelo do Vinicius B, 11/12); a voz sai do `voz_consistencia.py`; os blocos são a fala do `TAKES-GS-FOCUS-HUB.txt` (a fala do m03 de 16/12, 100% igual, com as datas de 17/12), juntos em blocos de até 25 palavras, com o "2 2 2" falado "two, two, two" (a regra 43 da ativação).
 
     python3 -I ferramentas-painel/conferir_fatos.py copy-ia/2026-12-17-familia-tesoura/MENSAGEM-MUSE-VIDEO-INTEIRO.md --fontes copy-ia/2026-12-17-familia-tesoura/MENSAGEM-MUSE-VIDEO-INTEIRO-FONTES.md --entre "<!-- COLAR: início -->" "<!-- COLAR: fim -->" --mutar
 

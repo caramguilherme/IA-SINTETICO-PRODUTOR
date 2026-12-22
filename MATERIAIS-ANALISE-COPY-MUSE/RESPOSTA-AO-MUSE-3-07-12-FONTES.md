@@ -141,13 +141,13 @@ nota: o Dia 1 do plano era 07/12 às 22h; o aluno avisa quando posta (decisão d
 doc: - A copy do nora92 é a do seu documento, com o topo dele ("ONE SECRET IS HIDING UNDER YOUR BED. SAY NOTHING.") e com as correções abaixo, a do "tonight" e a da primeira carta.
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/09-copies-de-venda-reescritas-nora92-a-nora97.md
 trecho: Texto do topo, só no Insta e só durante o hook: "ONE SECRET IS HIDING UNDER YOUR BED. SAY NOTHING."
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: texto='WHEN THE MONEY COMES, STAY QUIET.',
 nota: o aluno, 08/12 ~00h: "2- A DO DOCUMENTO 9 DO MUSE. SÓ PEDIR PRA ELE CORRIGIR O QUE TIVER ERRADO". A frase "o topo fica como está" da 1ª resposta era nossa e ficou ambígua (a seção 4 da conferência).
 
 ## o J-cut
 doc: - No J-cut, a voz do T01 entra no último plano do hook, como nos painéis.
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: A voz do T01 entra ainda no último plano do hook (corte em J).
 fonte: MATERIAIS-ANALISE-COPY-MUSE/RESPOSTA-MUSE-07-12-DOCUMENTOS/16-run-sheet-corrigido-dia-1-07-12.md
 trecho: J-cut: a voz do T01 entra nos 2 últimos planos do hook.
@@ -222,7 +222,7 @@ sem-fato: o título da lista.
 
 ## 5. o topo do Dia 3
 doc: 5. O topo com dinheiro do Dia 3 já existe: é o dos painéis. O do nora95 é "THREE SIGNS. BIG MONEY. SAY NOTHING."; o do nora94 é "YOUR BEST DECEMBER. KEEP IT SECRET.", igual no seu documento, sem dinheiro. No Dia 3, o nora94 vai com o topo sem dinheiro e o nora95 com o topo do painel: não precisa da proposta separada. Os hooks dos dois ficam como nos painéis, que mostram dinheiro: um hook sem dinheiro pede clipes novos.
-fonte: ferramentas-painel/dia-0312/build_mineracao_0312.py
+fonte: arquivo/paineis/scripts/dia-0312/build_mineracao_0312.py
 trecho: texto='THREE SIGNS. BIG MONEY. SAY NOTHING.',
 trecho: texto='YOUR BEST DECEMBER. KEEP IT SECRET.',
 trecho: 'o close dos galhos: cada galho é feito de maços de notas de 100; a mão dela entre eles', 'a mão dela passa nos maços', dinheiro=True),

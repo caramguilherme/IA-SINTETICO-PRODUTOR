@@ -15,36 +15,36 @@ trecho: também a pergunta, sem "money" (aquecimento sem dinheiro): "love, peace
 doc: As frases finais (troque as da mensagem anterior):
 nota: a abertura da lista; cada frase com o trecho do gerador
 doc: - nora94: "Tell me below what your next chapter needs most, money, love, peace or luck."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: Tell me below what your next chapter needs most, money, love, peace or luck.
 doc: - nora95: "Tell me in the comments what your heart wants first, money, love, peace or luck."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: Tell me in the comments what your heart wants first, money, love, peace or luck.
 doc: - nora96: "What would you make room for first, money, love, peace or luck? Tell me below."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: What would you make room for first, money, love, peace or luck? Tell me below.
 doc: - nora97: "Which one is your heart quietly asking for, money, love, peace or luck? Tell me below."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: Which one is your heart quietly asking for, money, love, peace or luck? Tell me below.
 doc: - aq05: "Follow me for more signs, and tell me what this chapter should bring, love, peace or luck."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: Follow me for more signs, and tell me what this chapter should bring, love, peace or luck.
 doc: - aq06: "Follow me for your next message, and tell me what your heart needs most, love, peace or luck."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: Follow me for your next message, and tell me what your heart needs most, love, peace or luck.
 doc: - aq07: "Follow me for more messages, and tell me which one you would welcome first, love, peace or luck."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: Follow me for more messages, and tell me which one you would welcome first, love, peace or luck.
 doc: - nora92, 2ª rodada, no Facebook: "Tell me in the comments what you hope finds you first, money, love, peace or luck."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: Tell me in the comments what you hope finds you first, money, love, peace or luck.
 pedido: 2ª, T04, 92, 93, 09
 doc: - nora93, 2ª rodada, no Facebook: "Tell me below what your heart is hoping for most, money, love, peace or luck."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: Tell me below what your heart is hoping for most, money, love, peace or luck.
 pedido: 2ª, T04, 92, 93, 09
 doc: - aq09, 2ª rodada, a fala do T04: "Follow me so you do not miss your turn, and tell me what you want first, love, peace or luck."
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: Follow me so you do not miss your turn, and tell me what you want first, love, peace or luck.
 pedido: 2ª, T04, 92, 93, 09
 

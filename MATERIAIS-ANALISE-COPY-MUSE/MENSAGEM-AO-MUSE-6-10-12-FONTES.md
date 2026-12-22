@@ -110,7 +110,7 @@ sem-fato: o título.
 
 ## 4. o Dia 2
 doc: Seguimos o Dia 2 hoje (o nora93, a copy nova, e o nora98, o controle) ou esperamos? Se esperar, esperar o quê?
-fonte: ferramentas-painel/dia-0812/build_muse_0812.py
+fonte: arquivo/paineis/scripts/dia-0812/build_muse_0812.py
 trecho: 'nora98': 'Dia 2, 01h (logo depois do nora93)'
 
 ## 4. a Índia

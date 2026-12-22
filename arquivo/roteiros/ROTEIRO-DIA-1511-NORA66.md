@@ -6,8 +6,8 @@
 **Lido nesta sessão, inteiro ou na parte que manda no painel:**
 - `CLAUDE.md` (inteiro, recarregado a cada mensagem)
 - `FILA-DE-IDEIAS-E-TESTES.md` (escrita hoje)
-- `ferramentas-painel/dia-1311/build_dia_1311.py` (inteiro: o pré-gancho com produto, a Central, o agente)
-- `ferramentas-painel/dia-1411/build_dia_1411.py` (inteiro: as regras de 14/11)
+- `arquivo/paineis/scripts/dia-1311/build_dia_1311.py` (inteiro: o pré-gancho com produto, a Central, o agente)
+- `arquivo/paineis/scripts/dia-1411/build_dia_1411.py` (inteiro: as regras de 14/11)
 - `LICOES-FLOW-E-PROMPTS.md` (o checklist da seção 1 e as lições de 13 e 14/11)
 - `BIBLIOTECA-VIDEOS-VIRAIS.md` 51.2 (o viral do sal)
 - `CLONE-DO-GUSTAVO-RESPOSTAS.md` R46 a R50
@@ -65,10 +65,10 @@ Modelo do viral 51.2: de frente → close do produto agindo → de frente aponta
 
 **Créditos:** ~110 (4 vídeos do pré-gancho de 5 s x2, ~40; 7 takes de 10 s, ~70). As imagens não gastam crédito.
 
-Gerador: `ferramentas-painel/dia-1511/build_dia_1511.py`.
+Gerador: `arquivo/paineis/scripts/dia-1511/build_dia_1511.py`.
 
 ## Andamento
 
-- 14h30 (15/11, 5ª conta): hook do nora66 montado (`ferramentas-painel/dia-1511/d1511-PRE-sal-HOOK.mp4`, 3,8 s, 720×1280, 24 fps, o som ASMR dos próprios vídeos subido de 14 a 22 dB com limitador, sem riser nem impact: eles entram na edição final): 1-derrama 1,10 a 2,10 s (o sal caindo grosso do bico e o monte crescendo, com o rosto dela) → 2-monte 2,00 a 2,50 s (o monte inchando de perto) → 3-moeda 0,75 a 1,75 s (a moeda cai, o tilintar aos 1,85 s do hook e o brilho) → 4-aponta 1,30 a 2,60 s (ela aponta para a lente e segura). Fora: o começo do 4-aponta (ela acena com a mão aberta aos ~0,75 s) e o fim do 1-derrama (ela levanta o pote aos ~3,2 s). Vieram 4 vídeos (um de cada, sem -a e -b), em 1080p. Conferido quadro a quadro: só há salto nas 3 trocas de cena.
-- 16h57 (15/11): **hook refeito pela R51 do Clone** (o 1º, de 3,8 s, foi reprovado pelo aluno: curto, picotado e com a estrela de brilho na moeda). `ferramentas-painel/dia-1511/d1511-PRE-sal-HOOK.mp4`, agora com 4,83 s em 1080×1920 e 24 fps, em 3 cortes de 1,6 s: o sal caindo com o rosto e o rótulo (1-derrama 0,90 a 2,50 s) → a moeda caindo no monte com o clique (3-moeda 0,30 a 1,10 s + 1,67 a 2,47 s; a estrela, de 1,17 a 1,62 s, saiu por um corte escondido logo depois do pouso) → ela apontando para a lente com os olhos abertos (4-aponta 4,00 a 5,60 s). Sem o close do monte (2-monte). O som é o ASMR dos vídeos; o riser e o impact entram na edição final, com o pico do riser no corte para o T01.
+- 14h30 (15/11, 5ª conta): hook do nora66 montado (`arquivo/paineis/scripts/dia-1511/d1511-PRE-sal-HOOK.mp4`, 3,8 s, 720×1280, 24 fps, o som ASMR dos próprios vídeos subido de 14 a 22 dB com limitador, sem riser nem impact: eles entram na edição final): 1-derrama 1,10 a 2,10 s (o sal caindo grosso do bico e o monte crescendo, com o rosto dela) → 2-monte 2,00 a 2,50 s (o monte inchando de perto) → 3-moeda 0,75 a 1,75 s (a moeda cai, o tilintar aos 1,85 s do hook e o brilho) → 4-aponta 1,30 a 2,60 s (ela aponta para a lente e segura). Fora: o começo do 4-aponta (ela acena com a mão aberta aos ~0,75 s) e o fim do 1-derrama (ela levanta o pote aos ~3,2 s). Vieram 4 vídeos (um de cada, sem -a e -b), em 1080p. Conferido quadro a quadro: só há salto nas 3 trocas de cena.
+- 16h57 (15/11): **hook refeito pela R51 do Clone** (o 1º, de 3,8 s, foi reprovado pelo aluno: curto, picotado e com a estrela de brilho na moeda). `arquivo/paineis/scripts/dia-1511/d1511-PRE-sal-HOOK.mp4`, agora com 4,83 s em 1080×1920 e 24 fps, em 3 cortes de 1,6 s: o sal caindo com o rosto e o rótulo (1-derrama 0,90 a 2,50 s) → a moeda caindo no monte com o clique (3-moeda 0,30 a 1,10 s + 1,67 a 2,47 s; a estrela, de 1,17 a 1,62 s, saiu por um corte escondido logo depois do pouso) → ela apontando para a lente com os olhos abertos (4-aponta 4,00 a 5,60 s). Sem o close do monte (2-monte). O som é o ASMR dos vídeos; o riser e o impact entram na edição final, com o pico do riser no corte para o T01.
 - 20h19 (15/11): **nora66 editado** a partir do `NORA 66 CAPCUT.mp4` (com o hook já colado pelo aluno): `nora66-final` (Insta, 46,9 s) e `nora66-final-FACE` (Face, 37,1 s), com as 7 imagens do desejo em tela cheia na frase de cada uma (a 4, do dinheiro, só no Insta), a animação de entrada e um whoosh em cada. Detalhe na `BIBLIOTECA-DE-TAKES.md` (15/11 20h19).
