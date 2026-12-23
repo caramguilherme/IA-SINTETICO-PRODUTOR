@@ -13127,3 +13127,19 @@ e das compradas, quantas ja cairam ate agora?
 outra duvida
 teus hooks visuais vc copia do viral igual, ou muda o objeto/ritual?
 ```
+
+## RECEBIDO (22/12/2026 ~23h13; marcos costa, as respostas de 22/12 18h31 e o print do story dele, mandados pelo aluno em 2 prints, `MATERIAIS-DMS-COLADAS/2026-12-22-marcos-costa-f-1.png`, `2026-12-22-marcos-costa-f-2-o-story-dele.png` e `2026-12-22-marcos-costa-f.txt`)
+- **Enviado (10h08), na versão do aluno:** a sugestão de ~10h06, sem o "outra duvida kkk" e com "nao sei se ja passou por isso" no fim da conta presa.
+- **Recebido (18h31, à pergunta do que põe no story; relato de 1 pessoa, regra 1.9; o 8):** "eu coloco uma frase grande mano / eu peguei de um perfil grande / vou te mandar o print de como eu uso".
+- **O story dele (a imagem):** o avatar numa mesa de café e 3 caixas: "I'm really glad you're here. Most people scroll away before hearing the full message but you didn't." (preta) / "That's why I wanted to share the rest of it with you here." (vermelha) / "Just follow the next step below, and I think you'll finally understand why this message found you today." (preta).
+- **Recebido (18h31, à pergunta da conta presa em 100/200 views; o 2):** "mantenho mano, se tiver muito ruim eu troco o avatar".
+- **O que fica:** **o story dele é o texto que já circula entre as contas grandes** (o mais usado, 4 de 10, no `HISTORICO-CLAUDE-MD.md` e na `BIBLIOTECA-VIDEOS-VIRAIS.md`), o mesmo em que o story da Nora de 18/11 se baseou; **a conta presa, ele mantém, e só troca a avatar se estiver muito ruim**. No quadro vivo (o story; o "O QUE FALTA", o 2 e o 8).
+
+## SUGERIDO (22/12/2026 ~23h14; DM ao marcos costa, a volta às de 22/12 18h31 (~5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ todos respondidos; o 8, se troca o texto do story; o 9, a legenda e as hashtags; em troca do print (o 2m3), a skill de hook visual do site do Gustavo, porque ele gera os hooks no Flow; fica o 3 para a próxima; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` do story depois do alarme):**
+```
+boa irmao, valeu pelo print, ajudou mt
+esse texto do story vc deixa sempre o mesmo, ou troca todo dia?
+e na legenda do reels, vc poe texto e hashtag ou deixa vazia?
+ah, como vc gera os hooks no flow, o gustavo pos no site dele uma skill de hook visual, vc conta a ideia e ela monta o prompt corte a corte
+```
