@@ -22,7 +22,7 @@ Responda pelo número ou pelo nome do item.
 - **A foto de perfil nova** (a Nora com ~40 anos; o prompt foi mandado em 10/12).
 
 ## As mensagens que faltam mandar
-- **As DMs do ranking** (os textos de 23/12 ~12h45): a Paula e o Adriano, só depois de achar qual é (a busca no Discord com o filtro "De"). O Bruno Dornellas saiu às 12h42; o Gabriel Xavier saiu da lista (não está no Discord). **O Baran:** me diz se mandou.
+- **As DMs do ranking** (os textos de 23/12 ~12h45): a Paula é a paulaf.rocha_30079 (a mais provável; me diz quando mandar); o Adriano, só depois de achar qual é (o do post do GS Focus Hub de 16/12). O Bruno Dornellas saiu às 12h42; o Gabriel Xavier saiu da lista (não está no Discord). **O Baran:** me diz se mandou.
 - **As retomadas com data (14 dias sem resposta):** a partir de **25/12**, Rafael Maia, Eric & Marcos e Leo Nogueira; a partir de **06/01/2027**, dudupm, Patryck Junior, Rafael Carneiro, Kassio Nunes, Vítor Franke, victor rhea, Dudu Moletta, Rundouglas e Bruno Dornellas. Você avisa no dia, e eu escrevo pelas travas.
 
 ## Ideias que esperam o seu ok (o detalhe na `FILA`)
