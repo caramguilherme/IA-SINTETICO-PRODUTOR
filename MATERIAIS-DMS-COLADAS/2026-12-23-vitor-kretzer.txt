@@ -1,0 +1,11 @@
+# Vitor Kretzer (vitor6019): a continuação colada pelo aluno em 23/12/2026 ~14h57; o novo é a linha 30 (a dele de 14h30)
+
+Vitor Kretzer — 21/12/2026 18:38
+Gero sempre pelo flow omni 1.2 e coloco o do do gancho como reerencia, ai peço pra fazer igual colocar o meu avatar no lugar
+Vitor Kretzer — 21/12/2026 18:39
+Hoje os ganchos visuais tem no maximo 10seg, entao o flow consegue fazer sempre numa so
+Guilherme [MVM] — 21/12/2026 19:03
+dica de ouro esse de usar o gancho como referencia
+esse gancho de ate 10s fica mudo, so com o som, ou ja entra a fala da avatar por cima?
+Vitor Kretzer — 23/12/2026 14:30
+De acordo com o que tu coloca no prompt sai como tu pede, ASMR, falando alguma coisa etc...

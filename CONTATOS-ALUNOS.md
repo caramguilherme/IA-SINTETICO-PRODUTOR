@@ -14371,3 +14371,18 @@ mano, to num grupo do wpp só de quem roda appyon, o felps, o briza e o yago tao
 rola troca de ideia todo dia, video, copy, conta, essas coisas
 lembrei de vc e o yago, que é adm, ja liberou. quer entrar?
 ```
+
+## RECEBIDO (23/12/2026 ~14h57; Vitor Kretzer (vitor6019), a resposta de 23/12 14h30, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-vitor-kretzer.txt`)
+- **Enviado (21/12 19h03):** o gancho como referência e a pergunta se fica mudo ou com a fala por cima.
+- **Recebido (14h30, ao gancho mudo ou com a fala; relato de 1 pessoa, regra 1.9; o ★ 12):** "De acordo com o que tu coloca no prompt sai como tu pede, ASMR, falando alguma coisa etc...".
+- **O que fica:** **o som do hook visual sai no próprio Flow, pelo que se pede no prompt: ASMR, a avatar falando etc.**; não disse qual dos dois ele mais usa. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~14h57; DM ao Vitor Kretzer (vitor6019), a volta à de 23/12 14h30 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2h2: ele é do topo, 15º no mês, uma pergunta só, a que mais destrava a Nora agora: o ★ 14, a DM automática do Face, com 13 avatares ele vê o que derruba; em troca, o 360p do Flow para o gancho de 10 s dele, 10 créditos em vez de 30 (a tabela do aluno, 12 e 18/11), e baixar em 720p sem cobrar em novembro; ficam o ★ 4, o 2, o 3 e o 9; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` depois do alarme):**
+```
+boa, vou testar um com asmr entao
+se te servir, em 360p esse take de 10s gasta 10 creditos em vez de 30, e em novembro baixar em 720 nao cobrava
+agora uma do face, que é onde to mais na duvida hj
+com esse tanto de pagina, vc usa a dm automatica pra quem comenta ou vai só de story e link no comentario?
+aqui to com 1 pagina só, e com medo de ligar e ela cair
+```
