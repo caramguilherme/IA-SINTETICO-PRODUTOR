@@ -13310,3 +13310,20 @@ vc usa ele hj? qual plano e quantas contas?
 e o avatar 3 ilimitado, vi no chat que so quem assinou antes de maio tem
 sabe se ainda tem como conseguir?
 ```
+
+## RECEBIDO (23/12/2026 ~00h03; Thiago (thiagomachado7196), as respostas de 22/12 23h42 e 23h43, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-thiago-f.txt`; o novo são as linhas 74 a 82)
+- **Enviado (22/12 23h38):** a sugestão de ~23h38, igual (com "outra duvida irmao kkk").
+- **Recebido (23h42, à DM automática que o aluno ainda vai configurar):** "isso mano, nao perde tempo mesmo".
+- **Recebido (23h42, à pergunta se já tomou restrição de mensagem por ela, pela ordem das respostas; relato de 1 pessoa, regra 1.9; o ★ 14):** "não mano".
+- **Recebido (23h43, à pergunta se troca o cenário e a roupa ao modelar um viral; o ★ 13):** "eu vejo se combina com o avatar, se combinar uso as mesmas mesmo / se não eu mudo".
+- **O que fica:** **usa a DM automática no Face e não tomou restrição de mensagem**; **o cenário e a roupa do viral ficam iguais quando combinam com a avatar; se não combinam, ele troca**. No quadro vivo (o "O QUE FALTA", o 13 e o 14).
+
+## SUGERIDO (23/12/2026 ~00h04; DM ao Thiago (thiagomachado7196), a volta às de 22/12 23h42 e 23h43 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o porquê da pergunta da restrição, com o caso do Thales Cruz (14/12, 28 dias sem mandar mensagem), sem o nome; o ★ 14 mais fundo, se a 1ª mensagem da DM já leva o link, o que falta no quadro e o que o aluno precisa para configurar a dele; o 2, a conta presa; os ★ respondidos (o 2n não vale: o Flow em rateio); ficam o 9, a legenda, e o funil (perguntado em 30/10 e 20/12, sem resposta); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` depois do alarme):**
+```
+boa, vou botar ela pra rodar entao
+te perguntei pq um parceiro tomou 28 dias sem poder mandar msg por causa dela
+a 1ª msg da tua ja vai com o link, ou vc puxa uma conversa antes?
+outra duvida irmao kkk
+qnd uma conta trava em 100/200 views, vc faz oq? troca a avatar ou insiste nela?
+```
