@@ -13252,3 +13252,16 @@ ja tomou restriçao de mensagem por ela?
 outra duvida
 qnd vc modela um viral, troca o cenario e a roupa da avatar ou deixa igual?
 ```
+
+## RECEBIDO (22/12/2026 ~23h39; th (th04264), a resposta de 22/12 23h36, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-th-k.png` e `2026-12-22-th-k.txt`)
+- **Enviado (23h23), na versão do aluno:** "po irmao, foda dms, aqui to uns dias sem postar tb / mas vc mesmo falou, esquema é nao parar kkk / as views cairam tb, ou ta dando view e nao ta vendendo?".
+- **Recebido (23h36, à pergunta se as views caíram junto; relato de 1 pessoa, regra 1.9):** "pouco click / 3 checkout / 2 checkout / várias".
+- **O que fica:** **a venda dele parou com pouco clique, e o pouco que clica chega ao checkout (3 num, 2 noutro) e não compra**; das views, não disse. O "várias" ficou incerto (várias contas, ou várias vezes assim). No quadro vivo (o clique).
+
+## SUGERIDO (22/12/2026 ~23h40; DM ao th, a volta à de 22/12 23h36 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, uma causa a conferir para o checkout sem compra: o link separado abrindo o numerologia, o relato do Thales Cruz de 22/12 21h16, sem o nome, e os 3 de 17/12 no Discord; o 2l: as views, perguntadas às 23h23, ele respondeu só do clique e do checkout; a pergunta da copy do milionário o aluno tirou às 23h23, não volta; a conversa inteira lida (1.829 linhas), com as falas originais; passou no `conferir_volta.py`, com o `--manter` depois do alarme; a 1ª versão, "entao o clique caiu tb", a trava barrou como eco):**
+```
+mano, confere se teu link ta abrindo o funil certo
+um parceiro me falou hj que o dele tava caindo no numerologia, mesmo com o link separado
+e as views, tao em quanto por video agora?
+```
