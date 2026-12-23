@@ -13863,3 +13863,22 @@ teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
 - **O Gabriel Xavier (~12h45, os prints dos 10 Gabriéis do Discord):** nenhum dá para ligar a ele; segue fora da lista. O Gabriel (gabriellps7) é o que já conversa com o aluno: a última é nossa, de 20/12. O detalhe no `MATERIAIS-RANKING-MVM/LEIA.md`.
 - **A Paula a chamar é a paulat_96949 (~12h54, pelo cargo do AutoEditor; `MATERIAIS-RANKING-MVM/LEIA.md`), com o texto do ranking de 23/12 (o do 2m7, que passou nas travas).** Na resposta de ~12h51 eu dei outro texto, para a paulaf.rocha_30079, com a patente de 100k no lugar do ranking, sem passar no `conferir_volta.py` (erro meu); só conta se o aluno disser que mandou.
 - **O Adriano a chamar é o "Adriano [MVM]" da patente de 250K (~12h57), o adrianoduartebr, confirmado pelo perfil às ~13h01; `MATERIAIS-RANKING-MVM/LEIA.md`:** vale o texto dele de 23/12 ~12h45 (o do post do GS Focus Hub), que passou nas travas. O post dele de 31/07 é velho para puxar assunto (o 2q).
+
+## RECEBIDO (23/12/2026 ~13h04; Pedro⚡, as respostas em 3 áudios de 23/12 12h49, `MATERIAIS-DMS-COLADAS/2026-12-23-pedro-audios/TRANSCRICAO.md` e `2026-12-23-pedro-f.txt`)
+- **Enviado (12h45 e 12h46):** a sugestão de ~12h40, igual, sem o "outra duvida irmao kkk".
+- **Recebido (áudio 1, à pergunta da restrição no Face por promessa de dinheiro; relato de 1 pessoa, regra 1.9; o ★ 4):** "até então não tomei restrição. na verdade, tem uma conta minha lá que eu tomei restrição todo dia, só que é restrição pro negócio de religião, etnia… no mesmo minuto eu contesto e ela volta… acho que é algum bug".
+- **Recebido (áudio 2, ao dinheiro na copy; os ★ 4 e 7):** "tem uma copy lá que bateu um vídeo de 100 mil… eu pego essa mesma copy e mudo o ângulo: em uma eu faço promessa de dinheiro, em outra eu prometo a abundância financeira, que também é dinheiro, só que com outra palavra".
+- **Recebido (áudio 2, ao e-mail das contas do Muse; o ★ 2n):** "eu não mudo não, os e-mails não. eu só compro as contas… e uso lá… vou até comprar mais hoje, que já está sem estoque lá".
+- **Recebido (áudio 3, sem pergunta; os ★ 7 e 12 e o 1):** a conta que era do Love Reading voltou para o Love Reading ("tinha botado pra manifestação, não deu certo"); 4 contas no total, 3 no Manifestation: "uma já vende, duas comecei agora os vídeos de conversão e fiz mais outra ontem", que vai testar o funil de numerologia; "copy batida… meus vídeos são menos de 1 minuto, todos"; vai testar uns 10 de mais de 1 minuto, o que ainda não faz "por causa do Muse"; "não faço hook também… a avatar já começa falando".
+- **Sem resposta:** por qual ferramenta ele faz a DM automática do Face (12h46).
+- **O que fica:** **deixa a promessa de dinheiro no Face e não tomou restrição por ela**; a restrição diária de uma conta é por "religião, etnia" e cai na hora com a contestação; **as 45 contas do Muse rodam com o e-mail que veio, sem trocar, e seguem de pé** (no ggsoma, sem estoque hoje); copy batida, sem hook, menos de 1 min; a conta do Love Reading que ele passou para o Manifestation não vendeu, e ele voltou atrás. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h05; DM ao Pedro⚡, a volta aos 3 áudios de 12h49 (menos de 1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o vídeo longo no Face da aula do Gustavo de 21/12, porque ele vai testar os de mais de 1 min; o ★ 14, a ferramenta da DM, que ficou sem resposta (ele estava dirigindo: "vou te mandar"); o ★ 6, onde acha as copys; ficam o 3 e o 9 para a próxima; passou no `conferir_volta.py`, com os `--manter` depois do alarme):**
+```
+100 mil num video só é brabo demais kkk
+sobre testar mais de 1 min, na aula de segunda o gustavo falou de um cara que vendeu 100k em 20 dias no face com copy de 3 a 5 min
+qnd vc parar de dirigir, me fala da dm automatica do face, vc faz pela meta mesmo ou outra ferramenta?
+outra duvida irmao kkk
+essas copys batidas vc acha onde? vai no explorar ou segue uns perfis?
+```
