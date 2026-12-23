@@ -14624,3 +14624,26 @@ a automação do meta business irmao, a pessoa comenta no video e recebe uma msg
 qnd eu ligar a minha vai ser só a dm entao, valeu
 nas suas o link ja vai na 1ª msg, ou vai um texto antes e espera a pessoa responder?
 ```
+
+## RECEBIDO (23/12/2026 ~15h58; Lucas Dusi (lucasdusi), as respostas de 23/12 15h54 e 15h55, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-23-lucas-dusi-15h54.png` e `2026-12-23-lucas-dusi-15h54.txt`)
+- **Enviado (na versão do aluno):** a volta sugerida de ~14h30 e, às ~15h47, o convite do grupo, com "o felps, o briza e outros tao la tb" e só "quer entrar?" no fim.
+- **Recebido (15h54, ao "testa um bizarro com ela e deixa os de cartas rodando"; relato de 1 pessoa, regra 1.9; a avatar):** "Vou voltar com a skin antiga dela / Meu perfil flopou pkrl man slk".
+- **Recebido (15h54, a qual hook doido dos R$ 10 mil mais vendeu; o ★ 12):** "O de 16m" (o vídeo de 16 milhões de views do perfil dele).
+- **Recebido (15h55, à conta presa em 100/200 views; o 2):** "100/200 views tem perfil meu q trava nisso, dai eu só mudo o avatar e bomba".
+- **Recebido (15h55, ao convite do grupo):** "Adc eu la man / To precisando de uns insight slk / Eu to travadao / Mas talvez seja a constância tb / Eu to postando bem menos".
+- **Sem resposta (o 2l), pelo que o print mostra:** se contesta a restrição ou só espera; em qual rede iam bem os vídeos das 10h.
+- **O que fica:** **ele quer entrar no grupo: falta o aluno mandar o link ou adicionar**; **a conta presa em 100/200, ele só muda o avatar "e bomba"**; **o hook que mais vendeu é o do vídeo de 16 milhões**; o perfil com a skin nova flopou, ele volta com a antiga e acha que pode ser a constância, porque está postando bem menos. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h59; DM ao Lucas Dusi (lucasdusi), a volta às de 23/12 15h54 e 15h55 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 3 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "Adc eu la man", com o link do grupo que o aluno cola; as 3 seguintes ao "O de 16m"; as 3 últimas ao "Eu to postando bem menos"; em troca, o que o print dele de 21/12 mostra: os 3 vídeos com o duende são os 3 maiores (16 mi, 2,2 mi e 450 mil), os outros 6 ficaram de 40,5 mil a 177 mil; a constância, quantos por dia na época dos R$ 10 mil; o 2, depois de quantos vídeos presos ele troca a avatar; ficam o 1, o 3 e o 9; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+fechou irmao, entra ai pelo link
+o felps ta soltando mt coisa boa la
+o de 16m é o do duende com a coruja ne
+olhei seu print de novo, os 3 maiores sao com o duende: 16m, 2,2m e 450k. os outros 6 ficaram de 40k a 180k
+eu voltaria com a skin antiga e o duende junto kkk
+aqui to pior, nao posto desde o dia 15
+na epoca dos 10k vc postava quantos por dia?
+e qnd trava em 100/200, vc espera quantos videos pra trocar o avatar?
+```
+- **O vídeo de 16 milhões, pelo print:** o duende de bronze com a coruja na bandeja, ela derramando a cachaça "51", "If you are seeing this on Oct 2, 3 or 4, It's a Sign.", o 11:11 e o 222. **Pela descrição, é o R08 da `BIBLIOTECA-VIDEOS-VIRAIS.md`** (161 s; ~14 s de hook, 3 cortes, a bebida e o sal na estátua; o corpo dos selos).

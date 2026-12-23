@@ -146,7 +146,7 @@ O aluno enviou mais 13 virais (Soulmate e manifestação). Mesmo método: transc
 
 ### 9.1 Dois tamanhos de vídeo, duas funções
 - **Soulmate curto (R03/R05, R11, R10, R14 do lote anterior): 20 a 57 s, 50 a 135 palavras.** Um só pensamento: "alguém por quem você sente algo sente algo por você" + um sinal + "reivindique" + 222 e mandar para si. Gasta de 2 a 5 takes de 10 s.
-- **Manifestação longa (R08, R09, R12, R13): 132 a 179 s, 370 a 510 palavras.** É o corpo dos selos, repetido quase palavra por palavra entre R08, R12 e R13, com datas diferentes e pré-gancho diferente (estátuas). São 14 a 18 takes: custo alto de créditos.
+- **Manifestação longa (R08, R09, R12, R13): 132 a 179 s, 370 a 510 palavras.** É o corpo dos selos, repetido quase palavra por palavra entre R08, R12 e R13, com datas diferentes e pré-gancho diferente (estátuas). São 14 a 18 takes: custo alto de créditos. **O R08 é, pela descrição (o duende com a coruja, "Oct 2, 3 or 4"), o vídeo de 16 milhões de views da @miriamlewistarot, do Lucas Dusi, o que mais vendeu dos hooks dele (a DM de 23/12/2026 15h54). No print de 21/12, os 3 maiores de 9 têm o duende: 16 mi, 2,2 mi e 450 mil; os outros 6, de 40,5 mil a 177 mil.**
 - **Os de 85 a 116 s (V1 a V4, R01, R04)** ficam no meio.
 - A Dana hoje tem 58 s (4 s de pré-gancho + 6 takes). Está no meio dos dois tamanhos.
 
