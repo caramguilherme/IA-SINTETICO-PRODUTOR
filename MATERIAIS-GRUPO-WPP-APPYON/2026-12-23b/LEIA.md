@@ -52,7 +52,7 @@
 ## O que serve para a Nora (nada muda sem o aluno)
 1. **Cadastrar a Appyon Pay** (já no `PENDENCIAS`): as vendas novas caem nela, e o saque tem de ser pedido.
 2. **O corte do silêncio fica como está:** o da Nora é -30 dB, 0,40 s e 90 ms (a regra 12.1), no meio do briza e do Yago.
-3. **A restrição de país da Página fica como está:** só 1 pessoa roda sem ela, e não sabe se ajuda.
+3. **A restrição de país da Página fica como está:** só 1 pessoa roda sem ela, e não sabe se ajuda; a Ju Santos, em 10/11 às 13h41, pediu "Somente tier 1", e o Gustavo, na call de 09/11, respondeu que sim, põe.
 4. **Os ~200 cliques por venda do briza** ficam ao lado das réguas de hoje (~330, a oficial).
 
 ## O que não entra
@@ -63,3 +63,18 @@
 ## Quem chamar
 1. **O Jean Lucas:** responder a pergunta do Face no grupo; na DM, de onde minera e quanto cada vídeo faz.
 2. **O Alessandro:** se os 174 cliques sem Índia são do Face ou do Insta.
+
+**Os textos sugeridos para o grupo (o aluno decide se manda):**
+
+Ao Jean Lucas, sobre pedir comentário no Face (o caso é o da Larissa vilaca, sem o nome):
+```
+uma amiga que roda no face teve 3 paginas derrubadas e parou de pedir comentario la, agora manda pro story
+as 3 voltaram, mas ainda nao da pra saber se foi por isso
+vc ta pedindo comentario nas suas ainda?
+```
+Ao Alessandro:
+```
+brabo demais mano, parabens pelo relogio
+esses cliques sem indiano sao do face ou do insta?
+aqui no insta vem mt indiano ainda
+```
