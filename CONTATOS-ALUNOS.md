@@ -13882,3 +13882,21 @@ qnd vc parar de dirigir, me fala da dm automatica do face, vc faz pela meta mesm
 outra duvida irmao kkk
 essas copys batidas vc acha onde? vai no explorar ou segue uns perfis?
 ```
+
+## RECEBIDO (23/12/2026 ~13h14; Isadora Tolentino, as respostas de 23/12 11h51, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-isadora-e.txt`; o novo são as linhas 5 a 10)
+- **Enviado (22/12 22h55 e 22h56):** a sugestão de ~22h52, só com "to te perguntando" no lugar de "te pergunto".
+- **Recebido (11h51, à pergunta se tirou a automação de DM depois da restrição de mensagem; relato de 1 pessoa, regra 1.9; o ★ 14):** "eu ia tirar mas resolvi não / mudei um pouco a msg e deixei".
+- **Recebido (11h51, à pergunta de como criou as 5 contas do Muse; o ★ 2n):** "eu fiz com gmail que eu já tinha aqui sabe".
+- **O que fica:** **depois da restrição de mensagem, ela manteve a DM automática e só mudou um pouco o texto**; o que mudou no texto e se a restrição voltou, ela não disse; **as 5 contas do Muse são de Gmails que ela já tinha**. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h14; DM à Isadora Tolentino, a volta às de 23/12 11h51 (~1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 14 mais fundo, que serve à DM automática que o aluno vai configurar: o que ela mudou no texto e se a restrição voltou; o caso do Maycon, sem o nome; o 2n: se as 5 do Muse saíram no mesmo wifi e no mesmo dia; ficam o 2, o 3 e o 9 para a próxima; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+boa, vou seguir essa ideia aqui tb
+oq vc mudou na msg da automação? tirou alguma promessa ou só trocou umas palavras?
+um parceiro tomou 30 dias de restrição de dm no face por promessa de dinheiro, to com o pé atras kkk
+e depois que vc mudou, a restrição não voltou mais?
+outra duvida isa kkk
+as 5 do muse vc criou todas no msm wifi e no msm dia, ou foi espaçando?
+aqui to com 4 e quero criar mais
+```
