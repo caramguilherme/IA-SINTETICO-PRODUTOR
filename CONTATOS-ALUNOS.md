@@ -12982,3 +12982,18 @@ essas 30 ja tao de pé faz quantos dias?
 outra duvida kkk
 e as promessas de dinheiro da copy, vc deixa igual ao viral ou tira?
 ```
+
+## RECEBIDO (22/12/2026 ~22h33; Pedro⚡, as respostas de 22/12 12h12, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-pedro-d.png` e `2026-12-22-pedro-d.txt`)
+- **Enviado (21/12 19h26), na versão do aluno:** a sugestão de ~19h29, sem o "só mais uma kkkk", com "como que estao por ai".
+- **Recebido (12h12, à pergunta se a copy no Manifestation vem de viral ou da que vendia no Love Reading; relato de 1 pessoa, regra 1.9; o ★ 7):** "to adaptando a que vendia lá / até saiu umas 6 vendas / mas parou".
+- **Recebido (12h12, à pergunta se as contas compradas nos bots ficam de pé; o 2n):** "todas de pé ainda, comprei 45 contas no total / e meus vídeos são todos menor que 50 segundos".
+- **O que fica:** **no Manifestation ele adapta a copy que vendia no Love Reading: umas 6 vendas, e parou**; **as 45 contas do Muse compradas estão todas de pé**; **os vídeos têm todos menos de 50 s**. No quadro vivo (a copy; criar conta do Muse).
+
+## SUGERIDO (22/12/2026 ~22h33; DM ao Pedro⚡, a volta às de 22/12 12h12 (~10 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o Muse primeiro, o 2n1: as 45 compradas estão todas de pé, então qual bot segurou melhor ("compro 10 em um, 10 em outro", 21/12) e se ele trocou o e-mail (o que o Caio1094 e a Cassia Y fazem); o ★ 14, a automação de DM; ficam para a próxima o ★ 4 e o ★ 6; o ★ 7 ele respondeu agora; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` da pergunta da DM depois do alarme: a linha era a 1ª venda da Nora no FATOS):**
+```
+45 de pé é bom demais kkk
+qual desses bots segurou melhor? e vc trocou o email delas ou ta usando com o que veio?
+outra duvida
+no face vc usa dm automatica pra quem comenta, ou o clique vem mais do story?
+```
