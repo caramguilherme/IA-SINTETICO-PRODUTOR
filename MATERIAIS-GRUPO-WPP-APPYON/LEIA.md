@@ -4,16 +4,20 @@
 
 O aluno, por volta das 14h04: "Tem varios nomes ali / Felps, briza, yago, th, dps te mando o resto e a conversa desde quando entrei / Vai ser um bom grupo pra te mandar as conversas e termos mais coisas, alem das leituras do discord".
 
+**O pedido (23/12/2026 ~10h58):** "quero que vc leia tudo, anote tudo, pq la tem muita piada, besteira, mas tem muita dica interessante, de ouro / vou te mandar primeiro quem ta no grupo e quem é com base nos alunos". A ordem: 1º a lista de quem é quem (como aparece no grupo → o nome no Discord), 2º a conversa exportada com a mídia.
+
 ## O que entra aqui
 Cada conversa do grupo que o aluno mandar fica numa pasta própria, `<data>/`, com o texto inteiro e os áudios, se vierem.
 
 ## Como o aluno manda, do jeito que rende mais
 **O jeito mais completo é exportar a conversa.**
 1. No WhatsApp, abra o grupo.
-2. Toque no nome do grupo e escolha "Exportar conversa".
+2. iPhone: toque no nome do grupo e desça até "Exportar conversa". Android: os 3 pontinhos → Mais → "Exportar conversa". Só pelo celular. Sem a opção na tela, pode ser a privacidade avançada do grupo, que bloqueia a exportação: aí vai por print e áudio.
 3. Escolha "Incluir mídia" se quiser que os áudios venham junto, para transcrever. "Sem mídia" manda só o texto.
 
 O resultado é um arquivo .txt com a data e a hora de cada mensagem, mais um .zip quando há mídia.
+
+Acima de 30 MB, pelo Drive, como na leitura do Discord.
 
 **Por print também serve,** mas vem só o que cabe na tela.
 
