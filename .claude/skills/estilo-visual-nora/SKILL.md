@@ -34,7 +34,7 @@ description: Use toda vez que for pôr texto num vídeo ou imagem da Nora (ediç
 4. **Nada de pastel, translúcido, serifa fina, itálico nem cor tirada da cena.** O padrão é o mesmo em todo Reels e todo -FACE.
 5. **O script não muda nada para o algoritmo.** Exportar 1080x1920, 24 fps, crf 17 com o preset medium (desde 29/11; antes, ~4 Mbps, crf 21).
 6. **Conferir antes do render** com `previa_edicao.py`: a caixa e os números entre 8% e 92% da largura (P43), nada encostando em rosto, mão ou na carta.
-7. **No editor:** até o preset "simples" entrar no `editar_video.py`, a legenda simples sai do mesmo jeito do `editar_nora69_limpo.py` (Inter, pedaços de até ~6 palavras, contorno 2 com alfa baixo e sombra desfocada); a caixa usa o fundo branco do `BASE` de `estilos_video.py` (sem o `TOPO_AMARELO`), com `ini` 0 e `fim` no fim da 1ª frase.
+7. **No editor (23/12/2026 ~19h50):** o estilo mora no `ferramentas-painel/ferramentas/presets/nora.json`, e o `editar_preset.py` o aplica (a skill `editar-video-nora`). Na cópia 100%, a tela do vídeo copiado entra no `"mudar"` do pedido.
 
 ## Story, slideshow, POV e capa
 - **O story** usa o texto nativo do Instagram desde 18/11 (`texto_story_nativo.py`; skill `story-nora`).

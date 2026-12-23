@@ -1,0 +1,273 @@
+#!/usr/bin/env python3
+"""A edição inteira por código, no jeito do documento do Jean Lucas (o aluno, 23/12/2026 ~19h30: "quero usar tudo que está no documento").
+O passo a passo e o que é decisão do aluno: .claude/skills/editar-video-nora/SKILL.md. O documento original: a pasta referencias/ da skill.
+
+Uso:  python3 -I editar_preset.py <pedido.json> [--amostra 0-10] [--fontes <pasta>]
+pedido.json:
+{
+ "nome": "nora101",
+ "entradas": ["…/V01-FINAL.mp4"],              os takes na ordem (número primeiro, depois a letra: 6, 6A, 6B) ou o vídeo do app
+ "copy": "copy-ia/<data>-<base>/TAKES-….txt",  o texto exato, uma linha por take
+ "preset": "nora",                             presets/<nome>.json
+ "mudar": {"caixa": {"altura": 0.15}},         só o que este vídeo muda no preset (a tela do viral copiado)
+ "caixa": ["SOMEONE IN [HEAVEN]", "IS BESIDE YOU"],   [ ] = a palavra em destaque; sem a chave, sem caixa
+ "numeros": [{"t": "222", "x": 0.83, "y": 0.23, "ini": 0, "fim": 999}],
+ "cta_frase": "so open my stories",            onde a seta entra; sem ela, o achar_cta.py; "seta": false para não ter
+ "sons": [...], "sons_de": "…",                iguais aos do editar_video.py (regra 12.4b), ou "sem_sons": "<motivo>"
+ "musica": "…/musica.mp3",                     ou "sem_musica": "<motivo>"
+ "cortar": true, "saida": "<pasta>"
+}
+O que faz, na ordem do documento (parte 5): confere os takes contra a copy → transcreve por palavra → corta os silêncios e mede no
+áudio (reprovou = não renderiza) → aplica o preset → mistura voz, sons e música sem passar de 0 dB → chama o qa_video.py no final
+(reprovou = o vídeo não é entregue). Os originais nunca são alterados. Um vídeo por vez, em prioridade baixa.
+"""
+import argparse, difflib, importlib.util, json, os, re, subprocess, sys, tempfile
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+
+
+def _mod(nome):
+    s = importlib.util.spec_from_file_location(nome, os.path.join(AQUI, nome + '.py')); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    return m
+
+
+CS, EV, AC, QA = _mod('cortar_sincronizado'), _mod('editar_video'), _mod('achar_cta'), _mod('qa_video')
+SR = 16000
+
+
+def som(arq):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', arq, '-vn', '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
+
+
+def ordem(arq):
+    """número primeiro, depois a letra: 6, 6A, 6B (documento, parte 4)."""
+    m = re.search(r'(\d+)\s*([A-Za-z]?)(?=[^A-Za-z0-9]|$)', os.path.splitext(os.path.basename(arq))[0])
+    return (int(m.group(1)), m.group(2).upper()) if m else (10 ** 6, os.path.basename(arq))
+
+
+def silencios(v, c):
+    """os trechos calados como a FusionZ corta: o som abaixo do limiar por N s ou mais; sobra a margem de cada lado."""
+    alto = np.where(np.abs(v) >= 10 ** (c['limiar_db'] / 20))[0]
+    if not len(alto): return []
+    L, M, out = len(v) / SR, c['margem'], []
+    lim = np.concatenate([[-1], alto, [len(v)]]); g = np.diff(lim)
+    for i in np.where(g / SR >= c['so_a_partir_de'])[0]:
+        a, b = (lim[i] + 1) / SR, lim[i + 1] / SR
+        a2, b2 = a + (M if a > 0.001 else 0), b - (M if b < L - 0.001 else 0)
+        if b2 - a2 > 0.05: out.append((a2, b2))
+    return out
+
+
+def medir_cortes(v, cortes, palavras):
+    """'medir no áudio que nenhuma palavra ficou cortada' (documento, parte 5): em cada corte, a voz que ainda soa dentro do que sai,
+    e a palavra transcrita que começa e termina dentro dele."""
+    db = lambda a, b: 20 * np.log10(np.sqrt((v[int(a * SR):max(int(b * SR), int(a * SR) + 160)] ** 2).mean()) + 1e-9)
+    ruins = []
+    for a, b in cortes:
+        for q, (x, y) in {'fim da palavra': (a, min(a + .08, b)), 'começo da palavra': (max(b - .08, a), b)}.items():
+            if (x > 0.001 and q.startswith('fim') or y < len(v) / SR - .001 and q.startswith('com')) and db(x, y) > -36:
+                ruins.append(f'{a:.2f}-{b:.2f} s: ainda há voz no {q} ({db(x, y):.0f} dB)')
+        for w, i, f in palavras:
+            if i >= a - .02 and f <= b + .02 and f - i > .12 and db(i, f) > -36: ruins.append(f'{a:.2f}-{b:.2f} s: a palavra "{w}" está dentro do corte')
+    return ruins
+
+
+def pela_copy(copy, ws):
+    """a legenda com a grafia, a maiúscula e a pontuação da copy, onde a fala bate com ela (documento, parte 5: corrigir os erros
+    da transcrição na legenda). Onde não bate, fica o que foi falado: datas e palavras ditas valem."""
+    orig = [w for l in copy for w in l.split()]; A = [(x, i) for i, w in enumerate(orig) for x in QA.norm(w)]; B = [(x, i) for i, w in enumerate(ws) for x in QA.norm(w[0])]
+    par = {}
+    for a, b, n in difflib.SequenceMatcher(None, [x for x, _ in A], [x for x, _ in B], autojunk=False).get_matching_blocks():
+        for k in range(n): par.setdefault(B[b + k][1], set()).add(A[a + k][1])
+    usos = {}
+    for i, s in par.items():
+        for x in s: usos[x] = usos.get(x, 0) + 1
+    for i, s in par.items():
+        x = next(iter(s))
+        if len(s) == 1 and usos[x] == 1 and QA.norm(orig[x]) == QA.norm(ws[i][0]): ws[i][0] = orig[x]
+
+
+def fonte(c, extra):
+    for p in [os.path.join(AQUI, 'fontes', c['fonte'])] + ([os.path.join(extra, c['fonte'])] if extra else []):
+        if os.path.exists(p):
+            f = ImageFont.truetype(p, c['tamanho'])
+            if c.get('eixos'): f.set_variation_by_axes(c['eixos'])  # fonte variável: os eixos na ordem do get_variation_axes()
+            return f
+    sys.exit(f'a fonte {c["fonte"]} não está em ferramentas/fontes: pedir o ok do aluno (nome, origem, tamanho) antes de baixar')
+
+
+def camada(W, H): return Image.new('RGBA', (W, H), (0, 0, 0, 0))
+
+
+def letra(W, H, linhas, f, c, y0, passo, falada=None):
+    """linhas: [[palavra, …], …]; o texto com contorno, sombra e, se tiver, o degradê (cor em cima, cor_embaixo embaixo)."""
+    im = camada(W, H); d0 = ImageDraw.Draw(im); esp = d0.textlength(' ', font=f); n = 0; pos = []
+    for k, ln in enumerate(linhas):
+        x = W / 2 - (sum(d0.textlength(p, font=f) for p in ln) + esp * (len(ln) - 1)) / 2
+        for p in ln: pos.append((x, y0 + k * passo, p, n)); x += d0.textlength(p, font=f) + esp; n += 1
+    s = int(c.get('sombra') or 0); cont = int(c.get('contorno') or 0)
+    if s:
+        sh = camada(W, H); ds = ImageDraw.Draw(sh)
+        for x, y, p, _ in pos: ds.text((x + s * .8, y + s), p, font=f, fill=(0, 0, 0, 200), anchor='lm', stroke_width=max(0, cont - 2), stroke_fill=(0, 0, 0, 200))
+        for _ in range(int(c.get('sombra_vezes', 1))): im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(s)))
+    d = ImageDraw.Draw(im)
+    if c.get('cor_embaixo'):
+        m = Image.new('L', (W, H), 0); dm = ImageDraw.Draw(m); g = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dg = ImageDraw.Draw(g)
+        a, b = EV.EST.hexrgb(c['cor']), EV.EST.hexrgb(c['cor_embaixo']); h = f.size
+        for k in range(len(linhas)):
+            for t in range(-h, h):
+                r = min(1, max(0, (t + h * .35) / (h * .75))); dg.line([(0, y0 + k * passo + t), (W, y0 + k * passo + t)], fill=tuple(int(a[i] + (b[i] - a[i]) * r) for i in range(3)) + (255,)) if abs(t) <= passo / 2 else None
+        for x, y, p, _ in pos: dm.text((x, y), p, font=f, fill=255, anchor='lm')
+        im.paste(g, (0, 0), m)
+    else:
+        for x, y, p, i in pos: d.text((x, y), p, font=f, fill=c['palavra_falada'] if falada == i and c.get('palavra_falada') else c['cor'], anchor='lm', stroke_width=cont, stroke_fill=c.get('cor_contorno', '#000000'))
+    return im
+
+
+def quebra(txt, f, larg):
+    d = ImageDraw.Draw(Image.new('L', (1, 1))); p = txt.split(); m = lambda q: d.textlength(' '.join(q), font=f)
+    if m(p) <= larg or len(p) < 2: return [p]
+    ops = [(max(m(p[:k]), m(p[k:])), k) for k in range(1, len(p))]; k = min(ops)[1]
+    return [p[:k], p[k:]]
+
+
+def png_caixa(W, H, linhas, c, extra):
+    f = fonte(c, extra); im = camada(W, H); d = ImageDraw.Draw(im); lh = int(c['tamanho'] * 1.42); px, py = 34, 24
+    segs = [[(t, i % 2) for i, t in enumerate(re.split(r'\[|\]', l)) if t] for l in linhas]; larg = [sum(d.textlength(t, font=f) for t, _ in l) for l in segs]
+    bw, bh = max(larg) + 2 * px, lh * len(segs) + 2 * py; x0, y0 = W / 2 - bw / 2, H * c['altura'] - bh / 2
+    if bw > W * .88: print(f'AVISO: a caixa ocupa {bw / W:.0%} da largura; quebrar a linha ou diminuir a letra')
+    d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], radius=c['raio'], fill=c['fundo'])
+    for k, l in enumerate(segs):
+        x = W / 2 - larg[k] / 2
+        for t, dest in l: d.text((x, y0 + py + lh * k + lh / 2), t, font=f, fill=c['destaque'] if dest else c['cor'], anchor='lm'); x += d.textlength(t, font=f)
+    return im
+
+
+def png_seta(W, H, c):
+    im = camada(W, H); cx, y0, y1 = W * c['x'], H * c['de'], H * c['ate']
+    for o, cor in ((4, (0, 0, 0, 110)), (0, EV.EST.hexrgb(c['cor']) + (255,))):
+        g = camada(W, H); d = ImageDraw.Draw(g); d.line([(cx + o, y0 + o), (cx + o, y1 - 40 + o)], fill=cor, width=22)
+        d.polygon([(cx - 52 + o, y1 - 70 + o), (cx + 52 + o, y1 - 70 + o), (cx + o, y1 + o)], fill=cor)
+        im.alpha_composite(g.filter(ImageFilter.GaussianBlur(3)) if o else g)
+    return im
+
+
+def blocos(ws, n):
+    out, cur = [], []
+    for i, w in enumerate(ws):
+        cur.append(w); p = w[0].rstrip()[-1:]
+        prox = i + 1 < len(ws) and ws[i + 1][0].rstrip()[-1:] in '.!?,' and len(cur) < n + 1
+        if p in '.!?' or (p in ',:' and len(cur) >= min(3, n)) or (len(cur) >= n and not prox) or (i + 1 < len(ws) and ws[i + 1][1] - w[2] > .6): out.append(cur); cur = []
+    if cur: out.append(cur)
+    return out
+
+
+def main():
+    os.nice(10)
+    ap = argparse.ArgumentParser(); ap.add_argument('pedido'); ap.add_argument('--amostra'); ap.add_argument('--fontes'); ap.add_argument('--modelo', default='small'); o = ap.parse_args()
+    P = json.load(open(o.pedido, encoding='utf-8')); C = json.load(open(os.path.join(AQUI, 'presets', P.get('preset', 'nora') + '.json'), encoding='utf-8'))
+    for k, v in P.get('mudar', {}).items(): C[k].update(v)
+    W, H = C['tela']['largura'], C['tela']['altura']; out = P['saida']; tmp = os.path.join(out, 'trabalho'); os.makedirs(tmp, exist_ok=True)
+    sufixo = '-amostra' if o.amostra else '-final'; final = os.path.join(out, P['nome'] + sufixo + '.mp4')
+    if not P.get('musica') and not P.get('sem_musica'): sys.exit('falta a música: "musica": "<arquivo>" ou "sem_musica": "<motivo>" (desde 23/12/2026 a música entra aqui, não no CapCut)')
+    EV.checar_sons_sempre(dict(P, saida=final))
+    ent = P['entradas'] if len(P['entradas']) == 1 else sorted(P['entradas'], key=ordem)
+    copy = [l.strip() for l in open(P['copy'], encoding='utf-8') if l.strip()]
+    # 1 e 2: os takes, a transcrição por palavra e a comparação com a copy
+    keep, ws, ruins, base_t = [], [], [], 0.0
+    for ne, e in enumerate(ent):
+        v = som(e); cache = os.path.join(tmp, f'palavras-{os.path.basename(e)}-{len(v)}-{o.modelo}.json')
+        if not os.path.exists(cache): json.dump(QA.transcrever(v, o.modelo, copy[ne] if len(ent) == len(copy) else ' '.join(copy)), open(cache, 'w'))
+        pal = json.load(open(cache)); cs = silencios(v, C['corte']) if P.get('cortar', True) else []
+        cs += [tuple(c) for c in P.get('cortes_a_mao', {}).get(os.path.basename(e), [])]; cs.sort()
+        ruins += [f'{os.path.basename(e)} {r}' for r in medir_cortes(v, [c for c in cs if list(c) not in P.get('cortes_a_mao', {}).get(os.path.basename(e), [])], pal)]
+        t = 0.0; meus = []
+        for a, b in cs + [(len(v) / SR, None)]:
+            if a - t > 0.08: meus.append(CS.alinhar(e, t, a))
+            t = max(t, b or 0)
+        # cada palavra vai para o trecho em que ela mais aparece; a que o transcritor pôs dentro de uma pausa vai para o trecho mais perto
+        # (até 23/12/2026 ela sumia da legenda: 9 palavras no 1º teste). Só some a que está num corte à mão.
+        mao = P.get('cortes_a_mao', {}).get(os.path.basename(e), []); ini = []
+        for a, b in meus: ini.append(base_t); keep.append((e, a, b)); base_t += b - a
+        for w, i, f in pal:
+            if any(x - .02 <= i and f <= y + .02 for x, y in mao): continue
+            k = max(range(len(meus)), key=lambda q: (max(0, min(f, meus[q][1]) - max(i, meus[q][0])), -min(abs(i - meus[q][1]), abs(f - meus[q][0])))); a, b = meus[k]
+            x, y = min(max(i, a), b), min(max(f, a), b); x, y = ini[k] + x - a, ini[k] + y - a
+            if ws and x < ws[-1][1] + .05: x = ws[-1][1] + .05
+            ws.append([w, x, max(y, x + .08)])
+    for d in QA.falas(copy, ws)[0]: ruins.append('a fala contra a copy: ' + d)
+    for d in QA.falas(copy, ws)[1]: print('olhar:', d)
+    if ruins and not P.get('aceito'):
+        print('REPROVOU antes de renderizar (documento, parte 5):'); [print(' -', r) for r in ruins]
+        sys.exit('conserte (os números do corte, "cortes_a_mao" ou o take) ou ponha "aceito": "<motivo e quem aceitou>"')
+    pela_copy(copy, ws)
+    cta = None
+    if P.get('seta', True):
+        fr = [AC._limpa(x) for x in P.get('cta_frase', '').split()]; lw = [AC._limpa(w[0]) for w in ws]
+        cta = next((ws[i][1] for i in range(len(lw)) if fr and lw[i:i + len(fr)] == fr), None) if fr else AC.achar_cta(ws)
+        if cta is None: print('AVISO: não achei o começo do CTA: a seta fica fora; ponha "cta_frase" ou "seta": false')
+    dur = base_t; A, B = (0.0, dur)
+    if o.amostra:
+        A, B = [float(x) for x in o.amostra.split('-')]; B = min(B, dur); t = 0; k2 = []
+        for e, a, b in keep:
+            i, f = max(A, t), min(B, t + b - a)
+            if f - i > .04: k2.append((e, a + i - t, a + f - t))
+            t += b - a
+        keep = k2
+    # 3: a base cortada em quadros inteiros, com o som junto (cortar_sincronizado.py)
+    base = os.path.join(tmp, f'base{sufixo}.mp4'); durs = CS.montar_base([dict(src=e, a=a, b=b) for e, a, b in keep], base, W, H, os.path.join(tmp, 'partes' + sufixo)); dur = sum(durs)
+    rel = lambda x: x - A
+    # 4: o preset
+    L = C['legenda']; fl = fonte(L, o.fontes); seq, t0 = [], 0.0; vazio = os.path.join(tmp, 'vazio.png'); camada(W, H).save(vazio); bl = blocos(ws, L['palavras_por_vez']); n = 0
+    lp = lambda p: p.strip('.,!?:;"').upper() if L.get('maiusculas') else p.strip('.,!?:;"')
+    for i, b in enumerate(bl):
+        fim = b[-1][2] + .35; fim = min(fim, bl[i + 1][0][1]) if i + 1 < len(bl) else fim
+        linhas = quebra(' '.join(lp(x[0]) for x in b), fl, W * L['largura_max']); y = H * L['altura'] - (len(linhas) - 1) * L['tamanho'] * .62
+        partes = [(b[0][1], fim, None)] if not L.get('palavra_falada') else [(x[1], b[j + 1][1] if j + 1 < len(b) else fim, j) for j, x in enumerate(b)]
+        for a, z, j in partes:
+            a, z = max(rel(a), t0), min(rel(z), dur)
+            if z - a < .02: continue
+            if a > t0 + .001: seq.append((vazio, a - t0))
+            p = os.path.join(tmp, f'l{sufixo}{n:04d}.png'); n += 1; letra(W, H, linhas, fl, L, y, L['tamanho'] * 1.24, j).save(p); seq.append((p, z - a)); t0 = z
+    if dur > t0: seq.append((vazio, dur - t0))
+    lst = os.path.join(tmp, f'legenda{sufixo}.txt'); open(lst, 'w').write(''.join(f"file '{p}'\nduration {d:.4f}\n" for p, d in seq) + f"file '{seq[-1][0]}'\n")
+    fix = []
+    if P.get('caixa'): fix.append((png_caixa(W, H, P['caixa'], C['caixa'], o.fontes), C['caixa']['ini'], C['caixa']['fim']))
+    for x in P.get('numeros', []):
+        c = dict(C['numeros'], **{k: x[k] for k in ('cor', 'tamanho') if k in x}); im = camada(W, H); f = fonte(c, o.fontes); q = letra(W, H, [[x['t']]], f, dict(c, sombra=3), H * x['y'], 60)
+        im.alpha_composite(q.transform(q.size, Image.AFFINE, (1, 0, W / 2 - W * x['x'], 0, 1, 0))); fix.append((im, x.get('ini', 0), x.get('fim', 10 ** 6)))
+    if cta is not None: fix.append((png_seta(W, H, C['seta']), cta, 10 ** 6))
+    args = ['ffmpeg', '-v', 'error', '-y', '-i', base, '-f', 'concat', '-safe', '0', '-i', lst]; fil = [f'[1:v]fps={C["tela"]["fps"]},format=rgba,setpts=PTS-STARTPTS[lg]', '[0:v][lg]overlay=0:0:eof_action=pass[v]']; ult = 'v'; k = 2
+    for im, a, z in fix:
+        a, z = max(0, rel(a)), min(dur, rel(z))
+        if z - a < .04: continue
+        p = os.path.join(tmp, f'f{sufixo}{k}.png'); im.save(p); args += ['-loop', '1', '-framerate', str(C['tela']['fps']), '-t', f'{z + .1:.3f}', '-i', p]
+        fil.append(f"[{ult}][{k}:v]overlay=0:0:enable='between(t,{a:.3f},{z:.3f})'[v{k}]"); ult = f'v{k}'; k += 1
+    # 5: voz + sons + música, sem passar do pico
+    sons = [dict(s, pico_em=rel(s['pico_em']) if not isinstance(s['pico_em'], str) else s['pico_em']) for s in P.get('sons', [])]
+    sons = [s for s in sons if isinstance(s['pico_em'], str) or 0 <= s['pico_em'] <= dur]; am = '0:a'
+    if sons:
+        ins, fs, r = EV.filtros_sons({'entrada': base, 'sons': sons, 'corte': P.get('corte')}, k); args += ins; fil += fs; k += len(sons); am = '[aout]'; [print('som:', x) for x in r]
+    if P.get('musica'):
+        M = C['musica']; e, _ = EV.janelas_db(base); ref = float(np.percentile(e[e > -60], 90)); e2, _ = EV.janelas_db(P['musica'], hp=0); g = ref + M['db'] - float(np.percentile(e2, 90))
+        sobe = f",volume='if(between(t,{rel(cta) - 2:.2f},{rel(cta):.2f}),{10 ** (M['sobe_antes_do_cta_db'] / 20):.3f},1)':eval=frame" if cta is not None and M.get('sobe_antes_do_cta_db') else ''
+        args += ['-stream_loop', '-1', '-i', P['musica']]; am2 = am if am.startswith('[') else f'[{am}]'
+        fil.append(f"[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,atrim=0:{dur:.3f},asetpts=PTS-STARTPTS,volume={g:.1f}dB{sobe},afade=t=in:st=0:d=0.3,afade=t=out:st={max(0, dur - M['some_no_fim']):.3f}:d={M['some_no_fim']}[mu]")
+        fil.append(f'{am2}aformat=sample_rates=48000:channel_layouts=stereo[vz];[vz][mu]amix=inputs=2:normalize=0:duration=first[mx]'); am = '[mx]'; print(f'música: {M["db"]} dB da voz (ganho {g:.1f} dB)')
+    am2 = am if am.startswith('[') else f'[{am}]'; fil.append(f"{am2}alimiter=limit={10 ** (C['saida']['pico_max_db'] / 20) * .92:.3f}:level=false,apad,atrim=0:{dur:.3f}[af]")
+    args += ['-filter_complex', ';'.join(fil), '-map', f'[{ult}]', '-map', '[af]', '-c:v', 'libx264', '-crf', str(C['saida']['crf']), '-preset', 'veryfast' if o.amostra else C['saida']['preset'], '-pix_fmt', 'yuv420p',
+             '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', f'{dur:.3f}', '-movflags', '+faststart', final]
+    subprocess.run(args, check=True)
+    emendas, t = [], 0.0
+    for d in durs[:-1]: t += d; emendas.append(round(t, 3))
+    json.dump({'nome': P['nome'], 'video': final, 'copy': P['copy'], 'emendas': emendas, 'cta': None if cta is None else rel(cta), 'dur': dur, 'preset': C, 'amostra': o.amostra}, open(os.path.join(out, P['nome'] + sufixo + '.json'), 'w'), ensure_ascii=False, indent=1)
+    print(f'ok {final} {dur:.1f} s, {len(keep)} trechos, {len(bl)} blocos de legenda, CTA em {cta and round(cta, 1)}')
+    if o.amostra: return print('amostra pronta: ver e mandar ao aluno para aprovar (documento, parte 3)')
+    sys.exit(QA.conferir(final, P['copy'], out, emendas, o.modelo))
+
+
+if __name__ == '__main__':
+    main()

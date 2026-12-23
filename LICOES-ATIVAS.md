@@ -124,12 +124,11 @@
 3. **O campo "Prompt de consistência de voz"**, sempre com o texto da Nora. (19/11)
 4. **Se algum campo ou botão da Central não bater com o painel**, o aluno manda print antes de gerar. (09/11)
 
-## 7. FusionZ e CapCut (o montado do aluno)
-1. **FusionZ:** arrastar todos os takes de uma vez; "Juntar tudo" LIGADO; **Corte seco**; "Zoom nos cortes" DESLIGADO (o padrão dos painéis do nora71 em diante; a caixa fixa do `PAINEL-MODELO.html` dizia "Alternado" até 30/11 ~02h, corrigida). Ela junta pela **ordem do nome**: números com 2 dígitos (T01…T15), e o take só do Face leva o número depois do último (T14, "FACE" no nome). (26/10; 10/11; 24/11 18h30)
-2. **CapCut:** só a música ("Ambient Mystical Drone", −18 dB), do 1º ao último quadro, sem nenhum texto. O aluno manda o `noraNN-montado` (acima de 30 MB, pelo Drive). (P45)
-3. **O aluno monta 1 arquivo só** com os takes do Insta e do Face; eu separo as 2 versões. O painel diz "O que vai em cada vídeo". (24/11 18h30)
+## 7. FusionZ (só para takes de fora do GS Focus Hub; a 12.1, 23/12/2026 ~19h50)
+1. Arrastar todos os takes de uma vez: modo 01, -30 dB, 0,30 s, 60 ms, zoom DESLIGADO, "Juntar tudo" LIGADO, corte seco. Ela junta pela **ordem do nome**: números com 2 dígitos (T01…T15).
+2. **A música entra pela minha edição** (o arquivo do aluno, a -18 dB da voz), sem CapCut; até o arquivo chegar, ele põe ("Ambient Mystical Drone", -18 dB, do 1º ao último quadro).
 
-## 8. A minha edição (P45)
+## 8. A minha edição (o passo a passo inteiro: a skill `editar-video-nora`)
 1. **Antes de cortar**, `ffprobe` o `start_time`: o vídeo do montado começa em 0,083 s e o áudio em 0. (11/11 ~10h)
 2. **Palavra tirada do meio da frase** (o "money" no Face) sai pela energia do áudio (janelas de 10 ms), de um silêncio a outro, de preferência junto com o "and" que a liga, e nunca pelo tempo do Whisper. (24/11 18h56)
 3. **O Whisper erra a emenda dos takes:** ele adianta a 1ª palavra do take seguinte e encurta a última do anterior (no nora79, o "But if" do T05 marcado 1,5 s antes; o "unexpectedly" cortado). Antes de cortar um take inteiro (a versão do Face), conferir a emenda pela energia e pela troca de cena, e corrigir as palavras à mão. (26/11 ~01h)

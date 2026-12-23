@@ -288,3 +288,10 @@ O que valia, linha por linha (a nova está no `REGRAS-DA-NORA.md`, no mesmo núm
 - **Painel com 2 ou mais colagens = o formato do nora88 e do nora89 (regra 11.9, 30/11 ~23h37; trava no `conferir-painel.js`):** uma colagem por imagem de 1º quadro, 1 aviso do Muse por colagem com a imagem e os nomes dos arquivos dela, os campos da Central com o número de takes de cada colagem e o passo a passo por partes, numa ordem só. (`LICOES-FLOW-E-PROMPTS.md`, 30/11 ~17h45 e ~23h10)
 - **Todo painel novo ou mudado é aberto no Chromium** com o `abrir-painel.js NN` ("falha: false"), além do `conferir-painel.js`: o 2º não pega a validação do 1º take na IMAGEM 1. (28/11 ~17h50)
 - **Toda republicação passa o `url` do painel** (sem ele, depois do resumo da conversa, saiu um link novo). (28/11 ~19h20)
+
+## 23/12/2026 ~19h50: a 12.1 e a 12.2 antigas (a FusionZ em 0,40 s e a música no CapCut)
+O aluno: "aplica o Fusion Z com base no que o pessoal mais usa… faz os testes e aplica… eu quero usar tudo que está no documento… eu quero usar assim a edição do Claude inteira, igual o menino mandou no grupo". Saíram da seção 12 do `REGRAS-DA-NORA.md`:
+
+1. Você: sobe todos os takes de uma vez na FusionZ (−30 dB, 0,40 s, margem 90 ms, "Juntar tudo" ligado, corte seco), põe só a música no CapCut (a de sempre, −18 dB) e exporta sem texto como `noraNN-montado`. Acima de 30 MB, pelo Drive. (P27, P45)
+
+2. Eu: transcrevo, corto palavra repetida, separo a versão do Insta e a do Face, ponho os textos e os sons e devolvo `noraNN-final` e `noraNN-final-FACE`. (P45) **[04/12: os cortes caem em quadros inteiros e o áudio é juntado em WAV, pelo `cortar_sincronizado.py`; o jeito antigo tirava o som da boca a cada corte (`LICOES`, 04/12 ~12h).]**

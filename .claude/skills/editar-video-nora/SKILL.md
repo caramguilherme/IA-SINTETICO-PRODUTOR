@@ -1,69 +1,80 @@
 ---
 name: editar-video-nora
-description: Use quando o Guilherme mandar um vídeo da Nora montado sem texto (arquivo ou link do Google Drive com "noraNN" no nome) para a edição automática da regra P45: caixa do topo, números, legenda, imagens, faixa do story e seta, devolvendo o noraNN-final.
+description: Use quando o Guilherme mandar um vídeo da Nora para editar (o vídeo final do GS Focus Hub, os takes soltos ou um .zip, em arquivo ou link do Google Drive), pedir uma amostra ou mudar a legenda, a caixa do topo, a música ou o estilo. É a edição inteira por código, sem CapCut, no jeito do documento do Jean Lucas.
 ---
 
-# Edição automática da Nora (P45)
+# A edição da Nora, inteira pelo Claude (sem CapCut)
 
-> **04/12/2026 ~12h (o aluno: "o take do muse sai perfeito, mas quando chega sua versão, fica bem pior"):** nunca cortar trechos com vídeo + AAC e juntar pelo concat "-c copy": a cada corte o som sai da boca e o erro soma (+138 ms com 13 cortes). A base sai sempre pelo `ferramentas-painel/ferramentas/cortar_sincronizado.py` (`alinhar` os trechos aos quadros antes da legenda; `montar_base` com o vídeo em quadros exatos e o áudio em WAV), como já fazem o `editar_simples_2311.py` e o `editar_0412.py`. Conferir o 1º final com o take do Muse lado a lado num trecho do fim.
+O aluno, 23/12/2026 ~19h30: "não é para você escolher uma coisa ou outra, eu quero usar tudo que está no documento… as edições vão ser com base nesse documento… eu quero usar assim a edição do Claude inteira, igual o menino mandou no grupo". **O documento inteiro, como veio: `referencias/instrucao-jean-lucas.md`. Ler antes da 1ª edição da sessão.** Aqui está cada parte dele, com o que já vale na Nora. O jeito antigo (o painel, a P45, a versão -FACE) está no `referencias/HISTORICO-ate-23-12.md`, só para consulta.
 
-> **02/12/2026 ~03h (a aula 2 do sprint e o ok do aluno: "sair sempre a legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"):** a legenda vai **no meio da tela (52% da altura), branca, com o contorno preto de 4 px**, em todo Reels e -FACE. É o padrão do `arquivo/paineis/scripts/dia-2311/editar_simples_2311.py` desde então (`YLEG` muda a altura; `LEGFINO=1` volta ao contorno fino só para refazer vídeo antigo). Onde abaixo disser a legenda no terço de baixo ou "contorno fino", vale esta nota (`REGRAS-DA-NORA.md`, 12.3).
+**Onde roda:** no container do Claude na nuvem, não no notebook dele (fraco, e nada precisa ser instalado lá). Ele só manda o vídeo e aprova.
 
+## Parte 1. O que eu faço
+Corto os silêncios, ponho a legenda palavra por palavra, a música, a seta, os números, a caixa do topo e os sons, e entrego o MP4 pronto para postar. O arquivo dele nunca é alterado: só leio.
 
-> **Modelo de edição desde 15/11/2026 (Clone R50, decisão do aluno: "vamos confiar no que o clone falou… pra fazermos exatamente do jeito que o clone falou"):**
-> - **padrão "simples" desde 18/11/2026 23h30** em todo Reels e -FACE (detalhe na skill `estilo-visual-nora`): caixa do topo branca com preto e a palavra-chave em vermelho **só no gancho** (3 a 5 s); legenda simples (Inter branca, contorno fino, sombra suave, até ~6 palavras, no máximo 2 linhas, sem destaque, sem caixa alta); os 2 números brancos (11:11 à direita e 222 à esquerda, em cima); faixa do CTA branca com preto e vermelho; seta vermelha em X −300, Y −400. [O alto contraste de 15/11 (caixa amarela, legenda Poppins de 3 palavras com destaque amarelo) saiu.] Linha antiga: **padrão único `"estilo": "alto-contraste"`** em todo Reels e -FACE (detalhe na skill `estilo-visual-nora`): caixa do topo amarela sólida com preto em negrito (`"caixa": TOPO_AMARELO`); legenda branca, contorno preto grosso, destaque amarelo forte, 3 palavras por vez no terço de baixo; números 11:11 branco, 888 ciano, 222 amarelo; faixa do CTA branca com preto e vermelho; seta vermelha;
-> - **tela limpa até o CTA:** sem o print do Trustpilot e sem a caixa "Rated 4.8" no meio do vídeo;
-> - **a seta para a foto do perfil (desde 06/12, nora92 ao nora97):** a fala é a copy da outra IA, sem o "tap my profile picture" (REGRAS 5.1); a seta grande entra no começo do CTA dela ("The second part…", "Your first card already knows…"; nos vídeos do Face de antes de 15/12, "The next part…" ou "The rest of this message…") e fica até o fim. Quem acha o começo é o `ferramentas-painel/ferramentas/achar_cta.py`, nos 2 editores; o `spec_simples_2311.py` para com erro se o vídeo de venda vier sem ele. O aquecimento vai sem seta;
-> - **com pré-gancho, a legenda entra só quando a Nora começa a falar;** sem pré-gancho, pode começar no 0 s, com a caixa do topo curta;
-> - **modelo de spec:** `spec-nora65-v2.json` (Insta) e `spec-nora65-FACE-v2.json` (Face).
->
-> - **imagens do desejo da edição dopaminérgica (desde 15/11, nora66; teste aprovado pelo aluno):** entram **dentro da base**, antes do texto, por `arquivo/paineis/scripts/dia-1511/montar_bases_nora66.py` (copiar e trocar os tempos):
->   - tela cheia, uma imagem por frase, com a voz seguindo por baixo;
->   - entrada de 1,10x para 1,00x em 0,25 s, depois avançando devagar até 1,05x, com fade de 0,12 s;
->   - recortar a imagem quando o objeto principal cair na faixa da legenda (66% a 82% da altura);
->   - um `whoosh` a −12 dB em `"sons"` no início de cada imagem;
->   - nota de dinheiro só na versão do Insta;
->   - o texto (legenda e números) fica por cima da imagem.
->
-> - **tela dividida (desde 16/11, teste aprovado pelo aluno: "pode ser um teste pra fazermos também"; aula 12, 0:27:18):** `ferramentas-painel/ferramentas/montar_desejo.py config.json` põe as imagens dentro da base em `"modo": "cheia"` ou `"dividida"`:
->   - na dividida, a Nora continua falando na metade de cima (recorte 1080x960 a partir de `nora_y0`, padrão 110 px) e a imagem entra na de baixo, com a mesma animação;
->   - alternar dividida e cheia nos primeiros 15 a 30 s ("vai ficar mesclando entre avatar na tela e o take, a cena ocupando 100% da tela");
->   - **a dividida só depois que a caixa do topo sai** (a caixa fica em 9% a 19% da altura e cobriria os olhos dela na metade de cima; conferido em 16/11);
->   - a legenda fica por cima da imagem, na metade de baixo;
->   - substitui o `montar_bases_nora66.py` nos vídeos novos (os mesmos cortes secos e o quadro a mais).
-> - **variação do Face (desde 16/11, "quero sim" do aluno):** o `variacao_face.py` também gira o matiz de 3 a 6 graus, aproxima 2% a 3,5% com recorte sorteado e tira do arquivo os metadados, a marca do codificador e as SEI do x264 (o método do AutoEditor do Gustavo). O sorteio sai impresso. Peça que passa pelo CapCut depois (o POV com a música) volta com os dados do CapCut: aí vale só a cor e o recorte.
->
-> O que estiver abaixo e contradisser isso (os estilos por cena do passo 6b, o Trustpilot antes do CTA em "Não fazer") vale só para vídeos antigos.
+## Parte 2. O que precisa estar instalado (conferir no começo de cada sessão, porque o container novo vem limpo)
+`python3 -I ferramentas-painel/ferramentas/checar_edicao.py` diz o que tem e o que falta. **O que falta, só com o ok do aluno, dizendo o nome, a origem e o tamanho.** O que ele já aprovou está em "Aprovado para instalar", no fim desta skill.
+- **A transcrição** tem 2 caminhos, e ele escolhe: o `faster-whisper` (grátis, roda aqui) ou a AssemblyAI (na nuvem, com conta e chave). A chave, só pelo formulário seguro (`request_credential`, o host api.assemblyai.com): nunca em arquivo, mensagem ou memória.
+- **As pastas do documento, aqui:** `copies\` é a `copy-ia/<data>-<base>/`; `presets\` é a `ferramentas-painel/ferramentas/presets/`; `trabalho\` e `Videos prontos\<dd_mm>\` ficam no scratchpad, e o vídeo pronto vai para ele pelo SendUserFile (vídeo não entra no git). As músicas: `ferramentas-painel/ferramentas/musicas/`, com a origem de cada uma no `LEIA.md` dela.
 
-O aluno manda o `noraNN-montado` (hook + takes + música, sem texto). Eu ponho tudo por cima pelo painel do vídeo, sem mexer no áudio, e devolvo o `noraNN-final`. Ele não precisa escrever nada: o número no nome diz o painel.
+## Parte 3. O estilo (o preset)
+O documento pede de 2 a 5 vídeos já editados do jeito que ele gosta. Analiso quadro a quadro e pelo som, devolvo a lista para ele confirmar, monto o preset, mostro ~10 s e ajusto até ele aprovar. Estilo novo = preset novo.
 
-## Desde 15/12/2026: o vídeo do GS Focus Hub, sem painel (vale antes do passo a passo abaixo; o exemplo é o nora100, `BIBLIOTECA-DE-TAKES.md`, "## nora100")
-- **Entrada:** o vídeo final do app (o `V01-FINAL.mp4`, 720×1280, já com os silêncios cortados; sem legenda e sem música) e a copy em `copy-ia/<data>-<base>/` (os takes, um por linha, no `TAKES-GS-FOCUS-HUB.txt`). No lugar do passo 1 (o painel): a fala de cada take vem do `TAKES-GS-FOCUS-HUB.txt`; a tela (os números, a seta, a caixa do topo, se houver) vem do vídeo copiado (a folha em `referencias-virais/<mineração>/folhas/`); os sons, pela 6f.
-- **Os passos do nora100:** ampliar para 1080×1920 (crf 14, o som copiado) → `arquivo/paineis/scripts/dia-0412/editar_0412.py` (a legenda a 52%, os números e os cortes; um `config-noraNN.json`) → `editar_video.py` (a seta e os sons; a `spec-noraNN.json`) → conferir a duração e transcrever de novo o final (todas as palavras dos takes).
-- **A fala:** transcrever e conferir take por take contra o `TAKES-GS-FOCUS-HUB.txt`; o que faltar ou repetir vai ao aluno antes de postar (no app, "Refazer" no clipe da cena).
-- **Um vídeo só nas 2 redes, com a ameaça** (a seção 4 do `REGRAS-DA-NORA.md`, 15/12): sem a versão `-FACE`, a menos que o aluno peça.
+| Item | O que vale na Nora hoje | Quem decidiu |
+|---|---|---|
+| Legenda: letra, cor, contorno | Inter branca com contorno preto; **a do joao (Merriweather bem pesada, branca, com sombra) entra no próximo vídeo**, depois de ele aprovar a amostra | ele, 18/11, 02/12 e 21/12 |
+| Legenda: posição | no meio da tela (52% da altura); com o rosto perto da câmera, desce até ~56% para não cobrir a boca | ele, 02/12; o ajuste é meu |
+| Legenda: palavras por vez | até 6 na Inter; 4 na do joao | meu, muda se ele quiser |
+| Palavra falada em destaque | não | ele, 18/11 |
+| Caixa do topo | branca, letra preta Poppins, a palavra principal em vermelho, só nos ~4 s do gancho | ele, 18/11 |
+| Números | 222 e 11:11 (ou os do viral), brancos | ele, 18/11 |
+| Seta | vermelha, grande, embaixo à esquerda, do começo do CTA ao fim | ele, 24/11 e 06/12 |
+| Música | a que ele mandar, a -18 dB da voz, sumindo no último segundo; sem subida antes do CTA | ele (o volume); a subida é opção |
+| Ritmo | velocidade 1.0x; a pausa que sobra, até ~0,3 s; zoom nos cortes desligado | a FusionZ, abaixo |
+| Sons | cópia 100% = os do viral, no mesmo segundo; fora dela, o `PADROES-DOS-SONS.md` (12.4b). Nunca: som inventado por mim, ou o `riser-nora.wav` | ele, 15/12 |
 
-## Passo a passo
-1. **Painel:** abrir `PAINEL-NORANN.html` e tirar do pacote (`const PACOTE = {...}`): `texto_tela.hook` (caixa do topo), `mapa_tela.numeros` (x e y em % → X = x/100·720−360, Y = 640−y/100·1280), `mapa_tela.estilos` (cores, tamanhos, quando cada coisa entra), `mapa_tela.seta`, as imagens (desejo, avaliações) e o que é corpo A ou B.
-2. **Baixar:** arquivo anexado = usar direto. Link do Drive = `curl -sS -L -o <pasta>/noraNN-montado.mp4 "https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t"` (o ID fica entre `/d/` e `/view`; o `gdown` cai num servidor que a rede não libera). Pasta nova e vazia no scratchpad. Se der 403, o ambiente da conta não libera o Drive: `PASSAGEM-DE-CONTA.md`, passo 1b.
-3. **Conferir o arquivo:** `ffprobe` (tamanho, fps, duração, áudio). **E a borda preta dos lados (desde 23/11):** `ffmpeg -ss 5 -i montado -t 6 -vf cropdetect=24:2:0 -f null - 2>&1 | grep -o 'crop=[0-9:]*' | tail -1`. Os clipes do Muse em 672×1216 são um pouco mais estreitos que 9:16 e, no CapCut, ganham ~10 px de preto de cada lado em 1080×1920 (o montado do nora71 e o ini1811-final, que foi ao ar assim). Se o crop der menos que 1080 de largura, antes da spec: `ffmpeg -i montado -vf "crop=LARG:1920:X:0,scale=-2:1920,crop=1080:1920,setsar=1" -c:a copy montado-sem-borda.mp4` (um zoom de ~2%) e seguir com ele.
-4. **Transcrever com o tempo de cada palavra:** `ffmpeg -i video -ac 1 -ar 16000 -c:a pcm_s16le a.wav` e `HF_HUB_DISABLE_XET=1 python3 -I ferramentas-painel/ferramentas/transcrever_palavras.py a.wav palavras.json` (modelo "small"; no 1º uso baixa de huggingface.co e us.aws.cdn.hf.co). Comparar com as falas do painel, take por take (P33): palavra faltando ou trocada vai para o aluno antes de postar. Trocar "1111" por "11:11" nas palavras. **Palavra ou frase repetida pelo Flow (nora52, nora54): cortar aqui, 0 crédito:** achar o silêncio pela energia do áudio (janelas de 20 ms), cortar de preferência começando num corte da FusionZ (a troca de zoom esconde o pulo; se não der, zoom de 1,08 no trecho seguinte até o próximo corte), fade de 12 ms no áudio, `setsar=1` em cada trecho; **o vídeo do montado do CapCut começa em 0,083 s e o áudio em 0: o áudio do 1º trecho começa no `start_time` do vídeo (`atrim=0.083:X`), senão a voz atrasa 2 quadros**; salvar o filtro em `specs/corte-repeticoes-noraNN.txt`, transcrever de novo o vídeo cortado e usar ele como entrada da spec.
-5. **Achar os cortes:** `ffmpeg -i video -an -vf "scale=270:480,select='gt(scene\,0.12)',metadata=print" -f null -` (o hook → quarto ou estúdio dá ~0,6; os cortes de silêncio com zoom dão ~0,15). Corte fino perto de um take: limiar 0,03 só naquele trecho (`-ss A -to B`). Confirmar com quadros (`ffmpeg -ss t -frames:v 1`).
-6. **Spec:** as specs ficam em `ferramentas-painel/ferramentas/specs/` (as novas também vão para lá). Partir da spec pronta do mesmo formato (desde 12/11, com pré-gancho, `"sons"` e `"estilo"`: o longo `spec-nora59.json`, o curto `spec-nora60.json`, as versões do Face `spec-nora59-FACE.json` e `spec-nora60-FACE.json`, o POV `spec-nora61.json`; as antigas, sem sons nem estilo, ficam de consulta: kit `spec-nora54.json` e `spec-nora52.json`, corpo A `spec-nora48.json`, corpo B `spec-nora47.json`) e trocar entrada, saída, tempos, signos da caixa, números e palavras. Regras: caixa do topo do 1º quadro do hook até o fim do Take 1; números do começo ao fim; legenda do Take 1 ao fim (nunca no hook; no corpo B, não durante as imagens do desejo e as avaliações); faixa do story ("Your private reading is in my story", "my story" no destaque do estilo) do Take 2 ao fim no corpo A, do CTA ao fim no corpo B; seta (X −300, Y −400, tamanho 14: embaixo à esquerda, logo acima da foto do perfil do Reels; regra do aluno de 18/11, "a seta pode ir um pouco mais p baixo") do CTA ao fim; margem do Face (P43): texto entre 8% e 92% da largura, centro dos números entre X −230 e +230. **Selfie de perto (cenas do dia 11 em diante): os olhos ficam a ~20–23% da altura; a caixa do topo vai em 2 linhas, tamanho 9, Y 458 (até 18%), as faixas de 1 linha em Y 480 e os números das pontas de cima em Y 282; conferir na prévia um quadro do Take 1 com os olhos livres** (o aluno reparou no nora56, 11/11).
-6a. **Montado com as 2 versões (desde 13/11: o painel manda juntar o CTA do Face, T06, no fim; nora63 e nora65):** a base do Insta é o montado sem o T06 e a do Face é o montado sem o T04 e o T05 (o 222 e o CTA do story), as duas com `trim`/`atrim` a partir de 0,083 s, `setsar=1`, fade de 30 ms no áudio na emenda e no fim; as palavras de cada base saem da transcrição do montado com o tempo deslocado (−0,083 s; no Face, o T06 recua até a emenda). Specs de modelo: `spec-nora63.json` e `-FACE` (com pré-gancho e sons), `spec-nora65.json` e `-FACE` (sem pré-gancho: sem sons), `spec-nora64.json` (o loop de 8 s, faixa embaixo da mão que aponta). **Faixas atuais:** Insta "Tap my photo:" / "your 2027 reading is in [my story]" + a seta, do CTA do story ao fim; Face "Your 2027 reading:" / "[link in the comments]", sem seta, do T06 ao fim. **A caixa do topo vai sempre com o `"caixa"` próprio, sólida e de alto contraste** (12/11 23h25).
-6b. **[Superado em 15/11 pelo padrão `alto-contraste`; ver o topo e a skill `estilo-visual-nora`.] Estilo do vídeo (pedido do aluno em 12/11):** antes da spec, tirar um quadro do Take 1, rodar `python3 -I ferramentas-painel/ferramentas/estilos_video.py q.jpg --ultimo <estilo do post anterior na rede>` e a `--amostra` dos 2 ou 3 sugeridos; pôr `"estilo": "<nome>"` no topo da spec e o destaque das caixas entre [colchetes] (sem a chave "cores"). A caixa branca com preto e vermelho deixou de ser o padrão. Registrar o estilo na `BIBLIOTECA-DE-TAKES.md` e no `obs` do CSV.
-6f. **Os sons, em todo vídeo (desde 15/12/2026, regra 12.4b, com trava no `editar_video.py`):** cópia 100% → os sons da linha do vídeo copiado no `referencias-virais/<mineração>/som/ONDE-ENTRAM-OS-SONS.md`, nos mesmos segundos do original (o editor alinha o pico do arquivo no `pico_em`); não cópia → os momentos que mais se repetem no `ferramentas-painel/ferramentas/sons/PADROES-DOS-SONS.md`, com os arquivos da galeria (a 12.4a: os risers da galeria valem fora das cópias; nunca o `riser-nora.wav` nem o de pack); a música nunca (o aluno põe no CapCut). A spec leva `"sons"` e `"sons_de"` (de onde vieram), ou `"sem_sons": "<motivo>"`; sem isso o editor para. O 6c abaixo (o riser e o impact do pack no pré-gancho) é de antes de 15/12.
-6d. **Cópia de um vídeo da mineração (desde 04/12, regra 12.4b, com trava no `editar_video.py`):** abrir a seção "Na Nora" do `referencias-virais/<mineração>/som/ONDE-ENTRAM-OS-SONS.md` (a pasta sai do `copyIA` do painel) e pôr cada som da linha do vídeo em `"sons"`: `{"arquivo": "galeria-mineracao/<data>/<arquivo>", "pico_em": <o segundo no nosso vídeo, na passagem entre as 2 frases da linha>, "db": <o db da linha>}`. Linha com "nenhum som": nada. A versão que não leva (o Face sem aqueles takes): `"sons_mineracao": "<motivo>"`. Conferir na saída do editor onde cada pico caiu.
-6e. **[Saiu] O teste A/B do Face** (o FACE-A com o hook e o FACE-B sem): substituído em 11/12 pelo post normal (`HISTORICO-REGRAS.md`, a 4.9) e, desde 15/12, o vídeo é um só, o mesmo no Insta e no Face.
-6c. **Efeitos sonoros (desde 12/11, Clone R34; aluno: "quem vai pôr o riser é você"):** todo vídeo com pré-gancho leva no topo da spec `"respiro": 0.1, "sons": [{"som":"riser","pico_em":"corte-0.1"}, {"som":"impact","pico_em":"corte"}]` (o riser, o "2" de orquestra que o aluno escolheu, termina 0,1 s antes do corte, o som do montado baixa nesse 0,1 s e o impact bate no 1º quadro da fala; **alternar `riser` e `riser-lento` entre posts seguidos da mesma rede**; "corte" acha a troca de cena sozinho, ou pôr o segundo exato do passo 5). O editor mede o volume contra o pré-gancho e a voz e imprime onde cada som caiu: conferir que o pico ficou no corte. Sem avatar (POV, slideshow): `whoosh` nas trocas de paisagem ou tela. Sons, fonte e volumes: `ferramentas-painel/ferramentas/sons/LEIA.md`. Registrar os sons no `obs` do CSV.
-7. **Prévia antes do render:** `python3 -I ferramentas-painel/ferramentas/previa_edicao.py spec.json previa.png <8 tempos>` (um quadro do hook, do Take 1, do corpo, das imagens, do CTA e do fim) e olhar a folha. Ela imprime onde cada caixa e número cai (% da tela): **número que encosta na caixa do topo, no rosto, na mão ou no objeto muda de lugar** (no nora48: o 11:11 subiu para Y 506 e ficou no tamanho 15; o 222 foi para Y 40). Anotar a mudança e dizer ao aluno em 1 linha.
-8. **Render:** `python3 -I ferramentas-painel/ferramentas/editar_video.py spec.json` (**crf 17, preset medium desde 29/11**: o crf 21 veryfast baixava o vídeo para ~2,7 Mbps, menos da metade do montado do CapCut, ~6 Mbps, e o Face comprimia de novo por cima; o crf 17 medium dá ~5 Mbps; ~8 min para 67 s em 1080×1920). Rodar em segundo plano se passar de 10 min.
-9. **Conferir o final:** um quadro de cada trecho do arquivo final, numa folha; áudio igual ao do montado (`ffprobe` do stream de áudio), ou, com `"sons"`, o montado mais os efeitos (AAC 192k).
-9b. **Variação do Face (quando o painel pede o `-FACE`: o vídeo repete o corpo de um post anterior):** `python3 -I ferramentas-painel/ferramentas/variacao_face.py spec.json` (espelha, clareia, números com X espelhado, 1,1x); conferir um quadro.
-10. **Entregar:** `SendUserFile` com o `noraNN-final.mp4` (e o `-FACE`, se houver) (display attach). Mensagem curta: o que entrou, o que mudou de posição e por quê, e o próximo passo (conferir no celular, postar ao vivo no horário do painel, comentário de cada rede, story no ar).
-11. **Registrar:** spec e transcrição em `ferramentas-painel/ferramentas/specs/`; linha na `BIBLIOTECA-DE-TAKES.md` (tempos dos cortes, ajustes, tamanho); commit e push. Quando o aluno disser que postou: linhas no `METRICAS-NORA.csv`, entrada no `METRICAS-NORA-LEIA.md` e o `CLAUDE.md` seção 1.
+**Na cópia 100% de um viral, a caixa, os números e a seta seguem a tela do vídeo copiado** (o `"mudar"` do pedido). O que é só da Nora e não muda: a legenda e o volume da música. **Mudou o estilo? Uma amostra de ~10 s antes do vídeo inteiro:** `--amostra 0-10` (o gancho) e uma do CTA. Velocidade diferente de 1.0x e zoom nos cortes ainda não estão no editor: se uma referência pedir, eu faço e testo antes.
 
-## Não fazer
-- Não mexer no áudio. Não pôr efeitos animados (só entrada e saída com fade).
-- **Desde 15/11 (Clone R50): nada de avaliação do Trustpilot no meio do vídeo (tela limpa até o CTA).** As imagens do desejo da edição dopaminérgica entram nos primeiros ~15 s, quando o painel pedir. Antes (histórico): imagem do desejo e avaliação só onde o painel do vídeo manda (11/11: a avaliação do Trustpilot antes do CTA nos posts das 12h, 18h e 00h; as do desejo voltam no corpo novo longo). Uma avaliação por vez, ~3 s, nos últimos ~3 s do take antes do 222, longe do rosto, da mão e do objeto, com a caixa "Rated [4.8] by 2,200+ people" (o ★ não existe na fonte do destaque) quando o painel pedir; trocar de avaliação entre posts seguidos (Clone R47: a Younger no nora65 depois da Katrina no nora63).
-- Não inventar número, avaliação ou depoimento: as avaliações são as reais de `provas-trustpilot/`.
+## Parte 4. As regras do dia a dia
+- **O nome:** `noraNN-final.mp4`, um só, o mesmo no Insta e no Face.
+- **De onde vem:** o vídeo do GS Focus Hub (os silêncios já cortados), os takes soltos ou o .zip. A ordem: o número primeiro, depois a letra (6, 6A, 6B).
+- **Defeito que veio no vídeo** (texto queimado, take trocado, frase repetida): aviso e edito mesmo assim.
+- **Faço sozinho:** ordem, corte, legenda, volume, posição, sons da linha do viral. **Pergunto antes:** mudar o estilo, a qualidade, o nome, o método, ou qualquer coisa que custe dinheiro ou crédito.
+- **Ao terminar:** o vídeo e a lista do que foi escolhido e do que falta, juntos, no fim da resposta.
+- **A copy que ele mandar** fica guardada como veio, na `copy-ia/`.
+
+## Parte 5. Cada vídeo, sempre nesta ordem
+1. **Baixar** para uma pasta nova no scratchpad. Drive: `curl -sS -L -o <pasta>/noraNN.mp4 "https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t"`. Conferir com o `ffprobe`; borda preta do Muse: `cropdetect` e um zoom de ~2%.
+2. **Escrever o `pedido.json`** (o modelo está no começo do `editar_preset.py`): as entradas, a copy, a caixa, os números, a frase do CTA, os sons com o `sons_de` e a música.
+3. **`python3 -I ferramentas-painel/ferramentas/editar_preset.py pedido.json --amostra 0-10`**, tirar 6 quadros e olhar. Estilo novo ou mudado: mandar a amostra ao aluno e esperar.
+4. **O vídeo inteiro** (o mesmo comando sem `--amostra`, em segundo plano; dizer antes quanto demora: ~5 min para 2:20). O editor confere os takes contra a copy (falta, sobra, repetição), corta os silêncios e mede no áudio; **se reprovar, não renderiza**: conserto o corte (`"cortes_a_mao"`) ou digo a ele qual take refazer.
+5. **O QA obrigatório** roda sozinho no fim (`qa_video.py`): a fala do vídeo pronto contra a copy, o pico abaixo de 0 dB, a tela preta, a imagem congelada, o som do tamanho da imagem, o buraco sem fala, menos de 3 min. **Reprovou, não entrego.** Passou, ainda abro com o Read a tira do vídeo todo e a das emendas, e leio a fala inteira: a mesma pessoa, sem "TAKE N" nem texto queimado, a legenda e a seta no lugar e sem cobrir o rosto.
+6. **Entregar** pelo SendUserFile e dizer o que foi escolhido, o que falta e o que eu só conferi com os olhos.
+7. **Registrar:** o `pedido.json` em `ferramentas-painel/ferramentas/specs/pedido-noraNN.json`, a linha na `BIBLIOTECA-DE-TAKES.md` e o commit. Postou: a skill `metricas-nora`.
+
+## Parte 6. Os cuidados
+- Um vídeo por vez, em prioridade baixa (o editor já faz). Tarefa de mais de ~5 min: dizer o tempo antes.
+- Chave de API: nunca em arquivo, mensagem ou memória. Baixar: só depois de dizer nome, origem e tamanho.
+- **Conferência fraca eu digo que é fraca.** "É a mesma pessoa", "a boca bate com o som" e "não cobre o rosto" são pelos meus olhos nas tiras, não por medida.
+- Nunca juntar trechos com vídeo e AAC pelo `concat -c copy`: tira o som da boca (04/12). A base sai sempre do `cortar_sincronizado.py`, que o editor já usa.
+
+## A FusionZ (só para takes fora do GS Focus Hub, se o aluno quiser juntar lá)
+O app já corta e junta. Fora dele, ou ele me manda os takes soltos (eu corto com os mesmos números), ou preenche assim (a 12.1):
+
+| Campo | Pôr |
+|---|---|
+| Como cortar | 01 Remover o silêncio |
+| Sensibilidade | -30 dB |
+| Só corta a partir de | 0,30 s |
+| Margem de respiro | 60 ms |
+| Zoom nos cortes | desligado |
+| Juntar tudo | ligado |
+| Transição | corte seco |
+
+Se o fim de alguma palavra sair comido, a margem sobe para 90 ms. Quem usa o quê e o teste: o quadro vivo do `COMUNIDADE-E-ESTRATEGIA.md`, "A produção".
+
+## Testes
+`python3 -I ferramentas-painel/ferramentas/testar_qa.py <vídeo bom.mp4> <copy.txt> <pasta>` planta 8 erros e confere se o QA pega cada um. Rodar sempre que mexer no `qa_video.py`.
+
+## Aprovado para instalar
+- (nada ainda: a lista foi mandada ao aluno em 23/12/2026; ao ter o ok, escrever aqui o nome, a origem, o tamanho e o dia)

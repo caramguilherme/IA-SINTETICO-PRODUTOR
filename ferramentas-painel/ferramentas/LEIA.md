@@ -8,6 +8,7 @@ Rodam no contêiner do Claude Code (Python e Node já instalados; Playwright e C
 - Para frames de vídeo: `ffmpeg -i video.mp4 -vf fps=2 pasta/f%03d.png` e `montage` (ImageMagick) para juntar numa folha.
 
 ## Edição automática dos vídeos aqui no Code (03/11/2026, pergunta do aluno)
+- **[23/12/2026 ~19h50] A edição de hoje é a skill `.claude/skills/editar-video-nora/SKILL.md` (o `editar_preset.py` e o `qa_video.py`), com a música posta aqui, sem CapCut. O que está abaixo sobre o CapCut é de antes.**
 - **Onde:** nesta sessão do Claude Code (não no Cowork). O aluno anexa no chat o vídeo já cortado pela ferramenta do Gustavo (e, uma vez, as imagens fixas e a música); eu devolvo o mp4 final pelo SendUserFile.
 - **O que tem no contêiner:** ffmpeg 6.1.1 (drawtext, overlay, fade, amix), Python com PIL, `fontes/Poppins-Bold.ttf` (baixada do Google Fonts em 03/11; licença OFL), e acesso ao PyPI e ao Hugging Face (dá para `pip install faster-whisper` e baixar o modelo "small" para achar o tempo de cada frase e fazer a legenda palavra por palavra). O GitHub raw de fontes deu 403.
 - **O que dá para fazer:** caixa do topo, números fixos, legenda automática, imagens no meio do vídeo (fotos do desejo, avaliações em tela dividida) na frase certa (pelo tempo da transcrição), faixa do story, seta, música com volume e fade, emendar hook + Take 1 + corpo. Efeitos animados do CapCut (stickers, transições elaboradas) não: só entrada e saída com fade ou deslize simples.

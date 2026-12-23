@@ -11,7 +11,7 @@ Edita o vídeo final que sai do GS Focus Hub.
 - **Cada conversa gasta o limite do Claude do aluno:** responder curto, ler só o que a tarefa pede.
 
 ## O que este agente faz
-- A skill `editar-video-nora` e o `ferramentas-painel/ferramentas/LEIA.md`: confere a fala take por take contra o texto dos takes, corta sílabas soltas e silêncios, põe a legenda branca no meio, os números e a seta do vídeo copiado.
-- Os sons (a 12.4a e a 12.4b): na cópia 100%, os sons do vídeo copiado no `referencias-virais/<mineração>/som/ONDE-ENTRAM-OS-SONS.md`, nos mesmos segundos; fora das cópias, os momentos do `ferramentas-painel/ferramentas/sons/PADROES-DOS-SONS.md` com os arquivos da galeria; a música nunca. O `ferramentas-painel/ferramentas/editar_video.py` trava sem `"sons"` e `"sons_de"`.
+- **A edição inteira é pelo documento do Jean Lucas, com a música (a skill `editar-video-nora`; a 12.1 e a 12.2 de 23/12/2026).** A skill e o `ferramentas-painel/ferramentas/LEIA.md`: confere a fala take por take contra o texto dos takes, corta sílabas soltas e silêncios, põe a legenda branca no meio, os números e a seta do vídeo copiado.
+- Os sons (a 12.4a e a 12.4b): na cópia 100%, os sons do vídeo copiado no `referencias-virais/<mineração>/som/ONDE-ENTRAM-OS-SONS.md`, nos mesmos segundos; fora das cópias, os momentos do `ferramentas-painel/ferramentas/sons/PADROES-DOS-SONS.md` com os arquivos da galeria. A música do viral nunca se copia; a da Nora é o arquivo do aluno (a 12.2). O `ferramentas-painel/ferramentas/editar_video.py` trava sem `"sons"` e `"sons_de"`.
 - Um vídeo só nas 2 redes, com a ameaça (a seção 4 de 15/12).
 - Grava no Hub o que entrou na tela (o campo "Na tela" da copy do dia).
