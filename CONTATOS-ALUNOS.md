@@ -14119,3 +14119,23 @@ volta com os bizarros mano, foi com hook doido que vc fez os 10k em 2 dias kkk
 sobre os indianos, uma parceira postou uns 3 dias seguidos as 16h15, que la é madrugada, e voltou a entregar nos eua
 a skin nova ta indo pior que a antiga? qual costuma ser sua regra pra trocar?
 ```
+
+## RECEBIDO (23/12/2026 ~13h47; Pedro⚡ (pspedro.br), as respostas de 23/12 13h12 a 13h20, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-pedro-g.txt`)
+- **Enviado (13h12 e 13h13), na versão do aluno:** a sugestão de ~13h05, com "é foda demais" e "meu maximo foi 5k", sem a pergunta de onde acha as copys; depois, "eu vendi uma vez só / com video de 4k views".
+- **Recebido (13h12, ao vídeo de 100 mil; relato de 1 pessoa, regra 1.9; o ★ 7):** "foda e pq n tem venda kkk".
+- **Recebido (13h19, ao vídeo de 3 a 5 min do Face, da aula de 21/12; o 11):** "o problema é onde vou fazer essas copies de 3 a 5 minutos / se não tem mais muse kkk".
+- **Recebido (13h20, por qual ferramenta faz a DM automática do Face; o ★ 14):** "pelo meta mesmk".
+- **O que fica:** **a DM automática do Face é a da própria Meta, sem restrição por ela** (os áudios de 12h49), e é de onde vem mais clique (11h57); **o vídeo de 100 mil não deu venda**; quer testar o vídeo longo, mas não tem onde gerar sem o Muse. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h47; DM ao Pedro⚡ (pspedro.br), a volta às de 23/12 13h19 e 13h20 (menos de 1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 4 primeiras linhas respondendo ao "o problema é onde vou fazer essas copies…", as 4 últimas ao "pelo meta mesmk"; em troca, o HeyGen (a Raissa, o Chefinho e o Adão, sem os nomes) e o gasto do Avatar 3: 7 créditos em 58 s (a aula 40, 29/09) e ~20 em 2 min (o Yago Huann), o que dá de ~20 a 30 em 3 min; o ★ 2n, quanto as 45 aguentam (o dudupm: 50, 5 dias); o ★ 14, se a 1ª mensagem já leva o link; o ★ 6, que o aluno não mandou na volta de ~13h05; ficam o 3 e o 9; a conversa inteira lida; passou no `conferir_volta.py`, com os 3 `--manter` depois do alarme):**
+```
+foda mano, no muse nao da mesmo
+uns parceiros foram pro heygen, no avatar 3 um video de 1 min gasta uns 7 creditos
+ai um de 3 min daria uns 20 a 30
+e as 45 contas que vc comprou, aguentaram quantos dias ate bater o limite?
+boa, vou fazer a dm pela meta tb
+a 1ª msg da sua ja vai com o link, ou vai um texto antes e espera a pessoa responder?
+outra duvida irmao kkk
+as copys batidas vc acha onde? vai pelo explorar ou segue uns perfis do meio? qual costuma ser sua regra pra escolher?
+```
