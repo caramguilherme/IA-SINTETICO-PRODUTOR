@@ -13782,3 +13782,21 @@ teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
 - **Dudu Moletta:** a 1ª DM, mandada em 23/12 (não sei se com alguma mudança dele no texto).
 - **Rundouglas:** a 1ª DM, mandada em 23/12 (idem).
 - **Sem resposta:** a retomada só a partir de 06/01/2027. **Ainda não mandadas:** a Paula, o Bruno Dornellas, o Gabriel Xavier e o Adriano (os textos de ~02h18).
+
+## RECEBIDO (23/12/2026 ~12h40; Pedro⚡, as respostas de 23/12 11h57, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-pedro-e.txt`; o novo são as linhas 98 a 102)
+- **Enviado (22/12 22h35):** já registrado acima, na versão do aluno.
+- **Recebido (11h57, à pergunta de qual bot ele comprou as contas do Muse; relato de 1 pessoa, regra 1.9; o ★ 2n):** "comprei do gg soma mesmo / 0.90 cents / 31b / mas n sei se tem mais estoque".
+- **Recebido (11h57, à pergunta se usa DM automática no Face ou se o clique vem do story e do fixado; os ★ 14 e 5):** "no facebook ta vindo dos dois lugares, mas vem mais da DM".
+- **Sem resposta:** se trocou o e-mail das contas ou usa com o que veio (22/12 22h35).
+- **O que fica:** **as 45 contas do Muse são do ggsoma, a US$ 0,90 cada, com 31 bilhões de tokens** (o estoque ele não sabe se tem); **no Face ele usa a DM automática, e ela traz mais clique que o story e o fixado**. Não disse por qual ferramenta nem se já tomou restrição. No quadro vivo (o clique; a automação de DM; as contas do Muse).
+
+## SUGERIDO (23/12/2026 ~12h40; DM ao Pedro⚡, a volta às de 23/12 11h57 (~1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 2n, o e-mail das compradas, de novo, porque ficou sem resposta; o ★ 14, a ferramenta da DM no Face, com o caso do aluno, que vai configurar a dele; o ★ 4, o dinheiro na copy do Face e a restrição; ficam o ★ 6, o 3 e o 9 para a próxima; a conversa inteira lida; passou no `conferir_volta.py`, com os `--manter` das 3 depois do alarme):**
+```
+0,90 ta barato demais kkk valeu mano
+e o email dessas contas, vc trocou ou ta usando com o que veio?
+outra duvida irmao kkk
+vou configurar a dm automatica no face aqui tb, a tua vc faz pela meta mesmo?
+e nas copys do face vc deixa promessa de dinheiro, ou tira?
+ja tomou restriçao no face por isso?
+```
