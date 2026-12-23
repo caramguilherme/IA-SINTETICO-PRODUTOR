@@ -13357,3 +13357,23 @@ outra duvida kkk
 meus videos no insta ficam travados em 100/200 views
 qnd acontece com vc, vc faz oq? espera, troca a avatar ou abre outra conta?
 ```
+
+## RECEBIDO (23/12/2026 ~00h30; Thales Cruz, as respostas de 23/12 00h13 e 00h15, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-thales-g.txt`; o novo são as linhas 31 a 38)
+- **Enviado (00h02):** a sugestão de ~00h00, sem o "outra duvida kkk", com "e aquele teste do comentario fixado deu certo?".
+- **Recebido (00h13, às 3 cartas da copy do touro com o link caindo no numerologia; relato de 1 pessoa, regra 1.9; o ★ 13):** "Sim, por isso q eu acho q foi isso q me quebrou".
+- **Recebido (00h15, à pergunta se mantém o link ou troca):** "Testei, voltou ao normal. Vou subir uma conta nova pra testar esse funil de numerologia".
+- **Recebido (00h15, à pergunta do teste do comentário fixado; o 5):** "Deu bom sim, vamo meter marcha" (não disse se vem mais clique que na época da DM automática).
+- **Recebido (00h15, a pergunta dele, das contas do Muse):** "e as contas, conseguiu criar?"
+- **O que fica:** **o link dele voltou a abrir o funil certo** (o teste dele, sem dizer quantas vezes abriu); **vai subir uma conta nova só para o numerologia**; **o comentário fixado deu certo**. No quadro vivo (o 5) e no `FATOS` (os links).
+
+## SUGERIDO (23/12/2026 ~00h31; DM ao Thales Cruz, a volta às de 23/12 00h13 e 00h15 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dele das contas do Muse: 4 (o `FATOS`, 21/12) e o plano do aluno, a proxy no Firefox (22/12 11h38, ao th; o Gustavo, 21/12, 1:03 a 1:12); o link: abrir mais de uma vez, porque o teste A/B sorteia (1 teste não prova); em troca, a aula de 21/12, o viral de manifestação modelado para a numerologia (8:58 a 12:00); a copy (o ★ 7) e a avatar (o ★ 13) da conta nova de numerologia, que ajudam quando a Nora tiver o link do Life Path; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois dos alarmes):**
+```
+ainda nao mano, to com as 4
+vou tentar pelo firefox com proxy, o gustavo falou disso na call de segunda
+e sobre o link, abre ele umas vezes na aba anonima
+se ainda tiver o teste A/B, cada hora pode cair em um funil
+nessa call ele mostrou tb como modelar viral de manifestação pra numerologia, vale ver antes de subir a conta
+a copy dessa conta nova vc vai modelar assim, ou vai minerar uma de numerologia msm?
+e vai com a msm avatar ou cria outra?
+```
