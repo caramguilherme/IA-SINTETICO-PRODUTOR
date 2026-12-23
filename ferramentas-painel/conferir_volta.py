@@ -199,6 +199,34 @@ def tem_fala(secao):
     return bool(re.search(r'(?m)^- \*\*(Recebid|O que fica|O que tirar|O que el[ea] (contou|respondeu|disse))|relato de 1 pessoa', secao))
 
 
+def dm_em_lista(nomes):
+    """23/12/2026, o furo do patryck_junior: a 1ª DM dele (11/12) estava numa seção com várias DMs, sem o nome no título, e a
+    trava dos 14 dias não a via. Devolve (título, data) da última DM à pessoa numa seção SUGERIDO ou ENVIADO de várias
+    pessoas (a linha "- **Fulano (…):**" ou "- **Sugerido ao Fulano…"). A seção "## NÃO ENVIADAS" que cita a pessoa
+    apaga as de antes: o aluno disse que não mandou."""
+    txt = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from ficha_aluno import casa
+    bate = lambda s: any(casa(norm(n), norm(s), titulo=True) for n in nomes)
+    achada = None
+    for p in re.split(r'(?m)^(?=## )', txt):
+        cab, _, corpo = p.partition('\n')
+        if cab.startswith('## NÃO ENVIADAS'):
+            if bate(re.sub(r'[,();]', ' . ', corpo.split('\n', 1)[0])):
+                achada = None
+            continue
+        if not re.match(r'## (SUGERIDO|ENVIADO)', cab):
+            continue
+        d = re.search(r'(\d{2})/(\d{2})/(\d{4})', cab)
+        if not d:
+            continue
+        for l in corpo.split('\n'):
+            m = re.match(r'(?:- )?\*\*(?!\d)(?:(?:Sugerido|Enviado) (?:ao|à|a) )?([^(:,*]+)', l)
+            if m and bate(m.group(1).strip()):
+                achada = (cab, d.groups())
+    return achada
+
+
 def secoes_da_pessoa(nome):
     txt = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
     partes = re.split(r'(?m)^(?=## )', txt)
@@ -247,6 +275,16 @@ def main():
     # numa mensagem nossa antiga).
     import datetime
     secs = fa.secoes(marca['nomes'])
+    com_dm = any(re.match(r'## (RECEBIDO|SUGERIDO|ENVIADO)', x) for x in secs)  # "PARA MANDAR A PARTIR DE…" não é conversa
+    lista = None if com_dm or '--ultima-nossa' in a else dm_em_lista(marca['nomes'])
+    if lista:
+        cab, (d, mth, y) = lista
+        dias = (datetime.date.today() - datetime.date(int(y), int(mth), int(d))).days
+        if dias < 14:
+            sys.exit(f'TRAVA DOS 14 DIAS: já saiu uma DM para "{nome}" há {dias} dia(s), numa seção com várias ({cab[3:120]}), e não há '
+                     'resposta salva. Sem resposta, só depois de 14 dias (o item 2 do CONTATOS). Se o aluno disser que não mandou, '
+                     'salvar a seção "## NÃO ENVIADAS" com o nome; se a data for outra, --ultima-nossa dd/mm/aaaa.')
+        print(f'a última DM é nossa, de {dias} dias atrás, sem resposta: a retomada está liberada (o item 2)')
     if secs:
         cab = secs[-1].split('\n', 1)[0]
         nossa = re.match(r'## (SUGERIDO|ENVIADO)', cab) is not None

@@ -1911,7 +1911,7 @@ A conversa inteira está nos 3 arquivos `HISTORICO-DISCORD/forum-gs-focus-hub-bu
 - **A ideia central:** pegar o viral de manifestação e modelar para o funil de numerologia; com os 2 funis no mesmo link, as copies de manifestação "estavam vendendo muito bem nele". 1 link por perfil.
 - **O clique:** ele prefere o story à DM automática (o limite de mensagens por hora; a DM de quem não segue cai em "solicitações"); no Face, também o comentário fixado. O Maycon Douglas (14/12) diz que a DM é o que mais converte no Face.
 - **A duração:** o Insta voltou a entregar Reels de mais de 90 s; os de 3 a 5 min vendem no Face (1 vendedor, R$ 100 mil em 20 dias).
-- **O Muse:** "bota uma proxy no Firefox, cria o que dá. Acabou, mais proxy diferente"; um aluno com 368 contas logadas.
+- **O Muse:** "bota uma proxy no Firefox, cria o que dá. Acabou, mais proxy diferente"; um aluno com 368 contas logadas ("Patrick", na aula, 0:33; deve ser o Patryck Junior, dedução minha: o `CONTATOS`, 23/12/2026 ~02h02).
 - **Para a Nora (decisão minha; nada muda sem o aluno):** a copy segue 100% a do minerado; os 2 virais da aula ficam fora da próxima mineração (22/12/2026 ~23h55, o aluno: "Só virais de 2 dias"), e o vídeo longo no G2 da `FILA`; a DM automática do Face entra junto do story e do comentário fixado.
 
 ## 23/12/2026 ~01h33 - Discord, 49ª leitura (22/12 00h58 a 23/12 00h56; o prompt `HISTORICO-DISCORD/PROMPT-LEITURA-49-23-12.md`; os .md `HISTORICO-DISCORD/*_22-12_00h58_a_23-12_00h56.md`, o resumo e 17 das 19 imagens em `HISTORICO-DISCORD/imagens/22-12_00h58_a_23-12_00h56/`)

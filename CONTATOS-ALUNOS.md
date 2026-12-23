@@ -13485,3 +13485,23 @@ quantas contas vc tem hj e como vc ta criando elas? aqui criei 3 e na 4ª travou
 outra duvida irmão kkk
 teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
 ```
+
+## ENVIADO (23/12/2026 ~02h02; o aluno: "mandei desses 4 e do dudupm antes / os que vc sugeriu a tarde, pos eu enviar o ranking, eu nao mandei ainda")
+- **Rafael Carneiro (os textos de ~01h52, iguais):** mandada em 23/12.
+- **Kassio Nunes:** mandada em 23/12.
+- **Vítor Franke:** mandada em 23/12.
+- **victor rhea:** mandada em 23/12.
+- **Sem resposta de algum deles:** a retomada só a partir de 06/01/2027. **Ainda não mandadas, da lista do ranking:** Dudu Moletta, Rundouglas, Paula, Bruno Dornellas, Gabriel Xavier e Adriano. O Baran: ele não disse se mandou.
+
+## PARA MANDAR A PARTIR DE 25/12/2026 (feita em 23/12/2026 ~02h02; o Patryck Junior, usuário `patryck_junior.`; ainda não conta como enviada)
+- **Por que ele:** o aluno perguntou quem é o aluno "com mais de 300 contas" do Gustavo. Na aula de 21/12, 0:33, à pergunta de quantas contas: "368. Patrick… O Patrick tem 368 [logadas]… por isso que o Patrick faz 70, 50.000 no mês" (a legenda do Loom); no post de bugs do GS Focus Hub, 22/12 13h02: "tem um brother com 368 contas". **O sobrenome ele não disse;** é dedução minha que é o Patryck Junior: 15º no total e 41º no mês (22/12) e R$ 50.842 em 30 dias até 01/10 (a tabela do `PLANO-MVM`), da mesma ordem dos "70, 50 mil". Os outros 2 do Discord, o Patrick Robba e o Patrik Hoffmann, não aparecem com nome no top 100.
+- **Por que só em 25/12:** a 1ª DM a ele foi sugerida em 11/12 ~17h25 e não há resposta salva; os 14 dias fecham em 25/12. Se o aluno não mandou a de 11/12, esta pode ir já.
+- **O texto (passou no `conferir_volta.py`; o 2b: o processo dele, sem pedir ajuda com o nosso problema):**
+```
+fala patryck, tudo certo mano? guilherme do mvm
+na aula do dia 21 o gustavo falou de um patrick com 368 contas logadas no muse, é vc? brabo demais kkk
+como vc cria tudo isso, compra pronta ou faz uma por uma com proxy? e qnts por dia?
+outra duvida irmao kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+
