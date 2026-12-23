@@ -56,7 +56,7 @@
 
 ### Os que ainda não sabemos quem são no Discord
 - **Jean Lucas (não identificado):** a Página caiu e "vendeu 5 entre uma queda e outra" (M0008); as views foram "de 50/100k pra 300" (M0018), e no dia seguinte um vídeo fez 36 mil (M0554), com ~10 dias de conta. Trava a voz do Muse com a descrição da voz do Flow (M0004).
-- **Alessandro (não identificado):** a Página caía e voltava em menos de 1 hora (M0032).
+- **Alessandro [MVM]:** a Página caía e voltava em menos de 1 hora (M0032).
 - **Felipe Silva (não identificado):** cria o Insta pelo método da Stephany, "gero a 2F2 e passo pro geelark" (M0139).
 - **João Vitor (não identificado):** a proxy no Motorola sem internet (M0430); uma conta com iranianos que mudou depois (M0245).
 - **Matheus (não identificado):** também edita no Claude (M0373); a pergunta dele ao Felps, quantas contas ele tem, ficou sem resposta (G2312-M0410).

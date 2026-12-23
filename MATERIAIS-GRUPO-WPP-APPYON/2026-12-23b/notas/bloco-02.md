@@ -35,13 +35,13 @@ M0201-M0202 | dica | Pablo Kelson | "não achei essas coisas n" | já viu o Ligh
 M0203 | conversa | piada: a copy de venda do curso é que é boa
 M0204-M0205 | conversa
 M0206 | pergunta | Yago Huann | "qual o pais no face que mais vc ta vendendo mesmo?" | de que país vêm as vendas do Jean Lucas no Face | QUADRO
-M0207 | numero | Alessandro (não identificado) | "detalhe zero indiano" | 174 cliques, 16 checkouts e nenhuma venda até ali (I003) | QUADRO
+M0207 | numero | Alessandro [MVM] | "detalhe zero indiano" | 174 cliques, 16 checkouts e nenhuma venda até ali (I003) | QUADRO
 M0208 | conversa
 M0209 | conversa | brincadeira: a venda caiu depois do print; o número está na M0212
 M0210-M0211 | conversa
-M0212 | numero | Alessandro (não identificado) | "CLIQUES 177, VIEW PÁGINA 172, CHECKOUT 17, VENDAS 1" | a venda caiu minutos depois do outro print (I004) | QUADRO
+M0212 | numero | Alessandro [MVM] | "CLIQUES 177, VIEW PÁGINA 172, CHECKOUT 17, VENDAS 1" | a venda caiu minutos depois do outro print (I004) | QUADRO
 M0213 | conversa
-M0214 | copy | Alessandro (não identificado) | "777 não tem jeito" | brinca com o 777 logo depois da venda; não diz se é da copy dele | LEIA
+M0214 | copy | Alessandro [MVM] | "777 não tem jeito" | brinca com o 777 logo depois da venda; não diz se é da copy dele | LEIA
 M0215 | processo | Pablo Kelson | "ansioso aqui pra começar a postar vídeo de venda no insta" | ele ainda não posta venda no Instagram | FATOS
 M0216-M0217 | conversa
 M0218 | numero | briza | "o face pegou 600 cliques e me deu 1 venda" | os dias ruins dele no Face | QUADRO
@@ -51,7 +51,7 @@ M0221-M0222 | processo | Jean Lucas (não identificado) | "Depois dos eua é Rei
 M0223 | conversa
 M0224-M0227 | processo | briza | "aq eu nem boto restrição" | no Face ele só tira as Filipinas, e a entrega sai 70% dos EUA | QUADRO
 M0228 | conversa
-M0229 | numero | Alessandro (não identificado) | "777 de brinde" | bateu os US$ 10.037,42 de GMV e resgatou o Apple Watch (I005) | FATOS
+M0229 | numero | Alessandro [MVM] | "777 de brinde" | bateu os US$ 10.037,42 de GMV e resgatou o Apple Watch (I005) | FATOS
 M0230 | processo | Jean Lucas (não identificado) | "Nunca testei assim não" | ele usa a restrição de país no Face (pela ordem das mensagens) | QUADRO
 M0231-M0232 | conversa
 M0233 | pergunta | Jean Lucas (não identificado) | "Pega view alta né?" | se sem a restrição as views sobem; o briza não disse | QUADRO
@@ -62,7 +62,7 @@ M0237 | processo | briza | "espero q bata antes de ser mandado o fone" | já res
 M0238 | conversa
 M0239 | pergunta | Pablo Kelson | "e Brasil?" | se sem a restrição o Face entrega para o Brasil | nada: respondida pelo briza nas mensagens seguintes, que têm nota
 M0240-M0241 | processo | briza | "n puxa brasil" | com tudo em inglês, o Face não entrega para o Brasil | QUADRO
-M0242-M0243 | aviso | Alessandro (não identificado) | "meu fone ainda não chegou tbm" | o prêmio dele se perdeu na transportadora, com o CEP em branco no resgate; o suporte manda outro (I006) | LEIA
+M0242-M0243 | aviso | Alessandro [MVM] | "meu fone ainda não chegou tbm" | o prêmio dele se perdeu na transportadora, com o CEP em branco no resgate; o suporte manda outro (I006) | LEIA
 M0244-M0245 | conversa
 M0246 | processo | Jean Lucas (não identificado) | "Eu recebi os prêmios em dinheiro até agora" | dá para receber o prêmio da Appyon em dinheiro | LEIA
 M0247 | pergunta | Pablo Kelson | "essa sua estratégia de deixar liberado (lá ele) ajuda nas view?" | se sem a restrição as views sobem | QUADRO

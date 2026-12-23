@@ -71,7 +71,7 @@ Uma pelo pc e uma pelo assemblyAi
 **12h52 · briza**
 [M0020] Eu arquivo
 
-**13h25 · Alessandro (não identificado)**
+**13h25 · Alessandro [MVM]**
 [M0021] Felps se caso vc tenha comprado alguma mentoria ou curso passa o contato do cara da mentoria aqui.
 
 **13h25 · briza**
@@ -83,7 +83,7 @@ Uma pelo pc e uma pelo assemblyAi
 **13h26 · briza**
 [M0024] to rodando aq venda de conta de tiktok e ja to montando operação de venda de ebook e produto amazon no organico
 
-**13h29 · Alessandro (não identificado)**
+**13h29 · Alessandro [MVM]**
 [M0025] Amém, Deus te ouça
 
 **13h31 · Jean Lucas (não identificado)**
@@ -169,7 +169,7 @@ Anota aí na agenda
 **13h38 · Jean Lucas (não identificado)**
 [M0052] Mas tu fez isso pq não se deu bem com o geelark ou tu quis fazer pra centralizar tudo?
 
-**13h38 · Alessandro (não identificado)**
+**13h38 · Alessandro [MVM]**
 [M0053] @~Felipe Benfica
 
 **13h39 · briza**
@@ -322,7 +322,7 @@ Anota aí na agenda
 **13h55 · Felps**
 [M0103] Não duvido irmão kkkkkkkkkkk
 
-**13h55 · Alessandro (não identificado)**
+**13h55 · Alessandro [MVM]**
 [M0104] Tlgd
 
 **13h55 · Pablo Kelson**
@@ -633,29 +633,29 @@ Anota aí na agenda
 **14h35 · Yago Huann**
 [M0206] @~Jean Lucas qual o pais no face que mais vc ta vendendo mesmo? esqueci é um pais bem diferente...
 
-**14h47 · Alessandro (não identificado)**
+**14h47 · Alessandro [MVM]**
 [M0207] detalhe zero indiano
 [imagem I003] (mostra) o Tracker do Alessandro às 14h47, antes da venda: 174 cliques e nenhuma venda (texto) CLIQUES 174, VIEW PÁGINA 170, CHECKOUT 16, VENDAS 0
 
-**14h48 · Alessandro (não identificado)**
+**14h48 · Alessandro [MVM]**
 [M0208] kkkkk
 
-**14h48 · Alessandro (não identificado)**
+**14h48 · Alessandro [MVM]**
 [M0209] Esse grupo puxa venda kkkkk
 
-**14h49 · Alessandro (não identificado)**
+**14h49 · Alessandro [MVM]**
 [M0210] so foi mandar o print apito aqui kkkkk
 
 **14h50 · João Vitor (não identificado)**
 [M0211] Ta no lugar certo
 
-**14h51 · Alessandro (não identificado)**
+**14h51 · Alessandro [MVM]**
 [M0212] [imagem I004] (mostra) o Tracker do Alessandro às 14h51, com a venda que caiu logo depois do print anterior (texto) CLIQUES 177, VIEW PÁGINA 172, CHECKOUT 17, VENDAS 1
 
 **14h51 · Pablo Kelson**
 [M0213] kkkkkkkkkkkkk
 
-**14h51 · Alessandro (não identificado)**
+**14h51 · Alessandro [MVM]**
 [M0214] 777 não tem jeito
 
 **14h52 · Pablo Kelson**
@@ -673,7 +673,7 @@ Anota aí na agenda
 **14h53 · briza**
 [M0219] aí dps da primeira veio umas 3 em 200 cliques
 
-**14h54 · Alessandro (não identificado)**
+**14h54 · Alessandro [MVM]**
 [M0220] Vai entender
 
 **14h54 · Jean Lucas (não identificado)**
@@ -700,7 +700,7 @@ Anota aí na agenda
 **14h55 · Jean Lucas (não identificado)**
 [M0228] Pprt?
 
-**14h55 · Alessandro (não identificado)**
+**14h55 · Alessandro [MVM]**
 [M0229] 777 de brinde
 [imagem I005] (mostra) foto da tela de prêmios da Appyon do Alessandro: o Apple Watch 11 liberado, com a meta batida e o botão Resgatar (texto) Apple Watch 11. Meta: US$ 10.000,00 de GMV. US$ 10.037,42 / US$ 10.000,00. 100%. Resgatar
 
@@ -740,17 +740,17 @@ Anota aí na agenda
 **14h58 · briza**
 [M0241] tudo em ingles
 
-**14h58 · Alessandro (não identificado)**
+**14h58 · Alessandro [MVM]**
 [M0242] meu fone ainda não chegou tbm, se liga ai
 [imagem I006] (mostra) print do suporte da Appyon com o Alessandro sobre o prêmio que não chegou; tem o endereço dele, que não copio (texto) Suporte: Não precisa se desculpar, você tem todo o direito de perguntar! A transportadora não conseguiu localizar o pacote do seu AirPods 4, e o nosso time de prêmios decidiu resolver isso por aqui, com um novo envio para você. Para a entrega dar certo, me confirma o seu endereço completo com o CEP? No seu resgate, o CEP está em branco. Assim que eu tiver o código de rastreio, te passo por aqui. Alessandro (14h40): [o endereço]. Alessandro (14h57): Acabei de resgatar o relógio tbm
 
-**14h59 · Alessandro (não identificado)**
+**14h59 · Alessandro [MVM]**
 [M0243] Se perdeu no meio do caminho
 
-**14h59 · Alessandro (não identificado)**
+**14h59 · Alessandro [MVM]**
 [M0244] kkkkk
 
-**14h59 · Alessandro (não identificado)**
+**14h59 · Alessandro [MVM]**
 [M0245] cidade aqui e distante
 
 **14h59 · Jean Lucas (não identificado)**
@@ -780,7 +780,7 @@ Anota aí na agenda
 **15h00 · briza**
 [M0254] n sei nunca fiz com restrição pra saber
 
-**15h00 · Alessandro (não identificado)**
+**15h00 · Alessandro [MVM]**
 [M0255] como assim
 
 **15h00 · briza**
@@ -795,8 +795,8 @@ Anota aí na agenda
 **15h01 · briza**
 [M0259] é cep de cidade não é cep de rua
 
-**15h01 · Alessandro (não identificado)**
+**15h01 · Alessandro [MVM]**
 [M0260] tendi
 
-**15h01 · Alessandro (não identificado)**
+**15h01 · Alessandro [MVM]**
 [M0261] Entendi agora

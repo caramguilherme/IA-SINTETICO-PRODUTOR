@@ -15,7 +15,7 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 | Arthur Brisolara; briza; final 7147 | briza | confirmado pelo aluno em 23/12/2026 ~11h33 |
 | Jean Lucas; final 9934 | Jean Lucas (não identificado) | número da Espanha; talvez o jeanl.co [OAI], só pelo nome |
 | Matheus; final 4225 | Matheus (não identificado) | DDD 42, Paraná |
-| Alessandro; final 8832 | Alessandro (não identificado) | DDD 85, Ceará; muito provável o Alessandro [MVM] (o motivo abaixo) |
+| Alessandro; final 8832 | Alessandro [MVM] | alessandro.o no Discord; o aluno, 23/12/2026 ~16h15, pelo print do perfil: "deve ser" (os motivos abaixo) |
 | Felipe Silva; final 8358 | Felipe Silva (não identificado) | não é o Felps; provável "Felipe silva [MVM]" do Discord |
 | João Vitor; final 7070 | João Vitor (não identificado) | DDD 21, Rio de Janeiro |
 | Alguém 2; final 1140 | Alguém 2 (não identificado) | DDD 99, o mesmo do Pablo Kelson; falou 2 vezes, de brincadeira (23/12/2026) |
@@ -23,7 +23,7 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 ## A confirmar com o aluno (fora da tabela até ele responder)
 Do print da lista de membros mandado por ele em 23/12/2026 ~11h27 (o print tem os números de todos: fora do git) e do 2º print, de 23/12/2026 ~11h31:
 - **João Vitor (final 7070):** no Discord há o João Vitor [WARB] e o João Vitor Possidônio, os 2 com pouquíssimas mensagens. Sem pista.
-- **Alessandro (final 8832):** no Discord há o Alessandro [MVM] e o Alessandro Paes Bengaly. **Muito provável o Alessandro [MVM]** (23/12/2026 ~16h10): em 12/12 às 15h57 o Yago Huann chamou gente no #chat-appyon para "entrar e trocar ideia", o Alessandro [MVM] respondeu às 16h22 "bora, olha o pv", e o grupo foi criado nesse dia, às 20h09. O nome completo está no print do suporte dele (fora do git).
+- **Alessandro (final 8832):** no Discord há o Alessandro [MVM] e o Alessandro Paes Bengaly. **Muito provável o Alessandro [MVM]** (23/12/2026 ~16h10): em 12/12 às 15h57 o Yago Huann chamou gente no #chat-appyon para "entrar e trocar ideia", o Alessandro [MVM] respondeu às 16h22 "bora, olha o pv", e o grupo foi criado nesse dia, às 20h09. O nome completo está no print do suporte dele (fora do git). **O perfil dele no Discord (print do aluno, 23/12/2026 ~16h15): alessandro.o, com os cargos Sargento (R$50k), Turma Legacy, Appyon, Appyon (Acesso AutoEditor), que é de quem fez 100 vendas em 30 dias, Convidado Luigi, Monetização e GS Focus Hub.** Combina com os US$ 10 mil de GMV que ele mostrou no grupo. O aluno: "deve ser".
 - **final 5125, sem nome:** não é o BH Scale (o aluno, 23/12/2026 ~11h29). Sem pista.
 - **Felipe Silva (final 8358):** não é o Felps (o aluno, 23/12/2026 ~11h29). Provável "Felipe silva [MVM]" do Discord, pelo nome igual.
 - **Jean Lucas (final 9934, da Espanha):** o aluno não sabe se é o jeanl.co [OAI] (23/12/2026 ~11h29); a pista é só o nome. Ele já conversou com o briza no Discord sobre o painel e o emulador (a 2ª leitura, 23/12): o briza sabe quem é.

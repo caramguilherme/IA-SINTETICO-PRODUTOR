@@ -12,7 +12,7 @@ M0013-M0015 | dica | Jean Lucas (não identificado) | "É muito mais rápido" | 
 M0016-M0018 | conversa
 M0019 | pergunta | th | "vocês arquivam o vídeo ou deixam ele lá ?" | o que fazer com o vídeo que pegou muita Índia | QUADRO
 M0020 | processo | briza | "Eu arquivo" | ele arquiva o vídeo que pega muita Índia | QUADRO
-M0021 | pergunta | Alessandro (não identificado) | "passa o contato do cara da mentoria aqui" | se o Felps comprou mentoria fora do Legacy | nada: respondida pelo Felps na mensagem seguinte dele, que tem nota
+M0021 | pergunta | Alessandro [MVM] | "passa o contato do cara da mentoria aqui" | se o Felps comprou mentoria fora do Legacy | nada: respondida pelo Felps na mensagem seguinte dele, que tem nota
 M0022 | conversa
 M0023 | conversa | resposta curta sobre curso pago; o que ele roda está na M0024
 M0024 | processo | briza | "to rodando aq venda de conta de tiktok" | além da Appyon, vende conta de TikTok e monta ebook e produto da Amazon no orgânico | FATOS

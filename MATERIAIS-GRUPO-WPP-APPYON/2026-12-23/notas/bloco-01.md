@@ -23,9 +23,9 @@ M0024 | conversa | piada, sem processo
 M0025 | conversa
 M0026 | pergunta | Pablo Kelson | "como que acerta a palavra-chave assim?" | a pessoa erra a palavra-chave no comentário e a automação não pega (I002) | QUADRO
 M0027 | conversa
-M0028 | processo | Alessandro (não identificado) | "duas vezes seguidas, e parou" | o Face dele caiu e voltou sozinho | QUADRO
+M0028 | processo | Alessandro [MVM] | "duas vezes seguidas, e parou" | o Face dele caiu e voltou sozinho | QUADRO
 M0029-M0031 | conversa
-M0032 | processo | Alessandro (não identificado) | "não passava uma hora e voltava" | a Página caía sem motivo, só com o botão do recurso | QUADRO
+M0032 | processo | Alessandro [MVM] | "não passava uma hora e voltava" | a Página caía sem motivo, só com o botão do recurso | QUADRO
 M0033-M0037 | dica | briza | "n bota 222 bota 2 1 de palavra chave que envia" | na automação, a palavra-chave curta em vez de 222, para pegar quem digita errado | QUADRO
 M0038-M0039 | conversa
 M0040 | processo | Pablo Kelson | "mas nem to mais usando automação" | largou a automação de DM | QUADRO

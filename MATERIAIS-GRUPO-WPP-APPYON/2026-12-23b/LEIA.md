@@ -28,8 +28,8 @@
 - **A pergunta dele que ficou sem resposta** (M0110): se quem roda no Face parou de pedir comentário e curtida, "pra não cair em engajamento não autêntico".
 - Recebeu os prêmios da Appyon em dinheiro (G2312b-M0246). Monta um painel próprio (G2312b-M0061). Já conversou com o briza no Discord (G2312b-M0050): o briza sabe quem ele é.
 
-### Alessandro (não identificado)
-- **Quem é:** muito provável o Alessandro [MVM] do Discord (o motivo no `QUEM-E-QUEM.md`); falta o aluno confirmar.
+### Alessandro [MVM]
+- **Quem é:** o Alessandro [MVM] do Discord (alessandro.o; o aluno, pelo print do perfil: "deve ser"; os motivos no `QUEM-E-QUEM.md`).
 - **Bateu US$ 10.037,42 de GMV** e resgatou o Apple Watch (M0229).
 - **Os números de um link** (M0207, M0212): "detalhe zero indiano", 174 cliques, 16 checkouts e nenhuma venda; minutos depois, 177, 17 e 1 venda. 1 em cada ~10 cliques chega ao checkout.
 - **O prêmio que não chegou** (G2312b-M0242, G2312b-M0243): a transportadora perdeu o fone, e o CEP estava em branco no resgate; o suporte manda outro. O briza (M0257, G2312b-M0258): "cep final 000" "é ruim pra entrega".
