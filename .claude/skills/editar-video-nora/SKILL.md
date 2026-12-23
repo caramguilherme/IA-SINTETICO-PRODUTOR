@@ -14,7 +14,7 @@ Corto os silêncios, ponho a legenda palavra por palavra, a música, a seta, os 
 
 ## Parte 2. O que precisa estar instalado (conferir no começo de cada sessão, porque o container novo vem limpo)
 `python3 -I ferramentas-painel/ferramentas/checar_edicao.py` diz o que tem e o que falta. **O que falta, só com o ok do aluno, dizendo o nome, a origem e o tamanho.** O que ele já aprovou está em "Aprovado para instalar", no fim desta skill.
-- **A transcrição** tem 2 caminhos, e ele escolhe: o `faster-whisper` (grátis, roda aqui) ou a AssemblyAI (na nuvem, com conta e chave). A chave, só pelo formulário seguro (`request_credential`, o host api.assemblyai.com): nunca em arquivo, mensagem ou memória.
+- **A transcrição é a AssemblyAI** (escolha do aluno, 23/12/2026 ~20h10; US$ 0,21 por hora de áudio, modelo `assemblyai-stt-3-7`). A chave foi salva por ele no formulário seguro, no ambiente "Default": o proxy a põe no pedido, e ela nunca aparece aqui, nem em arquivo, mensagem ou memória. **Em 23/12 o envio do áudio dava 401 "Invalid API key" com a consulta passando: o `/v2/upload` só aceita a chave pura, e o formulário pôs o prefixo "Bearer" (o print do aluno, 23/12 ~20h20); conserto: Network secrets → substituir o segredo → Prefixo vazio, só a chave no Valor.** Enquanto der erro, o editor usa sozinho a grátis (o `faster-whisper` large-v3-turbo) e avisa na tela: contar ao aluno. Conferir no começo: `curl -sS -o /dev/null -w "%{http_code}" -H "Content-Type: application/octet-stream" --data-binary @<um áudio pequeno> https://api.assemblyai.com/v2/upload`.
 - **As pastas do documento, aqui:** `copies\` é a `copy-ia/<data>-<base>/`; `presets\` é a `ferramentas-painel/ferramentas/presets/`; `trabalho\` e `Videos prontos\<dd_mm>\` ficam no scratchpad, e o vídeo pronto vai para ele pelo SendUserFile (vídeo não entra no git). As músicas: `ferramentas-painel/ferramentas/musicas/`, com a origem de cada uma no `LEIA.md` dela.
 
 ## Parte 3. O estilo (o preset)
@@ -22,10 +22,11 @@ O documento pede de 2 a 5 vídeos já editados do jeito que ele gosta. Analiso q
 
 | Item | O que vale na Nora hoje | Quem decidiu |
 |---|---|---|
-| Legenda: letra, cor, contorno | Inter branca com contorno preto; **a do joao (Merriweather bem pesada, branca, com sombra) entra no próximo vídeo**, depois de ele aprovar a amostra | ele, 18/11, 02/12 e 21/12 |
-| Legenda: posição | no meio da tela (52% da altura); com o rosto perto da câmera, desce até ~56% para não cobrir a boca | ele, 02/12; o ajuste é meu |
-| Legenda: palavras por vez | até 6 na Inter; 4 na do joao | meu, muda se ele quiser |
-| Palavra falada em destaque | não | ele, 18/11 |
+| Legenda: letra, cor, contorno | **a B, a do joao:** Merriweather bem pesada, branca (um pouco cinza embaixo), com sombra e sem contorno. A antiga (Inter com contorno) está guardada no preset, na `"legenda_A"` | ele, 23/12/2026 ("Instalar com legenda B") |
+| Legenda: posição | no meio da tela (52% da altura); o editor acha o rosto e desce até sair de cima da boca (no máximo 60%); cobriu a boca, não renderiza | ele, 02/12; o ajuste é meu |
+| Legenda: palavras por vez | até 4, quebrando onde a frase quebra; o "222" do comentário sai inteiro | meu, aprovado na amostra de 23/12 |
+| Como a palavra entra | **surge na hora em que é dita** e fica até o bloco trocar. O aluno, 23/12: "o som da fala nao acompanhava mto bem a legenda na tela" (as 4 palavras surgiam juntas, até 1 s antes da voz); com a voz: "ficou bom agora" | ele, 23/12 |
+| Palavra falada em outra cor | não | ele, 18/11 |
 | Caixa do topo | branca, letra preta Poppins, a palavra principal em vermelho, só nos ~4 s do gancho | ele, 18/11 |
 | Números | 222 e 11:11 (ou os do viral), brancos | ele, 18/11 |
 | Seta | vermelha, grande, embaixo à esquerda, do começo do CTA ao fim | ele, 24/11 e 06/12 |
@@ -77,4 +78,8 @@ Se o fim de alguma palavra sair comido, a margem sobe para 90 ms. Quem usa o qu�
 `python3 -I ferramentas-painel/ferramentas/testar_qa.py <vídeo bom.mp4> <copy.txt> <pasta>` planta 8 erros e confere se o QA pega cada um. Rodar sempre que mexer no `qa_video.py`.
 
 ## Aprovado para instalar
-- (nada ainda: a lista foi mandada ao aluno em 23/12/2026; ao ter o ok, escrever aqui o nome, a origem, o tamanho e o dia)
+O container novo vem sem eles: instalar no começo de cada sessão de edição, sem perguntar de novo (o ok do aluno, 23/12/2026 ~20h04 e ~20h10).
+- **opencv:** `pip install "opencv-python-headless==4.14.0.94"` (PyPI, 62 MB). A versão 5 não traz o localizador de rosto.
+- **assemblyai:** `pip install assemblyai` (PyPI, 0,2 MB). O editor fala direto com o serviço e não depende dele; fica instalado porque o aluno pediu.
+- **Merriweather** (Google Fonts, licença livre OFL, 4,6 MB): já no repositório, em `ferramentas-painel/ferramentas/fontes/`.
+- **Não aprovada, porque não é usada:** a Montserrat.

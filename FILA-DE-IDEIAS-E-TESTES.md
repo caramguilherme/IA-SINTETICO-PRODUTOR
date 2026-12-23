@@ -31,8 +31,8 @@
 - **V1 (23/12):** o último quadro do hook mudo vira a imagem do 1º take falado (a regra 4d), quando o viral tiver hook mudo.
 - **H1 (16/12):** o hook mudo do viral copiado quadro a quadro, com os mesmos cortes e sons.
 - **H2 (23/12/2026 ~14h59): o hook visual só com o som ASMR do objeto, sem a voz da Nora por cima; ela só fala depois do corte** (o aluno: "gostei do asmr, pq muita gente gosta disso, do barulinho ne / ai nao teria a voz dela por cima do hook visual / interessante essa dica em, gostei muito"). O som sai no próprio Flow, pelo prompt (o Vitor Kretzer, DM de 23/12 14h30), sem música no hook. **Quando:** no viral que abre com hook mudo (a 4c não muda: se o viral fala desde o 1º quadro, a cópia também). **A favor:** o Thales, a tesoura só com o ASMR, 100% aos 3 s; o alho dele, mudo por 4,6 s, vendeu. **Contra, na nossa conta:** o nora92, mudo por 6,9 s, caiu de 41% aos 3 s para 7% aos 8 s; por isso, até ~4 a 5 s (a minha sugestão). **Decidido em 23/12/2026 ~15h01, sem preferência na mineração** (o aluno: "nao, nao tem preferencia. a mineração vai seguir nossas regras, pra baixar 15 videos. se tiver algo com hook visual nos 15, beleza"): os 15 saem pelas regras de sempre; o ASMR só entra se um deles abrir com hook mudo.
-- **A edição pelo documento do Jean Lucas (E1 a E3, 23/12/2026 ~19h50):** no próximo vídeo; falta o ok da instalação e o arquivo da música.
-- **L1 (21/12):** a legenda do joao (Sargento), a Merriweather Black, no próximo vídeo editado.
+- **A edição pelo documento do Jean Lucas (E1 a E3, 23/12/2026 ~19h50):** no próximo vídeo; tudo instalado; falta o arquivo da música.
+- **L1 (21/12):** a legenda do joao (Sargento), a Merriweather: virou a legenda padrão (a 12.3, 23/12/2026 ~20h15); entra no próximo vídeo.
 - **Q1 (21/12):** exportar em 4K, depois que a Joana disser como faz.
 - **L3 (19/12):** o mesmo vídeo no YouTube Shorts; falta abrir o canal.
 
@@ -1076,5 +1076,5 @@
 ## 23/12/2026 ~19h21: a edição, do grupo do WhatsApp e do Discord (APROVADAS pelo aluno, 23/12/2026 ~19h50)
 O aluno: "aplica o Fusion Z com base no que o pessoal mais usa… faz os testes e aplica… eu quero usar tudo que está no documento… eu quero usar assim a edição do Claude inteira, igual o menino mandou no grupo".
 - **E1. A FusionZ:** aprovada e na 12.1, com 0,30 s e 60 ms (a margem mais usada; a minha sugestão era 90 ms). No teste, os 60 e os 90 ms dão quase o mesmo: 27 pausas de clipes crus de alunos e 30 takes com a voz do nora100.
-- **E2 e E3. O documento do Jean Lucas, inteiro** (eu tinha separado 3 conferências e a música; ele quer tudo): na skill `editar-video-nora`, com o `editar_preset.py`, o `qa_video.py` e o `presets/nora.json`. **Falta dele:** o ok do que instalar, o arquivo da música, a legenda (A, B ou C) e, se quiser, de 2 a 5 vídeos de referência.
+- **E2 e E3. O documento do Jean Lucas, inteiro** (eu tinha separado 3 conferências e a música; ele quer tudo): na skill `editar-video-nora`, com o `editar_preset.py`, o `qa_video.py` e o `presets/nora.json`. **23/12/2026 ~20h15:** a legenda B, o opencv, a Merriweather e a AssemblyAI aprovados e instalados. **Falta dele:** o "Bearer" da chave, o arquivo da música e, se quiser, de 2 a 5 vídeos de referência.
 - **No notebook, não precisa instalar nada:** a edição roda no container do Claude.

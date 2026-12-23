@@ -102,12 +102,13 @@ def fonte(c, extra):
 def camada(W, H): return Image.new('RGBA', (W, H), (0, 0, 0, 0))
 
 
-def letra(W, H, linhas, f, c, y0, passo, falada=None):
+def letra(W, H, linhas, f, c, y0, passo, falada=None, ate=None):
     """linhas: [[palavra, …], …]; o texto com contorno, sombra e, se tiver, o degradê (cor em cima, cor_embaixo embaixo)."""
     im = camada(W, H); d0 = ImageDraw.Draw(im); esp = d0.textlength(' ', font=f); n = 0; pos = []
     for k, ln in enumerate(linhas):
         x = W / 2 - (sum(d0.textlength(p, font=f) for p in ln) + esp * (len(ln) - 1)) / 2
         for p in ln: pos.append((x, y0 + k * passo, p, n)); x += d0.textlength(p, font=f) + esp; n += 1
+    if ate is not None: pos = [q for q in pos if q[3] <= ate]  # as que ainda não foram ditas ficam de fora, com o lugar guardado
     s = int(c.get('sombra') or 0); cont = int(c.get('contorno') or 0)
     if s:
         sh = camada(W, H); ds = ImageDraw.Draw(sh)
@@ -155,19 +156,51 @@ def png_seta(W, H, c):
     return im
 
 
+# palavra que não pode ficar no fim de um bloco (a frase quebra depois dela) e a que gosta de começar um
+NAO_FIM = set("a an the my your his her our their this that these those to of in on at for from with by and or but if because so as into over before after when while who who's i you i'm you're it's he she we they is are was were be will i'll you'll don't doesn't not no every most very about going able didn't can't won't could would have there's that's it's".split())
+NAO_COMECO = set("up me it one out away".split())
+BOM_COMECO = set("and or but because before after when while who who's that to for from with in on at if so begging".split())
+
+
+def juntar_numero(ws):
+    """"two two two" (ou "2 2 2") é o 222 que ela pede no comentário: vira uma palavra só na legenda, igual ao que a pessoa tem de escrever."""
+    D = {x: str(i) for i, x in enumerate('zero one two three four five six seven eight nine'.split())}; d = lambda w: (lambda x: D.get(x, x if x.isdigit() and len(x) == 1 else None))(w[0].strip('.,!?:;"').lower())
+    out, i = [], 0
+    while i < len(ws):
+        j = i
+        while j < len(ws) and d(ws[j]) is not None and d(ws[j]) == d(ws[i]): j += 1
+        if j - i >= 3: out.append([d(ws[i]) * (j - i) + re.sub(r'^.*?([.,!?:;]*)$', r'\1', ws[j - 1][0]), ws[i][1], ws[j - 1][2]]); i = j
+        else: out.append(ws[i]); i += 1
+    return out
+
+
 def blocos(ws, n):
-    out, cur = [], []
+    """até n palavras por bloco, quebrando onde a frase quebra: a pontuação e a pausa mandam; "the", "to", "your" não ficam soltas no fim."""
+    ws = juntar_numero(ws); lw = lambda k: ws[k][0].strip('.,!?:;"').lower(); fr, cur = [], []
     for i, w in enumerate(ws):
-        cur.append(w); p = w[0].rstrip()[-1:]
-        prox = i + 1 < len(ws) and ws[i + 1][0].rstrip()[-1:] in '.!?,' and len(cur) < n + 1
-        if p in '.!?' or (p in ',:' and len(cur) >= min(3, n)) or (len(cur) >= n and not prox) or (i + 1 < len(ws) and ws[i + 1][1] - w[2] > .6): out.append(cur); cur = []
-    if cur: out.append(cur)
+        cur.append(i)
+        if w[0].rstrip()[-1:] in '.!?' or (i + 1 < len(ws) and ws[i + 1][1] - w[2] > .45) or i == len(ws) - 1: fr.append(cur); cur = []
+    out = []
+    for f in fr:
+        best = {0: (0.0, None)}
+        for j in range(1, len(f) + 1):
+            ops = []
+            for k in range(max(0, j - n), j):
+                m = j - k; c = best[k][0] + 1 + (n - m) ** 2 * .12 + (1.2 if m == 1 and len(f) > 1 else 0)
+                if j < len(f):
+                    p = ws[f[j - 1]][0].rstrip()[-1:] in ',:;'; pausa = ws[f[j]][1] - ws[f[j - 1]][2]
+                    c += -1.5 if p else (2.0 if lw(f[j - 1]) in NAO_FIM else 0) - (.6 if lw(f[j]) in BOM_COMECO else 0) + (1.2 if lw(f[j]) in NAO_COMECO else 0) - min(1.5, max(0, pausa - .08) * 6)
+                c += 1.5 * sum(ws[f[q]][0].rstrip()[-1:] in ',:;' for q in range(k, j - 1)); ops.append((c, k))
+            best[j] = min(ops)
+        j, cs = len(f), []
+        while j: k = best[j][1]; cs.append([ws[x] for x in f[k:j]]); j = k
+        out += cs[::-1]
     return out
 
 
 def main():
     os.nice(10)
-    ap = argparse.ArgumentParser(); ap.add_argument('pedido'); ap.add_argument('--amostra'); ap.add_argument('--fontes'); ap.add_argument('--modelo', default='small'); o = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('pedido'); ap.add_argument('--amostra'); ap.add_argument('--fontes'); ap.add_argument('--modelo', default='assemblyai'); o = ap.parse_args()
     P = json.load(open(o.pedido, encoding='utf-8')); C = json.load(open(os.path.join(AQUI, 'presets', P.get('preset', 'nora') + '.json'), encoding='utf-8'))
     for k, v in P.get('mudar', {}).items(): C[k].update(v)
     W, H = C['tela']['largura'], C['tela']['altura']; out = P['saida']; tmp = os.path.join(out, 'trabalho'); os.makedirs(tmp, exist_ok=True)
@@ -220,18 +253,28 @@ def main():
     # 3: a base cortada em quadros inteiros, com o som junto (cortar_sincronizado.py)
     base = os.path.join(tmp, f'base{sufixo}.mp4'); durs = CS.montar_base([dict(src=e, a=a, b=b) for e, a, b in keep], base, W, H, os.path.join(tmp, 'partes' + sufixo)); dur = sum(durs)
     rel = lambda x: x - A
-    # 4: o preset
-    L = C['legenda']; fl = fonte(L, o.fontes); seq, t0 = [], 0.0; vazio = os.path.join(tmp, 'vazio.png'); camada(W, H).save(vazio); bl = blocos(ws, L['palavras_por_vez']); n = 0
+    # 4: o preset; a legenda desce até sair de cima da boca (o rosto achado pelo opencv na base, sem texto), a mesma altura no vídeo todo
+    L = C['legenda']; meia = L['tamanho'] * 1.24 / H; R = QA.rostos(base)
+    if R is None: print('AVISO: sem o opencv 4: conferir com os olhos se a legenda não cobre o rosto')
+    elif len(R[0]) < R[1] * .5: print(f'AVISO: achei o rosto em só {len(R[0])} de {R[1]} quadros: conferir com os olhos se a legenda não cobre o rosto')
+    else:
+        q = np.array(R[0]); boca, queixo = np.percentile(q[:, 1], 95), np.percentile(q[:, 2], 90); antes = L['altura']
+        L['altura'] = round(float(min(max(antes, queixo + meia), max(antes, L.get('desce_ate', antes)))), 3); cobre = float((q[:, 1] > L['altura'] - meia).mean())
+        print(f'legenda a {L["altura"]:.1%} da altura (o preset: {antes:.0%}); rosto achado em {len(q)} de {R[1]} quadros, queixo em {queixo:.0%}, boca coberta em {cobre:.0%} deles')
+        if cobre > .05: print('REPROVOU: a legenda cobre a boca; mudar a "altura" ou o "desce_ate" no pedido'); sys.exit(1) if not P.get('aceito') else None
+        if P.get('caixa') and (olhos := float(np.percentile(q[:max(1, int(C['caixa']['fim'])), 0] * .62 + q[:max(1, int(C['caixa']['fim'])), 2] * .38, 5))) < C['caixa']['altura'] + (len(P['caixa']) * C['caixa']['tamanho'] * .71 + 24) / H: print(f'AVISO: a caixa do topo chega nos olhos ({olhos:.0%} da altura): subir a "altura" da caixa')
+        if cta is not None and np.percentile(q[:, 3], 5) < C['seta']['x'] + .05 and np.percentile(q[:, 2], 95) > C['seta']['de']: print('AVISO: a seta encosta no rosto')
+    fl = fonte(L, o.fontes); seq, t0 = [], 0.0; vazio = os.path.join(tmp, 'vazio.png'); camada(W, H).save(vazio); bl = blocos(ws, L['palavras_por_vez']); n = 0
     lp = lambda p: p.strip('.,!?:;"').upper() if L.get('maiusculas') else p.strip('.,!?:;"')
     for i, b in enumerate(bl):
         fim = b[-1][2] + .35; fim = min(fim, bl[i + 1][0][1]) if i + 1 < len(bl) else fim
         linhas = quebra(' '.join(lp(x[0]) for x in b), fl, W * L['largura_max']); y = H * L['altura'] - (len(linhas) - 1) * L['tamanho'] * .62
-        partes = [(b[0][1], fim, None)] if not L.get('palavra_falada') else [(x[1], b[j + 1][1] if j + 1 < len(b) else fim, j) for j, x in enumerate(b)]
+        partes = [(b[0][1], fim, None)] if not (L.get('palavra_falada') or L.get('surge_com_a_voz')) else [(x[1], b[j + 1][1] if j + 1 < len(b) else fim, j) for j, x in enumerate(b)]
         for a, z, j in partes:
             a, z = max(rel(a), t0), min(rel(z), dur)
             if z - a < .02: continue
             if a > t0 + .001: seq.append((vazio, a - t0))
-            p = os.path.join(tmp, f'l{sufixo}{n:04d}.png'); n += 1; letra(W, H, linhas, fl, L, y, L['tamanho'] * 1.24, j).save(p); seq.append((p, z - a)); t0 = z
+            p = os.path.join(tmp, f'l{sufixo}{n:04d}.png'); n += 1; letra(W, H, linhas, fl, L, y, L['tamanho'] * 1.24, j, j if L.get('surge_com_a_voz') else None).save(p); seq.append((p, z - a)); t0 = z
     if dur > t0: seq.append((vazio, dur - t0))
     lst = os.path.join(tmp, f'legenda{sufixo}.txt'); open(lst, 'w').write(''.join(f"file '{p}'\nduration {d:.4f}\n" for p, d in seq) + f"file '{seq[-1][0]}'\n")
     fix = []

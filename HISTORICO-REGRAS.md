@@ -295,3 +295,6 @@ O aluno: "aplica o Fusion Z com base no que o pessoal mais usa… faz os testes 
 1. Você: sobe todos os takes de uma vez na FusionZ (−30 dB, 0,40 s, margem 90 ms, "Juntar tudo" ligado, corte seco), põe só a música no CapCut (a de sempre, −18 dB) e exporta sem texto como `noraNN-montado`. Acima de 30 MB, pelo Drive. (P27, P45)
 
 2. Eu: transcrevo, corto palavra repetida, separo a versão do Insta e a do Face, ponho os textos e os sons e devolvo `noraNN-final` e `noraNN-final-FACE`. (P45) **[04/12: os cortes caem em quadros inteiros e o áudio é juntado em WAV, pelo `cortar_sincronizado.py`; o jeito antigo tirava o som da boca a cada corte (`LICOES`, 04/12 ~12h).]**
+
+## A legenda da 12.3 até 23/12/2026 ~20h15 (trocada pela legenda B, a pedido do aluno)
+legenda simples (Inter branca, até ~6 palavras, 2 linhas no máximo) **no meio da tela (52% da altura), com o contorno preto grosso (4 px), até ficar legível em cima de qualquer roupa** (a aula 2 do sprint, 01/12: "legenda legível, na altura dos olhos… no meiozinho da tela"; aprovado por você, 02/12 ~03h: "sair sempre a legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"; até 01/12 era a 77,5%, com contorno fino)
