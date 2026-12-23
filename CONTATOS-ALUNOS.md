@@ -13971,3 +13971,19 @@ aqui eu uso o muse e travei com 4 contas
 se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
 ```
 - **A ficha corrigida:** a pista do assunto 2 não via "ficam no piso de 100-180" nem "não passar de 100" (dava "NADA AINDA"); testada em 5 pessoas, só a dele mudou.
+
+## RECEBIDO (23/12/2026 ~13h26; Diego Lima (diegolima_53120), a mensagem de 23/12 09h52, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-diego-lima.txt`; o novo são as linhas 27 a 30)
+- **Enviado (22/12 13h57):** "pode crer kkk / valeu demais diego, ajudou mt!!" (o fechamento).
+- **A pergunta dele (09h52; ele chamou o aluno):** "Fala irmão / Você está com algum fornecedor de muse aí??".
+- **O que fica:** **ele procura fornecedor de contas do Muse**; até aqui era "Flow, sempre" (21/12 19h50). Não disse o motivo.
+
+## SUGERIDO (23/12/2026 ~13h27; DM ao Diego Lima, a volta à de 23/12 09h52 (~4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (a resposta à pergunta dele: o aluno não tem fornecedor, só as 4 que criou; o que contaram do ggsoma, sem os nomes: as 45 do Pedro⚡ e as ~30 do Caio1094 de pé, sem estoque hoje; se as 20 do LumiStore caíram; os Gmails para o Flow, a pergunta dele no chat de 22/12 19h45, sem resposta até 00h56, o mesmo problema do aluno; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+fala irmao, to sem mano, aqui to só com as 4 que eu criei
+oq me falaram é que as do ggsoma tao de pé, um parceiro ta com 45 e outro com umas 30, mas hj ta sem estoque la
+e as 20 que vc pegou no lumi, cairam dps?
+vi tua pergunta ontem no chat dos gmail pra flow tb, conseguiu algum que funcionou?
+to com esse problema aqui, nao consigo criar varios no dia
+```
+- **Fora do texto, para o aluno decidir:** as contas a R$ 4,20 do contato dele ("nao caiu nenhuma ainda", 19/12): não sei se seguem de pé.
