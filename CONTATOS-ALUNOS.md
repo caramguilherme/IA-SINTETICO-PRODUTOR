@@ -13951,3 +13951,23 @@ outra duvida irmao kkk
 essas copys que vc deixa o dinheiro, vc acha onde? vai pelo explorar ou segue uns perfis do meio?
 ```
 - **O que o aluno mudou:** separou em 2 mensagens, "outra duvida irmao kkk", "vai pelo explorar" e "uns perfis do meio" (o 2m8).
+
+## RECEBIDO (23/12/2026 ~13h23; victor rhea (rheavictor), a resposta de 23/12 09h52 à 1ª DM, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-victor-rhea.txt`)
+- **Enviado (01h57), na versão do aluno:** a sugestão de ~01h52, com 1 linha a mais dele: "só passa de 500/600 views se for video curto, de 15/20 segundos".
+- **Recebido (09h52, a quantas views pegam as contas novas; relato de 1 pessoa, regra 1.9; o 2):** "elas ficam no piso de 100-180 e aí com alguns passando de 1k e outros poucos acima de 1.5k… pra mim já é sinal que a conta tá saudável e é questão mais de hook/copy mesmo".
+- **Recebido (09h52, a insistir na conta da Nora ou abrir outra; o 2):** "essa conta tua ta boa irmao, tu ve o Baran falando demorou nao sei se foram 90 videos pra um realmente pegar tração"; ele larga só a que "começa naquela lombra de não passar de 100".
+- **Recebido (09h52, ao hook visual; os ★ 12 e 6):** "vou começar a fazer os dois" (copiar igual e trocar o objeto); "tava só rodando video curto que é só hook pra conta pegar tração"; hoje começa os de venda, com hooks "que eu acho no insta" e trocando o objeto "desses hooks que a galera ta fazendo, tipo a tesoura no sal": calcinha no sal, dinheiro no sal, uma nota de US$ 100 numa calcinha com a bandeira dos EUA.
+- **O que fica:** **a régua dele: 100 a 180 de piso é conta saudável, o problema é o hook e a copy; larga só a que nem passa de 100 no começo**; para a Nora, insistiria; **o vídeo curto só com o hook, para a conta pegar tração antes dos de venda** (bate com o relato do aluno, os de 15 a 20 s passam de 500). No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h24; DM ao victor rhea, a volta à de 23/12 09h52 (~4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo à fala da conta, as outras 4 respondendo à dos hooks; os curtos só com o hook, que servem ao Insta da Nora; o Low Priority do post dele de 22/12 18h22; o ★ 2n; ficam o 4, o 13 e o 14 (ele é só Insta: "Facebook nao consigo pegar tração", 22/12) para as próximas; a ficha e a conversa inteiras lidas; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+boa irmao, me deu uma tranquilizada, vou insistir nela entao
+esses curtos que é só hook sao de quantos segundos? mudo com texto na tela, ou ela fala alguma coisa?
+e agora com os de venda, vc vai intercalar com os curtos ou vai só venda?
+kkkk a nota de 100 na calcinha com a bandeira eu quero ver, depois me conta qual pegou mais view
+vi vc falando do low priority ontem no chat, com ele da pra fazer quantos videos por dia?
+aqui eu uso o muse e travei com 4 contas
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+```
+- **A ficha corrigida:** a pista do assunto 2 não via "ficam no piso de 100-180" nem "não passar de 100" (dava "NADA AINDA"); testada em 5 pessoas, só a dele mudou.
