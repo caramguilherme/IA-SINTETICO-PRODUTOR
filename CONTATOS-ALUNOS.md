@@ -13442,3 +13442,46 @@ outra duvida irmao kkk
 to com 4 contas do muse e travado no limite, pensando em ir pro heygen
 vc ainda ta nele com o avatar 3? qual plano e quantas contas?
 ```
+
+## NÃO ENVIADAS (corrigido em 23/12/2026 ~01h52; o aluno: "aqueles que vc me sugeriu mais cedo, depois de te mandar o ranking atualizado, eu nao chamei ainda")
+- **As 9 DMs do ranking de 22/12/2026 ~10h34 não saíram** (Adriano, Bruno Dornellas, Dudu Moletta, Gabriel Xavier, Kassio Nunes, Paula, Rafael Carneiro, Rundouglas, dudspm): vale por cima do "contam como enviadas" de lá. Os 14 dias da retomada só contam de quando ele mandar.
+- **O dudspm sai da lista:** a DM ao dudupm foi mandada em 23/12 ~01h40, e deve ser a mesma pessoa (sem prova).
+- **A ordem que sugeri:** hoje, o Rafael Carneiro (o post dele é de 16/12: hoje é o último dia dos 7 do 2q) e o Kassio Nunes (o de 17/12: até 24/12), com o Vítor Franke e o victor rhea, novos, e o Baran; depois, o Dudu Moletta, o Rundouglas e a Paula; por último, o Bruno Dornellas, o Gabriel Xavier e o Adriano (com o texto de 22/12).
+
+## SUGERIDO (23/12/2026 ~01h52; 4 DMs, a pedido do aluno: "quem mais eu devo chamar?"; 1ª DM a cada um; só contam como enviadas quando ele confirmar; todas passaram no `conferir_volta.py`)
+- **Sugerido ao Vítor Franke (81 contas do Muse, todas no limite, 22/12 18h08; criou no Firefox com proxy, 16/12; testou o Google Vids, "25 vídeos de 10s por dia em cada conta", 21/12 17h35, o N5 da `FILA`; a 1ª venda dele em 29/11; 2 respostas públicas nossas em 16/11):**
+```
+fala vitor, tudo certo mano? sou o guilherme do mvm
+vi tuas msgs no chat, as 81 contas do muse no limite, tenso kkk
+aqui to com 4 e travado tb
+aquele google vids que vc testou, a avatar e a voz saem iguais as do muse?
+outra duvida irmao kkk
+nas contas que vc criou no firefox com proxy, quantas iam em cada proxy antes de barrar?
+```
+- **Sugerido ao victor rhea (22/12 09h10: jogou fora ~5 contas do Insta que não passavam de 90 views nos 15 primeiros reels; as novas, criadas com proxy mobile, "estão saudáveis"; é o caso do Insta da Nora):**
+```
+fala victor, tudo certo mano? sou o guilherme do mvm
+vi tua msg no chat das contas do insta que nao passavam de 90 views
+as novas, com o proxy mobile no começo, tao pegando quantos views agora?
+aqui a minha é de outubro e trava em 100/200 views
+vc insistiria nela ou abriria outra?
+outra duvida irmao kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+- **Sugerido ao Rafael Carneiro (o texto de 22/12, com o "sou o guilherme do mvm"):**
+```
+fala rafael, tudo certo mano? sou o guilherme do mvm
+vi tua msg no chat que compensa mais pack de gmail e criar varias contas do muse do que comprar conta com token
+aqui criei 3 e na 4ª travou
+quantas contas vc ta criando por dia com esses gmails? e no ip, cria tudo da rede de casa ou usa proxy?
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+- **Sugerido ao Kassio Nunes (o texto de 22/12, com o "sou o guilherme do mvm"):**
+```
+fala kassio, tudo certo mano? sou o guilherme do mvm
+vi tua msg no chat da conta nova do muse dando "serviço de video nao disponivel", conseguiu resolver?
+quantas contas vc tem hj e como vc ta criando elas? aqui criei 3 e na 4ª travou
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
