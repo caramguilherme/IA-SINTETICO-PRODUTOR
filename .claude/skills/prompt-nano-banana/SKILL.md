@@ -214,5 +214,5 @@ Em `referencias/20-exemplos.md` há 20 prompts reais aprovados (sem o bloco de p
 - **A bandeira (a regra 8.3 da Nora):** sim, com o texto da 2.6 daqui, sem trocar.
 - **As mãos e os objetos (as regras 10.15 e 10.16 do `REGRAS-DA-NORA.md`):** batem com a 2.8 e a 5.4 daqui; objeto pequeno parado na mão, nunca "tocar de leve"; em cima de móvel, onde ficam os pés.
 - **O story (a skill `story-nora`):** sobra espaço acima da cabeça e embaixo (o texto e o adesivo de link entram depois, por mim); nada de cartas nem texto na imagem.
-- **Cópia 100% de um vídeo da mineração:** o lugar, a roupa e o enquadramento do vídeo copiado (a folha em `referencias-virais/<mineração>/folhas/`).
+- **Cópia 100% de um vídeo da mineração:** o lugar, a roupa e o enquadramento do vídeo copiado (a folha em `referencias-virais/<mineração>/folhas/`). **O cenário sai pelo print do viral, com o prompt do Felps** (aprovado pelo aluno em 23/12/2026): o texto e o passo a passo em `referencias/cenario-pela-referencia-felps.md`; ele vai em português, como o Felps usa, no lugar do parágrafo em inglês da seção 2.
 - **Onde se gera:** no Flow (Nano Banana 3, 9:16), ou no GS Focus Hub, que gera as imagens no Flow; os prompts internos do app eu não leio nem refaço (a licença, 5.1 e 5.2).

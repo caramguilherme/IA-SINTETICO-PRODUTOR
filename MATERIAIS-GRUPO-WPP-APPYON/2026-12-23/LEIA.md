@@ -65,7 +65,7 @@
 Conferido no `nora100-final.mp4`: o arquivo só leva a marca do ffmpeg, o programa que monta o vídeo. Nada do Claude, nada da marca de IA (C2PA). O -FACE já saía sem marca nenhuma (o `variacao_face.py`).
 
 ## O que serve para a Nora (nada muda sem o aluno)
-1. **O prompt do cenário do Felps** (a G1 da `FILA`) e **a foto da Nora com cara de celular** (a G2). Hoje a folha v5 tem pele real, mas luz de estúdio.
+1. **O prompt do cenário do Felps** (a G1 da `FILA`; aprovado em 23/12/2026, na skill `prompt-nano-banana`) e **a foto da Nora com cara de celular** (a G2). Hoje a folha v5 tem pele real, mas luz de estúdio.
 2. **O 4º post do Insta às 21h** no lugar de "depois das 23h" (a G4): às 23h já é manhã na Índia. No Face não muda.
 3. **Mandar a foto da Nora no grupo e pedir a opinião do Felps** (M0467).
 4. **Conta nova sem aquecer** (a G3): só numa conta nova; ninguém do grupo mostrou resultado.
