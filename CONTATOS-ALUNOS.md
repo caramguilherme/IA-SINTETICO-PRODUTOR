@@ -13777,3 +13777,8 @@ se vc tb for de muse, quantas contas do muse vc tem e como ta criando elas?
 outra duvida irmão kkk
 teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
 ```
+
+## ENVIADO (23/12/2026 ~02h20; o aluno: "mandei pro dudu e pro rundouglas ja")
+- **Dudu Moletta:** a 1ª DM, mandada em 23/12 (não sei se com alguma mudança dele no texto).
+- **Rundouglas:** a 1ª DM, mandada em 23/12 (idem).
+- **Sem resposta:** a retomada só a partir de 06/01/2027. **Ainda não mandadas:** a Paula, o Bruno Dornellas, o Gabriel Xavier e o Adriano (os textos de ~02h18).
