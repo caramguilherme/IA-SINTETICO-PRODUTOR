@@ -15,7 +15,7 @@ Responda pelo número ou pelo nome do item.
 - **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia em que cada uma renova).
 - **Testar os 2 links da Nora** (o STORYIG e o FACE): ver se abrem o tarot ou o numerologia. O teste A/B continua mesmo com o link separado (o suporte ao Thales, 22/12); em 23/12 00h15 o dele "voltou ao normal". O link próprio do numerologia, quando criar, me manda para o `FATOS`.
 - **O suporte do MVM em recesso de 24 a 27/12** (volta em 28/12): o que precisar deles, mandar em 23/12.
-- **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12: os saques vão sair cada vez mais por ela).
+- **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12: os saques vão sair cada vez mais por ela; em 23/12 o briza, no grupo: as vendas dele já caem só nela, e o saque tem de ser pedido).
 - **O rótulo de IA** no perfil e em cada post, no Insta e no Face (o Gustavo, 14 e 16/12).
 - **Baixar os briefings novos do Content Hub** (Tarot Manifest e Life Path) e me mandar (o Gustavo, 21/12 19h12).
 - **Segunda, 28/12: voltar à Larissa vilaca** (ela marcou: como foram os vídeos de venda no Insta e se as Páginas do Face ficaram de pé; ela disse em 23/12 15h12 que vai desligar a automação do Face para testar: o resultado serve para decidir a DM automática da Nora).

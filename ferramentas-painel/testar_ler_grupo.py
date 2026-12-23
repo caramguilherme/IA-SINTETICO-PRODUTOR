@@ -11,6 +11,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import zipfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -253,6 +254,29 @@ try:
             z2 = monta('iphone2', txt + '\n[23/12/2026, 09:00:00] Felps: hoje fiz 12 vendas', chat)
             c, o = roda('preparar', z2, '--leitura', '2026-12-23')
             diz(c == 0 and '1 novas' in o and 'BURACO' not in o, 'a exportação seguinte: só a mensagem nova entra', o)
+            shutil.rmtree(os.path.join(B, '2026-12-23'))
+            # a mesma mensagem com 1 minuto de diferença (o celular x o computador) não volta; a repetida de verdade entra
+            z2b = monta('iphone2b', txt.replace('12:25:00] Felps: posto', '12:24:59] Felps: posto') +
+                        '\n[22/12/2026, 12:31:00] ~ Yago: vlw demais @5511988884521', chat)
+            c, o = roda('preparar', z2b, '--leitura', '2026-12-23')
+            diz(c == 0 and ' 1 novas' in o, 'a mensagem com 1 minuto de diferença já lida; a repetida depois do fim entra', o)
+            shutil.rmtree(os.path.join(B, '2026-12-23'))
+            # o arquivo com acento no nome, gravado como o iPhone grava (UTF-8 sem avisar no .zip)
+            z2c = monta('iphone2c', txt + '\n[23/12/2026, 09:00:00] Felps: \u200e<anexado: 00000050-Instruções.md>', chat)
+            with zipfile.ZipFile(z2c, 'a') as w:
+                w.writestr('00000050-Instrucoes.md', b'oi')
+            certo = unicodedata.normalize('NFD', '00000050-Instruções.md').encode('utf-8')
+            z2d = os.path.join(T, 'iphone2d.zip')
+            with zipfile.ZipFile(z2c) as a, zipfile.ZipFile(z2d, 'w') as w:
+                for it in a.infolist():
+                    nm = 'X' * len(certo) if it.filename == '00000050-Instrucoes.md' else it.filename
+                    w.writestr(nm, a.read(it))
+            b = open(z2d, 'rb').read()
+            open(z2d, 'wb').write(b.replace(b'X' * len(certo), certo))
+            c, o = roda('preparar', z2d, '--leitura', '2026-12-23')
+            iv = json.load(open(os.path.join(B, '2026-12-23', 'inventario.json'), encoding='utf-8')) if c == 0 else {'midias': {}}
+            diz([x['tipo'] for x in iv['midias'].values()] == ['documento'] and all(x['mensagem'] for x in iv['midias'].values()),
+                'o arquivo com acento no nome é achado', o)
             shutil.rmtree(os.path.join(B, '2026-12-23'))
             z3 = monta('iphone3', '[25/12/2026, 09:00:00] Felps: feliz natal', chat)
             c, o = roda('preparar', z3, '--leitura', '2026-12-25')

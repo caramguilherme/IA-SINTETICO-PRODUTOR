@@ -221,6 +221,44 @@ def ler_txt(texto):
     return msgs, orfas, len(linhas)
 
 
+def nome_zip(it):
+    """O nome certo do arquivo: o iPhone grava o acento em UTF-8 sem avisar, e o Python lia "Edição" como "Edic╠ºa╠âo"
+    (23/12/2026: o documento do briza aparecia como "não veio")."""
+    n = it.filename
+    if not it.flag_bits & 0x800:
+        try:
+            n = n.encode('cp437').decode('utf-8')
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            pass
+    return unicodedata.normalize('NFC', n)
+
+
+def ja_lidas(msgs, antes, ult):
+    """As impressões das mensagens e quais já foram lidas. A mesma mensagem pode sair com 1 minuto de diferença entre a
+    exportação do celular e a do computador (7 em 23/12/2026): ela conta como lida quando a da leitura anterior, com o
+    mesmo autor e o mesmo texto, ficou sem par nesta exportação."""
+    impressoes, vez, corpo = [], collections.Counter(), []
+    for m in msgs:
+        c = (m['quando'], m['autor'], '\n'.join(m['linhas']))
+        k = f"{c[0]:%Y-%m-%d %H:%M}|{c[1]}|{c[2]}"
+        vez[k] += 1
+        impressoes.append(sha(f'{k}|{vez[k]}')[:20])
+        corpo.append(c)
+    usadas = {h for h in impressoes if h in antes}
+    lidas = [h in antes for h in impressoes]
+    for i, (q, au, tx) in enumerate(corpo):
+        if lidas[i] or not ult or f'{q:%Y-%m-%d %H:%M}' > ult:
+            continue
+        for d in (-1, 1):
+            k = f'{q + datetime.timedelta(minutes=d):%Y-%m-%d %H:%M}|{au}|{tx}'
+            par = next((h for h in (sha(f'{k}|{v}')[:20] for v in range(1, 9)) if h in antes and h not in usadas), None)
+            if par:
+                usadas.add(par)
+                lidas[i] = True
+                break
+    return impressoes, lidas
+
+
 def preparar(a):
     if not re.match(r'^\d{4}-\d\d-\d\d\w*$', a.leitura):
         sys.exit('--leitura no formato AAAA-MM-DD (uma 2ª do mesmo dia: AAAA-MM-DDb).')
@@ -244,7 +282,7 @@ def preparar(a):
             if ruim:
                 sys.exit(f'O .zip está com defeito em "{ruim}": pedir de novo ao aluno.')
             for it in z.infolist():
-                n = os.path.basename(it.filename)
+                n = os.path.basename(nome_zip(it))
                 if it.is_dir() or not n or n.startswith('._'):
                     continue
                 dest = os.path.join(arqs, n)
@@ -278,12 +316,8 @@ def preparar(a):
         if iv:
             antes |= set(iv['impressoes'])
             ult = max(ult or '', iv['origem']['ultima'])
-    impressoes, vez = [], collections.Counter()
-    for m in msgs:
-        k = f"{m['quando']:%Y-%m-%d %H:%M}|{m['autor']}|" + '\n'.join(m['linhas'])
-        vez[k] += 1
-        impressoes.append(sha(f'{k}|{vez[k]}')[:20])
-    novas = [(m, h) for m, h in zip(msgs, impressoes) if h not in antes]
+    impressoes, lidas = ja_lidas(msgs, antes, ult)
+    novas = [(m, h) for m, h, l in zip(msgs, impressoes, lidas) if not l]
     repet = len(msgs) - len(novas)
     buraco = bool(antes) and repet == 0
 
@@ -309,7 +343,7 @@ def preparar(a):
             inv['autores'][ch]['mensagens'] += 1
         ids = []
         for x in ANEXO.finditer(corpo):
-            nome = (x.group(1) or x.group(2)).strip()
+            nome = unicodedata.normalize('NFC', (x.group(1) or x.group(2)).strip())
             tipo = EXT.get(os.path.splitext(nome)[1].lower(), 'documento')
             tem = nome in todos
             if tem and nome in usados:

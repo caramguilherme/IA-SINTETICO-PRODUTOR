@@ -1,0 +1,2659 @@
+{
+ "origem": {
+  "arquivo": "grupo-23-12-15h01.zip",
+  "sha256": "e2b35820240de0b086031b686d483bf0d3f49d008abc613f4037cb6d9d2dd580",
+  "linhas": 891,
+  "mensagens_no_txt": 815,
+  "repetidas_da_leitura_anterior": 554,
+  "orfas": 0,
+  "primeira": "2026-12-12 20:09",
+  "ultima": "2026-12-23 15:01"
+ },
+ "autores": {
+  "jean lucas": {
+   "nome": "Jean Lucas (não identificado)",
+   "mensagens": 59
+  },
+  ".": {
+   "nome": "Pablo Kelson",
+   "mensagens": 43
+  },
+  "joao vitor": {
+   "nome": "João Vitor (não identificado)",
+   "mensagens": 13
+  },
+  "thiago caramico": {
+   "nome": "th",
+   "mensagens": 1
+  },
+  "arthur brisolara": {
+   "nome": "briza",
+   "mensagens": 82
+  },
+  "alessandro": {
+   "nome": "Alessandro (não identificado)",
+   "mensagens": 19
+  },
+  "alguem 2": {
+   "nome": "Alguém 2 (não identificado)",
+   "mensagens": 2
+  },
+  "yago huann": {
+   "nome": "Yago Huann",
+   "mensagens": 16
+  },
+  "felipe benfica": {
+   "nome": "Felps",
+   "mensagens": 14
+  },
+  "matheus": {
+   "nome": "Matheus (não identificado)",
+   "mensagens": 1
+  },
+  "guilherme": {
+   "nome": "Guilherme (o aluno)",
+   "mensagens": 7
+  },
+  "bernardo athaide": {
+   "nome": "BH Scale",
+   "mensagens": 4
+  }
+ },
+ "mensagens": [
+  {
+   "id": "M0001",
+   "quando": "2026-12-23 11:39",
+   "autor": "jean lucas",
+   "texto": "Vcs falaram p crl hein",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0002",
+   "quando": "2026-12-23 11:40",
+   "autor": "jean lucas",
+   "texto": "To ate perdido nas msgs",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0003",
+   "quando": "2026-12-23 11:40",
+   "autor": "jean lucas",
+   "texto": "Resumo é que o felps vai soltar o ouro no início do ano?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0004",
+   "quando": "2026-12-23 11:40",
+   "autor": "jean lucas",
+   "texto": "",
+   "midias": [
+    "F001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0005",
+   "quando": "2026-12-23 11:42",
+   "autor": ".",
+   "texto": "ele vai ver uma data aí",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0006",
+   "quando": "2026-12-23 11:43",
+   "autor": "jean lucas",
+   "texto": "Tô editando no Claude mano, ele mesmo instala tudo e edita.\nÉ de boa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0007",
+   "quando": "2026-12-23 11:55",
+   "autor": "jean lucas",
+   "texto": "Instrucoes de Edição com Claude Code.md",
+   "midias": [
+    "D001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0008",
+   "quando": "2026-12-23 11:56",
+   "autor": "jean lucas",
+   "texto": "Se alguém quiser testar, pedi pro claude fazer uma instrução.\nSó colar no teu claude code e ele vai conferir se já tem no pc as ferramentas necessarias, te explicar quais são, instalar quando voce der o ok e pedir os seus videos de referencia pra entender como quer editar.",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0009",
+   "quando": "2026-12-23 11:59",
+   "autor": "joao vitor",
+   "texto": "Só tacar esse md paizão?\n\nPrecisa de algo mais?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0010",
+   "quando": "2026-12-23 11:59",
+   "autor": "joao vitor",
+   "texto": "Show",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0011",
+   "quando": "2026-12-23 12:00",
+   "autor": "joao vitor",
+   "texto": "Vou salvar aqui",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0012",
+   "quando": "2026-12-23 12:01",
+   "autor": "jean lucas",
+   "texto": "Só mano, ele botou duas opções de transcrição.\nUma pelo pc e uma pelo assemblyAi",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0013",
+   "quando": "2026-12-23 12:01",
+   "autor": "jean lucas",
+   "texto": "Fala que quer pelo assemblyAi",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0014",
+   "quando": "2026-12-23 12:02",
+   "autor": "jean lucas",
+   "texto": "Ai ele vai pedir a chave api, se tu não souber, ele te vai te instruir como pegar",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0015",
+   "quando": "2026-12-23 12:02",
+   "autor": "jean lucas",
+   "texto": "É muito mais rápido",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0016",
+   "quando": "2026-12-23 12:04",
+   "autor": "jean lucas",
+   "texto": "Se alguém usar, me avisa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0017",
+   "quando": "2026-12-23 12:28",
+   "autor": "joao vitor",
+   "texto": "Show",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0018",
+   "quando": "2026-12-23 12:28",
+   "autor": "joao vitor",
+   "texto": "Vou tentar",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0019",
+   "quando": "2026-12-23 12:48",
+   "autor": "thiago caramico",
+   "texto": "rapaziada, quando um vídeo pega uma porcentagem grande de indianos vocês arquivam o vídeo ou deixam ele lá ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0020",
+   "quando": "2026-12-23 12:52",
+   "autor": "arthur brisolara",
+   "texto": "Eu arquivo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0021",
+   "quando": "2026-12-23 13:25",
+   "autor": "alessandro",
+   "texto": "Felps se caso vc tenha comprado alguma mentoria ou curso passa o contato do cara da mentoria aqui.",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0022",
+   "quando": "2026-12-23 13:25",
+   "autor": "arthur brisolara",
+   "texto": "nunca ne pae",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0023",
+   "quando": "2026-12-23 13:25",
+   "autor": "arthur brisolara",
+   "texto": "appyon é a base",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0024",
+   "quando": "2026-12-23 13:26",
+   "autor": "arthur brisolara",
+   "texto": "to rodando aq venda de conta de tiktok e ja to montando operação de venda de ebook e produto amazon no organico",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0025",
+   "quando": "2026-12-23 13:29",
+   "autor": "alessandro",
+   "texto": "Amém, Deus te ouça",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0026",
+   "quando": "2026-12-23 13:31",
+   "autor": "jean lucas",
+   "texto": "Só vende conta? Não roda ttk não?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0027",
+   "quando": "2026-12-23 13:32",
+   "autor": "jean lucas",
+   "texto": "Vou voltar com a minha operação de ttk agr em janeiro",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0028",
+   "quando": "2026-12-23 13:32",
+   "autor": "arthur brisolara",
+   "texto": "só se fosse pra botar alguem",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0029",
+   "quando": "2026-12-23 13:32",
+   "autor": "jean lucas",
+   "texto": "Nutra ou qualquer produto",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0030",
+   "quando": "2026-12-23 13:32",
+   "autor": "jean lucas",
+   "texto": "Boa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0031",
+   "quando": "2026-12-23 13:32",
+   "autor": "jean lucas",
+   "texto": "A meta é automatizar o tik tok",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0032",
+   "quando": "2026-12-23 13:33",
+   "autor": "arthur brisolara",
+   "texto": "ja automatizei aqui mas botar alguém pra rodar é hard",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0033",
+   "quando": "2026-12-23 13:34",
+   "autor": "arthur brisolara",
+   "texto": "galera q n fez grana com digital ainda é desacreditada, n digo no sentido de não abraçar, mas de manter a constancia",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0034",
+   "quando": "2026-12-23 13:34",
+   "autor": "arthur brisolara",
+   "texto": "a pessoa pode até fechar com o cara e falar \"massa to vendo tu ganhando grana quero iniciar\" mas manter a constancia pra ter o resultado mesmo que rápido é difícil kkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0035",
+   "quando": "2026-12-23 13:35",
+   "autor": "jean lucas",
+   "texto": "Isso é fato mano, poucos acreditam até dar certo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0036",
+   "quando": "2026-12-23 13:35",
+   "autor": "jean lucas",
+   "texto": "E todo mundo tem a impressão de que vem fácil",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0037",
+   "quando": "2026-12-23 13:35",
+   "autor": "jean lucas",
+   "texto": "Kkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0038",
+   "quando": "2026-12-23 13:35",
+   "autor": "jean lucas",
+   "texto": "Pq só veem os resultados",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0039",
+   "quando": "2026-12-23 13:36",
+   "autor": "jean lucas",
+   "texto": "Tu automatizou o farm né?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0040",
+   "quando": "2026-12-23 13:36",
+   "autor": "alguem 2",
+   "texto": "Estudar 21 anos pra ganhar 2.500 reais ✅\nPostar por no máximo 1 ano sem parar para ganhar 1000, 2000, 30.000... ❌",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0041",
+   "quando": "2026-12-23 13:36",
+   "autor": "yago huann",
+   "texto": "um homem sem fé, é um homem sem destino. <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0042",
+   "quando": "2026-12-23 13:36",
+   "autor": "yago huann",
+   "texto": "boa coringa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0043",
+   "quando": "2026-12-23 13:36",
+   "autor": "arthur brisolara",
+   "texto": "tudo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0044",
+   "quando": "2026-12-23 13:36",
+   "autor": "jean lucas",
+   "texto": "Kkkkkkk é isso",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0045",
+   "quando": "2026-12-23 13:36",
+   "autor": "jean lucas",
+   "texto": "Gênio da automação",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0046",
+   "quando": "2026-12-23 13:36",
+   "autor": "arthur brisolara",
+   "texto": "genio da vagabundagem",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0047",
+   "quando": "2026-12-23 13:37",
+   "autor": "yago huann",
+   "texto": "@~Felipe Benfica as melhores vozes que vc pegou, vc gerou com prompt no heygen, ou clonou de uma pessoal real parecida com sua avatar?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0048",
+   "quando": "2026-12-23 13:37",
+   "autor": "jean lucas",
+   "texto": "Primeira aula com o felps, a segunda é com o briza rapaziada.\nAnota aí na agenda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0049",
+   "quando": "2026-12-23 13:37",
+   "autor": "arthur brisolara",
+   "texto": "tenho meu próprio emulador tbm, larguei o geelark",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0050",
+   "quando": "2026-12-23 13:37",
+   "autor": "jean lucas",
+   "texto": "Tu falou quando troquei ideia cntg no discord",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0051",
+   "quando": "2026-12-23 13:37",
+   "autor": "felipe benfica",
+   "texto": "Pego no elevenlabs mano <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0052",
+   "quando": "2026-12-23 13:38",
+   "autor": "jean lucas",
+   "texto": "Mas tu fez isso pq não se deu bem com o geelark ou tu quis fazer pra centralizar tudo?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0053",
+   "quando": "2026-12-23 13:38",
+   "autor": "alessandro",
+   "texto": "@~Felipe Benfica",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0054",
+   "quando": "2026-12-23 13:39",
+   "autor": "arthur brisolara",
+   "texto": "pior q n é nem um ano mano kkkk se eu botar uns brother pra rodar papo de menos de 1 mes ja começa a tirar uma grana legal pra no segundo mes ja largar o trampo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0055",
+   "quando": "2026-12-23 13:39",
+   "autor": "arthur brisolara",
+   "texto": "os 2",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0056",
+   "quando": "2026-12-23 13:39",
+   "autor": "alguem 2",
+   "texto": "Pser akkakakakaka",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0057",
+   "quando": "2026-12-23 13:39",
+   "autor": "matheus",
+   "texto": "Deixa eu ser teu brother pô kkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0058",
+   "quando": "2026-12-23 13:40",
+   "autor": "arthur brisolara",
+   "texto": "kskskskksks",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0059",
+   "quando": "2026-12-23 13:40",
+   "autor": "arthur brisolara",
+   "texto": "pior q as metas são grandes, ontem na madruga iniciei uns 4 projetos aqui, bgl tá doido",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0060",
+   "quando": "2026-12-23 13:40",
+   "autor": "yago huann",
+   "texto": "mano, aquelas gratuitas ou pagas?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0061",
+   "quando": "2026-12-23 13:41",
+   "autor": "jean lucas",
+   "texto": "Tô criando um dash pra centralizar tudo aqui dps pegar uns bizu cntg",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0062",
+   "quando": "2026-12-23 13:41",
+   "autor": "jean lucas",
+   "texto": "Desce venvanse",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0063",
+   "quando": "2026-12-23 13:41",
+   "autor": "yago huann",
+   "texto": "cabrunco que briza ta tomando mano?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0064",
+   "quando": "2026-12-23 13:41",
+   "autor": "arthur brisolara",
+   "texto": "ss só chamar",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0065",
+   "quando": "2026-12-23 13:41",
+   "autor": "yago huann",
+   "texto": "mulher traiu foi mano?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0066",
+   "quando": "2026-12-23 13:43",
+   "autor": "arthur brisolara",
+   "texto": "eu admiro quem faz e pede ajuda no caminho, quem pede tudo direto e n inicia a parada esperando minha resposta eu fico com preguiça de ajudar kkkk meu jeito msm",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0067",
+   "quando": "2026-12-23 13:43",
+   "autor": "arthur brisolara",
+   "texto": "última que peguei foi uma petista dps fiquei em celibato pra focar na appyon",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0068",
+   "quando": "2026-12-23 13:45",
+   "autor": "jean lucas",
+   "texto": "Mano eu odeio pedir ajuda kkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0069",
+   "quando": "2026-12-23 13:45",
+   "autor": "jean lucas",
+   "texto": "E olha que sou cara de pau p crl",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0070",
+   "quando": "2026-12-23 13:45",
+   "autor": "jean lucas",
+   "texto": "Mas to quebrando isso",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0071",
+   "quando": "2026-12-23 13:45",
+   "autor": "jean lucas",
+   "texto": "Tem que fazer o networking",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0072",
+   "quando": "2026-12-23 13:45",
+   "autor": "jean lucas",
+   "texto": "Ntj",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0073",
+   "quando": "2026-12-23 13:46",
+   "autor": "arthur brisolara",
+   "texto": "pior q eu tbm, antes de virar na appyon nunca tinha aberto o discord pra ver vitorias nem pedir ajuda pra ngm, só pedia ajuda pro gustavo no máximo e de resto fazia eu mesmo no teste",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0074",
+   "quando": "2026-12-23 13:46",
+   "autor": "arthur brisolara",
+   "texto": "e pro gustavo ainda msm pagando mentoria eu ficava com vergonha da pergunta ser burra",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0075",
+   "quando": "2026-12-23 13:46",
+   "autor": "yago huann",
+   "texto": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0076",
+   "quando": "2026-12-23 13:46",
+   "autor": ".",
+   "texto": "@~Arthur Brisolara então recomenda usar a appyon como base e em paralelo subir outros projetos fora em",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0077",
+   "quando": "2026-12-23 13:47",
+   "autor": "jean lucas",
+   "texto": "kkkkkkkk eu te entendo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0078",
+   "quando": "2026-12-23 13:47",
+   "autor": "arthur brisolara",
+   "texto": "ah é mais pessoal mano, recomendo nada",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0079",
+   "quando": "2026-12-23 13:47",
+   "autor": "arthur brisolara",
+   "texto": "segue teu coração",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0080",
+   "quando": "2026-12-23 13:47",
+   "autor": ".",
+   "texto": "começar a ter uma base de 20k/mês já tá bom pra começar outra coisa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0081",
+   "quando": "2026-12-23 13:48",
+   "autor": ".",
+   "texto": "penso assim",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0082",
+   "quando": "2026-12-23 13:48",
+   "autor": "arthur brisolara",
+   "texto": "é isso",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0083",
+   "quando": "2026-12-23 13:49",
+   "autor": "jean lucas",
+   "texto": "te falar por experiência própria, foca em uma coisa só no início",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0084",
+   "quando": "2026-12-23 13:49",
+   "autor": "jean lucas",
+   "texto": "Fui tentar rodar duas coisas ao mesmo tempo e me embolei, foi o mês que menos vendi na appyon",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0085",
+   "quando": "2026-12-23 13:50",
+   "autor": "arthur brisolara",
+   "texto": "é se o cara n tem a base ainda n tem pq ele focar em outraws",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0086",
+   "quando": "2026-12-23 13:50",
+   "autor": "jean lucas",
+   "texto": "Voltei a focar na appyon e voltou a andar tlgdo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0087",
+   "quando": "2026-12-23 13:51",
+   "autor": "arthur brisolara",
+   "texto": "é igual o cara ser desempregado e querer vingar na appyon, o cara n vai conseguir pagar nada de ferramenta, nem de alimentação nem nada, dps de um trampo fixo ali pra manter o cara o cara consegue focar melhor em outra operação",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0088",
+   "quando": "2026-12-23 13:52",
+   "autor": "felipe benfica",
+   "texto": "Pior que não irmão, eu pego apenas conteudo free mesmo, mas queria comprar de um gringo doido ai.",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0089",
+   "quando": "2026-12-23 13:52",
+   "autor": "jean lucas",
+   "texto": "Tu já rodava alguma coisa antes da appyon felps?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0090",
+   "quando": "2026-12-23 13:53",
+   "autor": "felipe benfica",
+   "texto": "Hot irmão",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0091",
+   "quando": "2026-12-23 13:53",
+   "autor": "felipe benfica",
+   "texto": "delicinha",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0092",
+   "quando": "2026-12-23 13:54",
+   "autor": "jean lucas",
+   "texto": "Kkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0093",
+   "quando": "2026-12-23 13:54",
+   "autor": "jean lucas",
+   "texto": "Tu roda ainda?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0094",
+   "quando": "2026-12-23 13:54",
+   "autor": ".",
+   "texto": "somos irmão então kkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0095",
+   "quando": "2026-12-23 13:54",
+   "autor": ".",
+   "texto": "esse mês é meu último rodando hot",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0096",
+   "quando": "2026-12-23 13:54",
+   "autor": ".",
+   "texto": "ano q vem vai ser full appyon",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0097",
+   "quando": "2026-12-23 13:55",
+   "autor": "felipe benfica",
+   "texto": "rodo nada irmão kkkk pesa demais a mente",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0098",
+   "quando": "2026-12-23 13:55",
+   "autor": ".",
+   "texto": "nem me fale…",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0099",
+   "quando": "2026-12-23 13:55",
+   "autor": "arthur brisolara",
+   "texto": "tenho um brother q rodava hot e hj é agiota, ele diz que tá com a mente mais tranquila sendo agiota",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0100",
+   "quando": "2026-12-23 13:55",
+   "autor": "arthur brisolara",
+   "texto": "kkkkkkkkkkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0101",
+   "quando": "2026-12-23 13:55",
+   "autor": "jean lucas",
+   "texto": "Kkkkkkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0102",
+   "quando": "2026-12-23 13:55",
+   "autor": ".",
+   "texto": "kkkkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0103",
+   "quando": "2026-12-23 13:55",
+   "autor": "felipe benfica",
+   "texto": "Não duvido irmão kkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0104",
+   "quando": "2026-12-23 13:55",
+   "autor": "alessandro",
+   "texto": "Tlgd",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0105",
+   "quando": "2026-12-23 13:55",
+   "autor": ".",
+   "texto": "loucura",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0106",
+   "quando": "2026-12-23 13:56",
+   "autor": "jean lucas",
+   "texto": "Pra quem faz no x1 então",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0107",
+   "quando": "2026-12-23 13:56",
+   "autor": "jean lucas",
+   "texto": "Tem que ser o verdadeiro frio e calculista",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0108",
+   "quando": "2026-12-23 13:56",
+   "autor": "jean lucas",
+   "texto": "Pra mim n da n",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0109",
+   "quando": "2026-12-23 13:57",
+   "autor": ".",
+   "texto": "x1 aqui 900$ num dia",
+   "midias": [
+    "I001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0110",
+   "quando": "2026-12-23 13:57",
+   "autor": "jean lucas",
+   "texto": "Pra quem tá rodando fb, vcs pararam de colocar esses bags de engajamento forçado pra não cair em engajamento não autêntico?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0111",
+   "quando": "2026-12-23 13:57",
+   "autor": ".",
+   "texto": "vai pesar um pouco a mente mas dps passa…",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0112",
+   "quando": "2026-12-23 13:58",
+   "autor": "jean lucas",
+   "texto": "Com dinheiro no bolso tu paga até psicólogo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0113",
+   "quando": "2026-12-23 13:58",
+   "autor": "jean lucas",
+   "texto": "Mkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0114",
+   "quando": "2026-12-23 13:58",
+   "autor": ".",
+   "texto": "então kk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0115",
+   "quando": "2026-12-23 14:04",
+   "autor": "arthur brisolara",
+   "texto": "krl eu me perguntando pq tava caindo pouca grana, fui ver, passaram tudo da stripe pra appyon pay",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0116",
+   "quando": "2026-12-23 14:04",
+   "autor": "arthur brisolara",
+   "texto": "@~Felipe Benfica saque é na hora ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0117",
+   "quando": "2026-12-23 14:04",
+   "autor": "arthur brisolara",
+   "texto": "ou demora uns dias",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0118",
+   "quando": "2026-12-23 14:07",
+   "autor": "felipe benfica",
+   "texto": "desbloqueou memorias man kkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0119",
+   "quando": "2026-12-23 14:07",
+   "autor": "felipe benfica",
+   "texto": "mano demora uns dias hahahahha",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0120",
+   "quando": "2026-12-23 14:07",
+   "autor": "felipe benfica",
+   "texto": "ta solicitando?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0121",
+   "quando": "2026-12-23 14:07",
+   "autor": "arthur brisolara",
+   "texto": "a jessica falou q é tipo 1 por semana",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0122",
+   "quando": "2026-12-23 14:08",
+   "autor": "arthur brisolara",
+   "texto": "",
+   "midias": [
+    "F002"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0123",
+   "quando": "2026-12-23 14:08",
+   "autor": "arthur brisolara",
+   "texto": "solicitei hj",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0124",
+   "quando": "2026-12-23 14:09",
+   "autor": ".",
+   "texto": "psr, por isso não uso foto no perfil tbm",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0125",
+   "quando": "2026-12-23 14:09",
+   "autor": ".",
+   "texto": "parece q eu ando devendo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0126",
+   "quando": "2026-12-23 14:10",
+   "autor": ".",
+   "texto": "posso botar a cara não",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0127",
+   "quando": "2026-12-23 14:10",
+   "autor": "guilherme",
+   "texto": "kkkkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0128",
+   "quando": "2026-12-23 14:10",
+   "autor": "guilherme",
+   "texto": "ja rodei hot uma epoca, era foda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0129",
+   "quando": "2026-12-23 14:10",
+   "autor": "felipe benfica",
+   "texto": "calma irmão é só 10 aninhos de prisão",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0130",
+   "quando": "2026-12-23 14:11",
+   "autor": ".",
+   "texto": "já vendi foto até pra delegado da polícia civil mano",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0131",
+   "quando": "2026-12-23 14:11",
+   "autor": ".",
+   "texto": "tem q se ajoelhar aí",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0132",
+   "quando": "2026-12-23 14:11",
+   "autor": "arthur brisolara",
+   "texto": "mas tu bota teu celular pessoal ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0133",
+   "quando": "2026-12-23 14:11",
+   "autor": ".",
+   "texto": "vcs",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0134",
+   "quando": "2026-12-23 14:11",
+   "autor": "arthur brisolara",
+   "texto": "numero pessoal no caso",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0135",
+   "quando": "2026-12-23 14:11",
+   "autor": ".",
+   "texto": "isso kkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0136",
+   "quando": "2026-12-23 14:11",
+   "autor": ".",
+   "texto": "e uso CPF da esposa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0137",
+   "quando": "2026-12-23 14:11",
+   "autor": ".",
+   "texto": "",
+   "midias": [
+    "F003"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0138",
+   "quando": "2026-12-23 14:12",
+   "autor": "arthur brisolara",
+   "texto": "krai kkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0139",
+   "quando": "2026-12-23 14:12",
+   "autor": ".",
+   "texto": "paguei o Legacy com o dinheiro do hot",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0140",
+   "quando": "2026-12-23 14:12",
+   "autor": ".",
+   "texto": "no dia que eu fiz 3K em duas semanas",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0141",
+   "quando": "2026-12-23 14:12",
+   "autor": ".",
+   "texto": "eu gastei os 3K no legacy",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0142",
+   "quando": "2026-12-23 14:12",
+   "autor": ".",
+   "texto": "fiquei pá oh",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0143",
+   "quando": "2026-12-23 14:12",
+   "autor": ".",
+   "texto": "mas valeu a pena",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0144",
+   "quando": "2026-12-23 14:13",
+   "autor": "arthur brisolara",
+   "texto": "peguei o legacy em 2025, no mes que vendi bem na empresa q trabalhava e tirei 6k, paguei direto no pix, dps de 1 mes larguei o trampo e fui pra monetização",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0145",
+   "quando": "2026-12-23 14:13",
+   "autor": "arthur brisolara",
+   "texto": "pegava as visão com o gugu antes dele virar mentor",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0146",
+   "quando": "2026-12-23 14:15",
+   "autor": "yago huann",
+   "texto": "segunda dia que uso essa ferramenta, a config que dá mais certo é essa? @~Felipe Benfica",
+   "midias": [
+    "I002"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0147",
+   "quando": "2026-12-23 14:15",
+   "autor": "felipe benfica",
+   "texto": "mano nem sei",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0148",
+   "quando": "2026-12-23 14:15",
+   "autor": "felipe benfica",
+   "texto": "minha irmã que anda usando",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0149",
+   "quando": "2026-12-23 14:15",
+   "autor": "felipe benfica",
+   "texto": "depois vejo pra você",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0150",
+   "quando": "2026-12-23 14:15",
+   "autor": "felipe benfica",
+   "texto": "to em casa não",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0151",
+   "quando": "2026-12-23 14:16",
+   "autor": "arthur brisolara",
+   "texto": "aq eu uso 0.30s e 50ms de margem",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0152",
+   "quando": "2026-12-23 14:16",
+   "autor": "arthur brisolara",
+   "texto": "mas tem cara q usa 0.10s",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0153",
+   "quando": "2026-12-23 14:16",
+   "autor": "arthur brisolara",
+   "texto": "acho doidera pq abaixo de 0.30s tava cortando fala",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0154",
+   "quando": "2026-12-23 14:16",
+   "autor": ".",
+   "texto": "krai tem tempo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0155",
+   "quando": "2026-12-23 14:17",
+   "autor": ".",
+   "texto": "eu acha q o legacy era de 2026",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0156",
+   "quando": "2026-12-23 14:17",
+   "autor": "yago huann",
+   "texto": "deixe de onda parcero KKKKKKKKKKKKKKKKKKKKKKKKKKKKKK",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0157",
+   "quando": "2026-12-23 14:17",
+   "autor": ".",
+   "texto": "no início",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0158",
+   "quando": "2026-12-23 14:17",
+   "autor": "arthur brisolara",
+   "texto": "2024 po",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0159",
+   "quando": "2026-12-23 14:17",
+   "autor": "arthur brisolara",
+   "texto": "n entrei pq tava liso",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0160",
+   "quando": "2026-12-23 14:17",
+   "autor": "yago huann",
+   "texto": "ai é burrice",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0161",
+   "quando": "2026-12-23 14:17",
+   "autor": ".",
+   "texto": "esse modelo mesmo, eu uso assim",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0162",
+   "quando": "2026-12-23 14:17",
+   "autor": "yago huann",
+   "texto": "ox, e o inicio do legacy nesse ano foi oq",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0163",
+   "quando": "2026-12-23 14:18",
+   "autor": "yago huann",
+   "texto": "appyon começou em maio de 2026 ne",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0164",
+   "quando": "2026-12-23 14:18",
+   "autor": "arthur brisolara",
+   "texto": "kobata praticamente morava no bairro q eu cresci",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0165",
+   "quando": "2026-12-23 14:18",
+   "autor": "yago huann",
+   "texto": "massa mano",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0166",
+   "quando": "2026-12-23 14:18",
+   "autor": "arthur brisolara",
+   "texto": "ele e o bifi faziam uns networking pica ali numa parte nobre do bairro",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0167",
+   "quando": "2026-12-23 14:18",
+   "autor": "joao vitor",
+   "texto": "Tinha nd, era só monetizacao",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0168",
+   "quando": "2026-12-23 14:18",
+   "autor": "arthur brisolara",
+   "texto": "10k pra entrar no grupinh",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0169",
+   "quando": "2026-12-23 14:19",
+   "autor": "arthur brisolara",
+   "texto": "tiktok shop",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0170",
+   "quando": "2026-12-23 14:19",
+   "autor": "joao vitor",
+   "texto": "Entrei na Black do ano passado",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0171",
+   "quando": "2026-12-23 14:19",
+   "autor": "yago huann",
+   "texto": "qual bairro e qual cidade",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0172",
+   "quando": "2026-12-23 14:19",
+   "autor": "guilherme",
+   "texto": "entrei em outubro, eu consigo pegar esse conteudo de monetização tb?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0173",
+   "quando": "2026-12-23 14:19",
+   "autor": "yago huann",
+   "texto": "bifi é cabuloso mofil",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0174",
+   "quando": "2026-12-23 14:19",
+   "autor": "arthur brisolara",
+   "texto": "qnd eu entrei era o tiktok shop na gringa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0175",
+   "quando": "2026-12-23 14:19",
+   "autor": "joao vitor",
+   "texto": "Ta lá",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0176",
+   "quando": "2026-12-23 14:19",
+   "autor": "joao vitor",
+   "texto": "Disponível",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0177",
+   "quando": "2026-12-23 14:19",
+   "autor": "arthur brisolara",
+   "texto": "mas aí caiu tudo as contas",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0178",
+   "quando": "2026-12-23 14:19",
+   "autor": "arthur brisolara",
+   "texto": "tmnc",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0179",
+   "quando": "2026-12-23 14:19",
+   "autor": "guilherme",
+   "texto": "é do ttk shop ne",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0180",
+   "quando": "2026-12-23 14:19",
+   "autor": "bernardo athaide",
+   "texto": "so os ratos do DR",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0181",
+   "quando": "2026-12-23 14:19",
+   "autor": "joao vitor",
+   "texto": "Cheguei no final",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0182",
+   "quando": "2026-12-23 14:19",
+   "autor": "guilherme",
+   "texto": "eu tentei rodar esse ano com IA mas nao consegui",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0183",
+   "quando": "2026-12-23 14:19",
+   "autor": "joao vitor",
+   "texto": "N, tem de monetização tbm",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0184",
+   "quando": "2026-12-23 14:19",
+   "autor": "guilherme",
+   "texto": "vou ver isso quando tiver estabilizado na appyon",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0185",
+   "quando": "2026-12-23 14:20",
+   "autor": "guilherme",
+   "texto": "uma operação por vez",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0186",
+   "quando": "2026-12-23 14:20",
+   "autor": "arthur brisolara",
+   "texto": "ta maluco os cara fazia mt grana, milhões e milhões de dólares",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0187",
+   "quando": "2026-12-23 14:20",
+   "autor": "joao vitor",
+   "texto": "Aulas do próprio Gustavo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0188",
+   "quando": "2026-12-23 14:20",
+   "autor": "arthur brisolara",
+   "texto": "kobata rei da copy e bifi rei do marketing digital",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0189",
+   "quando": "2026-12-23 14:20",
+   "autor": "bernardo athaide",
+   "texto": "Quem surfou ta mt rico",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0190",
+   "quando": "2026-12-23 14:20",
+   "autor": "bernardo athaide",
+   "texto": "Kobata era brabo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0191",
+   "quando": "2026-12-23 14:20",
+   "autor": "bernardo athaide",
+   "texto": "Virei copy com curso do filemon",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0192",
+   "quando": "2026-12-23 14:21",
+   "autor": "arthur brisolara",
+   "texto": "mano monetização é perrengue, mas dá uma grana legal, mas é perrengue",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0193",
+   "quando": "2026-12-23 14:21",
+   "autor": "arthur brisolara",
+   "texto": "tem um do m2m ali que nem faz appyon e faz uns 120k mes de monetização",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0194",
+   "quando": "2026-12-23 14:21",
+   "autor": "arthur brisolara",
+   "texto": "caí na copy dele dms na época",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0195",
+   "quando": "2026-12-23 14:21",
+   "autor": "arthur brisolara",
+   "texto": "tá maluco",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0196",
+   "quando": "2026-12-23 14:22",
+   "autor": ".",
+   "texto": "o @~Felipe Silva me passou o curso dele crakeado pelo telegram",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0197",
+   "quando": "2026-12-23 14:22",
+   "autor": "arthur brisolara",
+   "texto": "o bixo liga a dopamina da galera só na lábia",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0198",
+   "quando": "2026-12-23 14:22",
+   "autor": "arthur brisolara",
+   "texto": "to pensando em pegar o do ladeira",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0199",
+   "quando": "2026-12-23 14:22",
+   "autor": ".",
+   "texto": "light copy?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0200",
+   "quando": "2026-12-23 14:22",
+   "autor": "arthur brisolara",
+   "texto": "ss",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0201",
+   "quando": "2026-12-23 14:22",
+   "autor": ".",
+   "texto": "eu pegue uma vez",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0202",
+   "quando": "2026-12-23 14:22",
+   "autor": ".",
+   "texto": "não achei essas coisas n",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0203",
+   "quando": "2026-12-23 14:22",
+   "autor": "arthur brisolara",
+   "texto": "a copy é boa então kk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0204",
+   "quando": "2026-12-23 14:23",
+   "autor": ".",
+   "texto": "se tu pesquisar tu acha",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0205",
+   "quando": "2026-12-23 14:23",
+   "autor": ".",
+   "texto": "mas tá desatualizado eu acho",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0206",
+   "quando": "2026-12-23 14:35",
+   "autor": "yago huann",
+   "texto": "@~Jean Lucas qual o pais no face que mais vc ta vendendo mesmo? esqueci é um pais bem diferente...",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0207",
+   "quando": "2026-12-23 14:47",
+   "autor": "alessandro",
+   "texto": "detalhe zero indiano",
+   "midias": [
+    "I003"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0208",
+   "quando": "2026-12-23 14:48",
+   "autor": "alessandro",
+   "texto": "kkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0209",
+   "quando": "2026-12-23 14:48",
+   "autor": "alessandro",
+   "texto": "Esse grupo puxa venda kkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0210",
+   "quando": "2026-12-23 14:49",
+   "autor": "alessandro",
+   "texto": "so foi mandar o print apito aqui kkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0211",
+   "quando": "2026-12-23 14:50",
+   "autor": "joao vitor",
+   "texto": "Ta no lugar certo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0212",
+   "quando": "2026-12-23 14:51",
+   "autor": "alessandro",
+   "texto": "",
+   "midias": [
+    "I004"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0213",
+   "quando": "2026-12-23 14:51",
+   "autor": ".",
+   "texto": "kkkkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0214",
+   "quando": "2026-12-23 14:51",
+   "autor": "alessandro",
+   "texto": "777 não tem jeito",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0215",
+   "quando": "2026-12-23 14:52",
+   "autor": ".",
+   "texto": "ansioso aqui pra começar a postar vídeo de venda no insta",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0216",
+   "quando": "2026-12-23 14:52",
+   "autor": ".",
+   "texto": "talvez o jogo mude lá",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0217",
+   "quando": "2026-12-23 14:52",
+   "autor": "arthur brisolara",
+   "texto": "mas n tá tão ruim kkkk tipo n tá bom mas n tá horrível",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0218",
+   "quando": "2026-12-23 14:52",
+   "autor": "arthur brisolara",
+   "texto": "qr ver esses dias q o face pegou 600 cliques e me deu 1 venda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0219",
+   "quando": "2026-12-23 14:53",
+   "autor": "arthur brisolara",
+   "texto": "aí dps da primeira veio umas 3 em 200 cliques",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0220",
+   "quando": "2026-12-23 14:54",
+   "autor": "alessandro",
+   "texto": "Vai entender",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0221",
+   "quando": "2026-12-23 14:54",
+   "autor": "jean lucas",
+   "texto": "Depois dos eua é Reino Unido",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0222",
+   "quando": "2026-12-23 14:55",
+   "autor": "jean lucas",
+   "texto": "Mas tem Bélgica, Noruega, Austrália e Canadá",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0223",
+   "quando": "2026-12-23 14:55",
+   "autor": "jean lucas",
+   "texto": "Amém",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0224",
+   "quando": "2026-12-23 14:55",
+   "autor": "arthur brisolara",
+   "texto": "aq eu nem boto restrição",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0225",
+   "quando": "2026-12-23 14:55",
+   "autor": "arthur brisolara",
+   "texto": "no fb",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0226",
+   "quando": "2026-12-23 14:55",
+   "autor": "arthur brisolara",
+   "texto": "só botei pra n aparecer filipinas",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0227",
+   "quando": "2026-12-23 14:55",
+   "autor": "arthur brisolara",
+   "texto": "de resto entrega 70% eua",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0228",
+   "quando": "2026-12-23 14:55",
+   "autor": "jean lucas",
+   "texto": "Pprt?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0229",
+   "quando": "2026-12-23 14:55",
+   "autor": "alessandro",
+   "texto": "777 de brinde",
+   "midias": [
+    "I005"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0230",
+   "quando": "2026-12-23 14:55",
+   "autor": "jean lucas",
+   "texto": "Nunca testei assim não",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0231",
+   "quando": "2026-12-23 14:56",
+   "autor": "jean lucas",
+   "texto": "Boaaaa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0232",
+   "quando": "2026-12-23 14:56",
+   "autor": "jean lucas",
+   "texto": "",
+   "midias": [
+    "F004"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0233",
+   "quando": "2026-12-23 14:56",
+   "autor": "jean lucas",
+   "texto": "Pega view alta né?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0234",
+   "quando": "2026-12-23 14:56",
+   "autor": "arthur brisolara",
+   "texto": "brabo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0235",
+   "quando": "2026-12-23 14:56",
+   "autor": "arthur brisolara",
+   "texto": "aq tá em 81",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0236",
+   "quando": "2026-12-23 14:56",
+   "autor": ".",
+   "texto": "aí sim em",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0237",
+   "quando": "2026-12-23 14:57",
+   "autor": "arthur brisolara",
+   "texto": "espero q bata antes de ser mandado o fone",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0238",
+   "quando": "2026-12-23 14:57",
+   "autor": "arthur brisolara",
+   "texto": "",
+   "midias": [
+    "F005"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0239",
+   "quando": "2026-12-23 14:58",
+   "autor": ".",
+   "texto": "e Brasil?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0240",
+   "quando": "2026-12-23 14:58",
+   "autor": "arthur brisolara",
+   "texto": "n puxa brasil",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0241",
+   "quando": "2026-12-23 14:58",
+   "autor": "arthur brisolara",
+   "texto": "tudo em ingles",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0242",
+   "quando": "2026-12-23 14:58",
+   "autor": "alessandro",
+   "texto": "meu fone ainda não chegou tbm, se liga ai",
+   "midias": [
+    "I006"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0243",
+   "quando": "2026-12-23 14:59",
+   "autor": "alessandro",
+   "texto": "Se perdeu no meio do caminho",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0244",
+   "quando": "2026-12-23 14:59",
+   "autor": "alessandro",
+   "texto": "kkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0245",
+   "quando": "2026-12-23 14:59",
+   "autor": "alessandro",
+   "texto": "cidade aqui e distante",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0246",
+   "quando": "2026-12-23 14:59",
+   "autor": "jean lucas",
+   "texto": "Eu recebi os prêmios em dinheiro até agora",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0247",
+   "quando": "2026-12-23 14:59",
+   "autor": ".",
+   "texto": "essa sua estratégia de deixar liberado (lá ele) ajuda nas view?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0248",
+   "quando": "2026-12-23 14:59",
+   "autor": "jean lucas",
+   "texto": "😭",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0249",
+   "quando": "2026-12-23 14:59",
+   "autor": "arthur brisolara",
+   "texto": "cep geral",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0250",
+   "quando": "2026-12-23 14:59",
+   "autor": "jean lucas",
+   "texto": "Bom e ruim ao mesmo tempo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0251",
+   "quando": "2026-12-23 14:59",
+   "autor": "arthur brisolara",
+   "texto": "é paia",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0252",
+   "quando": "2026-12-23 15:00",
+   "autor": "arthur brisolara",
+   "texto": "se for correios ainda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0253",
+   "quando": "2026-12-23 15:00",
+   "autor": "arthur brisolara",
+   "texto": "os caras são mt vagabundo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0254",
+   "quando": "2026-12-23 15:00",
+   "autor": "arthur brisolara",
+   "texto": "n sei nunca fiz com restrição pra saber",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0255",
+   "quando": "2026-12-23 15:00",
+   "autor": "alessandro",
+   "texto": "como assim",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0256",
+   "quando": "2026-12-23 15:00",
+   "autor": "arthur brisolara",
+   "texto": "fiz mas bem no começo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0257",
+   "quando": "2026-12-23 15:00",
+   "autor": "arthur brisolara",
+   "texto": "cep final 000",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0258",
+   "quando": "2026-12-23 15:00",
+   "autor": "arthur brisolara",
+   "texto": "é ruim pra entrega",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0259",
+   "quando": "2026-12-23 15:01",
+   "autor": "arthur brisolara",
+   "texto": "é cep de cidade não é cep de rua",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0260",
+   "quando": "2026-12-23 15:01",
+   "autor": "alessandro",
+   "texto": "tendi",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0261",
+   "quando": "2026-12-23 15:01",
+   "autor": "alessandro",
+   "texto": "Entendi agora",
+   "midias": [],
+   "links": []
+  }
+ ],
+ "midias": {
+  "F001": {
+   "tipo": "figurinha",
+   "arquivo": "00003558-STICKER-2026-12-23-11-40-25.webp",
+   "mensagem": "M0004",
+   "estado": "ok",
+   "sha256": "1d93f9aa31de829b20fdbff9a578c594a03379f0cf5fb752afb3add10d11af30",
+   "codigos": [
+    "4bdf57388c2c364f40d0adcc53b03b9e78f9eb64bce12e347857dc0234228995"
+   ],
+   "telas": [
+    "F001-01.png"
+   ],
+   "descricao": "um rosto de boneco colado na câmera do portão, de brincadeira",
+   "texto": "",
+   "git": "nao"
+  },
+  "D001": {
+   "tipo": "documento",
+   "arquivo": "00003561-Instrucoes de Edição com Claude Code.md",
+   "mensagem": "M0007",
+   "estado": "ok",
+   "sha256": "458b251491ab86068f3b6ed46959a24bf43faa255dbc5200bf743cbbebb0a665",
+   "codigos": [
+    "339bb30e5b43b65e6ef73f0ccd1b6452b57267607b567e247b171a06f9b31bbe",
+    "64157e1e0e90a0ddce6d9142db46e3a8efa16dc2065f0c6c4cce8e8cabef3758",
+    "516fb7670e0ecc255b3b012b64417a47593ef3cde5a08d990afac792e6d94539"
+   ],
+   "telas": [
+    "D001.txt"
+   ],
+   "texto_inteiro": "textos/D001.txt",
+   "descricao": "a instrução do Jean Lucas para o Claude Code virar editor de vídeo no computador: checar as ferramentas, transcrever, pedir as referências, montar o estilo, cortar os silêncios, legenda, música e a conferência antes de entregar",
+   "texto": "o arquivo inteiro está em documentos/",
+   "git": "nao"
+  },
+  "I001": {
+   "tipo": "imagem",
+   "arquivo": "00003663-PHOTO-2026-12-23-13-57-23.jpg",
+   "mensagem": "M0109",
+   "estado": "ok",
+   "sha256": "61b27c5ee2d1eab2822307405f609a5e719f279f671fca64b4ab6b5d150e5b99",
+   "codigos": [
+    "24289098d166f32626de680ac9ca139a3603f9b29bd0ede6dc55bd5cb85e59a1"
+   ],
+   "telas": [
+    "I001-01.png"
+   ],
+   "descricao": "print de uma conversa de WhatsApp do Pablo Kelson com um cliente da operação antiga dele, fora da Appyon, com o nome do cliente riscado; só os valores",
+   "texto": "Primeiro R$900 / R$600 da tua amiga e R$200 seu / aí ela vai te mandar esse valor? / Sim / O outro depois / Pra outro encontro / certo / pra vc?",
+   "git": "nao"
+  },
+  "F002": {
+   "tipo": "figurinha",
+   "arquivo": "00003676-STICKER-2026-12-23-14-08-01.webp",
+   "mensagem": "M0122",
+   "estado": "ok",
+   "sha256": "fabca3bb994b8b48aedffff85ed7b470e27df129ed41d25c59f44b849fceb2c8",
+   "codigos": [
+    "22c76a6357d4892cf9753137d13bf8d4233a5ef7459175ae2f0dd145bb9ae611"
+   ],
+   "telas": [
+    "F002-01.png"
+   ],
+   "descricao": "o Plankton, do Bob Esponja, bocejando ou suspirando",
+   "texto": "",
+   "git": "nao"
+  },
+  "F003": {
+   "tipo": "figurinha",
+   "arquivo": "00003691-STICKER-2026-12-23-14-11-49.webp",
+   "mensagem": "M0137",
+   "estado": "ok",
+   "sha256": "d63a322c50fcae33bcb3f41e25a2a86df2a0548b5169801d9b5a5ecd52e78e4d",
+   "codigos": [
+    "c1ee18493f05ac6924aeb9a0703f451908736df1514eaf56810303b0f433d6d3"
+   ],
+   "telas": [
+    "F003-01.png"
+   ],
+   "descricao": "duas pessoas bebendo um copo de cerveja",
+   "texto": "",
+   "git": "nao"
+  },
+  "I002": {
+   "tipo": "imagem",
+   "arquivo": "00003700-PHOTO-2026-12-23-14-15-04.jpg",
+   "mensagem": "M0146",
+   "estado": "ok",
+   "sha256": "6f670e8a5180c61aad959682fdc3b8208a592c39601d47da642339aeac14fe9a",
+   "codigos": [
+    "74a572b69e4263a6dfab91f8a4f739b489efee3f44f85f6f81bc60a17cd9c162"
+   ],
+   "telas": [
+    "I002-01.png"
+   ],
+   "descricao": "a tela de uma ferramenta de cortar silêncio do Gustavo (o nome do arquivo sai com fusion by @gstalves), com a configuração que o Yago usa; mostra a miniatura do vídeo dele",
+   "texto": "ARQUIVOS, 1 arquivo: br1_1080p.mp4, 1:56, 254,6 MB, 1080x1920, 25 fps; 17 cortes, 1:56 -> 1:48 (-7%), 192,5 MB. COMO CORTAR: 01 Remover o silêncio (marcado): Tira os trechos calados por completo e emenda o resto. O vídeo fica mais curto e direto. 02 Encurtar o silêncio: Deixa uma pausa curta no lugar de cada silêncio longo, respiro natural, sem arrastar. DETECÇÃO: Sensibilidade -30 dB (Equilibrado: ignora o chiado da sala, mantém a fala). Só corta a partir de 0,50 s. Margem de respiro 60 ms (Evita cortar o finalzinho das palavras). EFEITOS NOS CORTES: Zoom nos cortes: Desligado. SAÍDA: Qualidade do vídeo: Igual à do original (mesma resolução e fps, sem perder qualidade). Formato do áudio: Automático (igual ao original). Nome do arquivo: nome fusion by @gstalves. Juntar tudo num arquivo só: desligado.",
+   "git": "nao"
+  },
+  "I003": {
+   "tipo": "imagem",
+   "arquivo": "00003761-PHOTO-2026-12-23-14-46-59.jpg",
+   "mensagem": "M0207",
+   "estado": "ok",
+   "sha256": "5b72553ba8f339c9f3cab75b1adb842941e32129a6f6f8e5345995feb74655f9",
+   "codigos": [
+    "6f76412de12c88b1c36ba6922f9eea655eea35c455863227b87e26e28bee11a3"
+   ],
+   "telas": [
+    "I003-01.png"
+   ],
+   "descricao": "o Tracker do Alessandro às 14h47, antes da venda: 174 cliques e nenhuma venda",
+   "texto": "CLIQUES 174, VIEW PÁGINA 170, CHECKOUT 16, VENDAS 0",
+   "git": "sim",
+   "no_git": "imagens/I003.jpg"
+  },
+  "I004": {
+   "tipo": "imagem",
+   "arquivo": "00003766-PHOTO-2026-12-23-14-51-19.jpg",
+   "mensagem": "M0212",
+   "estado": "ok",
+   "sha256": "f6e5557c8f5f1a8253aa1989e28a68dd9c9b735a88e2a52c524655aee55e439a",
+   "codigos": [
+    "5f8c3d2b43589646eb3af30edb77e64c81482cde3d26723c367489a065bdbffb"
+   ],
+   "telas": [
+    "I004-01.png"
+   ],
+   "descricao": "o Tracker do Alessandro às 14h51, com a venda que caiu logo depois do print anterior",
+   "texto": "CLIQUES 177, VIEW PÁGINA 172, CHECKOUT 17, VENDAS 1",
+   "git": "sim",
+   "no_git": "imagens/I004.jpg"
+  },
+  "I005": {
+   "tipo": "imagem",
+   "arquivo": "00003783-PHOTO-2026-12-23-14-55-57.jpg",
+   "mensagem": "M0229",
+   "estado": "ok",
+   "sha256": "7ebf79991c11ee30f3dc364fe13de57daaca60f19abcc0412bb87ef4b0f40e99",
+   "codigos": [
+    "a878096baff5bf144da36c447fa754354707afaa28e2f34d503b18623cdaae34",
+    "78c804b3146ee65ff81427a06465a1b12e570e06dfcbe205ab29649e97e990fa"
+   ],
+   "telas": [
+    "I005-01.png",
+    "I005-02.png"
+   ],
+   "descricao": "foto da tela de prêmios da Appyon do Alessandro: o Apple Watch 11 liberado, com a meta batida e o botão Resgatar",
+   "texto": "Apple Watch 11. Meta: US$ 10.000,00 de GMV. US$ 10.037,42 / US$ 10.000,00. 100%. Resgatar",
+   "git": "sim",
+   "no_git": "imagens/I005.jpg"
+  },
+  "F004": {
+   "tipo": "figurinha",
+   "arquivo": "00003786-STICKER-2026-12-23-14-56-15.webp",
+   "mensagem": "M0232",
+   "estado": "ok",
+   "sha256": "f4714fe1052e1f6d4fad51c294e19f370c56c275fb371f84dbbd74a65f8ee0c7",
+   "codigos": [
+    "b3e440ca659069329b88bbc4043e11eb4c8bd123fbdd91781a60e6398cc0157a"
+   ],
+   "telas": [
+    "F004-01.png"
+   ],
+   "descricao": "o Riquinho jogando dinheiro para cima",
+   "texto": "",
+   "git": "nao"
+  },
+  "F005": {
+   "tipo": "figurinha",
+   "arquivo": "00003792-STICKER-2026-12-23-14-57-04.webp",
+   "mensagem": "M0238",
+   "estado": "ok",
+   "sha256": "bc86954bdf3db094f7e5bffc25b4bdf4d90afffbb0d9f1839fe02f4c4b1fe6c8",
+   "codigos": [
+    "81438988416716a9f3646b21c42fafd5186fe5bddae63aa22adf69944af6c2de"
+   ],
+   "telas": [
+    "F005-01.png"
+   ],
+   "descricao": "um gato branco com as mãos juntas, rezando",
+   "texto": "",
+   "git": "nao"
+  },
+  "I006": {
+   "tipo": "imagem",
+   "arquivo": "00003796-PHOTO-2026-12-23-14-58-53.jpg",
+   "mensagem": "M0242",
+   "estado": "ok",
+   "sha256": "61a538cad219326510681d4ca0644fb44fb692ce0fb257a74f5c1b917a9a2f49",
+   "codigos": [
+    "c51e1715a0f33169c29a9275370cf3c00e650b0969f30950fffe4f57e38fae6b"
+   ],
+   "telas": [
+    "I006-01.png"
+   ],
+   "descricao": "print do suporte da Appyon com o Alessandro sobre o prêmio que não chegou; tem o endereço dele, que não copio",
+   "texto": "Suporte: Não precisa se desculpar, você tem todo o direito de perguntar! A transportadora não conseguiu localizar o pacote do seu AirPods 4, e o nosso time de prêmios decidiu resolver isso por aqui, com um novo envio para você. Para a entrega dar certo, me confirma o seu endereço completo com o CEP? No seu resgate, o CEP está em branco. Assim que eu tiver o código de rastreio, te passo por aqui. Alessandro (14h40): [o endereço]. Alessandro (14h57): Acabei de resgatar o relógio tbm",
+   "git": "nao"
+  }
+ },
+ "links": {},
+ "blocos": [
+  {
+   "n": 1,
+   "de": "M0001",
+   "a": "M0166",
+   "codigo": "74e31b1fc2de5e0de657c14a04e62a6ebc4fd56113068e5dfd4647324367b8db",
+   "texto": "fab76e43a43e2ec49a000f7201bbc7e708f1d90be6b62c804a08b9d4f85e766f"
+  },
+  {
+   "n": 2,
+   "de": "M0167",
+   "a": "M0261",
+   "codigo": "86508bebc071eb3a23c73e52e6178dde033097f191e24ebfcee777d5049df205",
+   "texto": "470d8b2611039690f04bcf4d947a29a2351d7caf842f3b124626cdd50e329003"
+  }
+ ],
+ "impressoes": [
+  "66aa314f27b7c86a551a",
+  "00fe7d28be9cbe67eae4",
+  "a9806991b7c8936bb99d",
+  "a8195b90e999748a7cc9",
+  "2847411750ebfe199510",
+  "20896ad64893492eb6c0",
+  "266c5670f772ad8f7b98",
+  "17c830349f982596a3f9",
+  "0407505ecffaef5e9106",
+  "69b05e03fd1acccec993",
+  "a9d467e3940de15941e9",
+  "d10a4fafa87279dcb20e",
+  "1f8c0a4d777a355d0174",
+  "9d8cb7f20a219357d188",
+  "9fed46436b67e45d4fcd",
+  "625f1d5023081349cf78",
+  "79bf33999b1c88d5c46b",
+  "f68d973e7a7899b7926e",
+  "f13e52ebb3d84b40b438",
+  "ec264c9de9db84fa080a",
+  "72ec1f74ebf9e76edc6f",
+  "cb8bccaa3be9f1760acc",
+  "c2bff32961262f491d8a",
+  "522af3606b7b5bb7af8a",
+  "abd0dbf4f2eaabfc5bcb",
+  "51fe8282be4387b65bc7",
+  "32e339ea667cbbfa7b78",
+  "933868489f415f558810",
+  "c36342d4d9a6ad0fbc30",
+  "a04874b252ca5e8d0b05",
+  "53dbb99d61dcb13642fe",
+  "23b253ee063930db2cff",
+  "479b335734884c4948f1",
+  "b6a0c6f8b46d8be4391b",
+  "b16911511823341e179d",
+  "6efedc9048ac21d1f7f0",
+  "9da526a0a737fa4a1d96",
+  "d70860021bc6617100cf",
+  "4b765d8633591df611e4",
+  "ea976719622c31eb6f8f",
+  "3806e0b94c3403654063",
+  "973ab831e7b8331ed797",
+  "f9f99fb7a4f51189be31",
+  "7d31d3d81bbbb2818398",
+  "79fa44db20df8525e912",
+  "4beb7cbb8c7d44bc123b",
+  "d461c9812daf48448085",
+  "5b40d5eba5f658a62c11",
+  "0dcdcbe0436231d8b9a7",
+  "48f5a45592c6072d4d82",
+  "f063daf71b5102f94511",
+  "b59070ba49c7dff546e6",
+  "305b34fdaac684477b02",
+  "1c444c85ef605df68856",
+  "9dc967a43e4cf81a005a",
+  "98f014c08e8a88a814c3",
+  "c4fbbd2b632c2aba014a",
+  "8d45123bc46ba518ba61",
+  "162d7a0e319be2f32145",
+  "a686e0d77d13e0e91d4c",
+  "498143147254d37efdfa",
+  "5a702bac748a38ee2027",
+  "735e4f511dbb53d643e5",
+  "163a1ec34600047c62c4",
+  "c9d9cf467ace1c08fbe4",
+  "49ff9a597912b2f0e95f",
+  "3e2cda0fb889dedf9be3",
+  "053ce490c4c6d7f02e6b",
+  "9528b7dc1076054f8e2e",
+  "5fa3e71fe49bd69bd376",
+  "c18cc67e2d2e62c49b85",
+  "c9623d08943970608866",
+  "ac0bd312f38cb1dd4319",
+  "815792d13689279de00f",
+  "384e22512b8b0f51b51d",
+  "77f0ff67ed350e0ee5f0",
+  "311ad07033a55c782dbd",
+  "84a45ca765e895ac4f18",
+  "3cf7d45bb9399454de0f",
+  "ad7170bc10f0d6baf4b4",
+  "7a280119dffd03417e0e",
+  "696db9733f9707361499",
+  "a65c05c9ac31cce6d38a",
+  "595250f47351240f984d",
+  "c116d24309e7d780a944",
+  "396869396b2ae1caa099",
+  "379db4d39d3a526e74f4",
+  "1ab15b626742bcf94f83",
+  "70d1b9bde2beb08cc76f",
+  "5d668e0c281bc3899eaf",
+  "6d2d9c15ce31e36b80c5",
+  "e98b7393410c4b277b63",
+  "3998c016a3c536d0c959",
+  "466216433c9eaeec7131",
+  "4e7b691d72bfd54de6af",
+  "ea836b991f4451939968",
+  "a59623fee48ac31c4fd2",
+  "907d9b13329319bc3429",
+  "6ddeead45635b44f321e",
+  "4653eb22088f020bb64b",
+  "b805cd2f3b70ba75a96c",
+  "f7c0af8701e62e4b0c89",
+  "abd6de0f6d7c5e5921d8",
+  "7f1d4e1a97b014a668f7",
+  "924eca2c1984bac83e67",
+  "8b86f01c84bf1df20240",
+  "5c1ec8c9ea088d49ee6c",
+  "32c40eb3efd668bc83c7",
+  "78394f796ea0b1ada9af",
+  "07e34665713abd10e750",
+  "6c35e9688321aa4128f1",
+  "18f82b3fc81db8c87328",
+  "56a193ac7629b5799875",
+  "94b715c87ab353d22b69",
+  "da2f08a54cbac3a4616b",
+  "d20ce118575b4cc2a82a",
+  "8470ed23a49255b06a20",
+  "0b4ce805e4e5bcdea63f",
+  "03547777562316353833",
+  "cb29e656c7d151adf996",
+  "f02a8630a6de46ec715e",
+  "8bc1adebdf9a3621d332",
+  "aab1a27c447f2f29c41a",
+  "6f265db7716ec42a4c20",
+  "95dd4c5c2f3edef0652f",
+  "858fabae3cc6408310ec",
+  "08f0d9ac4ce693498813",
+  "dbd9b9eefac8be91549e",
+  "5452906b5c3e8b6892a4",
+  "bdeeeca45b2d61e939f4",
+  "a5fbee743298faa502f0",
+  "df403fb9dd7db42ea122",
+  "031c8fb8e6b8cdc46bc4",
+  "038a7f17a886fd6617dd",
+  "8406f3b2562c7e9f61fa",
+  "8d5481f1ba6556e3a38e",
+  "67118c0a628c47b521df",
+  "21b50f0994abaf167dd3",
+  "a7f149b7d4b924f0e0ed",
+  "1b27ea44e4c0990aa6a1",
+  "d857d8d5b6b0958301eb",
+  "04a199d388b57b0eafeb",
+  "a89b6eaeb3f2bbd7f357",
+  "b382e01d3655acc56c56",
+  "820d5c9c8dc654388230",
+  "6ab3645fd3978cf21242",
+  "1285062c584cb53a52ec",
+  "750532eb9a22267eea34",
+  "64f50b60a8298edbddfd",
+  "55381219bb7bb99a7a4c",
+  "70555fd4a1362c747df0",
+  "f8383315be7b18e01942",
+  "f931a6996e2a8e8836ad",
+  "113a56b505084b6cb9ab",
+  "a3d9494fcdc93cee45ac",
+  "3a72ae5b0bad4a76039b",
+  "d5dcc88bddf7f8251e8c",
+  "d40d7f174524f82f6f8a",
+  "ba9598b530233df8572d",
+  "66c084798fb562295062",
+  "72b1c149413bed4bd1be",
+  "561628499317ba3400fb",
+  "43148f116d16ddc8f989",
+  "e028afc8870026dbcc30",
+  "611b0b2be86a7af4628f",
+  "0b39a5c5cc526bfc78b0",
+  "0a0eacb5b4107aff140a",
+  "1f3fccefa7751fbb9f04",
+  "74788f01117c8e15147f",
+  "92ae85d6dade0797f9ee",
+  "ca61792c52fc1f01172c",
+  "5f3dfb623ee95f49c922",
+  "e5762dc41cb48d56fc9a",
+  "abd9dce910ab08e5e4ed",
+  "fa46c44223fe5267c9b3",
+  "b851e168bf95f6939265",
+  "98c15191dcf07e47b2ff",
+  "7431ebf26b9304128073",
+  "ef794c7c860f1de974b6",
+  "faec265bfea07763ab30",
+  "8e1e5c196d9ae9566aaf",
+  "4901ff582b0e9d84e2cd",
+  "d9b06c49ebec3c4aad5f",
+  "5656169682317de42146",
+  "c3843519afa2899a1416",
+  "69002818b37b2a948196",
+  "68c3ea17215328ceddc9",
+  "1f235c28e3fe7914273c",
+  "b8310111ffab0894a244",
+  "9e955a44aba0e84658e2",
+  "913b39e14c3fb6350af6",
+  "946c0eaa1293f3693d28",
+  "e5e44f14a2fcd9420bff",
+  "66d0c2a50d26fcf742c6",
+  "0bc30843bfa151f669d7",
+  "0046efaf9619a914db64",
+  "ff8151c233cae43dd748",
+  "59bb32c76806d5f510f5",
+  "937e0b47897f3bd9f158",
+  "75c97fa60a7ac511c683",
+  "591220d2952abe9c1c35",
+  "fce389848c999cbf9c04",
+  "fbf48967e12c469b43d4",
+  "cd55ef46dc6433d6a343",
+  "7974267d9afc40356e4d",
+  "36b465683183148bd7a4",
+  "f0b44d7591e2493732ca",
+  "36e779fea7b52e24b23e",
+  "e20db912c4e5eec78917",
+  "d8ec8e06488811e3d341",
+  "cfc908de1eeb6b3666d5",
+  "ece2ad370d1426b6cf49",
+  "1dea2e19f15df1e39c7d",
+  "b22347ee613842414d12",
+  "317eee58df85b4ab0258",
+  "5a2e943592789e19871a",
+  "29d0f6737fae6887e1f5",
+  "b242e0448df19a6851b3",
+  "d62e38ac73aecc0995df",
+  "be72bd7f1d8fe60ce494",
+  "8b85bd198d30fcae671f",
+  "6fb9bc7590366f63c489",
+  "7fcbb8fec7a7a0f9ec9a",
+  "86c390cfa33001854bf0",
+  "b54e4f55f4af5b1f6954",
+  "68fd1bda8c4995c5d220",
+  "d369f538be05366e2469",
+  "004a8495fba3d3ad758d",
+  "db2de892b7ccec73cf2b",
+  "e9fc2433f3ad472e1d78",
+  "0ce8a047bf24fed8a185",
+  "6ffd1dbe47f9c2bc48e0",
+  "17dcfe743251acd7581d",
+  "30785dcdfc704b69fdb0",
+  "06892852f81a03674dbf",
+  "3f85d3f8011f76679528",
+  "009d5417f1f831565979",
+  "dd37d41d7d04bce53af4",
+  "57ed92dcc67c5faace5f",
+  "5c27c2395b37aa4cbf65",
+  "5e7103668fdd4d3bc4ca",
+  "27d9f923b970b8842dd4",
+  "77674dc1bf197a153d26",
+  "a53a2099919d8cea6355",
+  "e7c5d863ad6853be337e",
+  "31bf6814b4df1cda299c",
+  "5773f585ebda81e009e8",
+  "c0a8e9eeeee99f03aa52",
+  "5be3c955ab22792cf1a1",
+  "43f1cc93e34577e96443",
+  "1729c531af6339340db4",
+  "810d7ad258e597715fc5",
+  "32471543d2ef27aff72f",
+  "ac244c312a6ed3481f29",
+  "fbd58b66a97ab97ab12d",
+  "a266353a38fdd8a35adb",
+  "0963f5ffeb0e6915fb9b",
+  "10623578b3c4f4e5cb4f",
+  "23bbf20cdc57196fd5af",
+  "65dd78414c705b88056a",
+  "81870d7b0e8b9f3ef221"
+ ],
+ "tirados": {}
+}
