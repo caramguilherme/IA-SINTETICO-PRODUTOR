@@ -13048,3 +13048,8 @@ e esses que ja viralizaram, vc acha onde? segue uns perfis, explorar ou scoped?
 outra duvida irmao
 nessas contas que cairam vc usava dm automatica pra quem comentava, ou era so story e comentario fixado?
 ```
+
+## RECEBIDO (22/12/2026 ~22h44; Maycon Douglas, a resposta de 22/12 13h21 ao fechamento, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-maycon-douglas-e.png` e `2026-12-22-maycon-douglas-e.txt`)
+- **Enviado (09h33):** o fechamento de ~09h32, igual.
+- **Recebido (13h21):** "show mano tmj, validando me conte👊".
+- **O que fica:** **a conversa fechou dos 2 lados**, com todos os assuntos respondidos (o 2, que a ficha marca vazio, ele contou em 11/12: 10 vídeos por avatar, abaixo de 200 troca). Só reagir (👊), sem mensagem nova. **O combinado:** voltar a ele quando a avatar da Nora for validada, com o resultado. Nada novo para o quadro.
