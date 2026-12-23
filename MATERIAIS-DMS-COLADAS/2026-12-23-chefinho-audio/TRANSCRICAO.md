@@ -1,0 +1,4 @@
+# O áudio do Chefinho (cecconnn), 23/12/2026 08h44
+Transcrito aqui em 23/12 ~13h35 com o large-v3-turbo e conferido com o small (batem no que importa; o small ouviu "cimento" por "aquecimento" e "te extravae" por "destrave"). Entre colchetes, o trecho em dúvida.
+
+- **2026-12-23_08h44_Chefinho.ogg (voice-message_9, 35 s):** Cara, eu não tenho experiência suficiente pra poder te cravar uma resposta, porque o meu avatar principal eu testei ele até dar certo. Então eu consegui criar muito vídeo de venda, porque o Facebook cai[u?], e a minha conta do Instagram dele já veio abençoada. Então os primeiros vídeos já pegavam boas views, e aí eu testei até dar certo, não levou muito tempo. Só que em contas que eu subi vídeo, pegou um bom basal de views ali, esses 200, 300, então passou no aquecimento e depois pegou boas views, o que eu percebi é que eventualmente vai ter um formato que destrave a conta.

@@ -14021,3 +14021,19 @@ e os videos ainda tavam com o dinheiro e o comente claim, ou vc ja tinha tirado?
 tem mais gente que eu converso que ficou só no insta por causa disso
 e la, qnd um video trava em 100/200 views, vc espera quantos dias antes de mexer?
 ```
+
+## RECEBIDO (23/12/2026 ~13h35; Chefinho (cecconnn), as respostas de 23/12 08h27 a 08h44, com 1 áudio, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-chefinho-h.txt` e `2026-12-23-chefinho-audio/`)
+- **Enviado (22/12 14h38 e 14h39), na versão do aluno:** a sugestão de ~14h37, sem o "outra duvida", com "nao sei se ja passou por isso".
+- **Recebido (08h28, a onde gera o hook visual; relato de 1 pessoa, regra 1.9; o ★ 12):** "Hook visual sempre flow com a skill de hook que o gustavo mandou".
+- **Recebido (08h44, áudio de 35 s, à conta presa em 100/200 views; o 2):** "eu não tenho experiência suficiente pra poder te cravar… o meu avatar principal eu testei ele até dar certo… a minha conta do Instagram dele já veio abençoada… Só que em contas que… pegou um bom basal de views ali, esses 200, 300, então passou no aquecimento… o que eu percebi é que eventualmente vai ter um formato que destrave a conta."
+- **O que fica:** **o hook visual sempre no Flow, com a skill do Gustavo** (a mesma da Nora); **a conta com base de 200 a 300 já passou no aquecimento: segue testando formato até um destravar**; ele diz que não tem experiência para cravar. É o 2º hoje a dizer que a base perto da da Nora não é conta morta (o victor rhea, 100 a 180). No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h35; DM ao Chefinho, a volta às de 23/12 08h27 a 08h44 (~5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o "um formato que destrave a conta" dele, mais fundo: qual foi no avatar principal, o que vende no Insta, e em quantos vídeos; os ★ 12 e 13; em troca, o Insta da Nora em 100/200, como em 22/12; a conversa inteira lida, com o áudio; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+tranquilo mano kkk
+aqui to com essa skill tb
+ajudou mt esse audio, a minha fica em 100/200 entao deve ser formato mesmo
+no teu avatar principal, qual foi o formato que destravou? hook visual e dps o avatar falando, ou outro?
+e foram quantos videos mais ou menos ate achar ele?
+```
