@@ -14701,3 +14701,16 @@ o gustavo falou numa aula pra dizer bem simples, tipo toca na minha foto de perf
 no teu vc fala do story só no final ou antes tb?
 e qnd o claude terminar de ver teu perfil me conta oq ele achou kkk
 ```
+
+## RECEBIDO (23/12/2026 ~16h36; Baran (baran.1), a resposta de 23/12 16h20, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-baran-16h20.txt`)
+- **Enviado (15h07 e 15h08):** a volta sugerida (os 4 aquecimentos de 577 a 1,2 mil views, o de venda seguinte com 112; se os de venda sobem depois que um de engajamento viraliza; insistir no Muse).
+- **Recebido (16h20, a se os de venda sobem junto depois de um de engajamento viralizar; relato de 1 pessoa, regra 1.9; o 2):** "depende o perfil mano / a minha meta é os de vendas pegarem pelo menos 1-1.5k / dps disso é só acertar um / pq ja destravou / ruim é qdo nao ta batendo nem 1k".
+- **O que fica:** **a régua dele para a conta destravada: os vídeos de venda com pelo menos 1 mil a 1,5 mil views; daí "é só acertar um"; abaixo de 1 mil, a conta ainda está presa.** Se o de engajamento puxa os de venda, "depende o perfil".
+
+## SUGERIDO (23/12/2026 ~16h37; DM ao Baran (baran.1), a volta à de 23/12 16h20 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma mensagem; o 2h2, uma pergunta só, porque ele é do topo: como trocou o avatar na mesma conta, só nos vídeos novos ou o nome, a foto e os antigos também, que é o M1 da `FILA`; em troca, os números da Nora no Insta: 15 vídeos com 1 mil views ou mais em outubro e novembro (9 e 6), e os de venda em 93 a 168 em dezembro, nos 4 medidos; o hook ele já explicou na live de 19/11; ficam o ★ 4, o 12 e o 14 e o que ele automatizou; a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+boa, vou usar essa regua entao, 1k nos de venda
+aqui em outubro e novembro uns 15 passaram de 1k, agora os de venda ficam em 100 e pouco, travou de vez kkk
+essas suas que voltaram a pegar view depois de trocar o avatar, vc trocou só nos videos novos, ou mudou nome e foto do perfil e apagou os antigos tb?
+```
