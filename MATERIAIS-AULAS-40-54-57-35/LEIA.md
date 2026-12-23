@@ -9,7 +9,7 @@
 | 54, "HeyGen + Omni Flash" (Gustavo, 29/09) | `TRANSCRICOES/2026-09-29-aula-54-heygen-omni-flash-ganchos.md` | 1h43 |
 | 35, "Contingência no Facebook, Fingerprints e Estrutura" (Ricardo, com o Gustavo, 03/08) | `TRANSCRICOES/2026-08-03-aula-35-contingencia-facebook-ricardo.md` | 1h40 |
 
-**O que não deu para ver:** as telas das aulas 40, 57 e 54 (o preview do AutoEditor e os vídeos do Scoped da aula 54). **A aula 35 foi vista inteira em 23/12/2026 ~00h10** (o vídeo do Loom que o aluno mandou, 1h39): a seção "As telas da aula 35", abaixo. As 4 transcrições têm muitas palavras trocadas pela transcrição automática do Loom (por exemplo, "Regen" e "Radeon" são o HeyGen, "redline" é headline e "a nação" é "a ação").
+**As 4 aulas vistas com as telas:** a 40, a 57 e a 54 em 23/12/2026 ~00h20, 1 quadro a cada 30 s (as seções "As telas da aula…", abaixo). O que ficou sem ver: o que muda entre um quadro e outro (os movimentos da seta e do zoom). **A aula 35 foi vista inteira em 23/12/2026 ~00h10** (o vídeo do Loom que o aluno mandou, 1h39): a seção "As telas da aula 35", abaixo. As 4 transcrições têm muitas palavras trocadas pela transcrição automática do Loom (por exemplo, "Regen" e "Radeon" são o HeyGen, "redline" é headline e "a nação" é "a ação").
 
 Ainda falta a **"Estrutura Facebook"**: a aula 35 não é ela, porque os minutos que o Clone cita dela na R61 não batem com esta gravação. A **aula 26** também não veio.
 
@@ -126,6 +126,42 @@ O aluno mandou o link do Loom e perguntou: "vc ja assistiu a aula 35 inteira? ig
 - **Os preços na tela, de agosto (1:31:00 a 1:33:00):** Dolphin grátis com 5 perfis, US$ 10 com 20, US$ 89 com 100; Lauth R$ 297 com 50; GeeLark grátis com 2 perfis, Base US$ 9,75 e Pro US$ 14,25 com 20.
 - **Uma Página da operação deles (1:24:30):** "Rose Connor", a categoria "Astrólogo e vidente", o link curto (s.gy) no perfil, 0 seguidores, e a legenda "This message was meant for you. Listen carefully!" com 5 hashtags (a última, #auralytrend).
 - **Para a Nora:** nada muda na estrutura (1 Página). Na DM automática, só a DM ligada, sem a resposta pública no comentário.
+
+## As telas da aula 40 (AutoEditor, vista em 23/12/2026 ~00h20; `telas-aula-40/`)
+- **A legenda dos vídeos prontos (0:44:30 a 0:53:30):** 3 palavras por vez, branca com contorno preto, **só a palavra falada em amarelo**, um pouco abaixo do meio da tela, por cima da carta que ela segura.
+- **Os números:** 2 números e 2 desenhos pequenos, um em cada canto (222 laranja no alto à direita, 555 amarelo embaixo à esquerda), longe da legenda.
+- **A prova social (0:49:30):** a foto da família aparece logo abaixo da legenda quando ela fala "of your life", sem cobrir o rosto.
+- **A seta:** a vermelha, para a direita, entra quando ela fala "picture and check" (0:49:45); a verde, para baixo, fica no canto de baixo à esquerda.
+- **O texto grande sobre a avatar (0:44:30)** cobre o corpo inteiro e atrapalha: não usar assim.
+- No chat do fim, um aluno posta 50 vídeos de 10 copies (o Vitor Filgueiras: 10 com copies diferentes e 40 com a mesma; relato de 1 pessoa).
+
+## As telas da aula 57 (editor automático, vista em 23/12/2026 ~00h20; `telas-aula-57/`)
+- **A headline fica no pré-hook e no gancho e some no corpo (0:51:00, 0:51:30, 0:52:30):** caixa vermelha no topo, 2 linhas, 1 palavra em amarelo.
+- **A legenda:** minúscula, 2 linhas, a palavra falada em azul. Legível nos 3 cenários.
+- **A seta verde só no CTA** ("tap my photo and", 0:53:00).
+- **As peças do mesmo vídeo em lugares diferentes:** o pré-hook na floresta com um chocalho, a fala no celeiro com o pêndulo; o corpo no elevador e o CTA no celeiro (1:01:30 e 1:02:00). É o contrário da nossa 4d e da call de 16/12 ("a continuidade"): não muda nada aqui.
+- **A conta das combinações (0:04:30):** 5 ganchos × 9 corpos × 4 CTAs = 180 vídeos.
+- **No chat (0:39:30), o Filipe Martins:** "vendo assim dá pra reconhecer na espionagem um monte de vídeos feitos no alto editor kkk". O visual padrão do app se reconhece.
+
+## As telas da aula 54 (HeyGen e ganchos, vista em 23/12/2026 ~00h20; `telas-aula-54/`)
+- **O último quadro do hook vira a imagem da fala (0:42:00 a 0:49:00), o que mais serve:** no Flow, no clipe do hook, a opção "salvar frame"; ele melhora esse quadro no Nano Banana Pro ("quero realizar um upscale na imagem detalhando tudo melhor") e usa como a imagem da cena falada. O hook acaba com ela segurando o pergaminho e a fala começa com ela segurando o mesmo pergaminho, no mesmo lugar. Resolve a 4d sozinho. Na `FILA`, o V1.
+- **Os prompts dele, curtos (0:19:30 a 0:41:30):**
+  - a imagem, com a folha da avatar e a foto do objeto anexadas: "a personagem está segurando essa lua, dentro de um sótão de uma cabana, a iluminação é como se houvesse vários leds roxo e azul ao redor. Ela está ajoelhada no chão";
+  - o vídeo, 720p, 6 s, 4 opções: "a mulher está jogando a lua no chão com raiva, ela se parte ao meio e de dentro dela sai um pergaminho. ela pega o…" (o fim cortado na tela);
+  - o do sal saiu com pouco sal na 1ª; ele refez com "Um monte grande de sal se forma" (0:25:30).
+- **O viral do sal (0:26:30):** 1,3 mi de views, 69,9 mil curtidas, 22,6 mil comentários, 1min39, postado em 18/09. Sal rosa derramado e pisado num banheiro de luz vermelha; a fala começa aos 5 s; a headline "if you are seeing this on Saturday, September 19th and Sunday, September 20th" com os dias em amarelo; 222 à esquerda e 11:11 à direita.
+- **O ranking do Scoped (0:17:00 a 0:18:00; Meta, 14 dias, no fim de setembro):** pelas miniaturas dos 25 primeiros, **4 derramam sal** (2,3 mi, 1,3 mi, 953,9 mil e 467,1 mil) e **6 falam "I don't know your name"** (de 389 mil a 1,3 mi; em 2 deles a tela só mostra "I don't"). Fica como histórico: a mineração é só de virais de 2 dias.
+- **As ideias de hook que o Claude deu a ele (0:30:00 a 0:33:00), a lista inteira:**
+  - sal, grãos e pós: o arroz girando sozinho na água; as lentilhas formando um símbolo no chão; o feijão preto jogado num espelho que mostra outra coisa; a canela soprada para a câmera; o sal grosso enterrado no vaso e a planta florescendo; o açúcar em círculo em volta de uma foto virada;
+  - objetos espirituais: o quartzo rosa que racha na mão; a chama da vela que se inclina sozinha; o baralho que cai e 1 carta fica de pé; o pêndulo que para; a fumaça do incenso que forma um coração; o sino tibetano que ondula a água; o ovo cru no copo de água; a folha de louro queimando com um nome;
+  - itens aleatórios: o espelho de bolsa que embaça e mostra uma inicial; a chave antiga girando num fio vermelho; o fio vermelho no pulso esticando para a porta; o limão com as sementes em coração; a moeda que gira e não cai; o relógio parado que volta a andar; o chá que mancha a água em forma de letra; o guarda-chuva aberto em casa com pétalas;
+  - ações estranhas: a tigela de água que responde com ondas; a foto enterrada à meia-noite; o ovo com um cristal dentro; varrer de trás para a frente e a poeira formar um símbolo; o sapato que gira para a porta; o sal por cima do ombro e a sombra reagindo; o último nó do barbante que se solta;
+  - objetos do dia a dia: o reflexo de outra pessoa na colher; a mão que desenha no vapor do espelho; o brinco do outro lado da casa; o anel que rola até a borda; o dado que cai sempre no mesmo número; o fósforo que acende com um sussurro; a corrente que arrebenta e forma um caminho; a carta colada embaixo da mesa; a caixa de música que toca sozinha; o vinil que toca uma frase;
+  - rituais absurdos: 7 grãos de sal que apagam o fogão; a colher de pau enterrada de cabeça para baixo; a cebola com fio vermelho na porta, brotando; o nome escrito no ovo que abre em flor; **a tesoura aberta embaixo do colchão que se fecha sozinha**; o prato branco quebrado que vira símbolo; o arroz atrás da porta que volta.
+  - A lista tem mais itens acima do "reflexo na colher" (0:33:00) que não aparecem na tela.
+- **O HeyGen, o mesmo vídeo de 58 s (1:06:25):** Avatar 3, **7 créditos**; Avatar 4, **16 créditos**. O Avatar 3 repete o movimento depois de 30 s. São números de 29/09; bate com o relato do Yago Huann (~20 créditos por 2 min no Avatar 3).
+- **A linha do tempo no CapCut (1:18:30 a 1:24:00; `1h24-a-linha-do-tempo.jpg`):** o hook mudo com ~5 s; o riser desde o 0 e o impact no corte para a fala; a legenda só a partir da fala; a música (piano, "A Thousand Years") do começo ao fim, a −16,2 dB. A mesma ordem da nossa edição.
+- **Fora do git, de propósito:** o documento pessoal que aparece na câmera (0:06:30 a 0:07:30), os rostos e o chat dos alunos.
 
 ## Conferência com o Clone
 Está em `CLONE-DO-GUSTAVO-RESPOSTAS.md`, na "Conferência com as transcrições das aulas 40, 57, 54 e 35".
