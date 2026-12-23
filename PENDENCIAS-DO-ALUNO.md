@@ -36,7 +36,7 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 
 ## Da 45ª leitura (19/12/2026 ~18h56)
 - **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12 20h17: os saques vão sair cada vez mais por ela e menos pela Stripe; "é importante cadastrem pra continuarem sacando suas comissões normalmente").
-- **Os links dos funis:** mesmo os links novos seguem caindo no A/B (relatos de 17/12); quando criar o do numerologia, me manda para o `FATOS`. **22/12 21h16:** o Thales Cruz viu o mesmo (o link separado abrindo o numerologia) e falou com o suporte.
+- **Os links dos funis:** mesmo os links novos seguem caindo no A/B (relatos de 17/12); quando criar o do numerologia, me manda para o `FATOS`. **22/12 21h16:** o Thales Cruz viu o mesmo (o link separado abrindo o numerologia) e falou com o suporte. **22/12 23h42:** o suporte respondeu a ele que, mesmo com o link separado, o teste A/B continua.
 
 ## Na troca de conta (17/12/2026 ~16h27)
 - **[FEITO em 19/12 ~15h15] O Hub na conta nova:** https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F. **19/12 ~15h25, o aluno: "Nenhum foi ao ar"** (nem a chave nem a tesoura, de 17 a 19/12); o último no ar segue o nora100 (15/12). À pergunta de qual gerar primeiro, o aluno: "nenhum" (19/12 ~15h30): os 2 roteiros ficam parados. Falta você: os números de 24 h do nora100 e do nora99 no Hub.

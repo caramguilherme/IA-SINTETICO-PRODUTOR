@@ -13279,3 +13279,21 @@ nunca troquei ideia com ele nao
 pq, vc tem contato com ele?
 ah, e saiu a gravaçao da call de segunda
 ```
+
+## RECEBIDO (22/12/2026 ~23h59; Thales Cruz, as respostas de 22/12 23h41 a 23h47, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-thales-f.txt`; o novo são as linhas 22 a 30)
+- **Enviado (23h34):** a sugestão de ~23h33, igual (com "outra duvida irmao kkk").
+- **Recebido (23h41, ao vídeo de 52 mil views sem venda; relato de 1 pessoa, regra 1.9; o ★ 13):** "não sei se minha copy ficou tão boa assim, mas o estranho é que tinha bem poucos checkout sabe, eu acho q oq prejudicou foi o link mesmo".
+- **Recebido (23h42, à pergunta se o suporte respondeu; de 2ª mão, o suporte da Appyon pelo Thales):** "sim, eles falaram q mesmo com o link separado continuam fazendo o teste A/B, nem vi se mudou agr".
+- **Recebido (23h45, à pergunta de quantos vídeos travados até trocar a avatar; o 2):** "acho q postei uns 65 videos, teve video q pegou 6k de views e tal, mas nao me apeguei muito".
+- **Recebido (23h47, à pergunta da legenda; o 9):** "a conta nova q vendi, to colocando legenda e hastag, mas as outras 2 não to colocando... Mas vale o teste, tem gente q coloca e outros não colocam.. Tipo a jessica ouvi falar q nao coloca nada".
+- **O que fica:** **o suporte confirmou a ele que o link separado segue no teste A/B dos funis** (o link do Tarot Manifest pode abrir o numerologia); **trocou a avatar depois de ~65 vídeos**, mesmo com um de 6 mil; **a legenda: com texto e hashtag na conta nova, a que vendeu; vazia nas outras 2**. No quadro vivo (o "O QUE FALTA", o 2, o 9 e o 13) e no `FATOS` (os links).
+
+## SUGERIDO (23/12/2026 ~00h00; DM ao Thales Cruz, a volta às de 22/12 23h41 a 23h47 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, uma causa para os poucos checkouts: a copy do touro termina em "choose your three cards" (17/12 14h05), e o Life Path não tem carta, só Woman ou Man e a data (`MATERIAIS-FUNIL-BRIEFINGS-14-12/LEIA.md`); o que ele faz com o link, que serve à decisão do link da Nora; o ★ 14 com o 5, o teste do comentário fixado (14/12 23h08, "vou testar com o comentário"), que ele não contou se deu clique; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois dos alarmes; a 1ª versão, "faz sentido, a copy…", a trava barrou como eco):**
+```
+mano, pode ser o link msm, tua copy do touro mandava escolher as 3 cartas no final
+se a pessoa cai no numerologia ela nem ve carta, ai nao vai pro checkout
+vc vai manter esse link ou trocar pro do numerologia?
+outra duvida kkk
+aquele teste do comentario fixado deu certo? vem mais clique que na epoca da dm automatica?
+```
