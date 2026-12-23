@@ -12997,3 +12997,13 @@ qual desses bots segurou melhor? e vc trocou o email delas ou ta usando com o qu
 outra duvida
 no face vc usa dm automatica pra quem comenta, ou o clique vem mais do story?
 ```
+
+## ENVIADO (22/12/2026 22h35; DM ao Pedro⚡, a volta às de 22/12 12h12, na versão do aluno: "Mandei assim, pra vc entender"; o print em `MATERIAIS-DMS-COLADAS/2026-12-22-pedro-enviado-22h35.png`)
+```
+45 de pé é bom demais, ta dando certo entao kkk
+qual desses bots vc comprou? aquele keycraft ou outro?
+e vc trocou o email delas ou ta usando com o que veio?
+outra duvida irmao kkk
+no face vc usa dm automatica pra quem comenta, ou o clique vem mais do story/comentário fixado?
+```
+- **O que o aluno mudou:** (1) separou em 2 linhas as 2 perguntas que eu tinha posto numa só (o 2m: uma pergunta por linha; erro meu); (2) trocou o "qual segurou melhor" por "qual desses bots vc comprou? aquele keycraft ou outro?", já com o nome provável para a pessoa só confirmar (o mesmo que fez com o Lucas Dusi em 21/12 15h03); (3) pôs o comentário fixado junto do story na pergunta do clique.
