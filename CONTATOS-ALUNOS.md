@@ -14139,3 +14139,20 @@ a 1ª msg da sua ja vai com o link, ou vai um texto antes e espera a pessoa resp
 outra duvida irmao kkk
 as copys batidas vc acha onde? vai pelo explorar ou segue uns perfis do meio? qual costuma ser sua regra pra escolher?
 ```
+
+## RECEBIDO (23/12/2026 ~13h50; Castanho (cvstv8624), as respostas de 23/12 13h22 e 13h25, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-castanho-resposta-13h25.txt`)
+- **Enviado (13h21):** as 2 mensagens do print (já registradas).
+- **Recebido (13h22, se entra com 1 conta só ou precisa de vários Gmails, e quantos vídeos por dia; relato de 1 pessoa, regra 1.9; o 11):** "mano com o rateio da p fazer videos infinitos / lower priority nao consome creditos / provavelmente o adm do rateio vai te passar login e senha de algum antidetect, dolphin ou adspower. / aí vc vai logar por lá e usar lá mesmo".
+- **Recebido (13h25, onde acha as copys; o ★ 6):** "faz uma busca no insta ou facebook com proxy eua. vai ter muito conteudo lá p vc remodelar. / Ou até mesmo pelo scopped, ve o @ das contas e pesquisa o perfil. a partir dai começa assistir e curtir, vão aparecer outros p vc no feed... / separa uma conta só p isso / eu gosto de fazer pelo insta".
+- **O que fica:** **no rateio não precisa de Gmail próprio: o dono do rateio passa o login de um antidetect (o Dolphin ou o AdsPower), e o Flow é usado lá dentro, na conta dele; o Lower Priority não gasta crédito ("videos infinitos")**; **a mineração: uma conta só para isso, pelo Insta, com a proxy dos EUA; pega o @ no Scoped, assiste e curte, e o feed passa a trazer outros**. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h50; DM ao Castanho (cvstv8624), a volta às de 23/12 13h22 e 13h25 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "mano com o rateio da p fazer videos infinitos", as 3 últimas ao "faz uma busca no insta…"; se ele sabe de rateio com vaga (o do Thiago já tem 4 pessoas, 21/12, sem o nome) e se a conta do rateio já caiu; em troca, a mineração do aluno (~140 perfis pela extensão do Claude); os ★ 7 e 13, o que muda ao remodelar ("remodelando bastante", 04/11), com a pergunta da regra (o 2m9); o 2n não vale (100% Flow); a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+po, ai resolve meu gargalo dos gmails kkk
+vc sabe de algum rateio com vaga? conheço um parceiro que tem, mas ja tao em 4 la
+e essa conta do rateio ja caiu alguma vez? pq as que o pessoal compra pronta caem direto
+boa, gostei dessa de separar uma conta só pra isso
+aqui minero uns 140 perfis do insta com a extensao do claude
+e na hora de remodelar, oq vc muda e oq deixa igual? copy, cenario, roupa da avatar... qual costuma ser sua regra?
+```
