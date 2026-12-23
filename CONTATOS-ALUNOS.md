@@ -14174,3 +14174,16 @@ tem outro parceiro que faz os bodys no rateio do flow ultra, la no lower priorit
 outra duvida irmao kkk
 e esse de 100 mil, teve clique no link e ninguem comprou, ou nem clique veio?
 ```
+
+## SUGERIDO (23/12/2026 ~13h53; a 1ª DM ao Marcelo (das vagas do Flow Ultra), o sem o [MVM] no chat-geral; só conta quando o aluno disser que mandou, porque falta o usuário dele)
+- **São 2 Marcelos (erro meu, achado agora):** o das vagas (chat-geral, 17/12 17h45 e 18/12 07h31: "Vagas para plano ULTRA do flow, quem tiver interesse chama no PV / Via Adspower + proxy") aparece **sem o [MVM]**; o marcelomasters é o **com o [MVM]**, que em 11/12 19h32 perguntou "alguem ai tem o rateio do flow ultra pra entrar" e em 12/12 queria "rachar com alguem o flow". Em 20/12 ~23h14 eu pus as vagas na DM do marcelomasters ("vi que vc fechou o flow ultra e ta com vaga"), e ele respondeu que o plano dele, de R$ 160 em 5 pessoas, acabou. O quadro corrigido.
+- **Como achar:** a mensagem de 18/12 07h31 no chat-geral, clicar no nome; se abrir o marcelomasters, não mandar.
+- **Sugerido (o aluno: "Escrever DM do Marcelo"; o jeito do 2m7; o pedido de um take de teste fica para a volta; ~70 takes por dia = 4 vídeos de 18; passou no `conferir_volta.py`, com --post-recente 18/12/2026 e o `--manter` do assunto 11 depois do alarme):**
+```
+fala irmao, tudo certo mano? sou o guilherme do mvm
+vi sua msg no chat geral das vagas do flow ultra, ainda tem?
+qual o valor por mes?
+e sao quantas pessoas na mesma conta?
+quero fazer uns 4 videos por dia, da uns 70 takes no lower priority. aguenta ou tem limite por pessoa?
+e se a conta cair, vc repoe?
+```
