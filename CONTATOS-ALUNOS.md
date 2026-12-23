@@ -13022,3 +13022,13 @@ outra duvida
 teu clique vem mais de onde? dm automatica, story ou comentario fixado?
 e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
 ```
+
+## ENVIADO (22/12/2026 22h39; DM ao Khalil, a volta às de 22/12 12h14 e 12h15, na versão do aluno: "Mandei assim"; o print em `MATERIAIS-DMS-COLADAS/2026-12-22-khalil-enviado-22h39.png`)
+```
+tranquilo irmao, sem pressa kkk
+teu clique vem mais de onde? dm automatica, story ou comentario fixado?
+e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
+nao sei se vc ja passou por isso
+```
+- **O que o aluno mudou:** tirou o "outra duvida" e pôs, no fim da pergunta da conta presa, "nao sei se vc ja passou por isso" (o mesmo que pôs com o Diego Lima e com o Yago Huann em 22/12).
+- **No topo do print, uma notificação do th:** "to minerando so no insta irmao" (a resposta à nossa das ~22h30, o ★ 6; a conversa dele ainda não veio).
