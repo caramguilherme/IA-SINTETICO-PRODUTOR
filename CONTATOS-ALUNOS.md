@@ -14413,3 +14413,24 @@ uma amiga ta pondo o link so de 1 a 3h depois do post, e só nos videos que most
 e a dm automatica pra quem comenta, vc ja testou? ai o link nao fica ali tirando a galera do video
 ```
 - **Para a call (o que ainda não sabemos dele e serve para a Nora):** se o avatar homem foi na mesma conta ou numa Página nova (o M1 da `FILA`); como ele monta o Flow + HeyGen "quase no automático".
+
+## RECEBIDO (23/12/2026 ~15h06; Baran (baran.1), a resposta à 1ª DM, de 23/12 14h29 e 14h30, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-baran.txt`)
+- **Enviado (01h48):** a 1ª DM (a live com o Gustavo e o Kobata; a conta travada em 100/200; o HeyGen). Fica confirmado que o aluno mandou.
+- **Recebido (14h29, à conta travada em 100 a 200 views; relato de 1 pessoa, regra 1.9; o 2):** "eu sigo postando até destravar, testando hooks/cenarios/roupas/copys diferentes / Mas recentemente eu comecei a testar videos de engajamento com 20s também / e ai sim partir para os de venda / quando os de engajamento viralizam / Ainda não decidi qual vou manter, poucos dados pra tomar uma decisão".
+- **Recebido (14h30, a avatar):** "E trocando avatar tb / Teve algumas contas que depois que troquei o avatar, depois de uns videos começou pegar view".
+- **Recebido (14h30, as ferramentas; o 11):** "Eu uso o heygen, pq eu tenho o plano ilimitado / Ai me atende bem / Mas vou começar fazer umas pelo flow também / Pq assinei o ultra hoje".
+- **Recebido (14h30, as contas dele):** "Eu to com 5 contas rodando, nem todas vendem / Mas to começando a subir aqui / Agora que automatizei uma parte da operação quero fechar com 10 contas no total".
+- **Recebido (14h30, o conselho para o aluno; o 2n):** "Se tu ta começando agora eu acho melhor insistir no muse, fazer mais contas ali, do que ir pro heygen, tinha feito umas contas um dia e vi que o heygen saia meio caro pra gerar com creditos normais".
+- **O que fica:** **conta travada: segue postando e troca hook, cenário, roupa e copy; o engajamento de 20 s antes da venda é teste, sem conclusão; trocar a avatar na mesma conta destravou algumas**; o HeyGen dele é o ilimitado; assinou o Flow Ultra hoje; 5 contas, indo para 10; para quem começa, mais contas do Muse. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h06; DM ao Baran (baran.1), a volta às de 23/12 14h29 e 14h30 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: a 1ª respondendo ao "Mas recentemente eu comecei a testar videos de engajamento com 20s também", a 2ª ao "Se tu ta começando agora eu acho melhor insistir no muse…"; o 2h2, uma pergunta só, porque ele é do topo: se o engajamento puxa os de venda, que é o teste dele e a dúvida da Nora; os números do CSV, no Insta: o aq01 622, o aq02 577, o aq04 790, o aq09 1.221, e o nora92, de venda, ~8 h depois do aq09, 112; ficam o ★ 4, o 12 e o 14, e que parte da operação ele automatizou; a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+esse teste eu fiz aqui tb, te passo os dados se ajudar
+4 videos de engajamento no insta, deram de 577 a 1,2k views
+mas o de venda que postei logo depois do de 1,2k ficou em 112 kkk
+nas suas, qnd um de engajamento viraliza, os de venda depois sobem junto ou caem de novo?
+
+fechou, vou insistir no muse entao, to com 4 contas e vou atras de mais
+valeu demais pelo toque irmao
+```
