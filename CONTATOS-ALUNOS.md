@@ -13429,3 +13429,16 @@ vou ver de deixar a voz mais firme, valeu raissa
 outra duvida kkk
 qnd o hook prende no começo mas o pessoal sai no meio do video, vc mexe no corpo da copy ou ja parte pro proximo viral?
 ```
+
+## SUGERIDO (23/12/2026 ~01h47; Baran, a 1ª DM; o aluno: "eu queria chamar o baran na dm, ele ja participou ate de live e o gustavo sempre elogia ele. oq acha? oq temos dele?"; conta como enviada, o 2r)
+- **O que temos dele (a LegacyTalk de 19/11, 0:37:09 a 1:04:47; os sprints de 30/11 e 04/12; o Discord até 22/12 21h40):** 3 meses sem vender (maio a julho, 20 a 30 vídeos por dia), a 1ª venda em agosto, ~R$ 4 mil em setembro, R$ 34 mil em outubro e ~R$ 28 mil até 19/11; **o que virou foi o hook visual** ("Todos meus vídeos eram sem"); 80/20 (8 de 10 vídeos no hook e no cenário que acertaram naquela conta, 2 novos); troca a avatar depois de ~30 vídeos, sem descartar a conta (só as com 90% de Índia); 4 contas, e mais uma só quando uma estoura; tudo no HeyGen, no Avatar 3; minera pelo navegador com o IG Sorter, últimos 7 dias; tinha conta com restrição quase toda semana pela copy black; em 12/12, no chat, testava copy curta de engajamento para destravar ("um perfil ja saiu de 0 views pra 100-800"; "Em breve posso falar com mais propriedade"). Não aparece com o nome no top 100 do ranking de 21 e 22/12.
+- **Sugerido (a abertura pela live; o 2, a conta presa, com o caso do Insta da Nora, sem citar o post de 12/12, que tem 11 dias (o 2q); o 11, o HeyGen, com o plano e quantas contas (o 2j1); fora da DM, o que ele já respondeu na live; passou no `conferir_volta.py`, sem `--manter`):**
+```
+fala baran, tudo certo mano? sou o guilherme do mvm
+cheguei em vc pela live com o gustavo e o kobata, 3 meses postando sem vender e nao parou, brabo demais
+aqui to com 1 venda so, em 25/11, e meus videos no insta travam em 100/200 views
+qnd uma conta tua trava assim, vc posta copy curta de engajamento pra destravar ou insiste nos de venda?
+outra duvida irmao kkk
+to com 4 contas do muse e travado no limite, pensando em ir pro heygen
+vc ainda ta nele com o avatar 3? qual plano e quantas contas?
+```
