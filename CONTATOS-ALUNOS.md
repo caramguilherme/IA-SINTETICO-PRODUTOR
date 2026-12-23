@@ -14593,3 +14593,21 @@ acima de 50%, metade passou de 500
 nesses teus que tava horrivel, tava quantos % mais ou menos?
 e dps vc mudou oq no gancho pra segurar mais?
 ```
+
+## RECEBIDO (23/12/2026 ~15h53; Isadora Tolentino (asingular), as respostas de 23/12 15h41, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-23-isadora-15h41.png` e `2026-12-23-isadora-15h41.txt`)
+- **Enviado (a hora o print corta; depois das 13h14):** a volta sugerida de ~13h14; o print só mostra o fim (as 5 contas do Muse; "aqui to com 4 e quero criar mais").
+- **Recebido (15h41; relato de 1 pessoa, regra 1.9; o 5):** "uhuuul primeira venda do facebook", com o print da tela de bloqueio: a venda nova às 15h40 e uma renovação 57 min antes.
+- **Recebido (15h41, às 5 contas do Muse; o ★ 2n):** "eu peguei uns e-mails que lá tinha aqui antigo que criei pra flow. tudo wifi e no mesmo ip".
+- **Sem resposta (o 2l), pelo que o print mostra:** o que ela mudou no texto da DM automática e se a restrição voltou.
+- **O que fica:** **a 1ª venda dela pelo Face, com a DM automática ligada** (ela manteve, com o texto mudado; 11h51); não disse se a venda veio da DM, do story ou do fixado; **as 5 contas do Muse saíram de Gmails antigos, feitos para o Flow, no mesmo wifi e no mesmo IP**. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h54; DM à Isadora Tolentino (asingular), a volta às de 23/12 15h41 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "uhuuul primeira venda do facebook", as 2 últimas ao "eu peguei uns e-mails que lá tinha aqui antigo que criei pra flow"; o 5, de onde veio a venda; em troca, a única venda do aluno, do Face, pelo comentário fixado; o ★ 14 e o 2l, o que ela mudou no texto da DM automática e se a restrição voltou; ficam o 2, o 3 e o 9 para a próxima; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+aeee isa, parabens!! e com renovação no msm dia ainda, brabo demais
+a minha unica tb saiu do face, pelo que vi foi do comentario fixado
+essa sua veio de onde? da dm automatica, do story ou do fixado?
+boa, aqui tenho 8 gmail com flow e só 4 com muse, vou tentar nos que faltam
+e na msg da automação que vc mudou, oq vc tirou? a restrição não voltou mais?
+```
+- **Fora do texto, para o aluno:** ela fez o que o Gustavo já tinha dito em 14/12 16h59 ("e muse vc usa os mesmos gmail do flow pra criar"). Ele tem 8 Gmails com o Flow e 4 contas do Muse (17/12): sobram uns 4 Gmails para tentar. Um Gmail antigo dele já não criou (17/12).
