@@ -4,3 +4,15 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 
 | Como aparece no grupo | Nome no Discord | O que sabemos |
 |---|---|---|
+| Guilherme; Guilherme Caram; Você; final 4643 | Guilherme (o aluno) | |
+| Yago Huann; Yago; final 1649 | Yago Huann | admin do grupo; o mesmo nome do Discord |
+| .; pablo kelson_; final 3905 | Pablo Kelson | admin do grupo; o nome está no recado do perfil ("pablo kelson_"); ~387 mensagens nas leituras do Discord e nenhuma DM nossa |
+| Thiago Caramico; final 4792 | th | o print que o th mandou na DM em 16/12 23h44 tinha uma notificação da AliExpress com "thiago.gomes caramico"; não é o Thiago (thiagomachado7196), da DM |
+
+## A confirmar com o aluno (fora da tabela até ele responder)
+Do print da lista de membros mandado por ele em 23/12/2026 ~11h27 (o print tem os números de todos: fora do git; a lista vem cortada, faltam pelo menos o Felps, a briza e o BH Scale):
+- **final 5125, sem nome:** não é o BH Scale (o aluno, 23/12/2026 ~11h29). Sem pista.
+- **Felipe Silva (final 8358):** não é o Felps (o aluno, 23/12/2026 ~11h29). Provável "Felipe silva [MVM]" do Discord, pelo nome igual.
+- **Jean Lucas (final 9934, da Espanha):** o aluno não sabe se é o jeanl.co [OAI] (23/12/2026 ~11h29); a pista é só o nome.
+- **Matheus (final 4225, DDD 42, Paraná):** há vários no Discord (Matheus Salgado, Matheus.Sozza, Matheus baffa, matheus cassiano, matheusgnatkowski…); nenhuma pista de cidade.
+- **Alguém 2 (final 1140):** o mesmo DDD 99 do Pablo Kelson; pode ser o 2º número dele ou um conhecido. Só palpite.

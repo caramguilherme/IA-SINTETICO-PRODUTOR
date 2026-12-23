@@ -42,5 +42,5 @@ O aluno: "vc promete que vai ler tudo? analisar tudo? textos, prompts, imagens, 
 4. **No fim, monto a lista de quem chamar** e de quais perguntas fazer na DM, pelo 2h3 do `CONTATOS-ALUNOS.md`.
 
 ## O que ainda falta
-- **Quem está no grupo:** por ora, só os nomes que o aluno citou (Felps, briza, Yago, th e o BH Scale, que convidou). A lista vai para o `QUEM-E-QUEM.md`.
+- **Quem está no grupo:** a 1ª parte da lista chegou em 23/12 (4 identificados e 5 a confirmar, no `QUEM-E-QUEM.md`); falta o resto.
 - A ficha de cada aluno (`ficha_aluno.py`) e a trava do aviso (`conferir_aviso.py`) já leem as conversas daqui (23/12/2026 ~11h25).
