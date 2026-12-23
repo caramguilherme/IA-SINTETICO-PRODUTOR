@@ -13032,3 +13032,19 @@ nao sei se vc ja passou por isso
 ```
 - **O que o aluno mudou:** tirou o "outra duvida" e pôs, no fim da pergunta da conta presa, "nao sei se vc ja passou por isso" (o mesmo que pôs com o Diego Lima e com o Yago Huann em 22/12).
 - **No topo do print, uma notificação do th:** "to minerando so no insta irmao" (a resposta à nossa das ~22h30, o ★ 6; a conversa dele ainda não veio).
+
+## RECEBIDO (22/12/2026 ~22h41; Lucas Guitel, as respostas de 22/12 12h56, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-lucas-guitel-c.png` e `2026-12-22-lucas-guitel-c.txt`)
+- **Enviado (09h35):** a sugestão de ~09h34, com "outra duvida irmao".
+- **Recebido (12h56, à pergunta se as copys das contas que caíram tinham promessa de dinheiro; relato de 1 pessoa, regra 1.9; o ★ 4):** "Fazia mais ou menos como todo mundo tá fazendo hehehe promessas e tal, coisas que a meta não gosta haha".
+- **Recebido (12h56, à pergunta de onde tira os hooks visuais; o ★ 12):** "Uns eu crio de cabeça, outros eu copio, outros modelo / Tem que ir testando / Normalmente oq já tá viralizado e tu copia da mais certo".
+- **Recebido (12h56, a copy; o ★ 7):** "Mesma coisa copy, mas tem que ir testando tbm, mudando alguma coisa que outra".
+- **O que fica:** **as contas dele que caíram por "não seguir as diretrizes" tinham promessa na copy, "coisas que a meta não gosta"**; **o hook visual: cria, copia ou modela, e o que já viralizou, copiado, dá mais certo**; **a copy, a mesma coisa, mudando uma coisa ou outra**. No quadro vivo (o gancho; a copy; o "O QUE FALTA", o 4).
+
+## SUGERIDO (22/12/2026 ~22h41; DM ao Lucas Guitel, a volta às de 22/12 12h56 (~10 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os 2 ★ que faltam: o 6, onde acha os virais que copia, e o 14, a automação de DM, ligada às contas que caíram; o 12 ele respondeu agora, a pista da ficha não vê; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+kkkkk a meta implica com tudo
+e esses que ja viralizaram, vc acha onde? segue uns perfis, explorar ou scoped?
+outra duvida irmao
+nessas contas que cairam vc usava dm automatica pra quem comentava, ou era so story e comentario fixado?
+```
