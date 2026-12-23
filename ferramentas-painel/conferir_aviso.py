@@ -73,8 +73,9 @@ def main():
     print('2. OS PROFESSORES NO DISCORD (HISTORICO-DISCORD/), com a pergunta a que responderam')
     print('=' * 100)
     vistos = set()
-    for f in sorted(glob.glob(os.path.join(RAIZ, 'HISTORICO-DISCORD', '*.md'))):
-        nome = os.path.basename(f)
+    # desde 23/12/2026, também o grupo do WhatsApp (se um professor falar lá)
+    for f in sorted(glob.glob(os.path.join(RAIZ, 'HISTORICO-DISCORD', '*.md'))) + sorted(glob.glob(os.path.join(RAIZ, 'MATERIAIS-GRUPO-WPP-APPYON', '*', 'conversa.md'))):
+        nome = os.path.basename(f) if 'MATERIAIS-GRUPO' not in f else 'GRUPO DO WHATSAPP, leitura de ' + os.path.basename(os.path.dirname(f))
         if nome.startswith(('resumo-', 'PROMPT-', 'PARA-A-')):
             continue
         txt = open(f, encoding='utf-8', errors='ignore').read()

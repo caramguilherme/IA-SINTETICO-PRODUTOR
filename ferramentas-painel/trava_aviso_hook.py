@@ -8,11 +8,13 @@ recomendo", "fica de fora", "nunca"…) e o conferir_aviso.py NÃO tiver rodado 
 termina (exit 2) e eu recebo a ordem de rodar o conferir_aviso.py e ler o que ele achar antes de manter o aviso.
 A marca de "rodou" é gravada pelo próprio conferir_aviso.py em ferramentas-painel/fichas/.ultimo_aviso.
 
+Desde 23/12/2026 chama também a trava do grupo do WhatsApp (trava_grupo.py resposta), antes da do aviso.
 Teste: echo '{"transcript_path": "<arquivo .jsonl>"}' | python3 -I ferramentas-painel/trava_aviso_hook.py
 """
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import unicodedata
@@ -57,6 +59,11 @@ def main():
     caminho = dados.get('transcript_path') or ''
     if not os.path.exists(caminho):
         sys.exit(0)
+    g = subprocess.run([sys.executable, '-I', os.path.join(RAIZ, 'ferramentas-painel', 'trava_grupo.py'), 'resposta'], input=json.dumps(dados),
+                       capture_output=True, text=True, timeout=25)
+    if g.returncode == 2:
+        print(g.stderr, file=sys.stderr)
+        sys.exit(2)
     txt = norm(texto_da_resposta(caminho))
     achados = sorted(set(m.group(0) for m in AVISO.finditer(txt)))
     if not achados:

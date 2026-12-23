@@ -21,9 +21,20 @@ Acima de 30 MB, pelo Drive, como na leitura do Discord.
 
 **Por print também serve,** mas vem só o que cabe na tela.
 
+## As travas da leitura (23/12/2026 ~11h25)
+O aluno: "vc promete que vai ler tudo? analisar tudo? textos, prompts, imagens, audios, tudo tudo? nao quero erro, de forma alguma. cria regras, travas, tudo que vc puder". A leitura passa inteira pelo `ferramentas-painel/ler_grupo.py` (a skill `leitura-grupo-wpp` tem a ordem):
+- **Nada pulado:** cada mensagem, áudio, imagem, vídeo, figurinha, documento e link tem um número, e a leitura só fecha com todos registrados.
+- **Áudio:** 2 modelos; onde eles discordam, o áudio fica aberto até eu ouvir de novo. Não aceita resumo nem palavra que nenhum dos 2 ouviu.
+- **Imagem, vídeo e PDF:** só registro com o código escrito na tela que eu abri.
+- **Dica inventada ou na boca errada:** cada nota leva o trecho igual ao da mensagem, o número da mensagem e quem falou, conferidos um a um.
+- **Dica perdida:** "piada" com sinal de conteúdo (número, ferramenta, conta, copy, venda…) precisa do motivo; e a nota tem de estar no documento para onde ela vai.
+- **O que não deu para ler** aparece no relatório, com o motivo.
+- **Automáticas:** sem o "PASSOU", o commit do relatório não sai; e, com a leitura aberta, a resposta ao aluno só termina com o placar do que já foi lido.
+- **O teste:** `testar_ler_grupo.py`, com os erros plantados nos formatos do iPhone e do Android (65 de 65 em 23/12).
+
 ## O que eu faço com cada conversa
-1. **Guardo o original inteiro.** Os números de telefone que aparecem no lugar dos nomes viram "[número]", e as imagens com dado de terceiros (documento, código de login, número) ficam fora do git.
-2. **Transcrevo os áudios** com o `ferramentas-painel/transcrever_audios_dm.py`.
+1. **Guardo a conversa inteira** (`conversa.md`), sem os números de telefone, e-mails e senhas. Os arquivos originais ficam na pasta `midia/`, fora do git: o .zip fica com o aluno, e as imagens entram uma a uma, só as sem dado de terceiros.
+2. **Transcrevo os áudios e abro as imagens** antes de ler a conversa, para ler tudo no lugar certo.
 3. **Leio tudo e registro** como numa leitura do Discord:
    - o que cada aluno contou do processo dele vai para o quadro vivo do `COMUNIDADE-E-ESTRATEGIA.md`, na linha do assunto;
    - o fato de um contato vai para o `FATOS-DO-ALUNO.md`;
@@ -31,5 +42,5 @@ Acima de 30 MB, pelo Drive, como na leitura do Discord.
 4. **No fim, monto a lista de quem chamar** e de quais perguntas fazer na DM, pelo 2h3 do `CONTATOS-ALUNOS.md`.
 
 ## O que ainda falta
-- **A ficha de cada aluno (`ficha_aluno.py`) e a trava do aviso (`conferir_aviso.py`) ainda não leem esta pasta.** Eu faço as duas lerem quando chegar a 1ª conversa e eu souber o formato do texto, para que o que cada um disser no grupo entre na ficha dele e o que um professor disser entre na trava do aviso.
-- **Quem está no grupo:** por ora, só os nomes que o aluno citou (Felps, briza, Yago, th e o BH Scale, que convidou). O resto vem com a conversa.
+- **Quem está no grupo:** por ora, só os nomes que o aluno citou (Felps, briza, Yago, th e o BH Scale, que convidou). A lista vai para o `QUEM-E-QUEM.md`.
+- A ficha de cada aluno (`ficha_aluno.py`) e a trava do aviso (`conferir_aviso.py`) já leem as conversas daqui (23/12/2026 ~11h25).

@@ -155,8 +155,9 @@ def main():
     # 3. o discord
     P('\n## 3. O DISCORD (as mensagens escritas pela pessoa nas leituras; HISTORICO-DISCORD/)\n')
     msgs, vistas, marcada = [], set(), []
-    for f in sorted(glob.glob(os.path.join(RAIZ, 'HISTORICO-DISCORD', '*.md'))):
-        nome_arq = os.path.basename(f)
+    # desde 23/12/2026, também o grupo do WhatsApp (o conversa.md do ler_grupo.py sai no formato das leituras)
+    for f in sorted(glob.glob(os.path.join(RAIZ, 'HISTORICO-DISCORD', '*.md'))) + sorted(glob.glob(os.path.join(RAIZ, 'MATERIAIS-GRUPO-WPP-APPYON', '*', 'conversa.md'))):
+        nome_arq = os.path.basename(f) if 'MATERIAIS-GRUPO' not in f else 'GRUPO DO WHATSAPP, leitura de ' + os.path.basename(os.path.dirname(f))
         if nome_arq.startswith(('resumo-', 'PROMPT-', 'PARA-A-')):
             continue
         txt = open(f, encoding='utf-8', errors='ignore').read()

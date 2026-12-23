@@ -5,6 +5,7 @@ Roda sozinha pelo hook PreToolUse do Claude Code (.claude/settings.json) antes d
 "git commit". Barra (exit 2) se um `copy-ia/<AAAA-MM-DD>-…/TAKES-GS-FOCUS-HUB.txt` de 22/12/2026 em diante, novo ou
 mudado (git status), não tiver ao lado o `CONFERIDO.json` do `conferir_copy.py` com a impressão daqueles takes exatos
 (a copy mudou depois da conferência, ou nunca foi conferida). As pastas de antes de 22/12 ficam como estão.
+Desde 23/12/2026 chama também a trava do grupo do WhatsApp (trava_grupo.py commit).
 Teste: echo '{"tool_input": {"command": "git commit -m x"}}' | python3 -I ferramentas-painel/trava_copy_commit.py
 """
 import hashlib
@@ -53,8 +54,11 @@ def main():
             erros.append(f'{caminho}: os takes mudaram depois da conferência (rode o conferir_copy.py de novo)')
     if erros:
         print('TRAVA DO COMMIT DA COPY (22/12/2026):\n- ' + '\n- '.join(erros), file=sys.stderr)
-        return 2
-    return 0
+    g = subprocess.run([sys.executable, '-I', os.path.join(RAIZ, 'ferramentas-painel', 'trava_grupo.py'), 'commit'], input=json.dumps(d),
+                       capture_output=True, text=True, timeout=25)
+    if g.returncode:
+        print(g.stderr or 'TRAVA DO GRUPO: a trava_grupo.py deu erro; olhar antes do commit.', file=sys.stderr)
+    return 2 if erros or g.returncode else 0
 
 
 if __name__ == '__main__':
