@@ -2529,3 +2529,12 @@ Tudo no canal gravações do Discord. As aulas antes da 10 estão desatualizadas
 - **Aulas e links:** as copies da aula de 21/12 em https://gstalves.com/copies/; **a gravação saiu em 22/12:** https://www.loom.com/share/962b572019e445748a307d9b57ba9b9d (o resumo em `MATERIAIS-AULA-21-12-MESMO-FORMATO-GUSTAVO/LEIA.md`: modelar o viral de manifestação para o funil de numerologia; 1 link por perfil; story e comentário fixado antes da DM automática; os vídeos de 3 a 5 min no Face); a call dos funis novos da semana passada corrompeu e não vai sair.
 
 **Discord lido até (48ª leitura, 22/12/2026 00h58):** o Content Hub com os 3 funis, as copies da aula de 21/12 no site, a checagem das contas do Muse no GS Focus Hub, o Lower Priority só no Ultra de quem paga, o Google Vids e a avatar trocada na mesma conta. O detalhe no `COMUNIDADE-E-ESTRATEGIA.md`, 22/12/2026 ~01h18.
+
+### Da 49ª leitura (23/12/2026)
+- **Números e resultados (funil não dito):** o dudupm, R$ 1.352,96 em 21/12, 1.800 cliques, 77 checkouts e 18 vendas (~100 cliques por venda), 2 semanas depois da 1ª venda; as 1ªs vendas do Johnes, do yore e do Pedro Ferraz.
+- **Produção de vídeo:** o Lower Priority do Flow só no Ultra 20x (R$ 999,90); o Ultra 5x (R$ 779,90) e os membros da família não têm; o GS Focus Hub 1.0.50 (fechar e abrir o app), com o erro que refazia o mesmo clipe e gastava crédito do Flow resolvido; o login das contas do Muse no app é direto no computador, sem isolar (o Gustavo).
+- **Estrutura de contas:** o Muse pedindo selfie ou barrando conta nova ("Você não pode criar uma nova conta no momento"); a conta nova do Insta com proxy mobile e cookies antes de criar, 2 a 3 dias nela, e depois a proxy residencial no GeeLark (o victor rhea); a Página barrada na criação ("You can't create new pages at this time"): mais 5 dias de uso do perfil resolveram para a Lorena.
+- **Regras e riscos:** Páginas caindo por "engajamento não autêntico" com e sem a automação de DM (o Caio1094, a Priscila Maegawa); o Caio testa a copy sem a ameaça e sem o "compartilha, salva".
+- **Avisos:** o suporte do MVM em recesso de 24 a 27/12, volta em 28/12; o saque da Appyon Pay é manual, no portal dela.
+
+**Discord lido até (49ª leitura, 23/12/2026 00h56):** o recesso do suporte, a 1.0.50 do GS Focus Hub, o Ultra 5x sem o Lower Priority e o resultado do dudupm. O detalhe no `COMUNIDADE-E-ESTRATEGIA.md`, 23/12/2026 ~01h33.

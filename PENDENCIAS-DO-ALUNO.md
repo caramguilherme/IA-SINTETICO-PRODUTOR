@@ -29,6 +29,10 @@ Aqui fica só o que ainda está aberto, para você responder pelo número ou pel
 8. **[EM PARTE: o Hub posto em dia na contatocaram em 22/12 ~00h12 (o aluno: "vamos usar eles ainda, os agentes e o hub"); os agentes seguem parados até você abrir um; o dashboard é o item 2 de 22/12, abaixo] O dashboard "Métricas da Nora" está na contatocaram e parado em 11/12; o Hub está na tiklojinhadogui;** os 5 agentes de 16/12 eram da contatocaram e estão parados.
 9. **Os blocos antigos daqui** ("Da 44ª leitura", "Agora (16/12)", "Para você decidir") têm itens que talvez já tenham sido feitos (os links dos funis, o rótulo de IA): você confirma e eu passo para o histórico.
 
+## Da 49ª leitura (23/12/2026 ~01h33)
+- **Fechar e abrir o GS Focus Hub** antes do próximo vídeo: a 1.0.50 (22/12 23h27) resolveu o erro que refazia o mesmo clipe e gastava os créditos do Flow.
+- **O suporte do MVM em recesso de 24 a 27/12** (volta em 28/12): o que precisar deles, mandar em 23/12 (por exemplo, se o STORYIG ou o FACE abrirem o numerologia no teste dos links).
+
 ## Da 48ª leitura (22/12/2026 ~01h18)
 - **Os briefings novos do Content Hub** (o Gustavo, 21/12 19h12: os 3 funis, "saíram os materiais antigos"): baixar o do Tarot Manifest (o do link da Nora) e o do Life Path e me mandar, como em 14/12.
 - **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia que renova de cada uma).

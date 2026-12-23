@@ -62,3 +62,6 @@
 
 ## 21/12/2026 ~13h15: a prioridade Flow ou Muse (o aviso do Gustavo de 21/12 13h14; o original em `HISTORICO-DISCORD/avisos-appyon_colado_21-12.md`)
 - Entra "hoje" uma opção de prioridade para gerar os vídeos, o Flow ou o Muse; o app usa os créditos de quantas contas do Flow a pessoa logar (as Pro e as grátis, que "dão 50 créditos por dia"), como faz com o Muse. O pedido: preparar contas novas e ir logando no app. A conta para a Nora no `COMUNIDADE`, 21/12 ~13h15.
+
+## 23/12/2026 ~01h33: a 1.0.50 (o Gustavo, o post de bugs, 22/12 23h27; a 49ª leitura)
+- Fechar e abrir o app para pegar; o vídeo mais novo aparece em cima na Produção. **Resolvido** o erro que refazia o mesmo clipe e gastava os créditos do Flow (o Victor Hugo, 22/12 19h18: 270 créditos, ×9). O login das contas do Muse é direto no computador, sem isolar (13h02). O HeyGen dentro do app e vários hooks e CTAs no mesmo vídeo: não vai ter; para as variações, o auto editor (13h01).

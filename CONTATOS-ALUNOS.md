@@ -13377,3 +13377,36 @@ nessa call ele mostrou tb como modelar viral de manifestação pra numerologia, 
 a copy dessa conta nova vc vai modelar assim, ou vai minerar uma de numerologia msm?
 e vai com a msm avatar ou cria outra?
 ```
+
+## SUGERIDO (23/12/2026 ~01h33; 49ª leitura, quem responder; contam como enviadas, o 2r)
+**1. dudupm** (no #vitórias-dólar, responder à mensagem de 22/12 14h08, o painel de 21/12 com R$ 1.352,96 e 18 vendas; só parabéns, a regra 2e; passou no `conferir_volta.py`):
+- **Sugerido:**
+```
+parabéns mano!! 1,3k num dia, 2 semanas depois da primeira, monstro demais 🚀
+```
+**2. dudupm** (a 1ª DM; **só se a DM de 22/12 ao "dudspm" do ranking não tiver ido para ele**: deve ser a mesma pessoa, sem prova; as fontes: o painel de 22/12 14h08 e o "estou com 50 contas aqui" do #chat-appyon, 21/12 15h38; passou no `conferir_volta.py` com o `--post-recente 22/12/2026` e o `--manter "assunto 11|…"` depois do alarme):
+- **Sugerido:**
+```
+fala mano, tudo certo? sou o guilherme do mvm
+vi teu resultado de 1,3k num dia, brabo demais
+aqui to com 1 venda so, em 25/11, e travado no limite do muse
+essas 50 contas do muse vc criou ou comprou? e da quantos videos por dia com elas?
+outra duvida kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+**3. guidi** (no #chat-appyon, responder à mensagem de 22/12 11h35, "assinando o de 20$ da quantos sera?"; as fontes no chat: o Bruno Freitas, 21/12 16h40 e 18h48, "deu na mesma… acho q consegui fazer 3 videos completos"; a Lianesales, na 45ª leitura, "eu tenho assinatura do Muse e com 20 takes atingiu o teto hoje"; passou no `conferir_volta.py`):
+- **Sugerido:**
+```
+quem assinou e contou aqui no chat falou que deu na mesma
+um conseguiu so uns 3 videos completos, outra pessoa bateu o teto com 20 takes
+o numero certo do pago o muse nao mostra
+```
+**4. Tatíani Vicente** (no #chat-appyon, responder à mensagem de 22/12 14h55, "qual plano do heygen é legal pra produzir pelo menos uns 6 vídeos por dia?"; as fontes: a aula 54, 1:06:25, o mesmo vídeo de 58 s com 7 créditos no Avatar 3 e 16 no Avatar 4; a conta: 6 × 30 × 7 = 1.260 e 6 × 30 × 16 = 2.880; 1.000 ÷ 30 ÷ 7 = 4,7 por dia; passou no `conferir_volta.py`):
+- **Sugerido:**
+```
+na aula 54 do curso, um video de 58s gastou 7 creditos no avatar 3 e 16 no avatar 4
+6 por dia da uns 1260 creditos no mes no avatar 3, e uns 2900 no 4
+entao com 1000 creditos vc faz uns 4 por dia no avatar 3
+a aula é de setembro, confere no heygen se ainda gasta isso
+```
+**Ficam sem resposta nossa:** o Risely (o juandrade e o M4rc0s-TTS), o link no comentário na hora ou depois (o Tomas), o emulador (o Paulo Sampaio), o notebook (a Gessica), a empresa internacional na Appyon Pay (a MJ COMPANY), o hook em geração separada (a Ari & Lu - Hope): não sabemos com certeza.
