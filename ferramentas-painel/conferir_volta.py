@@ -191,6 +191,21 @@ def falas_originais(nome):
                     continue
                 for hora, s in falas_do_texto(tx, nome):
                     linhas.append(f'- [{curto}, {hora}] {s}')
+    # 23/12/2026 ~12h33 (o aluno: "quando formos responder alunos, etc, vamos tirar dicas e insights/assuntos que tb foram
+    # falados no wpp?"): as falas da pessoa no grupo do WhatsApp entram também, para a trava da pergunta repetida pegar o
+    # que ela já contou lá. A ficha já lia o grupo; esta trava não.
+    for f in sorted(glob.glob(os.path.join(RAIZ, 'MATERIAIS-GRUPO-WPP-APPYON', '*', 'conversa.md'))):
+        leitura, dia = os.path.basename(os.path.dirname(f)), ''
+        for parte in re.split(r'(?m)^(?=## \d\d/\d\d)', open(f, encoding='utf-8').read()):
+            md = re.match(r'## (\d\d/\d\d)', parte)
+            dia = md.group(1) if md else dia
+            for hora, s in falas_do_texto(parte, nome):
+                mm = re.match(r'\[(M\d+)\]\s*(.*)', s)
+                ref, s = (', ' + mm.group(1), mm.group(2)) if mm else ('', s)
+                # do áudio, só a fala; a descrição que eu fiz da imagem, do vídeo e do documento não é fala da pessoa
+                s = re.sub(r'^\[audio [^\]]*\]\s*(\(fala\)\s*)?', '', s)
+                if s and not re.match(r'\[(imagem|video|figurinha|documento|nao veio|não veio)', s):
+                    linhas.append(f'- [GRUPO DO WHATSAPP, {leitura}, {dia} {hora}{ref}] {s}')
     # A mesma conversa é colada várias vezes (cada continuação repete o começo): cada fala entra 1 vez, a 1ª que aparece.
     vistas, unicas = set(), []
     for l in linhas:
