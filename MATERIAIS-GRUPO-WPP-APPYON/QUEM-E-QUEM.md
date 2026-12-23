@@ -8,9 +8,16 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 | Yago Huann; Yago; final 1649 | Yago Huann | admin do grupo; o mesmo nome do Discord |
 | .; pablo kelson_; final 3905 | Pablo Kelson | admin do grupo; o nome está no recado do perfil ("pablo kelson_"); ~387 mensagens nas leituras do Discord e nenhuma DM nossa |
 | Thiago Caramico; final 4792 | th | o print que o th mandou na DM em 16/12 23h44 tinha uma notificação da AliExpress com "thiago.gomes caramico"; não é o Thiago (thiagomachado7196), da DM |
+| Felipe Benfica; Felps; final 4087 | Felps | na aula 39 (LegacyTalk 04, 0:49:02): "O Felps é o Felipe Benfica ou não? Ele mesmo." |
+| Bernardo Athaíde; BH Scale; final 0270 | BH Scale | o nome "BH Scale" está no perfil |
+| Vitor Kretzer; final 3535 | Vitor Kretzer | o mesmo nome do Discord |
+| Pedro Ferraz; final 9848 | Pedro Ferraz | o mesmo nome do Discord; nenhuma DM nossa; o #vitórias de 22/12, a 1ª venda |
 
 ## A confirmar com o aluno (fora da tabela até ele responder)
-Do print da lista de membros mandado por ele em 23/12/2026 ~11h27 (o print tem os números de todos: fora do git; a lista vem cortada, faltam pelo menos o Felps, a briza e o BH Scale):
+Do print da lista de membros mandado por ele em 23/12/2026 ~11h27 (o print tem os números de todos: fora do git) e do 2º print, de 23/12/2026 ~11h31:
+- **Arthur Brisolara (final 7147):** quase certo que é o briza (o sobrenome, e o aluno disse que ele está no grupo); falta ele confirmar.
+- **João Vitor (final 7070):** no Discord há o João Vitor [WARB] e o João Vitor Possidônio, os 2 com pouquíssimas mensagens. Sem pista.
+- **Alessandro (final 8832):** no Discord há o Alessandro [MVM] e o Alessandro Paes Bengaly. Sem pista de qual.
 - **final 5125, sem nome:** não é o BH Scale (o aluno, 23/12/2026 ~11h29). Sem pista.
 - **Felipe Silva (final 8358):** não é o Felps (o aluno, 23/12/2026 ~11h29). Provável "Felipe silva [MVM]" do Discord, pelo nome igual.
 - **Jean Lucas (final 9934, da Espanha):** o aluno não sabe se é o jeanl.co [OAI] (23/12/2026 ~11h29); a pista é só o nome.
