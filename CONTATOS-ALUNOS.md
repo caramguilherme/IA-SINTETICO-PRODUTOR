@@ -14222,3 +14222,21 @@ o avatar 6 falam que fica mais natural, só que gasta uns 40 creditos por video
 caraca, com 45 eu achei que dava bem mais
 cada conta tava dando quantos takes? as minhas dao uns 12 por semana
 ```
+
+## RECEBIDO (23/12/2026 ~14h01; Kassio Nunes (kkassios), as respostas de 23/12 13h39 e 13h41 à 1ª DM, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-kassio-nunes.txt`)
+- **Enviado (23/12 01h59):** a 1ª DM do ranking, sem a frase das contas do aluno.
+- **Recebido (13h39, ao Muse com "serviço de video nao disponivel" e a quantas contas; relato de 1 pessoa, regra 1.9; o 11 e o ★ 2n):** "Man nem to usando o Muse mais por enquanto, esperar pra ver se melhora hehe / To usando o Flow".
+- **Recebido (13h41, aos hooks visuais, copia igual ou muda; o ★ 12):** "Alguns eu copio e tbm faço uns novos".
+- **O que fica:** **largou o Muse por enquanto e está no Flow**; **os hooks visuais, parte copiada de viral, parte criada por ele**. Falta: como mantém o Flow (contas, plano, Gmail). No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~14h01; DM ao Kassio Nunes (kkassios), a volta às de 23/12 13h39 e 13h41 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 5 primeiras linhas respondendo ao "Man nem to usando o Muse mais por enquanto", as 2 últimas ao "Alguns eu copio e tbm faço uns novos"; o 11, o Flow dele: o rateio do Ultra ou várias contas grátis (em 17/11 e 26/11 ele perguntou no chat por vaga num grupo do Lower Priority; fora do texto, passou dos 7 dias do 2q), quantas e como cria; o caso do aluno, os 3 Gmails por dia; o ★ 12, de onde vem a ideia e qual dá mais view; ficam o ★ 4, o ★ 14 e o ★ 6 para a próxima; a conversa inteira e a ficha lidas; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+tudo certo tb mano kkk
+o muse ta foda msm, to com 4 contas aqui e travado no limite
+no flow vc ta em rateio do ultra, ou com varias contas gratis?
+quantas contas do flow vc tem hj e como vc ta criando elas?
+meu problema é o gmail, crio 3 no dia e no 4º o google ja trava
+boa, e esses hooks novos vc tira a ideia de onde?
+e qual costuma dar mais view, o copiado ou o que vc cria?
+```

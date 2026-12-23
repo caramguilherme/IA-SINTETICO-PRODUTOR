@@ -23,7 +23,7 @@ Responda pelo número ou pelo nome do item.
 
 ## As mensagens que faltam mandar
 - **As DMs do ranking** (os textos de 23/12 ~12h45): a Paula é a paulat_96949 (a que tem o cargo do AutoEditor; me diz quando mandar); o Adriano é o adrianoduartebr (me diz quando mandar). O Bruno Dornellas saiu às 12h42; o Gabriel Xavier saiu da lista (não está no Discord). **O Baran:** me diz se mandou.
-- **As retomadas com data (14 dias sem resposta):** a partir de **25/12**, Rafael Maia, Eric & Marcos e Leo Nogueira; a partir de **06/01/2027**, Patryck Junior, Rafael Carneiro, Kassio Nunes, Vítor Franke, Dudu Moletta, Rundouglas e Bruno Dornellas. Você avisa no dia, e eu escrevo pelas travas.
+- **As retomadas com data (14 dias sem resposta):** a partir de **25/12**, Rafael Maia, Eric & Marcos e Leo Nogueira; a partir de **06/01/2027**, Patryck Junior, Rafael Carneiro, Vítor Franke, Dudu Moletta, Rundouglas e Bruno Dornellas. Você avisa no dia, e eu escrevo pelas travas.
 
 ## Ideias que esperam o seu ok (o detalhe na `FILA`)
 - **O N5** (o Google Vids), **o M1** (trocar a avatar na mesma conta do Insta), **o G2 de 22/12** (o vídeo longo no Face), **o G2 de 16/12** (a imagem própria do 1º take, sem hook) e **a V1** (a variação mínima do Felps: 2 ou 3 vídeos de 1).
