@@ -13900,3 +13900,21 @@ outra duvida isa kkk
 as 5 do muse vc criou todas no msm wifi e no msm dia, ou foi espaçando?
 aqui to com 4 e quero criar mais
 ```
+
+## RECEBIDO (23/12/2026 ~13h17; Mattias (mattiaszx_), as respostas de 23/12 11h50 e 11h51, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-mattias-c.txt`; o novo são as linhas 22 a 30)
+- **Enviado (22/12 23h11):** a sugestão de ~23h10, com "outra duvida irmao kkk".
+- **Recebido (11h50, ao hook visual; relato de 1 pessoa, regra 1.9; o ★ 12):** "pior q nao tenho feito hook visual / mas qnd fazia era as vzs fazendo igual mas a maioria das vezes eu adaptava pro q eu queria mesmo".
+- **Recebido (11h50, a onde comprou as contas do Muse; o ★ 2n):** "ggsoma".
+- **Recebido (11h51, a quantas das compradas caíram; o ★ 2n):** "poucas delas, faz 1 semana q uso".
+- **O que fica:** **hoje não faz hook visual**; quando fazia, na maioria das vezes adaptava; **as contas do Muse são do ggsoma, e em 1 semana de uso caíram poucas**. É mais um no ggsoma com as contas de pé (o Pedro⚡, 45). No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h17; DM ao Mattias, a volta às de 23/12 11h50 (~1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, as 45 do Pedro⚡ no ggsoma, de pé, e o estoque de hoje, sem o nome; o ★ 2n, se trocou o e-mail das compradas; o ★ 14, a ferramenta da DM no Face e a restrição (no Discord, 03 e 05/11, ele disse que a automação "é oq mais vende no face"); o ★ 4, o dinheiro na copy; ficam o 7 e o 13 para a próxima; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` depois do alarme):**
+```
+boa, um parceiro pegou 45 la tb e ta tudo de pé, só falou que hj ta sem estoque
+vc trocou o email delas ou ta usando com o que veio?
+outra duvida irmao kkk
+vou configurar a dm automatica no face aqui, a tua vc faz pela meta mesmo?
+ja tomou restrição de msg por ela?
+e nas copys do face vc deixa promessa de dinheiro, ou tira?
+```
