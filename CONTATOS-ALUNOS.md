@@ -12967,3 +12967,18 @@ kkkk eu tb so to de olho por enquanto
 outra duvida
 os virais que vc copia, vc minera onde? segue uns perfis, vai pelo explorar ou usa o scoped?
 ```
+
+## RECEBIDO (22/12/2026 ~22h29; Caio1094, as respostas de 22/12 11h50, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-caio1094-d.png` e `2026-12-22-caio1094-d.txt`)
+- **Enviado (21/12 18h44), na versão do aluno:** a sugestão de ~18h44, com "tem uma galera comprando 16 outlook por 2,00"; **e, por conta dele (22/12 09h52):** "irmão, bom dia / esses muse que vc comprou e trocou o e-mail / vc comprou em qual bot no telegram?".
+- **Recebido (11h50, ao e-mail novo que põe no lugar; relato de 1 pessoa, regra 1.9; o 2n):** "Sim fire" (o Firemail).
+- **Recebido (11h50, ao bot em que comprou; o 2n):** "Ggsoma".
+- **O que fica:** **as ~30 contas do Muse de pé foram compradas no GGsoma e o e-mail foi trocado por um do Firemail**. Confirma, da boca dele, o que o th contou (21/12 15h45 e 22/12 09h29). No quadro vivo (criar conta do Muse).
+
+## SUGERIDO (22/12/2026 ~22h30; DM ao Caio1094, a volta às de 22/12 11h50 (~11 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o Muse primeiro, o 2n1: há quantos dias as ~30 do GGsoma estão de pé (as compradas de outros caíram em dias); o ★ 4, o dinheiro na copy; o ★ 14 ele já contou em 11/12 ("dispara pra kct e tem mt pouco clique"), a pista da ficha não vê; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` da pergunta dos dias depois do alarme, de palavras soltas):**
+```
+boa irmao, valeu demais
+essas 30 ja tao de pé faz quantos dias?
+outra duvida kkk
+e as promessas de dinheiro da copy, vc deixa igual ao viral ou tira?
+```
