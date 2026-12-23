@@ -14156,3 +14156,21 @@ boa, gostei dessa de separar uma conta só pra isso
 aqui minero uns 140 perfis do insta com a extensao do claude
 e na hora de remodelar, oq vc muda e oq deixa igual? copy, cenario, roupa da avatar... qual costuma ser sua regra?
 ```
+
+## RECEBIDO (23/12/2026 ~13h51; Pedro⚡ (pspedro.br), as respostas de 23/12 13h49, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-pedro-h.txt`)
+- **Enviado (13h48 e 13h49):** a sugestão de ~13h47, sem o "outra duvida irmao kkk" e sem a pergunta de onde acha as copys (a 2ª vez que o aluno a tira com o Pedro).
+- **A pergunta dele (13h49, ao HeyGen, o Avatar 3):** "e vem quantos créditos?".
+- **Recebido (13h49, a quantos dias as 45 contas do Muse aguentaram até o limite; relato de 1 pessoa, regra 1.9; o ★ 2n):** "vish, deu nem 4 dias kkk".
+- **Sem resposta:** se a 1ª mensagem da DM automática já vai com o link (13h49).
+- **O que fica:** **45 contas do Muse duraram menos de 4 dias** (o dudupm: 50 contas, 5 dias). No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h52; DM ao Pedro⚡ (pspedro.br), a volta às de 23/12 13h49 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "e vem quantos créditos?", as 3 últimas ao "vish, deu nem 4 dias kkk"; os créditos: o Creator, 600, "acho q é 29 dol" (o Marcus, 17/12), e o Pro, 1.000 (a Raissa, 21/12; a pergunta do Marcelo Tamanini no chat); 600 ÷ ~25 por vídeo de 3 min = ~24; em troca, o rateio do Flow com o Lower Priority (o Castanho, hoje, sem o nome); o ★ 2n, quantos vídeos por dia com as 45; o 5, se o vídeo de 100 mil teve clique; a mineração não volta, o aluno a tirou 2 vezes; a da DM (13h49) acabou de sair e espera a resposta; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+o plano mais barato, o creator, vem 600 e acho que ta uns 29 dol. o pro vem 1000
+com 600 da uns 20 e poucos videos de 3 min
+tem outro parceiro que faz os bodys no rateio do flow ultra, la no lower priority nao gasta credito
+45 em 4 dias é video demais kkk, tava fazendo quantos por dia?
+outra duvida irmao kkk
+e esse de 100 mil, teve clique no link e ninguem comprou, ou nem clique veio?
+```
