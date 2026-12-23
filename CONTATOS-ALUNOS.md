@@ -13505,3 +13505,6 @@ outra duvida irmao kkk
 teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
 ```
 
+## ENVIADO, SEM RESPOSTA (a DM de 11/12/2026 17h31 ao Patryck Junior, `patryck_junior.`; confirmada e colada pelo aluno em 23/12/2026 ~02h06, `MATERIAIS-DMS-COLADAS/2026-12-23-patryck-junior-a.txt`)
+- **Enviado (11/12/2026 17h31):** o texto de 11/12, igual. Nenhuma resposta até 23/12.
+- **O que fica:** a retomada (o texto pronto na seção "PARA MANDAR A PARTIR DE 25/12/2026") sai a partir de 25/12.
