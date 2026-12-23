@@ -9,7 +9,7 @@
 | 54, "HeyGen + Omni Flash" (Gustavo, 29/09) | `TRANSCRICOES/2026-09-29-aula-54-heygen-omni-flash-ganchos.md` | 1h43 |
 | 35, "Contingência no Facebook, Fingerprints e Estrutura" (Ricardo, com o Gustavo, 03/08) | `TRANSCRICOES/2026-08-03-aula-35-contingencia-facebook-ricardo.md` | 1h40 |
 
-**O que não deu para ver:** as telas. A transcrição não mostra o que ele mostra na tela: o preview do AutoEditor, o site de fingerprint (0:15:09 da aula 35) e os vídeos do Scoped da aula 54. O site o Ricardo não diz o nome. As 4 transcrições têm muitas palavras trocadas pela transcrição automática do Loom (por exemplo, "Regen" e "Radeon" são o HeyGen, "redline" é headline e "a nação" é "a ação").
+**O que não deu para ver:** as telas das aulas 40, 57 e 54 (o preview do AutoEditor e os vídeos do Scoped da aula 54). **A aula 35 foi vista inteira em 23/12/2026 ~00h10** (o vídeo do Loom que o aluno mandou, 1h39): a seção "As telas da aula 35", abaixo. As 4 transcrições têm muitas palavras trocadas pela transcrição automática do Loom (por exemplo, "Regen" e "Radeon" são o HeyGen, "redline" é headline e "a nação" é "a ação").
 
 Ainda falta a **"Estrutura Facebook"**: a aula 35 não é ela, porque os minutos que o Clone cita dela na R61 não batem com esta gravação. A **aula 26** também não veio.
 
@@ -111,6 +111,21 @@ O que confirma o que já fazemos:
   - apagar Página em série também baixa (0:50:13 a 0:50:40);
   - "nunca reutilize os ativos de uma estrutura que já foi bloqueada numa que está limpa" (0:37:13).
 - **O Insta ligado à Página:** o Gustavo cita como mais um ativo de contingência (0:54:58). **Não muda:** a Nora nunca liga o Insta e o Face (o Garbellotto e o Vinicius B perderam os dois juntos).
+
+## As telas da aula 35 (o vídeo visto inteiro em 23/12/2026 ~00h10)
+O aluno mandou o link do Loom e perguntou: "vc ja assistiu a aula 35 inteira? igual vc faz nas aulas que eu te mando quando uma sai". Em 16/11 só a transcrição tinha sido lida. Agora: a transcrição relida, 1 quadro a cada 30 s da aula toda, o chat da call ampliado em 0:26 a 0:30, 0:51 e 1:34, e o trecho da DM ouvido de novo no áudio (0:26:00 a 0:27:22). 5 telas em `telas-aula-35/`, sem rosto, chat nem conta de ninguém.
+- **A DM automática e o comentário (0:26:13 a 0:29:59), o que mais serve agora:**
+  - o Ricardo, no áudio: "não é não responder comentário, é não fazer em massa… um vídeo estourou… você for responder tudo… vai dar merda", e "agora pra DM, não", só com spam;
+  - no chat: o Gustavo Oliveira, "Não responder comentário"; o Gabriel & Carol, "Responder comentário cai sempre" e "Auto dm é de boa", com o "isso" do Gustavo Oliveira; o gustavintrem, "a conta cai mano", "n da n", e à pergunta do gabrielbfrota "mesmo sem link??", "ss", "imagina o video estoura, 10k de c…" e "so na DM";
+  - o CTA para o comentário fixado: o gabrielbfrota pergunta (cortado na tela) e uma pessoa sem nome identificado responde "sim".
+  - Bate com o `PLANO-MVM` ("Automação de DM só pra DM"). Os relatos de agosto são de antes das restrições de DM de dezembro (o assunto 14 do quadro vivo).
+- **O site do fingerprint (0:15:00):** o **Cover Your Tracks**, da EFF (coveryourtracks.eff.org). Mostra o navegador, as fontes, a tela, a placa de vídeo, o fuso e a memória.
+- **Onde ver se a conta tem restrição (0:52:00):** facebook.com/accountquality, aberto no perfil logado; o Ricardo: "se você tiver alguma restrição, vai aparecer lá" (0:51:35).
+- **O 2º administrador, o caminho na tela (1:21:00 a 1:26:00):** na Página, Configurações → Acesso à Página → "Pessoas com acesso do Facebook" → Adicionar novo → o link do perfil → "Permitir que essa pessoa tenha controle total" → a senha e o código; o outro perfil aceita pela notificação (o convite vale 30 dias). Para tirar: "Remover acesso".
+- **O tamanho da operação dele (1:14:00):** o Dolphin no plano Starter, 13 de 20 perfis; nos 11 visíveis, 2 ADM, 5 pôsteres com 3 ou 4 Páginas cada (18 Páginas), 3 novos e 1 banido.
+- **Os preços na tela, de agosto (1:31:00 a 1:33:00):** Dolphin grátis com 5 perfis, US$ 10 com 20, US$ 89 com 100; Lauth R$ 297 com 50; GeeLark grátis com 2 perfis, Base US$ 9,75 e Pro US$ 14,25 com 20.
+- **Uma Página da operação deles (1:24:30):** "Rose Connor", a categoria "Astrólogo e vidente", o link curto (s.gy) no perfil, 0 seguidores, e a legenda "This message was meant for you. Listen carefully!" com 5 hashtags (a última, #auralytrend).
+- **Para a Nora:** nada muda na estrutura (1 Página). Na DM automática, só a DM ligada, sem a resposta pública no comentário.
 
 ## Conferência com o Clone
 Está em `CLONE-DO-GUSTAVO-RESPOSTAS.md`, na "Conferência com as transcrições das aulas 40, 57, 54 e 35".
