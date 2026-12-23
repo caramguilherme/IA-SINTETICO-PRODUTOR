@@ -14101,3 +14101,21 @@ e com as 50 tava saindo quantos videos por dia?
 boa, aqui to copiando igual tb
 e esses que funcionaram vc acha onde? vai pelo explorar ou segue uns perfis do meio? qual costuma ser sua regra pra escolher?
 ```
+
+## RECEBIDO (23/12/2026 ~13h44; Lucas Dusi (lucasdusi), as respostas de 23/12 13h15 e 13h16, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-lucas-dusi-i.txt`)
+- **Enviado (22/12 14h00 e 14h02), na versão do aluno:** a sugestão de ~14h00, com "ja tentei modelar varios videos seu entao", "to querendo automatizar a dm no meta busines / mas geral fala que isso derruba as contas e perfis, ai to meio assim".
+- **Recebido (13h15, à "dona miriam"; relato de 1 pessoa, regra 1.9; o ★ 12 e a avatar):** "Eu tenho q voltar pra era dos vídeos bizarros kkk / Eu mudei a skin dela tbm né / Eu n sei se volto pra antiga ainda / Apesar q a antiga atraía muito indiano as vezes".
+- **Recebido (13h16, de que é a restrição que toma "toda hora"; o ★ 4 e o ★ 14):** "É de dm / Mensagem, comentar".
+- **Recebido (13h16, se usa automação de DM ou se o clique vem só do story; o ★ 14 e o 5):** "Só do story msm".
+- **O que fica:** **a restrição que ele toma "toda hora" é de mandar mensagem e de comentar, e ele não usa a DM automática (o clique vem só do story)**: a restrição de DM vem também sem a automação (a copy dele fica igual ao viral, com o dinheiro, 22/12 10h20); **trocou a avatar da Miriam e pensa em voltar para a antiga e para os vídeos "bizarros"**; a antiga às vezes atraía muita gente da Índia. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h44; DM ao Lucas Dusi (lucasdusi), a volta às de 23/12 13h15 e 13h16 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "É de dm", as 3 últimas ao "Eu mudei a skin dela tbm né"; o ★ 14 mais fundo, o que a restrição derruba e quanto dura, porque ele a toma sem a automação e o aluno vai configurar a DM; o ★ 12 e a avatar, com a pergunta da regra (o 2m9); em troca, a Raissa Cedro, sem o nome (o 16h15 uns 3 dias seguidos, 16/12); os R$ 10 mil com "hook doido" são dele (21/12 19h07); a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+caraca, e o pessoal botando a culpa só na automaçao kkk
+e qnd vem essa restriçao, cai as views e os cliques do story, ou segue normal?
+quanto tempo ela costuma durar?
+volta com os bizarros mano, foi com hook doido que vc fez os 10k em 2 dias kkk
+sobre os indianos, uma parceira postou uns 3 dias seguidos as 16h15, que la é madrugada, e voltou a entregar nos eua
+a skin nova ta indo pior que a antiga? qual costuma ser sua regra pra trocar?
+```
