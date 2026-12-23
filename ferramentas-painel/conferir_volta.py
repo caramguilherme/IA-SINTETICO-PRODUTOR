@@ -680,6 +680,17 @@ def main():
             falta = ' e '.join(x for x, ok in (('quantas contas', tem_qtas), ('como cria as contas', tem_como)) if not ok)
             print(f'\nO 11º ASSUNTO PELA METADE: a pergunta da ferramenta vai junto de quantas contas e de como a pessoa cria as contas; falta: {falta} '
                   '(se a conversa já tem a resposta, --manter "assunto 11|<o que ela já disse, com a data>")')
+    # As contas de qual ferramenta (23/12/2026; o aluno, sobre a DM ao Dudu Moletta: "vc pergunta de contas e dps fala de muse,
+    # mas antes vc pergunta qual ferramenta ele usa / ele nem falou de muse"): com a pergunta aberta (2 ou mais ferramentas na
+    # mesma linha), o "quantas contas" tem de dizer de qual, na própria pergunta ("se vc usa o muse tb, quantas contas do muse…").
+    ferr = r'\b(muse|flow|heygen|gs hub|focus hub)\b'
+    if any(len(set(re.findall(ferr, norm(q)))) >= 2 for q in perguntas):
+        for l in texto_sug.split('\n'):
+            antes = norm(l.split('?', 1)[0])
+            if '?' in l and re.search(r'quant[ao]s? contas?\b', antes) and not re.search(ferr, antes):
+                trava = True
+                print(f'\nCONTAS DE QUAL FERRAMENTA? "{l.strip()}" (a volta ainda pergunta qual ferramenta a pessoa usa: diga antes a do aluno e '
+                      'pergunte "se vc usa o muse tb, quantas contas do muse vc tem e como cria elas?")')
     # A trava do fechamento (21/12/2026; o aluno, sobre o fechamento ao joaozmp: "nao tem mais nada pra perguntar pra ele?
     # daqueles 11/12 assuntos que é obrigatorio sabermos dos alunos?"): a volta sem nenhuma pergunta não passa enquanto a
     # ficha da pessoa tiver assunto "NADA AINDA"; fechar mesmo assim, só com --manter "fechar|<motivo>".

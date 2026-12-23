@@ -4,7 +4,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 
 **2k. Nada de linha que só repete ou confirma o que a pessoa disse (16/12/2026, com trava; o aluno: "respostas assim, meio que confirmando o que a pessoa ja falou, nao faz sentido pra mim mandar, acho que fica mto cara de IA"):** sem "anotado", "faz sentido" e "boa, então X" recapitulando a fala dela; a volta reage com algo nosso (o nosso caso, o resultado) ou vai direto à pergunta. A trava no `conferir_volta.py` (a lista `OBVIAS`) barra essas linhas, sem `--manter`.
 
-**2j. Os 11 assuntos por aluno (16/12/2026; o aluno: "verificar nos 10 assuntos, o que falta saber desse aluno em especifico ainda"; o 11º, ferramentas e plano, em 17/12 12h26):** o `conferir_volta.py` lista, para a pessoa, quais dos 11 assuntos a conversa salva já tocou (pista por palavras); a pergunta da volta sai dos que ela ainda não respondeu, conferidos na conversa inteira e no "O QUE FALTA, POR ASSUNTO" do quadro vivo.
+**2j. Os 11 assuntos por aluno (16/12/2026; o aluno: "verificar nos 10 assuntos, o que falta saber desse aluno em especifico ainda"; o 11º, ferramentas e plano, em 17/12 12h26):** o `conferir_volta.py` lista, para a pessoa, quais dos 11 assuntos a conversa salva já tocou (pista por palavras); a pergunta da volta sai dos que ela ainda não respondeu, conferidos na conversa inteira e no "O QUE FALTA, POR ASSUNTO" do quadro vivo. **As contas de qual ferramenta (23/12/2026 ~02h14, com trava; o aluno, sobre a DM ao Dudu Moletta: "vc pergunta de contas e dps fala de muse, mas antes vc pergunta qual ferramenta ele usa"):** quando ainda não se sabe a ferramenta da pessoa, a ordem é: qual ferramenta; o que o aluno usa (o Muse) e onde travou; "se vc usa ele tb, quantas contas do muse vc tem e como cria elas?".
 
 **2n. O Muse no GS Focus Hub, a prioridade do assunto 11 (20/12/2026; o aluno: "um assunto importante que é bom entrar na conversa, é sobre o muse caso a pessoa use a ferramenta do gustavo. como ela farma/cria varias contas do muse, pq to com dificuldade nisso"):** se a pessoa usa o GS Focus Hub (ou o Muse), a volta pergunta como ela cria e mantém várias contas do Muse (e-mail, IP ou proxy, aparelho, quantas por dia, se compra), com o porquê do caso dele: travou na 4ª conta no notebook e hoje tem 3. Se ela já respondeu, não repetir (o 2f); se perguntou e ficou sem resposta, puxar de novo (o 2l).
 
@@ -13578,6 +13578,71 @@ fala adriano, tudo certo mano? sou o guilherme do mvm
 vi que vc ta no top 100 do mes, parabens irmão
 to vendo com o pessoal como cada um produz, vc usa muse, flow, heygen ou a ferramenta do gustavo?
 quantas contas vc tem e como ta criando elas? as minhas do muse travaram na 4ª
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+
+## NÃO ENVIADAS (23/12/2026 ~02h14; os 6 textos de ~02h10 trocados: o aluno, sobre o do Dudu Moletta: "vc pergunta de contas e dps fala de muse, mas antes vc pergunta qual ferramenta ele usa / ele nem falou de muse, e vc ta perguntando de contas e falando que tenho 4 muse")
+- **Não usar os de ~02h10** (Dudu Moletta, Rundouglas, Paula, Bruno Dornellas, Gabriel Xavier, Adriano): o "quantas contas" não dizia de qual ferramenta. Se o aluno disser que algum já tinha saído, vale o que ele mandou.
+
+## SUGERIDO (23/12/2026 ~02h14; as 6 DMs do ranking corrigidas: a ferramenta, o caso do aluno no Muse e, só então, "se vc usa ele tb, quantas contas do muse"; valem no lugar das de ~02h10; só contam como enviadas quando ele confirmar; todas passaram no `conferir_volta.py`)
+- **Sugerido ao Dudu Moletta:**
+```
+fala dudu, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 15 do ranking geral, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+aqui uso o muse, criei 3 contas e na 4ª travou
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+outra duvida irmão kkk
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
+- **Sugerido ao Rundouglas:**
+```
+fala rundouglas, tudo certo mano? sou o guilherme do mvm
+vi que vc subiu no ranking do mes, ta voando kkk
+queria entender como vc produz, é no muse, no flow, no heygen ou na ferramenta do gustavo?
+eu to no muse, mas criei 3 contas e na 4ª travou
+se vc for de muse tb, com quantas contas do muse vc roda e como vc cria elas?
+outra duvida irmão kkk
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
+- **Sugerido à Paula (a do ranking; são 3 Paulas no Discord: napamidia, paula050673 e paula_18065):**
+```
+oi paula, tudo certo? sou o guilherme do mvm
+vi que vc ta no top 40 do ranking do mes, parabens!!
+vc gera os videos onde? muse, flow, heygen ou a ferramenta do gustavo?
+aqui é no muse, mas so consegui criar 3 contas, na 4ª travou
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+outra duvida kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+- **Sugerido ao Bruno Dornellas:**
+```
+fala bruno, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 30 do mes no ranking, foda demais
+teus videos vc gera em qual ferramenta? muse, flow, heygen ou a do gustavo?
+eu uso o muse, criei 3 contas e na 4ª travou
+se vc usa tb, quantas contas do muse vc tem hj e como vc ta criando elas?
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+- **Sugerido ao Gabriel Xavier:**
+```
+fala gabriel, tudo certo mano? sou o guilherme do mvm
+vi teu nome subindo no ranking do mes, brabo
+hj vc ta gerando os videos no muse, no flow, no heygen ou na ferramenta do gustavo?
+aqui to no muse, mas travei na 4ª conta
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+outra duvida irmão kkk
+teus hooks visuais vc faz igual ao do viral ou muda o objeto/ritual?
+```
+- **Sugerido ao Adriano:**
+```
+fala adriano, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 100 do mes, parabens irmão
+to vendo com o pessoal como cada um produz, vc usa muse, flow, heygen ou a ferramenta do gustavo?
+eu to no muse, mas criei 3 contas e na 4ª travou
+se vc tb for de muse, quantas contas do muse vc tem e como ta criando elas?
 outra duvida irmão kkk
 teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
 ```
