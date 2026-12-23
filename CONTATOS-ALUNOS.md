@@ -14964,3 +14964,25 @@ entao quem divide usa a msm conta sim
 ```
 **5. Marcelo das vagas do Flow Ultra:** o usuário dele é `malu.shop` (a 50ª leitura); vale o texto de 23/12/2026 ~13h53, sem mudança; conta como enviada quando o aluno disser.
 **Não respondido de propósito:** o LeandroRio (o checkout, 23/12 11h59): a DM do ranking de 20/12 ainda está sem resposta (a trava dos 14 dias; a partir de 03/01/2027).
+
+## ENVIADO e RECEBIDO (23/12/2026 ~17h55; o #vitórias-dólar, o print do aluno `MATERIAIS-DMS-COLADAS/2026-12-23-vitorias-isadora-17h53.png`)
+- **Enviado à ThaísFrias (17h54), na versão do aluno:** "parabéns thais!! 11 vendas em 7 dias numa conta só, foda demais 🚀" ("foda demais" no lugar de "monstro demais").
+- **Recebido da Isadora Tolentino (17h53, no canal):** "Postando pequenas vitórias! Primeira venda no face que eu ia jogar no lixo 🤭", com o painel de 23/12: R$ 84,80, 1 venda do front (R$ 77,38) e 1 renovação (R$ 7,42). É a mesma venda que ela contou na DM às 15h41, que veio da DM automática.
+
+## SUGERIDO (23/12/2026 ~17h55; Isadora Tolentino (asingular), a resposta no #vitórias-dólar à de 23/12 17h53; conta como enviada, o 2r)
+- **Sugerido (só parabéns, a regra 2e; na DM ele já deu os parabéns às 15h55; as perguntas das 17h42 seguem na DM; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter "fechar|…"` depois do alarme):**
+```
+aeee isa, do lixo pra primeira venda kkkk foda demais, parabéns!! 🚀
+```
+
+## SUGERIDO (23/12/2026 ~17h55; a 1ª DM à ThaísFrias, a versão nova, no lugar da de ~17h52; conta como enviada, o 2r)
+- **Sugerido (sai o resultado das 11 vendas, que ele já escreveu no #vitórias às 17h54 com as mesmas palavras; o resto igual; se ele já tiver mandado a de ~17h52, vale aquela; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme, porque a linha achada era a minha própria nota):**
+```
+oi thais, tudo certo? sou o guilherme do mvm, te dei parabéns la no vitorias agora
+aqui to igual vc tava, vendi uma vez em novembro e depois nada
+o que vc mudou de novembro pra cá pra destravar?
+e a copy vc deixa igual ao video viral ou muda alguma coisa?
+outra duvida kkk
+vi que vc usa a ferramenta do gustavo, quantas contas do muse vc tem nela e como vc ta criando elas?
+aqui eu travo no limite
+```
