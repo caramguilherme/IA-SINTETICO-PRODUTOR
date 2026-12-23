@@ -13525,3 +13525,59 @@ boa, melhor que ficar remendando video kkk
 e no explorar vc so copia os que sao bem recentes, tipo de 2 dias, ou pega qualquer um que viralizou?
 quantos videos por dia vc ta postando hj no insta?
 ```
+
+## SUGERIDO (23/12/2026 ~02h10; as 6 DMs do ranking que faltavam, a pedido do aluno: "manda os 6 textos do ranking"; 1ª DM a cada um; valem no lugar dos textos de 22/12 ~10h34, com o "sou o guilherme do mvm" e a redação diferente de uma para a outra; só contam como enviadas quando ele confirmar; todas passaram no `conferir_volta.py`)
+- **Sugerido ao Dudu Moletta (12º no total, 46º no mês):**
+```
+fala dudu, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 15 do ranking geral, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc roda hj e como vc ta criando elas? aqui criei 3 no muse e na 4ª travou
+outra duvida irmão kkk
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
+- **Sugerido ao Rundouglas (23º no mês, 69º no total):**
+```
+fala rundouglas, tudo certo mano? sou o guilherme do mvm
+vi que vc subiu no ranking do mes, ta voando kkk
+queria entender como vc produz, é no muse, no flow, no heygen ou na ferramenta do gustavo?
+com quantas contas, e como vc cria elas? aqui no muse fiz 3 e na 4ª travou
+outra duvida irmão kkk
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
+- **Sugerido à Paula (37º no mês, 27º no total; são 3 Paulas no Discord: napamidia, paula050673 e paula_18065, sem saber qual é a do ranking):**
+```
+oi paula, tudo certo? sou o guilherme do mvm
+vi que vc ta no top 40 do ranking do mes, parabens!!
+vc gera os videos onde? muse, flow, heygen ou a ferramenta do gustavo?
+e quantas contas vc usa hj, e como vc cria elas? aqui criei 3 no muse e na 4ª travou
+outra duvida kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+- **Sugerido ao Bruno Dornellas (30º no mês, 45º no total):**
+```
+fala bruno, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 30 do mes no ranking, foda demais
+teus videos vc gera em qual ferramenta? muse, flow, heygen ou a do gustavo?
+quantas contas vc tem hj e como vc ta criando elas? aqui no muse criei 3 e na 4ª travou
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+- **Sugerido ao Gabriel Xavier (43º no mês, 53º no total):**
+```
+fala gabriel, tudo certo mano? sou o guilherme do mvm
+vi teu nome subindo no ranking do mes, brabo
+hj vc ta gerando os videos no muse, no flow, no heygen ou na ferramenta do gustavo?
+quantas contas vc roda e como vc cria elas? aqui criei 3 no muse e na 4ª travou
+outra duvida irmão kkk
+teus hooks visuais vc faz igual ao do viral ou muda o objeto/ritual?
+```
+- **Sugerido ao Adriano (92º no mês, 58º no total):**
+```
+fala adriano, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 100 do mes, parabens irmão
+to vendo com o pessoal como cada um produz, vc usa muse, flow, heygen ou a ferramenta do gustavo?
+quantas contas vc tem e como ta criando elas? as minhas do muse travaram na 4ª
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
