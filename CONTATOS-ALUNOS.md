@@ -14647,3 +14647,24 @@ na epoca dos 10k vc postava quantos por dia?
 e qnd trava em 100/200, vc espera quantos videos pra trocar o avatar?
 ```
 - **O vídeo de 16 milhões, pelo print:** o duende de bronze com a coruja na bandeja, ela derramando a cachaça "51", "If you are seeing this on Oct 2, 3 or 4, It's a Sign.", o 11:11 e o 222. **Pela descrição, é o R08 da `BIBLIOTECA-VIDEOS-VIRAIS.md`** (161 s; ~14 s de hook, 3 cortes, a bebida e o sal na estátua; o corpo dos selos).
+
+## RECEBIDO (23/12/2026 ~16h17; Lucas Dusi (lucasdusi), as respostas de 23/12 16h06 e 16h07, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-lucas-dusi-16h07.txt`)
+- **Enviado (16h00 a 16h02):** a volta de ~15h59, em 4 mensagens, com 3 mudanças do aluno: pediu o número dele no lugar do link do grupo, pôs "e a pinga 51 kkkkkk" e "nao sei se ja passou por isso".
+- **Recebido (16h06, para o convite):** o número de telefone dele (fora do git). E sobre o Felps no grupo: "Oq ele tá falando la?? Kkk".
+- **Recebido (16h06 e 16h07, ao duende com a skin antiga):** "Ss esse mesmo"; "Vou voltar man".
+- **Recebido (16h07, à pergunta de quantos posts por dia na época dos 10k; relato de 1 pessoa, regra 1.9):** "Postava de 3 a 4 vídeos por dia".
+- **Recebido (16h07, à pergunta de quantos vídeos espera para trocar o avatar; o 2):** "Eu troco rápido vey, tipo 1 semana eu já troco se n der bom / Eu to vendo q as contas novas tao dando bem mais bom q as antiga / Smp q subo uma nova viraliza".
+- **O que fica:** as contas novas dele viralizam sempre, e ele troca a avatar em ~1 semana. O aluno quer saber como ele sobe essas contas: "ele falou que smp que sobe uma conta viraliza, tentar entender como isso acontece… pq aqui ta dificil viralizar. nao sei oq pode ser, se é a proxy, sei la". Falta o aluno mandar o convite do grupo ao número dele.
+
+## SUGERIDO (23/12/2026 ~16h20; DM ao Lucas Dusi (lucasdusi), a volta às de 23/12 16h06 e 16h07 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 3 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "Oq ele tá falando la??", com o que o Felps disse no grupo (G2312-M0462, G2312-M0479); a 3ª ao "Postava de 3 a 4 vídeos por dia"; as 5 últimas ao "Smp q subo uma nova viraliza"; o pedido do aluno: entender como a conta nova dele viraliza e se o problema da Nora é a proxy; o assunto 1, o aquecimento, nunca tocado com ele; ficam o 3 e o 9; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+ele fala mt da avatar ter cara de selfie de celular, e de usar print de cenario real de referencia pra nao ficar com cara de ia
+ja te mando o convite no wpp
+3 a 4 por dia é a minha meta aqui tb, volta nesse ritmo mano
+pqp aqui é o contrario kkk
+a minha é de outubro e os videos de venda travam em 100/200 views
+qnd vc sobe uma conta nova, aquece uns dias antes ou ja sai postando?
+e ela vai com um avatar novo ou com um que ja deu certo em outra?
+qual proxy vc usa nelas? nao sei se o problema aqui é a minha
+```
