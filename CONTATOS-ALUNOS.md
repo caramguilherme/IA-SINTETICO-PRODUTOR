@@ -14302,3 +14302,21 @@ e desses 4 validados que vc posta por dia, quando que vc considera um video vali
 outra duvida irmao kkk
 qnd vc troca a avatar, continua na mesma conta ou abre outra?
 ```
+
+## RECEBIDO (23/12/2026 ~14h39; Diego Lima (diegolima_53120), as respostas de 23/12 14h01, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-diego-lima-14h01.txt`)
+- **Enviado (13h56 e 13h57), na versão do aluno:** a sugestão de ~13h54, com a linha dele "1 video pra 2 contas mais ou menos ne?".
+- **Recebido (14h01, ao rateio do Flow Ultra; relato de 1 pessoa, regra 1.9; o 11):** "Eu estava procurando no ggmax, mas nao testei não".
+- **Recebido (14h01, por conta própria, o plano dele; o 11):** "Eu estou procurando fornecedor gmail / Como renovar todos os dias, então se tiver muitos pra caramba, acho que dá bom / Se o Gustavo colocar pra gerar em 360p e baixar em 720, aí umas 100 contas daria uns 15 videos completos por dia talvez".
+- **Sem resposta:** quantos vídeos por dia com as 20 do Muse.
+- **O que fica:** **o plano dele é o Flow grátis em muitos Gmails (os créditos voltam todo dia), gerando em 360p e baixando em 720p**, que gasta menos crédito por take; espera o Gustavo pôr isso no GS Focus Hub. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~14h40; DM ao Diego Lima (diegolima_53120), a volta às de 23/12 14h01 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 4 primeiras linhas respondendo ao "Se o Gustavo colocar pra gerar em 360p…", as 2 últimas ao "Eu estou procurando fornecedor gmail"; em troca, a conta certa do 360p: 1 crédito por segundo (o aluno, 12/11), 100 contas × 50 = 5.000 créditos = 500 takes de 10 s = ~27 vídeos de 18 takes; se o 360p mexe nas views, o que a Nora precisa saber antes de testar; o 2l, os vídeos por dia com as 20 do Muse (13h56); a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+acho que da até mais viu, em 360p gasta 1 credito por segundo, 10 seg sai 10
+100 contas dao uns 500 takes por dia, uns 27 videos de 18 takes kkk
+fiz assim em novembro e pra baixar em 720 nao cobrava, ve se ai ainda ta assim
+vc ja postou algum feito em 360p? mudou algo nas views?
+aqui to sem fornecedor de gmail tb, se achar um que segura me fala
+e com as 20 do muse, ta saindo quantos videos por dia?
+```
