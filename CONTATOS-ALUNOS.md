@@ -13205,3 +13205,19 @@ vou configurar essa automaçao do face aqui tb
 a 1ª mensagem dela ja vai com o link direto, ou vai um texto antes e espera a pessoa responder?
 ja tomou restriçao de mensagem por ela?
 ```
+
+## RECEBIDO (22/12/2026 ~23h33; Thales Cruz, as respostas de 22/12 21h16 e 21h17, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-thales-e.png` e `2026-12-22-thales-e.txt`)
+- **Enviado (10h12), na versão do aluno:** a volta de ~10h1x, com "faltou a copy ser mais congruente com o funil eu acho, nao sei / pq nao converteu" (dele) e "nao sei se ja passou por isso" no fim da conta presa.
+- **Recebido (21h16, ao vídeo de 52 mil views sem venda; relato de 1 pessoa, regra 1.9; o ★ 13):** "Eu acho foi isso. Outra coisa q acho é q meu link tava abrindo o funil de numerologia, mesmo tendo o link separado. Até entrei em contato com o suporte."
+- **Recebido (21h17, à conta presa em 100/200 views; o 2):** "Cara, se tu testou de tudo, copys virais, formatos, hooks, troca de avatar mano. Minhas contas ficavam só nessa, 100/200 e 300views".
+- **O que fica:** **o link separado do Tarot Manifest ainda abria o numerologia para ele** (o mesmo de 17/12: o Caio1094, o Alexandre Rocha e o obreno.lopes, a 45ª leitura); **a conta presa: testar de tudo (copy viral, formato, hook) e, se não sair, trocar a avatar**; as dele ficavam entre 100 e 300. No quadro vivo (a congruência; o "O QUE FALTA", o 2 e o 13).
+
+## SUGERIDO (22/12/2026 ~23h33; DM ao Thales Cruz, a volta às de 22/12 21h16 e 21h17 (~2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o que a 45ª leitura trouxe do link novo caindo no numerologia; o suporte, que serve ao link da Nora; o 2 mais fundo, com quantos vídeos ele troca a avatar; o 9, a legenda, o único assunto sem nada; os ★ todos respondidos; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois dos alarmes):**
+```
+vi mais gente no chat falando disso, o link novo caindo no numerologia tb
+o suporte ja respondeu?
+e vc espera quantos videos travados pra trocar a avatar?
+outra duvida
+na legenda do video vc poe texto e hashtag, ou deixa vazia?
+```
