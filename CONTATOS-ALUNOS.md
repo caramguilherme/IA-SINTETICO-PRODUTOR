@@ -14452,3 +14452,23 @@ e 12 cliques num dia nao é pouco nao lari, minha unica venda caiu na madrugada 
 como vc ja ta mandando pro story, da pra deixar a automaçao do face desligada uma semana e ver se as paginas param de cair. ai vc fica sabendo se é ela
 segunda vc me conta entao, vai dar bom!!
 ```
+
+## RECEBIDO (23/12/2026 ~15h13; Ricardo Júnior (ricardo.junior09), os 3 áudios e a imagem de 23/12 14h47, `MATERIAIS-DMS-COLADAS/2026-12-23-ricardo-junior-audios-14h47/` e `MATERIAIS-DMS-COLADAS/2026-12-23-ricardo-junior-14h47.txt`)
+- **Enviado (14h45):** a volta sugerida às ~14h43 (o HeyGen alugado e a DM automática), em 2 blocos.
+- **Recebido (14h47, áudio de 87 s, a se a conta alugada segura os 30 dias e quantos vídeos dá; relato de 1 pessoa, regra 1.9; o 11):** "eu tô pegando duas contas HeyGen só, dá pra fazer a média de 200 vídeos no dia com essas duas. Vídeos de dois minutos… é o avatar 3 ilimitado, só que ele tem limite de quantidades ali". Se a conta perde o plano, o dono dá outra e os dias parados não contam; se é banida, só devolve os dias que faltam da garantia, em dinheiro ou desconto. "Comigo aqui já deve ter uns dois meses que não acontece isso de cair conta"; um aluno dele ficou "um dia e meio sem" este mês.
+- **Recebido (14h47, áudio de 40 s, a se tem de refazer o avatar):** "toda vez que troca a conta tem que criar de novo o avatar, mano. Isso aí é foda". Gasta "média de R$ 1.100 nessas duas contas", as Pro, com 2 mil créditos, "porque eu uso ele em 4K, mas as Pro não tá achando nem a pau". A de US$ 72 é a Creator, sem créditos.
+- **Recebido (14h47, áudio de 6 s e a imagem):** a cotação dos US$ 72: o print da Binance, na tela "Converter": R$ 410 = 72,06 USDT, a cotação 1 USDT = R$ 5,68945 (a barra do celular, 14:17).
+- **Sem resposta (o 2l):** se a DM automática só com a DM ainda vale hoje; se a 1ª mensagem já vai com o link.
+- **O que fica:** **a Creator alugada com o Avatar 3 ilimitado sai por ~R$ 410 por mês (US$ 72), sem créditos, com o avatar refeito a cada troca de conta; as 2 Pro dele (~R$ 1.100) fazem ~200 vídeos de 2 min por dia.** A garantia: 25 dias na mensagem, 20 no exemplo do áudio. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h14; DM ao Ricardo Júnior (ricardo.junior09), a volta aos áudios de 23/12 14h47 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: a 1ª respondendo ao áudio de 87 s, a 2ª solta; o 2h2, uma pergunta só, porque ele é do topo: a DM automática do Face, sem resposta desde 14h45 (o 2l) e a que decide se a da Nora liga; o aluguel fica para quando ela vender, pela decisão do aluno de 22/12 ("nao posso investir sem estar tendo retorno"); ficam os outros ★ (4, 6, 7, 2n, 12 e 13); a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+caraca, 200 por dia com 2 contas é outro nivel kkkk
+valeu por explicar a garantia certinho mano
+aqui a meta é 4 por dia, mas to com 1 venda só, entao vou segurar mais um pouco antes de alugar
+qnd começar a girar eu te chamo
+
+e a dm automatica do face que te falei, vc usa nas suas paginas hj?
+ainda nao liguei a minha pq vi gente tomando restriçao de mensagem esse mes
+```
