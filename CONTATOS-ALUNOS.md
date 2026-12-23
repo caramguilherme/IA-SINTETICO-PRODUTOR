@@ -14611,3 +14611,16 @@ boa, aqui tenho 8 gmail com flow e só 4 com muse, vou tentar nos que faltam
 e na msg da automação que vc mudou, oq vc tirou? a restrição não voltou mais?
 ```
 - **Fora do texto, para o aluno:** ela fez o que o Gustavo já tinha dito em 14/12 16h59 ("e muse vc usa os mesmos gmail do flow pra criar"). Ele tem 8 Gmails com o Flow e 4 contas do Muse (17/12): sobram uns 4 Gmails para tentar. Um Gmail antigo dele já não criou (17/12).
+
+## RECEBIDO (23/12/2026 ~15h56; Ricardo Júnior (ricardo.junior09), as respostas de 23/12 15h46, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-23-ricardo-junior-15h46.png` e `2026-12-23-ricardo-junior-15h46.txt`)
+- **Enviado (15h15):** a volta sugerida depois dos 3 áudios de 14h47 (a meta de 4 por dia, segurar antes de alugar, a DM automática do Face).
+- **Recebido (15h46, a se usa a DM automática nas Páginas dele hoje; relato de 1 pessoa, regra 1.9; o ★ 14):** "Qual dm automatica ? / Mas é assim po / E so dm, sem responder comentário".
+- **O que fica:** **confirma, em 23/12, o que ensinou na aula 35: só a DM, sem a resposta pública no comentário**; não disse se usa nas Páginas dele hoje, por qual ferramenta, nem se a 1ª mensagem já vai com o link; a pergunta dele ("Qual dm automatica ?") pede para o aluno dizer de qual está falando. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h56; DM ao Ricardo Júnior (ricardo.junior09), a volta às de 23/12 15h46 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma mensagem: a 1ª linha responde ao "Qual dm automatica ?"; o 2h2, uma pergunta só; o ★ 14 e o 2l, se o link já vai na 1ª mensagem, sem resposta desde 14h45; ficam os ★ 4, 6, 7, 2n, 12 e 13; a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+a automação do meta business irmao, a pessoa comenta no video e recebe uma msg no messenger
+qnd eu ligar a minha vai ser só a dm entao, valeu
+nas suas o link ja vai na 1ª msg, ou vai um texto antes e espera a pessoa responder?
+```
