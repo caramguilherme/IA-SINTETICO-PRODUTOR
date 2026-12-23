@@ -13297,3 +13297,16 @@ vc vai manter esse link ou trocar pro do numerologia?
 outra duvida kkk
 aquele teste do comentario fixado deu certo? vem mais clique que na epoca da dm automatica?
 ```
+
+## SUGERIDO (23/12/2026 ~00h02; Ricardo Júnior (ricardo.junior09), a 1ª DM; o aluno mandou os prints da busca por "ricardo", do post da aula de 03/08 e do perfil dele com a caixa de mensagem aberta; conta como enviada, o 2r)
+- **Por que chamar:** deu a aula 35 (a contingência do Face) com o Gustavo; é, quase com certeza, o sócio dele no M2M (a conta no `FATOS`, "Os 2 Ricardos"). No Discord, só 1 mensagem nas nossas leituras (13/11 14h12); fora do top 100 do ranking de 22/12; no perfil, Sargento (R$ 50 mil) e Turma Legacy.
+- **O que não vai na DM:** que alguém falou dele (a Mary pediu para não ser citada). O "assinou antes de maio" é do Vinicius B, no #chat-appyon de 16/12.
+- **Sugerido (passou no `ficha_aluno.py`, no `achar_audios.py` e no `conferir_volta.py`, sem `--manter`):**
+```
+fala ricardo, tudo certo mano? sou o guilherme do mvm
+cheguei em vc pela tua aula de contingencia do face com o gustavo
+to com 4 contas do muse e travado no limite, pensando em ir pro heygen
+vc usa ele hj? qual plano e quantas contas?
+e o avatar 3 ilimitado, vi no chat que so quem assinou antes de maio tem
+sabe se ainda tem como conseguir?
+```

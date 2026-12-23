@@ -1,7 +1,7 @@
 # Transcrição do Loom (colada pelo aluno em 16/11/2026 ~14h59; texto completo)
 https://www.loom.com/share/91a3b323cfd14e8782256341621111fe
 
-**Qual aula é:** muito provavelmente a aula 35, "Protegendo seus maiores ativos" (o Ricardo, com o Gustavo; 03/08/2026, a data que o `PLANO-MVM-LEGACY-APPYON.md` já trazia para a "teia de contingência do Ricardo"). O tema é a proteção dos "ativos" do Facebook (perfis e Páginas) e o Ricardo explica; o Loom diz "3 months ago". Não é a "Estrutura Facebook" (os minutos que o Clone cita dela na R61 não batem com esta gravação).
+**Qual aula é:** a aula 35, "Protegendo seus maiores ativos" (confirmado em 23/12/2026 ~00h02: o post do Wendi Shintani de 03/08/2026 22h19, com o Gustavo Alves e o Ricardo Júnior, 1h40, traz este Loom; o Ricardo Júnior, com o Gustavo; 03/08/2026, a data que o `PLANO-MVM-LEGACY-APPYON.md` já trazia para a "teia de contingência do Ricardo"). O tema é a proteção dos "ativos" do Facebook (perfis e Páginas) e o Ricardo explica; o Loom diz "3 months ago". Não é a "Estrutura Facebook" (os minutos que o Clone cita dela na R61 não batem com esta gravação).
 
 Veio junto com outras 3 transcrições na mesma mensagem (as aulas 40, 57, 54 e 35, as que eu pedi em 16/11 ~14h30). O que serve de cada uma está em `MATERIAIS-AULAS-40-54-57-35/LEIA.md`.
 
