@@ -13341,3 +13341,19 @@ mas com a conta caindo no meio fica dificil saber mesmo
 ela voltou sozinha ou vc pediu analise?
 e qnd um video teu trava em 100/200 views, vc espera quantos dias antes de mexer?
 ```
+
+## RECEBIDO (23/12/2026 ~00h27; Raissa Cedro, o áudio de 22/12 14h25, com a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-raissa-f.txt` e `raissa-cedro-22-12-14h25/`)
+- **Enviado (22/12 14h16), na versão do aluno:** a sugestão de ~14h12, sem o "outra duvida kkk", com "e vc usa automaçao de dm pra quem comenta, ou o clique vem so do story? no face e insta".
+- **Recebido (22/12 14h25, áudio de 19 s, à pergunta da automação de DM; relato de 1 pessoa, regra 1.9; o ★ 14 e o 5):** "Eu não uso automação, não. E eu só faço Insta. Eu não estou fazendo Face, não, porque eu vi muita gente falando que estava caindo lá, então, para evitar [dor] de cabeça para mim… aí eu resolvi não fazer [no] Face, mas estou fazendo [só] Insta."
+- **O que fica:** **não usa automação de DM e posta só no Insta; largou o Face de propósito, por ver muita gente caindo lá**. A resposta de 22/12 02h30 sobre o dinheiro na copy ("To fazendo igual o viral") vale para o Insta, não para o Face. No quadro vivo (o 4, o 5 e o 14).
+
+## SUGERIDO (23/12/2026 ~00h28; DM à Raissa Cedro, a volta ao áudio de 22/12 14h25 (~10 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ estão respondidos (a mineração em 22/12 10h13, "No explorar"); em troca do áudio, o caso do aluno: Insta e Face, a única venda do Face (25/11); o 8, o story, que é o único caminho do clique de quem posta só no Insta e não usa a DM; o 2, a conta presa em 100/200 views, com o caso do Insta da Nora; fica o 3, o hook que prende e o corpo não segura; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+aqui faço os dois, e minha unica venda ate agora veio do face kkk
+mas a galera ta caindo mt lá mesmo
+e o teu story, como vc monta? so uma foto com o link, ou poe texto e video tb?
+outra duvida kkk
+meus videos no insta ficam travados em 100/200 views
+qnd acontece com vc, vc faz oq? espera, troca a avatar ou abre outra conta?
+```
