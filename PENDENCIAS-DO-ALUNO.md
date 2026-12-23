@@ -8,7 +8,6 @@ Responda pelo número ou pelo nome do item.
 - **Você aprovou os 6 itens** (23/12/2026 ~10h47: "Aprovo tudo como sugeriu"; o 2, o 3 e o 5 já tinham saído às ~02h36). As regras foram reescritas (as antigas no `HISTORICO-REGRAS.md`), a `FILA` tem a página do topo, e dos itens antigos ficou só o do destaque, logo abaixo. O texto dos 6 itens está no `HISTORICO-CLAUDE-MD.md`.
 
 ## Para você fazer
-- **O post das 21h** (os horários novos, 23/12/2026): cai no seu treino (das ~19h às 23h). Me diz se posta pelo celular às 21h ou se esse fica em outro horário.
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
 - **Configurar a DM automática do Face** (22/12). Quando for fazer, me avisa que eu passo o guia. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.
 - **Os números de 24 h do nora99 e do nora100** no Hub; do nora99, também a hora e as redes. Com eles eu atualizo a planilha e o dashboard, parado em 11/12 (22/12: "vou mandar jaja").
