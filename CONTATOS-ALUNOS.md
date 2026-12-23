@@ -14857,3 +14857,24 @@ outra duvida irmao
 na live vc contou do hook do sal no vinho, que foi trocando por aranha, sapo, cabelo do ralo kkkk
 hj ainda é esse tipo mais nojento que prende nas suas contas, ou ja mudou pra outra coisa?
 ```
+
+## RECEBIDO (23/12/2026 ~17h22; Larissa vilaca (larissavilaca), os 3 áudios de 23/12 17h15, `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-audios-17h15/`, com a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-vilaca-o.txt`)
+- **Enviado (17h02):** a volta sugerida, igual, em 2 mensagens (a frase curta do story depois do hook; o teste com e sem a automação; os dias de aquecimento; por que o Love Reading).
+- **Recebido (17h15, áudio 1, a por que o Love Reading; relato de 1 pessoa, regra 1.9):** "o Gustavo falou que vende muito bem Love Reading, porque, tipo, é 9,90 dólar, né? Acho que é isso mesmo"; "a primeira que eu perdi era do Love Reading também"; "mais pra frente eu quero ter um personagem de cada funil".
+- **Recebido (17h15, áudio 2, a avatar):** "Eu ainda quero fazer o teste do homem no funil de Love Reading, e quero fazer o teste da mulher no de manifestação".
+- **Recebido (17h15, áudio 3, as ferramentas e o volume; o 11):** "O que tá sendo mais difícil é manter a conta em pé"; "não tô conseguindo fazer os vídeos pela ferramenta, eu tô tendo que fazer tudo manual"; "agarrada o dia inteiro aqui pra sair tipo seis, oito vídeos por dia"; "tenho que olhar essa questão do Flow também, do Ultra e do HeyGen. Eu tô gostando de fazer no Flow e no HeyGen".
+- **Sem resposta (o 2l):** quantos dias a conta do Love Reading ficou no aquecimento.
+- **O que fica:** **ela quer um personagem por funil (Love Reading, Manifestation e, depois, o dos números)**; **faz de 6 a 8 vídeos por dia à mão, no Flow e no HeyGen, porque a ferramenta (deve ser o GS Focus Hub) não está saindo**; o gargalo dela é manter a conta no ar.
+
+## SUGERIDO (23/12/2026 ~17h22; DM à Larissa vilaca (larissavilaca), a volta aos 3 áudios de 23/12 17h15 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 5 primeiras linhas respondendo aos áudios 1 e 2 (o Love Reading, um personagem por funil), as 3 últimas ao áudio 3 (a ferramenta, os 6 a 8 vídeos à mão); em troca, o preço certo (US$ 9 na 1ª compra, contra US$ 19 do Manifestation), o Pedro⚡ sem o nome (a conta do Love Reading que passou para o Manifestation não vendeu e voltou; áudio de 23/12 12h49) e a versão nova do GS Focus Hub (a 1.0.50, 22/12 23h27: fechar e abrir); os dias de aquecimento, sem resposta desde 17h02 (o 2l); qual ferramenta e que erro dá, que serve para o aluno, que usa a mesma; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+é 9 dolares na 1ª compra msm, bem mais barato que os 19 do manifestation
+e gostei de um personagem pra cada funil
+um amigo trocou a conta dele de love reading pra manifestation e nao vendeu nada, ai voltou pro love reading nela e abriu contas novas pro manifestation
+me conta depois como foi o homem no love reading
+e quantos dias a conta do love reading ficou no aquecimento?
+6 a 8 videos por dia na mao é coisa demais lari, respeito kkk
+essa ferramenta que nao ta indo é o focus do gustavo? que erro ta dando ai?
+saiu versao nova ontem de noite, se for ele, fecha e abre o app que atualiza
+```
