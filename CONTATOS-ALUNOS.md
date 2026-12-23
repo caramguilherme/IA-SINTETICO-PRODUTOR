@@ -13173,3 +13173,18 @@ mas tu mesmo falou, esquema é nao parar kkk
 as views cairam tb, ou ta dando view e nao ta vendendo?
 e aquela do primeiro milionario, vc ainda ta postando ou trocou de copy?
 ```
+
+## RECEBIDO (22/12/2026 ~23h26; Lito.Miguelito, a resposta de 22/12 18h53, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-lito-c.png` e `2026-12-22-lito-c.txt`)
+- **Enviado (21/12 19h44):** a volta de ~19h43 (o Shorts, que o aluno quer e ainda não abriu o canal; o hook visual e onde gera).
+- **Recebido (18h53, à pergunta do hook visual antes da fala e de onde gera; relato de 1 pessoa, regra 1.9; o ★ 12):** "Tem sim / To gerando com a ferramenta do Gustavao. Pelo muse / Mto bom. Só descrever q ele faz".
+- **O que fica:** **os vídeos dele têm o hook visual, gerado no GS Focus Hub, pelo Muse, só descrevendo a cena**. No quadro vivo (o gancho).
+
+## SUGERIDO (22/12/2026 ~23h27; DM ao Lito.Miguelito, a volta à de 22/12 18h53 (~4 h e meia, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 12 mais fundo, de onde vem a ideia da cena do hook; o ★ 6, a mineração; o ★ 14, a DM automática; ficam o ★ 4 e o ★ 13 para a próxima; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` da DM depois do alarme):**
+```
+boa irmao, bom saber que por ela ta saindo bem
+a ideia da cena vc tira de algum viral ou inventa?
+e os virais vc minera onde? segue uns perfis ou vai pelo explorar?
+outra duvida
+vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
+```

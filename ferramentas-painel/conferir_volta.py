@@ -120,7 +120,9 @@ def falas_do_texto(texto, nome):
         if m:
             hora = m.group(1) if m.re is CAB_CLAUDE else m.group(2)
             autor = m.group(2) if m.re is CAB_CLAUDE else m.group(1)
-            dela = casa(n, _deacc(autor)) and not e_o_aluno(autor)
+            # O nome com ponto (22/12, o Lito.Miguelito): o norm() tira o ponto do nome procurado, então o autor é visto
+            # também limpo do mesmo jeito; antes, nenhuma fala original dele entrava.
+            dela = (casa(n, _deacc(autor)) or casa(n, norm(autor).strip())) and not e_o_aluno(autor)
             continue
         if re.match(r'^\d+\.\s*(\[mvm\],?)?\s*$', s, re.I) or not s or s.startswith(('#', '```', '> respondendo')):
             continue
