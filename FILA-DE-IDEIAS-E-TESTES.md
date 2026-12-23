@@ -30,6 +30,7 @@
 ### 2. Aprovado, entra no próximo vídeo que servir
 - **V1 (23/12):** o último quadro do hook mudo vira a imagem do 1º take falado (a regra 4d), quando o viral tiver hook mudo.
 - **H1 (16/12):** o hook mudo do viral copiado quadro a quadro, com os mesmos cortes e sons.
+- **H2 (23/12/2026 ~14h59): o hook visual só com o som ASMR do objeto, sem a voz da Nora por cima; ela só fala depois do corte** (o aluno: "gostei do asmr, pq muita gente gosta disso, do barulinho ne / ai nao teria a voz dela por cima do hook visual / interessante essa dica em, gostei muito"). O som sai no próprio Flow, pelo prompt (o Vitor Kretzer, DM de 23/12 14h30), sem música no hook. **Quando:** no viral que abre com hook mudo (a 4c não muda: se o viral fala desde o 1º quadro, a cópia também). **A favor:** o Thales, a tesoura só com o ASMR, 100% aos 3 s; o alho dele, mudo por 4,6 s, vendeu. **Contra, na nossa conta:** o nora92, mudo por 6,9 s, caiu de 41% aos 3 s para 7% aos 8 s; por isso, até ~4 a 5 s (a minha sugestão). **Esperando o aluno:** dar preferência, na próxima mineração, aos virais que abrem assim.
 - **L1 (21/12):** a legenda do joao (Sargento), a Merriweather Black, no próximo vídeo editado.
 - **Q1 (21/12):** exportar em 4K, depois que a Joana disser como faz.
 - **L3 (19/12):** o mesmo vídeo no YouTube Shorts; falta abrir o canal.
