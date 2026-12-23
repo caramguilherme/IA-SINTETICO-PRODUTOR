@@ -14714,3 +14714,20 @@ boa, vou usar essa regua entao, 1k nos de venda
 aqui em outubro e novembro uns 15 passaram de 1k, agora os de venda ficam em 100 e pouco, travou de vez kkk
 essas suas que voltaram a pegar view depois de trocar o avatar, vc trocou só nos videos novos, ou mudou nome e foto do perfil e apagou os antigos tb?
 ```
+
+## RECEBIDO (23/12/2026 ~16h40; Isadora Tolentino (asingular), as respostas de 23/12 16h24, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-23-isadora-tolentino-16h24.png` e `2026-12-23-isadora-tolentino-16h24.txt`)
+- **Enviado (15h55):** a volta sugerida de ~15h54 (os parabéns, de onde veio a venda, os 8 Gmails com o Flow, o que ela mudou na DM).
+- **Recebido (16h24, a de onde veio a 1ª venda do Face; relato de 1 pessoa, regra 1.9; os ★ 14 e 5):** "vou ate ver isso / foii da DM, acredita??"
+- **Recebido (16h24, ao que ela mudou na DM automática; o ★ 14):** "to usando aqui", com a imagem dos textos dela: **a DM**, "{first_name}, you know something needs to change ✨ / Is it love, money, or the path you're on? / 👉🏼 Your change starts here: LINK"; **o comentário fixado**, "👉🏼 Didn't get it? Your message starts here: [link fixo]"; **a resposta ao comentário ("recomendado")**, "Sent you something ✨ check your DMs (and Message Requests too)", ou "✨ The second part of this message is here 👉🏼 LINK".
+- **Sem resposta (o 2l):** se a restrição de mensagem voltou depois da mudança.
+- **O que fica:** **a 1ª venda dela no Face veio da DM automática**; **a DM já vai com o link, curta, com uma pergunta (amor, dinheiro ou o caminho) e sem prometer dinheiro**; ela tem também um texto de resposta pública no comentário, que o Gustavo (03/12) e o Ricardo Júnior (aula 35 e 23/12 15h46) mandam tirar.
+
+## SUGERIDO (23/12/2026 ~16h41; DM à Isadora Tolentino (asingular), a volta às de 23/12 16h24 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "foii da DM, acredita??", as 3 últimas à imagem com os textos; em troca, o Pedro⚡ e o Maycon sem os nomes (no Face, a DM é a que mais traz) e a resposta pública no comentário, que o Gustavo manda apagar (sprint 4, 03/12, 0:41:11, "para não tomar spam") e o Ricardo Júnior confirmou hoje às 15h46; a restrição, perguntada 2 vezes hoje sem resposta, não volta como pergunta; ficam o 1, o 2, o 3 e o 9; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+acredito kkk, mais 2 me falaram que no face é a dm que mais traz
+o video dessa venda tava com quantas views mais ou menos?
+boa, curtinha e sem prometer nada, qnd eu ligar a minha vou me basear nela
+só uma coisa isa, o gustavo falou numa aula pra apagar a resposta no comentario, pra nao tomar spam. e um parceiro que manja de contingencia do face me falou o msm hj, só a dm
+se a restrição voltar ai, eu tiraria essa resposta primeiro antes de mexer na dm
+```
