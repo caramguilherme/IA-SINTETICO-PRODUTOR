@@ -14842,3 +14842,18 @@ aeee, entao valeu mt a pena trocar kkk
 vou insistir no meu de agora entao, 9 videos é pouco pra julgar
 depois da troca, foram quantos videos com o avatar novo ate sair a 1ª venda, mais ou menos?
 ```
+
+## RECEBIDO (23/12/2026 ~17h16; Baran (baran.1), as respostas de 23/12 17h10 e 17h11, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-baran-17h11.txt`)
+- **Enviado (17h07):** a volta sugerida, com "foda!! entao valeu pena trocar kkkk" no lugar da 1ª linha.
+- **Recebido (17h10, ao "vou insistir no meu de agora entao, 9 videos é pouco pra julgar"; relato de 1 pessoa, regra 1.9; a avatar):** "eu posto uns 30-40, ai se nao vinga eu troco / mas é um numerop que tirei da minha cabeç".
+- **Recebido (17h11, à pergunta de quantos vídeos com o avatar novo até a 1ª venda, pelo sentido; o 2):** "Depende a conta / umas foram nos primeiros, outras demoraram mais".
+- **O que fica:** **a régua dele para trocar a avatar: 30 a 40 vídeos sem vingar (número dele, "da minha cabeça"; na live de 19/11 eram ~30)**; **depois da troca, a venda veio nos primeiros vídeos em umas contas e demorou em outras**.
+
+## SUGERIDO (23/12/2026 ~17h17; DM ao Baran (baran.1), a volta às de 23/12 17h10 e 17h11 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: a 1ª linha respondendo ao "eu posto uns 30-40, ai se nao vinga eu troco", as outras 3 soltas; o 2h2, uma pergunta só: o ★ 12, o hook visual, partindo do que ele contou na LegacyTalk de 19/11 (0:44:55: o sal no vinho, trocado por cabelo de ralo, aranha e sapo, "causa um desconforto"), para saber se ainda é esse tipo que prende hoje; a v5 da Nora com 9 vídeos no Insta, faltam 21 para os 30; ficam o ★ 4, o 14 e o que ele automatizou; a conversa inteira e a parte dele na live lidas; passou no `conferir_volta.py`, sem `--manter`):**
+```
+fechou, vou usar esse numero aqui tb, faltam uns 20 videos pro meu chegar em 30 kkk
+outra duvida irmao
+na live vc contou do hook do sal no vinho, que foi trocando por aranha, sapo, cabelo do ralo kkkk
+hj ainda é esse tipo mais nojento que prende nas suas contas, ou ja mudou pra outra coisa?
+```
