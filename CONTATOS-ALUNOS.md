@@ -14811,3 +14811,21 @@ só que sao 2 funis diferentes, entao compara quantos entram no story e quantos 
 quantos dias vc deixou essa do love reading no aquecimento?
 e pq escolheu o love reading pra ela? viu alguem vendendo bem com ele?
 ```
+
+## RECEBIDO (23/12/2026 ~17h03; Isadora Tolentino (asingular), as respostas de 23/12 16h51, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-isadora-tolentino-16h51.txt`)
+- **Enviado (16h51):** a volta sugerida, com "aqui eu tb nao largo o face, foi de la que saiu a minha unica" e "um amigo" no texto do aluno.
+- **Recebido (16h51, ao "ainda bem que vc nao largou"):** "ainda bemmmm / to chocada e feliz kkkk".
+- **Recebido (16h51, sobre as views que caíram; relato de 1 pessoa, regra 1.9; o 2 e as ferramentas):** "eu tava usando uma extensão pra automatizar os posts / mas acho que isso que deve ter caído aqui / na mão acho que tá com mais views / cansativo mas to achando que vai ser melhor".
+- **Sem resposta (o 2l):** se a restrição é só de mensagem ou de alcance também (é a 3ª vez que a restrição fica sem resposta); quantas views tinha o vídeo da venda; se ela vai tirar a resposta pública no comentário.
+- **O que fica:** **ela acha que as views caíram por causa de uma extensão que publicava os posts sozinha; voltou a postar na mão e acha que está com mais views** (palpite dela, sem número).
+
+## SUGERIDO (23/12/2026 ~17h04; DM à Isadora Tolentino (asingular), a volta às de 23/12 16h51 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "eu tava usando uma extensão pra automatizar os posts", as 3 últimas ao "cansativo mas to achando que vai ser melhor"; em troca, o Caio1094 sem o nome (04/11: "foi so postar na mão q mudou tudo") e a postagem à mão da Nora; as ferramentas, em que rede a extensão postava; o volume agora, na mão (os 6 por dia são de 14/12); o 9, a legenda; a restrição, já perguntada 3 vezes, não volta; ficam o 1 e o 3; a conversa inteira lida; passou no `conferir_volta.py`, com os 3 `--manter` depois do alarme):**
+```
+pode ter sido isso msm isa, um amigo aqui agendava e os videos nao iam, foi só postar na mão que mudou tudo
+aqui eu posto na mão tb
+essa extensao postava no face e no insta, ou só no face?
+cansa msm, ainda mais com o tanto de conta que vc tem kkk
+na mão ta dando pra manter os 6 por dia em cada uma?
+e na legenda dos videos vc poe texto e hashtag, ou deixa sem nada?
+```
