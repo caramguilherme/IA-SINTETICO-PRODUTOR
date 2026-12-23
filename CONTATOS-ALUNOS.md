@@ -13158,3 +13158,18 @@ boa, separar os 2 ajuda dms
 mto potencial seria video recente, que ta subindo rapido mesmo com poucas views ainda?
 e ele entra por uma conta do insta separada, so pra minerar?
 ```
+
+## RECEBIDO (22/12/2026 ~23h21; th, a resposta de 22/12 22h39, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-th-j.png` e `2026-12-22-th-j.txt`)
+- **Enviado (22h27), na versão do aluno:** "kkkk eu tb so to de olho por enquanto irmao / mas tem uns cara que vende ali, bom pegar uns insights / mano, vc ta minerando como? segue uns perfil e fica de olho neles? / ou ta olhando em ttk, yt, etc" (sem o "outra duvida").
+- **Recebido (22h39, à pergunta de como minera; relato de 1 pessoa, regra 1.9; o ★ 6):** "to minerando so no insta irmao".
+- **Recebido (22h39, por conta dele):** "mas slc ta foda / parei de vender".
+- **O que fica:** **minera só no Insta** (como acha, não disse); **parou de vender**. No quadro vivo (a mineração).
+
+## SUGERIDO (22/12/2026 ~23h22; DM ao th, a volta à de 22/12 22h39 (menos de 1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (ele abriu que parou de vender: a volta é sobre isso, com a frase dele de 19/12 11h37 ("esquema e não parar… mesmo sem resultado / continua postando"); o 2l: por que parou, perguntado em 21/12 13h25 e sem resposta, agora em 2 perguntas fáceis (se as views caíram junto; se ainda posta a copy de 500 mil); a conversa inteira lida (1.807 linhas), com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois dos alarmes):**
+```
+po irmao, foda dms, aqui to uns dias sem postar tb
+mas tu mesmo falou, esquema é nao parar kkk
+as views cairam tb, ou ta dando view e nao ta vendendo?
+e aquela do primeiro milionario, vc ainda ta postando ou trocou de copy?
+```
