@@ -14489,3 +14489,24 @@ em novembro postei uns 5 em 360p, deram de 120 a 160 views no insta. os de 720p 
 entao nas views quase nao mudou, só que detalhe pequeno no rosto some, umas estrelinhas da minha avatar viraram bolinha
 vc ja postou algum em 360p ai ou ainda ta testando?
 ```
+
+## RECEBIDO (23/12/2026 ~15h20; Marcus [MVM] (chin4503), as de 23/12 15h05, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-marcus-15h05.txt`)
+- **Enviado (15h03 e 15h04), na versão do aluno:** a call fica para **segunda, 28/12** ("vamo marcar depois, agora ta corrido pra geral, e vem natal tb amanha / ai deixamos pra segunda feira que vem"), no lugar das 17h30 de hoje; o que o th fez (a copy de um viral igual, só a imagem mudada, o hook da tesoura no copo de sal, 500 mil, "dps replicando ja deu uma flopada"); o link do th nos 3; as 2 vendas dele do fixado; o link da amiga de 1 h a 3 h depois; a DM automática.
+- **Recebido (15h05, à DM automática para quem comenta; relato de 1 pessoa, regra 1.9; o ★ 14):** "simm / sempre qnd aparece la / eu mando o link" (pelo "eu mando", parece à mão, não automático: dedução minha).
+- **Recebido (15h05, ao link no comentário fixado; o 5):** "uai dmr / entao vou voltar a fazer isso" (pela ordem, voltar a pôr o link no fixado, que ele ia tirar: dedução minha).
+- **Recebido (15h05, ao th):** "Tenta decobrir com o mano Th ai / oq ele fez kakaka".
+- **A pergunta dele (15h05):** "to indo na academia ali mano / voltando eu te chamo p te mostrar o bug do heygen / fechou?" (o "bug" é o de 01 e 02/12: baixar a prévia grátis, que contorna o pagamento; o `FATOS`).
+- **O que fica:** **ele manda o link na DM de quem comenta; desiste do teste de tirar o link do fixado**; quer mostrar o HeyGen ainda hoje, depois da academia, e o aluno tinha passado a call para segunda. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h20; DM ao Marcus [MVM] (chin4503), a volta às de 23/12 15h05 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 3 mensagens, o 2m8: a 1ª respondendo ao "voltando eu te chamo p te mostrar o bug do heygen / fechou?", a 2ª ao "Tenta decobrir com o mano Th ai / oq ele fez kakaka", a 3ª ao "eu mando o link"; a call segue marcada para segunda, 28/12, pela mensagem do aluno das 15h03, e hoje só se ele puder; o th pela DM de 19/12 (20,9 mil curtidas, 13,6 mil comentários); chamar o th para a call é ideia do aluno (22/12 09h38, "vou ver de chamar o parceiro ali, o th"); o ★ 14, se a DM é à mão ou automática; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+fechou mano, bom treino ai
+me chama qnd voltar, se eu tiver na correria a gente deixa pra segunda msm
+
+ja perguntei pra ele, e foi só isso msm, copy e hook iguais ao viral e a imagem do avatar dele
+o video bateu 20,9k curtidas e 13,6k comentarios, foi mt comentario
+vou ver de chamar ele pra nossa call de segunda, ai vc pergunta direto
+
+esse link na dm vc manda na mao ou ja sai automatico pela meta?
+```
