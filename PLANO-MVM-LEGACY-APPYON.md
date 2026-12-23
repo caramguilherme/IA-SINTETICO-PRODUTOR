@@ -2538,3 +2538,12 @@ Tudo no canal gravações do Discord. As aulas antes da 10 estão desatualizadas
 - **Avisos:** o suporte do MVM em recesso de 24 a 27/12, volta em 28/12; o saque da Appyon Pay é manual, no portal dela.
 
 **Discord lido até (49ª leitura, 23/12/2026 00h56):** o recesso do suporte, a 1.0.50 do GS Focus Hub, o Ultra 5x sem o Lower Priority e o resultado do dudupm. O detalhe no `COMUNIDADE-E-ESTRATEGIA.md`, 23/12/2026 ~01h33.
+
+### Da 50ª leitura (23/12/2026)
+- **Números e resultados (funil não dito):** a ThaísFrias, 7 dias, R$ 798,17, 2.777 cliques, 117 checkouts e 11 vendas (~252 cliques por venda), com 1 conta só no Face, depois de 1 mês sem vender.
+- **Produção de vídeo:** as 4 versões do mesmo bruto para o Face (o Adão Gomes, o post de 21/10, com o guia do Tom Creator, em `HISTORICO-DISCORD/imagens/23-12_00h47_a_17h19/anexos/`): base; base espelhada; filtro, outra cor de legenda e zoom de ~105%; esta espelhada; hoje, cada uma com outra música. No GS Focus Hub, 25 palavras por take e a mesma carta sempre na ideia visual (o Caio1094).
+- **Funil Manifestation:** o LeandroRio chegou ao fim da VSL e não viu o checkout (23/12 11h59, vários cliques e 0 checkout); sem confirmação de outro aluno nem da equipe.
+- **Regras e riscos:** Página que vende caindo em menos de 10 dias (o LeandroRio); o Insta de 3 meses desativado por "contas falsas e ocultação de identidade" (a Izabella Marrafon).
+- **O acesso ao GS Focus Hub:** um story de uma call do Gustavo marcando ele, o mvmcreators e o appyon.io (o Adonias, 23/12).
+
+**Discord lido até (50ª leitura, 23/12/2026 17h19):** a ThaísFrias, as 4 variações do Adão, o checkout do LeandroRio e o Kaspersky. O detalhe no `COMUNIDADE-E-ESTRATEGIA.md`, 23/12/2026 ~17h52.

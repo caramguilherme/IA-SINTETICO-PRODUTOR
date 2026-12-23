@@ -34,3 +34,5 @@ Ler este arquivo antes de montar o prompt da próxima leitura. Cada item fica aq
 - **[ENTROU NA 50ª, `PROMPT-LEITURA-50-23-12.md`, 23/12/2026 ~17h09, o post 17]** **(23/12/2026, da DM do Adão Gomes, para a 50ª)** Ler inteiro, com as respostas e as imagens, o post do fórum "Como Criar 4 Variações De Vídeo" (o Adão Gomes; https://discord.com/channels/1295051181344952427/1562514610182037625), se o aluno não tiver colado o texto aqui antes.
 
 - **(23/12/2026 ~17h09, da montagem da 50ª, para a 51ª)** O post 17 (o do Adão Gomes) passa a fixo, a partir do último comentário lido na 50ª. O pedido do @ do Marcelo das vagas sai se vier na 50ª.
+
+- **(23/12/2026 ~17h52, da 50ª, para a 51ª)** (1) Os pontos de partida são os do "Discord lido até (a 50ª…)" do `CLAUDE.md`. (2) O post 17 (as 4 Variações, o Adão Gomes) é fixo, a partir de 23/12 10h50 (Juliano): ver se alguém respondeu se funciona no Insta. (3) O @ do Marcelo sai do pedido (`malu.shop`). (4) Ver se alguém mais ficou sem o checkout no Manifestation (o LeandroRio, 23/12 11h59) e se a equipe respondeu. (5) As aberturas dos posts 7 e 15 seguem apagadas. (6) A skill v5 segue a fazer.

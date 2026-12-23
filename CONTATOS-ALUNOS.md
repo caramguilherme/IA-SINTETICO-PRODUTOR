@@ -14931,3 +14931,36 @@ vc ja tomou restrição de mensagem por causa dela? vi bastante gente tomando
 isso, copy e hook iguais ao que ta viral, so troca a imagem
 e aquele teste que vc tava fazendo, do cta logo nos primeiros 15s, segurou mais gente?
 ```
+
+## SUGERIDO (23/12/2026 ~17h52; 50ª leitura, quem responder; contam como enviadas, o 2r)
+**1. ThaísFrias** (no #vitórias-dólar, responder à mensagem de 23/12 15h31, o painel de 7 dias com 11 vendas; só parabéns, a regra 2e; passou no `conferir_volta.py`, com o `--manter "fechar|…"` depois do alarme):
+- **Sugerido:**
+```
+parabéns thais!! 11 vendas em 7 dias numa conta só, monstro demais 🚀
+```
+**2. ThaísFrias** (a 1ª DM; o caso igual ao do aluno, uma venda em novembro e depois nada; o que mudou; o ★ 7; o ★ 2n, porque ela usa o GS Focus Hub, o post de 17/12 15h52; ficam o 4, o 6, o 13 e o 14; passou no `conferir_volta.py`, com o `--post-recente 23/12/2026` depois do alarme):
+- **Sugerido:**
+```
+oi thais, tudo certo? sou o guilherme do mvm
+vi seu resultado no vitorias, 11 vendas em 7 dias numa conta só do face, foda demais
+aqui to igual vc tava, vendi uma vez em novembro e depois nada
+o que vc mudou de novembro pra cá pra destravar?
+e a copy vc deixa igual ao video viral ou muda alguma coisa?
+outra duvida kkk
+vi que vc usa a ferramenta do gustavo, quantas contas do muse vc tem nela e como vc ta criando elas?
+aqui eu travo no limite
+```
+**3. PH** (no #chat-appyon, responder à mensagem de 23/12 13h02, se a automação de postar trava as contas do Insta em 100 views; a fonte é a Nora: post ao vivo, na mão, e 100/200; passou no `conferir_volta.py`, com o `--manter "fechar|…"` depois do alarme):
+- **Sugerido:**
+```
+mano, aqui posto tudo na mao e o insta tb fica em 100/200
+entao acho que nao é so a automaçao nao
+```
+**4. Cleber Pereira** (no post de bugs do GS Focus Hub, responder à mensagem de 23/12 11h08, "As pessoas que compartilham a conta mãe cadastram todo a mesma conta no Focus?"; as fontes: a página oficial do Flow, 22/12, e o Stefano, 22/12 21h08; passou no `conferir_volta.py`, com o `--manter "fechar|…"` depois do alarme):
+- **Sugerido:**
+```
+o lower priority so aparece na conta que assina o ultra, quem ta no plano familia nao tem
+entao quem divide usa a msm conta sim
+```
+**5. Marcelo das vagas do Flow Ultra:** o usuário dele é `malu.shop` (a 50ª leitura); vale o texto de 23/12/2026 ~13h53, sem mudança; conta como enviada quando o aluno disser.
+**Não respondido de propósito:** o LeandroRio (o checkout, 23/12 11h59): a DM do ranking de 20/12 ainda está sem resposta (a trava dos 14 dias; a partir de 03/01/2027).
