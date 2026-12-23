@@ -13143,3 +13143,18 @@ esse texto do story vc deixa sempre o mesmo, ou troca todo dia?
 e na legenda do reels, vc poe texto e hashtag ou deixa vazia?
 ah, como vc gera os hooks no flow, o gustavo pos no site dele uma skill de hook visual, vc conta a ideia e ela monta o prompt corte a corte
 ```
+
+## RECEBIDO (22/12/2026 ~23h16; Guilherme Garbellotto, as respostas de 22/12 23h06 e 23h07, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-garbellotto-g.png` e `2026-12-22-garbellotto-g.txt`)
+- **Enviado (23h05), na versão do aluno:** a 1ª pergunta da sugestão de ~23h06 (o agente acha sozinho ou olha os perfis), com "pensei que fosse no claude, ou no openboot/agentes chat"; **a do story (quantos por dia) não foi mandada.**
+- **O aluno perguntou por conta dele (23h07):** "e tipo, qual a sua regra? visualizações acima do normal? ou mto engajamento (comentários, compartilhamento, etc)".
+- **Recebido (23h06; relato de 1 pessoa, regra 1.9; o ★ 6):** "o agente entra e olha".
+- **Recebido (23h07, à regra da mineração; o ★ 6):** "vai minerando / traz os 2 e separa / muita visualizacao e mto potencial".
+- **O que fica:** **o agente entra no Insta sozinho, minera e traz 2 listas separadas: os de muita visualização e os de muito potencial** (o que conta como potencial, ele não disse). No quadro vivo (a mineração).
+
+## SUGERIDO (22/12/2026 ~23h16; DM ao Guilherme Garbellotto, a volta às de 22/12 23h07 (~10 min; ele está online); conta como enviada, o 2r)
+- **Sugerido (o ★ 6 mais fundo, para o aluno montar o agente dele: o que conta como "mto potencial", com a resposta provável, e por qual conta do Insta o agente entra; ficam o 8 (quantos stories por dia, que o aluno não mandou às 23h05) e o 2; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` da conta depois do alarme):**
+```
+boa, separar os 2 ajuda dms
+mto potencial seria video recente, que ta subindo rapido mesmo com poucas views ainda?
+e ele entra por uma conta do insta separada, so pra minerar?
+```
