@@ -6,7 +6,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 
 **2j. Os 11 assuntos por aluno (16/12/2026; o aluno: "verificar nos 10 assuntos, o que falta saber desse aluno em especifico ainda"; o 11º, ferramentas e plano, em 17/12 12h26):** o `conferir_volta.py` lista, para a pessoa, quais dos 11 assuntos a conversa salva já tocou (pista por palavras); a pergunta da volta sai dos que ela ainda não respondeu, conferidos na conversa inteira e no "O QUE FALTA, POR ASSUNTO" do quadro vivo. **As contas de qual ferramenta (23/12/2026 ~02h14, com trava; o aluno, sobre a DM ao Dudu Moletta: "vc pergunta de contas e dps fala de muse, mas antes vc pergunta qual ferramenta ele usa"):** quando ainda não se sabe a ferramenta da pessoa, a ordem é: qual ferramenta; o que o aluno usa (o Muse) e onde travou; "se vc usa ele tb, quantas contas do muse vc tem e como cria elas?".
 
-**2n. O Muse no GS Focus Hub, a prioridade do assunto 11 (20/12/2026; o aluno: "um assunto importante que é bom entrar na conversa, é sobre o muse caso a pessoa use a ferramenta do gustavo. como ela farma/cria varias contas do muse, pq to com dificuldade nisso"):** se a pessoa usa o GS Focus Hub (ou o Muse), a volta pergunta como ela cria e mantém várias contas do Muse (e-mail, IP ou proxy, aparelho, quantas por dia, se compra), com o porquê do caso dele: travou na 4ª conta no notebook e hoje tem 3. Se ela já respondeu, não repetir (o 2f); se perguntou e ficou sem resposta, puxar de novo (o 2l).
+**2n. O Muse no GS Focus Hub, a prioridade do assunto 11 (20/12/2026; o aluno: "um assunto importante que é bom entrar na conversa, é sobre o muse caso a pessoa use a ferramenta do gustavo. como ela farma/cria varias contas do muse, pq to com dificuldade nisso"):** se a pessoa usa o GS Focus Hub (ou o Muse), a volta pergunta como ela cria e mantém várias contas do Muse (e-mail, IP ou proxy, aparelho, quantas por dia, se compra), com o porquê do caso dele: tem 4 contas e quer criar mais (~~travou na 4ª e tem 3~~, vencido; o 2m1). Se ela já respondeu, não repetir (o 2f); se perguntou e ficou sem resposta, puxar de novo (o 2l).
 
 **2o. A ficha antes de toda volta, com trava (20/12/2026; o aluno: "essas 4 regras ai, quero que vire uma trava"):** `python3 -I ferramentas-painel/ficha_aluno.py "<nome>"` ao receber o nome (para dizer de onde vem a continuação) e de novo depois de salvá-la; o `conferir_volta.py` não deixa passar sem ela.
 
@@ -23,7 +23,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 **2l. A pergunta sem resposta volta (16/12/2026 ~17h15; o aluno: "se um aluno nao respondeu algo que ja foi perguntado pra ele, estou autorizando a puxar essa duvida/pergunta, pra nao ficar sem resposta o assunto no documento nosso"):** em cada volta, olhar no "O QUE FALTA, POR ASSUNTO" do quadro vivo e na conversa da pessoa as perguntas feitas e sem resposta, e puxar de novo a que couber, reformulada e encaixada no que ela acabou de falar; a trava vai pedir o `--manter` com o motivo "feita em <data>, sem resposta; o 2l". Isso vale por cima do "não repetir depois de 2 vezes" de antes; a 2h segue (sem pedir vídeo, foto ou link) e no máximo 2 perguntas por volta.
 **2m. O jeito do aluno de escrever a volta (17/12/2026 ~14h38; o aluno, com a volta ao Castanho reescrita: "é nesse estilo que eu gosto de responder"):** uma ideia por linha, curta; **uma pergunta por linha** (nada de 2 perguntas na mesma linha); entre um assunto e outro, a ponte dele ("outra duvida irmão kkk"); **depois da pergunta, o porquê, com o caso dele** ("te pergunto por conta do b.o do muse que agr só deixa 12 takes por semana / isso me quebrou / e nao consigo criar mais contas, so consegui criar 3"). O exemplo inteiro:
 
-**2m1. O fecho do caso do aluno, do jeito dele (20/12/2026 ~23h06; o aluno: "a ultima linha prefiro assim… mudei na do david e mandei assim"):** "aqui criei 3 no muse e na 4ª travou, nao consegui criar mais" (e não só "…na 4ª travou").
+**2m1. O fecho do caso do aluno, do jeito dele (20/12/2026 ~23h06; o aluno: "a ultima linha prefiro assim… mudei na do david e mandei assim"):** "aqui criei 3 no muse e na 4ª travou, nao consegui criar mais" (e não só "…na 4ª travou"). **VENCIDO em 23/12/2026 ~02h16 (o aluno: "eu tenho 4 contas, nao sei pq vc fica falando que criei 3 e travei na 4ª. isso faz tempo. eu ja criei a 4ª, e nao tentei mais dps, pq to colendo informaçoes com os alunos, pra dps decidirmos"):** a frase não se usa mais, com trava (o "FATO VENCIDO" do `conferir_volta.py`). No lugar: "to com 4 contas e quero criar mais"; o número sai sempre do `FATOS`, "As contas do Muse do aluno".
 - **2m2 (21/12/2026, a volta ao Mattias, "mandei assim"):** **Com trava desde 21/12 ~12h20 (a volta à Mary); em horas desde ~13h10 (o aluno: "agora nao precisa mais vir com a desculpa da demora, pq sao conversas que os alunos responderam a menos de 24h"):** com menos de 24 h desde a última mensagem da pessoa, a volta não abre com a desculpa (a trava barra); com 24 h ou mais, o `conferir_volta.py` não passa sem "desculpa" ou "demora" nas 3 primeiras linhas (`--sem-demora "<motivo>"` só se a conversa colada não é a de agora). quando a resposta da pessoa tem dias, a volta abre pedindo desculpa pela demora ("salve irmao, desculpa a demora kkk acabei ficando meio off daqui esses ultimos dias"); no pedido grande (o 2n), fecha com o porquê e o agradecimento ("precisava resolver esse gargalo, e queria tirar algumas duvidas, pegar alguns ensinamentos / se puder me ajudar, agradeço dms").
 - **2m3 (21/12/2026; o aluno, depois de mandar a volta do joao (Sargento) com 2 linhas a mais: "pra vc ir entendendo o jeito que eu respondo/escrevo"):** o que ele muda nas minhas sugestões é a regra do jeito dele. (1) **Dá algo em troca, não só pergunta:** põe uma informação que serve à pessoa, tirada do que ele viu (ao joao: "pessoal tava comentando que essas contas do muse no bot keycraft shop que te mandei, tava caindo varias", ligada ao bot que ele mesmo tinha passado); (2) **o fecho do pedido grande**, curto ou longo conforme a conversa ("precisava resolver esse gargalo ai"; ao Mattias, a versão longa, com o "se puder me ajudar, agradeço dms"); (3) **a abertura com desculpa** quando a resposta da pessoa tem dias (o 2m2). **Antes de sugerir, eu comparo as voltas ENVIADO com as SUGERIDO dele** (os prints "mandei assim") e escrevo já no jeito final.
 - **2h1 (21/12/2026, com trava; o aluno, sobre o fechamento ao joaozmp: "nao tem mais nada pra perguntar pra ele? daqueles 11/12 assuntos que é obrigatorio sabermos dos alunos? pra saber o que cada um faz, pra destravarmos"):** resposta curta não fecha a conversa enquanto faltar assunto: a volta leva, no jeito do aluno, as perguntas dos assuntos que a ficha marca "NADA AINDA". O `conferir_volta.py` trava a volta sem pergunta com assunto faltando; fechar mesmo assim, só com `--manter "fechar|<motivo>"`. **22/12/2026 ~08h46, também os não prioritários (o aluno, sobre o fechamento ao Diego Lima: "Nao tem nada pra perguntar dos assuntos não prioritários?" e "sim, cobra os não prioritários tambem"):** a volta sem pergunta trava com qualquer assunto "NADA AINDA" na ficha, os ★ primeiro na lista e nas perguntas; só o 10 (as datas) fica de fora, porque só entra se a pessoa tocar.
@@ -13642,6 +13642,72 @@ fala adriano, tudo certo mano? sou o guilherme do mvm
 vi que vc ta no top 100 do mes, parabens irmão
 to vendo com o pessoal como cada um produz, vc usa muse, flow, heygen ou a ferramenta do gustavo?
 eu to no muse, mas criei 3 contas e na 4ª travou
+se vc tb for de muse, quantas contas do muse vc tem e como ta criando elas?
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+
+## NÃO ENVIADAS (23/12/2026 ~02h16; os 6 textos de ~02h14 trocados de novo: o "criei 3 contas e na 4ª travou" é fato vencido; o aluno: "eu tenho 4 contas, nao sei pq vc fica falando que criei 3 e travei na 4ª. isso faz tempo. eu ja criei a 4ª, e nao tentei mais dps, pq to colendo informaçoes com os alunos, pra dps decidirmos")
+- **Não usar os de ~02h14** (Dudu Moletta, Rundouglas, Paula, Bruno Dornellas, Gabriel Xavier, Adriano).
+- **O que já saiu com a frase velha:** as DMs de 23/12 ao Rafael Carneiro e ao Kassio Nunes ("aqui criei 3 e na 4ª travou"). Se eles perguntarem, o certo é: 4 contas, sem tentar outra depois da 4ª.
+
+## SUGERIDO (23/12/2026 ~02h16; as 6 DMs do ranking com o fato certo, "to com 4 contas e quero criar mais"; valem no lugar das de ~02h14; só contam como enviadas quando ele confirmar; todas passaram no `conferir_volta.py`)
+- **Sugerido ao Dudu Moletta:**
+```
+fala dudu, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 15 do ranking geral, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+aqui uso o muse, to com 4 contas e quero criar mais
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+outra duvida irmão kkk
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
+- **Sugerido ao Rundouglas:**
+```
+fala rundouglas, tudo certo mano? sou o guilherme do mvm
+vi que vc subiu no ranking do mes, ta voando kkk
+queria entender como vc produz, é no muse, no flow, no heygen ou na ferramenta do gustavo?
+eu to no muse, com 4 contas, e preciso de bem mais
+se vc for de muse tb, com quantas contas do muse vc roda e como vc cria elas?
+outra duvida irmão kkk
+e a copy, vc pega do viral 100% ou muda alguma coisa?
+```
+- **Sugerido à Paula (a do ranking; são 3 Paulas no Discord: napamidia, paula050673 e paula_18065):**
+```
+oi paula, tudo certo? sou o guilherme do mvm
+vi que vc ta no top 40 do ranking do mes, parabens!!
+vc gera os videos onde? muse, flow, heygen ou a ferramenta do gustavo?
+aqui é no muse, to com 4 contas e quero criar mais
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+outra duvida kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+- **Sugerido ao Bruno Dornellas:**
+```
+fala bruno, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 30 do mes no ranking, foda demais
+teus videos vc gera em qual ferramenta? muse, flow, heygen ou a do gustavo?
+eu uso o muse, tenho 4 contas e to vendo como criar mais
+se vc usa tb, quantas contas do muse vc tem hj e como vc ta criando elas?
+outra duvida irmão kkk
+teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+- **Sugerido ao Gabriel Xavier:**
+```
+fala gabriel, tudo certo mano? sou o guilherme do mvm
+vi teu nome subindo no ranking do mes, brabo
+hj vc ta gerando os videos no muse, no flow, no heygen ou na ferramenta do gustavo?
+aqui to no muse com 4 contas, mas ainda é pouco
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+outra duvida irmão kkk
+teus hooks visuais vc faz igual ao do viral ou muda o objeto/ritual?
+```
+- **Sugerido ao Adriano:**
+```
+fala adriano, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 100 do mes, parabens irmão
+to vendo com o pessoal como cada um produz, vc usa muse, flow, heygen ou a ferramenta do gustavo?
+eu to no muse com 4 contas e quero aumentar
 se vc tb for de muse, quantas contas do muse vc tem e como ta criando elas?
 outra duvida irmão kkk
 teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?

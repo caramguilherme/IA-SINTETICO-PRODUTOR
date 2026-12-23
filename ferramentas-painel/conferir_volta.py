@@ -518,6 +518,12 @@ def main():
         if ruim:
             trava = True
             print(f'\nPALAVRA QUE O ALUNO NÃO USA (o 2m6): "{l}". Reescreva a linha no jeito dele, sem "bizu".')
+    # O fato vencido (23/12/2026; o aluno: "eu tenho 4 contas, nao sei pq vc fica falando que criei 3 e travei na 4ª. isso faz
+    # tempo. eu ja criei a 4ª, e nao tentei mais dps"): o número de contas do Muse dele sai do FATOS ("As contas do Muse do aluno").
+    for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:
+        if re.search(r'(criei|criar|fiz|fazer) (so |mais )?(3|tres)\b|\b(na|da) (4\s?[ªa]?|quarta)( conta)?\b.{0,12}trav|trav\w* na (4|quarta)', norm(l)):
+            trava = True
+            print(f'\nFATO VENCIDO: "{l}". O aluno tem 4 contas do Muse e não tentou criar outra depois da 4ª (23/12). Diga "to com 4 contas e quero criar mais".')
     for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:  # todas as linhas: o pedido pode vir sem "?"
         obvia = next((m for pad, m in OBVIAS if re.search(pad, norm(l))), None)
         if obvia:
