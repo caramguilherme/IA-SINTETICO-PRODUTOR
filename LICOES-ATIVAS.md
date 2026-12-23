@@ -1,7 +1,7 @@
 # LIÇÕES ATIVAS (a versão de leitura das lições: só o que vale hoje)
 
 **O que é:** tudo o que ainda vale das `LICOES-FLOW-E-PROMPTS.md` (de 18/10 a 17/12; posta em dia no pente fino de 01/12 e, com as 2 lições de 16 e 17/12, no de 21/12), sem o histórico. Cada linha traz a data da lição; o caso inteiro (o que aconteceu, o print, a tentativa) está lá, pela data.
-- **Leitura fixa e inteira** antes de todo roteiro, prompt e painel (pedido do aluno, 26/11 09h20: "são 6 documentos pra leitura obrigatoria").
+- **Leitura fixa e inteira** antes de todo roteiro e prompt (pedido do aluno, 26/11 09h20: "são 6 documentos pra leitura obrigatoria").
 - **Lição nova:** o caso inteiro entra nas `LICOES-FLOW-E-PROMPTS.md`, e a regra entra aqui, em 1 linha, na seção certa, no mesmo turno. Regra que caiu sai daqui.
 - **Feita em 26/11/2026 09h27.** O que ficou de fora, por ser só histórico:
   - o Flow para vídeo (créditos, Omni, Frames, agente), que caiu em 18/11;
@@ -13,8 +13,8 @@
 ---
 
 ## 1. O fluxo de hoje
-> **Desde 15/12 o caminho é o GS Focus Hub** (a copy em `copy-ia/`, as imagens no Nano Banana do Flow, os clipes no Muse, tudo pelo app; a legenda, os números, a seta e os sons comigo) ou o vídeo inteiro numa conversa do Muse. Os passos abaixo, com a Central e o painel, são o jeito de antes; o que fala de imagem, fala, voz e mãos vale para qualquer take. (nota de 23/12)
-1. **Imagem no Nano Banana 3 do Flow**, com a folha v5 anexada e a skill `prompt-nano-banana` (`REGRAS-DA-NORA.md` 9.0, 23/12/2026 ~10h47; de 27/11 a 15/12, no Muse). → 2. **Prompt de cada take:** pela Central (o corpo inteiro com 1 imagem) ou escrito por mim no painel (takes avulsos e multi-ângulo). → 3. **Vídeo no Muse**, na conversa da Nora. → 4. **FusionZ** (corta o silêncio e junta). → 5. **CapCut** (só a música). → 6. **Eu edito** (P45) e devolvo o `-final` e o `-final-FACE`. (18/11 11h57; 25/11)
+> **O caminho é o GS Focus Hub** (a copy em `copy-ia/`, as imagens no Nano Banana do Flow, os clipes no Muse, tudo pelo app; a edição inteira comigo) ou o vídeo inteiro numa conversa do Muse. O que está abaixo sobre imagem, fala, voz e mãos vale para qualquer take.
+1. **Imagem no Nano Banana 3 do Flow**, com a foto v5 da Nora e a skill `prompt-nano-banana` (`REGRAS-DA-NORA.md` 9.0; na cópia, o prompt do Felps, com o print do viral). → 2. **Os takes e os clipes** pelo GS Focus Hub, no Muse. → 3. **Eu edito** (o corte dos silêncios, a legenda, a caixa, os números, a seta, os sons e a música; a skill `editar-video-nora`) e devolvo o vídeo pronto. (23/12)
 2. A Central de animação também gera a Nora com a trava do Blueprint, com a roupa e os outros campos livres (aluno, 25/11 17h20).
 
 ## 2. Imagens (no Nano Banana 3 do Flow desde 15/12; de 27/11 a 15/12, no Muse; antes, no Flow)
@@ -103,9 +103,9 @@
 1. **Isolado de tudo o que é da Nora e do aluno na Meta** (`REGRAS-DA-NORA.md`). Na conversa da Nora vai só o pedido de geração: pergunta e conversa gastam tokens (uma pergunta custou ~1% do grátis da semana). Dúvidas vêm para mim. (18/11; 19/11 ~10h30)
 2. **1 versão só por prompt** ("exactly ONE video clip, only one version"). Se sair errado, pede de novo só aquele. (18/11 ~17h05)
 3. **No máximo 6 clipes por mensagem:** em lotes de 6, com a imagem de novo a cada lote. (19/11 ~01h)
-4. **O nome de cada clipe** vai no prompt ("Name this clip exactly …"). O download sai como `media-generation-<nome>-0-<código>.mp4`, e a ordem na FusionZ fica certa. A 1ª leva às vezes vem com nome aleatório: aí a lista de renomear do painel diz as primeiras palavras de cada take. O clipe 01 do Muse é o 1º take da colagem. (23/11 18h52; 24/11 18h11 a 18h35)
+4. **O nome de cada clipe** vai no prompt ("Name this clip exactly …"). O download sai como `media-generation-<nome>-0-<código>.mp4`, e a ordem na FusionZ fica certa. A 1ª leva às vezes vem com nome aleatório: aí eu digo qual é cada um pela fala. O clipe 01 do Muse é o 1º take da colagem. (23/11 18h52; 24/11 18h11 a 18h35)
 4b. **Os takes só do Face (o começo novo e o CTA do comentário) vão no fim da mesma colagem da Central**, e o Muse gera tudo de uma vez (T01 a T15). O gerador confere que a 1ª frase de cada take não cabe no anterior. (pedido do aluno, 26/11 ~17h10)
-5. **Take avulso (1 a 3 clipes) vai só no Muse**, com o prompt completo do painel, sem a Central. No multi-ângulo também (cada take com a sua imagem). (25/11 15h55; 26/11)
+5. **Take avulso (1 a 3 clipes) vai direto no Muse**, com o prompt completo. No multi-ângulo também (cada take com a sua imagem). (25/11 15h55; 26/11)
 6. **O limite:** ~12 takes por conta a cada 7 dias, confirmado em 17/12 numa conta com 5 bi de tokens (os relatos antigos falavam em 15 a 150 por dia). Se aparecer `video_daily_budget_exhausted`, não insistir nem criar conta: continuar no dia seguinte e me avisar, que eu ajusto o horário do post. (19/11 ~02h; 24/11)
 7. **O custo**, pelos prints de 19 e 21/11: ~2,6% do grátis da semana por clipe (o grátis renova toda quarta) e o bilhão rende ~385 clipes. É estimativa: o saldo exato está na tela de Utilização do Muse, e eu não pergunto o saldo.
 8. **O clipe sai inteiro (~10 s)**, com suspiro e movimento depois da fala. Quem corta sou eu, pelas palavras. A sensibilidade da FusionZ não sobe. (19/11 01h20)
@@ -114,7 +114,7 @@
 - **Ação física no Muse (30/11):** o lugar da ação tem de estar no quadro da imagem (o chão para algo cair); senão o Muse esconde a ação. Take com ação física se confere de 0,1 em 0,1 s no trecho da ação. (`LICOES`, 30/11 ~17h00)
 - **Acidente no Muse (30/11):** o Muse não faz algo cair "sem querer"; monta-se em pedaços (a fala até o acidente, o close do objeto caindo, a reação com o objeto já no chão). (`LICOES`, 30/11 ~17h37)
 - **Take com erro pequeno fica** (a palavra repetida, a frase a mais no fim, a letra dobrada): eu corto na edição. Só se pede de novo o take com palavra trocada ou faltando, rosto ou voz errados ou mão quebrada. O erro 503 ("sobrecarregado") é do Muse: esperar e mandar de novo. (27/11)
-- **Desenho e escrita à mão: fora dos painéis** (decisão do aluno, 01/12 ~02h20). O Muse faz o traço aparecer sozinho, e pedir para "arrumar" piorou 2 vezes. Se um dia voltar: 1 ação de desenho por clipe; cada clipe começa do último quadro do anterior, que eu tiro e devolvo; gerar de novo do zero; no máximo 2 tentativas. (01/12)
+- **Desenho e escrita à mão: fora dos vídeos** (decisão do aluno, 01/12 ~02h20). O Muse faz o traço aparecer sozinho, e pedir para "arrumar" piorou 2 vezes. Se um dia voltar: 1 ação de desenho por clipe; cada clipe começa do último quadro do anterior, que eu tiro e devolvo; gerar de novo do zero; no máximo 2 tentativas. (01/12)
 - **Clipes sem fala em sequência (um passo a passo):** a imagem de partida vem do último quadro do clipe anterior, nunca de uma imagem gerada à parte (o sol da `d3011-maos-sol-IMG` saiu diferente do círculo do B1). (01/12)
 - **O hook visual (05/12):** 4 ou 5 vídeos, 1 ação clara em cada, e eu guardo 1 a 1,5 s de cada; a surpresa nasce no corte (o que o plano seguinte revela), nunca num clipe só com 1 objeto na cena da fala. O teste do aluno: "que surpresa tem nisso? que curiosidade tem nisso?" (regra 4c; `LICOES`, 05/12 ~20h10)
 
@@ -122,7 +122,7 @@
 1. **Usada no corpo inteiro com 1 imagem:** as colagens (fala + movimentação) → "COPIAR TUDO JUNTO" → o aviso do Muse antes do bloco → o Muse, em lotes de 6. (18/11 11h57)
 2. Não clicar em "Resetar valores" nem em "REGERAR BLOCO". Velocidade **Média (155–180 WPM)**. A frase seguinte só vira outro take com **10 palavras ou mais**. (17 a 18/10)
 3. **O campo "Prompt de consistência de voz"**, sempre com o texto da Nora. (19/11)
-4. **Se algum campo ou botão da Central não bater com o painel**, o aluno manda print antes de gerar. (09/11)
+4. **Se algum campo ou botão do app não bater com o que eu passei**, o aluno manda print antes de gerar. (09/11)
 
 ## 7. FusionZ (só para takes de fora do GS Focus Hub; a 12.1, 23/12/2026 ~19h50)
 1. Arrastar todos os takes de uma vez: modo 01, -30 dB, 0,30 s, 60 ms, zoom DESLIGADO, "Juntar tudo" LIGADO, corte seco. Ela junta pela **ordem do nome**: números com 2 dígitos (T01…T15).
@@ -132,7 +132,7 @@
 1. **Antes de cortar**, `ffprobe` o `start_time`: o vídeo do montado começa em 0,083 s e o áudio em 0. (11/11 ~10h)
 2. **Palavra tirada do meio da frase** (o "money" no Face) sai pela energia do áudio (janelas de 10 ms), de um silêncio a outro, de preferência junto com o "and" que a liga, e nunca pelo tempo do Whisper. (24/11 18h56)
 3. **O Whisper erra a emenda dos takes:** ele adianta a 1ª palavra do take seguinte e encurta a última do anterior (no nora79, o "But if" do T05 marcado 1,5 s antes; o "unexpectedly" cortado). Antes de cortar um take inteiro (a versão do Face), conferir a emenda pela energia e pela troca de cena, e corrigir as palavras à mão. (26/11 ~01h)
-4. **Todo vídeo final é transcrito de novo e comparado com a fala do painel** antes de ir para o aluno (palavra faltando, palavra cortada, palavra que devia sair). (24/11)
+4. **Todo vídeo final é transcrito de novo e comparado com a copy** antes de ir para o aluno (palavra faltando, palavra cortada, palavra que devia sair). (24/11)
 5. **Física estranha** (objeto boiando, atravessando vidro, mão que funde) se corta antes de acontecer. (16/11)
 6. **Sobreposição de imagens:** entre imagens, corte seco (o fade mostra a Nora por baixo); o `enable` até b + 0,04, conferido pelo `pts`. (15/11)
 7. **Texto e número entre 8% e 92% da largura** (o Face corta as laterais no iPhone); a caixa do topo nunca sobre os olhos (selfie de perto: os olhos ficam a 20–23% da altura). (03/11; 11/11)
@@ -142,8 +142,6 @@
 11. **O título no topo fica acima da cabeça em todos os enquadramentos**, os abertos inclusive: medir onde a cabeça começa em cada um (no nora88, ~18,4% nos takes abertos). (30/11 ~23h45)
 12. **Cena com bandeira, texto ou número: variação sem espelho** (`variacao_sem_espelho.py`; o espelho inverte a bandeira). (28/11)
 
-## 9. O painel
-Saiu da leitura no 4º pente fino (23/12/2026): não há painel desde 15/12. O texto inteiro está no `HISTORICO-REGRAS.md`, "Movido do LICOES-ATIVAS". A numeração das outras seções fica igual.
 
 ## 10. Buscar, conferir e registrar
 - **Antes de dizer que uma copy da mineração vende outro produto, ler o `LEIA.md` da mineração anterior** (16/12, o "abundance aligner" de novo): as contas da lista vendem o Auraly; o "aligner" é o nome que a copy dá ao funil (também no `agentes/minerador/CLAUDE.md`).
@@ -152,4 +150,4 @@ Saiu da leitura no 4º pente fino (23/12/2026): não há painel desde 15/12. O t
 3. **Todo link que o aluno manda entra no documento no mesmo turno.** Antes de dizer que algo é "novo", procurar. (09/11)
 4. **Prints salvos em JPEG**, qualidade 85, no tamanho original. (10/11)
 5. **Pergunta ao Clone com até ~4.000 caracteres.** (15/11)
-6. **Antes de afirmar como um vídeo saiu** (zoom, música, corte), conferir o arquivo; nunca supor pelo painel. (19/11 01h25; 25/11, a música do nora76)
+6. **Antes de afirmar como um vídeo saiu** (zoom, música, corte), conferir o arquivo; nunca supor pelo roteiro. (19/11 01h25; 25/11, a música do nora76)

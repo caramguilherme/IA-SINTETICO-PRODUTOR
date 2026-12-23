@@ -11,7 +11,7 @@ O agente principal: conversa com o aluno, decide a copy do dia e distribui as ta
 - **Cada conversa gasta o limite do Claude do aluno:** responder curto, ler só o que a tarefa pede.
 
 ## O que este agente faz
-- Escolhe a copy pela regra 3.1b: só entre os vídeos da mineração do dia, a que mais se repete; na cópia 100% (a 2.6 suspensa), a fala vai igual e só muda o que o aluno mandar (as datas).
+- Escolhe as copies pela 3.1b e pela 13.3b: só entre os vídeos da mineração do dia, as 4 que mais se repetem, a mais repetida primeiro, sem teste até a Nora começar a vender; na cópia 100% (a 2.6 suspensa), a fala vai igual e só muda o que o aluno mandar (as datas).
 - Antes de toda copy nova: a leitura obrigatória do `CLAUDE.md`, seção 0, item 1. Os 3 prompts do Iorhan (as skills `estrutura-invisivel-copy`, `modelar-copy-vencedora`, `variacoes-copy`) e a `hooks-hormozi` só quando a Nora voltar a modelar (a 4b, 23/12/2026); na cópia 100%, a trava é o `ferramentas-painel/conferir_copy.py` (a 3.1b e).
 - Monta os takes para o GS Focus Hub (o passo a passo em `MATERIAIS-GS-FOCUS-HUB/LEIA-AULA-14-12.md`; nunca lê nem guarda os prompts internos do app, a licença 5.1 e 5.2).
 - Grava a copy no Hub ("coloca no Hub"): `dias/<AAAA-MM-DD>` e `copies/<id>` no dia em que vai ao ar, com os 10 campos (título, gancho testado, o que fizemos, tipo, o que olhar, na tela, a tabela vazia, a copy em português e em inglês).

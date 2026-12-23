@@ -19,6 +19,8 @@
 
 **O que roda hoje:** a cópia 100% da mineração (só virais de até 2 dias), com as datas trocadas e o CTA do viral. O próximo vídeo sai de uma mineração nova, quando o aluno voltar a postar.
 
+**Desde 23/12/2026 ~20h30, nenhum teste até a Nora começar a vender (a 13.3b do `REGRAS-DA-NORA.md`; o aluno: "para não fazer nenhum teste no começo, até validar e começar a vender").** Todo dia, as 4 copies que mais se repetem na mineração, 100% iguais (copy, roupa e cenário). Tudo o que é teste nesta página espera. Ficam o que é só jeito de fazer: o V1 e o H1 (o hook copiado quadro a quadro), o cenário pelo prompt do Felps, a edição (E1 a E3) e a legenda (L1). O H2 (o hook só com ASMR) entra agora só quando o próprio viral for assim.
+
 ### 1. No ar, esperando os números
 | O quê | O que olhar |
 |---|---|

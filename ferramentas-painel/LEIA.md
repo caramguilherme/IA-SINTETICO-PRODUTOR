@@ -29,7 +29,6 @@ Só ficam aqui as ferramentas em uso. Os scripts antigos (painéis de 22/10 a 10
   - **A aceleração:** 1,15x pelo `atempo`.
   - **Só no nora89:** os blocos do Face numa ordem própria, os cortes de palavras trocadas pelo Muse (medidos pela energia e conferidos transcrevendo a emenda) e o clipe do círculo por cima do T05.
   - **A seta** vai depois, pelo `editar_video.py` com a spec que o script grava (`ferramentas/specs/spec-nora8N*.json`).
-- `conferir-painel.js` (30/11): além dos erros da página, barra o painel com 2 ou mais colagens fora da regra 11.9 (1 aviso do Muse por colagem, com a imagem e os nomes dos takes dela). **De 01/12 a 15/12 (a regra 4b de antes; desde 23/12/2026 os prompts só rodam na modelagem):** do nora90 em diante, barrava também o painel cujo pacote não aponta (campo `copyIA`) para a pasta `copy-ia/<data>-<base>/` com os 3 prompts da aula de copy com IA (`1-ESTRUTURA-INVISIVEL.md`, `2-MODELAGEM.md` com o Gancho A e o B, `3-VARIACOES.md` com 20 ganchos, 5 corpos e 2 CTAs).
 
 ## Métricas: `dashboard/`
 - `preparar_csv.py`, `conferir-dados.js`, `index.html`, `store/` e a receita `COMO-RECRIAR.md`.
@@ -49,8 +48,7 @@ Só ficam aqui as ferramentas em uso. Os scripts antigos (painéis de 22/10 a 10
 - `skills/`: as skills do claude.ai do aluno (`leitura-discord-mvm`, `doc-mvm-legacy`), em pasta e em zip.
 
 
-## `voz_consistencia.py` (19/11/2026)
-O campo novo "Prompt de consistência de voz (opcional)" do gerador de animação da Central. **Todo builder de painel novo chama `VC.adicionar(config)`** na lista de seções da Central: o campo entra na seção 5, logo depois do "Perfil de voz", com o texto da Nora (`VC.NORA`) e o botão de copiar. Nos avatares novos, passar o texto de cada um (`VC.adicionar(config, texto)`).
+- `voz_consistencia.py` (19/11/2026): o texto da voz da Nora (`NORA`), usado pelo `muse/build_video_inteiro.py`.
 - `muse/build_video_inteiro.py` (17/12/2026): a mensagem do vídeo inteiro ao Muse, a partir do `TAKES-GS-FOCUS-HUB.txt` de uma copy (uso no topo do arquivo); a ativação V3 vai antes, numa conversa nova; a saída passa pelo `conferir_fatos.py` com o FONTES ao lado (a 1.9b).
 
 - **`conferir_aviso.py` (19/12/2026, a trava do aviso; o item 0b do `CLAUDE.md`):** `python3 -I ferramentas-painel/conferir_aviso.py proxy muse insta`. Antes de todo aviso ou "não pode" ao aluno: as decisões dele no `FATOS`, os professores no Discord (a resposta curta vem com as mensagens de antes) e as aulas com o minuto, com [LIBERA] e [PROÍBE/AVISA]. As minhas notas não entram. `--todos` mostra também os trechos com 1 termo só.
@@ -83,7 +81,7 @@ O campo novo "Prompt de consistência de voz (opcional)" do gerador de animaçã
 - **Sons (a regra 12.4b):** `ferramentas/galeria_sons.py` (a galeria dos sons da mineração e o mapa de onde entram; o `minerar.py` já o chama); `ferramentas/separar_efeitos.py` (o MRX: separa a fala, a música e os efeitos); `ferramentas/som_igual.py` (o mesmo som entre 2 recortes da galeria); `ferramentas/som_parecido_espectro.py` e `ferramentas/som_impressao_digital.py` (16/12: achar um arquivo de fora dentro de um vídeo; o 2º foi o que passou no controle); `ferramentas/sons/montar_impact.py` (junta camadas de impact com os picos alinhados).
 - **Imagem e story:** `ferramentas/texto_story_nativo.py` (o texto do story, a skill `story-nora`); `ferramentas/girar_letras.py` (gira as letras que saíram viradas no papel); `ferramentas/montar_desejo.py` (imagens do desejo no vídeo, em tela cheia ou dividida).
 - **Mineração:** `mineracao/montar_lotes.py` (um prompt da extensão por lote de perfis); `mineracao/regua_v3.py` (o que baixar, do mais forte ao mais fraco); `mineracao/historico_perfis.py` (os perfis que não compensa seguir).
-- **Hub:** `hub/backup_para_seed.py` (copia o banco do Hub para o git, antes de trocar de conta).
+- **Hub:** `hub/hub_troca.py` (23/12/2026: leva os dados do Hub de uma conta para a outra pelo git, nos 2 sentidos; o uso no topo dele e no `PASSAGEM-DE-CONTA.md`), `hub/testar_hub_troca.py` (13 checagens) e `hub/backup_para_seed.py` (o jeito antigo, só de ida).
 - **No arquivo desde 23/12/2026 ~02h36 (o aluno: "pode mandar"):** `abrir-painel.js`, `conferir-painel.js`, `conferir_signos.py` e `kit-portal/`, em `../arquivo/paineis/scripts/`.
 - **`conferir_volta.py`, 5 correções (23/12/2026 ~02h30, no pente fino):** (1) as contas de dias (os 14 dias, o post de 7 dias) usam a data de Brasília: das 21h à meia-noite contavam 1 dia a mais; (2) a trava do fato vencido só pega frase sobre conta ("na 4ª cena" passa); (3) a lista repetida dos 11 assuntos saiu, vale a da ficha; (4) o cumprimento ("tudo certo?") não conta mais como pergunta; (5) por isso, a volta só com o cumprimento agora trava no 2h1. Testadas na Paula, nos 2 sentidos.
 - **`testes/teste_erros_plantados_conferir_fatos.py` (23/12/2026 ~02h30):** tinha parado de testar, porque o texto-base já era reprovado sem erro plantado. Agora roda a base antes e só conta a reprovação nova: 11 de 12, como em 07/12.

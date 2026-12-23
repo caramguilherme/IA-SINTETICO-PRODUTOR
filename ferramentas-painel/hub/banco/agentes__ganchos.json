@@ -1,0 +1,9 @@
+{
+ "atualizado": "16/12",
+ "funcao": "Cria as variações de gancho visual a partir da mineração e grava os Ganchos visuais.",
+ "icone": "🎬",
+ "nome": "Ganchos Visuais",
+ "nota": "Regras em agentes/ganchos/CLAUDE.md. A conversa \"🎬 Ganchos Visuais\" está aberta na lista de conversas do Claude Code (etiqueta agentes).",
+ "ordem": 6,
+ "status": "parado"
+}

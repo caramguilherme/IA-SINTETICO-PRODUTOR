@@ -1,0 +1,9 @@
+{
+ "atualizado": "16/12",
+ "funcao": "Lê os números que você preenche no Hub de testes e grava o Placar por avatar.",
+ "icone": "📊",
+ "nome": "Analista",
+ "nota": "Regras em agentes/analista/CLAUDE.md. A conversa \"📊 Analista\" está aberta na lista de conversas do Claude Code (etiqueta agentes).",
+ "ordem": 4,
+ "status": "parado"
+}

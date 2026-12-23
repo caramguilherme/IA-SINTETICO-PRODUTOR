@@ -18,3 +18,4 @@ HISTORICO-DISCORD/**/*.m4v
 # 23/12/2026: os originais do grupo do WhatsApp (os telefones dos alunos, as telas com código e os blocos) ficam fora do git;
 # no git ficam a conversa sem os números, o inventário, as notas, o LEIA.md e as imagens liberadas uma a uma (ler_grupo.py).
 MATERIAIS-GRUPO-WPP-APPYON/*/midia/
+ferramentas-painel/hub/gravar/

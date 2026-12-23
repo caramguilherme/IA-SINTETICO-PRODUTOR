@@ -1,0 +1,9 @@
+{
+ "atualizado": "16/12",
+ "funcao": "Lê a mineração e o placar e escreve o Plano do dia.",
+ "icone": "🧭",
+ "nome": "Estrategista",
+ "nota": "Regras em agentes/estrategista/CLAUDE.md. A conversa \"🧭 Estrategista\" está aberta na lista de conversas do Claude Code (etiqueta agentes).",
+ "ordem": 5,
+ "status": "parado"
+}

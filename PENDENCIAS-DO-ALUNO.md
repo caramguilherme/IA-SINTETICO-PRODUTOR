@@ -4,13 +4,12 @@ Responda pelo número ou pelo nome do item.
 
 ---
 
-## Do 4º pente fino (23/12/2026 ~18h08): 5 itens para você decidir
+## Do 4º pente fino (23/12/2026 ~18h08): o que ainda falta
 O que eu tinha certeza já corrigi (o diário do `CLAUDE.md`, 23/12 ~18h08). Estes mexem em regra ou em coisa sua, então esperam você:
 1. **A edição pelo Claude (o documento do Jean Lucas):** a legenda B, o opencv, a Merriweather e a AssemblyAI estão decididos e instalados (23/12/2026 ~20h15). **A chave da AssemblyAI funciona desde ~20h25.** **Falta você:** (a) se a chave salva for a que foi colada no chat, criar outra no painel da AssemblyAI, trocar no mesmo lugar (Prefixo vazio) e apagar a antiga; (b) mandar 1 vez o arquivo da música de sempre; (c) se quiser, de 2 a 5 vídeos com a edição que você gosta.
-2. **A regra 13.3b diz que "o que vem dando certo" são as letras do nome com o corpo da maioria** (de novembro). Hoje o que roda é a cópia 100% da mineração. **Minha sugestão:** trocar por "1 teste por dia, e o resto é a cópia 100%", e mandar o texto antigo para o histórico.
-3. **Sobraram trechos do painel nas regras** (a frase solta no fim da seção 1, a 3.3, a 4c e a trava da 12.4b), e as seções 15 e 16 só listam decisões que já entraram. **Minha sugestão:** tirar os trechos e mandar as 2 seções para o histórico. Nenhuma regra em vigor muda.
-4. **O CLAUDE.md me manda ler o `CONTATOS` inteiro a cada leitura do Discord.** Ele tem 1,4 MB e não cabe: eu não cumpro essa parte, leio a ficha de cada pessoa. **Minha sugestão:** a ordem virar "a ficha de cada pessoa citada". O `CONTATOS` fica inteiro, sem mexer.
-5. **Você tem 2 Hubs** (um na contatocaram, outro na tiklojinhadogui), e o que você preenche num não aparece no outro. **Minha sugestão:** usar só o da contatocaram, e o outro fica parado, sem apagar. Se você preencheu algo no da tiklojinhadogui depois de 19/12, me avisa antes.
+2. **Quando os testes voltam?** Desde 23/12/2026 ~20h31 vale a sua decisão: nenhum teste até a Nora começar a vender (a 13.3b). **Minha sugestão:** voltar a testar na 3ª venda, porque 1 ou 2 podem ser sorte.
+3. **A leitura do Discord e o arquivo das conversas:** a ordem escrita me manda ler o `CONTATOS` inteiro (mais de 250 mil palavras) a cada leitura, e não cabe. **Minha sugestão:** ler a ficha de cada pessoa que apareceu na leitura. O arquivo fica inteiro, sem mexer.
+4. **O Hub nas 2 contas:** resolvido, os dados vão e voltam pelo git. **Falta você:** na próxima vez que entrar na tiklojinhadogui, mandar a mensagem de troca (o `PASSAGEM-DE-CONTA.md`, "Os 2 prompts da troca"), para eu trazer o que foi preenchido lá e levar o que mudou aqui.
 
 ## Para você fazer
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.

@@ -28,14 +28,14 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 10. **Ler uma DM inteira pelo claude.ai:** o modelo é `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-LITO-21-12.md`, com o `-FONTES.md` ao lado.
 
 ## Os 2 tipos de troca
-- **A pausa do limite de 5 horas** (volta no mesmo dia): na outra conta, só as conversas com os alunos. Não publicar o Hub nem criar agentes. Abrir a sessão no ambiente "ia-sintetico-produtor".
+- **A pausa do limite de 5 horas** (volta no mesmo dia): na outra conta, o que o aluno pedir. Levar os dados do Hub (abaixo); não criar agentes. Abrir a sessão no ambiente "ia-sintetico-produtor".
 - **A troca de semana** (o limite semanal acabou): os 2 prompts abaixo e o passo a passo da conta nova.
 
 ## Os 2 prompts da troca (17/12/2026 ~15h36; o aluno: "que prompt eu posso usar pra te mandar quando eu for trocar de conta? que seja algo que eu possa usar, independente do dia")
 **Na conta velha, antes de sair (aos ~98% do limite semanal):**
 ```
 Vou trocar de conta agora. Antes, deixa tudo pronto para a conta nova:
-1. Copia o banco do Hub para o git (todas as coleções e as imagens da página), num backup com a data de hoje.
+1. Passa os dados do Hub desta conta para o git, com o hub_troca.py, até dar "TUDO IGUAL".
 2. Escreve no PASSAGEM-DE-CONTA.md um bloco 0-AGORA novo, com a data de hoje: o que foi feito desde a última troca, o que ficou em andamento e o passo a passo da conta nova.
 3. Põe em dia a seção 1 do CLAUDE.md, o topo do PENDENCIAS-DO-ALUNO.md, as conversas dos alunos no CONTATOS e o quadro vivo do COMUNIDADE.
 4. Confere que está salvo no git tudo o que conversamos desde a última troca: as copies e os roteiros (copy-ia/), as minerações e os sons (referencias-virais/ e a galeria), os hooks e os prompts de imagem, as métricas (o METRICAS-NORA.csv e o METRICAS-NORA-LEIA.md), a FILA, o FATOS, as LICOES, as regras, as travas e as skills. O que estiver só na conversa, salva agora.
@@ -46,24 +46,29 @@ Me diz em 3 linhas o que ficou feito e o que só a conta nova consegue fazer.
 ```
 Continuar o projeto da Nora, que vem de outra conta do Claude.
 1. Use a branch claude/lucid-planck-zz5ob8: faça git fetch origin claude/lucid-planck-zz5ob8 e git merge --ff-only FETCH_HEAD antes de tudo.
-2. Leia o CLAUDE.md inteiro e o PASSAGEM-DE-CONTA.md, o bloco 0-AGORA mais recente, e siga a ordem dele: o ambiente, o Hub (publicar de novo com o backup mais novo e a minha imagem), os agentes (só quando eu pedir) e o PENDENCIAS-DO-ALUNO.md.
-3. Me responda em até 5 linhas: onde estamos, o que foi ao ar por último, o que ficou em andamento e qual é o próximo passo. E me manda o link novo do Hub.
+2. Leia o CLAUDE.md inteiro e o PASSAGEM-DE-CONTA.md, o bloco 0-AGORA mais recente, e siga a ordem dele: o ambiente, o Hub (trazer os dados do git com o hub_troca.py, até dar "TUDO IGUAL"), os agentes (só quando eu pedir) e o PENDENCIAS-DO-ALUNO.md.
+3. Me responda em até 5 linhas: onde estamos, o que foi ao ar por último, o que ficou em andamento e qual é o próximo passo. E me manda o link do Hub desta conta.
 ```
 
 ## Na conta nova, o passo a passo
 1. `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD` (se o clone for raso, `git fetch --unshallow` antes de comparar com a `main`).
 2. Ler o `CLAUDE.md` inteiro, o 0-AGORA, a "O Hub de Copies…" e o `PENDENCIAS-DO-ALUNO.md`.
 3. **O ambiente:** testar a rede (`curl -sS -o /dev/null -w "%{http_code}" https://drive.usercontent.google.com` e o mesmo para huggingface.co). Se der 403, a sessão abriu no ambiente errado: o certo é o "ia-sintetico-produtor", e a lista dos endereços e o setup estão no `FATOS-DO-ALUNO.md`, Infraestrutura. O vídeo do Drive baixa com `curl -sS -L -o <arquivo> "https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t"`.
-4. **O Hub:** se a conta já tem um (a contatocaram e a tiklojinhadogui têm), pôr em dia a página e o banco dele; se não tem, publicar de novo (abaixo). Trocar o link na seção 1 do `CLAUDE.md` e no `agentes/LEIA.md`.
+4. **O Hub:** levar os dados pelo `hub_troca.py` (abaixo); se a conta não tem Hub, publicar antes. Trocar o link na seção 1 do `CLAUDE.md` e no `agentes/LEIA.md`.
 5. **Os agentes:** as 5 conversas (Editor, Minerador, Analista, Estrategista, Ganchos Visuais) são de cada conta. Criar de novo com o `create_session` (o modelo no `agentes/LEIA.md`) só quando o aluno pedir, e anotar os ids lá.
 6. **O dashboard** (se o aluno ainda quiser, além do placar do Hub): recriar pelo `ferramentas-painel/dashboard/COMO-RECRIAR.md`.
 7. Commit e push a cada mudança.
 
 ## O Hub de Copies e os agentes na troca de conta (16/12/2026 ~01h30; o aluno: "eu consigo migrar os agentes, o site, tudo, pra outra conta?")
 - **O Hub** existe em 2 contas, que não se falam: a contatocaram (https://claude.ai/artifact/CGnhFBV7oFXPgHb9wCsGHs, slug `5b48d776-e935-424f-8aed-323f2488c92e`) e a tiklojinhadogui (https://claude.ai/artifact/3y6PH13bAE2ErXccVg1F5F, slug `18073f19-e7cc-4e5d-b7a7-de416cb4221e`).
-  - **O jeito 1, sem migrar:** o aluno abre o Hub logado na contatocaram, vai em Compartilhar e convida os e-mails das outras contas dele como Editor, se o menu oferecer o convite por e-mail. Desde 16/12 ~01h30, as regras do banco deixam os Editores gravarem (`write: "admin"`). Assim o mesmo Hub, com os mesmos dados, abre em todas as contas.
-  - **O aluno, 16/12 ~01h35: "nao tem a opçao de nao migrar, pq eu vou precisar migrar. meu limite semanal nao vai durar ate 2h da manha da segunda feira, dia 21".** Vale o jeito 2, com o `ferramentas-painel/hub/backup_para_seed.py` (testado em 16/12 ~01h35 nas copies: os documentos saem iguais aos do seed). **Quando o limite estiver no fim, o aluno avisa antes de sair, para dar tempo da cópia.**
-  - **O jeito 2, publicar de novo na conta nova** (se o convite não existir): antes de sair, a conta velha copia o banco para o git (`db_list` de cada coleção: `dias`, `copies`, `refs`, `fatias`, `mineracao`, `ganchos_visuais`, `agentes`, `placar`, `recados`, `plano`, `futuras`, `rotina_dias` e o documento `rotina/modelo`, em `ferramentas-painel/hub/backup-<data>/`); a conta nova publica `ferramentas-painel/hub/index.html` e `boneco.webp`, declara o `db` e o `assets` e grava os documentos (`db_write_files`). **Os prints enviados pela página** são arquivos dessa página: um por um, `read_asset` na velha e `upload_asset` na nova, trocando o id dentro de `copies/<id>.imgs`. O link novo é outro.
+  - **Os dados vão e voltam pelo git, a cada troca (23/12/2026 ~20h30; o aluno: "eu uso essa conta e quando o limite dela chega, né, eu vou para outra conta. Então tem que transferir de uma conta para outra sempre").** A cópia que vale é a `ferramentas-painel/hub/banco/`. O passo é o mesmo para sair e para chegar:
+    1. `db_list` com `as_file: true` nas 13 coleções do Hub da conta em que estou (`dias`, `copies`, `refs`, `fatias`, `mineracao`, `ganchos_visuais`, `agentes`, `placar`, `recados`, `plano`, `futuras`, `rotina_dias`, `rotina`);
+    2. `python3 -I ferramentas-painel/hub/hub_troca.py <contatocaram ou tiklojinhadogui> <coleção>=<arquivo ou vazio> …` (as 13);
+    3. o que o aluno preencheu nesta conta entra no `banco/`; o que veio da outra sai no `gravar/GRAVAR.json`: mandar no `db_write_files` (até 50 por vez), no slug desta conta, e repetir 1 e 2 até dar "TUDO IGUAL";
+    4. commit. **Mudou nos 2 lados: ele diz "CONFLITO" e não escolhe; eu mostro os campos e o aluno decide** (`--fica hub <documento>` ou `--fica git <documento>`).
+  - **Quando rodar:** na 1ª mensagem de toda sessão que troca de conta, sempre que o aluno disser que preencheu algo no Hub, e antes de sair. **O limite pode acabar sem aviso:** por isso a cópia não espera a saída.
+  - **As imagens e os prints** têm um id em cada conta: no `banco/` vão como `@@nome@@`, com o arquivo em `hub/imagens/` e os ids no `banco/SINCRONIA.json`. Print novo: `read_asset` na conta de origem, o arquivo em `imagens/`, `upload_asset` na outra e o id na tabela.
+  - **A página** (`hub/index.html` e `boneco.webp`): se mudou no git depois da última publicação nesta conta, publicar de novo no mesmo slug. Conta nova, sem Hub: publicar, declarar o `db` (gravação `admin`) e o `assets`, pôr a conta em "imagens" no `SINCRONIA.json` e rodar o passo acima.
+  - **O estado em 23/12/2026 ~20h30:** o da contatocaram está igual ao `banco/` (49 documentos). **O da tiklojinhadogui ainda não foi lido desde 19/12:** na 1ª vez que o aluno abrir lá, rodar o passo; ele recebe a Rotina nova, e o que foi preenchido lá vem para cá.
 - **Os agentes** são conversas do Claude Code desta conta e não mudam de conta. As regras deles estão no git (`agentes/`); na conta nova, a conversa principal cria de novo as 5 com o `create_session` (o mesmo título, a etiqueta `agentes`, o repositório, a branch e o papel no início; o modelo no `agentes/LEIA.md`). O histórico das conversas fica na conta velha.
-- **A imagem do aluno** (o boneco do topo): o arquivo é o `ferramentas-painel/hub/backup-2026-12-17/asset__54926d0d12ee1ff50ac2c2f45145ef3f__boneco-do-aluno.jpg`; na conta nova, `upload_asset` e trocar o id no campo `boneco` do `rotina/modelo`.
-- **O backup mais novo do banco** é o `ferramentas-painel/hub/backup-2026-12-17/` (49 documentos e o `ARQUIVOS.json` para o `db_write_files`); o modelo da Rotina em vigor (13h, 17h, 19h e 0h) é o `ferramentas-painel/hub/rotina-1612.json`.
+- **A imagem do aluno** (o boneco do topo): `ferramentas-painel/hub/imagens/boneco-do-aluno.jpg`; os ids das 2 contas estão no `banco/SINCRONIA.json`.

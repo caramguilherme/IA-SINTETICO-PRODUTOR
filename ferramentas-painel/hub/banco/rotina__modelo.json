@@ -1,0 +1,169 @@
+{
+ "blocos": [
+  {
+   "horas": 10,
+   "id": "b1",
+   "inicio": "09:00",
+   "tasks": [
+    {
+     "cor": 0,
+     "desc": "os de 24 h no Hub de testes",
+     "feito": false,
+     "id": "m0",
+     "min": 30,
+     "nome": "Analisar o dia anterior e anotar os números"
+    },
+    {
+     "cor": 3,
+     "desc": "os lotes da extensão; os vídeos de até 2 dias",
+     "feito": false,
+     "id": "m1",
+     "min": 45,
+     "nome": "Mineração da manhã"
+    },
+    {
+     "cor": 4,
+     "desc": "as 4 que mais se repetem nos 15, a mais repetida primeiro; copy, roupa e cenário iguais, só as datas mudam",
+     "feito": false,
+     "id": "m2",
+     "min": 30,
+     "nome": "As 4 copies do dia"
+    },
+    {
+     "cor": 1,
+     "desc": "os takes no app",
+     "feito": false,
+     "id": "m3",
+     "min": 60,
+     "nome": "Vídeo 1: gerar no GS Focus Hub"
+    },
+    {
+     "cor": 5,
+     "desc": "mandar o vídeo final ao Claude",
+     "feito": false,
+     "id": "m4",
+     "min": 30,
+     "nome": "Vídeo 1: conferir e editar"
+    },
+    {
+     "cor": 2,
+     "desc": "Insta e Face, rótulo de IA, link FACE no 1º comentário",
+     "feito": false,
+     "id": "m5",
+     "min": 15,
+     "nome": "Postar o vídeo 1 às 13h + story"
+    },
+    {
+     "cor": 1,
+     "desc": "",
+     "feito": false,
+     "id": "m6",
+     "min": 60,
+     "nome": "Vídeo 2: gerar no GS Focus Hub"
+    },
+    {
+     "cor": 5,
+     "desc": "",
+     "feito": false,
+     "id": "m7",
+     "min": 30,
+     "nome": "Vídeo 2: conferir e editar"
+    },
+    {
+     "cor": 2,
+     "desc": "",
+     "feito": false,
+     "id": "m8",
+     "min": 15,
+     "nome": "Postar o vídeo 2 às 17h"
+    },
+    {
+     "cor": 1,
+     "desc": "",
+     "feito": false,
+     "id": "m9",
+     "min": 60,
+     "nome": "Vídeo 3: gerar no GS Focus Hub"
+    },
+    {
+     "cor": 5,
+     "desc": "",
+     "feito": false,
+     "id": "m10",
+     "min": 30,
+     "nome": "Vídeo 3: conferir e editar"
+    },
+    {
+     "cor": 2,
+     "desc": "",
+     "feito": false,
+     "id": "m11",
+     "min": 15,
+     "nome": "Postar o vídeo 3 às 19h"
+    },
+    {
+     "cor": 6,
+     "desc": "colar as conversas para a resposta",
+     "feito": false,
+     "id": "m12",
+     "min": 30,
+     "nome": "Responder os alunos"
+    }
+   ]
+  },
+  {
+   "horas": 2,
+   "id": "b2",
+   "inicio": "23:00",
+   "tasks": [
+    {
+     "cor": 2,
+     "desc": "à 0h",
+     "feito": false,
+     "id": "n0",
+     "min": 15,
+     "nome": "Postar o vídeo 4 (se houver)"
+    },
+    {
+     "cor": 8,
+     "desc": "a aba Agentes, Plano do dia",
+     "feito": false,
+     "id": "n2",
+     "min": 15,
+     "nome": "Plano de amanhã"
+    }
+   ]
+  }
+ ],
+ "boneco": "@@boneco-do-aluno.jpg@@",
+ "gmv": 19,
+ "meta": "",
+ "metaHoras": 12,
+ "premios": [
+  {
+   "ic": "🎧",
+   "meta": 5000,
+   "nome": "AirPods 4"
+  },
+  {
+   "ic": "⌚",
+   "meta": 10000,
+   "nome": "Apple Watch 11"
+  },
+  {
+   "ic": "📱",
+   "meta": 30000,
+   "nome": "iPhone 17 Pro"
+  },
+  {
+   "ic": "💻",
+   "meta": 60000,
+   "nome": "MacBook M4"
+  },
+  {
+   "ic": "🚗",
+   "meta": 350000,
+   "nome": "BMW 320i"
+  }
+ ]
+}

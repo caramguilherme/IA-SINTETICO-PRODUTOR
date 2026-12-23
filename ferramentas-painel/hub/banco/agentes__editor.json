@@ -1,0 +1,9 @@
+{
+ "atualizado": "16/12",
+ "funcao": "Confere a fala take por take, põe a legenda, os números, a seta e os sons do vídeo copiado.",
+ "icone": "🎞️",
+ "nome": "Editor",
+ "nota": "Regras em agentes/editor/CLAUDE.md. A conversa \"🎞️ Editor\" está aberta na lista de conversas do Claude Code (etiqueta agentes).",
+ "ordem": 2,
+ "status": "parado"
+}
