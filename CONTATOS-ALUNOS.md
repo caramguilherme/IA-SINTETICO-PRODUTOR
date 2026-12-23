@@ -13084,3 +13084,17 @@ outra duvida irmao
 qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
 nao sei se vc ja passou por isso
 ```
+
+## RECEBIDO (22/12/2026 ~23h04; Guilherme Garbellotto, as respostas de 22/12 15h09, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-garbellotto-f.png` e `2026-12-22-garbellotto-f.txt`)
+- **Enviado (14h30), na versão do aluno:** a sugestão de ~14h23 mais curta: "po, to querendo fazer isso tb / fez pelo claude?" e a do clique, sem o "outra duvida".
+- **Recebido (15h09, à pergunta se o agente que minera foi feito no Claude; relato de 1 pessoa, regra 1.9; o ★ 6):** "Fiz pelo ChatGPT".
+- **Recebido (15h09, à pergunta de onde vem o clique hoje; o 5 e o ★ 14):** "100% stories".
+- **O que fica:** **o agente que minera para ele foi feito no ChatGPT**; **o clique vem 100% do story** (sem DM automática e sem o comentário fixado). No quadro vivo (a mineração; o "O QUE FALTA", o 5 e o 14).
+
+## SUGERIDO (22/12/2026 ~23h05; DM ao Guilherme Garbellotto, a volta às de 22/12 15h09 (~8 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 6 mais fundo: se o agente do ChatGPT acha os virais sozinho no Insta ou olha os perfis que ele passa, o que serve à mineração da Nora; o 8: quantos stories por dia, já que o clique é 100% de lá; ele responde curto, 2 perguntas; o 2, a conta presa, fica para a próxima; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` do story depois do alarme):**
+```
+boa, nem sabia que dava pra fazer pelo chatgpt
+ele entra no insta e acha os virais sozinho, ou vc que passa os perfis pra ele olhar?
+e de story, vc posta quantos por dia em cada conta?
+```
