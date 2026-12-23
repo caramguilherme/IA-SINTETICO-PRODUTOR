@@ -13069,3 +13069,18 @@ vc tinha falado que ia tirar a automação, chegou a tirar ou a restrição veio
 te pergunto pq vou configurar a dm automatica aqui no face
 e essas 5 do muse vc criou como? gmail normal ou email temporario?
 ```
+
+## RECEBIDO (22/12/2026 ~22h58; BH Scale, a resposta de 22/12 14h07, mandada pelo aluno em print (fora do git: tem o número de telefone do aluno), `MATERIAIS-DMS-COLADAS/2026-12-22-bh-scale-h.txt`)
+- **Enviado (14h07), na versão do aluno:** só a pergunta do dinheiro da sugestão de ~14h07, com "irmao" na frente e o porquê: "vi que essas promessas costumam derrubar a pagina/perfil" (sem o agradecimento pelo grupo).
+- **Recebido (14h07, à pergunta se a promessa de dinheiro fica igual ao viral; relato de 1 pessoa, regra 1.9; o ★ 4):** "igual / é muito forte essas promessas".
+- **O que fica:** **deixa o dinheiro igual ao viral, porque acha essas promessas "muito forte"** (para vender, pelo jeito), mesmo com o aviso de que costumam derrubar a Página. No quadro vivo (o "O QUE FALTA", o 4).
+
+## SUGERIDO (22/12/2026 ~22h58; DM ao BH Scale, a volta à de 22/12 14h07 (~9 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ todos respondidos; o motivo da queda do Face de 09/12, ligado ao dinheiro na copy (na DM de 13/12 essa parte não foi mandada); o 2, a conta presa, com o "nao sei se vc ja passou por isso" do aluno; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+boa, aqui vou deixar igual tb
+qnd teu face caiu dia 9, eles falaram o motivo? foi por promessa ou outra coisa?
+outra duvida irmao
+qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
+nao sei se vc ja passou por isso
+```
