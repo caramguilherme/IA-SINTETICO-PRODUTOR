@@ -13410,3 +13410,6 @@ entao com 1000 creditos vc faz uns 4 por dia no avatar 3
 a aula é de setembro, confere no heygen se ainda gasta isso
 ```
 **Ficam sem resposta nossa:** o Risely (o juandrade e o M4rc0s-TTS), o link no comentário na hora ou depois (o Tomas), o emulador (o Paulo Sampaio), o notebook (a Gessica), a empresa internacional na Appyon Pay (a MJ COMPANY), o hook em geração separada (a Ari & Lu - Hope): não sabemos com certeza.
+
+## ENVIADO (23/12/2026 ~01h40; dudupm, a 1ª DM, confirmada pelo aluno: "mandei a dm pro dudup,")
+- **Enviado:** a DM da 49ª leitura (o item 2 de 23/12/2026 ~01h33): as 50 contas do Muse, criou ou comprou, quantos vídeos por dia com elas, e se o hook visual é igual ao do viral. Agora espera a resposta dele; sem resposta, a retomada só depois de 14 dias (06/01/2027).
