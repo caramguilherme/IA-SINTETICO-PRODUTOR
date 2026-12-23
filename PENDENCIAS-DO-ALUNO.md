@@ -9,7 +9,7 @@ Responda pelo número ou pelo nome do item.
 
 ## Para você fazer
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
-- **Configurar a DM automática do Face** (22/12). Quando for fazer, me avisa que eu passo o guia. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.
+- **Configurar a DM automática do Face** (22/12). **Adiada em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"), junto com o texto dela.** Quando for fazer, me avisa que eu passo o texto e o guia. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.
 - **Os números de 24 h do nora99 e do nora100** no Hub; do nora99, também a hora e as redes. Com eles eu atualizo a planilha e o dashboard, parado em 11/12 (22/12: "vou mandar jaja").
 - **Fechar e abrir o GS Focus Hub** antes do próximo vídeo: a 1.0.50 (22/12 23h27) resolveu o erro que refazia o mesmo clipe e gastava os créditos do Flow.
 - **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia em que cada uma renova).
@@ -23,6 +23,8 @@ Responda pelo número ou pelo nome do item.
 - **A foto de perfil nova** (a Nora com ~40 anos; o prompt foi mandado em 10/12).
 
 ## As mensagens que faltam mandar
+- **O teste do 360p no Flow** (o mesmo take da Nora em 360p e em 720p, ~32 créditos de um Gmail): adiado em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"); só quando ele pedir.
+- **O convite ao Lucas Dusi** para o grupo do WhatsApp e **a 1ª DM ao Marcelo das vagas** do Flow Ultra (os textos de 23/12 no `CONTATOS`): me diz quando mandar.
 - **As DMs do ranking** (os textos de 23/12 ~12h45): a Paula é a paulat_96949 (a que tem o cargo do AutoEditor; me diz quando mandar); o Adriano é o adrianoduartebr (me diz quando mandar). O Bruno Dornellas saiu às 12h42; o Gabriel Xavier saiu da lista (não está no Discord). **O Baran:** me diz se mandou.
 - **As retomadas com data (14 dias sem resposta):** a partir de **25/12**, Rafael Maia, Eric & Marcos e Leo Nogueira; a partir de **06/01/2027**, Patryck Junior, Rafael Carneiro, Vítor Franke, Dudu Moletta, Rundouglas e Bruno Dornellas. Você avisa no dia, e eu escrevo pelas travas.
 
