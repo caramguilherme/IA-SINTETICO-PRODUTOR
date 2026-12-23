@@ -14911,3 +14911,23 @@ força ai kkkk, deixa o claude gerando de noite que amanha ta tudo pronto
 esses novos vao ser no desenho ainda, ou ja ta fazendo com avatar tb?
 e qnd o pessoal começa a ver mas sai no meio do video, vc mexe na copy ou ja parte pra outra?
 ```
+
+## RECEBIDO (23/12/2026 ~17h44; Marcus (chin4503), as respostas de 23/12 17h37 e 17h38, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-marcus-17h38.txt`)
+- **Enviado (15h21 e 15h22):** a volta sugerida (o treino; a call hoje ou na segunda; o que o th fez, com as 20,9 mil curtidas e os 13,6 mil comentários; se o link na DM é à mão ou automático).
+- **Recebido (17h37, ao vídeo do th e à call):** "caralho man / é muita sorte kakakakak / Mas que bom pro mano / Fecho irmao / c q manda / Po tenta mesmo fazer esse networking / vai ajudar demais" (a call fica para a segunda, 28/12, com o th, se o aluno conseguir).
+- **Recebido (17h38, à pergunta se o link na DM é à mão ou automático; relato de 1 pessoa, regra 1.9; o ★ 14):** "Tem uns que sai automatico / Mas eu tento dar uma variada na copy".
+- **Recebido (17h38, ao que o th fez; uma pergunta dele para nós):** "Entao meio que ele só ta modelando os top creator ne".
+- **O que fica:** **a DM dele no Face sai automática em parte dos vídeos, e ele varia o texto**; ficou com a ideia de que o th "só está modelando os top creators".
+
+## SUGERIDO (23/12/2026 ~17h45; DM ao Marcus (chin4503), a volta às de 23/12 17h37 e 17h38 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 3 mensagens, o 2m8: a 1ª respondendo ao "Po tenta mesmo fazer esse networking", a 2ª ao "Tem uns que sai automatico", a 3ª ao "Entao meio que ele só ta modelando os top creator ne"; a hora da call de segunda, 28/12, e o th; o ★ 14, se ele já tomou restrição de mensagem com a DM; o 3, o resultado do teste do CTA nos primeiros 15 s, que ele contou em 15/12 e nunca fechou; ficam o 2 e o 9; o ★ 2n não cabe, ele não usa o Muse; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+vou chamar ele sim mano
+segunda que horas fica bom pra vc? ai ja combino com ele tb
+
+boa, qnd eu ligar a minha aqui vou variar o texto tb
+vc ja tomou restrição de mensagem por causa dela? vi bastante gente tomando
+
+isso, copy e hook iguais ao que ta viral, so troca a imagem
+e aquele teste que vc tava fazendo, do cta logo nos primeiros 15s, segurou mais gente?
+```
