@@ -13918,3 +13918,21 @@ vou configurar a dm automatica no face aqui, a tua vc faz pela meta mesmo?
 ja tomou restrição de msg por ela?
 e nas copys do face vc deixa promessa de dinheiro, ou tira?
 ```
+
+## RECEBIDO (23/12/2026 ~13h19; Castanho (cvstv8624), as respostas de 23/12 10h58, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-castanho.txt`; o novo são as linhas 20 a 30)
+- **Enviado (22/12 23h31 e 23h32):** a resposta ao "ce tá vendendo já?" (1 venda, 25/11, pelo Face; dias sem postar; "decidindo se farmo conta, se compro, se vou pro heygen / nao queria investir em mais IA sem estar tendo retorno") e as 2 da automação do Face.
+- **Recebido (10h58, ao limite do Muse; relato de 1 pessoa, regra 1.9; o 11):** "vai pro flow man / é o que mais vale na minha opinião".
+- **Recebido (10h58, à 1ª mensagem da automação; o ★ 14):** "direto com link mano, usa o short.io p encurtar".
+- **Recebido (10h58, à restrição de mensagem; o ★ 14):** "restrição de mensagem nao, só pedido de verificação de id".
+- **O que fica:** **a DM automática do Face dele manda o link já na 1ª mensagem, encurtado pelo short.io; não tomou restrição de mensagem, só pedido de verificação de identidade** (igual ao th, 22/12 10h00: "nao tomei restrição / mas ja pediu verificação"); **para a produção, recomenda o Flow no lugar do Muse** (o rateio do Ultra com o Lower Priority, 22/12). No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h20; DM ao Castanho, a volta às de 23/12 10h58 (~2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (ao "vai pro flow man": o caso do aluno, que trava no 4º Gmail do dia (o `FATOS`, 17/12; ele, em 23/12: "problema é criar conta gmail pra ir pro flow"); se o rateio do Ultra pede 1 conta ou várias, e quantos vídeos dá por dia; o ★ 6, onde acha as copys; ficam o 7, o 13 e o 2 para a próxima; a conversa inteira lida; a pergunta do preço do rateio a trava barrou e saiu; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+boa irmao, vou configurar assim entao, valeu
+sobre o flow, meu problema é criar gmail, crio 3 no dia e no 4º o google ja trava
+esse rateio que vc usa, vc entra com 1 conta só ou precisa ter varios gmails?
+e com ele da pra fazer quantos videos por dia?
+outra duvida kkk
+essas copys que vc deixa o dinheiro, vc acha onde? vai no explorar ou segue uns perfis?
+```
