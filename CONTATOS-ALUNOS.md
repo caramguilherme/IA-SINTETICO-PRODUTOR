@@ -13860,3 +13860,4 @@ teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
 
 ## NÃO ENVIADAS (23/12/2026 ~12h45; nada saiu ainda destas)
 - **Ainda não enviadas:** (Paula, Adriano, Gabriel Xavier).
+- **O Gabriel Xavier (~12h45, os prints dos 10 Gabriéis do Discord):** nenhum dá para ligar a ele; segue fora da lista. O Gabriel (gabriellps7) é o que já conversa com o aluno: a última é nossa, de 20/12. O detalhe no `MATERIAIS-RANKING-MVM/LEIA.md`.
