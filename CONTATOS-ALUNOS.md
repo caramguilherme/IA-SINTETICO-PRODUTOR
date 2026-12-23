@@ -13861,3 +13861,4 @@ teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
 ## NÃO ENVIADAS (23/12/2026 ~12h45; nada saiu ainda destas)
 - **Ainda não enviadas:** (Paula, Adriano, Gabriel Xavier).
 - **O Gabriel Xavier (~12h45, os prints dos 10 Gabriéis do Discord):** nenhum dá para ligar a ele; segue fora da lista. O Gabriel (gabriellps7) é o que já conversa com o aluno: a última é nossa, de 20/12. O detalhe no `MATERIAIS-RANKING-MVM/LEIA.md`.
+- **A Paula a chamar é a paulat_96949 (~12h54, pelo cargo do AutoEditor; `MATERIAIS-RANKING-MVM/LEIA.md`), com o texto do ranking de 23/12 (o do 2m7, que passou nas travas).** Na resposta de ~12h51 eu dei outro texto, para a paulaf.rocha_30079, com a patente de 100k no lugar do ranking, sem passar no `conferir_volta.py` (erro meu); só conta se o aluno disser que mandou.
