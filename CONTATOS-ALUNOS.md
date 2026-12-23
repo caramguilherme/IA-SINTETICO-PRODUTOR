@@ -13236,3 +13236,19 @@ vou tentar farmar muse antes
 teu plano renovou por 1 mes ou por ano?
 se eu for assinar te chamo e entro pelo teu link
 ```
+
+## RECEBIDO (22/12/2026 ~23h37; Thiago (thiagomachado7196), as respostas de 22/12 23h27, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-thiago-e.png` e `2026-12-22-thiago-e.txt`)
+- **Enviado (14h36):** a sugestão de ~14h35, na versão que está no print.
+- **Recebido (23h27, à pergunta de onde vem o clique no Face, a DM automática ou o story; relato de 1 pessoa, regra 1.9; o ★ 14 e o 5):** "pra mim é com dm / e link no comentário de cada video".
+- **Recebido (23h27, à pergunta das promessas de dinheiro da copy; o ★ 4):** "algumas deixo / outras modelo igual o Iohan" (o Iorhan).
+- **O que fica:** **o clique dele no Face vem da DM automática e do link no comentário de cada vídeo**, não do story; **o dinheiro, em algumas copies fica igual ao viral e em outras ele modela, do jeito das aulas do Iorhan**. No quadro vivo (o "O QUE FALTA", o 4, o 5 e o 14).
+
+## SUGERIDO (22/12/2026 ~23h38; DM ao Thiago (thiagomachado7196), a volta às de 22/12 23h27 (~15 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o caso do aluno: a venda veio do comentário fixado no Face, e a DM automática ele ainda vai configurar; o ★ 14 mais fundo, a restrição de mensagem; o ★ 13, o vídeo congruente, o único ★ sem nada (o 2n não vale: o Flow em rateio; o ★ 7 respondido em 21/12); ficam o 2, a conta presa, e o 9, a legenda; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+aqui é o link no comentario tb, foi de la que saiu minha venda
+a dm automatica ainda vou configurar
+ja tomou restriçao de mensagem por ela?
+outra duvida
+qnd vc modela um viral, troca o cenario e a roupa da avatar ou deixa igual?
+```
