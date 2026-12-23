@@ -14472,3 +14472,20 @@ qnd começar a girar eu te chamo
 e a dm automatica do face que te falei, vc usa nas suas paginas hj?
 ainda nao liguei a minha pq vi gente tomando restriçao de mensagem esse mes
 ```
+
+## RECEBIDO (23/12/2026 ~15h16; Diego Lima (diegolima_53120), as de 23/12 14h56, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-diego-lima-14h56.txt`)
+- **Enviado (14h41), na versão do aluno:** a volta sugerida (o 360p a 1 crédito por segundo, 100 contas = uns 27 vídeos, baixar em 720p, se já postou algum), com "foda que gosto de priorizar a qualidade tb" no fim.
+- **Recebido (14h56, ao 360p baixado em 720p; relato de 1 pessoa, regra 1.9; o 11):** "Eu baixei em 720p e joguei na IA pra me falar a qualidade, ela falou que estava em 720p / Entao muda nada".
+- **Recebido (14h56, em resposta a uma linha nossa, que a cópia não mostra; deve ser a dos 27 vídeos por dia):** "Sim, aí seria ótimo".
+- **Sem resposta (o 2l):** se já postou algum vídeo feito em 360p e se mudou algo nas views.
+- **O que fica:** **ele já baixou um take de 360p em 720p no Flow; a IA leu o arquivo como 720p.** O arquivo em 720p não prova a qualidade: o take foi feito em 360p e aumentado (dedução minha, a conferir no nosso teste do mesmo take em 360p e em 720p). No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h17; DM ao Diego Lima (diegolima_53120), a volta às de 23/12 14h56 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma mensagem, respondendo ao "Eu baixei em 720p e joguei na IA…"; em troca, os números da Nora no Insta: os 5 falados em 360p (o nora63, 65, 66, 67 e 68) com 122 a 159 views, e os de 720p de antes e depois (o nora54 a 58 e o 69 a 73) com 120 a 246; o piloto de 12/11, em que as 3 estrelinhas viraram bolinhas; o 2l, se ele já postou algum em 360p; ficam de fora o Gmail e as 20 do Muse, que o aluno tirou da volta de 14h41; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+o arquivo sai em 720 msm, mas ele gera em 360 e aumenta dps, ai a IA só ve o tamanho
+fui olhar os meus numeros aqui
+em novembro postei uns 5 em 360p, deram de 120 a 160 views no insta. os de 720p da mesma epoca, de 120 a 240
+entao nas views quase nao mudou, só que detalhe pequeno no rosto some, umas estrelinhas da minha avatar viraram bolinha
+vc ja postou algum em 360p ai ou ainda ta testando?
+```
