@@ -13188,3 +13188,20 @@ e os virais vc minera onde? segue uns perfis ou vai pelo explorar?
 outra duvida
 vc usa automaçao de dm pra quem comenta, ou o clique vem so do story?
 ```
+
+## RECEBIDO (22/12/2026 ~23h29; Castanho, as respostas de 22/12 20h20 e 20h21, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-castanho-c.png` e `2026-12-22-castanho-c.txt`)
+- **Enviado (14h34), na versão do aluno:** a sugestão de ~14h33, sem o "outra duvida irmão kkk".
+- **Recebido (20h20, à pergunta da ferramenta da DM que dá o clique no Face; relato de 1 pessoa, regra 1.9; o ★ 14):** "Pelo messenger mesmo, na aba automações".
+- **Recebido (20h21, à pergunta das promessas de dinheiro da copy; o ★ 4):** "Deixo kkkkkk é o forte da parada".
+- **A pergunta dele (20h21):** "Ce tá vendendo já?".
+- **O que fica:** **a DM que dá o clique no Face é a automação do próprio Meta (o Messenger, a aba de automações)**, sem o ManyChat; **as promessas de dinheiro ficam na copy, "é o forte da parada"**. No quadro vivo (o "O QUE FALTA", o 4 e o 14).
+
+## SUGERIDO (22/12/2026 ~23h30; DM ao Castanho, a volta às de 22/12 20h20 e 20h21 (~3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dele, "Ce tá vendendo já?": a venda de 25/11, pelo Face, e os dias sem postar pelo limite do Muse (o `FATOS`); o ★ 14 mais fundo, para o aluno configurar a dele: o que vai na 1ª mensagem e se já tomou restrição; ficam o ★ 6, o ★ 7 e o ★ 13 para a próxima (ele responde curto); a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois dos alarmes; a 1ª versão, "vc ja manda o link", a trava leu como pedido de link):**
+```
+ainda ta devagar irmao, so 1 venda ate agora, em 25/11, e foi pelo face
+to uns dias sem postar, travado no limite do muse
+vou configurar essa automaçao do face aqui tb
+a 1ª mensagem dela ja vai com o link direto, ou vai um texto antes e espera a pessoa responder?
+ja tomou restriçao de mensagem por ela?
+```
