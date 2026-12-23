@@ -2,6 +2,8 @@
 
 **Por que existe:** o aluno pediu (01/12 ~17h: "eu acho interessante da gente usar… isso ta registrado nas regras? vc nao vai esquecer novamente ne?"). De 23/11 a 01/12 os prompts ficaram parados, porque estavam só na leitura obrigatória e no diário, sem regra nem trava.
 
+> **Desde 23/12/2026 ~10h47 (o aluno: "Aprovo tudo como sugeriu"):** os prompts só rodam quando a Nora voltar a modelar (a 4b). Na cópia 100% da mineração, a pasta tem os takes, a transcrição do viral e o `CONFERIDO.json` do `ferramentas-painel/conferir_copy.py` (a 3.1b e). A trava do painel, abaixo, não roda desde 15/12.
+
 **Uma pasta por copy de base:** `copy-ia/<data>-<base>/` (ex.: `copy-ia/2026-12-02-nora81/`), com:
 - `1-ESTRUTURA-INVISIVEL.md`: a análise frase por frase (skill `estrutura-invisivel-copy`);
 - `2-MODELAGEM.md`: a versão mais forte, com o Gancho A e o Gancho B (skill `modelar-copy-vencedora`);

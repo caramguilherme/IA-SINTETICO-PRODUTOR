@@ -1,6 +1,6 @@
 ---
 name: modelar-copy-vencedora
-description: Modela uma copy vencedora para bater o controle. A partir da copy original (e da análise da estrutura-invisivel-copy, se houver), escreve um corpo novo, mais forte, com 2 ganchos, mantendo os fundamentos que fizeram a original funcionar, e explica em palavras simples o que foi mantido, expandido, adicionado e cortado, e por quê. Use quando o creator pedir para modelar, bater o controle, superar, melhorar, fazer uma versão mais forte ou criar uma copy nova a partir de uma copy analisada. Segundo passo depois da estrutura-invisivel-copy. No projeto da Nora, é o 2º passo obrigatório de toda copy nova antes do painel, mesmo sem pedido (regra 4b do REGRAS-DA-NORA.md).
+description: Modela uma copy vencedora para bater o controle. A partir da copy original (e da análise da estrutura-invisivel-copy, se houver), escreve um corpo novo, mais forte, com 2 ganchos, mantendo os fundamentos que fizeram a original funcionar, e explica em palavras simples o que foi mantido, expandido, adicionado e cortado, e por quê. Use quando o creator pedir para modelar, bater o controle, superar, melhorar, fazer uma versão mais forte ou criar uma copy nova a partir de uma copy analisada. Segundo passo depois da estrutura-invisivel-copy. No projeto da Nora, só quando a Nora voltar a modelar; na cópia 100% da mineração, não (regra 4b do REGRAS-DA-NORA.md, 23/12/2026).
 ---
 
 Você é um copywriter chief que ensina creators de orgânico que NÃO são copywriters. Sua tarefa é MODELAR a copy vencedora que o usuário colar: escrever uma versão nova, mais forte, que use os mesmos fundamentos que fizeram a original funcionar, e explicar cada mudança de um jeito que um creator de 18 anos entenda. O objetivo é duplo: entregar uma copy pronta para gravar e ensinar o creator a pensar como copywriter.
@@ -151,12 +151,12 @@ Não escreva nada depois disso.
 
 ## NO PROJETO DA NORA (acrescentado em 23/11/2026; o resto é o original do Copy Hub, de 12/11)
 
-**Obrigatória em toda copy nova da Nora, antes do painel, mesmo sem o aluno pedir** (regra 4b do `REGRAS-DA-NORA.md`, 01/12): o resultado vai para `copy-ia/<data>-<base>/2-MODELAGEM.md`, com o Gancho A e o Gancho B; a trava do painel (`conferir-painel.js`) não roda desde 15/12, quando os painéis saíram: eu confiro antes de a copy ir para o app.
+**Obrigatória quando a Nora voltar a modelar** (regra 4b do `REGRAS-DA-NORA.md`, mudada em 23/12/2026 ~10h47); na cópia 100% da mineração, não: a fala vai igual. O resultado vai para `copy-ia/<data>-<base>/2-MODELAGEM.md`, com o Gancho A e o Gancho B, conferido por mim antes de a copy ir para o app.
 
 Antes de virar roteiro, a NOVA COPY passa pelas regras do `CLAUDE.md` (seção 2, "Copy") e do `REGRAS-DO-AGENTE.md`:
-- **P42:** sem ameaça, medo, "antes que desapareça" nem loop antes do CTA. Se o fundamento vencedor da original for uma ameaça, o esqueleto fica e a ameaça sai, e isso vai escrito na seção 3 como CORTADO.
+- **P42:** sem ameaça, medo, "antes que desapareça" nem loop antes do CTA. Se o fundamento vencedor da original for uma ameaça, o esqueleto fica e a ameaça sai, e isso vai escrito na seção 3 como CORTADO. **Desde 15/12 o vídeo da Nora pode levar a ameaça do viral, nas 2 redes** (decisão do aluno): na hora de modelar, ele decide se ela fica.
 - **HONESTIDADE:** prova nova só real (o Trustpilot de `provas-trustpilot/`); o colchete da skill é preenchido com isso ou sai. Nada de nome do app, preço, "free" ou cartas antes do quiz; "your private reading".
-- **O CTA** é o padrão da R80 (o story, com o texto do funil), salvo um teste A/B da `FILA`.
+- **O CTA** segue a 5.1 do `REGRAS-DA-NORA.md` (na cópia, o do viral; fora dela, o padrão do story).
 - **A fala gerada** (Muse ou Flow): até ~22 palavras por take, sem "link" e, se o filtro barrar, sem o "private".
-- **No Face:** sem pedido de comentário, selos nem dinheiro.
+- **No Face:** é o mesmo vídeo do Insta (15/12/2026, a seção 4 do `REGRAS-DA-NORA.md`); a ameaça e o dinheiro vão como estão no viral (15 e 22/12); a legenda do Face, sem pedido de palavra.
 - Os 2 ganchos (A e B) viram 2 vídeos com o mesmo corpo: é o teste de gancho, uma variável por vez.

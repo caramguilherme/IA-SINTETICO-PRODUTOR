@@ -13,7 +13,7 @@ O pedido do aluno (08/12, depois da call do Alan Nicolas e com o Antigravity ins
 | # | Agente | Recebe | Entrega | Já existe aqui |
 |---|---|---|---|---|
 | 1 | Mineração | os vídeos minerados (Drive) | transcrições, quadros, sons, a receita da maioria | `minerar.py`, `analisar_audio.py`, `galeria_sons.py`, o site "Baixar ou não" |
-| 2 | Copy | a receita da maioria ou a copy base | os 4 prompts da 4b e a copy final nas regras do Muse | as skills `estrutura-invisivel-copy`, `modelar-copy-vencedora`, `variacoes-copy`; `checar_muse` |
+| 2 | Copy | a receita da maioria ou a copy base | a copy final nas regras do Muse (os 4 prompts da 4b só quando voltar a modelar, 23/12/2026) | as skills `estrutura-invisivel-copy`, `modelar-copy-vencedora`, `variacoes-copy`; `checar_muse` |
 | 3 | Painel | a copy aprovada | o painel HTML publicado | os geradores `build_*.py`, `conferir-painel.js`, `abrir-painel.js` |
 | 4 | Produção (imagens e vídeos) | o painel | as imagens e os takes | é o aluno no Muse; a GS Focus Hub do Gustavo pode virar este agente |
 | 5 | Edição | o montado (Drive) | o `-final` do Insta e o `-FACE` | a skill `editar-video-nora`, `cortar_sincronizado.py`, `editar_0412.py` |

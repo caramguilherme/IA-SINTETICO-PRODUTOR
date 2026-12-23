@@ -12,7 +12,53 @@
    (CLAUDE.md, seção 0.)
 2. **Todo material novo:** guardar o original inteiro, escrever o `LEIA.md` (o que li inteiro, o que não deu para ler e por quê) e trazer para cá, no mesmo turno, cada ideia que entra, com a fonte.
 3. **Quando um item vira vídeo:** marcar "feito (noraNN)" com o resultado. **Quando sai:** "fora", com o motivo.
-4. **Uma variável por vez:** a ordem do "Próximos testes" vale; o resto espera a vez.
+4. **Uma variável por vez:** a ordem da página do topo vale; o resto espera a vez.
+
+## ★ A PÁGINA DE HOJE (feita em 23/12/2026 ~10h47; o aluno: "Aprovo tudo como sugeriu")
+**Esta página é o quadro que vale.** Tudo o que está abaixo dela é o banco de ideias e o histórico, sem nada apagado. Ideia que muda de situação muda aqui no mesmo turno. As letras se repetem no arquivo; por isso cada uma leva a data.
+
+**O que roda hoje:** a cópia 100% da mineração (só virais de até 2 dias), com as datas trocadas e o CTA do viral. O próximo vídeo sai de uma mineração nova, quando o aluno voltar a postar.
+
+### 1. No ar, esperando os números
+| O quê | O que olhar |
+|---|---|
+| nora100 (15/12, 14h20, Insta e Face): a 1ª cópia pelo GS Focus Hub | os números de 24 h no Hub; contra o nora99 |
+| nora99 (13/12): a cópia da "Família no céu" pelo vídeo inteiro no Muse | os números de 24 h, a hora e as redes |
+| C2 (11/12): #usreels e #godblessamerica na legenda do Insta | a % dos EUA e da Índia, contra o aq09 (9,3% e 39,3%) e o aq04 (18,6% e 41,6%) |
+| C1 (11/12): bloquear aos poucos, à mão, as contas da Índia que curtem ou seguem | a mesma % |
+
+### 2. Aprovado, entra no próximo vídeo que servir
+- **V1 (23/12):** o último quadro do hook mudo vira a imagem do 1º take falado (a regra 4d), quando o viral tiver hook mudo.
+- **H1 (16/12):** o hook mudo do viral copiado quadro a quadro, com os mesmos cortes e sons.
+- **L1 (21/12):** a legenda do joao (Sargento), a Merriweather Black, no próximo vídeo editado.
+- **Q1 (21/12):** exportar em 4K, depois que a Joana disser como faz.
+- **L3 (19/12):** o mesmo vídeo no YouTube Shorts; falta abrir o canal.
+
+### 3. Espera o ok do aluno
+- **Produzir mais (o gargalo é o Muse, ~12 takes por conta a cada 7 dias):** o N5 (22/12, o Google Vids); o N4 (17/12), o que sobrou dele: o Flow grátis de todo dia e menos takes por vídeo (o clipe de 30 s perdeu força em 19/12, e o vídeo inteiro numa mensagem travou nos mesmos 12); o N3 (17/12), o Muse só nos takes de rosto; o P2 (14/12), o Claude operando o Muse, que sai se o GS Focus Hub resolver; mais contas do Muse (o aluno junta as informações com os alunos e avisa).
+- **O vídeo:** o G2 de 22/12 (3 a 5 min no Face); o G2 de 16/12 (a imagem própria no 1º take, sem hook); o V1 de 21/12 (a variação mínima do Felps, quando um vídeo pegar).
+- **A conta:** o M1 (22/12, trocar a avatar na mesma conta do Insta); o I2 (16/12, o post das 16h às 16h15, contra a Índia); o S1 de 14/12 (o texto do story diferente a cada dia e o adesivo com texto próprio).
+
+### 4. Depois de outra coisa
+- **Depois da DM automática do Face:** a F3 (21/12, o link 1 a 3 h depois do post), o W1 (16/12, o story da Página com link próprio) e, na hora de configurar, a D1 (12/12) e a D2 (15/12).
+- **Depois de resolver a produção:** as 5 avatares e a 2ª Página (o V1 e o V2 de 11/12, o L2 e o L5 de 19/12), com o PA (16/12, o protocolo de aquecimento) e o A1 e o A2 (os jeitos de aquecer).
+- **Quando a Nora voltar a modelar:** o LP1 ao LP5 (16/12), o F1 e o F2 (14/12), o J2 (13/12), o K1 ao K6 (10/12), o T2 ao T4 de 17/12, o N2 (17/12) e o V2 de 23/12 (as listas de hook), o S2 de 22/12 (as 4 copies do Gustavo, "vamos aguardar") e os corpos prontos, mais abaixo.
+
+### 5. Saiu (não propor de novo sem fato novo)
+| O quê | Quando e por quê |
+|---|---|
+| A série dos signos | 23/12/2026 ~10h47: parada desde 27/11; se um viral de signo aparecer na mineração, ele entra como qualquer outro |
+| Os Trial Reels | 23/12/2026 ~10h47: a opção não existe na conta (procurada em 02/12); volta se o Instagram liberar |
+| A divisão 3 Manifestation + 2 Risely | 23/12/2026 ~10h47: o plano das 5 avatares fica, sem a divisão |
+| O CTA falado mandando para o comentário; o "free" e o "Me siga" como testes | 22/12: o CTA é o do viral, então não há o que testar nele |
+| O T1 e o T2 de 16/12 (a tesoura e o sal) | 22/12: "tesoura e sal vc esquece isso" |
+| O G1 de 22/12 (os 2 virais da aula do Gustavo) | 22/12: "Só virais de 2 dias" |
+| O Lower Priority do Flow (o S1 de 22/12) | 22/12: só na conta Ultra de quem paga |
+| O Veo 3.1 Lite | 21/12: não se testa |
+| Voltar a modelar agora (o L1 de 19/12) | 19/12: "copiar" |
+| O formato da astróloga, a caneta que cai, o desafio de pausar, o story do "gift", o curto sem fala | rodaram e não seguraram (o quadro "Fechados") |
+
+---
 
 ## O QUE O TOP FAZ (as DMs de 11/12; `COMUNIDADE`, 11/12 ~16h45; esperam o ok do aluno)
 - **V1:** uma 2ª Página no Face (no mesmo perfil ou num 2º), com **outra avatar e a mesma copy** dos vídeos da Nora (o Evair: 6 Páginas, a mesma copy, avatares diferentes); a régua do Herick: se os 3 primeiros não passam de 100, troca. **(21/12 ~18h22, o áudio dele de 15h46):** o corpo fica igual, só o hook muda; e, na edição, figurinhas (o 11, o 444 espalhados e animados), um efeito, um filtro diferente e um leve zoom tiram 2 ou 3 vídeos de 1; o vídeo datado tem vida útil.
@@ -126,6 +172,8 @@
 | 04/12 | **ângulo** | A1 × A6 (o amor), com a P4 |
 | depois | **formato** | F1 × F10 (o podcast), com a base na fala |
 
+**[Histórico desde 23/12/2026 ~10h47: o quadro que vale é a página do topo, "★ A PÁGINA DE HOJE"]**
+
 ## QUADRO DE TESTES (refeito em 24/11/2026 02h16, cobrança do aluno: "toda hr vc coloca coisa pra teste, mas quando é pra montar um painel novo, nao sugere testar nada")
 **Como funciona daqui em diante:** este quadro é o que vale. Todo painel novo leva o 1º teste dos "Próximos" que couber nele (ou um de carona, sem mexer na variável do Insta), dito ao aluno numa linha antes de montar e escrito no Resumo do painel ("o que este vídeo testa" e "como se mede"). Item que roda sobe para "No ar"; item lido vai para "Fechados", com o número. O resto do arquivo é o banco de ideias, de onde os "Próximos" saem.
 
@@ -154,7 +202,7 @@
   - **[27/11 ~17h10: vai para a reserva. O "Guidelines" do Insta chama de engagement bait o pedido para compartilhar feito para inflar o engajamento. Antes, roda o teste "Sem nenhum pedido × os selos"; este só roda se o braço com os pedidos ganhar.]** **Teste A/B (proposto pelo aluno em 26/11 11h28, pela régua do Kallaway): o pedido de envio no lugar dos selos, só no Insta.** Hoje o corpo da maioria pede salvar, seguir e "send to yourself" no T08 e no T09 (~50 a 60 s, no nora79), onde ~5% das pessoas chegam: 0 salvo e 0 envio do nora76 ao nora79. **[Corrigido em 26/11 11h35, cobrança do aluno: "SE FOR PELOS 50/60 SEGUNDOS, VAI RESOLVER NADA. NINGUEM CHEGA LA": o pedido vai onde ainda tem gente.]** B = uma linha só, **logo depois da 2ª frase, por volta dos 10 s** (onde ainda ficam ~10% a 20%, contra ~5% aos 50 s), que pede o envio e re-engancha ao mesmo tempo: "Send this to one woman who needs to hear it, and stay with me, because the next part is the one that matters." (o re-gancho do Viewcci, n09, e do Kallaway, n12); os selos do fim saem. **Na legenda do Insta, de carona e a 0 risco:** "Send this to someone who needs it today." Medida: a taxa de envio (ótimo acima de 2%, médio de 0,75% a 2%), as views e se a curva cai logo depois da linha. **Contra:** a aula 65 (1:24:10: os pedidos no meio da copy desconcentram) e o costume de pedir depois do CTA; é contradição, então é teste. Nenhum dos 17 vídeos diz onde pedir: o Kallaway só diz que o envio pesa. **Roda no mesmo dia que o teste da 2ª frase, em outro post** (os dois contra o nora76 a nora79: skip de 44% a 68% e 0 envio). No Face, não (política da Meta contra "compartilhe"; R54). Fica depois do teste da 2ª frase, que é o foco.
  (decisão do aluno, 26/11 ~11h20: "a nora pode postar fotos no story, e falar sobre algo, contar uma historia, criar autoridade… ngm ta inventando nada"; Gio Garcia, n04):** o porquê de uma escolha dela ("I chose this card for today because…"), uma "pílula" no meio da rotina (a foto com o café, a vela, o caderno, e uma frase sobre o que ela notou), uma história curta. Limites: a HONESTIDADE (sem depoimento, resultado de cliente, credencial ou número inventados) e **sem link** (decisão do aluno, 11h28: "O LINK CONTINUA NA IMAGEM, COM O TEXTO. O STORY DELA CONTANDO (VIDEO OU IMAGEM COM TEXTO), É PRA CRIAR AUTORIDADE"); o story do link do dia segue sendo postado antes, para ser o 1º que quem vem do vídeo vê (Clone R1). Medida: os viewers do story de rotina e se os toques no adesivo do story do link mudam.
   - **O story com o print de um comentário real** (Gio Garcia, n04: prints de directs "preservando a identidade"): o "Amen 🙏" de uma seguidora, sem nome e sem foto, com o adesivo do link. HONESTIDADE: só print real, sem resultado prometido. Depois do story dos campos trancados.
-  - **Trial Reels, o "como" (Lara, n06: ~5 por dia, e os que vão bem ela reposta no feed):** 2 ou 3 aberturas do mesmo vídeo como Trial, e a melhor vai para o feed. Espera o aluno achar a opção no Insta da Nora (o teste aprovado em 26/11 09h).
+  - **[FORA desde 23/12/2026 ~10h47 (o aluno: "Aprovo tudo como sugeriu"): a opção não existe na conta, procurada em 02/12]** **Trial Reels, o "como" (Lara, n06: ~5 por dia, e os que vão bem ela reposta no feed):** 2 ou 3 aberturas do mesmo vídeo como Trial, e a melhor vai para o feed. Espera o aluno achar a opção no Insta da Nora (o teste aprovado em 26/11 09h).
   - **Propostas de regra (no `PENDENCIAS-DO-ALUNO.md`, item 13):** a checagem do Take 1 com mais 2 perguntas (o escrito não repete o falado nem entrega a resposta; a 1ª frase já diz o assunto) e o corpo que segura a resposta até o CTA.
   - **Contradição anotada, sem teste:** "just delete it" (Viewcci, n11) × nunca apagar (aula 35): fica a nossa.
 - **Do 2º lote (15 vídeos, 26/11 ~14h; `MATERIAIS-DICAS-INSTA-26-11/LEIA.md`, "2º lote"):**
@@ -162,12 +210,12 @@
   - **Formatos de gancho para o Insta:** "duas opções, escolha uma" (Lu Cureau, m04: "11:11 or 2:22, pick the one you keep seeing"; a recompensa é a leitura); a série com o "until" (Amelia, m03, para seguir; só com signo e data, as cartas fora da fala); número + recompensa (Reid, m12; credibilidade inventada fora, HONESTIDADE).
   - **O post de apresentação fixado no perfil e o "follow for part 2"** (Tear AI Builds, m02): para quem chega ao perfil; depois, quando as visitas subirem.
   - **Para a mineração (o aluno):** preferir os vídeos com 5 vezes mais views que os seguidores do perfil (Thi Hernandes, m10).
-  - **Trial Reels pelo app Edits** (Maxim, m07): "Add a version", postar as versões como Trial Reels e mandar a vencedora para o feed (o "como" do teste aprovado em 26/11 09h).
+  - **[FORA, com o de cima]** **Trial Reels pelo app Edits** (Maxim, m07): "Add a version", postar as versões como Trial Reels e mandar a vencedora para o feed (o "como" do teste aprovado em 26/11 09h).
 - **Do 3º lote (2 vídeos, 26/11 ~15h05; `MATERIAIS-DICAS-INSTA-26-11/LEIA.md`, "3º lote"):**
   - **Teste A/B dos curtos, só no Insta: o curto feito do zero × o curto feito sobre um template viral do nicho espiritual** (p01, Hayley: o "Use template" do Edits num Reel com mais de 300 mil views, menos de 10 s e muitos compartilhamentos e comentários; o mesmo gancho, o mesmo áudio e o mesmo layout, e a Nora no visual).
     - **Limites:** o template nunca vem de quem vende Appyon (aviso de 22/09), ou o texto do gancho é reescrito; o Edits só no celular do GeeLark da Nora, com a proxy dela (decisão do aluno); o "ligado digitalmente ao público" é a explicação dela, sem prova (ela vende curso).
     - **Medida:** a fatia dos EUA e da Índia, as visitas ao perfil e o tempo médio contra o do curto feito do zero.
-  - **Os Trial Reels, o "como" completo** (p02):
+  - **[FORA, com o de cima]** **Os Trial Reels, o "como" completo** (p02):
     - o Trial primeiro, nunca o mesmo vídeo no feed e depois no Trial (o Insta marca como duplicado);
     - as versões A, B e C de um conceito;
     - o vencedor vai para o feed pelo botão do Insta ("share with everyone").
@@ -187,7 +235,7 @@
   - **Teste (1 por dia, quando o aluno escolher): o "ângulo" no corpo da maioria.** A mesma copy, o mesmo cenário novo de cada dia, com o detalhe da promessa trocado para outro assunto. Ex.: no T04/T05, "money, prosperity and someone incredibly wonderful" vira o amor ("someone who will finally love you the way you deserve") ou a família. A = o corpo como está; B = o mesmo corpo com o outro assunto. Medida: as visitas ao perfil e os cliques.
   - **[27/11 12h35, o Pedro⚡ confirmou: "um angulo falo sobre amor, no outro sobre signos, no outro sobre numerologia".]** Os ângulos dele são amor, signos e numerologia. **Assim, a série das cores e dos cristais de 2027 pode ser o ângulo "signo" do corpo da maioria**, e não vídeos curtos à parte: decisão do aluno quando o post da astróloga chegar (`PENDENCIAS-DO-ALUNO.md`, item 1).
 - **No Face, o amor ou a família no lugar do dinheiro também resolve a regra do Face** (sem promessa de dinheiro): hoje o "money" sai na edição e a frase fica sem um dos 3 itens.
-- **A série das cores e dos cristais de 2027 por signo (ideia do aluno, 27/11 ~00h55; espera o post da astróloga e o ok das propostas, `PENDENCIAS-DO-ALUNO.md`, item 1):**
+- **[FORA desde 23/12/2026 ~10h47 (o aluno: "Aprovo tudo como sugeriu"): parada desde 27/11; se um viral de signo aparecer na mineração, entra como qualquer outro]** **A série das cores e dos cristais de 2027 por signo (ideia do aluno, 27/11 ~00h55; espera o post da astróloga e o ok das propostas, `PENDENCIAS-DO-ALUNO.md`, item 1):**
   - **O formato:** 1 vídeo por signo, com o signo dito e escrito no 1º segundo (mentoria de 23/11, 0:12:20 a 0:14:44: o signo dito só no fim "frustra os outros"). A Nora com o cristal na mão desde o 1º quadro e com a roupa na cor do signo, e ela muda a cada vídeo.
   - **A duração:** 30 a 35 s em 3 takes, e não 20 s. A aula 55 (0:14:38) diz que o clickbait curto "converte infinitamente menor", e o CTA precisa das 3 partes.
   - **A ponte para o funil:** "a cor é só a 1ª parte; o que 2027 guarda para você está na leitura". A tela 1 do quiz é "the truth about your year" (2027), e o story é o dos campos trancados.
@@ -692,7 +740,7 @@
   - **Os dois:** a Índia é o risco (o ini1811 teve 38,7%, e a vaga das 17h é a de tarde); a bandeira no quadro; a IA mastigando ou passando rápido pode sair estranha, e o 1º clipe é conferido antes do resto. **Medida:** o tempo médio contra a duração (o ini1811 teve 7 s em 6,35 s), as visitas ao perfil (a régua é o ini1811, com 21), os toques no story e a Índia.
   - **Horário (decisão do aluno, 26/11 ~15h05: "os curtos acho melhor ir 20h30, inves 17h… a tendencia é nao pegar tanto a fatia da india"):** os curtos vão às 20h30; o (A) primeiro (é o que tem mais prova), o (B) no dia seguinte. Os falados ficam com as 17h e a 0h00. Ressalva: o sem fala trouxe a Índia mesmo perto das 19h30 (o ini1811, 19h20, 38,7%), por isso a frase falada em inglês fica. Antes do "pode montar", o aluno manda vídeos do nicho (26/11 ~15h05).
 - **Teste: o desafio de pausar com a oferta no quadro certo** (v07 e v21: "only 1% can pause at the right time"; o tempo médio maior que o vídeo e o Insta empurrou): a família do ini1811 (21 visitas ao perfil, o maior número da Nora; 2 cliques no Face). Versão da Nora: as cartas ou as letras passando rápido, "Only 1% can pause on the right one", e o quadro certo diz "Your 2027 reading is waiting in my story ✨" (no Face, "in the first comment"). **Correção (25/11 16h45):** no Face também depende do aluno, porque vídeo sem fala está fora do Face pela R54 (o ini1811-FACE só foi por decisão dele: 289 views, 2 cliques); no Insta contradiz a R79 (o curto sem fala fora do Insta da Nora). Decisão do aluno nas duas redes.
-- **Trial Reels** (v04, 0:38; v26, 0:21: 5 versões como teste, só para quem não segue, e a melhor vai para todos): testar 2 ou 3 aberturas do mesmo corpo antes de publicar. O Rafael Carneiro testou e "não viu muita diferença" (Discord, 02/11). Decisão do aluno.
+- **[FORA desde 23/12/2026 ~10h47 (o aluno: "Aprovo tudo como sugeriu"): a opção não existe na conta]** **Trial Reels** (v04, 0:38; v26, 0:21: 5 versões como teste, só para quem não segue, e a melhor vai para todos): testar 2 ou 3 aberturas do mesmo corpo antes de publicar. O Rafael Carneiro testou e "não viu muita diferença" (Discord, 02/11). Decisão do aluno.
 - **"Re-hook every few seconds" (v10) sustenta o multi-ângulo** (o 2b do quadro): cada take com outro ângulo e outro objeto na frente dela.
 - **Fora:** o "stitch" com vídeo de outra pessoa (conteúdo de terceiros, o "flag" da mentoria de 23/11 e o aviso de 22/09), o "ragebait" (não combina com o público de 55+ nem com a copy leve) e o "DM screenshot for discount" (sem direct com link no Insta).
 

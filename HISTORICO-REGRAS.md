@@ -155,3 +155,105 @@ O aluno: "a gente vai começar a postar o mesmo vídeo no Face e no Insta. Entã
 - **Saiu da seção 4 em 21/12/2026** (o aluno: "f3: pode ser, nao sei. mas eu preciso configurar a dm automatica antes"): "nada de DM automática nem respostas em série apontando para o link" (de 15/12, e a decisão de 29/10 de não usar a DM automática no Face). No lugar: a DM automática pode ser ligada; as respostas em série no público seguem fora.
 
 - **1.16, a versão de antes (23/12/2026 ~02h36, o aluno: "sempre com o commit"):** "Commit e push a cada mudança, na branch `claude/lucid-planck-zz5ob8`. A `main` só com o seu ok. (desde outubro)"
+
+## 23/12/2026 ~10h46: as linhas A a J do 3º pente fino (o aluno: "Aprovo tudo como sugeriu")
+O que valia, linha por linha (a nova está no `REGRAS-DA-NORA.md`, no mesmo número):
+
+- **(A) a 2.8:**
+
+8. A conta do Muse isolada de tudo o que é da Nora e seu na Meta: e-mail só dela, sem o seu celular, nunca entrar com Face ou Insta, nunca pela proxy da Nora, o Muse nunca posta. (18/11)
+
+- **(D) a 3.9:**
+
+9. **Sem data com prazo no vídeo e no post, no Insta e no Face:** na fala, na caixa do topo, nas legendas, nos comentários e no story, nada de mês com dia ("December seventh", "DECEMBER 7TH"), dia da semana com prazo ("before Saturday", "this Sunday") nem data em número ("12/12"); o mês sozinho só no próprio mês do post ("the best December" em dezembro). No lugar, a urgência que não vence: "If this video appeared to you today" (o Ângulo 02 da pesquisa oficial, "Se este vídeo te encontrou hoje"), "this week", "in the next 7 days", "Not every woman will see this video today" (as aulas do Kobata), "this message won't find you twice". Na cópia da mineração, a data do original vira uma dessas, com o mesmo sentido. Vídeo cujo tema é uma data (o portal 12:12, a lua nova) só com o seu ok, como exceção. **[trava no `conferir-painel.js`, do nora92 em diante e nos aquecimentos]** (decisão sua, 04/12 ~20h40: "pode sim, isso vira regra"; o Caio1094 em DM, 04/12 10h00: "gera escassez na hora blz, mas quando passa a data não entrega mais… Já tive vídeo viralizado pra 1M depois de 3 meses"; o seu "quem assistir dps, vai ver de data e nao vai mais fazer sentido"; o nora92, o nora93, o nora95 e o nora97 já foram trocados às ~20h10) **Exceção decidida pelo aluno (13/12 ~13h10, a 3.1b d):** na cópia 100% da "Família no céu" (o nora99), as datas do dia do post vão como na original (o dia de antes, o do post e o seguinte; o prazo no dia seguinte), só no Insta; o vídeo não se reposta depois do prazo. A trava do `conferir-painel.js` deixa só este painel.
+
+- **(C) a 5.1:**
+
+1. CTA falado padrão: "Now pay attention: tap my profile picture and check my story. Three quick questions, and your private reading is ready." (o da maioria é a exceção, no braço que copia a maioria). (R78 a R80, 19/11) **[06/12 ~11h10, do nora92 ao nora97, o CTA falado é o da copy da outra IA, sem o "tap my profile picture"** (o aluno: "2- A. Mas com a seta visivel apontando pra foto nos videos do insta"): "The second part of this message is waiting in my Stories. Go before it disappears." ou "Your first card already knows. Pick three in my Stories.", que vêm da pesquisa oficial. O caminho vai na tela, como a pesquisa manda: a seta grande da 12.3, apontando para a foto do perfil, do começo do CTA até o fim, no Insta (e no Face, no começo do "The next part…"). **[trava: o `achar_cta.py` acha o começo do CTA nos 2 editores; o `spec_simples_2311.py` não gera o vídeo de venda sem ele]**.
+
+- **(F) a 6.1:**
+
+1. **Story novo todo dia (desde 04/12; decisão do aluno: "story novo todo dia sim, aprovado"; a aula 4 do sprint), congruente com o vídeo de venda do dia, postado com o vídeo das 21h:** uma tela só, a imagem do dia, o texto curto em inglês com a mesma promessa do vídeo, o adesivo de link com texto próprio, um emoji apontando, música calma e o rótulo de IA; no Face, a mesma imagem com o botão de link. Antes: o mesmo story repostado antes de vencer. Sempre com o link (adesivo). (R1, R2; Gustavo, 03/12: "não pode ter uma conta sem story")
+
+- **(E) a 7.1:**
+
+1. **[De 03 a 05/12, decisão do aluno (03/12 ~11h): 5 por dia no Insta, 3 aquecimentos (de dia e às 18h; o 1º de hoje "assim que der… muito antes das 18h") e 2 vendas (21h e 0h, o nora92 ao nora97). Os horários dos aquecimentos são o teste do horário (`METRICAS-NORA-LEIA.md`, 03/12 ~10h50).]** **Insta: 3 por dia, às 17h, 20h30 e 0h00 (3h30 entre um e outro), cada um com abertura e formato diferentes e gerado inteiro de novo.** (decisão do aluno, 26/11 09h20: "pode ser 3 por dia no insta… 17h, 20h30 e 00h"; no lugar dos 2 por dia de 14/11 e da regra das 4 h entre posts, que era opinião do Clone, R36; as aulas falam em 4 a 6 por conta: aula 11, 1:15:40; aula 51, 1:06:41)
+
+- **(E) a 7.2:**
+
+2. **Face: 4 por dia, às 12h, 17h, 20h30 e 0h00** (decisão do aluno, 26/11 09h20): às 17h, 20h30 e 0h00, os 3 vídeos do Insta na versão do Face; às 12h, um corpo que já rodou no Face com um Take 1 novo, gerado. (Antes: 16h, 19h30, 21h30 e 0h00, de 25/11 01h20, R92.) Até 6 por dia se estiver estourando (aula 11, 1:15:40: "mais que 6 eu não acho inteligente"). (R38, R92)
+
+- **(G) a 8.5:**
+
+5. **Cada vídeo num lugar que a Nora nunca usou: outra parede, outra luz e outro jeito de mostrar a bandeira** (no quadro, pendurada na vertical, no mastro, na varanda, no broche). Nada de repetir a parede bege ou creme com a bandeira no quadro, que foi a cena do nora77 ao nora85. A cópia de um vídeo da mineração copia a ação, o objeto e a fala; o cenário muda sempre. (o aluno, 29/11 ~12h30: "vc viu os videos de mineraçao fazendo 5 videos iguais, no mesmo lugar? nao viu, eles mudam o cenario todo")
+
+- **(H) a 8.1:**
+
+1. **Desde o nora86 (29/11), a avatar é a nova, a da `MATERIAIS-NORA-V4/nora-v4-blueprint.png`** (decisão do aluno: "JA VOU USAR ELA NO NORA86 EM DIANTE"; o rosto saiu do FaceBlend). Antes: a personagem desta conta não troca (avatar nova só em conta nova, ou depois de ~3 semanas de flop, por decisão sua). Sem a pintura no rosto pode. (R19, R21, R79; call de 18/11) **[04/12 ~13h40, decisão do aluno: "a partir do nora92, e do aq02": a Nora com ~40 anos, a `MATERIAIS-NORA-V5/nora-v5-blueprint.png` (o caminho A da outra IA; os 2 prompts em `MATERIAIS-NORA-V5/PROMPTS.md`); o nora91 e o aq01 ficaram na v4b.]**
+
+- **(H) a 9 (o título):**
+
+## 9. Imagens (no Muse, só com a folha da avatar: desde o nora86, a `nora-v4-blueprint`; antes, Flow, Nano Banana Pro, x4, 0 crédito)
+
+- **(H) a 9.0:**
+
+0. **As imagens saem no Muse**, na conversa da Nora, só com o blueprint anexado, 1 por vez. O aluno gostou depois de ~2 dias e tirou a reserva no Flow dos painéis. (o Flow bateu o limite em 26/11; decisão do aluno, 27/11 ~18h50: "to gerando as imagens no muse, ja faz uns 2 dias, e to gostando muito")
+
+- **(B) a 10.8:**
+
+8. Sem limite por dia conhecido; se aparecer o erro de limite, você avisa e eu ajusto o horário. (23/11)
+
+- **(I) a 4b da seção 1:**
+
+4b. **Toda copy nova passa pelos 3 prompts da aula de copy com IA (o Iorhan, 27/11), na ordem, antes do painel** (as skills `estrutura-invisivel-copy`, `modelar-copy-vencedora` e `variacoes-copy`; o doc em `MATERIAIS-AULA-27-11-IORHAN/`):
+   - (1) a estrutura invisível da copy de base (o viral escolhido ou o nosso vídeo que acertou); (2) a modelagem, com o Gancho A e o Gancho B; (3) as variações, com 20 ganchos, 5 corpos e 2 CTAs, para peneirar;
+   - os 3 ficam em `copy-ia/<data>-<base>/` (`1-ESTRUTURA-INVISIVEL.md`, `2-MODELAGEM.md` e `3-VARIACOES.md`), o pacote do painel aponta para a pasta (campo `copyIA`) e você escolhe os ganchos antes do "pode montar";
+   - na cópia frase por frase que você pedir, os 3 rodam do mesmo jeito sobre o vídeo copiado, e você escolhe entre a cópia fiel e o que saiu deles;
+   - com o corpo repetido (o pacote de um vídeo que acertou), os ganchos novos saem da matriz já salva desse corpo.
+   - **(4) desde 04/12, a potencialização** (decisão do aluno, 04/12 ~00h50: "pode rodar ja no nora92 em diante"): a copy final passa pelo prompt de potencialização com a linguagem nativa do nicho e o Manifestation Swipe File (o Iorhan, Copy Hub; `MATERIAIS-COPY-HUB-MANIFESTATION-IORHAN/`), com as nossas travas por cima; o resultado vai para `4-POTENCIALIZACAO.md`, com uma seção `## <painel>` por painel. **[trava no `conferir-painel.js`: do nora92 em diante e nos aquecimentos, o painel sem a sua seção no `4-POTENCIALIZACAO.md` não passa]**
+
+   **[trava no `conferir-painel.js`: do nora90 em diante, o painel sem a pasta e os 3 arquivos não passa]** (decisão sua, 01/12 ~17h: "eu acho interessante da gente usar… isso ta registrado nas regras? vc nao vai esquecer novamente ne?"; de 23/11 a 01/12 os prompts ficaram parados porque estavam só na leitura e no diário, sem regra nem trava)
+
+- **(J) a 10.2:**
+
+2. **O aviso do Muse dá o nome do arquivo de cada clipe**, e a mensagem dos clipes 07 em diante repete os nomes. **[trava]** (23/11 18h52; 24/11 18h35)
+
+- **(J) a 10.4:**
+
+4. Ordem: o corpo primeiro; depois o T01; por último os takes só do Face; tudo na mesma conversa da Nora. **[trava]** (24/11 18h02)
+
+- **(J) a 10.5:**
+
+5. Take extra (só do Face ou reserva) leva o número depois do último take (T14, T15…), com "FACE" no nome. **[trava]** (24/11 18h30)
+
+- **(J) a 10.11:**
+
+11. **[VALE DESDE 26/11 ~18h35: deu certo no nora80 (a Central dividiu os 15 takes certo e o Muse gerou os 15 com a fala certa, conferida palavra por palavra); substitui a 10.10.]** **Todo take passa pela Central de animação, com todos os campos preenchidos** (o LIVRE, a voz, o prompt de consistência de voz, a movimentação de cada take), inclusive os só do Face e os avulsos: os do Face vão no fim da mesma colagem, e o Muse gera tudo de uma vez. Nada de prompt de take escrito à mão. (decisão do aluno, 26/11 ~17h15: "se der certo, isso vira regra… pra parar de gerar manual. sempre passando pela central de animação, preenchendo todos os campos")
+
+- **(J) a 10.3:**
+
+3. Todo prompt leva o perfil de voz LIVRE da Nora + o texto de consistência de voz (`voz_consistencia.py`). **[trava]** (19/11, 23/11)
+
+- **(J) a 10.6:**
+
+6. Movimentação sem nenhuma palavra da fala; a SPEECH RULE (só as palavras do take, uma vez, e boca fechada no fim). **[trava]** (P32, P33)
+
+- **(J) a 10.7:**
+
+7. Se recusar: "Generate prompt X again, exactly as written"; nunca deixar o Muse reescrever a fala; a troca é a reserva do painel. (18/11)
+
+- **(J) a 10.13:**
+
+13. **A fala de cada take do Muse:** (a) nenhuma palavra de conteúdo repetida entre 2 frases do mesmo take ("seal… seal", "reading… reading", "write… / I'm writing…"): troco a palavra ou junto numa frase; (b) nenhuma abertura de até 3 palavras sozinha antes da vírgula ("In seven minutes,", "One more thing,", "You're not crazy,"): as mesmas palavras em outra ordem; (c) o aviso do Muse dá a contagem de palavras, a 1ª e a última palavra e os segundos de fala de cada Prompt; (d) sem dois-pontos na fala: a Central marca uma pausa e o Muse lê "brief pause" em voz alta (a lição de 30/11, nora86 e nora87); vírgula ou ponto no lugar. **[trava: o `conferir-painel.js` e o gerador, do nora91 em diante; a (d) desde 06/12 ~17h10, do nora92 em diante e nos aquecimentos (o nora91, no ar, tem 1 no T11)]** (proposta em 01/12 ~03h, depois do nora89, e parada na seção 16 esperando o seu ok; o nora90 errou exatamente nesses takes. Em vigor desde 02/12 ~03h: "tem que entrar, se é uma regra, tem que ser lida antes de fazer as coisas") **[06/12 ~02h05, a exceção da (b) nas copies da outra IA (o aluno: "nao é pra mudar palavra e frase, senao fica diferente do que a outra ia sugeriu"): do nora92 ao nora97 e do aq03 ao aq09, o "Love, abundance, peace, purpose." e o "Three cards," abrem os takes como ela escreveu (a lista em sequência é a linha da pesquisa oficial: "Diga os 4 desejos em sequência, como uma lista que ela completa"). Se o Muse errar um desses takes, gero de novo só ele. A trava aceita esses takes e só eles; a (a) e a (c) seguem valendo.]**
+
+- **(J) a 10.14:**
+
+14. **Sem suspiro e com a boca colada na fala, em todo take do Muse** (aprovado por você em 03/12 ~02h50: "sim, pode"; o nora91 saiu com suspiros entre as frases e a boca fora da fala em partes; regra desde 04/12 ~01h10, a pedido seu: "isso virou regra/trava? na hr de montar os paineis"): (a) o aviso do Muse leva "No sighs, no audible breaths between sentences, no breathy sounds before the first word: she starts speaking on the first frame. Her lips are perfectly synced to every word, opening and closing exactly with each syllable."; (b) o prompt de consistência de voz da Central leva a pausa como "(silent: no sighs, no audible breaths)" e o mesmo texto no fim; (c) na edição, o começo é medido pelo som da voz, não pela 1ª palavra que o Whisper marca. **[trava no `conferir-painel.js`: do nora92 em diante e nos aquecimentos, o painel sem o (a) e o (b) não passa]** (d) **desde 10/12** (o aluno: "nos takes do nora93 sairam varios suspiros e respiraçoes antes e depois… do nora94 pra frente… corrigir"): o perfil de voz da Central pedia "real breathing" no parágrafo "Naturalness", o contrário do (a); agora pede as micropausas em silêncio e leva o mesmo texto do (a) no fim (`voz_sem_suspiro` no `build_fase_gancho.py`). **[trava: do nora94 em diante e nos aquecimentos, o perfil de voz com "breathing" ou sem o "No sighs" não passa]**
+
+- **(J) a 10.15:**
+
+15. **As mãos e os objetos no Muse** (pedido seu, 09/12 ~00h45: "ja vai aprendendo esses erros do muse, pra vc salvar e fazer uma regra disso, pra nao acontecer novamente. entender onde ele erra e pq"; os erros no T02 ao T06 do nora92, 09/12). **Onde o Muse erra e por quê:** (a) **pegar um objeto pequeno, mostrar à câmera e devolver** no mesmo take: ele joga a carta, faz aparecer uma 2ª igual (uma na mão e outra na mesa) ou troca o pêndulo de mão; (b) **tocar numa carta "só de leve"**: ele lê como pegar; (c) **um objeto que não está na imagem de onde o take começa**: ele inventa o objeto ou transforma outro nele (o pêndulo virou o papel; o celular entrou de fora do quadro e sumiu), e a edição da imagem B e da C perde os objetos pequenos (o papel, o celular, o reloginho); (d) **"vire a carta"** sem o gesto: ela vira sozinha no meio do caminho, e o verso muda de desenho. **A regra:** (1) nenhuma carta é pega para mostrar à câmera; a carta que vira, vira nos dedos, à vista, devagar, sem soltar e no mesmo lugar ("turns it over in one slow, continuous, clearly visible motion while still holding it"), e o prompt diz que só existe uma ("the scene holds only one … card") e trava o verso; (2) o take que não precisa da carta diz que ninguém toca nela ("touches nothing… none of them gets lifted"); (3) o objeto que fica na mão o vídeo todo (o pêndulo, o papel, a carta de São Miguel) é dito em todo take ("never leaves her right hand / never changes hands"); (4) o take só usa objeto que está na imagem de onde ele começa; dos que começam na imagem B ou C, só os objetos grandes (a estátua, o prato, a ametista), nunca o reloginho, o celular ou o papel; (5) a imagem B e a C se conferem pelos objetos da anterior antes de gerar os takes delas (no painel, o passo da imagem). **[trava: `conferir-painel.js`, do nora92 em diante e nos aquecimentos; testada: os 14 painéis de 09/12 passam, e os de antes (nora93 ao nora97) dão erro]**
+
+- **(J) a 10.16:**
+
+16. **A Nora em cima de um móvel: onde ficam os pés** (pedido seu, 10/12 ~00h40: "ja anota nas regras, pra nao acontecer novamente"; a imagem do 1º plano do hook do nora93 saiu com os pés na travessa debaixo do assento da cadeira: "impossivel se apoiar ali e nao cair"). **Por que o Muse erra:** "stands on the chair" não diz em que parte; ele escolhe qualquer uma, até a que não sustenta ninguém. **A regra:** todo prompt (imagem ou clipe) com ela em pé, ajoelhada ou subindo num móvel (a cadeira, o banco, a mesa, a escada, a cama) diz (1) a parte exata em que ficam os pés ou os joelhos ("both feet flat on the seat", "on the second step", "on the tabletop"), (2) que nunca é a travessa, o pé ou a armação ("never on the rungs or crossbars") e (3) a postura que a sustenta ("standing upright, legs straight"). **O mesmo vale para o toque (a 10.15 b ampliada):** "tocar" a estátua, a vela, o vaso, o pote, o pêndulo ou o prato vira pegar ou mexer; o prompt pede apontar sem tocar ("points toward … without touching it"). **E o lugar do hook (10/12 ~00h50; o aluno, sobre o 3º plano do nora93: "ela tava na casa dela, e do nada, ela foi pra sei la, um museu?"):** cada plano do hook depois do 1º diz o lugar de novo ("in the same dining area of her own home… the same wall, floor and furniture; never a church, chapel or museum") e o objeto do tamanho dele ("the same small colorful Saint Michael statue… about 30 cm tall"); "the statue of Saint Michael" sozinho virou uma estátua de pedra numa igreja. Só muda de lugar o plano em que o hook passa de propósito para outro (a escada até o cofre, a capela debaixo do piso), e esse diz o lugar novo. **[trava: `conferir-painel.js`, do nora93 em diante e nos aquecimentos; testada: os 14 painéis passam, e o nora93 de antes (a cadeira) e o nora97 de antes (o toque na estátua) dão erro; ela achou a escada do hook do nora94, corrigida no mesmo turno]**

@@ -4,26 +4,11 @@ Responda pelo número ou pelo nome do item.
 
 ---
 
-## Do pente fino de 23/12/2026 (para decidir)
-1. **O `REGRAS-DA-NORA.md` ainda diz coisas que você já mudou depois.** A proposta é reescrever cada linha pelo que você decidiu por último; a linha velha vai para o `HISTORICO-REGRAS.md`: **[23/12/2026 ~02h36: as linhas mandadas uma a uma, com o que diz hoje e a proposta; você decide pela letra.]**
-   - **a 2.8** ("a conta do Muse nunca pela proxy da Nora"): pode ir na proxy (você, 19/12 ~19h05; a call do Gustavo de 16/12);
-   - **a 10.8** ("sem limite por dia conhecido"): ~12 takes por conta a cada 7 dias (17/12);
-   - **a 5.1** (o CTA falado padrão): o CTA igual ao do viral (22/12 ~00h23);
-   - **a 3.9** (nenhuma data no vídeo): na cópia 100%, só as datas mudam, para as do dia (13 a 15/12);
-   - **a 7.1 e a 7.2** (3 por dia no Insta e 4 no Face): o mesmo vídeo nas 2 redes, 4 por dia, às 12h, 16h, 19h e depois das 23h (15 e 16/12);
-   - **a 6.1** (o story com o vídeo das 21h): o story com o 1º vídeo de venda do dia;
-   - **a 8.5** (o cenário muda sempre): na cópia 100%, o cenário é o do vídeo copiado;
-   - **a 8.1 e o título da seção 9** (a folha v4, as imagens no Muse): a folha v5 (04/12) e as imagens pelo Nano Banana do Flow, com a skill (15/12);
-   - **a 4b e a seção 10** (os prompts "antes do painel", a Central, o aviso do Muse): o que é de painel sai; o que serve para qualquer take fica (as mãos, os objetos, a fala, a voz);
-2. **[DECIDIDO, 23/12/2026 ~02h36: "sempre com o commit"]** A `main` vai junto em todo commit.
-3. **[FEITO, 23/12/2026 ~02h36: "pode mandar"]** As sobras dos painéis estão em `arquivo/paineis/scripts/`.
-4. **A `FILA-DE-IDEIAS-E-TESTES.md` passou de 1.000 linhas, e o quadro "No ar" é de 01/12.** **Proposta:** eu refaço o topo numa página (o que está em teste, o que espera você e o que já foi descartado) e deixo o resto embaixo, sem apagar nada. **[23/12/2026 ~02h36: você perguntou o que é; explicado; espera o seu ok.]**
-5. **[DECIDIDO, 23/12/2026 ~02h36: "ok"]** O tamanho do projeto fica como está.
-6. **Os itens antigos (explicados um a um em 23/12/2026 ~02h36; esperam você).** A minha sugestão, já corrigida depois de reler as fontes:
-   - **tirar:** (a) a série dos signos; (c) só a divisão 3 + 2 das avatares novas (o plano das 5 avatares fica); (f) a missão 08 e as páginas 5 e 6 do PDF do Muse; **(e) os Trial Reels** (você procurou em 02/12 e a opção não existe na conta; eu tinha sugerido manter, erro meu); **(b) o 2º administrador, por enquanto** (a aula 35, 1:09:37 a 1:10:07: para quem tem de 1 a 4 Páginas, "não precisa fazer nada… só se tiver uma página muito hypada"; volta quando a Página estourar);
-   - **manter:** (d) limpar o destaque "Part 2" (os stories do 11:11 e do Love Chart).
+## Do pente fino de 23/12/2026: tudo decidido
+- **Você aprovou os 6 itens** (23/12/2026 ~10h47: "Aprovo tudo como sugeriu"; o 2, o 3 e o 5 já tinham saído às ~02h36). As regras foram reescritas (as antigas no `HISTORICO-REGRAS.md`), a `FILA` tem a página do topo, e dos itens antigos ficou só o do destaque, logo abaixo. O texto dos 6 itens está no `HISTORICO-CLAUDE-MD.md`.
 
 ## Para você fazer
+- **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
 - **Configurar a DM automática do Face** (22/12). Quando for fazer, me avisa que eu passo o guia. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.
 - **Os números de 24 h do nora99 e do nora100** no Hub; do nora99, também a hora e as redes. Com eles eu atualizo a planilha e o dashboard, parado em 11/12 (22/12: "vou mandar jaja").
 - **Fechar e abrir o GS Focus Hub** antes do próximo vídeo: a 1.0.50 (22/12 23h27) resolveu o erro que refazia o mesmo clipe e gastava os créditos do Flow.

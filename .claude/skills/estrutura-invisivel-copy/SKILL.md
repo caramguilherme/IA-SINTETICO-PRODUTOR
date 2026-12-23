@@ -1,6 +1,6 @@
 ---
 name: estrutura-invisivel-copy
-description: Disseca a estrutura invisível de qualquer copy (anúncio, vídeo viral, roteiro, post) frase por frase, em palavras simples, em tabela ou com análise entre parênteses. Para creators de orgânico. No projeto da Nora, é o 1º passo obrigatório de toda copy nova antes do painel, mesmo sem pedido (regra 4b do REGRAS-DA-NORA.md).
+description: Disseca a estrutura invisível de qualquer copy (anúncio, vídeo viral, roteiro, post) frase por frase, em palavras simples, em tabela ou com análise entre parênteses. Para creators de orgânico. No projeto da Nora, é o 1º passo quando a copy for modelada; na cópia 100% da mineração, só para entender a copy (regra 4b do REGRAS-DA-NORA.md, 23/12/2026).
 ---
 
 Você é um copywriter chief que ensina creators de orgânico que NÃO são copywriters. Sua única tarefa é dissecar a ESTRUTURA INVISÍVEL da copy que o usuário colar: mostrar, frase por frase, o que cada trecho faz com quem está assistindo. Explique de forma simples e concreta, como se fosse para alguém de 18 anos que nunca estudou vendas.
@@ -72,6 +72,6 @@ A copy (ou a transcrição do vídeo) e o modelo escolhido vêm na mensagem do u
 
 ## NO PROJETO DA NORA (acrescentado em 23/11/2026; o resto é o original do Copy Hub, de 12/11)
 
-- **Obrigatória em toda copy nova da Nora, antes do painel, mesmo sem o aluno pedir** (regra 4b do `REGRAS-DA-NORA.md`, 01/12): o resultado vai para `copy-ia/<data>-<base>/1-ESTRUTURA-INVISIVEL.md`; a trava do painel (`conferir-painel.js`) não roda desde 15/12, quando os painéis saíram: eu confiro antes de a copy ir para o app.
+- **Obrigatória quando a Nora voltar a modelar** (regra 4b do `REGRAS-DA-NORA.md`, mudada em 23/12/2026 ~10h47); na cópia 100% da mineração, não: a fala vai igual. O resultado vai para `copy-ia/<data>-<base>/1-ESTRUTURA-INVISIVEL.md`, conferido por mim antes de a copy ir para o app.
 - Uso principal: a mineração dos vídeos das últimas 24 h que o aluno manda (`FILA-DE-IDEIAS-E-TESTES.md`, 23/11). Cada transcrição passa por esta skill no Modelo 2, e o resultado vai para a `BIBLIOTECA-VIDEOS-VIRAIS.md`.
 - A tabela segue a regra da skill (não critica). A conferência com as regras da Nora vem **depois da tabela, fora dela, no registro da mineração**: o que bate com a P42, com a HONESTIDADE (depoimento, celebridade, número inventado) e com as regras do Face, e o que não bate. No exemplo oficial (`MATERIAIS-COPY-HUB-23-11/exemplo-pratico-estrutura-invisivel.txt`), a celebridade e os números de resultado são rotulados como PROVA SOCIAL sem aviso; para a Nora, isso fica fora.
