@@ -14037,3 +14037,20 @@ ajudou mt esse audio, a minha fica em 100/200 entao deve ser formato mesmo
 no teu avatar principal, qual foi o formato que destravou? hook visual e dps o avatar falando, ou outro?
 e foram quantos videos mais ou menos ate achar ele?
 ```
+
+## RECEBIDO (23/12/2026 ~13h37; Thiago (thiagomachado7196), as respostas de 23/12 08h03 e 08h04, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-thiago-manha.txt`; o novo são as linhas 18 a 30)
+- **Enviado (00h08), na versão do aluno:** a DM automática ("um parceiro tomou 28 dias sem poder mandar msg por causa dela"), se a 1ª mensagem já vai com o link, e a conta presa em 100/200 views.
+- **Recebido (08h03, à DM automática e à restrição; relato de 1 pessoa, regra 1.9; o ★ 14):** "isso pia / ja aumenta as chances"; "por aqui ta bem tranquilo, não tomei nenhuma restrição".
+- **Recebido (08h04, se a 1ª mensagem já vai com o link; o ★ 14):** "vai direto, faz um textinho dizendo que o universo entregou pra ele tal coisa e coloca seu link, ai vai sempre direto assim".
+- **Recebido (08h04, à conta presa em 100/200 views; o 2):** "depende quantos videos vc ja postou / mas se esta em media isso de views, tenta trocar o avatar mesmo / se tem pelo menos uns 80 videos com esse avatar".
+- **O que fica:** **a DM automática no Face: um texto curto ("o universo entregou" tal coisa para a pessoa) com o link já na 1ª mensagem, e nenhuma restrição** (com o th e o Castanho, o 3º sem restrição de mensagem e com o link direto); **a régua da conta presa: com ~80 vídeos da mesma avatar e a média em 100/200, trocar a avatar**. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h38; DM ao Thiago (thiagomachado7196), a volta às de 23/12 08h03 e 08h04 (~6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "vai direto, faz um textinho…", as 2 últimas ao "se tem pelo menos uns 80 videos com esse avatar"; o ★ 14 mais fundo, o que dispara a DM; o 2l, o funil (30/10 e 20/12, sem resposta), com o porquê do Maycon Douglas, sem o nome (a restrição só no funil de manifestação, 14/12); os números do CSV: 103 posts no Insta, mediana 155, 9 com a avatar v5 (do aq02, 04/12, em diante); se ao trocar a avatar fica na mesma conta (o M1 da `FILA`); a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` depois do alarme):**
+```
+boa, vou montar o texto da minha assim
+ela dispara pra qualquer comentario ou só pra uma palavra certa?
+e qual funil vc ta rodando? te pergunto pq um parceiro só tomou essa restriçao no de manifestaçao
+no insta sao uns 100 videos numa media de 150, mas com a avatar de agora só uns 10
+qnd vc troca a avatar, continua na mesma conta ou abre outra?
+```
