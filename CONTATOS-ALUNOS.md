@@ -13221,3 +13221,18 @@ e vc espera quantos videos travados pra trocar a avatar?
 outra duvida
 na legenda do video vc poe texto e hashtag, ou deixa vazia?
 ```
+
+## RECEBIDO (22/12/2026 ~23h35; Yago Huann, a mensagem de 22/12 21h45, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-yago-huann-k.png` e `2026-12-22-yago-huann-k.txt`)
+- **Enviado (10h00), na versão do aluno:** "kkkk tmj irmao / qualquer coisa nois se fala".
+- **Recebido (21h45; relato de 1 pessoa, regra 1.9; o 11):** o link de convite dele do HeyGen (`https://app.heygen.com/invite/DAYBB5DXZK`) e "assine hj ou amanhã pow, renovei agora / ai vc ganha os creditos, se assinar sem eu ter o plano ativo vc n ganha".
+- **O que fica:** ele renovou o HeyGen em 22/12 e chama o aluno a assinar pelo convite em 22 ou 23/12; **pelo relato dele, os créditos do convite só saem com o plano de quem convida ativo** (num convite de outro aluno, no Discord: "cada um ganha 200 creditos"). **O aluno, em 22/12 02h11, ao Marcus:** "nao quero assinar heygen / nao posso investir sem estar tendo retorno". A decisão é dele.
+
+## SUGERIDO (22/12/2026 ~23h36; DM ao Yago Huann, a volta à de 22/12 21h45 (~2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (pelo que o aluno já disse: ao Marcus, 22/12 02h11, "nao quero assinar heygen / nao posso investir sem estar tendo retorno"; ao th, 22/12 09h53, "vou tentar farmar antes"; se ele decidir assinar agora, a volta muda; 1 pergunta só, por quanto tempo o plano dele renovou, que diz até quando o convite dá os 200 créditos; os assuntos todos respondidos; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` depois do alarme):**
+```
+valeu por avisar irmao
+agora nao consigo investir, to sem retorno ainda
+vou tentar farmar muse antes
+teu plano renovou por 1 mes ou por ano?
+se eu for assinar te chamo e entro pelo teu link
+```
