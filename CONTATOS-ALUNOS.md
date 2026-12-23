@@ -13327,3 +13327,17 @@ a 1ª msg da tua ja vai com o link, ou vc puxa uma conversa antes?
 outra duvida irmao kkk
 qnd uma conta trava em 100/200 views, vc faz oq? troca a avatar ou insiste nela?
 ```
+
+## RECEBIDO (23/12/2026 ~00h14; Larissa vilaca, o áudio de 22/12 14h40, com a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-vilaca-j.txt` e `larissa-vilaca-22-12-14h40/`)
+- **Enviado (22/12 13h37), na versão do aluno:** a sugestão de ~13h36, sem o "outra duvida kkk", com "qnd o hook visual prende nos primeiros segundos, mas o pessoal sai no meio do video".
+- **Recebido (22/12 14h40, áudio de 14 s, à pergunta se mexe no corpo ou troca o vídeo todo; relato de 1 pessoa, regra 1.9; o 3 e o 2):** "Então, eu testei um aqui, né, do Facebook que tinha viralizado. Aí eu deixei o corpo e só troquei [o] hook. Mas aí a conta caiu e subiu, então eu não sei se interferiu na entrega. Aí eu tô esperando pra ver."
+- **O que fica:** **no viral do Face, deixou o corpo e só trocou o hook; o resultado ainda não saiu, porque a conta caiu e voltou no meio do teste**. No quadro vivo (o 3 e o 2).
+
+## SUGERIDO (23/12/2026 ~00h15; DM à Larissa vilaca, a volta ao áudio de 22/12 14h40 (~10 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ estão todos tocados com ela; em troca, o que o teste dela tem de certo (corpo igual, só o hook novo); como a conta voltou, que ela não disse em 21/12; o 2 (a conta presa em 100/200 views), que na ficha estava sem nada; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` das 2 perguntas depois do alarme):**
+```
+boa, corpo igual e só o hook novo é o jeito certo de testar, ai da pra ver qual dos dois pesou
+mas com a conta caindo no meio fica dificil saber mesmo
+ela voltou sozinha ou vc pediu analise?
+e qnd um video teu trava em 100/200 views, vc espera quantos dias antes de mexer?
+```
