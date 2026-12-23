@@ -14829,3 +14829,16 @@ cansa msm, ainda mais com o tanto de conta que vc tem kkk
 na mão ta dando pra manter os 6 por dia em cada uma?
 e na legenda dos videos vc poe texto e hashtag, ou deixa sem nada?
 ```
+
+## RECEBIDO (23/12/2026 ~17h06; Baran (baran.1), a resposta de 23/12 17h01, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-baran-17h01.txt`)
+- **Enviado (16h48):** a volta sugerida (não precisa apagar os vídeos; as ~3 trocas da Nora, a de agora com 9 vídeos no Insta; se o perfil de 1-3k subiu ou caiu depois da troca).
+- **Recebido (17h01, à pergunta se o perfil de 1-3k subiu ou caiu depois da troca do avatar; relato de 1 pessoa, regra 1.9; o 2 e a avatar):** "começou a vender".
+- **O que fica:** **o perfil dele que pegava 1-3k views e "nunca viralizou nada" começou a vender depois que ele trocou o avatar, sem apagar os vídeos antigos**; se as views mudaram, e em quantos vídeos a venda veio, ele não disse.
+
+## SUGERIDO (23/12/2026 ~17h07; DM ao Baran (baran.1), a volta à de 23/12 17h01 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma mensagem; o 2h2, uma pergunta só: quantos vídeos com o avatar novo até a 1ª venda, que é a régua que falta para o M1 da `FILA` e para julgar a v5 da Nora, com 9 vídeos no Insta; ficam o ★ 4, o 12 e o 14 e o que ele automatizou; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+aeee, entao valeu mt a pena trocar kkk
+vou insistir no meu de agora entao, 9 videos é pouco pra julgar
+depois da troca, foram quantos videos com o avatar novo ate sair a 1ª venda, mais ou menos?
+```
