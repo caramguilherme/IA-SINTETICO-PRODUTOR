@@ -1,6 +1,9 @@
 # O teste da trava da regra 1.9b (07/12/2026): planta 12 erros de propósito no texto 2 da correção ao Muse (só entre os marcadores COLAR-2),
 # roda o conferir_fatos.py em cópias e diz quais ele pegou. Em 07/12, pegou 11 de 12; o que escapa (o 19% do aq01 trocado por 26%, um
 # número que também está na prova da mesma entrada) aparece no --mutar. As cópias (_teste.md e _teste-FONTES.md) são apagadas no fim.
+# 23/12/2026 (o pente fino): o teste tinha parado de testar. O texto de 06/12 diz que o hook de 4 ou 5 clipes "nunca foi ao ar", o que deixou
+# de ser verdade depois (o nora93), e a trava reprovava o texto sem nenhum erro plantado: tudo saía "PEGOU". Agora ele roda antes o texto
+# sem erro (a base) e só conta como PEGOU a reprovação que não está na base.
 # Uso (raiz): python3 -I ferramentas-painel/testes/teste_erros_plantados_conferir_fatos.py
 import pathlib
 import subprocess, shutil, sys
@@ -22,6 +25,13 @@ plantas=[
  ("a duração", "de 1:25 a 1:36 no Insta", "de 1:25 a 1:34 no Insta"),
  ("a contagem", "os 7 minutos em 14", "os 7 minutos em 16"),
 ]
+def reprova():
+    r=subprocess.run(["python3","-I",R+"ferramentas-painel/conferir_fatos.py",TT,"--fontes",TF,"--entre","COLAR-2: início","COLAR-2: fim"],capture_output=True,text=True)
+    return "NÃO PASSOU" in r.stdout, [l.strip()[2:] for l in r.stdout.split("\n") if l.strip().startswith("- ")]
+shutil.copy(T,TT); shutil.copy(F,TF)
+_, base = reprova()
+print(f"a base (sem erro plantado): {len(base)} reprovação(ões) do que mudou na planilha desde 06/12" + "".join("\n   · "+l[:150] for l in base))
+pegos=0
 for nome, a, b in plantas:
     t=open(T,encoding="utf-8").read(); f=open(F,encoding="utf-8").read()
     i0=t.index("<!-- COLAR-2: início -->"); i1=t.index("<!-- COLAR-2: fim -->")
@@ -30,8 +40,9 @@ for nome, a, b in plantas:
         print(f"?? {nome}: o trecho aparece {meio.count(a)} vezes no texto 2"); continue
     open(TT,"w",encoding="utf-8").write(t[:i0]+meio.replace(a,b)+t[i1:])
     open(TF,"w",encoding="utf-8").write(f.replace(a,b))
-    r=subprocess.run(["python3","-I",R+"ferramentas-painel/conferir_fatos.py",TT,"--fontes",TF,"--entre","COLAR-2: início","COLAR-2: fim"],capture_output=True,text=True)
-    pegou="NÃO PASSOU" in r.stdout
-    motivo=[l.strip()[2:120] for l in r.stdout.split("\n") if l.strip().startswith("- ")][:1]
-    print(("PEGOU   " if pegou else "PASSOU! ")+nome+("  -> "+motivo[0] if motivo else ""))
+    _, novas = reprova()
+    motivo=[l[:120] for l in novas if l not in base][:1]
+    pegos+=bool(motivo)
+    print(("PEGOU   " if motivo else "PASSOU! ")+nome+("  -> "+motivo[0] if motivo else ""))
+print(f"{pegos} de {len(plantas)} (o certo: 11 de 12; escapa o tempo de outro vídeo, que aparece no --mutar)")
 import os; os.remove(TT); os.remove(TF)

@@ -30,7 +30,7 @@ description: Use toda vez que for pôr texto num vídeo ou imagem da Nora (ediç
 2. **Tela limpa até o CTA:** nada de print do Trustpilot nem de "Rated 4.8" no meio. Até o CTA, só a Nora, a caixa (no gancho), os números e a legenda.
 3. **Imagens do desejo** (edição dopaminérgica, aulas 12 e 14) são ilustração, não texto: a legenda continua por cima.
 4. **Nada de pastel, translúcido, serifa fina, itálico nem cor tirada da cena.** O padrão é o mesmo em todo Reels e todo -FACE.
-5. **O script não muda nada para o algoritmo.** Exportar 1080x1920, 24 fps, ~4 Mbps (crf 21).
+5. **O script não muda nada para o algoritmo.** Exportar 1080x1920, 24 fps, crf 17 com o preset medium (desde 29/11; antes, ~4 Mbps, crf 21).
 6. **Conferir antes do render** com `previa_edicao.py`: a caixa e os números entre 8% e 92% da largura (P43), nada encostando em rosto, mão ou na carta.
 7. **No editor:** até o preset "simples" entrar no `editar_video.py`, a legenda simples sai do mesmo jeito do `editar_nora69_limpo.py` (Inter, pedaços de até ~6 palavras, contorno 2 com alfa baixo e sombra desfocada); a caixa usa o fundo branco do `BASE` de `estilos_video.py` (sem o `TOPO_AMARELO`), com `ini` 0 e `fim` no fim da 1ª frase.
 

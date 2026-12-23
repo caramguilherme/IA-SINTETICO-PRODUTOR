@@ -13,11 +13,12 @@
 ---
 
 ## 1. O fluxo de hoje
+> **Desde 15/12 o caminho é o GS Focus Hub** (a copy em `copy-ia/`, as imagens no Nano Banana do Flow, os clipes no Muse, tudo pelo app; a legenda, os números, a seta e os sons comigo) ou o vídeo inteiro numa conversa do Muse. Os passos abaixo, com a Central e o painel, são o jeito de antes; o que fala de imagem, fala, voz e mãos vale para qualquer take. (nota de 23/12)
 1. **Imagem no Muse**, só com a folha da avatar anexada (desde 27/11, `REGRAS-DA-NORA.md` 9.0; antes, no Flow, Nano Banana Pro, x4). → 2. **Prompt de cada take:** pela Central (o corpo inteiro com 1 imagem) ou escrito por mim no painel (takes avulsos e multi-ângulo). → 3. **Vídeo no Muse**, na conversa da Nora. → 4. **FusionZ** (corta o silêncio e junta). → 5. **CapCut** (só a música). → 6. **Eu edito** (P45) e devolvo o `-final` e o `-final-FACE`. (18/11 11h57; 25/11)
 2. A Central de animação também gera a Nora com a trava do Blueprint, com a roupa e os outros campos livres (aluno, 25/11 17h20).
 
 ## 2. Imagens (no Muse desde 27/11; antes no Flow)
-1. **Toda imagem nova da Nora leva a folha da avatar anexada: desde o nora86 (29/11), a `MATERIAIS-NORA-V4/nora-v4-blueprint.png`** (a avatar nova: loira, sardas, olhos castanho-esverdeados; `REGRAS-DA-NORA.md` 8.1). Do nora75 ao nora85 era a `nora-v3-blueprint` (`MATERIAIS-NORA-V3/`). Na Central de imagens, com "Já tenho o Blueprint" marcado. Baixar a folha em **1K**, porque em 2K o meio derrete. (26/11; 19/10)
+1. **Toda imagem nova da Nora leva a folha da avatar anexada: desde o nora86 (29/11), a `MATERIAIS-NORA-V4/nora-v4-blueprint.png`; desde 04/12, a `MATERIAIS-NORA-V5/nora-v5-blueprint.png`** (a avatar nova: loira, sardas, olhos castanho-esverdeados; `REGRAS-DA-NORA.md` 8.1). Do nora75 ao nora85 era a `nora-v3-blueprint` (`MATERIAIS-NORA-V3/`). Na Central de imagens, com "Já tenho o Blueprint" marcado. Baixar a folha em **1K**, porque em 2K o meio derrete. (26/11; 19/10)
 1b. **No Muse, a imagem sai só com o blueprint anexado** (26/11, nora80; o Flow tinha batido o limite): 1 imagem por vez, o rosto certo na 1ª. A conferência do rosto é contra o blueprint e um quadro do último vídeo no ar. (26/11 ~16h55)
 2. **Cena nova da Nora = EDIÇÃO de uma imagem dela já aprovada** + a folha ("same woman, same face, change only the outfit, the room and the object"). Só a folha com um prompt longo de selfie de perto deixa o rosto escapar. (14/11 20h20)
 3. **A trava do rosto diz a cor dos olhos:** "warm medium-brown eyes". A Nora sem a pintura não tem lua, estrelinhas, trança nem anéis; tem brinco pequeno e corrente fina. (26/11)
@@ -105,7 +106,7 @@
 4. **O nome de cada clipe** vai no prompt ("Name this clip exactly …"). O download sai como `media-generation-<nome>-0-<código>.mp4`, e a ordem na FusionZ fica certa. A 1ª leva às vezes vem com nome aleatório: aí a lista de renomear do painel diz as primeiras palavras de cada take. O clipe 01 do Muse é o 1º take da colagem. (23/11 18h52; 24/11 18h11 a 18h35)
 4b. **Os takes só do Face (o começo novo e o CTA do comentário) vão no fim da mesma colagem da Central**, e o Muse gera tudo de uma vez (T01 a T15). O gerador confere que a 1ª frase de cada take não cabe no anterior. (pedido do aluno, 26/11 ~17h10)
 5. **Take avulso (1 a 3 clipes) vai só no Muse**, com o prompt completo do painel, sem a Central. No multi-ângulo também (cada take com a sua imagem). (25/11 15h55; 26/11)
-6. **O limite por dia:** não há número conhecido (relatos de 15 a 150). Se aparecer `video_daily_budget_exhausted`, não insistir nem criar conta: continuar no dia seguinte e me avisar, que eu ajusto o horário do post. (19/11 ~02h; 24/11)
+6. **O limite:** ~12 takes por conta a cada 7 dias, confirmado em 17/12 numa conta com 5 bi de tokens (os relatos antigos falavam em 15 a 150 por dia). Se aparecer `video_daily_budget_exhausted`, não insistir nem criar conta: continuar no dia seguinte e me avisar, que eu ajusto o horário do post. (19/11 ~02h; 24/11)
 7. **O custo**, pelos prints de 19 e 21/11: ~2,6% do grátis da semana por clipe (o grátis renova toda quarta) e o bilhão rende ~385 clipes. É estimativa: o saldo exato está na tela de Utilização do Muse, e eu não pergunto o saldo.
 8. **O clipe sai inteiro (~10 s)**, com suspiro e movimento depois da fala. Quem corta sou eu, pelas palavras. A sensibilidade da FusionZ não sobe. (19/11 01h20)
 9. **O tamanho:** 672×1216 ou 704×1232, que não é 9:16 exato. A borda preta que aparece no quadro 9:16, eu tiro na edição com um zoom de 2 a 3%. (23/11 19h00)
@@ -143,6 +144,7 @@
 12. **Cena com bandeira, texto ou número: variação sem espelho** (`variacao_sem_espelho.py`; o espelho inverte a bandeira). (28/11)
 
 ## 9. O painel
+> **Fora de uso desde 15/12 (não há mais painel).** Fica para consulta. (nota de 23/12)
 1. **Gerado do `PAINEL-MODELO.html`** (só a linha `const PACOTE`), conferido com `node ferramentas-painel/conferir-painel.js`. **Mudança de layout ou de botão** no modelo só sai depois de um print do painel conferido aqui. (26/11)
 2. **Painel vivo:** se o post muda de dia ou de horário, eu releio o painel inteiro (a data da fala, da caixa e da legenda) e republico sozinho. **Republicar sempre o mesmo arquivo, ou pelo `url` do `CLAUDE.md`** se a conversa foi resumida: nunca criar um 2º painel com o mesmo nome. (19/11; 24/11 17h46)
 3. **Antes de dizer que está pronto:**

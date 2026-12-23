@@ -58,6 +58,21 @@ def e_o_aluno(nome):
     n = re.sub(r'\[[^\]]*\]', '', nome).strip().strip(',').strip().lower()
     return n in ('guilherme', 'caramguilherme')
 
+def hoje_brt():
+    """O dia de hoje em Brasília (23/12/2026, o pente fino): o ambiente roda em UTC e, entre 21h e 0h de Brasília, o
+    date.today() já dizia o dia seguinte (a trava dos 14 dias e a do post de 7 dias contavam 1 dia a mais)."""
+    return agora_brt().date()
+
+
+def agora_brt():
+    import datetime
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.now(ZoneInfo('America/Sao_Paulo')).replace(tzinfo=None)
+    except Exception:
+        return datetime.datetime.utcnow() - datetime.timedelta(hours=3)
+
+
 def norm(s):
     s = unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9 ]+', ' ', s)
@@ -279,7 +294,7 @@ def main():
     lista = None if com_dm or '--ultima-nossa' in a else dm_em_lista(marca['nomes'])
     if lista:
         cab, (d, mth, y) = lista
-        dias = (datetime.date.today() - datetime.date(int(y), int(mth), int(d))).days
+        dias = (hoje_brt() - datetime.date(int(y), int(mth), int(d))).days
         if dias < 14:
             sys.exit(f'TRAVA DOS 14 DIAS: já saiu uma DM para "{nome}" há {dias} dia(s), numa seção com várias ({cab[3:120]}), e não há '
                      'resposta salva. Sem resposta, só depois de 14 dias (o item 2 do CONTATOS). Se o aluno disser que não mandou, '
@@ -331,7 +346,7 @@ def main():
             else:
                 mm = re.search(r'(\d{2})/(\d{2})/(\d{4})', cab)
                 d, mth, y = mm.groups() if mm else ('01', '01', '1970')
-            dias = (datetime.date.today() - datetime.date(int(y), int(mth), int(d))).days
+            dias = (hoje_brt() - datetime.date(int(y), int(mth), int(d))).days
             if dias < 14:
                 sys.exit(f'TRAVA DOS 14 DIAS: a última mensagem com "{nome}" é nossa e tem {dias} dia(s) ({cab[3:120]}). '
                          'Sem resposta, só depois de 14 dias (o item 2 do CONTATOS). Se a conversa colada termina numa mensagem '
@@ -490,7 +505,11 @@ def main():
     linhas = [trecho_da_pessoa(l) if 'Já sabemos' in l else l for l in linhas]
     linhas = [l for l in linhas if l]
     texto_sug = open(sug, encoding='utf-8').read()
-    perguntas = [l.strip() for l in texto_sug.split('\n') if '?' in l]
+    # O cumprimento não é pergunta (23/12/2026, o pente fino): "fala irmao, tudo certo?" travava em quase toda volta (batia com
+    # os cumprimentos de antes) e pedia um --manter à toa. Só sai a linha que é só o cumprimento até o 1º "?" e não tem outro.
+    CUMPRIMENTO = r'^(oi+|ola|fala+|e ai|eai|opa|salve|bom dia|boa tarde|boa noite)\b( [a-z0-9]+){0,2}? (tudo (certo|bem|bom|na paz)|td (certo|bem|bom)|beleza|blz|suave|tranquilo|de boa)( (mano|irmao|cara|ai))?$'
+    perguntas = [l.strip() for l in texto_sug.split('\n') if '?' in l and not
+                 (l.count('?') == 1 and re.search(CUMPRIMENTO, re.sub(r'\s+', ' ', norm(l.split('?', 1)[0])).strip()))]
     trava = False
     obvias_vistas = set()
     # A trava do post velho (20/12/2026; o 2q do CONTATOS; o aluno: "puxar assunto de posts feito em canal… tem que ser
@@ -502,7 +521,7 @@ def main():
         if re.search(POST, l.lower()):
             if '--post-recente' in a:
                 d, mth, y = a[a.index('--post-recente') + 1].split('/')
-                idade = (_dt.date.today() - _dt.date(int(y), int(mth), int(d))).days
+                idade = (hoje_brt() - _dt.date(int(y), int(mth), int(d))).days
                 if idade <= 7:
                     print(f'\nok o post citado é de {idade} dia(s): "{l}"')
                     continue
@@ -520,8 +539,13 @@ def main():
             print(f'\nPALAVRA QUE O ALUNO NÃO USA (o 2m6): "{l}". Reescreva a linha no jeito dele (sem "bizu"; "de video viral", não "do viral").')
     # O fato vencido (23/12/2026; o aluno: "eu tenho 4 contas, nao sei pq vc fica falando que criei 3 e travei na 4ª. isso faz
     # tempo. eu ja criei a 4ª, e nao tentei mais dps"): o número de contas do Muse dele sai do FATOS ("As contas do Muse do aluno").
+    # 23/12/2026, o pente fino: a 1ª versão barrava "quero fazer 3 videos por dia"; agora só o que fala de conta.
+    COISA = r'(?! (video|take|avatar|clipe|reel|post|imagem|imagen|hook|copy|copies|teste|story|stories|venda|dia|pagina|perfi))'
+    VENCIDO = (r'\b(criei|fiz|consegui (criar|fazer))( so| mais)? (3|tres)\b' + COISA +
+               r'|\b(na|da) (4 ?a?|quarta)( conta)?( ja)? trav|\btrav\w* na (4 ?a?|quarta)( conta)?( |$)' + COISA)
     for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:
-        if re.search(r'(criei|criar|fiz|fazer) (so |mais )?(3|tres)\b|\b(na|da) (4\s?[ªa]?|quarta)( conta)?\b.{0,12}trav|trav\w* na (4|quarta)', norm(l)):
+        nl = re.sub(r'\s+', ' ', norm(l)).strip()
+        if re.search(VENCIDO, nl) and not re.search(r'\b(na|da) (4 ?a?|quarta) (cena|parte|fala|frase|tentativa|semana|vez)', nl):
             trava = True
             print(f'\nFATO VENCIDO: "{l}". O aluno tem 4 contas do Muse e não tentou criar outra depois da 4ª (23/12). Diga "to com 4 contas e quero criar mais".')
     for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:  # todas as linhas: o pedido pode vir sem "?"
@@ -542,7 +566,7 @@ def main():
         alarmes = {}
     meus = alarmes.setdefault(norm(nome).strip(), {})
     usados = set()
-    agora = __import__('time').strftime('%Y-%m-%d %H:%M')
+    agora = agora_brt().strftime('%Y-%m-%d %H:%M')
     falas = [l for l in originais]
     for p_ in inteiras:
         for l in p_.split('\n'):
@@ -607,27 +631,8 @@ def main():
                 trava = True
                 print(f'\nMANTER SEM ALARME: a trava não barrou "{q}"; tire o --manter dela.')
             print(f'\nok "{q}"')
-    # Os 11 assuntos do processo (16/12/2026; o 11º, ferramentas e plano, em 17/12: "essa duvida de ferramenta, plano que a pessoa usa, videos por dia… entra como mais um assunto… ai vc coloca a trava tb"; o aluno: "verificar nos 10 assuntos, o que falta saber desse aluno em
-    # especifico ainda"): o que a conversa salva com a pessoa já toca de cada um. É uma pista por palavras, não a resposta:
-    # a decisão de perguntar sai da leitura da conversa inteira e do "O QUE FALTA, POR ASSUNTO" do quadro vivo.
-    ASSUNTOS = [
-        ('1. aquecimento (72 h sem foto e bio; usar antes e depois de postar; GeeLark automático)', r'aquec|72 ?h|rolando o feed|geelark'),
-        ('2. conta presa entre 100 e 200 views', r'100 e 200|zona cinz|trava(va)? (em|nos) 1\d\d|presa'),
-        ('3. hook prende e o corpo não segura', r'corpo|body|reten'),
-        ('4. dinheiro na copy do Face', r'dinheiro|money|promessa'),
-        ('5. de onde vem o clique (fixado, story, DM)', r'fixad|clique|click'),
-        ('6. mineração', r'miner|viral de|48 ?h|swipe|espion'),
-        ('7. a copy: do zero ou do viral', r'do zero|igual igual|copia|modela|frank'),
-        ('8. o story', r'story|stories|adesivo'),
-        ('9. a legenda e as hashtags', r'legenda|hashtag|#'),
-        ('10. as datas na copy', r'data|december|dezembro'),
-        ('11. as ferramentas de imagem e de vídeo (quais e qual plano, quantas contas, vídeos por dia; o GS Focus Hub já é o Flow + o Muse)', r'muse|flow|heygen|nano banana|kling|veo|higgsfield|hedra|midjourney|ferramenta|plano|assin|credito|token|quantas contas|videos por dia|por dia em cada'),
-    ]
-    falas = [l for l in linhas if not l.startswith('- **') and not l.startswith('|')]
-    print('\nos 11 assuntos na conversa salva (pista por palavras; ler a conversa e o "O QUE FALTA" do quadro):')
-    for nome_a, pad in ASSUNTOS:
-        n_hits = sum(1 for l in falas if re.search(pad, norm(l)))
-        print(f'   {"já tocou" if n_hits else "nada ainda"} ({n_hits:2d}) · {nome_a}')
+    # O que falta saber da pessoa: a lista dos assuntos fica só na ficha (a seção 4 da ficha_aluno.py), que conta só as falas
+    # dela e tem os ★; a cópia que estava aqui (os 11 de 17/12) contava as nossas perguntas e saiu no pente fino de 23/12.
     # O quadro vivo (16/12/2026; o aluno: "vc nao ta atualizando aquele documento sobre as infos que a gente ta tirando dos
     # alunos?" e "vc vai errar novamente isso?"): toda conversa RECEBIDA no CONTATOS passa pelo "QUADRO VIVO DO QUE OS ALUNOS
     # FAZEM" do COMUNIDADE. O marcador diz quantas entradas RECEBIDO já passaram; se o CONTATOS tem mais, trava, até eu
@@ -700,7 +705,7 @@ def main():
     # A trava do fechamento (21/12/2026; o aluno, sobre o fechamento ao joaozmp: "nao tem mais nada pra perguntar pra ele?
     # daqueles 11/12 assuntos que é obrigatorio sabermos dos alunos?"): a volta sem nenhuma pergunta não passa enquanto a
     # ficha da pessoa tiver assunto "NADA AINDA"; fechar mesmo assim, só com --manter "fechar|<motivo>".
-    if '?' not in texto_sug:
+    if not perguntas:  # o cumprimento ("tudo certo?") não conta como pergunta (23/12/2026)
         fpath = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md')
         # 22/12/2026 (o aluno, sobre o fechamento ao Diego Lima: "Nao tem nada pra perguntar dos assuntos não prioritários?"
         # e "sim, cobra os não prioritários tambem"): o fechamento também trava com assunto não prioritário vazio; os ★ vêm
@@ -734,7 +739,7 @@ def main():
     marca_p = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.passou.json')
     feitas = json.load(open(marca_p)) if os.path.exists(marca_p) else {}
     imp = hashlib.sha256('\n'.join(l.rstrip() for l in texto_sug.strip().split('\n')).encode()).hexdigest()
-    feitas[imp] = {'nome': nome, 'quando': __import__('time').strftime('%Y-%m-%d %H:%M')}
+    feitas[imp] = {'nome': nome, 'quando': agora_brt().strftime('%Y-%m-%d %H:%M')}
     os.makedirs(os.path.dirname(marca_p), exist_ok=True)
     json.dump(feitas, open(marca_p, 'w'), ensure_ascii=False, indent=1)
     print('\npassou: nenhuma pergunta repete o que já foi respondido')

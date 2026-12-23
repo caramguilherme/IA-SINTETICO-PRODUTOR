@@ -2,6 +2,14 @@
 
 O aluno usa uma conta do Claude até o limite semanal acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
+## 0-AGORA-2312 (onde estamos, 23/12/2026 ~02h30, na contatocaram; ler esta primeiro)
+1. **A branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`. **O commit vai só para a branch;** a `main` só com o ok do aluno (a 1.16; o item 2 do `PENDENCIAS`).
+2. **Ler:** o `CLAUDE.md` inteiro (a seção 1 é o estado de hoje) e o `PENDENCIAS-DO-ALUNO.md` (só o que está aberto). Para as conversas com os alunos: o começo do `CONTATOS` (as regras 2f a 2r) e as últimas entradas.
+3. **O que mudou em 22 e 23/12:** a automação de DM virou assunto ★ (o 14); os não prioritários também são cobrados; a trava da pergunta repetida (as siglas, o `--manter` só depois do alarme); os fatos vencidos travam (o aluno tem **4 contas do Muse**; "criei 3 e na 4ª travou" não se diz mais); "quantas contas" sempre diz de qual ferramenta; "de video viral", nunca "do viral"; a mineração só com vídeo de até 2 dias; o último quadro do hook vira a imagem do 1º take falado (a 4d); o dinheiro na copy vai igual ao viral.
+4. **Leituras do Discord:** a 49ª está registrada; os marcadores estão na seção 1 do `CLAUDE.md`, e o que entra na 50ª, no `HISTORICO-DISCORD/PARA-A-PROXIMA-LEITURA.md`.
+5. **Mensagens que faltam sair:** o `PENDENCIAS`, "As mensagens que faltam mandar".
+6. **As travas locais:** a marca do "passou" e os alarmes (`ferramentas-painel/fichas/.passou.json` e `.alarmes.json`) não vão no git: na conta nova, rodar o `conferir_volta.py` de novo antes de salvar uma volta.
+
 ## 0-AGORA-2112c (a ida de novo à contatocaram, só para as conversas, 21/12/2026 ~15h46; o aluno: "meu limite de 5h ta em 99% nessa conta (tiklojinhadogui)")
 **O mesmo jeito do 0-AGORA-2112 (os passos 1 a 7) e do 2112b, com o que mudou na tiklojinhadogui de ~15h a ~15h46:**
 - **A prioridade das perguntas (o 2h3):** o hook visual (o 12), a mineração (o 6), copiar 100% ou mudar (o 7), o vídeo congruente (o 13) e as contas do Muse (o 2n), marcados com ★ na ficha; o 2h1 do `conferir_volta.py` só cobra os ★; **a data na copy (o 10) só se a pessoa tocar.**
@@ -102,7 +110,7 @@ Continuar o projeto da Nora, que vem de outra conta do Claude.
    - **O limite do Muse:** ~12 takes por conta a cada 7 dias, confirmado no teste da conta americana com 5 bi de tokens (o `FATOS` e a `FILA`, N4); o aluno tem 3 contas do Muse.
    - **As voltas aos alunos:** a última sugestão de cada um está no fim do `CONTATOS-ALUNOS.md` (17/12): Wendell (o resultado do teste), Thales Cruz, th, Lívia, Kaike, Raissa, Herick, João Chubs, joao (Sargento), Adão, Garbellotto, Castanho, Lito; o quadro vivo do `COMUNIDADE` em dia (o marcador do `conferir_volta.py`).
 
-## 0-AGORA (a próxima troca, da contatocaram para outra conta, antes de 21/12 02h)
+## [VENCIDA, a troca já foi feita] 0-AGORA (a próxima troca, da contatocaram para outra conta, antes de 21/12 02h)
 **Antes de sair (na contatocaram), quando o aluno avisar que o limite está no fim:**
 1. Copiar o banco do Hub para o git: o `db_list` (`as_file`) de cada coleção e o `ferramentas-painel/hub/backup_para_seed.py` (abaixo, "O Hub de Copies…"); os prints enviados pela página, com o `read_asset`, para a pasta do backup.
 2. Pôr em dia a seção 1 do `CLAUDE.md` e o topo do `PENDENCIAS-DO-ALUNO.md`; commit e push.

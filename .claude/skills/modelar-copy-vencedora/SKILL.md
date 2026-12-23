@@ -151,7 +151,7 @@ Não escreva nada depois disso.
 
 ## NO PROJETO DA NORA (acrescentado em 23/11/2026; o resto é o original do Copy Hub, de 12/11)
 
-**Obrigatória em toda copy nova da Nora, antes do painel, mesmo sem o aluno pedir** (regra 4b do `REGRAS-DA-NORA.md`, 01/12): o resultado vai para `copy-ia/<data>-<base>/2-MODELAGEM.md`, com o Gancho A e o Gancho B; do nora90 em diante, o `conferir-painel.js` barra o painel sem ele.
+**Obrigatória em toda copy nova da Nora, antes do painel, mesmo sem o aluno pedir** (regra 4b do `REGRAS-DA-NORA.md`, 01/12): o resultado vai para `copy-ia/<data>-<base>/2-MODELAGEM.md`, com o Gancho A e o Gancho B; a trava do painel (`conferir-painel.js`) não roda desde 15/12, quando os painéis saíram: eu confiro antes de a copy ir para o app.
 
 Antes de virar roteiro, a NOVA COPY passa pelas regras do `CLAUDE.md` (seção 2, "Copy") e do `REGRAS-DO-AGENTE.md`:
 - **P42:** sem ameaça, medo, "antes que desapareça" nem loop antes do CTA. Se o fundamento vencedor da original for uma ameaça, o esqueleto fica e a ameaça sai, e isso vai escrito na seção 3 como CORTADO.

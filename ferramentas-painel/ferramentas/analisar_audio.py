@@ -30,6 +30,7 @@ Dependências: pip install librosa scipy soundfile onnxruntime transformers matp
 """
 import sys, os, re, json, glob, math, time, subprocess, datetime
 import numpy as np
+FUSO = datetime.timezone(datetime.timedelta(hours=-3))  # Brasília (o ambiente roda em UTC; o Brasil não tem horário de verão)
 
 os.environ.setdefault('HF_HUB_DISABLE_XET', '1')
 os.environ.setdefault('TRANSFORMERS_VERBOSITY', 'error')
@@ -858,7 +859,7 @@ def analisar(path, saida):
                     '-c:a', 'aac', '-b:a', '160k', arq_fundo], input=fundo2.T.astype(np.float32).tobytes())
     dados = dict(arquivo=os.path.basename(path), nome=nome, duracao=round(dur, 2),
                  fala=[[round(a, 2), round(b, 2)] for a, b in fala], cortes=cortes, efeitos=efeitos, musica=musica,
-                 comeco=comeco, analisado=datetime.datetime.now().strftime('%d/%m/%Y %H:%M'),
+                 comeco=comeco, analisado=datetime.datetime.now(FUSO).strftime('%d/%m/%Y %H:%M'),
                  segundos=round(time.time() - t0, 1), fundo_sem_voz=os.path.relpath(arq_fundo, saida),
                  ast_musica_t=[[round(a, 1), round(b, 1), round(float(p), 2)] for (a, b), p in zip(jt, p_mus)])
     json.dump(dados, open(os.path.join(saida, f'{nome}-som.json'), 'w'), ensure_ascii=False)
@@ -1070,7 +1071,7 @@ def mesma_musica(A, B, minimo=16):
 
 def comparar(saida):
     ds = [json.load(open(a)) for a in sorted(glob.glob(os.path.join(saida, '*-som.json')))]
-    L = [f'# O som da mineração, comparado ({datetime.datetime.now().strftime("%d/%m/%Y %H:%M")}; {len(ds)} vídeos)', '',
+    L = [f'# O som da mineração, comparado ({datetime.datetime.now(FUSO).strftime("%d/%m/%Y %H:%M")}; {len(ds)} vídeos)', '',
          '## Vídeo a vídeo', '| Vídeo | Duração | O som |', '|---|---|---|']
     for d in ds:
         L.append(f'| {d["nome"]} | {fmt(d["duracao"])} | {resumo_linha(d)} |')

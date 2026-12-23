@@ -1,5 +1,7 @@
 # LEIA TUDO ANTES (obrigatório, sem exceção)
 
+> **Como usar hoje (nota do pente fino de 23/12/2026 ~02h30):** a leitura obrigatória é a da seção 0 do `CLAUDE.md` (a fixa encurtada que o aluno aprovou em 26/11 09h, com os acréscimos de 26 a 28/11). Este arquivo é o **índice**: daqui saem os documentos do assunto do vídeo. A ordem de 18/10 abaixo ("todos, toda vez") ficou como histórico.
+
 Decisão do aluno em 18/10/2026: **antes de TODO roteiro novo e antes de TODO prompt (imagem, pré-gancho, story, Central, agente), eu sou OBRIGADO a abrir e ler inteiros, com a ferramenta de leitura, todos os documentos desta lista.** Não vale "lembrar", resumir de memória nem ler só os arquivos que parecem relevantes: prompt ruim gasta crédito do aluno à toa.
 
 ## Como cumprir
@@ -178,6 +180,9 @@ Decisão do aluno em 18/10/2026: **antes de TODO roteiro novo e antes de TODO pr
 - `AULA-IORHAN-30-10-SLIDES-VIRALIZACAO-X-CONVERSAO.pdf` (20 slides) e `AULA-IORHAN-30-10-ANALISE-DE-COPY.pdf` (6 páginas): os PDFs originais da aula do Iorhan de 30/10, guardados em 03/11/2026; o texto inteiro já está no apêndice 3 de `AULA-IORHAN-30-10-COPY-QUE-CONVERTE.md` (abrir o PDF só para ver as cores e o layout)
 - `MATERIAIS-CALL-06-11/` (materiais oficiais da call de 06/11, desde 12/11 com os textos na pasta: `LEIA.md` (índice), guia de variações, ads de empilhamento, análise de copy, **`Prompts-de-Ads-Stefan-Georgi.md` (os 18 tipos de gancho com exemplos reais e o prompt de 20 ganchos: usar ao escrever os Takes 1)**, Love Reading: plano de melhorias; resumo e a análise dos 8 vídeos de empilhamento na aula de 06/11, seção 5c)
 - `AULA-IORHAN-30-10-TRANSCRICAO-LIMPA.md` (a mesma aula de 30/10 numa transcrição limpa, mandada pelo aluno em 03/11/2026; o que ela acrescenta e o molde de roteiro de manifestação estão nas seções 10 e 11 de `AULA-IORHAN-30-10-COPY-QUE-CONVERTE.md`, que é a leitura obrigatória; abrir a transcrição só para buscar uma frase)
+
+**Registrados no pente fino de 23/12/2026 ~02h30 (estavam no projeto sem linha aqui)**
+- `README.md` (a apresentação do repositório); `provas-trustpilot/` (as avaliações reais, a única prova que pode ir na copy: a 2.1 das regras); `copy-ia/` (os takes e os prompts de cada copy; o guia é o `copy-ia/LEIA.md`); `TRANSCRICOES/` (todas as transcrições inteiras: procurar pelo assunto com o `buscar.py`).
 
 **Fora da lista: a pasta `arquivo/` (desde 10/11/2026, decisão do aluno)**
 - O que é da Dana, do Soulmate, do Love Chart e do modelo de origem (UGC Pet): `arquivo/` (projeto e DNA da Dana, DNA da Nora v1, registro de personas, exemplos do fígado, briefing e PDFs do Love Chart, pesquisa Auraly em PDF), `arquivo/roteiros/` (R001 a R005, nora25 a nora35, stories e reservas de amor, planos de crédito e passo a passo antigos), `arquivo/paineis/` (PAINEL-NORA25 a 69, PAINEL-FACE01 e 02 e os da Dana, R001 a R005), `arquivo/roteiros/` também com os do nora36 ao nora49 e os do Face, o modelo de origem (`arquivo/Prompts.txt`, `arquivo/CHECKLIST-DE-PRODUCAO.md`, `arquivo/Formatos Narrativos - Problema e Cenario.md`, `arquivo/Exemplos de Roteiros - 2 Formatos.md`, `arquivo/ctas-modelo-origem.md`), o índice antigo de 19/10 (`arquivo/00-INDICE-DOS-ARQUIVOS.md`) e `arquivo/ferramentas-antigas/` (os scripts de 22/10 a 10/11). Não precisa ler; o resumo do que ainda vale está no `FATOS-DO-ALUNO.md` (pesquisa Auraly) e nas regras. O `buscar.py` procura nessa pasta também, então nada se perde no pente fino. Ver `arquivo/LEIA.md`.

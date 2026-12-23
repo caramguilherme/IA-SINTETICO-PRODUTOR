@@ -92,7 +92,7 @@ INFORMAÇÕES EXTRAS (opcional: para onde vai o CTA, palavra-chave para comentar
 
 ## NO PROJETO DA NORA (acrescentado em 28/11/2026; o resto é o original do Copy Hub)
 
-**Obrigatória em toda copy nova da Nora, antes do painel, mesmo sem o aluno pedir** (regra 4b do `REGRAS-DA-NORA.md`, 01/12): o resultado vai para `copy-ia/<data>-<base>/3-VARIACOES.md`, com os 20 ganchos numa tabela, os 5 corpos com "CORPO 1" a "CORPO 5" e os 2 CTAs com "CTA 1" e "CTA 2"; do nora90 em diante, o `conferir-painel.js` barra o painel sem ele. No fim do arquivo, anote os ganchos que o aluno escolheu e os vídeos que saíram dele.
+**Obrigatória em toda copy nova da Nora, antes do painel, mesmo sem o aluno pedir** (regra 4b do `REGRAS-DA-NORA.md`, 01/12): o resultado vai para `copy-ia/<data>-<base>/3-VARIACOES.md`, com os 20 ganchos numa tabela, os 5 corpos com "CORPO 1" a "CORPO 5" e os 2 CTAs com "CTA 1" e "CTA 2"; a trava do painel (`conferir-painel.js`) não roda desde 15/12, quando os painéis saíram: eu confiro antes de a copy ir para o app. No fim do arquivo, anote os ganchos que o aluno escolheu e os vídeos que saíram dele.
 
 Antes de virar roteiro, cada gancho, corpo e CTA passa pelas regras do `REGRAS-DA-NORA.md` e do `CLAUDE.md` (seção 2):
 - **No Insta, a receita da maioria** (`RECEITA-DA-MAIORIA.md`) é o controle; a matriz gera os testes, **1 por dia** (13.3b), mudando uma peça por vez a partir do que acertou (o nora81).
