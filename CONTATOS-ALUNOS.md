@@ -14510,3 +14510,20 @@ vou ver de chamar ele pra nossa call de segunda, ai vc pergunta direto
 
 esse link na dm vc manda na mao ou ja sai automatico pela meta?
 ```
+
+## RECEBIDO (23/12/2026 ~15h23; Larissa vilaca (larissavilaca), os 2 áudios de 23/12 15h12, `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-audios-15h12/` e `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-15h12.txt`)
+- **Enviado (15h10), na versão do aluno:** a volta sugerida, com "interessante essa de olhar o perfil todo" no lugar de "boa essa…".
+- **Recebido (15h12, áudio de 17 s, à sugestão de desligar a automação do Face por uma semana; relato de 1 pessoa, regra 1.9; o ★ 14):** "Verdade, eu vou desligar aqui do Facebook pra ver. Do Instagram até então não tem problema nenhum"; a "frasezinha" de perfil novo sumiu.
+- **Recebido (15h12, áudio de 22 s, à venda do aluno):** "não fiz nenhuma venda ainda não, mas eu tô sentindo que essa semana eu vou fazer. O meu, tô mexendo com o de manifestação. Eu achei aqueles VSL muito longos. Eu até assisti aqui hoje pra ver se tava com algum defeito, igual o menino no chat tinha falado lá, mas não deu defeito nenhum… Por ser 19 dólares, deve sair também".
+- **O que fica:** **ela vai desligar a automação de DM do Face para ver se as 3 Páginas param de cair (o resultado, na segunda, 28/12)**; roda o Manifestation, ainda sem venda; **viu a VSL inteira em 23/12 e não achou defeito**; achou longa. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h24; DM à Larissa vilaca (larissavilaca), a volta aos 2 áudios de 23/12 15h12 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo ao áudio de 17 s (a automação do Face, o Insta), as 3 últimas ao de 22 s (a VSL, a venda); fecha até segunda, 28/12, sem pergunta, porque os assuntos dela estão respondidos (falta só o 10, que não se cobra); em troca, o dudupm sem o nome (18 vendas com 1.800 cliques em 21/12, 1 a cada 100; o funil dele não foi dito); a DM automática da Nora no Face ainda não está ligada (o `FATOS`, 22 e 23/12); a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+boa lari, eu ainda nao liguei a minha no face, teu teste vai me ajudar tb kkk
+e com o insta sem o "novo", da pra ir com mais força la
+
+é longo msm, mas o pessoal vende com ele
+vi um cara no vitorias com 1 venda a cada 100 cliques mais ou menos, o que falta pra gente é juntar mais clique no story
+essa semana sai!! feliz natal ai, segunda a gente se fala
+```
