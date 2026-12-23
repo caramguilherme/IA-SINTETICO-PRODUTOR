@@ -14003,3 +14003,21 @@ vou configurar a dm automatica no face aqui, a tua ja vai com o link direto ou m
 e aqueles testes que vc tava fazendo pra tomar menos restriçao nas paginas, descobriu oq ajudou?
 nas copys do face vc deixa promessa de dinheiro, ou tira?
 ```
+
+## RECEBIDO (23/12/2026 ~13h33; Larissa vilaca (larissavilaca), os 2 áudios de 23/12 08h47, com a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-vilaca-k.txt` e `2026-12-23-larissa-audios/`)
+- **Enviado (00h21):** a sugestão de 23/12 ~00h15, igual.
+- **Recebido (08h47, áudio de 13 s, à pergunta se a conta voltou sozinha ou com análise; relato de 1 pessoa, regra 1.9):** "eu pedi a análise, né? Agora caiu tudo de novo. Acordei, caiu tudo. Aí agora restaurou, mas tipo, restaurou uma página, falta duas."
+- **Recebido (08h47, áudio de 14 s; o Insta):** "o Instagram não caiu nenhuma não… Tô esperando também sair dessa fase de análise, porque se firmar as duas contas lá vai ser bom. Vou ter que postar mais no Instagram do que no Facebook."
+- **Sem resposta:** quantos dias espera antes de mexer num vídeo travado em 100/200 views (o 2).
+- **O que fica:** **as 3 Páginas do Face caíram juntas de novo em 23/12; com o pedido de análise, 1 voltou e faltam 2**; no Insta, nenhuma conta caiu (2, em fase de análise); vai pôr mais força no Insta. No quadro vivo (o Face, o que derruba).
+
+## SUGERIDO (23/12/2026 ~13h34; DM à Larissa vilaca, a volta aos 2 áudios de 23/12 08h47 (~5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 4 primeiras linhas respondendo ao áudio 1 (as Páginas), as 2 últimas ao áudio 2 (o Insta); em troca, o Caio1094 sem o nome (2 Páginas juntas em 22/12, com a automação da Meta ligada) e quem ficou só no Insta (a Raissa Cedro, por ver gente caindo); o que estava no ar na queda de hoje (a automação, o dinheiro, o "comente claim"), que serve para a DM automática que o aluno vai configurar; o 2, sem resposta desde 00h21; a conversa inteira lida; passou no `conferir_volta.py`, com os 3 `--manter` depois do alarme):**
+```
+po lari, que bosta, as 3 de novo
+um parceiro perdeu 2 juntas essa semana tb, com a automaçao da meta ligada
+qnd as tuas cairam hj a automaçao tava ligada?
+e os videos ainda tavam com o dinheiro e o comente claim, ou vc ja tinha tirado?
+tem mais gente que eu converso que ficou só no insta por causa disso
+e la, qnd um video trava em 100/200 views, vc espera quantos dias antes de mexer?
+```
