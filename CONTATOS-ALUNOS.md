@@ -30,6 +30,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 - **2m4 (21/12/2026; a volta à Mary, "mandei assim / pra vc ter ideia do jeito"):** (1) a pergunta de escolha com as 2 opções que fazem sentido no caso ("vc troca pra data do dia que posta? ou pra data do dia seguinte?"); (2) a partir da 3ª pergunta, uma ponte antes dela ("só mais uma kkkk"), como o "outra duvida kkk" entre os assuntos.
 - **2m5 (21/12/2026; a volta ao Vitor Kretzer, "pra vc entender"):** a pergunta de processo vai com o exemplo concreto do que a gente imagina, para a pessoa só confirmar ou corrigir ("o hook visual tem sei la, 4 cortes, vc no caso gera 4 videos, e ai corta 2s de cada, pra dar uns 8s no total do hook?"), e, quando a pergunta é técnica, o "nao sei se ficou claro kkkkk".
 - **2m6 (21/12/2026 ~19h06, com trava; o aluno: "para de usar bizu cara, eu nao falo assim… alguns alunos usam, eu nao"):** a volta sai com as palavras dele, não com as dos alunos; "bizu" fica fora (o `conferir_volta.py` barra a linha, sem `--manter`; a lista `NAO_FALA` só cresce com o que o aluno disser). Já tinham saído com "bizu": a volta ao Thales ("bizu de ouro esse") e ao Vitor Kretzer ("bizu de ouro esse de usar o gancho como referencia"). **Também "de video viral", nunca "do viral" (23/12/2026 ~02h18, com trava; o aluno, sobre a DM ao Dudu Moletta: "pega de video viral e nao do viral"; à Raissa, em 23/12 01h45, ele já tinha trocado "proximo viral" por "proximo video viral").**
+- **2m7 (23/12/2026 ~12h44; a 1ª DM ao Bruno Dornellas, "mandei assim, pra vc entender o jeito/estilo/modelo"):** na 1ª DM a um aluno homem, (1) abre com **"fala irmao, tudo certo mano? sou o guilherme do mvm"**, sem o nome da pessoa; (2) o caso dele vai curto e **sem o número de contas**: **"eu uso o muse, e to vendo como criar mais"** (e não "tenho 4 contas e to vendo como criar mais"). O resto da sugestão ele mandou igual: o resultado do ranking em 1 linha, a ferramenta com as opções, "se vc usa tb, quantas contas do muse vc tem hj e como vc ta criando elas?", "outra duvida irmão kkk" e o hook visual.
 - **2h2 (21/12/2026; o aluno, sobre a volta ao Felps com 4 perguntas: "acho que ta com mt pergunta pra ele, que é o top 3 dos que mais vendem / precisamos tirar deles dicas melhores, aproveitar sabe / e nao encher ele de pergunta"):** com quem está no topo (o top 3 em comissão, o top 10 do ranking, quem vende milhares; ex.: o Felps, a Joana, o Chubs, o gustavintrem, o Vitor Kretzer), **uma pergunta por volta, a que mais destrava a Nora agora**; o resto dos 11 assuntos fica para as próximas voltas (o 2h1 vale para quem não é do topo).
 - **2h3 (21/12/2026, a prioridade, com trava; o aluno: "pq essa pergunta da data na copy é tao importante pra fazer? com base no que? nao temos assuntos mais importantes…"; "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o hook chamar atençao, os cenarios, o formato, etc"; "ah, e saber sobre o muse tb"):** as perguntas das voltas saem, em 1º lugar, destes: **o hook visual** (de onde tiram a ideia, a ferramenta, os cortes e os segundos, mudo ou com fala, o som; o 12), **a mineração** (o 6), **copiar 100% ou mudar o quê** (o 7), **o vídeo congruente** (o cenário, a roupa e o formato ligados à copy; o 13), **as contas do Muse** (o 2n) e, **desde 22/12/2026 ~00h44, o dinheiro na copy do Face** (o 4: deixam a promessa de dinheiro igual ao viral ou tiram? já tomaram restrição por isso?; o aluno: "esse lance do dinheiro no face, é um bom assunto pra perguntar pros alunos que estamos conversando. alguns ja respondeu isso? se sim, ok. mas os que nao responderam, vale perguntar") e, **desde 22/12/2026 ~09h10, a automação de DM** (o 14: usam? qual ferramenta, o ManyChat ou a do Meta? tomaram restrição de mensagem, e quanto tempo depois? quanto converte?; o aluno: "a automaçao de dm é um assunto interessante pra entrar nos assuntos prioritarios", depois do Chefinho). Na ficha, com ★; o 2h1 do `conferir_volta.py` só cobra os ★. Os outros só quando cabem no que a pessoa contou; **o 10 (as datas) só se a pessoa tocar no assunto.** **Erro meu:** a trava do 2h1 cobrava todo assunto vazio, e a pergunta da data entrou nas voltas do joaozmp, da Mary e do briza sem base.
 - **2j1 (21/12/2026, com trava; o aluno: "o heygen vc nao precisa ficar criando conta ne, vc assina os planos… nao tem macetes pra criar igual flow e muse, que no flow precisa criar gmail e no muse precisa ter emails disponiveis (gmail, hotmail, temporario etc)"):** no HeyGen, a pergunta é o plano e quantas contas assinadas, **nunca como cria**; o "como cria" (e-mail, IP, aparelho) é só do Muse e do Flow. O `conferir_volta.py` trava a linha que junta o HeyGen e o "cria" e não pede o "como cria" quando a volta só fala do HeyGen.
@@ -13800,3 +13801,62 @@ vou configurar a dm automatica no face aqui tb, a tua vc faz pela meta mesmo?
 e nas copys do face vc deixa promessa de dinheiro, ou tira?
 ja tomou restriçao no face por isso?
 ```
+
+## NÃO ENVIADAS (23/12/2026 ~12h43; as DMs do ranking à Paula e ao Adriano; o aluno, com 4 prints do filtro "De" do Discord: "tem varias paulas, nao sei qual chamar / tem varios adrianos tb")
+- **Paula** e **Adriano**: nada saiu até agora; os 14 dias só contam de quando ele mandar.
+- **As Paulas da lista (10):** Paula (napamidia), Paula✨ (paula050673), Paula Marques (paula_18065), Paula (paula_66398), Paula Ames (paulaames), Paula (paulaf.rocha_30079), Paula Lima (paulalimapepi), Paula (paulapimenta.), Paula (paulat_96949), Paula Zuliani (paulazuliani_23228). Em 14/12 eram 3 na busca do aluno. **As 3 primeiras foram buscadas em 14/12: nenhuma mensagem de 14/11 a 14/12** (`HISTORICO-DISCORD/busca-top-14-11-a-14-12/`). As outras 7 não aparecem em nenhum documento.
+- **Os Adrianos da lista (10):** Adriano (g.o.c7280), adriano francisco (generaismotors), Adriano Primo (driano5865), Adriano S. (adriano_10877), Adriano Constantino (adrianoconstantino_77642), Adriano (adrianoduartebr), adriano (adrianojr98), Adriano Rabelo (adrianorabelo), Adriano Túlio (adrianotulio), Adriano W. (adrianowww). **Nos documentos, só 2:** o "Adriano [MVM]" das sugestões ao Gustavo no post do GS Focus Hub (16/12 01h10 e 01h18) e o Adriano Primo (um parabéns no #vitórias, 02/11).
+- **O que não dá para saber daqui:** o ranking mostra o nome do site, sem o usuário do Discord, e o nome pode ser outro lá (o Chubs é "João", euchub). O jeito de achar: o filtro "De" do Discord com todas marcadas (aceita até 13), e ver quem fala de Appyon, de venda ou no #vitórias.
+
+## SUGERIDO (23/12/2026 ~12h44; DM ao Adriano que escreveu no post do GS Focus Hub em 16/12; vale no lugar do texto do ranking de ~02h18 só se for ele; só conta como enviada quando o aluno confirmar)
+- **Sugerido ao Adriano (o do post; não cita o ranking, porque não dá para garantir que é o mesmo; não pergunta a ferramenta, que o post já diz: o Focus Hub com o Muse; o post é de 16/12, hoje é o último dia dos 7 do 2q; passou no `conferir_volta.py`):**
+```
+fala adriano, tudo certo mano? sou o guilherme do mvm
+vi tuas sugestoes pro gustavo no post do focus hub, a de revisar a fala de cada bloco é mt boa
+aqui uso ele com o muse, to com 4 contas e quero criar mais
+quantas contas do muse vc tem e como ta criando elas?
+outra duvida irmão kkk
+teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
+```
+- **À Paula:** o texto de ~02h18 segue valendo, só depois de achar a certa.
+
+## ENVIADO (23/12/2026 12h42; a 1ª DM ao Bruno Dornellas (brunoood), na versão do aluno: "mandei assim, pra vc entender o jeito/estilo/modelo"; o print em `MATERIAIS-DMS-COLADAS/2026-12-23-bruno-dornellas-enviado-12h42.png`)
+```
+fala irmao, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 30 do mes no ranking, foda demais
+teus videos vc gera em qual ferramenta? muse, flow, heygen ou a do gustavo?
+eu uso o muse, e to vendo como criar mais
+se vc usa tb, quantas contas do muse vc tem hj e como vc ta criando elas?
+outra duvida irmão kkk
+teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
+```
+- **O que o aluno mudou:** "fala bruno" virou "fala irmao"; "eu uso o muse, tenho 4 contas e to vendo como criar mais" virou "eu uso o muse, e to vendo como criar mais" (o 2m7).
+- **Sem resposta:** a retomada só a partir de 06/01/2027.
+
+## NÃO ENVIADAS (23/12/2026 ~12h44; os textos ao Gabriel Xavier, à Paula e ao Adriano trocados pelo jeito do 2m7)
+- **Não usar os de ~02h18** (Gabriel Xavier, Paula, Adriano) nem o de ~12h44 ao Adriano do post do GS Focus Hub.
+
+## SUGERIDO (23/12/2026 ~12h45; as DMs ao Adriano do post do GS Focus Hub e à Paula, no jeito do 2m7; valem no lugar das de antes; só contam como enviadas quando o aluno confirmar)
+- **Sugerido ao Adriano (só se for o do post de 16/12 01h10; hoje é o último dia dos 7 do 2q; passou no `conferir_volta.py`):**
+```
+fala irmao, tudo certo mano? sou o guilherme do mvm
+vi tuas sugestoes pro gustavo no post do focus hub, a de revisar a fala de cada bloco é mt boa
+aqui uso ele com o muse, e to vendo como criar mais conta
+quantas contas do muse vc tem hj e como vc ta criando elas?
+outra duvida irmão kkk
+teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
+```
+- **Sugerido à Paula (só depois de achar a do ranking; passou no `conferir_volta.py`):**
+```
+oi paula, tudo certo? sou o guilherme do mvm
+vi que vc ta no top 40 do mes no ranking, parabens!!
+teus videos vc gera em qual ferramenta? muse, flow, heygen ou a do gustavo?
+eu uso o muse, e to vendo como criar mais
+se vc usa tb, quantas contas do muse vc tem hj e como vc ta criando elas?
+outra duvida kkk
+teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
+```
+- **O Gabriel Xavier sai da lista:** o filtro "De" do Discord não acha ninguém com "gabriel xavier" (o print do aluno, 23/12), e ele não aparece em nenhum documento além do ranking. Se for um dos outros Gabriéis do chat, não dá para saber daqui.
+
+## NÃO ENVIADAS (23/12/2026 ~12h45; nada saiu ainda destas)
+- **Ainda não enviadas:** (Paula, Adriano, Gabriel Xavier).
