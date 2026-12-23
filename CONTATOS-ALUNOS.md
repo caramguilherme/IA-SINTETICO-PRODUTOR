@@ -14757,3 +14757,17 @@ boa, bom saber que nao precisa apagar nada
 aqui ja troquei umas 3 vezes na msm conta, o de agora ta com 9 videos no insta
 esse perfil de 1-3k, depois que vc trocou o avatar, subiu ou caiu?
 ```
+
+## RECEBIDO (23/12/2026 ~16h49; Isadora Tolentino (asingular), a continuação de 23/12 16h42, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-isadora-tolentino-16h42.txt`)
+- **Enviado (16h41 e 16h42):** a volta sugerida ("um amigo" no lugar de "um parceiro").
+- **Recebido (16h42; relato de 1 pessoa, regra 1.9; os ★ 14 e 2):** "eu quase nao entro no face, ontem mesmo tava desanimada pq os views cairam de novo depois da restricao e que voltou"; "ai eu falei, aff to quase mandando pra um perfil lixo / e largando o face / ate vou entrar aqui pra postar kkk".
+- **Sem resposta (o 2l):** quantas views tinha o vídeo da venda; se ela vai tirar a resposta pública no comentário.
+- **O que fica:** **as views dela no Face caíram de novo depois da restrição de mensagem**, e a 1ª venda saiu justo quando ela pensava em largar o Face. **Em dúvida:** o "e que voltou" pode ser a restrição que voltou ou as views que só voltaram depois dela; não tratar como certo.
+
+## SUGERIDO (23/12/2026 ~16h49; DM à Isadora Tolentino (asingular), a volta às de 23/12 16h42 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2 e o ★ 14: se a restrição dela é só de mensagem ou de alcance também; em troca, o que o Lucas Dusi disse hoje às 13h59 (só a de alcance piora as views), sem o nome; ficou de fora se as views já voltaram, porque o "e que voltou" dela pode ser a resposta; ficam o 1, o 3 e o 9; a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+kkkkk ainda bem que vc nao largou, a venda veio logo no dia seguinte
+aqui eu tb nao largo o face, foi de la que saiu a minha unica
+e essa sua restrição é só de mensagem ou de alcance tb? um amigo me falou que a de msg nem mexe nas views, a que derruba é a de alcance
+```
