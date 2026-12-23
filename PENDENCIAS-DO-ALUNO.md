@@ -18,6 +18,7 @@ Responda pelo número ou pelo nome do item.
 - **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12: os saques vão sair cada vez mais por ela).
 - **O rótulo de IA** no perfil e em cada post, no Insta e no Face (o Gustavo, 14 e 16/12).
 - **Baixar os briefings novos do Content Hub** (Tarot Manifest e Life Path) e me mandar (o Gustavo, 21/12 19h12).
+- **Segunda, 28/12: voltar à Larissa vilaca** (ela marcou: como foram os vídeos de venda no Insta e se as Páginas do Face ficaram de pé; perguntar se desligou a automação).
 - **A call com o Marcus** em 23/12, se marcarem. **Responder ao Lito** sobre rodar junto ("ainda não", 21/12).
 - **A foto de perfil nova** (a Nora com ~40 anos; o prompt foi mandado em 10/12).
 

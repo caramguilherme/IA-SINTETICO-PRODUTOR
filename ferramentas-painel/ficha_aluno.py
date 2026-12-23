@@ -32,7 +32,7 @@ MARCAS = os.path.join(PASTA, '.marcas.json')
 
 ASSUNTOS = [
     ('1. aquecimento', r'aquec|72 ?h|rolando o feed'),
-    ('2. conta presa entre 100 e 200 views', r'100 e 200|zona cinz|presa|trava(va|da|do|das|dos|ndo|m)? (em|nos) 1\d\d|piso de 1\d\d|n[ãa]o passa(r|va|vam|m)? de (90|100)\b'),  # os 2 últimos: 23/12/2026, o victor rhea ("ficam no piso de 100-180"; "não passar de 100") dava NADA AINDA; e, no mesmo dia, o Baran ("travadas em 100-200 views")
+    ('2. conta presa entre 100 e 200 views', r'100 ?(e|,|/|-|a|ou) ?200|zona cinz|presa|trava(va|da|do|das|dos|ndo|m)? (em|nos) 1\d\d|piso de 1\d\d|n[ãa]o passa(r|va|vam|m)? de (90|100)\b'),  # os 2 últimos: 23/12/2026, o victor rhea ("ficam no piso de 100-180"; "não passar de 100") dava NADA AINDA; e, no mesmo dia, o Baran ("travadas em 100-200 views") e a Larissa ("essa questão dos 100, 200 views")
     ('3. hook prende e o corpo não segura', r'\bcorpo\b|\bbody\b|reten'),
     # 22/12/2026 (o aluno: "esse lance do dinheiro no face, é um bom assunto pra perguntar pros alunos… os que nao responderam,
     # vale perguntar"): o 4 vira ★, e a pista fica só no dinheiro ligado à copy, ao vídeo, ao Face ou à restrição (antes,

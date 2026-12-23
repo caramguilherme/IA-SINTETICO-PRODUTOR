@@ -14434,3 +14434,21 @@ nas suas, qnd um de engajamento viraliza, os de venda depois sobem junto ou caem
 fechou, vou insistir no muse entao, to com 4 contas e vou atras de mais
 valeu demais pelo toque irmao
 ```
+
+## RECEBIDO (23/12/2026 ~15h09; Larissa vilaca (larissavilaca), o áudio de 23/12 14h33, `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-audio-14h33/` e `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-14h33.txt`)
+- **Enviado (14h27 e 14h28):** a volta sugerida (o clique no story, o dinheiro nos vídeos da queda, a regra do banco de hook), com a frase final do aluno, "segunda me conta como foi os de venda no insta".
+- **Recebido (14h33, áudio, ao banco de hook; relato de 1 pessoa, regra 1.9; o ★ 6):** "eu peço o que viralizou em todos os perfis… Ele analisa o perfil inteiro, não só o de dois dias".
+- **Recebido (14h33, áudio, à automação; o ★ 14):** "a minha automação tá ligada" (de novo, com as 3 Páginas de volta).
+- **Recebido (14h33, áudio, ao clique do story; o 5):** "eu ainda tô com pouco clique… O dia que eu dei mais clique foi 12 cliques, mas eu ainda tô vendo essa questão".
+- **Recebido (14h33, áudio):** "segunda eu te falo como que foi esses vídeos, se deu tudo certo, se as contas ficaram em pé ainda".
+- **Sem resposta (o 2l):** se os vídeos ainda falavam de dinheiro quando as Páginas caíram; se o story trouxe mais clique que o "comente claim".
+- **O que fica:** **o banco de hook dela olha o perfil inteiro, não só os 2 dias; a automação da Meta segue ligada; o recorde dela é 12 cliques num dia**; a volta dela fica para segunda, 28/12. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h10; DM à Larissa vilaca (larissavilaca), a volta ao áudio de 23/12 14h33 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma mensagem, respondendo ao áudio; fecha até segunda, 28/12, que ela mesma marcou, porque os ★ e os não prioritários estão respondidos (falta só o 10, que não se cobra); a do dinheiro nos vídeos da queda, perguntada 2 vezes sem resposta, não volta; em troca, os 12 cliques: a Nora teve 12 no Tracker em 24/11 e a única venda saiu às 00h35 de 25/11; e o teste da automação do Face desligada por uma semana (as 3 Páginas caíram 2 vezes com ela ligada, e ela já manda para o story), que também serve para a decisão da DM da Nora; a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+boa essa de olhar o perfil todo
+e 12 cliques num dia nao é pouco nao lari, minha unica venda caiu na madrugada logo depois de um dia com 12
+como vc ja ta mandando pro story, da pra deixar a automaçao do face desligada uma semana e ver se as paginas param de cair. ai vc fica sabendo se é ela
+segunda vc me conta entao, vai dar bom!!
+```
