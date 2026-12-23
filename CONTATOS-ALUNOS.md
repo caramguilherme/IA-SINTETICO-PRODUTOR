@@ -14577,3 +14577,19 @@ vc ta sempre no corre e me ajudou mt, lembrei de vc. quer entrar?
 ## ENVIADO (23/12/2026 ~15h48; DM ao Lucas Dusi (lucasdusi), o convite para o grupo do WhatsApp de ~14h56; o aluno: "Mandei so pro lucas por enquanto")
 - **Espera:** a resposta dele; o link do grupo vai só depois do "quero".
 - **Ainda não saíram:** a mensagem ao Yago Huann com os 4 nomes e os convites do Caio1094, do Chefinho, do Diego Lima e do marcos costa (os textos de ~15h45).
+
+## RECEBIDO (23/12/2026 ~15h49; Diego Lima (diegolima_53120), as respostas de 23/12 15h33, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-23-diego-lima-15h33.png` e `2026-12-23-diego-lima-15h33.txt`)
+- **Enviado (15h18):** a volta sugerida de ~15h17 (o arquivo sai em 720p, mas o Flow gera em 360p; os números da Nora em 360p e em 720p; se já postou algum), igual.
+- **Recebido (15h33, se já postou algum em 360p; relato de 1 pessoa, regra 1.9; o 11):** "Já fiz gancho 360p... e já postei no tiktok 360p, não viralizou, mas foi a mesma coisa dos outros / Foda de orgânico é que tem muita variável, mas eu pesquisei e tudo mais, muda nada não".
+- **Recebido (15h33, a que ele atribui os que não foram; o ★ 12):** "No fim a retenção no gancho estavam horríveis / Atribuí a isso".
+- **O que fica:** **o 360p deu o mesmo que os outros vídeos dele (no TikTok); o que ele acha que segurou foi a retenção ruim no gancho.** É o 2º relato, com o CSV da Nora, de que a resolução não mexe nas views. O "Sim, aí seria ótimo" de 14h56 era à conta do 360p (1 crédito por segundo), como eu tinha deduzido. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h50; DM ao Diego Lima (diegolima_53120), a volta às de 23/12 15h33 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma mensagem, respondendo ao "No fim a retenção no gancho estavam horríveis"; o ★ 12, a retenção em % e o que ele mudou no gancho; em troca, os números da Nora no Insta, do `METRICAS-NORA.csv`: 77 vídeos com a retenção de 3 s; abaixo de 40%, 21 vídeos e o maior com 219 views; 50% ou mais, 17 de 32 com 500 ou mais; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+aqui o gancho pesa mais tb, fui ver nos meus do insta
+com menos de 40% de retenção nos 3 seg, nenhum passou de 220 views
+acima de 50%, metade passou de 500
+nesses teus que tava horrivel, tava quantos % mais ou menos?
+e dps vc mudou oq no gancho pra segurar mais?
+```
