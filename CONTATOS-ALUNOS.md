@@ -14573,3 +14573,7 @@ irmao, to num grupo do wpp só de quem roda appyon, o felps, o briza e o yago ta
 rola troca de ideia todo dia, video, copy, conta, essas coisas
 vc ta sempre no corre e me ajudou mt, lembrei de vc. quer entrar?
 ```
+
+## ENVIADO (23/12/2026 ~15h48; DM ao Lucas Dusi (lucasdusi), o convite para o grupo do WhatsApp de ~14h56; o aluno: "Mandei so pro lucas por enquanto")
+- **Espera:** a resposta dele; o link do grupo vai só depois do "quero".
+- **Ainda não saíram:** a mensagem ao Yago Huann com os 4 nomes e os convites do Caio1094, do Chefinho, do Diego Lima e do marcos costa (os textos de ~15h45).
