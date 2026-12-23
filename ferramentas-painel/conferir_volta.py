@@ -512,12 +512,12 @@ def main():
             trava = True
     # As palavras que o aluno não usa (21/12/2026 ~19h05; o aluno: "para de usar bizu cara, eu nao falo assim"): a volta sai
     # no jeito dele (o 2m); a palavra da lista trava a linha, sem --manter. Para crescer a lista, só com o que ele disser.
-    NAO_FALA = [r'\bbizus?\b']
+    NAO_FALA = [r'\bbizus?\b', r'\bdo viral\b']  # "do viral" (23/12/2026; o aluno: "pega de video viral e nao do viral")
     for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:
         ruim = next((pad for pad in NAO_FALA if re.search(pad, norm(l))), None)
         if ruim:
             trava = True
-            print(f'\nPALAVRA QUE O ALUNO NÃO USA (o 2m6): "{l}". Reescreva a linha no jeito dele, sem "bizu".')
+            print(f'\nPALAVRA QUE O ALUNO NÃO USA (o 2m6): "{l}". Reescreva a linha no jeito dele (sem "bizu"; "de video viral", não "do viral").')
     # O fato vencido (23/12/2026; o aluno: "eu tenho 4 contas, nao sei pq vc fica falando que criei 3 e travei na 4ª. isso faz
     # tempo. eu ja criei a 4ª, e nao tentei mais dps"): o número de contas do Muse dele sai do FATOS ("As contas do Muse do aluno").
     for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:

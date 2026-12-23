@@ -29,7 +29,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 - **2h1 (21/12/2026, com trava; o aluno, sobre o fechamento ao joaozmp: "nao tem mais nada pra perguntar pra ele? daqueles 11/12 assuntos que é obrigatorio sabermos dos alunos? pra saber o que cada um faz, pra destravarmos"):** resposta curta não fecha a conversa enquanto faltar assunto: a volta leva, no jeito do aluno, as perguntas dos assuntos que a ficha marca "NADA AINDA". O `conferir_volta.py` trava a volta sem pergunta com assunto faltando; fechar mesmo assim, só com `--manter "fechar|<motivo>"`. **22/12/2026 ~08h46, também os não prioritários (o aluno, sobre o fechamento ao Diego Lima: "Nao tem nada pra perguntar dos assuntos não prioritários?" e "sim, cobra os não prioritários tambem"):** a volta sem pergunta trava com qualquer assunto "NADA AINDA" na ficha, os ★ primeiro na lista e nas perguntas; só o 10 (as datas) fica de fora, porque só entra se a pessoa tocar.
 - **2m4 (21/12/2026; a volta à Mary, "mandei assim / pra vc ter ideia do jeito"):** (1) a pergunta de escolha com as 2 opções que fazem sentido no caso ("vc troca pra data do dia que posta? ou pra data do dia seguinte?"); (2) a partir da 3ª pergunta, uma ponte antes dela ("só mais uma kkkk"), como o "outra duvida kkk" entre os assuntos.
 - **2m5 (21/12/2026; a volta ao Vitor Kretzer, "pra vc entender"):** a pergunta de processo vai com o exemplo concreto do que a gente imagina, para a pessoa só confirmar ou corrigir ("o hook visual tem sei la, 4 cortes, vc no caso gera 4 videos, e ai corta 2s de cada, pra dar uns 8s no total do hook?"), e, quando a pergunta é técnica, o "nao sei se ficou claro kkkkk".
-- **2m6 (21/12/2026 ~19h06, com trava; o aluno: "para de usar bizu cara, eu nao falo assim… alguns alunos usam, eu nao"):** a volta sai com as palavras dele, não com as dos alunos; "bizu" fica fora (o `conferir_volta.py` barra a linha, sem `--manter`; a lista `NAO_FALA` só cresce com o que o aluno disser). Já tinham saído com "bizu": a volta ao Thales ("bizu de ouro esse") e ao Vitor Kretzer ("bizu de ouro esse de usar o gancho como referencia").
+- **2m6 (21/12/2026 ~19h06, com trava; o aluno: "para de usar bizu cara, eu nao falo assim… alguns alunos usam, eu nao"):** a volta sai com as palavras dele, não com as dos alunos; "bizu" fica fora (o `conferir_volta.py` barra a linha, sem `--manter`; a lista `NAO_FALA` só cresce com o que o aluno disser). Já tinham saído com "bizu": a volta ao Thales ("bizu de ouro esse") e ao Vitor Kretzer ("bizu de ouro esse de usar o gancho como referencia"). **Também "de video viral", nunca "do viral" (23/12/2026 ~02h18, com trava; o aluno, sobre a DM ao Dudu Moletta: "pega de video viral e nao do viral"; à Raissa, em 23/12 01h45, ele já tinha trocado "proximo viral" por "proximo video viral").**
 - **2h2 (21/12/2026; o aluno, sobre a volta ao Felps com 4 perguntas: "acho que ta com mt pergunta pra ele, que é o top 3 dos que mais vendem / precisamos tirar deles dicas melhores, aproveitar sabe / e nao encher ele de pergunta"):** com quem está no topo (o top 3 em comissão, o top 10 do ranking, quem vende milhares; ex.: o Felps, a Joana, o Chubs, o gustavintrem, o Vitor Kretzer), **uma pergunta por volta, a que mais destrava a Nora agora**; o resto dos 11 assuntos fica para as próximas voltas (o 2h1 vale para quem não é do topo).
 - **2h3 (21/12/2026, a prioridade, com trava; o aluno: "pq essa pergunta da data na copy é tao importante pra fazer? com base no que? nao temos assuntos mais importantes…"; "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o hook chamar atençao, os cenarios, o formato, etc"; "ah, e saber sobre o muse tb"):** as perguntas das voltas saem, em 1º lugar, destes: **o hook visual** (de onde tiram a ideia, a ferramenta, os cortes e os segundos, mudo ou com fala, o som; o 12), **a mineração** (o 6), **copiar 100% ou mudar o quê** (o 7), **o vídeo congruente** (o cenário, a roupa e o formato ligados à copy; o 13), **as contas do Muse** (o 2n) e, **desde 22/12/2026 ~00h44, o dinheiro na copy do Face** (o 4: deixam a promessa de dinheiro igual ao viral ou tiram? já tomaram restrição por isso?; o aluno: "esse lance do dinheiro no face, é um bom assunto pra perguntar pros alunos que estamos conversando. alguns ja respondeu isso? se sim, ok. mas os que nao responderam, vale perguntar") e, **desde 22/12/2026 ~09h10, a automação de DM** (o 14: usam? qual ferramenta, o ManyChat ou a do Meta? tomaram restrição de mensagem, e quanto tempo depois? quanto converte?; o aluno: "a automaçao de dm é um assunto interessante pra entrar nos assuntos prioritarios", depois do Chefinho). Na ficha, com ★; o 2h1 do `conferir_volta.py` só cobra os ★. Os outros só quando cabem no que a pessoa contou; **o 10 (as datas) só se a pessoa tocar no assunto.** **Erro meu:** a trava do 2h1 cobrava todo assunto vazio, e a pergunta da data entrou nas voltas do joaozmp, da Mary e do briza sem base.
 - **2j1 (21/12/2026, com trava; o aluno: "o heygen vc nao precisa ficar criando conta ne, vc assina os planos… nao tem macetes pra criar igual flow e muse, que no flow precisa criar gmail e no muse precisa ter emails disponiveis (gmail, hotmail, temporario etc)"):** no HeyGen, a pergunta é o plano e quantas contas assinadas, **nunca como cria**; o "como cria" (e-mail, IP, aparelho) é só do Muse e do Flow. O `conferir_volta.py` trava a linha que junta o HeyGen e o "cria" e não pede o "como cria" quando a volta só fala do HeyGen.
@@ -13711,4 +13711,69 @@ eu to no muse com 4 contas e quero aumentar
 se vc tb for de muse, quantas contas do muse vc tem e como ta criando elas?
 outra duvida irmão kkk
 teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
+```
+
+## NÃO ENVIADAS (23/12/2026 ~02h18; os 6 textos de ~02h16 trocados: "de video viral" no lugar de "do viral", a pedido do aluno)
+- **Não usar os de ~02h16** (Dudu Moletta, Rundouglas, Paula, Bruno Dornellas, Gabriel Xavier, Adriano).
+
+## SUGERIDO (23/12/2026 ~02h18; as 6 DMs do ranking com "de video viral"; valem no lugar das de ~02h16; só contam como enviadas quando ele confirmar; todas passaram no `conferir_volta.py`)
+- **Sugerido ao Dudu Moletta:**
+```
+fala dudu, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 15 do ranking geral, brabo demais
+vc gera os videos em que? muse, flow, heygen ou a ferramenta do gustavo?
+aqui uso o muse, to com 4 contas e quero criar mais
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+outra duvida irmão kkk
+e a copy, vc pega de video viral 100% igual ou muda alguma coisa?
+```
+- **Sugerido ao Rundouglas:**
+```
+fala rundouglas, tudo certo mano? sou o guilherme do mvm
+vi que vc subiu no ranking do mes, ta voando kkk
+queria entender como vc produz, é no muse, no flow, no heygen ou na ferramenta do gustavo?
+eu to no muse, com 4 contas, e preciso de bem mais
+se vc for de muse tb, com quantas contas do muse vc roda e como vc cria elas?
+outra duvida irmão kkk
+e a copy, vc pega de video viral 100% igual ou muda alguma coisa?
+```
+- **Sugerido à Paula (a do ranking; são 3 Paulas no Discord: napamidia, paula050673 e paula_18065):**
+```
+oi paula, tudo certo? sou o guilherme do mvm
+vi que vc ta no top 40 do ranking do mes, parabens!!
+vc gera os videos onde? muse, flow, heygen ou a ferramenta do gustavo?
+aqui é no muse, to com 4 contas e quero criar mais
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+outra duvida kkk
+teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
+```
+- **Sugerido ao Bruno Dornellas:**
+```
+fala bruno, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 30 do mes no ranking, foda demais
+teus videos vc gera em qual ferramenta? muse, flow, heygen ou a do gustavo?
+eu uso o muse, tenho 4 contas e to vendo como criar mais
+se vc usa tb, quantas contas do muse vc tem hj e como vc ta criando elas?
+outra duvida irmão kkk
+teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
+```
+- **Sugerido ao Gabriel Xavier:**
+```
+fala gabriel, tudo certo mano? sou o guilherme do mvm
+vi teu nome subindo no ranking do mes, brabo
+hj vc ta gerando os videos no muse, no flow, no heygen ou na ferramenta do gustavo?
+aqui to no muse com 4 contas, mas ainda é pouco
+se vc usa ele tb, quantas contas do muse vc tem e como vc cria elas?
+outra duvida irmão kkk
+teus hooks visuais vc faz igual de video viral ou muda o objeto/ritual?
+```
+- **Sugerido ao Adriano:**
+```
+fala adriano, tudo certo mano? sou o guilherme do mvm
+vi que vc ta no top 100 do mes, parabens irmão
+to vendo com o pessoal como cada um produz, vc usa muse, flow, heygen ou a ferramenta do gustavo?
+eu to no muse com 4 contas e quero aumentar
+se vc tb for de muse, quantas contas do muse vc tem e como ta criando elas?
+outra duvida irmão kkk
+teus hooks visuais vc copia igual de video viral ou muda o objeto/ritual?
 ```
