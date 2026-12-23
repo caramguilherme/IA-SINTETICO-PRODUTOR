@@ -13007,3 +13007,18 @@ outra duvida irmao kkk
 no face vc usa dm automatica pra quem comenta, ou o clique vem mais do story/comentário fixado?
 ```
 - **O que o aluno mudou:** (1) separou em 2 linhas as 2 perguntas que eu tinha posto numa só (o 2m: uma pergunta por linha; erro meu); (2) trocou o "qual segurou melhor" por "qual desses bots vc comprou? aquele keycraft ou outro?", já com o nome provável para a pessoa só confirmar (o mesmo que fez com o Lucas Dusi em 21/12 15h03); (3) pôs o comentário fixado junto do story na pergunta do clique.
+
+## RECEBIDO (22/12/2026 ~22h38; Khalil, as respostas de 22/12 12h14 e 12h15, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-khalil-c.png` e `2026-12-22-khalil-c.txt`)
+- **Enviado (21/12 15h44):** a sugestão de ~15h43, igual.
+- **Recebido (12h14, à pergunta de onde tira os ganchos visuais e se copia igual ou muda o objeto; relato de 1 pessoa, regra 1.9; o ★ 12):** "Salve irmão, mals ai a demora. Cara as vezes faço igual pra testar e as vezes mudo, depende do que eu quero testar".
+- **Recebido (12h15, à pergunta de onde minera os virais; o ★ 6):** "Pego dos vídeos que vejo quando to espionando copys e outras coisas".
+- **O que fica:** **o gancho visual: às vezes copia igual, às vezes muda, conforme o que quer testar**; **a mineração: tira dos vídeos que vê quando está espionando copys** (onde espiona, não disse). No quadro vivo (o gancho; a mineração).
+
+## SUGERIDO (22/12/2026 ~22h38; DM ao Khalil, a volta às de 22/12 12h14 e 12h15 (~10 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (ao "mals ai a demora" dele; o ★ 14 junto do 5: de onde vem o clique, com a DM automática, o story e o fixado (do jeito que o aluno perguntou ao Pedro⚡ às 22h35); o 2, a conta presa; o ★ 4 fica de lado: ele roda o Love Reading e em 16/12 já contou que trocou promessa por benefício; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` da conta presa depois do alarme: a linha era a revisão dos contatos de 24/11):**
+```
+tranquilo irmao, sem pressa kkk
+outra duvida
+teu clique vem mais de onde? dm automatica, story ou comentario fixado?
+e qnd uma conta trava em 100/200 views, vc faz oq? troca avatar, formato ou abre outra?
+```
