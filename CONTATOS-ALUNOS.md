@@ -14339,3 +14339,22 @@ vou ligar a dm automatica no face essa semana, só a dm, sem responder o comenta
 isso ainda ta valendo hj? vi gente tomando restriçao de mensagem esse mes
 e a 1ª msg da sua ja vai com o link, ou vai um texto antes?
 ```
+
+## RECEBIDO (23/12/2026 ~14h47; Mattias (mattiaszx_), as respostas de 23/12 14h26, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-mattias-14h26.txt`)
+- **Enviado (13h18):** a sugestão de hoje (as 45 do ggsoma, o e-mail das contas, a DM automática e o dinheiro na copy do Face).
+- **Recebido (14h26, à DM automática do Face; relato de 1 pessoa, regra 1.9; o ★ 14):** "face é com automacao ativa sempre / mas n to rodando mais pq caiu todas as paginas e perfis, e mesmo subindo novos eles caem tb / tá sensivel ent deixei de lado por agora, so ig".
+- **Recebido (14h26, à promessa de dinheiro na copy do Face; o ★ 4):** "usava copy de dinheiro sim, mas uma hora ou outra dava restrição, mas vende bem".
+- **Sem resposta:** se trocou o e-mail das contas do Muse; se a automação é a da Meta; o que derrubou as Páginas (ele não disse).
+- **O que fica:** **perdeu todas as Páginas e os perfis do Face, e os novos caem também: roda só o Insta**; usava a DM automática ligada o tempo todo; **a copy de dinheiro no Face "uma hora ou outra dava restrição, mas vende bem"** (o 1º que liga as 2 coisas no mesmo relato). No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~14h48; DM ao Mattias (mattiaszx_), a volta às de 23/12 14h26 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 4 primeiras linhas respondendo ao "caiu todas as paginas e perfis", as 3 últimas ao "so ig"; em troca, o Guilherme Ferreira sem o nome (o #chat-appyon de 21/12 13h23: 2 Faces de pé há 2 semanas depois de desligar a automação); o ★ 14, o motivo da queda e se ligaria de novo, o que o aluno precisa para decidir a dele; o ★ 7 e o ★ 13, os que faltavam na ficha; fica para a próxima o e-mail das contas do Muse (o 2l, 13h18), o 2, o 3 e o 9; a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+pqp, todas é foda
+qnd caiu, eles falaram o motivo? dinheiro, engajamento falso, ou nem isso?
+vi um no chat que desligou a automaçao e ta com 2 faces de pé ha 2 semanas
+aqui to com 1 pagina só e to pensando se ligo a dm. se fosse subir de novo, vc ligava ela ou ia só de story e link fixado?
+outra duvida irmao kkk
+no ig a copy vc pega de video viral e copia igual, ou muda alguma coisa?
+e o cenario e a roupa, deixa igual ao do video ou adapta pra sua avatar?
+```
