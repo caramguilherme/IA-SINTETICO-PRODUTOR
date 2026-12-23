@@ -13512,3 +13512,16 @@ teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
 ## ENVIADO (23/12/2026 ~02h08; Patryck Junior, `patryck_junior.`, a 2ª DM, colada pelo aluno; `MATERIAIS-DMS-COLADAS/2026-12-23-patryck-junior-a.txt`)
 - **Enviado (23/12 02h07, antes dos 14 dias, por decisão do aluno):** a das 368 contas, no jeito dele ("foda demais se for vc mesmo kkk"), só com as perguntas do Muse: compra pronta ou faz uma por uma com proxy, e quantas por dia. **Ficou de fora a do hook visual:** entra na próxima volta, quando ele responder.
 - **O que fica:** vale por cima da seção "PARA MANDAR A PARTIR DE 25/12/2026". Sem resposta, a próxima só a partir de 06/01/2027.
+
+## RECEBIDO (23/12/2026 ~02h08; Raissa Cedro, a resposta de 23/12 01h58, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-raissa-h.txt`)
+- **Enviado (01h45):** a sugestão de ~01h44, sem o "outra duvida kkk" e com "proximo video viral" no lugar de "proximo viral".
+- **Recebido (01h58, à pergunta do hook que prende e o corpo que não segura; relato de 1 pessoa, regra 1.9; o 3):** "ja parto pro proximo".
+- **O que fica:** **não mexe no corpo da copy: parte para o próximo viral.** Junta com o que ela disse às 00h53 ("contiua a postar. e copia mesmo os virais e posta"): o método dela é volume de cópia, sem consertar vídeo.
+
+## SUGERIDO (23/12/2026 ~02h09; DM à Raissa Cedro, a volta à de 23/12 01h58 (minutos depois, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 6, a mineração, mais fundo: ela disse "No explorar" (22/12) e "dos mais viralizados" (16/12), falta saber se olha a idade do vídeo, a regra dos 2 dias do aluno; o 11, quantos vídeos por dia, que ela nunca disse; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` da 2ª pergunta):**
+```
+boa, melhor que ficar remendando video kkk
+e no explorar vc so copia os que sao bem recentes, tipo de 2 dias, ou pega qualquer um que viralizou?
+quantos videos por dia vc ta postando hj no insta?
+```
