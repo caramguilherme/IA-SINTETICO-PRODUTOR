@@ -14894,3 +14894,20 @@ aqui tive um assim, um hook com uma onda gigante, tipo tsunami kkk
 no começo de novembro 3 videos com ele passaram de 1,6k no insta, dps repeti mais uns, caiu pra 100 e pouco e larguei
 vou guardar pra testar de novo mais pra frente
 ```
+
+## RECEBIDO (23/12/2026 ~17h42; Isadora Tolentino (asingular), as respostas de 23/12 17h18 e 17h19, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-isadora-tolentino-17h19.txt`)
+- **Enviado (17h05 e 17h06):** a volta sugerida, em 2 mensagens (o amigo que agendava; a rede da extensão; os 6 por dia na mão; a legenda).
+- **Recebido (17h18, à pergunta se a extensão postava no Face e no Insta; relato de 1 pessoa, regra 1.9):** "eu criei com claude. só face."
+- **Recebido (17h19, à pergunta da legenda; o 9):** "coloco texto e cta + #".
+- **Recebido (17h19, aos 6 por dia na mão):** "vou voltar a fazer na mão pra ver. SOCORRO / 6 por dia em cada / hj meus videos acabara, tenho que fazer mais".
+- **O que fica:** **a extensão que publicava sozinha foi feita por ela com o Claude e só postava no Face**; **a legenda dela leva texto, CTA e hashtags**; segue com 6 vídeos por dia em cada conta, agora na mão, e os vídeos prontos acabaram hoje.
+
+## SUGERIDO (23/12/2026 ~17h42; DM à Isadora Tolentino (asingular), a volta às de 23/12 17h18 e 17h19 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "eu criei com claude. só face.", as 3 últimas ao "hj meus videos acabara, tenho que fazer mais"; em troca, o jeito de saber se era a extensão (o Face na mão contra o Insta, que nunca passou por ela); a produção: se segue só no desenho ou já faz com avatar (em 14/12 era plano; hoje ela tem 5 contas do Muse e 10 do Flow); o 3, quem sai no meio do vídeo; fica o 1; a restrição e as views do vídeo da venda não voltam; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+caraca isa, vc criou a extensao com o claude, foda demais
+como ela só postava no face, agora da pra comparar: se na mão o face subir e o insta ficar igual, era ela msm
+força ai kkkk, deixa o claude gerando de noite que amanha ta tudo pronto
+esses novos vao ser no desenho ainda, ou ja ta fazendo com avatar tb?
+e qnd o pessoal começa a ver mas sai no meio do video, vc mexe na copy ou ja parte pra outra?
+```
