@@ -14261,3 +14261,24 @@ top esse banco de hook. aqui a extensao do claude passa por uns 140 perfis e me 
 no seu, vc pede os que mais viralizaram do perfil todo, ou só os mais recentes?
 segunda me conta como foi os de venda no insta
 ```
+
+## RECEBIDO (23/12/2026 ~14h29; Lucas Dusi (lucasdusi), as respostas de 23/12 13h59 a 14h01, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-lucas-dusi-j.txt`)
+- **Enviado (13h45), na versão do aluno:** a sugestão de ~13h44, com "uma amiga" no lugar de "uma parceira".
+- **Recebido (13h59, a se as views e os cliques caem com a restrição; relato de 1 pessoa, regra 1.9; os ★ 14 e 4):** "Pior q eu acho q continua kkkk só qnd é restrição de alcance, daí piora, mas é smp bom deixar td em ordem / E as restrições são geralmente por promoção de produto enganoso / De prosperidade / Essas coisas".
+- **Recebido (13h59, a quanto tempo dura):** "Uns 2 dias / No máximo".
+- **Recebido (13h59, ao 16h15 e aos indianos; o horário):** "Qnd eu postava 10h da manhã entregava mto bom pra td canto e vendia / Viralizava / 14h tbm é um bom hr pra postar".
+- **Recebido (14h00 e 14h01, aos vídeos bizarros e à regra de trocar a avatar; os ★ 12 e 13):** "Vou voltar mano kkk / Só preciso ver se com essa skin dá bom / Depende mto do formato / A skin nova combinou com cartas / Mas eu queria voltar pro formato antigo de hooks".
+- **O que fica:** **a restrição de mensagem e comentário dura até 2 dias e não derruba as views; a de alcance derruba**; **o motivo que a Meta dá costuma ser "promoção de produto enganoso", de prosperidade**; **as 10h (Brasília, pelo jeito dele) entregavam "pra td canto" e vendiam, e as 14h também são boas**; **a avatar depende do formato: a nova combinou com cartas, a antiga era a dos hooks**. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~14h30; DM ao Lucas Dusi (lucasdusi), a volta às de 23/12 13h59 a 14h01 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 4 primeiras linhas respondendo ao "Uns 2 dias / No máximo" e às 10h, as 4 últimas ao "Mas eu queria voltar pro formato antigo de hooks"; em troca, o Pedro⚡ sem o nome (a restrição de todo dia que ele contesta e volta na hora, os áudios de hoje) e os horários novos do aluno (a 7.1, de hoje ~12h29); o ★ 14/4, se ele contesta; o horário, em qual rede; o ★ 12, qual hook doido vendeu mais; o 2, a conta presa em 100/200, nunca tocado com ele; ficam o 1, o 3 e o 9; a conversa inteira lida; passou no `conferir_volta.py`, com os 3 `--manter` depois do alarme):**
+```
+pqp achei que durava bem mais kkk
+um parceiro toma uma todo dia, contesta e volta na hora. vc contesta ou só espera passar?
+hj mudei meus horarios pra 13h, 17h, 19h e 0h
+esses videos das 10h que iam bem, eram no face ou no insta?
+testa um bizarro com ela e deixa os de cartas rodando, ai vc compara os 2
+daqueles hooks doidos dos 10k, qual foi o que mais vendeu?
+outra duvida irmao kkk
+qnd um perfil teu trava em 100/200 views, vc troca a skin, o formato ou abre outro?
+```
