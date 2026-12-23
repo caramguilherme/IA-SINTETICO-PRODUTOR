@@ -14187,3 +14187,20 @@ e sao quantas pessoas na mesma conta?
 quero fazer uns 4 videos por dia, da uns 70 takes no lower priority. aguenta ou tem limite por pessoa?
 e se a conta cair, vc repoe?
 ```
+
+## RECEBIDO (23/12/2026 ~13h54; Diego Lima (diegolima_53120), as respostas de 23/12 13h32 e 13h33, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-diego-lima-13h33.txt`)
+- **Enviado (13h27):** a sugestão de hoje (sem fornecedor; as do ggsoma; as 20 do Lumi; os Gmails).
+- **Recebido (13h32, se as 20 do Lumi caíram; relato de 1 pessoa, regra 1.9; o ★ 2n):** "Mano, nao, so nao é o suficiente...".
+- **Recebido (13h33, se conseguiu Gmail para o Flow; o 11):** "Também não :/ / Deve ter umas 40 pessoas procurando soluções, eu mesmo nao consegui nenhuma".
+- **O que fica:** **as 20 contas do Muse compradas no Lumi seguem de pé, mas não bastam para o volume dele**; nenhuma saída para criar vários Gmails. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h54; DM ao Diego Lima (diegolima_53120), a volta às de 23/12 13h32 e 13h33 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "Mano, nao, so nao é o suficiente...", as 4 últimas ao "eu mesmo nao consegui nenhuma"; o ★ 2n, quantos vídeos por dia com as 20; em troca, como é o rateio do Flow (o Castanho, hoje, sem o nome), que não pede Gmail; todos os assuntos da ficha já tocados; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` do volume depois do alarme):**
+```
+boa que tao de pé pelo menos kkk
+com as 20 vc consegue fazer quantos videos por dia?
+um parceiro me explicou hj como ele faz, é um rateio do flow ultra
+o dono passa o login do adspower ou dolphin e vc usa o flow la dentro, nem precisa de gmail
+e no lower priority nao gasta credito, ele faz os bodys por la e o gancho no omni
+to vendo se acho um com vaga, vc ja testou algum?
+```
