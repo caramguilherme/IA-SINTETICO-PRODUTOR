@@ -14791,3 +14791,23 @@ aqui ja troquei a avatar umas 3 vezes, mas sempre na mesma conta
 nessas contas novas, depois dos 3 dias vc ja sobe video de venda ou posta uns só de view antes?
 e costuma viralizar logo nos primeiros ou demora uns dias?
 ```
+
+## RECEBIDO (23/12/2026 ~16h59; Larissa vilaca (larissavilaca), os 2 áudios de 23/12 16h44, `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-audios-16h44/` e `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-vilaca-n.txt`)
+- **Enviado (16h34):** a volta sugerida (o story com 31 pessoas e 8 cliques; o CTA só no fim, com 2% assistindo; a frase simples do Gustavo; onde ela fala do story; o que o Claude achou), com as frases separadas em mais linhas.
+- **Recebido (16h44, áudio 1, ao que o Claude achou do perfil):** "O Claude falou que o meu perfil está bem estruturado. Ele até me indicou a colocar o status aqui fixado, com link, sabe? Aí eu acabei de colocar também" (pelo jeito, o story no destaque).
+- **Recebido (16h44, áudio 1, a onde ela fala do story; relato de 1 pessoa, regra 1.9; o 5 e o 8):** "eu só falo no final também. Eu vou começar a falar para o chat me ajudar a planejar aqui, a falar também no início, para ver se vai dar alguma coisa."
+- **Recebido (16h44, áudio 2, ao teste sem a automação; os ★ 14 e 1):** "o meu Instagram aqui, do Sebastian, ele tem automação. O outro que eu tenho aqui, do Love Reading, ele não tem automação, ele tá na fase do aquecimento. Aí eu vou sair do aquecimento dele hoje. Vou postar dois aquecimentos e um venda aqui. Aí eu tô pensando em deixar ela sem automação e só ficar mandando pros stories pra ver."
+- **O que fica:** **ela também só fala do story no final e vai testar falar no início**; **vai comparar 2 contas do Insta: a do Sebastian, com a automação de DM, e a do Love Reading, sem ela e só com o story**; a do Love Reading sai do aquecimento hoje, com 2 vídeos de aquecimento e 1 de venda; pôs o story com o link fixado no perfil.
+
+## SUGERIDO (23/12/2026 ~17h00; DM à Larissa vilaca (larissavilaca), a volta aos 2 áudios de 23/12 16h44 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 4 primeiras linhas respondendo ao áudio 1 (o link fixado, falar do story no início), as 4 últimas ao áudio 2 (o teste sem a automação); em troca, a curva do nora84 (20% aos 15 s e 2% aos 81 s, onde o CTA começa) e a ideia do item 0 da `FILA` (a frase curta do story depois do gancho e o CTA completo no fim), que a Nora ainda não testou; o destaque "Part 2" da Nora; a comparação dela é entre 2 funis, por isso o story e o clique, não a venda; o 1, os dias de aquecimento, e por que o Love Reading, que ela não disse; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+boa, link fixado ajuda sim, aqui deixo no destaque tb
+nesse mesmo video meu, aos 15s ainda tinha uns 20% assistindo, e la no fim só 2%
+entao eu colocaria uma frase curta do story logo depois do hook, e deixaria o cta completo no final
+aqui ainda nao testei isso, me conta se vier mais gente pro story
+gostei desse teste, assim da pra ver se a automaçao muda algo msm
+só que sao 2 funis diferentes, entao compara quantos entram no story e quantos clicam no link, nao a venda
+quantos dias vc deixou essa do love reading no aquecimento?
+e pq escolheu o love reading pra ela? viu alguem vendendo bem com ele?
+```
