@@ -14530,13 +14530,13 @@ essa semana sai!! feliz natal ai, segunda a gente se fala
 
 
 ## SUGERIDO (23/12/2026 ~15h45; DM ao Yago Huann (yagohuann), a mensagem com os 4 nomes para o grupo do WhatsApp; só conta como enviado quando o aluno confirmar)
-- **Sugerido (vai primeiro; já responde o que ele perguntou do Lucas Dusi: se é ativo e em que mês entrou; os números são os que cada um pôs no Discord: as 25 vendas do Caio em novembro, as 14 do Chefinho em 19/12, as 5 do Diego em 15/12, a turma e a 1ª venda do marcos em 10/12; o mês do Diego é o da 1ª mensagem no chat, ~26/10, dedução minha; a conversa inteira lida; passou no `conferir_volta.py`):**
+- **Sugerido (vai primeiro; já responde o que ele perguntou do Lucas Dusi: se é ativo e em que mês entrou; os números são os que cada um pôs no Discord: as 25 vendas do Caio em novembro, as 14 do Chefinho em 19/12, as 5 do Diego em 15/12, a turma e a 1ª venda do marcos em 10/12; o mês do Diego é o da 1ª mensagem no chat, ~26/10, dedução minha; ~15h46, a linha dele corrigida: saiu o "começou a vender agora em dezembro", porque em 26/10 14h27 ele escreveu "Como é bom ganhar em dólar", com uma imagem que não temos; a conversa inteira lida; passou no `conferir_volta.py`):**
 ```
 irmao, vou dar o toque no cara da miriam entao
 separei mais 4 que eu converso no discord pra chamar pro grupo, todos ativos
 caio1094: entrou em outubro, 25 vendas em novembro, ajuda todo mundo no chat
-chefinho: entrou no fim de outubro, fez 14 vendas num dia só semana passada
-diego lima: ta no chat desde outubro, começou a vender agora em dezembro, 5 vendas num dia
+chefinho: entrou no fim de outubro, fez 14 vendas só no sabado
+diego lima: ta no chat desde outubro, fez 5 vendas num dia semana passada
 marcos costa: turma de novembro, ja fez as primeiras vendas e ta subindo mais conta
 posso chamar eles tb?
 ```
