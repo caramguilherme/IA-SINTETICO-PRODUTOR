@@ -14320,3 +14320,22 @@ vc ja postou algum feito em 360p? mudou algo nas views?
 aqui to sem fornecedor de gmail tb, se achar um que segura me fala
 e com as 20 do muse, ta saindo quantos videos por dia?
 ```
+
+## RECEBIDO (23/12/2026 ~14h42; Ricardo Júnior (ricardo.junior09), a resposta de 23/12 14h17 à 1ª DM, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-ricardo-junior.txt`)
+- **Enviado (00h07), na versão do aluno:** a 1ª DM sugerida em 23/12 ~00h02, com "se sim, qual plano?" (sem o "quantas contas").
+- **Recebido (14h17, ao HeyGen e ao Avatar 3 ilimitado; relato de 1 pessoa, regra 1.9; o 11):** "Irmão, heygen não tem mais avatar 3 pra contas novas msm kkk / Eu alugo mensal com um Tailandes / E $72 cada conta com avatar 3 ilimitado. 30'dias de conta e 25 de garantia".
+- **O que fica:** **o Avatar 3 ilimitado só existe alugado: US$ 72 por mês cada conta, 30 dias de uso e 25 de garantia**; ele usa o HeyGen assim. Não disse quantas contas aluga, quantos vídeos faz nem se alguma caiu antes dos 30 dias. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~14h43; DM ao Ricardo Júnior (ricardo.junior09), a volta à de 23/12 14h17 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 5 primeiras linhas respondendo ao "Eu alugo mensal com um Tailandes", as 4 últimas soltas; em troca, o rateio do Flow Ultra de R$ 250 (o Thiago, sem o nome); o 11: se a conta segura os 30 dias, quantas usa, quantos vídeos por dia, e se refaz o avatar e a voz todo mês; o ★ 14, a DM automática do Face: na aula 35 (0:26:13 a 0:29:59) ele disse que responder em massa derruba e a DM não; se ainda vale com as restrições de dezembro; não pede o contato do fornecedor: antes, saber se segura, e pagar é decisão do aluno; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+boa, nem sabia que dava pra alugar
+um parceiro ta num rateio do flow ultra, 250 reais por mes, to comparando os 2
+nesses 30 dias a conta do heygen segura de boa ou ja caiu alguma antes?
+quantas contas dessas vc usa hj e da quantos videos por dia?
+e qnd troca de conta no mes seguinte, tem que criar o avatar e a voz de novo?
+outra duvida irmao kkk
+vou ligar a dm automatica no face essa semana, só a dm, sem responder o comentario em publico, como vc falou na aula
+isso ainda ta valendo hj? vi gente tomando restriçao de mensagem esse mes
+e a 1ª msg da sua ja vai com o link, ou vai um texto antes?
+```
