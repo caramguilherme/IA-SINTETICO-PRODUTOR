@@ -1,8 +1,8 @@
 // Abre os painéis no Chromium e diz se o pacote carregou (o conferir-painel.js não pega o erro de validação do PAINEL-MODELO).
-// Uso (raiz do repositório): node ferramentas-painel/abrir-painel.js 85 86   ->   'falha: false' e 'tela de colar: false' = o painel abriu.
+// Uso (raiz do repositório): node arquivo/paineis/scripts/abrir-painel.js 85 86   ->   'falha: false' e 'tela de colar: false' = o painel abriu.
 const { chromium } = require('playwright');
 const path = require('path');
-const RAIZ = path.resolve(__dirname, '..'); // a raiz do repositório, em qualquer conta (era /workspace/... fixo)
+const RAIZ = path.resolve(__dirname, '../../..'); // a raiz do repositório, em qualquer conta (era /workspace/... fixo)
 (async () => {
   const b = await chromium.launch();
   for (const n of process.argv.slice(2)) {

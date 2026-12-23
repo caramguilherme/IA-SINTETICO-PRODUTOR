@@ -1,10 +1,10 @@
 # Painéis do kit do portal (nora51 a nora54), 10/11/2026. Base: PAINEL-MODELO.html; Central e voz do pacote do nora46;
 # mapa, story e respostas no formato do nora49. Falas: ROTEIRO-KIT-PORTAL-NORA51-54.md.
 # O LIVRE e as movimentações foram fechados pela kitportal-IMG aprovada (a 4ª opção, 10/11 ~18h30; P32): kitportal-IMG-escolhida-opcao4.jpg nesta pasta.
-# Uso (raiz do repositório): python3 -I ferramentas-painel/kit-portal/build_kit_portal.py
+# Uso (raiz do repositório): python3 -I arquivo/paineis/scripts/kit-portal/build_kit_portal.py
 import json, copy, re, sys, pathlib
 
-R = pathlib.Path(__file__).resolve().parents[2]
+R = pathlib.Path(__file__).resolve().parents[4]
 MODELO = (R / 'arquivo' / 'paineis' / 'PAINEL-MODELO.html').read_text(encoding='utf-8')
 assert MODELO.count('const PACOTE = null;') == 1
 
@@ -244,7 +244,7 @@ IMG_CENTRAL = {
         {'titulo': '6. Só se anexar a foto do Pinterest', 'nota': 'cole no começo do prompt, antes do texto do Gerador', 'campos': [
             {'campo': 'Trava de identidade', 'valor': TRAVA_PIN, 'copiar': 1}]},
         {'titulo': '7. Prompt final conferido (cole este no Flow, não o do Gerador)', 'nota': 'conferido em 10/11 ~18h20 a partir do prompt que o Gerador deu', 'campos': [
-            {'campo': 'Prompt da kitportal-IMG', 'valor': (R / 'ferramentas-painel/kit-portal/kitportal-IMG-prompt-conferido.txt').read_text(encoding='utf-8').strip(), 'copiar': 1}]},
+            {'campo': 'Prompt da kitportal-IMG', 'valor': (R / 'arquivo/paineis/scripts/kit-portal/kitportal-IMG-prompt-conferido.txt').read_text(encoding='utf-8').strip(), 'copiar': 1}]},
     ],
 }
 

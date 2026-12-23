@@ -1,5 +1,5 @@
 // Abre cada painel no Chromium e mostra os erros da página ("nenhum" = o painel abre certo).
-// Uso, na pasta do repositório: node ferramentas-painel/conferir-painel.js PAINEL-NORA47.html PAINEL-NORA48.html
+// Uso, na pasta do repositório: node arquivo/paineis/scripts/conferir-painel.js PAINEL-NORA47.html PAINEL-NORA48.html
 // 30/11/2026 (regra 11.9 do REGRAS-DA-NORA.md, decisão do aluno: "o painel virou regra agora… quando tiver mais de uma colagem… separado por partes,
 // com prompts de aviso separados"): painel com 2 ou mais colagens só passa com 1 aviso do Muse por colagem (com a imagem e os nomes dos arquivos dela)
 // e sem "1 colagem só" nos campos da Central.
@@ -9,7 +9,7 @@
 const fs=require('fs');
 const path=require('path');
 const {chromium}=require('playwright');
-const RAIZ=path.resolve(__dirname,'..');
+const RAIZ=path.resolve(__dirname,'../../..');
 
 function lerPacote(f){
   const lin=fs.readFileSync(f,'utf8').split('\n').find(l=>l.startsWith('const PACOTE = '));

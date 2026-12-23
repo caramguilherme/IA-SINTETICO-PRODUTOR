@@ -32,7 +32,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
 GAL = os.path.join(AQUI, 'sons', 'galeria-mineracao')
 SR = 22050
-NA_NORA = ('---\n\n## Na Nora (preencher ao montar os painéis; regra 12.4b, com trava no conferir-painel.js)\n'
+NA_NORA = ('---\n\n## Na Nora (preencher ao montar os painéis; regra 12.4b)\n'
            'Uma linha por painel feito desta mineração, começando pelo nome dele em negrito (por exemplo **nora98:**), com cada som da galeria '
            'no take em que entra (o arquivo, entre qual frase e qual frase, e o db). Vídeo copiado sem som no meio: "nenhum som". '
            'Aquecimento que usa o cenário de um vídeo daqui: a linha dele também.\n')

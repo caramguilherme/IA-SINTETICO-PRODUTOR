@@ -43,7 +43,7 @@
 14b. **Texto para você copiar vai sempre na ÚLTIMA mensagem da resposta, depois de todas as ferramentas.** O que eu escrevo antes de rodar uma ferramenta pode não aparecer para você. (26/11 ~17h30: 2 vezes no mesmo dia você não recebeu o texto, a resposta ao th e a pergunta da comissão: "vc nao me mandou", "vc nao me sugeriu a mensagem")
 14c. **Tudo o que eu escrevo para você vai em português, inclusive os avisos curtos entre uma ferramenta e outra.** Em inglês, só o que vai para o vídeo, a legenda, o Muse e a Central. (26/11 ~21h20: "para de escrever em inglês… eu sou brasileiro… eu não tô entendendo nada"; eu tinha mandado em inglês os avisos de andamento do curto e do nora81)
 15. Material novo (aula, doc, print, link): guardo o original inteiro, escrevo o `LEIA.md` (o que li e o que não deu para ler), levo as ideias para a `FILA` e faço o commit, no mesmo turno. (15/11)
-16. Commit e push a cada mudança, na branch `claude/lucid-planck-zz5ob8`. A `main` só com o seu ok. (desde outubro)
+16. Commit e push a cada mudança, na branch `claude/lucid-planck-zz5ob8`. **A `main` vai junto, em todo commit** (decisão sua, 23/12/2026 ~02h36: "sempre com o commit"; antes, só com o seu ok a cada vez).
 
 - **Proposta de regra nova nunca fica parada esperando.** Ela vai para a seção 16 e, na mesma resposta, como pergunta direta a você, com a trava pronta. Enquanto você não responde, o painel novo já sai com ela quando ela só muda a forma do prompt (não a copy), e eu digo isso na resposta. (02/12 ~03h: a 16.1, a regra contra os erros do Muse, ficou parada desde 01/12 03h, e o nora90 errou exatamente nos takes que ela pegaria. O seu "se é uma regra, tem que ser lida antes de fazer as coisas")
 

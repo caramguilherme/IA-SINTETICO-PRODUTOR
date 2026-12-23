@@ -153,3 +153,5 @@ O aluno: "a gente vai começar a postar o mesmo vídeo no Face e no Insta. Entã
 9. **O Face vai como post normal, sem o teste A/B** (decisão do aluno, 11/12 ~00h20: "Post normal no Face"; o porquê: o teste do nora92 somou 7 views nas 3 versões, e o aq09, post normal no mesmo ciclo, 769 no Face, `METRICAS-NORA-LEIA.md` 10/12): 1 vídeo por post, com o rótulo de IA conferido antes de publicar e o link FACE no 1º comentário (4.3). Na próxima rodada, os ganchos novos vão 1 por post no Face também. A regra antiga (o teste A/B, de 05/12) está no `HISTORICO-REGRAS.md`. **[trava no gerador: o `ab` só no nora92, já postado]**
 
 - **Saiu da seção 4 em 21/12/2026** (o aluno: "f3: pode ser, nao sei. mas eu preciso configurar a dm automatica antes"): "nada de DM automática nem respostas em série apontando para o link" (de 15/12, e a decisão de 29/10 de não usar a DM automática no Face). No lugar: a DM automática pode ser ligada; as respostas em série no público seguem fora.
+
+- **1.16, a versão de antes (23/12/2026 ~02h36, o aluno: "sempre com o commit"):** "Commit e push a cada mudança, na branch `claude/lucid-planck-zz5ob8`. A `main` só com o seu ok. (desde outubro)"

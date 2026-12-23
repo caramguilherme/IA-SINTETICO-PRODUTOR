@@ -5,7 +5,7 @@ Responda pelo número ou pelo nome do item.
 ---
 
 ## Do pente fino de 23/12/2026 (para decidir)
-1. **O `REGRAS-DA-NORA.md` ainda diz coisas que você já mudou depois.** A proposta é reescrever cada linha pelo que você decidiu por último; a linha velha vai para o `HISTORICO-REGRAS.md`:
+1. **O `REGRAS-DA-NORA.md` ainda diz coisas que você já mudou depois.** A proposta é reescrever cada linha pelo que você decidiu por último; a linha velha vai para o `HISTORICO-REGRAS.md`: **[23/12/2026 ~02h36: as linhas mandadas uma a uma, com o que diz hoje e a proposta; você decide pela letra.]**
    - **a 2.8** ("a conta do Muse nunca pela proxy da Nora"): pode ir na proxy (você, 19/12 ~19h05; a call do Gustavo de 16/12);
    - **a 10.8** ("sem limite por dia conhecido"): ~12 takes por conta a cada 7 dias (17/12);
    - **a 5.1** (o CTA falado padrão): o CTA igual ao do viral (22/12 ~00h23);
@@ -15,11 +15,13 @@ Responda pelo número ou pelo nome do item.
    - **a 8.5** (o cenário muda sempre): na cópia 100%, o cenário é o do vídeo copiado;
    - **a 8.1 e o título da seção 9** (a folha v4, as imagens no Muse): a folha v5 (04/12) e as imagens pelo Nano Banana do Flow, com a skill (15/12);
    - **a 4b e a seção 10** (os prompts "antes do painel", a Central, o aviso do Muse): o que é de painel sai; o que serve para qualquer take fica (as mãos, os objetos, a fala, a voz);
-2. **A `main`: posso mandar para ela a cada commit?** A regra 1.16 diz "a `main` só com o seu ok", e eu vinha mandando em todo commit sem esse ok permanente (você pediu para igualar em 17/12 e aprovou alguns envios um a um em 22 e 23/12). **Erro meu.** Parei em 23/12: agora vai só para a branch, e a `main` ficou no commit `daf7c21`. Não se perdeu nada, porque ela só recebeu o que já estava na branch. Se você disser sim, a 1.16 muda; se disser não, eu igualo só quando você pedir.
-3. **As sobras dos painéis em `ferramentas-painel/`** (o `conferir-painel.js`, o `abrir-painel.js`, o `conferir_signos.py` e a pasta `kit-portal/`): não rodam mais, porque não há painel. **Proposta:** levar para `arquivo/paineis/scripts/`, como as 26 pastas de 22/12. O `voz_consistencia.py` fica: a mensagem do vídeo inteiro ao Muse usa.
-4. **A `FILA-DE-IDEIAS-E-TESTES.md` passou de 1.000 linhas, e o quadro "No ar" é de 01/12.** **Proposta:** eu refaço o topo numa página (o que está em teste, o que espera você e o que já foi descartado) e deixo o resto embaixo, sem apagar nada.
-5. **O tamanho do projeto:** o histórico do git tem ~940 MB, quase tudo de vídeos e imagens antigos (o maior, um .mov de 78 MB de uma leitura do Discord). Só encolhe reescrevendo o histórico. **Proposta:** deixar como está; não atrapalha o trabalho.
-6. **Os itens antigos sem resposta há 3 semanas ou mais: saem ou ficam?** (a) a série das cores e dos cristais por signo (27/11) e o "free" junto dela; (b) o 2º administrador da Página; (c) a divisão das avatares novas entre Manifestation e Risely; (d) limpar o destaque "Part 2"; (e) os Trial Reels; (f) a missão 08 da área de membros e as páginas 5 e 6 do PDF "Muse IA: o workflow completo". **A minha sugestão:** tirar (a), (c) e (f) e manter (b), (d) e (e).
+2. **[DECIDIDO, 23/12/2026 ~02h36: "sempre com o commit"]** A `main` vai junto em todo commit.
+3. **[FEITO, 23/12/2026 ~02h36: "pode mandar"]** As sobras dos painéis estão em `arquivo/paineis/scripts/`.
+4. **A `FILA-DE-IDEIAS-E-TESTES.md` passou de 1.000 linhas, e o quadro "No ar" é de 01/12.** **Proposta:** eu refaço o topo numa página (o que está em teste, o que espera você e o que já foi descartado) e deixo o resto embaixo, sem apagar nada. **[23/12/2026 ~02h36: você perguntou o que é; explicado; espera o seu ok.]**
+5. **[DECIDIDO, 23/12/2026 ~02h36: "ok"]** O tamanho do projeto fica como está.
+6. **Os itens antigos (explicados um a um em 23/12/2026 ~02h36; esperam você).** A minha sugestão, já corrigida depois de reler as fontes:
+   - **tirar:** (a) a série dos signos; (c) só a divisão 3 + 2 das avatares novas (o plano das 5 avatares fica); (f) a missão 08 e as páginas 5 e 6 do PDF do Muse; **(e) os Trial Reels** (você procurou em 02/12 e a opção não existe na conta; eu tinha sugerido manter, erro meu); **(b) o 2º administrador, por enquanto** (a aula 35, 1:09:37 a 1:10:07: para quem tem de 1 a 4 Páginas, "não precisa fazer nada… só se tiver uma página muito hypada"; volta quando a Página estourar);
+   - **manter:** (d) limpar o destaque "Part 2" (os stories do 11:11 e do Love Chart).
 
 ## Para você fazer
 - **Configurar a DM automática do Face** (22/12). Quando for fazer, me avisa que eu passo o guia. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.
