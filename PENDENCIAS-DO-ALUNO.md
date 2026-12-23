@@ -7,7 +7,7 @@
 
 **Parou em 20/12/2026 (as conversas antigas com os alunos):** enviadas as voltas ao Eduardo Pinaffi, ao Lucen, ao Matheus baffa, ao Thiago (thiagomachado7196), à Eduarda Fernandes, ao Rodrigo Rechmann e ao Gabriel (gabriellps7) (toda sugestão conta como enviada; o aluno, 21/12). As 2 dúvidas do Gabriel respondidas em 21/12 (o "gabriel" de minúscula é ele; a avatar veio da DM). Próximo: os próximos nomes.
 
-**Retomadas com data (o item 2, 14 dias):** o Rafael Maia, **o Patryck Junior (o texto já pronto no fim do `CONTATOS`, 23/12/2026 ~02h06)**, o Eric & Marcos e o Leo Nogueira (se não responderam), todos a partir de 25/12 (as DMs de 11/12). O aluno avisa no dia, e eu escrevo pelas travas.
+**Retomadas com data (o item 2, 14 dias):** o Rafael Maia, o Eric & Marcos e o Leo Nogueira (se não responderam), todos a partir de 25/12 (as DMs de 11/12); o Patryck Junior, a partir de 06/01/2027 (a DM de 23/12). O aluno avisa no dia, e eu escrevo pelas travas.
 Aqui fica só o que ainda está aberto, para você responder pelo número ou pelo nome do item.
 
 ---

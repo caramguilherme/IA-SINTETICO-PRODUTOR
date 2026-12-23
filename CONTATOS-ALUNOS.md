@@ -13508,3 +13508,7 @@ teus hooks visuais vc copia do viral igual ou muda o objeto/ritual?
 ## ENVIADO, SEM RESPOSTA (a DM de 11/12/2026 17h31 ao Patryck Junior, `patryck_junior.`; confirmada e colada pelo aluno em 23/12/2026 ~02h06, `MATERIAIS-DMS-COLADAS/2026-12-23-patryck-junior-a.txt`)
 - **Enviado (11/12/2026 17h31):** o texto de 11/12, igual. Nenhuma resposta até 23/12.
 - **O que fica:** a retomada (o texto pronto na seção "PARA MANDAR A PARTIR DE 25/12/2026") sai a partir de 25/12.
+
+## ENVIADO (23/12/2026 ~02h08; Patryck Junior, `patryck_junior.`, a 2ª DM, colada pelo aluno; `MATERIAIS-DMS-COLADAS/2026-12-23-patryck-junior-a.txt`)
+- **Enviado (23/12 02h07, antes dos 14 dias, por decisão do aluno):** a das 368 contas, no jeito dele ("foda demais se for vc mesmo kkk"), só com as perguntas do Muse: compra pronta ou faz uma por uma com proxy, e quantas por dia. **Ficou de fora a do hook visual:** entra na próxima volta, quando ele responder.
+- **O que fica:** vale por cima da seção "PARA MANDAR A PARTIR DE 25/12/2026". Sem resposta, a próxima só a partir de 06/01/2027.
