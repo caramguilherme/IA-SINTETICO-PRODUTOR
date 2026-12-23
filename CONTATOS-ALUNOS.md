@@ -14668,3 +14668,19 @@ qnd vc sobe uma conta nova, aquece uns dias antes ou ja sai postando?
 e ela vai com um avatar novo ou com um que ja deu certo em outra?
 qual proxy vc usa nelas? nao sei se o problema aqui é a minha
 ```
+
+## RECEBIDO (23/12/2026 ~16h26; Diego Lima (diegolima_53120), as respostas de 23/12 16h01 e 16h02, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-diego-lima-16h02.txt`)
+- **Enviado (15h51):** a volta sugerida, igual (a retenção de 3 s da Nora no Insta e as 2 perguntas).
+- **Recebido (16h01, à pergunta de quantos % tinham os ganchos ruins; relato de 1 pessoa, regra 1.9; o ★ 12 e o 3):** "O gancho é o X da viralização de verdade mano / Quando aqui viraliza sempre é acima de 85% / E todos que não viralizam são abaixo de 50%".
+- **Recebido (16h02, à pergunta do que mudou no gancho para segurar mais):** "Mano, nada, eu só vou fazendo vídeo… se você faz mineração vai perceber que como que fazem".
+- **Recebido (16h02, a conta; o 2, o 6 e o 7):** "até os top aqui se perdessem as contas e fosse começar do zero, eles voltam pro topo não / Eles vão fazre vídeo igual você, igual a mim, igual a todo mundo, é que a conta deles é MUITO boa"; "se você pegar 10, 20, 30 perfis com mais de 200k de seguidores é tudo cópia um do outro com avatar diferente"; "Aí questão de conversão, etc, se preocupa depois que tiver perfil viral".
+- **O que fica:** **o número dele para o gancho: acima de 85% de retenção viraliza, abaixo de 50% não**; para ele, o que separa os do topo é a conta, não o vídeo.
+
+## SUGERIDO (23/12/2026 ~16h26; DM ao Diego Lima (diegolima_53120), a volta às de 23/12 16h01 e 16h02 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "Quando aqui viraliza sempre é acima de 85%", as 2 últimas ao "é que a conta deles é MUITO boa"; o ★ 12, o que aparecia nos 3 primeiros segundos dos que viralizaram; em troca, o maior da Nora no Insta, o nora50, 71,5% e 1.678 views, e o relato do Lucas Dusi de hoje sobre as contas novas, sem o nome; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+85% é mt kkk, o meu maior no insta foi 71%, um gancho de tsunami que deu quase 1,7k views
+nesses teus que passaram de 85%, como era o gancho? oq aparecia nos 3 primeiros seg?
+sobre a conta, um parceiro me falou hj que as novas dele tao indo bem melhor que as antigas, sempre que sobe uma viraliza
+vc ta com quantas contas rodando hj?
+```
