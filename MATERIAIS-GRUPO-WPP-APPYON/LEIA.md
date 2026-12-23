@@ -9,7 +9,11 @@ O aluno, por volta das 14h04: "Tem varios nomes ali / Felps, briza, yago, th, dp
 ## O que entra aqui
 Cada conversa do grupo que o aluno mandar fica numa pasta própria, `<data>/`, com o texto inteiro e os áudios, se vierem.
 
+**As leituras feitas:** a 1ª, `2026-12-23/LEIA.md` (22/12 12h21 a 23/12 11h37; 554 mensagens; "PASSOU").
+
 ## Como o aluno manda, do jeito que rende mais
+**Mandar as 2 exportações (visto em 23/12/2026 ~12h06):** a do celular, com a mídia, e a do computador, que não traz a mídia mas diz a que mensagem cada um respondeu.
+
 **O jeito mais completo é exportar a conversa.**
 1. No WhatsApp, abra o grupo.
 2. iPhone: toque no nome do grupo e desça até "Exportar conversa". Android: os 3 pontinhos → Mais → "Exportar conversa". Só pelo celular. Sem a opção na tela, pode ser a privacidade avançada do grupo, que bloqueia a exportação: aí vai por print e áudio.
@@ -30,7 +34,7 @@ O aluno: "vc promete que vai ler tudo? analisar tudo? textos, prompts, imagens, 
 - **Dica perdida:** "piada" com sinal de conteúdo (número, ferramenta, conta, copy, venda…) precisa do motivo; e a nota tem de estar no documento para onde ela vai.
 - **O que não deu para ler** aparece no relatório, com o motivo.
 - **Automáticas:** sem o "PASSOU", o commit do relatório não sai; e, com a leitura aberta, a resposta ao aluno só termina com o placar do que já foi lido.
-- **O teste:** `testar_ler_grupo.py`, com os erros plantados nos formatos do iPhone e do Android (65 de 65 em 23/12).
+- **O teste:** `testar_ler_grupo.py`, com os erros plantados nos formatos do iPhone e do Android (69 de 69 em 23/12).
 
 ## O que eu faço com cada conversa
 1. **Guardo a conversa inteira** (`conversa.md`), sem os números de telefone, e-mails e senhas. Os arquivos originais ficam na pasta `midia/`, fora do git: o .zip fica com o aluno, e as imagens entram uma a uma, só as sem dado de terceiros.

@@ -36,12 +36,12 @@
 
 ### 3. Espera o ok do aluno
 - **Produzir mais (o gargalo é o Muse, ~12 takes por conta a cada 7 dias):** o N5 (22/12, o Google Vids); o N4 (17/12), o que sobrou dele: o Flow grátis de todo dia e menos takes por vídeo (o clipe de 30 s perdeu força em 19/12, e o vídeo inteiro numa mensagem travou nos mesmos 12); o N3 (17/12), o Muse só nos takes de rosto; o P2 (14/12), o Claude operando o Muse, que sai se o GS Focus Hub resolver; mais contas do Muse (o aluno junta as informações com os alunos e avisa).
-- **O vídeo:** o G2 de 22/12 (3 a 5 min no Face); o G2 de 16/12 (a imagem própria no 1º take, sem hook); o V1 de 21/12 (a variação mínima do Felps, quando um vídeo pegar).
-- **A conta:** o M1 (22/12, trocar a avatar na mesma conta do Insta); o I2 (16/12, o post das 16h às 16h15, contra a Índia); o S1 de 14/12 (o texto do story diferente a cada dia e o adesivo com texto próprio).
+- **O vídeo:** o G1 e o G2 de 23/12 (o cenário da Soma Chhaya pelo prompt do Felps e uma foto da Nora com cara de celular); o G2 de 22/12 (3 a 5 min no Face); o G2 de 16/12 (a imagem própria no 1º take, sem hook); o V1 de 21/12 (a variação mínima do Felps, quando um vídeo pegar).
+- **A conta:** o G4 de 23/12 (o 4º post do Insta às 21h, no lugar de depois das 23h); o M1 (22/12, trocar a avatar na mesma conta do Insta); o I2 (16/12, o post das 16h às 16h15, contra a Índia); o S1 de 14/12 (o texto do story diferente a cada dia e o adesivo com texto próprio).
 
 ### 4. Depois de outra coisa
 - **Depois da DM automática do Face:** a F3 (21/12, o link 1 a 3 h depois do post), o W1 (16/12, o story da Página com link próprio) e, na hora de configurar, a D1 (12/12) e a D2 (15/12).
-- **Depois de resolver a produção:** as 5 avatares e a 2ª Página (o V1 e o V2 de 11/12, o L2 e o L5 de 19/12), com o PA (16/12, o protocolo de aquecimento) e o A1 e o A2 (os jeitos de aquecer).
+- **Depois de resolver a produção:** as 5 avatares e a 2ª Página (o V1 e o V2 de 11/12, o L2 e o L5 de 19/12), com o PA (16/12, o protocolo de aquecimento) e o A1 e o A2 (os jeitos de aquecer) e o G3 de 23/12 (uma conta nova sem aquecer).
 - **Quando a Nora voltar a modelar:** o LP1 ao LP5 (16/12), o F1 e o F2 (14/12), o J2 (13/12), o K1 ao K6 (10/12), o T2 ao T4 de 17/12, o N2 (17/12) e o V2 de 23/12 (as listas de hook), o S2 de 22/12 (as 4 copies do Gustavo, "vamos aguardar") e os corpos prontos, mais abaixo.
 
 ### 5. Saiu (não propor de novo sem fato novo)
@@ -1059,3 +1059,10 @@
 ## 23/12/2026 ~00h20: das telas das aulas 40, 54 e 57 (`MATERIAIS-AULAS-40-54-57-35/LEIA.md`; esperam o ok do aluno)
 - **[APROVADO em 23/12/2026 ~00h24 (o aluno: "Usar o último quadro"); virou parte da 4d do `REGRAS-DA-NORA.md`; o 1º uso é no próximo viral com hook mudo]** **V1. O último quadro do hook como a imagem do 1º take falado** (o Gustavo, aula 54, 0:42:00 a 0:49:00): "salvar frame" no clipe do hook no Flow, o upscale no Nano Banana Pro e essa imagem no T01. A Nora começa a falar no mesmo lugar, com o mesmo objeto na mão (a 4d). Só quando o viral copiado tiver hook mudo. Junto do G2 de 16/12 (a imagem própria no 1º take do GS Focus Hub).
 - **V2. A lista de 46 ações para hook** (aula 54, 0:30:00 a 0:33:00): guardada no `LEIA.md` para quando o hook for nosso; na cópia 100%, o hook segue o do viral.
+
+## 23/12/2026 ~12h04: do grupo do WhatsApp dos alunos (`MATERIAIS-GRUPO-WPP-APPYON/2026-12-23/LEIA.md`; esperam o ok do aluno)
+- **G1. O cenário pela referência, com o prompt do Felps:** a imagem 1 é a Nora, a imagem 2 é o print de um take bom da @soma_chhaya (ou do viral), sem luz forçada nem cara de IA (G2312-M0462); o prompt inteiro está no `LEIA.md` (G2312-M0480, G2312-M0481). Na cópia 100% o cenário já é o do viral (a 8.5): serve para tirar o cenário do viral com mais fidelidade, e para o story.
+- **G2. A Nora com cara de foto de celular:** a folha v5 tem pele real (sardas, linhas), mas luz de estúdio e fundo cinza; o Felps quer a avatar parecendo uma selfie, como a da mulher no carro (G2312-M0476, G2312-M0477, G2312-M0479). O teste: 1 foto da Nora em selfie, com a luz do dia, usada como a referência das cenas no lugar da folha, e comparar os 2 resultados no mesmo cenário.
+- **G3. A conta nova do Insta sem aquecer:** criar, não mexer por 24 h, no dia seguinte o nome, a foto e a bio, esperar algumas horas e postar (o aluno, do que leu no Twitter: G2312-M0458, G2312-M0459; o Yago gostou, G2312-M0461; o Matheus, G2312-M0470; o Felps pensa em testar, G2312-M0466; sem resposta se serve no GeeLark, G2312-M0464). Ninguém do grupo mostrou resultado; o Felps aquece todo dia. Só numa conta nova, das próximas avatares.
+- **G4. O horário do Insta:** o 4º post às 21h, no lugar de "depois das 23h" (a 7.1); os motivos na linha da Índia do quadro vivo.
+- **G5. O padre de IA (referência, não é da Nora):** o @fraymartinreflexiones, em espanhol, 469.722 curtidas e 9.435 comentários num reel (G2312-M0542, G2312-M0544, G2312-M0545); o Pablo acha que combina com a manifestação (G2312-M0550, G2312-M0553). Fica como ideia para outra avatar.

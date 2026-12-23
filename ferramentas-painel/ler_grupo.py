@@ -9,6 +9,7 @@ Os passos (P = MATERIAIS-GRUPO-WPP-APPYON/<AAAA-MM-DD>):
   1. preparar <o .zip, a pasta ou o .txt> --leitura AAAA-MM-DD
         abre a exportação, confere que nenhuma linha ficou de fora, troca os telefones, e-mails e senhas, dá o número a
         cada mensagem (M0001…) e a cada arquivo (A = áudio, I = imagem, V = vídeo, F = figurinha, D = documento) e link (L)
+     respostas P <chat.md>  (opcional) a exportação do computador, que diz a que mensagem cada um respondeu: junta as duas
   2. transcrever P          os áudios (e o som dos vídeos) por 2 modelos; onde os 2 discordam, o áudio fica pendente
      ouvir P A001 [--de 5 --ate 12]     ouve o trecho de novo, mais devagar, pelos 2 modelos (mais 2 votos)
      audio P A001 --texto "<o texto conferido>" [--duvida "<o que não deu para ouvir>"]
@@ -322,7 +323,7 @@ def preparar(a):
         for x in OCULTA.finditer(resto):
             ids.append(nova_midia('nao-veio', None, mid, {'nota': f'"{x.group(0)}": a exportação não trouxe a mídia'}))
         if UNICA.search(resto) or (not corpo and m['autor']):
-            ids.append(nova_midia('nao-veio', None, mid, {'nota': 'visualização única ou mensagem vazia: a exportação não traz'}))
+            ids.append(nova_midia('nao-veio', None, mid, {'nota': 'visualização única, capa de álbum ou mensagem vazia: a exportação não traz'}))
         texto = sem_dado(OCULTA.sub('', resto).strip(), conta)
         if re.search(r'\[(?:número|e-mail|login ou senha|link do WhatsApp com número)\]', texto):
             trocas.append(f'{mid}: {texto[:140]!r}')
@@ -407,19 +408,95 @@ def corpo_de(inv, m, tags=True):
     return '\n'.join(out).strip()
 
 
+def resposta_de(inv, m):
+    """A que mensagem ela responde (só com o "respostas"). Fica fora do corpo: o trecho citado é fala de outra pessoa."""
+    r = m.get('resposta')
+    if not r:
+        return ''
+    q = ((inv['autores'].get(r['autor']) or {}).get('nome') or r['autor'])
+    return f'> respondendo a: @{q} ' + mencao(inv, r['texto']).replace('\n', ' ') + '\n'
+
+
+def respostas(a):
+    """Junta a exportação do computador (.md, com "> _autor: trecho_") à do celular (com a mídia)."""
+    P = pasta(a.pasta)
+    inv = abre(P)
+    poe_nomes(P, inv)
+    cru = open(a.md, encoding='utf-8-sig').read().replace('\r', '')
+    por_nome = collections.defaultdict(list)
+    for k, v in inv['autores'].items():
+        por_nome[v['nome'] or k].append(k)
+    mapa = quem()
+
+    def dono(x):
+        x = x.strip()
+        if norm(x) == 'voce':
+            n = mapa.get('voce') or mapa.get('guilherme') or ALUNO
+        else:
+            d = re.sub(r'\D', '', x)
+            n = mapa.get(f'final {d[-4:]}') if len(d) > 7 else mapa.get(chave_autor(x))
+            if not n:
+                return f'final {d[-4:]}' if len(d) > 7 else chave_autor(x)
+        return (por_nome.get(n) or [n])[0]
+    MES = dict(zip('janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split(), range(1, 13)))
+    dia, md = '', []
+    for l in cru.split('\n'):
+        m = re.match(r'^## (\d{1,2}) de (\S+) de (\d{4})', l)
+        if m:
+            dia = f'{m.group(3)}-{MES[m.group(2).lower()]:02d}-{int(m.group(1)):02d}'
+            continue
+        m = re.match(r'^\[(\d\d:\d\d)\] (?:\*\*(.+?):\*\*|__(.*?)__) ?(.*)$', l)
+        if m:
+            md.append({'quando': f'{dia} {m.group(1)}', 'autor': dono(m.group(2)) if m.group(2) else None, 'cita': [], 'texto': [m.group(4)] if m.group(4) else []})
+        elif md:
+            c = md[-1]['cita']  # a citação de 2 linhas ou mais só leva o ">" na 1ª e fecha com "_" na última
+            aberta = c and c[0].startswith('> _') and not c[-1].rstrip().endswith('_') and not md[-1]['texto']
+            (c if (l.startswith('> ') and not md[-1]['texto']) or aberta else md[-1]['texto']).append(l)
+    so = lambda x: re.sub(r'\W+', '', norm(re.sub(r'\[(Imagem|V[ií]deo|Figurinha|Mensagem de voz|Mensagem de album|Documento|GIF|[ÁA]udio)\]|<Mensagem editada>', '', x)))
+    minuto = lambda q: datetime.datetime.strptime(q, '%Y-%m-%d %H:%M')
+    msgs, usado, casadas, postas, sem = inv['mensagens'], set(), 0, 0, []
+    for x in md:
+        if x['autor'] is None:
+            continue
+        alvo, melhor = None, None
+        for k, m in enumerate(msgs):
+            if k in usado or m['autor'] != x['autor'] or abs((minuto(m['quando']) - minuto(x['quando'])).total_seconds()) > 60:
+                continue
+            c1, c2 = so('\n'.join(x['texto'])), so(m['texto'])
+            if c1[:60] == c2[:60]:
+                alvo = k
+                break
+        if alvo is None:
+            sem.append(f'{x["quando"]} {x["autor"]}: {" ".join(x["texto"])[:70]}')
+            continue
+        usado.add(alvo)
+        casadas += 1
+        if x['cita']:
+            c = '\n'.join(re.sub(r'^> ?', '', z) for z in x['cita']).strip().strip('_')
+            q, _, tr = c.partition(': ')
+            msgs[alvo]['resposta'] = {'autor': dono(q), 'texto': sem_dado(tr, collections.Counter())}
+            postas += 1
+    inv['origem']['respostas'] = {'casadas': casadas, 'do_md': len(md), 'com_resposta': postas}
+    fecha(P, inv)
+    print(f'{casadas} mensagens casadas de {len(md)} do .md; {postas} com a resposta. Sem par: {len(sem)}')
+    for x in sem[:20]:
+        print('   - ' + x)
+
+
 def escreve_conversa(p, inv):
     """A conversa inteira no formato das leituras do Discord (a ficha_aluno.py e o conferir_aviso.py leem)."""
     o = inv['origem']
     L = [f'# O grupo do WhatsApp dos alunos que rodam a Appyon · {os.path.basename(p)}', '',
          f'{len(inv["mensagens"])} mensagens novas; a exportação vai de {o["primeira"]} a {o["ultima"]}. Os telefones, e-mails e senhas foram trocados. '
-         'A exportação do WhatsApp não diz a que mensagem cada um respondeu nem as reações.', '']
+         + ('A que mensagem cada um respondeu veio da exportação do computador; as reações não vêm.' if o.get('respostas') else
+            'A exportação do WhatsApp não diz a que mensagem cada um respondeu nem as reações.'), '']
     dia = ''
     for m in inv['mensagens']:
         d = m['quando']
         if d[:10] != dia:
             dia = d[:10]
             L += ['', f'## {dia[8:10]}/{dia[5:7]}/{dia[:4]}']
-        L += ['', f'**{d[11:13]}h{d[14:16]} · {nome_de(inv, m["autor"])}**', f'[{m["id"]}] ' + (mencao(inv, corpo_de(inv, m)) or '(vazia)')]
+        L += ['', f'**{d[11:13]}h{d[14:16]} · {nome_de(inv, m["autor"])}**', resposta_de(inv, m) + f'[{m["id"]}] ' + (mencao(inv, corpo_de(inv, m)) or '(vazia)')]
     open(os.path.join(p, 'conversa.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 
 
@@ -755,7 +832,7 @@ def link(a):
 def digital(inv, ids):
     """A impressão do que está escrito num bloco (sem o nome da pessoa: descobrir quem é não obriga a reler)."""
     q = set(ids)
-    return sha('\n'.join(f'{m["id"]}|{m["quando"]}|{m["autor"]}|{corpo_de(inv, m)}' for m in inv['mensagens'] if m['id'] in q))
+    return sha('\n'.join(f'{m["id"]}|{m["quando"]}|{m["autor"]}|{corpo_de(inv, m)}' + (f'|{m["resposta"]["autor"]}|{m["resposta"]["texto"]}' if m.get('resposta') else '') for m in inv['mensagens'] if m['id'] in q))
 
 
 def blocos_velhos(inv):
@@ -789,7 +866,7 @@ def blocos(a):
     os.makedirs(d)
     grupos, atual, tam = [], [], 0
     for m in inv['mensagens']:
-        t = f'**{m["quando"][8:10]}/{m["quando"][5:7]} {m["quando"][11:]} · {nome_de(inv, m["autor"])}** [{m["id"]}]\n' + (mencao(inv, corpo_de(inv, m)) or '(vazia)') + '\n'
+        t = f'**{m["quando"][8:10]}/{m["quando"][5:7]} {m["quando"][11:]} · {nome_de(inv, m["autor"])}** [{m["id"]}]\n' + resposta_de(inv, m) + (mencao(inv, corpo_de(inv, m)) or '(vazia)') + '\n'
         if atual and tam + len(t) > 16000:
             grupos.append(atual)
             atual, tam = [], 0
@@ -918,7 +995,8 @@ def rev(P, inv):
         if norm(q) not in donos:
             autor.append(f'{nome}:{n}: a nota diz "{q}" e quem falou foi {" / ".join(sorted(donos))}')
         nums = lambda s: set(re.findall(r'\d+(?:[.,]\d+)*', s))
-        soltos = nums(oque) - nums(' '.join(corpo[i] for i in ids))
+        meus = {x for i in ids for x in por_id[i]['midias'] + por_id[i]['links']}  # o ID da própria mídia ("I005") não é número do resumo
+        soltos = nums(re.sub(r'\b[A-Z]\d{3}\b', lambda x: ' ' if x.group(0) in meus else x.group(0), oque)) - nums(' '.join(corpo[i] for i in ids))
         if soltos:
             citacao.append(f'{nome}:{n}: número no resumo que não está na mensagem: {", ".join(sorted(soltos))}')
         if re.match(r'^nada:\s*\S+(\s+\S+)+', dest):
@@ -1061,6 +1139,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     s = p.add_subparsers(dest='cmd', required=True)
     c = s.add_parser('preparar'); c.add_argument('entrada'); c.add_argument('--leitura', required=True); c.add_argument('--refazer', action='store_true'); c.set_defaults(f=preparar)
+    c = s.add_parser('respostas'); c.add_argument('pasta'); c.add_argument('md'); c.set_defaults(f=respostas)
     c = s.add_parser('transcrever'); c.add_argument('pasta'); c.add_argument('--modelo1', default='large-v3-turbo'); c.add_argument('--modelo2', default='medium'); c.add_argument('--de-novo', action='store_true'); c.set_defaults(f=transcrever)
     c = s.add_parser('ouvir'); c.add_argument('pasta'); c.add_argument('id'); c.add_argument('--de', type=float, default=0); c.add_argument('--ate', type=float); c.add_argument('--vel', type=float, default=0.8); c.add_argument('--modelos', default='large-v3-turbo,medium'); c.set_defaults(f=ouvir)
     c = s.add_parser('audio'); c.add_argument('pasta'); c.add_argument('id'); c.add_argument('--texto', required=True); c.add_argument('--duvida'); c.add_argument('--corrigi'); c.set_defaults(f=audio)

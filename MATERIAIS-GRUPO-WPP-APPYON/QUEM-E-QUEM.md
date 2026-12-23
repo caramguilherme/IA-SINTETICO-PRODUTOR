@@ -13,6 +13,11 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 | Vitor Kretzer; final 3535 | Vitor Kretzer | o mesmo nome do Discord |
 | Pedro Ferraz; final 9848 | Pedro Ferraz | o mesmo nome do Discord; nenhuma DM nossa; o #vitórias de 22/12, a 1ª venda |
 | Arthur Brisolara; briza; final 7147 | briza | confirmado pelo aluno em 23/12/2026 ~11h33 |
+| Jean Lucas; final 9934 | Jean Lucas (não identificado) | número da Espanha; talvez o jeanl.co [OAI], só pelo nome |
+| Matheus; final 4225 | Matheus (não identificado) | DDD 42, Paraná |
+| Alessandro; final 8832 | Alessandro (não identificado) | DDD 85, Ceará |
+| Felipe Silva; final 8358 | Felipe Silva (não identificado) | não é o Felps; provável "Felipe silva [MVM]" do Discord |
+| João Vitor; final 7070 | João Vitor (não identificado) | DDD 21, Rio de Janeiro |
 
 ## A confirmar com o aluno (fora da tabela até ele responder)
 Do print da lista de membros mandado por ele em 23/12/2026 ~11h27 (o print tem os números de todos: fora do git) e do 2º print, de 23/12/2026 ~11h31:

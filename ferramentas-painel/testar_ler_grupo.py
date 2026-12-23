@@ -168,6 +168,14 @@ try:
         assert c == 0, o
         c, o = roda('link', p, 'L001', '--estado', 'aberto', '--nota', 'a aula 35, que já temos')
         assert c == 0, o
+        md = os.path.join(T, 'chat.md')  # a exportação do computador, que diz a quem cada um respondeu
+        open(md, 'w', encoding='utf-8').write('# Exportação\n\n## 22 de dezembro de 2026\n\n[12:20] __+55 11 98888-0000 adicionou Você__\n\n'
+            '[12:21] **~ Yago:**\n> _Felps: o BH adicionou\no cara aqui_\nkkkkkk\n\n[12:25] **Felps:** posto 4 vídeos por dia em cada conta\no hook eu troco só o objeto\n\n'
+            '[12:27] **+55 11 98888-4521:**\n> _Felps: me manda no 11 97777-5555_\n[Imagem] olha o print\n\n[12:29] **Felps:** isto não existe na outra exportação\n')
+        c, o = roda('respostas', p, md)
+        conv = open(os.path.join(p, 'conversa.md'), encoding='utf-8').read()
+        diz(c == 0 and '3 mensagens casadas de 5' in o and '2 com a resposta' in o and 'Sem par: 1' in o and '> respondendo a: @Felps o BH adicionou o cara aqui\n[M0004] kkkkkk' in conv
+            and '97777' not in conv, f'{nome}: as respostas da exportação do computador entram na mensagem certa, sem telefone', o + conv)
         c, o = roda('blocos', p)
         assert c == 0, o
         N, LE = os.path.join(p, 'notas', 'bloco-01.md'), os.path.join(p, 'LEIA.md')
@@ -178,6 +186,12 @@ try:
         open(LE, 'w', encoding='utf-8').write(l0)
         c, o = roda('conferir', p)
         diz(c == 0 and 'PASSOU: todas' in o, f'{nome}: a leitura certa passa', o)
+        open(N, 'w', encoding='utf-8').write(n0.replace('M0010 | conversa | só um obrigado ao th', 'M0010 | conversa | só um obrigado ao th\nM0007 | dica | th | "me manda no" | x y | LEIA'))
+        c, o = roda('conferir', p)
+        diz(c == 1 and 'o trecho não existe em M0007' in o, f'{nome}: o trecho citado na resposta não vira fala de quem respondeu', o)
+        open(N, 'w', encoding='utf-8').write(n0)
+        c, o = roda('conferir', p)
+        assert c == 0, o
 
         def erro(nome_e, arq, a, b, espera):
             t = open(arq, encoding='utf-8').read()
