@@ -182,7 +182,7 @@ try:
         N, LE = os.path.join(p, 'notas', 'bloco-01.md'), os.path.join(p, 'LEIA.md')
         n0 = notas(p, dia)
         l0 = (f'# a leitura\n- Felps: "a conta que não passa de 200 views eu descarto" (M0006)\n- th: a conversão (M0007; {r}-M0007)\n'
-              '- Yago Huann: o Loom (M0008)\n- N001: a exportação não trouxe a imagem\n')
+              '- Yago Huann: o Loom (M0008)\n- N001: a exportação não trouxe a imagem\n## O que contar ao aluno\n- L001: o Loom do Yago; é a aula que já temos\n## Fim\n')
         open(N, 'w', encoding='utf-8').write(n0)
         open(LE, 'w', encoding='utf-8').write(l0)
         c, o = roda('conferir', p)
@@ -211,6 +211,8 @@ try:
         erro('bloco sem ler até o fim', N, 'CODIGO: ', 'CODIGO: x', 'o código da leitura não bate')
         erro('citação mudada no relatório', LE, 'eu descarto', 'eu insisto', 'a citação não está')
         erro('o que não deu para ler, escondido', LE, '- N001: a exportação não trouxe a imagem\n', '', 'N001')
+        erro('o que chegou e eu não ia contar ao aluno', LE, '- L001: o Loom do Yago; é a aula que já temos\n', '', 'mesmo se não servir')
+        erro('sem a lista do que contar ao aluno', LE, '## O que contar ao aluno\n', '', 'falta a seção')
         erro('pessoa com dica fora do relatório', LE, '- th: a conversão', '- alguém: a conversão', 'th tem nota')
         erro('telefone no relatório', LE, '# a leitura', '# a leitura (11) 98888-4521', 'parece telefone')
         shutil.copyfile(os.path.join(p, 'midia', 'arquivos', sorted(a for a in os.listdir(os.path.join(p, 'midia', 'arquivos')) if a.endswith('.jpg'))[0]), os.path.join(p, 'solta.jpg'))

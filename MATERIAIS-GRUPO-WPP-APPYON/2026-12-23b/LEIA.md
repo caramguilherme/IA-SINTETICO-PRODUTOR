@@ -51,12 +51,18 @@
 
 ## O que serve para a Nora (nada muda sem o aluno)
 1. **Cadastrar a Appyon Pay** (já no `PENDENCIAS`): as vendas novas caem nela, e o saque tem de ser pedido.
-2. **O corte do silêncio fica como está:** o da Nora é -30 dB, 0,40 s e 90 ms (a regra 12.1), no meio do briza e do Yago.
+2. **O corte do silêncio:** o da Nora é -30 dB, 0,40 s e 90 ms (a regra 12.1), no meio do briza e do Yago. Testado em 23/12/2026 ~19h21: a sugestão virou 0,30 s com os mesmos 90 ms (a E1 da `FILA`), esperando o ok.
 3. **A restrição de país da Página fica como está:** só 1 pessoa roda sem ela, e não sabe se ajuda; a Ju Santos, em 10/11 às 13h41, pediu "Somente tier 1", e o Gustavo, na call de 09/11, respondeu que sim, põe.
 4. **Os ~200 cliques por venda do briza** ficam ao lado das réguas de hoje (~330, a oficial).
 
+## O que contar ao aluno (a lista entrou em 23/12/2026 ~19h21; o aluno: "Eu pedi para você falar tudo para mim")
+- **D001, a instrução do Jean Lucas para o Claude editar vídeo no computador** (M0007): responde à pergunta do aluno das 10h46 (na 1ª leitura, a pasta `2026-12-23/`). **Erro meu:** li, guardei, decidi que não servia e não contei; na resposta só saiu que tinha vindo um documento. O que aproveitar está na `FILA` (a E2 e a E3 de 23/12).
+- **I002, a configuração do FusionZ do Yago** (M0146), com a do Pablo (M0161) e a do briza (M0151): guardada no quadro vivo e **também não contada**. O resumo de todos os relatos está no quadro vivo, na linha da produção, e o teste é a E1 da `FILA`.
+- **I001:** a operação antiga do Pablo, fora da Appyon; não serve. **I006:** o suporte da Appyon com o Alessandro, sobre o prêmio que não chegou; tem o endereço dele, não copio.
+- **M0172** (o conteúdo de monetização para quem entrou em outubro): o João Vitor diz que está na plataforma (M0175, M0183); o aluno vai ver quando estabilizar na Appyon (M0184).
+
 ## O que não entra
-- A instrução do Jean Lucas para editar no Claude Code: a edição da Nora já faz isso, com o corte, a legenda, os sons e a conferência.
+- Instalar no notebook a instrução do Jean Lucas para editar no Claude Code: a edição da Nora já roda aqui, com o corte, a legenda, os sons e a conferência. **O que ela tem a mais do que a nossa está na `FILA`, a E2 e a E3.**
 - O curso pirateado no Telegram (M0196): não procurei nem abri.
 - As conversas sobre operações antigas e a vida pessoal de cada um: ficam só no `conversa.md`.
 

@@ -70,6 +70,24 @@ Conferido no `nora100-final.mp4`: o arquivo só leva a marca do ffmpeg, o progra
 3. **Mandar a foto da Nora no grupo e pedir a opinião do Felps** (M0467).
 4. **Conta nova sem aquecer** (a G3): só numa conta nova; ninguém do grupo mostrou resultado.
 
+## O que contar ao aluno (a lista entrou em 23/12/2026 ~19h21; o aluno: "Eu pedi para você falar tudo para mim")
+**As perguntas dele no grupo:**
+- **M0370** (quem edita no Claude): o Matheus também edita (M0373), e eu não contei na resposta da leitura. O Jean Lucas respondeu na 2ª leitura, com a instrução pronta (a `2026-12-23b/`).
+- **M0374** (os metadados): o Felps não soube dizer (M0376); conferi o arquivo do nora100, acima. Contado em 23/12 ~12h06.
+- **M0409** (a call com o Felps), **M0516** (quem são os creators dos vídeos em português da bênção) e **M0543** (o padre): brincadeira ou sem resposta.
+- **M0480** (o prompt do cenário): o Yago mandou na hora; está no fim deste arquivo e na skill `prompt-nano-banana`.
+
+**Os prints e os links:**
+- **I001:** o anúncio pago de um perfil de umbanda; não serve (é anúncio e outro produto).
+- **I005:** a 1ª venda do Pedro Ferraz; contada.
+- **I006, I008 e I010:** o público por país do vídeo do Pablo, do Yago e do th; servem para a Índia e os horários (a 7.1).
+- **I011:** a tabela da Índia no horário de Brasília; usada nos horários de 23/12.
+- **I015:** a resposta do Gemini sobre a restrição do Face; não muda a copy (22/12).
+- **I016:** celulares usados, para várias contas; só registro.
+- **L001:** a loja de perfis, compra; não abri. **L002:** o padre de IA, que virou o G5 da `FILA`.
+
+**As dicas que eu guardei e não contei na resposta** (contadas em 23/12/2026 ~19h21): as 5 contas num celular só, do Felps (M0416); o Eric, que descarta a Página que não vai em 1 ou 2 vídeos (M0408); a palavra-chave só com o 2, do briza (M0033); a voz do Muse travada com a descrição da voz do Flow, do Jean Lucas (M0004); o padre de IA (M0542).
+
 ## O que não entra
 - O áudio do Yago sobre o CTA do Face não muda a copy: igual ao viral, com o CTA dele (o aluno, 22/12). Fica no quadro vivo com os outros relatos.
 - Perfil comprado, proxy e celular para várias contas: só registro, até o aluno decidir as próximas avatares.

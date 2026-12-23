@@ -883,6 +883,28 @@ def poe_nomes(P, inv):
         fecha(P, inv)
 
 
+def contar(inv):
+    """O que tem de ser contado ao aluno na resposta, mesmo o que eu achar que não serve para a Nora (23/12/2026; o aluno: "Eu pedi
+    para você falar tudo para mim"): em 23/12 li o documento do Jean Lucas, que respondia a uma pergunta dele, e não contei."""
+    v = {i: f'o documento {x["arquivo"]}' for i, x in inv['midias'].items() if x['tipo'] == 'documento'}
+    v.update({i: 'o link ' + x['url'][:60] for i, x in inv['links'].items()})
+    v.update({i: 'o print: ' + (x.get('descricao') or '')[:70] for i, x in inv['midias'].items()
+              if x['tipo'] == 'imagem' and len(x.get('texto') or '') >= 100})
+    v.update({m['id']: 'a pergunta do aluno: ' + re.sub(r'\s+', ' ', m['texto'])[:70] for m in inv['mensagens']
+              if m['autor'] and nome_de(inv, m['autor']) == ALUNO and '?' in m['texto']})
+    return v
+
+
+def perguntas_de_antes(P):
+    """As perguntas do aluno na leitura anterior: a resposta costuma cair na exportação seguinte."""
+    ant = sorted(d for d in os.listdir(BASE) if d < os.path.basename(os.path.normpath(P)) and os.path.exists(os.path.join(BASE, d, 'inventario.json')))
+    if not ant:
+        return []
+    with open(os.path.join(BASE, ant[-1], 'inventario.json'), encoding='utf-8') as g:
+        inv = json.load(g)
+    return [f'{i} ({ant[-1]}): {x}' for i, x in contar(inv).items() if i.startswith('M')]
+
+
 def blocos(a):
     P = pasta(a.pasta)
     inv = abre(P)
@@ -923,6 +945,8 @@ def blocos(a):
         inv['blocos'].append({'n': n, 'de': g[0][0], 'a': g[-1][0], 'codigo': sha('-'.join(cs)), 'texto': digital(inv, [i for i, _ in g])})
     fecha(P, inv)
     print(f'{len(grupos)} bloco(s) em {d}. Ler cada um INTEIRO (Read) e escrever {P}/notas/bloco-NN.md.')
+    for x in perguntas_de_antes(P):
+        print('  a pergunta do aluno na leitura anterior (ver se alguém respondeu nesta): ' + x)
 
 
 # ---------------------------------------------------------------- 5. conferir
@@ -1065,6 +1089,13 @@ def rev(P, inv):
         for i, x in inv['links'].items():
             if x['estado'] == 'nao-abre' and i not in t:
                 leia.append(f'{i} (link que não abre) tem de estar no LEIA.md')
+        k = re.search(r'^## O que contar ao aluno.*$', t, re.M)
+        parte = re.split(r'^## ', t[k.end():], maxsplit=1, flags=re.M)[0] if k else ''
+        if not k:
+            leia.append('falta a seção "## O que contar ao aluno" (o que chegou, o que é, e se serve ou não, com o porquê)')
+        for i, x in contar(inv).items():
+            if k and not re.search(rf'\b{i}\b', parte):
+                leia.append(f'{i} ({x}) tem de estar em "O que contar ao aluno", mesmo se não servir para a Nora')
         for ch in {por_id[i]['autor'] for _, _, ids, tipo, _ in linhas if tipo in CONTEUDO for i in ids if por_id[i]['autor']}:
             if norm(nome_de(inv, ch)) not in norm(t):
                 leia.append(f'{nome_de(inv, ch)} tem nota com conteúdo e não aparece no LEIA.md')
@@ -1167,6 +1198,9 @@ def conferir(a):
         sys.exit(1)
     grava(alvo, {'quando': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), 'impressao': impressao_final(P), 'placar': placar(P, inv)})
     print('PASSOU: todas as mensagens, mídias e links têm registro.')
+    print('AGORA, NA RESPOSTA AO ALUNO, contar cada item de "O que contar ao aluno" (também os que não servem, com o porquê):')
+    for i, x in contar(inv).items():
+        print(f'  - {i}: {x}')
 
 
 def main():

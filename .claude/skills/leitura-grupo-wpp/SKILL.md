@@ -18,6 +18,9 @@ O aluno, 23/12/2026: "vc promete que vai ler tudo? … textos, prompts, imagens,
 8. **O `LEIA.md` da leitura:** as melhores dicas, por pessoa, cada uma com o número da mensagem e o trecho; o que serve para a Nora e o que não; o que não deu para ler, com o motivo; as dúvidas de áudio; quem chamar na DM e com que pergunta (antes, a ficha da pessoa).
 9. **`conferir`** até o "PASSOU"; só depois, o commit do `LEIA.md`. **O envio ao GitHub só com o repositório privado** (`gh api repos/caramguilherme/ia-sintetico-produtor --jq .private` tem de dar `true`): a conversa é de terceiros.
 
+## A resposta ao aluno conta tudo (23/12/2026 ~19h21; o aluno: "Eu pedi para você falar tudo para mim")
+O `LEIA.md` tem a seção "## O que contar ao aluno", e o `conferir` não passa sem ela: cada documento, cada link, cada print com texto e cada pergunta que o aluno fez no grupo, com o que é e se serve ou não, e por quê. **O que eu achar que não serve também sai na resposta, numa linha:** quem decide é ele. O `blocos` lembra as perguntas dele na leitura anterior, porque a resposta costuma vir na exportação seguinte. O erro que criou isto: o documento do Jean Lucas respondia à pergunta dele, eu guardei como "não entra" e escrevi só "1 documento".
+
 ## O que a exportação do WhatsApp não traz
 As reações, as mensagens apagadas e a visualização única. **A que mensagem cada um respondeu** vem só na exportação do computador: se o aluno mandar as 2, rodar `respostas <pasta> <chat.md>` depois do `preparar` e antes dos `blocos`; sem ela, a resposta curta ("sim", "esse aí") é dedução pela ordem, e eu digo isso.
 
