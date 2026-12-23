@@ -12951,3 +12951,19 @@ outra duvida
 no insta o clique vem do story ou vc usa dm automatica pra quem comenta?
 e nos perfis do face que cairam, as copys tinham promessa de dinheiro igual ao viral?
 ```
+
+## RECEBIDO (22/12/2026 ~22h26; th, a continuação de 22/12 (antes de 10h27) a 14h49, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-th-i.png` e `2026-12-22-th-i.txt`; o topo do print está cortado)
+- **Enviado (~10h2x):** a sugestão de ~10h18 ("kkkk bora, hj configuro / a do face vc faz pelo business suite mesmo?"), pelo que a resposta dele indica (o print começa depois).
+- **Recebido (antes de 10h27, à pergunta se faz a DM do Face pelo Business Suite; relato de 1 pessoa, regra 1.9; o ★ 14):** "mas tem q escolher ne irmao / eu fiz do mesmo jeito lá na aula" (a aula 4 do sprint, 03/12, mostrou o Face pelo Meta Business Suite, 0:36:39; a 1ª linha da resposta está cortada no print).
+- **O aluno, por conta dele (10h27, 11h38 e 12h29):** "vou fazer assim mesmo / e como vc vai farmar os muse? / ja sabe?"; a dica da proxy: "Tenta com proxy / No firefox / A mesma proxy que vc usa na avatar do insta / O gu falou isso no inicio da call ontem / Pra usar proxy no firefox / Faz quantas der / Dps pega outra proxy / E por ai vai"; e "E esse grupinho no wpp / Pegou umas dica boa ali?".
+- **Recebido (10h28, ao como vai farmar o Muse; o 2n):** "nao mano / acho q pelo fireme mail mesmo".
+- **Recebido (14h49, ao grupo do WhatsApp):** "peguei nada / so to de olho".
+- **O que fica:** **a DM do Face ele configurou "do mesmo jeito lá na aula"** (o Business Suite, pela aula 4 do sprint); **o Muse, vai farmar "pelo fireme mail"**; o grupo do WhatsApp: "peguei nada / so to de olho". **O aluno contou que o Gustavo, no começo da call de 21/12, falou em usar proxy no Firefox (a mesma da avatar do Insta), criar quantas der e depois trocar de proxy** (o `FATOS`). No quadro vivo (o "O QUE FALTA", o 14; o 4, criar conta do Muse).
+
+## SUGERIDO (22/12/2026 ~22h27; DM ao th, a volta à de 22/12 14h49 (~8 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 6, a mineração, o único ★ vazio de verdade: o 12 ele contou na call de 16/12 (o print de cada corte do hook mudo + o blueprint da avatar, no Flow) e o 4 está na conversa (a copy "igual igual", a de 500 mil é "o primeiro milionário da família"; a DM do Face sem restrição, só a verificação); a ficha não vê essas falas; a conversa inteira lida (1.784 linhas), com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+kkkk eu tb so to de olho por enquanto
+outra duvida
+os virais que vc copia, vc minera onde? segue uns perfis, vai pelo explorar ou usa o scoped?
+```
