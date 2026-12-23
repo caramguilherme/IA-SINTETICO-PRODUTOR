@@ -13413,3 +13413,19 @@ a aula é de setembro, confere no heygen se ainda gasta isso
 
 ## ENVIADO (23/12/2026 ~01h40; dudupm, a 1ª DM, confirmada pelo aluno: "mandei a dm pro dudup,")
 - **Enviado:** a DM da 49ª leitura (o item 2 de 23/12/2026 ~01h33): as 50 contas do Muse, criou ou comprou, quantos vídeos por dia com elas, e se o hook visual é igual ao do viral. Agora espera a resposta dele; sem resposta, a retomada só depois de 14 dias (06/01/2027).
+
+## RECEBIDO (23/12/2026 ~01h43; Raissa Cedro, as respostas de 23/12 00h52 e 00h53, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-raissa-g.txt`; o novo são as linhas 31 a 40)
+- **Enviado (00h28):** a sugestão de ~00h28, igual.
+- **Recebido (00h52, à pergunta de como monta o story; relato de 1 pessoa, regra 1.9; o 8):** "so faço insta. colo foto com uma frase e o link".
+- **Recebido (00h53, à pergunta do que faz com os vídeos travados em 100/200 views; o 2):** "contiua a postar. e copia mesmo os virais e posta".
+- **Recebido (00h53, a pergunta e o conselho dela sobre a Nora; a avatar e a voz):** "qualidade dos seus videos ta boa? voz bate com a avatar. se colocar mto velha vai dar mta velha no seu insta / tenta colocar tipo uns 35\40 um voz mais firme".
+- **O que fica:** **o story é uma foto com uma frase e o link**; **conta presa: segue postando e copiando os virais, não troca nada**; **a idade da avatar puxa a idade do público** (muito velha atrai muita gente mais velha), e ela sugere de 35 a 40 anos com a voz mais firme. **A Nora já está nisso:** a avatar tem ~40 anos (a v5) e a voz foi feita para "mid-30s". No quadro vivo (o 8, o 2 e a avatar).
+
+## SUGERIDO (23/12/2026 ~01h44; DM à Raissa Cedro, a volta às de 23/12 00h52 e 00h53 (~1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dela, "voz bate com a avatar": a Nora tem ~40 anos (a v5) e a voz foi feita para "mid-30s", na faixa de 35 a 40 que ela sugeriu; o 3, o hook que prende e o corpo não segura, o último assunto vazio; a pergunta da idade da avatar dela saiu, porque a sugestão dela já responde; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, sem `--manter`):**
+```
+a minha tem uns 40 e a voz é de uns 35, entao ta nessa faixa que vc falou
+vou ver de deixar a voz mais firme, valeu raissa
+outra duvida kkk
+qnd o hook prende no começo mas o pessoal sai no meio do video, vc mexe no corpo da copy ou ja parte pro proximo viral?
+```
