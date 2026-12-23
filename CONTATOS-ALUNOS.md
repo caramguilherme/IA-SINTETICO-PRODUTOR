@@ -13098,3 +13098,17 @@ boa, nem sabia que dava pra fazer pelo chatgpt
 ele entra no insta e acha os virais sozinho, ou vc que passa os perfis pra ele olhar?
 e de story, vc posta quantos por dia em cada conta?
 ```
+
+## RECEBIDO (22/12/2026 ~23h07; Maraisa Pinheiro, a resposta de 22/12 15h19, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-maraisa-f.png` e `2026-12-22-maraisa-f.txt`)
+- **Enviado (01h47), na versão do aluno:** a sugestão de ~01h45, sem o link do site e sem o "outra duvida kkk".
+- **Recebido (15h19, à pergunta se deixa a promessa de dinheiro igual ao viral no Face; relato de 1 pessoa, regra 1.9; o ★ 4):** "tem que ter dinheiro e bençãos bloqueadas kkkkk".
+- **O que fica:** **para ela a copy tem que ter dinheiro e bênçãos bloqueadas** (o assunto da copy, com o dinheiro dentro). No quadro vivo (a copy; o "O QUE FALTA", o 4).
+
+## SUGERIDO (22/12/2026 ~23h08; DM à Maraisa Pinheiro, a volta à de 22/12 15h19 (~8 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 12, o começo dos vídeos de paisagem; o 5 e o ★ 14, qual vende mais, a DM automática ou o link no comentário, partindo do que ela já contou (usa os dois); o ★ 2n fica para quando ela criar o perfil de avatar; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` depois do alarme):**
+```
+kkkkk esse combo é forte mesmo
+e nos teus videos de paisagem, tem algum hook visual no começo ou ja entra direto na copy?
+outra duvida
+entre a dm automatica e o link no comentario, qual te da mais venda?
+```
