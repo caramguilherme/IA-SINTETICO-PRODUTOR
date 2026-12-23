@@ -13112,3 +13112,18 @@ e nos teus videos de paisagem, tem algum hook visual no começo ou ja entra dire
 outra duvida
 entre a dm automatica e o link no comentario, qual te da mais venda?
 ```
+
+## RECEBIDO (22/12/2026 ~23h09; Mattias (mattiaszx_), a resposta de 22/12 17h41, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-mattias-b.png` e `2026-12-22-mattias-b.txt`)
+- **Enviado (21/12 10h12):** as perguntas do Muse, já salvas.
+- **Recebido (17h41, às perguntas de como cria as quase 200 contas do Muse e do IP; relato de 1 pessoa, regra 1.9; o ★ 2n):** "comprei a maioria, coloco 5 por proxy ( reaproveitando os proxys dos geelark ), quando eu criava elas nao tive travas nao, era no inicio, agora n sei como ta / to isolando por recomendação do gustavo, mas tem como ter elas por pf do chrome tambem, no teu proprio wifi mas é mais arriscado / eu tenho algumas no meu proprio wifi".
+- **O que fica:** **das quase 200 contas do Muse, a maioria foi comprada**; **5 contas por proxy, reaproveitando as proxys do GeeLark, isoladas por recomendação do Gustavo**; **algumas num perfil do Chrome, no próprio wifi ("mais arriscado")**; quando ele criava, no início, não travava. No quadro vivo (criar conta do Muse).
+
+## SUGERIDO (22/12/2026 ~23h10; DM ao Mattias, a volta à de 22/12 17h41 (~5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 2n primeiro: onde comprou as contas do Muse, com o nome provável, e quantas das compradas caíram; o ★ 12, o hook visual; ficam o 4, o 7, o 13 e o 14 para as próximas; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` depois do alarme):**
+```
+valeu irmao, ajudou mt
+essas que vc comprou foi no ggsoma ou em outro lugar?
+e das compradas, quantas ja cairam ate agora?
+outra duvida
+teus hooks visuais vc copia do viral igual, ou muda o objeto/ritual?
+```
