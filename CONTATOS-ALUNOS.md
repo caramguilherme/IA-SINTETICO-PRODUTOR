@@ -14878,3 +14878,19 @@ e quantos dias a conta do love reading ficou no aquecimento?
 essa ferramenta que nao ta indo é o focus do gustavo? que erro ta dando ai?
 saiu versao nova ontem de noite, se for ele, fecha e abre o app que atualiza
 ```
+
+## RECEBIDO (23/12/2026 ~17h39; Baran (baran.1), as respostas de 23/12 17h21, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-baran-17h21.txt`)
+- **Enviado (17h18):** a volta sugerida, com "entre outros" no lugar de "cabelo do ralo".
+- **Recebido (17h21, a se ainda é o hook mais nojento que prende; relato de 1 pessoa, regra 1.9; o ★ 12):** "hoje to fazendo mais na pegada de espiritualidade, mas sem ser aqueles negócios misticos, mas vou voltar a testar esses que causam mais repulsa".
+- **Recebido (17h21, sem pergunta; o ★ 12):** "tem que entender que não é pq não tao fazando mais que nao funciona. Qdo a scarlet começou com aqueles hooks fazendo movimentos com as mãos todo mundo começou a fazer, ai dps outro perfil estourou com esses hooks igual ta sendo usado até agora e nunca mais usaram o das mãos / Mas nao quer dizer que os que a scalet usava antigamente parou de funcionar / só nao tem mais ngm testando".
+- **O que fica:** **o hook visual dele hoje é de espiritualidade, "sem ser aqueles negócios misticos" (o que entra nisso, ele não disse), e vai voltar a testar os de repulsa**; **o hook que saiu de moda não parou de funcionar, só ninguém mais testa: o exemplo dele é o dos movimentos com as mãos, da Scarllet**.
+
+## SUGERIDO (23/12/2026 ~17h40; DM ao Baran (baran.1), a volta às de 23/12 17h21 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: a 1ª linha respondendo ao "hoje to fazendo mais na pegada de espiritualidade…", as outras 4 ao "tem que entender que não é pq não tao fazando mais que nao funciona"; o 2h2, uma pergunta só: o que é a espiritualidade "sem ser mistico" no hook dele (o ★ 12); em troca, o hook do tsunami da Nora, do CSV, no Insta: o nora48 com 1.638, o nora49 com 2.043 e o nora50 com 1.678 (06 a 10/11), e as repetições de 11 e 12/11 entre 120 e 192; ficam o ★ 4, o 14 e o que ele automatizou; a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+essa de espiritualidade sem ser mistico é tipo oq? ela rezando, vela, biblia, ou outra coisa?
+boa visao essa
+aqui tive um assim, um hook com uma onda gigante, tipo tsunami kkk
+no começo de novembro 3 videos com ele passaram de 1,6k no insta, dps repeti mais uns, caiu pra 100 e pouco e larguei
+vou guardar pra testar de novo mais pra frente
+```
