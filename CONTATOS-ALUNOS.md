@@ -14684,3 +14684,20 @@ nesses teus que passaram de 85%, como era o gancho? oq aparecia nos 3 primeiros 
 sobre a conta, um parceiro me falou hj que as novas dele tao indo bem melhor que as antigas, sempre que sobe uma viraliza
 vc ta com quantas contas rodando hj?
 ```
+
+## RECEBIDO (23/12/2026 ~16h31; Larissa vilaca (larissavilaca), o áudio de 23/12 16h10, `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-audios-16h10/` e `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-vilaca-m.txt`)
+- **Enviado (15h24):** a volta sugerida, igual (o teste dela com a automação do Face desligada; o Insta sem o "novo"; o VSL longo; 1 venda a cada ~100 cliques; "o que falta pra gente é juntar mais clique no story").
+- **Recebido (16h10, áudio, ao clique no story; relato de 1 pessoa, regra 1.9; o 5 e o 8):** "Eu acho que o mais difícil é o povo ir para os stories, viu? Muito difícil o povo ir para os stories. Mas vamos continuar tentando, né?"
+- **Recebido (16h10, no mesmo áudio; o ★ 12):** "Estou modelando aqui uns hooks virais e estou postando para ver. Depois eu acabei de mandar meu perfil para o Claude analisar aqui."
+- **O que fica:** **o gargalo dela é o mesmo da Nora: a pessoa assiste e não vai ao story**; está postando os hooks virais modelados e pediu ao Claude para analisar o perfil dela.
+
+## SUGERIDO (23/12/2026 ~16h32; DM à Larissa vilaca (larissavilaca), a volta ao áudio de 23/12 16h10 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma mensagem, respondendo ao áudio; o 5, em que parte do vídeo ela fala do story; em troca, os números da Nora: o story-1811, 31 pessoas e 8 toques no link (25,8%), e o nora84, 2% ainda assistindo aos 81 s, onde o CTA do story começa; o Gustavo (sprint 1, 30/11, 28:53 a 29:38), o público mais velho e o CTA simples, "minha foto de perfil, veja meu story"; no fim, o que o Claude achou do perfil dela; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+aqui é igualzinho, o dificil é a pessoa ir pro story
+qnd ela entra la, ela clica. num story meu entraram 31 pessoas e 8 clicaram no link
+meu problema é que falo do story só no fim. num video meu isso vinha com 1:20 mais ou menos, e só 2% ainda tava assistindo
+o gustavo falou numa aula pra dizer bem simples, tipo toca na minha foto de perfil e ve meu story, pq o publico é mais velho e se perde no celular
+no teu vc fala do story só no final ou antes tb?
+e qnd o claude terminar de ver teu perfil me conta oq ele achou kkk
+```
