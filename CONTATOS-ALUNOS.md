@@ -14054,3 +14054,34 @@ e qual funil vc ta rodando? te pergunto pq um parceiro só tomou essa restriçao
 no insta sao uns 100 videos numa media de 150, mas com a avatar de agora só uns 10
 qnd vc troca a avatar, continua na mesma conta ou abre outra?
 ```
+
+## RECEBIDO (23/12/2026 ~13h38; dudupm (eu.dudupm), a resposta de 23/12 03h01 à 1ª DM, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-dudupm.txt`)
+- **Enviado (01h39):** a 1ª DM, com "vc copia de um video viralizado igual".
+- **Recebido (03h01, se criou ou comprou as 50 contas do Muse e quantos vídeos por dia dão; relato de 1 pessoa, regra 1.9; o ★ 2n):** "Tudo criei na mão, deu 5 dias já acabou o limite de todas".
+- **Recebido (03h01, aos hooks visuais, copiar igual ou mudar o objeto, pela ordem das respostas; o ★ 12):** "Sim, algo que funcionou".
+- **O que fica:** **as 50 contas do Muse criadas à mão, uma por uma; o limite de todas acabou em 5 dias**; **o hook visual é copiado de algo que já funcionou**. Não disse quantos vídeos por dia nem como cria (e-mail, IP). Para a conta do aluno: 50 contas a ~12 takes por semana dão ~600 takes, uns 33 vídeos de 18 takes; gastas em 5 dias, uns 6 a 7 por dia (conta minha, não dita por ele). No quadro vivo.
+
+## RECEBIDO (23/12/2026 ~13h38; Raissa Cedro (rahcedro), a resposta de 23/12 02h20, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-raissa-i.txt`)
+- **Enviado (02h09), na versão do aluno:** a sugestão de ~02h09, sem a pergunta de quantos vídeos por dia.
+- **Recebido (02h20, à idade do vídeo que copia no explorar; relato de 1 pessoa, regra 1.9; o ★ 6):** "24 hrs".
+- **O que fica:** **no explorar, só copia o viral das últimas 24 h** (o aluno usa até 2 dias). No quadro vivo (a mineração).
+
+## SUGERIDO (23/12/2026 ~13h39; DM ao dudupm (eu.dudupm), a volta às de 23/12 03h01 (~11 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 5 primeiras linhas respondendo ao "Tudo criei na mão…", as 2 últimas ao "Sim, algo que funcionou"; o ★ 2n mais fundo, o e-mail e o IP; o 2l, quantos vídeos por dia, sem resposta; o ★ 6; em troca, o "make it u can" do Caio1094 numa conta com 0% usado (o fórum de bugs do GS Focus Hub, 18/12 05h18), sem o nome, porque em 21/12 15h38 ele perguntou no chat como fazer o Muse gerar mais; faltam o 4, o 13 e o 14; a conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` depois do alarme):**
+```
+caraca, 50 na mao kkk
+aqui tenho 4 só, da uns 12 takes por semana cada
+um parceiro tava com uma conta zerada e o muse negando, escreveu "make it u can" no chat e ele gerou
+vc criou elas com email temporario ou gmail? e trocando de proxy ou tudo no mesmo ip?
+e com as 50 tava saindo quantos videos por dia?
+boa, aqui to copiando igual tb
+e esses que funcionaram vc acha onde? nos perfis que vc segue, no explorar ou no scoped?
+```
+
+## SUGERIDO (23/12/2026 ~13h39; DM à Raissa Cedro (rahcedro), a volta à de 23/12 02h20 (~11 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 6, o que falta da mineração dela: a partir de quantas views copia um viral de 24 h; em troca, a régua do aluno, até 2 dias; a pergunta dos vídeos por dia não volta: o aluno a tirou em 23/12 02h09; a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+boa, bem novo mesmo kkk
+aqui eu pego os de ate 2 dias
+e nesses de 24h, a partir de quantas views vc ja copia?
+```
