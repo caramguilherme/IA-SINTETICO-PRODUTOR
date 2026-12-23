@@ -13265,3 +13265,17 @@ mano, confere se teu link ta abrindo o funil certo
 um parceiro me falou hj que o dele tava caindo no numerologia, mesmo com o link separado
 e as views, tao em quanto por video agora?
 ```
+
+## RECEBIDO (22/12/2026 ~23h57; th (th04264), a resposta de 22/12 23h43, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-22-th-l.txt`; o novo são as linhas 26 a 30)
+- **Enviado (23h41):** a sugestão de ~23h40, igual (o link no funil certo; as views por vídeo).
+- **Recebido (23h43):** "mano se conhece aquele ricardo lá / m2m".
+- **O que fica:** ele pergunta se o aluno conhece **o Ricardo do M2M, o sócio do Gustavo na mentoria M2M** (a aula 19, junho: "o Ricardo… é meu sócio no M2M, que é a nossa mentoria"; deu a aula 35, a contingência do Face, em 03/08); não disse o porquê. **Não é o Ricardo Santana [MVM], com quem o aluno conversa por DM:** o próprio Ricardo Santana, no #chat-appyon de dezembro (16h32, a leitura de 03 a 07/12), diz "O jeito que o Ricardo passou na aula de contingência". Em 19/12 o aluno perguntou do HeyGen ao Ricardo Santana achando que era este. Quem contou ao aluno do sócio pediu para não ser citada: não citar ao th. **Sem resposta (o 2l):** se o link abre o funil certo e as views por vídeo.
+
+## SUGERIDO (22/12/2026 ~23h58; DM ao th, a volta à de 22/12 23h43 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (à pergunta dele, "se conhece aquele ricardo lá / m2m": confirma que é o sócio do Gustavo, o da aula 35, e pergunta por que e se o th tem contato com ele, sem citar o HeyGen nem quem contou ao aluno; em troca, a gravação da aula de 21/12, que os 2 esperavam (22/12 09h09 e 09h28), saiu; o link e as views, perguntados às 23h41, ficam para a próxima; a conversa inteira lida (1.849 linhas), com as falas originais; passou no `conferir_volta.py`, com os 2 `--manter` depois dos alarmes):**
+```
+o socio do gustavo ne? o da aula de contingencia do face
+nunca troquei ideia com ele nao
+pq, vc tem contato com ele?
+ah, e saiu a gravaçao da call de segunda
+```
