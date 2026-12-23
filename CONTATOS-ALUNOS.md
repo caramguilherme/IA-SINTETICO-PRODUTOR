@@ -14282,3 +14282,23 @@ daqueles hooks doidos dos 10k, qual foi o que mais vendeu?
 outra duvida irmao kkk
 qnd um perfil teu trava em 100/200 views, vc troca a skin, o formato ou abre outro?
 ```
+
+## RECEBIDO (23/12/2026 ~14h32; Thiago (thiagomachado7196), as respostas de 23/12 14h01 e 14h02, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-thiago-g.txt`)
+- **Enviado (13h40):** a sugestão de ~13h38, igual (o porquê do funil em linha separada).
+- **Recebido (14h01, ao que dispara a DM automática; relato de 1 pessoa, regra 1.9; o ★ 14):** "vc so consegue disparar a automação com comentários certos, por ex pedir pra comentarem 222 / tem uma aula que o gustavo ensina isso / la no portal".
+- **Recebido (14h02, a qual funil roda):** "manifestação tbm".
+- **Recebido (14h02, aos ~100 vídeos em 150 views; o 2):** "entendi mano, testa uns hook e ganchos diferentes / pra ver se melhora essas viws".
+- **Sem resposta:** se, ao trocar a avatar, continua na mesma conta ou abre outra.
+- **O que fica:** **a DM automática do Face dele dispara com o comentário certo (o "222"), no funil de manifestação, sem nenhuma restrição**: o mesmo funil e a mesma palavra da Nora; com só ~10 vídeos na avatar de agora, o conselho dele é testar hooks e ganchos antes de trocar. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~14h33; DM ao Thiago (thiagomachado7196), a volta às de 23/12 14h01 e 14h02 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "por ex pedir pra comentarem 222", as 5 últimas ao "testa uns hook e ganchos diferentes"; o ★ 14, quanto a DM rende em clique, o que falta no quadro; a régua dos 4 validados por dia (21/12 17h03); o 2l, se ao trocar a avatar fica na mesma conta (13h40); em troca, a Raissa Cedro, sem o nome (só Insta, só o viral das últimas 24 h), para o Insta dele que "ainda não engrenou"; ficam o 1, o 3 e o 9; a conversa inteira lida; passou no `conferir_volta.py`, com os 3 `--manter` depois do alarme):**
+```
+boa, meu ultimo video ja pedia pra comentar 222, vou ver essa aula e ligar ela
+de cada 10 que comentam na tua, mais ou menos quantos clicam no link?
+vou fazer isso, segurar a avatar e ir trocando só o hook
+uma parceira que só roda insta copia só viral das ultimas 24h, vale testar no teu insta que ainda nao engrenou
+e desses 4 validados que vc posta por dia, quando que vc considera um video validado? por views ou só qnd vende?
+outra duvida irmao kkk
+qnd vc troca a avatar, continua na mesma conta ou abre outra?
+```
