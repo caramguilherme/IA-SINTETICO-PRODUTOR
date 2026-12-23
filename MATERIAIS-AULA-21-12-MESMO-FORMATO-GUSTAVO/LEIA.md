@@ -22,7 +22,7 @@ O aluno mandou, sem palavras, https://www.loom.com/share/962b572019e445748a307d9
 - **O ano de sorte da @soma_chhaya (a copy 1):** 4,1 mi na tela do acervo; na tela do Reel, 308 mil curtidas, 27,3 mil comentários e 227 mil compartilhamentos. A fala: "2024 changed you, 2025 almost broke you, 2026 challenged you, but 2027 is the year where you win… miracle after miracle, blessing after blessing"; o CTA, seguir e comentar "I accept". Ela está na nossa lista de perfis (16/12: "talvez", 541 mil num Reel; não sei se é o mesmo).
 
 ## O que serve para a Nora
-1. **As 2 copies acima para a próxima mineração** (a decisão de 22/12 ~00h23: mineração nova antes de voltar a postar). A `FILA`, o G1.
+1. **As 2 copies acima para a próxima mineração** (a decisão de 22/12 ~00h23: mineração nova antes de voltar a postar). **Fora (22/12/2026 ~23h55, o aluno: "Só virais de 2 dias").** A `FILA`, o G1.
 2. **As 4 copies dele falam do número na data de nascimento, que é o funil de numerologia.** Os links da Nora ficaram no Tarot Manifest (a separação de 16/12). Se uma delas entrar, vai com o link do Life Path. A `FILA`, o S2 (segue aguardando).
 3. **O vídeo longo no Face (3 a 5 min):** relato de 1 vendedor, contado pelo Gustavo. Em takes de 10 s são ~18 a 30 por vídeo, contra os ~12 por conta do Muse na semana. A `FILA`, o G2.
 4. **A DM automática do Face, que o aluno vai configurar:** entra junto do story e do comentário fixado, sem tirar os 2 (o que o Gustavo prefere, aqui e em 12/10, 16/11 e 30/11; o Maycon, 14/12, diz o contrário: "a DM ainda é o que mais converte no Face").

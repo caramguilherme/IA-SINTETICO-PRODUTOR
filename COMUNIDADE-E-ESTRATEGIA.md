@@ -1912,5 +1912,5 @@ A conversa inteira está nos 3 arquivos `HISTORICO-DISCORD/forum-gs-focus-hub-bu
 - **O clique:** ele prefere o story à DM automática (o limite de mensagens por hora; a DM de quem não segue cai em "solicitações"); no Face, também o comentário fixado. O Maycon Douglas (14/12) diz que a DM é o que mais converte no Face.
 - **A duração:** o Insta voltou a entregar Reels de mais de 90 s; os de 3 a 5 min vendem no Face (1 vendedor, R$ 100 mil em 20 dias).
 - **O Muse:** "bota uma proxy no Firefox, cria o que dá. Acabou, mais proxy diferente"; um aluno com 368 contas logadas.
-- **Para a Nora (decisão minha; nada muda sem o aluno):** a copy segue 100% a do minerado; os 2 virais da aula ficam no G1 da `FILA` para a próxima mineração, e o vídeo longo no G2; a DM automática do Face entra junto do story e do comentário fixado.
+- **Para a Nora (decisão minha; nada muda sem o aluno):** a copy segue 100% a do minerado; os 2 virais da aula ficam fora da próxima mineração (22/12/2026 ~23h55, o aluno: "Só virais de 2 dias"), e o vídeo longo no G2 da `FILA`; a DM automática do Face entra junto do story e do comentário fixado.
 
