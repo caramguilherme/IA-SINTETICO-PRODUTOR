@@ -14744,3 +14744,16 @@ boa, com esse tanto de pagina e ela sempre ligada, fico mais tranquilo pra ligar
 nela vc responde o comentario em publico tb, ou manda só a dm?
 um parceiro que manja de contingencia do face me falou hj pra deixar só a dm, sem responder o comentario
 ```
+
+## RECEBIDO (23/12/2026 ~16h45; Baran (baran.1), a resposta de 23/12 16h42, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-baran-16h42.txt`)
+- **Enviado (16h39):** a volta sugerida, com "pra me basear" do aluno.
+- **Recebido (16h42, à troca do avatar na mesma conta; relato de 1 pessoa, regra 1.9):** "eu só troco / nao deleto nada"; "tem um perfil ali que tava sempre pegando 1-3k / alguns pegaram 5 / mas nunca viralizou nada / ai troquei o avatar tb"; "tem gente que gosta de insistir no avatar e da certo, eu prefiro nao me apegar".
+- **O que fica:** **ele troca o avatar na mesma conta e deixa os vídeos antigos no ar**; **troca até com 1 mil a 3 mil views por vídeo, se nada viraliza**; não disse se esse perfil melhorou depois.
+
+## SUGERIDO (23/12/2026 ~16h46; DM ao Baran (baran.1), a volta às de 23/12 16h42 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (uma mensagem; o 2h2, uma pergunta só: o que deu a troca do avatar no perfil de 1 mil a 3 mil views, para o M1 da `FILA`; em troca, o caso da Nora: "mudei avatar umas 3x" (o aluno, à Ane & Clécia) e a v5 com 9 vídeos no Insta; ficam o ★ 4, o 12 e o 14 e o que ele automatizou; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+boa, bom saber que nao precisa apagar nada
+aqui ja troquei umas 3 vezes na msm conta, o de agora ta com 9 videos no insta
+esse perfil de 1-3k, depois que vc trocou o avatar, subiu ou caiu?
+```
