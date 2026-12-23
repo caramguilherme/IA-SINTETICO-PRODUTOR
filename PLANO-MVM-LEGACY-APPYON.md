@@ -1134,7 +1134,7 @@ NEVER generate: a different face, hairstyle, outfit or voice, extra people, extr
 **Proxy**
 
 - Sempre **ISP (residencial estática)**. **VPN nunca**: muita gente no mesmo IP e IP trocando = rede de robô pro Instagram
-- O ideal é manter a mesma proxy. Pode ficar ligada 24h. A proxy quase nunca é a causa de queda de desempenho
+- O ideal é manter a mesma proxy. Pode ficar ligada 24h. A proxy quase nunca é a causa de queda de desempenho (o Gustavo, mentoria de 13/10, 7:45 a 7:53: influencia "na segurança da tua conta… Não vai influenciar na entrega, não")
 - Conta banida na criação: a proxy pode ser usada de novo. Se 4 contas criadas nela forem banidas, descarta a proxy. Antes de criar a conta nova, resetar o aparelho. Conta que flopou no aquecimento: apagar o aparelho no GeeLark e criar tudo de novo, mantendo só a proxy (Bruno Avelino, 04/10; o Gustavo confirmou na call de 05/10)
 - **Proxy do país errado (13/10):** o Levy Barbosa comprou sem marcar EUA e veio Eslovênia; reembolsar e comprar outra (Dorigon). Fraud score mexe na segurança da conta, não na entrega; conferir no site da opção comprada (IPQS ou Scamalytics), porque no outro dá número errado (Gustavo, mentoria de 13/10)
 
@@ -1172,7 +1172,7 @@ NEVER generate: a different face, hairstyle, outfit or voice, extra people, extr
 1. Criar a conta no e-mail pessoal → **Order proxy**
 2. Serviço: **Static Residential (ISP)**, o de cima. Não o “IPv6” e nunca o “Rotating Residential” (cobra por GB e troca o IP)
 3. Plano: **Dedicated** (não o Basic, que é dividido com 3 pessoas; o Premium de US$ 5,83 é IP nunca usado e não precisa: o Leo Nogueira pega qualquer uma e tá de boa, 07/10)
-4. Proxy Location: **United States**, sem State. ISP: **Comcast** na 1ª, mas veio IP com site hospedado e foi trocada. Usar operadora de internet de casa: Astound Broadband (a da 2ª), Windstream, CenturyLink ou Frontier. Evitar Cogent, Zayo, GTT, NTT, Lumen, Verizon Business, WebNet, Interwrx, WGIX e Thunderbox, que são rede de empresa ou servidor. Number of Proxies: **1**. Time Period: **1 month**
+4. Proxy Location: **United States**, sem State. ISP: **Comcast** na 1ª, mas veio IP com site hospedado e foi trocada. Usar operadora de internet de casa: Astound Broadband (a da 2ª), Windstream, CenturyLink ou Frontier. Evitar Cogent, Zayo, GTT, NTT, Lumen, Verizon Business, WebNet, Interwrx, WGIX e Thunderbox, que são rede de empresa ou servidor. (Critério nosso, de outubro, não da aula: o briza, que vende bem no Insta, usa a Thunderbox e indica a Verizon Business, 15/11 e 18/12.) Number of Proxies: **1**. Time Period: **1 month**
 5. **Enhanced IP Quality: desligado. Auto-extend: desligado.** Ignorar o “Special Offer”. O Enhanced IP Quality custa US$ 0,72 a mais e só filtra nota de fraude; o IP ruim tinha nota boa, então não resolve
 6. “Do you need an invoice?” → **No** (o MEI paga DAS fixo, não abate gasto). País: **Brazil**
 7. Pagamento: cartão é o mais barato (2,9% + US$ 0,30); o PayPal precisa de cartão vinculado. Pagamos com o Visa que já tava salvo no Link da Stripe: US$ 3,59 → R$ 21,05
