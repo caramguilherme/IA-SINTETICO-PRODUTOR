@@ -14240,3 +14240,24 @@ meu problema é o gmail, crio 3 no dia e no 4º o google ja trava
 boa, e esses hooks novos vc tira a ideia de onde?
 e qual costuma dar mais view, o copiado ou o que vc cria?
 ```
+
+## RECEBIDO (23/12/2026 ~14h08; Larissa vilaca (larissavilaca), os 4 áudios de 23/12 13h40 e o link do perfil, com a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-larissa-vilaca-l.txt` e `2026-12-23-larissa-audios-13h40/`)
+- **Enviado (13h34 e 13h35):** a sugestão de ~13h34, igual.
+- **Recebido (13h40, áudio de 26 s, a se a automação estava ligada na queda de hoje; relato de 1 pessoa, regra 1.9; os ★ 14 e 5):** "caiu e voltou tudo de novo, né. só que a automação tá ligada, só que eu não tô mandando mais comentar, eu tô mandando ir pros stories… eu mudei a tática, eu tô fazendo isso no Instagram: eu tô pedindo pra comentar número que não tá na automação, pra dar só o engajamento, e tô mandando ir pros stories."
+- **Recebido (13h40, áudio de 28 s, a quantos dias espera com o vídeo em 100/200; o 2):** "o risco maior de eu perder Instagram já passou… quando fica escrito na página do Instagram, 'novo'? então, a minha, de uma página já saiu… como eu comecei realmente essa semana a postar vídeo de venda neles, eu vou deixar para analisar na segunda-feira."
+- **Recebido (13h40, áudio de 50 s, sem pergunta; os ★ 6 e 12):** "eu instalei aqueles programas que o Gustavo mandou e coloquei o Claude para poder analisar… umas três páginas aqui do Instagram… conecto um outro Instagram aqui no meu computador, que não é pessoal meu… faz a leitura de tudo e monta pra mim um banco de gancho, de pré-hooks… eu tô copiando esses pré-hooks… já fiz um, tô fazendo o segundo vídeo… já subiu 80 visualizações… eu quero mais é o checkout."
+- **O 1º áudio (1 s) é silêncio.** O link é o do perfil dela no Insta (`sebsparker01`), o mesmo de 21/12; não aberto por mim.
+- **Sem resposta:** se os vídeos no ar na queda ainda tinham o dinheiro e o "comente claim".
+- **O que fica:** **as 3 Páginas voltaram; a automação da Meta estava ligada na queda**; **mudou o CTA: manda para o story e, no Insta, pede para comentar um número fora da automação, só pelo engajamento**; **um banco de pré-hooks feito pelo Claude em ~3 perfis, com um Insta separado** (os programas do Gustavo devem ser o Playwright, o Firecrawl e a extensão, da aula de 21/12: dedução minha); os vídeos de venda no Insta ela só avalia na segunda, 28/12. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~14h09; DM à Larissa vilaca (larissavilaca), a volta aos áudios de 23/12 13h40 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 4 primeiras linhas respondendo ao áudio de 26 s (as Páginas e o story), as 3 últimas ao de 50 s (o banco de pré-hooks); em troca, o nora100 (o "Comment 2 2 2", 4 comentários no Face em ~8 h, sem DM automática) e a mineração do aluno (uns 140 perfis, a extensão do Claude, os virais de 2 dias); o ★ 5/14, se o story traz mais clique que o "comente claim"; o ★ 4, o dinheiro nos vídeos da queda, sem resposta desde 13h34; o ★ 6, a regra do banco dela; o retorno na segunda, 28/12, que ela mesma marcou; a conversa inteira lida; passou no `conferir_volta.py`, com os 3 `--manter` depois do alarme):**
+```
+boaa, que bom que voltou as 3 lari!!
+gostei dessa do numero. meu ultimo video pedia pra comentar 222, sem automaçao nenhuma, e vieram 4 comentarios no face em 8h
+e agora mandando pro story, ta vindo mais clique que qnd era no comente claim?
+e qnd as paginas cairam hj, os videos ainda falavam de dinheiro ou vc ja tinha tirado?
+top esse banco de hook. aqui a extensao do claude passa por uns 140 perfis e me traz só os virais de 2 dias
+no seu, vc pede os que mais viralizaram do perfil todo, ou só os mais recentes?
+segunda me conta como foi os de venda no insta
+```
