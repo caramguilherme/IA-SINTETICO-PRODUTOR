@@ -261,3 +261,30 @@ O que valia, linha por linha (a nova está no `REGRAS-DA-NORA.md`, no mesmo núm
 ## 23/12/2026 ~12h25: os horários da 7.1 (o aluno: "Mudar os horários")
 
 1. **O mesmo vídeo no Insta e no Face, 4 por dia: 12h, 16h, 19h e depois das 23h** (horário de Brasília; decisão sua, 15/12 ~14h05, um vídeo só para as 2 redes, e 16/12 ~01h10: "vai ser 4 videos mesmo"; na regra desde 23/12/2026 ~10h46). É a meta: enquanto as contas do Muse não derem 4 por dia (a 10.8), sai o que estiver pronto (a 7.4).
+
+## Movido do LICOES-ATIVAS em 23/12/2026 ~18h10 (4º pente fino): a seção 9, o painel (fora de uso desde 15/12)
+### 9. O painel
+> **Fora de uso desde 15/12 (não há mais painel).** Fica para consulta. (nota de 23/12)
+1. **Gerado do `PAINEL-MODELO.html`** (só a linha `const PACOTE`), conferido com `node ferramentas-painel/conferir-painel.js`. **Mudança de layout ou de botão** no modelo só sai depois de um print do painel conferido aqui. (26/11)
+2. **Painel vivo:** se o post muda de dia ou de horário, eu releio o painel inteiro (a data da fala, da caixa e da legenda) e republico sozinho. **Republicar sempre o mesmo arquivo, ou pelo `url` do `CLAUDE.md`** se a conversa foi resumida: nunca criar um 2º painel com o mesmo nome. (19/11; 24/11 17h46)
+3. **Antes de dizer que está pronto:**
+   - varrer o pacote inteiro atrás de palavras de outros vídeos (o nome da cena antiga, "moon", "braid", número de takes, nomes de arquivo, horários vencidos);
+   - conferir cada gesto contra o vídeo copiado;
+   - conferir se cada imagem que o painel manda anexar já existe.
+
+   (23/11 18h1x e 23h45)
+4. **O cartão de cada imagem diz o que anexar** (e o que não anexar), inclusive o do story. Edição ou geração: o texto do prompt e o `anexar` precisam bater. (25/10; 27/10; 28/10)
+5. **Prompt sempre inteiro**, nunca "troque a linha X". **Cada prompt tem o seu botão "Copiar prompt do TNN"**, dentro da setinha. (10/11; 26/11)
+6. **O passo a passo numa ordem só:**
+   - sem 2ª numeração ("mensagem 3");
+   - cada passo começa pelo nome do take;
+   - diz se é só do Face, a imagem a anexar e o nome para salvar.
+
+   (24/11 18h20)
+7. **Story novo vai nos campos da seção Story** (`ja_postado: false`), nunca como etapa de outra seção. Story que já está no ar: `ja_postado: true` e a nota "não faça story neste vídeo". (18/11 18h20; 28/10)
+8. **Take avulso sem a Central:** `"ocultar_cenas": true` e `central.agente.titulo`. (25/11)
+9. **Tudo pelo painel** (campos, prompts, montagem, legenda, story). No chat, só o link e o que mudou. A exceção é o que o aluno pede direto na conversa (o blueprint de 26/11). (30/10; 10/11)
+10. **Toda peça que mora só no repositório** (prints, imagens que eu preparei) eu mando no chat no mesmo turno, e o painel diz "Estão no chat". (31/10)
+- **Painel com 2 ou mais colagens = o formato do nora88 e do nora89 (regra 11.9, 30/11 ~23h37; trava no `conferir-painel.js`):** uma colagem por imagem de 1º quadro, 1 aviso do Muse por colagem com a imagem e os nomes dos arquivos dela, os campos da Central com o número de takes de cada colagem e o passo a passo por partes, numa ordem só. (`LICOES-FLOW-E-PROMPTS.md`, 30/11 ~17h45 e ~23h10)
+- **Todo painel novo ou mudado é aberto no Chromium** com o `abrir-painel.js NN` ("falha: false"), além do `conferir-painel.js`: o 2º não pega a validação do 1º take na IMAGEM 1. (28/11 ~17h50)
+- **Toda republicação passa o `url` do painel** (sem ele, depois do resumo da conversa, saiu um link novo). (28/11 ~19h20)

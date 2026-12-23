@@ -518,7 +518,9 @@ def main():
         return l[i:i + 300]
     linhas = [l.split('**A pergunta, no jeito do aluno:**')[0].strip() for l in linhas]
     linhas = [trecho_da_pessoa(l) if 'Já sabemos' in l else l for l in linhas]
-    linhas = [l for l in linhas if l]
+    # 23/12/2026, o 4º pente fino: o cabeçalho que eu escrevo em cima da sugestão ("**2. Fulano** (…; passou no
+    # `conferir_volta.py`…):**") é nota minha, não resposta da pessoa; travava a versão nova da mesma DM (a ThaísFrias).
+    linhas = [l for l in linhas if l and 'passou no `conferir_volta.py`' not in l]
     texto_sug = open(sug, encoding='utf-8').read()
     # O cumprimento não é pergunta (23/12/2026, o pente fino): "fala irmao, tudo certo?" travava em quase toda volta (batia com
     # os cumprimentos de antes) e pedia um --manter à toa. Só sai a linha que é só o cumprimento até o 1º "?" e não tem outro.

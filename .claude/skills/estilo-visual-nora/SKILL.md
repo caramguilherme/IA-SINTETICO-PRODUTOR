@@ -17,10 +17,12 @@ description: Use toda vez que for pôr texto num vídeo ou imagem da Nora (ediç
 - **Clone R73 e R75:** a caixa amarela e a legenda de alto contraste da R50 foram opinião dele; nenhuma aula liga a cor da caixa ou o estilo da legenda à retenção ou ao clique.
 
 ## O padrão (Reels do Insta e versão -FACE)
+**Na cópia 100% de um vídeo da mineração, vale a tela do vídeo copiado** (a caixa, a cor e a posição da legenda, os números e a seta dele; a 12.3 do `REGRAS-DA-NORA.md`). O padrão abaixo é para o resto.
+
 | Camada | Como fica |
 |---|---|
 | **Caixa do topo** | **só no gancho** (0 s até o fim da 1ª frase, 3 a 5 s); **branca sólida, letra preta em negrito (Poppins Bold), a palavra-chave entre [colchetes] em vermelho** (#E53935); 2 linhas curtas no máximo, acima da cabeça; depois some |
-| **Legenda** | **simples, como a do nora69** (`arquivo/paineis/scripts/dia-1711/editar_nora69_limpo.py`): Inter, branca, contorno fino escuro e sombra suave; **sem destaque colorido e sem caixa alta**; pedaços da fala de até ~6 palavras, quebrando na pontuação; no máximo 2 linhas; no terço de baixo; entra na 1ª palavra |
+| **Legenda** | **simples, como a do nora69** (`arquivo/paineis/scripts/dia-1711/editar_nora69_limpo.py`): Inter, branca, **contorno preto de 4 px**; **sem destaque colorido e sem caixa alta**; pedaços da fala de até ~6 palavras, quebrando na pontuação; no máximo 2 linhas; **no meio da tela (52% da altura)**, desde 02/12; entra na 1ª palavra |
 | **Números fixos** | dois, os dois brancos com contorno preto: o 11:11 no canto de cima à direita e o 222 no de cima à esquerda, na mesma altura, o vídeo todo, entre 8% e 92% da largura (11:11 em X 230, Y 282; 222 em X −230, Y 282) |
 | **Faixa do story / do comentário (CTA)** | caixa branca sólida, texto preto em negrito, o destaque em vermelho ("Tap my photo: / your 2027 reading is in [my story]"; Face: "Your 2027 reading: / [link in the comments]") |
 | **Seta** | vermelha com contorno preto, embaixo à esquerda, logo acima da foto do perfil do Reels, Y −400 (≈81% da altura; regra do aluno de 18/11 19h20). **Grande desde 24/11** (o aluno: "pode fazer a seta grande sim"; aula 26, 0:39:29: "You have to make it giant, the arrow"): **tamanho 44** (era 14), **X −285 no Insta e X −250 no Face** (a borda esquerda em 8%, P43); não encosta na legenda (`MATERIAIS-MENTORIA-23-11/09-seta-grande-teste-tamanhos.jpg`) |

@@ -1,15 +1,21 @@
-# O que espera você (refeito em 23/12/2026 ~02h28, no pente fino: só o que ainda está aberto; a versão anterior inteira, com os feitos e os decididos, está no `HISTORICO-CLAUDE-MD.md`, "Movido do PENDENCIAS em 23/12/2026")
+# O que espera você (refeito em 23/12/2026 ~02h28 e posto em dia às ~18h08: só o que ainda está aberto; a versão anterior inteira, com os feitos e os decididos, está no `HISTORICO-CLAUDE-MD.md`, "Movido do PENDENCIAS em 23/12/2026")
 
 Responda pelo número ou pelo nome do item.
 
 ---
 
-## Do pente fino de 23/12/2026: tudo decidido
-- **Você aprovou os 6 itens** (23/12/2026 ~10h47: "Aprovo tudo como sugeriu"; o 2, o 3 e o 5 já tinham saído às ~02h36). As regras foram reescritas (as antigas no `HISTORICO-REGRAS.md`), a `FILA` tem a página do topo, e dos itens antigos ficou só o do destaque, logo abaixo. O texto dos 6 itens está no `HISTORICO-CLAUDE-MD.md`.
+## Do 4º pente fino (23/12/2026 ~18h08): 5 itens para você decidir
+O que eu tinha certeza já corrigi (o diário do `CLAUDE.md`, 23/12 ~18h08). Estes mexem em regra ou em coisa sua, então esperam você:
+1. **As regras da montagem (12.1 e 12.2) ainda descrevem o jeito antigo:** você juntando os takes na FusionZ e eu devolvendo 2 vídeos, o do Insta e o do Face. Hoje o GS Focus Hub junta os takes, e eu devolvo 1 vídeo só. **Minha sugestão:** reescrever pelo jeito de hoje.
+2. **A regra 13.3b diz que "o que vem dando certo" são as letras do nome com o corpo da maioria** (de novembro). Hoje o que roda é a cópia 100% da mineração. **Minha sugestão:** trocar por "1 teste por dia, e o resto é a cópia 100%", e mandar o texto antigo para o histórico.
+3. **Sobraram trechos do painel nas regras** (a frase solta no fim da seção 1, a 3.3, a 4c e a trava da 12.4b), e as seções 15 e 16 só listam decisões que já entraram. **Minha sugestão:** tirar os trechos e mandar as 2 seções para o histórico. Nenhuma regra em vigor muda.
+4. **O CLAUDE.md me manda ler o `CONTATOS` inteiro a cada leitura do Discord.** Ele tem 1,4 MB e não cabe: eu não cumpro essa parte, leio a ficha de cada pessoa. **Minha sugestão:** a ordem virar "a ficha de cada pessoa citada". O `CONTATOS` fica inteiro, sem mexer.
+5. **Você tem 2 Hubs** (um na contatocaram, outro na tiklojinhadogui), e o que você preenche num não aparece no outro. **Minha sugestão:** usar só o da contatocaram, e o outro fica parado, sem apagar. Se você preencheu algo no da tiklojinhadogui depois de 19/12, me avisa antes.
 
 ## Para você fazer
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
 - **Configurar a DM automática do Face** (22/12). **Adiada em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"), junto com o texto dela.** Quando for fazer, me avisa que eu passo o texto e o guia. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.
+- **O teste do 360p no Flow** (o mesmo take da Nora em 360p e em 720p, ~32 créditos de um Gmail): adiado em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"); só quando ele pedir.
 - **Os números de 24 h do nora99 e do nora100** no Hub; do nora99, também a hora e as redes. Com eles eu atualizo a planilha e o dashboard, parado em 11/12 (22/12: "vou mandar jaja").
 - **Fechar e abrir o GS Focus Hub** antes do próximo vídeo: a 1.0.50 (22/12 23h27) resolveu o erro que refazia o mesmo clipe e gastava os créditos do Flow.
 - **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia em que cada uma renova).
@@ -23,7 +29,7 @@ Responda pelo número ou pelo nome do item.
 - **A foto de perfil nova** (a Nora com ~40 anos; o prompt foi mandado em 10/12).
 
 ## As mensagens que faltam mandar
-- **O teste do 360p no Flow** (o mesmo take da Nora em 360p e em 720p, ~32 créditos de um Gmail): adiado em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"); só quando ele pedir.
+- **A 1ª DM à ThaísFrias** (11 vendas em 7 dias com 1 conta; o texto de 23/12/2026 ~17h55 no `CONTATOS`): me diz quando mandar.
 - **A 1ª DM ao Marcelo das vagas** do Flow Ultra (o texto de 23/12 no `CONTATOS`): o usuário dele é **`malu.shop`** (a 50ª leitura); me diz quando mandar.
 - **Quem convidar para o grupo do WhatsApp** (a lista que ele pediu em 23/12/2026 ~15h27; pelo critério dele de 23/12: quem vende, é empenhado e vai ser ativo; o Yago, admin, quer saber se é ativo, se engaja e o mês em que entrou; só o Lucas Dusi está liberado). **Já vendem:** Lucas Dusi, Caio1094, Chefinho, Castanho, Kaike de Lima, dudupm. **Começando e engajados:** Diego Lima, marcos costa, Raissa Cedro, Pedro⚡, Larissa vilaca, Marcus. **2ª leva:** Thiago, Maycon Douglas, Wendell Vieira, Thales Cruz. Anotar aqui quem ele chamou. **Os textos (23/12/2026 ~15h45, no `CONTATOS`):** 1º a mensagem ao Yago com 4 nomes; depois do ok dele, os convites do Caio1094, do Chefinho, do Diego Lima e do marcos costa; **o do Lucas Dusi foi mandado (23/12/2026 ~15h48)**, ele quer entrar (15h55): mandou o número na DM às 16h06, falta o aluno mandar o convite no WhatsApp. Os outros da lista: conferir um por um quando o Yago liberar.
 - **As DMs do ranking** (os textos de 23/12 ~12h45): a Paula é a paulat_96949 (a que tem o cargo do AutoEditor; me diz quando mandar); o Adriano é o adrianoduartebr (me diz quando mandar). O Bruno Dornellas saiu às 12h42; o Gabriel Xavier saiu da lista (não está no Discord). **O Baran:** me diz se mandou.

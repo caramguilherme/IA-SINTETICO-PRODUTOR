@@ -9,6 +9,6 @@
 - `2-MODELAGEM.md`: a versão mais forte, com o Gancho A e o Gancho B (skill `modelar-copy-vencedora`);
 - `3-VARIACOES.md`: os 20 ganchos, os 5 corpos e os 2 CTAs, para peneirar (skill `variacoes-copy`). No fim, os ganchos que o aluno escolheu e os vídeos que saíram dele.
 
-**A trava:** o pacote do painel aponta para a pasta no campo `copyIA`. Do nora90 em diante, o `ferramentas-painel/conferir-painel.js` dá erro, e o painel não sai, se faltar a pasta ou um dos 3 arquivos (o 2 precisa do Gancho A e do B; o 3, dos 20 ganchos, dos 5 corpos e dos 2 CTAs).
+**A trava de hoje:** na cópia 100%, o `ferramentas-painel/conferir_copy.py`, que grava o `CONFERIDO.json` (o hook do commit barra os takes sem ele). A do painel (o `copyIA` no `conferir-painel.js`, do nora90 em diante) saiu com os painéis, em 15/12.
 
 **Os prompts e o exemplo da aula:** `MATERIAIS-AULA-27-11-IORHAN/` (o doc dos 3 prompts e os 3 PDFs da receita de chia). A análise e a modelagem de 23/11, de antes desta pasta, estão em `referencias-virais/2026-11-23-mineracao/`.

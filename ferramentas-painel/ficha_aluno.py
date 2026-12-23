@@ -264,10 +264,20 @@ def main():
     # pergunta dela ("falar de dinheiro… faz cair a conta??"), a citação de outra pessoa e "o funil promete" (a Lívia, o
     # Chefinho, o joao e o Yago apareciam como "já tocou" sem ter respondido).
     linhas_dm = [norm(l) for l in '\n'.join(so_dela(x) for x in sec).split('\n') if l.strip()]
+    # 23/12/2026, o 4º pente fino: a resposta já registrada com o número do assunto no "Recebido (HHhMM, …; o ★ 14)" dava
+    # "NADA AINDA" quando a fala não tinha a palavra da pista ("coloco a automação" do Ricardo Júnior; o Lucas Dusi, o Baran e
+    # o Marcus no 12). O número que eu escrevi ao salvar conta como já tocado.
+    marcados = set()
+    for l in '\n'.join(so_dela(x) for x in sec).split('\n'):
+        cab_r = re.match(r'\s*- \*\*Recebid\w* \((.*?)\)?:\*\*', l)
+        for grupo in re.findall(r'(?:;|,|e) os? (?:★ )?((?:2n|\d{1,2})(?:(?:, | e )(?:o )?(?:★ )?(?:2n|\d{1,2})\b)*)(?=[;,)]|$| e )', cab_r.group(1)) if cab_r else []:
+            marcados.update(re.findall(r'2n|\d{1,2}', grupo))
     for nome_a, pad in ASSUNTOS:
         so_dm = nome_a.startswith(('4.', '14.'))
         base = linhas_dm if so_dm else linhas
         n = sum(1 for l in base if re.search(pad, l) and not (so_dm and '?' in l))
+        if not n and nome_a.split('.', 1)[0] in marcados:
+            n = 1
         P(f'- {"★ " if nome_a.startswith(PRIORIDADE) else ""}{"já tocou" if n else "NADA AINDA"} ({n}) · {nome_a}')
     i = com.find('O QUE FALTA, POR ASSUNTO')
     if i >= 0:
