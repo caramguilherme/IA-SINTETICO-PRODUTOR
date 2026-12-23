@@ -14771,3 +14771,23 @@ kkkkk ainda bem que vc nao largou, a venda veio logo no dia seguinte
 aqui eu tb nao largo o face, foi de la que saiu a minha unica
 e essa sua restrição é só de mensagem ou de alcance tb? um amigo me falou que a de msg nem mexe nas views, a que derruba é a de alcance
 ```
+
+## RECEBIDO (23/12/2026 ~16h52; Lucas Dusi (lucasdusi), as respostas de 23/12 16h42 a 16h44, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-lucas-dusi-16h44.txt`, com a imagem `2026-12-23-lucas-dusi-16h43-imagem.webp`)
+- **Enviado (16h21):** a volta sugerida (o que o Felps fala no grupo; os 3 a 4 vídeos por dia; a conta nova: aquecer, o avatar e a proxy).
+- **Recebido (16h42, à avatar com cara de selfie; relato de 1 pessoa, regra 1.9; o ★ 13):** "Eu falo pro Google flow colocar qualidade de flash / sharpen / E ele fica mto realista / Assim ó", com o print de um Reel de @valeriaherreratarot ("Conteúdo de IA"): uma mulher quebra um ovo dentro do vaso sanitário, "11:11", "222" e "Rompe un huevo dentro de tu inodoro."; 1.658 comentários, 303 reposts, 895 salvos; a legenda "Mira la historia antes de que desaparezca …". Não disse se o perfil é dele.
+- **Recebido (16h43, à conta nova; o 1):** "Aqueço uns dias / Tipo uns 3".
+- **Recebido (16h44, ao avatar da conta nova; o 2):** "Avatar novo".
+- **Recebido (16h44, à proxy):** "Isp scamality / Usa": ISP, conferida no Scamalytics, dos EUA.
+- **O que fica:** **as contas novas dele, que "sempre viralizam", têm ~3 dias de aquecimento, avatar novo e proxy ISP dos EUA**; a da Nora é do mesmo tipo (ISP, EUA), então a proxy não explica a diferença; **para a imagem ficar realista, ele pede "flash" e "sharpen" no Flow**.
+
+## SUGERIDO (23/12/2026 ~16h54; DM ao Lucas Dusi (lucasdusi), a volta às de 23/12 16h42 a 16h44 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "Assim ó", com a imagem; as 4 últimas ao "Avatar novo"; o pedido do aluno: entender por que a conta nova dele sempre viraliza, agora com o que ele posta primeiro e em quanto tempo pega; em troca, o caso da Nora: a proxy do mesmo tipo e "mudei avatar umas 3x" na mesma conta; ficam o 3, a rede das 10h e se contesta a restrição; a conversa inteira lida; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+esse ai ta mt real, parece gravado no celular msm
+vou testar o flash / sharpen na minha, a imagem dela ainda tem luz de estudio
+vc pede isso só na imagem ou no prompt do video tb?
+minha proxy é isp dos eua tb, entao acho que nao é ela
+aqui ja troquei a avatar umas 3 vezes, mas sempre na mesma conta
+nessas contas novas, depois dos 3 dias vc ja sobe video de venda ou posta uns só de view antes?
+e costuma viralizar logo nos primeiros ou demora uns dias?
+```
