@@ -14386,3 +14386,30 @@ agora uma do face, que é onde to mais na duvida hj
 com esse tanto de pagina, vc usa a dm automatica pra quem comenta ou vai só de story e link no comentario?
 aqui to com 1 pagina só, e com medo de ligar e ela cair
 ```
+
+## RECEBIDO (23/12/2026 ~15h01; Marcus (chin4503), as respostas de 23/12, de 14h06 a 14h30, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-marcus.txt`)
+- **Enviado (22/12 09h38 a 09h40):** a call no dia 23, o th que bateu 500 mil views no Face, e as 2 perguntas (o dinheiro na copy e a DM automática).
+- **Recebido (14h06, ao dinheiro na copy do Face; relato de 1 pessoa, regra 1.9; o ★ 4):** "To deixando / Pq é o mesmo padrao que os top creators fazem".
+- **Recebido (14h06, a avatar; o que a Ju do suporte disse a ele):** "tem muito a ver com o avatar tbm / Pq se vc reparar as contas grandes / os caras usam as mesmas copys". A dele que "validou" com 2 vendas: "É uma mulher bonita e comum, mas coloquei a heterocromia, dai so chama atenção de curioso / E toda hr brota uns veio maluco na DM querendo flertar". Agora usa **avatar homem**, como a Ju sugeriu: "Esse ai q fiz agora ta qse 90% publico feminino na entrega".
+- **Recebido (14h30, o link no fixado; relato de 1 pessoa):** "Essa semana vou testar nao fazer isso, pq tenho reparado que to tendo "bastante" click para o funil nesses link, porem n da checkout. Pq tira a galera do video antes delas serem convencidas a ir para os stories".
+- **As perguntas dele, sem resposta nossa ainda:** o que o th fez que resolveu (14h06) e se o th põe o link no comentário fixado (14h30).
+- **A call:** às 14h06 ele ofereceu fazer na hora, "15hrs vou sair"; o aluno viu depois das 15h.
+- **Sem resposta:** a DM automática (o ★ 14).
+- **O que fica:** ele deixa o dinheiro na copy; o avatar homem levou o público para ~90% de mulheres; o link no fixado, na Página dele, dá clique e não dá checkout. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~15h02; DM ao Marcus (chin4503), a volta às de 23/12, de 14h06 a 14h30 (~1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 3 mensagens, o 2m8: a 1ª respondendo ao "C quiser fazer a call agr man / 15hrs vou sair", a 2ª ao "O que ele fez que resolveu?", a 3ª ao "E será que esse mano ta colocando link no comentario fixado?"; a call: ele pode depois das 17h (21/12) e o aluno treina às 19h (o `FATOS`, 16/12); o th pela DM de 19/12, sem dizer que parou de vender; as 2 vendas do Marcus saíram do fixado (ele, 15/12 23h12); o link 1 a 3 h depois é da Maraisa, sem o nome (a F3 da `FILA`); o ★ 14 de novo, o 2l; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+opa mano, so vi agora
+consegue depois das 17h? umas 17h30 pra mim fica bom, ate as 18h30 mais ou menos
+
+mano, ele copiou a copy de um viral igualzinha, so mudou a imagem
+hook da tesoura no copo de sal e a copy do primeiro milionario da familia
+bateu 500k do nada, e dps replicando ja deu uma flopada. entao foi ir copiando o que ta viral ate um pegar
+
+poe sim, no story, no comentario e na dm, os 3
+mas mano, vc tinha falado que tuas 2 vendas sairam do fixado, e a minha unica tb saiu dele
+uma amiga ta pondo o link so de 1 a 3h depois do post, e só nos videos que mostram potencial. voltaram a entregar assim, venda ainda nao
+e a dm automatica pra quem comenta, vc ja testou? ai o link nao fica ali tirando a galera do video
+```
+- **Para a call (o que ainda não sabemos dele e serve para a Nora):** se o avatar homem foi na mesma conta ou numa Página nova (o M1 da `FILA`); como ele monta o Flow + HeyGen "quase no automático".
