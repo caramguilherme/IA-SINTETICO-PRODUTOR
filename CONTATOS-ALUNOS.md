@@ -14204,3 +14204,21 @@ o dono passa o login do adspower ou dolphin e vc usa o flow la dentro, nem preci
 e no lower priority nao gasta credito, ele faz os bodys por la e o gancho no omni
 to vendo se acho um com vaga, vc ja testou algum?
 ```
+
+## RECEBIDO (23/12/2026 ~13h57; Pedro⚡ (pspedro.br), as respostas de 23/12 13h53, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-23-pedro-i.txt`)
+- **Enviado (13h52 e 13h53):** a sugestão de ~13h52, sem o "outra duvida irmao kkk" e sem a pergunta do clique do vídeo de 100 mil.
+- **As perguntas dele (13h53, depois do HeyGen e do rateio do Flow):** "tu ta fazendo por onde? / e como tá ficando a qualidade".
+- **Recebido (13h53, a quantos vídeos por dia com as 45 do Muse; relato de 1 pessoa, regra 1.9; o ★ 2n):** "nada mano / deu uns 4 vídeo por dia / antes eu fazia 16 vídeos no dia".
+- **Sem resposta:** se a 1ª mensagem da DM automática já vai com o link (13h49).
+- **O que fica:** **as 45 contas do Muse deram ~4 vídeos por dia durante menos de 4 dias, ~16 vídeos de menos de 50 s no total**; antes do limite, 16 por dia. **A conta (minha):** com 8 a 10 takes por vídeo, 130 a 160 takes, ~3 a 4 por conta, bem menos que os 12 por semana da conta do aluno (17/12); falta ele dizer quantos takes cada conta deu. No quadro vivo.
+
+## SUGERIDO (23/12/2026 ~13h58; DM ao Pedro⚡ (pspedro.br), a volta às de 23/12 13h53 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 4 primeiras linhas respondendo ao "tu ta fazendo por onde? / e como tá ficando a qualidade", as 2 últimas ao "deu uns 4 vídeo por dia"; as fontes: o Muse pelo GS Focus Hub e as 4 contas (o `FATOS`), "Achei a qualidade do muse muito melhor que do Flow" (o aluno, no fórum MUSE, 18/11 14h40), o Avatar 3 "tá ruim não" (a Raissa, 21/12, sem o nome), o Avatar 6 mais natural (o Marcus, 17/12) e ~40 créditos por vídeo (o Marcelo, 21/12); o ★ 2n, quantos takes cada conta deu; a da 1ª mensagem da DM (13h49) fica para a próxima; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+no muse mano, pelo focus hub. to com 4 contas só, parado esses dias pq travei no limite
+a qualidade eu achei bem melhor que a do flow
+heygen ainda nao testei, uma parceira usa o avatar 3 e falou que ta ruim nao
+o avatar 6 falam que fica mais natural, só que gasta uns 40 creditos por video
+caraca, com 45 eu achei que dava bem mais
+cada conta tava dando quantos takes? as minhas dao uns 12 por semana
+```
