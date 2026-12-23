@@ -13053,3 +13053,19 @@ nessas contas que cairam vc usava dm automatica pra quem comentava, ou era so st
 - **Enviado (09h33):** o fechamento de ~09h32, igual.
 - **Recebido (13h21):** "show mano tmj, validando me conte👊".
 - **O que fica:** **a conversa fechou dos 2 lados**, com todos os assuntos respondidos (o 2, que a ficha marca vazio, ele contou em 11/12: 10 vídeos por avatar, abaixo de 200 troca). Só reagir (👊), sem mensagem nova. **O combinado:** voltar a ele quando a avatar da Nora for validada, com o resultado. Nada novo para o quadro.
+
+## RECEBIDO (22/12/2026 ~22h51; Isadora Tolentino, as respostas de 22/12 13h39 e 13h41, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-22-isadora-d.png` e `2026-12-22-isadora-d.txt`)
+- **Enviado (01h56), na versão do aluno:** a sugestão de ~01h55, sem o "outra duvida kkk" e com as 2 perguntas em linhas separadas.
+- **Recebido (13h39, às 4 contas do Muse do aluno; relato de 1 pessoa, regra 1.9; o 2n e o 11):** "to com 5 muse / mas devo criar mais essa semana tb / flow tenho 10".
+- **Recebido (13h41, à promessa de dinheiro na copy do Face; o ★ 4):** "não faço nada muito black / tio deus falou, pessoa morta falou ou vc vai ficar milionário com certeza / tem uns copies bem nada a ver que a galera posta e viraliza. não entendo" (o "tio" é "tipo", pelo jeito: os 3 são exemplos do que ela não faz).
+- **Recebido (13h41, à restrição):** "tomei restrição de envio de msg / e a outra foi suspensa um dia conta de face / mas eu acho que eu não tinha marcado ainda o perfil de IA".
+- **O que fica:** **5 contas do Muse e 10 do Flow, e vai criar mais do Muse nesta semana**; **não usa copy "black" (Deus falou, a pessoa morta falou, "vc vai ficar milionário com certeza")**; **mesmo assim, uma conta tomou restrição de envio de mensagem e outra ficou suspensa 1 dia; ela acha que foi por não ter marcado o perfil de IA**. No quadro vivo (criar conta do Muse; o "O QUE FALTA", o 4 e o 14).
+
+## SUGERIDO (22/12/2026 ~22h52; DM à Isadora Tolentino, a volta às de 22/12 13h39 e 13h41 (~9 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 14, partindo do que ela disse em 14/12 ("o que eu acho que me deu block foi a automação, acho até que vou tirar sabe"): se a restrição de mensagem veio com a automação ligada, porque o aluno vai configurar a dele no Face; o 2n: como criou as 5 do Muse; a conversa inteira lida, com as falas originais; passou no `conferir_volta.py`, com o `--manter` do 11 depois do alarme):**
+```
+po isa, restrição de mensagem é chato demais
+vc tinha falado que ia tirar a automação, chegou a tirar ou a restrição veio com ela ligada ainda?
+te pergunto pq vou configurar a dm automatica aqui no face
+e essas 5 do muse vc criou como? gmail normal ou email temporario?
+```
