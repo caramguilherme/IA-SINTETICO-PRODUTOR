@@ -14358,3 +14358,16 @@ outra duvida irmao kkk
 no ig a copy vc pega de video viral e copia igual, ou muda alguma coisa?
 e o cenario e a roupa, deixa igual ao do video ou adapta pra sua avatar?
 ```
+
+## RECEBIDO (23/12/2026 ~14h56; Yago Huann, o ok para o aluno convidar gente para o grupo do WhatsApp, colado pelo aluno sem hora, `MATERIAIS-DMS-COLADAS/2026-12-23-yago-huann-convite-grupo.txt`)
+- **O pedido do aluno:** "Pode enviar o link do grupo aqui pra outros que rodam appyon?". O Yago (admin do grupo) quis saber se a pessoa é ativa, se vai engajar e em que mês entrou, e liberou: "blz pode mandar" / "dmr de o toque nele".
+- **Quem:** o dono da "miriam", ou seja, o Lucas Dusi (a @miriamlewistarot; o aluno não disse o nome ao Yago). A posição dele, que o aluno não sabia: 20º no total e 22º no mês (o ranking de 22/12).
+- **O que fica:** não precisa de volta ao Yago; falta o convite ao Lucas Dusi.
+
+## SUGERIDO (23/12/2026 ~14h56; DM ao Lucas Dusi (lucasdusi), o convite para o grupo do WhatsApp; só conta como enviado quando o aluno confirmar)
+- **Sugerido (uma mensagem solta, depois da volta de ~14h30; o Yago, admin, liberou; cita quem já está lá, como o BH Scale fez com o aluno; o link só depois do "quero"; passou no `conferir_volta.py`, com o `--manter` depois do alarme):**
+```
+mano, to num grupo do wpp só de quem roda appyon, o felps, o briza e o yago tao la tb
+rola troca de ideia todo dia, video, copy, conta, essas coisas
+lembrei de vc e o yago, que é adm, ja liberou. quer entrar?
+```

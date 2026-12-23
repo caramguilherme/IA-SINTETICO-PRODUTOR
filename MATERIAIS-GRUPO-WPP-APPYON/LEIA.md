@@ -48,3 +48,11 @@ O aluno: "vc promete que vai ler tudo? analisar tudo? textos, prompts, imagens, 
 ## O que ainda falta
 - **Quem está no grupo:** a lista em 2 prints, em 23/12: 16 pessoas, 9 identificadas e 7 a confirmar, no `QUEM-E-QUEM.md`.
 - A ficha de cada aluno (`ficha_aluno.py`) e a trava do aviso (`conferir_aviso.py`) já leem as conversas daqui (23/12/2026 ~11h25).
+
+## Quem o aluno quer convidar (23/12/2026 ~14h56)
+O aluno: "quero convidar alguns alunos que eu converso e tem resultados, pra entrar no grupo. alunos que vendem, que estao empenhados, que vao ser ativos… alunos que estao começando é uma boa estar la, se forem ser ativos e engajados. e tb alguns que ja vendem, pra agregar. dps vou te pedir algumas sugestoes de quem chamar, com base no que temos e nas conversas que temos".
+- **O critério:** 2 tipos, quem já vende (para agregar) e quem está começando; nos 2, só quem é ativo e vai participar. O Yago (admin) pergunta 3 coisas de cada um: se é ativo, se vai engajar e em que mês entrou.
+- **Primeiro o aluno pergunta à pessoa, depois manda o link.**
+- **Liberado pelo Yago:** o Lucas Dusi (o convite sugerido no `CONTATOS`).
+- **A lista de sugestões:** quando o aluno pedir.
+
