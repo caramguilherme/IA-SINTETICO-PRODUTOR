@@ -169,7 +169,14 @@
    - **A fala pode ou não explicar o objeto do hook**, conforme o viral da mineração (na cópia 100%, como o original fez).
    - **Se a fala não explica, o objeto do hook fica na mão da Nora durante a fala:** na imagem do 1º take do GS Focus Hub, na Ideia visual e no último corte do hook (a skill `hooks-visuais`, tipo 2).
    - **Nunca um hook com um objeto e a fala com outro** (o hook da canela e, no corpo, ela segurando o São Miguel).
-   **[sem trava automática: no `ROTEIRO-HOOK-E-APP.md` de cada vídeo com hook, a linha "Ligação do hook com a fala (4d)" diz se a fala explica o objeto ou se ele fica na mão dela, e em que imagem; sem essa linha, o hook não vai ao aluno.]**
+   - **O último quadro do hook é a imagem do 1º take falado** (o aluno, 23/12/2026 ~00h24: "Usar o último quadro"; a fonte: a aula 54 do Gustavo, 0:41:37 a 0:49:00, `MATERIAIS-AULAS-40-54-57-35/LEIA.md`), quando o viral copiado tem hook mudo **e a fala dele começa no mesmo lugar em que o hook termina**. A ordem:
+     1. o hook no Flow primeiro (a skill `hooks-visuais`, tipo 2), com o último corte nela de frente, o rosto inteiro e o objeto na mão (o app recusa a imagem que não é da avatar selecionada);
+     2. "salvar frame" no último quadro nítido do clipe;
+     3. a melhora desse quadro no Nano Banana (a skill `prompt-nano-banana`), sem mudar o enquadramento, a pose, a roupa, o objeto nem o rosto;
+     4. eu confiro a imagem contra a folha v5 e o quadro original;
+     5. ela entra no 1º take do GS Focus Hub ("Meu roteiro"): a roupa e o cenário do vídeo seguem ela.
+     **Se no viral a fala começa em outro lugar,** a imagem do 1º take segue a cena do viral (a 3.1b), com o objeto na mão. **Se o quadro não ficar bom depois da melhora,** a imagem do 1º take sai nova pela `prompt-nano-banana`, com a mesma cena.
+   **[sem trava automática: no `ROTEIRO-HOOK-E-APP.md` de cada vídeo com hook, a linha "Ligação do hook com a fala (4d)" diz se a fala explica o objeto ou se ele fica na mão dela, e em que imagem (o último quadro do hook, ou outra e por quê); sem essa linha, o hook não vai ao aluno.]**
 
 5. Confiro um quadro de cada trecho antes de mandar; tiro a borda preta do Muse com um zoom leve. (P45; 23/11)
 6. **Reels sempre abaixo de 3 min, e sem marca d'água de outra ferramenta** (o "Guidelines" do próprio Insta: acima de 3 min e com marca d'água de terceiros, o vídeo não é recomendado para quem não segue). **[trava: duração do final < 3:00]** (27/11)
