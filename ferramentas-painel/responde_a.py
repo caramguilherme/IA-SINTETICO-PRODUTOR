@@ -66,16 +66,15 @@ def no_final(final, feitas):
             continue
         cab, corpo = p.split('\n', 1)
         ls = [l.strip() for l in corpo.rstrip('`').split('\n') if len(l.split()) >= 3]
-        for f in feitas.values():
-            dm = {l.strip() for l in (f.get('texto') or '').split('\n')}
-            if not any(l in dm for l in ls):
-                continue
+        # a volta que mais bate com o bloco; no empate, a última (24/12/2026: a versão trocada do Dudu Moletta, com a mesma linha
+        # do fim noutra fala, dava alarme falso na versão nova)
+        bate = [(sum(l in {x.strip() for x in (f.get('texto') or '').split('\n')} for l in ls), i, f) for i, f in enumerate(feitas.values())]
+        for f in [max(bate, key=lambda x: x[:2])[2]] if bate and max(bate, key=lambda x: x[:2])[0] else []:
             marcas = [norm(m.replace('…', ' ').replace('...', ' ')) for m, linhas in f['partes'] if any(l.strip() in ls for l in linhas)]
             topo = norm(antes)
             if len(marcas) > 1:
                 erros.append(f'o bloco "{ls[0][:50]}" junta {len(marcas)} respostas: um bloco para cada mensagem respondida')
             elif not re.search(r'\bresponde\w*\b|\bmensagem nova\b|\bsolta\b', topo) or (marcas and not NOVA.match(marcas[0]) and marcas[0] not in topo):
                 erros.append(f'o bloco "{ls[0][:50]}" saiu sem o Responde a: "{(f["partes"][0][0] if not marcas else marcas[0])[:60]}" em cima')
-            break
         antes = ''
     return erros
