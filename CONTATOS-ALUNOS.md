@@ -15234,3 +15234,18 @@ feliz natal irmao!!
 
 ## ENVIADO (24/12/2026; as voltas à Larissa vilaca (01h37), à Maraisa Pinheiro (01h39), à Isadora Tolentino (01h43) e ao Diego Lima (01h49); os prints do aluno de ~02h09; o texto é o das SUGERIDO de ~01h36 a ~01h48, com a linha comprida quebrada em 2)
 - **O que ele achou:** a do Diego, "essa eu gostei"; as da Larissa, da Maraisa e da Isadora, "mto grandes" (o 2u). Na da Isadora ele fechou com "to querendo por uma conta parecida pra rodar tb" (o porquê, o 2m).
+
+## RECEBIDO (24/12/2026 ~02h11; Lucas Dusi (lucasdusi), as respostas de 24/12 02h02 e 02h03 às de 23/12 16h55 e 16h56, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-lucas-dusi-02h03.txt`; o novo são as linhas 31 a 37)
+- **Enviado (23/12 16h55 e 16h56):** se pede o flash / sharpen só na imagem ou no vídeo também; se depois dos 3 dias já sobe venda; se viraliza nos primeiros ou demora.
+- **Recebido (02h02, ao flash / sharpen; relato de 1 pessoa, regra 1.9; os 11 e 13):** "Eu peço só na imagem, no vídeo costuma acompanhar tbm".
+- **Recebido (02h03, à conta nova; os 1 e 2):** "Já subo vídeo de venda kkk mas é por ansiedade msm / E da bom / Das contas q deu certo eu viralizei nos primeiros / Geralmente eu crio uma conta, aqueço ela com um avatar, desisto do avatar, mudo e viraliza / Agr criei uma avatar nova / E vou testar nessa conta q tenho parada q eu já aqueci".
+- **O que fica:** **conta nova: ~3 dias de aquecimento e já o vídeo de venda; o que viralizou foi nos primeiros vídeos, e muitas vezes na conta aquecida com uma avatar e postada com outra**; vai testar a avatar nova numa conta parada já aquecida. O flash / sharpen vai só no prompt da imagem.
+
+## SUGERIDO (24/12/2026 ~02h12; DM ao Lucas Dusi (lucasdusi), a volta às de 24/12 02h02 e 02h03 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 mensagem, 4 linhas, o 2t e o 2u; o caso da Nora: os 9 vídeos no Insta com a avatar de hoje, o maior o noraaq09, 1.221 (o CSV); a pergunta, a copy que ele põe primeiro na conta nova, para entender por que viraliza; ficam o 3, a rede das 10h e se contesta a restrição; a conversa inteira lida; passou no `conferir_volta.py`):**
+```
+kkkk ansiedade que vende ta valendo
+aqui tb troquei o avatar na conta ja aquecida, ta com 9 videos e o melhor deu 1,2k
+nessa tua, vc vai começar com uma copy que ja bombou em outra conta ou com uma nova?
+bora que essa bomba, feliz natal irmao!!
+```
