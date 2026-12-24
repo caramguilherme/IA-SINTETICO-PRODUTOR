@@ -15491,3 +15491,25 @@ qnd começar a sair venda eu penso no ultra
 o teu é o de 20x? me falaram que o 5x nao tem o low priority
 e deixando 24h gerando, vc acha que dava quantos videos por dia?
 ```
+
+
+## RECEBIDO (24/12/2026 ~17h06; Isadora Tolentino (asingular), as respostas de 24/12 12h19 a 12h21, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-isadora-12h21.txt`)
+- **Enviado (24/12 01h43):** o amigo que trocou o avatar numa conta de 1 mil a 3 mil views e começou a vender; se as contas que vão para avatar serão aquecidas antes; nos de desenho, quando saem antes do CTA, se encurta o vídeo ou muda a copy; o aluno quer pôr uma conta parecida para rodar.
+- **Recebido (12h19 e 12h20, às contas que vão para avatar; relato de 1 pessoa, regra 1.9):** "eu quero fazer um de avatar e outro de desenho / preciso testar novos avatares tb viu. as vezes pode mudar tudo isso".
+- **Recebido (12h20, ao aquecimento; o 1):** "sempre aquecer e posto videos em links sem cta. engajamento. nem que seja frase na tela" (pelo sentido, "sem links, sem cta").
+- **Recebido (12h21, a quando saem antes do CTA; o 3):** "eu nao fico olhando muito esses dados tanto nao. / minha metrica é engajamento: views, comentarios e cliques no meu funil depois / pq se nao eu fico louca tb".
+- **O que fica:** **aquece sempre, com vídeos sem link e sem CTA, só de engajamento, "nem que seja frase na tela"**; **a métrica dela: views, comentários e os cliques no funil**, sem olhar a retenção; quer 1 conta de avatar e 1 de desenho.
+
+## SUGERIDO (24/12/2026 ~17h06; DM à Isadora Tolentino (asingular), a volta às de 24/12 12h19 a 12h21 (~5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas, 3 falas respondidas; o 1, quantos vídeos de aquecimento antes do 1º de venda, porque ela disse que aquece sempre e o aluno pensa numa conta parecida; o 10, a data na copy, o único assunto sem nada na ficha dela; em troca, conversa, sem dica técnica: ela já mede do jeito dela; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> eu quero fazer um de avatar e outro de desenho
+boa, assim da pra comparar os 2, dps me conta qual vendeu mais
+>> sempre aquecer e posto videos em links sem cta
+essa da frase na tela é boa, da pra fazer rapidinho
+quantos desses vc posta antes do 1º video de venda?
+>> pq se nao eu fico louca tb
+kkkkk eu sou o contrario, olho tudo e fico louco msm
+outra duvida isa
+nas tuas copys vc poe data, tipo "antes do dia 28", ou deixa sem?
+```
