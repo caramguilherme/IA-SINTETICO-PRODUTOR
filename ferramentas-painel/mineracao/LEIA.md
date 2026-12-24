@@ -69,3 +69,9 @@ O aluno: "vai ser um prompt só, com todos os perfis. pode ser? pq ai nao precis
 3. a extensão salva **um arquivo a cada 25 perfis** (`mineracao-lote-01.md`, `02`…), para não perder o que já foi feito se a conversa parar; se parar, o aluno escreve "continue";
 4. os arquivos vão para `lotes/` e para o `regua_v3.py`, como antes.
 **O consumo:** medido só uma vez, 14% do limite de 5 h para 18 perfis (11/12); já com a versão econômica; por essa conta, 142 perfis passariam de um limite inteiro. **Mas em 16/12 os mesmos 142 rodaram em ~2h30, em 5 conversas, sem parada anotada**, e o gasto não foi medido: a conta pode estar alta. Numa conversa só, cada passo relê o que já passou, então pode gastar mais que os 5 lotes. Anotar aqui o de hoje e, se for demais, dividir em 2 prompts.
+
+## Ler o Insta da Nora como visitante (24/12/2026 ~17h43; o aluno: "a extensao do claude podia entrar no perfil da nora e fazer a analise do insta dela ne… como se fosse um convidado")
+- O prompt: `PROMPT-PERFIL-DA-NORA.md` (as fontes no `-FONTES.md`), colado na extensão do Chrome, no perfil secundário (o da mineração). Volta um `perfil-da-nora.md` com 3 partes: o topo, todos os Reels (link e views) e os 20 mais novos abertos (data e hora, curtidas, comentários, compartilhamentos, legenda).
+- **Para que serve:** as views de hoje de todos os posts e os números que faltam no `METRICAS-NORA.csv` (o nora93, o nora98, o aq05, o nora99 e o nora100). São os totais do dia da leitura, não os de 24 h: anotar com a data, sem trocar o de 24 h.
+- **O que o visitante não vê:** a retenção, o tempo médio, os países, as visitas ao perfil, os seguidores ganhos e o alcance; e a Página do Face, que só abre nos 5 países liberados. Isso segue pelo print do aluno.
+
