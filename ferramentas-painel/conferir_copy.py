@@ -57,6 +57,8 @@ NUMEROS = {w: str(i) for i, w in enumerate('zero one two three four five six sev
 def palavras(t):
     # o número por extenso e o em algarismo contam igual ("two two two" e "2 2 2", "eleven eleven" e "11 11")
     t = t.replace('’', "'").replace('‘', "'")
+    # os números do nicho falados um a um: "1111" = "11 11", "222" = "2 2 2" (a transcrição junta; o Muse precisa separado)
+    t = re.sub(r'\b(\d\d)\1\b(?!\s*(?:dollars|people))', r'\1 \1', t); t = re.sub(r'\b(\d)\1\1\b', r'\1 \1 \1', t)
     return [NUMEROS.get(w.lower(), w.lower()) for w in re.findall(r"[A-Za-z0-9]+(?:'[A-Za-z]+)?", t)]
 
 
@@ -75,6 +77,7 @@ def ler_viral(caminho, bloco):
                 continue
             corpo.append(l)
         t = '\n'.join(corpo)
+    t = re.sub(r'^\[\w\w; a fala começa em [^\]]*\]', ' ', t.strip())  # o cabeçalho das transcrições da mineração (24/12/2026)
     return re.sub(r'\[\d+(?:\.\d+)?\]', ' ', t).strip()
 
 
@@ -207,7 +210,12 @@ def main():
         erros.append(f'a fala não bate com o viral ({o_que}): viral "…{ctx_v}…" / copy "…{ctx_c}…"')
 
     # 2. as datas
-    erros += conferir_datas(fala, post)
+    for e in conferir_datas(fala, post):  # a data longe só passa com o --manter dela, com a ordem do aluno (24/12/2026)
+        q = re.search(r'data longe do dia do post .* em "(.+)"$', e)
+        if q and q.group(1) in manter:
+            print(f'data mantida por ordem do aluno: {q.group(1)}')
+        else:
+            erros.append(e)
     # 4. a lista das que mais se repetem
     e4, repete = da_lista(a.viral, a.bloco, post)
     if a.fora_da_lista.strip():

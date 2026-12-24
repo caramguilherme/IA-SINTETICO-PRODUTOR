@@ -1,0 +1,26 @@
+{
+ "takes_sha1": "d98e3b42c0a78e1d3d255acf0f3db76274482bd5",
+ "quando": "24/12/2026 17h51",
+ "viral": "referencias-virais/2026-12-24-mineracao/transcricoes/m06.txt",
+ "bloco": null,
+ "postagem": "2026-12-25",
+ "trocas": [
+  {
+   "de": "December 25th, the birth of Jesus Christ",
+   "para": "January 1st, the first day of 2027",
+   "motivo": "o aluno, 24/12/2026 ~17h51: \"usa do 1º de janeiro\""
+  }
+ ],
+ "manter": [
+  "January 1st|o aluno, 24/12/2026 ~17h51: \"usa do 1º de janeiro\""
+ ],
+ "repete": {
+  "lugar": 1,
+  "contas": 4,
+  "videos": 4,
+  "conta": "@antoiinehayes",
+  "views": 269000
+ },
+ "fora_da_lista": "",
+ "max_palavras": 25
+}
