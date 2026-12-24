@@ -24,7 +24,7 @@ Regras: Clone R34 e R13 (`CLONE-DO-GUSTAVO-RESPOSTAS.md`); mapa de momentos em `
 ## O som do estralo (`estralo/`, 24/12/2026 ~15h48; o aluno: "preciso do som com o estralo no fim, que foi falado. vc consegue baixar ele ai?")
 **Escolhido pelo aluno em 24/12/2026 ~15h50, ouvindo 3 versões: a 3, `riser e estalo de dedos (aluno).mp3`** (4,2 s; na spec, `riser-estalo`): o riser dele, que sobe por 3,6 s, e um estalo de dedos de verdade no fim. O estalo é o Freesound 332604, "Single Finger Snap", do vckhaze, CC0 (uso livre), guardado em `estralo/`; para refazer, `estralo/montar.py`.
 - **De onde veio o pedido:** o grupo do WhatsApp, 23/12 às 22h46: o Yago, "coé aquele efeito sonoro do estralo quem tem"; o briza, "fingertips" (G2412-M0056 e M0057). As outras 2 versões tinham o "fingertips" do MyInstants e saíram.
-- **Uso:** o estalo cai no corte do hook para a fala (`"pico_em": "corte"`). Na cópia 100%, valem os sons do viral (a 12.4a); este entra se o viral tiver um parecido ou se o aluno pedir.
+- **Uso (o aluno, 24/12/2026 ~15h52):** no hook visual, no grupo dos outros 2 risers dele; o estalo acaba exatamente no fim do hook. No pedido do `editar_preset.py`: `{"som": "riser-estalo", "pico_em": "fim-do-hook"}` (serve para qualquer som: o editor mede quanto ele dura depois do golpe). Testado num hook de 5,0 s: o golpe aos 4,95 s e o silêncio aos 5,00 s, com a fala logo depois.
 
 ## O pack de efeitos sonoros do Gustavo (`pack-aula19/`, mandado pelo aluno em 16/11/2026 com a aula 19)
 - **O que é:** o pack que o Gustavo promete na aula 19 (0:49:46: "eu tenho um pack… vou achar e lanço pra vocês"), da pasta do Drive `1wX4AZAUy6evj_M2yfcarxBz2rSSMs-H0`. Ela tem 255 arquivos; aqui estão os 110 úteis, com os `.wav` em `.flac` (sem perda):

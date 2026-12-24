@@ -224,6 +224,15 @@ def janelas_db(arq, ini=0.0, fim=None, sr=16000, w=0.05, hp=250):
     return np.array([20 * np.log10(np.sqrt(np.mean(a[i:i + n] ** 2)) + 1e-9) for i in range(0, len(a) - n, n)]), w
 
 
+def cauda(som):
+    """Quanto o som dura depois do ponto mais forte, até sumir (30 dB abaixo dele, em janelas de 10 ms): para ele ACABAR num segundo certo
+    (24/12/2026, o aluno: "o estalo dos dedos tem que acabar exatamente quando acaba o hook visual")."""
+    arq, _, *fixo = SONS[som] if som in SONS else (som, 0); arq = arq if os.path.isabs(arq) else os.path.join(SONS_DIR, arq)
+    e, w = janelas_db(arq, hp=0, w=0.01); k = int(round(fixo[0] / w)) if fixo else int(e.argmax()); k = max(0, k - 3) + int(e[max(0, k - 3):k + 4].argmax()); j = k
+    while j < len(e) - 1 and e[j:j + 3].max() > e[k] - 30: j += 1
+    return max(0.0, (j + 1) * w - (fixo[0] if fixo else k * w))
+
+
 def achar_corte(arq):
     """O corte do pré-gancho para a fala: a 1ª troca de cena forte (score > 0,4) entre 1 e 9 s."""
     log = subprocess.run(['ffmpeg', '-hide_banner', '-t', '9', '-i', arq, '-vf', "select='gt(scene,0.4)',metadata=print", '-an', '-f', 'null', '-'],

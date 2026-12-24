@@ -308,6 +308,10 @@ def main():
     # 5: voz + sons + música, sem passar do pico
     sons = [dict(s, pico_em=rel(s['pico_em']) if not isinstance(s['pico_em'], str) else s['pico_em']) for s in P.get('sons', [])]
     sons = [s for s in sons if isinstance(s['pico_em'], str) or 0 <= s['pico_em'] <= dur]; am = '0:a'
+    for s in sons:
+        if s['pico_em'] == 'fim-do-hook':  # o som acaba no último instante do hook; a fala entra logo depois
+            if hr <= .2: sys.exit('"fim-do-hook" sem hook no pedido: dizer o segundo')
+            c = EV.cauda(s.get('som') or s['arquivo']); s['pico_em'] = hr - c; print(f"som: {s.get('som') or os.path.basename(s['arquivo'])} acaba aos {hr:.2f} s, no fim do hook (o golpe {c * 1000:.0f} ms antes)")
     if sons:
         ins, fs, r = EV.filtros_sons({'entrada': base, 'sons': sons, 'corte': P.get('corte')}, k); args += ins; fil += fs; k += len(sons); am = '[aout]'; [print('som:', x) for x in r]
     if P.get('musica'):
