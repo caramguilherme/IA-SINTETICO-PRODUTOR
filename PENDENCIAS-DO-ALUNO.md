@@ -41,7 +41,7 @@ Só se você quiser, mais para a frente:
 
 ## Ideias que esperam o seu ok (o detalhe na `FILA`)
 - **O N5** (o Google Vids), **o M1** (trocar a avatar na mesma conta do Insta), **o G2 de 22/12** (o vídeo longo no Face), **o G2 de 16/12** (a imagem própria do 1º take, sem hook) e **a V1** (a variação mínima do Felps: 2 ou 3 vídeos de 1).
-- **Mais contas no Muse:** para 4 vídeos por dia com 18 takes são 42 contas; faltam 38 (23/12). Você está juntando as informações com os alunos, e depois decidimos. **O documento único do Muse e o passo a passo** saem quando você avisar (21/12: "irei te avisar").
+- **Mais contas no Muse:** para 4 vídeos por dia com 18 takes são 42 contas; faltam 38 (23/12). Você está juntando as informações com os alunos, e depois decidimos. **O passo a passo para criar ou comprar contas do Muse: eu não faço** (24/12/2026 ~02h40). Eu tinha prometido em 21 e 22/12, e errei em prometer.
 - **Os testes que rendem mais vídeo sem conta nova** (o N4): o clipe de 30 s do Muse 2 e o Flow grátis de todo dia.
 - **Das propostas da Ane & Clécia (14/12):** a % de não seguidores e os comentários por view na leitura de 24 h; os posts salvos e a #manifestation na mineração; subir mais contas (7 alunos já disseram isso), com a mesma copy em avatares diferentes no mesmo dia.
 - **Os pontos 4 a 6 da (c)** da mineração de 14/12 (`referencias-virais/2026-12-14-mineracao/LEIA.md`).
