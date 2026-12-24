@@ -101,7 +101,7 @@
 - **N4 (gancho):** a data de nascimento ("Your birth date decides how 2027 opens for you"; a tela 6), com os signos como hoje.
 - **N5 (corpo):** o "best month" de 2027 e o "your 2027 number" (a tela 2) como curiosidade do mecanismo.
 - **Os briefings do Content Hub (14/12/2026, colados pelo aluno; `MATERIAIS-FUNIL-BRIEFINGS-14-12/LEIA.md`):**
-  - **F1 (congruência; proposta, espera o ok):** o CTA que serve aos 2 funis do link (o Abundance e o Life Path) é a leitura grátis da data de nascimento; nunca "3 cards", "3 numbers" ou "your 2027 numbers" (só o Abundance) nem "Life Path Number" (só o Life Path). Com a 2.6 suspensa (copiar 100%), só se o aluno quiser trocar a linha do CTA da copy copiada.
+  - **F1 (vencido em 24/12/2026 ~16h23: os 2 links da Nora abrem só o tarot, 12 de 12 aberturas; "3 cards" voltou a combinar com o quiz, e o "Life Path Number" não combina. O texto antigo:)** o CTA que serve aos 2 funis do link (o Abundance e o Life Path) é a leitura grátis da data de nascimento; nunca "3 cards", "3 numbers" ou "your 2027 numbers" (só o Abundance) nem "Life Path Number" (só o Life Path). Com a 2.6 suspensa (copiar 100%), só se o aluno quiser trocar a linha do CTA da copy copiada.
   - **F2 (ganchos e espelhos, tirados das VSLs e dos briefings):** do Life Path, "The water heater breaks? It's you.", "She's strong. She doesn't need anybody.", as 3 da manhã com a casa em silêncio e, no Face com "If" (a regra 3), "If you pay everyone's bills and nothing is left for you…"; do Abundance, "If 11:11 keeps showing up on your clock…", as "receiving souls" e o "I'm ready to receive a better life" (a afirmação, como o T27 e o T28 do nora99).
 - **Fora:** o "1 in 100,000" como promessa da Nora (a HONESTIDADE).
 

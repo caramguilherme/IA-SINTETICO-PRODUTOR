@@ -28,7 +28,7 @@ Só se você quiser, mais para a frente:
 - **O suporte do MVM em recesso de 24 a 27/12** (volta em 28/12): o que precisar deles, mandar em 23/12.
 - **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12: os saques vão sair cada vez mais por ela; em 23/12 o briza, no grupo: as vendas dele já caem só nela, e o saque tem de ser pedido).
 - **O rótulo de IA** no perfil e em cada post, no Insta e no Face (o Gustavo, 14 e 16/12).
-- **Baixar o briefing novo do Tarot Manifest no Content Hub** (é o funil dos links da Nora; o do Life Path não faz mais falta agora) e me mandar (o Gustavo, 21/12 19h12).
+- **Baixar o briefing novo do Tarot Manifest no Content Hub** (https://central.mvmcreators.com.br/appyon/content-hub, a área Auraly, o filtro Manifestação; não é a "Pesquisa" de 5/11, que já temos) (é o funil dos links da Nora; o do Life Path não faz mais falta agora) e me mandar (o Gustavo, 21/12 19h12).
 - **Segunda, 28/12: voltar à Larissa vilaca** (ela marcou: como foram os vídeos de venda no Insta e se as Páginas do Face ficaram de pé; ela disse em 23/12 15h12 que vai desligar a automação do Face para testar: o resultado serve para decidir a DM automática da Nora).
 - **Segunda, 28/12: a call com o Marcus** (combinar a hora; ver se o th entra). O que perguntar: se o avatar homem foi na mesma conta ou numa Página nova, e como ele monta o Flow + HeyGen "quase no automático". **Responder ao Lito** sobre rodar junto ("ainda não", 21/12).
 - **A foto de perfil nova** (a Nora com ~40 anos; o prompt foi mandado em 10/12).
