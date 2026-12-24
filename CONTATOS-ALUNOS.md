@@ -15084,3 +15084,18 @@ outra duvida irmao
 como vc põe hook só em alguns videos, os que tem hook pegam mais view que os que ja começam na fala?
 e na legenda do reels, vc poe texto e hashtag ou deixa vazia?
 ```
+
+## RECEBIDO (24/12/2026 ~01h45; Vinicius B (douthzs), a resposta de 23/12 18h34, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-vinicius-b-18h34.txt`; o novo são as linhas 29 e 30)
+- **Enviado (21/12 14h56):** a volta sobre o Muse e a pergunta de quantos vídeos por dia saem da conta legacy do HeyGen.
+- **Recebido (18h34, a quantos vídeos por dia a conta legacy do HeyGen dá; relato de 1 pessoa, regra 1.9; o 11):** "infinitos / nem sei dizer na vdd".
+- **O que fica:** **a conta legacy dele, com o Avatar 3 ilimitado, não tem limite que ele tenha sentido**; quantos vídeos ele de fato faz por dia, não disse.
+
+## SUGERIDO (24/12/2026 ~01h45; DM ao Vinicius B (douthzs), a volta à de 23/12 18h34 (7 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: a 1ª linha respondendo ao "infinitos", as outras 4 soltas; em troca, o número do Muse do aluno (~12 takes de 10 s por conta a cada 7 dias); os ★ 4 e 14, os 2 sem nada ainda na ficha dele, que tinha 6 Páginas em 11/12; o porquê, as quedas de dezembro e a Página única da Nora; fica se ele modela a copy quase igual ou reescreve (12/12, o 2l); a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+infinito é bom demais kkkkk aqui cada conta do muse me da uns 2 min de video na semana
+outra duvida vini
+nas tuas paginas do face, as promessas de dinheiro da copy vc deixa igual ao viral ou tira?
+e usa dm automatica pra quem comenta, ou o clique vem do story e do fixado?
+to perguntando pq vi mt pagina caindo esse mes, e aqui só tenho 1
+```
