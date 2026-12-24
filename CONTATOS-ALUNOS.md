@@ -15166,3 +15166,18 @@ vi no chat que vc ta com uma msg pra cada grupo de palavras e variando os cta
 desde que começou com isso, caiu mais alguma pagina?
 e a promessa de dinheiro na copy, vc tirou depois das restriçoes de novembro ou deixou igual?
 ```
+
+## RECEBIDO (24/12/2026 ~01h55; dudupm (eu.dudupm), a resposta de 23/12 20h21, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-dudupm-20h21.txt`; o novo são as linhas 18 e 19)
+- **Enviado (23/12 13h41 e 13h42):** as 50 contas na mão; as 4 do aluno, com ~12 takes por semana cada; as perguntas do e-mail (temporário ou Gmail) e do IP, de quantos vídeos por dia saíam com as 50 e de onde ele acha os hooks que funcionaram.
+- **Recebido (20h21, a quantos vídeos por dia saíam; relato de 1 pessoa, regra 1.9; o ★ 2n):** "já acabou o limite / em 5 dias" (o mesmo que tinha dito às 03h01).
+- **Sem resposta (o 2l):** o e-mail e o IP das 50 contas; onde acha os hooks que funcionaram (os perfis que segue, o explorar ou o Scoped; o ★ 6).
+- **O que fica:** **as 50 contas do Muse, criadas na mão, acabaram em 5 dias**; quantos vídeos deram, não disse.
+
+## SUGERIDO (24/12/2026 ~01h56; DM ao dudupm (eu.dudupm), a volta à de 23/12 20h21 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "já acabou o limite", as 2 últimas no fim da conversa; só 2 perguntas, porque das 4 de 23/12 13h41 veio resposta para 1; o que ficou no lugar do Muse (o 11; em 19/12 17h46 perguntou no chat onde pegam o Flow); o 5 e o ★ 14 pelo painel de 21/12 (18 vendas, 1.800 cliques; o #vitórias-dólar, 22/12 14h08); ficam o e-mail e o IP das contas, o ★ 6 (sem resposta), o ★ 4 e o 13; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+50 contas em 5 dias, o muse ta osso kkkk
+e agora que acabou, vc ta gerando os videos onde? flow, heygen?
+outra duvida irmao
+naquele dia das 18 vendas foram 1,8k cliques, vieram mais do story ou da dm automatica?
+```
