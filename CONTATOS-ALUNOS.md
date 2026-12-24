@@ -15450,3 +15450,24 @@ vi la no grupo a imagem que vc fez no muse, a da carta na testa, a pele ficou mt
 vc manda foto de referencia junto ou é só no prompt?
 to pra gerar a da minha avatar hj, no nano banana a pele sai meio lisa
 ```
+
+
+## RECEBIDO (24/12/2026 ~16h59; Marcus (chin4503), as respostas de 24/12 16h50, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-marcus-16h50.txt`)
+- **Enviado (23/12 17h45 e 17h46):** as 3 mensagens de ~17h45 (a hora da call de segunda e o th; se tomou restrição de mensagem com a DM; o teste do CTA nos primeiros 15 s).
+- **Recebido (16h50, à hora da call de segunda, 28/12):** "QQ horario man / Fechou".
+- **Recebido (16h50; relato de 1 pessoa, regra 1.9; o 11):** "é paizao / sepa fudeu kkakakka / Fiz 2 videos agr no Heygen / qnd fui fazer o terceiro / Ja n deixa mais gerar o video gratuito": **o vídeo grátis do HeyGen parou no 3º** (a prévia grátis que ele usava, 02/12).
+- **Sem resposta (o 2l):** se já tomou restrição de mensagem por causa da DM automática (o ★ 14); se o CTA nos primeiros 15 s segurou mais gente (o 3, desde 15/12).
+- **O que fica:** **a call pode ser em qualquer horário de segunda; o esquema do vídeo grátis do HeyGen, que sustentava a produção dele, parou hoje depois de 2 vídeos.**
+
+## SUGERIDO (24/12/2026 ~17h00; DM ao Marcus (chin4503), a volta às de 24/12 16h50 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas; a call de segunda, 28/12, às 17h30, a mesma hora que o aluno propôs em 23/12 (ele pode depois das 17h; o treino do aluno é às 19h), e o aluno troca se quiser; em troca, o Dudu Moletta, sem o nome, que também perdeu o vídeo grátis do HeyGen e foi para o flow + dream (24/12 15h22); o 11, como ele vai gerar agora; o 2l, o CTA nos primeiros 15 s (15 e 23/12); fica a restrição da DM (o ★ 14); a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> QQ horario man
+boa, segunda umas 17h30 entao, vou ver se o th consegue nesse horario tb
+>> Ja n deixa mais gerar o video gratuito
+eita, um mano me falou a msm coisa hj, acabou o bug pra ele tb
+ele largou o heygen e ta fazendo no flow + dream
+e agr vc vai fazer como, paga credito la ou vai so de flow?
+>> mensagem nova
+e aquele teste do cta nos primeiros 15s, segurou mais gente?
+```
