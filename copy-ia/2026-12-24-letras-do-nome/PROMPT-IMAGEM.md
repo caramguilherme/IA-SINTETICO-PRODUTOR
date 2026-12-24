@@ -15,7 +15,7 @@ Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparên
 ## O retoque (24/12/2026 ~17h58): 1 tentativa para tirar o que ainda parece foto produzida
 No grupo, o João Vitor e o Pedro Ferraz acharam boa; o Pablo Kelson, "cara de IA"; o João Vitor, depois: "Se colocar mais textura na pele, melhora" (17h57), e a linha da pele ficou mais forte. O que eu vejo nela: o cabelo arrumado demais, a camisa sem uso e o escuro liso demais. O prompt vai com a própria `imagem-nora.webp`; se não ficar melhor, vale a aprovada.
 ```
-Edite esta foto mantendo exatamente a mesma mulher, o mesmo rosto, a mesma pose, as mesmas mãos, o mesmo livro, o mesmo lugar e o mesmo enquadramento. Mude só o acabamento, para ela parecer uma foto comum tirada com a câmera frontal de um celular, sem edição nenhuma.
+Edite esta foto mantendo exatamente a mesma mulher, o mesmo rosto, a mesma pose, as mesmas mãos, o mesmo livro, o mesmo lugar e o mesmo enquadramento. Mude só o acabamento, para ela parecer um vídeo caseiro (UGC), gravado por uma pessoa comum com a câmera frontal do celular, sem edição nenhuma.
 
 Cabelo: menos arrumado, com frizz, fios desalinhados e a raiz um pouco oleosa, como no fim do dia. Nada de onda de salão.
 Camisa: a mesma, mas usada, com vincos de verdade na manga, no ombro e perto dos botões.

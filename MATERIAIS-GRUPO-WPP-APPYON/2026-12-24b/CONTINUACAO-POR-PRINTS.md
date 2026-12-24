@@ -38,5 +38,8 @@ Os prints têm os telefones de todos: ficam fora do git. Aqui está o texto, igu
 - **O "." (17h57; pelo final do número, o Pablo Kelson):** "cara de IA".
 - **Pedro Ferraz (17h57):** "Tá boa mano".
 - **João Vitor (17h57, no 2º print):** "Se colocar mais textura na pele, melhora".
-- **O que fica:** 2 a favor e 1 contra; a dica é a textura da pele. A leitura de hoje entre 16h14 e 17h56 não foi mandada.
+- **Pablo Kelson (17h58, no 3º print; o nome aparece no recado):** "deixa ela mais UGC tbm / mudando a roupa".
+- **Arthur Brisolara, o briza (17h58):** "ta bão dms".
+- **Fora do assunto (17h58):** o Yago Huann ao Vinicius Berlatto: "É daqui que eu vou tirando ideia pra formato e gancho" (rolando o feed).
+- **O que fica:** 3 a favor (o João Vitor, o Pedro Ferraz e o briza) e o Pablo contra; as dicas: mais textura na pele e mais cara de UGC. **A roupa:** o Pablo trocaria; na cópia 100% ela é a do viral (a 8.2), então fica, só mais usada, até o aluno dizer o contrário. A leitura de hoje entre 16h14 e 17h56 não foi mandada.
 
