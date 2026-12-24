@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+"""As travas da resposta ao aluno (24/12/2026; o aluno: "Fazer as 6 travas"). Chamada pela trava_aviso_hook.py (hook Stop), no fim
+de cada resposta. Barra a mensagem final (o que vem depois da última ferramenta) quando:
+1. (a trava 1; a 1.1 e a 1.2) ela tem pergunta, sugestão ou "não achei" e nada foi procurado neste turno: o buscar.py com um termo do
+   assunto, ou outra busca (ficha_aluno, buscar_assunto, conferir_volta, conferir_aviso, quem_falou, quem_apareceu), ou o FATOS lido.
+   Medido em 24/12: de 133 respostas com pergunta ou sugestão, 42 tinham saído sem busca nenhuma;
+2. (a trava 2; a 5.5 e a 6.2) ela leva um link do funil diferente, em qualquer letra, dos que estão no FATOS;
+3. (a trava 3) falta contar um item de uma leitura do Discord ou de um material novo (fichas/.a_contar.json, escrito pelo
+   contar_leitura.py e pela trava_envio.py). Para responder outra coisa no meio: a linha "Falta te contar: <n>".
+O que ela NÃO garante: que eu entendi o que a busca achou.
+Teste: python3 -I ferramentas-painel/testes/testar_seis_travas.py
+"""
+import json
+import os
+import re
+import sys
+import unicodedata
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+A_CONTAR = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.a_contar.json')
+PEDE = re.compile(r'\b(sugiro|minha sugestao|recomendo|minha recomendacao|eu faria|eu usaria|eu trocaria|nao achei|nao encontrei|nao esta registrad\w*|'
+                  r'me manda|me confirma|me diz)\b')
+OUTRAS = re.compile(r'(ficha_aluno|buscar_assunto|conferir_volta|conferir_aviso|quem_falou|quem_apareceu)\.py|FATOS-DO-ALUNO')
+LINK = re.compile(r'https?://[^\s)<>"\'`*|\]]+')
+
+
+def norm(s):
+    return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if unicodedata.category(c) != 'Mn')
+
+
+def turno(caminho):
+    """(a mensagem do aluno, a minha mensagem final, os comandos deste turno), lendo só o fim do transcript."""
+    tam, n = os.path.getsize(caminho), 16 << 20
+    while True:
+        with open(caminho, 'rb') as f:
+            f.seek(max(0, tam - n))
+            ls = f.read().decode('utf-8', 'ignore').split('\n')[(1 if n < tam else 0):]
+        dele, final, cmds, achou = '', [], [], False
+        for l in ls:
+            try:
+                e = json.loads(l)
+            except ValueError:
+                continue
+            m = e.get('message') or {}
+            c, papel = m.get('content'), m.get('role') or e.get('type')
+            if papel == 'user' and not e.get('isMeta'):
+                tx = c if isinstance(c, str) else ' '.join(b.get('text', '') for b in c if isinstance(b, dict) and b.get('type') == 'text') if isinstance(c, list) else ''
+                if tx.strip():
+                    dele, final, cmds, achou = tx, [], [], True
+            elif papel == 'assistant' and isinstance(c, list):
+                for b in c:
+                    if not isinstance(b, dict):
+                        continue
+                    if b.get('type') == 'tool_use':
+                        if b.get('name') != 'WrapUp':
+                            cmds.append(json.dumps(b.get('input') or {}, ensure_ascii=False))
+                        final = []
+                    elif b.get('type') == 'text':
+                        final.append(b.get('text', ''))
+        if achou or n >= tam:
+            return dele, '\n'.join(final), cmds
+        n *= 4
+
+
+def limpa(t):
+    """Sem os textos para copiar (as DMs passam pelo conferir_volta.py) e sem o que está entre aspas."""
+    t = re.sub(r'```.*?(```|$)', ' ', t, flags=re.S)
+    t = re.sub(r'(?m)^\s*>.*$', ' ', t)
+    return re.sub(r'"[^"\n]*"|“[^”\n]*”|https?://\S+', ' ', t)
+
+
+def procurou(cmds, dele, final):
+    alvo = norm(dele + ' ' + final)
+    for c in cmds:
+        if OUTRAS.search(c):
+            return True
+        if 'buscar.py' in c:
+            termos = [w for a, b in re.findall(r'\\"([^"\\]+)\\"|\'([^\']+)\'', c.split('buscar.py', 1)[1]) for w in re.findall(r'\w{4,}', norm(a or b))]
+            if any(w[:5] in alvo for w in termos):
+                return True
+    return False
+
+
+def links_certos():
+    t = open(os.path.join(RAIZ, 'FATOS-DO-ALUNO.md'), encoding='utf-8').read()
+    return {u.rstrip('.,;:') for u in LINK.findall(t) if 'auralyapp' in u and '\\_' not in u}
+
+
+def do_funil(u):
+    return bool(re.search(r'aural\w*\.com|[?&]aff=|dl7zx', u, re.I))
+
+
+def faltam_contar(final):
+    if not os.path.exists(A_CONTAR):
+        return []
+    itens = json.load(open(A_CONTAR, encoding='utf-8'))
+    alvo = norm(final)
+    if re.search(r'falta te contar: ?\**\d+', alvo):
+        return []
+    falta = []
+    for i in itens:
+        ps = re.findall(r'\w{4,}', norm(i['chave'])) or [norm(i['chave'])]
+        if sum(p in alvo for p in ps) * 2 < len(ps):
+            falta.append(i)
+    if not falta:
+        os.remove(A_CONTAR)
+    return falta
+
+
+def conferir(dados):
+    caminho = dados.get('transcript_path') or ''
+    if not os.path.exists(caminho):
+        return ''
+    dele, final, cmds = turno(caminho)
+    if not final.strip():
+        return ''
+    erros, t = [], limpa(final)
+    pede = '?' in t or PEDE.search(norm(t))
+    if pede and not procurou(cmds, dele, final):
+        erros.append('A BUSCA (a 1.1): a resposta tem pergunta, sugestão ou "não achei", e nada foi procurado neste turno. Rode python3 -I '
+                     'ferramentas-painel/buscar.py com 3 ou mais termos do assunto (e o FATOS), leia o que sair e veja se o aluno já respondeu, já decidiu '
+                     'ou já mandou. Se sim, tire a pergunta ou a sugestão.')
+    certos = links_certos()
+    for u in {x.rstrip('.,;:') for x in LINK.findall(final)}:
+        if do_funil(u) and u not in certos:
+            erros.append(f'O LINK (a 5.5): "{u}" não é igual, letra por letra, a nenhum link do funil no FATOS. Copie de lá.')
+    falta = faltam_contar(final)
+    if falta:
+        erros.append('FALTA CONTAR AO ALUNO: ' + '; '.join(f'{i["chave"]} ({i["o_que"][:90]})' for i in falta[:15]) + '. Ponha cada um na mensagem final, também o '
+                     f'que não serve, com o porquê; ou, se a resposta é sobre outra coisa, a linha "Falta te contar: {len(falta)}".')
+    return ('TRAVAS DA RESPOSTA (24/12/2026):\n- ' + '\n- '.join(erros)) if erros else ''
+
+
+if __name__ == '__main__':
+    try:
+        erro = conferir(json.load(sys.stdin))
+    except ValueError:
+        sys.exit(0)
+    if erro:
+        print(erro, file=sys.stderr)
+        sys.exit(2)

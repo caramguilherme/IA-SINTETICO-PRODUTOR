@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""O teste das 6 travas de 24/12/2026, com erros plantados: cada uma barra o erro e deixa passar o certo, pelos mesmos ganchos que rodam
+de verdade (trava_aviso_hook.py e trava_contatos_commit.py). Roda numa cópia pequena do projeto, com um GitHub de mentira.
+Uso: python3 -I ferramentas-painel/testes/testar_seis_travas.py [-v]"""
+import glob, json, os, re, shutil, subprocess, sys, tempfile, datetime
+from zoneinfo import ZoneInfo
+RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R = []
+AG = datetime.datetime.now(ZoneInfo('America/Sao_Paulo'))
+hora = lambda m=0: (AG + datetime.timedelta(minutes=m)).strftime('%d/%m/%Y ~%Hh%M')
+
+
+def ok(n, c, s=''):
+    R.append(bool(c)); print(('ok   ' if c else 'FALTA ') + n)
+    if not c and '-v' in sys.argv:
+        print('     →', s[-900:])
+
+
+def main():
+    with tempfile.TemporaryDirectory() as d:
+        P = os.path.join(d, 'p'); fp = os.path.join(P, 'ferramentas-painel'); os.makedirs(fp + '/fichas')
+        for f in glob.glob(RAIZ + '/ferramentas-painel/*.py'):
+            shutil.copy(f, fp)
+        shutil.copytree(RAIZ + '/ferramentas-painel/mineracao', fp + '/mineracao', ignore=shutil.ignore_patterns('__pycache__'))
+        for f in ('FATOS-DO-ALUNO.md', 'CLAUDE.md', 'CONTATOS-ALUNOS.md', 'PENDENCIAS-DO-ALUNO.md'):
+            shutil.copy(os.path.join(RAIZ, f), P)
+        os.makedirs(P + '/HISTORICO-DISCORD'); os.makedirs(P + '/bin')
+        for f in glob.glob(RAIZ + '/HISTORICO-DISCORD/*_23-12_00h47_a_17h19.md'):
+            shutil.copy(f, P + '/HISTORICO-DISCORD')
+        shutil.copytree(RAIZ + '/copy-ia/2026-12-15-familia-no-ceu-marlowe', P + '/copy-ia/2026-12-15-familia-no-ceu-marlowe')
+        open(P + '/.gitignore', 'w').write('ferramentas-painel/fichas/\n__pycache__/\nbin/\n')
+        open(P + '/bin/gh', 'w').write('#!/bin/sh\ncat "$(dirname "$0")/privado"\n'); os.chmod(P + '/bin/gh', 0o755)
+        open(P + '/bin/privado', 'w').write('true\n')
+        env = dict(os.environ, PATH=P + '/bin:' + os.environ['PATH'])
+        g = lambda *a: subprocess.run(['git', '-C', P, '-c', 'user.name=t', '-c', 'user.email=t@t', *a], capture_output=True, text=True)
+        g('init', '-q', '-b', 'main'); g('add', '-A'); g('commit', '-qm', 'x')
+        subprocess.run(['git', 'init', '-q', '--bare', d + '/r.git']); g('remote', 'add', 'origin', d + '/r.git'); g('push', '-q', 'origin', 'main'); g('fetch', '-q', 'origin')
+
+        def py(f, *a, ent=''):
+            r = subprocess.run([sys.executable, '-I', 'ferramentas-painel/' + f, *a], cwd=P, capture_output=True, text=True, input=ent, env=env)
+            return r.returncode, r.stdout + r.stderr
+        env_cmd = lambda c='git add -A && git commit -qm x && git push -q origin main': py('trava_contatos_commit.py', ent=json.dumps({'tool_input': {'command': c}}))
+
+        def esc(f, t, modo='w'):
+            os.makedirs(os.path.dirname(os.path.join(P, f)), exist_ok=True); open(os.path.join(P, f), modo, encoding='utf-8').write(t)
+
+        def limpo():
+            g('reset', '-q', '--hard', 'origin/main'); g('clean', '-fdq')
+
+        def resp(txt, cmds=(), dele='oi'):
+            ls = [{'type': 'user', 'message': {'role': 'user', 'content': dele}}]
+            ls += [{'type': 'assistant', 'message': {'role': 'assistant', 'content': [{'type': 'tool_use', 'name': 'Bash', 'input': {'command': c}}]}} for c in cmds]
+            ls += [{'type': 'assistant', 'message': {'role': 'assistant', 'content': [{'type': 'text', 'text': txt}]}}]
+            open(d + '/t.jsonl', 'w').write('\n'.join(json.dumps(x) for x in ls))
+            return py('trava_aviso_hook.py', ent=json.dumps({'transcript_path': d + '/t.jsonl'}))
+        face = next(u for u in re.findall(r'https://app\.auraly\S+', open(P + '/FATOS-DO-ALUNO.md', encoding='utf-8').read()) if 'content=FACE' in u and '\\' not in u).rstrip('`.,)')
+
+        # 1. a busca antes de perguntar ou sugerir
+        c, s = resp('Posso mudar o horário para as 21h?'); ok('1. pergunta sem busca: barra', c == 2 and 'A BUSCA' in s, s)
+        c, s = resp('Eu faria os 2 vídeos às 21h.'); ok('1. sugestão sem busca: barra', c == 2, s)
+        c, s = resp('Não achei isso.'); ok('1. "não achei" sem busca: barra', c == 2, s)
+        c, s = resp('Posso mudar o horário para as 21h?', ['python3 -I ferramentas-painel/buscar.py "horário" "21h" "treino"']); ok('1. com a busca do assunto: passa', c == 0, s)
+        c, s = resp('Posso mudar o horário para as 21h?', ['python3 -I ferramentas-painel/buscar.py "canela" "pote"']); ok('1. busca de outro assunto: barra', c == 2, s)
+        c, s = resp('Feito, está no GitHub.'); ok('1. resposta sem pergunta nem sugestão: passa', c == 0, s)
+        c, s = resp('Manda assim:\n```\nvc posta qnts por dia?\n```'); ok('1. a pergunta dentro da DM não conta', c == 0, s)
+        # 2. o link e os textos do post
+        c, s = resp('O link: ' + face); ok('2. o link certo na resposta: passa', c == 0, s)
+        c, s = resp('O link: ' + face.replace('dl7zx6ks', 'dl7zx6k5')); ok('2. 1 letra trocada no link: barra', c == 2 and 'O LINK' in s, s)
+        pasta = 'copy-ia/2026-12-25-teste'; base = open(P + '/copy-ia/2026-12-15-familia-no-ceu-marlowe/POSTAGEM-E-STORY.md', encoding='utf-8').read()
+        novo = base.replace('The secret I left just for you is right here', 'What heaven saved for you this week is waiting')
+
+        def post(t, dia='2026-12-25'):
+            esc(pasta + '/POSTAGEM-E-STORY.md', t); return py('conferir_post.py', pasta, '--postagem', dia)
+        c, s = post(novo); ok('2. os textos certos: passam', c == 0, s)
+        c, s = env_cmd(); ok('2. post conferido: o commit passa', c == 0, s)
+        esc(pasta + '/POSTAGEM-E-STORY.md', novo.replace('🔮', '✨')); c, s = env_cmd(); ok('2. post mudado depois de conferido: o commit barra', c == 2 and 'conferir_post' in s, s)
+        for n, de, para in (('o link do Face cortado', '&aff=dl7zx6ks', ''), ('link na legenda do Insta', 'The secret is waiting in my story', 'open auralyapp.com'),
+                            ('o Face pedindo palavra', 'Tell me what you are asking', 'Comment 222 and tell me'), ('6 hashtags no Insta', '#manifestation', '#a1b #manifestation'),
+                            ('data na legenda', "who's gone on to heaven", 'before December 28th'), ('o story sem o rótulo de IA', 'rótulo de IA', 'som')):
+            assert de in novo, de
+            c, s = post(novo.replace(de, para)); ok(f'2. {n}: barra', c == 1, s)
+        c, s = post(base); ok('2. o mesmo comentário do Face a 10 dias: barra', c == 1 and '2 semanas' in s, s)
+        limpo()
+        # 3. contar tudo
+        H = sorted('HISTORICO-DISCORD/' + os.path.basename(f) for f in glob.glob(P + '/HISTORICO-DISCORD/*17h19.md'))
+        CO = 'HISTORICO-DISCORD/CONTAR_23-12_00h47_a_17h19.md'
+        py('contar_leitura.py', 'preparar', *H); t = open(os.path.join(P, CO), encoding='utf-8').read(); n = t.count('- **C')
+        ok(f'3. acha o que chegou na leitura real ({n} itens, com o PDF do Adão e o link do Anderson)', n >= 15 and re.search('Adão Gomes · documento', t) and re.search(r'Anderson lucinda · link', t))
+        esc('CLAUDE.md', re.sub(r'(Discord lido até \(a )\d+ª', r'\g<1>99ª', open(P + '/CLAUDE.md', encoding='utf-8').read()))
+        c, s = env_cmd(); ok('3. a leitura nova sem a lista feita: o commit barra', c == 2 and 'O QUE CONTAR' in s, s)
+        c, s = py('contar_leitura.py', 'conferir', CO); ok('3. itens em branco: não passa', c == 1 and s.count('falta "CONTA:"') == n, s)
+        ch = [l + ('CONTA: chegou isto, e serve para a Nora porque sim' if re.search(r'documento|link|prompt|ThaísFrias', l) else 'NADA: dúvida solta, sem nada que ensine') if l.startswith('- **C') else l for l in t.split('\n')]
+        esc(CO, '\n'.join(re.sub(r'(documento, prompt.*→ )CONTA', r'\1NADA', l) for l in ch)); c, s = py('contar_leitura.py', 'conferir', CO); ok('3. esconder um documento: não passa', c == 1 and 'sempre CONTA' in s, s)
+        esc(CO, '\n'.join(l for l in ch if '**C05**' not in l)); c, s = py('contar_leitura.py', 'conferir', CO); ok('3. apagar um item: não passa', c == 1 and 'C05' in s, s)
+        esc(CO, '\n'.join(ch)); c, s = py('contar_leitura.py', 'conferir', CO); ok('3. tudo preenchido: passa', c == 0, s)
+        ok('3. depois dela, a trava do que contar sai do commit', 'O QUE CONTAR' not in env_cmd()[1])
+        c, s = resp('A leitura está registrada.'); ok('3. a resposta que não conta os itens: barra', c == 2 and 'Adão Gomes' in s and 'ThaísFrias' in s, s)
+        c, s = resp('Sobre o vídeo, está pronto. Falta te contar: 5 itens da leitura.'); ok('3. a resposta de outro assunto, com a linha do que falta: passa', c == 0, s)
+        c, s = resp('Adão Gomes mandou um PDF, o Tom Creator também, o Anderson Lucinda um código, o Javier pediu ajuda e a ThaísFrias vendeu.'); ok('3. a resposta que conta todos: passa', c == 0, s)
+        ok('3. e a pendência some', not os.path.exists(fp + '/fichas/.a_contar.json')); limpo()
+        esc('MATERIAIS-AULA-TESTE/LEIA.md', '# Aula\n\nO resumo.\n'); c, s = env_cmd(); ok('3. a aula nova sem "O que contar ao aluno": barra', c == 2, s)
+        esc('MATERIAIS-AULA-TESTE/LEIA.md', '# Aula\n\n## O que contar ao aluno\n- **O prompt do gancho lunar:** serve\n'); c, s = env_cmd(); ok('3. com a seção: passa', c == 0, s)
+        c, s = resp('A aula está salva.'); ok('3. e a resposta sem o item da aula: barra', c == 2 and 'gancho lunar' in s, s)
+        os.path.exists(fp + '/fichas/.a_contar.json') and os.remove(fp + '/fichas/.a_contar.json'); limpo()
+        esc('TRANSCRICOES/2026-12-25-aula-nova.md', 'fala'); c, s = env_cmd(); ok('3. a transcrição de aula que nenhum LEIA cita: barra', c == 2, s); limpo()
+        # 4. o envio ao GitHub
+        ok('4. repositório privado e nada de sensível: passa', env_cmd()[0] == 0)
+        esc('../p/bin/privado', 'false\n'); c, s = env_cmd('git push -q origin main'); ok('4. repositório público: barra', c == 2 and 'PÚBLICO' in s, s)
+        esc('../p/bin/privado', ''); c, s = env_cmd('git push -q origin main'); ok('4. sem conseguir conferir: barra', c == 2, s); esc('../p/bin/privado', 'true\n')
+        for n, x in (('chave de API', 'a api da assemblyai: ' + 'a1b2c3d4' * 4), ('chave sk-', 'sk-' + 'Ab1' * 10), ('chave no formato UUID', 'token: ' + '1b2c3d4e-5f60' + '-4a7b-8c9d-0e1f2a3b4c5d'), ('senha', 'senha' + ': ' + 'Teste9876'), ('telefone com +55', '+55 11 9' + '8888-4521'),
+                     ('telefone sem o +', '(11) 9' + '8888-4521'), ('CPF', '123.456' + '.789-09'), ('e-mail', 'fulano.teste' + '@gmail.com')):
+            esc('NOTA.md', x + '\n'); c, s = env_cmd(); ok(f'4. {n} num arquivo: barra, sem mostrar o valor', c == 2 and 'NOTA.md' in s and x[-9:] not in s, s)
+        for n, x in (('link de briefing com "api"', 'https://api.appyoncreators.com/api/drive/files/1b2c3d4e-5f60-4a7b-8c9d-0e1f2a3b4c5d/content'), ('nome de take perto de "secret"', 'the secret stays → d2512-oracao-preta-T09-FACE-1o-comentario')):
+            esc('NOTA.md', x + '\n'); c, s2 = env_cmd(); ok(f'4. {n}: passa', c == 0, s2)
+        esc('NOTA.md', 'fulano.teste' + '@gmail.com\n'); s = env_cmd()[1]
+        cod = re.search(r'código (\w{10})', s).group(1); py('trava_envio.py', '--liberar', cod, 'e-mail de mentira do teste'); ok('4. o alarme falso liberado com o motivo: passa', env_cmd()[0] == 0)
+        esc('NOTA.md', '+55 11 9' + '8888-4521\n'); g('add', '-A'); g('commit', '-qm', 'y'); c, s = env_cmd('git push -q origin main'); ok('4. o telefone num commit ainda não enviado: barra o push', c == 2, s); limpo()
+        # 5. a hora
+        for n, x, q in ((f'hora adiantada no meio do texto', f'nota de {hora(60)} aqui', 2), ('compromisso futuro sem o "~"', 'call em ' + hora(600).replace('~', 'às '), 0), ('a hora de agora', f'- **{hora()}, decisão**', 0),
+                        ('citar uma hora antiga no meio', f'decidido (a de {hora(-180)})', 0)):
+            esc('NOTA.md', x + '\n'); c, s = env_cmd(); ok(f'5. {n}: {"barra" if q else "passa"}', c == q, s)
+        limpo()
+        # a entrada atrasada, com o relógio fixo às 15h (de madrugada, 3 horas atrás já é outro dia)
+        import importlib.util
+        sp = importlib.util.spec_from_file_location('te', fp + '/trava_envio.py'); te = importlib.util.module_from_spec(sp); sp.loader.exec_module(te)
+        x = datetime.datetime(2026, 12, 25, 15, 0); h = lambda l, f='NOTA.md', v=(): te.horas([(f, l)], list(v), x)
+        ok('5. entrada nova de diário com 3 h de atraso: barra', h('- **25/12/2026 ~12h00, decisão**') and h('## O quadro (25/12/2026 ~12h00)'))
+        ok('5. a mesma hora citada no meio da linha: passa', not h('- **25/12/2026 ~14h55, decisão** (a de 25/12/2026 ~12h00)'))
+        ok('5. a hora que já estava na linha trocada: passa', not h('- **25/12/2026 ~12h00, decisão nova**', v=['- **25/12/2026 ~12h00, decisão**']))
+        ok('5. a hora dentro de uma conversa de outra pessoa: passa', not h('às 25/12/2026 ~18h00', 'HISTORICO-DISCORD/chat.md'))
+        # 6. as 4 que mais se repetem
+        M = 'referencias-virais/2026-12-24-mineracao'; import random; rnd = random.Random(3); W = ['w' + str(i) for i in range(400)]
+        copias = {k: [rnd.choice(W) for _ in range(120)] for k in 'ABCDEF'}
+        vs = 'A A A B B C C D E F'.split(); contas = ['@a', '@b', '@c', '@a', '@d', '@e', '@e', '@f', '@g', '@h']; vw = [10, 90, 50, 20, 30, 40, 60, 900, 800, 700]
+        for i, k in enumerate(vs, 1):
+            esc(f'{M}/transcricoes/m{i:02d}.txt', '[en; a fala começa em 0 s] ' + ' '.join(copias[k]))
+        MR = lambda *a: py('mineracao/mais_repetidas.py', M, *a)
+        c, s = MR(); ok('6. vídeo sem a conta: para', c == 1 and 'SEM A CONTA' in s, s)
+        esc(f'{M}/contas.tsv', ''.join(f'{i:02d}\t{contas[i - 1]}\t{vw[i - 1]} mil\t{"3 d" if i == 10 else "1 d"}\n' for i in range(1, 11)))
+        c, s = MR(); j = json.load(open(os.path.join(P, M, 'MAIS-REPETIDAS.json'))) if c == 0 else {'copias': []}
+        ok('6. a ordem: contas, depois vídeos, depois views; de cada copy, o de mais views', [x['escolhido'] for x in j['copias']] == ['m02', 'm05', 'm07', 'm08', 'm09'], s)
+        ok('6. o de 3 dias fica de fora', 'm10' in s and 'mais de 2 dias' in s, s)
+        esc(f'{M}/transcricoes/m09.txt', '[en; x] ' + ' '.join(copias['D'][:60] + copias['E'][60:])); c, s = MR(); ok('6. a copy parecida pela metade: manda ler e decidir', c == 1 and 'm08 e m09' in s, s)
+        ok('6. decidida com o motivo: segue', MR('--separar', 'm08=m09', 'outro corpo')[0] == 0)
+
+        def cp(bl, dia='2026-12-25', *x):
+            fala = open(os.path.join(P, M, 'transcricoes', bl + '.txt')).read().split('] ', 1)[1].split()
+            esc('copy-ia/2026-12-25-t/TAKES-GS-FOCUS-HUB.txt', '\n'.join(' '.join(fala[i:i + 20]) for i in range(0, len(fala), 20)))
+            esc('v/2026-12-24-mineracao/' + bl + '.txt', ' '.join(fala)); return py('conferir_copy.py', 'copy-ia/2026-12-25-t', '--viral', f'v/2026-12-24-mineracao/{bl}.txt', '--postagem', dia, *x)
+        c, s = cp('m02'); ok('6. a copy da lista, do vídeo certo: passa e diz quantas contas', c == 0 and '3 conta(s) e 3 vídeo(s)' in s, s)
+        c, s = cp('m01'); ok('6. a mesma copy, do vídeo com menos views: barra', c == 1 and 'm02' in s, s)
+        c, s = cp('m09'); ok('6. a 5ª da lista: barra', c == 1 and 'só as 4' in s, s)
+        c, s = cp('m02', '2026-12-28'); ok('6. mineração de 4 dias: barra', c == 1 and '2 dias' in s, s)
+        c, s = cp('m09', '2026-12-25', '--fora-da-lista', 'o aluno: "quero essa"'); ok('6. fora da lista por ordem do aluno: passa', c == 0, s)
+    print('TODOS PASSARAM' if all(R) else f'{R.count(False)} FALTANDO', f'({len(R)} checagens)')
+    sys.exit(not all(R))
+
+
+if __name__ == '__main__':
+    main()

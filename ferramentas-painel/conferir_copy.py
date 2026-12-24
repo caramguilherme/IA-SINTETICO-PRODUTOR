@@ -7,7 +7,10 @@ Confere, na cópia 100% de um vídeo minerado (a 3.1b e a 2.6 suspensa):
    que o aluno mandou, declaradas com o motivo (--troca) (o erro de 15/12: a 1ª copy da marlowe saiu da fala do
    nora99, com ajustes, e não da transcrição);
 2. as datas: o dia da semana bate com a data, e toda data cai entre a véspera do post e 3 dias depois dele;
-3. o tamanho dos takes: nenhum take vazio nem acima de --max-palavras (22, a 3.3).
+3. o tamanho dos takes: nenhum take vazio nem acima de --max-palavras (22, a 3.3);
+4. (24/12/2026, a trava 6 das 6) a copy é uma das 4 que mais se repetem na mineração (o MAIS-REPETIDAS.json, do
+   `mineracao/mais_repetidas.py`), do vídeo escolhido, e a mineração é de até 2 dias antes do post (a 13.3b e a 1.6).
+   Só por ordem do aluno: --fora-da-lista "<o que ele disse>".
 Passou: grava `CONFERIDO.json` na pasta, com a impressão dos takes; o hook do commit (`trava_copy_commit.py`) barra os
 takes de uma pasta de 22/12 em diante sem ela ou com ela velha.
 
@@ -116,8 +119,34 @@ def conferir_datas(fala, post):
     return erros
 
 
+def da_lista(viral, bloco, post):
+    """(erros, em quantas contas e vídeos a copy se repetiu)"""
+    m = re.search(r'(\d{4}-\d\d-\d\d)-mineracao', viral)
+    n = re.search(r'm\d\d', bloco or os.path.basename(viral))
+    if not m or not n:
+        return ['não sei de que mineração é o viral (o --viral de uma mineração e o --bloco mNN)'], None
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    arq = os.path.join(raiz, 'referencias-virais', m.group(0), 'MAIS-REPETIDAS.json')
+    if not os.path.exists(arq):
+        return [f'falta a tabela das que mais se repetem: rode o mineracao/mais_repetidas.py referencias-virais/{m.group(0)}'], None
+    j, erros = json.load(open(arq, encoding='utf-8')), []
+    lugar = next((k for k, c in enumerate(j['copias'], 1) if n.group(0) in c['videos']), None)
+    if lugar is None:
+        return [f'o {n.group(0)} não está na tabela (tem mais de 2 dias ou não é desta mineração)'], None
+    c = j['copias'][lugar - 1]
+    if lugar > 4:
+        erros.append(f'o {n.group(0)} é o {lugar}º da lista: só as 4 que mais se repetem viram vídeo (a 13.3b)')
+    elif c['escolhido'] != n.group(0):
+        erros.append(f'nesta copy, o de mais views é o {c["escolhido"]} ({c["conta"]}), não o {n.group(0)}')
+    d = (post - datetime.date.fromisoformat(m.group(1))).days
+    if d > 2 or d < 0:
+        erros.append(f'a mineração é de {m.group(1)} e o post, de {post}: só virais de até 2 dias')
+    return erros, {'lugar': lugar, 'contas': len(c['contas']), 'videos': len(c['videos']), 'conta': c['conta'], 'views': c['views']}
+
+
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument('--fora-da-lista', default='', help='só por ordem do aluno: o que ele disse')
     ap.add_argument('pasta')
     ap.add_argument('--viral', required=True)
     ap.add_argument('--bloco')
@@ -177,6 +206,14 @@ def main():
 
     # 2. as datas
     erros += conferir_datas(fala, post)
+    # 4. a lista das que mais se repetem
+    e4, repete = da_lista(a.viral, a.bloco, post)
+    if a.fora_da_lista.strip():
+        print(f'FORA DA LISTA, por ordem do aluno: {a.fora_da_lista}')
+    else:
+        erros += e4
+    if repete:
+        print(f'a copy se repetiu em {repete["contas"]} conta(s) e {repete["videos"]} vídeo(s); a {repete["lugar"]}ª da lista; copiada da {repete["conta"]}')
     # 3. os takes
     liberadas = []
     for n, t in enumerate(takes, 1):
@@ -196,7 +233,7 @@ def main():
         return 1
     sha = hashlib.sha1(takes_txt.encode('utf-8')).hexdigest()
     json.dump({'takes_sha1': sha, 'quando': agora().strftime('%d/%m/%Y %Hh%M'), 'viral': a.viral, 'bloco': a.bloco,
-               'postagem': a.postagem, 'trocas': trocas, 'manter': a.manter, 'max_palavras': a.max_palavras},
+               'postagem': a.postagem, 'trocas': trocas, 'manter': a.manter, 'repete': repete, 'fora_da_lista': a.fora_da_lista, 'max_palavras': a.max_palavras},
               open(os.path.join(a.pasta, 'CONFERIDO.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('\npassou: a fala igual à do viral (só as datas e as trocas declaradas), as datas certas e os takes no '
           'tamanho. CONFERIDO.json gravado.')

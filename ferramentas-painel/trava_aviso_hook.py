@@ -64,6 +64,18 @@ def main():
     if g.returncode == 2:
         print(g.stderr, file=sys.stderr)
         sys.exit(2)
+    # as travas da resposta (24/12/2026; o aluno: "Fazer as 6 travas"): a busca antes de perguntar ou sugerir, o link e o que falta contar
+    try:
+        import importlib.util
+        s = importlib.util.spec_from_file_location('trava_resposta', os.path.join(RAIZ, 'ferramentas-painel', 'trava_resposta.py'))
+        tr = importlib.util.module_from_spec(s)
+        s.loader.exec_module(tr)
+        erro = tr.conferir(dados)
+    except Exception as e:
+        erro = '' if dados.get('stop_hook_active') else f'a trava_resposta.py deu erro ({type(e).__name__}: {e}): consertar'
+    if erro:
+        print(erro, file=sys.stderr)
+        sys.exit(2)
     txt = norm(texto_da_resposta(caminho))
     achados = sorted(set(m.group(0) for m in AVISO.finditer(txt)))
     if not achados:

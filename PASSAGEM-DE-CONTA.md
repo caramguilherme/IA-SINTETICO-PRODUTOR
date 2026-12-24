@@ -13,7 +13,9 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
    - **os fatos vencidos:** o aluno tem **4 contas do Muse** ("criei 3 e na 4ª travou" não se diz mais).
 4. **As leituras:** a 50ª do Discord está registrada (os marcadores na seção 1 do `CLAUDE.md`; o que entra na 51ª, no `HISTORICO-DISCORD/PARA-A-PROXIMA-LEITURA.md`). O grupo do WhatsApp foi lido até 23/12/2026 15h01, pela skill `leitura-grupo-wpp`; a próxima exportação vai em outra pasta.
 5. **As mensagens que faltam sair e as retomadas com data:** o `PENDENCIAS`, "As mensagens que faltam mandar".
-6. **O que é local, fora do git:** as marcas em `ferramentas-painel/fichas/` (`.passou.json`, `.alarmes.json`, `.leitura.json`, `.assunto.json`). Na conta nova, rodar a `ficha_aluno.py` e o `conferir_volta.py` de novo antes de salvar uma volta.
+6. **O que é local, fora do git:** as marcas em `ferramentas-painel/fichas/` (`.passou.json`, `.alarmes.json`, `.leitura.json`, `.assunto.json`, e o `.a_contar.json`, o que falta contar ao aluno de uma leitura: contar antes de trocar de conta). Na conta nova, rodar a `ficha_aluno.py` e o `conferir_volta.py` de novo antes de salvar uma volta.
+
+7. **As 6 travas de 24/12/2026 ~01h26** (o `ferramentas-painel/LEIA.md`, "As 6 travas"): a busca antes de perguntar ou sugerir, os textos do post, o que contar das leituras, o envio ao GitHub, a hora e as 4 copies que mais se repetem. Quando uma barrar, a mensagem dela diz o que fazer.
 
 ## O jeito das conversas (as regras inteiras no topo do `CONTATOS-ALUNOS.md`, os itens 2 a 2s)
 1. **Salvar o colado** em `MATERIAIS-DMS-COLADAS/<data>-<nome>-<hora>.txt`; os áudios, numa pasta própria, transcritos com o `ferramentas-painel/transcrever_audios_dm.py <pasta> <saida.json>`.

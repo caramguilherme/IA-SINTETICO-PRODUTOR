@@ -36,8 +36,19 @@ def main():
     except Exception:
         return 0
     cmd = (d.get('tool_input') or {}).get('command', '')
+    # as travas do envio (24/12/2026; o aluno: "Fazer as 6 travas"): o privado, as chaves, a hora, o que contar, os textos do post
+    try:
+        import importlib.util
+        s = importlib.util.spec_from_file_location('trava_envio', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'trava_envio.py'))
+        te = importlib.util.module_from_spec(s)
+        s.loader.exec_module(te)
+        envio = te.conferir(cmd)
+    except Exception as e:
+        envio = [f'a trava_envio.py deu erro ({type(e).__name__}: {e}): consertar antes do envio']
+    if envio:
+        print('TRAVAS DO ENVIO (24/12/2026):\n- ' + '\n- '.join(envio), file=sys.stderr)
     if 'git commit' not in cmd:
-        return 0
+        return 2 if envio else 0
     diff = subprocess.run(['git', '-C', RAIZ, 'diff', 'HEAD', '-U0', '--', 'CONTATOS-ALUNOS.md'],
                           capture_output=True, text=True).stdout
     novas = [l[1:] for l in diff.split('\n') if l.startswith('+') and not l.startswith('+++')]
@@ -98,7 +109,7 @@ def main():
     if erros:
         print('TRAVA DO COMMIT DO CONTATOS (21/12/2026):\n- ' + '\n- '.join(erros), file=sys.stderr)
         return 2
-    return 0
+    return 2 if envio else 0
 
 
 if __name__ == '__main__':

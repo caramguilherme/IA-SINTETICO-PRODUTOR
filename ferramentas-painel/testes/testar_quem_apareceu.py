@@ -2,6 +2,8 @@
 """O teste das 3 proteções da troca da ordem (24/12/2026): a lista de quem apareceu, o começo do CONTATOS sempre lido e o nome
 trocado ou repetido, mais a trava do commit. Roda numa cópia em links; não grava nada no projeto.
 Uso: python3 -I ferramentas-painel/testes/testar_quem_apareceu.py"""
+import datetime
+from zoneinfo import ZoneInfo
 import json, os, re, shutil, subprocess, sys, tempfile
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI)); sys.path.insert(0, AQUI)
@@ -38,6 +40,7 @@ def main():
         cl = os.path.join(d, 'CLAUDE.md'); t = open(cl, encoding='utf-8').read(); os.unlink(cl); open(cl, 'w', encoding='utf-8').write(t)
         g = lambda *a: subprocess.run(['git', '-C', d, '-c', 'user.name=t', '-c', 'user.email=t@t', *a], capture_output=True, text=True)
         g('init', '-q'); g('add', 'CLAUDE.md'); g('commit', '-qm', 'x')
+        open(os.path.join(d, '.git', 'info', 'exclude'), 'w').write('*\n')  # só o CLAUDE.md conta: o resto não é arquivo novo (a trava_envio.py)
 
         def py(f, *a, ent=''):
             r = subprocess.run([sys.executable, '-I', 'ferramentas-painel/' + f, *a], cwd=d, capture_output=True, text=True, input=ent)
@@ -76,6 +79,7 @@ def main():
         ok('a leitura nova com a lista feita e não lida: barra', hook()[0] == 2)
         ok('o código errado não marca como lida', py('quem_apareceu.py', '--lido', 'zzzzzz')[0] != 0 and hook()[0] == 2)
         cod = ''.join(re.findall(r'CÓDIGO DA LISTA, parte \d de 2: (\w+)', tx))
+        json.dump({'quando': datetime.datetime.now(ZoneInfo('America/Sao_Paulo')).strftime('%Y-%m-%d %H:%M')}, open(os.path.join(d, 'ferramentas-painel', 'fichas', '.contar.json'), 'w'))  # a outra trava da leitura (contar_leitura.py), aqui já feita
         ok('com o código certo, o commit passa', py('quem_apareceu.py', '--lido', cod)[0] == 0 and hook()[0] == 0)
         m = os.path.join(d, 'ferramentas-painel', 'fichas', '.apareceram.json'); j = json.load(open(m)); j['lido'] = '2026-12-01 10:00'; json.dump(j, open(m, 'w'))
         ok('a lista de uma leitura antiga não vale para a nova', hook()[0] == 2)
