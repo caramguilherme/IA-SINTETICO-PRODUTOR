@@ -331,3 +331,6 @@ legenda simples (Inter branca, até ~6 palavras, 2 linhas no máximo) **no meio 
 
 ## A música da 12.2 até 24/12/2026 (trocada a pedido do aluno: sem música padrão, -15 dB no volume dela)
 **e a música** (a que você mandar, -18 dB da voz)
+
+## O tamanho do take da 3.3 até 24/12/2026 ~15h41 (trocado a pedido do aluno: até 25)
+Até 22 palavras por take, inglês dos EUA. **[trava: o `conferir_copy.py`]** (P6, P41)

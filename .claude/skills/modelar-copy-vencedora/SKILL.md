@@ -157,6 +157,6 @@ Antes de virar roteiro, a NOVA COPY passa pelas regras do `CLAUDE.md` (seção 2
 - **P42:** sem ameaça, medo, "antes que desapareça" nem loop antes do CTA. Se o fundamento vencedor da original for uma ameaça, o esqueleto fica e a ameaça sai, e isso vai escrito na seção 3 como CORTADO. **Desde 15/12 o vídeo da Nora pode levar a ameaça do viral, nas 2 redes** (decisão do aluno): na hora de modelar, ele decide se ela fica.
 - **HONESTIDADE:** prova nova só real (o Trustpilot de `provas-trustpilot/`); o colchete da skill é preenchido com isso ou sai. Nada de nome do app, preço, "free" ou cartas antes do quiz; "your private reading".
 - **O CTA** segue a 5.1 do `REGRAS-DA-NORA.md` (na cópia, o do viral; fora dela, o padrão do story).
-- **A fala gerada** (Muse ou Flow): até ~22 palavras por take, sem "link" e, se o filtro barrar, sem o "private".
+- **A fala gerada** (Muse ou Flow): até 25 palavras por take (a 3.3), sem "link" e, se o filtro barrar, sem o "private".
 - **No Face:** é o mesmo vídeo do Insta (15/12/2026, a seção 4 do `REGRAS-DA-NORA.md`); a ameaça e o dinheiro vão como estão no viral (15 e 22/12); a legenda do Face, sem pedido de palavra.
 - Os 2 ganchos (A e B) viram 2 vídeos com o mesmo corpo: é o teste de gancho, uma variável por vez.

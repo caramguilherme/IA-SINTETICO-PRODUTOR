@@ -22,7 +22,9 @@ def silabas(p):
     return max(1, len(re.findall(r'[aeiouy]+', s)))
 
 
-def segundos(t): return sum(map(silabas, t.split())) / RITMO + RESPIRO * (len(re.findall(r'[.?!](?=\s)', t)))
+def segundos(t):
+    w = [re.sub(r"[^a-z0-9']", '', x.lower()) for x in t.split()]; devagar = sum(1 for i, x in enumerate(w) if x and x in w[max(0, i - 1):i] + w[i + 1:i + 2])  # "2 2 2" (medido no nora100: 4,8 s para 12 palavras): o repetido sai pausado
+    return (sum(map(silabas, t.split())) + 2 * devagar) / RITMO + RESPIRO * (len(re.findall(r'[.?!](?=\s)', t)))
 
 
 def conteudo(f): return {w for w in re.findall(r"[a-z0-9']+", f.lower()) if len(w) > 3 and w not in COMUM}

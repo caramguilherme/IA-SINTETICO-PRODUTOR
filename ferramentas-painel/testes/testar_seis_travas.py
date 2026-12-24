@@ -131,7 +131,7 @@ def main():
         ok('5. a hora que já estava na linha trocada: passa', not h('- **25/12/2026 ~12h00, decisão nova**', v=['- **25/12/2026 ~12h00, decisão**']))
         ok('5. a hora dentro de uma conversa de outra pessoa: passa', not h('às 25/12/2026 ~18h00', 'HISTORICO-DISCORD/chat.md'))
         # 6. as 4 que mais se repetem
-        M = 'referencias-virais/2026-12-24-mineracao'; import random; rnd = random.Random(3); W = ['w' + str(i) for i in range(400)]
+        M = 'referencias-virais/2026-12-24-mineracao'; import random; rnd = random.Random(3); W = [a + b + c for a in 'bdfgklmnprst' for b in 'aiou' for c in 'bdgkmnpt'][:384]
         copias = {k: [rnd.choice(W) for _ in range(120)] for k in 'ABCDEF'}
         vs = 'A A A B B C C D E F'.split(); contas = ['@a', '@b', '@c', '@a', '@d', '@e', '@e', '@f', '@g', '@h']; vw = [10, 90, 50, 20, 30, 40, 60, 900, 800, 700]
         for i, k in enumerate(vs, 1):
@@ -154,6 +154,12 @@ def main():
         c, s = cp('m09'); ok('6. a 5ª da lista: barra', c == 1 and 'só as 4' in s, s)
         c, s = cp('m02', '2026-12-28'); ok('6. mineração de 4 dias: barra', c == 1 and '2 dias' in s, s)
         c, s = cp('m09', '2026-12-25', '--fora-da-lista', 'o aluno: "quero essa"'); ok('6. fora da lista por ordem do aluno: passa', c == 0, s)
+        # 3.3. o tamanho do take (24/12/2026: até 25 palavras e 8,5 s de fala)
+        def tk(primeiro):
+            v = primeiro + ' ' + 'We can go home now.'; esc('v/t.txt', v); esc('copy-ia/2026-12-25-t/TAKES-GS-FOCUS-HUB.txt', primeiro + '\nWe can go home now.'); return py('conferir_copy.py', 'copy-ia/2026-12-25-t', '--viral', 'v/t.txt', '--postagem', '2026-12-25', '--fora-da-lista', 'teste')
+        c, s = tk(' '.join(['bad', 'dog'] * 12) + ' ran.'); ok('3.3. take de 25 palavras curtas: passa', c == 0, s)
+        c, s = tk(' '.join(['bad', 'dog'] * 12) + ' ran far.'); ok('3.3. take de 26 palavras: barra', c == 1 and '26 palavras' in s, s)
+        c, s = tk('Something extremely unusual is manifesting an extraordinary financial opportunity immediately, and everybody around you is going to celebrate it.'); ok('3.3. take de poucas palavras e fala longa: barra pelo tempo', c == 1 and 's de fala' in s, s)
     print('TODOS PASSARAM' if all(R) else f'{R.count(False)} FALTANDO', f'({len(R)} checagens)')
     sys.exit(not all(R))
 

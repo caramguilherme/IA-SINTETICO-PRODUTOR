@@ -65,7 +65,7 @@
 - **Na cópia 100% com o cenário do viral, a Nora escrita por inteiro no prompt da imagem** (17/12, o 1º take do vídeo 2 saiu outra mulher): o cabelo, os olhos, as sardas, as argolas e as tatuagens (o texto da v5), com a folha e a foto da v5 anexadas; "the same woman from the reference photo" sozinho deixa o Nano Banana puxar a pessoa do vídeo copiado.
 
 ## 3. A fala (o texto falado de cada take)
-1. Inglês dos EUA, **no máximo 22 palavras por take**, datas e anos por extenso ("November twenty-seventh", "twenty twenty-seven"). A data da fala é conferida pelo horário da costa leste dos EUA (Brasília −2 h em novembro): depois das 02h de Brasília, já é o dia seguinte lá. (20/10; 19/11 01h50)
+1. Inglês dos EUA, **no máximo 25 palavras por take e 8,5 s de fala (24/12/2026; eram 22)**, datas e anos por extenso ("November twenty-seventh", "twenty twenty-seven"). A data da fala é conferida pelo horário da costa leste dos EUA (Brasília −2 h em novembro): depois das 02h de Brasília, já é o dia seguinte lá. (20/10; 19/11 01h50)
 2. **SPEECH RULE em todo prompt:** só as palavras exatas, cada uma uma vez, sem nada a mais; ao terminar, lábios fechados em silêncio até o fim do clipe. (20/10, P33)
 3. **A movimentação nunca cita palavras da fala**, porque a IA lê como fala e repete. (20/10; o gerador confere)
 4. **Estruturas que fazem a IA repetir palavras:**

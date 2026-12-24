@@ -7,7 +7,7 @@ Confere, na cópia 100% de um vídeo minerado (a 3.1b e a 2.6 suspensa):
    que o aluno mandou, declaradas com o motivo (--troca) (o erro de 15/12: a 1ª copy da marlowe saiu da fala do
    nora99, com ajustes, e não da transcrição);
 2. as datas: o dia da semana bate com a data, e toda data cai entre a véspera do post e 3 dias depois dele;
-3. o tamanho dos takes: nenhum take vazio nem acima de --max-palavras (22, a 3.3);
+3. o tamanho dos takes: nenhum take vazio nem acima de --max-palavras (25, a 3.3, desde 24/12/2026) nem de 8,5 s de fala estimada (o ritmo do dividir_takes.py);
 4. (24/12/2026, a trava 6 das 6) a copy é uma das 4 que mais se repetem na mineração (o MAIS-REPETIDAS.json, do
    `mineracao/mais_repetidas.py`), do vídeo escolhido, e a mineração é de até 2 dias antes do post (a 13.3b e a 1.6).
    Só por ordem do aluno: --fora-da-lista "<o que ele disse>".
@@ -16,7 +16,7 @@ takes de uma pasta de 22/12 em diante sem ela ou com ela velha.
 
 Uso:
   python3 -I ferramentas-painel/conferir_copy.py copy-ia/<pasta> --viral TRANSCRICOES/<mineração>.md --bloco m04 \\
-      --postagem 2026-12-22 [--troca "<de>=><para>|<motivo>"]... [--manter "<trecho>|<motivo>"]... [--max-palavras 22]
+      --postagem 2026-12-22 [--troca "<de>=><para>|<motivo>"]... [--manter "<trecho>|<motivo>"]... [--max-palavras 25]
 O --viral também pode ser um .txt só com a fala (sem o --bloco). Os takes: `TAKES-GS-FOCUS-HUB.txt`, um por linha.
 Não pega: data escrita por extenso ("December fifteenth"): essa, eu.
 O dinheiro vai igual ao viral: a 2.13 (sem promessa de dinheiro) entrou e saiu em 22/12/2026 (o aluno: "voltei atras");
@@ -30,6 +30,8 @@ import json
 import os
 import re
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from dividir_takes import TETO, segundos  # noqa: E402
 
 MESES = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october',
          'november', 'december']
@@ -153,7 +155,7 @@ def main():
     ap.add_argument('--postagem', required=True, help='AAAA-MM-DD, o dia do post')
     ap.add_argument('--troca', action='append', default=[], help='"<de>=><para>|<motivo>"')
     ap.add_argument('--manter', action='append', default=[], help='"<trecho>|<motivo>"')
-    ap.add_argument('--max-palavras', type=int, default=22)
+    ap.add_argument('--max-palavras', type=int, default=25)
     a = ap.parse_args()
 
     arq = os.path.join(a.pasta, 'TAKES-GS-FOCUS-HUB.txt')
@@ -220,6 +222,8 @@ def main():
         np_ = len(t.split())
         if np_ > a.max_palavras:
             erros.append(f'o take {n} tem {np_} palavras (o máximo é {a.max_palavras}, a 3.3): "{t}"')
+        elif segundos(t) > TETO:
+            erros.append(f'o take {n} leva ~{segundos(t):.1f} s de fala (o máximo é {TETO}, a 3.3; dividir com o dividir_takes.py): "{t}"')
 
     print(f'copy: {arq} ({len(takes)} takes, {len(c)} palavras); viral: {a.viral}{" #" + a.bloco if a.bloco else ""} '
           f'({len(v)} palavras); post: {post.strftime("%d/%m/%Y")}')
