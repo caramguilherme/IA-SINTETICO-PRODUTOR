@@ -15254,3 +15254,22 @@ aqui tb troquei o avatar na conta ja aquecida, ta com 9 videos e o melhor deu 1,
 nessa tua, vc vai começar com uma copy que ja bombou em outra conta ou com uma nova?
 bora que essa bomba, feliz natal irmao!!
 ```
+
+
+## RECEBIDO (24/12/2026 ~02h26; Lucas Dusi (lucasdusi), as respostas de 24/12 02h22 e 02h23 às de 24/12 02h15, do print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-lucas-dusi-02h23.txt`)
+- **Enviado (02h15):** a volta de ~02h12, com 2 mudanças do aluno: tirou o "feliz natal irmao" e pôs "viu o grupinho la? conseguiu entrar?".
+- **Recebido (02h22):** "Vdd kkk"; "Boa".
+- **Recebido (02h23, à copy com que ele começa na conta nova; relato de 1 pessoa, regra 1.9; os 6 e 7):** "Eu vou peguei um HOOK q deu bom, adaptei, peguei um body que deu bom esses dias tbm q n reaproveitei tanto e um CTA que eu usei no passado q vendeu bastante, só q espanhol agr / HOOK garimpado / De uma conta aleatoria".
+- **Sem resposta:** se conseguiu entrar no grupo. **Entrou em 23/12 às 16h13** (G2412-M0005).
+- **O que fica:** **a copy da conta nova é montada com 3 partes já provadas: o hook garimpado de uma conta qualquer, adaptado; um body dele que foi bem há poucos dias; e um CTA antigo dele que vendeu bastante**. A conta nova é em espanhol.
+
+
+## SUGERIDO (24/12/2026 ~02h27; DM ao Lucas Dusi (lucasdusi), a volta às de 24/12 02h22 e 02h23 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 mensagem, o 2t, o 2u e o 2v; responde só à de 02h23, porque "Vdd kkk" e "Boa" fecham sozinhas; a pergunta, como ele sabe qual CTA vendeu, porque a Nora tem 1 venda e o vídeo dela é só o mais provável (o nora76-FACE); ficam o 3, a rede das 10h e se contesta a restrição; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> Eu vou peguei um HOOK q deu bom, adaptei, peguei um body que deu bom esses dias tbm q n reaproveitei tanto e um CTA que eu usei no passado q vendeu bastante, só q espanhol agr
+pqp, juntou o melhor de 3 videos num só kkkk
+aqui eu to copiando o viral inteiro, igual
+como vc sabe qual cta vendeu mais, usa um link pra cada video?
+pergunto pq so tenho 1 venda e ate hj nao sei ao certo de qual video veio
+```
