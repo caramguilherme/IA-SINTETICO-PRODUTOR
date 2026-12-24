@@ -15662,3 +15662,26 @@ outra duvida kkk
 nos ganchos mudos que vc faz no flow, vc copia a cena de video viral ou inventa a sua?
 ```
 
+
+## RECEBIDO (24/12/2026 ~17h35; Lucas Dusi (lucasdusi), as respostas de 24/12 09h41 e 09h42, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-lucas-dusi-09h42.txt`)
+- **Enviado (09h05 e 09h06), na versão do aluno:** montar as copies assim só depois de vender mais copiando igual; quantos ganchos ele testa com a copy que acerta; a venda do vídeo de 4 mil views no Face.
+- **Recebido (09h41, a montar as copies juntando as partes; relato de 1 pessoa, regra 1.9; o 7):** **"Dá bom man kkk / Mas o negócio é montar várias assim / E testar várias num dia só / E a que validar vc repete"**.
+- **Recebido (09h41, a quantos ganchos testa com a copy que acerta):** "Quanto der kkk".
+- **Recebido (09h42, à venda com 4 mil views; o 5):** **"Eu já vendi com poucas views tbm kkk mas tinha mto comentário / Em umas contas / Tinha tipo 9k de views e 500 comentários / Muito engajamento"**.
+- **O que fica:** **monta várias copies, testa várias no mesmo dia e repete a que valida, com quantos ganchos der; já vendeu com ~9 mil views e ~500 comentários: o sinal é o comentário, não a view.**
+
+
+
+
+## SUGERIDO (24/12/2026 ~17h35; DM ao Lucas Dusi (lucasdusi), a volta às de 24/12 09h41 e 09h42 (8 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (6 linhas; os 4 por dia são a meta da Nora (a 7.1); o que ele pede para comentar, porque o sinal da venda dele foi o comentário; em troca, a mineração de hoje: o gancho das letras do nome, que ele disse ter trazido do TikTok (21/12 19h44), no vídeo 06, 269 mil em 2 dias; ficam o 3, a rede das 10h e se contesta a restrição; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> E testar várias num dia só
+to me organizando pra fazer 4 por dia, ai consigo testar assim tb
+>> Tinha tipo 9k de views e 500 comentários
+caraca, 500 em 9k é mt comentario
+nesses vc pedia pra comentar o que? 222 ou outra coisa?
+>> mensagem nova
+ah, minerei hj e aquele hook das letras do nome que vc trouxe do tiktok ta indo bem ainda, 269k em 2 dias kkk
+vc ainda usa ele ou ja largou?
+```

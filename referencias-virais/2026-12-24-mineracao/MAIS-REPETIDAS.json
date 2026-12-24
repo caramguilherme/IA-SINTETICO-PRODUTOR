@@ -1,0 +1,123 @@
+{
+ "data": "2026-12-24",
+ "copias": [
+  {
+   "videos": [
+    "m04",
+    "m06",
+    "m08",
+    "m09"
+   ],
+   "contas": [
+    "@antoiinehayes",
+    "@averyquinn282",
+    "@serenavalencaeu",
+    "@vanessaortega.11"
+   ],
+   "escolhido": "m06",
+   "conta": "@antoiinehayes",
+   "views": 269000,
+   "idade_dias": 2,
+   "comeco": "if your name starts with the letter a j m k c"
+  },
+  {
+   "videos": [
+    "m01",
+    "m03",
+    "m05"
+   ],
+   "contas": [
+    "@claire_mayaus",
+    "@marlowe.reed1"
+   ],
+   "escolhido": "m05",
+   "conta": "@claire_mayaus",
+   "views": 1100000,
+   "idade_dias": 1,
+   "comeco": "why do you think i hammered a key into a lime and"
+  },
+  {
+   "videos": [
+    "m02",
+    "m12"
+   ],
+   "contas": [
+    "@oliviabennetmanifest",
+    "@scarlletmorgantarot"
+   ],
+   "escolhido": "m02",
+   "conta": "@oliviabennetmanifest",
+   "views": 408000,
+   "idade_dias": 2,
+   "comeco": "you're going to win the lottery i'm telling you for real sweetheart"
+  },
+  {
+   "videos": [
+    "m13",
+    "m14"
+   ],
+   "contas": [
+    "@iamolivia_bennett",
+    "@lucy_eevans"
+   ],
+   "escolhido": "m14",
+   "conta": "@iamolivia_bennett",
+   "views": 40000,
+   "idade_dias": 0,
+   "comeco": "there's a gemini woman lying in bed with her phone in her"
+  },
+  {
+   "videos": [
+    "m07",
+    "m10"
+   ],
+   "contas": [
+    "@richardhaletarot"
+   ],
+   "escolhido": "m07",
+   "conta": "@richardhaletarot",
+   "views": 235000,
+   "idade_dias": 1,
+   "comeco": "there's an ares woman lying in bed with her phone in her"
+  },
+  {
+   "videos": [
+    "m11"
+   ],
+   "contas": [
+    "@stephenparker1_"
+   ],
+   "escolhido": "m11",
+   "conta": "@stephenparker1_",
+   "views": 59000,
+   "idade_dias": 2,
+   "comeco": "you're going to make a huge mistake if you ignore this someone"
+  },
+  {
+   "videos": [
+    "m15"
+   ],
+   "contas": [
+    "@anne.b.blessings"
+   ],
+   "escolhido": "m15",
+   "conta": "@anne.b.blessings",
+   "views": 53000,
+   "idade_dias": 1,
+   "comeco": "taurus libra capricorn be very careful if you're watching this video before"
+  }
+ ],
+ "juntar": {
+  "m08=m06": "a mesma copy: rica tão rápido que vão achar que é algo ilegal, o pior ficou para trás, o universo viu a fé, o dinheiro inesperado e alguém especial, o portal 1111, os 33 minutos, os 3 selos e o 222; muda o gancho",
+  "m04=m06": "a tradução em português da mesma copy (o gancho do sal preto)",
+  "m09=m06": "a tradução em espanhol da mesma copy (o gancho do sal vermelho com o 2027)",
+  "m13=m14": "a tradução em espanhol da mesma copy, só o signo muda"
+ },
+ "separar": {
+  "m01=m08": "só o fim é igual (os 3 selos e o abundance aligner); o corpo é outro",
+  "m07=m14": "o esqueleto é parecido, o corpo é outro (o arcanjo, o apelido, o emprego que adoece)",
+  "m10=m14": "o mesmo caso do m07",
+  "m07=m08": "o corpo é outro"
+ },
+ "velhos": []
+}
