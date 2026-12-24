@@ -15099,3 +15099,18 @@ nas tuas paginas do face, as promessas de dinheiro da copy vc deixa igual ao vir
 e usa dm automatica pra quem comenta, ou o clique vem do story e do fixado?
 to perguntando pq vi mt pagina caindo esse mes, e aqui só tenho 1
 ```
+
+## RECEBIDO (24/12/2026 ~01h47; Diego Lima (diegolima_53120), as respostas de 23/12 18h39, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-diego-lima-18h39.txt`; o novo são as linhas 29 e 30)
+- **Enviado (16h28 e 16h29):** a volta sugerida (os 71% do tsunami; como era o gancho dos que passaram de 85%; as contas novas do parceiro; quantas contas ele roda hoje).
+- **Recebido (18h39, a quantas contas ele roda hoje; relato de 1 pessoa, regra 1.9; o 2 e o 11):** "Umas floparam, entao 4 porém cometi o erro de nao botar todas Facebook e Instagram / To ajeitando isso aa partir de hoje".
+- **Sem resposta (o 2l):** como era o gancho dos que passaram de 85% de retenção (o ★ 12).
+- **O que fica:** **4 contas rodando, umas floparam; ele chama de erro não ter posto todas nas 2 redes, Face e Insta, e arruma isso a partir de 23/12**.
+
+## SUGERIDO (24/12/2026 ~01h48; DM ao Diego Lima (diegolima_53120), a volta às de 23/12 18h39 (7 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "cometi o erro de nao botar todas Facebook e Instagram", as 2 últimas soltas; em troca, a única venda da Nora, do Face (25/11); se o vídeo é o mesmo nas 2 redes (ele perguntou isso no chat em 30/11); o 2l, o gancho dos que passaram de 85%, agora com 2 opções; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+boa, minha unica venda ate hj veio do face, entao compensa ter as 2 sim
+vc vai botar o msm video nas 2 ou faz um pra cada?
+e aqueles teus que passaram de 85% no gancho, começavam com hook visual de objeto ou com ela ja falando?
+pergunto pq vou minerar os proximos aqui e quero olhar mais pros 3 primeiros seg
+```
