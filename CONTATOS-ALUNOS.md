@@ -15575,3 +15575,27 @@ chegou a testar o focus com o flow na prioridade? ai nem precisa logar no muse
 >> já deu quatro cliques e três views
 boa, e esses 4 cliques vieram do insta ou do face?
 ```
+
+
+## RECEBIDO (24/12/2026 ~17h23; Marcus (chin4503), as respostas de 24/12 17h02 a 17h10, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-marcus-17h10.txt`)
+- **Enviado (17h02), na versão do aluno:** a volta de ~17h00, com "segunda a tarde" no lugar das 17h30.
+- **Recebido (17h02 e 17h03, a como vai gerar sem o vídeo grátis do HeyGen; o 11):** "Pqp / Fudeu kakakakak" (não disse o que vai fazer).
+- **Recebido (17h03, ao teste do CTA nos primeiros 15 s; relato de 1 pessoa, regra 1.9; o 3):** **"Pior q nao mano / Vou voltar pro padrao que eu tava fazendo antes / que é modelar as copys vencedoras, seguindo o mesmo padrao dos caras"**.
+- **Recebido (17h03, a avatar):** "Acredito que o avatar representa tipo 60% do resultado / Troquei agora essa minha conta do fb com 5k de seguidores, p um avatar novo / A Juh do suporte disse que poderia fazer isso / dai vou testar".
+- **A pergunta dele (17h03 e 17h10, 2 vezes):** "Dreamina?" / "Esse site q vc falou é o Dreamina?". Não sabemos: o Dudu Moletta escreveu só "dream", e a pergunta a ele saiu hoje.
+- **O que fica:** **o CTA nos primeiros 15 s não segurou mais gente; volta a copiar as copies vencedoras**; **trocou a avatar numa conta do Face com 5 mil seguidores, com o ok da Ju do suporte**.
+
+
+## SUGERIDO (24/12/2026 ~17h24; DM ao Marcus (chin4503), a volta às de 24/12 17h02 a 17h10 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (6 linhas; a pergunta dele, feita 2 vezes: o Dudu Moletta escreveu só "dream" (24/12 15h22) e a pergunta a ele já saiu, sem o nome; "eu ia testar isso" é o CTA cedo da `FILA`, descartado em 22/12; o amigo que trocou a avatar sem apagar nada e começou a vender, o mesmo da volta à Isadora; o 2, se a Página mudou de nome e foto (o M1 da `FILA`); fica a restrição da DM (o ★ 14) e como ele vai gerar sem o HeyGen; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> Esse site q vc falou é o Dreamina?
+nao sei ainda irmao, ele falou só "dream", pode ser o dreamina ou o dreamface
+ja perguntei pra ele, qnd responder te falo
+>> Pior q nao mano
+bom saber, eu ia testar isso aqui tb kkk. to copiando 100% os virais msm
+>> Troquei agora essa minha conta do fb com 5k de seguidores, p um avatar novo
+boa, um amigo trocou a dele numa conta sem apagar nada, e dps ela começou a vender
+vc mudou nome e foto da pagina tb, ou só a avatar nos videos novos?
+```
+
