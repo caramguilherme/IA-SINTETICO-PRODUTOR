@@ -15181,3 +15181,19 @@ e agora que acabou, vc ta gerando os videos onde? flow, heygen?
 outra duvida irmao
 naquele dia das 18 vendas foram 1,8k cliques, vieram mais do story ou da dm automatica?
 ```
+
+## RECEBIDO (24/12/2026 ~01h57; Gabriel (gabriellps7), a resposta de 23/12 21h54 à retomada de 20/12 11h06, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-gabriel-gabriellps7-21h54.txt`; o novo são as linhas 26 a 30)
+- **Enviado (20/12 11h06):** a retomada: a 1ª venda, subir o volume; quantas contas hoje; em que gera os vídeos e como cria as contas do Muse.
+- **Recebido (21h54; relato de 1 pessoa, regra 1.9):** "eai mn / desculpa a demora / pra falar a verdade, eu to meio parado, os videos pararam de vender aq e eu dei uma desanimada / mas vou voltar agr dps do natal / como ta indo ai?".
+- **O que fica:** **parou: os vídeos pararam de vender e desanimou; volta depois do Natal**; não disse quantas contas nem a ferramenta (a pergunta perde o sentido enquanto estiver parado).
+- **Pergunta para o aluno responder:** "como ta indo ai?".
+
+## SUGERIDO (24/12/2026 ~01h58; DM ao Gabriel (gabriellps7), a volta à de 23/12 21h54 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "to meio parado" e ao "como ta indo ai?", as 2 últimas no fim da conversa; o caso do aluno: o último post, 15/12 (o nora100), e os números do CSV com a avatar de hoje (577, 790 e 1.221 nos curtos; ~93 a 186 nos de venda); o caso da pessoa pelo Discord: o #vitórias-dólar de 26/11 12h43 (20 dias sem vender, 10 vendas em 2 dias) e o #chat-appyon de 21/12 15h12, 23h05 e 23h10 (o link errado, os 100/300 no Insta, "vou testar então" a avatar); nada de ferramenta agora, porque está sem produzir; ficam os ★ 4, 6, 7, 13 e 14; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+relaxa mano, aqui to parado tb, sem postar desde o dia 15 por causa do limite do muse
+e no insta to igual vc: os de aquecimento pegam de 570 a 1,2k, os de venda ficam em 100 e pouco
+em novembro vc ficou 20 dias sem vender e voltou com 10 vendas em 2 dias, vai dar bom de novo
+vi no chat que teu link tava no funil errado, acha que foi isso que parou as vendas?
+e qnd voltar, vai trocar a avatar na msm conta ou começar uma nova?
+```
