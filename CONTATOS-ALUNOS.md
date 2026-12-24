@@ -15533,3 +15533,23 @@ e vc ainda usa esse das letras hj, ou ja saturou?
 >> Mas copiar é a melhor estratégia pra validar conta
 fechou, vou só copiar ate validar, dps eu invento kkk
 ```
+
+
+## RECEBIDO (24/12/2026 ~17h11; Maraisa Pinheiro (maraisapinheiro_57115), as respostas de 24/12 10h45 e 10h46, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-maraisa-10h46.txt`)
+- **Enviado (24/12 01h39):** a volta de ~01h38 (o botão de confirmar pelo app do Messenger no celular; confirmar pelo perfil com o nome verdadeiro; se manda para o story ou só para o comentário).
+- **Recebido (10h45, a confirmar pelo perfil com o nome verdadeiro; relato de 1 pessoa, regra 1.9):** "Meu perfil pessoal já foi de F...so tenho fake agora".
+- **Recebido (10h46, a para onde manda o pessoal sem a DM; o 5):** "comentario".
+- **As perguntas dela (10h46):** "e como esta a sua operação ? já ta rodando ? já aumentou a quantidade de contas ?".
+- **O que fica:** **sem a DM (30% das vendas dela), o clique vai só pelo link do comentário**; o perfil pessoal dela no Face caiu.
+
+## SUGERIDO (24/12/2026 ~17h12; DM à Maraisa Pinheiro (maraisapinheiro_57115), a volta às de 24/12 10h45 e 10h46 (~6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas em 2 mensagens; a resposta às perguntas dela, com o estado de hoje: 1 Insta e 1 Face, sem postar desde 15/12, 1 vídeo só para medir os limites (24/12 ~15h24); em troca, a queda do perfil dele em 13/12, de volta no mesmo dia; uma pergunta só, se o perfil de avatar dela já subiu (21/12); "comentario" fecha sozinha; o documento falso fica de fora; ficam o 1, o 2, o 8, o 9 e o ★ 12; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> Meu perfil pessoal já foi de F
+eita, que foda. o meu caiu dia 13 tb, sorte que voltou no msm dia
+>> e como esta a sua operação ?
+aqui ainda ta devagar, segue 1 insta e 1 face, e to sem postar desde o dia 15 por causa do limite do muse
+hj to voltando, montando 1 video só pra ver ate onde o limite vai
+qnd destravar a produção eu abro mais contas
+e o teu perfil de avatar, ja subiu ou ta esperando a ferramenta do gustavo ainda?
+```
