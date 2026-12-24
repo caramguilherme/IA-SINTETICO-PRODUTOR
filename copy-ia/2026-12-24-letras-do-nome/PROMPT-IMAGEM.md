@@ -12,6 +12,8 @@ A pele dela deve parecer de verdade: poros, sardas, manchinhas, linhas finas em 
 Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparência física. A imagem deve parecer uma foto real tirada por um celular, sem aparência de inteligência artificial, sem iluminação profissional e sem melhorar artificialmente a qualidade.
 ```
 
+**[O retoque abaixo foi RECUSADO pelo aluno, 24/12/2026 ~19h00: "parece que ta com casca no rosto inteiro / ta com mt mancha, mt sarda / acho que prefiro a anterior mesmo, a que mandei no grupo". Não reusar com esse texto da pele.]**
+
 ## O retoque (24/12/2026 ~17h58): 1 tentativa para tirar o que ainda parece foto produzida
 No grupo, o João Vitor e o Pedro Ferraz acharam boa; o Pablo Kelson, "cara de IA"; o João Vitor, depois: "Se colocar mais textura na pele, melhora" (17h57), e a linha da pele ficou mais forte. O que eu vejo nela: o cabelo arrumado demais, a camisa sem uso e o escuro liso demais. O prompt vai com a própria `imagem-nora.webp`; se não ficar melhor, vale a aprovada.
 ```
