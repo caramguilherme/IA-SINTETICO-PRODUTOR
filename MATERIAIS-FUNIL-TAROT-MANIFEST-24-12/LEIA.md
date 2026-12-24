@@ -45,7 +45,7 @@ Comparadas frase por frase: 321 de 355 frases são iguais. Mudou: tudo fala de *
 7. **O público:** 3 perfis (a que quer dinheiro; a presa numa relação ou num trabalho; a que tentou manifestar sozinha). No pagamento, os depoimentos são de 38, 46 e 52 anos.
 
 ## Proposta à espera do ok do aluno
-- **O story:** a mesma promessa do vídeo do dia e, embaixo, a ponte: "Tap 3 cards to unlock your 2027 message 👇" (a frase da capa C, que serve às 3). O vídeo não muda (a cópia 100%).
+- **O story** (o vídeo não muda, é a cópia 100%): **Mudei a proposta em 24/12/2026 ~16h30, quando o aluno perguntou "vc acha que é mais congruente com o funil?":** a ponte é o **2027**, sem dizer "3 cards". A linha de baixo: "Tap below to see what 2027 is holding for you 👇", e em cima a promessa do vídeo do dia. **Por quê:** (a) serve às 3 capas, que falam todas de 2027; (b) o Gustavo, na DM de 03/11, não curte falar de cartas antes do quiz, nem no story, e o briefing de 21/12 pede "três cartas e uma mensagem sobre 2027": o 2027 atende aos 2; (c) os 2 stories com mais toque no link falavam de 2027 (o story-1211, 8 de 27 pessoas; o story-1811, 8 de 31), contra 13 de 85 nos 3 de "pick 3 cards" (27, 28 e 29/10). **É pouca gente:** o repost do story-1211 de 16/11 teve 0 de 19, quase só seguidores.
 - **A pergunta da legenda do Face:** "money, love, peace or purpose".
 
 ## O que não serve, e por quê
