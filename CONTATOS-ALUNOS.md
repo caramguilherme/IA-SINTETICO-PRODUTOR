@@ -15411,3 +15411,21 @@ fica bom msm, mas o limite é baixo, aqui da uns 12 takes de 10s por conta na se
 aqui por enquanto to copiando 100% de video viral, sem misturar
 qnd vc fala validar, é qnd vende ou qnd pega view?
 ```
+
+
+## RECEBIDO (24/12/2026 ~16h53; dudupm (eu.dudupm), as respostas de 24/12 13h53 e 13h54, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-dudupm-13h54.txt`)
+- **Enviado (24/12 01h57), na versão do aluno:** a de ~01h56, com "ta foda irmao" e "naquele dia das quase 20 vendas foram varios cliques", sem os números do canal.
+- **Recebido (13h53, a onde gera agora que o Muse acabou, "flow, heygen?"; relato de 1 pessoa, regra 1.9; o 11):** "isso".
+- **Recebido (13h54, a se os cliques vieram mais do story ou da DM automática; o 5 e o ★ 14):** "todos".
+- **O que fica:** **com o Muse no limite, gera no Flow e no HeyGen; os cliques vêm do story e da DM automática, dos dois** (dedução minha do "isso" e do "todos", de 1 palavra cada). Usa DM automática; não disse a ferramenta nem se já tomou restrição.
+- **Sem resposta (o 2l):** o e-mail e o IP das 50 contas; onde acha os hooks que funcionaram (o ★ 6). **As 3 respostas dele vieram curtas** (de 1 a 5 palavras).
+
+## SUGERIDO (24/12/2026 ~16h54; DM ao dudupm (eu.dudupm), a volta às de 24/12 13h53 e 13h54 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 mensagem de 4 linhas, a exceção do 2u: ele responde com 1 palavra; o ★ 14, a ferramenta da DM automática e a restrição, em perguntas de resposta curta; em troca, a DM da Nora, que ainda não foi ligada; "isso" fecha sozinha; ficam o ★ 6, o e-mail e o IP das contas, o ★ 4 e o 13; **se a próxima vier com 1 palavra de novo, fechar com um agradecimento e voltar mais para a frente, o 2h**; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, sem `--manter`):**
+```
+>> todos
+boa, aqui ainda nem liguei a dm automatica, to só com o story e o comentario fixado
+a tua vc faz pelo manychat ou pela do meta msm?
+e nunca deu restrição por causa dela?
+to pra ligar a minha no face, por isso to perguntando kkk
+```
