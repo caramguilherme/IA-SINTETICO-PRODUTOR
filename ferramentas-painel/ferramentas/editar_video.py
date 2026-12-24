@@ -48,7 +48,7 @@ SONS_DIR = os.path.join(AQUI, 'sons')
 # 10/12/2026 (regra 12.4a; o aluno: "vc nao ta usando o som do riser certo, ja falei isso mais de uma vez"): o riser é sempre um dos 2 do aluno, o lento
 # ("riser" e "riser-lento") e o metálico ("riser-metalico", na revelação); o riser-nora.wav (Mixkit 632) saiu.
 SONS = {'riser': ('riser sound effect (aluno).mp3', 0), 'riser-lento': ('riser sound effect (aluno).mp3', 0),
-        'riser-estalo': ('riser e estalo de dedos (aluno).mp3', 0, 3.60),  # 24/12/2026, escolhido pelo aluno: sobe 3,6 s e termina no estalo (o 3º número é o segundo do estalo, que é curto demais para a medida do pico achar)
+        'riser-estalo': ('riser e estalo de dedos (aluno).mp3', 0, 3.60, 0.55),  # 24/12/2026, escolhido pelo aluno: sobe 3,6 s e termina no estalo (o 3º número é o segundo do estalo, que é curto demais para a medida do pico achar; o 4º, quanto o eco dura até sumir)
         'riser-metalico': ('Riser Metallic Sound Effect shorts (aluno).mp3', 0), 'impact': ('impact-nora.wav', 1),
         'whoosh': ('whoosh-nora.wav', -8), 'sparkle': ('sparkle-nora.wav', -12)}
 
@@ -227,7 +227,9 @@ def janelas_db(arq, ini=0.0, fim=None, sr=16000, w=0.05, hp=250):
 def cauda(som):
     """Quanto o som dura depois do ponto mais forte, até sumir (30 dB abaixo dele, em janelas de 10 ms): para ele ACABAR num segundo certo
     (24/12/2026, o aluno: "o estalo dos dedos tem que acabar exatamente quando acaba o hook visual")."""
-    arq, _, *fixo = SONS[som] if som in SONS else (som, 0); arq = arq if os.path.isabs(arq) else os.path.join(SONS_DIR, arq)
+    arq, _, *fixo = SONS[som] if som in SONS else (som, 0)
+    if len(fixo) > 1: return fixo[1]
+    arq = arq if os.path.isabs(arq) else os.path.join(SONS_DIR, arq)
     e, w = janelas_db(arq, hp=0, w=0.01); k = int(round(fixo[0] / w)) if fixo else int(e.argmax()); k = max(0, k - 3) + int(e[max(0, k - 3):k + 4].argmax()); j = k
     while j < len(e) - 1 and e[j:j + 3].max() > e[k] - 30: j += 1
     return max(0.0, (j + 1) * w - (fixo[0] if fixo else k * w))
