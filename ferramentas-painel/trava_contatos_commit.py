@@ -61,7 +61,8 @@ def main():
             j = i + 2
             bloco = []
             while j < len(novas) and not novas[j].startswith('```'):
-                bloco.append(novas[j].rstrip())
+                if not novas[j].startswith('>>'):  # a marca da mensagem respondida (o 2v)
+                    bloco.append(novas[j].rstrip())
                 j += 1
             imp = hashlib.sha256('\n'.join(bloco).strip().encode()).hexdigest()
             if imp not in feitas:

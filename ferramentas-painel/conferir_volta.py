@@ -599,13 +599,20 @@ def main():
     # 23/12/2026, o 4º pente fino: o cabeçalho que eu escrevo em cima da sugestão ("**2. Fulano** (…; passou no
     # `conferir_volta.py`…):**") é nota minha, não resposta da pessoa; travava a versão nova da mesma DM (a ThaísFrias).
     linhas = [l for l in linhas if l and 'passou no `conferir_volta.py`' not in l]
-    texto_sug = open(sug, encoding='utf-8').read()
+    # 24/12/2026 (o aluno: "eu respondo o que em cada msg que ele mandou? quero que tenha isso nas suas sugestoes de resp"; o 2v): as linhas
+    # ">> <a fala da pessoa>" dizem a que mensagem cada trecho responde; o texto conferido e salvo é o que fica sem elas.
+    spec_r = importlib.util.spec_from_file_location('responde_a', os.path.join(RAIZ, 'ferramentas-painel', 'responde_a.py'))
+    ra = importlib.util.module_from_spec(spec_r); spec_r.loader.exec_module(ra)
+    texto_sug, partes_sug = ra.separa(open(sug, encoding='utf-8').read())
     # O cumprimento não é pergunta (23/12/2026, o pente fino): "fala irmao, tudo certo?" travava em quase toda volta (batia com
     # os cumprimentos de antes) e pedia um --manter à toa. Só sai a linha que é só o cumprimento até o 1º "?" e não tem outro.
     CUMPRIMENTO = r'^(oi+|ola|fala+|e ai|eai|opa|salve|bom dia|boa tarde|boa noite)\b( [a-z0-9]+){0,2}? (tudo (certo|bem|bom|na paz)|td (certo|bem|bom)|beleza|blz|suave|tranquilo|de boa)( (mano|irmao|cara|ai))?$'
     perguntas = [l.strip() for l in texto_sug.split('\n') if '?' in l and not
                  (l.count('?') == 1 and re.search(CUMPRIMENTO, re.sub(r'\s+', ' ', norm(l.split('?', 1)[0])).strip()))]
     trava = False
+    for e in ra.confere(partes_sug, originais):
+        trava = True
+        print(f'\nA QUE RESPONDE (o 2v): {e}')
     obvias_vistas = set()
     # A trava do post velho (20/12/2026, o 2q) e a da conversa como 2 pessoas (24/12/2026, o 2t; o aluno: "nao quero que pareça coisa de
     # ia, que eu gravo tudo, que eu sei tudo… a nao ser que seja algo recente (menos de 24h)"): citar o que a pessoa disse num canal só com
@@ -872,7 +879,7 @@ def main():
     marca_p = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.passou.json')
     feitas = json.load(open(marca_p)) if os.path.exists(marca_p) else {}
     imp = hashlib.sha256('\n'.join(l.rstrip() for l in texto_sug.strip().split('\n')).encode()).hexdigest()
-    feitas[imp] = {'nome': nome, 'quando': agora_brt().strftime('%Y-%m-%d %H:%M')}
+    feitas[imp] = {'nome': nome, 'quando': agora_brt().strftime('%Y-%m-%d %H:%M'), 'texto': texto_sug, 'partes': partes_sug}
     os.makedirs(os.path.dirname(marca_p), exist_ok=True)
     json.dump(feitas, open(marca_p, 'w'), ensure_ascii=False, indent=1)
     print('\npassou: nenhuma pergunta repete o que já foi respondido')

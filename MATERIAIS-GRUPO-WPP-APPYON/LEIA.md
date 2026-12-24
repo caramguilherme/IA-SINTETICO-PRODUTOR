@@ -9,7 +9,7 @@ O aluno, por volta das 14h04: "Tem varios nomes ali / Felps, briza, yago, th, dp
 ## O que entra aqui
 Cada conversa do grupo que o aluno mandar fica numa pasta própria, `<data>/`, com o texto inteiro e os áudios, se vierem.
 
-**As leituras feitas:** a 1ª, `2026-12-23/LEIA.md` (22/12 12h21 a 23/12 11h37; 554 mensagens; "PASSOU"). A 2ª, `2026-12-23b/LEIA.md` (23/12 11h39 a 15h01; 261 mensagens; "PASSOU"). **A próxima começa depois de 23/12/2026 15h01.**
+**As leituras feitas:** a 1ª, `2026-12-23/LEIA.md` (22/12 12h21 a 23/12 11h37; 554 mensagens; "PASSOU"). A 2ª, `2026-12-23b/LEIA.md` (23/12 11h39 a 15h01; 261 mensagens; "PASSOU"). A 3ª, `2026-12-24/LEIA.md` (23/12 16h08 a 24/12 01h51; 96 mensagens; "PASSOU"). **A próxima começa depois de 24/12/2026 01h51.**
 
 ## Como o aluno manda, do jeito que rende mais
 **Mandar as 2 exportações (visto em 23/12/2026 ~12h06):** a do celular, com a mídia, e a do computador, que não traz a mídia mas diz a que mensagem cada um respondeu.
@@ -53,6 +53,6 @@ O aluno: "vc promete que vai ler tudo? analisar tudo? textos, prompts, imagens, 
 O aluno: "quero convidar alguns alunos que eu converso e tem resultados, pra entrar no grupo. alunos que vendem, que estao empenhados, que vao ser ativos… alunos que estao começando é uma boa estar la, se forem ser ativos e engajados. e tb alguns que ja vendem, pra agregar. dps vou te pedir algumas sugestoes de quem chamar, com base no que temos e nas conversas que temos".
 - **O critério:** 2 tipos, quem já vende (para agregar) e quem está começando; nos 2, só quem é ativo e vai participar. O Yago (admin) pergunta 3 coisas de cada um: se é ativo, se vai engajar e em que mês entrou.
 - **Primeiro o aluno pergunta à pessoa, depois manda o link.**
-- **Liberado pelo Yago:** o Lucas Dusi (o convite sugerido no `CONTATOS`).
+- **Liberado pelo Yago:** o Lucas Dusi, que entrou em 23/12 às 16h13.
 - **A lista de sugestões:** quando o aluno pedir.
 

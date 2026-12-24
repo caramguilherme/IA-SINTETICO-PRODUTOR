@@ -18,6 +18,7 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 | Alessandro; final 8832 | Alessandro [MVM] | alessandro.o no Discord; o aluno, 23/12/2026 ~16h15, pelo print do perfil: "deve ser" (os motivos abaixo) |
 | Felipe Silva; final 8358 | Felipe Silva (não identificado) | não é o Felps; provável "Felipe silva [MVM]" do Discord |
 | João Vitor; final 7070 | João Vitor (não identificado) | DDD 21, Rio de Janeiro |
+| Lucas Dusi | Lucas Dusi | entrou pelo link em 23/12/2026 16h13, chamado pelo aluno; ainda não falou |
 | Alguém 2; final 1140 | Alguém 2 (não identificado) | DDD 99, o mesmo do Pablo Kelson; falou 2 vezes, de brincadeira (23/12/2026) |
 
 ## A confirmar com o aluno (fora da tabela até ele responder)

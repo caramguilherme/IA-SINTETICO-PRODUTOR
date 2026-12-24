@@ -7,9 +7,11 @@ de cada resposta. Barra a mensagem final (o que vem depois da última ferramenta
 2. (a trava 2; a 5.5 e a 6.2) ela leva um link do funil diferente, em qualquer letra, dos que estão no FATOS;
 3. (a trava 3) falta contar um item de uma leitura do Discord ou de um material novo (fichas/.a_contar.json, escrito pelo
    contar_leitura.py e pela trava_envio.py). Para responder outra coisa no meio: a linha "Falta te contar: <n>".
+4. (24/12/2026, o 2v do CONTATOS) um bloco de DM sai sem dizer a que mensagem da pessoa ele responde (o responde_a.py).
 O que ela NÃO garante: que eu entendi o que a busca achou.
 Teste: python3 -I ferramentas-painel/testes/testar_seis_travas.py
 """
+import importlib.util
 import json
 import os
 import re
@@ -124,6 +126,12 @@ def conferir(dados):
     for u in {x.rstrip('.,;:') for x in LINK.findall(final)}:
         if do_funil(u) and u not in certos:
             erros.append(f'O LINK (a 5.5): "{u}" não é igual, letra por letra, a nenhum link do funil no FATOS. Copie de lá.')
+    marca = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.passou.json')
+    if os.path.exists(marca):
+        s = importlib.util.spec_from_file_location('responde_a', os.path.join(RAIZ, 'ferramentas-painel', 'responde_a.py'))
+        ra = importlib.util.module_from_spec(s); s.loader.exec_module(ra)
+        for e in ra.no_final(final, {k: v for k, v in json.load(open(marca, encoding='utf-8')).items() if v.get('partes')}):
+            erros.append(f'A QUE RESPONDE (o 2v): {e}. O formato: **Responde a:** "<a fala da pessoa>" e, embaixo, o bloco só com o que vai nela.')
     falta = faltam_contar(final)
     if falta:
         erros.append('FALTA CONTAR AO ALUNO: ' + '; '.join(f'{i["chave"]} ({i["o_que"][:90]})' for i in falta[:15]) + '. Ponha cada um na mensagem final, também o '

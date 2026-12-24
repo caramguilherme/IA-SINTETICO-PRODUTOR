@@ -1,0 +1,1135 @@
+{
+ "origem": {
+  "arquivo": "grupo-24-12.zip",
+  "sha256": "ef29b1304beac53df23b455ce31cb641fb136e00854561629aba12cc868bdf7d",
+  "linhas": 996,
+  "mensagens_no_txt": 911,
+  "repetidas_da_leitura_anterior": 815,
+  "orfas": 0,
+  "primeira": "2026-12-12 20:09",
+  "ultima": "2026-12-24 01:51"
+ },
+ "autores": {
+  "matheus": {
+   "nome": "Matheus (não identificado)",
+   "mensagens": 13
+  },
+  ".": {
+   "nome": "Pablo Kelson",
+   "mensagens": 20
+  },
+  "felipe silva": {
+   "nome": "Felipe Silva (não identificado)",
+   "mensagens": 3
+  },
+  "pedro ferraz": {
+   "nome": "Pedro Ferraz",
+   "mensagens": 2
+  },
+  "arthur brisolara": {
+   "nome": "briza",
+   "mensagens": 43
+  },
+  "yago huann": {
+   "nome": "Yago Huann",
+   "mensagens": 9
+  },
+  "jean lucas": {
+   "nome": "Jean Lucas (não identificado)",
+   "mensagens": 3
+  },
+  "alessandro": {
+   "nome": "Alessandro [MVM]",
+   "mensagens": 2
+  }
+ },
+ "mensagens": [
+  {
+   "id": "M0001",
+   "quando": "2026-12-23 16:08",
+   "autor": "matheus",
+   "texto": "Po, manda pra nós aí irmão",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0002",
+   "quando": "2026-12-23 16:10",
+   "autor": ".",
+   "texto": "agora bb",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0003",
+   "quando": "2026-12-23 16:11",
+   "autor": ".",
+   "texto": "",
+   "midias": [
+    "F001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0004",
+   "quando": "2026-12-23 16:11",
+   "autor": "felipe silva",
+   "texto": "Mando irmao, vou só achar o link aqui",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0005",
+   "quando": "2026-12-23 16:13",
+   "autor": null,
+   "texto": "Lucas Dusi: Lucas Dusi entrou usando o link do grupo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0006",
+   "quando": "2026-12-23 16:14",
+   "autor": ".",
+   "texto": "o link expirou, tenta mandar ele aqui no grupo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0007",
+   "quando": "2026-12-23 17:12",
+   "autor": "pedro ferraz",
+   "texto": "",
+   "midias": [
+    "I001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0008",
+   "quando": "2026-12-23 18:09",
+   "autor": "felipe silva",
+   "texto": "Foi mal ae rapaziada, tava enrolado com uns negócio aqui",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0009",
+   "quando": "2026-12-23 18:09",
+   "autor": "felipe silva",
+   "texto": "Tá na mão\n\nFormação Copy PRO – Tiago Filemon: https://t.me/+7U6t3LiDekhlNTZi\n\nBrazilian Wave – Guilherme Bifi: https://t.me/+5S-KpFyN_3c3Njhi\n\nVenda Todo Santo Dia – Leandro Ladeira (2026): https://t.me/+DgQYl5VrAoo1NzAx\n\nLight Copy + Stories 10x – Leandro Ladeira: https://t.me/+DPljsfSbFJgwZmFh",
+   "midias": [],
+   "links": [
+    "L001",
+    "L002",
+    "L003",
+    "L004"
+   ]
+  },
+  {
+   "id": "M0010",
+   "quando": "2026-12-23 18:12",
+   "autor": ".",
+   "texto": "ainda mandou o light copy",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0011",
+   "quando": "2026-12-23 18:12",
+   "autor": "arthur brisolara",
+   "texto": "achei que era o pablo marçal",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0012",
+   "quando": "2026-12-23 18:13",
+   "autor": "arthur brisolara",
+   "texto": "",
+   "midias": [
+    "F002"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0013",
+   "quando": "2026-12-23 18:20",
+   "autor": "yago huann",
+   "texto": "Kkkkkkkkk tncu",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0014",
+   "quando": "2026-12-23 19:14",
+   "autor": "yago huann",
+   "texto": "Que nunca falte em nossas mesas🙏 hr do rango",
+   "midias": [
+    "I002"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0015",
+   "quando": "2026-12-23 19:14",
+   "autor": "pedro ferraz",
+   "texto": "amen",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0016",
+   "quando": "2026-12-23 19:14",
+   "autor": "arthur brisolara",
+   "texto": "simbora amem",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0017",
+   "quando": "2026-12-23 19:53",
+   "autor": ".",
+   "texto": "já é a segunda conta q esse cara sobe e sempre viraliza",
+   "midias": [
+    "I003"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0018",
+   "quando": "2026-12-23 19:54",
+   "autor": ".",
+   "texto": "a primeira conta dele caiu",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0019",
+   "quando": "2026-12-23 19:54",
+   "autor": ".",
+   "texto": "produto concorrente do nosso",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0020",
+   "quando": "2026-12-23 19:55",
+   "autor": "jean lucas",
+   "texto": "Qual deles?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0021",
+   "quando": "2026-12-23 19:55",
+   "autor": "jean lucas",
+   "texto": "Tem tantos agora",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0022",
+   "quando": "2026-12-23 19:55",
+   "autor": "jean lucas",
+   "texto": "Kkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0023",
+   "quando": "2026-12-23 19:57",
+   "autor": ".",
+   "texto": "love alguma coisa kk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0024",
+   "quando": "2026-12-23 21:06",
+   "autor": "yago huann",
+   "texto": "Hmm\nAparência exótica",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0025",
+   "quando": "2026-12-23 21:09",
+   "autor": "arthur brisolara",
+   "texto": "acho q espalhou esse krai",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0026",
+   "quando": "2026-12-23 21:09",
+   "autor": "arthur brisolara",
+   "texto": "se tu tá vendo n tá com restrição",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0027",
+   "quando": "2026-12-23 21:10",
+   "autor": "arthur brisolara",
+   "texto": "e personagem assim é capaz de ter uma perninha ali de público filipino",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0028",
+   "quando": "2026-12-23 21:33",
+   "autor": ".",
+   "texto": "como assim?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0029",
+   "quando": "2026-12-23 21:33",
+   "autor": ".",
+   "texto": "que ele não restringiu nenhum país?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0030",
+   "quando": "2026-12-23 21:33",
+   "autor": "arthur brisolara",
+   "texto": "tu ta com vpn ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0031",
+   "quando": "2026-12-23 21:33",
+   "autor": ".",
+   "texto": "não man",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0032",
+   "quando": "2026-12-23 21:33",
+   "autor": ".",
+   "texto": "ip local mesmo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0033",
+   "quando": "2026-12-23 21:33",
+   "autor": "arthur brisolara",
+   "texto": "ent ele mt provavelmente n restringiu",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0034",
+   "quando": "2026-12-23 21:34",
+   "autor": ".",
+   "texto": "acho q vou abrir tbm",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0035",
+   "quando": "2026-12-23 21:34",
+   "autor": ".",
+   "texto": "lá ele",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0036",
+   "quando": "2026-12-23 21:34",
+   "autor": "arthur brisolara",
+   "texto": "",
+   "midias": [
+    "F003"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0037",
+   "quando": "2026-12-23 21:34",
+   "autor": ".",
+   "texto": "e restringir só alguns países ali",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0038",
+   "quando": "2026-12-23 21:34",
+   "autor": ".",
+   "texto": "índia, felipinas, brasil",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0039",
+   "quando": "2026-12-23 21:34",
+   "autor": ".",
+   "texto": "ver se ajuda nas visu",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0040",
+   "quando": "2026-12-23 21:35",
+   "autor": "arthur brisolara",
+   "texto": "brasil n precisa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0041",
+   "quando": "2026-12-23 21:35",
+   "autor": "arthur brisolara",
+   "texto": "só país q domina mt ingles e é de terceiro mundo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0042",
+   "quando": "2026-12-23 21:35",
+   "autor": "arthur brisolara",
+   "texto": "filipinas india paquistão e etc",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0043",
+   "quando": "2026-12-23 21:35",
+   "autor": "arthur brisolara",
+   "texto": "mas se quiser fazer, inicia sem nada",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0044",
+   "quando": "2026-12-23 21:35",
+   "autor": "arthur brisolara",
+   "texto": "no pelo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0045",
+   "quando": "2026-12-23 21:35",
+   "autor": "arthur brisolara",
+   "texto": "aí nas métricas dps vc restringe",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0046",
+   "quando": "2026-12-23 21:36",
+   "autor": ".",
+   "texto": "que não dominam no caso, né?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0047",
+   "quando": "2026-12-23 21:38",
+   "autor": "arthur brisolara",
+   "texto": "india domina ingles",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0048",
+   "quando": "2026-12-23 21:38",
+   "autor": "arthur brisolara",
+   "texto": "paquistão tbm",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0049",
+   "quando": "2026-12-23 21:38",
+   "autor": "arthur brisolara",
+   "texto": "filipinas",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0050",
+   "quando": "2026-12-23 21:38",
+   "autor": "arthur brisolara",
+   "texto": "são países q tem uma língua mt única e eles crescem aprendendo ingles",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0051",
+   "quando": "2026-12-23 21:38",
+   "autor": "arthur brisolara",
+   "texto": "tipo russia, alemanha, polonia e etc",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0052",
+   "quando": "2026-12-23 21:39",
+   "autor": "arthur brisolara",
+   "texto": "brasil n tem mt pq a gente se vira no portugues dentro do país",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0053",
+   "quando": "2026-12-23 21:40",
+   "autor": ".",
+   "texto": "saquei",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0054",
+   "quando": "2026-12-23 21:40",
+   "autor": ".",
+   "texto": "vou fazer uns testes aqui",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0055",
+   "quando": "2026-12-23 22:02",
+   "autor": "yago huann",
+   "texto": "cheguei do clt, bora de marcha🔥",
+   "midias": [
+    "I004"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0056",
+   "quando": "2026-12-23 22:46",
+   "autor": "yago huann",
+   "texto": "coé aquele efeito sonoro do estralo quem tem",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0057",
+   "quando": "2026-12-23 22:47",
+   "autor": "arthur brisolara",
+   "texto": "fingertips",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0058",
+   "quando": "2026-12-23 22:53",
+   "autor": "yago huann",
+   "texto": "vlw pikudo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0059",
+   "quando": "2026-12-23 23:23",
+   "autor": "arthur brisolara",
+   "texto": "",
+   "midias": [
+    "F004"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0060",
+   "quando": "2026-12-23 23:26",
+   "autor": "matheus",
+   "texto": "galera, voces tão usando o Focus Hub?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0061",
+   "quando": "2026-12-23 23:28",
+   "autor": "yago huann",
+   "texto": "Eu no momento n",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0062",
+   "quando": "2026-12-23 23:30",
+   "autor": "arthur brisolara",
+   "texto": "nn",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0063",
+   "quando": "2026-12-23 23:30",
+   "autor": "arthur brisolara",
+   "texto": "melhor caminho é low priority",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0064",
+   "quando": "2026-12-23 23:30",
+   "autor": "matheus",
+   "texto": "mas faz na mão cada take do vídeo? ou automatiza com o Claudin?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0065",
+   "quando": "2026-12-23 23:31",
+   "autor": "matheus",
+   "texto": "Eu to usando o Focus mas mesmo travando pra ele usar o low priority ele ta usando o Omni",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0066",
+   "quando": "2026-12-23 23:31",
+   "autor": "matheus",
+   "texto": "Aí ta me quebrando as pernas",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0067",
+   "quando": "2026-12-23 23:32",
+   "autor": "arthur brisolara",
+   "texto": "joga no agente e vrau",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0068",
+   "quando": "2026-12-23 23:32",
+   "autor": "arthur brisolara",
+   "texto": "do próprio flow",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0069",
+   "quando": "2026-12-23 23:32",
+   "autor": "matheus",
+   "texto": "vou testar meu mano",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0070",
+   "quando": "2026-12-23 23:32",
+   "autor": "matheus",
+   "texto": "só agradece, de novo kkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0071",
+   "quando": "2026-12-23 23:33",
+   "autor": "arthur brisolara",
+   "texto": "tmj",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0072",
+   "quando": "2026-12-23 23:33",
+   "autor": "arthur brisolara",
+   "texto": "pega o gerador de prompts lá",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0073",
+   "quando": "2026-12-23 23:33",
+   "autor": "arthur brisolara",
+   "texto": "aí lá embaixo tem todos os prompts juntos",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0074",
+   "quando": "2026-12-23 23:33",
+   "autor": "arthur brisolara",
+   "texto": "joga no agente com a imagem e pede pra ele gerar 10 por vez",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0075",
+   "quando": "2026-12-23 23:33",
+   "autor": "arthur brisolara",
+   "texto": "dps de finalizado pede pra nomear do prompt 1 ao último",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0076",
+   "quando": "2026-12-23 23:33",
+   "autor": "arthur brisolara",
+   "texto": "pra jogar no mvm razor e juntar tudo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0077",
+   "quando": "2026-12-23 23:33",
+   "autor": "matheus",
+   "texto": "do M2M?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0078",
+   "quando": "2026-12-23 23:34",
+   "autor": "arthur brisolara",
+   "texto": "é do mvm po",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0079",
+   "quando": "2026-12-23 23:34",
+   "autor": "arthur brisolara",
+   "texto": "nos materiais",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0080",
+   "quando": "2026-12-23 23:34",
+   "autor": "matheus",
+   "texto": "ahh, sei qual é",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0081",
+   "quando": "2026-12-23 23:34",
+   "autor": "matheus",
+   "texto": "o gancho faz separado daí?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0082",
+   "quando": "2026-12-23 23:34",
+   "autor": "arthur brisolara",
+   "texto": "ss",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0083",
+   "quando": "2026-12-23 23:34",
+   "autor": "matheus",
+   "texto": "botei fé, vou usar",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0084",
+   "quando": "2026-12-23 23:34",
+   "autor": "matheus",
+   "texto": "cada dia usando uma forma diferente de produção kkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0085",
+   "quando": "2026-12-23 23:35",
+   "autor": "matheus",
+   "texto": "até achar a melhor",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0086",
+   "quando": "2026-12-23 23:35",
+   "autor": "arthur brisolara",
+   "texto": "essa aí é a melhor pra quem faz manual",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0087",
+   "quando": "2026-12-23 23:37",
+   "autor": "alessandro",
+   "texto": "E nem parece q e manual",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0088",
+   "quando": "2026-12-23 23:37",
+   "autor": "arthur brisolara",
+   "texto": "bom dms",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0089",
+   "quando": "2026-12-23 23:46",
+   "autor": "yago huann",
+   "texto": "Pra gancho visual mudo, vc acha ele melhor que o muse?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0090",
+   "quando": "2026-12-23 23:46",
+   "autor": "arthur brisolara",
+   "texto": "nunca usei muse",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0091",
+   "quando": "2026-12-23 23:46",
+   "autor": "arthur brisolara",
+   "texto": "eu vou no que sempre deu certo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0092",
+   "quando": "2026-12-23 23:46",
+   "autor": "yago huann",
+   "texto": "Entendo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0093",
+   "quando": "2026-12-23 23:49",
+   "autor": "arthur brisolara",
+   "texto": "até acredito que usar o muse atrapalhou uma galera",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0094",
+   "quando": "2026-12-23 23:50",
+   "autor": "arthur brisolara",
+   "texto": "pq a galera nova não sabe como criar várias contas muse",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0095",
+   "quando": "2026-12-23 23:50",
+   "autor": "arthur brisolara",
+   "texto": "pra sustentar a operação",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0096",
+   "quando": "2026-12-24 01:51",
+   "autor": "alessandro",
+   "texto": "geelark ta foda o proxy funcionando e nada de carregar nem o google",
+   "midias": [],
+   "links": []
+  }
+ ],
+ "midias": {
+  "F001": {
+   "tipo": "figurinha",
+   "arquivo": "00003818-STICKER-2026-12-23-16-11-02.webp",
+   "mensagem": "M0003",
+   "estado": "ok",
+   "sha256": "1dd4d3085ebe16a7ecd0ccc890f92128e0af94aeafff23e3b6d97b318bfa12c2",
+   "codigos": [
+    "5f454b46f978370d644aebd34d7cf32091539d3f7565c40f4b28251a2bec5d84"
+   ],
+   "telas": [
+    "F001-01.png"
+   ],
+   "descricao": "Figurinha: dois personagens de chapéu e terno apertando a mão (negócio fechado)",
+   "texto": "",
+   "git": "nao"
+  },
+  "I001": {
+   "tipo": "imagem",
+   "arquivo": "00003822-PHOTO-2026-12-23-17-12-37.jpg",
+   "mensagem": "M0007",
+   "estado": "ok",
+   "sha256": "150948b30914dda2d68c361aa2068dc04c79e04f65147e232c039ca4a00c2f24",
+   "codigos": [
+    "be6895db86f4571ec6a81879a9d2d894d7cfe5866da1a5b528ffe9e3eaf8d69a"
+   ],
+   "telas": [
+    "I001-01.png"
+   ],
+   "descricao": "Print do site do GeeLark: a página do servidor MCP, que deixa uma IA (Claude, ChatGPT) ver e abrir os celulares na nuvem pela conversa",
+   "texto": "GeeLark / Desenvolvedores / Clientes MCP. Servidor GeeLark MCP. Pergunte ao seu assistente de IA: \"Quais dos meus telefones na nuvem estão em execução?\" Conecte-o ao GeeLark para que ele possa verificar seu espaço de trabalho e iniciar o telefone que você precisa, diretamente da conversa. Copiar prompt de IA; Usar com um agente; Pergunte ao Claude; Pergunte ao ChatGPT. Comando do servidor: geelark-cli mcp. Transporte: stdio. Credenciais: Configuração local da CLI. Documentação. Prepare sua conexão",
+   "git": "sim",
+   "no_git": "imagens/I001.jpg"
+  },
+  "F002": {
+   "tipo": "figurinha",
+   "arquivo": "00003827-STICKER-2026-12-23-18-13-14.webp",
+   "mensagem": "M0012",
+   "estado": "ok",
+   "sha256": "5aa6736604f800f9137a8f367f201e539ff4d580e6f35e37e3115f5f8c72da68",
+   "codigos": [
+    "ba16c13aaa0c6fa82a6cec7c7048753acde7e40b104872e72562da148e19d094"
+   ],
+   "telas": [
+    "F002-01.png"
+   ],
+   "descricao": "Figurinha: um homem de boné num podcast",
+   "texto": "FINJA SER MILIONÁRIO",
+   "git": "nao"
+  },
+  "I002": {
+   "tipo": "imagem",
+   "arquivo": "00003829-PHOTO-2026-12-23-19-14-08.jpg",
+   "mensagem": "M0014",
+   "estado": "ok",
+   "sha256": "b1cd0618040949692ff31ab826dcd2a134eced99a05c97b0ca12d1b1309aceb0",
+   "codigos": [
+    "506b87933abda8ae9c71d74bfc3caab48d46a57b2e77fda2c794d83522a203b4",
+    "a6cef33eb7c24bab9a2644ea135ca2b6ef07f507bb508f3793dac94f73d531fd"
+   ],
+   "telas": [
+    "I002-01.png",
+    "I002-02.png"
+   ],
+   "descricao": "Foto da janta do Yago: marmita de arroz e feijão e um salgado no prato",
+   "texto": "",
+   "git": "nao"
+  },
+  "I003": {
+   "tipo": "imagem",
+   "arquivo": "00003832-PHOTO-2026-12-23-19-53-50.jpg",
+   "mensagem": "M0017",
+   "estado": "ok",
+   "sha256": "9b35b2314ea89764ccd204407120546d6883c4943414975798c347eaa0b699ee",
+   "codigos": [
+    "2f75fdd651319d0c28e15b54e802f2f2d71b891c2767334b54fdb930ed26f8be",
+    "3284d9ea66fdb77fb485abf8eda0cf8ddfa2bda000bfd5b3ae7b152e01ec9294"
+   ],
+   "telas": [
+    "I003-01.png",
+    "I003-02.png"
+   ],
+   "descricao": "Foto da tela de um notebook: a aba Reels da Página do Facebook Calvin Beaumont, com 3 vídeos de um avatar homem de tranças: 67 mil, 124 mil e 205 mil views; no 1º, a bandeira dos EUA atrás e a estátua do arcanjo Miguel na mão; no 2º, três cartas ou quadros religiosos; no 3º, a carta da Roda da Fortuna e o arcanjo na mesa; bandeirinhas dos EUA e números na tela",
+   "texto": "Tudo / Sobre / Reels / Fotos / Seguidores / Mais. Reels de Calvin Beaumont. 67 mil, 124 mil, 205 mil. Fotos de Calvin Beaumont. Álbuns. As legendas dos vídeos não dão para ler.",
+   "git": "nao"
+  },
+  "F003": {
+   "tipo": "figurinha",
+   "arquivo": "00003851-STICKER-2026-12-23-21-34-25.webp",
+   "mensagem": "M0036",
+   "estado": "ok",
+   "sha256": "033511e03b4e5ccb5d3b504dfb8789afa94b0d79e3c91c93232ff66ac307f894",
+   "codigos": [
+    "e7ea672dadf7d3ca3420b622298fd8b77503b551610cc783d92b91704d4dd42a"
+   ],
+   "telas": [
+    "F003-01.png"
+   ],
+   "descricao": "Figurinha: um homem desconfiado, de sobrancelha levantada",
+   "texto": "",
+   "git": "nao"
+  },
+  "I004": {
+   "tipo": "imagem",
+   "arquivo": "00003870-PHOTO-2026-12-23-22-02-44.jpg",
+   "mensagem": "M0055",
+   "estado": "ok",
+   "sha256": "6b263bd0a275b9342a3d5542897aee8f04d0c4c02315a496de12cc9734b0345b",
+   "codigos": [
+    "0fa55c83a47a35885bd65b8296f102f44357f30000ac19a9e62b62b174b47d7f"
+   ],
+   "telas": [
+    "I004-01.png"
+   ],
+   "descricao": "Print do Flow do Yago: duas imagens POV (só as mãos dela, unha vermelha, anel e pulseira dourados, manga branca) com uma tigela de sal grosso e uma garrafa de leite na cozinha; Nano Banana 2.1, raciocínio Alto, 1K, 1:1, x2; o aviso de créditos acabando",
+   "texto": "coloca de uma forma que ela fique ao lado do balcao, e bote uma geladeira também, mas continue em formato POV. Criação: 23 de dez. de 2026. Nano Banana 2.1, Nível de raciocínio Alto, 1K, 1:1. Seus créditos do Google Flow estão acabando. Os créditos são renovados mensalmente. Faça upgrade para conseguir mais agora.",
+   "git": "sim",
+   "no_git": "imagens/I004.jpg"
+  },
+  "F004": {
+   "tipo": "figurinha",
+   "arquivo": "00003874-STICKER-2026-12-23-23-23-29.webp",
+   "mensagem": "M0059",
+   "estado": "ok",
+   "sha256": "5e2364f3fa18690ff0608b215058c2bb6ecfbfcf466311fa3d05c80196b1cd02",
+   "codigos": [
+    "536cf5a94ce18fb3e039e0f12b3646a1c182d044a80858f641ccd818607b5ace"
+   ],
+   "telas": [
+    "F004-01.png"
+   ],
+   "descricao": "Figurinha: um cachorro branco cheirando um biscoito em forma de anel na mão de alguém",
+   "texto": "",
+   "git": "nao"
+  },
+  "D001": {
+   "tipo": "documento",
+   "arquivo": "00003561-Instrucoes de Edição com Claude Code.md",
+   "mensagem": null,
+   "estado": "ok",
+   "nota": "veio no .zip e nenhuma mensagem cita",
+   "sha256": "458b251491ab86068f3b6ed46959a24bf43faa255dbc5200bf743cbbebb0a665",
+   "codigos": [
+    "bef76ab52e20d8fd6a1867079f380099a7814f4738c15a920969546f087846fb",
+    "5ad3627e64d40cef99d31f066922f2989cd2cad5388a7ea1f8365140863fe7ee",
+    "9c02aff3ed376e7ce7421a236c2624729ae6230eadf3e7b33dcee3f00ed8ea86"
+   ],
+   "telas": [
+    "D001.txt"
+   ],
+   "texto_inteiro": "textos/D001.txt",
+   "descricao": "A instrução do Jean Lucas para editar vídeo no Claude Code: o mesmo arquivo da 2ª leitura (sha256 igual), já guardado em 2026-12-23b/documentos/ e na skill editar-video-nora",
+   "texto": "",
+   "git": "nao"
+  }
+ },
+ "links": {
+  "L001": {
+   "url": "https://t.me/+7U6t3LiDekhlNTZi",
+   "mensagens": [
+    "M0009"
+   ],
+   "estado": "nao-abri",
+   "nota": "canal do Telegram com curso pago distribuído de graça (cópia pirata); não abro convite de grupo nem curso pirateado"
+  },
+  "L002": {
+   "url": "https://t.me/+5S-KpFyN_3c3Njhi",
+   "mensagens": [
+    "M0009"
+   ],
+   "estado": "nao-abri",
+   "nota": "canal do Telegram com curso pago distribuído de graça (cópia pirata); não abro convite de grupo nem curso pirateado"
+  },
+  "L003": {
+   "url": "https://t.me/+DgQYl5VrAoo1NzAx",
+   "mensagens": [
+    "M0009"
+   ],
+   "estado": "nao-abri",
+   "nota": "canal do Telegram com curso pago distribuído de graça (cópia pirata); não abro convite de grupo nem curso pirateado"
+  },
+  "L004": {
+   "url": "https://t.me/+DPljsfSbFJgwZmFh",
+   "mensagens": [
+    "M0009"
+   ],
+   "estado": "nao-abri",
+   "nota": "canal do Telegram com curso pago distribuído de graça (cópia pirata); não abro convite de grupo nem curso pirateado"
+  }
+ },
+ "blocos": [
+  {
+   "n": 1,
+   "de": "M0001",
+   "a": "M0096",
+   "codigo": "2a22d84c741e94c89ece772ed1aa3d1d46b787da633cbd24052cb706ec34aa1e",
+   "texto": "15d7cd4367ce1f803094a8e3ef9b7bff37e51ba545c991cb0e1d201bbf974b9c"
+  }
+ ],
+ "impressoes": [
+  "951e5d9f1ece7da6a413",
+  "0757e8025d39f9337f70",
+  "ba60df485131e28b519e",
+  "8cefc24b4be4d9c2760d",
+  "a3bd5d44f6e1430060f8",
+  "d866f9baab29cbcdb56f",
+  "d582486736b3f418a9c8",
+  "b72a1467099622e0e6a8",
+  "79a6cc9fee0eae31cbe6",
+  "92299ac7a9fe0fad2912",
+  "b31f90932441576f2e44",
+  "6ee0fa6b846f082b6879",
+  "4126a472ca838ae50de4",
+  "54ae18a628e763a8c180",
+  "4710b4d2b90ff269c4a3",
+  "b75d23b046308a30bc05",
+  "78dcf241bd947ff6031e",
+  "f30e6ccd3ede1f6cfb77",
+  "de681aec7b23b82bdc3d",
+  "7c6c44a5df90923aeeec",
+  "e3ac41a263286519060b",
+  "edd5951cb7fcb6ee28b7",
+  "0f66b32ee909fcbbe4a8",
+  "509a15942d5ad4dfc4da",
+  "f17a97e5632a458c96aa",
+  "6f502d9ad57ed14c4a6b",
+  "4aa59e36ffef355eb9b8",
+  "e9b64fa0996433f4f574",
+  "8380e05c91fd6ae46903",
+  "78d33c19ca899b72fa3c",
+  "5d840cf0d40997e8751f",
+  "a3027e14edf1888e8344",
+  "c7f314d45f8643fd6a9b",
+  "521ab284bf87b79331de",
+  "cc0e22cf518984c9ee33",
+  "9e0e2c4f7438ee2780c1",
+  "bb1e266cc38651a4f62c",
+  "d9b5a13c913ea546e600",
+  "344dfe56b612f98a314a",
+  "096436e8a83a009e43d9",
+  "bd2cf45c794bc248109c",
+  "78509759912c2dab2856",
+  "6673e4b7901a6a72b9c4",
+  "15f0ec77d031dde92ca6",
+  "6faea8da0b1d58d5f23f",
+  "ee7093203160913c551e",
+  "15396d2fd2bbe174fb28",
+  "036531c03e8674e55d4b",
+  "b22e67422a5fef88b945",
+  "0dc9dd1b392d2f11aa8f",
+  "308c25b2e3920b6ea630",
+  "ea5ef33b39ae0a394c78",
+  "4718946a86db17ce0303",
+  "0f900607157df9b8ca97",
+  "39c2854346f179317415",
+  "1b03a397db6340068bfc",
+  "ab43b5f4375f6e171c24",
+  "d3d1d84a6912e93bf626",
+  "6cab96417062f6cd1f0e",
+  "344b30e03ab4418b1ffd",
+  "8033bc5ed9776429f473",
+  "a60efca0acc43e114c10",
+  "6a4c81cac0d8321cc610",
+  "4a62f6ffbb6cc4e07db5",
+  "7ad50bf778c814745440",
+  "06f08ac39eead43d9efd",
+  "317a8d746507916af0e0",
+  "014c8f0301261ed0aa8c",
+  "6f39f32a9c0d3562cd62",
+  "6fe4f727b7a2ddc0a2c2",
+  "08b493c99bcb9fd6480f",
+  "9b70b2914c4ab2ce8ac4",
+  "fefd17f27579c0ee56c2",
+  "51d7cc8eda4a45aabb11",
+  "e4c9497fedc081e2511f",
+  "7b956432b3c531facbad",
+  "16478924a29e2cd04d36",
+  "22b2def2c167b95d9fc2",
+  "f9df891d28c6a261839b",
+  "39ee6119252b57f6a5a4",
+  "90a1cee23f89995f0810",
+  "f0a62d4682ba2ea1ab1f",
+  "2caf6a70c86af8a8ee0d",
+  "cbe2fe6c3af3003cb1a2",
+  "e4589571adc5da27af3b",
+  "b9f77c5693443fb8b1bf",
+  "337a1b39bba587f92ca5",
+  "621cd553e22c2b752e39",
+  "8dba85f7b00dd640b718",
+  "06e4f08c3afcc77cfd47",
+  "9df5a9cc92b4b351a6ec",
+  "d6a339a5fd280c9bb22b",
+  "71e8414f2cc32e34829b",
+  "3995997bfdba82d5edd8",
+  "4f21ccd1cb8083b4d728",
+  "b156b6eb73225d714040"
+ ],
+ "tirados": {}
+}
