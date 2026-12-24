@@ -8,6 +8,7 @@ de cada resposta. Barra a mensagem final (o que vem depois da última ferramenta
 3. (a trava 3) falta contar um item de uma leitura do Discord ou de um material novo (fichas/.a_contar.json, escrito pelo
    contar_leitura.py e pela trava_envio.py). Para responder outra coisa no meio: a linha "Falta te contar: <n>".
 4. (24/12/2026, o 2v do CONTATOS) um bloco de DM sai sem dizer a que mensagem da pessoa ele responde (o responde_a.py).
+5. (24/12/2026, a 9.8) ela aprova uma imagem da Nora sem a conferência dos 10 pontos (conferir_imagem.py), aprovada nos últimos 30 minutos.
 O que ela NÃO garante: que eu entendi o que a busca achou.
 Teste: python3 -I ferramentas-painel/testes/testar_seis_travas.py
 """
@@ -23,6 +24,8 @@ A_CONTAR = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.a_contar.json')
 PEDE = re.compile(r'\b(sugiro|minha sugestao|recomendo|minha recomendacao|eu faria|eu usaria|eu trocaria|nao achei|nao encontrei|nao esta registrad\w*|'
                   r'me manda|me confirma|me diz)\b')
 OUTRAS = re.compile(r'(ficha_aluno|buscar_assunto|conferir_volta|conferir_aviso|quem_falou|quem_apareceu)\.py|FATOS-DO-ALUNO')
+IMAGEM = re.compile(r'(\bimage(m|ns)\b[^.!?\n]{0,50}\b(aprovad\w+|ficou (boa|otima|perfeita|certa|pronta)|ta (boa|certa|otima|perfeita|pronta)|esta (boa|certa|otima|perfeita|pronta)|pode (usar|ir|subir|entrar))'
+                    r'|\bpode (usar|subir|mandar|por|colocar) (essa|esta|a) (imagem|foto)\b|\baprov(o|ei|ada:?) (essa|esta|a) (imagem|foto)\b)')
 LINK = re.compile(r'https?://[^\s)<>"\'`*|\]]+')
 
 
@@ -132,6 +135,12 @@ def conferir(dados):
         ra = importlib.util.module_from_spec(s); s.loader.exec_module(ra)
         for e in ra.no_final(final, {k: v for k, v in json.load(open(marca, encoding='utf-8')).items() if v.get('partes')}):
             erros.append(f'A QUE RESPONDE (o 2v): {e}. O formato: **Responde a:** "<a fala da pessoa>" e, embaixo, o bloco só com o que vai nela.')
+    if IMAGEM.search(norm(t)):
+        s = importlib.util.spec_from_file_location('conferir_imagem', os.path.join(RAIZ, 'ferramentas-painel', 'conferir_imagem.py'))
+        ci = importlib.util.module_from_spec(s); s.loader.exec_module(ci)
+        if ci.recente() != 'aprovada':
+            erros.append('A IMAGEM DA NORA (a 9.8): a resposta aprova uma imagem, e não há conferência APROVADA dos últimos 30 minutos. Rode python3 -I '
+                         'ferramentas-painel/conferir_imagem.py preparar <imagem> [--viral <print>], abra a folha e feche os 10 pontos.')
     falta = faltam_contar(final)
     if falta:
         erros.append('FALTA CONTAR AO ALUNO: ' + '; '.join(f'{i["chave"]} ({i["o_que"][:90]})' for i in falta[:15]) + '. Ponha cada um na mensagem final, também o '

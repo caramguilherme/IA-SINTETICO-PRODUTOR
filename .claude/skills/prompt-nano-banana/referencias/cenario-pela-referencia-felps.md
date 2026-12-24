@@ -35,6 +35,6 @@ Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparên
 2. **A imagem 2** é o print de um quadro nítido do viral copiado, tirado por mim do vídeo da mineração. Fora da cópia, um take com cara de celular (o Felps indica a @soma_chhaya). O print com luz forçada ou cara de IA não serve: o defeito passa para a Nora.
 3. **Na cópia 100%, o prompt da Nora, acima.** (A troca da roupa e o parágrafo da pele são nossos, não do Felps.)
 4. **Se a pessoa do viral for real, e não IA** (a 2.5 do `REGRAS-DA-NORA.md`): eu mando o print com ela coberta, só o cenário, e a pose vai descrita em texto.
-5. **A conferência:** o rosto, as sardas, as tatuagens e as mãos contra a folha v5; nada do corpo da outra mulher; sem o texto da tela do viral; a luz e o enquadramento iguais aos do print.
+5. **A conferência (trava, a 9.8):** `conferir_imagem.py preparar <imagem> --viral <print>`, abrir a folha e fechar os 10 pontos. O rosto, as sardas, as tatuagens e as mãos contra a folha v5; nada do corpo da outra mulher; sem o texto da tela do viral; a luz e o enquadramento iguais aos do print.
 
 **Ainda sem uso na Nora:** o 1º é no próximo viral copiado, quando o aluno voltar a postar. Quem já usou, pelo grupo: o Felps ("é exatamente o que eu faço aqui") e, com o cenário de viral de milhões, "Já deu bom sim" (G2312-M0484).

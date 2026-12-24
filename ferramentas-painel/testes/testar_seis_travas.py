@@ -154,6 +154,18 @@ def main():
         c, s = cp('m09'); ok('6. a 5ª da lista: barra', c == 1 and 'só as 4' in s, s)
         c, s = cp('m02', '2026-12-28'); ok('6. mineração de 4 dias: barra', c == 1 and '2 dias' in s, s)
         c, s = cp('m09', '2026-12-25', '--fora-da-lista', 'o aluno: "quero essa"'); ok('6. fora da lista por ordem do aluno: passa', c == 0, s)
+        # 9.8. a imagem da Nora (24/12/2026): nenhuma aprovada sem os 10 pontos olhados
+        img = lambda *a: py('conferir_imagem.py', *a); reg = P + '/ferramentas-painel/fichas/.imagens.json'
+        semente = lambda viral: json.dump([{'imagem': 'n.png', 'sha256': 'x', 'codigo': 'ab12', 'viral': viral, 'estado': 'por olhar', 'quando': 0}], open(reg, 'w'))
+        c, s = resp('A imagem ficou boa, pode usar.'); ok('9.8. aprovar a imagem sem conferir: barra', c == 2 and 'A IMAGEM DA NORA' in s, s)
+        c, s = resp('Me mandei bem: põe no Flow a foto da Nora e o print, e gera a imagem.'); ok('9.8. falar de imagem sem aprovar: passa', 'A IMAGEM DA NORA' not in s, s)
+        semente(True); c, s = img('fechar', '--codigo', 'zz99', '--item', '1=ok'); ok('9.8. o código que não está na folha: barra', c != 0 and 'TRAVA' in s, s)
+        nove = [x for i in range(1, 10) for x in ('--item', f'{i}=ok')]; c, s = img('fechar', '--codigo', 'ab12', *nove); ok('9.8. um ponto sem resposta: barra', c != 0 and '10.' in s, s)
+        c, s = img('fechar', '--codigo', 'ab12', *nove[:12], '--item', '7=não tem: não olhei o cenário', '--item', '8=ok', '--item', '9=ok', '--item', '10=ok'); ok('9.8. na cópia, pular o cenário: barra', c != 0 and 'cópia' in s, s)
+        c, s = img('fechar', '--codigo', 'ab12', *nove, '--item', '10=problema: o texto da tela do viral ficou'); ok('9.8. com problema: reprovada', c == 0 and 'REPROVADA' in s, s)
+        c, s = resp('A imagem está aprovada.'); ok('9.8. aprovar a reprovada: barra', c == 2 and 'A IMAGEM DA NORA' in s, s)
+        semente(True); c, s = img('fechar', '--codigo', 'ab12', *nove, '--item', '10=ok'); ok('9.8. os 10 olhados: aprovada', c == 0 and 'APROVADA: n.png' in s, s)
+        c, s = resp('A imagem está aprovada, pode subir no app.'); ok('9.8. aprovar depois de conferir: passa', 'A IMAGEM DA NORA' not in s, s)
         # 3.3. o tamanho do take (24/12/2026: até 25 palavras e 8,5 s de fala)
         def tk(primeiro):
             v = primeiro + ' ' + 'We can go home now.'; esc('v/t.txt', v); esc('copy-ia/2026-12-25-t/TAKES-GS-FOCUS-HUB.txt', primeiro + '\nWe can go home now.'); return py('conferir_copy.py', 'copy-ia/2026-12-25-t', '--viral', 'v/t.txt', '--postagem', '2026-12-25', '--fora-da-lista', 'teste')
