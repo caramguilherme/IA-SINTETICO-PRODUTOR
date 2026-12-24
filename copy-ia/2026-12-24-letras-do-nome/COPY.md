@@ -35,6 +35,7 @@ Sem efeito fora da fala no viral. A música é um coro angelical, 16 dB abaixo d
 
 - O app manda cada clipe para a conta com menos % gasto: os 24 takes se espalham pelas 4 (~6 a 8 em cada), e não 12 em 2. O que se mede é a % por take: (o depois menos o antes) ÷ os takes de cada conta.
 - O limite de vídeos do Muse, que o app não mostra, só aparece se alguma conta parar.
+- **Na fila do app:** 24/12/2026 ~19h57 ("troquei a ideia visual, coloquei na fila"). Anotar a hora do 1º clipe e a do vídeo pronto.
 - **As 8 contas do Flow:** 0 trabalhando, 8 livres (24/12/2026 ~19h20).
 
 ## No GS Focus Hub, campo por campo (24/12/2026 ~19h49)
