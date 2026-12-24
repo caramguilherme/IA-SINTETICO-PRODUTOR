@@ -15429,3 +15429,24 @@ a tua vc faz pelo manychat ou pela do meta msm?
 e nunca deu restrição por causa dela?
 to pra ligar a minha no face, por isso to perguntando kkk
 ```
+
+
+## RECEBIDO (24/12/2026 ~16h55; Vinicius B (douthzs), as respostas de 24/12 13h07, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-vinicius-b-13h07.txt`)
+- **Enviado (24/12 01h46), na versão do aluno:** a volta de ~01h45, com "igual ao video mineirado (video viral)".
+- **Recebido (13h07, às Páginas caindo; relato de 1 pessoa, regra 1.9):** "cara pse / n tem mt escapatoria".
+- **Recebido (13h07, a se usa DM automática ou se o clique vem do story e do fixado; o 5 e o ★ 14):** "mas eu faço o padraozin msm / stories + automaçao de dm + fixado".
+- **Sem resposta clara (o 2l; o ★ 4):** se deixa a promessa de dinheiro igual ao viral ou tira ("o padraozin msm" pode ser isso, ou só o caminho do clique).
+- **O que fica:** **as Páginas dele usam os 3 caminhos do clique juntos: o story, a DM automática e o comentário fixado**; sobre as Páginas caindo, acha que não tem muito como fugir.
+
+## SUGERIDO (24/12/2026 ~16h56; DM ao Vinicius B (douthzs), a volta às de 24/12 13h07 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas e uma pergunta curta; em troca, a Página da Nora, suspensa com o perfil em 13/12 e de volta no mesmo dia; o ★ 4 de novo, o 2l, porque "o padraozin msm" não diz se é do dinheiro; a imagem da avatar com a carta que ele fez no Muse e pôs no grupo hoje às 15h22 (`--post-recente`, menos de 24 h), porque a imagem da Nora para a cópia sai hoje e o realismo é o ponto (a 9.8); fica se ele modela a copy quase igual ou reescreve (12/12, o 2l); a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> n tem mt escapatoria
+pse, a minha caiu esse mes tb, mas consegui de volta
+>> mas eu faço o padraozin msm
+e as promessas de dinheiro da copy, vc deixa igual tb?
+>> mensagem nova
+vi la no grupo a imagem que vc fez no muse, a da carta na testa, a pele ficou mt real
+vc manda foto de referencia junto ou é só no prompt?
+to pra gerar a da minha avatar hj, no nano banana a pele sai meio lisa
+```
