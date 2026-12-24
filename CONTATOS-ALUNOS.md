@@ -15387,3 +15387,22 @@ esses 3 de cada é por dia, na msm conta?
 e pra vender, sai mais dos que tem hook ou dos que ja começam na fala?
 feliz natal irmao, pra vc e toda familia!!
 ```
+
+
+## RECEBIDO (24/12/2026 ~16h44; Dudu Moletta (dudumoletta_), a 1ª resposta, de 24/12 15h22 e 15h23, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-dudu-moletta-15h23.txt`)
+- **Enviado (23/12 02h12), na versão do aluno:** a 1ª DM do ranking (por onde gera os vídeos; as contas do Muse, se usa; a copy, do viral 100% ou muda).
+- **Recebido (15h22, por onde gera os vídeos; relato de 1 pessoa, regra 1.9; o 11):** "mano, inicialmente era heygen / porem como acabou o bug pra conseguir fazer video sem gastar / e pra escala ele fica caro / ai agr to usando flow + dream". **O "dream" não ficou claro:** pode ser o DreamFace (a boca) ou o Dreamina (o Seedance).
+- **Recebido (15h23, ao Muse; o 2n):** "n testei muse ainda / mas pelo q to vendo / video fica mt bom".
+- **Recebido (15h23, à copy; o ★ 7):** "fico fazendo frankstein irmao / junto varias copies virais / e crio diversas variações misturando elas / oq validar eu crio mais variações e assim vai".
+- **O que fica:** **largou o HeyGen (caro para escalar, sem o jeito de gerar sem gastar) e usa Flow + "dream"; não usa Muse; a copy é frankenstein de várias virais, com variações, e mais variações da que valida.**
+
+## SUGERIDO (24/12/2026 ~16h44; DM ao Dudu Moletta (dudumoletta_), a volta às de 24/12 15h22 e 15h23 (1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m10; 12º no total, então um assunto só, o 2h2: o 11, o que é o "dream" e o que cada ferramenta faz, com o exemplo do 2m5, porque a produção é o gargalo da Nora; em troca, o limite do Muse, que ele não testou (~12 takes de 10 s por conta a cada 7 dias); o "frankstein" fica sem resposta; para a próxima: o que ele chama de validar (venda ou view), e o ★ 6 e o ★ 12; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> ai agr to usando flow + dream
+tudo certo irmao!! esse dream é o dreamface?
+vc gera o video no flow e ele só faz a boca falar?
+>> n testei muse ainda
+fica bom msm, mas o limite é baixo, aqui da uns 12 takes de 10s por conta na semana
+feliz natal irmao, pra vc e toda familia!!
+```
