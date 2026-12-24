@@ -15642,3 +15642,23 @@ e qnd uma copy dessas da certo, vc repete ela por quanto tempo até trocar?
 ah, e a conta da risely, conseguiu subir essa semana?
 ```
 
+
+## RECEBIDO (24/12/2026 ~17h29; ThaísFrias (thaisfrias0861), as respostas de 24/12 09h37 e 09h38, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-thaisfrias-09h38.txt`)
+- **Enviado (09h14 e 09h15), na versão do aluno:** as 3 vendas de ontem para hoje; investir em IA quando sair mais venda; se já tomou restrição na Página por deixar a promessa de dinheiro.
+- **Recebido (09h37, à restrição na Página do Face; relato de 1 pessoa, regra 1.9; o ★ 4):** **"Nunca tomei não, não faço nada muito agressivo"**.
+- **Recebido (09h38, às contas do Muse; o ★ 2n):** contou o jeito dela, "aos poucos… todo dia cria um pouco"; e "infelizmente não da pra criar muitos videos pelo muse" (o texto inteiro no arquivo da DM).
+- **O que fica:** **deixa a promessa de dinheiro na copy do Face e nunca tomou restrição, com 1 Página e 14 vendas; diz que não faz "nada muito agressivo"**. Falta saber o que ela chama de agressivo (a ameaça a quem pula?).
+
+
+## SUGERIDO (24/12/2026 ~17h30; DM à ThaísFrias (thaisfrias0861), a volta às de 24/12 09h37 e 09h38 (8 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas; a ameaça a quem pula o vídeo: é o que falta para entender o "nada muito agressivo", e a copy da Nora vai com ela, igual ao viral; o ★ 12, de onde ela tira a cena do gancho mudo; as contas do Muse só com o agradecimento, sem pergunta nova; ficam o ★ 6, o ★ 13, o ★ 14 e o 5; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> Nunca tomei não, não faço nada muito agressivo
+bom saber thais, vi mt gente com medo de falar de dinheiro no face
+e aquela parte de "se vc pular esse video a benção volta contra vc", vc deixa ou tira tb?
+>> Vai criando aos poucos as contas, todo dia cria um pouco
+valeu demais pela dica!!
+outra duvida kkk
+nos ganchos mudos que vc faz no flow, vc copia a cena de video viral ou inventa a sua?
+```
+
