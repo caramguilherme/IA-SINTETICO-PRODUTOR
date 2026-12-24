@@ -28,6 +28,7 @@ Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparên
 ```
 - **Fora da cópia (o story, outra cena):** sai a linha da roupa do viral e entra no fim do parágrafo da pele: "O celular está na mão dela, um pouco torto, a luz é a do próprio cômodo e o lugar é comum, com marca de uso." Na cópia não, porque a pose, a luz e o enquadramento são os do viral.
 - **As dicas do Felps que valem aqui:** tudo vem da referência (print com luz forçada ou cara de IA passa o defeito para a Nora; escolher o quadro do viral com a luz mais comum) e a foto da avatar tem de parecer de celular, não de estúdio (a `nora-v5-foto.png` já é assim).
+- **O modelo (24/12/2026 ~16h18):** gerar a mesma imagem no Nano Banana 2.1 e no 3 e escolher pelos 10 pontos. No grupo, o Felps elogia o 2.1, o Yago usa o 2.1 e o Alessandro acha o 3 "horrivel" para trocar cenário; o 3 tende a alisar o rosto. Se os 2 saírem ruins, o plano B é gerar a imagem no Muse (o Alessandro e o Vinicius B, 24/12).
 - **No vídeo:** a imagem boa faz o trabalho, e o pedido ao Muse é curto. Na "Ideia visual" do app, uma linha basta: ela pisca, às vezes tira o olho da câmera e volta, sem pose de propaganda. A câmera mexe só se a do viral mexer.
 
 ## Como usar na Nora

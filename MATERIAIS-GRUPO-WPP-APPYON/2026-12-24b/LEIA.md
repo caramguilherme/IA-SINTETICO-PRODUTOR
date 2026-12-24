@@ -45,5 +45,8 @@
 - **A pergunta do aluno sobre a IA que recusa menos** (G2412b-M0093, M0094): o Grok (o Alessandro, G2412b-M0095) e o Gemini (o Felipe Silva, G2412b-M0099); o Yago perguntou se era "uma copy mt agressiva" (G2412b-M0114). O limite do Grok, que o Matheus (não identificado) perguntou (G2412b-M0106), ficou sem resposta.
 - **Nenhum prompt novo veio escrito.** O do Yago ele só descreveu.
 
+## A continuação por prints (15h46 a 16h14)
+No `CONTINUACAO-POR-PRINTS.md`: o cenário real, o Nano Banana 2.1 contra o 3, o Muse para trocar o cenário e o prompt de 1 frase do Pablo.
+
 ## Quem chamar
 **O Yago Huann:** de onde ele tirou a imagem de base do V001 e o que escreveu no Muse. Antes, o `conferir_volta.py`.
