@@ -1,5 +1,7 @@
 # Os briefings do Content Hub: Abundance Numbers e Life Path Number (14/12/2026)
 
+**[24/12/2026 ~16h25: os links da Nora não abrem mais estes 2 funis; o que vale é o Tarot Manifest, em `MATERIAIS-FUNIL-TAROT-MANIFEST-24-12/LEIA.md`.]**
+
 O aluno colou tudo inteiro às ~10h20 de 14/12, sem palavras dele. É o material do Arsenal (Content Hub) que o Gustavo avisou em 13/12 às 23h44. Li tudo.
 
 ## O que veio e onde ficou
