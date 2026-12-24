@@ -15017,3 +15017,19 @@ entao num rateio todo mundo teria que usar a msm conta. se da pra varios colocar
 se for entrar em algum, pergunta isso antes de pagar
 e no muse, o erro aparece na hora de logar ou na hora de gerar o video?
 ```
+
+## RECEBIDO (24/12/2026 ~01h37; Maraisa Pinheiro (maraisapinheiro_57115), a resposta de 23/12 17h39, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-maraisa-pinheiro-g.txt`; o novo é a linha 30)
+- **Enviado (22/12 23h08), na versão do aluno:** a sugestão de ~23h08, sem a pergunta do hook nos vídeos de paisagem e sem o "outra duvida" ("kkkkk esse combo é forte mesmo / entre a dm automatica e o link no comentario, qual te da mais venda?").
+- **Recebido (23/12 17h39, à pergunta da DM automática ou do link; relato de 1 pessoa, regra 1.9; os ★ 14 e 5):** "facebook ta fechando o cerco...30% das minhas vendas vinhas da DM....ele me restristiu, ate em perfis novos....pede pra confirmar ID no messenger, quando entro la, o botão de continuar não funciona...tentei confirmar ID pelo perfil mesmo, e pede CPF".
+- **Recebido (17h39):** quer descobrir como o pessoal faz documento falso para a avatar. Nisso eu não ajudo nem procuro quem faz.
+- **O que fica:** **~30% das vendas dela vinham da DM automática, e ~70% do resto (o link no comentário e o que mais ela usa)**; **a restrição de DM no Face veio também nos perfis novos**, com pedido de confirmar a identidade no Messenger (o botão de continuar não funciona) e, pelo perfil, com pedido de CPF; sem solução até 23/12.
+
+## SUGERIDO (24/12/2026 ~01h38; DM à Maraisa Pinheiro, a volta à de 23/12 17h39 (8 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em troca, o caminho sem documento falso para o botão que não abre: o app do Messenger no celular, de preferência iPhone, dentro de uma conversa com um lead (o Gabriel Viana, o Maycon e o Johnes, 15 e 16/11; a carol ⋆, 16/12 11h22, "aqui voltou no mesmo dia"; o "de preferência iphone", 21/12); o Kleber confirmou e seguiu 28 dias bloqueado (10/11); o perfil no nome verdadeiro dela como administrador da Página, a ideia do ASAF que ela disse que ia testar (15/11 18h47); uma pergunta, o 5 e o 8: o story com link; a ID falsa fica de fora; o assunto procurado em tudo e a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+que foda, 30% faz falta msm
+sobre o botao que nao funciona, vi varios no discord com isso. o que deu certo pra eles foi pelo app do messenger no celular, de preferencia iphone: abre uma conversa com algum lead e o de confirmar aparece embaixo
+teve uma que voltou no msm dia, mas teve gente que confirmou e ficou os 28 dias sem dm do msm jeito
+e se o teu perfil com o teu nome verdadeiro for adm da pagina, da pra tentar confirmar por ele, com o teu rg msm
+enquanto nao volta, vc ta mandando o pessoal pro story com o link, ou ta só no link do comentario?
+```
