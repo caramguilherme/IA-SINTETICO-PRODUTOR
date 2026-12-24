@@ -5,7 +5,7 @@ Responda pelo número ou pelo nome do item.
 ---
 
 ## Primeiro: o repositório do GitHub está público (24/12/2026 ~09h04)
-Deixar privado: no computador, na página do repositório, **Settings** → **General** → no fim, **Danger Zone** → **Change visibility** → **Make private**. Enquanto estiver público, eu não envio nada para o GitHub.
+Deixar privado: no computador, na página do repositório, **Settings** → **General** → no fim, **Danger Zone** → **Change visibility** → **Make private**. Enquanto estiver público, eu não envio nada para o GitHub. **24/12/2026 ~09h22, o aluno:** deixou público de propósito ("Vai ficar publico"), até eu fazer o passo a passo das contas do Muse. Não faço (a posição de 17/12), e o envio segue parado; os commits ficam só na sessão.
 
 ## Do 4º pente fino (23/12/2026 ~18h08): o que ainda falta
 O que eu tinha certeza já corrigi (o diário do `CLAUDE.md`, 23/12 ~18h08). Estes mexem em regra ou em coisa sua, então esperam você:
