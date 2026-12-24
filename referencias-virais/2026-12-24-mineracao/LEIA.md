@@ -32,3 +32,6 @@
 
 **(d) O 1º vídeo da Nora: o m06, do @antoiinehayes** (a 13.3b: da copy que mais se repete, o vídeo em inglês com mais views). As letras do nome são o gancho do nora76-FACE, o mais provável da única venda, e o que o Diego Lima contou dos vídeos dele de 85% (24/12, DM). Sem hook mudo: não gasta o Flow no gancho. A pasta: `copy-ia/2026-12-24-letras-do-nome/`.
 
+**(e) Os sons e a música (24/12/2026 ~19h03):** o mapa em `som/ONDE-ENTRAM-OS-SONS.md` e a galeria `2026-12-24/`. Com as 3 minerações (44 vídeos), o que mais se repete segue igual: o som que sobe no corpo (15), o riser no gancho (12) e antes da 1ª palavra (10), o coração no corpo (10). **A música:** a MUSICA 02 toca nos 2 da @claire_mayaus (1 mi e 1,1 mi) e a Idea 10 slowed no da @vanessaortega.11; os outros 12 não usam nenhuma das nossas (as parecidas, no `som/MUSICAS.md`).
+**O processo parou no limite de tempo, na etapa da música** (o m11 refeito e as DMs no meio atrasaram): a música e o `processados.tsv` foram feitos à mão, sem perda.
+
