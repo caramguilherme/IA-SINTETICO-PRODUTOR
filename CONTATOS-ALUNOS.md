@@ -15333,3 +15333,25 @@ quero chegar nessa fase kkk, qnd sair mais venda aqui eu invisto em ia tb
 boa, aqui tb deixo igual ao viral
 ja tomou alguma restrição na pagina por causa disso, ou ta de boa?
 ```
+
+
+## RECEBIDO (24/12/2026 ~09h16; Thiago (thiagomachado7196), as respostas de 24/12 09h09 a 09h11 às de 23/12 14h37, dos 2 prints do aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-thiago-09h11.txt`)
+- **Enviado (23/12 14h37), na versão do aluno:** a sugestão de ~14h33, com "tem essas métricas?" e "uma amiga" no lugar de "uma parceira".
+- **Recebido (09h09):** "bom dia mano"; ao "ir trocando só o hook", "isso, vai testando"; à dica do viral das últimas 24 h para o Insta dele, "sim pia, vou testar mesmo".
+- **Recebido (09h10, a quando considera um vídeo validado; relato de 1 pessoa, regra 1.9; o ★ 7 e o 3):** "video que vende, ou tbm que tem bastante engajamento / ve as métricas dos videos, quantos % vao ate o final e tals / ai significa que esta bom sua copy ou cenário tbm, ai tu faz os testes pra ver qual que te prendendo a galera".
+- **Recebido (09h11, à troca da avatar; o 2):** "mesma conta mesmo".
+- **Sem resposta (o 2l):** de cada 10 que comentam, quantos clicam no link da DM automática.
+- **O que fica:** **vídeo validado, para ele, é o que vende ou o que tem bastante engajamento, com quantos % chegam até o final como sinal de copy e cenário bons**; ao trocar a avatar, fica na mesma conta.
+
+
+## SUGERIDO (24/12/2026 ~09h17; DM ao Thiago (thiagomachado7196), a volta às de 24/12 09h09 a 09h11 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (4 linhas, o 2t, o 2u e o 2v; a pergunta, quantos % chegam ao final nos vídeos validados dele, porque é o número que ele usa para saber se a copy está boa e a Nora não tem com o que comparar; em troca, os vídeos de ~1:20 da Nora, em que ~2% chegam ao fim (o nora84, o nora86 e o nora91, `METRICAS-NORA-LEIA.md`); fica o 2l, de cada 10 que comentam, quantos clicam no link da DM, e o 1, o 3 e o 9; "isso, vai testando" e "sim pia, vou testar mesmo" fecham sozinhas; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> bom dia mano
+bom dia irmao!!
+>> ve as métricas dos videos, quantos % vao ate o final e tals
+nos meus de 1:20 só uns 2% chega no final kkkk
+nos teus que validaram, chega quantos % mais ou menos?
+>> mesma conta mesmo
+boa, aqui tb troquei na msm conta
+```
