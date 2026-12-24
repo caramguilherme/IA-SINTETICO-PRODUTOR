@@ -11,3 +11,7 @@
 **A ordem da lista:** quem já deu vídeo primeiro, os novos no meio e, no fim, os 5 "olhar" e os 21 "deixar de seguir" do `HISTORICO-PERFIS.md`. Se o limite de 5 h acabar, o que falta é o que vale menos. **Os 21 fracos ficaram na lista** (em 16/12 ele quis rodar todos, e 2 dos fracos deram vídeo); com a 5ª mineração, mostrar a ele de novo.
 
 **O prompt:** `prompts/PROMPT-UNICO.md`, 143 perfis, 6 arquivos de volta; passou na 1.9b. **Anotar aqui:** a % do limite de 5 h antes e no fim, a hora de cada um e quantas vezes ele escreveu "continue".
+
+**Os 6 arquivos chegaram (24/12/2026 ~15h14; em `lotes/`):** os 143 perfis, na ordem, 120 Reels, sem aviso do Instagram; numa conversa só, em menos de 3 h. A % do limite ele não mandou. **Atenção com os nomes:** na pasta de uploads, os 5 primeiros têm o mesmo nome dos de 16/12; peguei os antigos e troquei na mesma hora (o tamanho igual ao de 16/12 denunciou). Conferir sempre a data e a lista de perfis.
+**A régua v3 (`RESULTADO-FINAL.md`): 15 para baixar** (`PARA-BAIXAR.tsv`, com a conta, as views e o link de cada nº, para o `contas.tsv`). 2 contas com 2 vídeos: @claire_mayaus e @richardhaletarot.
+**7 não abriram:** elenamarlowe.ofc, gra.cewhitfield, myannwever, imjamalwilliams, wandageorgeus, grahamhawthornecards e itsoliviasinclair_. Saem da próxima lista; se alguma só trocou de nome, o `montar_lista.py` acha na próxima exportação.
