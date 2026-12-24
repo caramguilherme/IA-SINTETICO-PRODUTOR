@@ -68,4 +68,4 @@ O aluno: "vai ser um prompt só, com todos os perfis. pode ser? pq ai nao precis
 2. `python3 -I ferramentas-painel/mineracao/montar_lotes.py <perfis-seguidos.txt> referencias-virais/<data>-mineracao/prompts --unico`: um `PROMPT-UNICO.md` com a lista inteira e o `-FONTES.md` (passou na 1.9b com os 142 de 16/12);
 3. a extensão salva **um arquivo a cada 25 perfis** (`mineracao-lote-01.md`, `02`…), para não perder o que já foi feito se a conversa parar; se parar, o aluno escreve "continue";
 4. os arquivos vão para `lotes/` e para o `regua_v3.py`, como antes.
-**O consumo:** medido só uma vez, 14% do limite de 5 h para 18 perfis (11/12); por essa conta, 142 perfis passam de um limite inteiro. Anotar aqui o de hoje.
+**O consumo:** medido só uma vez, 14% do limite de 5 h para 18 perfis (11/12); já com a versão econômica; por essa conta, 142 perfis passariam de um limite inteiro. **Mas em 16/12 os mesmos 142 rodaram em ~2h30, em 5 conversas, sem parada anotada**, e o gasto não foi medido: a conta pode estar alta. Numa conversa só, cada passo relê o que já passou, então pode gastar mais que os 5 lotes. Anotar aqui o de hoje e, se for demais, dividir em 2 prompts.
