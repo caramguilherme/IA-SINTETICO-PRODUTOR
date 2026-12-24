@@ -15131,3 +15131,22 @@ pra dar conta desses 4 a 6, com quantas contas do muse vc ta e como vc cria elas
 e nas poucas coisas que vc muda na copy, a promessa de dinheiro vc deixa ou tira?
 to perguntando pq vi mt pagina do face caindo esse mes
 ```
+
+## RECEBIDO (24/12/2026 ~01h51; Chefinho (cecconnn), os 2 áudios de 23/12 19h38 e 19h41, colados pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-chefinho-19h41.txt` e `2026-12-24-chefinho-audio/`)
+- **Enviado (23/12 13h36):** a volta sugerida (a conta da Nora em 100/200; o formato que destravou o avatar principal dele; quantos vídeos até achar).
+- **A pergunta dele (19h38, áudio de 38 s):** "quantas vezes você já postou nessa conta?".
+- **Recebido (19h38, à conta presa em 100/200 views; relato de 1 pessoa, regra 1.9; o 2):** "Ainda mais se você já tiver postado 20, 30, 40 vídeos na conta e ela não tá passando disso… nem compensa muito você ficar insistindo. Eu, não sei, testaria um outro avatar pra ver se muda alguma coisa, pra ter uns 10 vídeos com ele, e aí, se não passar, eu jogaria fora. Mas isso sou eu, né? De novo, pode ser que minha cabeça mude amanhã."
+- **Recebido (19h41, áudio de 57 s, ao formato que destravou; o ★ 12):** "pré-hook, hook… padrãozão. Eu sei que tem conta que não funciona com pré-hook… mas não é o caso da minha, então tem que testar."
+- **Recebido (19h41, a quantos vídeos até achar; o 2):** "Se for contar todos os vídeos, deve ter dado uns, não sei, 40?"; parou de rodar a conta "duas semanas, três semanas"; "do momento que eu voltei a rodar até achar o vídeo vencedor, foram 4 dias… eu dei sorte, porque esses vídeos já morreram… as copies já não estão trazendo mais pessoa qualificada, e aí ainda tá custando pra achar um próximo vencedor… eu tô fazendo duas vendas por dia".
+- **O que fica:** **a régua dele: com 20 a 40 vídeos presos em 100/200, uma avatar nova por ~10 vídeos; se não passar, joga a conta fora**; **o que destravou foi o padrão, pré-hook e depois o avatar falando, com ~40 vídeos no total e 4 dias depois de voltar de uma parada de 2 a 3 semanas**; hoje, 2 vendas por dia, com os vencedores já gastos.
+
+## SUGERIDO (24/12/2026 ~01h52; DM ao Chefinho (cecconnn), a volta aos 2 áudios de 23/12 19h38 e 19h41 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao áudio de 19h38, as 3 últimas ao de 19h41; à pergunta dele, os números do `METRICAS-NORA.csv`: 103 posts no Insta, 9 com a avatar v5; os 3 aquecimentos curtos com ela já medidos, 577 (o aq02), 790 (o aq04) e 1.221 (o aq09); o de venda medido com ela, 112 (o nora92), e os de venda desde 11/11, ~93 a 186; o 2 e o 3, o curto que entrega e o de venda que não; quanto dura um vencedor (nunca perguntado a ninguém); a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+no total ja foram uns 100 no insta, mas com a avatar de agora só uns 9
+e o estranho é que os curtos de aquecimento com ela pegaram de 570 a 1,2k, os de venda é que ficam nos 100 e pouco
+ja aconteceu isso contigo, o curto entregar e o de venda nao? oq vc mexeu?
+2 vendas por dia é bom demais mano
+esses vencedores que morreram, duraram quantos dias vendendo mais ou menos?
+quero saber qnd trocar de copy aqui
+```
