@@ -15312,3 +15312,24 @@ oq ela falava na 1ª frase desses? data, letra do nome, dinheiro?
 >> Com gancho e sem
 boa, vou fazer os 2 entao, o que vier na mineraçao eu copio
 ```
+
+
+## RECEBIDO (24/12/2026 ~09h12; ThaísFrias (thaisfrias0861), as respostas de 24/12 07h29 e 07h32 às de 24/12 01h51, do print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-thaisfrias-07h32.txt`)
+- **Enviado (01h51):** a volta de ~01h50 (o começo não aparece no print; na citação, "ta explicado as 11 vendas kkkk").
+- **Recebido (07h29, aos 4 a 6 por dia; relato de 1 pessoa, regra 1.9):** "Aumentou para 14 vendas desde que fiz a postagem ontem kk".
+- **Recebido (07h29, às contas do Muse e às ferramentas; o ★ 2n, o 11 e o ★ 12):** "Muse eu vou criando em vários navegadores diferentes, assim eu consigo criar bastante conta / Eu tenho 40 contas do muse somente / Mas eu uso o flow pra gerar os ganchos e também pago o heygen pra fazer o corpo do video.. / To começando a usar o muse agora por causa do GS Focus, então alguns videos faço nele, mas confesso que a maioria eu uso flow pra gancho mudo e heygen pro restante mesmo, dou uma investida em IA pra ser mais rápido e fácil a produção, e conseguir produzir bastante".
+- **Recebido (07h32, à promessa de dinheiro na copy; o ★ 4):** "Eu deixo".
+- **O que fica:** **as vendas dela vêm quase todas de vídeos com o gancho mudo no Flow e o corpo no HeyGen pago; o Muse é recente, e só em alguns**; deixa a promessa de dinheiro na copy, no Face; de 11 para 14 vendas em 1 dia. **Falta:** se já tomou restrição ou perdeu Página, o plano do HeyGen, a mineração (o ★ 6), o vídeo congruente (o ★ 13), a DM automática (o ★ 14).
+
+
+## SUGERIDO (24/12/2026 ~09h13; DM à ThaísFrias (thaisfrias0861), a volta às de 24/12 07h29 e 07h32 (~2 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (4 linhas, o 2t, o 2u e o 2v; a pergunta, se a Página já tomou restrição, porque ela deixa a promessa de dinheiro e posta de 4 a 6 por dia no Face, o caso mais perto do da Nora; em troca, o aluno só investe em IA com mais venda (22/12); ficam o ★ 6, o ★ 13 e o ★ 14; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> Aumentou para 14 vendas desde que fiz a postagem ontem kk
+caraca, 3 de ontem pra hj, foda demais thais!!
+>> também pago o heygen pra fazer o corpo do video
+quero chegar nessa fase kkk, qnd sair mais venda aqui eu invisto em ia tb
+>> Eu deixo
+boa, aqui tb deixo igual ao viral
+ja tomou alguma restrição na pagina por causa disso, ou ta de boa?
+```
