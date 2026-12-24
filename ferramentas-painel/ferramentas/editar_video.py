@@ -48,6 +48,7 @@ SONS_DIR = os.path.join(AQUI, 'sons')
 # 10/12/2026 (regra 12.4a; o aluno: "vc nao ta usando o som do riser certo, ja falei isso mais de uma vez"): o riser é sempre um dos 2 do aluno, o lento
 # ("riser" e "riser-lento") e o metálico ("riser-metalico", na revelação); o riser-nora.wav (Mixkit 632) saiu.
 SONS = {'riser': ('riser sound effect (aluno).mp3', 0), 'riser-lento': ('riser sound effect (aluno).mp3', 0),
+        'riser-estalo': ('riser e estalo de dedos (aluno).mp3', 0, 3.60),  # 24/12/2026, escolhido pelo aluno: sobe 3,6 s e termina no estalo (o 3º número é o segundo do estalo, que é curto demais para a medida do pico achar)
         'riser-metalico': ('Riser Metallic Sound Effect shorts (aluno).mp3', 0), 'impact': ('impact-nora.wav', 1),
         'whoosh': ('whoosh-nora.wav', -8), 'sparkle': ('sparkle-nora.wav', -12)}
 
@@ -246,7 +247,7 @@ def filtros_sons(sp, idx0):
     corte = sp.get('corte'); ins, fs, labs, rel = [], [], [], []  # "corte" na spec: o segundo exato (quando o pré-gancho tem um corte interno, como o tsunami A+B)
     ref = None
     for j, s in enumerate(sp['sons']):
-        arq, db_pad = SONS[s['som']] if s.get('som') in SONS else (s['arquivo'], -10)
+        arq, db_pad, *pico_fixo = SONS[s['som']] if s.get('som') in SONS else (s['arquivo'], -10)
         if 'riser' in arq.lower() and '(aluno)' not in arq and not riser_da_copia_limpo(arq):
             sys.exit(f'regra 12.4a: o riser {arq} não é um dos 2 do aluno (riser sound effect e Riser Metallic) nem o riser do vídeo copiado '
                      '(da galeria da mineração): troque na spec')
@@ -262,7 +263,7 @@ def filtros_sons(sp, idx0):
                 e, _ = janelas_db(sp['entrada'], ini=0.0, fim=corte)
                 if (e > -60).any():  # no POV o começo é só paisagem, sem som
                     ref = max(ref, float(np.percentile(e[e > -60], 90)))
-        e, w = janelas_db(arq, hp=0); pico_arq = int(e.argmax()) * w; mx_cheio = float(e.max())  # o pico de verdade (com o grave)
+        e, w = janelas_db(arq, hp=0); pico_arq = pico_fixo[0] if pico_fixo else int(e.argmax()) * w; mx_cheio = float(e.max())  # o pico de verdade (com o grave)
         mx = float(janelas_db(arq)[0].max())  # o nível que o celular toca
         ganho = min(ref + s.get('db', db_pad) - mx, -3 - mx_cheio)  # sem passar de -3 dBFS com o grave
         atraso = pe - pico_arq
