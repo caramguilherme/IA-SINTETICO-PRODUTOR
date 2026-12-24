@@ -18,6 +18,7 @@ If your name starts with the letter A, J, M, K, C, E, S, L, R, T, or H, be very 
 - **A roupa:** camisa branca de algodão, gola padre, botões escondidos, manga comprida. Os óculos, a barba e o cabelo são do avatar dele, não entram.
 - **O objeto:** o livro grosso aberto na mesa, as 2 mãos em cima. O fundo, um sótão escuro; a luz vem da frente, de uma janela.
 - **A imagem da Nora: APROVADA nos 10 pontos** (24/12/2026 ~17h55; `imagem-nora.webp`, 1125×2000, no `conferir_imagem.py` contra o quadro do viral). A única diferença: a cabeça dela fica mais no centro que a dele. No 1º take do app, com a opção de usar só a imagem inicial em todos os takes.
+- **Feita no Muse, e não no Nano Banana** (o aluno, 24/12/2026 ~19h34: "Eu fiz no muse a imagem e nao no nano banana"), com o mesmo prompt de baixo.
 - **A que vai para o vídeo é a 1ª, a do grupo** (decisão do aluno, 24/12/2026 ~19h00: "parece que ta com casca no rosto inteiro / ta com mt mancha, mt sarda / acho que prefiro a anterior mesmo, a que mandei no grupo"): `imagem-nora.webp`. O retoque ficou em `imagem-nora-retoque-recusado.webp`, sem uso. **Erro meu:** eu tinha dito que o retoque era melhor, pelo número do detalhe da pele (1,7 contra 1,2); o número sobe também com mancha e casca.
 - **O prompt** (o da Nora, da skill `prompt-nano-banana`, com a roupa preenchida e "homem" no lugar de "mulher"): `PROMPT-IMAGEM.md`.
 

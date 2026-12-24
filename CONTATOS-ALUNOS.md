@@ -15729,3 +15729,20 @@ vc vai gastar esses no 3 pra render mais, ou no 6?
 >> Nao ta sendo facil a vida do empreendedor brasileiro
 kkkkkk ta foda msm mano, mas uma hora engrena
 ```
+
+## RECEBIDO (24/12/2026 ~19h33; th (th04264), pelo WhatsApp, no privado, a mensagem de 24/12 19h24, mandada pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-24-th-19h24-whatsapp.txt`; o telefone ficou de fora)
+- O aluno mandou a imagem nova da Nora no grupo ("o realismo ta bom, ou ta com cara de IA?"). O th respondeu no privado, 19h24: "fez aonde ?"
+- É a 1ª conversa dos 2 no WhatsApp; até aqui era a DM do Discord.
+
+## SUGERIDO (24/12/2026 ~19h34; WhatsApp ao th (th04264), a volta à de 24/12 19h24 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; a 1ª, à pergunta dele: a imagem foi feita no Muse (o aluno, 19h34), do jeito que o th ensinou na call de 16/12, o print do viral + a avatar (lá, no Flow); a opinião dele sobre a imagem, que ele não deu; a 2ª, o convite para a call de segunda, 28/12, à tarde, com o Marcus (o aluno ao Marcus, 23/12 17h45: "vou chamar ele sim mano… ai ja combino com ele tb"); ficam para a próxima: o Ricardo do M2M (22/12 23h43), se o link abre o funil certo e as views por vídeo (22/12 23h41); a conversa inteira lida; passou no `conferir_volta.py`, com 2 `--manter` depois dos alarmes):**
+```
+>> fez aonde ?
+fala irmao, essa eu fiz no muse
+é aquele jeito que vc me mostrou na call, um print de video viral + a foto da avatar
+ai pedi pra por ela no mesmo lugar, com a mesma roupa e a mesma luz
+oq achou, ta boa ou ta com cara de ia?
+>> mensagem nova
+mano, segunda a tarde vou fazer uma call com o marcus, um amigo do mvm
+quer colar? ai nois 3 troca ideia
+```

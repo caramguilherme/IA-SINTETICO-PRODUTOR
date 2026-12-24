@@ -1,5 +1,5 @@
 # O prompt da imagem (Nano Banana, no Flow)
-Imagem 1: `MATERIAIS-NORA-V5/nora-v5-foto.png`. Imagem 2: `cenario-do-viral-m06.png`. Gerar no 2.1 e no 3.
+Imagem 1: `MATERIAIS-NORA-V5/nora-v5-foto.png`. Imagem 2: `cenario-do-viral-m06.png`. Gerar no 2.1 e no 3. **Feita no Muse, e não no Nano Banana** (o aluno, 24/12/2026 ~19h34: "Eu fiz no muse a imagem e nao no nano banana"): a escolhida saiu do Muse.
 ```
 Coloque a pessoa da primeira foto no mesmo ambiente da segunda foto de referência, mantendo exatamente a mesma pose, posição, iluminação e enquadramento da referência
 
