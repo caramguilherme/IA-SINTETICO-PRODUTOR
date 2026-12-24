@@ -13,10 +13,27 @@ Mantenha o corpo original da minha modelo, suas proporções físicas, o rosto, 
 Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparência física. A imagem deve parecer uma foto real tirada por um celular, sem aparência de inteligência artificial, sem iluminação profissional e sem melhorar artificialmente a qualidade.
 ```
 
+## O prompt da Nora na cópia 100% (aprovado pelo aluno em 24/12/2026 ~16h12: "sim, junto com o prompt e dicas do felps")
+É o do Felps, com 2 mudanças: a roupa do viral no lugar da roupa da 1ª foto, e o parágrafo da pele e do celular, tirado do que faz o vídeo do Yago parecer real (o grupo, 24/12/2026, G2412b-M0116). Trocar só o que está entre < >.
+```
+Coloque a pessoa da primeira foto no mesmo ambiente da segunda foto de referência, mantendo exatamente a mesma pose, posição, iluminação e enquadramento da referência
+
+Mantenha o corpo original da minha modelo, suas proporções físicas, o rosto e o cabelo, e vista ela com esta roupa: <a roupa do viral, peça por peça, com a cor>. Não altere a expressão facial dela, mantenha a expressão neutra da foto original. (ignore os textos da tela da imagem da referencia)
+
+*Todas as partes do corpo visíveis, incluindo mãos, dedos, braços e pescoço, devem pertencer exclusivamente à modelo da primeira foto. Preserve exatamente o tom de pele original da minha modelo em todas as partes do corpo. Não copie as mãos, os braços, o tom de pele ou qualquer característica física da mulher da segunda foto. Reproduza apenas a posição e os gestos das mãos da referência, adaptando-os à anatomia e às características físicas da minha modelo.*
+
+A pele dela deve parecer de verdade: poros, sardas, manchinhas, linhas finas em volta dos olhos e um pouco de oleosidade na testa e no nariz, quase sem maquiagem, com alguns fios de cabelo soltos. Nada de pele lisa nem de filtro de beleza. O tecido da roupa amassa como tecido de verdade. O fundo aparece nítido, sem desfoque.
+
+Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparência física. A imagem deve parecer uma foto real tirada por um celular, sem aparência de inteligência artificial, sem iluminação profissional e sem melhorar artificialmente a qualidade.
+```
+- **Fora da cópia (o story, outra cena):** sai a linha da roupa do viral e entra no fim do parágrafo da pele: "O celular está na mão dela, um pouco torto, a luz é a do próprio cômodo e o lugar é comum, com marca de uso." Na cópia não, porque a pose, a luz e o enquadramento são os do viral.
+- **As dicas do Felps que valem aqui:** tudo vem da referência (print com luz forçada ou cara de IA passa o defeito para a Nora; escolher o quadro do viral com a luz mais comum) e a foto da avatar tem de parecer de celular, não de estúdio (a `nora-v5-foto.png` já é assim).
+- **No vídeo:** a imagem boa faz o trabalho, e o pedido ao Muse é curto. Na "Ideia visual" do app, uma linha basta: ela pisca, às vezes tira o olho da câmera e volta, sem pose de propaganda. A câmera mexe só se a do viral mexer.
+
 ## Como usar na Nora
 1. **A imagem 1** é a `MATERIAIS-NORA-V5/nora-v5-foto.png`: uma foto só, de frente, com a expressão neutra que o prompt pede. A folha (`nora-v5-blueprint.png`) tem várias vistas e serve para conferir o resultado.
 2. **A imagem 2** é o print de um quadro nítido do viral copiado, tirado por mim do vídeo da mineração. Fora da cópia, um take com cara de celular (o Felps indica a @soma_chhaya). O print com luz forçada ou cara de IA não serve: o defeito passa para a Nora.
-3. **Na cópia 100%, uma troca só:** a roupa é a do vídeo copiado, e o prompt manda manter a da 1ª foto. Trocar "e exatamente a mesma roupa da primeira foto" por "e vista ela com esta roupa: <a roupa do viral, peça por peça, com a cor>". No story e fora da cópia, o prompt vai igual. (A troca é minha, não do Felps.)
+3. **Na cópia 100%, o prompt da Nora, acima.** (A troca da roupa e o parágrafo da pele são nossos, não do Felps.)
 4. **Se a pessoa do viral for real, e não IA** (a 2.5 do `REGRAS-DA-NORA.md`): eu mando o print com ela coberta, só o cenário, e a pose vai descrita em texto.
 5. **A conferência:** o rosto, as sardas, as tatuagens e as mãos contra a folha v5; nada do corpo da outra mulher; sem o texto da tela do viral; a luz e o enquadramento iguais aos do print.
 

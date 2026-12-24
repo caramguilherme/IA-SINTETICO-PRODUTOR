@@ -115,7 +115,7 @@
 0. **As imagens saem no Nano Banana 3 do Flow, com a folha v5 anexada e o prompt pela skill `prompt-nano-banana`** (desde 15/12/2026, quando você pôs a skill do Gustavo no projeto; na regra desde 23/12/2026 ~10h46). No GS Focus Hub, a imagem de cada take é o app que gera, também no Flow.
 1. Prompt em inglês, detalhado: enquadramento, cada mão com o lado da imagem, o objeto em cm, o que NÃO aparece. (P16, P32)
 2. Imagem nova da Nora = EDIÇÃO de uma imagem dela já aprovada + a folha, pedindo "same woman, same face". (14/11)
-3. Todo prompt de imagem leva a frase do iPhone (foto casual de celular, pele natural, sem estúdio). (Felps, 10/11)
+3. Todo prompt de imagem leva a frase do iPhone (foto casual de celular, pele natural, sem estúdio). (Felps, 10/11) **Na cópia de um viral, vai o prompt do Felps com a roupa do viral e o parágrafo da pele real** (poros, sardas, linhas, um pouco de oleosidade, quase sem maquiagem, o fundo nítido), que está na skill `prompt-nano-banana`; a luz, a pose e o enquadramento são os do viral. (decisão sua, 24/12/2026 ~16h12: "sim, junto com o prompt e dicas do felps")
 4. Sem brilho, estrela ou luz feitos pela IA em objeto ("shining", "glowing" fora). (15/11)
 5. Texto escrito em objeto na mesa sai virado: não insistir mais que 1 rodada; eu giro na edição. (18/11)
 6. O prompt do vídeo só fecha depois de ver a imagem escolhida (a mão que segura e a mão livre pela imagem). (14/11)
