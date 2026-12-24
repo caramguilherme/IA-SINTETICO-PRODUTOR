@@ -21,6 +21,13 @@ Regras: Clone R34 e R13 (`CLONE-DO-GUSTAVO-RESPOSTAS.md`); mapa de momentos em `
 - **Fora:** boom, bass drop, sub drop, heartbeat, reverse, glitch e o "moan" (R13, P42).
 - **Ajuste de 12/11 ~13h25 (aluno: "o impact achei meio fraquinho"):** o volume passou a ser medido com passa-alta de 250 Hz (o que o alto-falante do celular toca; o grave do impact quase não sai no celular), com teto de −3 dBFS no pico cheio; impact a +4 dB da referência; `"respiro": 0.1` na spec baixa o som do montado nos 0,1 s antes do corte e o riser termina 0,1 s antes (`"pico_em": "corte-0.1"`), para a batida vir depois de um vazio. 3 impacts mais fortes de trailer em teste (A = Mixkit 2919 + 3057 + 2655; B = 2901 + 3057; C = 2903 + 3057 + 2655), montados com `montar_impact.py` (camadas com os picos alinhados, cauda de ~1 s para não cobrir a fala); o escolhido vira o `impact-nora.wav`.
 
+## O som do estralo (`estralo/`, 24/12/2026 ~15h48; o aluno: "preciso do som com o estralo no fim, que foi falado. vc consegue baixar ele ai?")
+**De onde vem:** o grupo do WhatsApp, 23/12 às 22h46: o Yago, "coé aquele efeito sonoro do estralo quem tem"; o briza, "fingertips" (G2412-M0056 e M0057). **Espera o aluno escolher pelo ouvido** (eu só meço):
+- `1-fingertips.mp3` (5,0 s): o arquivo com esse nome no MyInstants (`https://www.myinstants.com/media/sounds/fingertips.mp3`, 172 KB; o original repete a batida 2 vezes, aqui fica 1). Medido: um golpe seco e brilhante e uma cauda grave longa. Não sei se é o mesmo arquivo do briza; a licença não está dita.
+- `2-riser-e-fingertips.mp3` (6,4 s): o riser do aluno, que sobe por 3,6 s, e o fingertips no fim.
+- `3-riser-e-estalo-de-dedos.mp3` (4,2 s): o mesmo riser e um estalo de dedos de verdade (Freesound 332604, "Single Finger Snap", do vckhaze, CC0: uso livre).
+Nenhum dos 30 virais de 14 e 16/12 usa o fingertips. Refazer: `estralo/montar.py`. **Uso:** na cópia 100%, valem os sons do viral (a 12.4a); este entra só se o viral tiver, ou se o aluno pedir.
+
 ## O pack de efeitos sonoros do Gustavo (`pack-aula19/`, mandado pelo aluno em 16/11/2026 com a aula 19)
 - **O que é:** o pack que o Gustavo promete na aula 19 (0:49:46: "eu tenho um pack… vou achar e lanço pra vocês"), da pasta do Drive `1wX4AZAUy6evj_M2yfcarxBz2rSSMs-H0`. Ela tem 255 arquivos; aqui estão os 110 úteis, com os `.wav` em `.flac` (sem perda):
   - Rise (15; 10 "Cyber Rise", eletrônicos; o "Cinematic Riser…mp3" tem 84,7 s com vários risers seguidos, para cortar um novo);
