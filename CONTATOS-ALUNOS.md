@@ -14998,3 +14998,22 @@ diego lima: ta no chat desde outubro, fez 5 vendas num dia semana passada
 marcos costa: turma de novembro, ja fez as primeiras vendas e ta subindo mais conta
 posso chamar eles tb?
 ```
+
+## RECEBIDO (24/12/2026 ~01h33; Larissa vilaca (larissavilaca), o áudio de 23/12 17h39, `MATERIAIS-DMS-COLADAS/2026-12-24-larissa-audio-17h39/`, com a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-larissa-vilaca-p.txt`)
+- **Enviado (17h37 e 17h38):** a volta sugerida, com "um aluno" no lugar de "um amigo", "a ferramenta do gu ajudaria nisso ne" a mais, e sem a linha da versão nova do app.
+- **Recebido (17h39, ao teste do homem no Love Reading e aos dias de aquecimento; relato de 1 pessoa, regra 1.9; o 1):** "esse aí vai demorar um pouquinho, tô tentando estruturar esse perfil para não cair"; o Facebook dela "caiu já duas vezes, duas ou três, não sei"; o perfil "ficou em aquecimento… desde semana passada"; "não tô postando tudo igual o Gustavo postou os três dias seguidos assim, não, eu andei parando, aí hoje eu acabo o aquecimento".
+- **Recebido (17h39, à ferramenta e ao erro; o 11):** "tô fazendo na mão, acredita? Tô tendo que montar aqui junto com o Claude aqui, todos os prompts, gerar, gerar os vídeos e fazer a montagem e a edição"; "A ferramenta do Gustavo ajuda, só que não tá indo o Muse, tá dando erro".
+- **Recebido (17h39, uma dúvida dela; o 11):** "eu nem sei como que funciona a questão do Flow no Ultra também, que o povo tá fazendo aí, dividindo, se lá suporta todo mundo colocar ele na ferramenta do Gustavo, ou se não suporta".
+- **O que fica:** **a conta do Love Reading ficou ~1 semana em aquecimento, com pausas, e ele acabou em 23/12**; **a ferramenta é o GS Focus Hub, e o que não vai é o Muse dentro dele** (qual erro, ela não disse); a dúvida dela: o Flow Ultra dividido funciona na ferramenta.
+
+## SUGERIDO (24/12/2026 ~01h36; DM à Larissa vilaca (larissavilaca), a volta ao áudio de 23/12 17h39 (8 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: a 1ª linha ao aquecimento, as outras à dúvida dela sobre o Ultra dividido no GS Focus Hub; em troca, a opção do app (Ajustes → Geração → "Prioridade para vídeos: Google Flow" e o Veo 3.1 Low Priority, o print do Gustavo de 21/12 17h49), o Low Priority só na conta principal (o Gustavo, 17/12 19h50 e 21/12 17h43) e só no Ultra 20x (o victor rhea, 22/12 10h01); se várias pessoas podem pôr a mesma conta no app ao mesmo tempo, não sabemos: o Cleber Pereira e a Gabriela Braga perguntaram em 23/12, sem resposta até 17h19; o erro do Muse, que ela não disse qual é; o assunto procurado em tudo e a conversa inteira lida; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+ta certa em ir com calma, melhor levar uma semana e a conta ficar de pé
+sobre o ultra, o focus gera nele sim. nos ajustes, em geraçao, da pra colocar o flow como prioridade, ai nem depende do muse
+e tem o low priority la, que nao gasta credito, mas só vem no ultra mais caro
+só que o gu falou que ele só funciona na conta principal, a que assina. quem entra pela familia com o proprio email só usa os creditos
+entao num rateio todo mundo teria que usar a msm conta. se da pra varios colocarem ela no focus ao msm tempo eu nao sei, vi 2 pessoas perguntando no discord e ngm respondeu
+se for entrar em algum, pergunta isso antes de pagar
+e no muse, o erro aparece na hora de logar ou na hora de gerar o video?
+```

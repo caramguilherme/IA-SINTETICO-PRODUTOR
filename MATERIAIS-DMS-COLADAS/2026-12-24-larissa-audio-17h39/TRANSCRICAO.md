@@ -1,0 +1,5 @@
+# Larissa vilaca, 1 áudio de 23/12/2026 17h39 (61,7 s; ouvido em 24/12/2026 ~01h33, pelo large-v3-turbo e pelo small)
+
+- **Áudio 1:** "Então, esse aí vai demorar um pouquinho, tô tentando estruturar esse perfil para não cair, igual o Facebook tá caindo aí, caiu já duas vezes, duas ou três, não sei, e no caso o perfil ficou em aquecimento até, desde semana passada, aí eu vou postando os vídeos, não tô postando tudo igual o Gustavo postou os três dias seguidos assim, não, eu andei parando, aí hoje eu acabo o aquecimento. E vou ver o que vai dar, mas tô fazendo na mão, acredita? Tô tendo que montar aqui junto com o Claude aqui, todos os prompts, gerar, gerar os vídeos e fazer a montagem e a edição. A ferramenta do Gustavo ajuda, só que não tá indo o Muse, tá dando erro. Aí eu nem sei como que funciona a questão do Flow no Ultra também, que o povo tá fazendo aí, dividindo, se lá suporta todo mundo colocar ele na ferramenta do Gustavo, ou se não suporta."
+
+**Conferência:** os 2 modelos batem no sentido. "o use" é "o Muse"; "Cláudio" é o Claude; "flow neutro" (o small) é "Flow no Ultra" (o turbo).
