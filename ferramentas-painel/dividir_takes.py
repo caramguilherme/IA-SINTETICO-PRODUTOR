@@ -52,7 +52,7 @@ def pedacos(txt, mx):
 def dividir(txt, mx):
     P = pedacos(txt, mx); n = len(P); M = [(0, 0, [])] + [None] * n
     for i in range(1, n + 1):
-        for j in range(max(0, i - 10), i):
+        for j in range(max(0, i - 30), i):
             if M[j] is None: continue
             t = ' '.join(p for p, _ in P[j:i]); s = segundos(t)
             if i - j > 1 and (len(t.split()) > mx or s > TETO): continue

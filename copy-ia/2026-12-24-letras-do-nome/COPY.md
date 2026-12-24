@@ -1,0 +1,25 @@
+# A copy do 1º vídeo da volta: as letras do nome, do @antoiinehayes (24/12/2026 ~17h46)
+
+**De onde vem:** o m06 da mineração de 24/12 (269 mil views em 2 dias); a copy está em 4 contas e 4 vídeos dos 15 (`referencias-virais/2026-12-24-mineracao/MAIS-REPETIDAS.md`). A fala foi conferida com 2 transcrições e com a legenda da tela do viral, palavra por palavra.
+
+**Vai 100% igual** (a 3.1b): a ameaça, o dinheiro, os 3 selos, o 222 e o CTA. Só a data muda (a 3.9).
+
+## A fala do viral, inteira (442 palavras, 2:22)
+```
+If your name starts with the letter A, J, M, K, C, E, S, L, R, T, or H, be very careful. I don't know your name, but if this video found you before December 25th, the birth of Jesus Christ, it's not a coincidence. This video found you as a final warning for your life. Keep your mouth shut after watching this video. Don't tell anyone what is about to happen in your life before December 25th. Get ready. Everything you've been asking for is coming, and it's coming fast. You're about to experience the luckiest days of your entire life. You're going to become so wealthy so quickly that people will start thinking you're involved in something illegal. You will make a huge mistake if you skip this video. Your life will become stagnant, but if you watch until the end and immediately share this video with yourself, you will seal all these blessings in the spiritual realm. The worst is finally behind you. The universe has seen your faith. It's seen every time you almost gave up but kept pushing forward. I'm seeing unexpected money landing in your bank account and someone very special coming into your life shortly afterward. Now pay very close attention. This video isn't meant for just anyone. The universe has chosen you, but if you scroll to the next video right now, this rare alignment will be interrupted. The 1111 portal has just opened in your life. In 33 minutes, you will receive news that will completely transform your financial and love life. To show that you're ready, activate the three magnetic seals now to seal all of this in the spiritual realm. Like this video, that's your first seal. Save this video, that's your second seal. Share this video with yourself or someone you trust, that's your third seal. Now comment 222 so I can see that you've done everything correctly. If you did everything right, you will receive good news in 33 minutes. Now pay very close attention. With all three seals activated, you've shown the universe that you're ready. But there's one detail. Money is coming your way, yet your frequency is still vibrating at scarcity. That's why whenever money gets close, it pulls away. It comes in and disappears. Almost arrives, then slips away. You don't need to work harder. You need to adjust your frequency. And you don't need to study or try to do this all by yourself either. All you need is a frequency activator. Tap my profile picture and check out my stories. I've made the exact frequency aligner available to you for a limited time.
+```
+
+## O ponto que espera o aluno: a data
+O viral diz "before December 25th, the birth of Jesus Christ" e, depois, "before December 25th". Postado a partir de 25/12, a data venceu, e o "nascimento de Jesus" não cabe em outra data. As opções:
+- **A (a minha sugestão): "before January 1st, the first day of 2027"** e "before January 1st". O vídeo vale até a virada, e o funil é a mensagem de 2027.
+- **B: "before December 27th"**, sem a parte de Jesus. Mais curto, e vale 1 ou 2 dias.
+Com a A ou a B, 23 takes (`dividir_takes.py`). Os takes entram na pasta depois da resposta dele, pelo `conferir_copy.py`.
+
+## A imagem
+- **O cenário:** `cenario-do-viral-m06.png` (o quadro de 29,4 s, com o "11:11" e a legenda apagados).
+- **A roupa:** camisa branca de algodão, gola padre, botões escondidos, manga comprida. Os óculos, a barba e o cabelo são do avatar dele, não entram.
+- **O objeto:** o livro grosso aberto na mesa, as 2 mãos em cima. O fundo, um sótão escuro; a luz vem da frente, de uma janela.
+- **O prompt** (o da Nora, da skill `prompt-nano-banana`, com a roupa preenchida e "homem" no lugar de "mulher"): `PROMPT-IMAGEM.md`.
+
+## O som
+Sem efeito fora da fala no viral. A música é um coro angelical, 16 dB abaixo da voz: nenhuma das nossas 17; a mais parecida é a Horizons.
