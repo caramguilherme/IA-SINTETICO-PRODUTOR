@@ -12,6 +12,6 @@
            "altura": 0.19, "ini": 0.0, "fim": 4.0},
  "numeros": {"fonte": "Inter-SemiBold.otf", "tamanho": 50, "cor": "#FFFFFF", "contorno": 2},
  "seta": {"cor": "#E5172B", "x": 0.105, "de": 0.755, "ate": 0.875},
- "musica": {"db": -18, "entra": 0.0, "some_no_fim": 1.0, "sobe_antes_do_cta_db": 0},
+ "musica": {"volume_db": -15, "abaixo_da_voz_no_celular": [14, 19], "entra": 0.0, "some_no_fim": 1.0, "sobe_antes_do_cta_db": 0},
  "saida": {"crf": 17, "preset": "medium", "pico_max_db": -1.0}
 }

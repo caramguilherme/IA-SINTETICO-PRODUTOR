@@ -328,3 +328,6 @@ O aluno: "aplica o Fusion Z com base no que o pessoal mais usa… faz os testes 
 
 ## A legenda da 12.3 até 23/12/2026 ~20h15 (trocada pela legenda B, a pedido do aluno)
 legenda simples (Inter branca, até ~6 palavras, 2 linhas no máximo) **no meio da tela (52% da altura), com o contorno preto grosso (4 px), até ficar legível em cima de qualquer roupa** (a aula 2 do sprint, 01/12: "legenda legível, na altura dos olhos… no meiozinho da tela"; aprovado por você, 02/12 ~03h: "sair sempre a legenda no meio da tela, com a letra branca. se nao der pra ler, coloca o contorno preto grosso, ate ficar legivel"; até 01/12 era a 77,5%, com contorno fino)
+
+## A música da 12.2 até 24/12/2026 (trocada a pedido do aluno: sem música padrão, -15 dB no volume dela)
+**e a música** (a que você mandar, -18 dB da voz)

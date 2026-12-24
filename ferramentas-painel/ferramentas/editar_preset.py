@@ -16,7 +16,7 @@ pedido.json:
  "numeros": [{"t": "222", "x": 0.83, "y": 0.23, "ini": 0, "fim": 999}],
  "cta_frase": "so open my stories",            onde a seta entra; sem ela, o achar_cta.py; "seta": false para não ter
  "sons": [...], "sons_de": "…",                iguais aos do editar_video.py (regra 12.4b), ou "sem_sons": "<motivo>"
- "musica": "…/musica.mp3",                     ou "sem_musica": "<motivo>"; "musica_ini": 18 = começar a música no segundo 18 dela (a que demora a entrar)
+ "musica": "…/musica.mp3",                     ou "sem_musica": "<motivo>"; "musica_ini": 18 = começar a música no segundo 18 dela (a que demora a entrar); "musica_db": -12 = o volume da música, no lugar dos -15 de sempre
  "cortar": true, "saida": "<pasta>"
 }
 O que faz, na ordem do documento (parte 5): confere os takes contra a copy → transcreve por palavra → corta os silêncios e mede no
@@ -311,14 +311,17 @@ def main():
     if sons:
         ins, fs, r = EV.filtros_sons({'entrada': base, 'sons': sons, 'corte': P.get('corte')}, k); args += ins; fil += fs; k += len(sons); am = '[aout]'; [print('som:', x) for x in r]
     if P.get('musica'):
-        M = C['musica']; mi = max(M.get('entra', 0), 0 if P.get('musica_no_hook') else hr); m0 = float(P.get('musica_ini', 0)); e2, _ = EV.janelas_db(P['musica'], ini=m0, fim=m0 + dur - mi, hp=0); g = ref + M['db'] - float(np.percentile(e2, 90))
+        M = C['musica']; mi = max(M.get('entra', 0), 0 if P.get('musica_no_hook') else hr); m0 = float(P.get('musica_ini', 0)); e2, _ = EV.janelas_db(P['musica'], ini=m0, fim=m0 + dur - mi, hp=0); g = float(P.get('musica_db', M['volume_db']))
+        # o volume da música como no CapCut (o aluno, 24/12/2026: "-15db no volume da musica"); o ouvido dele é o alto-falante do celular, que não toca o grave: a conferência é acima de 250 Hz
+        mc = float(np.percentile(EV.janelas_db(P['musica'], ini=m0, fim=m0 + dur - mi)[0], 90)); perto, longe = M['abaixo_da_voz_no_celular']
+        dif = ref - (mc + g); g += 0 if 'musica_db' in P else (dif - perto if dif < perto else dif - longe if dif > longe else 0)
         bur = [m0 + i / 20 for i in range(0, len(e2) - 60, 100) if np.percentile(e2[i:i + 100], 80) < np.percentile(e2, 90) - 15]
         if bur: print(f"aviso: a música quase some em {len(bur)} trecho(s) de 5 s, a partir do segundo {bur[0]:.0f} dela: escolher outra ou mudar o \"musica_ini\"")
         if len(e2) / 20 < dur - mi - 1: print(f"aviso: a música tem só {len(e2) / 20:.0f} s a partir do segundo {m0:.0f}, e o vídeo pede {dur - mi:.0f} s: ela recomeça do ponto inicial")
         sobe = f",volume='if(between(t,{rel(cta) - 2:.2f},{rel(cta):.2f}),{10 ** (M['sobe_antes_do_cta_db'] / 20):.3f},1)':eval=frame" if cta is not None and M.get('sobe_antes_do_cta_db') else ''
         args += ['-stream_loop', '-1', '-ss', f'{m0:.2f}', '-i', P['musica']]; am2 = am if am.startswith('[') else f'[{am}]'
         fil.append(f"[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,atrim=0:{dur - mi:.3f},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.3,adelay={int(mi * 1000)}:all=1,volume={g:.1f}dB{sobe},afade=t=out:st={max(0, dur - M['some_no_fim']):.3f}:d={M['some_no_fim']}[mu]")
-        fil.append(f'{am2}aformat=sample_rates=48000:channel_layouts=stereo[vz];[vz][mu]amix=inputs=2:normalize=0:duration=first[mx]'); am = '[mx]'; print(f'música: {M["db"]} dB da voz (ganho {g:.1f} dB)' + (f', entra aos {mi:.1f} s, depois do hook' if mi else ''))
+        fil.append(f'{am2}aformat=sample_rates=48000:channel_layouts=stereo[vz];[vz][mu]amix=inputs=2:normalize=0:duration=first[mx]'); am = '[mx]'; print(f'música: volume {g:.1f} dB' + ('' if 'musica_db' in P or abs(g - M['volume_db']) < .05 else f' (o de sempre, {M["volume_db"]}, a deixaria {dif:.0f} dB abaixo da voz)') + f'; no celular, {ref - mc - g:.0f} dB abaixo da voz' + (f', entra aos {mi:.1f} s, depois do hook' if mi else ''))
     am2 = am if am.startswith('[') else f'[{am}]'; fil.append(f"{am2}alimiter=limit={10 ** (C['saida']['pico_max_db'] / 20) * .92:.3f}:level=false,apad,atrim=0:{dur:.3f}[af]")
     args += ['-filter_complex', ';'.join(fil), '-map', f'[{ult}]', '-map', '[af]', '-c:v', 'libx264', '-crf', str(C['saida']['crf']), '-preset', 'veryfast' if o.amostra else C['saida']['preset'], '-pix_fmt', 'yuv420p',
              '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', f'{dur:.3f}', '-movflags', '+faststart', final]

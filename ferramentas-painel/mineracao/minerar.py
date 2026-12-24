@@ -99,11 +99,11 @@ def galeria(w, mineracao):
 
 
 def musicas(w, mineracao):
-    """24/12/2026: qual das músicas do aluno (ferramentas/musicas/) toca em cada vídeo; a da cópia 100% entra igual na edição."""
+    """24/12/2026: qual das músicas do aluno (ferramentas/musicas/) toca em cada vídeo; a da cópia 100% entra igual na edição; sem nenhuma das nossas, as mais parecidas (~15 s por vídeo)."""
     f = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ferramentas')
     subprocess.run([sys.executable, '-I', os.path.join(f, 'musicas', 'baixar.py')], stdout=subprocess.DEVNULL)
     vs = sorted(os.path.join(w, a) for a in os.listdir(w) if re.fullmatch(r'm\d+-leve\.mp4', a))
-    r = subprocess.run([sys.executable, '-I', os.path.join(f, 'que_musica.py')] + vs, capture_output=True, text=True); print(r.stdout or r.stderr[-300:], flush=True)
+    r = subprocess.run([sys.executable, '-I', os.path.join(f, 'que_musica.py'), '--parecida'] + vs, capture_output=True, text=True); print(r.stdout or r.stderr[-300:], flush=True)
     d = os.path.join(mineracao, 'som') if mineracao else os.path.join(w, 'som'); os.makedirs(d, exist_ok=True)
     if r.stdout: open(os.path.join(d, 'MUSICAS.md'), 'w', encoding='utf-8').write('# Qual das nossas músicas toca em cada vídeo (que_musica.py)\n\n' + ''.join(f'- {l}\n' for l in r.stdout.splitlines() if l.strip()))
 
