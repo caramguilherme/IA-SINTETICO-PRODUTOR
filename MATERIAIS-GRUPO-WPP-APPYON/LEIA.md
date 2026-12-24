@@ -9,7 +9,7 @@ O aluno, por volta das 14h04: "Tem varios nomes ali / Felps, briza, yago, th, dp
 ## O que entra aqui
 Cada conversa do grupo que o aluno mandar fica numa pasta própria, `<data>/`, com o texto inteiro e os áudios, se vierem.
 
-**As leituras feitas:** a 1ª, `2026-12-23/LEIA.md` (22/12 12h21 a 23/12 11h37; 554 mensagens; "PASSOU"). A 2ª, `2026-12-23b/LEIA.md` (23/12 11h39 a 15h01; 261 mensagens; "PASSOU"). A 3ª, `2026-12-24/LEIA.md` (23/12 16h08 a 24/12 01h51; 96 mensagens; "PASSOU"). **A próxima começa depois de 24/12/2026 01h51.**
+**As leituras feitas:** a 1ª, `2026-12-23/LEIA.md` (22/12 12h21 a 23/12 11h37; 554 mensagens; "PASSOU"). A 2ª, `2026-12-23b/LEIA.md` (23/12 11h39 a 15h01; 261 mensagens; "PASSOU"). A 3ª, `2026-12-24/LEIA.md` (23/12 16h08 a 24/12 01h51; 96 mensagens; "PASSOU"). **A próxima começa depois de 24/12/2026 01h51.** Procurar nela a resposta do Matheus sobre o Low Priority no GS Focus Hub.
 
 ## Como o aluno manda, do jeito que rende mais
 **Mandar as 2 exportações (visto em 23/12/2026 ~12h06):** a do celular, com a mídia, e a do computador, que não traz a mídia mas diz a que mensagem cada um respondeu.

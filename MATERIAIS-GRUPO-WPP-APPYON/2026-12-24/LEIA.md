@@ -48,3 +48,5 @@ deve ser pq essa conta nao tem o low priority mano
 que eu saiba ele so vem no ultra 20x, e na conta de quem paga a familia
 abre o flow nela e ve se aparece o lower priority na lista, se nao tiver o focus passa pro omni sozinho
 ```
+
+**Mandada pelo aluno no grupo (24/12/2026 ~02h24: "mandei no grupo pro matheus").** Na próxima leitura, ver se o Lower Priority aparecia na conta do Matheus.
