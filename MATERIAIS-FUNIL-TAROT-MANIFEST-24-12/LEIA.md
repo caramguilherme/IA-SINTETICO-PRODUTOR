@@ -4,8 +4,8 @@ O briefing do Gustavo e a VSL, os 2 conferidos por ele em 21/12/2026. **É este 
 
 - `briefing-tarot-manifest-21-12-ORIGINAL.md`: o briefing, igual ao colado.
 - `TRANSCRICOES/2026-12-24-vsl-tarot-manifest-sarah-miller-23m38.md`: a VSL em inglês, 23:38, igual à colada.
-- Os prints das 3 capas e dos 3 resultados, mandados em 24/12/2026 ~16h26: `print-1-…`, `print-2-…` e `print-3-…`. Os 14 quadros da VSL: do `print-4-…` ao `print-7-…`.
-- **O que não veio:** os prints das telas 2 a 6 e do pagamento (descritas no briefing) e a VSL em português. Não fazem falta.
+- Os prints das 3 capas e dos 3 resultados, mandados em 24/12/2026 ~16h26: `print-1-…`, `print-2-…` e `print-3-…`. Os 14 quadros da VSL: do `print-4-…` ao `print-7-…`. As 8 telas inteiras: do `print-8-…` ao `print-10-…`.
+- **O que não veio:** só a VSL em português. Não faz falta.
 
 ## O caminho da pessoa
 | Etapa | O que ela vê |
@@ -20,7 +20,10 @@ Fundo lilás claro, letras roxas e pretas, 7 cartas roxas viradas para baixo com
 - **Capa A:** "A NEW CYCLE BEGINS IN 11 DAYS" (a contagem até 1º de janeiro), "2027 is not just another year.", "Everything finally turns in your favor.", "**Tap 3 cards** to see what's already on its way to you", "REVEAL MY 2027 MESSAGE". O resultado: "ULTRA RARE 2027 SEQUENCE".
 - **Capa B:** "Something POWERFUL wants to speak to you about 2027.", "These 3 cards will reveal the truth about your year.", "**Tap the 3 cards** to unlock your complete message", "TAP A CARD TO CHOOSE". O resultado: "CONNECTION ESTABLISHED!".
 - **Capa C:** "Something POWERFUL wants to speak to you about 2027.", "**Tap 3 cards** to unlock your 2027 message", "GET MY SPECIAL MESSAGE". O resultado: "ULTRA RARE COMBINATION", "an urgent message about your 2027, meant only for you".
-- **O que está nas 3:** tocar em 3 cartas, uma mensagem e 2027. É o que o story pode dizer sem errar a capa.
+- **As telas 2 a 6 (24/12/2026 ~16h27):** uma conversa de chat, fundo branco, com a foto da Aura Solene ("Psychic", "Online") e a barra roxa de progresso. As opções da tela 3, na ordem: Financial abundance, True love, Inner peace, Deep purpose. A tela 6 repete o que ela marcou ("Your intention: … First to change: …").
+- **A tela 7:** "Your Final Revelation", o vídeo e, **aos 16:00, um botão verde logo abaixo dele** (é preciso rolar um pouco a tela).
+- **A tela 8, o pagamento:** o contador no topo ("Your 2027 reading stays open for 09:55"), "Less than 1% draw these 3 cards. You did.", US$ 29 riscado e US$ 19, os selos (14-day refund, Cancel in 2 clicks, Instant access), nome, e-mail e cartão (Visa, Mastercard, Amex).
+- **O que está nas 3 capas:** tocar em 3 cartas, uma mensagem e 2027. É o que o story pode dizer sem errar a capa.
 
 ## A VSL na tela (os 14 quadros, 24/12/2026 ~16h26)
 - **A Sarah:** ~30 anos, cabelo castanho comprido e solto, blusa verde-escura justa de manga comprida, sentada à mesa com uma toalha clara e as 3 cartas (The Fool, The Tower, The Star) viradas para cima. Ao fundo, a estante com cristais, plantas e velas, a luz roxa e a janela à noite. Corta para ela num microfone de podcast (0:40).
