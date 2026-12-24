@@ -1,0 +1,1 @@
+> **A @miriamlewistarot é um dos perfis do Lucas Dusi** (aluno da Appyon; DM de 22/12/2026 10h19: "Esse é um dos meus perfis kkk", `CONTATOS-ALUNOS.md`). O aviso de 22/09 (`PLANO-MVM-LEGACY-APPYON.md`, Avisos): "Não copiar vídeo de quem vende Appyon". **Fica na mineração** (o aluno, 22/12/2026 ~14h04: "A miriam continua na lista de mineração").

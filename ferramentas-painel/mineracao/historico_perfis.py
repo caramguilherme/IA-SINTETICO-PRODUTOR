@@ -18,6 +18,8 @@ from regua_v3 import num  # noqa: E402
 saida = None
 if '--saida' in sys.argv:
     saida = pathlib.Path(sys.argv[sys.argv.index('--saida') + 1])
+ren = RAIZ / 'referencias-virais' / 'PERFIS-RENOMEADOS.tsv'  # quem trocou de nome segue com o histórico (24/12/2026, montar_lista.py)
+novo_nome = {c[0].lower(): c[1].lower() for c in (l.split('\t') for l in ren.read_text(encoding='utf-8').splitlines()[1:]) if len(c) > 1} if ren.exists() else {}
 hist = {}  # conta -> {mineracao: (status, normal, seguidores)}
 ordem = []
 for pasta in sorted(RAIZ.glob('referencias-virais/*-mineracao')):
@@ -35,18 +37,19 @@ for pasta in sorted(RAIZ.glob('referencias-virais/*-mineracao')):
             if len(c) < 6 or c[0] == 'conta' or not re.fullmatch(r'@?[A-Za-z0-9._]+', c[0].strip()):
                 continue
             conta = c[0].strip().lstrip('@').lower()
-            idade = c[4].strip().lower()
+            idade = c[4].strip().lower(); dona = conta
+            while dona in novo_nome: dona = novo_nome[dona]
             if conta in baixar: st = 'BAIXAR'
             elif conta in talvez: st = 'talvez'
             elif 'não abre' in idade or 'nao abre' in idade: st = 'não abre'
             elif 'sem destaque' in idade: st = 'sem destaque'
             elif 'mais de 2' in idade: st = '+2d'
             else: st = 'avaliado'
-            ant = hist.setdefault(conta, {}).get(m)
+            ant = hist.setdefault(dona, {}).get(m)
             rank = ['não abre', 'sem destaque', '+2d', 'avaliado', 'talvez', 'BAIXAR']
             if ant and rank.index(ant[0]) >= rank.index(st):
                 continue
-            hist[conta][m] = (st, num(c[2]), c[1].strip())
+            hist[dona][m] = (st, num(c[2]), c[1].strip())
 linhas = []
 for conta, h in hist.items():
     sts = [v[0] for v in h.values()]
@@ -63,13 +66,14 @@ for conta, h in hist.items():
 pes = {'deixar de seguir': 0, 'olhar': 1, 'manter': 2}
 linhas.sort(key=lambda x: (pes[x[0]], x[3] or 0))
 fmt = lambda n: '' if n is None else f'{n:,.0f}'.replace(',', '.')
+notas = RAIZ / 'referencias-virais' / 'PERFIS-NOTAS.md'; notas = notas.read_text(encoding='utf-8') if notas.exists() else ''  # escritas à mão; vão para o fim
 out = [f'# O histórico dos perfis nas minerações ({", ".join(m[8:10] + "/" + m[5:7] for m in ordem)})', '',
        'Gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`. O veredito está no topo do script.', '']
 for ver in ('deixar de seguir', 'olhar', 'manter'):
     grupo = [l for l in linhas if l[0] == ver]
     out += [f'## {ver} ({len(grupo)})', '', '| perfil | seguidores | normal_12 (o maior) | minerações |', '|---|---|---|---|']
-    out += [f'| {l[1]} | {l[2]} | {fmt(l[3])} | {l[4]} |' for l in grupo] + ['']
-texto = '\n'.join(out)
+    out += [f'| {l[1]} | {l[2]} | {fmt(l[3])} | {l[4]}' + (' · **nota no fim**' if f'@{l[1]} ' in notas + ' ' else '') + ' |' for l in grupo] + ['']
+texto = '\n'.join(out + ([notas] if notas else []))
 if saida:
     saida.write_text(texto, encoding='utf-8')
 print(texto)

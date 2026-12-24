@@ -64,7 +64,7 @@ O aluno: "salva esse prompt, que depois eu vou te mandar todos os perfis que eu 
 
 ### O prompt único (24/12/2026 ~11h39)
 O aluno: "vai ser um prompt só, com todos os perfis. pode ser? pq ai nao preciso ficar enviando varios prompts, de varios lotes". É o jeito de hoje; os lotes ficam como reserva (saem iguais aos de antes, conferidos byte a byte).
-1. salvar o `following.json` em `referencias-virais/<data>-mineracao/seguindo-<dd-mm>/`, comparar com a lista da última e fazer o `perfis-seguidos.txt` (fora as contas pessoais, os 3 do curso e as que não abrem);
+1. `python3 -I ferramentas-painel/mineracao/montar_lista.py <following.json> referencias-virais/<a última>-mineracao referencias-virais/<data>-mineracao <dd/mm>` (24/12/2026): faz o `perfis-seguidos.txt` sem as contas pessoais, as 3 do curso e as que não abriram na última vez; acha quem trocou de nome, pela hora em que o aluno seguiu, e leva o histórico junto; põe quem já deu vídeo primeiro e os fracos no fim. O `following.json` inteiro não vai para o git (tem as contas pessoais);
 2. `python3 -I ferramentas-painel/mineracao/montar_lotes.py <perfis-seguidos.txt> referencias-virais/<data>-mineracao/prompts --unico`: um `PROMPT-UNICO.md` com a lista inteira e o `-FONTES.md` (passou na 1.9b com os 142 de 16/12);
 3. a extensão salva **um arquivo a cada 25 perfis** (`mineracao-lote-01.md`, `02`…), para não perder o que já foi feito se a conversa parar; se parar, o aluno escreve "continue";
 4. os arquivos vão para `lotes/` e para o `regua_v3.py`, como antes.

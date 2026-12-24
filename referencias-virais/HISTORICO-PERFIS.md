@@ -85,9 +85,9 @@ Gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`. O veredito está
 | soyluciaortega | 616 | 2.023 | 16/12 +2d |
 | adriancross.reader | 13,8 mil | 2.028 | 11/12 avaliado · 12/12 +2d · 14/12 sem destaque · 16/12 talvez |
 | elenamarlowe.ofc | 53,3 mil | 2.082 | 12/12 +2d · 14/12 talvez · 16/12 BAIXAR |
-| itsadrian.reed | 28,3 mil | 2.136 | 11/12 avaliado · 12/12 +2d · 14/12 +2d · 16/12 BAIXAR |
+| iamolivia_bennett | 28,3 mil | 2.136 | 11/12 avaliado · 12/12 +2d · 14/12 +2d · 16/12 BAIXAR |
 | reeparker.usa | 2.410 | 2.180 | 16/12 avaliado |
-| mically.astro | 27,7 mil | 2.351 | 16/12 +2d |
+| soy.alessandra.perez | 27,7 mil | 2.351 | 16/12 +2d |
 | he.thompson.usa | 4.147 | 2.390 | 16/12 avaliado |
 | myannwever | 11,6 mil | 2.392 | 16/12 sem destaque |
 | 7sc.arlett | 15,6 mil | 2.474 | 11/12 talvez · 12/12 sem destaque · 14/12 sem destaque · 16/12 sem destaque |
@@ -143,10 +143,10 @@ Gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`. O veredito está
 | juliannfrostt | 319 mil | 14.900 | 11/12 avaliado · 12/12 não abre |
 | andersonkyle.reads | 54,9 mil | 16.000 | 11/12 talvez · 12/12 talvez · 14/12 avaliado · 16/12 +2d |
 | avaokafor | 120 mil | 16.500 | 12/12 sem destaque · 14/12 talvez · 16/12 talvez |
-| geandessonlins | 39,9 mil | 17.100 | 16/12 talvez |
+| mila.manifests | 39,9 mil | 17.100 | 16/12 talvez |
 | mystikjam | 20,6 mil | 18.150 | 11/12 BAIXAR · 12/12 BAIXAR · 14/12 BAIXAR · 16/12 avaliado |
 | richardhaletarot | 5.588 | 18.400 | 16/12 BAIXAR |
-| miriamlewistarot | 192 mil | 19.805 | 12/12 avaliado · 14/12 avaliado · 16/12 +2d · **do Lucas Dusi (nota no fim)** |
+| miriamlewistarot | 192 mil | 19.805 | 12/12 avaliado · 14/12 avaliado · 16/12 +2d · **nota no fim** |
 | clarkruffus | 196 mil | 20.500 | 11/12 avaliado · 12/12 avaliado · 14/12 +2d · 16/12 +2d |
 | niloseffo | 81 mil | 21.100 | 16/12 talvez |
 | mymarthablack | 30,7 mil | 21.300 | 14/12 talvez · 16/12 avaliado |
