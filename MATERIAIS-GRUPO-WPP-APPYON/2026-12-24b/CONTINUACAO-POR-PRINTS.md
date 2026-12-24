@@ -39,7 +39,7 @@ Os prints têm os telefones de todos: ficam fora do git. Aqui está o texto, igu
 - **Pedro Ferraz (17h57):** "Tá boa mano".
 - **João Vitor (17h57, no 2º print):** "Se colocar mais textura na pele, melhora".
 - **Pablo Kelson (17h58, no 3º print; o nome aparece no recado):** "deixa ela mais UGC tbm / mudando a roupa".
-- **Arthur Brisolara, o briza (17h58):** "ta bão dms".
-- **Fora do assunto (17h58):** o Yago Huann ao Vinicius Berlatto: "É daqui que eu vou tirando ideia pra formato e gancho" (rolando o feed).
+- **Arthur Brisolara, o briza (17h58 e 17h59):** "ta bão dms"; "melhor q mt avatar meu que vende / em questão de qualidade".
+- **Fora do assunto (17h58):** o Yago Huann ao Vinicius Berlatto: "É daqui que eu vou tirando ideia pra formato e gancho" (rolando o feed); "Aprendi com amanda khayat, vcs conhecem?" (17h58). O Felipe Silva (17h59): "Rapaziada vcs continuam aquecendo o perfil mesmo quando já estão em fase de postar os vídeos?", sem resposta no print.
 - **O que fica:** 3 a favor (o João Vitor, o Pedro Ferraz e o briza) e o Pablo contra; as dicas: mais textura na pele e mais cara de UGC. **A roupa:** o Pablo trocaria; na cópia 100% ela é a do viral (a 8.2), então fica, só mais usada, até o aluno dizer o contrário. A leitura de hoje entre 16h14 e 17h56 não foi mandada.
 
