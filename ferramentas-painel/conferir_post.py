@@ -7,7 +7,7 @@ Lê o POSTAGEM-E-STORY.md da pasta, no formato do nora100: "## Insta", "## Face"
 Barra: link que não é igual, letra por letra, ao do FATOS; link na legenda ou no comentário do Insta (5.4, 6.2) ou na legenda do Face; o
 comentário do Face sem o link FACE, ou com um texto já usado nas últimas 2 semanas (5.5); pedido de palavra na legenda do Face (5.3);
 legenda do Insta fora de 3 a 5 hashtags ou sem mandar para o story (5.2); data com dia nos textos (3.9); story sem o STORYIG, sem o FACE ou
-sem o rótulo de IA (6.1, 7.0). Só avisa: o mesmo pedido de comentário do post anterior (3.7), porque na cópia 100% ele segue o viral.
+sem o rótulo de IA (6.1, 7.0); story sem 2027 ou falando das cartas (6.1); "luck" na pergunta do Face (5.3). Só avisa: o mesmo pedido de comentário do post anterior (3.7), porque na cópia 100% ele segue o viral.
 Passou: grava o POST-CONFERIDO.json; o commit barra o POSTAGEM-E-STORY.md sem ele (trava_envio.py).
 """
 import argparse
@@ -92,6 +92,14 @@ def main():
                 e.append(f'o story não diz o link {w} ({r})')
         if not re.search(r'(?i)r[óo]tulo de IA', p['story']):
             e.append('o story não lembra do rótulo de IA (7.0)')
+        m = re.search(r'(?ms)^\*\*O texto[^*]*\*\*(.*?)(?=\*\*O adesivo|^\*\*|\Z)', p['story'])
+        tx = m.group(1) if m else ''
+        if '2027' not in tx:
+            e.append('o texto do story não fala de 2027, que é a promessa do quiz (6.1)')
+        if re.search(r'(?i)\bcards?\b', tx):
+            e.append('o texto do story fala das cartas: só 2027 (6.1)')
+    if re.search(r'(?i)\bluck\b', fb['legenda']) and re.search(r'(?i)\b(?:money|love)\b', fb['legenda']):
+        e.append('a pergunta da legenda do Face tem "luck", que o quiz não tem: money, love, peace or purpose (5.3)')
     ant = []
     for f in glob.glob(os.path.join(RAIZ, 'copy-ia', '*', 'POSTAGEM-E-STORY.md')):
         if os.path.realpath(f) == os.path.realpath(arq):

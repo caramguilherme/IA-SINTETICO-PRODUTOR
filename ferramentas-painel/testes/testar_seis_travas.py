@@ -67,7 +67,7 @@ def main():
         c, s = resp('O link: ' + face); ok('2. o link certo na resposta: passa', c == 0, s)
         c, s = resp('O link: ' + face.replace('dl7zx6ks', 'dl7zx6k5')); ok('2. 1 letra trocada no link: barra', c == 2 and 'O LINK' in s, s)
         pasta = 'copy-ia/2026-12-25-teste'; base = open(P + '/copy-ia/2026-12-15-familia-no-ceu-marlowe/POSTAGEM-E-STORY.md', encoding='utf-8').read()
-        novo = base.replace('The secret I left just for you is right here', 'What heaven saved for you this week is waiting')
+        novo = base.replace('The secret I left just for you is right here', 'What heaven saved for you this week is waiting').replace('Open it before it vanishes', 'Tap below to see what 2027 is holding for you').replace('peace or luck', 'peace or purpose')
 
         def post(t, dia='2026-12-25'):
             esc(pasta + '/POSTAGEM-E-STORY.md', t); return py('conferir_post.py', pasta, '--postagem', dia)
@@ -76,7 +76,8 @@ def main():
         esc(pasta + '/POSTAGEM-E-STORY.md', novo.replace('🔮', '✨')); c, s = env_cmd(); ok('2. post mudado depois de conferido: o commit barra', c == 2 and 'conferir_post' in s, s)
         for n, de, para in (('o link do Face cortado', '&aff=dl7zx6ks', ''), ('link na legenda do Insta', 'The secret is waiting in my story', 'open auralyapp.com'),
                             ('o Face pedindo palavra', 'Tell me what you are asking', 'Comment 222 and tell me'), ('6 hashtags no Insta', '#manifestation', '#a1b #manifestation'),
-                            ('data na legenda', "who's gone on to heaven", 'before December 28th'), ('o story sem o rótulo de IA', 'rótulo de IA', 'som')):
+                            ('data na legenda', "who's gone on to heaven", 'before December 28th'), ('o story sem o rótulo de IA', 'rótulo de IA', 'som'), ('o story sem 2027', 'what 2027 is holding', 'what is waiting'),
+                            ('o story com as cartas', 'Tap below to see', 'Tap 3 cards to see'), ('luck na pergunta do Face', 'peace or purpose', 'peace or luck')):
             assert de in novo, de
             c, s = post(novo.replace(de, para)); ok(f'2. {n}: barra', c == 1, s)
         c, s = post(base); ok('2. o mesmo comentário do Face a 10 dias: barra', c == 1 and '2 semanas' in s, s)

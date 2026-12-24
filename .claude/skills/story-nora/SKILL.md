@@ -23,4 +23,5 @@ O aluno pediu um story "mais simples, mais básico, igual é falado nas aulas", 
 ## Não fazer
 - Não trocar o estilo por conta própria (caixa branca com vermelho é o estilo dos vídeos; preto sem caixa ficou ruim de ler sobre a janela em 11/11).
 - Não pôr link, preço, nome do app, "free" ou cartas no texto.
+- **O texto de todo story (24/12/2026 ~16h32; a 6.1, com trava):** a promessa do vídeo do dia em cima e "Tap below to see what 2027 is holding for you 👇" embaixo.
 - Se o aluno perguntar "por quê", só responder: não refazer sem ele pedir.
