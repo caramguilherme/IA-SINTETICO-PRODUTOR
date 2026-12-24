@@ -15150,3 +15150,19 @@ ja aconteceu isso contigo, o curto entregar e o de venda nao? oq vc mexeu?
 esses vencedores que morreram, duraram quantos dias vendendo mais ou menos?
 quero saber qnd trocar de copy aqui
 ```
+
+## RECEBIDO (24/12/2026 ~01h53; Adão Gomes (adaogs), a resposta de 23/12 19h45, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-adao-gomes-19h45.txt`; o novo é a linha 30)
+- **Enviado (23/12 13h32):** o obrigado pelo post e as 3 perguntas (a DM automática, com o link direto ou um texto antes; o que ajudou a tomar menos restrição nas Páginas; a promessa de dinheiro nas copys do Face).
+- **Recebido (19h45, à DM automática; relato de 1 pessoa, regra 1.9; o ★ 14):** "Aqui resposta do comentário e mensagem na dm de cta com link sempre na sequência logica do funil".
+- **Sem resposta (o 2l):** o que ajudou a tomar menos restrição nas Páginas; se deixa ou tira a promessa de dinheiro nas copys do Face (o ★ 4).
+- **O que fica:** **a automação dele responde o comentário e manda a DM com o CTA e o link, tudo na sequência lógica do funil** (a DM continua o que o vídeo disse).
+
+## SUGERIDO (24/12/2026 ~01h54; DM ao Adão Gomes (adaogs), a volta à de 23/12 19h45 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo à DM automática, as 3 últimas no fim da conversa; a resposta pública no automático, pela aula 35 (03/08, o quadro 14) e pela decisão do aluno de só a DM; o que ele contou no #chat-appyon em 14/12 10h40 (uma mensagem para cada grupo de palavras, os CTAs variados), que não estava no quadro; a da restrição reformulada (o 2l) e o ★ 4 ligado às restrições dele de 19/11 23h45; ficam o 6, o 2, o 3 e o 9; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+boa, na minha vou deixar só a dm, sem responder o comentario
+na aula 35 do ricardo falaram que responder no automatico derruba a pagina
+vi no chat que vc ta com uma msg pra cada grupo de palavras e variando os cta
+desde que começou com isso, caiu mais alguma pagina?
+e a promessa de dinheiro na copy, vc tirou depois das restriçoes de novembro ou deixou igual?
+```
