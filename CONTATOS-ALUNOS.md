@@ -15553,3 +15553,25 @@ hj to voltando, montando 1 video só pra ver ate onde o limite vai
 qnd destravar a produção eu abro mais contas
 e o teu perfil de avatar, ja subiu ou ta esperando a ferramenta do gustavo ainda?
 ```
+
+
+## RECEBIDO (24/12/2026 ~17h19; Larissa vilaca (larissavilaca), os 2 áudios de 24/12 10h42, `MATERIAIS-DMS-COLADAS/2026-12-24-larissa-audios-10h42/`, com a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-larissa-10h42.txt`)
+- **Enviado (01h37), com as linhas quebradas:** a volta de ~01h36 (o Ultra no GS Focus Hub, o Low Priority só na conta principal, perguntar antes de entrar num rateio; em que hora aparece o erro do Muse).
+- **Recebido (10h42, ao rateio do Ultra):** "eu vou olhar isso aí antes de dividir com alguém, ou se não também, mais para frente se der resultado eu pago uma conta aqui sozinha".
+- **Recebido (10h42, ao erro do Muse; relato de 1 pessoa, regra 1.9; o 11 e o ★ 2n):** "No Muse aparece o erro na hora de logar e eu não estou conseguindo criar a conta mais".
+- **Recebido (10h42, os números dela):** "Hoje já melhorou, já deu quatro cliques e três views aqui no meu perfil" (não disse qual perfil; pelo sentido, no painel da Appyon, 4 cliques e 3 que abriram o quiz).
+- **Recebido (10h42, o teste da automação no Face; o ★ 14):** **"minha conta do Facebook hoje não caiu. Eu tinha tirado a automação ontem, então ela não caiu"**.
+- **O que fica:** **tirou a DM automática do Face em 23/12, e a conta, que tinha caído 2 ou 3 vezes, não caiu em 24/12** (1 dia só); o Muse dela não loga, e ela não consegue criar conta nova.
+
+## SUGERIDO (24/12/2026 ~17h20; DM à Larissa vilaca (larissavilaca), a volta aos 2 áudios de 24/12 10h42 (~7 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas, 3 falas respondidas; o ★ 14, manter a automação do Face desligada até segunda, 28/12, que ela mesma marcou, porque 1 dia sem cair ainda não prova; a DM da Nora também desligada; o 11, se ela já testou o GS Focus Hub com o Flow na prioridade, que o aluno contou às 01h37, porque a Nora também nunca testou; o 5, de onde vieram os 4 cliques; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> minha conta do Facebook hoje não caiu
+aeee lari, boa noticia!! deixa sem ate segunda, ai da pra ver se era ela msm
+a minha ainda ta desligada, teu teste ta me ajudando kkk
+>> No Muse aparece o erro na hora de logar
+criar conta no muse ta barrando quase todo mundo, nao é só vc
+chegou a testar o focus com o flow na prioridade? ai nem precisa logar no muse
+>> já deu quatro cliques e três views
+boa, e esses 4 cliques vieram do insta ou do face?
+```
