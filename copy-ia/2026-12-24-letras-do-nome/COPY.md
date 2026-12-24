@@ -23,3 +23,16 @@ If your name starts with the letter A, J, M, K, C, E, S, L, R, T, or H, be very 
 
 ## O som
 Sem efeito fora da fala no viral. A música é um coro angelical, 16 dB abaixo da voz: nenhuma das nossas 17; a mais parecida é a Horizons.
+
+## Os limites (o que este vídeo mede)
+| Conta do Muse | Antes (24/12/2026 ~19h20, a checagem do app às 19h18 e 19h19) | Renova | Depois |
+|---|---|---|---|
+| Muse 6 | 13% | 27/12 | |
+| Muse 7 | 0% | 31/12 | |
+| Muse 8 | 0% | 25/12 | |
+| Muse 9 | 0% | 31/12 | |
+
+- O app manda cada clipe para a conta com menos % gasto: os 24 takes se espalham pelas 4 (~6 a 8 em cada), e não 12 em 2. O que se mede é a % por take: (o depois menos o antes) ÷ os takes de cada conta.
+- O limite de vídeos do Muse, que o app não mostra, só aparece se alguma conta parar.
+- **As 8 contas do Flow:** 0 trabalhando, 8 livres (24/12/2026 ~19h20).
+
