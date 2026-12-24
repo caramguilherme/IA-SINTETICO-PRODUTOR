@@ -15293,3 +15293,22 @@ qnd uma copy tua acerta, vc testa quantos ganchos com ela ate largar?
 saquei, na minha tinha 2 indo bem no face no msm dia, 4,5k e 3,6k
 pelo teu jeito deve ter sido o maior
 ```
+
+
+## RECEBIDO (24/12/2026 ~09h08; Diego Lima (diegolima_53120), as respostas de 24/12 03h08 e 03h09 às de 24/12 01h49, do print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-diego-lima-03h09.txt`)
+- **Enviado (01h49):** a volta de ~01h48, igual.
+- **Recebido (03h08, ao começo dos vídeos que passaram de 85% no gancho; relato de 1 pessoa, regra 1.9; o ★ 12):** "So falando mesmo, sem "gancho"".
+- **Recebido (03h09, aos 3 primeiros segundos da mineração; os ★ 6 e 12):** "Faz o que fazem, meu algoritmo é diferente do seu etc, vale a pena fazer os 2 / Com gancho e sem".
+- **Recebido (03h09, às 2 redes):** "Os mesmos".
+- **O que fica:** **os vídeos dele que viralizaram, com mais de 85% de retenção no gancho, abrem com a avatar já falando, sem hook visual**; ele aconselha testar os 2 jeitos, porque cada conta responde diferente; o vídeo é o mesmo no Face e no Insta (como na Nora, a 7.2).
+
+
+## SUGERIDO (24/12/2026 ~09h08; DM ao Diego Lima (diegolima_53120), a volta às de 24/12 03h08 e 03h09 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 mensagem, 3 linhas, o 2t, o 2u e o 2v; a pergunta, a 1ª frase dos que passaram de 85%, com 3 opções, porque sem hook visual quem segura é a fala (o ★ 12 e o 7); em troca, o que o aluno já tinha contado ao Lucas Dusi em 13/11 (sem o hook visual, "perdi metade no começo"; o `METRICAS-NORA-LEIA.md`, a abertura falada segurou menos que os rituais e os tsunamis); "Os mesmos" fecha sozinho; a conversa inteira lida; passou no `conferir_volta.py`, sem `--manter`):**
+```
+>> So falando mesmo, sem "gancho"
+85% só falando é mt, qnd tirei o hook visual aqui perdi metade do pessoal no começo kkk
+oq ela falava na 1ª frase desses? data, letra do nome, dinheiro?
+>> Com gancho e sem
+boa, vou fazer os 2 entao, o que vier na mineraçao eu copio
+```
