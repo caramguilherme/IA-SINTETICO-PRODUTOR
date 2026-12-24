@@ -1,0 +1,45 @@
+{
+ "video": "m06-leve.mp4",
+ "sha256": "9ca662075e917360fea21354859cd0531f5869c42f28f08074ba9533f7c09453",
+ "duracao_s": 141.8,
+ "quadros_olhados": 142,
+ "quadros_medidos": 709,
+ "itens": {
+  "maos": "a da frente parada em cima do livro o vídeo todo; a de trás na outra página, e levanta aberta 1 vez só, de 128 a 130 s",
+  "olhar": "na câmera quase o vídeo todo; abaixa ou fecha por um instante aos 32 s e aos 134 s; o resto é piscada",
+  "rosto": "testa franzida nos avisos (0 a 4 s, 14 a 22 s, 38 a 41 s, 65 a 68 s, 107 s, 113 s, 121 s); sobrancelha para cima e meio sorriso nas notícias boas (26 a 37 s, 59 a 64 s, 104 a 106 s, 138 a 141 s)",
+  "cabeca": "inclina para os lados o vídeo todo; chega mais perto nos avisos (14 a 18 s, 39 s, 65 s, 99 s)",
+  "corpo": "sentado à mesa e debruçado para a câmera, o vídeo todo",
+  "objetos": "só o livro grosso aberto na mesa de madeira, parado o vídeo todo",
+  "camera": "parada o vídeo todo, sem corte e sem zoom, um pouco acima da mesa",
+  "lugar": "o sótão escuro com o teto inclinado, igual o vídeo todo; a luz vem da frente",
+  "roupa": "camisa branca de gola padre, botões escondidos e manga comprida, óculos sem aro e um brinco pequeno, o vídeo todo",
+  "tela": "11:11 com brilho no alto à direita o vídeo todo; legenda branca pequena no meio, 1 a 3 palavras; a seta vermelha embaixo à esquerda de 135 s ao fim"
+ },
+ "eventos": {
+  "13.8": "chega perto da câmera no aviso (this video found you as a final warning)",
+  "22.6": "o corpo inclina no before December 25th, get ready",
+  "39": "chega mais perto no huge mistake, com a testa franzida",
+  "65.2": "chega bem perto no now pay very close attention",
+  "80.2": "o tronco balança enquanto fala da vida financeira",
+  "98.6": "chega perto ao pedir o comentário 222",
+  "110.6": "recua o corpo e aparece a gola inteira",
+  "112.8": "vira a cabeça e franze a testa no but there's one detail",
+  "120.4": "recua a cabeça no money gets close",
+  "122.4": "inclina bem a cabeça para a direita no almost arrives",
+  "125.4": "vira a cabeça e, de 128 a 130 s, a mão de trás levanta aberta e volta ao livro",
+  "134.6": "olha para baixo por um instante, chega perto no CTA, e entra a seta vermelha"
+ },
+ "visual": "Every take: she sits at the same wooden desk in the same dark attic room as the first image, leaning toward the camera, both hands resting flat and still on the open book the whole time. She looks straight into the camera and talks like a personal warning to one person: on the warnings she frowns and leans in a little closer, on the good news her eyebrows rise and her face softens into a slight smile. Her head tilts and moves naturally as she talks, and she blinks naturally. She wears the same plain white cotton shirt with a band collar, hidden buttons and long sleeves down to the wrists, and small gold hoop earrings, no other jewelry, no glasses. Same soft natural light from the front, same dark background. The camera does not move. No cards, candles, crystals, phone, text or any other object appears.",
+ "visual_marca": "d79a77d938f46584b2b250ed6a7ca1a1f5efd307c0f1127c033b2052d87a4b6b",
+ "frases": {
+  "Every take: she sits at the same wooden desk in the same dark attic room as the first image, leaning toward the camera, both hands resting flat and still on the open book the whole time.": "de propósito: igual em maos, corpo e lugar, menos a mão que levanta por 2 s aos 128 s, para não arriscar mão torta",
+  "She looks straight into the camera and talks like a personal warning to one person: on the warnings she frowns and leans in a little closer, on the good news her eyebrows rise and her face softens into a slight smile.": "igual: olhar e rosto",
+  "Her head tilts and moves naturally as she talks, and she blinks naturally.": "igual: cabeca",
+  "She wears the same plain white cotton shirt with a band collar, hidden buttons and long sleeves down to the wrists, and small gold hoop earrings, no other jewelry, no glasses.": "de propósito: a roupa é a mesma, sem os óculos, que são do avatar dele; a Nora não usa",
+  "Same soft natural light from the front, same dark background.": "igual: lugar",
+  "The camera does not move.": "igual: camera",
+  "No cards, candles, crystals, phone, text or any other object appears.": "igual: objetos (só o livro) e tela (os textos entram na edição)"
+ },
+ "quando": 1798152923.919689
+}

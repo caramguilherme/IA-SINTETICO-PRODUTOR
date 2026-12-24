@@ -5,10 +5,12 @@ Roda sozinha pelo hook PreToolUse do Claude Code (.claude/settings.json) antes d
 "git commit". Barra (exit 2) se um `copy-ia/<AAAA-MM-DD>-…/TAKES-GS-FOCUS-HUB.txt` de 22/12/2026 em diante, novo ou
 mudado (git status), não tiver ao lado o `CONFERIDO.json` do `conferir_copy.py` com a impressão daqueles takes exatos
 (a copy mudou depois da conferência, ou nunca foi conferida). As pastas de antes de 22/12 ficam como estão.
+Desde 24/12/2026 barra também a Ideia visual, num .md de copy-ia, que não esteja num ASSISTIDO.json (o assistir_viral.py: o viral inteiro visto).
 Desde 23/12/2026 chama também a trava do grupo do WhatsApp (trava_grupo.py commit).
 Teste: echo '{"tool_input": {"command": "git commit -m x"}}' | python3 -I ferramentas-painel/trava_copy_commit.py
 """
 import hashlib
+import importlib.util
 import json
 import os
 import re
@@ -37,6 +39,12 @@ def main():
         caminho = l[3:].strip().strip('"')
         if ' -> ' in caminho:
             caminho = caminho.split(' -> ', 1)[1]
+        v = re.match(r'copy-ia/(\d{4}-\d{2}-\d{2})-[^/]+/.+\.md$', caminho)
+        if v and v.group(1) >= '2026-12-24' and l[:2].strip() != 'D':
+            s = importlib.util.spec_from_file_location('assistir_viral', os.path.join(RAIZ, 'ferramentas-painel', 'assistir_viral.py'))
+            av = importlib.util.module_from_spec(s); s.loader.exec_module(av)
+            for x in av.sem_conferir(open(os.path.join(RAIZ, caminho), encoding='utf-8').read()):
+                erros.append(f'{caminho}: a Ideia visual "{x[:60]}…" sem o viral inteiro assistido (assistir_viral.py)')
         m = re.match(r'copy-ia/(\d{4}-\d{2}-\d{2})-[^/]+/TAKES-GS-FOCUS-HUB\.txt$', caminho)
         if not m or m.group(1) < DESDE or l[:2].strip() == 'D':
             continue

@@ -167,6 +167,23 @@ def main():
         c, s = resp('A imagem está aprovada.'); ok('9.8. aprovar a reprovada: barra', c == 2 and 'A IMAGEM DA NORA' in s, s)
         semente(True); c, s = img('fechar', '--codigo', 'ab12', *nove, '--item', '10=ok'); ok('9.8. os 10 olhados: aprovada', c == 0 and 'APROVADA: n.png' in s, s)
         c, s = resp('A imagem está aprovada, pode subir no app.'); ok('9.8. aprovar depois de conferir: passa', 'A IMAGEM DA NORA' not in s, s)
+        # 3.1b f. o viral inteiro assistido (24/12/2026): o vídeo de mentira tem um quadrado que só aparece dos 6 aos 7 s
+        vid = d + '/v.mp4'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=gray:s=180x320:r=10:d=12', '-vf', "drawbox=x=120:y=200:w=50:h=60:color=white:t=fill:enable='between(t,6,7)'", vid])
+        av = lambda *a: py('assistir_viral.py', *a); c, s = av('preparar', vid, '--saida', d + '/f'); ok('3.1b f. o movimento do vídeo de mentira: acha os 6 s', c == 0 and '  6 a 7' in s and 'direita' in s, s)
+        cod = json.load(open(P + '/ferramentas-painel/fichas/.virais.json'))[-1]['codigos']; vis = 'Every take: she sits still with both hands on the table. She looks into the camera.'; esc('v/vis.txt', vis); esc('copy-ia/2026-12-25-v/x.txt', 'x')
+        nomes = 'maos olhar rosto cabeca corpo objetos camera lugar roupa tela'.split(); it = [x for k in nomes for x in ('--item', f'{k}=parado o vídeo todo')]; e6 = ['--evento', '6=a mão levanta e volta']; fr = ['--frase', '1=igual: maos e corpo', '--frase', '2=igual: olhar']
+        fe = lambda cd, *x: av('fechar', 'copy-ia/2026-12-25-v', '--codigos', cd, '--visual', 'v/vis.txt', *x); salva = json.dumps({'tool_input': {'command': 'git commit -m x'}})
+        bloco = 'A Ideia visual:\n```\n' + vis + '\n```'; c, s = resp(bloco); ok('3.1b f. a Ideia visual sem assistir: barra', c == 2 and 'O VIRAL INTEIRO' in s, s)
+        c, s = fe('00', *it, *e6, *fr); ok('3.1b f. sem abrir as folhas (código errado): barra', c != 0 and 'códigos' in s, s)
+        c, s = fe(cod, *it[2:], *e6, *fr); ok('3.1b f. um item sem resposta: barra', c != 0 and '"maos"' in s, s)
+        c, s = fe(cod, *it[2:], '--item', 'maos=as duas em cima da mesa', *e6, *fr); ok('3.1b f. o item sem o segundo: barra', c != 0 and 'sem o segundo' in s, s)
+        c, s = fe(cod, *it, *fr); ok('3.1b f. o movimento dos 6 s sem explicar: barra', c != 0 and '6 s (--evento)' in s, s)
+        c, s = fe(cod, *it, *e6, *fr[:2]); ok('3.1b f. uma frase da Ideia visual sem conferir: barra', c != 0 and 'a frase 2' in s, s)
+        c, s = fe(cod, *it, *e6, *fr); ok('3.1b f. tudo visto: fecha', c == 0 and 'ASSISTIDO: v.mp4 inteiro' in s, s)
+        c, s = resp(bloco); ok('3.1b f. a Ideia visual conferida: passa', 'O VIRAL INTEIRO' not in s, s)
+        c, s = resp(bloco.replace('into the camera', 'away for a second')); ok('3.1b f. a frase trocada depois: barra', c == 2 and 'O VIRAL INTEIRO' in s, s)
+        esc('copy-ia/2026-12-25-v/COPY.md', bloco.replace('both hands', 'one hand')); c, s = py('trava_copy_commit.py', ent=salva); ok('3.1b f. salvar no git a que não foi conferida: barra', c == 2 and 'viral inteiro' in s, s)
+        esc('copy-ia/2026-12-25-v/COPY.md', bloco); c, s = py('trava_copy_commit.py', ent=salva); ok('3.1b f. salvar a conferida: passa', 'viral inteiro' not in s, s); limpo()
         # 3.3. o tamanho do take (24/12/2026: até 25 palavras e 8,5 s de fala)
         def tk(primeiro):
             v = primeiro + ' ' + 'We can go home now.'; esc('v/t.txt', v); esc('copy-ia/2026-12-25-t/TAKES-GS-FOCUS-HUB.txt', primeiro + '\nWe can go home now.'); return py('conferir_copy.py', 'copy-ia/2026-12-25-t', '--viral', 'v/t.txt', '--postagem', '2026-12-25', '--fora-da-lista', 'teste')

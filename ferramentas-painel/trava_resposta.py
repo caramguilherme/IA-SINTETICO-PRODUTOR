@@ -9,6 +9,7 @@ de cada resposta. Barra a mensagem final (o que vem depois da última ferramenta
    contar_leitura.py e pela trava_envio.py). Para responder outra coisa no meio: a linha "Falta te contar: <n>".
 4. (24/12/2026, o 2v do CONTATOS) um bloco de DM sai sem dizer a que mensagem da pessoa ele responde (o responde_a.py).
 5. (24/12/2026, a 9.8) ela aprova uma imagem da Nora sem a conferência dos 10 pontos (conferir_imagem.py), aprovada nos últimos 30 minutos.
+6. (24/12/2026, a 3.1b f) ela leva uma Ideia visual de um viral copiado sem o vídeo inteiro assistido (assistir_viral.py, o ASSISTIDO.json).
 O que ela NÃO garante: que eu entendi o que a busca achou.
 Teste: python3 -I ferramentas-painel/testes/testar_seis_travas.py
 """
@@ -141,6 +142,12 @@ def conferir(dados):
         if ci.recente() != 'aprovada':
             erros.append('A IMAGEM DA NORA (a 9.8): a resposta aprova uma imagem, e não há conferência APROVADA dos últimos 30 minutos. Rode python3 -I '
                          'ferramentas-painel/conferir_imagem.py preparar <imagem> [--viral <print>], abra a folha e feche os 10 pontos.')
+    if '```' in final:
+        s = importlib.util.spec_from_file_location('assistir_viral', os.path.join(RAIZ, 'ferramentas-painel', 'assistir_viral.py'))
+        av = importlib.util.module_from_spec(s); s.loader.exec_module(av)
+        for v in av.sem_conferir(final):
+            erros.append(f'O VIRAL INTEIRO (a 3.1b f): a Ideia visual que começa por "{v[:60]}" não foi conferida contra o vídeo todo. Rode python3 -I '
+                         'ferramentas-painel/assistir_viral.py preparar <vídeo>, abra TODAS as folhas e feche com os 10 itens e cada frase.')
     falta = faltam_contar(final)
     if falta:
         erros.append('FALTA CONTAR AO ALUNO: ' + '; '.join(f'{i["chave"]} ({i["o_que"][:90]})' for i in falta[:15]) + '. Ponha cada um na mensagem final, também o '
