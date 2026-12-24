@@ -15048,3 +15048,20 @@ na live vc falou que gerava as imagens tudo na mao, sem automaçao nenhuma, e ag
 qual parte foi? gerar os videos, editar ou postar?
 aqui o que trava é gerar, qnd acaba o limite do muse para tudo
 ```
+
+## RECEBIDO (24/12/2026 ~01h41; Isadora Tolentino (asingular), a resposta de 23/12 17h44, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-isadora-17h44.txt`; o novo é a linha 30)
+- **Enviado (17h43):** a volta sugerida, igual, em 2 mensagens (a extensão e a comparação do Face com o Insta; o desenho ou a avatar; quem sai no meio do vídeo).
+- **Recebido (17h44, a se os vídeos novos seguem no desenho ou já vão com avatar; relato de 1 pessoa, regra 1.9; o 11):** "eu devo migrar uma ou 2 contas pra avatar pra testar a ferramenta do gustavo."
+- **Sem resposta (o 2l):** o que ela faz quando o pessoal começa a ver e sai no meio do vídeo (o 3).
+- **O que fica:** **vai passar 1 ou 2 das contas do desenho animado para avatar, para testar o GS Focus Hub**; ainda não começou.
+
+## SUGERIDO (24/12/2026 ~01h42; DM à Isadora Tolentino (asingular), a volta à de 23/12 17h44 (8 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 4 primeiras linhas respondendo ao "eu devo migrar uma ou 2 contas pra avatar pra testar a ferramenta do gustavo", as 2 últimas soltas; em troca, o instalador do GS Focus Hub para Mac com Intel (o Gustavo, #gs-focus-hub, 15/12 21h13, 5 h depois de ela dizer "aqui uso mac não liberou ainda"; "processador intel antigo"), o erro do crédito do Flow (o Gustavo, fórum, 22/12 23h27: "resolvido") e o Baran sem o nome (o avatar trocado sem apagar nada, "começou a vender"); o 1, o aquecimento, que ainda não tinha sido perguntado; o 3, sem resposta desde as 17h43; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com os 2 `--manter` depois do alarme):**
+```
+boaa, pro teu mac tem um instalador separado pra intel, ta no canal do focus hub
+e fecha e abre ele antes de usar, a versao nova ja vem sem aquele erro que refazia o clipe e gastava credito do flow
+um amigo trocou o avatar numa conta que pegava 1-3k, sem apagar nada, e depois disso ela começou a vender
+essas 1 ou 2 que vao pra avatar, vc vai aquecer uns dias antes ou ja entra com video de venda?
+outra duvida kkk
+nos de desenho, qnd o pessoal sai antes do story, vc encurta o video ou muda a copy?
+```
