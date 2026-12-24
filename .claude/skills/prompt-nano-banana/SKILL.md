@@ -5,19 +5,6 @@ description: Cria o prompt perfeito de imagem para o Nano Banana 3 (Google Flow)
 
 Desenvolvida por @gstalves. Instalada no projeto em 15/12/2026 ~14h10 (o aluno colou o arquivo: "encontrou a skill ai?"); o original inteiro, com o bloco de instalação, em `MATERIAIS-SKILL-NANO-BANANA-GUSTAVO/prompt-nano-banana-ORIGINAL.md`.
 
-# Skill: prompt-nano-banana".
-  Para acionar, escreva "use a skill prompt-nano-banana" e descreva a cena.
-
-Opção 4. Ferramentas que aceitam "custom instructions", "system prompt" ou "regras"
-  Cole o conteúdo inteiro no campo de instruções. Para acionar, escreva "imagem:" seguido da cena.
-
-Opção 5. Qualquer chat sem lugar para instruções fixas
-  Cole o conteúdo inteiro no início da conversa e escreva logo abaixo: "Siga esta skill. Cena: ..."
-
-O arquivo é único e não depende de nenhuma ferramenta, memória, outra skill ou arquivo externo.
-Como usar o resultado: no Google Flow, modelo 🍌 Nano Banana 3, proporção 9:16, anexe a foto da pessoa e cole o prompt.
--->
-
 # Skill: prompt-nano-banana (prompt de imagem realista para o Nano Banana 3)
 
 ## 1. Para que serve e onde para

@@ -7,6 +7,8 @@ pedido.json:
 {
  "nome": "nora101",
  "entradas": ["…/V01-FINAL.mp4"],              os takes na ordem (número primeiro, depois a letra: 6, 6A, 6B) ou o vídeo do app
+ "hook": "…/hook-visual.mp4",                   o hook mudo do Flow (H2, 23/12/2026): entra inteiro antes da fala, com o som dele (o ASMR), sem corte
+                                               de silêncio e sem música por cima; "musica_no_hook": true se o viral tem música ali; "hook_db": -6 = o volume contra a voz
  "copy": "copy-ia/<data>-<base>/TAKES-….txt",  o texto exato, uma linha por take
  "preset": "nora",                             presets/<nome>.json
  "mudar": {"caixa": {"altura": 0.15}},         só o que este vídeo muda no preset (a tela do viral copiado)
@@ -208,9 +210,16 @@ def main():
     if not P.get('musica') and not P.get('sem_musica'): sys.exit('falta a música: "musica": "<arquivo>" ou "sem_musica": "<motivo>" (desde 23/12/2026 a música entra aqui, não no CapCut)')
     EV.checar_sons_sempre(dict(P, saida=final))
     ent = P['entradas'] if len(P['entradas']) == 1 else sorted(P['entradas'], key=ordem)
+    if x := [e for e in ent if 'hook' in os.path.basename(e).lower()]: sys.exit(f'{os.path.basename(x[0])}: o hook mudo vai em "hook", não em "entradas" (ali ele perderia o som baixo e iria para o fim)')
     copy = [l.strip() for l in open(P['copy'], encoding='utf-8') if l.strip()]
     # 1 e 2: os takes, a transcrição por palavra e a comparação com a copy
     keep, ws, ruins, base_t = [], [], [], 0.0
+    if P.get('hook'):  # 24/12/2026: inteiro e no começo; o corte de silêncio comeria o ASMR, que é baixo
+        hv = som(P['hook']); a, b = CS.alinhar(P['hook'], 0.0, len(hv) / SR); keep.append((P['hook'], a, b)); base_t = b - a
+        if (x := np.abs(hv).max(initial=0)) < 10 ** (-45 / 20): ruins.append('o hook veio sem som: gerar de novo pedindo o som da ação (ASMR), ou "aceito"')
+        if len(f := QA.transcrever(hv, o.modelo) if x >= 10 ** (-45 / 20) else []) >= 2: print(f'olhar: parece ter fala no hook ("{" ".join(w[0] for w in f)[:80]}"): ouvir, ele tem de ser mudo')
+        print(f'hook: {base_t:.1f} s, inteiro, com o som dele' + ('' if base_t <= 5.05 else ' (passa dos ~5 s da H2: na cópia, só se o do viral for desse tamanho)'))
+    hd = base_t
     for ne, e in enumerate(ent):
         v = som(e); cache = os.path.join(tmp, f'palavras-{os.path.basename(e)}-{len(v)}-{o.modelo}.json')
         if not os.path.exists(cache): json.dump(QA.transcrever(v, o.modelo, copy[ne] if len(ent) == len(copy) else ' '.join(copy)), open(cache, 'w'))
@@ -252,7 +261,14 @@ def main():
         keep = k2
     # 3: a base cortada em quadros inteiros, com o som junto (cortar_sincronizado.py)
     base = os.path.join(tmp, f'base{sufixo}.mp4'); durs = CS.montar_base([dict(src=e, a=a, b=b) for e, a, b in keep], base, W, H, os.path.join(tmp, 'partes' + sufixo)); dur = sum(durs)
-    rel = lambda x: x - A
+    rel = lambda x: x - A; hr = min(max(0.0, rel(hd)), dur); meio = lambda e, a, b, pc=90: (lambda q: float(np.percentile(q, pc)) if len(q) else -60.0)((lambda z: z[z > -60])(e[int(a / (dur or 1) * len(e)):int(b / (dur or 1) * len(e))]))
+    e, _ = EV.janelas_db(base); ref = meio(e, hr, dur) if dur - hr > 1 else float(np.percentile(e[e > -60], 90))  # a voz, sem contar o hook
+    gh = 0.0
+    if hr > .2 and dur - hr > 1:
+        dif = meio(e, 0, hr, 97) - ref; gh = P['hook_db'] - dif if 'hook_db' in P else 0.0
+        print(f'o som do hook: {dif:+.0f} dB da voz' + (f', levado a {P["hook_db"]:+.0f}' if gh else ('' if -14 <= dif <= 3 else ': AVISO, longe da voz; ouvir e pôr "hook_db" (-6 é um começo)')))
+        if gh:  # só o pedaço do hook muda de volume; a imagem é copiada
+            bh = base[:-4] + '-hook.mp4'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', base, '-c:v', 'copy', '-af', f"volume={gh:.1f}dB:enable='lt(t,{hr:.3f})'", '-c:a', 'aac', '-b:a', '192k', bh], check=True); base = bh
     # 4: o preset; a legenda desce até sair de cima da boca (o rosto achado pelo opencv na base, sem texto), a mesma altura no vídeo todo
     L = C['legenda']; meia = L['tamanho'] * 1.24 / H; R = QA.rostos(base)
     if R is None: print('AVISO: sem o opencv 4: conferir com os olhos se a legenda não cobre o rosto')
@@ -295,11 +311,11 @@ def main():
     if sons:
         ins, fs, r = EV.filtros_sons({'entrada': base, 'sons': sons, 'corte': P.get('corte')}, k); args += ins; fil += fs; k += len(sons); am = '[aout]'; [print('som:', x) for x in r]
     if P.get('musica'):
-        M = C['musica']; e, _ = EV.janelas_db(base); ref = float(np.percentile(e[e > -60], 90)); e2, _ = EV.janelas_db(P['musica'], hp=0); g = ref + M['db'] - float(np.percentile(e2, 90))
+        M = C['musica']; mi = max(M.get('entra', 0), 0 if P.get('musica_no_hook') else hr); e2, _ = EV.janelas_db(P['musica'], hp=0); g = ref + M['db'] - float(np.percentile(e2, 90))
         sobe = f",volume='if(between(t,{rel(cta) - 2:.2f},{rel(cta):.2f}),{10 ** (M['sobe_antes_do_cta_db'] / 20):.3f},1)':eval=frame" if cta is not None and M.get('sobe_antes_do_cta_db') else ''
         args += ['-stream_loop', '-1', '-i', P['musica']]; am2 = am if am.startswith('[') else f'[{am}]'
-        fil.append(f"[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,atrim=0:{dur:.3f},asetpts=PTS-STARTPTS,volume={g:.1f}dB{sobe},afade=t=in:st=0:d=0.3,afade=t=out:st={max(0, dur - M['some_no_fim']):.3f}:d={M['some_no_fim']}[mu]")
-        fil.append(f'{am2}aformat=sample_rates=48000:channel_layouts=stereo[vz];[vz][mu]amix=inputs=2:normalize=0:duration=first[mx]'); am = '[mx]'; print(f'música: {M["db"]} dB da voz (ganho {g:.1f} dB)')
+        fil.append(f"[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,atrim=0:{dur - mi:.3f},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.3,adelay={int(mi * 1000)}:all=1,volume={g:.1f}dB{sobe},afade=t=out:st={max(0, dur - M['some_no_fim']):.3f}:d={M['some_no_fim']}[mu]")
+        fil.append(f'{am2}aformat=sample_rates=48000:channel_layouts=stereo[vz];[vz][mu]amix=inputs=2:normalize=0:duration=first[mx]'); am = '[mx]'; print(f'música: {M["db"]} dB da voz (ganho {g:.1f} dB)' + (f', entra aos {mi:.1f} s, depois do hook' if mi else ''))
     am2 = am if am.startswith('[') else f'[{am}]'; fil.append(f"{am2}alimiter=limit={10 ** (C['saida']['pico_max_db'] / 20) * .92:.3f}:level=false,apad,atrim=0:{dur:.3f}[af]")
     args += ['-filter_complex', ';'.join(fil), '-map', f'[{ult}]', '-map', '[af]', '-c:v', 'libx264', '-crf', str(C['saida']['crf']), '-preset', 'veryfast' if o.amostra else C['saida']['preset'], '-pix_fmt', 'yuv420p',
              '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', f'{dur:.3f}', '-movflags', '+faststart', final]

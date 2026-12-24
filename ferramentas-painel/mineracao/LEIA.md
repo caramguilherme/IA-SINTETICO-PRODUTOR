@@ -61,3 +61,11 @@ O aluno: "salva esse prompt, que depois eu vou te mandar todos os perfis que eu 
 2. `python3 -I ferramentas-painel/mineracao/montar_lotes.py <perfis-seguidos.txt> referencias-virais/<data>-mineracao/prompts --por 20` (um `PROMPT-LOTE-NN.md` por lote, com o "Lote NN de MM", a lista e o nome do arquivo `mineracao-lote-NN.md`; o texto é o do prompt conferido, só com a lista dele no lugar);
 3. mandar ao aluno um lote por vez; cada `mineracao-lote-NN.md` que volta vai para `referencias-virais/<data>-mineracao/lotes/`;
 4. `python3 -I ferramentas-painel/mineracao/regua_v3.py referencias-virais/<data>-mineracao/lotes/*.md` (lê a tabela do bloco de código; junta os lotes; o mesmo link entra uma vez só).
+
+### O prompt único (24/12/2026 ~11h39)
+O aluno: "vai ser um prompt só, com todos os perfis. pode ser? pq ai nao preciso ficar enviando varios prompts, de varios lotes". É o jeito de hoje; os lotes ficam como reserva (saem iguais aos de antes, conferidos byte a byte).
+1. salvar o `following.json` em `referencias-virais/<data>-mineracao/seguindo-<dd-mm>/`, comparar com a lista da última e fazer o `perfis-seguidos.txt` (fora as contas pessoais, os 3 do curso e as que não abrem);
+2. `python3 -I ferramentas-painel/mineracao/montar_lotes.py <perfis-seguidos.txt> referencias-virais/<data>-mineracao/prompts --unico`: um `PROMPT-UNICO.md` com a lista inteira e o `-FONTES.md` (passou na 1.9b com os 142 de 16/12);
+3. a extensão salva **um arquivo a cada 25 perfis** (`mineracao-lote-01.md`, `02`…), para não perder o que já foi feito se a conversa parar; se parar, o aluno escreve "continue";
+4. os arquivos vão para `lotes/` e para o `regua_v3.py`, como antes.
+**O consumo:** medido só uma vez, 14% do limite de 5 h para 18 perfis (11/12); por essa conta, 142 perfis passam de um limite inteiro. Anotar aqui o de hoje.
