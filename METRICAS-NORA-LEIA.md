@@ -2034,3 +2034,15 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **O limite da conta:** a retenção alta não garante as views (o nora67 a 73 e o nora79 tiveram de 47 a 60% e ficaram de 122 a 246), e parte dos vídeos bons é de outubro e começo de novembro, com a conta entregando mais. O que ela mostra: com o gancho abaixo de 40%, nenhum vídeo da Nora foi longe.
 - **A régua que já tínhamos, de aluno (a árvore do Miro, `PLANO-MVM`, 29/10):** de 100 a 200 views com a retenção de 3 s abaixo de 50%, trocar o gancho antes de condenar a conta.
 - **O número do Diego Lima (DM de 23/12 16h01; relato de 1 pessoa):** os que viralizam têm "sempre" mais de 85% de retenção no gancho, e "todos que não viralizam são abaixo de 50%". **Na Nora, nenhum chegou a 85%** (~16h26, pelo CSV, os com 50 views ou mais): no Insta, o maior é o nora50, 71,5% (o tsunami, 1.678 views); no Face, o nora34, 54,8% (241 views), e logo depois o nora55, 53,9% (4.243 views). Ele não disse se mede aos 3 s nem em que rede.
+
+## 24/12/2026 ~19h22: o Insta da Nora lido inteiro como visitante (os 103 Reels; `MATERIAIS-METRICAS-PERFIL-24-12/`)
+- **De onde vem:** a extensão do Claude no Chrome, no perfil secundário do aluno, pelo `PROMPT-PERFIL-DA-NORA.md`. O topo: 103 publicações, 185 seguidores, segue 34. Os 103 do perfil são os 103 do CSV, casados pela hora do post (o código do link traz a hora; nos 20 abertos, erro de até ~1 min).
+- **Os 5 que faltavam (o total de 24/12, não o de 24 h):** nora93, 11 views; nora98, 116; aq05, 234; nora99, 131 (postado às 15h44 de 13/12); nora100, 112. No CSV, com a coluna do print dizendo de onde veio.
+- **O vídeo da Nora morre cedo:** das 98 com leitura antiga, só o nora17 cresceu de verdade depois (224 → 349); as outras ganharam de 0 a ~40 views. O número de 24 a 48 h já é o final.
+- **Por mês (a mediana e quantos passaram de 1 mil):** outubro, 171 e 9 de 47; novembro, 155 e 6 de 43; dezembro, 141 e 1 de 13.
+- **O tipo pesa mais que a conta:** desde 28/11, os 5 de aquecimento têm mediana de 626 (578 a 1.235, menos o aq05, 234); os 8 de venda de dezembro, 117, e o maior fez 170. Na mesma conta e nos mesmos dias.
+- **As letras do nome, nos de venda desde 23/11:** 3 dos 7 que abrem com elas passaram de 500 (nora81, 1.413; nora83, 618; nora84, 503; os outros: nora76, 80, 82 e 85, de 117 a 163); dos 16 sem elas, 1 (o nora75, 703). Poucos vídeos: é pista, não prova.
+- **A hora não separa:** de 15h a 19h, mediana de 180; de 19h a 22h, 172; de 22h a 0h, 161; de 0h a 4h, 141; de 8h a 15h, 137.
+- **2 que quase não saíram:** o nora88 (7 views, 30/11 23h49) e o nora93 (11, 10/12 23h56). O aq04, postado às 23h49 de 09/12, fez 798: a hora não explica.
+- **O que o visitante não vê:** a retenção, os países, os salvos, as visitas ao perfil.
+
