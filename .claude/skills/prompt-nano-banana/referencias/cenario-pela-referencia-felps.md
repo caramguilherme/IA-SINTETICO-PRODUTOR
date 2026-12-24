@@ -38,4 +38,6 @@ Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparên
 4. **Se a pessoa do viral for real, e não IA** (a 2.5 do `REGRAS-DA-NORA.md`): eu mando o print com ela coberta, só o cenário, e a pose vai descrita em texto.
 5. **A conferência (trava, a 9.8):** `conferir_imagem.py preparar <imagem> --viral <print>`, abrir a folha e fechar os 10 pontos. O rosto, as sardas, as tatuagens e as mãos contra a folha v5; nada do corpo da outra mulher; sem o texto da tela do viral; a luz e o enquadramento iguais aos do print.
 
-**Ainda sem uso na Nora:** o 1º é no próximo viral copiado, quando o aluno voltar a postar. Quem já usou, pelo grupo: o Felps ("é exatamente o que eu faço aqui") e, com o cenário de viral de milhões, "Já deu bom sim" (G2312-M0484).
+6. **O 1º uso (24/12/2026 ~18h01, o vídeo das letras do nome):** a imagem saiu certa de primeira, e um 2º passo tirou o que ainda parecia foto produzida: a própria imagem de volta no Nano Banana com o prompt do retoque (o frizz, a camisa usada, a textura da pele, o granulado), em `copy-ia/2026-12-24-letras-do-nome/PROMPT-IMAGEM.md`. No grupo, a 1ª já tinha 3 a favor (o briza: "melhor q mt avatar meu que vende") e o Pablo Kelson contra ("cara de IA").
+
+**Antes de 24/12, sem uso na Nora:** o 1º é no próximo viral copiado, quando o aluno voltar a postar. Quem já usou, pelo grupo: o Felps ("é exatamente o que eu faço aqui") e, com o cenário de viral de milhões, "Já deu bom sim" (G2312-M0484).
