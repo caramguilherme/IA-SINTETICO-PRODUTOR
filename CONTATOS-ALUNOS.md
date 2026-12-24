@@ -15599,3 +15599,23 @@ boa, um amigo trocou a dele numa conta sem apagar nada, e dps ela começou a ven
 vc mudou nome e foto da pagina tb, ou só a avatar nos videos novos?
 ```
 
+
+## RECEBIDO (24/12/2026 ~17h26; marcos costa (marcoscosta0814), 2 áudios de 24/12 17h03 e 17h04, anexados pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-marcos-costa-audios-17h03/` e `2026-12-24-marcos-costa-17h04.txt`)
+- **Recebido (17h03, áudio de 15 s, a se vende mais o com hook ou o que começa na fala; relato de 1 pessoa, regra 1.9; o ★ 12 e o 3):** **"eu não tenho essa métrica de tipo qual vende mais. Eu acho que os dois convertem bem, o problema é a copy, a copy de cada. O gancho é mais pra viralizar o vídeo, entendeu?"**
+- **Recebido (17h04, áudio de 6 s, ao feliz natal):** "Tamo junto, irmão. Tamo junto. Feliz Natal pra tu também, pra tua família. Que Deus abençoe."
+- **Sem resposta:** se os 3 de cada são por dia na mesma conta.
+- **O que fica:** **para ele, o hook serve para viralizar e quem vende é a copy; com ou sem hook, "os dois convertem bem".**
+
+
+## SUGERIDO (24/12/2026 ~17h27; DM ao marcos costa (marcoscosta0814), a volta aos áudios de 24/12 17h03 e 17h04 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas; "video com mt view e 0 venda": o de 63 mil do Marcus (30/11), sem o nome; a Nora copia 100%, só as datas (a 3.9); o 7, do que falam as copies que mais vendem, porque ele disse que quem vende é a copy; o 2l, se os 3 de cada vão na mesma conta; a skill do Gustavo não volta, já foi pedida às 16h39; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> O gancho é mais pra viralizar o vídeo, entendeu?
+verdade mano, ja vi video com mt view e 0 venda kkk
+aqui to copiando 100% a copy de video viral, só mudo a data
+as que mais te venderam falavam de que? parente que ja se foi, dinheiro, signo?
+e vc posta esses 6 na msm conta, ou divide?
+>> Feliz Natal pra tu também
+amém irmao, tmj!!
+```
+
