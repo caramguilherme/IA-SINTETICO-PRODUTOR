@@ -95,6 +95,53 @@ def secoes(nomes):
     return [p for p in partes if p.startswith('## ') and any(casa(n, norm(p.split('\n', 1)[0]), titulo=True) for n in nomes)]
 
 
+def pares():
+    """{@usuário: (o nome, quantas seções, a última data)} dos títulos do CONTATOS, "Nome (usuario)"."""
+    D = {}
+    for l in open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8'):
+        if not l.startswith('## '):
+            continue
+        d = re.search(r'(\d\d/\d\d)/\d{4}', l)
+        for n, u in re.findall(r'(?:^|[;,] |\b(?:ao|à|a|do|da|de|com o|com a) )((?:[A-ZÀ-Ý@][^\s(;,]*|th|briza|joao|dudupm|marcos|victor|xand)(?: [^(;,]{1,25})?) \(([a-z0-9_.]{3,32})\)', l):
+            n = re.sub(r'^.*\b(?:DM|volta|resposta|continuação|1ª) (?:ao|à|a|do|da) ', '', n).strip()
+            v = D.get(u, (n, 0, ''))
+            D[u] = (n, v[1] + 1, d.group(1) if d else v[2])
+    return D
+
+
+def parecidos(nome):
+    """24/12/2026, a 3ª proteção: a pessoa sem conversa salva pode ser alguém conhecido que trocou de nome no Discord. Compara
+    o nome com os nomes e os @ que já conversaram com o aluno."""
+    import difflib
+    so = lambda s: re.sub(r'[^a-z0-9]', '', norm(re.sub(r'\[[^\]]*\]', '', s)))
+    a, out = so(nome), []
+    if len(a) < 4:
+        return out
+    for u, (n, k, d) in pares().items():
+        tok_a, tok_n = norm(nome).split(), norm(n).split()
+        for b in (so(n), so(u)):
+            if (a == b or min(len(a), len(b)) >= 6 and (a in b or b in a and (len(b) >= 9 or ' ' not in norm(nome).strip()))
+                    or difflib.SequenceMatcher(None, a, b).ratio() >= .82 or (len(tok_n) == 1 and len(n) >= 5 and tok_a[0] == tok_n[0])):
+                out.append(f'{n} (@{u}, {k} conversas, a última em {d})')
+                break
+    return out
+
+
+def repetido(nomes, sec):
+    """O mesmo nome com 2 pessoas nos títulos: os @ (ou o "das vagas…") que vêm entre parênteses logo depois dele."""
+    vistos = {}
+    for s in sec:
+        t = s.split('\n', 1)[0]
+        nt = ''.join(unicodedata.normalize('NFKD', c.lower()).encode('ascii', 'ignore').decode()[:1] or ' ' for c in t)
+        for n in nomes:
+            for m in re.finditer(r'(?<![a-z0-9])' + re.escape(n) + r'[^a-z0-9(;,]{0,8}(?:\[mvm\] ?)?\(([^()]{3,40})\)', nt):
+                x = m.group(1).strip()
+                if re.fullmatch(r'[a-z0-9_.]{3,32}', x) or x.startswith(('das ', 'dos ', 'do ', 'da ', 'o do ', 'a da ')):
+                    if not re.fullmatch(r'\d+|discord|dm|mvm|appyon', x):
+                        vistos[x] = vistos.get(x, 0) + 1
+    return [f'"{x}" ({k})' for x, k in vistos.items()] if len(vistos) > 1 else []
+
+
 def impressao(nomes):
     return hashlib.sha256(''.join(secoes(nomes)).encode()).hexdigest()
 
@@ -129,7 +176,12 @@ def main():
     P('## 1. AS CONVERSAS (CONTATOS-ALUNOS.md)\n')
     if not sec:
         P('Nenhuma seção com o nome no título: é a 1ª conversa (ou o nome está escrito de outro jeito; tente outro).\n')
+        for x in dict.fromkeys(y for n in sys.argv[1:] for y in parecidos(n)):
+            P(f'**PODE SER {x}**: conferir pelo @ antes de tratar como pessoa nova.')
     else:
+        rep = repetido(nomes, sec)
+        if rep:
+            P(f'**NOME REPETIDO: as conversas abaixo são de {", ".join(rep)}.** Ler só as da pessoa certa.')
         P(f'{len(sec)} seção(ões). Os títulos, em ordem:')
         for s in sec:
             P('- ' + s.split('\n', 1)[0][3:].strip()[:300])
@@ -307,6 +359,10 @@ def main():
             print('   | ' + l[:300])
     else:
         print('\n1. NENHUMA CONVERSA SALVA com esse nome no CONTATOS.')
+        for x in dict.fromkeys(y for n in sys.argv[1:] for y in parecidos(n)):
+            print(f'   PODE SER {x}: conferir pelo @ antes de tratar como pessoa nova.')
+    if sec and repetido(nomes, sec):
+        print(f'   NOME REPETIDO: as conversas são de {", ".join(repetido(nomes, sec))}. Ler só as da pessoa certa.')
     print(f'\n2. FATOS e QUADRO: {sum(1 for l in out if l.startswith(("- FATOS", "- QUADRO")))} linha(s) (na ficha).')
     print(f'\n3. DISCORD: {len(msgs)} mensagem(ns) dela' + (f'; a última {msgs[-1][1]} {msgs[-1][2]}: ' + ' / '.join(msgs[-1][4].splitlines())[:250] if msgs else '') + f'; marcada {len(marcada)} vez(es).')
     print('\n4. O QUE FALTA:')

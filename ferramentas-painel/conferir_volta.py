@@ -330,6 +330,12 @@ def main():
     if not marca:
         sys.exit(f'TRAVA DA FICHA: não há ficha de "{nome}". Rode antes: python3 -I ferramentas-painel/ficha_aluno.py "{nome}" '
                  '(e outros jeitos do nome), leia a ficha inteira (as conversas, os fatos e o quadro, o Discord, o que falta) e rode de novo.')
+    # 24/12/2026, a 3ª proteção da troca da ordem: a "1ª conversa" com quem pode ser alguém conhecido que trocou de nome.
+    if not fa.secoes(marca['nomes']) and '--pessoa-nova' not in a:
+        par = list(dict.fromkeys(y for n in marca['nomes'] for y in fa.parecidos(n)))
+        if par:
+            sys.exit(f'TRAVA DO NOME: não há conversa com "{nome}", mas pode ser {"; ".join(par)}. Confira pelo @: se for a mesma pessoa, rode a ficha '
+                     'com o nome salvo; se for outra, rode de novo com --pessoa-nova "<como conferi>".')
     if fa.impressao(marca['nomes']) != marca['impressao']:
         sys.exit(f'TRAVA DA FICHA: as conversas de "{nome}" no CONTATOS mudaram depois da ficha (a continuação foi salva depois). '
                  f'Rode de novo: python3 -I ferramentas-painel/ficha_aluno.py {" ".join(chr(34) + n + chr(34) for n in marca["nomes"])} e leia a ficha.')

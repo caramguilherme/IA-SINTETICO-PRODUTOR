@@ -80,6 +80,21 @@ def main():
             dif = (t - now).total_seconds() / 60
             if dif > 10 or dif < -90:
                 erros.append(f'HORA DO TÍTULO LONGE DO RELÓGIO ({now:%H}h{now:%M} em Brasília): "{l[:100]}". Rode o date e use a hora certa.')
+    # 3. a leitura do Discord sem a lista de quem apareceu (24/12/2026; o aluno aprovou ler a ficha no lugar do CONTATOS inteiro
+    # "com as 3 proteções"): o número da leitura no "Discord lido até" do CLAUDE.md só muda com o quem_apareceu.py feito e lido.
+    num = lambda t: (re.search(r'Discord lido até \(a (\d+)ª leitura', t) or [0, ''])[1]
+    try:
+        novo = num(open(os.path.join(RAIZ, 'CLAUDE.md'), encoding='utf-8').read())
+        velho = num(subprocess.run(['git', '-C', RAIZ, 'show', 'HEAD:CLAUDE.md'], capture_output=True, text=True).stdout)
+        if novo and novo != velho:
+            ap = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.apareceram.json')
+            m = json.load(open(ap, encoding='utf-8')) if os.path.exists(ap) else {}
+            recente = m.get('lido') and (now - datetime.datetime.strptime(m['lido'], '%Y-%m-%d %H:%M')).total_seconds() < 86400
+            if not recente:
+                erros.append(f'A {novo}ª LEITURA DO DISCORD SEM A LISTA DE QUEM APARECEU: rode o quem_apareceu.py com os .md desta leitura, leia o '
+                             'apareceram.md inteiro e rode o --lido <código>.')
+    except Exception as e:
+        erros.append(f'não consegui conferir a lista de quem apareceu na leitura ({e})')
     if erros:
         print('TRAVA DO COMMIT DO CONTATOS (21/12/2026):\n- ' + '\n- '.join(erros), file=sys.stderr)
         return 2
