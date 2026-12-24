@@ -37,5 +37,6 @@ Os prints têm os telefones de todos: ficam fora do git. Aqui está o texto, igu
 - **João Vitor (17h57):** "35 anos?" e "Ta boa".
 - **O "." (17h57; pelo final do número, o Pablo Kelson):** "cara de IA".
 - **Pedro Ferraz (17h57):** "Tá boa mano".
-- **O que fica:** 2 a favor e 1 contra, sem dizer o que entrega. A leitura de hoje entre 16h14 e 17h56 não foi mandada.
+- **João Vitor (17h57, no 2º print):** "Se colocar mais textura na pele, melhora".
+- **O que fica:** 2 a favor e 1 contra; a dica é a textura da pele. A leitura de hoje entre 16h14 e 17h56 não foi mandada.
 
