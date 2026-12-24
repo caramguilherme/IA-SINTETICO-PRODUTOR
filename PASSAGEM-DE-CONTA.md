@@ -13,14 +13,15 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
    - **os fatos vencidos:** o aluno tem **4 contas do Muse** ("criei 3 e na 4ª travou" não se diz mais).
 4. **As leituras:** a 50ª do Discord está registrada (os marcadores na seção 1 do `CLAUDE.md`; o que entra na 51ª, no `HISTORICO-DISCORD/PARA-A-PROXIMA-LEITURA.md`). O grupo do WhatsApp foi lido até 23/12/2026 15h01, pela skill `leitura-grupo-wpp`; a próxima exportação vai em outra pasta.
 5. **As mensagens que faltam sair e as retomadas com data:** o `PENDENCIAS`, "As mensagens que faltam mandar".
-6. **O que é local, fora do git:** as marcas em `ferramentas-painel/fichas/` (`.passou.json`, `.alarmes.json`, `.leitura.json`). Na conta nova, rodar a `ficha_aluno.py` e o `conferir_volta.py` de novo antes de salvar uma volta.
+6. **O que é local, fora do git:** as marcas em `ferramentas-painel/fichas/` (`.passou.json`, `.alarmes.json`, `.leitura.json`, `.assunto.json`). Na conta nova, rodar a `ficha_aluno.py` e o `conferir_volta.py` de novo antes de salvar uma volta.
 
 ## O jeito das conversas (as regras inteiras no topo do `CONTATOS-ALUNOS.md`, os itens 2 a 2s)
 1. **Salvar o colado** em `MATERIAIS-DMS-COLADAS/<data>-<nome>-<hora>.txt`; os áudios, numa pasta própria, transcritos com o `ferramentas-painel/transcrever_audios_dm.py <pasta> <saida.json>`.
 2. **O RECEBIDO** no fim do `CONTATOS` (com o número do assunto: "Recebido (HHhMM, …; o ★ 14):", que a ficha conta) e o que for novo na linha do assunto do quadro vivo do `COMUNIDADE`.
 3. **A ficha:** `python3 -I ferramentas-painel/ficha_aluno.py "<nome>" "<usuário>"`, lida inteira (o joao (Sargento) é "joao (Sargento"; o João Chubs é "Chubs").
 4. **Os áudios:** `python3 -I ferramentas-painel/achar_audios.py <colado> --pessoa "<nome>"` (`--transcritos` quando já estiverem).
-5. **Ler inteiro, com o Read, o `conversa-<nome>.md`** que o `conferir_volta.py "<nome>" <arquivo> --saida <scratchpad>` gera: o código de leitura está em 3 partes espalhadas, e a volta só passa com `--li <código>`. Nunca procurar o código com o grep.
+4b. **O assunto em tudo (24/12/2026, com trava; o aluno: "meu medo eh vc nao ler tudo, e deixar passar coisas importantes"):** `python3 -I ferramentas-painel/buscar_assunto.py "<nome>" <colado ou TRANSCRICAO.md> --saida <scratchpad>`, depois do RECEBIDO e da ficha. Procura cada assunto das falas dela em todas as outras conversas, no Discord, no grupo, nas aulas, no `FATOS`, na `FILA` e no quadro vivo. Ler inteiro o `assunto-<nome>.md` com o Read (o código está em 2 partes) e usar o que servir na volta.
+5. **Ler inteiro, com o Read, o `conversa-<nome>.md`** que o `conferir_volta.py "<nome>" <arquivo> --saida <scratchpad>` gera: o código de leitura está em 3 partes espalhadas, e a volta só passa com `--li <código>` e, respondendo a uma conversa recebida, com `--assunto <código>`. Nunca procurar os códigos com o grep.
 6. **A volta:** rodar primeiro sem `--manter`; ele só entra depois do alarme, com um trecho da fala da pessoa entre aspas. O `--quadro-em-dia` diz o que entrou no quadro.
 7. **Salvar a SUGERIDO num comando separado, só depois de ler "passou"** (nunca com `&&` depois de `| tail` ou `| grep`: o erro de 21/12, 2 vezes).
 8. **O commit noutro comando, só com `git`** (`git add -A && git commit … && git push …`): a permissão casa com o comando que começa com `git`. A hora dos títulos sai do relógio (`TZ=America/Sao_Paulo date`). Texto com crase, só em heredoc `<<'EOF'`.

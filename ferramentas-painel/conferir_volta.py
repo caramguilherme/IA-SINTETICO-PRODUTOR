@@ -13,7 +13,7 @@ O que faz, antes de eu sugerir qualquer volta:
      dizendo por quê com `--manter "<pergunta>|<motivo>"`.
 
 Uso (da raiz, python3 -I):
-  python3 -I ferramentas-painel/conferir_volta.py "<nome como no Discord>" sugestao.txt [--manter "pergunta|motivo"] [--saida PASTA] [--quadro-em-dia "o que entrou no quadro vivo"]
+  python3 -I ferramentas-painel/conferir_volta.py "<nome como no Discord>" sugestao.txt [--manter "pergunta|motivo"] [--saida PASTA] [--quadro-em-dia "o que entrou no quadro vivo"] [--li <código da conversa>] [--assunto <código do buscar_assunto.py>]
 """
 import os, re, sys, unicodedata
 
@@ -153,6 +153,26 @@ def falas_do_texto(texto, nome):
     return saida
 
 
+def falas_da_transcricao(tx):
+    """[(rótulo, fala)] de uma transcrição de áudio, em todos os formatos que eu já usei: "> fala", "- **arquivo.ogg**: fala",
+    "- **arquivo.ogg (voice-message_11, 26 s):** fala" e "- **Áudio 1 (9 s):** "fala"". 24/12/2026: só os 2 primeiros eram lidos,
+    e os áudios da Larissa e do Ricardo Júnior de 23/12 ficavam de fora da conversa inteira (só entrava o meu resumo)."""
+    saida, rot = [], ''
+    for l in tx.split('\n'):
+        s = l.strip()
+        m = re.match(r'^- \*\*((?:Áudio|Audio)\b[^*]*?|[^*]+\.(?:ogg|m4a|mp3|opus|wav)[^*]*?):?\*\*(\s*\((?:[^()]|\([^()]*\))*\))?:?\s*(.*)$', s, re.I)
+        if m:
+            rot = m.group(1).strip()
+            if m.group(3) and 'guilherme' not in rot.lower() and not re.match(r'sil[êe]ncio', m.group(3), re.I):
+                saida.append((rot + (m.group(2) or ''), m.group(3)))
+        elif s.startswith('> '):
+            if 'guilherme' not in rot.lower():
+                saida.append((rot, s[2:]))
+        elif s.startswith('#') or (s.startswith('**') and s.endswith((':', '**'))):
+            rot = s.strip('#* :')
+    return saida
+
+
 def falas_originais(nome):
     """As falas da própria pessoa nos arquivos originais das DMs (22/12/2026, o 4 das mudanças aprovadas: "a fala original
     entra na conversa inteira"): os colados e os .md do claude.ai em MATERIAIS-DMS-COLADAS/ e MATERIAIS-PRINTS-DMS-*/ com o
@@ -181,14 +201,7 @@ def falas_originais(nome):
                     continue
                 curto = rel.split('/', 1)[1] if '/' in rel else rel
                 if 'transcric' in f.lower():
-                    for l in tx.split('\n'):
-                        s = l.strip()
-                        if s.startswith('> '):
-                            linhas.append(f'- [{curto}] {s[2:]}')
-                        mm = re.match(r'^- \*\*([^*]+\.(?:ogg|m4a|mp3|opus))\*\*:\s*(.+)$', s)
-                        if mm and 'guilherme' not in mm.group(1).lower():
-                            linhas.append(f'- [{curto}, {mm.group(1)}] {mm.group(2)}')
-                    continue
+                    linhas += [f'- [{curto}, {rot}] {s}' if rot else f'- [{curto}] {s}' for rot, s in falas_da_transcricao(tx)]
                 for hora, s in falas_do_texto(tx, nome):
                     linhas.append(f'- [{curto}, {hora}] {s}')
     # 23/12/2026 ~12h33 (o aluno: "quando formos responder alunos, etc, vamos tirar dicas e insights/assuntos que tb foram
@@ -257,6 +270,17 @@ def dm_em_lista(nomes):
     return achada
 
 
+def cita_no_meio(nome, l):
+    """O nome de 1 palavra citado no meio de uma frase ("tu ve o Baran falando demorou… uns 90 videos"). 24/12/2026: a regra do
+    título (o nome só antes de pontuação) deixava de fora 106 de 421 citações de 24 pessoas. O nome seguido de outro com
+    maiúscula ("Pedro Ferraz") é outra pessoa."""
+    n = unicodedata.normalize('NFKD', re.sub(r'[^\w .]', '', nome)).encode('ascii', 'ignore').decode().strip()
+    if not n or ' ' in n:
+        return False
+    ll = unicodedata.normalize('NFKD', l).encode('ascii', 'ignore').decode()
+    return re.search(r'(?<![A-Za-z0-9@/_-])(?i:' + re.escape(n) + r')(?![A-Za-z0-9/_-])(?!\s+(?!DM\b)[A-Z][a-z])', ll) is not None
+
+
 def secoes_da_pessoa(nome):
     txt = open(os.path.join(RAIZ, 'CONTATOS-ALUNOS.md'), encoding='utf-8').read()
     partes = re.split(r'(?m)^(?=## )', txt)
@@ -272,10 +296,21 @@ def secoes_da_pessoa(nome):
         if p in inteiras:
             continue
         for l in p.split('\n'):
-            if bate(l):
+            if bate(l) or (cita_no_meio(nome, l) and not re.match(r'\s*- \*\*(Sugerid|Enviad|Por que)', l)):
                 soltas.append(l)
     fatos = [l for l in open(os.path.join(RAIZ, 'FATOS-DO-ALUNO.md'), encoding='utf-8').read().split('\n') if bate(l)]
     return inteiras, soltas, fatos
+
+
+def codigo_da_conversa(nome, inteiras=None, originais=None):
+    """O código de leitura da conversa: sai só das falas da pessoa e muda quando entra fala nova (usado também pelo buscar_assunto.py)."""
+    import hashlib
+    if inteiras is None:
+        inteiras = secoes_da_pessoa(nome)[0]
+    if originais is None:
+        originais = falas_originais(nome)
+    base = '\n\n'.join(p.strip() for p in inteiras if tem_fala(p)) + '\n\n' + '\n'.join(originais)
+    return hashlib.sha1(base.encode()).hexdigest()[:9]
 
 
 def main():
@@ -456,8 +491,7 @@ def main():
     # aparecem inteiras na saída, logo abaixo, para eu ler (o .leitura.json das fichas guarda o que já foi visto).
     # 22/12/2026 ~08h20, o furo achado no Yago: a seção que era a última do CONTATOS terminava em 1 quebra de linha, e
     # com a minha SUGERIDO salva depois dela passava a terminar em 2; o código mudava sem fala nova. Agora sem as bordas.
-    base_cod = '\n\n'.join(p.strip() for p in inteiras if tem_fala(p)) + '\n\n' + '\n'.join(originais)
-    cod = _hl.sha1(base_cod.encode()).hexdigest()[:9]
+    cod = codigo_da_conversa(nome, inteiras, originais)
     partes = [cod[0:3], cod[3:6], cod[6:9]]
     ls_ = tudo.split('\n')
     n_ = len(ls_)
@@ -474,6 +508,22 @@ def main():
                  'ela tem um código de leitura em 3 partes espalhadas pelo texto. Rode de novo com --li <parte1><parte2><parte3>. '
                  + ('O código dado não confere (a conversa mudou ou faltou uma parte).' if li else ''))
     print('leitura: a conversa inteira foi lida (o código confere)')
+    # A trava do assunto (24/12/2026; o aluno: "meu medo eh vc nao ler tudo, e deixar passar coisas importantes que servem pra
+    # conversa que to mandando"): se a última coisa da pessoa é uma conversa recebida, a volta só passa depois do
+    # buscar_assunto.py (o mesmo assunto em todas as outras conversas, no Discord, no grupo, nas aulas e nos fatos), lido.
+    if inteiras and 'RECEBIDO' in inteiras[-1].split('\n', 1)[0]:
+        try:
+            reg = json.load(open(os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.assunto.json'), encoding='utf-8')).get(fa.slug(nome), {})
+        except Exception:
+            reg = {}
+        if reg.get('conversa') != cod:
+            sys.exit(f'TRAVA DO ASSUNTO: falta procurar o assunto desta conversa em tudo. Rode: python3 -I ferramentas-painel/buscar_assunto.py '
+                     f'"{nome}" <o arquivo da conversa colada ou da transcrição> --saida {saida}, leia o arquivo inteiro com o Read e rode de novo com --assunto <código>.')
+        ass = a[a.index('--assunto') + 1] if '--assunto' in a and a.index('--assunto') + 1 < len(a) else ''
+        if ass.strip().lower() != reg['codigo']:
+            sys.exit(f'TRAVA DO ASSUNTO: leia inteiro o assunto-{fa.slug(nome)}.md (o código está em 2 partes, no meio e no fim) e rode de novo com --assunto <parte1><parte2>.'
+                     + (' O código dado não confere.' if ass else ''))
+        print('assunto: procurado em tudo e lido (o código confere)')
     lpath = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.leitura.json')
     try:
         vistos = json.load(open(lpath, encoding='utf-8'))
