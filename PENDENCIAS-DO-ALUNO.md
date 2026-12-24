@@ -24,11 +24,11 @@ Só se você quiser, mais para a frente:
 - **Os números de 24 h do nora99 e do nora100** no Hub; do nora99, também a hora e as redes. Com eles eu atualizo a planilha e o dashboard, parado em 11/12 (22/12: "vou mandar jaja").
 - **Fechar e abrir o GS Focus Hub** antes do próximo vídeo: a 1.0.50 (22/12 23h27) resolveu o erro que refazia o mesmo clipe e gastava os créditos do Flow.
 - **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia em que cada uma renova).
-- **Testar os 2 links da Nora** (o STORYIG e o FACE): ver se abrem o tarot ou o numerologia. **E ir até o botão do checkout (23/12/2026):** o LeandroRio chegou ao fim da VSL do Manifestation e o checkout não apareceu; o suporte entra em recesso em 24/12. O teste A/B continua mesmo com o link separado (o suporte ao Thales, 22/12); em 23/12 00h15 o dele "voltou ao normal". O link próprio do numerologia, quando criar, me manda para o `FATOS`.
+- **Os 2 links da Nora abrem o tarot (conferido em 24/12/2026 ~16h21, 12 de 12).** **Falta ir até o botão do checkout, no celular (23/12/2026):** o LeandroRio chegou ao fim da VSL do Manifestation e o checkout não apareceu; o suporte entra em recesso em 24/12. O teste A/B continua mesmo com o link separado (o suporte ao Thales, 22/12); em 23/12 00h15 o dele "voltou ao normal". O link próprio do numerologia, quando criar, me manda para o `FATOS`.
 - **O suporte do MVM em recesso de 24 a 27/12** (volta em 28/12): o que precisar deles, mandar em 23/12.
 - **Cadastrar a conta na Appyon Payouts** (o Gustavo, 18/12: os saques vão sair cada vez mais por ela; em 23/12 o briza, no grupo: as vendas dele já caem só nela, e o saque tem de ser pedido).
 - **O rótulo de IA** no perfil e em cada post, no Insta e no Face (o Gustavo, 14 e 16/12).
-- **Baixar os briefings novos do Content Hub** (Tarot Manifest e Life Path) e me mandar (o Gustavo, 21/12 19h12).
+- **Baixar o briefing novo do Tarot Manifest no Content Hub** (é o funil dos links da Nora; o do Life Path não faz mais falta agora) e me mandar (o Gustavo, 21/12 19h12).
 - **Segunda, 28/12: voltar à Larissa vilaca** (ela marcou: como foram os vídeos de venda no Insta e se as Páginas do Face ficaram de pé; ela disse em 23/12 15h12 que vai desligar a automação do Face para testar: o resultado serve para decidir a DM automática da Nora).
 - **Segunda, 28/12: a call com o Marcus** (combinar a hora; ver se o th entra). O que perguntar: se o avatar homem foi na mesma conta ou numa Página nova, e como ele monta o Flow + HeyGen "quase no automático". **Responder ao Lito** sobre rodar junto ("ainda não", 21/12).
 - **A foto de perfil nova** (a Nora com ~40 anos; o prompt foi mandado em 10/12).
