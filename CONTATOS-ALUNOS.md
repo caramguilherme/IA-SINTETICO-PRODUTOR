@@ -15619,3 +15619,26 @@ e vc posta esses 6 na msm conta, ou divide?
 amém irmao, tmj!!
 ```
 
+
+## RECEBIDO (24/12/2026 ~17h28; Isadora Tolentino (asingular), as respostas de 24/12 17h08 e 17h09, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-isadora-17h09.txt`)
+- **Enviado (17h07 e 17h08), na versão do aluno:** a volta de hoje à tarde, em 3 mensagens (comparar o desenho com o avatar; quantos aquecimentos antes do 1º de venda; olhar os números; a data na copy).
+- **Recebido (17h08, a quantos vídeos de aquecimento antes do 1º de venda; relato de 1 pessoa, regra 1.9; o 1):** "uns 10".
+- **Recebido (17h09, a olhar os números):** "nossa, não dou conta. / pq tem coisa que tb é sorte".
+- **Recebido (17h09, a pôr data na copy; o 7):** **"algumas / mas prefiro mais aberta"**.
+- **O que fica:** **~10 vídeos de aquecimento, sem link e sem CTA, antes do 1º de venda; a copy com data só em algumas, prefere a mais aberta.**
+
+
+## SUGERIDO (24/12/2026 ~17h29; DM à Isadora Tolentino (asingular), a volta às de 24/12 17h08 e 17h09 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas; os 10 de aquecimento são os da aula 3 do sprint; a Nora copia 100%, só as datas (a 3.9); o 7, quanto tempo uma copy que deu certo dura até trocar (o que falta no quadro vivo); a conta da Risely, de 21/12 ("dessa semana não passa"), assunto dela, para a conversa não ser só pergunta de método; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> uns 10
+boa, é os 10 que o gustavo fala na aula tb
+>> pq tem coisa que tb é sorte
+tem msm, uns que eu jurava que ia pegar e nada kkk
+>> mas prefiro mais aberta
+aqui vai com data pq copio 100% de video viral, ai todo video tenho que trocar o dia
+e qnd uma copy dessas da certo, vc repete ela por quanto tempo até trocar?
+>> mensagem nova
+ah, e a conta da risely, conseguiu subir essa semana?
+```
+
