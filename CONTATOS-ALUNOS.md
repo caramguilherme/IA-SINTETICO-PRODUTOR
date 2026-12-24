@@ -15685,3 +15685,24 @@ nesses vc pedia pra comentar o que? 222 ou outra coisa?
 ah, minerei hj e aquele hook das letras do nome que vc trouxe do tiktok ta indo bem ainda, 269k em 2 dias kkk
 vc ainda usa ele ou ja largou?
 ```
+
+
+## RECEBIDO (24/12/2026 ~17h39; Thiago (thiagomachado7196), as respostas de 24/12 10h23, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-thiago-10h23.txt`)
+- **Enviado (09h18 e 09h19), na versão do aluno:** nos de 1:20 da Nora, uns 2% chegam no final; quantos % chegam nos dele que validaram; a avatar trocada na mesma conta.
+- **Recebido (10h23, a quantos % chegam no final nos validados; relato de 1 pessoa, regra 1.9; o 3):** **"entre 10 a 20% / acho um numero bom / depende quantas viws tbm ne / se for de um video q bateu 500k de viws / da muito top / mas isso varia muito se a copy é muito longa tbm"**.
+- **A pergunta dele (10h23):** "mas esses pegaram quantas viws?" (os de 1:20 da Nora).
+- **O que fica:** **a régua dele do vídeo validado: de 10 a 20% chegando no final, e varia com as views e com o tamanho da copy.**
+
+
+
+
+## SUGERIDO (24/12/2026 ~17h40; DM ao Thiago (thiagomachado7196), a volta às de 24/12 10h23 (7 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas; a resposta à pergunta dele com o CSV: os 3 vídeos em que ~2% chegam no final fizeram 497 (o nora84), 186 (o nora86) e 139 (o nora91); o 3 e o tamanho do vídeo: quanto tempo têm os validados dele, porque ele disse que a copy longa muda o número; em troca, a mineração de hoje, em que 12 dos 15 passam de 2 min; fica o 2l, de cada 10 que comentam, quantos clicam no link da DM; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> entendi mano, mas esses pegaram quantas viws?
+pouca kkkk, de 140 a 500 cada um
+ai com pouca view esses 2% nem dizem mt coisa ne
+>> mas isso varia muito se a copy é muito longa tbm
+esses teus validados tem quanto tempo de video? 1 min, 1:30, mais?
+to nessa duvida pq os virais que to minerando tao com mais de 2 min
+```
