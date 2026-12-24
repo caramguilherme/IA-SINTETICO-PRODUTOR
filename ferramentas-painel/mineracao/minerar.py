@@ -27,6 +27,16 @@ def listar(pasta):
     ents = re.findall(r'id="entry-([A-Za-z0-9_-]+)".*?flip-entry-title">([^<]*)', r.stdout, re.S)
     return [(i, html.unescape(t)) for i, t in ents]
 
+def do_aluno(novos, usados):
+    """O número da lista que o aluno pôs no nome ("… 05.mp4" ou "05 ….mp4"), se TODOS tiverem um, sem repetir (24/12/2026)."""
+    ns = [(re.search(r'(?:^|[\s_-])(\d{1,2})\.\w{2,4}$', nome.strip()) or re.match(r'(\d{1,2})(?=[\s_.-])', nome.strip())) for _, _, nome in novos]
+    if not all(ns):
+        return novos
+    ns = [f'{int(m.group(1)):02d}' for m in ns]
+    if len(set(ns)) != len(ns) or set(ns) & set(usados):
+        return novos
+    return sorted((n, i, nome) for n, (_, i, nome) in zip(ns, novos))
+
 def baixar(i, n, w):
     v = os.path.join(w, f'_m{n}.mp4')
     for _ in range(3):
@@ -126,6 +136,7 @@ def main():
     for i, nome in listar(pasta):
         if i not in feitos:
             novos.append((f'{prox:02d}', i, nome)); prox += 1
+    novos = do_aluno(novos, [p[0] for p in feitos.values()])
     print(len(novos), 'novos', flush=True)
     if not novos:
         return
