@@ -10,7 +10,8 @@ duvidas e fazendo perguntas"; o item 2t do CONTATOS). O conferir_volta.py chama 
      (os "20 dias sem vender" do Gabriel, os "1,8k cliques" do dudupm), e que não está na conversa da DM.
   3. so_pergunta: a volta com mais perguntas do que linhas de conversa.
   4. comprida (o 2u, ~02h09; o aluno: "vc ta sugerindo respostas mt grandes, querendo explicar demais… isso passa um ar de IA"; "ngm tem tempo
-     pra ficar escrevendo tanto"): mais de 4 linhas ou de 65 palavras, sem contar o cumprimento e a ponte. A medida é a dele: a do Diego (4
+     pra ficar escrevendo tanto"): mais de 6 linhas ou de 90 palavras, sem contar o cumprimento e a ponte (era 4 e 65; ele mudou em 24/12/2026 ~16h49: "fechamos em 5/6
+     linhas a regra, com exceçoes logico"). A medida é a dele: a do Diego (4
      linhas, 63 palavras) ele gostou; as da Isadora (103), da Maraisa (113) e da Larissa (145) achou grandes.
 """
 import datetime, os, re, unicodedata
@@ -95,7 +96,7 @@ def so_pergunta(texto, perguntas, cumprimento):
     return (len(perguntas), len(conversa)) if len(perguntas) > len(conversa) else None
 
 
-MAX_LINHAS, MAX_PALAVRAS = 4, 65
+MAX_LINHAS, MAX_PALAVRAS = 6, 90  # era 4 e 65 até 24/12/2026 ~16h49
 
 
 def comprida(texto, cumprimento):
