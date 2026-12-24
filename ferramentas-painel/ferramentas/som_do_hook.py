@@ -3,7 +3,7 @@
 ele, vem o estalo. mas o som/audio vai aumentando sabe, igual nos riser"; "junto com os outros dois riser"; "tem que acabar exatamente quando acaba").
 Os 3 sons dele: o riser lento sobe o hook inteiro, o metálico entra nos últimos 1,8 s e, quando os 2 acabam, vem o estalo; o eco some no fim do hook.
 O volume é medido como o celular toca (acima de 250 Hz), contra a voz: começa em COMECO e cresce em linha reta até FIM, e o estalo bate em ESTALO.
-Os números saem de 9 hooks mudos das minerações de 14 e 16/12: neles o som se ouve desde o 1º meio segundo (de -10 a -28 dB da voz) e chega perto dela.
+Aprovado por ele ouvindo (24/12/2026 ~16h00: "perfeito… é isso mesmo"): não mudar os volumes sem ele pedir. Os números saem de 9 hooks mudos das minerações de 14 e 16/12: neles o som se ouve desde o 1º meio segundo (de -10 a -28 dB da voz) e chega perto dela.
 Uso: python3 -I som_do_hook.py <segundos do hook> <saida.wav>      (o editar_preset.py já chama com "som_do_hook": true)"""
 import os, subprocess, sys
 import numpy as np
