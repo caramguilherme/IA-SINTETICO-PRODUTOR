@@ -4,7 +4,8 @@ O briefing do Gustavo e a VSL, os 2 conferidos por ele em 21/12/2026. **É este 
 
 - `briefing-tarot-manifest-21-12-ORIGINAL.md`: o briefing, igual ao colado.
 - `TRANSCRICOES/2026-12-24-vsl-tarot-manifest-sarah-miller-23m38.md`: a VSL em inglês, 23:38, igual à colada.
-- **O que não veio:** os prints das telas (só o título "Prints do funil") e a VSL em português. Não fazem falta: as telas estão descritas uma a uma.
+- Os prints das 3 capas e dos 3 resultados, mandados em 24/12/2026 ~16h26: `print-1-…`, `print-2-…` e `print-3-…`. Os 14 quadros da VSL: do `print-4-…` ao `print-7-…`.
+- **O que não veio:** os prints das telas 2 a 6 e do pagamento (descritas no briefing) e a VSL em português. Não fazem falta.
 
 ## O caminho da pessoa
 | Etapa | O que ela vê |
@@ -13,6 +14,20 @@ O briefing do Gustavo e a VSL, os 2 conferidos por ele em 21/12/2026. **É este 
 | 2 a 6. A Aura | 3 perguntas: o que o coração quer (Financial abundance, True love, Inner peace, Deep purpose), se vê números repetidos (11:11, 222, déjà vu) e o que mudar primeiro |
 | 7. A VSL | 23:38, a Sarah Miller; **o botão de compra só aparece aos 16:00** |
 | 8. O pagamento | US$ 19 hoje e US$ 29 a cada 30 dias; 14 dias para o reembolso; contador de 10 min; na fatura, AURALYAPP |
+
+## As telas dos prints (24/12/2026 ~16h26)
+Fundo lilás claro, letras roxas e pretas, 7 cartas roxas viradas para baixo com desenho dourado (4 em cima, 3 embaixo).
+- **Capa A:** "A NEW CYCLE BEGINS IN 11 DAYS" (a contagem até 1º de janeiro), "2027 is not just another year.", "Everything finally turns in your favor.", "**Tap 3 cards** to see what's already on its way to you", "REVEAL MY 2027 MESSAGE". O resultado: "ULTRA RARE 2027 SEQUENCE".
+- **Capa B:** "Something POWERFUL wants to speak to you about 2027.", "These 3 cards will reveal the truth about your year.", "**Tap the 3 cards** to unlock your complete message", "TAP A CARD TO CHOOSE". O resultado: "CONNECTION ESTABLISHED!".
+- **Capa C:** "Something POWERFUL wants to speak to you about 2027.", "**Tap 3 cards** to unlock your 2027 message", "GET MY SPECIAL MESSAGE". O resultado: "ULTRA RARE COMBINATION", "an urgent message about your 2027, meant only for you".
+- **O que está nas 3:** tocar em 3 cartas, uma mensagem e 2027. É o que o story pode dizer sem errar a capa.
+
+## A VSL na tela (os 14 quadros, 24/12/2026 ~16h26)
+- **A Sarah:** ~30 anos, cabelo castanho comprido e solto, blusa verde-escura justa de manga comprida, sentada à mesa com uma toalha clara e as 3 cartas (The Fool, The Tower, The Star) viradas para cima. Ao fundo, a estante com cristais, plantas e velas, a luz roxa e a janela à noite. Corta para ela num microfone de podcast (0:40).
+- **As cartas:** uma por vez na mão, perto da câmera, com as outras na mesa (1:02, 2:12, 8:06).
+- **O que entra por cima da fala:** a mulher do 3º olho (4:35), a foto de gala com o rosto do homem borrado (10:20), o app por dentro (12:04), a semente de milho (14:25), o calendário (18:42), as setas vermelhas para o botão (23:15).
+- **A legenda:** branca, em maiúsculas, 1 a 3 palavras por vez, no terço de baixo; o "$3000" em rosa e o "$19" em verde, grandes, no meio da tela.
+- **Para a Nora:** nada muda no vídeo (o cenário, a roupa e a legenda são os do viral). Serve à imagem do story, se um dia quisermos a mesma cara do quiz: a mesa com 3 cartas viradas para baixo.
 
 ## O que mudou da VSL que a gente tinha (11/12, de 2026)
 Comparadas frase por frase: 321 de 355 frases são iguais. Mudou: tudo fala de **2027**; a venda agora é o **app Auraly** (a carta, os rituais e a leitura dentro dele); saíram a pergunta para a guia e a leitura feita sob medida.
@@ -27,8 +42,8 @@ Comparadas frase por frase: 321 de 355 frases são iguais. Mudou: tudo fala de *
 7. **O público:** 3 perfis (a que quer dinheiro; a presa numa relação ou num trabalho; a que tentou manifestar sozinha). No pagamento, os depoimentos são de 38, 46 e 52 anos.
 
 ## Proposta à espera do ok do aluno
-- **O story:** a mesma promessa do vídeo do dia e, embaixo, a ponte: "Tap 3 cards and hear your 2027 message 👇". O vídeo não muda (a cópia 100%).
-- **A pergunta do Face (a 4.1):** "money, love, peace or purpose".
+- **O story:** a mesma promessa do vídeo do dia e, embaixo, a ponte: "Tap 3 cards to unlock your 2027 message 👇" (a frase da capa C, que serve às 3). O vídeo não muda (a cópia 100%).
+- **A pergunta da legenda do Face:** "money, love, peace or purpose".
 
 ## O que não serve, e por quê
 - **"Only 1 in 100,000", "less than 1%", o 1º avanço "before next weekend" e o dinheiro em 14 dias:** são promessas do produto; a Nora não repete (a HONESTIDADE do `REGRAS-DA-NORA.md`). Numa cópia 100%, a fala do viral vai como é.
