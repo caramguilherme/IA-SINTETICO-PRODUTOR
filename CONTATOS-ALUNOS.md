@@ -15471,3 +15471,23 @@ e agr vc vai fazer como, paga credito la ou vai so de flow?
 >> mensagem nova
 e aquele teste do cta nos primeiros 15s, segurou mais gente?
 ```
+
+
+## RECEBIDO (24/12/2026 ~17h03; Baran (baran.1), as respostas de 24/12 12h28 e 12h29, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-baran-12h29.txt`)
+- **Enviado (24/12 01h40):** a onda gigante surreal, a pergunta de que parte da operação ele automatizou, e o que trava na Nora (gerar, com o limite do Muse; "nao sei como farmar mais contas").
+- **Recebido (12h28, aos hooks fora do comum; relato de 1 pessoa, regra 1.9; o ★ 12):** "eu não curto, mas funciona bem, ja vi varios perfis com hooks mais fora assim e tão viralizando".
+- **Recebido (12h28, ao que automatizou; o 11):** "No momento automatizei a edição do capcut e o envio pro heygen, pra gerar as imagens do flow não automatizei ainda mas fiz uma ferramenta pra gerar as imagens/videos em lote, mas ainda ta manual".
+- **Recebido (12h29; ele pergunta e aconselha; o 11):** **"ta saindo venda ai? tenta ir guardando uma grana pra pegar o flow ultra / ai faz tudo no low priority / é um gasto grande no mes / mas se eu nao tivesse o heygen ilimitado eu faria isso / e deixaria 24h gerando / ainda nao ia ser um volume tão grande igual o heygen / mas ai eu focaria em qualidade"**.
+- **O que fica:** **a edição no CapCut e o envio ao HeyGen estão automatizados; o Flow, em lote e à mão**; o conselho para quem não tem o HeyGen ilimitado: o Flow Ultra no Lower Priority, gerando 24 h, com foco em qualidade.
+
+## SUGERIDO (24/12/2026 ~17h04; DM ao Baran (baran.1), a volta às de 24/12 12h28 e 12h29 (~5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (6 linhas em 2 mensagens; a resposta às 2 coisas que ele disse ao aluno: "ta saindo venda ai?" (1 só, em novembro; sem postar desde 15/12) e o conselho do Flow Ultra (só quando sair venda, 22/12); em troca, a edição pelo Claude; o 11: se o Ultra dele é o de 20x (o de 5x não tem o Lower Priority, a 49ª leitura) e quantos vídeos por dia dariam 24 h gerando, os 2 números do plano B do `PLANO-4-VIDEOS-POR-DIA.md`; ficam o ★ 4, o ★ 14 e o 3; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> No momento automatizei a edição do capcut e o envio pro heygen
+foda isso, aqui to passando a edição pro claude tb, sem capcut
+>> ta saindo venda ai? tenta ir guardando uma grana pra pegar o flow ultra
+ainda nao irmao, segue só aquela de novembro, e to sem postar desde o dia 15 por causa do limite
+qnd começar a sair venda eu penso no ultra
+o teu é o de 20x? me falaram que o 5x nao tem o low priority
+e deixando 24h gerando, vc acha que dava quantos videos por dia?
+```
