@@ -15513,3 +15513,23 @@ kkkkk eu sou o contrario, olho tudo e fico louco msm
 outra duvida isa
 nas tuas copys vc poe data, tipo "antes do dia 28", ou deixa sem?
 ```
+
+
+## RECEBIDO (24/12/2026 ~17h09; Diego Lima (diegolima_53120), as respostas de 24/12 10h56 e 11h13, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-diego-lima-11h13.txt`)
+- **Enviado (09h10 e 09h11):** a volta de ~09h08, igual, em 2 mensagens.
+- **Recebido (10h56, à metade do pessoal perdida no começo):** "Um dia do nada algum vai bater / Só continha" (pelo sentido, "só continua").
+- **Recebido (10h56, à 1ª frase dos que passaram de 85% no gancho; relato de 1 pessoa, regra 1.9; o ★ 12 e o ★ 7):** "Era aquela do "if your name a, j, k..."".
+- **Recebido (10h56 e 11h13, a fazer os 2 e copiar a mineração; o ★ 7):** "Isso, perfeito"; "Como são tantos e tantos videos, nada impede de inventar de vez enquando / Mas copiar é a melhor estratégia pra validar conta".
+- **O que fica:** **os vídeos dele com mais de 85% de retenção no gancho abriam falando a letra do nome ("if your name a, j, k…")**; **para validar conta, copiar é a melhor estratégia; inventar, só de vez em quando.** Bate com a Nora: o nora76-FACE, das letras do nome, é o mais provável da única venda.
+
+## SUGERIDO (24/12/2026 ~17h09; DM ao Diego Lima (diegolima_53120), a volta às de 24/12 10h56 e 11h13 (~6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas em 2 mensagens; o ★ 12 e o 7: se os vídeos das letras com 85% venderam ou só deram view, e se ele ainda usa; em troca, o nora76-FACE (4,5 mil) e o nora77-FACE (3,6 mil), os 2 com as letras do nome e os 2 candidatos à única venda (25/11; `METRICAS-NORA-LEIA.md`); a cópia até validar é a 13.3b; "Um dia do nada algum vai bater" fecha sozinha; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> Era aquela do "if your name a, j, k..."
+olha só, aqui 2 dos meus maiores no face foram com as letras tb, 4,5k e 3,6k
+e acho que foi de um deles que saiu minha unica venda
+esses teus de 85% deram venda tb, ou foi mais view?
+e vc ainda usa esse das letras hj, ou ja saturou?
+>> Mas copiar é a melhor estratégia pra validar conta
+fechou, vou só copiar ate validar, dps eu invento kkk
+```
