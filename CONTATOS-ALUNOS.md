@@ -15355,3 +15355,23 @@ nos teus que validaram, chega quantos % mais ou menos?
 >> mesma conta mesmo
 boa, aqui tb troquei na msm conta
 ```
+
+
+## RECEBIDO (24/12/2026 ~16h36; marcos costa (marcoscosta0814), as respostas de 24/12 16h05 e 16h06, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-marcos-costa-16h06.txt`)
+- **Enviado (24/12 01h45):** a volta de ~01h43, sem o minuto da call e sem o endereço do site.
+- **Recebido (16h05, à skill de hook visual do Gustavo; o ★ 12):** "CARALHO / VOU LÁ AGOTAS / AGORA"; "ISSOOO".
+- **Recebido (16h05, à legenda do Reels; relato de 1 pessoa, regra 1.9; o 9):** "eu to deixando vazio".
+- **Recebido (16h06, a se os vídeos com hook visual pegam mais view; o ★ 12 e o 3):** "varia muito mano, as vezes sobe mais um, as vezes sobe mais o outro / eu sempre tento fazer 3 de cada".
+- **O que fica:** **com ou sem hook visual, para ele dá no mesmo (varia), por isso faz 3 de cada; e a legenda do Reels vai vazia.** Não disse se os 3 de cada são por dia, por conta ou da mesma copy.
+
+## SUGERIDO (24/12/2026 ~16h37; DM ao marcos costa (marcoscosta0814), a volta às de 24/12 16h05 e 16h06 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (4 linhas, o 2t, o 2u e o 2v; o ★ 12 e o 3: se os 3 de cada são por dia na mesma conta, e se a venda vem mais dos com hook ou dos que começam na fala, porque ele só falou de views; o feliz natal, véspera de Natal; "eu to deixando vazio" fecha sozinha, a legenda está respondida; o convite do grupo segue dependendo do Yago ou do Pablo; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> VOU LÁ AGOTAS
+kkkkk vai la, dps me conta oq achou
+>> eu sempre tento fazer 3 de cada
+esses 3 de cada é por dia, na msm conta?
+e pra vender, sai mais dos que tem hook ou dos que ja começam na fala?
+>> mensagem nova
+feliz natal irmao, pra vc e pra familia!!
+```
