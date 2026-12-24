@@ -89,7 +89,9 @@ def copia_com(d, plantas):
         os.makedirs(os.path.dirname(c), exist_ok=True)
         t = open(c, encoding='utf-8').read() if os.path.exists(c) else ''
         if onde == 'meio':
-            m = t.index('\n- ', len(t) // 2)
+            # numa seção RECEBIDO: a busca pula de propósito as minhas SUGERIDO (24/12, o arquivo cresceu e o meio caiu numa delas)
+            p = t.find('\n## RECEBIDO', len(t) // 2)
+            m = t.index('\n- ', p if p > 0 else len(t) // 2)
             t = t[:m] + '\n' + txt + t[m:]
         else:
             t += txt

@@ -229,6 +229,28 @@ def falas_originais(nome):
     return unicas
 
 
+def texto_das_dms(nome, inteiras):
+    """Só o que foi trocado na DM (24/12/2026, o 2t): os arquivos colados com fala da pessoa, inteiros (as 2 pontas), e, das conversas
+    antigas, os blocos e as linhas "Recebido" e "Enviado" do CONTATOS; as minhas notas ("O que fica", "Quem é no Discord") ficam fora."""
+    slug = re.sub(r'[^a-z0-9]+', '-', norm(nome)).strip('-')
+    partes = []
+    base = os.path.join(RAIZ, 'MATERIAIS-DMS-COLADAS')
+    nomes_arq = [slug] + [x for x in slug.split('-') if '-' in slug and len(x) >= 4]
+    pad = re.compile(r'(^|[-_/])(' + '|'.join(re.escape(x) for x in nomes_arq) + r')([-_./]|$)') if slug else None
+    for raiz_, _, fs in os.walk(base):
+        for f in fs:
+            rel = os.path.relpath(os.path.join(raiz_, f), base).lower()
+            if pad and f.endswith(('.md', '.txt')) and 'prompt' not in rel and pad.search(rel):
+                tx = open(os.path.join(raiz_, f), encoding='utf-8', errors='ignore').read()
+                if 'transcric' in f.lower() or falas_do_texto(tx, nome):
+                    partes.append(tx)
+    for s in inteiras:
+        if 'RECEBIDO' in s.split('\n', 1)[0]:
+            partes += re.findall(r'```\n(.*?)```', s, re.S)
+        partes += [l for l in s.split('\n') if re.match(r'^- \*\*(Recebid|Enviad)', l.strip())]
+    return '\n'.join(partes)
+
+
 def tem_fala(secao):
     # 22/12/2026 (o aluno: "aprovado o 3 e o 4 com as salvaguardas"): uma seção de conversa traz algo da pessoa quando o
     # título diz RECEBIDO ou quando o conteúdo tem a fala dela ("- **Recebido…", "relato de 1 pessoa", "O que fica",
@@ -585,22 +607,26 @@ def main():
                  (l.count('?') == 1 and re.search(CUMPRIMENTO, re.sub(r'\s+', ' ', norm(l.split('?', 1)[0])).strip()))]
     trava = False
     obvias_vistas = set()
-    # A trava do post velho (20/12/2026; o 2q do CONTATOS; o aluno: "puxar assunto de posts feito em canal… tem que ser
-    # algo recente, e nao um post de 60 dias atras"): citar post ou resultado público da pessoa só com
-    # --post-recente dd/mm/aaaa de até 7 dias.
+    # A trava do post velho (20/12/2026, o 2q) e a da conversa como 2 pessoas (24/12/2026, o 2t; o aluno: "nao quero que pareça coisa de
+    # ia, que eu gravo tudo, que eu sei tudo… a nao ser que seja algo recente (menos de 24h)"): citar o que a pessoa disse num canal só com
+    # --post-recente "dd/mm/aaaa hh:mm" de menos de 24 h (na 1ª DM, até 7 dias, só com a data). A de 20/12 não pegava "vi no chat que vc…".
     import datetime as _dt
-    POST = r'\bvi (teu|seu|o teu|o seu|aquele|aquele teu|aquele seu) (post|resultado|print|video|vídeo)|\bvi que (vc|voce|você|tu) (postou|fez|bateu|vendeu)|\bvi (la|lá) no (vitorias|vitórias|chat|canal)|\bteu post\b|\bseu post\b'
-    for l in [x.strip() for x in open(sug, encoding='utf-8').read().split('\n') if x.strip()]:
-        if re.search(POST, l.lower()):
-            if '--post-recente' in a:
-                d, mth, y = a[a.index('--post-recente') + 1].split('/')
-                idade = (hoje_brt() - _dt.date(int(y), int(mth), int(d))).days
-                if idade <= 7:
-                    print(f'\nok o post citado é de {idade} dia(s): "{l}"')
+    spec_n = importlib.util.spec_from_file_location('conversa_natural', os.path.join(RAIZ, 'ferramentas-painel', 'conversa_natural.py'))
+    cn = importlib.util.module_from_spec(spec_n); spec_n.loader.exec_module(cn)
+    agora_n = agora_brt().replace(tzinfo=None)
+    aberta = bool(originais) or any('RECEBIDO' in x.split('\n', 1)[0] for x in inteiras)
+    for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:
+        if cn.cita_canal(l):
+            mp = re.match(r'(\d{1,2})/(\d{1,2})/(\d{4})(?:\s+(\d{1,2})[:h](\d{2}))?$', a[a.index('--post-recente') + 1].strip()) if '--post-recente' in a else None
+            if mp:
+                d, mth, y = (int(mp.group(i)) for i in (1, 2, 3))
+                horas_p = (agora_n - _dt.datetime(y, mth, d, int(mp.group(4) or 0), int(mp.group(5) or 0))).total_seconds() / 3600
+                if horas_p < 24 or (not aberta and horas_p < 8 * 24):
+                    print(f'\nok o que a pessoa disse no canal é de {horas_p:.0f} h atrás: "{l}"')
                     continue
-                print(f'\nPOST VELHO ({idade} dias), o 2q: "{l}". Tire a linha: a volta abre pelo que é nosso.')
+                print(f'\nCANAL ANTIGO ({horas_p:.0f} h), o 2t: "{l}". Tire a linha: ninguém lembra disso; pergunte como quem não sabe.')
             else:
-                print(f'\nCITA POST OU RESULTADO PÚBLICO, o 2q: "{l}". Só com --post-recente dd/mm/aaaa de até 7 dias; senão, tire.')
+                print(f'\nCITA O QUE A PESSOA DISSE NUM CANAL, o 2t: "{l}". Só com --post-recente "dd/mm/aaaa hh:mm" de menos de 24 h (na 1ª DM, até 7 dias); senão, tire.')
             trava = True
     # As palavras que o aluno não usa (21/12/2026 ~19h05; o aluno: "para de usar bizu cara, eu nao falo assim"): a volta sai
     # no jeito dele (o 2m); a palavra da lista trava a linha, sem --manter. Para crescer a lista, só com o que ele disser.
@@ -669,6 +695,40 @@ def main():
                             + '\n'.join(f'   ▸ {l[:220]}' for l in fq[:15]))
         return None
 
+    # O que só está no canal, usado sem dizer (24/12/2026, o 2t): os "20 dias sem vender" do Gabriel e os "1,8k cliques" do dudupm.
+    dm_real = texto_das_dms(nome, inteiras)
+    canal = cn.falas_do_canal(os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md'), agora_n)
+    for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:
+        achou = cn.so_no_canal(l, dm_real, canal, agora_n, raizes, tem_raiz)
+        chave = norm('canal ' + l).strip()
+        if achou and chave in manter:
+            recusa = confere_manter(chave, [])
+            trava = trava or bool(recusa)
+            print(f'\n{recusa} ("{l}")' if recusa else f'\nMANTIDA (o canal) "{l}": {manter[chave]}')
+        elif achou:
+            trava = True
+            meus[chave] = agora
+            _, quando, fala, ns, rs = achou
+            print(f'\nSÓ NO CANAL, o 2t: "{l}" usa o que a pessoa só contou no Discord ou no grupo, em {quando:%d/%m %Hh%M} ({", ".join([f"{x:g}" for x in ns] + rs)}): "{fala[:200]}". '
+                  'Tire, ou pergunte como quem não sabe; se ela disse na DM também, ou se é coincidência, --manter "canal <a linha>|<onde ela disse>".')
+    # O tamanho (24/12/2026 ~02h09, o 2u; o aluno: "respostas mt grandes, querendo explicar demais… isso passa um ar de IA").
+    longa = cn.comprida(texto_sug, CUMPRIMENTO)
+    if longa and '--detalhado' in a and len(a[a.index('--detalhado') + 1].split()) >= 4:
+        print(f'\nMANTIDA comprida ({longa[0]} linhas, {longa[1]} palavras), assunto técnico: {a[a.index("--detalhado") + 1]}')
+    elif longa:
+        trava = True
+        print(f'\nCOMPRIDA, o 2u: {longa[0]} linhas e {longa[1]} palavras (o limite é {cn.MAX_LINHAS} e {cn.MAX_PALAVRAS}). Corte a explicação: reagir, 1 informação que serve, 1 pergunta. '
+              'Só passa maior se a pessoa pediu ajuda num assunto técnico: --detalhado "<o que ela pediu>".')
+    demais = cn.so_pergunta(texto_sug, perguntas, CUMPRIMENTO)
+    if demais and 'so pergunta' in manter:
+        recusa = confere_manter('so pergunta', [])
+        trava = trava or bool(recusa)
+        print(f'\n{recusa} (só pergunta)' if recusa else f'\nMANTIDA a volta com mais perguntas que conversa: {manter["so pergunta"]}')
+    elif demais:
+        trava = True
+        meus['so pergunta'] = agora
+        print(f'\nSÓ PERGUNTA, o 2t: {demais[0]} pergunta(s) para {demais[1]} linha(s) de conversa. Reaja ao que a pessoa contou, conte algo do aluno, e deixe a pergunta que '
+              'mais importa (ou --manter "so pergunta|<motivo>").')
     for q in perguntas:
         if q in obvias_vistas:
             continue
@@ -790,7 +850,7 @@ def main():
             trava = True
             meus['fechar'] = agora
             print('\nFECHAMENTO COM ASSUNTO FALTANDO (o 2h1): a volta não tem pergunta e a ficha ainda tem, os ★ primeiro: ' + '; '.join(x[:90] for x in faltam) +
-                  '. Ponha as perguntas que faltam (os ★ antes), no jeito do aluno, ou --manter "fechar|<motivo>".')
+                  '. Ponha uma pergunta que falta (os ★ antes), no jeito do aluno; se a volta é só de conversa (o 2t: a amizade também conta), --manter "fechar|<motivo>".')
         elif faltam:
             recusa = confere_manter('fechar', [])
             if recusa:

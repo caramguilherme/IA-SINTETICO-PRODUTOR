@@ -10,13 +10,17 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 
 **2o. A ficha antes de toda volta, com trava (20/12/2026; o aluno: "essas 4 regras ai, quero que vire uma trava"):** `python3 -I ferramentas-painel/ficha_aluno.py "<nome>"` ao receber o nome (para dizer de onde vem a continuação) e de novo depois de salvá-la; o `conferir_volta.py` não deixa passar sem ela.
 
+**2u. Volta curta, com trava (24/12/2026 ~02h09; o aluno, sobre as voltas à Larissa, à Maraisa e à Isadora: "vc ta sugerindo respostas mt grandes, querendo explicar demais, falar dms, e isso passa um ar de IA / quero ajudar, responder, tirar duvidas, mas com mensagens mais curtas, sem parecer que sei tudo e querer explicar tudo sabe. a nao ser que seja um assunto mais detalhado, mais tecnico, que ai vai ajudar a outra pessoa"; "ngm tem tempo pra ficar escrevendo tanto assim"):** até **4 linhas e 65 palavras** (sem contar o cumprimento e o "outra duvida kkk"): reagir, no máximo 1 informação que serve, 1 pergunta. O resto que eu souber fica para quando a pessoa perguntar. **O modelo é a do Diego Lima ("essa eu gostei", 4 linhas, 63 palavras):** "boa, minha unica venda ate hj veio do face, entao compensa ter as 2 sim / vc vai botar o msm video nas 2 ou faz um pra cada? / e aqueles teus que passaram de 85% no gancho, começavam com hook visual de objeto ou com ela ja falando? / pergunto pq vou minerar os proximos aqui e quero olhar mais pros 3 primeiros seg". As grandes: Isadora 103 palavras, Maraisa 113, Larissa 145. **Trava no `conferir_volta.py`:** passa do tamanho só com `--detalhado "<o que a pessoa pediu>"`, num assunto técnico que ela pediu. Vale por cima do 2m3, do 2j e do 2h1: assunto que não couber fica para a próxima volta.
+
+**2t. A conversa é de 2 pessoas, com trava (24/12/2026 ~02h05; o aluno, sobre a volta ao Gabriel: "eu vou tocar em um assunto com ele, na conversa privada, que ele nao me falou.. ele falou no chat, dia 21, e eu to falando isso 2 dias dps? como eu vou lembrar? nao quero que pareça coisa de ia, que eu gravo tudo, que eu sei tudo / a conversa tem que ser com base no que estamos falando ali, sem puxar mto o que o aluno falou em canais, posts, etc. a nao ser que seja algo recente (menos de 24h). caso contrario, a gente vai conversando normal, como duas pessoas que querem tirar duvidas, pra chegar no assunto que queremos. alem de pegar dicas, insights, etc, quero tb fazer uma amizade com o pessoal, e nao ficar só tirando duvidas e fazendo perguntas"):** (1) a volta parte só do que foi dito naquela DM; (2) o que a pessoa disse em canal, post, fórum ou grupo só aparece com **menos de 24 h**; o que eu sei de fora serve para eu escolher o assunto, e a pergunta sai como de quem não sabe; (3) reagir de verdade ao que ela contou e contar algo do aluno, com uma pergunta por volta, a que mais importa (2 só quando a conversa pede); volta só de conversa, sem pergunta, também vale. A 1ª DM é a exceção: precisa de um motivo para chamar, e pode citar o resultado ou o ranking de até 7 dias. **Com trava no `conferir_volta.py`** (o `conversa_natural.py`): barra "vi no chat que vc…" sem `--post-recente "dd/mm/aaaa hh:mm"` de menos de 24 h, o fato que só está no Discord ou no grupo usado sem dizer de onde, e a volta com mais perguntas do que linhas de conversa.
+
 **2s. A mensagem encaminhada é de outra pessoa, com trava (o aluno, 21/12/2026: "olha ai vc errando, achando que era o th mas era a larissa / isso nao pode acontecer e precisa virar regra/trava").** Na conversa colada ou no .md do claude.ai, a mensagem marcada "(encaminhada)" ou "Encaminhada" não é de quem mandou: antes de usar, achar o autor (a fonte que o Discord mostra embaixo, o chat da leitura do dia, a voz) e pôr o que ela diz na conta do autor, no `CONTATOS`, no `FATOS` e no quadro vivo. **A trava:** o `achar_audios.py` lista as encaminhadas, e o `conferir_volta.py` não passa sem `--encaminhadas "<de quem é cada uma e onde conferi>"` (testada na DM do th: trava sem; passa com "a Larissa vilaca"). O erro de origem: o áudio das 68 contas do Muse (17/12 15h49), que eu pus na conta do th.
 
 **2r. Toda sugestão conta como enviada, sempre (o aluno, 21/12/2026: "todas as sugestoes de msg que vc me da, eu mando, entao elas nao ficam pendentes nunca").** O SUGERIDO é o que foi mandado, no dia da sugestão: nada de "pronta para você mandar", "pendente" ou "quando mandar, me avisa"; a resposta da pessoa é o que se espera. A trava dos 14 dias do `conferir_volta.py` já conta o SUGERIDO como a última mensagem nossa.
 
 **2p. Os áudios na conversa colada, com trava (20/12/2026; o aluno: "eu te mando a conversa, vc vai analisar os momentos que tem audio meu e da outra pessoa, e vai me devolver com um prompt pra eu colar no claude.ai acessar o discord e baixar os arquivos… ele baixando, eu te mando aqui e ai vc conclui a leitura… se nao tiver audios… vc ja responde… e na resposta me sugere a msg pra mandar de volta… isso tem que virar regra, e passar por alguma trava"):** a ordem, sempre: (1) salvar a conversa colada no `CONTATOS` (RECEBIDO) e num arquivo; (2) `ficha_aluno.py "<nome>"`; (3) `achar_audios.py <arquivo> --pessoa "<nome>"`, que acha as mensagens sem texto do aluno e da pessoa (áudio, imagem, figurinha, GIF; ou só a duração); **(4a) se achou:** mando ao aluno só o prompt que a ferramenta gera (para o claude.ai abrir a DM e baixar os arquivos) e NÃO respondo sobre a conversa ainda; quando os arquivos chegam, transcrevo, salvo o áudio e a transcrição no `CONTATOS`, rodo `achar_audios.py --transcritos "<nome>" "<o que foi transcrito>"` e aí respondo e sugiro a volta; **(4b) se não achou:** respondo sobre a conversa na hora, com a volta sugerida. **A trava:** o `conferir_volta.py` para a volta se o `achar_audios.py` não rodou depois da última conversa salva da pessoa ou se há áudio pendente (testada nos 5 casos em 20/12).
 
-**2q. Nada de puxar assunto de post velho (20/12/2026; o aluno, sobre a retomada ao Lucen: "vai fazer 2 meses que ele postou que fez 100 vendas, ai eu vou falar que vi agora? mto cara de IA, puxar assunto de posts feito em canal, etc, tem que ser algo recente, e nao um post de 60 dias atras"):** a volta só cita um post ou resultado público da pessoa se ele for recente (até 7 dias); senão, a conversa abre pelo que é nosso (o que mudou com o aluno) e vai direto às perguntas. **Com trava no `conferir_volta.py`:** "vi teu post", "vi seu resultado", "vi que vc postou"… só passam com `--post-recente dd/mm/aaaa` de até 7 dias.
+**2q. Nada de puxar assunto de post velho (20/12/2026; o aluno, sobre a retomada ao Lucen: "vai fazer 2 meses que ele postou que fez 100 vendas, ai eu vou falar que vi agora? mto cara de IA, puxar assunto de posts feito em canal, etc, tem que ser algo recente, e nao um post de 60 dias atras"):** (**desde 24/12, na conversa já aberta o limite é de 24 h, o 2t; os 7 dias ficam só para a 1ª DM**) a volta só cita um post ou resultado público da pessoa se ele for recente (até 7 dias); senão, a conversa abre pelo que é nosso (o que mudou com o aluno) e vai direto às perguntas. **Com trava no `conferir_volta.py`:** "vi teu post", "vi seu resultado", "vi que vc postou"… só passam com `--post-recente dd/mm/aaaa` de até 7 dias.
 
 **2i. O quadro vivo (16/12/2026, com trava):** toda conversa recebida passa pelo "QUADRO VIVO DO QUE OS ALUNOS FAZEM" do `COMUNIDADE-E-ESTRATEGIA.md` (a linha do assunto); o `conferir_volta.py` trava a próxima volta enquanto o quadro estiver atrás das entradas RECEBIDO daqui; depois de pôr em dia, `--quadro-em-dia "<o que entrou, ou nada novo>"`.
 
@@ -15158,6 +15162,7 @@ quero saber qnd trocar de copy aqui
 - **O que fica:** **a automação dele responde o comentário e manda a DM com o CTA e o link, tudo na sequência lógica do funil** (a DM continua o que o vídeo disse).
 
 ## SUGERIDO (24/12/2026 ~01h54; DM ao Adão Gomes (adaogs), a volta à de 23/12 19h45 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Trocada em 24/12/2026 ~02h05 (o 2t: nada do que a pessoa só disse no canal; vale a de baixo, no fim do arquivo).**
 - **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo à DM automática, as 3 últimas no fim da conversa; a resposta pública no automático, pela aula 35 (03/08, o quadro 14) e pela decisão do aluno de só a DM; o que ele contou no #chat-appyon em 14/12 10h40 (uma mensagem para cada grupo de palavras, os CTAs variados), que não estava no quadro; a da restrição reformulada (o 2l) e o ★ 4 ligado às restrições dele de 19/11 23h45; ficam o 6, o 2, o 3 e o 9; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
 ```
 boa, na minha vou deixar só a dm, sem responder o comentario
@@ -15174,6 +15179,7 @@ e a promessa de dinheiro na copy, vc tirou depois das restriçoes de novembro ou
 - **O que fica:** **as 50 contas do Muse, criadas na mão, acabaram em 5 dias**; quantos vídeos deram, não disse.
 
 ## SUGERIDO (24/12/2026 ~01h56; DM ao dudupm (eu.dudupm), a volta à de 23/12 20h21 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Trocada em 24/12/2026 ~02h05 (o 2t: nada do que a pessoa só disse no canal; vale a de baixo, no fim do arquivo).**
 - **Sugerido (em 2 mensagens, o 2m8: as 2 primeiras linhas respondendo ao "já acabou o limite", as 2 últimas no fim da conversa; só 2 perguntas, porque das 4 de 23/12 13h41 veio resposta para 1; o que ficou no lugar do Muse (o 11; em 19/12 17h46 perguntou no chat onde pegam o Flow); o 5 e o ★ 14 pelo painel de 21/12 (18 vendas, 1.800 cliques; o #vitórias-dólar, 22/12 14h08); ficam o e-mail e o IP das contas, o ★ 6 (sem resposta), o ★ 4 e o 13; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
 ```
 50 contas em 5 dias, o muse ta osso kkkk
@@ -15189,6 +15195,7 @@ naquele dia das 18 vendas foram 1,8k cliques, vieram mais do story ou da dm auto
 - **Pergunta para o aluno responder:** "como ta indo ai?".
 
 ## SUGERIDO (24/12/2026 ~01h58; DM ao Gabriel (gabriellps7), a volta à de 23/12 21h54 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Trocada em 24/12/2026 ~02h05 (o 2t: nada do que a pessoa só disse no canal; vale a de baixo, no fim do arquivo).**
 - **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "to meio parado" e ao "como ta indo ai?", as 2 últimas no fim da conversa; o caso do aluno: o último post, 15/12 (o nora100), e os números do CSV com a avatar de hoje (577, 790 e 1.221 nos curtos; ~93 a 186 nos de venda); o caso da pessoa pelo Discord: o #vitórias-dólar de 26/11 12h43 (20 dias sem vender, 10 vendas em 2 dias) e o #chat-appyon de 21/12 15h12, 23h05 e 23h10 (o link errado, os 100/300 no Insta, "vou testar então" a avatar); nada de ferramenta agora, porque está sem produzir; ficam os ★ 4, 6, 7, 13 e 14; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
 ```
 relaxa mano, aqui to parado tb, sem postar desde o dia 15 por causa do limite do muse
@@ -15197,3 +15204,33 @@ em novembro vc ficou 20 dias sem vender e voltou com 10 vendas em 2 dias, vai da
 vi no chat que teu link tava no funil errado, acha que foi isso que parou as vendas?
 e qnd voltar, vai trocar a avatar na msm conta ou começar uma nova?
 ```
+
+## SUGERIDO (24/12/2026 ~02h05; DM ao Gabriel (gabriellps7), a volta à de 23/12 21h54, no lugar da de ~01h58, se ainda não foi mandada; conta como enviada, o 2r)
+- **Sugerido (1 mensagem; o "mes bom com uma conta só" ele contou na DM de 03/11; saíram o chat de 21/12 e o #vitórias de 26/11):**
+```
+relaxa mano, aqui to parado tb, o limite do muse travou tudo
+mas vc ja fez um mes bom com uma conta só, dps do natal pega o ritmo de novo
+os teus pararam de vender do nada ou foi caindo?
+feliz natal irmao!!
+```
+
+## SUGERIDO (24/12/2026 ~02h05; DM ao Adão Gomes (adaogs), a volta à de 23/12 19h45, no lugar da de ~01h54, se ainda não foi mandada; conta como enviada, o 2r)
+- **Sugerido (1 mensagem; parte da DM automática que ele contou; saíram o chat de 14/12 e o de 19/11):**
+```
+boa mano, vou montar a minha dm assim tb
+a tua responde o comentario e ta de boa, ou ja tomou restriçao por isso?
+pergunto pq ouvi que responder no automatico derruba a pagina
+feliz natal irmao!!
+```
+
+## SUGERIDO (24/12/2026 ~02h05; DM ao dudupm (eu.dudupm), a volta à de 23/12 20h21, no lugar da de ~01h56, se ainda não foi mandada; conta como enviada, o 2r)
+- **Sugerido (1 mensagem; saíram as 18 vendas e os 1,8k cliques, do #vitórias de 22/12):**
+```
+50 contas em 5 dias, o muse ta osso kkkk
+to sem postar desde o dia 15 por causa dele
+vc ta gerando os videos onde agora? flow, heygen?
+feliz natal irmao!!
+```
+
+## ENVIADO (24/12/2026; as voltas à Larissa vilaca (01h37), à Maraisa Pinheiro (01h39), à Isadora Tolentino (01h43) e ao Diego Lima (01h49); os prints do aluno de ~02h09; o texto é o das SUGERIDO de ~01h36 a ~01h48, com a linha comprida quebrada em 2)
+- **O que ele achou:** a do Diego, "essa eu gostei"; as da Larissa, da Maraisa e da Isadora, "mto grandes" (o 2u). Na da Isadora ele fechou com "to querendo por uma conta parecida pra rodar tb" (o porquê, o 2m).

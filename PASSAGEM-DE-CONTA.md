@@ -4,7 +4,7 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 
 ## 0-AGORA (23/12/2026 ~18h06, na contatocaram; ler esta primeiro)
 1. **A branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`. **O commit vai para a branch e para a `main`** (a 1.16), **só com o repositório privado** (`gh api repos/caramguilherme/ia-sintetico-produtor --jq .private` dando `true`; privado desde 23/12/2026 ~12h18).
-2. **Ler:** o `CLAUDE.md` inteiro (a seção 1 é o estado de hoje) e o `PENDENCIAS-DO-ALUNO.md` (só o que está aberto). Para as conversas com os alunos: "O jeito das conversas", abaixo, o começo do `CONTATOS` (as regras 2f a 2s) e as últimas entradas.
+2. **Ler:** o `CLAUDE.md` inteiro (a seção 1 é o estado de hoje) e o `PENDENCIAS-DO-ALUNO.md` (só o que está aberto). Para as conversas com os alunos: "O jeito das conversas", abaixo, o começo do `CONTATOS` (as regras 2f a 2u) e as últimas entradas.
 3. **O que mudou em 22 e 23/12:**
    - **os horários:** 4 vídeos por dia, 13h, 17h, 19h e 0h, o mesmo vídeo no Insta e no Face (a 7.1);
    - **a copy:** a cópia 100% da mineração, com o dinheiro e o CTA iguais aos do viral, só as datas trocadas, conferida pelo `conferir_copy.py`; a mineração só com vídeo de até 2 dias;
@@ -17,7 +17,7 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 
 7. **As 6 travas de 24/12/2026 ~01h26** (o `ferramentas-painel/LEIA.md`, "As 6 travas"): a busca antes de perguntar ou sugerir, os textos do post, o que contar das leituras, o envio ao GitHub, a hora e as 4 copies que mais se repetem. Quando uma barrar, a mensagem dela diz o que fazer.
 
-## O jeito das conversas (as regras inteiras no topo do `CONTATOS-ALUNOS.md`, os itens 2 a 2s)
+## O jeito das conversas (as regras inteiras no topo do `CONTATOS-ALUNOS.md`, os itens 2 a 2u)
 1. **Salvar o colado** em `MATERIAIS-DMS-COLADAS/<data>-<nome>-<hora>.txt`; os áudios, numa pasta própria, transcritos com o `ferramentas-painel/transcrever_audios_dm.py <pasta> <saida.json>`.
 2. **O RECEBIDO** no fim do `CONTATOS` (com o número do assunto: "Recebido (HHhMM, …; o ★ 14):", que a ficha conta) e o que for novo na linha do assunto do quadro vivo do `COMUNIDADE`.
 3. **A ficha:** `python3 -I ferramentas-painel/ficha_aluno.py "<nome>" "<usuário>"`, lida inteira (o joao (Sargento) é "joao (Sargento"; o João Chubs é "Chubs").
@@ -28,6 +28,8 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 7. **Salvar a SUGERIDO num comando separado, só depois de ler "passou"** (nunca com `&&` depois de `| tail` ou `| grep`: o erro de 21/12, 2 vezes).
 8. **O commit noutro comando, só com `git`** (`git add -A && git commit … && git push …`): a permissão casa com o comando que começa com `git`. A hora dos títulos sai do relógio (`TZ=America/Sao_Paulo date`). Texto com crase, só em heredoc `<<'EOF'`.
 9. **O jeito do aluno:** minúsculas, uma pergunta por linha, o porquê com o caso dele, 2 assuntos = 2 mensagens, nunca "bizu" nem "do viral"; a desculpa da demora só com 24 h ou mais; com os do topo, uma pergunta por volta; o Muse primeiro; no HeyGen, nunca "como cria". Toda sugestão conta como enviada (o 2r).
+9b. **A conversa é de 2 pessoas (24/12/2026, o 2t, com trava):** partir só do que foi dito na DM; o que a pessoa disse em canal ou grupo, só com menos de 24 h; reagir, contar algo do aluno e uma pergunta por volta; a amizade também conta. Na 1ª DM, o motivo de chamar pode ter até 7 dias.
+9c. **Volta curta (24/12/2026, o 2u, com trava):** até 4 linhas e 65 palavras: reagir, 1 informação, 1 pergunta; maior só em assunto técnico que a pessoa pediu (`--detalhado`). O modelo é a do Diego Lima, no 2u.
 10. **Ler uma DM inteira pelo claude.ai:** o modelo é `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-LITO-21-12.md`, com o `-FONTES.md` ao lado.
 
 ## Os 2 tipos de troca
