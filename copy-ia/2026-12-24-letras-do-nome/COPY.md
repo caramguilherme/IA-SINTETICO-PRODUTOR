@@ -37,3 +37,12 @@ Sem efeito fora da fala no viral. A música é um coro angelical, 16 dB abaixo d
 - O limite de vídeos do Muse, que o app não mostra, só aparece se alguma conta parar.
 - **As 8 contas do Flow:** 0 trabalhando, 8 livres (24/12/2026 ~19h20).
 
+## No GS Focus Hub, campo por campo (24/12/2026 ~19h49)
+- **Os 24 takes do app conferidos por código contra o `TAKES-GS-FOCUS-HUB.txt`: iguais.** Estilo Tarot, inglês.
+- **"Palavra para comentar": vazia** (o 222 entra na edição). **Objeto na mão:** `nothing in her hands, both hands rest on the open book`. **Objetos da mesa:** `one thick old open book, nothing else`.
+- **Headline: desligada** (o viral só tem o "11:11 ✨" no canto, que entra na edição). **Animação: "Padrão do estilo"** (o homem do viral não faz gesto nenhum; o "Fiel à fala" faria a Nora encenar o dinheiro e os selos). **"Objeto fixo" e "Só a imagem inicial".** Nenhum ângulo. **Sem música** no app.
+- **A Ideia visual, numa linha só** (cada linha vira a ação de um take). De onde vem: a `imagem-nora.webp` e 36 quadros do viral (as 2 mãos paradas no livro o vídeo todo, a câmera parada, só a cabeça e a sobrancelha mexem; em 1 quadro a mão esquerda dele levanta um pouco):
+```
+Every take: she sits at the same wooden desk in the same dark attic room as the first image, leaning toward the camera, both hands resting flat and still on the open book the whole time. Only her head and eyebrows move a little while she talks, serious and calm; she blinks naturally and now and then glances away for a second. She wears the same plain white cotton shirt with a band collar, hidden buttons and long sleeves down to the wrists, and small gold hoop earrings; no other jewelry, no glasses. Same soft natural light from the front, same dark background. The camera does not move. No cards, candles, crystals, phone, text or any other object appears.
+```
+
