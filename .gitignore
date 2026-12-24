@@ -19,3 +19,8 @@ HISTORICO-DISCORD/**/*.m4v
 # no git ficam a conversa sem os números, o inventário, as notas, o LEIA.md e as imagens liberadas uma a uma (ler_grupo.py).
 MATERIAIS-GRUPO-WPP-APPYON/*/midia/
 ferramentas-painel/hub/gravar/
+
+# 24/12/2026: as músicas do aluno (de artistas) ficam fora do git; a lista e o baixar.py ficam (ferramentas-painel/ferramentas/musicas/).
+ferramentas-painel/ferramentas/musicas/*.mp3
+ferramentas-painel/ferramentas/musicas/*.m4a
+ferramentas-painel/ferramentas/musicas/*.wav

@@ -126,7 +126,7 @@
 
 ## 7. FusionZ (só para takes de fora do GS Focus Hub; a 12.1, 23/12/2026 ~19h50)
 1. Arrastar todos os takes de uma vez: modo 01, -30 dB, 0,30 s, 60 ms, zoom DESLIGADO, "Juntar tudo" LIGADO, corte seco. Ela junta pela **ordem do nome**: números com 2 dígitos (T01…T15).
-2. **A música entra pela minha edição** (o arquivo do aluno, a -18 dB da voz), sem CapCut; até o arquivo chegar, ele põe ("Ambient Mystical Drone", -18 dB, do 1º ao último quadro).
+2. **A música entra pela minha edição** (o arquivo do aluno, a -18 dB da voz), sem CapCut. Os 17 arquivos chegaram em 24/12/2026: qual entra está no `ferramentas-painel/ferramentas/musicas/LEIA.md`.
 
 ## 8. A minha edição (o passo a passo inteiro: a skill `editar-video-nora`)
 1. **Antes de cortar**, `ffprobe` o `start_time`: o vídeo do montado começa em 0,083 s e o áudio em 0. (11/11 ~10h)

@@ -58,7 +58,7 @@
 3. **Os 2 números brancos** (o 11:11 e o 222) são "pessoal" (aula 57, 0:37:34). (R74)
 4. **A seta grande**, vermelha, embaixo à esquerda, nos segundos finais ("You have to make it giant": aula 26, 0:39:29). (R87, R88)
 5. **A "edição dopaminérgica"** (aulas 12 e 14) é o ritmo da edição nos primeiros 15 a 30 s (cortes, imagens, efeitos), não a fonte da legenda. (R74)
-6. **Música:** emocional ou mística, por baixo da voz (a nossa: "Ambient Mystical Drone", −18 dB, no CapCut). A música em alta do Insta fica fora. (R13, R66)
+6. **Música:** emocional ou mística, por baixo da voz (a nossa até 23/12/2026: "Ambient Mystical Drone", −18 dB, no CapCut; desde 24/12, um dos 17 arquivos do aluno, na minha edição, −18 dB: `ferramentas-painel/ferramentas/musicas/LEIA.md`). A música em alta do Insta fica fora. (R13, R66)
 7. **A continuidade:** no vídeo de ritual, a Nora fala na mesma cena do hook, nunca cortando para outro cenário. (R46)
 8. **Símbolos dos EUA na cena** (a bandeira, o broche) fazem o indiano não ficar (aula 37, 1:22:27). (R72)
 9. **Repostar o arquivo idêntico no Insta: não** (o Gustavo tomou restrição postando o mesmo vídeo 5 ou 6 vezes: Estrutura Facebook, 1:04:28). O AutoEditor varia o arquivo de 1% a 20% "pra fugir de conteúdo reutilizado" (aula 57, 0:05:58). No Face, o mesmo corpo com abertura nova vai bem; a variação só de edição trava na mesma Página (é para outras contas). (R30, R83, R89)
