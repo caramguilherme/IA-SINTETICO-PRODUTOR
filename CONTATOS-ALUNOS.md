@@ -15033,3 +15033,18 @@ teve uma que voltou no msm dia, mas teve gente que confirmou e ficou os 28 dias 
 e se o teu perfil com o teu nome verdadeiro for adm da pagina, da pra tentar confirmar por ele, com o teu rg msm
 enquanto nao volta, vc ta mandando o pessoal pro story com o link, ou ta só no link do comentario?
 ```
+
+## RECEBIDO (24/12/2026 ~01h39; Baran (baran.1), as respostas de 23/12 17h43, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-baran-17h43.txt`; o novo são as linhas 29 e 30)
+- **Enviado (17h40 e 17h41):** a volta sugerida, igual, em 2 mensagens (o que é a espiritualidade "sem ser mistico"; o hook do tsunami da Nora).
+- **Recebido (17h43, ao que é a espiritualidade "sem ser mistico"; relato de 1 pessoa, regra 1.9; o ★ 12):** "sem ter aqueles negócios de magia, coisa surreal / nao é que nao funciona, só nao é o estilo que eu gosto".
+- **O que fica:** **"sem ser mistico" é sem magia e sem coisa surreal; ele evita por gosto, não por resultado** ("nao é que nao funciona"). O que aparece no hook dele (reza, vela, Bíblia), ele não disse.
+
+## SUGERIDO (24/12/2026 ~01h40; DM ao Baran (baran.1), a volta às de 23/12 17h43 (8 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: a 1ª linha respondendo ao "sem ter aqueles negócios de magia, coisa surreal", as outras 4 soltas; o 2h2, uma pergunta só: que parte da operação ele automatizou (o 11), porque em 19/11, na live (0:46:27), ele gerava "todas as imagens, todos os looks manualmente", e o gargalo da Nora é a produção; ficam o ★ 4 (ele não foca no Face: "só posto os videos do insta lá", 30/11), o ★ 14 e o 3; o assunto procurado em tudo e a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+a minha onda gigante era surreal demais kkkk
+outra duvida irmao
+na live vc falou que gerava as imagens tudo na mao, sem automaçao nenhuma, e agora automatizou uma parte da operaçao
+qual parte foi? gerar os videos, editar ou postar?
+aqui o que trava é gerar, qnd acaba o limite do muse para tudo
+```
