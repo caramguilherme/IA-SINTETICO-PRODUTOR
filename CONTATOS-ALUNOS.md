@@ -15273,3 +15273,23 @@ aqui eu to copiando o viral inteiro, igual
 como vc sabe qual cta vendeu mais, usa um link pra cada video?
 pergunto pq so tenho 1 venda e ate hj nao sei ao certo de qual video veio
 ```
+
+
+## RECEBIDO (24/12/2026 ~09h01; Lucas Dusi (lucasdusi), as respostas de 24/12 02h40 e 02h41 às de 24/12 02h28, do print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-lucas-dusi-02h41.txt`)
+- **Enviado (02h28):** a volta de ~02h27, igual.
+- **Recebido (02h40, a juntar o melhor de 3 vídeos; relato de 1 pessoa, regra 1.9; o 7):** "É um quebra cabeça né mano kkk / Pior q eu n pego copy pronta já / Eu monto as minhas com oq tem de bom das outras / Daí eu uso pra vários formatos qnd acerta / E dá pra testar vários ganchos".
+- **Recebido (02h41, a como sabe qual CTA vendeu; o 5):** "Geralmente o vídeo viraliza e se destaca, daí se eu vejo se vendeu foi dali".
+- **O que fica:** **ele não copia copy pronta: monta a dele com as partes boas das outras; a que acerta vira vários formatos e vários ganchos com o mesmo corpo. A venda ele liga ao vídeo que viralizou naquele momento, sem um link por vídeo** (é dedução dele, não medida).
+
+
+## SUGERIDO (24/12/2026 ~09h03; DM ao Lucas Dusi (lucasdusi), a volta às de 24/12 02h40 e 02h41 (~6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 mensagem, 4 linhas, o 2t, o 2u e o 2v; a pergunta, quantos ganchos ele testa com a copy que acerta antes de largar, porque ele disse só "vários"; os 2 números são do Face da Nora: o nora76-FACE, 4.531, e o nora77-FACE, 3.650, os 2 postados em 24/11, na véspera da venda de 25/11 00h35 (o CSV); ficam o 3, a rede das 10h e se contesta a restrição; a conversa inteira lida; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> Eu monto as minhas com oq tem de bom das outras
+quero montar as minhas assim tb, mas só dps que sair mais venda copiando igual kkk
+>> E dá pra testar vários ganchos
+qnd uma copy tua acerta, vc testa quantos ganchos com ela ate largar?
+>> Geralmente o vídeo viraliza e se destaca, daí se eu vejo se vendeu foi dali
+saquei, na minha tinha 2 indo bem no face no msm dia, 4,5k e 3,6k
+pelo teu jeito deve ter sido o maior
+```

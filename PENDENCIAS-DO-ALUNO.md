@@ -4,6 +4,9 @@ Responda pelo número ou pelo nome do item.
 
 ---
 
+## Primeiro: o repositório do GitHub está público (24/12/2026 ~09h04)
+Deixar privado: no computador, na página do repositório, **Settings** → **General** → no fim, **Danger Zone** → **Change visibility** → **Make private**. Enquanto estiver público, eu não envio nada para o GitHub.
+
 ## Do 4º pente fino (23/12/2026 ~18h08): o que ainda falta
 O que eu tinha certeza já corrigi (o diário do `CLAUDE.md`, 23/12 ~18h08). Estes mexem em regra ou em coisa sua, então esperam você:
 1. **A edição pelo Claude (o documento do Jean Lucas):** a legenda B, o opencv, a Merriweather e a AssemblyAI estão decididos e instalados (23/12/2026 ~20h15). **A chave da AssemblyAI funciona desde ~20h25.** **Falta você:** (a) se a chave salva for a que foi colada no chat, criar outra no painel da AssemblyAI, trocar no mesmo lugar (Prefixo vazio) e apagar a antiga; (b) mandar 1 vez o arquivo da música de sempre; (c) se quiser, de 2 a 5 vídeos com a edição que você gosta.
