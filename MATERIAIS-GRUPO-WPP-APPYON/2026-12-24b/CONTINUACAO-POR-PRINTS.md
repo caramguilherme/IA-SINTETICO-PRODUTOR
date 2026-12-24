@@ -31,3 +31,11 @@ Os prints têm os telefones de todos: ficam fora do git. Aqui está o texto, igu
 3. **O prompt do Pablo:** "coloque a mulher da imagem 1 no lugar da mulher da imagem 2". É o do Felps em 1 frase, sem as travas do corpo, da pele e da roupa; fica como plano B.
 4. **A avatar nova a partir de 2 fotos do Pinterest** (o Pablo): é o FaceBlend do Gustavo, que a 2.5 já libera só para avatar nova. A Nora não muda.
 5. **O story** (o briza): 3 h sem story na conta principal; reforça trocar o story antes de ele vencer.
+
+## O print das 17h56 e 17h57 (24/12/2026 ~17h58; o aluno pediu a opinião do grupo sobre a imagem da Nora; o print fica fora do git, tem telefones)
+- **O aluno (17h56), com a imagem do 1º vídeo:** "o realismo ta bom, ou ta com cara de IA?"
+- **João Vitor (17h57):** "35 anos?" e "Ta boa".
+- **O "." (17h57; pelo final do número, o Pablo Kelson):** "cara de IA".
+- **Pedro Ferraz (17h57):** "Tá boa mano".
+- **O que fica:** 2 a favor e 1 contra, sem dizer o que entrega. A leitura de hoje entre 16h14 e 17h56 não foi mandada.
+

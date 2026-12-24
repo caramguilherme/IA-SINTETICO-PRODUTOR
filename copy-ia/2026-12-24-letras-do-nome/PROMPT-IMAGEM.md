@@ -11,3 +11,18 @@ A pele dela deve parecer de verdade: poros, sardas, manchinhas, linhas finas em 
 
 Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparência física. A imagem deve parecer uma foto real tirada por um celular, sem aparência de inteligência artificial, sem iluminação profissional e sem melhorar artificialmente a qualidade.
 ```
+
+## O retoque (24/12/2026 ~17h58): 1 tentativa para tirar o que ainda parece foto produzida
+No grupo, o João Vitor e o Pedro Ferraz acharam boa; o Pablo Kelson, "cara de IA". O que eu vejo nela: o cabelo arrumado demais, a camisa sem uso e o escuro liso demais. O prompt vai com a própria `imagem-nora.webp`; se não ficar melhor, vale a aprovada.
+```
+Edite esta foto mantendo exatamente a mesma mulher, o mesmo rosto, a mesma pose, as mesmas mãos, o mesmo livro, o mesmo lugar e o mesmo enquadramento. Mude só o acabamento, para ela parecer uma foto comum tirada com a câmera frontal de um celular, sem edição nenhuma.
+
+Cabelo: menos arrumado, com frizz, fios desalinhados e a raiz um pouco oleosa, como no fim do dia. Nada de onda de salão.
+Camisa: a mesma, mas usada, com vincos de verdade na manga, no ombro e perto dos botões.
+Pele: mantenha os poros, as sardas, as linhas e a oleosidade, e acrescente olheiras leves e um vermelho irregular perto do nariz. Ela tem 40 anos e continua com essa idade.
+Luz: a mesma direção, só que um pouco irregular, com um lado do rosto mais escuro que o outro.
+Câmera: granulado leve nas partes escuras, nitidez de celular (sharpen) e cores um pouco menos vivas.
+
+Não deixe ela mais bonita, nem mais nova. Não desfoque o fundo. Sem texto na tela.
+```
+
