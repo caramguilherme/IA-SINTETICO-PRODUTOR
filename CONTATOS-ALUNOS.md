@@ -15706,3 +15706,26 @@ ai com pouca view esses 2% nem dizem mt coisa ne
 esses teus validados tem quanto tempo de video? 1 min, 1:30, mais?
 to nessa duvida pq os virais que to minerando tao com mais de 2 min
 ```
+
+
+## RECEBIDO (24/12/2026 ~17h47; Marcus (chin4503), as respostas de 24/12 17h25 e 17h26, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-marcus-17h26.txt`)
+- **Enviado (17h25), na versão do aluno:** a volta de ~17h24, com "um mano" no lugar de "um amigo".
+- **Recebido (17h26, ao site "dream"; relato de 1 pessoa, regra 1.9; o 11):** **"Acho q é o Dreamface / Dreamina é um lixo / caro e so deixa fazer video curto / Tava testando aq"**.
+- **Recebido (17h26, a como vai gerar sem o vídeo grátis; o 11):** **"Acabei comprando uns creditos do Heygen aq / foda viu / Nao ta sendo facil a vida do empreendedor brasileiro akkakakaka"**.
+- **Sem resposta (o 2l):** se mudou o nome e a foto da Página ao trocar a avatar, ou só os vídeos novos.
+- **O que fica:** **testou o Dreamina: caro e só vídeo curto; voltou ao HeyGen, comprando créditos.**
+
+
+
+
+## SUGERIDO (24/12/2026 ~17h48; DM ao Marcus (chin4503), a volta às de 24/12 17h26 (~20 min, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (4 linhas; em troca, a conta da Ane & Clécia, sem o nome (21/12 16h58: o Avatar 3, ~15 créditos por vídeo, ~7 por minuto); o 11, em qual avatar ele vai gastar os créditos, agora que a prévia grátis parou; o nome e a foto da Página, perguntado às 17h25, fica para a call; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> Dreamina é um lixo
+boa, ja me poupou de testar ele kkk
+>> Acabei comprando uns creditos do Heygen aq
+uma amiga me falou que no avatar 3 sai uns 15 creditos por video de 2 min
+vc vai gastar esses no 3 pra render mais, ou no 6?
+>> Nao ta sendo facil a vida do empreendedor brasileiro
+kkkkkk ta foda msm mano, mas uma hora engrena
+```
