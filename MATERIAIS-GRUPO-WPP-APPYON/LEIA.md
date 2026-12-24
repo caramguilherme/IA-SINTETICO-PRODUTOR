@@ -52,7 +52,8 @@ O aluno: "vc promete que vai ler tudo? analisar tudo? textos, prompts, imagens, 
 ## Quem o aluno quer convidar (23/12/2026 ~14h56)
 O aluno: "quero convidar alguns alunos que eu converso e tem resultados, pra entrar no grupo. alunos que vendem, que estao empenhados, que vao ser ativos… alunos que estao começando é uma boa estar la, se forem ser ativos e engajados. e tb alguns que ja vendem, pra agregar. dps vou te pedir algumas sugestoes de quem chamar, com base no que temos e nas conversas que temos".
 - **O critério:** 2 tipos, quem já vende (para agregar) e quem está começando; nos 2, só quem é ativo e vai participar. O Yago (admin) pergunta 3 coisas de cada um: se é ativo, se vai engajar e em que mês entrou.
-- **Primeiro o aluno pergunta à pessoa, depois manda o link.**
+- **Desde 24/12/2026 13h53, só os admins (o Yago e o Pablo) chamam gente pelo link** (G2412b-M0082): depois do ok da pessoa, o nome vai para um dos 2.
+- **Primeiro o aluno pergunta à pessoa, depois manda o link** (até 24/12).
 - **Liberado pelo Yago:** o Lucas Dusi, que entrou em 23/12 às 16h13.
 - **A lista de sugestões:** quando o aluno pedir.
 

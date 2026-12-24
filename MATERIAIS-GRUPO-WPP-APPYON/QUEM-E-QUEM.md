@@ -18,7 +18,10 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 | Alessandro; final 8832 | Alessandro [MVM] | alessandro.o no Discord; o aluno, 23/12/2026 ~16h15, pelo print do perfil: "deve ser" (os motivos abaixo) |
 | Felipe Silva; final 8358 | Felipe Silva (não identificado) | não é o Felps; provável "Felipe silva [MVM]" do Discord |
 | João Vitor; final 7070 | João Vitor (não identificado) | DDD 21, Rio de Janeiro |
-| Lucas Dusi | Lucas Dusi | entrou pelo link em 23/12/2026 16h13, chamado pelo aluno; ainda não falou |
+| Lucas Dusi | Lucas Dusi | entrou pelo link em 23/12/2026 16h13, chamado pelo aluno; ainda não falou (até 24/12/2026 15h36) |
+| Vinicius Berlatto; vinicius berlatto | Vinicius B | adicionado pelo Yago em 24/12/2026 13h24; o @ do Insta no perfil do Discord dele é o vinicius.berlatto2; o Yago: "mais de 250k ele ja fez" |
+| Josué; josue | Josué (não identificado) | entrou pelo link em 24/12/2026 13h28 |
+| João; joao | João 2 (não identificado) | entrou pelo link em 24/12/2026 13h38; não é o João Vitor (final 7070), que já estava no grupo |
 | Alguém 2; final 1140 | Alguém 2 (não identificado) | DDD 99, o mesmo do Pablo Kelson; falou 2 vezes, de brincadeira (23/12/2026) |
 
 ## A confirmar com o aluno (fora da tabela até ele responder)

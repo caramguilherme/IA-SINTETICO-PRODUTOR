@@ -634,6 +634,11 @@ def transcrever(a):
         print('   ' + t1['texto'])
         for d in x['divergencias']:
             print(f'   {"!!" if d["critica"] else " ?"} {d["a"]}  ⟵ o outro modelo: "{d["b"]}"')
+    # 24/12/2026: enquanto os modelos rodavam, eu registrei as imagens, e o inventário velho gravou por cima; agora só o que é da transcrição entra no de agora
+    novo = abre(P)
+    for i, x in fila:
+        novo['midias'][i].update({k: x[k] for k in ('segundos', 'modelos', 'divergencias', 'falta_fim', 'repete', 'transcricao')} | ({'estado': x['estado']} if x['tipo'] == 'audio' else {}))
+    inv = novo
     fecha(P, inv)
     pend = [i for i, x in inv['midias'].items() if x['tipo'] == 'audio' and x['estado'] == 'pendente']
     print(f'\n{len(pend)} áudio(s) para conferir (onde os 2 modelos discordam, ouvir o trecho de novo): {", ".join(pend) or "nenhum"}')
