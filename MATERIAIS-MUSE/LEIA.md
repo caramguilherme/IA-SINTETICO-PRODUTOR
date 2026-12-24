@@ -4,7 +4,7 @@
 
 ## ⚠️ O Muse é da Meta (achado em 18/11 ~11h10, no próprio site; `muse-site/`)
 - **A página do muse.ai diz "Muse — Your Personal AI Agent from Meta"** e termina em "© Meta 2026". É um agente pessoal que "conecta os apps que você usa, como e-mail, calendário e Instagram", conversa "direto no WhatsApp" e roda num computador na nuvem ("Secure VM"). A conta se cria com "número de celular ou e-mail".
-- **Os termos (`muse-site/termos-muse-18-11.txt`):**
+- **Os termos (lidos em 18/11; o arquivo foi apagado pelo aluno em 24/12/2026):**
   - **Créditos promocionais:** "não são resgatáveis… **podem expirar dentro de um prazo informado na sua conta** ou nos termos aplicáveis, e **não podem ser restabelecidos**". Não falam em renovação. **O bônus de 1 bilhão do código é crédito promocional: o que se gasta não volta, e ele pode vencer** (o prazo aparece na conta). Os termos citam também a assinatura e o "uso adicional pago".
   - **Punição:** "remover ou restringir recursos; **suspender ou desativar o seu acesso ao Muse e/ou a quaisquer Produtos das Empresas Meta associados**", e a Meta trabalha "com outras empresas Meta" para detectar mau uso.
   - **Uso proibido:** "violar, burlar ou contornar os termos de serviço… controles de acesso… proteções técnicas" (de terceiros); idade mínima de 18, com estimativa técnica de idade e, se preciso, verificação por cartão.
@@ -52,7 +52,7 @@ O T01 do nora69 (a imagem do carro, 19 palavras, o mesmo prompt do Flow, no form
 - `oferta-telegram-api-muse-vip1.md` e `.webp` (18/11 ~11h37): a oferta do bot do Telegram que o aluno colou.
 - `CONFIG-MUSE-NORA.md` (18/11 ~11h40): os textos para configurar o Muse para a Nora (as regras da conta e de vídeo, a trava de voz da Nora), a imagem C do nora70 e o bloco do teste do T01 no formato do Prompt Mestre.
 - `youtube-adriano-dos-passos-19-10.md`: a página do vídeo do Adriano dos Passos colada pelo aluno (a transcrição inteira e os comentários).
-- `muse-site/termos-muse-18-11.txt` e `muse-site/pagina-inicial-muse-18-11.txt`: os termos e a página inicial do muse.ai, em texto (18/11 ~11h10; as páginas de preço e de perguntas pedem login).
+- `muse-site/pagina-inicial-muse-18-11.txt`: a página inicial do muse.ai, em texto (18/11 ~11h10; as páginas de preço e de perguntas pedem login).
 - A conversa inteira do fórum está em `HISTORICO-DISCORD/forum-muse_16-11-a-17-11.md` (e a imagem do mapa também em `HISTORICO-DISCORD/imagens/18-11-manha/forum_2026-11-16_17h32_ViniciusB_2.jpg`).
 
 ## O processo dele (o mapa)

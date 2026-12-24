@@ -106,6 +106,8 @@ def main():
         # 4. o envio ao GitHub
         ok('4. repositório privado e nada de sensível: passa', env_cmd()[0] == 0)
         esc('../p/bin/privado', 'false\n'); c, s = env_cmd('git push -q origin main'); ok('4. repositório público: barra', c == 2 and 'PÚBLICO' in s, s)
+        py('trava_envio.py', '--ok-do-aluno', 'Faz os comits pendentes ai'); c, s = env_cmd('git push -q origin main'); ok('4. público, com a ordem do aluno: passa', c == 0, s)
+        esc('.git/envio-ok-do-aluno.json', json.dumps({'head': '0' * 40, 'fala': 'outra'})); c, s = env_cmd('git push -q origin main'); ok('4. público, com a ordem dada para outro commit: barra', c == 2 and 'PÚBLICO' in s, s); os.remove(P + '/.git/envio-ok-do-aluno.json')
         esc('../p/bin/privado', ''); c, s = env_cmd('git push -q origin main'); ok('4. sem conseguir conferir: barra', c == 2, s); esc('../p/bin/privado', 'true\n')
         for n, x in (('chave de API', 'a api da assemblyai: ' + 'a1b2c3d4' * 4), ('chave sk-', 'sk-' + 'Ab1' * 10), ('chave no formato UUID', 'token: ' + '1b2c3d4e-5f60' + '-4a7b-8c9d-0e1f2a3b4c5d'), ('senha', 'senha' + ': ' + 'Teste9876'), ('telefone com +55', '+55 11 9' + '8888-4521'),
                      ('telefone sem o +', '(11) 9' + '8888-4521'), ('CPF', '123.456' + '.789-09'), ('e-mail', 'fulano.teste' + '@gmail.com')):

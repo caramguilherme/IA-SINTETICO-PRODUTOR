@@ -6,6 +6,8 @@ antes de todo "git commit" e "git push". Olha as linhas novas (o que mudou, os a
 3. a leitura nova do Discord sem o contar_leitura.py feito; e a aula ou material novo sem "## O que contar ao aluno" no LEIA.md;
 2. o POSTAGEM-E-STORY.md de 24/12/2026 em diante sem o "passou" do conferir_post.py com aquele texto exato.
 Um alarme falso da 4 se libera pelo código (o valor nunca é gravado): trava_envio.py --liberar <código> "<motivo>".
+Com o repositório público, só sai com a ordem do aluno, e só para o commit do momento: trava_envio.py --ok-do-aluno "<a fala dele>"
+(chave, senha, telefone, CPF e e-mail seguem conferidos).
 Não pega: dado dentro de imagem, áudio ou PDF.
 Teste: python3 -I ferramentas-painel/testes/testar_seis_travas.py
 """
@@ -21,6 +23,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 FICHAS = os.path.join(AQUI, 'fichas')
 LIBERADO = os.path.join(AQUI, 'envio-liberado.json')
+OK_ALUNO = os.path.join(RAIZ, '.git', 'envio-ok-do-aluno.json')  # vale só para o HEAD em que foi dado
 REPO = 'repos/caramguilherme/ia-sintetico-produtor'
 DESDE = '2026-12-24'
 EXEMPLOS = {'ferramentas-painel/testar_ler_grupo.py'}  # os telefones de mentira do teste do grupo
@@ -188,7 +191,9 @@ def conferir(cmd):
             r = subprocess.run(['gh', 'api', REPO, '--jq', '.private'], capture_output=True, text=True, timeout=15).stdout.strip()
         except Exception:
             r = ''
-        if r != 'true':
+        ok = json.load(open(OK_ALUNO, encoding='utf-8')) if os.path.exists(OK_ALUNO) else {}
+        mandou = r == 'false' and ok.get('fala') and ok.get('head') == git('rev-parse', 'HEAD').strip()
+        if r != 'true' and not mandou:
             erros.append('O REPOSITÓRIO ESTÁ PÚBLICO: parar o envio e avisar o aluno.' if r == 'false' else 'não consegui conferir se o repositório é privado (o gh não respondeu); tente de novo.')
     return erros + segredos(novas)
 
@@ -202,6 +207,13 @@ if __name__ == '__main__':
         d = json.load(open(LIBERADO, encoding='utf-8')) if os.path.exists(LIBERADO) else {}
         d[cod] = motivo
         json.dump(d, open(LIBERADO, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        sys.exit(0)
+    if '--ok-do-aluno' in sys.argv:
+        fala = ' '.join(sys.argv[sys.argv.index('--ok-do-aluno') + 1:]).strip()
+        if not fala:
+            sys.exit('sem a fala do aluno')
+        json.dump({'head': git('rev-parse', 'HEAD').strip(), 'fala': fala, 'hora': agora().strftime('%d/%m/%Y %Hh%M')},
+                  open(OK_ALUNO, 'w', encoding='utf-8'), ensure_ascii=False)
         sys.exit(0)
     try:
         cmd = (json.load(sys.stdin).get('tool_input') or {}).get('command', '')
