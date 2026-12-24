@@ -15114,3 +15114,20 @@ vc vai botar o msm video nas 2 ou faz um pra cada?
 e aqueles teus que passaram de 85% no gancho, começavam com hook visual de objeto ou com ela ja falando?
 pergunto pq vou minerar os proximos aqui e quero olhar mais pros 3 primeiros seg
 ```
+
+## RECEBIDO (24/12/2026 ~01h49; ThaísFrias (thaisfrias0861), a 1ª conversa por DM, as respostas de 23/12 19h18 e 19h34, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-thaisfrias-19h34.txt`)
+- **Enviado (23/12 17h53), na versão do aluno:** a 1ª DM (as 11 vendas em 7 dias numa conta só do Face; o que mudou de novembro para cá; a copy igual ao vídeo viral minerado ou mudando algo; quantas contas do Muse na ferramenta do Gustavo e como cria).
+- **Recebido (19h18, ao que mudou de novembro para cá; relato de 1 pessoa, regra 1.9; o 11, o volume):** "O que mudei entre um mês e outro foi a quantidade de videos, quando recebi a primeira venda eu me animei, vi que realmente funcionava e comecei a postar todos os dias sem falhar no mínimo de 4 a 6 videos por dia".
+- **Recebido (19h18 e 19h34, à copy, igual ao viral ou mudando; relato de 1 pessoa; o ★ 7):** "Eu gosto de modelar copys novas, mesmo que nao tenha viralizado ainda"; "Eu mudo sim as copys, não gosto de deixar 100% igual, mas mudo poucas coisas".
+- **Sem resposta (o 2l):** quantas contas do Muse tem na ferramenta do Gustavo e como cria.
+- **O que fica:** **da 1ª venda em novembro às 11 em 7 dias, o que mudou foi o volume: no mínimo 4 a 6 vídeos por dia, todo dia, sem falhar, numa conta só do Face**; modela copys novas, mesmo sem terem viralizado, e muda poucas coisas.
+
+## SUGERIDO (24/12/2026 ~01h50; DM à ThaísFrias (thaisfrias0861), a volta às de 23/12 19h18 e 19h34 (6 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "comecei a postar todos os dias sem falhar no mínimo de 4 a 6 videos por dia", as 2 últimas ao "mudo poucas coisas"; em troca, o gargalo do aluno (4 contas do Muse, ~12 takes por semana em cada); o 2l, as contas do Muse, reformulada; o ★ 4, partindo do que ela muda na copy; ficam o 6, o 13 e o 14; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+tudo certo tb! 4 a 6 por dia sem falhar é foda demais, ta explicado as 11 kkk
+aqui eu travo bem nisso, tenho 4 contas do muse e cada uma da so uns 12 takes na semana
+pra dar conta desses 4 a 6, com quantas contas do muse vc ta e como vc cria elas? ou faz no flow tb?
+e nas poucas coisas que vc muda na copy, a promessa de dinheiro vc deixa ou tira?
+to perguntando pq vi mt pagina do face caindo esse mes
+```
