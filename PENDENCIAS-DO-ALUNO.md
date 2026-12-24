@@ -11,6 +11,16 @@ O que eu tinha certeza já corrigi (o diário do `CLAUDE.md`, 23/12 ~18h08). Est
 3. **A leitura do Discord e o arquivo das conversas:** decidido e feito em 24/12/2026 ~01h07 (a ordem trocada, com as 3 proteções).
 4. **O Hub nas 2 contas:** resolvido, os dados vão e voltam pelo git. **Falta você:** na próxima vez que entrar na tiklojinhadogui, mandar a mensagem de troca (o `PASSAGEM-DE-CONTA.md`, "Os 2 prompts da troca"), para eu trazer o que foi preenchido lá e levar o que mudou aqui.
 
+## As regras sem trava (24/12/2026 ~01h13; o aluno: "Quais regras nao temos travas (que podem ocorrer erros)? E em quais vc sugere fazer uma trava")
+Esperam o seu ok; na ordem em que eu faria:
+1. **Procurar antes de afirmar, perguntar ou sugerir (a 1.1 e a 1.2):** pelo menos 10 erros meus no histórico (as 21h, o Hub único, os Trial Reels). A trava: a resposta com pergunta ou sugestão não termina sem a busca feita.
+2. **O link e os textos do post (a 5.5 e a 6.2):** as regras dizem "trava", mas ela morava no painel, aposentado em 15/12: hoje ninguém confere. A trava: o link letra por letra, nenhum link na legenda do Insta e o comentário do Face sem repetir em 2 semanas.
+3. **Contar tudo o que chegou no Discord e nas aulas:** só o grupo do WhatsApp tem trava. A trava: a mesma lista "O que contar ao aluno".
+4. **O envio ao GitHub:** ninguém confere sozinho se o repositório segue privado, nem se vai chave, senha ou telefone. A trava: confere antes de todo envio.
+5. **A hora de cabeça (a 1.3):** pelo menos 6 erros; a trava só olha os títulos do `CONTATOS`. A trava: todos os documentos.
+6. **As 4 copies que mais se repetem, de virais de até 2 dias (a 13.3b e a 1.6):** a contagem é minha, à mão. A trava: a copy não passa sem a tabela (em quantas contas, em quantos vídeos, a idade).
+**Depois, se precisar:** (7) as métricas (24 h, o histórico inteiro, o `ler_curva.py`: a regra diz trava, mas ninguém confere se rodou); (8) o jeito da resposta (o texto de copiar no fim, só português, nada de painel); (9) os prompts de imagem e de hook (a 4d, a 10.15 e a 10.16), que também perderam a trava com o painel.
+
 ## Para você fazer
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
 - **Configurar a DM automática do Face** (22/12). **Adiada em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"), junto com o texto dela.** Quando for fazer, me avisa que eu passo o texto e o guia. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.

@@ -14986,3 +14986,15 @@ outra duvida kkk
 vi que vc usa a ferramenta do gustavo, quantas contas do muse vc tem nela e como vc ta criando elas?
 aqui eu travo no limite
 ```
+
+## SUGERIDO (24/12/2026 ~01h13; DM ao Yago Huann (yagohuann), a mensagem com os 4 nomes, no lugar da de 23/12 ~15h45, que não saiu; só conta como enviado quando o aluno confirmar)
+- **Por quê (o aluno, 24/12 ~01h10: "Ainda não mandei"):** a 1ª linha venceu: o Lucas Dusi já foi chamado (23/12 ~15h47) e quer entrar ("Adc eu la man", 15h55). O resto é igual. Os 4 convites seguem esperando o ok do Yago. A conversa inteira lida; passou no `conferir_volta.py`, com o `--manter` da pergunta.
+```
+irmao, chamei o cara da miriam e ele quer entrar
+separei mais 4 que eu converso no discord pra chamar pro grupo, todos ativos
+caio1094: entrou em outubro, 25 vendas em novembro, ajuda todo mundo no chat
+chefinho: entrou no fim de outubro, fez 14 vendas só no sabado
+diego lima: ta no chat desde outubro, fez 5 vendas num dia semana passada
+marcos costa: turma de novembro, ja fez as primeiras vendas e ta subindo mais conta
+posso chamar eles tb?
+```
