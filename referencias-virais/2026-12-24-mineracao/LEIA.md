@@ -4,7 +4,7 @@
 
 **A conta (175 → 143), pelo `ferramentas-painel/mineracao/montar_lista.py`:**
 - **Fora:** 20 contas pessoais, as 3 do curso e 9 que não abriram na última vez (juliannfrostt, jamestarotx, beverly.earhart, rileyvale.official, tati.peterson, auraavamystic, cardssmichael, jasonmonroe222, agnestarot_).
-- **Ele deixou de seguir 9 hoje, das 11h26 às 11h29:** eduardameirelless, younng.ammy, _master.wei, hannahmorgan.official, laura.mendozatc, mastertomai, iris.bennett88, laurenmatthewsmn e haileymorga_nn.
+- **Ele deixou de seguir 9 hoje, das 11h26 às 11h29:** eduardameirelless, younng.ammy, _master.wei, hannahmorgan.official, laura.mendozatc, mastertomai, iris.bennett88, laurenmatthewsmn e haileymorga_nn. O _master.wei saiu porque não postava fazia 6 dias (ele, 24/12).
 - **3 trocaram de nome** (a hora em que ele seguiu é a mesma): itsadrian.reed virou iamolivia_bennett (deu vídeo para baixar em 16/12); geandessonlins virou mila.manifests; mically.astro virou soy.alessandra.perez. O histórico deles segue junto (`referencias-virais/PERFIS-RENOMEADOS.tsv`).
 - **9 novos:** sebsparker01, niahhparkerx1, jjbrown.p92, gra.cewhitfield, nadiadivinereadings, stephenparker1_, ryu_hayashireadings, alejan.dromontenegro_ e sophiahartreadings (já olhada em 14/12).
 

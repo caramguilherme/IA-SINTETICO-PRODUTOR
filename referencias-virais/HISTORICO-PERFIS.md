@@ -101,7 +101,7 @@ Gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`. O veredito está
 | _lopezmargarita | 27,2 mil | 3.100 | 16/12 talvez |
 | philjones.p92 | 109 mil | 3.202 | 12/12 sem destaque · 14/12 não abre |
 | itssamanthawise | 30,4 mil | 3.211 | 11/12 sem destaque · 12/12 sem destaque · 14/12 talvez · 16/12 talvez |
-| _master.wei | 59,4 mil | 3.233 | 11/12 BAIXAR · 12/12 BAIXAR · 14/12 BAIXAR · 16/12 avaliado |
+| _master.wei | 59,4 mil | 3.233 | 11/12 BAIXAR · 12/12 BAIXAR · 14/12 BAIXAR · 16/12 avaliado · **nota no fim** |
 | oliviabennetmanifest | 12,8 mil | 3.242 | 16/12 talvez |
 | sageezra | 101 mil | 3.279 | 11/12 sem destaque · 12/12 sem destaque · 14/12 avaliado · 16/12 BAIXAR |
 | amberfeithson | 167 mil | 3.324 | 12/12 talvez · 14/12 +2d · 16/12 +2d |
@@ -173,3 +173,7 @@ Gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`. O veredito está
 | pagetkagy | 1,5 mi | 268.000 | 16/12 +2d |
 
 > **A @miriamlewistarot é um dos perfis do Lucas Dusi** (aluno da Appyon; DM de 22/12/2026 10h19: "Esse é um dos meus perfis kkk", `CONTATOS-ALUNOS.md`). O aviso de 22/09 (`PLANO-MVM-LEGACY-APPYON.md`, Avisos): "Não copiar vídeo de quem vende Appyon". **Fica na mineração** (o aluno, 22/12/2026 ~14h04: "A miriam continua na lista de mineração").
+
+**O @_master.wei saiu de propósito** (o aluno, 24/12/2026 ~15h10: "eu parei pq ele nao postava fazia 6 dias"). Tinha dado vídeo para BAIXAR em 3 das 4 minerações (11, 12 e 14/12). Não é perfil fraco: se voltar a postar, vale seguir de novo.
+
+**Dos 21 fracos ainda seguidos em 24/12, a sugestão dada a ele:** parar de seguir 14, que nunca tiveram destaque (patriciaastrodaily, scarlletmorgantarot, tylermorganreadings, sylviahartcards, jamesoadamss, soyblancasalas, zaradevine, ameliasage64, naomi_br_ooks, midnight.tarot1, mysticmillenniumtarot, celesteblairmystic, mayaatarot._ e claire.bennettii), e manter 7, que já tiveram (imjamalwilliams, michaellunacards, wandageorgeus, mhastro_, grahamhawthornecards, susanbrooksmirn e itsoliviasinclair_). Confirmar com a mineração de 24/12. A conta: dos 24 casos sem destaque em 2 ou 3 minerações, nenhum deu vídeo para baixar na seguinte e 2 deram "talvez"; dos 42 que já tinham tido destaque, 8 deram vídeo para baixar ou "talvez".
