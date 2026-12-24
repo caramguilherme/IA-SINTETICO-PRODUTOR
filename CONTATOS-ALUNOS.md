@@ -15065,3 +15065,22 @@ essas 1 ou 2 que vao pra avatar, vc vai aquecer uns dias antes ou ja entra com v
 outra duvida kkk
 nos de desenho, qnd o pessoal sai antes do story, vc encurta o video ou muda a copy?
 ```
+
+## RECEBIDO (24/12/2026 ~01h42; marcos costa (marcoscosta0814), as respostas de 23/12 18h15 e 18h16, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-24-marcos-costa-18h16.txt`; o novo são as linhas 25 a 30)
+- **Enviado (22/12 23h14):** a volta sugerida (o texto do story, a legenda, a skill de hook visual do Gustavo). **O convite para o grupo (23/12 ~15h45) não aparece na conversa:** ainda não foi mandado.
+- **Recebido (18h15 e 18h16, à skill de hook visual; o ★ 12):** "fala irmaooo / nao tinha vsito"; **ele pergunta: "mano eu não vi, tu lembra em qual call ele falou ??"**
+- **Recebido (18h16, a se troca o texto do story todo dia; relato de 1 pessoa, regra 1.9; o 8):** "eu deixo assim todo dia / eu crio o story e baixo a imagem / pra nao ficar toda hora escrevendo".
+- **Sem resposta (o 2l):** a legenda do Reels (o 9).
+- **O que fica:** **o mesmo story todo dia, com o mesmo texto: ele montou uma vez, baixou a imagem e posta de novo**.
+
+## SUGERIDO (24/12/2026 ~01h43; DM ao marcos costa (marcoscosta0814), a volta às de 23/12 18h15 e 18h16 (7 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, o 2m8: as 3 primeiras linhas respondendo ao "tu lembra em qual call ele falou ??", as outras 4 soltas; a resposta: a call de 16/12, "OS 2 NOVOS FUNIS", a skill publicada de 1:22:10 a 1:24:06, no gstalves.com/skills; em troca, o story da Nora, que sai com o texto na imagem e só leva o adesivo do link; o ★ 12, se os vídeos com hook visual pegam mais view que os que começam na fala, porque ele põe "em alguns" (22/12 08h46); o 9, a legenda, sem resposta desde 22/12 23h14 (o 2l); fica o 3; o convite do grupo segue esperando o ok do Yago; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, sem `--manter`):**
+```
+lembro sim, foi na call de 16/12, a dos 2 funis novos, quase no final, la por 1h22
+ta no site dele tb, gstalves.com/skills, é só copiar a skill e jogar no claude
+ai vc conta a ideia e ela te da o prompt do hook pronto pro flow
+aqui o story eu tb ja subo com o texto na imagem, só ponho o adesivo do link
+outra duvida irmao
+como vc põe hook só em alguns videos, os que tem hook pegam mais view que os que ja começam na fala?
+e na legenda do reels, vc poe texto e hashtag ou deixa vazia?
+```
