@@ -35,6 +35,7 @@ As 3 telas das 10h06 estão aqui; as das 10h07 a 10h09 têm a foto do aluno e fi
 - **Como saber:** o que aparece em "Informações de perfil" (mudança que não foi ele) e o "Onde você fez login" da Central de Contas (aparelho ou lugar estranho). Se houver, é o melhor argumento com o atendente da Meta.
 
 **25/12/2026 ~10h14:** o aluno, "Consegui acessar o insta". Não disse se alguma mudança do perfil não foi dele.
+**25/12/2026 ~10h15, o aluno:** "Engraçado que no face, o problema eh no campeonatos caram e nao na pagina da nora". Na lista das 10h07 é isso mesmo: a Campeonatos do Caram com "alguns problemas", a Nora sem nenhum. Mas a tela do motivo diz "Nora Kensley". **A leitura (dedução minha):** as 3 "Página removida" seriam as 3 Páginas do perfil; a Nora e a Metas de Verdade já teriam voltado, e a Campeonatos não. **O que falta:** tocar em Campeonatos do Caram, ver o motivo e se há "Pedir análise" (pode ser o que segura a restrição), e ver se há post ou mudança que não foi dele.
 
 ## O que contar ao aluno
 - **A restrição até 24/01/2027:** o perfil não gerencia Página até lá; é o que sobra resolver, pela análise ou pelo atendente.

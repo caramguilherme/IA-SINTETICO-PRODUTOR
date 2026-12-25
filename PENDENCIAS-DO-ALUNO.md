@@ -8,7 +8,7 @@ Responda pelo número ou pelo nome do item.
 O perfil voltou. Falta tirar a restrição de Páginas, que vai até 24/01/2027.
 1. **A análise:** em "Recursos que você não pode usar", tocar em "Você não pode criar nem gerenciar Páginas" e procurar "Pedir análise"; na tela do "bullying", "Continuar" e discordar.
 2. **Sem o botão:** o assistente de suporte, pedindo um atendente humano (a Mary conseguiu por volta da 1h).
-3. **A Página:** tocar em "Nora Kensley" na lista e mandar o print.
+3. **As Páginas:** tocar em "Campeonatos do Caram" (a que está com problema), ver o motivo, pedir a análise dela e olhar se tem post que não foi seu; depois, em "Nora Kensley", para confirmar que está publicada.
 4. **O Insta pessoal** já abre (25/12/2026 ~10h14); voltou (25/12/2026 ~10h12): abrir "Informações de perfil" na "Limpeza da conta" e ver se alguma mudança não foi sua. **O Insta da Nora:** o Status da conta, pelo GeeLark.
 4b. **As senhas, pelo celular, hoje:** o Gmail, o Face, o Insta; saindo dos outros aparelhos. Depois, o "Onde você fez login" da Central de Contas.
 5. **As 2 automações:** desligar assim que o Business Suite deixar.
