@@ -1,0 +1,31 @@
+# A DM automática da Página da Nora no Face (25/12/2026 ~03h17; o aluno: "agora preciso configurar a dm automatica no meta busines, me ajuda?")
+
+**Fonte do passo a passo:** a aula do Gustavo de 03/12 (o sprint 4, 0:36:39 a 0:41:49). **Só a DM, sem a resposta pública** (a aula 35, 0:26 a 0:29; a do sprint, 0:41:11). **Os relatos:** o assunto 14 do quadro vivo (`COMUNIDADE`) e o `FATOS`, 22/12.
+
+## O caminho
+A Página da Nora → Meta Business Suite → Caixa de entrada → Automações → Criar automação → "Comentar para enviar mensagem".
+
+## Automação 1, "222" (o vídeo pede "comment 222")
+**Palavras (até 10):** 222 | 2 2 2 | 222. | 222! | 2222 | 22 | 2-2-2 | two two two | done | 222 done
+**Mensagem** ([NOME] = Personalizar → Nome do destinatário):
+[NOME], I saw your 222 ✨
+Your seals are complete, and your 2027 message is ready.
+[NOME], open it here 👇
+https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+
+## Automação 2, "escolha" (a legenda do Face pergunta "money, love, peace or purpose")
+**Palavras:** money | love | peace | purpose | all | all of them | everything | money and love | love and peace | peace and love
+**Mensagem:**
+[NOME], I read what you're calling into your life ✨
+Your 2027 reading has a message about it.
+[NOME], open it here 👇
+https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+
+## O que decidi e por quê
+- **O link inteiro, colado no texto,** e não o "site" da aula, que pede o link em Sobre → Links da Página e encurtado: a 6.2 diz nunca na bio e nunca encurtador (o Short.io quebrou o link de um lead, 11/11). O mesmo FACE do comentário fixado: ele não quer link separado para o direct (29/10).
+- **O nome 2 vezes** (o ASAF, 03/11), para nenhuma mensagem sair igual à outra; **2 textos**, pelo mesmo motivo (o Caio1094 usa 3 automações com textos diferentes).
+- **Sem dinheiro na DM:** as restrições do Maycon vieram por "enganação, golpe ou promessa de dinheiro"; a Lívia, sem dinheiro na mensagem, não tomou nenhuma. O modelo é o da Isadora, que vendeu pela DM em 23/12: curta, o link já na 1ª mensagem.
+- **O teste:** daqui não dá para comentar com outra conta, porque a Página só aparece em 5 países; conferir pela prévia e pelo 1º comentário de verdade, na Caixa de entrada.
+
+## Estado
+Esperando ele configurar e mandar os prints.

@@ -19,7 +19,7 @@ Só se você quiser, mais para a frente:
 
 ## Para você fazer
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
-- **Configurar a DM automática do Face** (22/12). **Adiada em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"), junto com o texto dela.** Quando for fazer, me avisa que eu passo o texto e o guia. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.
+- **Configurar a DM automática do Face** (22/12): **em andamento desde 25/12/2026 ~03h17**, com os textos e o caminho no `DM-AUTOMATICA-FACE.md`; faltam os prints das telas. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.
 - **O teste do 360p no Flow** (o mesmo take da Nora em 360p e em 720p, ~32 créditos de um Gmail): adiado em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"); só quando ele pedir.
 - **A folha nova da Nora, a v5b** (24/12/2026 ~21h49: "Depois eu faço isso"; sem insistir): a foto do Prompt 1 do `MATERIAIS-NORA-V5/PROMPTS-V5B.md` no Muse, com o blueprint e a foto v5 anexados; eu confiro e passo o Prompt 2. **Antes, ele manda o prompt do blueprint do Gustavo** (24/12/2026 ~21h53: "ai vc confere se esta bom ou se precisa mudar algo com as dicas di felps, lucas etc"): comparar com o de 02/12 (`MATERIAIS-NORA-V4/prompt-blueprint-central-gustavo.txt`) e com o Prompt 2 da v5b, e devolver um só. Até lá, a imagem da cópia sai com o `nora-v5-blueprint.png`.
 - **O nora99 e o nora100:** as views do Insta já entraram pelo perfil lido em 24/12/2026 (131 e 112); faltam só a retenção, os países e o Face, se ele quiser mandar.

@@ -9,7 +9,7 @@ Regra (P38, 22/10/2026): tudo que o aluno confirmar fica aqui no mesmo turno. Nu
 - **Funil:** o Manifestation (Auraly); 2 links, o STORYIG e o FACE, na seção "Postagem e métricas"; copiar sempre o link inteiro, com o `aff`.
 - **Postagem:** 4 vídeos por dia, 13h, 17h, 19h e 0h, o mesmo no Insta e no Face (23/12/2026 ~12h29), quando a produção destravar. O último post foi o nora100, em 15/12 14h20.
 - **Onde fica o link:** no story das 2 redes e no 1º comentário fixado do Face. Fora da bio e sem direct com link.
-- **Comentários:** desde 22/12 o aluno não responde mais. A DM automática do Face está aprovada, mas adiada (23/12 ~15h26, "depois vemos isso"): só retomar quando ele pedir.
+- **Comentários:** desde 22/12 o aluno não responde mais. A DM automática do Face: **ele pediu para configurar em 25/12/2026 ~03h17**; as palavras, os 2 textos e o caminho estão no `DM-AUTOMATICA-FACE.md`; esperando os prints (antes, adiada em 23/12 ~15h26).
 - **Produção:** o GS Focus Hub; 4 contas do Muse (~12 takes por conta a cada 7 dias) e 8 Gmails com o Flow grátis (50 créditos por dia cada; falta o aluno conferir se seguem assim). Sem Flow pago e sem HeyGen ("nao quero assinar heygen", 22/12). **As 8 do Flow e as 4 do Muse estão cadastradas no app desde 24/12/2026 ~19h16** ("cadastrei 8 conta flow e 4 muse na ferramenta do gu"). O 1º vídeo da volta (as letras do nome, 24 takes) mede o limite: anotar a % da semana de cada conta do Muse antes e depois.
 - **Vendas:** 1, em 25/11/2026, US$ 19 de front, do Face.
 - **A rotina do aluno:** no projeto das 9h às ~19h, treino até ~23h, e de volta depois das 23h.
