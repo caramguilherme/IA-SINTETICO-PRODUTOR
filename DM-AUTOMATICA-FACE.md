@@ -33,5 +33,6 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 
 ## Estado
 **Ligada em 25/12/2026 ~03h31 (o print da lista):** "222" e "money", as 2 ativadas, só no Messenger; as "Perguntas frequentes" seguem desligadas. A "222" eu conferi no print antes de salvar (o canal, as 10 palavras, o link letra por letra, a resposta pública vazia); da "money" só vi a lista.
+**O teste (25/12/2026 ~03h36, o aluno: "Testar a DM primeiro"):** de 25/12 a 01/01/2027, a DM ligada e os 5 países como estão; não mexer na restrição de país. A base, antes da DM: o Tracker do Face até 24/12.
 **Olhar:** os primeiros comentários e as mensagens na Caixa de entrada; aviso de restrição = desligar e me mandar o print. O clique da DM e o do comentário fixado usam o mesmo link FACE: no Tracker, comparar os cliques do Face antes e depois de 25/12.
 **Os textos que foram ao ar** têm o nome uma vez só, no começo ("[nome], I saw your 222 ✨…" e "[nome] ✨ I read what you're calling into your life…").
