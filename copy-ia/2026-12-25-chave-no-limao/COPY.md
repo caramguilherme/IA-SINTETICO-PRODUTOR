@@ -19,8 +19,21 @@ Why do you think I hammered a key into a lime and put it in the fridge? There's 
 - **A roupa:** suéter preto de tricô, gola alta, manga comprida (cobre as tatuagens da Nora).
 
 ## O passo a passo
-1. **A folha nova da Nora (o blueprint):** o aluno manda o prompt do Gustavo; eu comparo com o `MATERIAIS-NORA-V5/PROMPTS-V5B.md` e com as dicas do Felps e do Lucas Dusi.
-2. **A imagem da fala:** a folha nova + `cenario-do-viral-m05.jpg` (o quadro de 71 s, sem o "222"), pelo prompt da 9.3; eu confiro nos 10 pontos.
+1. **[FEITO, 25/12/2026 ~14h45: a `nora-v5b-blueprint.png`] A folha nova da Nora (o blueprint):** o aluno manda o prompt do Gustavo; eu comparo com o `MATERIAIS-NORA-V5/PROMPTS-V5B.md` e com as dicas do Felps e do Lucas Dusi.
+2. **[FEITO, 25/12/2026 ~14h45: a `imagem-nora.webp`, do Muse, de 1ª, com o quadro inteiro do viral e a folha v5b; os 10 pontos passaram] A imagem da fala:** a folha nova + `cenario-do-viral-m05.jpg` (o quadro de 71 s, sem o "222"), pelo prompt da 9.3; eu confiro nos 10 pontos.
 3. **O hook no Flow:** o prompt pela skill `hooks-visuais` do Gustavo, no Omni, 8 s, com os 4 momentos do viral. **Como o hook só mostra as mãos, a regra do último quadro (a 4d) não se aplica:** ele termina na geladeira fechada, e a fala começa noutro lugar. O frame inicial sai da imagem do passo 2, para a cozinha, a manga e as unhas serem as mesmas.
 4. **O app:** os 21 takes, a imagem do passo 2 e a Ideia visual.
 5. **A edição aqui:** o hook com os sons e o texto do viral, o clarão, a fala, o "222", a legenda, a seta e a MUSICA 02.
+
+## No GS Focus Hub, campo por campo (25/12/2026 ~14h45)
+- **Meu roteiro:** os 21 takes do `TAKES-GS-FOCUS-HUB.txt`, estilo Tarot, inglês. **A imagem:** a `imagem-nora.webp`. **Antes:** a folha v5b em Avatares.
+- **"Palavra para comentar": vazia. Pré hook: não. Headline: desligada** (o "222" e o texto do hook entram na edição). **Sem música.**
+- **Objeto na mão:** `a green lime with a brass key stuck in the top, held in her left hand`. **Objetos da mesa:** `one wooden cutting board and one hammer, nothing else`.
+- **Animação: "Padrão do estilo"; "Objeto fixo"; "Só a imagem inicial"; nenhum ângulo.** Velocidade do vídeo final em 1,05.
+- **A Ideia visual** (a do `ASSISTIDO.json`, numa linha só):
+```
+Every take: she leans forward with her forearms on the same white marble kitchen island as in the first image, very close to the camera. Her left hand holds the green lime with the brass key stuck in the top, and keeps it still in the same place. Her right hand points the index finger straight at the camera, and on the strong words the finger lifts up beside her face and comes back to pointing. She looks straight into the camera the whole time, serious, like a personal message for one person, and her eyebrows rise on the important words. Her head tilts a little and moves naturally as she talks, and she blinks naturally. She wears the same black knitted turtleneck sweater with long sleeves, and small gold hoop earrings, no other jewelry, no glasses. The wooden cutting board and the hammer lie still on the counter in front of her. Same warm kitchen lights, same wooden cabinets and steel fridge behind her. The camera does not move. No cards, candles, crystals, phone, text or any other object appears.
+```
+
+## O hook do viral, visto de novo (25/12/2026 ~14h45)
+**Não tem corte:** é um plano só, em 1ª pessoa, do 1º quadro (a chave encostando no limão) até a porta da geladeira fechando. O 1º quadro está em `hook-1o-quadro-do-viral.jpg`.
