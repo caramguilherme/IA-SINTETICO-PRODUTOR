@@ -85,5 +85,8 @@ OUTPUT: One complete, highly detailed CHARACTER CONSISTENCY SHEET in a single im
 ```
 <!-- FOLHA: fim -->
 
+## A folha fechada (25/12/2026 ~14h38): a `nora-v5b-blueprint.png`
+Das 4 do Flow (Nano Banana 3, 16:9, 1K), **a teste 2**. Ela tem os 17 quadros, os 2 perfis e as 2 vistas de 3/4 certas, o corpo inteiro até os pés e as mãos com 5 dedos. A 1 corta o corpo na canela e tem um quadro meio suéter, meio cabelo; a 3 tem o maior rosto, mas repete o perfil no lugar das vistas de 3/4; a 4 tem a boca de perto com mais linhas e o braço mais manchado. **O vermelho voltou nas 4** (a bochecha em ~24, contra ~20 da foto acertada): tirado aqui, só na cor (a bochecha de 23,4 para 17,9; o nariz de 24,8 para 18,9), com a boca e os olhos protegidos. Passou nos 10 pontos. No quadro das mãos a manga cobre as tatuagens, que estão no quadro ao lado.
+
 ## Depois
 A conferência é minha: a mesma Nora da v5, com ~40 anos e não mais; as sardas em pontinhos; nenhuma casca nem mancha nova; as mãos e as tatuagens certas. Aprovada, a `nora-v5b-blueprint` entra na regra 8.1 e na 9.0, na skill `prompt-nano-banana` e em Avatares, no GS Focus Hub.

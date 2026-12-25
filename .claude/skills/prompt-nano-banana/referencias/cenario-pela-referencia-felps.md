@@ -14,7 +14,7 @@ Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparên
 ```
 
 ## O prompt da Nora na cópia 100% (refeito em 24/12/2026 ~21h38, com as 4 mudanças que o aluno mandou)
-O aluno: "O certo era ter anexado o blueprint ne… A dica do Lucas deveria ter sido usada. E fazer os outros 3 pontos que vc citou". É o do Felps, com a roupa do viral e o parágrafo da pele, do cabelo, da roupa e do "flash / sharpen". Trocar só o que está entre < >. **Anexar, nesta ordem: 1º a folha da avatar (a `nora-v5b-blueprint` quando aprovada; até lá, a `nora-v5-blueprint.png`); 2º o print do viral.**
+O aluno: "O certo era ter anexado o blueprint ne… A dica do Lucas deveria ter sido usada. E fazer os outros 3 pontos que vc citou". É o do Felps, com a roupa do viral e o parágrafo da pele, do cabelo, da roupa e do "flash / sharpen". Trocar só o que está entre < >. **Anexar, nesta ordem: 1º a folha da avatar, a `nora-v5b-blueprint.png`; 2º o print do viral.**
 ```
 Gere uma foto só, vertical 9:16. A primeira imagem é a folha da minha modelo: várias vistas da mesma mulher. Não reproduza a folha, os quadros nem os textos dela. Coloque essa mulher no mesmo ambiente da segunda imagem, que é a referência, mantendo exatamente a mesma pose, posição, iluminação e enquadramento da referência
 
@@ -32,11 +32,11 @@ Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparên
 - **No vídeo:** a imagem boa faz o trabalho, e o pedido ao Muse é curto. Na "Ideia visual" do app, uma linha basta: ela pisca, às vezes tira o olho da câmera e volta, sem pose de propaganda. A câmera mexe só se a do viral mexer.
 
 ## Como usar na Nora
-1. **A imagem 1 é a folha da avatar**, a `MATERIAIS-NORA-V5/nora-v5-blueprint.png` (a `nora-v5b-blueprint` quando aprovada). **Corrigido em 24/12/2026 ~21h38:** aqui dizia para anexar a `nora-v5-foto.png`, contra a 9.0 do `REGRAS-DA-NORA.md`; na foto as sardas são um borrão com ruga e vermelho, e a imagem das letras do nome herdou isso. É também o jeito do th (a call de 16/12): o print + o blueprint.
+1. **A imagem 1 é a folha da avatar**, a `MATERIAIS-NORA-V5/nora-v5b-blueprint.png` (desde 25/12/2026 ~14h38). **Corrigido em 24/12/2026 ~21h38:** aqui dizia para anexar a `nora-v5-foto.png`, contra a 9.0 do `REGRAS-DA-NORA.md`; na foto as sardas são um borrão com ruga e vermelho, e a imagem das letras do nome herdou isso. É também o jeito do th (a call de 16/12): o print + o blueprint.
 2. **A imagem 2** é o print de um quadro nítido do viral copiado, tirado por mim do vídeo da mineração. Fora da cópia, um take com cara de celular (o Felps indica a @soma_chhaya). O print com luz forçada ou cara de IA não serve: o defeito passa para a Nora.
 3. **Na cópia 100%, o prompt da Nora, acima.** (A troca da roupa e o parágrafo da pele são nossos, não do Felps.)
 4. **Se a pessoa do viral for real, e não IA** (a 2.5 do `REGRAS-DA-NORA.md`): eu mando o print com ela coberta, só o cenário, e a pose vai descrita em texto.
-5. **A conferência (trava, a 9.8):** `conferir_imagem.py preparar <imagem> --viral <print>`, abrir a folha e fechar os 10 pontos. O rosto, as sardas, as tatuagens e as mãos contra a folha v5; nada do corpo da outra mulher; sem o texto da tela do viral; a luz e o enquadramento iguais aos do print.
+5. **A conferência (trava, a 9.8):** `conferir_imagem.py preparar <imagem> --viral <print>`, abrir a folha e fechar os 10 pontos. O rosto, as sardas, as tatuagens e as mãos contra a folha v5b; nada do corpo da outra mulher; sem o texto da tela do viral; a luz e o enquadramento iguais aos do print.
 
 6. **O 1º uso (o vídeo das letras do nome, 24/12/2026 ~19h00):** a imagem do prompt da Nora, sem retoque, é a que vai para o vídeo. **Feita no Muse, e não no Nano Banana** (o aluno, 24/12/2026 ~19h34: "Eu fiz no muse a imagem e nao no nano banana"): na próxima, o Muse primeiro. É o que o Alessandro contou no grupo em 24/12 16h07 (o Muse troca cenário e posição melhor que o Nano Banana 3). No grupo, 3 a favor (o briza: "melhor q mt avatar meu que vende") e o Pablo Kelson contra ("cara de IA").
 7. **Nada de retoque pedindo mais textura na pele em cima da imagem pronta** (o aluno, 24/12/2026 ~19h00: "parece que ta com casca no rosto inteiro / ta com mt mancha, mt sarda / acho que prefiro a anterior mesmo, a que mandei no grupo"). O pedido de poros abertos, manchas e vermelho numa pele que já tinha sardas exagera tudo. Se for mexer, só no cabelo, na camisa ou na luz, com a pele "exatamente como está".

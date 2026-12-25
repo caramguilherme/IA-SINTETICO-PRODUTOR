@@ -269,3 +269,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `copy-ia/2026-12-25-chave-no-limao/` (25/12/2026 ~10h37): o 2º vídeo, em andamento (a copy, os 21 takes, o viral assistido, a Ideia visual e o passo a passo).
 - `MATERIAIS-NORA-V5/PROMPTS-V5B.md` (24/12/2026 ~21h38): os 2 prompts da folha nova da Nora (a foto e o blueprint).
 - `ferramentas-painel/testes/testar_legenda.py` (25/12/2026): o teste da ficha com a legenda do post e o comentário fixado.
+- `MATERIAIS-NORA-V5/nora-v5b-blueprint.png` e `nora-v5b-foto.png` (25/12/2026 ~14h38): a folha e a foto da Nora em uso.

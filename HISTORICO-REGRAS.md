@@ -354,3 +354,6 @@ Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparên
 
 ## A 6.2, até 25/12/2026
 "2. Link só no story (STORYIG no Insta, FACE no Face) e no comentário da Página. Nunca na bio, nunca encurtador." Ganhou a DM automática da Página quando o aluno a ligou (25/12/2026 ~03h31).
+
+## 25/12/2026 ~14h38: a folha da avatar (a 8.1, a 9.0 e a 9.8)
+De 04/12 a 25/12/2026 valeu a `MATERIAIS-NORA-V5/nora-v5-blueprint.png` ("a partir do nora92, e do aq02"; os prompts em `MATERIAIS-NORA-V5/PROMPTS.md`). Agora vale a `nora-v5b-blueprint.png`, a mesma mulher.

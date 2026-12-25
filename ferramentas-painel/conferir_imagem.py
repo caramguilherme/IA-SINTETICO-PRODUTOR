@@ -10,7 +10,7 @@ A trava_resposta.py não deixa sair "pode usar essa imagem" sem uma APROVADA dos
 O que ela NÃO garante: que o meu olho acertou. As medidas (detalhe da pele, nitidez do fundo) só apontam onde olhar."""
 import argparse, datetime, hashlib, json, os, secrets, sys
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); FICHAS = os.environ.get('FICHAS_DIR') or os.path.join(RAIZ, 'ferramentas-painel', 'fichas')
-REG = os.path.join(FICHAS, '.imagens.json'); NORA = os.path.join(RAIZ, 'MATERIAIS-NORA-V5', 'nora-v5-foto.png')
+REG = os.path.join(FICHAS, '.imagens.json'); NORA = os.path.join(RAIZ, 'MATERIAIS-NORA-V5', 'nora-v5b-foto.png')
 ITENS = ['a mesma Nora: rosto, olhos castanhos, sardas, loiro com a raiz escura, idade de ~40 (contra a foto v5)',
          'as mãos: 5 dedos, unhas e articulações certas, o braço ligado ao corpo; as tatuagens no lugar, se o braço aparece',
          'a pele de verdade: poros finos e as sardas da folha, em pontinhos; sem pele lisa nem filtro, e sem casca, mancha, ruga ou vermelho a mais',

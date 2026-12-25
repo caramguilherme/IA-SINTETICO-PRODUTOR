@@ -34,7 +34,7 @@
 **Assinar não resolveu para quem contou:** a Raissa Cedro ("Trava do mesmo jeito"), a Eduarda Fernandes e o Bruno Freitas ("uns 3 vídeos"). O Gustavo respondeu um "s" no fórum em 17/12, mas não dá para saber a qual de 2 perguntas.
 
 ## 4. O passo a passo de um vídeo no Muse
-1. **A imagem** sai no Nano Banana do Flow, com a folha `nora-v5-blueprint.png` e a foto da v5. Escrever sempre o cabelo, os olhos e as sardas: sem isso, em 17/12 saiu outra mulher.
+1. **A imagem** sai no Nano Banana do Flow, com a folha `nora-v5b-blueprint.png`. Escrever sempre o cabelo, os olhos e as sardas: sem isso, em 17/12 saiu outra mulher.
 2. **A copy em blocos** de 24 a 26 palavras por take de 10 s, no máximo 30, cortando no fim da frase.
 3. **Uma conversa nova para cada vídeo** (o Pablo Kelson: segura a avatar).
 4. **Até 6 clipes por mensagem.** Nas mensagens seguintes, anexar a imagem de novo.
