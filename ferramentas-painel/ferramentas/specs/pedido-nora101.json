@@ -1,0 +1,17 @@
+{
+ "nome": "nora101",
+ "o_que_e": "as letras do nome (m06, @antoiinehayes), cópia 100%, só a data trocada; a tela do viral: 11:11 ✨ no alto à direita o vídeo todo, a seta de figurinha que pula no CTA, sem frase no topo",
+ "entradas": ["/tmp/claude-0/s/226976155520/scratchpad/nora101/baixado/V01-FINAL.mp4"],
+ "copy": "copy-ia/2026-12-24-letras-do-nome/TAKES-GS-FOCUS-HUB.txt",
+ "preset": "nora",
+ "mudar": {"seta": {"x": 0.133, "de": 0.80, "ate": 0.873, "cor": "#F5081E", "borda": "#FFFFFF", "pula": {"cada": 0.6, "altura": 0.029}}},
+ "numeros": [{"t": "11:11 ✨", "x": 0.855, "y": 0.17, "ini": 0, "fim": 999}],
+ "cta_frase": "tap my profile picture",
+ "cortes_a_mao": {"V01-FINAL.mp4": [[100.558, 100.780]]},
+ "palavra_certa": [{"era": "2222", "fica": "222", "ini": 100.28}],
+ "por_que_o_corte": "ela falou two 4 vezes na cena 18; a copy pede 3",
+ "sem_sons": "o viral (m06) não tem efeito nenhum fora da música (ONDE-ENTRAM-OS-SONS.md da mineração de 24/12)",
+ "musica": "/tmp/claude-0/s/226976155520/scratchpad/nora101/horizons-150s.wav",
+ "musica_de": "02-horizons.mp3, de 30 a 150 s, esticada com o musicas/esticar.py",
+ "saida": "/tmp/claude-0/s/226976155520/scratchpad/nora101/editado"
+}

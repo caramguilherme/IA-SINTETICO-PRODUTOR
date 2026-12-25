@@ -20,7 +20,7 @@ As 17 que o aluno mandou em 24/12/2026 (a pasta do Drive dele). São as mesmas q
 | 17 | In this shirt (instrumental) | 4:32 | órgão, bem cheio, volume parado | sim, mais pesado |
 | 12 | MUSICA 04 | 1:39 | coro e ambiente; entra cheia aos 20 s, some depois de 1:20 | só em vídeo curto, com `"musica_ini": 15` |
 | 06 | Jacob and the Stone | 1:39 | coro e cordas (trilha do filme Minari); some depois de 1:10 | só em vídeo de até ~1:10 |
-| 02 | horizons | 3:03 | coro; os primeiros 18 s quase não se ouvem | sim, com `"musica_ini": 36` (testada) |
+| 02 | horizons | 3:03 | coro; os primeiros 18 s quase não se ouvem | sim, com `"musica_ini": 36` (testada) até ~1:50 de vídeo; em vídeo maior ela some no fim (a parte cheia vai de 30 a 150 s): esticar com o `esticar.py` (o nora101, 25/12/2026) |
 | 13 | MUSICA 06 | 2:07 | ambiente que dá esperança; só entra aos 35 s | sim, com `"musica_ini": 40` (sobram ~1:20) |
 | 14 | NOSTALGIA 955 | 2:15 | ambiente; **depois de 1:35 é silêncio** | só em vídeo de até ~1:30 |
 | 07 | Skins (KREZUS) | 5:07 | eletrônica, com batida e pedaços de voz | não |

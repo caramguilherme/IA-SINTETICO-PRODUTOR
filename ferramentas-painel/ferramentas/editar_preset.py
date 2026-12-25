@@ -14,11 +14,13 @@ pedido.json:
  "mudar": {"caixa": {"altura": 0.15}},         só o que este vídeo muda no preset (a tela do viral copiado)
  "caixa": ["SOMEONE IN [HEAVEN]", "IS BESIDE YOU"],   [ ] = a palavra em destaque; sem a chave, sem caixa
  "numeros": [{"t": "222", "x": 0.83, "y": 0.23, "ini": 0, "fim": 999}],
+ "mudar": {"seta": {"borda": "#FFFFFF", "pula": {"cada": 0.6, "altura": 0.029}}} = a seta de figurinha que pula, se o viral tiver
  "cta_frase": "so open my stories",            onde a seta entra; sem ela, o achar_cta.py; "seta": false para não ter
  "som_do_hook": true,                              os 3 sons do aluno no hook (24/12/2026, a 12.4a): os 2 risers subindo o hook inteiro e o estalo no fim dele
  "sons": [...], "sons_de": "…",                iguais aos do editar_video.py (regra 12.4b), ou "sem_sons": "<motivo>"
  "musica": "…/musica.mp3",                     ou "sem_musica": "<motivo>"; "musica_ini": 18 = começar a música no segundo 18 dela (a que demora a entrar); "musica_db": -12 = o volume da música, no lugar dos -15 de sempre
- "cortar": true, "saida": "<pasta>"
+ "cortar": true, "palavra_certa": [{"era": "2222", "fica": "222", "ini": 100.28}], a legenda da palavra que um "cortes_a_mao" mudou
+ "saida": "<pasta>"
 }
 O que faz, na ordem do documento (parte 5): confere os takes contra a copy → transcreve por palavra → corta os silêncios e mede no
 áudio (reprovou = não renderiza) → aplica o preset → mistura voz, sons e música sem passar de 0 dB → chama o qa_video.py no final
@@ -150,8 +152,31 @@ def png_caixa(W, H, linhas, c, extra):
     return im
 
 
+EMOJI = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'
+
+
+def png_numero(W, H, x, c, f):
+    """o número fixo na tela, com o emoji colorido se o viral tiver ("11:11 ✨", 25/12/2026): a letra não tem emoji, e ele sairia como um quadrado."""
+    m = re.match(r'(.*?)\s*([\u2600-\u27bf\U0001f300-\U0001faff]\ufe0f?)$', x['t']); im = camada(W, H)
+    q = letra(W, H, [[m.group(1) if m else x['t']]], f, dict(c, sombra=3), H * x['y'], 60); dx = 0
+    if m:
+        if not os.path.exists(EMOJI): sys.exit('falta a fonte dos emojis (NotoColorEmoji): tirar o emoji do número ou pedir o ok do aluno para baixar')
+        e = Image.new('RGBA', (136, 136), (0, 0, 0, 0)); ImageDraw.Draw(e).text((0, 0), m.group(2)[0], font=ImageFont.truetype(EMOJI, 109), embedded_color=True)
+        h = int(f.size * 1.02); e = e.crop(e.getbbox()); e = e.resize((max(1, round(e.width * h / e.height)), h), Image.LANCZOS); lt = f.getlength(m.group(1)); vao = f.size * .26
+        q.alpha_composite(e, (int(W / 2 + lt / 2 + vao), int(H * x['y'] - h / 2 - f.size * .02))); dx = -(vao + e.width) / 2  # o par inteiro centrado no "x"
+    im.alpha_composite(q.transform(q.size, Image.AFFINE, (1, 0, W / 2 - W * x['x'] - dx, 0, 1, 0)))
+    return im
+
+
 def png_seta(W, H, c):
     im = camada(W, H); cx, y0, y1 = W * c['x'], H * c['de'], H * c['ate']
+    if c.get('borda'):  # a seta de figurinha (a haste que alarga em cima, com a borda clara), como na mineração de 24/12/2026
+        h = y1 - y0; l = h * .32; pts = [(cx - l * .42, y0), (cx + l * .42, y0), (cx + l * .27, y1 - h * .36), (cx + l, y1 - h * .36), (cx, y1), (cx - l, y1 - h * .36), (cx - l * .27, y1 - h * .36)]
+        S = 3; g = Image.new('RGBA', (W, int(h * 1.3)), (0, 0, 0, 0)).resize((W * S, int(h * 1.3) * S)); d = ImageDraw.Draw(g); oy = y0 - h * .15; q = [(a * S, (b - oy) * S) for a, b in pts]
+        for cor, b in ((EV.EST.hexrgb(c['borda']) + (255,), h * .10), (EV.EST.hexrgb(c['cor']) + (255,), h * .035)):
+            d.polygon(q, fill=cor); d.line(q + [q[0], q[1]], fill=cor, width=int(b * S), joint='curve'); [d.ellipse((a - b * S / 2, e - b * S / 2, a + b * S / 2, e + b * S / 2), fill=cor) for a, e in q]
+        im.alpha_composite(g.resize((W, int(h * 1.3)), Image.LANCZOS), (0, int(oy)))
+        return im
     for o, cor in ((4, (0, 0, 0, 110)), (0, EV.EST.hexrgb(c['cor']) + (255,))):
         g = camada(W, H); d = ImageDraw.Draw(g); d.line([(cx + o, y0 + o), (cx + o, y1 - 40 + o)], fill=cor, width=22)
         d.polygon([(cx - 52 + o, y1 - 70 + o), (cx + 52 + o, y1 - 70 + o), (cx + o, y1 + o)], fill=cor)
@@ -224,7 +249,12 @@ def main():
     for ne, e in enumerate(ent):
         v = som(e); cache = os.path.join(tmp, f'palavras-{os.path.basename(e)}-{len(v)}-{o.modelo}.json')
         if not os.path.exists(cache): json.dump(QA.transcrever(v, o.modelo, copy[ne] if len(ent) == len(copy) else ' '.join(copy)), open(cache, 'w'))
-        pal = json.load(open(cache)); cs = silencios(v, C['corte']) if P.get('cortar', True) else []
+        pal = json.load(open(cache))
+        for x in P.get('palavra_certa', []):  # a palavra que o corte à mão mudou: a transcrição é de antes do corte
+            i = [k for k, w in enumerate(pal) if w[0].strip('.,!?') == x['era'] and abs(w[1] - x['ini']) < 1]
+            if len(i) != 1: sys.exit(f'"palavra_certa": achei {len(i)} "{x["era"]}" perto de {x["ini"]} s, e tem de ser 1')
+            pal[i[0]] = [x['fica'], x['ini'], pal[i[0]][2]]
+        cs = silencios(v, C['corte']) if P.get('cortar', True) else []
         cs += [tuple(c) for c in P.get('cortes_a_mao', {}).get(os.path.basename(e), [])]; cs.sort()
         ruins += [f'{os.path.basename(e)} {r}' for r in medir_cortes(v, [c for c in cs if list(c) not in P.get('cortes_a_mao', {}).get(os.path.basename(e), [])], pal)]
         t = 0.0; meus = []
@@ -297,15 +327,17 @@ def main():
     fix = []
     if P.get('caixa'): fix.append((png_caixa(W, H, P['caixa'], C['caixa'], o.fontes), C['caixa']['ini'], C['caixa']['fim']))
     for x in P.get('numeros', []):
-        c = dict(C['numeros'], **{k: x[k] for k in ('cor', 'tamanho') if k in x}); im = camada(W, H); f = fonte(c, o.fontes); q = letra(W, H, [[x['t']]], f, dict(c, sombra=3), H * x['y'], 60)
-        im.alpha_composite(q.transform(q.size, Image.AFFINE, (1, 0, W / 2 - W * x['x'], 0, 1, 0))); fix.append((im, x.get('ini', 0), x.get('fim', 10 ** 6)))
-    if cta is not None: fix.append((png_seta(W, H, C['seta']), cta, 10 ** 6))
+        c = dict(C['numeros'], **{k: x[k] for k in ('cor', 'tamanho') if k in x}); fix.append((png_numero(W, H, x, c, fonte(c, o.fontes)), x.get('ini', 0), x.get('fim', 10 ** 6)))
+    if cta is not None: fix.append((png_seta(W, H, C['seta']), cta, 10 ** 6, C['seta'].get('pula')))
     args = ['ffmpeg', '-v', 'error', '-y', '-i', base, '-f', 'concat', '-safe', '0', '-i', lst]; fil = [f'[1:v]fps={C["tela"]["fps"]},format=rgba,setpts=PTS-STARTPTS[lg]', '[0:v][lg]overlay=0:0:eof_action=pass[v]']; ult = 'v'; k = 2
-    for im, a, z in fix:
+    for im, a, z, *pula in fix:
         a, z = max(0, rel(a)), min(dur, rel(z))
         if z - a < .04: continue
         p = os.path.join(tmp, f'f{sufixo}{k}.png'); im.save(p); args += ['-loop', '1', '-framerate', str(C['tela']['fps']), '-t', f'{z + .1:.3f}', '-i', p]
-        fil.append(f"[{ult}][{k}:v]overlay=0:0:enable='between(t,{a:.3f},{z:.3f})'[v{k}]"); ult = f'v{k}'; k += 1
+        yy = 0
+        if pula and pula[0]:  # a seta que pula: parada embaixo metade do tempo, sobe em 3 degraus e volta de uma vez (medido no viral, 24 quadros por segundo)
+            s, alt = pula[0]['cada'], pula[0]['altura'] * H; q = f'mod(t-{a:.3f},{s})/{s}'; yy = f"'if(lt({q},.52),0,if(lt({q},.68),{-alt * .36:.0f},if(lt({q},.83),{-alt * .65:.0f},{-alt:.0f})))'"
+        fil.append(f"[{ult}][{k}:v]overlay=0:{yy}:enable='between(t,{a:.3f},{z:.3f})'[v{k}]"); ult = f'v{k}'; k += 1
     # 5: voz + sons + música, sem passar do pico
     sons = [dict(s, pico_em=rel(s['pico_em']) if not isinstance(s['pico_em'], str) else s['pico_em']) for s in P.get('sons', [])]
     sons = [s for s in sons if isinstance(s['pico_em'], str) or 0 <= s['pico_em'] <= dur]; am = '0:a'
