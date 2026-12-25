@@ -44,6 +44,13 @@ As 3 telas das 10h06 estão aqui; as das 10h07 a 10h09 têm a foto do aluno e fi
 - **A linha do tempo:** 03h31 a DM ligada; 03h41 o vídeo; ~08h15 a 1ª DM; antes das 10h01 a queda; ~10h04 a Página de volta. A DM saiu até ~1h45 antes da queda; é perto, não é prova, e só se vê 1 mensagem.
 - **O que falta saber:** se a restrição do perfil deixa mexer na Página (as telas das 10h06 a 10h09 são de depois da volta).
 
+## Tirar o Insta pessoal da Central de Contas do Face (25/12/2026 ~10h19)
+O aluno: "Eu preciso desvincular meu insta desse face, pq ai nao cai mais o insta". **Decisão dele; aprovo.** Desde 13/12 os 2 estavam na mesma Central (Face, Insta caramguilherme, a conta Meta do Muse de conversa e o Threads).
+- **A favor:** o Eric Veiga ("perdi meu insta com o face, porque esqueci de desvincular", 24/11; e, em 25/11, "desvincula da meta também"); o João Makuch (19/11) perdeu 5 contas da mesma Central.
+- **Não é garantia:** o BH Scale (13/12 13h18), "eu desvinculei meu insta do fb, mas uma pagina minha caiu e meu insta caiu tb (ja recuperei)". A Meta também liga por telefone, e-mail e aparelho.
+- **O caminho (a ajuda da Meta, meta.com/help/accounts-center/589288436078759, e o guia do Tecnoblog):** no app do Insta, perfil → menu → Central de Contas (pode aparecer "Conta Meta") → Contas → "Remover" ao lado do caramguilherme → Remover conta → Continuar → Sim, remover. A conta não é apagada; vai para uma Central só dela. **Antes:** uma senha própria do Insta, o e-mail e o telefone conferidos.
+- **O que segue exposto:** o Face pessoal, enquanto a Página da Nora estiver nele (o Eric Veiga: "deixar ela no teu perfil é muito arriscado"). A decidir depois que a restrição sair.
+
 ## O que contar ao aluno
 - **A restrição até 24/01/2027:** o perfil não gerencia Página até lá; é o que sobra resolver, pela análise ou pelo atendente.
 - **O motivo novo, "bullying and harassment":** diferente do de 13/12; o Kleber recebeu o mesmo depois de um comentário com link.

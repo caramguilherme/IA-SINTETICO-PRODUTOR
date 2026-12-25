@@ -10,6 +10,7 @@ O perfil voltou. Falta tirar a restrição de Páginas, que vai até 24/01/2027.
 2. **Sem o botão:** o assistente de suporte, pedindo um atendente humano (a Mary conseguiu por volta da 1h).
 3. **As Páginas:** tocar em "Campeonatos do Caram" (a que está com problema), ver o motivo, pedir a análise dela e olhar se tem post que não foi seu. A da Nora já voltou, às ~10h04 (25/12/2026 ~10h16).
 4. **O Insta pessoal** já abre (25/12/2026 ~10h14); voltou (25/12/2026 ~10h12): abrir "Informações de perfil" na "Limpeza da conta" e ver se alguma mudança não foi sua. **O Insta da Nora:** o Status da conta, pelo GeeLark.
+4a. **Tirar o Insta pessoal da Central de Contas do Face** (25/12/2026 ~10h19, decisão sua): primeiro a senha própria do Insta, depois Central de Contas → Contas → Remover, ao lado do caramguilherme.
 4b. **As senhas, pelo celular, hoje:** o Gmail, o Face, o Insta; saindo dos outros aparelhos. Depois, o "Onde você fez login" da Central de Contas.
 5. **As 2 automações:** desligar assim que o Business Suite deixar.
 
