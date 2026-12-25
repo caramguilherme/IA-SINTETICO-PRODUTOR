@@ -37,3 +37,14 @@ Every take: she leans forward with her forearms on the same white marble kitchen
 
 ## O hook do viral, visto de novo (25/12/2026 ~14h45)
 **Não tem corte:** é um plano só, em 1ª pessoa, do 1º quadro (a chave encostando no limão) até a porta da geladeira fechando. O 1º quadro está em `hook-1o-quadro-do-viral.jpg`.
+
+## O Muse antes deste vídeo (25/12/2026 ~15h09, o print da checagem das 15h07)
+| Conta | % da semana | Renova | Clipes já feitos no nora101 |
+|---|---|---|---|
+| Muse 6 | 39% (era 37% à 1h56) | 27/12 | 5 |
+| Muse 7 | 37% | 31/12 | 8 |
+| Muse 8 | 0% (renovou) | 01/01 | 0 na semana nova |
+| Muse 9 | 38% | 31/12 | 6 |
+- **A imagem da cozinha parece ter custado ~2% da semana** (a Muse 6 foi de 37% para 39% entre as 2 checagens; 1 medida, e não sei em que conta ele a fez).
+- **A conta:** 21 clipes a ~5,1% dão ~107%; sobram 286% nas 4. Pelo rodízio (sempre a de menor %), a Muse 8 leva os primeiros, e as 4 terminam perto de 55%. **Pelo teto de ~12 clipes por conta, sobram 29, e a Muse 7 e a 8 podem chegar perto dele:** é o teste que faltava.
+
