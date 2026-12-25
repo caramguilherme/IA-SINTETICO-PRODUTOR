@@ -15746,3 +15746,10 @@ oq achou, ta boa ou ta com cara de ia?
 mano, segunda a tarde vou fazer uma call com o marcus, um amigo do mvm
 quer colar? ai nois 3 troca ideia
 ```
+
+## RECEBIDO (24/12/2026 ~21h24; th (th04264), pelo WhatsApp, as mensagens de 24/12 20h35, mandadas pelo aluno em print, `MATERIAIS-DMS-COLADAS/2026-12-24-th-20h35-whatsapp.txt`)
+- **Enviado (19h47), na versão do aluno:** a 1ª mensagem de ~19h34 ("salve zika / essa eu fiz no muse mesmo…"). O convite para a call de segunda não aparece no print.
+- **Recebido (20h35, à pergunta se a imagem tem cara de IA; relato de 1 pessoa, regra 1.9; o ★ 13):** "mano ta boa / da para melhorar eu acho esse aspecto de IA / no krea".
+- **O aluno (20h52), por conta dele:** "como assim? / nao manjo oq eh isso". **A vez é do th.**
+- **O que fica:** ele usa ou conhece o **Krea** para tirar a cara de IA da imagem; como faz, falta saber. No quadro vivo (as ferramentas).
+
