@@ -130,7 +130,7 @@
 3. Todo prompt leva o perfil de voz LIVRE da Nora + o texto de consistência de voz (`voz_consistencia.py`). (19/11, 23/11)
 6. Movimentação sem nenhuma palavra da fala; a SPEECH RULE (só as palavras do take, uma vez, e boca fechada no fim). (P32, P33)
 7. Se recusar: "Generate prompt X again, exactly as written"; nunca deixar o Muse reescrever a fala. (18/11)
-8. **O limite é ~12 takes por conta a cada 7 dias** (confirmado em 17/12/2026, também na conta americana com 5 bi de tokens: nem os tokens, nem a VPN, nem o vídeo inteiro numa mensagem furam; na regra desde 23/12/2026 ~10h46). Se aparecer outro limite, você avisa e eu ajusto.
+8. **O limite é de ~13 vídeos por conta a cada 7 dias** (**13 vídeos por conta em 7 dias corridos** (medido em 25/12/2026 ~15h47, pelos 2 logs do app: a Muse 6 parou no 14º, com 5 + 8; a 7 e a 8, com 8 + 5; a 9 parou com 6 + 5, 2 a menos do que as outras no que o log mostra). A tentativa refeita conta, a que falhou não. **A barra de % não vale para isso:** a Muse 8 tinha voltado a 0% e parou igual; antes, ~12, confirmado em 17/12/2026, também na conta americana com 5 bi de tokens: nem os tokens, nem a VPN, nem o vídeo inteiro numa mensagem furam; na regra desde 23/12/2026 ~10h46). Se aparecer outro limite, você avisa e eu ajusto.
 9. Nunca perguntar o saldo de créditos ou de tokens: você avisa quando acabar. (16/11)
 
 12. **Nada de clipe de mão desenhando ou escrevendo** (o B-roll do passo a passo), salvo pedido seu. O Muse faz o traço aparecer sozinho. (decisão sua, 01/12 ~02h20: "eu nao vou fazer mais esses hook visuais nao… fica me dando prompt porco, sem detalhes, e dps eu tenho que ficar refazendo video 2h20 da manha")

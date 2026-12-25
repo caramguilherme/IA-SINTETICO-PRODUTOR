@@ -9,7 +9,7 @@
 |---|---|---|
 | 18 a 21/11 | 35 clipes gastaram 92% da semana grátis (~2,6% cada) | os seus prints |
 | 14/12 | ~50 takes por conta a cada 24 h | relatos da turma |
-| **desde 16/12** | **~12 takes por conta a cada 7 dias** | o seu teste de 17/12, o th, o Murilo Miranda |
+| **desde 16/12** | **~12 takes por conta a cada 7 dias; medido em 25/12/2026: 13 vídeos, contando os refeitos** | o seu teste de 17/12, o th, o Murilo Miranda |
 
 - **O que não fura o limite:** os tokens a mais, a conta americana e pedir o vídeo inteiro de uma vez. Você testou os três juntos em 17/12: travou no 13º take.
 - **O limite de vídeo é separado** da barra de % da semana e dos tokens. Ter 5 bilhões de tokens não dá mais vídeo.

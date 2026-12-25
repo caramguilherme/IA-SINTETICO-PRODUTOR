@@ -48,3 +48,15 @@ Every take: she leans forward with her forearms on the same white marble kitchen
 - **A imagem da cozinha parece ter custado ~2% da semana** (a Muse 6 foi de 37% para 39% entre as 2 checagens; 1 medida, e não sei em que conta ele a fez).
 - **A conta:** 21 clipes a ~5,1% dão ~107%; sobram 286% nas 4. Pelo rodízio (sempre a de menor %), a Muse 8 leva os primeiros, e as 4 terminam perto de 55%. **Pelo teto de ~12 clipes por conta, sobram 29, e a Muse 7 e a 8 podem chegar perto dele:** é o teste que faltava.
 - **Na fila:** entrou às 15h05 de 25/12/2026; o roteiro pronto às 15h08, o 1º pedido ao Muse às 15h09, 2 contas ao mesmo tempo. O log fala em "2 ângulo(s)" e em "headline, números neon e zoom": é a mesma frase do nora101, que saiu com 1 imagem só e sem texto na tela.
+
+## O que o Muse fez neste vídeo (25/12/2026 ~15h47, pelo log)
+| Conta | Vídeos no nora101 (24/12, 20h01 a 20h38) | Vídeos aqui (25/12, 15h09 a 15h43) | Soma | Recusou |
+|---|---|---|---|---|
+| Muse 6 | 5 | 8 | **13** | 15h43, na cena 19 |
+| Muse 7 | 8 | 5 | **13** | 15h33, na cena 15 |
+| Muse 8 | 8 | 5 | **13** | 15h20, na cena 8, com a barra em 25% |
+| Muse 9 | 6 | 5 | 11 | 15h33, na cena 16 |
+- **17 takes prontos no Muse** (1 a 16 e o 18), em 34 min. **Refeitos, 6:** o 3 e o 6 (repetiu palavras), o 10 (a cor dos olhos), o 15, o 16 e o 17 (a boca fora da voz). O 15 ficou com o "melhor take" (0,381; o mínimo do app é 0,4): **olhar a boca na edição.** O 14, sem aviso.
+- **Foram para o Flow:** o 17 (falhou na 2ª tentativa), o 19, o 20 e o 21. **Na edição:** a voz, o rosto, a pele e a luz desses 4 contra os outros.
+- **A conta que faltou:** sobravam 23 vagas, e o vídeo precisava de 27 (21 + 6 refeitos).
+
