@@ -47,4 +47,4 @@ Every take: she leans forward with her forearms on the same white marble kitchen
 | Muse 9 | 38% | 31/12 | 6 |
 - **A imagem da cozinha parece ter custado ~2% da semana** (a Muse 6 foi de 37% para 39% entre as 2 checagens; 1 medida, e não sei em que conta ele a fez).
 - **A conta:** 21 clipes a ~5,1% dão ~107%; sobram 286% nas 4. Pelo rodízio (sempre a de menor %), a Muse 8 leva os primeiros, e as 4 terminam perto de 55%. **Pelo teto de ~12 clipes por conta, sobram 29, e a Muse 7 e a 8 podem chegar perto dele:** é o teste que faltava.
-
+- **Na fila:** entrou às 15h05 de 25/12/2026; o roteiro pronto às 15h08, o 1º pedido ao Muse às 15h09, 2 contas ao mesmo tempo. O log fala em "2 ângulo(s)" e em "headline, números neon e zoom": é a mesma frase do nora101, que saiu com 1 imagem só e sem texto na tela.
