@@ -2,19 +2,19 @@
 
 Regra (P38, 22/10/2026): tudo que o aluno confirmar fica aqui no mesmo turno. Nunca perguntar de novo o que está aqui; se um fato mudar, atualizar a linha e a data. Se eu não tiver certeza, procurar aqui e nas `LICOES-FLOW-E-PROMPTS.md` antes de perguntar.
 
-## HOJE (posto em dia no 4º pente fino, 23/12/2026 ~18h07): o que vale agora
+## HOJE (posto em dia em 25/12/2026 ~14h14): o que vale agora
 > O resto do arquivo é o detalhe e o histórico, com a data de cada fato. **Onde uma linha antiga discordar desta parte, vale esta.** Fato que muda: acertar aqui também.
 - **Contas:** 1 avatar, com o Insta @norakensleytarot (só pelo GeeLark, com a proxy de Los Angeles paga até 09/01/2027) e a Página "Nora Kensley" no perfil pessoal do aluno, restrita a EUA, Canadá, Reino Unido, Austrália e Nova Zelândia. Insta e Face não vinculados. Nada de Página nova da Nora.
 - **Avatar:** a v5, ~40 anos (`MATERIAIS-NORA-V5/nora-v5-blueprint.png`), com 9 vídeos no Insta.
 - **Funil:** o Manifestation (Auraly); 2 links, o STORYIG e o FACE, na seção "Postagem e métricas"; copiar sempre o link inteiro, com o `aff`.
-- **Postagem:** 4 vídeos por dia, 13h, 17h, 19h e 0h, o mesmo no Insta e no Face (23/12/2026 ~12h29), quando a produção destravar. O último post foi o nora100, em 15/12 14h20.
+- **Postagem:** 4 vídeos por dia, 13h, 17h, 19h e 0h, o mesmo no Insta e no Face (23/12/2026 ~12h29), quando a produção destravar. O último post foi o nora101, em 25/12 às 03h41, o 1º da volta.
 - **Onde fica o link:** no story das 2 redes e no 1º comentário fixado do Face. Fora da bio e sem direct com link.
 - **A Índia no Insta (25/12/2026 ~03h38):** a idade mínima de 25 para a Índia está ligada desde outubro; a tradução automática do Reel **nunca foi ligada nesta conta** (25/12/2026 ~03h40, os 2 prints: a chave "Translate reel" desligada, o "translation settings" apagado e, ao ligar, a pergunta "Allow Instagram to translate your voice?", que só aparece para quem nunca aceitou; a resposta é "Don't allow translations"). Então a Índia dos aquecimentos não vinha daí. Nos vídeos de venda ela pesa pouco (o nora90 e o nora91 com 42% EUA, o nora92 com 35%; a Índia fora dos 3 primeiros); nos aquecimentos curtos, muito (o aq09, 39%; o aq04, 42%).
 - **Comentários:** desde 22/12 o aluno não responde mais. **A DM automática do Face está LIGADA desde 25/12/2026 ~03h31** (2 automações, "222" e "money", só no Messenger, sem resposta pública, com o link FACE; o `DM-AUTOMATICA-FACE.md`).
 - **Produção:** o GS Focus Hub; 4 contas do Muse (~12 takes por conta a cada 7 dias) e 8 Gmails com o Flow grátis (50 créditos por dia cada; falta o aluno conferir se seguem assim). Sem Flow pago e sem HeyGen ("nao quero assinar heygen", 22/12). **As 8 do Flow e as 4 do Muse estão cadastradas no app desde 24/12/2026 ~19h16** ("cadastrei 8 conta flow e 4 muse na ferramenta do gu"). O 1º vídeo da volta (as letras do nome, 24 takes) mede o limite: anotar a % da semana de cada conta do Muse antes e depois.
-- **Vendas:** 1, em 25/11/2026, US$ 19 de front, do Face.
+- **Vendas:** 1, em 25/11/2026, US$ 19 de front, do Face; a mesma pessoa renovou em 24/12 (US$ 1,30 de comissão).
 - **A rotina do aluno:** no projeto das 9h às ~19h, treino até ~23h, e de volta depois das 23h.
-- **O notebook:** teve um ladrão de senha, contido em 14/12; as senhas ainda não foram trocadas.
+- **O notebook:** teve um ladrão de senha, contido em 14/12; a senha do Insta secundário foi trocada em 25/12; as outras, "depois a gente altera" (25/12/2026 ~14h14).
 
 ## O resumo de novembro e dezembro (pente fino de 06/11/2026, revisto em 13/11/2026 ~01h; vencido em parte, vale o HOJE acima; o detalhe e a data de cada fato estão nas seções abaixo)
 - **Contas:** Insta @norakensleytarot (Nora v2) e a Página "Nora Kensley" no Face, dentro do perfil pessoal do aluno, com restrição de país **conferida no print de 06/11/2026: "Mostrar somente para certos países" = Estados Unidos, Canadá, Reino Unido, Austrália e Nova Zelândia** (todos Tier 1; nenhum país da Europa, que faz a automação de DM sumir); Insta e Face **não vinculados**; perfil marcado como IA; nunca ligar a monetização do Face; a única restrição é a da conta de anúncios "Gerenciador 1" (não mexer).

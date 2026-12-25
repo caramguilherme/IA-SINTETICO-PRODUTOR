@@ -2,20 +2,17 @@
 
 O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
-## 0-AGORA (23/12/2026 ~18h06, na contatocaram; ler esta primeiro)
-1. **A branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`. **O commit vai para a branch e para a `main`** (a 1.16), **só com o repositório privado** (`gh api repos/caramguilherme/ia-sintetico-produtor --jq .private` dando `true`; privado desde 23/12/2026 ~12h18).
-2. **Ler:** o `CLAUDE.md` inteiro (a seção 1 é o estado de hoje) e o `PENDENCIAS-DO-ALUNO.md` (só o que está aberto). Para as conversas com os alunos: "O jeito das conversas", abaixo, o começo do `CONTATOS` (as regras 2f a 2v) e as últimas entradas.
-3. **O que mudou em 22 e 23/12:**
-   - **os horários:** 4 vídeos por dia, 13h, 17h, 19h e 0h, o mesmo vídeo no Insta e no Face (a 7.1);
-   - **a copy:** a cópia 100% da mineração, com o dinheiro e o CTA iguais aos do viral, só as datas trocadas, conferida pelo `conferir_copy.py`; a mineração só com vídeo de até 2 dias;
-   - **o hook:** o último quadro dele vira a imagem do 1º take falado (a 4d); o cenário pela referência, com o prompt do Felps (`.claude/skills/prompt-nano-banana/referencias/`);
-   - **o Face:** não respondemos os comentários; a DM automática está aprovada e adiada pelo aluno ("depois vemos isso", 23/12 ~15h26), junto com o teste do 360p: só quando ele pedir;
-   - **os fatos vencidos:** o aluno tem **4 contas do Muse** ("criei 3 e na 4ª travou" não se diz mais).
-4. **As leituras:** a 50ª do Discord está registrada (os marcadores na seção 1 do `CLAUDE.md`; o que entra na 51ª, no `HISTORICO-DISCORD/PARA-A-PROXIMA-LEITURA.md`). O grupo do WhatsApp foi lido até 23/12/2026 15h01, pela skill `leitura-grupo-wpp`; a próxima exportação vai em outra pasta.
-5. **As mensagens que faltam sair e as retomadas com data:** o `PENDENCIAS`, "As mensagens que faltam mandar".
-6. **O que é local, fora do git:** as marcas em `ferramentas-painel/fichas/` (`.passou.json`, `.alarmes.json`, `.leitura.json`, `.assunto.json`, e o `.a_contar.json`, o que falta contar ao aluno de uma leitura: contar antes de trocar de conta). Na conta nova, rodar a `ficha_aluno.py` e o `conferir_volta.py` de novo antes de salvar uma volta.
-
-7. **As 6 travas de 24/12/2026 ~01h26** (o `ferramentas-painel/LEIA.md`, "As 6 travas"): a busca antes de perguntar ou sugerir, os textos do post, o que contar das leituras, o envio ao GitHub, a hora e as 4 copies que mais se repetem. Quando uma barrar, a mensagem dela diz o que fazer.
+## 0-AGORA (25/12/2026 ~14h14, na contatocaram; ler esta primeiro)
+1. **A branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`. **O commit vai para a branch e para a `main`** (a 1.16). O envio está autorizado sempre ("Enviar sempre", 24/12/2026 ~11h43): depois do commit, `python3 -I ferramentas-painel/trava_envio.py --ok-do-aluno "Enviar sempre"` e o push, sem perguntar e sem falar de repositório público ou privado.
+2. **Ler:** o `CLAUDE.md` inteiro (a seção 1 é o estado de hoje) e o `PENDENCIAS-DO-ALUNO.md`. Para as conversas com os alunos: "O jeito das conversas", abaixo, o começo do `CONTATOS` (as regras 2f a 2v e a 2h4) e as últimas entradas.
+3. **Onde estamos:** a Nora voltou a postar em 25/12. O nora101 (as letras do nome) saiu às 03h41 no Insta e no Face, com o story às 03h10. **Em 26/12, 03h41: os números de 24 h**, contra o nora99 (131) e o nora100 (112).
+4. **Em andamento, o 2º vídeo, a chave no limão** (`copy-ia/2026-12-25-chave-no-limao/COPY.md`, com o passo a passo; no ar até 26/12, pela regra dos 2 dias). Prontos: os 21 takes, o viral assistido e a Ideia visual. **O próximo passo é a folha nova da Nora:** o aluno manda o prompt de blueprint do Gustavo; comparar com o `MATERIAIS-NORA-V5/PROMPTS-V5B.md` e com as dicas do Felps e do Lucas Dusi, e devolver a versão final. Depois: a imagem da fala, o hook no Flow, o app (a velocidade em 1,05) e a edição aqui.
+5. **As contas:** a queda de 25/12 está resolvida (`MATERIAIS-PRINTS-CONTA-25-12/LEIA.md`): o Face, a Página e as mensagens voltaram, e o Insta pessoal saiu da Central de Contas do Face. **A DM automática do Face está ligada** (`DM-AUTOMATICA-FACE.md`); ver se o próximo "222" recebe. As senhas, ele troca depois; não insistir.
+6. **O que mudou desde 23/12:** até 25 palavras por take (a 3.3); a música igual à do viral ou parecida, a -15 dB (a 12.2); o som do hook (a 12.4a); o viral inteiro assistido antes da Ideia visual (a 3.1b f); a imagem parte da folha (a 9.3 e a 9.8); nenhum teste até vender (a 13.3b); a legenda do post e o comentário fixado são prioridade nas DMs (a 2h4 do `CONTATOS`).
+7. **As leituras:** a 50ª do Discord está registrada (os marcadores na seção 1 do `CLAUDE.md`; o que entra na 51ª, no `HISTORICO-DISCORD/PARA-A-PROXIMA-LEITURA.md`). O grupo do WhatsApp foi lido até 24/12/2026 16h14.
+8. **O Hub e o dashboard da contatocaram** estão iguais ao git (25/12/2026 ~14h14).
+9. **O que é local, fora do git (some se a sessão acabar):** as marcas em `ferramentas-painel/fichas/` (na conta nova, rodar a `ficha_aluno.py` e o `conferir_volta.py` de novo antes de salvar uma volta); os vídeos, que são pesados: o final e o do app do nora101 e o viral do limão (o link dele está no `COPY.md`); e as imagens com dado de outras pessoas.
+10. **As 6 travas** (o `ferramentas-painel/LEIA.md`, "As 6 travas"): quando uma barrar, a mensagem dela diz o que fazer.
 
 ## O jeito das conversas (as regras inteiras no topo do `CONTATOS-ALUNOS.md`, os itens 2 a 2v)
 1. **Salvar o colado** em `MATERIAIS-DMS-COLADAS/<data>-<nome>-<hora>.txt`; os áudios, numa pasta própria, transcritos com o `ferramentas-painel/transcrever_audios_dm.py <pasta> <saida.json>`.

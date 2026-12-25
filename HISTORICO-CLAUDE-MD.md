@@ -2807,3 +2807,22 @@ Continuar o projeto da Nora, que vem de outra conta do Claude.
   - **O jeito 2, publicar de novo na conta nova** (se o convite não existir): antes de sair, a conta velha copia o banco para o git (`db_list` de cada coleção: `dias`, `copies`, `refs`, `fatias`, `mineracao`, `ganchos_visuais`, `agentes`, `placar`, `recados`, `plano`, `futuras`, `rotina_dias` e o documento `rotina/modelo`, em `ferramentas-painel/hub/backup-<data>/`); a conta nova publica `ferramentas-painel/hub/index.html` e `boneco.webp`, declara o `db` e o `assets` e grava os documentos (`db_write_files`). **Os prints enviados pela página** são arquivos dessa página: um por um, `read_asset` na velha e `upload_asset` na nova, trocando o id dentro de `copies/<id>.imgs`. O link novo é outro.
 - **O backup mais novo do banco** é o `ferramentas-painel/hub/backup-2026-12-17/` (49 documentos e o `ARQUIVOS.json` para o `db_write_files`); o modelo da Rotina em vigor (13h, 17h, 19h e 0h) é o `ferramentas-painel/hub/rotina-1612.json`.
 - **A imagem do aluno** (o boneco do topo): o arquivo é o `ferramentas-painel/hub/backup-2026-12-17/asset__54926d0d12ee1ff50ac2c2f45145ef3f__boneco-do-aluno.jpg`; na conta nova, `upload_asset` e trocar o id no campo `boneco` do `rotina/modelo`.
+
+---
+
+# Movido do PASSAGEM em 25/12/2026 ~14h14 (o 0-AGORA de 23/12)
+
+### 0-AGORA (23/12/2026 ~18h06, na contatocaram; ler esta primeiro)
+1. **A branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`. **O commit vai para a branch e para a `main`** (a 1.16), **só com o repositório privado** (`gh api repos/caramguilherme/ia-sintetico-produtor --jq .private` dando `true`; privado desde 23/12/2026 ~12h18).
+2. **Ler:** o `CLAUDE.md` inteiro (a seção 1 é o estado de hoje) e o `PENDENCIAS-DO-ALUNO.md` (só o que está aberto). Para as conversas com os alunos: "O jeito das conversas", abaixo, o começo do `CONTATOS` (as regras 2f a 2v) e as últimas entradas.
+3. **O que mudou em 22 e 23/12:**
+   - **os horários:** 4 vídeos por dia, 13h, 17h, 19h e 0h, o mesmo vídeo no Insta e no Face (a 7.1);
+   - **a copy:** a cópia 100% da mineração, com o dinheiro e o CTA iguais aos do viral, só as datas trocadas, conferida pelo `conferir_copy.py`; a mineração só com vídeo de até 2 dias;
+   - **o hook:** o último quadro dele vira a imagem do 1º take falado (a 4d); o cenário pela referência, com o prompt do Felps (`.claude/skills/prompt-nano-banana/referencias/`);
+   - **o Face:** não respondemos os comentários; a DM automática está aprovada e adiada pelo aluno ("depois vemos isso", 23/12 ~15h26), junto com o teste do 360p: só quando ele pedir;
+   - **os fatos vencidos:** o aluno tem **4 contas do Muse** ("criei 3 e na 4ª travou" não se diz mais).
+4. **As leituras:** a 50ª do Discord está registrada (os marcadores na seção 1 do `CLAUDE.md`; o que entra na 51ª, no `HISTORICO-DISCORD/PARA-A-PROXIMA-LEITURA.md`). O grupo do WhatsApp foi lido até 23/12/2026 15h01, pela skill `leitura-grupo-wpp`; a próxima exportação vai em outra pasta.
+5. **As mensagens que faltam sair e as retomadas com data:** o `PENDENCIAS`, "As mensagens que faltam mandar".
+6. **O que é local, fora do git:** as marcas em `ferramentas-painel/fichas/` (`.passou.json`, `.alarmes.json`, `.leitura.json`, `.assunto.json`, e o `.a_contar.json`, o que falta contar ao aluno de uma leitura: contar antes de trocar de conta). Na conta nova, rodar a `ficha_aluno.py` e o `conferir_volta.py` de novo antes de salvar uma volta.
+
+7. **As 6 travas de 24/12/2026 ~01h26** (o `ferramentas-painel/LEIA.md`, "As 6 travas"): a busca antes de perguntar ou sugerir, os textos do post, o que contar das leituras, o envio ao GitHub, a hora e as 4 copies que mais se repetem. Quando uma barrar, a mensagem dela diz o que fazer.

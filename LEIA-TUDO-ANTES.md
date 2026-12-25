@@ -265,3 +265,7 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - **`ferramentas-painel/trava_resposta.py`, `trava_envio.py`, `conferir_post.py`, `contar_leitura.py` e `mineracao/mais_repetidas.py`** (24/12/2026): as 6 travas aprovadas pelo aluno; o uso no `ferramentas-painel/LEIA.md`, "As 6 travas"; o teste em `ferramentas-painel/testes/testar_seis_travas.py`.
 - `ferramentas-painel/mineracao/PROMPT-PERFIL-DA-NORA.md` (24/12/2026 ~17h43): o prompt da extensão do Chrome que lê o Insta da Nora como visitante (as views de todos os Reels e os 20 mais novos abertos); como usar, no `LEIA.md` da mesma pasta.
 - `MATERIAIS-METRICAS-PERFIL-24-12/` (24/12/2026 ~19h22): o perfil da Nora no Insta lido como visitante (`perfil-da-nora.md`, o original; `views-por-video.csv`, os 103 com o link, a hora e as views antes e em 24/12).
+- `copy-ia/2026-12-24-letras-do-nome/` (24 e 25/12/2026): o nora101, o 1º vídeo da volta (a copy, os 24 takes, o prompt e a imagem, os textos do post e o story).
+- `copy-ia/2026-12-25-chave-no-limao/` (25/12/2026 ~10h37): o 2º vídeo, em andamento (a copy, os 21 takes, o viral assistido, a Ideia visual e o passo a passo).
+- `MATERIAIS-NORA-V5/PROMPTS-V5B.md` (24/12/2026 ~21h38): os 2 prompts da folha nova da Nora (a foto e o blueprint).
+- `ferramentas-painel/testes/testar_legenda.py` (25/12/2026): o teste da ficha com a legenda do post e o comentário fixado.

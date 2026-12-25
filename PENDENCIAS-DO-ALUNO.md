@@ -9,7 +9,7 @@ Responda pelo número ou pelo nome do item.
 2. **A DM automática:** destravada (25/12/2026 ~12h19). Só olhar se o próximo "222" recebe a mensagem.
 3. **O Insta da Nora:** o Status da conta, pelo GeeLark.
 4. **O Insta pessoal já saiu da Central do Face** (25/12/2026 ~12h35). O Threads fica onde está (decisão sua, 25/12/2026 ~12h36: "eu nem uso"). Falta, daqui a uns dias, trocar o e-mail e o telefone do Insta, que são os mesmos do Face.
-5. **As senhas, pelo celular, hoje:** o Gmail, o Face, o Insta; saindo dos outros aparelhos. Depois, o "Onde você fez login" da Central de Contas. **Feita:** a do Insta secundário (o de minerar), hoje cedo (25/12/2026 ~12h28).
+5. **As senhas, pelo celular, quando você quiser** (25/12/2026 ~14h14: "depois a gente altera as senhas"): o Gmail, o Face, a Hotmart e a Appyon. A do Insta secundário já foi.
 
 ---
 
