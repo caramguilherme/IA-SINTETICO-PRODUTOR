@@ -28,14 +28,14 @@ Sem efeito fora da fala no viral. A música é um coro angelical, 16 dB abaixo d
 ## Os limites (o que este vídeo mede)
 | Conta do Muse | Antes (24/12/2026 ~19h20, a checagem do app às 19h18 e 19h19) | Renova | Depois |
 |---|---|---|---|
-| Muse 6 | 13% | 27/12 | |
-| Muse 7 | 0% | 31/12 | |
-| Muse 8 | 0% | 25/12 | |
-| Muse 9 | 0% | 31/12 | |
+| Muse 6 | 13% (14% na 1ª cena) | 27/12 | 37%, 5 pedidos, 4,6% cada |
+| Muse 7 | 0% | 31/12 | 37%, 8 pedidos, 4,6% cada |
+| Muse 8 | 0% | 25/12 | 40%, 8 pedidos, 5,0% cada |
+| Muse 9 | 0% | 31/12 | 38%, 6 pedidos, 6,3% cada |
 
 - O app manda cada clipe para a conta com menos % gasto: os 24 takes se espalham pelas 4 (~6 a 8 em cada), e não 12 em 2. O que se mede é a % por take: (o depois menos o antes) ÷ os takes de cada conta.
 - O limite de vídeos do Muse, que o app não mostra, só aparece se alguma conta parar.
-- **Na fila do app:** 24/12/2026 ~19h57 ("troquei a ideia visual, coloquei na fila"). Anotar a hora do 1º clipe e a do vídeo pronto.
+- **Na fila do app:** 24/12/2026 ~19h57 ("troquei a ideia visual, coloquei na fila"). O 1º pedido saiu às 20h01, o último clipe às 20h40 e o vídeo pronto às 20h48: **39 min de clipes, 51 min no total**.
 - **As 8 contas do Flow:** 0 trabalhando, 8 livres (24/12/2026 ~19h20).
 
 ## No GS Focus Hub, campo por campo (24/12/2026 ~19h49)
@@ -46,3 +46,9 @@ Sem efeito fora da fala no viral. A música é um coro angelical, 16 dB abaixo d
 ```
 Every take: she sits at the same wooden desk in the same dark attic room as the first image, leaning toward the camera, both hands resting flat and still on the open book the whole time. She looks straight into the camera and talks like a personal warning to one person: on the warnings she frowns and leans in a little closer, on the good news her eyebrows rise and her face softens into a slight smile. Her head tilts and moves naturally as she talks, and she blinks naturally. She wears the same plain white cotton shirt with a band collar, hidden buttons and long sleeves down to the wrists, and small gold hoop earrings, no other jewelry, no glasses. Same soft natural light from the front, same dark background. The camera does not move. No cards, candles, crystals, phone, text or any other object appears.
 ```
+
+## O que o vídeo mediu (25/12/2026 ~01h50, pelo log do app que o aluno colou)
+- **27 pedidos para 24 clipes** (3 a mais: a cena 9, o Chrome da conta fechou; a 11, o cabelo saiu acinzentado; a 13, a voz diferente), nas 4 contas, **5,1% da semana por pedido**. O Flow: nenhum crédito (a imagem é a nossa, repetida).
+- **Nenhuma conta parou**, com no máximo 8 pedidos numa conta: o teto de ~12 por semana (17/12) não foi testado. **As 2 contas possíveis:** pela barra, ~19 clipes por conta por semana, e sobram ~48 nas 4, 2 vídeos de 24; pelo teto de 12, sobram 21, menos de 1 vídeo. A Muse 8 renova em 25/12 e a 6 em 27/12. O próximo vídeo responde: ver se alguma conta passa do 12º pedido.
+- **O Chrome fechou 2 vezes (as cenas 9 e 10, 20h15 a 20h18):** o app passou para outra conta sozinho, ~3 min perdidos. A memória do notebook estava em 0,8 GB livres às ~19h18.
+- **Olhar de perto na edição:** as cenas 1 e 21 (a fala vai até o fim do clipe, sem o corte do chiado: ver se a última palavra saiu inteira); a boca nas cenas 1, 2, 5, 16, 18 e 21 (o lipsync mais baixo do log) e na 12 e na 14; a voz nas cenas 18, 4 e 1; o cabelo na 11.
