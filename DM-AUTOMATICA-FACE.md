@@ -27,5 +27,9 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 - **Sem dinheiro na DM:** as restrições do Maycon vieram por "enganação, golpe ou promessa de dinheiro"; a Lívia, sem dinheiro na mensagem, não tomou nenhuma. O modelo é o da Isadora, que vendeu pela DM em 23/12: curta, o link já na 1ª mensagem.
 - **O teste:** daqui não dá para comentar com outra conta, porque a Página só aparece em 5 países; conferir pela prévia e pelo 1º comentário de verdade, na Caixa de entrada.
 
+## A tela, campo por campo (25/12/2026 ~03h21, o print do aluno)
+- **Nome** (até 100), só para ele ver; **Canal**: Messenger marcado, **Instagram desmarcado** (vem marcado; o Insta da Nora fica fora, e o link é o do Face); **palavras-chave** (até 10); **Mensagem privada** (até 1.000), com o ícone de personalizar ao lado do emoji; **Mídia**: vazia; **Resposta ao comentário (recomendado)**: vem com "Enviei uma mensagem para você!", **apagar**.
+- Não pergunta em quais posts: vale para todos ("aos comentários nos seus posts").
+
 ## Estado
 Esperando ele configurar e mandar os prints.
