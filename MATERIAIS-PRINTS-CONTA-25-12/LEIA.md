@@ -42,6 +42,7 @@ As 3 telas das 10h06 estão aqui; as das 10h07 a 10h09 têm a foto do aluno e fi
 - **O nora101 está no ar e entregando:** 3 curtidas, uma "agora mesmo", e 1 comentário "222".
 - **A DM automática funcionou:** 1 pessoa comentou "222" e recebeu a mensagem ~2 h antes (~08h15), com o nome e o link FACE inteiro.
 - **A linha do tempo:** 03h31 a DM ligada; 03h41 o vídeo; ~08h15 a 1ª DM; antes das 10h01 a queda; ~10h04 a Página de volta. A DM saiu até ~1h45 antes da queda; é perto, não é prova, e só se vê 1 mensagem.
+- **A restrição já aparece na prática (25/12/2026 ~10h52):** um 2º comentário "222" não recebeu a DM.
 - **O que falta saber:** se a restrição do perfil deixa mexer na Página (as telas das 10h06 a 10h09 são de depois da volta).
 
 ## Tirar o Insta pessoal da Central de Contas do Face (25/12/2026 ~10h19)
