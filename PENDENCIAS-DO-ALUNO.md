@@ -6,7 +6,7 @@ Responda pelo número ou pelo nome do item.
 
 ## ★ A queda de 25/12 (posto em dia em 25/12/2026 ~12h09: a restrição de Páginas acabou)
 1. **A Campeonatos do Caram:** no "Status da conta", ver se ainda tem problema e se há post que não foi seu.
-2. **A DM automática:** desligar até o próximo post passar uns dias bem, ou deixar ligada. A decisão é sua.
+2. **A DM automática está bloqueada** (25/12/2026 ~12h11): "Confirme sua identidade para enviar mensagens". Pelo app Messenger no celular, como a Nora, numa conversa → "Continuar", com o seu documento. Sem pressa: o próximo post sai sem a DM de qualquer jeito.
 3. **O Insta pessoal** já abre (25/12/2026 ~10h14); voltou (25/12/2026 ~10h12): abrir "Informações de perfil" na "Limpeza da conta" e ver se alguma mudança não foi sua. **O Insta da Nora:** o Status da conta, pelo GeeLark.
 4. **Tirar o Insta pessoal da Central de Contas do Face** (25/12/2026 ~10h19, decisão sua): primeiro a senha própria do Insta, depois Central de Contas → Contas → Remover, ao lado do caramguilherme.
 5. **As senhas, pelo celular, hoje:** o Gmail, o Face, o Insta; saindo dos outros aparelhos. Depois, o "Onde você fez login" da Central de Contas.

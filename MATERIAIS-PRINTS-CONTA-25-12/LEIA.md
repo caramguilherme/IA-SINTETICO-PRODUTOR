@@ -40,8 +40,8 @@ As 3 telas das 10h06 estão aqui; as das 10h07 a 10h09 têm a foto do aluno e fi
 ## 10h15 e 10h16: a Página da Nora de volta, vista por dentro (25/12/2026 ~10h16; os 2 prints têm nome e foto de quem comentou, ficam só transcritos)
 - **"Restauramos sua Página", 12 min antes das 10h16:** voltou às ~10h04. O aluno consegue entrar como a Nora.
 - **O nora101 está no ar e entregando:** 3 curtidas, uma "agora mesmo", e 1 comentário "222".
-- **A DM automática funcionou:** 1 pessoa comentou "222" e recebeu a mensagem ~2 h antes (~08h15), com o nome e o link FACE inteiro.
-- **A linha do tempo:** 03h31 a DM ligada; 03h41 o vídeo; ~08h15 a 1ª DM; antes das 10h01 a queda; ~10h04 a Página de volta. A DM saiu até ~1h45 antes da queda; é perto, não é prova, e só se vê 1 mensagem.
+- **A DM automática funcionou:** 1 pessoa comentou "222" e recebeu a mensagem às 07h43 (a hora do Business Suite), com o nome e o link FACE inteiro.
+- **A linha do tempo:** 03h31 a DM ligada; 03h41 o vídeo; 07h43 a 1ª DM; antes das 10h01 a queda; ~10h04 a Página de volta. A DM saiu até ~2h15 antes da queda; é perto, não é prova, e só se vê 1 mensagem.
 - **A restrição já aparece na prática (25/12/2026 ~10h52):** um 2º comentário "222" não recebeu a DM.
 - **O que falta saber:** se a restrição do perfil deixa mexer na Página (as telas das 10h06 a 10h09 são de depois da volta).
 
@@ -53,7 +53,7 @@ O aluno: "Eu preciso desvincular meu insta desse face, pq ai nao cai mais o inst
 - **O que segue exposto:** o Face pessoal, enquanto a Página da Nora estiver nele (o Eric Veiga: "deixar ela no teu perfil é muito arriscado"). A decidir depois que a restrição sair.
 
 ## A restrição ENCERRADA no mesmo dia (`face-restricao-encerrada-25-12.png`; 25/12/2026 ~12h09)
-"Adicionamos uma restrição à sua conta · Você não **pôde** criar nem gerenciar Páginas · **Encerrada em 25 de dez de 2026** · Como medida de segurança, restringimos sua conta porque pode ser que sua atividade não siga nossas regras." As 3 "Página removida" já não aparecem. Não precisa de análise nem de atendente. O fundo da tela mostra a Campeonatos do Caram ainda com alguma marca (apagado, não dá para ler). O 2º "222" sem a DM caiu dentro da restrição (dedução minha).
+"Adicionamos uma restrição à sua conta · Você não **pôde** criar nem gerenciar Páginas · **Encerrada em 25 de dez de 2026** · Como medida de segurança, restringimos sua conta porque pode ser que sua atividade não siga nossas regras." As 3 "Página removida" já não aparecem. Não precisa de análise nem de atendente. O fundo da tela mostra a Campeonatos do Caram ainda com alguma marca (apagado, não dá para ler). O 2º "222" ficou sem a DM por outro bloqueio, visto às 12h11: "Confirme sua identidade para enviar mensagens" (o `DM-AUTOMATICA-FACE.md`).
 **A minha proposta para saber se foi a DM:** o próximo post (o do limão) com a DM desligada; se a Página ficar bem por uns dias, ligar de novo. Uma coisa por vez. A decisão é do aluno.
 
 ## O que contar ao aluno
