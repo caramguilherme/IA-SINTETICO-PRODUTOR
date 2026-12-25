@@ -37,6 +37,13 @@ As 3 telas das 10h06 estão aqui; as das 10h07 a 10h09 têm a foto do aluno e fi
 **25/12/2026 ~10h14:** o aluno, "Consegui acessar o insta". Não disse se alguma mudança do perfil não foi dele.
 **25/12/2026 ~10h15, o aluno:** "Engraçado que no face, o problema eh no campeonatos caram e nao na pagina da nora". Na lista das 10h07 é isso mesmo: a Campeonatos do Caram com "alguns problemas", a Nora sem nenhum. Mas a tela do motivo diz "Nora Kensley". **A leitura (dedução minha):** as 3 "Página removida" seriam as 3 Páginas do perfil; a Nora e a Metas de Verdade já teriam voltado, e a Campeonatos não. **O que falta:** tocar em Campeonatos do Caram, ver o motivo e se há "Pedir análise" (pode ser o que segura a restrição), e ver se há post ou mudança que não foi dele.
 
+## 10h15 e 10h16: a Página da Nora de volta, vista por dentro (25/12/2026 ~10h16; os 2 prints têm nome e foto de quem comentou, ficam só transcritos)
+- **"Restauramos sua Página", 12 min antes das 10h16:** voltou às ~10h04. O aluno consegue entrar como a Nora.
+- **O nora101 está no ar e entregando:** 3 curtidas, uma "agora mesmo", e 1 comentário "222".
+- **A DM automática funcionou:** 1 pessoa comentou "222" e recebeu a mensagem ~2 h antes (~08h15), com o nome e o link FACE inteiro.
+- **A linha do tempo:** 03h31 a DM ligada; 03h41 o vídeo; ~08h15 a 1ª DM; antes das 10h01 a queda; ~10h04 a Página de volta. A DM saiu até ~1h45 antes da queda; é perto, não é prova, e só se vê 1 mensagem.
+- **O que falta saber:** se a restrição do perfil deixa mexer na Página (as telas das 10h06 a 10h09 são de depois da volta).
+
 ## O que contar ao aluno
 - **A restrição até 24/01/2027:** o perfil não gerencia Página até lá; é o que sobra resolver, pela análise ou pelo atendente.
 - **O motivo novo, "bullying and harassment":** diferente do de 13/12; o Kleber recebeu o mesmo depois de um comentário com link.
