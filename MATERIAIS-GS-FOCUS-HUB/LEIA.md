@@ -65,3 +65,10 @@
 
 ## 23/12/2026 ~01h33: a 1.0.50 (o Gustavo, o post de bugs, 22/12 23h27; a 49ª leitura)
 - Fechar e abrir o app para pegar; o vídeo mais novo aparece em cima na Produção. **Resolvido** o erro que refazia o mesmo clipe e gastava os créditos do Flow (o Victor Hugo, 22/12 19h18: 270 créditos, ×9). O login das contas do Muse é direto no computador, sem isolar (13h02). O HeyGen dentro do app e vários hooks e CTAs no mesmo vídeo: não vai ter; para as variações, o auto editor (13h01).
+
+## Quando o Muse chega no limite e o app para, sem passar para o Flow (25/12/2026 ~16h04; aconteceu no vídeo do limão, com 18 de 21 clipes, o log parado desde 15h43)
+- **Já aconteceu com:** o Luis Ordonio (21/12 11h24 e 11h45: "não tá mais indo pro flow depois que o muse trava") e a Ana Júlia Santiago (21/12 11h49: "somente para tudo e não gera mais nada").
+- **O Gustavo:** no aviso da 1.0.46 (21/12 15h12), se o Muse parar no limite, "mude a prioridade para o Google Flow em Ajustes" (Geração); às 16h22, "em tese sim / se bugar arrumamo". No travamento do Lucas Guitel (19/12 22h32): Parar tudo, fechar, abrir e Iniciar fila; se travar de novo, Copiar log.
+- **Outras causas no post:** conta do Flow com um aviso aberto na tela (o GeRmAn, 17/12 15h07); pouca memória (abaixo de 1,2 GB livres a fila espera; o log do aluno acusou memória quase cheia às 15h11).
+- **Não é defeito:** "Flow 1/8". Ele usa uma conta por vídeo e troca quando o crédito dela acaba. Clipe pronto não é refeito; a troca de prioridade vale na hora, mas o que já começou termina antes.
+- **O que resolveu aqui:** a anotar. O aluno trocou a prioridade para o Flow em 25/12/2026 ~16h04.
