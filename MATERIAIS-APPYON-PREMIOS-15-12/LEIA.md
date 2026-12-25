@@ -8,4 +8,5 @@ O aluno: "comissão + recorrencia / porem conta o valor total e nao o que eu rec
 
 **Para o Hub:** o topo da Rotina mostra o próximo prêmio da escada e quanto falta (hoje: os AirPods 4, US$ 19 de US$ 5.000, faltam US$ 4.981); o GMV se atualiza clicando na barra. **A conferir com o aluno:** o painel diz que a campanha usa o GMV front + upsell; o aluno disse "comissão + recorrência… o valor total". Se a recorrência conta, o número da campanha muda quando houver renovação.
 
+- **(25/12/2026 ~03h21) A 1ª renovação, de 24/12 (US$ 1,30), não mexeu no GMV do cartão: segue em US$ 19,00 no print do dia seguinte.** Conferir de novo em 1 ou 2 dias, antes de contar com ela.
 - **Confirmado pelo aluno (16/12 ~00h55): "a recorrencia conta sim".** O GMV da campanha soma o front, o upsell e a recorrência; o texto do Hub foi posto em dia.

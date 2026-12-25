@@ -138,6 +138,7 @@ Regra (P38, 22/10/2026): tudo que o aluno confirmar fica aqui no mesmo turno. Nu
 - Segunda conta de Instagram do aluno, **brasileira e sem uso**: serve para garimpar virais (#manifestation, #soulmate, #love) sem mexer no algoritmo da conta da Nora (dica do Eduardo, 21/10).
 
 ## Funil
+- **★ A 1ª renovação (24/12/2026; o aluno, 25/12/2026 ~03h21, com o print do painel Appyon Creators, "Ontem"):** a pessoa da venda de 25/11 renovou: **US$ 1,30** de comissão, 1 renovação, 0 vendas de front. A conta fecha: US$ 29 menos os 10% de processamento × 5% (a recorrência do Tier Bronze) = US$ 1,305. **Total recebido até aqui: US$ 15,00** (13,70 + 1,30). **O GMV do prêmio no mesmo print segue em US$ 19,00** (faltam US$ 4.981 para os AirPods 4), e em 16/12 ele tinha dito "a recorrencia conta sim": ou o cartão demora a somar, ou a renovação não entra. Olhar de novo em 1 ou 2 dias.
 - **A venda de 25/11 na Central MVM (prints do aluno, 26/11 09h31; `MATERIAIS-PRINTS-METRICAS-26-11/`):** aba Appyon, últimos 28 dias.
   - **A venda é do Face:** "@norakensleytarot · Facebook · US$ 19,00"; o Instagram e o "perfil não rastreado" com US$ 0,00.
   - **Os valores:** GMV front US$ 19,00; comissão estimada US$ 15,20 (80% do front). A notificação da Appyon de 25/11 dizia "comissão base US$ 13,70". Faltam 99 vendas para o autoeditor; Tier Bronze.

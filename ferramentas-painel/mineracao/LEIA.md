@@ -75,3 +75,5 @@ O aluno: "vai ser um prompt só, com todos os perfis. pode ser? pq ai nao precis
 - **Para que serve:** as views de hoje de todos os posts e os números que faltam no `METRICAS-NORA.csv` (o nora93, o nora98, o aq05, o nora99 e o nora100). São os totais do dia da leitura, não os de 24 h: anotar com a data, sem trocar o de 24 h.
 - **O que o visitante não vê:** a retenção, o tempo médio, os países, as visitas ao perfil, os seguidores ganhos e o alcance; e a Página do Face, que só abre nos 5 países liberados. Isso segue pelo print do aluno.
 
+## O último passo: o Hub (25/12/2026 ~03h21; a de 24/12 ficou de fora e o aluno cobrou)
+Mineração analisada = Hub atualizado no mesmo turno: os cartões `mineracao/<data>-mNN` (o link e as views do `PARA-BAIXAR.tsv`), as copies que mais se repetem no banco (`refs/aN`, e a que já existe ganha os números novos), os ganchos novos (`refs/gN`) e, com vídeo feito, `copies/noraNNN` e `dias/<data>`. Escrever no `hub/banco/`, rodar o `hub_troca.py`, gravar com o `db_write_files`, ler de novo até "TUDO IGUAL".
