@@ -27,9 +27,18 @@ As 3 telas das 10h06 estão aqui; as das 10h07 a 10h09 têm a foto do aluno e fi
 - **O que pode ter disparado o "bullying" (a Meta não diz o conteúdo; dedução minha):** a fala de aviso do nora101 ("be very careful", "a final warning for your life", "You will make a huge mistake if you skip this video. Your life will become stagnant"), o comentário com link, ou a DM.
 - **2 casos iguais no Discord:** o **Kleber** (12/12 23h06), o mesmo texto de "bullying and harassment" numa Página de Manifestation, "assim que coloquei um comentário com link" (não contou como acabou); a **Mary** (24/11 12h13), a mesma tela, com 3 "Página removida" e a restrição de Páginas até 17/11/2027: falou com o atendente humano por volta da 1h, pelo "Obter apoio", e voltaram a conta, as 4 Páginas e o Marketplace (19h18). O Maycon (25/11) e o Eric Veiga (25/11) voltaram do mesmo jeito.
 
+## 10h10: o Insta voltou, com a "Limpeza da conta" (`insta-limpeza-da-conta-1010.png`; 25/12/2026 ~10h12)
+"Remova a atividade recente e confira se a conta parece estar correta. **Alterações foram feitas na sua conta enquanto você não tinha acesso.** Ajudaremos você a remover edições das suas informações de perfil, bem como conteúdos e comentários novos. Atividade após November 25, 2026: Informações de perfil, analise as alterações no seu perfil." Botões: "Escolha o que deseja remover" e "Remover tudo".
+- **Qual Insta:** pela tela, o pessoal (é o iPhone do aluno; o da Nora só abre no GeeLark). Dedução minha.
+- **O que a tela quer dizer:** é a de quem recupera uma conta que pode ter sido acessada por outra pessoa. Pode ser o texto padrão de toda volta; não prova invasão.
+- **O que pesa:** o notebook teve um ladrão de senha de 09/06 a 14/12/2026, e **as senhas não foram trocadas** (o `FATOS`, a linha do PC). **Erro meu:** nas 2 primeiras respostas de hoje eu não liguei uma coisa à outra.
+- **Como saber:** o que aparece em "Informações de perfil" (mudança que não foi ele) e o "Onde você fez login" da Central de Contas (aparelho ou lugar estranho). Se houver, é o melhor argumento com o atendente da Meta.
+
 ## O que contar ao aluno
 - **A restrição até 24/01/2027:** o perfil não gerencia Página até lá; é o que sobra resolver, pela análise ou pelo atendente.
 - **O motivo novo, "bullying and harassment":** diferente do de 13/12; o Kleber recebeu o mesmo depois de um comentário com link.
+- **A "Limpeza da conta" do Insta:** abrir "Informações de perfil" antes de remover; serve para ver se outra pessoa mexeu.
+- **As senhas:** trocar pelo celular hoje, e-mail primeiro; serve, o ladrão de senha do notebook pode ter levado as antigas.
 - **O caso da Mary:** serve de caminho, a mesma restrição caiu depois do atendente humano.
 - **O recurso do Face:** já está enviado; serve, é o único passo no Face agora, e a resposta costuma vir em pouco mais de um dia.
 - **O Insta que caiu:** pedir a análise nele também; serve, em 13/12 voltou na hora.
