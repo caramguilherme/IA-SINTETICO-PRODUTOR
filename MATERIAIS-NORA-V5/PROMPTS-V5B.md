@@ -26,10 +26,11 @@ FRAMING: from the chest up, her face large in the upper middle, about half of th
 ```
 <!-- FOTO: fim -->
 
-**As 4 opções (25/12/2026 ~14h25, `nora-v5b-4-opcoes.webp`, um print com ~326 pontos de largura cada):** as 4 são a mesma Nora, com ~40 anos, a sala nítida e o suéter com vinco. **A escolhida, a 2:** o rosto maior e de frente, e as sardas mais em pontinhos; na 3 e na 4 elas se juntam mais em mancha, e na 1 o rosto está menor. O tom da pele, medido, é quase o mesmo nas 4 e um pouco mais vermelho que o da folha v5. **Faltou nas 4:** o colar fino de ouro; por isso o Prompt 2 passou a pedir o colar e as argolas da folha atual. **Falta:** a 2 no tamanho inteiro, para fechar os 10 pontos (neste print a pele não se julga).
+**As 4 opções (25/12/2026 ~14h25, `nora-v5b-4-opcoes.webp`, um print com ~326 pontos de largura cada):** as 4 são a mesma Nora, com ~40 anos, a sala nítida e o suéter com vinco. **A escolhida, a 2:** o rosto maior e de frente, e as sardas mais em pontinhos; na 3 e na 4 elas se juntam mais em mancha, e na 1 o rosto está menor. O tom da pele, medido, é quase o mesmo nas 4 e um pouco mais vermelho que o da folha v5.
+**A foto fechada (25/12/2026 ~14h29): a `nora-v5b-foto.png`**, a opção 2 em 1K, feita no Flow (Nano Banana 3, x4, sem gastar o Muse). **Erro meu:** eu disse que faltava o colar; no tamanho inteiro ele está lá. O nariz e a bochecha vieram mais vermelhos que os da folha v5; tirei aqui só o vermelho espalhado da pele (a cor, sem gerar de novo: a bochecha de 22 para 18, o nariz de 25,7 para 20,5), e os poros e as sardas ficaram. Passou nos 10 pontos (as mãos fora do quadro). **Baixar sempre em 1K:** a 2K do Flow é "aprimorada" e redesenha a pele (e derreteu uma folha em 19/10).
 
 ## Prompt 2: a folha (salvar como `nora-v5b-blueprint`)
-Só depois de a foto passar na minha conferência. Anexar, nesta ordem: 1º a `nora-v5b-foto`; 2º a `nora-v5-blueprint.png`.
+No Flow, no mesmo projeto da foto: Nano Banana 3, deitada (16:9), x4, e baixar em 1K. Anexar, nesta ordem: 1º a `nora-v5b-foto.png` (a acertada aqui, não a do Flow); 2º a `nora-v5-blueprint.png`.
 <!-- FOLHA: início -->
 ```
 Create a professional, ultra-photorealistic CHARACTER CONSISTENCY SHEET of the woman in the uploaded images. The FIRST image is the definitive identity reference: her face, her skin, her hair and her age come from it. The SECOND image is her previous sheet: use it only for the profiles, the back view, the body, the small script tattoos on her forearms, her thin gold necklace and her small gold hoop earrings.
@@ -74,7 +75,7 @@ PRESENTATION: Clean editorial layout. Neutral light background. Soft natural day
 
 PHOTOREALISM: Real photos of a real, ordinary woman, taken with a phone. Phone flash quality, sharpen: crisp focus, slight grain, but lit by the daylight, with no hard flash shadow. No CGI appearance. No plastic skin. No doll-like face. No artificial beauty-face replacement.
 
-SKIN: fine, even pores visible under zoom on the nose, cheeks and forehead, and the same small, separate, light brown freckles of the first image, no more than there. Healthy, hydrated skin with a light natural sheen. No smoothing, no airbrush, and also no added spots, blotches, wrinkles, eye bags, redness, dry or leathery texture.
+SKIN: fine, even pores visible under zoom on the nose, cheeks and forehead, and the same small, separate, light brown freckles of the first image, no more than there. The same even skin tone as the first image, with no redness on the nose, cheeks or chin. Healthy, hydrated skin with a light natural sheen. No smoothing, no airbrush, and also no added spots, blotches, wrinkles, eye bags, redness, dry or leathery texture.
 
 HAIR: not styled, a little frizzy, uneven waves, individual flyaway strands, the same in every panel.
 
