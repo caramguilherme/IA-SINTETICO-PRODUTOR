@@ -173,6 +173,8 @@ def main():
         for n, a, b in (('a folha', 'A primeira imagem é a folha da minha modelo', 'A primeira imagem é a foto da minha modelo'), ('as unhas da outra', 'as mãos, as unhas, ', 'as mãos, '), ('os objetos', 'no mesmo lugar e no mesmo tamanho', 'por perto'), ('o sharpen', '(sharpen)', ''), ('o fundo', 'O fundo aparece nítido, sem desfoque.', '')):
             assert a in bom, a; c, s = pr(bom.replace(a, b)); ok(f'9.9. sem {n}: barra', c == 2 and X in s, s)
         c, s = pr(bom.replace('Pele: a mesma', 'Pele: poros abertos, manchinhas. Pele: a mesma')); ok('9.9. o pedido que deu a casca no rosto: barra', c == 2 and 'casca' in s, s)
+        mao = re.search(r'```\n(Gere uma foto só.*?)```', open(RAIZ + '/copy-ia/2026-12-25-chave-no-limao/PROMPT-HOOK.md', encoding='utf-8').read(), re.S).group(1); c, s = pr(mao); ok('9.9. o 1º quadro do hook, só as mãos: passa', X not in s, s)
+        c, s = pr(mao.replace('Não copie as mãos, as unhas, o tom', 'Não copie o tom')); ok('9.9. o 1º quadro sem as unhas da outra: barra', c == 2 and X in s, s)
         c, s = resp('Cola no Flow:\n```\n1 video: 8s, vertical 9:16, silent. The hands push the key into the lime.\n```'); ok('9.9. o prompt do hook, que não é imagem: passa', X not in s, s)
         # 3.1b f. o viral inteiro assistido (24/12/2026): o vídeo de mentira tem um quadrado que só aparece dos 6 aos 7 s
         vid = d + '/v.mp4'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=gray:s=180x320:r=10:d=12', '-vf', "drawbox=x=120:y=200:w=50:h=60:color=white:t=fill:enable='between(t,6,7)'", vid])

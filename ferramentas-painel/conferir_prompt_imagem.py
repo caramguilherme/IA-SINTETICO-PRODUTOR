@@ -20,6 +20,11 @@ PARTES = [('a folha da avatar como 1ª imagem', r'primeira imagem e a folha da m
           ('a roupa usada, com vinco', r'roupa: ja usada'),
           ('o flash / sharpen do Lucas, com a luz da referência', r'sharpen.{0,60}luz da segunda imagem'),
           ('o fundo nítido', r'fundo aparece nitido')]
+# o 1º quadro de um hook em 1ª pessoa, só com as mãos dela: não tem rosto, então as partes são outras
+MAOS = [('"em primeira pessoa", só as mãos e os antebraços', r'primeira pessoa.{0,140}(so|somente) as duas maos'),
+        ('as mãos, a pele e as unhas da imagem da Nora', r'primeira imagem.{0,80}as maos.{0,60}unhas'), PARTES[3],
+        ('não copiar as mãos e as unhas da outra pessoa', r'nao copie as maos, as unhas'), ('cinco dedos em cada mão', r'cinco dedos'),
+        ('tirar o que está escrito por cima da referência', r'tire tudo o que esta escrito'), PARTES[12], PARTES[13]]
 RUINS = [('mancha, vermelho ou olheira pedidos (o retoque recusado em 24/12: "parece que ta com casca no rosto inteiro")', r'(manchinhas|manchas irregulares|vermelho desigual|olheiras leves|poros abertos|linhas em volta d)'),
          ('um espaço < > sem preencher', r'<[^>\n]{3,80}>')]
 
@@ -31,7 +36,7 @@ def e_prompt(b):
 def falta(b):
     """O que falta (ou o que não podia estar) num prompt de imagem da cópia; [] se está certo ou se o bloco não é um."""
     if not e_prompt(b): return []
-    n = norm(b); return ['falta ' + t for t, r in PARTES if not re.search(r, n)] + ['não podia ter ' + t for t, r in RUINS if re.search(r, n)]
+    n = norm(b); return ['falta ' + t for t, r in (MAOS if 'em primeira pessoa' in n else PARTES) if not re.search(r, n)] + ['não podia ter ' + t for t, r in RUINS if re.search(r, n)]
 
 
 if __name__ == '__main__':
