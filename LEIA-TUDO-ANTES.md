@@ -270,3 +270,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `MATERIAIS-NORA-V5/PROMPTS-V5B.md` (24/12/2026 ~21h38): os 2 prompts da folha nova da Nora (a foto e o blueprint).
 - `ferramentas-painel/testes/testar_legenda.py` (25/12/2026): o teste da ficha com a legenda do post e o comentário fixado.
 - `MATERIAIS-NORA-V5/nora-v5b-blueprint.png` e `nora-v5b-foto.png` (25/12/2026 ~14h38): a folha e a foto da Nora em uso.
+- `ferramentas-painel/conferir_prompt_imagem.py` (25/12/2026 ~14h51): a trava do prompt da imagem na cópia de um viral (a 9.9).

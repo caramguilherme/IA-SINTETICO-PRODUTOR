@@ -167,6 +167,13 @@ def main():
         c, s = resp('A imagem está aprovada.'); ok('9.8. aprovar a reprovada: barra', c == 2 and 'A IMAGEM DA NORA' in s, s)
         semente(True); c, s = img('fechar', '--codigo', 'ab12', *nove, '--item', '10=ok'); ok('9.8. os 10 olhados: aprovada', c == 0 and 'APROVADA: n.png' in s, s)
         c, s = resp('A imagem está aprovada, pode subir no app.'); ok('9.8. aprovar depois de conferir: passa', 'A IMAGEM DA NORA' not in s, s)
+        # 9.9. o prompt da imagem na cópia (25/12/2026): só sai com todas as partes do que deu certo
+        bom = re.search(r'```\n(Gere uma foto só.*?)```', open(RAIZ + '/copy-ia/2026-12-25-chave-no-limao/PROMPT-IMAGEM.md', encoding='utf-8').read(), re.S).group(1); pr = lambda t: resp('Cola no Muse:\n```\n' + t + '\n```'); X = 'O PROMPT DA IMAGEM'
+        c, s = pr(bom); ok('9.9. o prompt do limão, o que deu certo: passa', X not in s, s)
+        for n, a, b in (('a folha', 'A primeira imagem é a folha da minha modelo', 'A primeira imagem é a foto da minha modelo'), ('as unhas da outra', 'as mãos, as unhas, ', 'as mãos, '), ('os objetos', 'no mesmo lugar e no mesmo tamanho', 'por perto'), ('o sharpen', '(sharpen)', ''), ('o fundo', 'O fundo aparece nítido, sem desfoque.', '')):
+            assert a in bom, a; c, s = pr(bom.replace(a, b)); ok(f'9.9. sem {n}: barra', c == 2 and X in s, s)
+        c, s = pr(bom.replace('Pele: a mesma', 'Pele: poros abertos, manchinhas. Pele: a mesma')); ok('9.9. o pedido que deu a casca no rosto: barra', c == 2 and 'casca' in s, s)
+        c, s = resp('Cola no Flow:\n```\n1 video: 8s, vertical 9:16, silent. The hands push the key into the lime.\n```'); ok('9.9. o prompt do hook, que não é imagem: passa', X not in s, s)
         # 3.1b f. o viral inteiro assistido (24/12/2026): o vídeo de mentira tem um quadrado que só aparece dos 6 aos 7 s
         vid = d + '/v.mp4'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=gray:s=180x320:r=10:d=12', '-vf', "drawbox=x=120:y=200:w=50:h=60:color=white:t=fill:enable='between(t,6,7)'", vid])
         av = lambda *a: py('assistir_viral.py', *a); c, s = av('preparar', vid, '--saida', d + '/f'); ok('3.1b f. o movimento do vídeo de mentira: acha os 6 s', c == 0 and '  6 a 7' in s and 'direita' in s, s)

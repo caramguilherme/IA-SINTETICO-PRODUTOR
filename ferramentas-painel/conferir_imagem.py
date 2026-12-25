@@ -11,7 +11,8 @@ O que ela NÃO garante: que o meu olho acertou. As medidas (detalhe da pele, nit
 import argparse, datetime, hashlib, json, os, secrets, sys
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); FICHAS = os.environ.get('FICHAS_DIR') or os.path.join(RAIZ, 'ferramentas-painel', 'fichas')
 REG = os.path.join(FICHAS, '.imagens.json'); NORA = os.path.join(RAIZ, 'MATERIAIS-NORA-V5', 'nora-v5b-foto.png')
-ITENS = ['a mesma Nora: rosto, olhos castanhos, sardas, loiro com a raiz escura, idade de ~40 (contra a foto v5)',
+PADRAO = os.path.join(RAIZ, 'copy-ia', '2026-12-25-chave-no-limao', 'imagem-nora.webp')  # a que o aluno aprovou como o alvo (a 9.9): "é isso que eu quero"
+ITENS = ['a mesma Nora: rosto, olhos castanhos, sardas, loiro com a raiz escura, idade de ~40 (contra a foto v5b)',
          'as mãos: 5 dedos, unhas e articulações certas, o braço ligado ao corpo; as tatuagens no lugar, se o braço aparece',
          'a pele de verdade: poros finos e as sardas da folha, em pontinhos; sem pele lisa nem filtro, e sem casca, mancha, ruga ou vermelho a mais',
          'quase sem maquiagem, o cabelo menos arrumado, com fios soltos',
@@ -41,15 +42,16 @@ def preparar(a):
     x, y, w = (int(rosto[0]), int(rosto[1]), int(rosto[2])) if rosto is not None else (W // 4, H // 6, W // 2)
     corta = lambda q, b: q.crop((max(0, b[0]), max(0, b[1]), min(q.width, b[2]), min(q.height, b[3]))); alt = 900
     T = [('a imagem', im), ('o rosto' + ('' if rosto is not None else ' (não achei; o meio)'), corta(im, (x - w // 6, y - w // 4, x + w + w // 6, y + w + w // 4))), ('metade de baixo (mãos)', im.crop((0, H // 2, W, H)))]
-    k = W // 3; cantos = Image.new('RGB', (2 * k + 10, 2 * k + 10), 'white'); [cantos.paste(im.crop((p, q, p + k, q + k)), (i * (k + 10), j * (k + 10))) for i, p in enumerate((0, W - k)) for j, q in enumerate((0, H // 2 - k // 2))]; T += [('o fundo (4 pedaços)', cantos), ('a Nora v5', Image.open(NORA).convert('RGB'))]
+    k = W // 3; cantos = Image.new('RGB', (2 * k + 10, 2 * k + 10), 'white'); [cantos.paste(im.crop((p, q, p + k, q + k)), (i * (k + 10), j * (k + 10))) for i, p in enumerate((0, W - k)) for j, q in enumerate((0, H // 2 - k // 2))]; T += [('o fundo (4 pedaços)', cantos), ('a Nora v5b', Image.open(NORA).convert('RGB'))]
+    if os.path.exists(PADRAO) and hashlib.sha256(open(PADRAO, 'rb').read()).digest() != hashlib.sha256(open(a.imagem, 'rb').read()).digest(): T.append(('o padrão (25/12)', Image.open(PADRAO).convert('RGB')))
     if a.viral: T.append(('o viral', Image.open(a.viral).convert('RGB')))
     T = [(n, t.resize((max(1, int(t.width * alt / t.height)), alt))) for n, t in T]; S = Image.new('RGB', (sum(t.width + 12 for _, t in T), alt + 60), 'white'); d = ImageDraw.Draw(S); ft = ImageFont.truetype(os.path.join(RAIZ, 'ferramentas-painel', 'ferramentas', 'fontes', 'InstrumentSans-SemiBold.ttf'), 24); px = 0
     for i, (n, t) in enumerate(T): S.paste(t, (px, 50)); d.text((px + 6, 10), n + (f'   codigo {cod}' if i == 0 else ''), fill='black', font=ft); px += t.width + 12
     out = os.path.join(a.saida or os.path.dirname(os.path.abspath(a.imagem)), f'conferir-{os.path.splitext(os.path.basename(a.imagem))[0]}.png'); S.save(out)
     lap = lambda q: float((np.abs(4 * q[1:-1, 1:-1] - q[:-2, 1:-1] - q[2:, 1:-1] - q[1:-1, :-2] - q[1:-1, 2:])).mean()); norma = lambda q: g(q.resize((400, 400)))
-    N = Image.open(NORA).convert('RGB'); pele, base = lap(norma(corta(im, (x + w // 6, y + w // 2, x + w // 2, y + w * 5 // 6)))), lap(norma(N.crop((420, 480, 560, 620)))); fundo = max(lap(norma(im.crop((p, q, p + k, q + k)))) for p in (0, W - k) for q in (0, H // 2 - k // 2))
+    N = Image.open(NORA).convert('RGB'); pele, base = lap(norma(corta(im, (x + w // 6, y + w // 2, x + w // 2, y + w * 5 // 6)))), lap(norma(N.crop((257, 480, 380, 603)))); fundo = max(lap(norma(im.crop((p, q, p + k, q + k)))) for p in (0, W - k) for q in (0, H // 2 - k // 2))
     r = le(); r.append({'imagem': os.path.basename(a.imagem), 'sha256': hashlib.sha256(open(a.imagem, 'rb').read()).hexdigest(), 'codigo': cod, 'viral': bool(a.viral), 'estado': 'por olhar', 'quando': datetime.datetime.now().timestamp()}); grava(r)
-    print(f'folha: {out}\n{W}x{H} ({"9:16" if abs(W / H - 9 / 16) < .02 else "NÃO é 9:16"}); detalhe da pele {pele:.1f} (a foto v5: {base:.1f}){" · LISA? olhar o 3" if pele < base * .5 else ""}; o ponto mais nítido do fundo {fundo:.1f}{" · DESFOCADO? olhar o 6" if fundo < 2 else ""}\nOs 10 pontos:')
+    print(f'folha: {out}\n{W}x{H} ({"9:16" if abs(W / H - 9 / 16) < .02 else "NÃO é 9:16"}); detalhe da pele {pele:.1f} (a foto v5b: {base:.1f}){" · LISA? olhar o 3" if pele < base * .5 else ""}; o ponto mais nítido do fundo {fundo:.1f}{" · DESFOCADO? olhar o 6" if fundo < 2 else ""}\nOs 10 pontos:')
     for i, t in enumerate(ITENS, 1): print(f'  {i}. {t}')
 
 
