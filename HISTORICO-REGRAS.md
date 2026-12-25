@@ -334,3 +334,21 @@ legenda simples (Inter branca, até ~6 palavras, 2 linhas no máximo) **no meio 
 
 ## O tamanho do take da 3.3 até 24/12/2026 ~15h41 (trocado a pedido do aluno: até 25)
 Até 22 palavras por take, inglês dos EUA. **[trava: o `conferir_copy.py`]** (P6, P41)
+
+## 24/12/2026 ~21h38, o prompt da imagem na cópia 100% (saiu: a foto v5 como base e a pele com "manchinhas, linhas")
+Trocado por ordem do aluno: o blueprint no lugar da foto base, o "flash / sharpen" do Lucas Dusi, só poro fino, o cabelo menos arrumado e a roupa usada. O texto que valeu de 24/12/2026 ~16h12 a ~21h40:
+
+## O prompt da Nora na cópia 100% (aprovado pelo aluno em 24/12/2026 ~16h12: "sim, junto com o prompt e dicas do felps")
+É o do Felps, com 2 mudanças: a roupa do viral no lugar da roupa da 1ª foto, e o parágrafo da pele e do celular, tirado do que faz o vídeo do Yago parecer real (o grupo, 24/12/2026, G2412b-M0116). Trocar só o que está entre < >.
+```
+Coloque a pessoa da primeira foto no mesmo ambiente da segunda foto de referência, mantendo exatamente a mesma pose, posição, iluminação e enquadramento da referência
+
+Mantenha o corpo original da minha modelo, suas proporções físicas, o rosto e o cabelo, e vista ela com esta roupa: <a roupa do viral, peça por peça, com a cor>. Não altere a expressão facial dela, mantenha a expressão neutra da foto original. (ignore os textos da tela da imagem da referencia)
+
+*Todas as partes do corpo visíveis, incluindo mãos, dedos, braços e pescoço, devem pertencer exclusivamente à modelo da primeira foto. Preserve exatamente o tom de pele original da minha modelo em todas as partes do corpo. Não copie as mãos, os braços, o tom de pele ou qualquer característica física da mulher da segunda foto. Reproduza apenas a posição e os gestos das mãos da referência, adaptando-os à anatomia e às características físicas da minha modelo.*
+
+A pele dela deve parecer de verdade: poros, sardas, manchinhas, linhas finas em volta dos olhos e um pouco de oleosidade na testa e no nariz, quase sem maquiagem, com alguns fios de cabelo soltos. Nada de pele lisa nem de filtro de beleza. O tecido da roupa amassa como tecido de verdade. O fundo aparece nítido, sem desfoque.
+
+Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparência física. A imagem deve parecer uma foto real tirada por um celular, sem aparência de inteligência artificial, sem iluminação profissional e sem melhorar artificialmente a qualidade.
+```
+

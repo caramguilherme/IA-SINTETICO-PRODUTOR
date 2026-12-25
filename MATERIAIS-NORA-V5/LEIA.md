@@ -4,6 +4,8 @@
 - **`nora-v5-blueprint.png`:** do prompt do blueprint do Gustavo, com a `nora-v5-foto` anexada. **É a folha de toda imagem do nora92 e do aq02 em diante.**
 - **`compara-v4b-v5.jpg`:** o rosto de frente da v4b (os 2 da esquerda), da folha v5 (no meio) e da foto v5 (à direita), para a conferência.
 
+- **`PROMPTS-V5B.md` (24/12/2026 ~21h38):** os 2 prompts da folha nova, a v5b: a mesma Nora, com a pele nítida, o cabelo menos arrumado e a roupa usada. Esperam o aluno gerar.
+
 ## A conferência (04/12 ~13h15 BRT): aprovada
 - **A mesma Nora:** o rosto oval, o nariz, os lábios, as sardas, os olhos castanhos (castanho-esverdeados), o loiro ondulado com a raiz mais escura, as argolas de ouro, o colar fino e as tatuagens escritas nos antebraços.
 - **Mais velha, como pedido:** a folha tem cara de ~40, e a foto, um pouco mais (~42 a 45), com as mãos mais marcadas. Os vídeos seguem a folha. O cabelo está na altura dos ombros, menos arrumado, com fios soltos; a pele é real, quase sem maquiagem.
