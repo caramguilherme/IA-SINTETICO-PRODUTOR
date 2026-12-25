@@ -123,6 +123,8 @@ def conferir(arq, copy, pasta, emendas=(), modelo='assemblyai'):
     ruim += [f'tela preta em {float(x):.1f} s' for x in re.findall(r'black_start:([0-9.]+)', log)] + [f'imagem congelada a partir de {float(x):.1f} s' for x in re.findall(r'freeze_start: ([0-9.]+)', log)]
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', arq, '-vn', '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], capture_output=True, check=True).stdout
     ws = transcrever(np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768, modelo); r, olhar = falas([l.strip() for l in open(copy, encoding='utf-8') if l.strip()], ws); ruim += r
+    for x in list(olhar):  # a palavra que some ao lado de um corte é o corte que comeu, até prova em contrário (25/12/2026, "now", "that", "yet")
+        if (m := re.search(r', ([0-9.]+) s: na copy "([^"]+)", no vídeo ""', x)) and any(abs(float(m.group(1)) - e) < .6 for e in emendas): olhar.remove(x); ruim.append(f'a palavra "{m.group(2)}" sumiu ao lado de um corte ({m.group(1)} s): ouvir')
     ruim += [f'{a[2]:.1f} s: {b[1] - a[2]:.1f} s sem fala' for a, b in zip(ws, ws[1:]) if b[1] - a[2] > 1.2]
     if ws and dur - ws[-1][2] > 1.5: ruim.append(f'{dur - ws[-1][2]:.1f} s sem fala no fim')
     open(os.path.join(pasta, nome + '-fala.txt'), 'w', encoding='utf-8').write(' '.join(w[0] for w in ws) + '\n')

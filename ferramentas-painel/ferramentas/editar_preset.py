@@ -47,6 +47,34 @@ def som(arq):
     return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
 
 
+def acertar_relogio(arq, pasta):
+    """O som e a imagem no mesmo relógio (25/12/2026, o nora101). O vídeo do app é feito de clipes colados, e o som de cada um passa uns
+    10 ms do fim da imagem: contando as amostras, o som do arquivo inteiro fica maior que o vídeo (0,23 s no fim, com 24 clipes). A
+    transcrição e o silêncio eram medidos nessa conta e o corte era feito na hora marcada no arquivo: 3 palavras ("now", "that", "yet")
+    foram cortadas, e o QA deixou passar como "pode ser o transcritor". Aqui o som sai com a hora marcada, amostra por amostra."""
+    os.makedirs(pasta, exist_ok=True); sai = os.path.join(pasta, os.path.basename(arq))
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', arq, '-map', '0:v:0', '-map', '0:a:0', '-c:v', 'copy', '-af', 'aresample=48000:async=1:min_hard_comp=0.004:first_pts=0', '-c:a', 'pcm_s16le', '-f', 'mov', sai], check=True)
+    d = float(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=duration', '-of', 'csv=p=0', arq]).decode().strip().split(',')[0])
+    antes, depois = len(som(arq)) / SR - d, len(som(sai)) / SR - d
+    if abs(antes) > .03: print(f'{os.path.basename(arq)}: o som passava {antes * 1000:+.0f} ms da imagem; acertado para {depois * 1000:+.0f} ms')
+    if abs(depois) > .06: sys.exit(f'{os.path.basename(arq)}: o som e a imagem não fecham ({depois * 1000:+.0f} ms) nem depois do acerto: não dá para cortar com segurança')
+    return sai
+
+
+def conferir_base(base, keep, durs):
+    """a trava do corte (25/12/2026): o som de cada pedaço da base tem de ser o do original, no mesmo instante."""
+    y, t, ruins, orig = som(base), 0.0, [], {}
+    for (e, a, b), d in zip(keep, durs):
+        if e not in orig: orig[e] = som(e)
+        x = orig[e]
+        n = int(min(b - a, d) * SR); u, w = x[int(a * SR):int(a * SR) + n], y[int(t * SR):int(t * SR) + n]; n = min(len(u), len(w)); u, w = u[:n], w[:n]
+        if n > 1600 and np.sqrt((u ** 2).mean()) > .003:
+            c = max(float(np.dot(u[80:-80], w[80 + k:len(w) - 80 + k])) / (float(np.linalg.norm(u[80:-80]) * np.linalg.norm(w[80 + k:len(w) - 80 + k])) + 1e-9) for k in range(-32, 33, 4))
+            if c < .85: ruins.append(f'{t:.1f} s do vídeo: o som não é o do original aos {a:.2f} s (igual só {c:.0%})')
+        t += d
+    return ruins
+
+
 def ordem(arq):
     """número primeiro, depois a letra: 6, 6A, 6B (documento, parte 4)."""
     m = re.search(r'(\d+)\s*([A-Za-z]?)(?=[^A-Za-z0-9]|$)', os.path.splitext(os.path.basename(arq))[0])
@@ -240,6 +268,7 @@ def main():
     copy = [l.strip() for l in open(P['copy'], encoding='utf-8') if l.strip()]
     # 1 e 2: os takes, a transcrição por palavra e a comparação com a copy
     keep, ws, ruins, base_t = [], [], [], 0.0
+    ent = [acertar_relogio(e, os.path.join(tmp, 'relogio')) for e in ent]
     if P.get('hook'):  # 24/12/2026: inteiro e no começo; o corte de silêncio comeria o ASMR, que é baixo
         hv = som(P['hook']); a, b = CS.alinhar(P['hook'], 0.0, len(hv) / SR); keep.append((P['hook'], a, b)); base_t = b - a
         if (x := np.abs(hv).max(initial=0)) < 10 ** (-45 / 20): ruins.append('o hook veio sem som: gerar de novo pedindo o som da ação (ASMR), ou "aceito"')
@@ -253,7 +282,8 @@ def main():
         for x in P.get('palavra_certa', []):  # a palavra que o corte à mão mudou: a transcrição é de antes do corte
             i = [k for k, w in enumerate(pal) if w[0].strip('.,!?') == x['era'] and abs(w[1] - x['ini']) < 1]
             if len(i) != 1: sys.exit(f'"palavra_certa": achei {len(i)} "{x["era"]}" perto de {x["ini"]} s, e tem de ser 1')
-            pal[i[0]] = [x['fica'], x['ini'], pal[i[0]][2]]
+            if x['fica']: pal[i[0]] = [x['fica'], x['ini'], pal[i[0]][2]]
+            else: pal.pop(i[0])  # o transcritor ouviu uma palavra que não existe ("You You need"): sai da legenda
         cs = silencios(v, C['corte']) if P.get('cortar', True) else []
         cs += [tuple(c) for c in P.get('cortes_a_mao', {}).get(os.path.basename(e), [])]; cs.sort()
         ruins += [f'{os.path.basename(e)} {r}' for r in medir_cortes(v, [c for c in cs if list(c) not in P.get('cortes_a_mao', {}).get(os.path.basename(e), [])], pal)]
@@ -272,7 +302,9 @@ def main():
             if ws and x < ws[-1][1] + .05: x = ws[-1][1] + .05
             ws.append([w, x, max(y, x + .08)])
     for d in QA.falas(copy, ws)[0]: ruins.append('a fala contra a copy: ' + d)
-    for d in QA.falas(copy, ws)[1]: print('olhar:', d)
+    for d in QA.falas(copy, ws)[1]:  # a palavra a mais iria para a legenda ("2222", "You You need"): só passa depois de ouvida (25/12/2026)
+        if 'na copy ""' in d: ruins.append('palavra a mais na fala: ' + d + '. Ouvir: se ela disse mesmo, "cortes_a_mao" (e "palavra_certa"); se foi o transcritor, "palavra_certa" com "fica": ""')
+        else: print('olhar:', d)
     if ruins and not P.get('aceito'):
         print('REPROVOU antes de renderizar (documento, parte 5):'); [print(' -', r) for r in ruins]
         sys.exit('conserte (os números do corte, "cortes_a_mao" ou o take) ou ponha "aceito": "<motivo e quem aceitou>"')
@@ -292,6 +324,7 @@ def main():
         keep = k2
     # 3: a base cortada em quadros inteiros, com o som junto (cortar_sincronizado.py)
     base = os.path.join(tmp, f'base{sufixo}.mp4'); durs = CS.montar_base([dict(src=e, a=a, b=b) for e, a, b in keep], base, W, H, os.path.join(tmp, 'partes' + sufixo)); dur = sum(durs)
+    if x := conferir_base(base, keep, durs): print('REPROVOU o corte:'); [print(' -', r) for r in x]; sys.exit(1)
     rel = lambda x: x - A; hr = min(max(0.0, rel(hd)), dur); meio = lambda e, a, b, pc=90: (lambda q: float(np.percentile(q, pc)) if len(q) else -60.0)((lambda z: z[z > -60])(e[int(a / (dur or 1) * len(e)):int(b / (dur or 1) * len(e))]))
     e, _ = EV.janelas_db(base); ref = meio(e, hr, dur) if dur - hr > 1 else float(np.percentile(e[e > -60], 90))  # a voz, sem contar o hook
     gh = 0.0
