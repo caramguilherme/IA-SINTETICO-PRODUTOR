@@ -31,7 +31,8 @@ As 3 telas das 10h06 estão aqui; as das 10h07 a 10h09 têm a foto do aluno e fi
 "Remova a atividade recente e confira se a conta parece estar correta. **Alterações foram feitas na sua conta enquanto você não tinha acesso.** Ajudaremos você a remover edições das suas informações de perfil, bem como conteúdos e comentários novos. Atividade após November 25, 2026: Informações de perfil, analise as alterações no seu perfil." Botões: "Escolha o que deseja remover" e "Remover tudo".
 - **Qual Insta:** pela tela, o pessoal (é o iPhone do aluno; o da Nora só abre no GeeLark). Dedução minha.
 - **O que a tela quer dizer:** é a de quem recupera uma conta que pode ter sido acessada por outra pessoa. Pode ser o texto padrão de toda volta; não prova invasão.
-- **O que pesa:** o notebook teve um ladrão de senha de 09/06 a 14/12/2026, e **as senhas não foram trocadas** (o `FATOS`, a linha do PC). **Erro meu:** nas 2 primeiras respostas de hoje eu não liguei uma coisa à outra.
+- **★ RESOLVIDO (25/12/2026 ~14h08), o aluno:** "a alteraçao que foi feita, foi eu que fiz kk eu troquei a senha da conta secundaria no insta". **Nenhum sinal de invasão.** Pela fala dele, a tela pode ter sido a da conta secundária (a de minerar), e não a do pessoal, como eu tinha deduzido.
+- **O que pesava antes disso:** o notebook teve um ladrão de senha de 09/06 a 14/12/2026, e **as senhas não foram trocadas** (o `FATOS`, a linha do PC). **Erro meu:** nas 2 primeiras respostas de hoje eu não liguei uma coisa à outra.
 - **Como saber:** o que aparece em "Informações de perfil" (mudança que não foi ele) e o "Onde você fez login" da Central de Contas (aparelho ou lugar estranho). Se houver, é o melhor argumento com o atendente da Meta.
 
 **25/12/2026 ~10h14:** o aluno, "Consegui acessar o insta". Não disse se alguma mudança do perfil não foi dele.
