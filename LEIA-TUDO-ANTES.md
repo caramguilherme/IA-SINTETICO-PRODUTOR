@@ -128,6 +128,7 @@ Decisão do aluno em 18/10/2026: **antes de TODO roteiro novo e antes de TODO pr
 - **`MATERIAIS-PRINTS-DMS-02-12/`** (01 e 02/12): os prints das DMs com o Marcus (01/12), o th (01 e 02/12) e o Lito (02/12). As conversas no `CONTATOS-ALUNOS.md`.
 - **`MATERIAIS-PRINTS-DMS-13-12/`** (13/12): o print do Caio1094 com a Recomendação da Página suspensa. A conversa no `CONTATOS-ALUNOS.md`.
 - **`MATERIAIS-PRINTS-DMS-15-12/`** (15/12): os prints das DMs com a Eduarda Kelly e o Thales Cruz. As conversas no `CONTATOS-ALUNOS.md`.
+- **`MATERIAIS-PRINTS-CONTA-25-12/`** (25/12): a 2ª queda do Face pessoal, com a Página da Nora e o Insta do aluno; o que mudou na véspera e os casos parecidos.
 - **`MATERIAIS-PRINTS-CONTA-13-12/`** (13/12): o perfil pessoal do Face suspenso por "integridade da conta" (o print, a tela do motivo transcrita e a política da Meta colada pelo aluno), com a minha leitura e os casos que voltaram. O fato está no `FATOS-DO-ALUNO.md`. Lida pelo assunto (conta do Face).
 - **`MATERIAIS-PRINTS-CONTA-03-12/`** (03/12): o print da tela "Rótulo de IA" do Face (o "criador de conteúdo de IA" sai após 16/12; o novo "Página gerada por IA"). O fato e a recomendação estão no `FATOS-DO-ALUNO.md`. Lida pelo assunto (conta, rótulo de IA).
 - **`MATERIAIS-PRINTS-DMS-03-12/`** (03/12): os prints das DMs com outros alunos de 03/12 (o Marcelo [MVM], 02/12 21h51). O conteúdo e as respostas estão no `CONTATOS-ALUNOS.md`.

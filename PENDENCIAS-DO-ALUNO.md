@@ -4,6 +4,15 @@ Responda pelo número ou pelo nome do item.
 
 ---
 
+## ★ A queda de 25/12 (25/12/2026 ~10h03)
+1. **O Insta que caiu:** pedir a análise nele, se ainda não pediu (em 13/12 voltou na hora).
+2. **O motivo:** o e-mail da Meta ou o print da tela de antes do recurso.
+3. **O Insta da Nora:** pelo GeeLark, Configurações → Status da conta, o print.
+4. **Se o Face não responder até 28/12:** o "Obter apoio", no topo da tela, e pedir um atendente humano.
+5. **Quando voltar:** Business Suite → Caixa de entrada → Automações → desligar as 2, e me chamar antes de postar.
+
+---
+
 ## Do 4º pente fino (23/12/2026 ~18h08): o que ainda falta
 O que eu tinha certeza já corrigi (o diário do `CLAUDE.md`, 23/12 ~18h08). Estes mexem em regra ou em coisa sua, então esperam você:
 1. **A edição pelo Claude (o documento do Jean Lucas):** a legenda B, o opencv, a Merriweather e a AssemblyAI estão decididos e instalados (23/12/2026 ~20h15). **A chave da AssemblyAI funciona desde ~20h25.** **Falta você:** (a) se a chave salva for a que foi colada no chat, criar outra no painel da AssemblyAI, trocar no mesmo lugar (Prefixo vazio) e apagar a antiga; (b) mandar 1 vez o arquivo da música de sempre; (c) se quiser, de 2 a 5 vídeos com a edição que você gosta.
