@@ -352,3 +352,5 @@ A pele dela deve parecer de verdade: poros, sardas, manchinhas, linhas finas em 
 Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparência física. A imagem deve parecer uma foto real tirada por um celular, sem aparência de inteligência artificial, sem iluminação profissional e sem melhorar artificialmente a qualidade.
 ```
 
+## A 6.2, até 25/12/2026
+"2. Link só no story (STORYIG no Insta, FACE no Face) e no comentário da Página. Nunca na bio, nunca encurtador." Ganhou a DM automática da Página quando o aluno a ligou (25/12/2026 ~03h31).

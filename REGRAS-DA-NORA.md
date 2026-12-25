@@ -91,7 +91,7 @@
 
 ## 6. Story e links
 1. **Story novo todo dia (desde 04/12; decisão do aluno: "story novo todo dia sim, aprovado"; a aula 4 do sprint), congruente com o vídeo de venda do dia, postado com o 1º vídeo de venda do dia** (era "com o vídeo das 21h"; mudou em 23/12/2026 ~10h46)**:** uma tela só, a imagem do dia, o texto curto em inglês com a mesma promessa do vídeo, o adesivo de link com texto próprio, um emoji apontando, música calma e o rótulo de IA; no Face, a mesma imagem com o botão de link. Antes: o mesmo story repostado antes de vencer. Sempre com o link (adesivo). (R1, R2; Gustavo, 03/12: "não pode ter uma conta sem story") **O texto do story (24/12/2026 ~16h32, decisão sua: "Pode deixar assim"):** em cima, a promessa do vídeo do dia; embaixo, "Tap below to see what 2027 is holding for you 👇". Fala de 2027, que está nas 3 capas do quiz, e não das cartas (o Gustavo, 03/11). O porquê e os números: a TM2 da `FILA`. **[trava: o `conferir_post.py`]**
-2. Link só no story (STORYIG no Insta, FACE no Face) e no comentário da Página. Nunca na bio, nunca encurtador. **[trava, 24/12/2026: o `conferir_post.py`]** (11/11)
+2. Link só no story (STORYIG no Insta, FACE no Face), no comentário da Página **e na DM automática da Página** (o FACE; ligada por você em 25/12/2026 ~03h31, a decisão de 22/12). Nunca na bio, nunca encurtador. **[trava, 24/12/2026: o `conferir_post.py`]** (11/11)
 3. Story no estilo do texto nativo do Instagram (caixas do próprio app no meio da tela, adesivo com texto próprio). (18/11)
 4. Eu lembro você de repostar antes de vencer. (rotina)
 
