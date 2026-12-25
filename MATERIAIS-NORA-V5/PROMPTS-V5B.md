@@ -26,11 +26,13 @@ FRAMING: from the chest up, her face large in the upper middle, about half of th
 ```
 <!-- FOTO: fim -->
 
+**As 4 opções (25/12/2026 ~14h25, `nora-v5b-4-opcoes.webp`, um print com ~326 pontos de largura cada):** as 4 são a mesma Nora, com ~40 anos, a sala nítida e o suéter com vinco. **A escolhida, a 2:** o rosto maior e de frente, e as sardas mais em pontinhos; na 3 e na 4 elas se juntam mais em mancha, e na 1 o rosto está menor. O tom da pele, medido, é quase o mesmo nas 4 e um pouco mais vermelho que o da folha v5. **Faltou nas 4:** o colar fino de ouro; por isso o Prompt 2 passou a pedir o colar e as argolas da folha atual. **Falta:** a 2 no tamanho inteiro, para fechar os 10 pontos (neste print a pele não se julga).
+
 ## Prompt 2: a folha (salvar como `nora-v5b-blueprint`)
 Só depois de a foto passar na minha conferência. Anexar, nesta ordem: 1º a `nora-v5b-foto`; 2º a `nora-v5-blueprint.png`.
 <!-- FOLHA: início -->
 ```
-Create a professional, ultra-photorealistic CHARACTER CONSISTENCY SHEET of the woman in the uploaded images. The FIRST image is the definitive identity reference: her face, her skin, her hair and her age come from it. The SECOND image is her previous sheet: use it only for the profiles, the back view, the body and the small script tattoos on her forearms.
+Create a professional, ultra-photorealistic CHARACTER CONSISTENCY SHEET of the woman in the uploaded images. The FIRST image is the definitive identity reference: her face, her skin, her hair and her age come from it. The SECOND image is her previous sheet: use it only for the profiles, the back view, the body, the small script tattoos on her forearms, her thin gold necklace and her small gold hoop earrings.
 
 IMPORTANT, IDENTITY LOCK: Reproduce the EXACT SAME PERSON throughout the entire character sheet. Do NOT redesign, beautify, reinterpret, replace or age the character. Preserve with maximum accuracy:
 exact facial identity
