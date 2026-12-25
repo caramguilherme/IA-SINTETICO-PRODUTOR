@@ -785,5 +785,5 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **A tela, como a do m06:** o "11:11 ✨" no alto à direita o vídeo todo; a seta de figurinha que pula, do "Tap my profile picture" (131,9 s) ao fim; sem frase no topo; a legenda B. **O som:** nenhum efeito (o m06 não tem); a música, a Horizons, de 30 a 150 s dela, esticada com o `musicas/esticar.py`, a -15 dB.
 - **Consertado na edição:** a cena 18 dizia "two" 4 vezes; tirada uma (100,56 a 100,78 s), e a transcrição nova diz "222".
 - **O que não ficou igual ao viral:** ela gesticula em todas as cenas (a Ideia visual pedia a mão parada). **A voz:** a cena 4 (0:20 a 0:25) está mais grave.
-- **O QA passou** (443 palavras, pico -3,5 dB, -19,2 LUFS, 17 emendas). **Não entregue como final:** o aluno achou a fala rápida (o ajuste de 1,15 do app; o `COPY.md`).
+- **O QA passou** (443 palavras, pico -3,5 dB, -19,2 LUFS, 17 emendas). **Não entregue como final:** o aluno achou a fala rápida (o ajuste de 1,15 do app; o `COPY.md`). **O final sai do vídeo remontado em 1,05** (a escolha: 25/12/2026 ~02h35).
 - **O post e o story:** `copy-ia/2026-12-24-letras-do-nome/POSTAGEM-E-STORY.md` e `story-nora101.jpg` (a imagem é a do vídeo).
