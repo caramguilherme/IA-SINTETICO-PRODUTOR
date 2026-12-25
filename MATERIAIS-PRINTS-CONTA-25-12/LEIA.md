@@ -34,6 +34,8 @@ As 3 telas das 10h06 estão aqui; as das 10h07 a 10h09 têm a foto do aluno e fi
 - **O que pesa:** o notebook teve um ladrão de senha de 09/06 a 14/12/2026, e **as senhas não foram trocadas** (o `FATOS`, a linha do PC). **Erro meu:** nas 2 primeiras respostas de hoje eu não liguei uma coisa à outra.
 - **Como saber:** o que aparece em "Informações de perfil" (mudança que não foi ele) e o "Onde você fez login" da Central de Contas (aparelho ou lugar estranho). Se houver, é o melhor argumento com o atendente da Meta.
 
+**25/12/2026 ~10h14:** o aluno, "Consegui acessar o insta". Não disse se alguma mudança do perfil não foi dele.
+
 ## O que contar ao aluno
 - **A restrição até 24/01/2027:** o perfil não gerencia Página até lá; é o que sobra resolver, pela análise ou pelo atendente.
 - **O motivo novo, "bullying and harassment":** diferente do de 13/12; o Kleber recebeu o mesmo depois de um comentário com link.
