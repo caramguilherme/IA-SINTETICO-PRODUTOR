@@ -8,7 +8,7 @@ Responda pelo número ou pelo nome do item.
 1. **A Campeonatos do Caram:** no "Status da conta", ver se ainda tem problema e se há post que não foi seu.
 2. **A DM automática:** destravada (25/12/2026 ~12h19). Só olhar se o próximo "222" recebe a mensagem.
 3. **O Insta pessoal** já abre (25/12/2026 ~10h14); voltou (25/12/2026 ~10h12): abrir "Informações de perfil" na "Limpeza da conta" e ver se alguma mudança não foi sua. **O Insta da Nora:** o Status da conta, pelo GeeLark.
-4. **Tirar o Insta pessoal da Central de Contas do Face** (25/12/2026 ~10h19, decisão sua): primeiro a senha própria do Insta, depois Central de Contas → Contas → Remover, ao lado do caramguilherme. Depois de uns dias, trocar o e-mail do Insta por outro seu (os 2 têm o mesmo; 25/12/2026 ~12h24).
+4. **O Insta pessoal já saiu da Central do Face** (25/12/2026 ~12h35). Falta: tirar o Threads de lá, pelo app do Facebook, e, daqui a uns dias, trocar o e-mail e o telefone do Insta, que são os mesmos do Face.
 5. **As senhas, pelo celular, hoje:** o Gmail, o Face, o Insta; saindo dos outros aparelhos. Depois, o "Onde você fez login" da Central de Contas. **Feita:** a do Insta secundário (o de minerar), hoje cedo (25/12/2026 ~12h28).
 
 ---
