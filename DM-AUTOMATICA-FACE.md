@@ -32,7 +32,7 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 - Não pergunta em quais posts: vale para todos ("aos comentários nos seus posts").
 
 ## Estado
-**A Página caiu junto com o Face pessoal na manhã de 25/12/2026 (o print das 10h01; 25/12/2026 ~10h03), ~6 h depois de ligar.** Não dá para saber se foi ela (`MATERIAIS-PRINTS-CONTA-25-12/LEIA.md`). **Se a Página voltar, desligar as 2 antes de qualquer outra coisa.** O teste até 01/01/2027 está parado.
+**A Página caiu junto com o Face pessoal na manhã de 25/12/2026 (o print das 10h01; 25/12/2026 ~10h03), ~6 h depois de ligar.** Não dá para saber se foi ela (`MATERIAIS-PRINTS-CONTA-25-12/LEIA.md`). **A Página aparece de volta às 10h07, mas o perfil não pode gerenciá-la até 24/01/2027: desligar as 2 assim que o Business Suite deixar.** O motivo da queda: "bullying and harassment". O teste até 01/01/2027 está parado.
 **Ligada em 25/12/2026 ~03h31 (o print da lista):** "222" e "money", as 2 ativadas, só no Messenger; as "Perguntas frequentes" seguem desligadas. A "222" eu conferi no print antes de salvar (o canal, as 10 palavras, o link letra por letra, a resposta pública vazia); da "money" só vi a lista.
 **O teste (25/12/2026 ~03h36, o aluno: "Testar a DM primeiro"):** de 25/12 a 01/01/2027, a DM ligada e os 5 países como estão; não mexer na restrição de país. A base, antes da DM: o Tracker do Face até 24/12.
 **Olhar:** os primeiros comentários e as mensagens na Caixa de entrada; aviso de restrição = desligar e me mandar o print. O clique da DM e o do comentário fixado usam o mesmo link FACE: no Tracker, comparar os cliques do Face antes e depois de 25/12.

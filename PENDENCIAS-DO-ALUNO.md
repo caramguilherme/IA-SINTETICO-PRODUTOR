@@ -4,12 +4,13 @@ Responda pelo número ou pelo nome do item.
 
 ---
 
-## ★ A queda de 25/12 (25/12/2026 ~10h03)
-1. **O Insta que caiu:** pedir a análise nele, se ainda não pediu (em 13/12 voltou na hora).
-2. **O motivo:** o e-mail da Meta ou o print da tela de antes do recurso.
-3. **O Insta da Nora:** pelo GeeLark, Configurações → Status da conta, o print.
-4. **Se o Face não responder até 28/12:** o "Obter apoio", no topo da tela, e pedir um atendente humano.
-5. **Quando voltar:** Business Suite → Caixa de entrada → Automações → desligar as 2, e me chamar antes de postar.
+## ★ A queda de 25/12 (posto em dia em 25/12/2026 ~10h11)
+O perfil voltou. Falta tirar a restrição de Páginas, que vai até 24/01/2027.
+1. **A análise:** em "Recursos que você não pode usar", tocar em "Você não pode criar nem gerenciar Páginas" e procurar "Pedir análise"; na tela do "bullying", "Continuar" e discordar.
+2. **Sem o botão:** o assistente de suporte, pedindo um atendente humano (a Mary conseguiu por volta da 1h).
+3. **A Página:** tocar em "Nora Kensley" na lista e mandar o print.
+4. **O Insta que caiu:** qual é, e pedir a análise nele. **O Insta da Nora:** o Status da conta, pelo GeeLark.
+5. **As 2 automações:** desligar assim que o Business Suite deixar.
 
 ---
 

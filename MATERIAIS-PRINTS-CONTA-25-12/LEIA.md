@@ -16,7 +16,21 @@ O motivo de 13/12 (a Página de uma pessoa que não existe, dentro do perfil pes
 
 **Os casos parecidos (relatos de 1 pessoa, regra 1.9):** o Kleber (19/11), 2 quedas na mesma semana, 2 análises, voltou nas 2; a Larissa vilaca (23/12), caiu de novo e voltou, 1 Página de 3 na hora; o Maycon (09/12), se passar de 2 a 3 dias, o suporte e o atendente humano ("aqui voltei 2 contas"); a Mary (24/11), o atendente por volta da 1h da manhã, pelo "Obter apoio".
 
+## ~10h06 a 10h09: o Face voltou, com restrição, e o motivo (8 prints do aluno; 25/12/2026 ~10h11)
+As 3 telas das 10h06 estão aqui; as das 10h07 a 10h09 têm a foto do aluno e ficam só transcritas.
+- **O perfil pessoal voltou:** às 10h06 ele já anda pelo app, ~5 min depois da tela do recurso.
+- **10h06, a restrição (`face-restricao-paginas-ate-24-01-1006.png` e `face-restricao-grupos-e-3-paginas-removidas-1006.png`):** "Você não pode criar nem gerenciar Páginas" e "…Grupos e Eventos", as 2 até **24/01/2027**. "Como medida de segurança, restringimos sua conta porque pode ser que sua atividade não siga nossas regras": 3 itens iguais, "Várias regras infringidas · Página removida · 25 de dez de 2026".
+- **10h06, o motivo (`face-motivo-bullying-1006.png`; o aluno mandou a tela 2 vezes):** "Sua Página foi retirada do ar. This is because Nora Kensley goes against our Community Standards on **bullying and harassment**… Você pode discordar da decisão se achar que houve um equívoco." Embaixo, "Continuar". **Não é o motivo de 13/12** ("integridade da conta").
+- **10h07, "Tudo o que você gerencia":** Guilherme Caram, alguns problemas; Campeonatos do Caram, alguns problemas; Metas de Verdade, sem problemas; **Nora Kensley, "Não há problemas na Página"**. Ele tem 3 Páginas no perfil (as outras 2 não estavam anotadas).
+- **10h08, "Detalhes" (resumido por IA):** "Não estão disponíveis análises para essas decisões"; sem poder "criar ou gerenciar Páginas, criar Páginas, postar ou enviar mensagens" até 24/01/2027. **10h09, "Recursos que você não pode usar":** "se achar que cometemos um engano, **peça uma análise**". As 2 telas se contradizem; falta tocar em cada linha.
+- **A leitura:** a Página parece de volta (o verde), mas o perfil não pode mexer nela até 24/01/2027. Em 13/12 também houve 2 telas que se contradiziam, e a Página estava publicada.
+- **O que pode ter disparado o "bullying" (a Meta não diz o conteúdo; dedução minha):** a fala de aviso do nora101 ("be very careful", "a final warning for your life", "You will make a huge mistake if you skip this video. Your life will become stagnant"), o comentário com link, ou a DM.
+- **2 casos iguais no Discord:** o **Kleber** (12/12 23h06), o mesmo texto de "bullying and harassment" numa Página de Manifestation, "assim que coloquei um comentário com link" (não contou como acabou); a **Mary** (24/11 12h13), a mesma tela, com 3 "Página removida" e a restrição de Páginas até 17/11/2027: falou com o atendente humano por volta da 1h, pelo "Obter apoio", e voltaram a conta, as 4 Páginas e o Marketplace (19h18). O Maycon (25/11) e o Eric Veiga (25/11) voltaram do mesmo jeito.
+
 ## O que contar ao aluno
+- **A restrição até 24/01/2027:** o perfil não gerencia Página até lá; é o que sobra resolver, pela análise ou pelo atendente.
+- **O motivo novo, "bullying and harassment":** diferente do de 13/12; o Kleber recebeu o mesmo depois de um comentário com link.
+- **O caso da Mary:** serve de caminho, a mesma restrição caiu depois do atendente humano.
 - **O recurso do Face:** já está enviado; serve, é o único passo no Face agora, e a resposta costuma vir em pouco mais de um dia.
 - **O Insta que caiu:** pedir a análise nele também; serve, em 13/12 voltou na hora.
 - **As 2 automações da DM:** desligar assim que a Página voltar; serve, porque é a única configuração nova desde a queda anterior.
