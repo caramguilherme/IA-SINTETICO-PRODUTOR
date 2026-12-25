@@ -1,0 +1,26 @@
+# A copy do 2º vídeo: a chave no limão, da @claire_mayaus (25/12/2026 ~10h37)
+
+**De onde vem:** o m05 da mineração de 24/12 (1,1 milhão de views em 1 dia; https://www.instagram.com/claire_mayaus/reel/DhQ0SMkPNWO/); a mesma copy em 2 contas e 3 vídeos dos 15 (o m03, 1 milhão; o m01, 195 mil). A 2ª da ordem da 13.3b.
+**O aluno (25/12/2026 ~10h33):** "Ele vai no face e insta / Vamos copiar ele entao com a data do dia 1 de janeiro… Vamos fazer passo a passo, mas primeiro preciso fazer o novo blueprint da nora". No Face, só se a restrição do perfil deixar postar (até 24/01/2027; `MATERIAIS-PRINTS-CONTA-25-12/LEIA.md`).
+**O prazo:** a mineração vale até 2 dias antes do post: 26/12.
+
+## A fala do viral, inteira (437 palavras, 2:20, a fala começa aos 8,4 s)
+```
+Why do you think I hammered a key into a lime and put it in the fridge? There's a woman in glasses holding her phone right now, and Archangel Michael asked me to find her. I don't know your name, and I don't know what you did to earn this, but if that woman is you, this message is yours. A deceased relative of yours has been trying to reach you for days, and this video is the way they found you. What's coming is the change you've been quietly asking for, and it's closer than you imagine. It reaches you before Friday, December 25th. They tell me your hardest years are closing, and the money set aside for you is finally being let go. And don't click away from this video, because if you do, the message goes back unopened. Stay till the end, send it to yourself, and it stays sealed in your name, sister. Now close your right hand and listen to me. They've seen how worn out you've been. They saw each time you hung on when giving up would have been easier. That's exactly why your turn has come. I see money finding you from somewhere you weren't watching, and I see love returning to your life, the kind that makes you feel safe again. This isn't for every woman. You were chosen. If you scroll past now, the connection breaks. The 1111 portal is open over your life right now, and in 33 minutes, you'll get news that changes your money and your love life, but the universe wants your obedience right now. To prove you're ready, open your right hand and activate the three magnetic seals. Like this video, that's your first seal. Save this video, that's your second seal. Send this video to yourself or to someone you trust. That's your third seal. Now drop two two two in the comments so I know you did it all right. If you did it all right, your good news will find you in 33 minutes. But listen to me very carefully. This energy is really delicate, and even with the three seals active, you still need a manifestation anchor to lock this blessing into your life. You're really close to experiencing something extraordinary. All you need to do is tap my profile picture below and check out what I left for you in my stories. The exact anchor you need is waiting for you there, but it won't wait for you forever. So tap my profile picture and go claim your blessings right now. May the universe bless you.
+```
+**Vai 100% igual.** Só a data: "before Friday, December 25th" vira **"before Friday, January 1st"** (1º/01/2027 também cai numa sexta, então nem o dia da semana muda). O "1111" vai como "eleven eleven", como se fala.
+**Os takes:** 21, em `TAKES-GS-FOCUS-HUB.txt`; passou no `conferir_copy.py`.
+
+## O viral, assistido inteiro (166 quadros; o `ASSISTIDO.json`, com a Ideia visual já conferida)
+- **O hook (0 a 8,6 s), só as mãos dela, do ponto de vista dela, sem o rosto:** (1) 0 a 2,2 s, enfia a chave no limão; (2) 2,2 a 4,9 s, põe na tábua, pega o martelo e bate na chave; (3) 5 a 6,9 s, leva até a geladeira e abre; (4) 7 a 8,6 s, põe na porta da geladeira e fecha. Um clarão branco aos 8,7 s passa para a fala.
+- **Na tela:** "be careful / this only works once…" no topo durante o hook; "222" à esquerda o vídeo todo; a seta vermelha de 125 s ao fim.
+- **Os sons do hook:** relógio (3,8 e 4,3 s), riser (4,5 a 8,5 s), estalo (8,6 s). A música: a MUSICA 02, que é nossa.
+- **A fala:** debruçada na bancada de mármore branco, o limão com a chave na mão esquerda, a direita apontando para a câmera o tempo todo; séria; a câmera parada; a tábua e o martelo na frente.
+- **A roupa:** suéter preto de tricô, gola alta, manga comprida (cobre as tatuagens da Nora).
+
+## O passo a passo
+1. **A folha nova da Nora (o blueprint):** o aluno manda o prompt do Gustavo; eu comparo com o `MATERIAIS-NORA-V5/PROMPTS-V5B.md` e com as dicas do Felps e do Lucas Dusi.
+2. **A imagem da fala:** a folha nova + `cenario-do-viral-m05.jpg` (o quadro de 71 s, sem o "222"), pelo prompt da 9.3; eu confiro nos 10 pontos.
+3. **O hook no Flow:** o prompt pela skill `hooks-visuais` do Gustavo, no Omni, 8 s, com os 4 momentos do viral. **Como o hook só mostra as mãos, a regra do último quadro (a 4d) não se aplica:** ele termina na geladeira fechada, e a fala começa noutro lugar. O frame inicial sai da imagem do passo 2, para a cozinha, a manga e as unhas serem as mesmas.
+4. **O app:** os 21 takes, a imagem do passo 2 e a Ideia visual.
+5. **A edição aqui:** o hook com os sons e o texto do viral, o clarão, a fala, o "222", a legenda, a seta e a MUSICA 02.
