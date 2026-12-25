@@ -11,7 +11,7 @@ import buscar_assunto as B
 D = 'MATERIAIS-DMS-COLADAS/2026-12-23-'
 CASOS = [
     ('Baran', D + 'baran-17h11.txt', ['90 videos', r'1 semana eu já troco', r'30 videos, d', r'65 videos']),
-    ('Lucas Dusi', D + 'lucas-dusi-16h44.txt', [r'FATOS:235', r'Scamalytics']),
+    ('Lucas Dusi', D + 'lucas-dusi-16h44.txt', [r'Sobre a entrega, o Gustavo', r'Scamalytics']),
     ('Diego Lima', D + 'diego-lima-15h33.txt', [r'360p']),
     ('Larissa vilaca', D + 'larissa-audios-16h44/TRANSCRICAO.md', [r'aconselho a não fazer|só usamos link nos stories|insta é só story|100% stories', r'CTA (cedo|mais cedo)|frase curta|fala do story']),
     # a Larissa testa a automação no INSTA; a 1ª versão deste teste esperava os casos de restrição do Face, e estava errada
@@ -116,7 +116,10 @@ def travas(d):
         r = subprocess.run([sys.executable, '-I', 'ferramentas-painel/conferir_volta.py', 'Zeca Teste', 'sug.txt', '--saida', d, *a], cwd=d, capture_output=True, text=True)
         return r.stdout + r.stderr
     open(os.path.join(d, 'sug.txt'), 'w').write('boa irmao\nvc postava pelo celular antes?\n')
-    open(os.path.join(d, 'zeca.txt'), 'w').write('Guilherme [MVM] — 24/12/2026 00:01\ne como vc posta hj?\n\nZeca Teste — 24/12/2026 00:05\na extensão de postar sozinho derrubou 3 paginas minhas, hj posto na mão\n')
+    # a hora de agora (25/12/2026): com a data fixa de 24/12, depois de 24 h a trava da demora parava antes da leitura
+    import datetime, zoneinfo
+    q = lambda m: (datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo')) - datetime.timedelta(minutes=m)).strftime('%d/%m/%Y %H:%M')
+    open(os.path.join(d, 'zeca.txt'), 'w').write(f'Guilherme [MVM] — {q(20)}\ne como vc posta hj?\n\nZeca Teste — {q(10)}\na extensão de postar sozinho derrubou 3 paginas minhas, hj posto na mão\n')
     P('ferramentas-painel/ficha_aluno.py', 'Zeca Teste')
     P('ferramentas-painel/achar_audios.py', 'zeca.txt', '--pessoa', 'Zeca Teste')
     V_()

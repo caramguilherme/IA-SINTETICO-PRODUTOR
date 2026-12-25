@@ -45,7 +45,11 @@ ASSUNTOS = [
     ('6. mineração', r'miner|swipe|espion|viral de|perfis do nicho|seguindo (todos )?(os )?perfis|sigo (uns |os |todos os )?perfis|scop+ed|pelo explorar'),
     ('7. a copy: do zero ou do viral', r'do zero|igual igual|copia|modela'),
     ('8. o story', r'story|stories|adesivo'),
-    ('9. a legenda e as hashtags', r'legenda|hashtag'),
+    # 25/12/2026 (o aluno: "um dos assuntos importantes/prioritarios… o que eles colocam na legenda quando vao postar no
+    # insta/face, e oq colocam no comentario fixado"): o 9 vira ★ e se divide em 2. A pista larga ("legenda") contava a legenda
+    # de dentro do vídeo; quem já falou está na tabela do COMUNIDADE (a tabela_legenda), que manda na pista.
+    ('9. a legenda do post no Insta e no Face (vazia, texto com CTA, hashtags)', r'hashtag|hastag|legenda (do|dos|de|no|na|nos)? ?(post|posts|reels?|videos?|face|insta|facebook|instagram)|legenda.{0,40}(vazi|em branco|sem nada|\bcta\b)|(vazi|em branco).{0,25}legenda|(descricao|titulo) (do|dos|no) (video|videos|reels?|post)'),
+    ('9b. o texto do comentário fixado (o que escrevem junto do link no Face; se fixam algo no Insta)', r'(texto|frase|escrev\w*).{0,60}fixad|fixad.{0,60}(texto|frase|escrev|: )'),
     ('10. as datas na copy', r'\bdata\b|december|dezembro'),
     ('11. ferramentas de imagem e vídeo (quais, plano, quantas contas, vídeos por dia)', r'muse|flow|heygen|kling|veo|higgsfield|hedra|ferramenta|focus hub|assin|token|quantas contas|videos por dia'),
     ('2n. como cria e mantém várias contas do Muse (e-mail, IP/proxy, aparelho, quantas por dia, se compra)', r'contas? (do|no) muse|muse.{0,40}(cria|conta)|(cria|criar|criando|farm|compr).{0,40}muse|firemail|telegram'),
@@ -64,7 +68,20 @@ ASSUNTOS = [
 # 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o
 # hook chamar atençao, os cenarios, o formato, etc"): só estes entram na cobrança da volta (o 2h1 do conferir_volta.py);
 # os outros vão quando cabem no que a pessoa contou, e o 10 (as datas) só se ela tocar no assunto.
-PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.')  # o 4 e o 14 desde 22/12/2026
+PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.', '9.', '9b.')  # o 4 e o 14 desde 22/12/2026; o 9 e o 9b desde 25/12/2026
+
+
+def tabela_legenda(com, nomes):
+    """O que a tabela "A LEGENDA DO POST E O COMENTÁRIO FIXADO, POR ALUNO" do COMUNIDADE diz da pessoa: {'9': True/False,
+    '9b': True/False}, ou {} se ela não está lá. "em aberto" na coluna, mesmo só numa parte, = falta. Fora da tabela, a lista dos em aberto = {}."""
+    i = com.find('### A LEGENDA DO POST E O COMENTÁRIO FIXADO, POR ALUNO')
+    if i < 0:
+        return {}
+    for l in com[i:].split('\n## ', 1)[0].split('\n'):
+        c = [x.strip() for x in l.strip().strip('|').split('|')]
+        if l.startswith('| **') and len(c) == 4 and any(casa(n, norm(c[0].strip('* '))) for n in nomes):
+            return {'9': 'em aberto' not in norm(c[1]), '9b': 'em aberto' not in norm(c[2])}
+    return {}
 
 
 def norm(s):
@@ -137,7 +154,7 @@ def repetido(nomes, sec):
             for m in re.finditer(r'(?<![a-z0-9])' + re.escape(n) + r'[^a-z0-9(;,]{0,8}(?:\[mvm\] ?)?\(([^()]{3,40})\)', nt):
                 x = m.group(1).strip()
                 if re.fullmatch(r'[a-z0-9_.]{3,32}', x) or x.startswith(('das ', 'dos ', 'do ', 'da ', 'o do ', 'a da ')):
-                    if not re.fullmatch(r'\d+|discord|dm|mvm|appyon', x):
+                    if not re.fullmatch(r'\d+|\d{1,2}h(\d{2})?|discord|dm|mvm|appyon', x):  # a hora: 25/12/2026, o '(01h49)' do título virava um 2º @
                         vistos[x] = vistos.get(x, 0) + 1
     return [f'"{x}" ({k})' for x, k in vistos.items()] if len(vistos) > 1 else []
 
@@ -281,7 +298,7 @@ def main():
             P(f'- {d} {h} · {au} ({a}): ' + ' / '.join(x for x in c.splitlines() if x.strip())[:300])
 
     # 4. o que falta
-    P('\n## 4. O QUE FALTA (os assuntos; ★ = a prioridade do aluno, 21/12: o hook visual, a mineração, copiar 100% ou mudar, o vídeo congruente e as contas do Muse; e, desde 22/12, o dinheiro na copy do Face e a automação de DM; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
+    P('\n## 4. O QUE FALTA (os assuntos; ★ = a prioridade do aluno, 21/12: o hook visual, a mineração, copiar 100% ou mudar, o vídeo congruente e as contas do Muse; e, desde 22/12, o dinheiro na copy do Face e a automação de DM; e, desde 25/12, a legenda do post e o texto do comentário fixado; pista por palavras na conversa salva e no que ela escreveu no Discord)\n')
     # Só o que a pessoa falou (21/12/2026, o furo achado no pente fino das travas: as nossas perguntas, as SUGERIDO e as
     # ENVIADO, contavam como "já tocou", e o 2h1 não cobrava o assunto perguntado e nunca respondido): das seções do
     # CONTATOS, só as linhas de "Recebido" e as falas da pessoa dentro das conversas coladas (depois do cabeçalho dela,
@@ -322,14 +339,18 @@ def main():
     marcados = set()
     for l in '\n'.join(so_dela(x) for x in sec).split('\n'):
         cab_r = re.match(r'\s*- \*\*Recebid\w* \((.*?)\)?:\*\*', l)
-        for grupo in re.findall(r'(?:;|,|e) os? (?:★ )?((?:2n|\d{1,2})(?:(?:, | e )(?:o )?(?:★ )?(?:2n|\d{1,2})\b)*)(?=[;,)]|$| e )', cab_r.group(1)) if cab_r else []:
-            marcados.update(re.findall(r'2n|\d{1,2}', grupo))
+        for grupo in re.findall(r'(?:;|,|e) os? (?:★ )?((?:2n|9b|\d{1,2})(?:(?:, | e )(?:o )?(?:★ )?(?:2n|9b|\d{1,2})\b)*)(?=[;,)]|$| e )', cab_r.group(1)) if cab_r else []:
+            marcados.update(re.findall(r'2n|9b|\d{1,2}', grupo))
+    leg = tabela_legenda(com, nomes)
     for nome_a, pad in ASSUNTOS:
-        so_dm = nome_a.startswith(('4.', '14.'))
+        so_dm = nome_a.startswith(('4.', '14.', '9.', '9b.'))
         base = linhas_dm if so_dm else linhas
         n = sum(1 for l in base if re.search(pad, l) and not (so_dm and '?' in l))
         if not n and nome_a.split('.', 1)[0] in marcados:
             n = 1
+        num = nome_a.split('.', 1)[0]
+        if num in leg:
+            n = max(n, 1) if leg[num] else 0
         P(f'- {"★ " if nome_a.startswith(PRIORIDADE) else ""}{"já tocou" if n else "NADA AINDA"} ({n}) · {nome_a}')
     i = com.find('O QUE FALTA, POR ASSUNTO')
     if i >= 0:
