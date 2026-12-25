@@ -28,3 +28,10 @@ Câmera: granulado leve nas partes escuras, nitidez de celular (sharpen) e cores
 Não deixe ela mais bonita, nem mais nova. Não desfoque o fundo. Sem texto na tela.
 ```
 
+## Por que uma ficou sem textura e a outra com mancha e pele de velha (24/12/2026 ~21h32, a pergunta do aluno)
+Medido na bochecha, com o rosto no mesmo tamanho (a textura fina = poro e grão): a que vale, 1,47; a foto base v5, 1,47; o retoque, 2,44; o viral, 0,76 (quadro de vídeo em 720p, comprimido).
+- **A que vale:** saiu com a mesma textura fina da foto base. O modelo copia a pele da foto que recebe; as sardas da base viraram borrão.
+- **O retoque:** o meu pedido juntou poro com "linhas em volta dos olhos e da boca, sardas e manchas irregulares, olheiras, vermelho desigual". Isso é marca de idade, não textura. O modelo pôs risquinhos no rosto todo, e por isso a casca e a pele de velha.
+- **O viral tem menos textura que a nossa:** a pele lisa não é o que falta neste vídeo. O que ainda parece IA nela é o cabelo arrumado e a camisa sem uso.
+- **Se testar na próxima imagem:** partir de uma foto base com a pele mais nítida, pedir só poro fino e o "flash / sharpen" do Lucas Dusi, sem linha, mancha nem vermelho.
+
