@@ -21,7 +21,8 @@ Só se você quiser, mais para a frente:
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
 - **Configurar a DM automática do Face** (22/12). **Adiada em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"), junto com o texto dela.** Quando for fazer, me avisa que eu passo o texto e o guia. Depois dela: a F3 e o W1 (o story da Página, do Wendell) da `FILA`.
 - **O teste do 360p no Flow** (o mesmo take da Nora em 360p e em 720p, ~32 créditos de um Gmail): adiado em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"); só quando ele pedir.
-- **Os números de 24 h do nora99 e do nora100** no Hub; do nora99, também a hora e as redes. Com eles eu atualizo a planilha e o dashboard, parado em 11/12 (22/12: "vou mandar jaja").
+- **A folha nova da Nora, a v5b** (24/12/2026 ~21h49: "Depois eu faço isso"; sem insistir): a foto do Prompt 1 do `MATERIAIS-NORA-V5/PROMPTS-V5B.md` no Muse, com o blueprint e a foto v5 anexados; eu confiro e passo o Prompt 2. Até lá, a imagem da cópia sai com o `nora-v5-blueprint.png`.
+- **O nora99 e o nora100:** as views do Insta já entraram pelo perfil lido em 24/12/2026 (131 e 112); faltam só a retenção, os países e o Face, se ele quiser mandar.
 - **Fechar e abrir o GS Focus Hub** antes do próximo vídeo: a 1.0.50 (22/12 23h27) resolveu o erro que refazia o mesmo clipe e gastava os créditos do Flow.
 - **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia em que cada uma renova).
 - **Ir até o botão do checkout, no celular** (os 2 links da Nora abrem o tarot, 12 de 12 em 24/12/2026 ~16h21): abrir um dos links, passar o quiz e deixar o vídeo rodar **até 16:00**, que é quando o botão aparece (o briefing de 21/12). O LeandroRio chegou ao fim da VSL do Manifestation e o checkout não apareceu (23/12).
