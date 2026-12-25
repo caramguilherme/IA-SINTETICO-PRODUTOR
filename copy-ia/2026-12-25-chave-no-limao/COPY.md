@@ -1,7 +1,7 @@
 # A copy do 2º vídeo: a chave no limão, da @claire_mayaus (25/12/2026 ~10h37)
 
 **De onde vem:** o m05 da mineração de 24/12 (1,1 milhão de views em 1 dia; https://www.instagram.com/claire_mayaus/reel/DhQ0SMkPNWO/); a mesma copy em 2 contas e 3 vídeos dos 15 (o m03, 1 milhão; o m01, 195 mil). A 2ª da ordem da 13.3b.
-**O aluno (25/12/2026 ~10h33):** "Ele vai no face e insta / Vamos copiar ele entao com a data do dia 1 de janeiro… Vamos fazer passo a passo, mas primeiro preciso fazer o novo blueprint da nora". No Face, só se a restrição do perfil deixar postar (até 24/01/2027; `MATERIAIS-PRINTS-CONTA-25-12/LEIA.md`).
+**O aluno (25/12/2026 ~10h33):** "Ele vai no face e insta / Vamos copiar ele entao com a data do dia 1 de janeiro… Vamos fazer passo a passo, mas primeiro preciso fazer o novo blueprint da nora". Nas 2 redes: a restrição do Face acabou em 25/12 (25/12/2026 ~12h09).
 **O prazo:** a mineração vale até 2 dias antes do post: 26/12.
 
 ## A fala do viral, inteira (437 palavras, 2:20, a fala começa aos 8,4 s)

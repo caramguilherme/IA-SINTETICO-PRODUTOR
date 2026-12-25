@@ -52,8 +52,12 @@ O aluno: "Eu preciso desvincular meu insta desse face, pq ai nao cai mais o inst
 - **O caminho (a ajuda da Meta, meta.com/help/accounts-center/589288436078759, e o guia do Tecnoblog):** no app do Insta, perfil → menu → Central de Contas (pode aparecer "Conta Meta") → Contas → "Remover" ao lado do caramguilherme → Remover conta → Continuar → Sim, remover. A conta não é apagada; vai para uma Central só dela. **Antes:** uma senha própria do Insta, o e-mail e o telefone conferidos.
 - **O que segue exposto:** o Face pessoal, enquanto a Página da Nora estiver nele (o Eric Veiga: "deixar ela no teu perfil é muito arriscado"). A decidir depois que a restrição sair.
 
+## A restrição ENCERRADA no mesmo dia (`face-restricao-encerrada-25-12.png`; 25/12/2026 ~12h09)
+"Adicionamos uma restrição à sua conta · Você não **pôde** criar nem gerenciar Páginas · **Encerrada em 25 de dez de 2026** · Como medida de segurança, restringimos sua conta porque pode ser que sua atividade não siga nossas regras." As 3 "Página removida" já não aparecem. Não precisa de análise nem de atendente. O fundo da tela mostra a Campeonatos do Caram ainda com alguma marca (apagado, não dá para ler). O 2º "222" sem a DM caiu dentro da restrição (dedução minha).
+**A minha proposta para saber se foi a DM:** o próximo post (o do limão) com a DM desligada; se a Página ficar bem por uns dias, ligar de novo. Uma coisa por vez. A decisão é do aluno.
+
 ## O que contar ao aluno
-- **A restrição até 24/01/2027:** o perfil não gerencia Página até lá; é o que sobra resolver, pela análise ou pelo atendente.
+- **A restrição de Páginas:** encerrada em 25/12; serve, a Nora volta a poder postar no Face.
 - **O motivo novo, "bullying and harassment":** diferente do de 13/12; o Kleber recebeu o mesmo depois de um comentário com link.
 - **A "Limpeza da conta" do Insta:** abrir "Informações de perfil" antes de remover; serve para ver se outra pessoa mexeu.
 - **As senhas:** trocar pelo celular hoje, e-mail primeiro; serve, o ladrão de senha do notebook pode ter levado as antigas.
