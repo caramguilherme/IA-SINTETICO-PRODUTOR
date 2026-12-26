@@ -69,5 +69,8 @@ After the last word she closes her mouth and keeps looking at the camera in sile
 <!-- E19: fim -->
 **Se cair:** "All you need to do is check out what I left for you in my stories.", e a seta com "Tap my profile picture" eu ponho na edição, na tela.
 
+## O vídeo sem o take 19 (25/12/2026 ~21h32; "o 19 continua nao passando")
+Não precisa dele. O 20, que já passou, diz o essencial: na edição, sai o "and" do começo, e a emenda fica "…to lock this blessing into your life. / Check out what I left for you in my stories. The exact anchor you need is waiting for you there". O "Tap my profile picture" entra escrito, com a seta, nesse trecho; falado, só se o 21 passar. **Do viral, saem:** "You're really close to experiencing something extraordinary. All you need to do is tap my profile picture below".
+
 ## A proposta, se o 19 cair de novo (espera o ok do aluno: muda a cópia 100%)
 O CTA inteiro em 1 ou 2 takes, sem as frases que o filtro costuma recusar ("experiencing something extraordinary", "it won't wait for you forever", "go claim your blessings"): **"Tap my profile picture below and check out what I left for you in my stories. The exact anchor you need is waiting for you there."** e **"So tap my profile picture right now. May the universe bless you."** O gabrielbfrota passou no Flow, em 16/11, com "Tap my profile picture and watch my latest story, because the second part of this sign is waiting for you right there."
