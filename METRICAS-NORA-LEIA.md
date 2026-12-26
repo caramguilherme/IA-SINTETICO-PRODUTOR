@@ -1337,6 +1337,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **5 vendas no dia, 6 no total.** ~1 venda a cada ~400 comentários, abaixo da régua da Ane & Clécia (~100); os cliques e os checkouts, no próximo print do Tracker.
 - **Gente que mandou o vídeo pela DM, com um texto, no lugar de comentar "222":** a automação não pega; ficam sem o link.
 
+## 26/12/2026 ~18h59, o Tracker das 18h58: 873 cliques, 27 checkouts e 6 vendas no dia (`MATERIAIS-PRINTS-METRICAS-26-12/tracker-2612-1858.jpg`)
+- **7 vendas no total.** Cliques 873, visualizações de página 847 (97%), checkout 27, vendas 6. O filtro é "todos os perfis"; o print não separa o Face do Insta.
+- **Contra a régua:** 1 checkout a cada ~32 cliques (a régua, ~20: abaixo); 1 venda a cada 4,5 checkouts (a régua, ~10: o dobro); **1 venda a cada ~146 cliques** (a dos alunos, ~200; a oficial, ~300). Com 6 vendas, a taxa ainda balança muito.
+- **O ritmo:** de 14h27 a 15h14, +416 cliques em 47 min; de 15h14 a 18h58, +309 em 3 h 44 (~83 por hora). A chegada caiu depois do pico; a causa não aparece no print.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
