@@ -52,3 +52,9 @@ Comparadas frase por frase: 321 de 355 frases são iguais. Mudou: tudo fala de *
 - **"Only 1 in 100,000", "less than 1%", o 1º avanço "before next weekend" e o dinheiro em 14 dias:** são promessas do produto; a Nora não repete (a HONESTIDADE do `REGRAS-DA-NORA.md`). Numa cópia 100%, a fala do viral vai como é.
 - **Os clientes famosos sem nome** e os números da Sarah (18 anos, 50.000 leituras): são da vidente do funil, não da Nora.
 - **O visual roxo e dourado, com velas:** o cenário é o do viral copiado.
+
+## O caminho testado até o botão de compra (26/12/2026, das 12h11 às 12h31, pelo link STORYIG, num navegador imitando o iPhone; sem comprar)
+- **O botão aparece:** "YES! PLANT MY SEED NOW", roxo, logo abaixo do vídeo, com uma seta; o título da página vira "This is your sign. Don't let it pass.". No relógio do teste, ~19 min 30 s depois de chegar à página; o meu vídeo rodou atrasado em relação à transcrição, então o minuto exato (os 16:00 do briefing) não dá para confirmar por aqui. **Não toquei no botão:** a tela do pagamento não foi testada.
+- **A versão `tm-ing-v1-32` mudou desde o briefing de 21/12:** a cigana do chat é a "Aurora" (era Aura Solene) e faz 4 perguntas: mulher ou homem; o que o coração quer em 2027 (Financial abundance, True love, Peace of mind, A clear purpose); a idade (Under 45, 45 to 59, 60+); se tem parceiro. A página do vídeo se chama "Your 2027 Revelation". A capa segue com as 3 cartas (The Fool, The Tower, The Star).
+- **O link FACE:** a capa abriu e as cartas funcionaram (12h05); o caminho até o vídeo não foi testado, porque a proteção contra robô do site (Vercel) barrou os meus acessos repetidos, com página em branco e "Failed to verify your browser". Não é sinal de defeito para quem clica: no Tracker, 20 páginas vistas em 22 cliques.
+- **O que muda na copy:** nada. O story e a fala já falam de 2027, sem dizer "3 cards".

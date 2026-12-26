@@ -42,7 +42,7 @@ Só se você quiser, mais para a frente:
 - **O nora99 e o nora100:** as views do Insta já entraram pelo perfil lido em 24/12/2026 (131 e 112); faltam só a retenção, os países e o Face, se ele quiser mandar.
 - **Fechar e abrir o GS Focus Hub** antes do próximo vídeo: a 1.0.50 (22/12 23h27) resolveu o erro que refazia o mesmo clipe e gastava os créditos do Flow.
 - **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia em que cada uma renova).
-- **Ir até o botão do checkout, no celular** (os 2 links da Nora abrem o tarot, 12 de 12 em 24/12/2026 ~16h21): abrir um dos links, passar o quiz e deixar o vídeo rodar **até 16:00**, que é quando o botão aparece (o briefing de 21/12). O LeandroRio chegou ao fim da VSL do Manifestation e o checkout não apareceu (23/12).
+- **O checkout: o botão aparece** (testado por mim em 26/12/2026, pelo link do Insta, até o "YES! PLANT MY SEED NOW"; o `MATERIAIS-FUNIL-TAROT-MANIFEST-24-12/LEIA.md`). Só falta a tela do pagamento, se ele quiser ver: tocar no botão no celular, sem pôr o cartão.
 - **O suporte do MVM em recesso de 24 a 27/12** (volta em 28/12): o que precisar deles, mandar em 23/12.
 - **A Appyon Pay, 3 de 4 passos feitos (26/12/2026 ~09h35):** dados, CNPJ e termos prontos; falta só a equipe deles validar a conta de recebimento (Pix, a chave CNPJ da Nubank PJ, conferida no app). Depois de validada, o saque tem de ser pedido.
 - **O rótulo de IA** no perfil e em cada post, no Insta e no Face (o Gustavo, 14 e 16/12).
