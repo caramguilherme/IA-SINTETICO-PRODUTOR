@@ -14,6 +14,9 @@ pedido.json:
  "mudar": {"caixa": {"altura": 0.15}},         só o que este vídeo muda no preset (a tela do viral copiado)
  "caixa": ["SOMEONE IN [HEAVEN]", "IS BESIDE YOU"],   [ ] = a palavra em destaque; sem a chave, sem caixa
  "numeros": [{"t": "222", "x": 0.83, "y": 0.23, "ini": 0, "fim": 999}],
+ "textos": [{"linhas": ["be careful", "this only works once..."], "y": 0.215, "ini": 0, "fim": "hook", "tamanho": 80}],   o texto fixo do viral, branco com
+                                               contorno preto (25/12/2026, o limão); "ini"/"fim" em segundos, "hook" (o fim do hook) ou "cta"
+ "clarao": true,                               o clarão branco na virada do hook para a fala (~0,2 s), se o viral tiver
  "mudar": {"seta": {"borda": "#FFFFFF", "pula": {"cada": 0.6, "altura": 0.029}}} = a seta de figurinha que pula, se o viral tiver
  "cta_frase": "so open my stories",            onde a seta entra; sem ela, o achar_cta.py; "seta": false para não ter
  "som_do_hook": true,                              os 3 sons do aluno no hook (24/12/2026, a 12.4a): os 2 risers subindo o hook inteiro e o estalo no fim dele
@@ -334,7 +337,7 @@ def main():
         if gh:  # só o pedaço do hook muda de volume; a imagem é copiada
             bh = base[:-4] + '-hook.mp4'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', base, '-c:v', 'copy', '-af', f"volume={gh:.1f}dB:enable='lt(t,{hr:.3f})'", '-c:a', 'aac', '-b:a', '192k', bh], check=True); base = bh
     # 4: o preset; a legenda desce até sair de cima da boca (o rosto achado pelo opencv na base, sem texto), a mesma altura no vídeo todo
-    L = C['legenda']; meia = L['tamanho'] * 1.24 / H; R = QA.rostos(base)
+    L = C['legenda']; meia = L['tamanho'] * 1.24 / H; R = QA.rostos(base, ini=hr if dur - hr > 1 else 0.0)  # sem o hook, que não tem rosto
     if R is None: print('AVISO: sem o opencv 4: conferir com os olhos se a legenda não cobre o rosto')
     elif len(R[0]) < R[1] * .5: print(f'AVISO: achei o rosto em só {len(R[0])} de {R[1]} quadros: conferir com os olhos se a legenda não cobre o rosto')
     else:
@@ -361,8 +364,14 @@ def main():
     if P.get('caixa'): fix.append((png_caixa(W, H, P['caixa'], C['caixa'], o.fontes), C['caixa']['ini'], C['caixa']['fim']))
     for x in P.get('numeros', []):
         c = dict(C['numeros'], **{k: x[k] for k in ('cor', 'tamanho') if k in x}); fix.append((png_numero(W, H, x, c, fonte(c, o.fontes)), x.get('ini', 0), x.get('fim', 10 ** 6)))
+    for x in P.get('textos', []):
+        c = dict(C['numeros'], contorno=5, sombra=0); c.update({k: x[k] for k in ('cor', 'tamanho', 'contorno', 'sombra') if k in x}); f = fonte(c, o.fontes); q = lambda v: {'hook': hd - .03, 'cta': cta if cta is not None else 10 ** 6}.get(v, v)
+        if (lt := max(f.getlength(l) for l in x['linhas']) / W) > .92: sys.exit(f'o texto "{x["linhas"]}" ocupa {lt:.0%} da largura: diminuir o "tamanho"')
+        fix.append((letra(W, H, [[l] for l in x['linhas']], f, c, H * x['y'] - (len(x['linhas']) - 1) * c['tamanho'] * .6, c['tamanho'] * 1.2), q(x.get('ini', 0)), q(x.get('fim', 10 ** 6))))
     if cta is not None: fix.append((png_seta(W, H, C['seta']), cta, 10 ** 6, C['seta'].get('pula')))
     args = ['ffmpeg', '-v', 'error', '-y', '-i', base, '-f', 'concat', '-safe', '0', '-i', lst]; fil = [f'[1:v]fps={C["tela"]["fps"]},format=rgba,setpts=PTS-STARTPTS[lg]', '[0:v][lg]overlay=0:0:eof_action=pass[v]']; ult = 'v'; k = 2
+    if P.get('clarao') and hr > .2 and dur - hr > .3:  # branco cheio no 1º quadro da fala, sumindo em ~0,2 s, por baixo da legenda
+        fil[1:] = [f"color=c=white:s={W}x{H}:r={C['tela']['fps']}:d=0.25,format=rgba,fade=t=out:st=0.03:d=0.18:alpha=1,setpts=PTS+{hr:.4f}/TB[cl]", f"[0:v][cl]overlay=0:0:eof_action=pass:enable='between(t,{hr - .001:.4f},{hr + .25:.4f})'[b0]", '[b0][lg]overlay=0:0:eof_action=pass[v]']
     for im, a, z, *pula in fix:
         a, z = max(0, rel(a)), min(dur, rel(z))
         if z - a < .04: continue

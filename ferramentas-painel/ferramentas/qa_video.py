@@ -78,7 +78,7 @@ def falas(copy, ws):
     return ruim, olhar
 
 
-def rostos(arq, passo=1.0):
+def rostos(arq, passo=1.0, ini=0.0):
     """[(y do alto, y da boca, y do queixo, x da esquerda, x da direita)] em fração da tela, 1 quadro por segundo, pelo opencv 4 (o detector
     que vem dentro do pacote; a versão 5 não traz). None = sem o opencv: conferir com os olhos. É conferência fraca: erra em rosto de
     lado ou tampado pela mão, por isso só conta o que se repete."""
@@ -86,7 +86,7 @@ def rostos(arq, passo=1.0):
         import cv2; cv2.CascadeClassifier
     except (ImportError, AttributeError): return None
     D = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml'); W, H = 360, 640
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', arq, '-vf', f'fps={1 / passo},scale={W}:{H},format=gray', '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{ini:.3f}', '-i', arq, '-vf', f'fps={1 / passo},scale={W}:{H},format=gray', '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout
     Q = np.frombuffer(raw, dtype=np.uint8).reshape(-1, H, W); out = []
     for q in Q:
         r = D.detectMultiScale(q, 1.08, 6, minSize=(70, 70))

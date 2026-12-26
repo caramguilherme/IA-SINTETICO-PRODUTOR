@@ -1,0 +1,103 @@
+{
+ "nome": "nora102",
+ "o_que_e": "a chave no limão (m05 de 24/12, @claire_mayaus), cópia 100%, só a data e o fim do CTA trocados; a tela do viral: 'be careful / this only works once...' no hook, 222 à esquerda o vídeo todo, o clarão na virada, a seta que pula no CTA",
+ "hook": "/tmp/claude-0/s/226976155520/scratchpad/limao/hook/hook-visual-final.mov",
+ "entradas": [
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_01.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_02.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_03.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_04.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_05.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_06.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_07.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_08.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_09.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_10.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_11.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_12.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_13.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_14.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_15.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_16.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_17.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_18.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_19.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_20.mov",
+  "/tmp/claude-0/s/226976155520/scratchpad/limao/prontos/clip_21.mov"
+ ],
+ "copy": "copy-ia/2026-12-25-chave-no-limao/FALA-FINAL.txt",
+ "preset": "nora",
+ "cortar": false,
+ "por_que_nao_corta": "os clipes já vêm cortados e com o ritmo do viral (scripts/prontos.py; o COPY.md, 'A edição')",
+ "mudar": {
+  "legenda": {
+   "desce_ate": 0.74
+  },
+  "seta": {
+   "x": 0.1,
+   "de": 0.735,
+   "ate": 0.845,
+   "cor": "#F5081E",
+   "borda": "#FFFFFF",
+   "pula": {
+    "cada": 0.6,
+    "altura": 0.029
+   }
+  }
+ },
+ "textos": [
+  {
+   "linhas": [
+    "be careful",
+    "this only works once..."
+   ],
+   "y": 0.215,
+   "ini": 0,
+   "fim": "hook",
+   "tamanho": 80
+  },
+  {
+   "linhas": [
+    "tap my profile picture"
+   ],
+   "y": 0.205,
+   "ini": "cta",
+   "tamanho": 80
+  }
+ ],
+ "clarao": true,
+ "numeros": [
+  {
+   "t": "222",
+   "x": 0.133,
+   "y": 0.35,
+   "ini": 0,
+   "fim": 999,
+   "tamanho": 74
+  }
+ ],
+ "cta_frase": "All you need to do is",
+ "sons": [
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m05-riser-0,0s.m4a",
+   "pico_em": 2.42,
+   "db": -5
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m05-riser-5,0s.m4a",
+   "pico_em": 8.25,
+   "db": -11
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m05-estalo-8,6s.m4a",
+   "pico_em": 8.47,
+   "db": -8
+  }
+ ],
+ "sons_de": "o m05 de 24/12: a 1ª subida acaba antes da 1ª martelada, a 2ª vai até a geladeira fechar, e o estalo na virada; as marteladas são o som do próprio hook",
+ "musica": "ferramentas-painel/ferramentas/musicas/10-musica-02.mp3",
+ "musica_ini": 0.1,
+ "musica_no_hook": true,
+ "musica_de": "a MUSICA 02, a do viral, do mesmo segundo dela",
+ "saida": "/tmp/claude-0/s/226976155520/scratchpad/limao/final"
+}
