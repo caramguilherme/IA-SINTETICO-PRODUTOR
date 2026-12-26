@@ -70,3 +70,5 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 - **O mesmo link está no comentário fixado e no story:** mandar a pessoa para lá não resolve esse erro. O link direto do quiz não serve: perde a venda do aluno.
 - **O que responder:** desligar o Wi-Fi e tocar de novo; se não for, abrir no Chrome. A resposta dela é o teste. **A linha das automações,** no lugar do "reply YES": "If the page doesn't load, turn off your Wi-Fi and tap the link again 💜".
 - **Para a Appyon:** o print com o nome do erro; o suporte volta em 28/12.
+
+**26/12/2026 ~15h01, a linha "reply YES" está no ar** (o aluno a pôs nas automações pelo que contou agora) **e 3 pessoas já responderam "YES".** O que mandar: o link outra vez, com a dica de desligar o Wi-Fi se a página não carregar. **A medir:** quantas das 3 abrem.
