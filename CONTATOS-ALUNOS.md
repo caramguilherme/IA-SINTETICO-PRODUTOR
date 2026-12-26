@@ -15847,3 +15847,27 @@ boa, aqui eu tava no omni, que come 24 num take de 8s
 no lite da uns 40 takes por dia nas minhas 8 contas
 vc ja usou o lite com o avatar falando? me falaram que a voz fica meio robotica
 ```
+
+## RECEBIDO (26/12/2026 ~11h50; Lucas Dusi (lucasdusi), as respostas de 24/12 19h33 e 19h34, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-26-lucas-dusi-11h49.txt`)
+- **Enviado (24/12 17h37):** a volta sugerida, igual, em 2 mensagens.
+- **Recebido (19h33, a testar várias copies num dia):** "Slk depois desse natal vou me organizar e vou postar pkrl".
+- **Recebido (19h33, ao que pedia para comentar nos vídeos de ~500 comentários; relato de 1 pessoa, regra 1.9):** "Pedia pra comentar 222 mesmo".
+- **Recebido (19h34, às letras do nome; o 7):** "N usei mais ele, testei só 2x, e viralizou, mas n vendeu, mas pro povo deve ta vendendo / Pq tem bastante gente usando / Aliás vendeu em um outro perfil eu acho".
+- **O que fica:** **a copy das letras do nome (a do nora101) viralizou nas 2 vezes e não vendeu; acha que vendeu em outro perfil dele.** Os vídeos dele que venderam com poucas views pediam o 222. **Para a Nora:** o nora101 é 1 post só; nada muda.
+- **Falta dele:** a rede em que as letras venderam; a legenda do post (o ★ 9).
+
+## SUGERIDO (26/12/2026 ~11h50; DM ao Lucas Dusi (lucasdusi), a volta às de 24/12 19h33 e 19h34 (40 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (6 linhas; em troca, o nora101: 2.154 no Insta com a mesma copy, 0 venda; os 2 posts de 25/12; o ★ 9, a legenda, que ele nunca tocou; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> Slk depois desse natal vou me organizar e vou postar pkrl
+salve irmao, desculpa a demora kkk
+bora!! aqui voltei tb, foram 2 no dia 25
+
+>> N usei mais ele, testei só 2x, e viralizou, mas n vendeu
+copiei esse das letras aqui, deu 2,1k no insta, meu maior falado desse funil, mas venda 0 ate agr kkk
+nesse outro perfil teu que vendeu, foi no insta ou no face?
+
+>> Pedia pra comentar 222 mesmo
+aqui é 222 tb
+e na legenda do post vc escreve algo ou deixa vazia?
+```
