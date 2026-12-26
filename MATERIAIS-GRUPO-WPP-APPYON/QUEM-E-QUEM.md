@@ -22,6 +22,8 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 | Vinicius Berlatto; vinicius berlatto | Vinicius B | adicionado pelo Yago em 24/12/2026 13h24; o @ do Insta no perfil do Discord dele é o vinicius.berlatto2; o Yago: "mais de 250k ele ja fez" |
 | Josué; josue | Josué (não identificado) | entrou pelo link em 24/12/2026 13h28 |
 | João; joao | João 2 (não identificado) | entrou pelo link em 24/12/2026 13h38; não é o João Vitor (final 7070), que já estava no grupo |
+| Bruno Avelino; bruno avelino | Bruno Avelino | o mesmo nome do Discord; entrou depois de 24/12/2026 15h36; nenhuma DM nossa |
+| Baran; baran | Baran | o baran.1 do Discord, com DM nossa; entrou depois de 24/12/2026 15h36 |
 | Alguém 2; final 1140 | Alguém 2 (não identificado) | DDD 99, o mesmo do Pablo Kelson; falou 2 vezes, de brincadeira (23/12/2026) |
 
 ## A confirmar com o aluno (fora da tabela até ele responder)
