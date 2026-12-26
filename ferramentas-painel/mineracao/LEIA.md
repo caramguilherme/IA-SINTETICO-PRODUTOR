@@ -77,3 +77,17 @@ O aluno: "vai ser um prompt só, com todos os perfis. pode ser? pq ai nao precis
 
 ## O último passo: o Hub (25/12/2026 ~03h21; a de 24/12 ficou de fora e o aluno cobrou)
 Mineração analisada = Hub atualizado no mesmo turno: os cartões `mineracao/<data>-mNN` (o link e as views do `PARA-BAIXAR.tsv`), as copies que mais se repetem no banco (`refs/aN`, e a que já existe ganha os números novos), os ganchos novos (`refs/gN`) e, com vídeo feito, `copies/noraNNN` e `dias/<data>`. Escrever no `hub/banco/`, rodar o `hub_troca.py`, gravar com o `db_write_files`, ler de novo até "TUDO IGUAL".
+
+## O corte de 24 h, medido (26/12/2026 ~09h39; PROPOSTA, espera o aluno)
+O aluno: "a mineração vai ser das ultimas 24h. se aparecer 1 dia atras, nao vamos mais analisar, pq pode ser video postado a 25h ou a 47h… oq vc acha?"
+- **A hora exata sai do link do Reel** (o código depois de `/reel/`), sem abrir nada. Nas 3 últimas minerações, bate com a idade da tela em 349 de 351. O `medir_corte.py` faz a conta. O "1 d" vai mesmo de 24 a ~49 h, e o "2 d", de 48 a 72 h.
+- **Quantos passam na régua v3** (até 15, 2 por conta):
+
+| Corte | 14/12 | 16/12 | 24/12 |
+|---|---|---|---|
+| até 24 h | 1 | 3 | 4 |
+| até 36 h | 2 | 8 | 8 |
+| até 48 h | 7 | 15 | 15 |
+| até 72 h (o de hoje, com o "2 d") | 14 | 15 | 15 |
+- **Os 2 vídeos da volta vieram de virais de mais de 24 h** na hora da mineração: o nora102 (o maior no Face), ~46 h; o nora101 (o maior falado do Insta), ~66 h. São 2 casos.
+- **A minha sugestão:** 48 h exatas pelo link, com os de até 24 h primeiro.

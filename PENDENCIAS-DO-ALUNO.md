@@ -7,14 +7,14 @@ Responda pelo número ou pelo nome do item.
 ## ★ O Insta pessoal caiu de novo em 26/12 (26/12/2026 ~08h11)
 0. **A origem: o Face pessoal, suspenso às 08h06** (26/12/2026 ~08h42). **[FEITO, 26/12/2026 ~08h45] O recurso enviado;** **voltou (26/12/2026 ~08h52), sem poder mexer em Páginas até 25/01/2027.** Tocar nas 3 linhas de "Página removida", a da Nora está no ar, sem violação e sem restrição.
 1. **[RESOLVIDO, 26/12/2026 ~08h19] O Insta voltou**, depois da apelação, da selfie e do documento.
-2. **O Insta secundário também caiu (26/12/2026 ~08h20):** "Pedir análise", com os mesmos dados. Ver se o Face pessoal, a Página da Nora e o Insta da Nora estão de pé: a tela diz que o problema veio de outra conta.
+2. **[RESOLVIDO, 26/12/2026 ~09h39] O Insta secundário voltou.**
 3. **[DECIDIDO, 26/12/2026 ~09h09] A DM automática fica ligada** ("nao vou desligar").
 4. O vídeo do limão saiu em 25/12 às 22h49 (o story às 22h44, vence 26/12, 22h44): os números de 24 h em 26/12, 22h49.
 
 ## ★ A queda de 25/12 (posto em dia em 25/12/2026 ~12h09: a restrição de Páginas acabou)
 1. **[VISTO, 26/12/2026 ~09h05] A Campeonatos do Caram:** só não é recomendada para menores de 18; não é a causa da queda.
 2. **A DM automática:** destravada (25/12/2026 ~12h19). Só olhar se o próximo "222" recebe a mensagem.
-3. **O Insta da Nora:** o Status da conta, pelo GeeLark.
+3. **[VISTO, 26/12/2026 ~09h39] O Insta da Nora:** o Status da conta está ok.
 4. **O Insta pessoal já saiu da Central do Face** (25/12/2026 ~12h35). O Threads fica onde está (decisão sua, 25/12/2026 ~12h36: "eu nem uso"). Falta, daqui a uns dias, trocar o e-mail e o telefone do Insta, que são os mesmos do Face.
 5. **As senhas, pelo celular, quando você quiser** (25/12/2026 ~14h14: "depois a gente altera as senhas"): o Gmail, o Face, a Hotmart e a Appyon. A do Insta secundário já foi.
 
