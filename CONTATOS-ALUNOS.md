@@ -15911,3 +15911,11 @@ e no face, a promessa de dinheiro da copy vc deixa igual ao viral ou tira? agora
 ## RECEBIDO (26/12/2026 ~18h22; briza, a continuação das 18h18, em print, `MATERIAIS-DMS-COLADAS/2026-12-26-briza-18h19.txt`)
 - **Enviado (18h18), na versão do aluno:** "Fechou irmao, vou fazer isso / Até amanhã/segunda eu ja vou subir essas contas / Insta ta vendendo mais que o face ai pra vc? / A diferença eh grande?". A pergunta do dinheiro na copy não foi.
 - **Recebido (18h18):** "nos últimos dias não mas insta sempre foi o carro chefe". No quadro vivo (o aquecimento e as redes).
+
+## SUGERIDO (26/12/2026 ~18h27; WhatsApp ao briza, a volta à de 18h18; conta como enviada, o 2r)
+- **Sugerido (o número da Nora nas 2 redes, no lugar de repetir o que ele disse; o ★ 4, o dinheiro na copy do Face, da sugestão das ~18h17 que não foi; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+  - **Responde a:** "nos últimos dias não mas insta sempre foi o carro chefe"
+```
+aqui ta o contrario kkkk o mesmo video deu quase 60k no face, e no insta tava com 118 hj cedo
+e no face, a promessa de dinheiro da copy vc deixa igual ao viral ou tira? agora q estourou to com medo de cair
+```
