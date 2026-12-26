@@ -1229,6 +1229,13 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A regra dos comentários** (outras pessoas ÷ views): 14, com o fixado, dá até 0,65%: fraco (abaixo de 1%).
 - **Falta:** os cliques do Tracker (STORYIG e FACE) de 25 e 26/12; os números do Face (a conta caiu às 08h06); os do nora102.
 
+## 26/12/2026 08h59, o nora102 (a chave no limão) no Insta com ~10 h (5 prints e a curva do aluno; anotado em 26/12/2026 ~09h02)
+**118 views, 110 pessoas, 5 s em média, 0 follow, 0 visita ao perfil;** 1 curtida, 1 comentário, 0 salvo, 0 envio; pulos 50,9%; "This reel has a strong hook". EUA 31,4%, Canadá 24,6%, Reino Unido 6,8%, Austrália 5,1%, Índia 3,4%; 45+ 39,7%.
+- **A curva (do app):** 3 s 49%, 9 s 20%, 15 s 6%, a metade 0%, no CTA 0%. O nora101: 55, 41 (aos 8 s), 23, 6 e 2%. **Onde perde:** dentro do hook mudo de 8,5 s (de 49 para 20%) e na virada para a fala (de 20 para 6%).
+- **Não dá para julgar com 118 views** (a régua: nada decidido com 100 a 200): parou ~1 h depois do post, no limbo de sempre da conta (o reel típico, ~150). **No Face, o mesmo vídeo passou de 2.000 em ~2 h** (o aluno, de cabeça): o vídeo não é ruim por si.
+- **A hipótese para olhar no próximo hook mudo** (1 caso): 8,5 s é longo para a conta da Nora; a H2 fala em até ~5 s. O viral tinha 8,6 s e fez 1,1 milhão, então pode ser só a distribuição.
+- **Falta:** a leitura de 24 h (~22h55 de 26/12) e os números do Face, quando a Página abrir.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
