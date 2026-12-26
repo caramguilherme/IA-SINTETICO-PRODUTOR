@@ -15890,3 +15890,20 @@ e no face a dm automatica pra quem comenta 222
 quase isso kkkkkk bora buscar os 4 digitos
 agora q viralizou to com medo da pagina cair, vc ja perdeu alguma no face?
 ```
+
+## RECEBIDO (26/12/2026 ~18h17; briza, o WhatsApp privado de 26/12, exportado pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-26-briza-18h04.txt`; um assunto fica de fora a pedido dele)
+- **Recebido (18h00 a 18h04; relato de 1 pessoa, regra 1.9):** "a melhor escala é insta… face vendendo legal massa, mas passa pro insta mano / deixa insta de principal foco"; ele criaria de 5 a 10 contas; conta nova "tem q aquecer / 3 dias 30 min".
+- **O aluno a ele:** "Boaaaa, vou fazer isso / aproveitar que tem 5 perfil no geelark / Criar mais 4 avatar".
+- **O que fica:** no quadro vivo (o aquecimento). A decisão de abrir mais 4 avatares ainda não foi conversada aqui.
+
+## SUGERIDO (26/12/2026 ~18h17; WhatsApp ao briza, a volta às mensagens de 18h01 e 18h04; conta como enviada, o 2r)
+- **Sugerido (o aquecimento confirmado; o Insta junto, sem parar o Face; o ★ 4, o dinheiro na copy do Face, o que falta na ficha dele; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+  - **Responde a:** "nada po, tem q aquecer"
+```
+fechou irmao, 3 dias de 30 min entao
+```
+  - **Responde a:** "mano a melhor escala é insta"
+```
+boa, vou abrir insta com avatar nova e deixar o face rodando, ja q ele ta vendendo
+e no face, a promessa de dinheiro da copy vc deixa igual ao viral ou tira? agora q estourou to com medo de cair
+```
