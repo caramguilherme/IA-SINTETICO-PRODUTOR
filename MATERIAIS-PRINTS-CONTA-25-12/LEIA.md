@@ -68,3 +68,10 @@ O aluno: "Eu preciso desvincular meu insta desse face, pq ai nao cai mais o inst
 - **O recurso do Face:** já está enviado; serve, é o único passo no Face agora, e a resposta costuma vir em pouco mais de um dia.
 - **O Insta que caiu:** pedir a análise nele também; serve, em 13/12 voltou na hora.
 - **As 2 automações da DM:** desligar assim que a Página voltar; serve, porque é a única configuração nova desde a queda anterior.
+
+## ★ 26/12, 08h09: o Insta PESSOAL suspenso de novo, a 3ª vez em 13 dias (26/12/2026 ~08h11; 2 prints do aluno, com a foto dele, fora do git)
+"Guilherme Caram, sua conta foi suspensa · Você tem 180 dias para fazer uma apelação · Suspensa em 26 de dezembro de 2026 · **Sua conta pode estar associada a outra que não seguiu nossas regras**, o que viola nossos Padrões da Comunidade sobre integridade da conta… Se você tem uma conta do Facebook ou do Instagram que foi suspensa, acesse-a para obter mais informações sobre como agir agora." Botão "Pedir análise".
+- **O aluno:** "E eu tirei o insta da central ontem, não era pra ter caido".
+- **O motivo é o mesmo de 13/12, quase palavra por palavra;** naquele dia voltou "na hora, quando pedi a analise".
+- **A leitura:** sair da Central (25/12, 12h35) não bastou, como no caso do BH Scale (13/12 13h18). O e-mail e o telefone do Insta seguem os mesmos do Face, e o aparelho também. A tela diz que o problema é de OUTRA conta: falta saber qual (o Face pessoal, a Página, o Insta secundário ou o da Nora).
+- **O que falta:** o resultado da análise; o estado das outras 4 contas; se o nora102 foi postado e a que horas.

@@ -4,6 +4,11 @@ Responda pelo número ou pelo nome do item.
 
 ---
 
+## ★ O Insta pessoal caiu de novo em 26/12 (26/12/2026 ~08h11)
+1. "Pedir análise" na tela dele (em 13/12, com o mesmo texto, voltou na hora).
+2. Ver se o Face pessoal, a Página da Nora, o Insta secundário e o da Nora estão de pé: a tela diz que o problema veio de outra conta.
+3. Me dizer se o vídeo do limão foi postado e a que horas.
+
 ## ★ A queda de 25/12 (posto em dia em 25/12/2026 ~12h09: a restrição de Páginas acabou)
 1. **A Campeonatos do Caram:** no "Status da conta", ver se ainda tem problema e se há post que não foi seu.
 2. **A DM automática:** destravada (25/12/2026 ~12h19). Só olhar se o próximo "222" recebe a mensagem.
