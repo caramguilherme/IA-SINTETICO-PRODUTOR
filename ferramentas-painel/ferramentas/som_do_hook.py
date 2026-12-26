@@ -26,8 +26,10 @@ def rampa(x, a, b):
     return x * (10 ** (np.interp(np.arange(len(x)), t, g) / 20))[:, None]
 
 
-def montar(dur, saida, so_estalo=False):
-    """so_estalo (25/12/2026, o nora102): na cópia que leva as subidas do próprio viral, entra só o estalo do aluno, na mesma hora e volume aprovados."""
+def montar(dur, saida, so_estalo=False, mais=0.0, teto=.89):
+    """so_estalo (25/12/2026, o nora102): na cópia que leva as subidas do próprio viral, entra só o estalo do aluno, na mesma hora e volume aprovados.
+    mais: quantos dB o estalo sobe acima do aprovado ("o estalo tem que ser maior", 25/12/2026); teto: o pico que cabe na mistura (o que passa é arredondado,
+    não cortado, para o golpe não encolher no limitador do vídeo)."""
     n = int(dur * R); sobe = dur - ECO - VAO
     if sobe < 1.5: raise SystemExit(f'hook de {dur:.1f} s: curto demais para o riser e o estalo')
     lento = os.path.join(S, 'riser sound effect (aluno).mp3'); f0 = ler(lento); fim = int(np.abs(f0).max(1).argmax()) / R; ini = 1.7
@@ -42,7 +44,12 @@ def montar(dur, saida, so_estalo=False):
     if so_estalo: x[:] = 0
     e = ler(os.path.join(S, 'estralo', 'finger-snap-eco-tiktok-6817171502677362690.m4a')); b = int(np.argmax(np.abs(e).max(1) > np.abs(e).max() * .25)); p = int(.008 * R)
     e = e[max(0, b - p):][:n - (m + int(VAO * R)) + p].copy(); c = int(.35 * R); e[-c:] *= (np.cos(np.linspace(0, np.pi, c)) * .5 + .5)[:, None]
-    e *= 10 ** ((VOZ + ESTALO - celular(e).max()) / 20); e *= min(1, .89 / np.abs(e).max()); x[n - len(e):] += e
+    alvo = VOZ + ESTALO + mais; e0 = e.copy(); g = alvo - celular(e).max()
+    for _ in range(12):  # sobe até o volume pedido, com o pico arredondado no teto
+        e = np.tanh(e0 * 10 ** (g / 20) / teto) * teto; f = alvo - celular(e).max()
+        if f < .2 or g > 40: break
+        g += f * 1.3
+    x[n - len(e):] += e
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(R), '-ac', '2', '-i', '-', '-c:a', 'pcm_f32le', saida], input=x.astype(np.float32).tobytes(), check=True)
     return m / R + VAO
 

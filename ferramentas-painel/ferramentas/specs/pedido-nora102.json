@@ -77,23 +77,13 @@
   }
  ],
  "cta_frase": "All you need to do is",
- "sons": [
-  {
-   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m05-riser-0,0s.m4a",
-   "pico_em": 2.42,
-   "db": -5
-  },
-  {
-   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m05-riser-5,0s.m4a",
-   "pico_em": 7.67,
-   "db": -11
-  }
- ],
- "sons_de": "as 2 subidas do m05 de 24/12 (a 1ª acaba antes da 1ª martelada; a 2ª sobe até o estalo) e, na virada, o estalo do aluno (o do TikTok, aprovado em 24/12/2026), no lugar do estalo do viral; as marteladas são o som do próprio hook",
  "musica": "ferramentas-painel/ferramentas/musicas/10-musica-02.mp3",
  "musica_ini": 0.1,
  "musica_no_hook": true,
  "musica_de": "a MUSICA 02, a do viral, do mesmo segundo dela",
  "saida": "/tmp/claude-0/s/226976155520/scratchpad/limao/final",
- "som_do_hook": "estalo"
+ "som_do_hook": true,
+ "estalo_mais": 5,
+ "hook_db": -5,
+ "sem_sons": "o hook leva o som aprovado pelo aluno em 24/12/2026 (os 2 risers dele e o estalo do TikTok), no lugar das subidas e do estalo do viral (\"nao parece com os sons de hook que eu te falei que tinha aprovado\", 25/12/2026); o viral não tem efeito fora do hook"
 }
