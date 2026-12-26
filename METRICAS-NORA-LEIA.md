@@ -1288,10 +1288,21 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 | **Alunos, novembro** (16 painéis, 485 mil cliques) | **5,7%** (3,8 a 10,1) | **8,7%** (3,1 a 12,7) | 202 |
 | Alunos, dezembro (17 painéis de 1 a 7 dias, 37 mil cliques) | 4,8% (3,0 a 8,1) | 11,3% (1,3 a 32) | 186 |
 - **O resumo:** 1 checkout a cada ~20 cliques (5%), 1 venda a cada ~10 checkouts (de 8 a 12%), 1 venda a cada ~200 cliques. Só 1 dos 32 painéis de mês passou de 13% de venda no checkout (13,8%); 15% ou mais só apareceu em dia bom isolado.
+- **3 painéis a mais, achados depois, sem mudar a média:** o Lucen (14 a 20/10: 20.107 cliques, 795 checkouts, 103 vendas; 4,0% e 13,0%), o Lucas Dusi (13/11: 1.943, 163 e 18; 8,4% e 11,0%) e a Letícia (30 dias, até 04/11: 382, 21 e 0).
 - **Fora da conta:** o 2º painel do Caio1094 de novembro (2.502 cliques, 100 checkouts, 23 vendas), que parece um recorte do 1º.
 - **O viés:** quem posta o painel é quem vendeu; o funil quase nunca aparece. O único dito Manifestação é o do joao, em outubro: 5,1% e 11,1%.
 - **A Nora:** até 28/11, ~72 cliques e 1 checkout; de 25 a 26/12 (13h03), 40 e 0. São pelo menos 112 cliques e 1 checkout (sem somar 29/11 a 24/12), quando a média daria ~6: **abaixo do normal** (acaso só em ~2% das vezes). Parte é do Insta de novembro, com a Índia, e de versões antigas do funil.
 - **Corrige as 2 contas de hoje:** eu usei a régua oficial de 10/11 (1 a cada 31). Pela de 28/11 (1 a cada 22), 40 cliques sem checkout acontecem ~16% das vezes, e pela dos alunos, ~13%. A linha de ~60 cliques fica (6% e 4%).
+
+## 26/12/2026 13h46, o 1º checkout desde a volta (o print `MATERIAIS-PRINTS-METRICAS-26-12/tracker-2612-1346.jpg`; anotado em 26/12/2026 ~13h46)
+| Rede | Cliques | Páginas vistas | Checkout | Vendas |
+|---|---|---|---|---|
+| Face | **55** | 53 | **1** | 0 |
+| Insta | 1 | 1 | 0 | 0 |
+| Total | **56** | 54 | **1** | 0 |
+- **Mais 22 cliques em 43 min** (~31 por hora; das 12h03 às 13h03 foram 12), todos do Face.
+- **62 cliques desde 25/12 e 1 checkout:** a média daria ~3; até 1 em 62 acontece ~18% das vezes. A linha dos ~60 cliques sem checkout não foi cruzada: o funil da Nora leva até o checkout.
+- **O checkout não é dos meus testes:** eu testei o link do Insta até o botão, sem tocar nele, e este veio do Face. Se o aluno tocou no botão pelo link do Face para ver a tela, é dele.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
