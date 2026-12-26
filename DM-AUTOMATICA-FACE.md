@@ -72,3 +72,5 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 - **Para a Appyon:** o print com o nome do erro; o suporte volta em 28/12.
 
 **26/12/2026 ~15h01, a linha "reply YES" está no ar** (o aluno a pôs nas automações pelo que contou agora) **e 3 pessoas já responderam "YES".** O que mandar: o link outra vez, com a dica de desligar o Wi-Fi se a página não carregar. **A medir:** quantas das 3 abrem.
+
+**26/12/2026 ~15h04, a linha do Wi-Fi atrapalhou** (o aluno já tinha trocado a do "YES" por ela na "222"). Uma pessoa respondeu às 15h04: "It wasn't meant for me" e "I can't tap the link with no wifi 😞". **Erro meu:** quem só tem Wi-Fi fica sem internet nenhuma ao desligar, e lê como se a mensagem não fosse para ela. **A linha nova, no lugar das 2 anteriores:** "If the page doesn't load, copy the link and open it in Chrome or Safari. Still nothing? Reply YES 💜". A dica do Wi-Fi fica só na conversa, e só para quem disser que tem dados móveis.
