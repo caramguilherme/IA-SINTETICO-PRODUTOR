@@ -1266,6 +1266,16 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **28 cliques desde 25/12 e 0 checkout: ainda dentro do normal.** Pela régua oficial (51,5% começam o quiz e 6,2% deles chegam ao checkout), 1 checkout a cada ~31 cliques, e 28 sem nenhum acontece ~40% das vezes; pelo painel do briza e o do Marcelo (1 a cada ~19), ~22%. **A linha para desconfiar do funil: ~60 cliques sem checkout** (14% pela oficial, 4% pela dos 2).
 - **O funil testado até o botão de compra (12h31):** o botão aparece, então os 0 checkouts não vêm de botão faltando.
 
+## 26/12/2026 13h03, o Tracker por perfil (o print `MATERIAIS-PRINTS-METRICAS-26-12/tracker-2612-1303.png`; anotado em 26/12/2026 ~13h05)
+| Rede | Cliques | Páginas vistas | Checkout | Vendas |
+|---|---|---|---|---|
+| Face | **33** | 31 | 0 | 0 |
+| Insta | 1 | 1 | 0 | 0 |
+| Total | **34** | 32 | 0 | 0 |
+- **Mais 12 cliques em 1 h** (22 às 12h03); **97% do Face**, onde o nora102 cresce. Os 2 perfis aparecem no Tracker como "Auraly App · Manifestação".
+- **Os meus testes de 12h05 a 12h15** (~6 aberturas do link FACE e 1 do STORYIG): a do Insta não contou (o Insta segue em 1, igual às 09h19), nem as 12 de 24/12; pelo mesmo motivo, as do Face não devem ter contado, mas isso não está provado: no pior caso, ~6 dos 33 são meus.
+- **40 cliques desde 25/12 e 0 checkout:** acontece ~27% das vezes pela régua oficial (1 checkout a cada ~31) e ~12% pela do briza e do Marcelo (1 a cada ~19). A linha para desconfiar segue em ~60.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
