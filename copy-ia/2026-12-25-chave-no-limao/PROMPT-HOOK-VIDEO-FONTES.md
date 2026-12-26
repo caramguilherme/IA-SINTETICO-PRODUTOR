@@ -29,7 +29,7 @@ pedido: 0.0-2.0s, 2.0-4.5s, 4.5-6.2s, 6.2-8.0s
 
 ## o resto é o pedido, sem fato (o molde da skill hooks-visuais)
 doc: OBRIGATÓRIO: USE A IMAGEM ANEXADA COMO FRAME INICIAL. O VÍDEO COMEÇA EXATAMENTE NELA.
-doc: Point of view: the camera is the woman's own eyes. Only her two hands and forearms are visible, coming from the bottom of the frame, with short natural nails and the sleeves of a black knitted sweater down to the wrists. Her face, hair and body never appear. The same two hands, the same lime and the same key from start to end.
+doc: Point of view: the camera is the woman's own eyes. Only her two hands and forearms are visible, coming from the bottom of the frame, with short natural nails and the sleeves of a black knitted sweater down to the wrists. Nothing else of her is in the shot. The same two hands, the same lime and the same key from start to end.
 doc: Place: the same warm kitchen as in the attached image, wooden cabinets, light stone counter, steel fridge on the right.
 doc: Style: filmed on a phone at eye height, natural small hand-held movement, real home, natural colours, no cinematic look, no slow motion, fast pace.
 doc: FRAMING (VERY IMPORTANT): the hands and the lime are always large and in the centre of the frame, never cropped out.

@@ -20,6 +20,8 @@ Foto: qualidade de celular com flash, bem nítida (sharpen), com granulado leve,
 ```
 <!-- HOOK-IMAGEM: fim -->
 
+**A imagem passou (25/12/2026 ~21h44):** a `hook-imagem-nora.webp`, do Muse, de 1ª; igual ao 1º quadro do viral, com as unhas da Nora. No prompt do vídeo, saiu a frase com "body", palavra que o filtro do Flow lê errado (`LICOES-ATIVAS.md`).
+
 ## 2. O vídeo do hook (25/12/2026 ~15h11; só mandar depois de a imagem passar)
 No Flow, Omni 1.2 Flash, 8 s, 720p, com a imagem do passo 1 como frame inicial. Pela skill `hooks-visuais`, com 2 diferenças, para ficar igual ao viral: **sem corte** (o viral é um plano só) e **só as mãos** (o rosto dela só aparece na fala). O viral tem 8,6 s; o Omni faz 8, e cada ação fica ~7% mais curta. **Plano B, se as mãos embolarem:** 2 clipes de 4 s, cortando na hora em que a câmera vira para a geladeira.
 <!-- HOOK-VIDEO: início -->
@@ -28,7 +30,7 @@ OBRIGATÓRIO: USE O MODELO "Omni 1.2 Flash". NÃO USE NENHUM OUTRO MODELO.
 OBRIGATÓRIO: USE A IMAGEM ANEXADA COMO FRAME INICIAL. O VÍDEO COMEÇA EXATAMENTE NELA.
 
 1 video: 8s, vertical 9:16, one single continuous first-person shot, NO CUTS, silent.
-Point of view: the camera is the woman's own eyes. Only her two hands and forearms are visible, coming from the bottom of the frame, with short natural nails and the sleeves of a black knitted sweater down to the wrists. Her face, hair and body never appear. The same two hands, the same lime and the same key from start to end.
+Point of view: the camera is the woman's own eyes. Only her two hands and forearms are visible, coming from the bottom of the frame, with short natural nails and the sleeves of a black knitted sweater down to the wrists. Nothing else of her is in the shot. The same two hands, the same lime and the same key from start to end.
 Place: the same warm kitchen as in the attached image, wooden cabinets, light stone counter, steel fridge on the right.
 Style: filmed on a phone at eye height, natural small hand-held movement, real home, natural colours, no cinematic look, no slow motion, fast pace.
 FRAMING (VERY IMPORTANT): the hands and the lime are always large and in the centre of the frame, never cropped out.
