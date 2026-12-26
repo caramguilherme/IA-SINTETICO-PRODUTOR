@@ -357,3 +357,6 @@ Apenas adapte minha modelo ao cenário da referência, sem modificar sua aparên
 
 ## 25/12/2026 ~14h38: a folha da avatar (a 8.1, a 9.0 e a 9.8)
 De 04/12 a 25/12/2026 valeu a `MATERIAIS-NORA-V5/nora-v5-blueprint.png` ("a partir do nora92, e do aq02"; os prompts em `MATERIAIS-NORA-V5/PROMPTS.md`). Agora vale a `nora-v5b-blueprint.png`, a mesma mulher.
+
+## 25/12/2026 ~22h31, a 12.4a (o som do hook na cópia 100%)
+Até aqui, na cópia 100% o hook levava o som do viral, se ele tivesse. Agora leva sempre o som aprovado pelo aluno (os 2 risers dele e o estalo do TikTok). Fora do hook, na cópia, segue valendo o som do viral no mesmo segundo.
