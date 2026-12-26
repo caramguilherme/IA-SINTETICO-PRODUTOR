@@ -5,7 +5,7 @@ Responda pelo número ou pelo nome do item.
 ---
 
 ## ★ O Insta pessoal caiu de novo em 26/12 (26/12/2026 ~08h11)
-1. "Pedir análise" na tela dele (em 13/12, com o mesmo texto, voltou na hora).
+1. **[FEITO, 26/12, 08h14] A apelação enviada.** Voltar na tela mais tarde para ver o resultado (a Meta fala em pouco mais de um dia).
 2. Ver se o Face pessoal, a Página da Nora, o Insta secundário e o da Nora estão de pé: a tela diz que o problema veio de outra conta.
 3. Me dizer se o vídeo do limão foi postado e a que horas.
 
