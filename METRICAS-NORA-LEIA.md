@@ -1309,6 +1309,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Acelerou:** 3.362 views e 49 comentários às ~09h15; mais ~3,9 mil views e ~150 comentários em ~4 h 35. Os comentários foram de ~1,5% para ~2,7% das views (a régua: 2,5% ou mais é bom).
 - **Contra quem vendeu:** a régua da Ane & Clécia, ~100 comentários por venda; o Lucas Dusi já vendeu com ~9 mil views e ~500 comentários (24/12). O Tracker às 13h46: 55 cliques do Face, 1 checkout.
 
+## 26/12/2026 ~14h14, o nora102-FACE com 11 mil views, mais de 100 cliques e 2 checkouts (o aluno, em texto)
+- **O maior vídeo da Nora nas 2 redes** (o recorde de antes da leitura das ~13h50, 4.531 no Face; no Insta, 3.742). Mais ~3,7 mil views desde as ~13h50.
+- **Os cliques aceleraram:** 56 às 13h46, mais de 100 agora (~94 por hora).
+- **2 checkouts em ~100 cliques** (a média daria ~5). **Parte dos cliques ainda não teve tempo:** o botão de compra aparece aos 16:00 do vídeo, ~19 min 30 s depois do clique no teste de hoje. Contra os 56 cliques das 13h46, 2 checkouts são ~3,6%, perto da média (até 2 em 60 acontece ~42 a 49% das vezes).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
