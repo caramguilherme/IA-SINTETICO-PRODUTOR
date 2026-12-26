@@ -15826,3 +15826,24 @@ e qnd vc tira o dinheiro, poe oq no lugar? amor, paz, ou só corta a frase?
 boa, depois me conta qual foi melhor
 e a pagina nova ta segurando? mudou mais alguma coisa nela pra nao cair de novo?
 ```
+
+## RECEBIDO (26/12/2026 ~11h45; Baran (baran.1), as respostas de 25/12 11h34 e 11h35, coladas pelo aluno com a conversa desde 23/12, inteira em `MATERIAIS-DMS-COLADAS/2026-12-26-baran-11h44.txt`; o novo são as linhas 53 a 70)
+- **Enviado (24/12 17h04), na versão do aluno:** a volta sugerida, com "to sem $$ pra investir mais, ai to tendo que ir pras IA free".
+- **Recebido (11h34; relato de 1 pessoa, regra 1.9):** "Não fica sem postar mano / Tenta achar uma alternativa"; o resto está no arquivo.
+- **Recebido (11h35, ao Ultra; o 11):** o dele é o de 20x, também por outros projetos; "Eu não fiz nenhum video da appyon ainda com o low priority"; não sabe quantos vídeos por dia dá.
+- **Recebido (11h35, o Flow grátis; o 11):** "Voce ganha 50 creditos por dia / no free se usar o lite ele gasta 10 por video (pelo ultra fica 5)… / entao esses 50 creditos da pra gerar uns 5 takes"; medir o tempo e fazer a "regra de tres", com margem.
+- **O que fica:** **o Veo 3.1 Lite no Flow grátis: 5 takes por conta por dia**, o mesmo número do nosso `PLANO-4-VIDEOS-POR-DIA.md` (10 créditos por 8 s). Nas 8 contas do aluno, 40 por dia, contra 16 no Omni em 720p. **Contra:** a voz mais robótica (o `PLANO-MVM`) e a decisão do aluno de 21/12 de não testar o Lite, de quando o Muse ainda rodava. Espera o ok dele para 1 take de teste.
+- **Falta dele:** se já usou o Lite com o avatar falando.
+
+## SUGERIDO (26/12/2026 ~11h45; DM ao Baran (baran.1), a volta às de 25/12 11h34 e 11h35 (24 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (o 2h2, uma pergunta só, porque ele é do topo: a voz do Lite; em troca, os 2 vídeos da volta: o nora102-FACE, 3.353 views, e o nora101 no Insta, 2.154; a DM automática e a Página ficam de fora, porque ele não foca no Face (30/11); a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`):**
+```
+>> Não fica sem postar mano
+desculpa a demora irmao
+voltei a postar! foram 2 ontem, um ta com 3,3k no face e o outro 2,1k no insta
+
+>> no free se usar o lite ele gasta 10 por video
+boa, aqui eu tava no omni, que come 24 num take de 8s
+no lite da uns 40 takes por dia nas minhas 8 contas
+vc ja usou o lite com o avatar falando? me falaram que a voz fica meio robotica
+```
