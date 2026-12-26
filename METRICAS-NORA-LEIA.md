@@ -1260,6 +1260,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **18 cliques e 0 checkout** ainda não dizem nada: no Alessandro, 1 em cada ~10 cliques chega ao checkout; a venda, ~200 (o briza) a ~330 (a oficial) cliques. A 1ª venda (25/11) saiu com 4 cliques no dia: sorte também entra.
 - **Os meus 12 acessos de 24/12 não contaram** (o dia está em 0): não há nada a descontar.
 
+## 26/12/2026 12h03, o Tracker do dia (o print `MATERIAIS-PRINTS-METRICAS-26-12/tracker-2612-1203.jpg`; anotado em 26/12/2026 ~12h07)
+- **22 cliques, 20 páginas vistas, 0 checkout, 0 venda** (2 perfis; o print não mostra a divisão por rede). Às 09h19 eram 12: mais 10 em 2 h 44. O dia inteiro de 25/12 teve 6.
+- **O maior dia em mais de um mês** (o anterior, 16, em 25/11, o da venda).
+- **28 cliques desde 25/12 e 0 checkout: ainda dentro do normal.** Pela régua oficial (51,5% começam o quiz e 6,2% deles chegam ao checkout), 1 checkout a cada ~31 cliques, e 28 sem nenhum acontece ~40% das vezes; pelo painel do briza e o do Marcelo (1 a cada ~19), ~22%. **A linha para desconfiar do funil: ~60 cliques sem checkout** (14% pela oficial, 4% pela dos 2).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
