@@ -1332,6 +1332,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - No dia do nora102 (a chave no limão) no Face, poucos minutos depois do Tracker das 15h14 (564 cliques, 11 checkouts, 0 vendas). O pagamento funciona: a linha dos ~25 checkouts sem venda sai. Falta o print com a hora e o valor. **26/12/2026 ~15h44: mais 2 vendas, 3 no dia** ("Ja fiz mais 2 vendas / 3 no total hj").
 - **1 venda em ~564 cliques ou mais** ainda não mede a taxa: os cliques estavam em ~530 por hora, e a compra vem ~20 min depois do clique.
 
+## 26/12/2026 ~17h48, o nora102-FACE com quase 60 mil views, mais de 2.000 comentários e a 5ª venda do dia (o aluno, por voz)
+- De 11 mil às ~14h14 para ~60 mil: ~14 mil views por hora. Os comentários em ~3,4% das views (eram ~2,7%).
+- **5 vendas no dia, 6 no total.** ~1 venda a cada ~400 comentários, abaixo da régua da Ane & Clécia (~100); os cliques e os checkouts, no próximo print do Tracker.
+- **Gente que mandou o vídeo pela DM, com um texto, no lugar de comentar "222":** a automação não pega; ficam sem o link.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
