@@ -9,7 +9,7 @@ Responda pelo número ou pelo nome do item.
 1. **[RESOLVIDO, 26/12/2026 ~08h19] O Insta voltou**, depois da apelação, da selfie e do documento.
 2. **O Insta secundário também caiu (26/12/2026 ~08h20):** "Pedir análise", com os mesmos dados. Ver se o Face pessoal, a Página da Nora e o Insta da Nora estão de pé: a tela diz que o problema veio de outra conta.
 3. **[DECIDIDO, 26/12/2026 ~09h09] A DM automática fica ligada** ("nao vou desligar").
-4. O vídeo do limão saiu em 25/12, entre ~22h e ~23h: pegar a hora exata no post e os números de 24 h, na noite de 26/12.
+4. O vídeo do limão saiu em 25/12 às 22h49 (o story às 22h44, vence 26/12, 22h44): os números de 24 h em 26/12, 22h49.
 
 ## ★ A queda de 25/12 (posto em dia em 25/12/2026 ~12h09: a restrição de Páginas acabou)
 1. **[VISTO, 26/12/2026 ~09h05] A Campeonatos do Caram:** só não é recomendada para menores de 18; não é a causa da queda.

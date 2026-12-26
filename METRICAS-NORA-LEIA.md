@@ -1234,7 +1234,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A curva (do app):** 3 s 49%, 9 s 20%, 15 s 6%, a metade 0%, no CTA 0%. O nora101: 55, 41 (aos 8 s), 23, 6 e 2%. **Onde perde:** dentro do hook mudo de 8,5 s (de 49 para 20%) e na virada para a fala (de 20 para 6%).
 - **Não dá para julgar com 118 views** (a régua: nada decidido com 100 a 200): parou ~1 h depois do post, no limbo de sempre da conta (o reel típico, ~150). **No Face, o mesmo vídeo passou de 2.000 em ~2 h** (o aluno, de cabeça): o vídeo não é ruim por si.
 - **A hipótese para olhar no próximo hook mudo** (1 caso): 8,5 s é longo para a conta da Nora; a H2 fala em até ~5 s. O viral tinha 8,6 s e fez 1,1 milhão, então pode ser só a distribuição.
-- **Falta:** a leitura de 24 h (~22h55 de 26/12) e os números do Face, quando a Página abrir.
+- **Falta:** a leitura de 24 h (22h49 de 26/12) e os números do Face, quando a Página abrir.
 
 ## 26/12/2026 09h10, a Biblioteca do Face (28 dias; o print do aluno, `MATERIAIS-PRINTS-METRICAS-26-12/face-biblioteca-0910.png`; anotado em 26/12/2026 ~09h11)
 **O nora102 (a chave no limão): 3.353 views em 10h21**, 3.022 pessoas, 187 engajamentos, **47 comentários, 22 seguidores**, 20 s de média, 56,2% aos 3 s, 7,7% com 1 minuto. **O começo mais rápido da Página:** com ~10 h, o nora76 (o da venda) tinha 492 e o nora55, 910 com ~9 h; o nora77, 3.373 com ~17 h. É o 4º em views (nora76 4.531, nora55 4.243, nora77 3.650), o 2º em comentários (o nora55, 59), o 3º em seguidores e o 1º dos grandes em tempo médio (o nora76, 14 s) e na % aos 3 s (o nora55, 53,9%).
