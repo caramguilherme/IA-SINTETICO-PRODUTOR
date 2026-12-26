@@ -15804,3 +15804,25 @@ parabéns tati!! melhor presente de natal kkk primeira de muitas 🚀
 >> Primeira venda de muitas
 parabéns joao!! venda na noite de natal é outra coisa kkk 🚀
 ```
+
+## RECEBIDO (26/12/2026 ~11h43; Caio1094 (caio1094_62164), a DM de 16/12 13h33 a 25/12 22h51, colada pelo aluno, inteira em `MATERIAIS-DMS-COLADAS/2026-12-26-caio1094-11h42.txt`; o novo são as mensagens de 22/12 22h31 e 25/12 22h51)
+- **Enviado (22/12 22h31), na versão do aluno:** se as contas seguem de pé e se ele deixa as promessas de dinheiro da copy iguais ao viral ou tira.
+- **Recebido (25/12 22h51; relato de 1 pessoa, regra 1.9; o ★ 4 e o 15):** "Tão sim de pé"; "Mano depende, recente como perdi tudo tenho tentado tirar / Mas views baixou bem / Tô testando os 2 hein".
+- **O que fica:** **desde que perdeu as Páginas ele tenta tirar o dinheiro da copy, e as views baixaram bem; testa os 2 jeitos.** Já respondido antes, para não repetir: a ameaça estava fora quando as 2 Páginas caíram (13/12 15h42); a DM automática "dispara pra kct e tem mt pouco clique" (11/12). **Para a Nora:** nada muda; a copy segue igual ao viral.
+- **Falta dele:** o que põe no lugar do dinheiro; se a Página nova está de pé e o que mudou nela.
+
+## SUGERIDO (26/12/2026 ~11h43; DM ao Caio1094, a volta às de 25/12 22h51 (13 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ 4 e 15; em troca, o nora102-FACE: 3.353 views em ~10 h com a copy igual à do viral; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`):**
+```
+>> Tão sim de pé
+boa irmao
+
+>> Mano depende, recente como perdi tudo tenho tentado tirar
+foda mano, se tira cai a view, se deixa pode cair a pagina kkk
+aqui to deixando igual ao viral, o de ontem fez 3,3k no face em 10h
+e qnd vc tira o dinheiro, poe oq no lugar? amor, paz, ou só corta a frase?
+
+>> Tô testando os 2 hein
+boa, depois me conta qual foi melhor
+e a pagina nova ta segurando? mudou mais alguma coisa nela pra nao cair de novo?
+```
