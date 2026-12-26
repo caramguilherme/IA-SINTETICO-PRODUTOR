@@ -1319,6 +1319,15 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **3 em 148 (2,0%) está abaixo da média (~7), mas ainda não dá para julgar:** o checkout só vem ~20 min depois do clique. Contra os ~88 cliques que já tiveram esse tempo (os de até ~14h07, estimados pelo ritmo entre 13h46 e 14h14), são ~3,4%; até 3 em 88 acontece ~35 a 44% das vezes. **O que decide:** se com ~200 cliques já maduros houver 4 ou menos.
 - **0 venda em 3 checkouts é o mais comum** (~74% das vezes, com 9,5% de venda por checkout).
 
+## 26/12/2026 15h14, 564 cliques, 11 checkouts, 0 vendas (o print `MATERIAIS-PRINTS-METRICAS-26-12/tracker-2612-1514.jpg`; anotado em 26/12/2026 ~15h14)
+| Rede | Cliques | Páginas vistas | Checkout | Vendas |
+|---|---|---|---|---|
+| Face | **563** | 550 | **11** | 0 |
+| Insta | 1 | 1 | 0 | 0 |
+- **Mais 416 cliques em 47 min** (~531 por hora; das 13h46 às 14h27 eram ~135). O maior dia da Nora, de longe.
+- **O checkout está andando:** 3 às 14h27, 11 agora; a linha de desconfiar (4 ou menos com ~200 cliques maduros) ficou para trás. Contra os ~319 cliques com 20 min ou mais (estimado pelo ritmo), 11 são ~3.4%, abaixo da média de 5%, e acontece ~12 a 23% das vezes.
+- **0 venda em 11 checkouts acontece ~33% das vezes** (9,5% de venda por checkout). Com 20 seria ~14%; com 25, ~8%; com 30, ~5%. **A linha nova:** ~25 checkouts sem venda = olhar a tela do pagamento e chamar a Appyon.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
