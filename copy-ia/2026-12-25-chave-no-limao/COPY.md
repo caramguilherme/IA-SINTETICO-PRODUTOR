@@ -57,6 +57,6 @@ Every take: she leans forward with her forearms on the same white marble kitchen
 | Muse 8 | 8 | 5 | **13** | 15h20, na cena 8, com a barra em 25% |
 | Muse 9 | 6 | 5 | 11 | 15h33, na cena 16 |
 - **17 takes prontos no Muse** (1 a 16 e o 18), em 34 min. **Refeitos, 6:** o 3 e o 6 (repetiu palavras), o 10 (a cor dos olhos), o 15, o 16 e o 17 (a boca fora da voz). O 15 ficou com o "melhor take" (0,381; o mínimo do app é 0,4): **olhar a boca na edição.** O 14, sem aviso.
-- **Foram para o Flow:** o 17 (falhou na 2ª tentativa), o 19, o 20 e o 21. **Na edição:** a voz, o rosto, a pele e a luz desses 4 contra os outros.
+- **Foram para o Flow:** o 17 (feito lá: 8 s, Omni Flash), o 19, o 20 e o 21 (não saíram até 25/12/2026 ~21h05; o plano B à mão, em `TAKES-19-21-NO-FLOW.md`). **Na edição:** a voz, o rosto, a pele e a luz desses 4 contra os outros.
 - **A conta que faltou:** sobravam 23 vagas, e o vídeo precisava de 27 (21 + 6 refeitos).
 
