@@ -40,5 +40,19 @@ After the last word she closes her mouth and keeps looking at the camera in sile
 ```
 <!-- C21: fim -->
 
+**O 19 curto caiu também** (a Conta 3, 25/12/2026 ~21h29): é a fala.
+
+## Take 19 sem a 1ª frase (espera o ok do aluno)
+Sai só "You're really close to experiencing something extraordinary."; o resto do CTA fica igual ao viral.
+<!-- D19: início -->
+```
+Use the attached image as the first frame. One single video, vertical 9:16, 6 seconds, one continuous shot, the camera does not move.
+The woman talks straight to the camera, calm and serious, leaning on the kitchen counter. Her left hand keeps holding the lime with the key, still, in the same place. Her right hand moves a little, naturally, as she talks. Same black sweater, same kitchen, same warm light.
+VOICE: A woman in her early 40s with a native General American accent, a medium-low, warm, slightly textured timbre, calm, sincere and friendly temperament, a relaxed conversational pace, short silent pauses, no sighs and no audible breaths.
+She says exactly these words, one time: "All you need to do is tap my profile picture below."
+After the last word she closes her mouth and keeps looking at the camera in silence until the end. Her lips follow every word. No music, no captions and no text on the screen.
+```
+<!-- D19: fim -->
+
 ## A proposta, se o 19 cair de novo (espera o ok do aluno: muda a cópia 100%)
 O CTA inteiro em 1 ou 2 takes, sem as frases que o filtro costuma recusar ("experiencing something extraordinary", "it won't wait for you forever", "go claim your blessings"): **"Tap my profile picture below and check out what I left for you in my stories. The exact anchor you need is waiting for you there."** e **"So tap my profile picture right now. May the universe bless you."** O gabrielbfrota passou no Flow, em 16/11, com "Tap my profile picture and watch my latest story, because the second part of this sign is waiting for you right there."
