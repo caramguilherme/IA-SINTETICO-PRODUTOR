@@ -1220,6 +1220,14 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Recordes (o `recordes.py`):** nada novo na planilha inteira (o nora45 com 3.742 e, nos falados, o nora49 com 2.043 e 19 seguidores).
 - **Dashboard:** o CSV novo subiu como `/_blob/e41c50e8cc71ab7188dc63ae5079a0c3` e o `datasets/metricas` está na versão 3 (https://claude.ai/artifact/48NJ2wKNJUK9tgv4Gdp8ho).
 
+## 26/12/2026 08h48, o nora101 no Insta com ~29 h (5 prints do aluno; anotado em 26/12/2026 ~08h51)
+**2.154 views, 1.995 pessoas, 21 s em média, 6 follows, 6 visitas ao perfil;** 44 curtidas, 14 comentários, 24 compartilhamentos, 23 salvos, 2 reposts; pulos 48,4%; 99,6% de não seguidores. **País: EUA 24,5%, Austrália 9,0%, Reino Unido 7,1%, Canadá 5,7%, Suécia 3,3%; a Índia fora dos 5 primeiros.** Idade: 45+ 63,2%.
+- **O maior dos falados do Manifestation no Insta** (o de antes, o nora49, 2.043 com 75 h; este tem 29 h). De todos os falados, o 2º: o B3 (nora06, do Soulmate, 2.551), que tinha 40% de Índia. Os últimos de venda (nora92 a nora100) ficaram entre 11 e 186.
+- **O que mudou de lá para cá** (não dá para separar): a cópia 100% de um viral da mineração da véspera, 10 dias sem postar, a edição nova no ritmo do viral, a hora (03h41, noite nos EUA) e o rótulo de IA.
+- **A curva (lida no gráfico, ±1 ponto):** 3 s 58,2%, 8 s 42,6%, 15 s 24,5%, 30 s 15,6%, a metade 7,1%, no CTA (144 s) ~3%, uns 65 a 70 dos 2.154. O `ler_curva.py`: viralizou; BODY, segura o começo e despenca antes da metade. **O elo fraco:** 6 visitas ao perfil em 1.995 pessoas (0,3%), porque quase ninguém chega ao CTA. Na cópia 100% o corpo não muda (a 13.3b); a conta que decide é o clique do STORYIG no Tracker.
+- **A regra dos comentários** (outras pessoas ÷ views): 14, com o fixado, dá até 0,65%: fraco (abaixo de 1%).
+- **Falta:** os cliques do Tracker (STORYIG e FACE) de 25 e 26/12; os números do Face (a conta caiu às 08h06); os do nora102.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
