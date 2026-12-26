@@ -1276,6 +1276,23 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os meus testes de 12h05 a 12h15** (~6 aberturas do link FACE e 1 do STORYIG): a do Insta não contou (o Insta segue em 1, igual às 09h19), nem as 12 de 24/12; pelo mesmo motivo, as do Face não devem ter contado, mas isso não está provado: no pior caso, ~6 dos 33 são meus.
 - **40 cliques desde 25/12 e 0 checkout:** acontece ~27% das vezes pela régua oficial (1 checkout a cada ~31) e ~12% pela do briza e do Marcelo (1 a cada ~19). A linha para desconfiar segue em ~60.
 
+## ★ A RÉGUA DO CHECKOUT (26/12/2026 ~13h14; o aluno: "Oq temos de % de checkout em cima dos cliques?"; a conta em `ferramentas-painel/regua_checkout.py`)
+| De onde vem | Checkout ÷ cliques | Vendas ÷ checkout | Cliques por venda |
+|---|---|---|---|
+| **Oficial, a Central MVM, os 10% que mais vendem** (28/11, a mais nova) | **4,5%** (62,7% começam o quiz × 7,2% deles) = 1 a cada 22 | **7,4%** | ~300 (0,33%) |
+| Oficial, em 20/11 | 4,0% (58,4% × 6,8%) | 8,2% | ~310 (0,32%) |
+| Oficial, em 10/11 | 3,2% (51,5% × 6,2%) | 9,4% | ~330 (0,30%) |
+| **O Gustavo** (sprint 1, 30/11, 0:09:14) | 60 checkouts por mil cliques "é muito normal" (6%) | 2 vendas em 100 "já não é normal": conferir se o vídeo vai para a Índia | |
+| **O Iorhan** (aula 31, 17/07) | | "Acima de 15% é legal já, 18% a 20% é o ideal"; há gente com 5% e com 30 a 40% | |
+| **Alunos, outubro** (16 painéis, 917 mil cliques) | **5,0%** (3,1 a 9,3) | **9,9%** (5,5 a 13,8) | 202 |
+| **Alunos, novembro** (16 painéis, 485 mil cliques) | **5,7%** (3,8 a 10,1) | **8,7%** (3,1 a 12,7) | 202 |
+| Alunos, dezembro (17 painéis de 1 a 7 dias, 37 mil cliques) | 4,8% (3,0 a 8,1) | 11,3% (1,3 a 32) | 186 |
+- **O resumo:** 1 checkout a cada ~20 cliques (5%), 1 venda a cada ~10 checkouts (de 8 a 12%), 1 venda a cada ~200 cliques. Só 1 dos 32 painéis de mês passou de 13% de venda no checkout (13,8%); 15% ou mais só apareceu em dia bom isolado.
+- **Fora da conta:** o 2º painel do Caio1094 de novembro (2.502 cliques, 100 checkouts, 23 vendas), que parece um recorte do 1º.
+- **O viés:** quem posta o painel é quem vendeu; o funil quase nunca aparece. O único dito Manifestação é o do joao, em outubro: 5,1% e 11,1%.
+- **A Nora:** até 28/11, ~72 cliques e 1 checkout; de 25 a 26/12 (13h03), 40 e 0. São pelo menos 112 cliques e 1 checkout (sem somar 29/11 a 24/12), quando a média daria ~6: **abaixo do normal** (acaso só em ~2% das vezes). Parte é do Insta de novembro, com a Índia, e de versões antigas do funil.
+- **Corrige as 2 contas de hoje:** eu usei a régua oficial de 10/11 (1 a cada 31). Pela de 28/11 (1 a cada 22), 40 cliques sem checkout acontecem ~16% das vezes, e pela dos alunos, ~13%. A linha de ~60 cliques fica (6% e 4%).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
