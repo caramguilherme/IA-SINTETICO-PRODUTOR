@@ -15907,3 +15907,7 @@ fechou irmao, 3 dias de 30 min entao
 boa, vou abrir insta com avatar nova e deixar o face rodando, ja q ele ta vendendo
 e no face, a promessa de dinheiro da copy vc deixa igual ao viral ou tira? agora q estourou to com medo de cair
 ```
+
+## RECEBIDO (26/12/2026 ~18h22; briza, a continuação das 18h18, em print, `MATERIAIS-DMS-COLADAS/2026-12-26-briza-18h19.txt`)
+- **Enviado (18h18), na versão do aluno:** "Fechou irmao, vou fazer isso / Até amanhã/segunda eu ja vou subir essas contas / Insta ta vendendo mais que o face ai pra vc? / A diferença eh grande?". A pergunta do dinheiro na copy não foi.
+- **Recebido (18h18):** "nos últimos dias não mas insta sempre foi o carro chefe". No quadro vivo (o aquecimento e as redes).
