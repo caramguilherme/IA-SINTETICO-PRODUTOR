@@ -1,36 +1,31 @@
-# Os takes 19, 20 e 21 à mão no Flow (25/12/2026 ~21h05), se o app não fizer
 
-**Por quê:** o app falhou 3 vezes nos 3 ("Geração incompleta: faltam 3 clipes MP4 válidos"). **Como:** no Flow, uma conta para cada take (50 créditos por dia; 10 s no Omni 1.2 Flash, 30 créditos), a `imagem-nora.webp` como frame inicial, 9:16, 10 s, x1. Salvar como clip_19, clip_20 e clip_21. **A montagem é minha:** não precisa do app.
 
-## Take 19
-<!-- T19: início -->
+---
+
+# A versão curta (25/12/2026 ~21h24), depois da recusa do Flow
+**O erro, no site, na Conta 2:** "Esta geração talvez viole nossas políticas", com reembolso, no take 19 com o prompt de cima. O 17 passou no Flow com a mesma imagem, então a imagem não é. **O que sobra:** a fala do CTA (no Discord, "costuma ser o CTA": o Alessandro, a isa, o Gabriel soares) ou o dedo indicador levantado, que já caiu no filtro (`LICOES-ATIVAS.md`, seção 3, item 6). **O teste:** o 20 e o 19 num projeto novo, com a fala igual e a cena curta, sem o dedo levantado. **Se o 19 cair de novo:** cortar as frases, não disfarçar (a regra de 24/10); a proposta está no fim.
+
+## Take 20, curto
+<!-- C20: início -->
 ```
-Use the attached image as the first frame. One single video, vertical 9:16, 10 seconds, one continuous shot.
-Every take: she leans forward with her forearms on the same white marble kitchen island as in the first image, very close to the camera. Her left hand holds the green lime with the brass key stuck in the top, and keeps it still in the same place. Her right hand points the index finger straight at the camera, and on the strong words the finger lifts up beside her face and comes back to pointing. She looks straight into the camera the whole time, serious, like a personal message for one person, and her eyebrows rise on the important words. Her head tilts a little and moves naturally as she talks, and she blinks naturally. She wears the same black knitted turtleneck sweater with long sleeves, and small gold hoop earrings, no other jewelry, no glasses. The wooden cutting board and the hammer lie still on the counter in front of her. Same warm kitchen lights, same wooden cabinets and steel fridge behind her. The camera does not move. No cards, candles, crystals, phone, text or any other object appears.
+Use the attached image as the first frame. One single video, vertical 9:16, 10 seconds, one continuous shot, the camera does not move.
+The woman talks straight to the camera, calm and serious, leaning on the kitchen counter. Her left hand keeps holding the lime with the key, still, in the same place. Her right hand moves a little, naturally, as she talks. Same black sweater, same kitchen, same warm light.
 VOICE: A woman in her early 40s with a native General American accent, a medium-low, warm, slightly textured timbre, calm, sincere and friendly temperament, a relaxed conversational pace, short silent pauses, no sighs and no audible breaths.
-She starts speaking right away and says exactly these words, one time, with nothing added and nothing repeated: "You're really close to experiencing something extraordinary. All you need to do is tap my profile picture below"
-After the last word she closes her mouth and keeps looking at the camera in silence until the end. Her lips follow every word. No music, no sound effects, no captions and no text on the screen.
+She says exactly these words, one time: "and check out what I left for you in my stories. The exact anchor you need is waiting for you there,"
+After the last word she closes her mouth and keeps looking at the camera in silence until the end. Her lips follow every word. No music, no captions and no text on the screen.
 ```
-<!-- T19: fim -->
+<!-- C20: fim -->
 
-## Take 20
-<!-- T20: início -->
+## Take 19, curto
+<!-- C19: início -->
 ```
-Use the attached image as the first frame. One single video, vertical 9:16, 10 seconds, one continuous shot.
-Every take: she leans forward with her forearms on the same white marble kitchen island as in the first image, very close to the camera. Her left hand holds the green lime with the brass key stuck in the top, and keeps it still in the same place. Her right hand points the index finger straight at the camera, and on the strong words the finger lifts up beside her face and comes back to pointing. She looks straight into the camera the whole time, serious, like a personal message for one person, and her eyebrows rise on the important words. Her head tilts a little and moves naturally as she talks, and she blinks naturally. She wears the same black knitted turtleneck sweater with long sleeves, and small gold hoop earrings, no other jewelry, no glasses. The wooden cutting board and the hammer lie still on the counter in front of her. Same warm kitchen lights, same wooden cabinets and steel fridge behind her. The camera does not move. No cards, candles, crystals, phone, text or any other object appears.
+Use the attached image as the first frame. One single video, vertical 9:16, 10 seconds, one continuous shot, the camera does not move.
+The woman talks straight to the camera, calm and serious, leaning on the kitchen counter. Her left hand keeps holding the lime with the key, still, in the same place. Her right hand moves a little, naturally, as she talks. Same black sweater, same kitchen, same warm light.
 VOICE: A woman in her early 40s with a native General American accent, a medium-low, warm, slightly textured timbre, calm, sincere and friendly temperament, a relaxed conversational pace, short silent pauses, no sighs and no audible breaths.
-She starts speaking right away and says exactly these words, one time, with nothing added and nothing repeated: "and check out what I left for you in my stories. The exact anchor you need is waiting for you there,"
-After the last word she closes her mouth and keeps looking at the camera in silence until the end. Her lips follow every word. No music, no sound effects, no captions and no text on the screen.
+She says exactly these words, one time: "You're really close to experiencing something extraordinary. All you need to do is tap my profile picture below"
+After the last word she closes her mouth and keeps looking at the camera in silence until the end. Her lips follow every word. No music, no captions and no text on the screen.
 ```
-<!-- T20: fim -->
+<!-- C19: fim -->
 
-## Take 21
-<!-- T21: início -->
-```
-Use the attached image as the first frame. One single video, vertical 9:16, 10 seconds, one continuous shot.
-Every take: she leans forward with her forearms on the same white marble kitchen island as in the first image, very close to the camera. Her left hand holds the green lime with the brass key stuck in the top, and keeps it still in the same place. Her right hand points the index finger straight at the camera, and on the strong words the finger lifts up beside her face and comes back to pointing. She looks straight into the camera the whole time, serious, like a personal message for one person, and her eyebrows rise on the important words. Her head tilts a little and moves naturally as she talks, and she blinks naturally. She wears the same black knitted turtleneck sweater with long sleeves, and small gold hoop earrings, no other jewelry, no glasses. The wooden cutting board and the hammer lie still on the counter in front of her. Same warm kitchen lights, same wooden cabinets and steel fridge behind her. The camera does not move. No cards, candles, crystals, phone, text or any other object appears.
-VOICE: A woman in her early 40s with a native General American accent, a medium-low, warm, slightly textured timbre, calm, sincere and friendly temperament, a relaxed conversational pace, short silent pauses, no sighs and no audible breaths.
-She starts speaking right away and says exactly these words, one time, with nothing added and nothing repeated: "but it won't wait for you forever. So tap my profile picture and go claim your blessings right now. May the universe bless you."
-After the last word she closes her mouth and keeps looking at the camera in silence until the end. Her lips follow every word. No music, no sound effects, no captions and no text on the screen.
-```
-<!-- T21: fim -->
+## A proposta, se o 19 cair de novo (espera o ok do aluno: muda a cópia 100%)
+O CTA inteiro em 1 ou 2 takes, sem as frases que o filtro costuma recusar ("experiencing something extraordinary", "it won't wait for you forever", "go claim your blessings"): **"Tap my profile picture below and check out what I left for you in my stories. The exact anchor you need is waiting for you there."** e **"So tap my profile picture right now. May the universe bless you."** O gabrielbfrota passou no Flow, em 16/11, com "Tap my profile picture and watch my latest story, because the second part of this sign is waiting for you right there."
