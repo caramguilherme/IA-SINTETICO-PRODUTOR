@@ -19,7 +19,7 @@ pedido.json:
  "clarao": true,                               o clarão branco na virada do hook para a fala (~0,2 s), se o viral tiver
  "mudar": {"seta": {"borda": "#FFFFFF", "pula": {"cada": 0.6, "altura": 0.029}}} = a seta de figurinha que pula, se o viral tiver
  "cta_frase": "so open my stories",            onde a seta entra; sem ela, o achar_cta.py; "seta": false para não ter
- "som_do_hook": true,                              os 3 sons do aluno no hook (24/12/2026, a 12.4a): os 2 risers subindo o hook inteiro e o estalo no fim dele
+ "som_do_hook": true (ou "estalo" = só o estalo dele, quando as subidas vêm do viral),                              os 3 sons do aluno no hook (24/12/2026, a 12.4a): os 2 risers subindo o hook inteiro e o estalo no fim dele
  "sons": [...], "sons_de": "…",                iguais aos do editar_video.py (regra 12.4b), ou "sem_sons": "<motivo>"
  "musica": "…/musica.mp3",                     ou "sem_musica": "<motivo>"; "musica_ini": 18 = começar a música no segundo 18 dela (a que demora a entrar); "musica_db": -12 = o volume da música, no lugar dos -15 de sempre
  "cortar": true, "palavra_certa": [{"era": "2222", "fica": "222", "ini": 100.28}], a legenda da palavra que um "cortes_a_mao" mudou
@@ -392,10 +392,10 @@ def main():
     if P.get('som_do_hook'):
         if hr <= 2: sys.exit('"som_do_hook" sem um hook de mais de 2 s')
         SH = _mod('som_do_hook')
-        w = os.path.join(tmp, 'som-do-hook.wav'); golpe = SH.montar(hr, w); gs = ref - SH.VOZ; args += ['-i', w]
+        w = os.path.join(tmp, 'som-do-hook.wav'); so = P['som_do_hook'] == 'estalo'; golpe = SH.montar(hr, w, so); gs = ref - SH.VOZ; args += ['-i', w]
         fil.append(f"[{k}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={gs:.1f}dB[sh]"); a0 = am if am.startswith('[') else f'[{am}]'
         fil.append(f'{a0}aformat=sample_rates=48000:channel_layouts=stereo[vh];[vh][sh]amix=inputs=2:normalize=0:duration=first[mh]'); am = '[mh]'; k += 1
-        print(f'som do hook: os 2 risers sobem até {golpe:.2f} s, o estalo, e acaba aos {hr:.2f} s, no fim do hook (de {SH.COMECO:.0f} a {SH.FIM:.0f} dB da voz)')
+        print(f'som do hook: só o estalo do aluno, aos {golpe:.2f} s, e o eco acaba aos {hr:.2f} s' if so else f'som do hook: os 2 risers sobem até {golpe:.2f} s, o estalo, e acaba aos {hr:.2f} s, no fim do hook (de {SH.COMECO:.0f} a {SH.FIM:.0f} dB da voz)')
     if P.get('musica'):
         M = C['musica']; mi = max(M.get('entra', 0), 0 if P.get('musica_no_hook') else hr); m0 = float(P.get('musica_ini', 0)); e2, _ = EV.janelas_db(P['musica'], ini=m0, fim=m0 + dur - mi, hp=0); g = float(P.get('musica_db', M['volume_db']))
         # o volume da música como no CapCut (o aluno, 24/12/2026: "-15db no volume da musica"); o ouvido dele é o alto-falante do celular, que não toca o grave: a conferência é acima de 250 Hz

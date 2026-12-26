@@ -85,19 +85,15 @@
   },
   {
    "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m05-riser-5,0s.m4a",
-   "pico_em": 8.25,
+   "pico_em": 7.67,
    "db": -11
-  },
-  {
-   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m05-estalo-8,6s.m4a",
-   "pico_em": 8.47,
-   "db": -8
   }
  ],
- "sons_de": "o m05 de 24/12: a 1ª subida acaba antes da 1ª martelada, a 2ª vai até a geladeira fechar, e o estalo na virada; as marteladas são o som do próprio hook",
+ "sons_de": "as 2 subidas do m05 de 24/12 (a 1ª acaba antes da 1ª martelada; a 2ª sobe até o estalo) e, na virada, o estalo do aluno (o do TikTok, aprovado em 24/12/2026), no lugar do estalo do viral; as marteladas são o som do próprio hook",
  "musica": "ferramentas-painel/ferramentas/musicas/10-musica-02.mp3",
  "musica_ini": 0.1,
  "musica_no_hook": true,
  "musica_de": "a MUSICA 02, a do viral, do mesmo segundo dela",
- "saida": "/tmp/claude-0/s/226976155520/scratchpad/limao/final"
+ "saida": "/tmp/claude-0/s/226976155520/scratchpad/limao/final",
+ "som_do_hook": "estalo"
 }

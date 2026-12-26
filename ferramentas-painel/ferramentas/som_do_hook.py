@@ -26,7 +26,8 @@ def rampa(x, a, b):
     return x * (10 ** (np.interp(np.arange(len(x)), t, g) / 20))[:, None]
 
 
-def montar(dur, saida):
+def montar(dur, saida, so_estalo=False):
+    """so_estalo (25/12/2026, o nora102): na cópia que leva as subidas do próprio viral, entra só o estalo do aluno, na mesma hora e volume aprovados."""
     n = int(dur * R); sobe = dur - ECO - VAO
     if sobe < 1.5: raise SystemExit(f'hook de {dur:.1f} s: curto demais para o riser e o estalo')
     lento = os.path.join(S, 'riser sound effect (aluno).mp3'); f0 = ler(lento); fim = int(np.abs(f0).max(1).argmax()) / R; ini = 1.7
@@ -38,6 +39,7 @@ def montar(dur, saida):
     met = ler(os.path.join(S, 'Riser Metallic Sound Effect shorts (aluno).mp3')); mf = int(np.abs(met).max(1).argmax()) + int(.02 * R); met = met[max(0, mf - int(1.6 * R)):mf]; met = met[-m:]
     r2 = rampa(met, COMECO, FIM - 3); x = np.zeros((n, 2), np.float32); x[:m] += r1.astype(np.float32); x[m - len(r2):m] += r2.astype(np.float32)
     k = int(.12 * R); x[:k] *= np.linspace(0, 1, k)[:, None]; k = int(.006 * R); x[m - k:m] *= np.linspace(1, 0, k)[:, None]
+    if so_estalo: x[:] = 0
     e = ler(os.path.join(S, 'estralo', 'finger-snap-eco-tiktok-6817171502677362690.m4a')); b = int(np.argmax(np.abs(e).max(1) > np.abs(e).max() * .25)); p = int(.008 * R)
     e = e[max(0, b - p):][:n - (m + int(VAO * R)) + p].copy(); c = int(.35 * R); e[-c:] *= (np.cos(np.linspace(0, np.pi, c)) * .5 + .5)[:, None]
     e *= 10 ** ((VOZ + ESTALO - celular(e).max()) / 20); e *= min(1, .89 / np.abs(e).max()); x[n - len(e):] += e
