@@ -15754,3 +15754,30 @@ quer colar? ai nois 3 troca ideia
 - **O aluno (20h52), por conta dele:** "como assim? / nao manjo oq eh isso". **A vez é do th.**
 - **O que fica:** ele usa ou conhece o **Krea** para tirar a cara de IA da imagem; como faz, falta saber. No quadro vivo (as ferramentas).
 
+## SUGERIDO (26/12/2026 ~11h09; Gyro, a resposta no #chat-appyon à de 25/12 20h12; conta como enviada, o 2r)
+- **Sugerido (resposta pública; em troca, as 4 recusas do take do CTA no Omni em 25/12 e a frase que passou (as `LICOES-ATIVAS`); ele fez 104 vendas no 1º mês depois da 1ª; o assunto em tudo lido; passou no `conferir_volta.py`, com o `--manter "fechar|…"`):**
+```
+>> mais alguem levando muito aviso de violando politica do flow?
+aqui tb mano, ontem barrou o msm take 4x
+no meu era a frase "tap my profile picture", troquei por "check out what I left for you in my stories" e passou
+o pedido de clicar na foto eu botei escrito na tela, na ediçao
+ve se o teu nao é o cta tb
+```
+
+## SUGERIDO (26/12/2026 ~11h09; Jué., a resposta no #chat-appyon às de 26/12 01h08; conta como enviada, o 2r)
+- **Sugerido (resposta pública; o saque: "demora uns dias" (o Felps, G2312b-M0119) e só 1 por dia (o briza, G2612-M0415); o cadastro do aluno, de hoje; o dia útil, não sabemos, e está dito; o assunto em tudo lido; passou no `conferir_volta.py`, com o `--manter "fechar|…"`):**
+```
+>> os saques no appyon pay demoram muito pra cair?
+me falaram que demora uns dias msm irmao, e que da pra pedir só 1 por dia
+se conta só dia util eu nao sei
+cadastrei a minha hj, com a chave pix do cnpj, ta em validaçao ainda
+```
+
+## SUGERIDO (26/12/2026 ~11h09; Gessica Crislane, a resposta no #chat-appyon à de 26/12 08h43; conta como enviada, o 2r)
+- **Sugerido (resposta pública; o Muse pago trava igual (a Raissa Cedro, o Bruno Freitas, a Lianesales); o Flow grátis medido hoje; o Ultra 5x sem o Lower Priority (a 49ª leitura); o assunto em tudo lido; passou no `conferir_volta.py`, com o `--manter "fechar|…"`):**
+```
+>> estou em duvida para assinar o flow ou o muse
+eu iria de flow, o pessoal que pagou o muse fala que trava no limite de video do msm jeito
+mas antes de assinar, testa no gratis: sao 50 creditos por dia em cada conta do google, da uns 2 takes de 8s
+e se for pegar o ultra, ve se é o de 20x, o de 5x nao tem o low priority
+```

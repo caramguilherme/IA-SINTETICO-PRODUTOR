@@ -24,6 +24,7 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 | João; joao | João 2 (não identificado) | entrou pelo link em 24/12/2026 13h38; não é o João Vitor (final 7070), que já estava no grupo |
 | Bruno Avelino; bruno avelino | Bruno Avelino | o mesmo nome do Discord; entrou depois de 24/12/2026 15h36; nenhuma DM nossa |
 | Baran; baran | Baran | o baran.1 do Discord, com DM nossa; entrou depois de 24/12/2026 15h36 |
+| Caio Latorre | Caio1094 | provável, por dedução: em 25/12/2026 12h10 o Pablo Kelson disse no #chat-appyon que tinha mandado mensagem no privado ao Caio1094, e às 23h08 pôs o Caio Latorre no grupo; ainda não falou |
 | Alguém 2; final 1140 | Alguém 2 (não identificado) | DDD 99, o mesmo do Pablo Kelson; falou 2 vezes, de brincadeira (23/12/2026) |
 
 ## A confirmar com o aluno (fora da tabela até ele responder)

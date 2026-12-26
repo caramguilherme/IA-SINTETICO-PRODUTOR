@@ -2548,3 +2548,12 @@ Tudo no canal gravações do Discord. As aulas antes da 10 estão desatualizadas
 - **O acesso ao GS Focus Hub:** um story de uma call do Gustavo marcando ele, o mvmcreators e o appyon.io (o Adonias, 23/12).
 
 **Discord lido até (50ª leitura, 23/12/2026 17h19):** a ThaísFrias, as 4 variações do Adão, o checkout do LeandroRio e o Kaspersky. O detalhe no `COMUNIDADE-E-ESTRATEGIA.md`, 23/12/2026 ~17h52.
+
+### Da 51ª leitura (26/12/2026)
+- **Números e resultados (funil não dito):** o briza, 7 dias, R$ 5.724,21, 12.149 cliques, 642 checkouts e 77 vendas (~158 cliques por venda); o Marcelo, 580 cliques, 31 checkouts e 2 vendas; o Leonardo, 296 cliques, 24 checkouts e 2 vendas; as 1ªs vendas da Tati Marques, do João Júnior e do Marcelo.
+- **Produção de vídeo:** o Veo 3 passa copy que o Omni recusa (o Pablo Kelson); o hook no Omni e o corpo no Lower Priority (o Baran); o GS Focus Hub não troca de conta do Flow quando o crédito acaba: parar e desmarcar a conta (o Victor Hugo); o Hub Boss IA, 250 takes por dia no Omni, um por um (o Thawam).
+- **Regras e riscos:** a queda por "engajamento não autêntico" não tem a ver com o rótulo de IA, para o Caio1094, e sim com pedir para seguir, salvar, compartilhar e comentar.
+- **Estrutura de contas:** a proxy renovada depois de vencer pode voltar com outro IP (o Diogo, IPRoyal); o vídeo cinza no GeeLark: apagar o perfil e criar outro, ou não exportar em 2K a 60 fps.
+- **O acesso ao GS Focus Hub:** o story marca e segue o gstalves, o mvmcreators e o appyon.io (a Ju Santos, 25/12 16h46).
+
+**Discord lido até (51ª leitura, 26/12/2026 09h32):** as Páginas caindo, os resultados do briza, o Veo contra o Omni e o Hub Boss IA. O detalhe no `COMUNIDADE-E-ESTRATEGIA.md`, 26/12/2026 ~11h08.
