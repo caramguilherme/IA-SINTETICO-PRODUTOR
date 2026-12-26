@@ -372,6 +372,10 @@ def main():
     reg, cod = M.get(F.slug(nome), {}), codigo(nome)
     antigas = set(reg.get('antes', []) if reg.get('conversa') == cod else reg.get('antes', []) + reg.get('agora', []))
     marca = lambda l: hashlib.sha1(F.norm(l).strip().encode()).hexdigest()[:10]
+    # 26/12/2026: salvar o RECEBIDO depois da busca muda o código da conversa; se este arquivo é o mesmo da última busca, ela roda de novo
+    deste = {marca(l) for f in falas for l in f[1].split(' / ')}
+    if deste <= antigas and deste & set(reg.get('agora', [])):
+        antigas = set(reg.get('antes', []))
     falas = [(h, ' / '.join(n), x) for h, t_, x in falas for n in [[l for l in t_.split(' / ') if marca(l) not in antigas]] if n]
     if not falas:
         sys.exit('Todas as falas deste arquivo já foram procuradas numa conversa anterior: confira se é o arquivo novo.')
