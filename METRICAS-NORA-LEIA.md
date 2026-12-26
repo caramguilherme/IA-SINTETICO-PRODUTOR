@@ -1329,7 +1329,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **0 venda em 11 checkouts acontece ~33% das vezes** (9,5% de venda por checkout). Com 20 seria ~14%; com 25, ~8%; com 30, ~5%. **A linha nova:** ~25 checkouts sem venda = olhar a tela do pagamento e chamar a Appyon.
 
 ## ★ 26/12/2026 ~15h21, a 2ª venda da Nora (o aluno: "Vendeuuuuuuuuuu")
-- No dia do nora102 (a chave no limão) no Face, poucos minutos depois do Tracker das 15h14 (564 cliques, 11 checkouts, 0 vendas). O pagamento funciona: a linha dos ~25 checkouts sem venda sai. Falta o print com a hora e o valor.
+- No dia do nora102 (a chave no limão) no Face, poucos minutos depois do Tracker das 15h14 (564 cliques, 11 checkouts, 0 vendas). O pagamento funciona: a linha dos ~25 checkouts sem venda sai. Falta o print com a hora e o valor. **26/12/2026 ~15h44: mais 2 vendas, 3 no dia** ("Ja fiz mais 2 vendas / 3 no total hj").
 - **1 venda em ~564 cliques ou mais** ainda não mede a taxa: os cliques estavam em ~530 por hora, e a compra vem ~20 min depois do clique.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
