@@ -1249,6 +1249,17 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A DM automática saiu para 8 dos 9;** a de 02h23 não recebeu (o botão "Enviar mensagem" ainda aparece). Faltam 39 comentários por olhar.
 - **Falta:** os cliques do FACE no Tracker e a leitura de 24 h (22h49).
 
+## 26/12/2026 09h19, o Tracker de 24, 25 e 26/12 (3 prints, `MATERIAIS-PRINTS-METRICAS-26-12/tracker-*.png`; anotado em 26/12/2026 ~09h20)
+| Dia | Cliques | Face | Insta | Páginas vistas | Checkout | Vendas |
+|---|---|---|---|---|---|---|
+| 24/12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 25/12 | 6 | 5 | 1 | 5 | 0 | 0 |
+| 26/12, até 09h19 | **12** | **11** | 1 | 11 | 0 | 0 |
+- **O maior dia do último mês foi 25/11, com 16;** hoje já tem 12 em menos de 10 h, e 11 são do Face, onde o nora102 cresce.
+- **Do comentário ao clique:** os "222" do nora102 são de depois da meia-noite; 11 cliques para ~48 comentários, ~1 em 4 (soma a DM e o comentário fixado; o Tracker não separa).
+- **18 cliques e 0 checkout** ainda não dizem nada: no Alessandro, 1 em cada ~10 cliques chega ao checkout; a venda, ~200 (o briza) a ~330 (a oficial) cliques. A 1ª venda (25/11) saiu com 4 cliques no dia: sorte também entra.
+- **Os meus 12 acessos de 24/12 não contaram** (o dia está em 0): não há nada a descontar.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
