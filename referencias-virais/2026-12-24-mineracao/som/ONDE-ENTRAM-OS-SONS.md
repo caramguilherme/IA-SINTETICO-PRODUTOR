@@ -31,6 +31,8 @@ Feito pelo `ferramentas-painel/ferramentas/galeria_sons.py` (regra 12.4b). Cada 
 | 6,73 s | no gancho (os 10 s da fala) | **WHOOSH** | — (o começo do vídeo) | “Por que você acha que esse sal ficou completamente preto?” (6,58 s) | `2026-12-24-m04-whoosh-6,7s.m4a` (-2 dB; limpo, sem a música (MRX)) | `pack-aula19/Swoosh/SFX - Swoosh 05.mp3` (0,41) |
 
 ## m05 · 2:19,8
+**Corrigido olhando os quadros (25/12/2026 ~21h52):** o RELÓGIO são as 3 marteladas na chave (3,8, 4,3 e 4,7 s), o som da própria ação; e os risers são 2: 0 a 3,1 s (`2026-12-24-m05-riser-0,0s.m4a`) e 5 a 8,6 s (`2026-12-24-m05-riser-5,0s.m4a`).
+
 | Quando | Na copy | O quê | Depois de (a frase dita antes) | Antes de (a frase dita depois) | Na galeria (db; limpo?) | O mais parecido do nosso pack |
 |---|---|---|---|---|---|---|
 | 3,76 s | antes da 1ª palavra | **RELÓGIO** | — (o começo do vídeo) | “Why do you think I hammered a key into a lime and put it in the fridge?” (8,43 s) | `2026-12-24-m05-relogio-3,8s.m4a` (-4 dB; limpo, sem a música (MRX)) | — |
