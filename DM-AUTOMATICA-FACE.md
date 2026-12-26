@@ -49,3 +49,5 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 **26/12/2026 ~09h14, a DM no nora102:** dos 9 primeiros "222" (00h23 a 04h24), 8 receberam a mensagem e 1 não (o das 02h23, com o "Enviar mensagem" ainda aberto); dá para mandar à mão até 7 dias depois do comentário.
 
 **26/12/2026 ~09h39, as que faltavam no nora102 saíram à mão** (o aluno), mudando o nome, só para quem tinha o "Enviar mensagem".
+
+**26/12/2026 ~13h56, a 1ª pessoa que respondeu à DM: "It not coming up"** (o print das 13h55; tem o nome e a foto dela, fora do git). O link da DM é o FACE, igual ao salvo, letra por letra, e a página do quiz respondeu na hora (0,4 s). No Tracker das 13h46, 53 páginas vistas em 55 cliques: para quase todo mundo abre. **A suspeita (sem prova):** o navegador de dentro do Messenger; o Joao Paulo já tinha visto uma falha no do app do Face (16/11, o botão do checkout invisível, no Soulmate). **A resposta sugerida:** segurar o link, copiar e abrir no Safari ou no Chrome. **O teste que falta:** o aluno tocar no link pela própria conversa, no celular. **Se mais alguém disser o mesmo,** vai para o suporte da Appyon (volta em 28/12), com o print.
