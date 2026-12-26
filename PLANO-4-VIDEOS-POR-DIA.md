@@ -110,3 +110,10 @@ US$ 29 por mês, 600 créditos. A 7 créditos por minuto no Avatar 3 de foto, um
 ## 7. De onde saiu
 - **Dos nossos documentos:** o `FATOS-DO-ALUNO.md` (a meta de 23/12, os 8 Gmails, o 360p, o perfil suspenso), o `COMUNIDADE-E-ESTRATEGIA.md` (o assunto 11 do quadro vivo, os custos de 21/12), as `LICOES-FLOW-E-PROMPTS.md` (o piloto de 12/11, o agente do Flow) e a `TRANSCRICOES/2026-12-14-mineracao-15-videos.md` (as palavras de cada copy).
 - **De fora, lido em 24/12/2026:** [os créditos do Flow, conferidos em 23/12 na página do Google](https://vidfare.com/guides/google-flow-credits-calculator/), [os preços e o horário bloqueado do Flow](https://aliteq.com/google-flow-pricing), [os planos do HeyGen](https://www.heygen.com/pricing), [os créditos por minuto do HeyGen](https://aiadreviews.com/blog/heygen-pricing-2026-credit-rates-per-minute-and-what-changed), [os planos do Muse](https://onehuman.io/tools/muse). O [limite do Google Vids](https://vorec.ai/blog/google-vids) veio só do resumo da busca; a página não abriu daqui. A página de ajuda do próprio Google não abriu daqui: os números do Flow vêm de quem a leu.
+
+## Quanto rende só o Flow grátis em 720p (26/12/2026 ~10h23; o aluno: "Eu consigo fazer algum vídeo com 400 créditos?")
+- **O preço (Omni 1.2 Flash, 720p):** 3 créditos por segundo: 4 s = 12, 6 s = 18, 8 s = 24, 10 s = 30. **Cada conta gasta só os 50 dela:** 2 takes de 8 s (48) ou 1 de 10 s + 1 de 6 s (48); 2 de 10 s não cabem (60).
+- **Por dia, nas 8 contas:** 16 takes de 8 s, até 128 s de clipe. Só com takes de 10 s, são 8 (sobram 20 créditos em cada conta).
+- **As palavras:** nos clipes 19 a 21 do limão, ela falou de 3 a 4 palavras por segundo, com ~0,6 a 0,9 s mudos no começo: até ~20 palavras num take de 8 s. São ~320 no dia sem nenhum refeito; com 2 ou 3 refeitos, ~260.
+- **O que cabe em 1 dia (as copies de 24/12):** a m15 (254 palavras, ~1min25), com folga; a m02 e a m12 (~317, ~1min40), só sem erro; o limão (412) e as letras do nome (447), em 2 dias.
+- **O hook visual** gasta à parte: 10 s = 30 créditos, 1 conta inteira. **As imagens** não gastam.
