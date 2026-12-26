@@ -1328,6 +1328,10 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O checkout está andando:** 3 às 14h27, 11 agora; a linha de desconfiar (4 ou menos com ~200 cliques maduros) ficou para trás. Contra os ~319 cliques com 20 min ou mais (estimado pelo ritmo), 11 são ~3.4%, abaixo da média de 5%, e acontece ~12 a 23% das vezes.
 - **0 venda em 11 checkouts acontece ~33% das vezes** (9,5% de venda por checkout). Com 20 seria ~14%; com 25, ~8%; com 30, ~5%. **A linha nova:** ~25 checkouts sem venda = olhar a tela do pagamento e chamar a Appyon.
 
+## ★ 26/12/2026 ~15h21, a 2ª venda da Nora (o aluno: "Vendeuuuuuuuuuu")
+- No dia do nora102 (a chave no limão) no Face, poucos minutos depois do Tracker das 15h14 (564 cliques, 11 checkouts, 0 vendas). O pagamento funciona: a linha dos ~25 checkouts sem venda sai. Falta o print com a hora e o valor.
+- **1 venda em ~564 cliques ou mais** ainda não mede a taxa: os cliques estavam em ~530 por hora, e a compra vem ~20 min depois do clique.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
