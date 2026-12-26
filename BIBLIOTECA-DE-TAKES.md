@@ -787,3 +787,8 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **O que não ficou igual ao viral:** ela gesticula em todas as cenas (a Ideia visual pedia a mão parada). **A voz:** a cena 4 (0:20 a 0:25) está mais grave.
 - **O QA passou** (443 palavras, pico -3,5 dB, -19,2 LUFS, 17 emendas). **Não entregue como final:** o aluno achou a fala rápida (o ajuste de 1,15 do app; o `COPY.md`). **Entregue (25/12/2026 ~03h14):** 2:31, 442 palavras iguais à copy, pico -3,4 dB, 13 emendas, o QA e os 8 erros plantados passaram; do vídeo remontado em 1,05 (a escolha: 25/12/2026 ~02h35).
 - **O post e o story:** `copy-ia/2026-12-24-letras-do-nome/POSTAGEM-E-STORY.md` e `story-nora101.jpg` (a imagem é a do vídeo). **O story no ar em 25/12 às 03h10, e o vídeo às 03h41, os 2 no Insta e no Face** (o aluno: "postei no insta e no face, 03h41"), com o rótulo de IA.
+
+## nora102 (a chave no limão, o m05 de 24/12, @claire_mayaus, 100% igual, só a data e o fim do CTA; 25/12/2026)
+- **25/12/2026 ~22h38, editado e conferido** (`nora102-final`, 2:25, 1080×1920): o hook do Flow (8,5 s: a chave no limão, as marteladas, a geladeira refeita) + os 21 clipes (17 do Muse, 4 do Flow), pelo `preparar_clipes.py` e pelo editor. O pedido: `ferramentas-painel/ferramentas/specs/pedido-nora102.json`. O QA: passou; pico -2,3 dB, -20,3 LUFS (o nora101, -19,1); a fala lida inteira, igual ao `FALA-FINAL.txt`.
+- **Aprovado pelo aluno na amostra:** o som do hook ("Som aprovado") e a voz ("melhorou, da pra passar").
+- **Falta:** ele postar o story e o vídeo; as horas e os números de 24 h.
