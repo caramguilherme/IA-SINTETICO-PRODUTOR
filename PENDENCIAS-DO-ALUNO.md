@@ -5,6 +5,7 @@ Responda pelo número ou pelo nome do item.
 ---
 
 ## ★ O Insta pessoal caiu de novo em 26/12 (26/12/2026 ~08h11)
+0. **A origem: o Face pessoal, suspenso às 08h06** (26/12/2026 ~08h42). Fazer a apelação dele.
 1. **[RESOLVIDO, 26/12/2026 ~08h19] O Insta voltou**, depois da apelação, da selfie e do documento.
 2. **O Insta secundário também caiu (26/12/2026 ~08h20):** "Pedir análise", com os mesmos dados. Ver se o Face pessoal, a Página da Nora e o Insta da Nora estão de pé: a tela diz que o problema veio de outra conta.
 3. **Desligar as 2 automações de DM do Face** assim que entrar (a recomendação de 26/12/2026 ~08h34; a decisão é sua).
