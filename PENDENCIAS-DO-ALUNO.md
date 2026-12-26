@@ -7,7 +7,8 @@ Responda pelo número ou pelo nome do item.
 ## ★ O Insta pessoal caiu de novo em 26/12 (26/12/2026 ~08h11)
 1. **[RESOLVIDO, 26/12/2026 ~08h19] O Insta voltou**, depois da apelação, da selfie e do documento.
 2. **O Insta secundário também caiu (26/12/2026 ~08h20):** "Pedir análise", com os mesmos dados. Ver se o Face pessoal, a Página da Nora e o Insta da Nora estão de pé: a tela diz que o problema veio de outra conta.
-3. Me dizer se o vídeo do limão foi postado e a que horas.
+3. **Desligar as 2 automações de DM do Face** assim que entrar (a recomendação de 26/12/2026 ~08h34; a decisão é sua).
+4. O vídeo do limão saiu em 25/12, entre ~22h e ~23h: pegar a hora exata no post e os números de 24 h, na noite de 26/12.
 
 ## ★ A queda de 25/12 (posto em dia em 25/12/2026 ~12h09: a restrição de Páginas acabou)
 1. **A Campeonatos do Caram:** no "Status da conta", ver se ainda tem problema e se há post que não foi seu.
