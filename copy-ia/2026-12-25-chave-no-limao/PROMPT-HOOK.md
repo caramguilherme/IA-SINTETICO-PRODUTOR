@@ -47,3 +47,47 @@ No dialogue, nobody speaks. Close-up ASMR sound only: the key pushing into the l
 Depois de gerar, renomeie o vídeo para hook-visual.
 ```
 <!-- HOOK-VIDEO: fim -->
+
+# A geladeira refeita (25/12/2026 ~21h54; o aluno: "eu tentaria refazer, pra ficar melhor")
+O 1º hook do Flow tem a porta que abre sozinha. **O jeito:** o 1º hook vale até os 5,2 s (ela pousa o martelo) e daí corta para um vídeo novo de 4 s, que começa com a mão já no puxador e a porta fechada (o quadro de 6,2 s do viral, `hook-geladeira-do-viral.jpg`). 12 créditos cada; com os 26 da Conta 4, 2 tentativas.
+
+## 3. A imagem (no Muse, conversa nova; 1º `hook-imagem-nora.webp`, 2º `hook-geladeira-do-viral.jpg`)
+<!-- GELADEIRA-IMAGEM: início -->
+```
+Gere uma foto só, vertical 9:16, em primeira pessoa: a câmera é o olho dela. Aparecem só as duas mãos e os antebraços da minha modelo, um de cada lado da foto. Não aparecem o rosto, o cabelo nem o corpo.
+
+A primeira imagem é a minha modelo: use dela as mãos, o tom de pele, as unhas curtas e naturais, sem esmalte, a manga do suéter preto de tricô, o limão e a chave. A segunda imagem é a referência: mantenha exatamente a mesma cozinha, geladeira, iluminação, enquadramento e posição das mãos.
+
+Os objetos ficam iguais aos da referência, no mesmo lugar e no mesmo tamanho: a geladeira de inox com as duas portas de cima fechadas; a mão esquerda, do lado esquerdo da foto, já segura o puxador da porta da esquerda, com os dedos fechados em volta dele; a mão direita, do lado direito, segura o limão verde com a chave dourada espetada em pé no topo.
+
+Não copie as mãos, as unhas, o tom de pele ou qualquer característica física da pessoa da segunda imagem. Cada mão tem cinco dedos e sai do próprio braço. As mangas vão até o punho, sem tatuagem aparecendo.
+
+Tire tudo o que está escrito por cima da referência, as letras e os números, e a marca da geladeira: no lugar, aparece a porta de inox lisa. Nenhum texto na foto.
+
+Foto: qualidade de celular com flash, bem nítida (sharpen), com granulado leve, mas com a luz da segunda imagem. O fundo aparece nítido, sem desfoque. A imagem deve parecer uma foto real tirada por um celular, sem aparência de inteligência artificial e sem iluminação profissional.
+```
+<!-- GELADEIRA-IMAGEM: fim -->
+
+## 4. O vídeo (só depois de a imagem passar; Omni 1.2 Flash, 720p, 4 s, x1)
+<!-- GELADEIRA-VIDEO: início -->
+```
+OBRIGATÓRIO: USE O MODELO "Omni 1.2 Flash". NÃO USE NENHUM OUTRO MODELO.
+OBRIGATÓRIO: USE A IMAGEM ANEXADA COMO FRAME INICIAL. O VÍDEO COMEÇA EXATAMENTE NELA.
+
+1 video: 4s, vertical 9:16, one single continuous first-person shot, NO CUTS, silent.
+Point of view: the camera is the woman's own eyes. Only her two hands and forearms are visible, with short natural nails and the sleeves of a black knitted sweater down to the wrists. Nothing else of her is in the shot. The same two hands, the same lime and the same key from start to end.
+Place: the same warm kitchen as in the attached image, wooden cabinets, steel fridge with two upper doors.
+Style: filmed on a phone at eye height, natural small hand-held movement, real home, natural colours, no cinematic look, no slow motion, fast pace.
+THE DOORS (VERY IMPORTANT): only the LEFT door moves, and only because her left hand is holding its handle. Her left hand never lets go of that handle, from the first frame to the last. The RIGHT door stays closed and still during the whole video. No door ever moves by itself.
+No text, words, letters, numbers, captions, logos, emojis or stickers appear anywhere in the image at any moment.
+
+0.0-1.2s: Starts exactly on the attached image. Her left hand pulls the handle and opens the left door towards the left. Behind it, cold white light, glass shelves, a few jars and bottles.
+1.2-2.8s: Her right hand puts the lime, key up, on the clear plastic shelf on the inside of the open left door, and lets go. The lime stays there with the key standing up.
+2.8-4.0s: Her right hand moves away. Her left hand, still on the handle, pushes the left door closed. The video ends with both doors closed and her left hand on the handle.
+
+AUDIO
+No dialogue, nobody speaks. Close-up ASMR sound only: the fridge door opening, the bottles in the door clinking, the lime touching the plastic shelf, the door closing with a soft thud, crisp and close to the microphone. No music, no captions, no voice.
+
+Depois de gerar, renomeie o vídeo para hook-geladeira.
+```
+<!-- GELADEIRA-VIDEO: fim -->
