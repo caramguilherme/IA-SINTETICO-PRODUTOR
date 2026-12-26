@@ -79,7 +79,8 @@
    - "private" falado no CTA numa selfie: na fala vai "your reading", e o "private reading" fica na faixa e na legenda;
    - "link": na fala vai "Look in the comments below…";
    - "receive", "lock in" e "claim", com a carta ou um cartão na mão;
-   - ameaças de perda ("don't wait", "if you skip this").
+   - ameaças de perda ("don't wait", "if you skip this");
+   - **"tap my profile picture"** (4 recusas no Omni 1.2, em 25/12/2026: com "experiencing something extraordinary" na frente, sem ela, e junto com o story). A mesma cena passou com "check out what I left for you in my stories", e o pedido do perfil vai escrito na tela, com a seta. O crédito volta. **No GS Focus Hub, essa recusa aparece como "FLOW_GEN_VIDEO retornou sem base64"**, e o app tenta de novo a cada 8 min: parar e gerar no site.
 
    (11/11 10h10; 13/11 12h36; 14/11 20h29; 12/11)
 6. **Gestos que caíram no filtro:**
