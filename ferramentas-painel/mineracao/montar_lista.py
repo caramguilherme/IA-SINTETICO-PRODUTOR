@@ -36,7 +36,8 @@ def main():
         if l.startswith('## '): ver = l[3:].split(' (')[0]
         m = re.match(r'\| ([\w.]+) \|[^|]*\|\s*([\d.]*)\s*\| (.+) \|$', l)
         if m: H[m.group(1)] = (ver, float(m.group(2).replace('.', '') or 0), m.group(3))
-    fecha = [x for x in ok if x.lower() in H and H[x.lower()][2].replace(' · **nota no fim**', '').endswith('não abre')]
+    trocou = {b for _, b in ren}  # quem trocou de nome agora volta: o "não abre" era do nome antigo (26/12/2026, a soymateogarcia_)
+    fecha = [x for x in ok if x not in trocou and x.lower() in H and H[x.lower()][2].replace(' · **nota no fim**', '').endswith('não abre')]
     P = [x for x in ok if x not in fecha]
 
     def peso(x):

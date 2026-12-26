@@ -360,3 +360,6 @@ De 04/12 a 25/12/2026 valeu a `MATERIAIS-NORA-V5/nora-v5-blueprint.png` ("a part
 
 ## 25/12/2026 ~22h31, a 12.4a (o som do hook na cópia 100%)
 Até aqui, na cópia 100% o hook levava o som do viral, se ele tivesse. Agora leva sempre o som aprovado pelo aluno (os 2 risers dele e o estalo do TikTok). Fora do hook, na cópia, segue valendo o som do viral no mesmo segundo.
+
+## 26/12/2026 ~09h43, a idade dos virais na mineração (a 13.3b)
+Até aqui valiam "virais de até 2 dias", pelo que a tela do Insta mostra; o "2 d" chegava a 72 h. Agora, até 48 h exatas, contadas pelo link do Reel, com os de até 24 h primeiro. O aluno tinha proposto 24 h; nas 3 últimas minerações, sobrariam de 1 a 4 vídeos.

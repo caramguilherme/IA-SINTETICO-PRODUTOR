@@ -29,9 +29,10 @@ doc: 1. Abra instagram.com/NOME-DO-PERFIL/reels/
 doc: 2. Sem abrir nenhum Reel, leia na página: os seguidores (no topo do perfil) e as views em cima das miniaturas dos 12 primeiros Reels da grade, deixando de fora os fixados (os que têm o ícone de alfinete). Prefira ler o texto da página e tire print só se o número não aparecer no texto.
 doc: 3. A mediana dessas views é o normal_12. Com menos de 12 Reels, use os que tiver.
 doc: 4. Destaques são só os Reels da grade com pelo menos 3 vezes o normal_12 e pelo menos 15 mil views. Sem nenhum destaque, faça uma linha só, com o link vazio e a idade "sem destaque", e siga para o próximo perfil.
-doc: 5. Abra só os destaques, do mais novo para o mais antigo. Se um destaque tiver mais de 2 dias, deixe ele de fora e siga para o próximo perfil. De cada destaque de até 2 dias, anote:
+doc: 5. Abra só os destaques, do mais novo para o mais antigo. Se um destaque mostrar 2 dias ou mais, deixe ele de fora, não abra os mais antigos que ele e siga para o próximo perfil. De cada destaque que mostrar horas ou 1 dia, anote:
+pedido: o aluno, 26/12/2026 ~09h43: "Até 48 h exatas" (o que mostra 2 dias já passou de 48 h; a hora exata, pelo link, no regua_v3.py)
 doc: - o link do Reel;
-doc: - a idade como o Instagram mostra (como 5 h, 1 d, 2 d);
+doc: - a idade como o Instagram mostra (como 5 h ou 1 d);
 doc: - as views, da miniatura na grade;
 doc: - as curtidas, os comentários, os compartilhamentos, os salvos e os reposts, só os que aparecerem; o que não aparecer fica vazio (não invente e não estime);
 doc: - o áudio (o nome embaixo do perfil: "Áudio original" ou a música);

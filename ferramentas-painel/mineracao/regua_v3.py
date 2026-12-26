@@ -19,9 +19,12 @@ O que mudou da v2 (o aluno, 11/12 ~17h55: "deixar ele um pouco mais difícil de 
 2. Engajamento: 2 números ótimos entre compartilhamentos, comentários e salvos para baixar
    (na v2, 1 bastava); com 1 só visível, ele ótimo e 10x o normal.
 3. No máximo 2 por conta e, no total, só os N mais fortes (15 por padrão; o aluno, 11/12 ~18h30: "pode deixar 15 vídeos no máximo"); o resto vira "talvez".
+5. A idade (26/12/2026, o aluno: "Até 48 h exatas"): a hora exata do post sai do código do link; passou de 48 h, fica fora, mesmo
+   que a tela diga "1 d" (o "1 d" vai de 24 a ~49 h). Os de até 24 h vêm primeiro na lista. A hora da leitura sai dos Reels que
+   mostram "5 h" (a mediana de cada arquivo), ou do --lida "26/12/2026 14:30". Sem o código no link, vale a idade da tela.
 4. A mesma legenda em outra conta soma 0,5 na força e só desempata (na web a legenda é quase sempre o CTA e as hashtags).
 """
-import csv, re, sys, statistics
+import csv, datetime, re, sys, statistics
 
 MET = [  # (campo, nome, ótimo %, médio %, peso)
     ('compartilhamentos', 'compart.', 2.0, 0.75, 1.5),
@@ -74,6 +77,36 @@ def idade(raw):
         d = int(m.group(1))
         return (1.0, f'{d} d') if d <= 2 else None
     return None
+
+
+COD = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'
+LIMITE = 48  # horas
+
+
+def hora_do_link(u):
+    """A hora do post (segundos), do código do link do Reel; None sem o código."""
+    m = re.search(r'/(?:reels?|p)/([\w-]{11})(?![\w-])', u or '')
+    if not m:
+        return None
+    n = 0
+    for c in m.group(1):
+        n = n * 64 + COD.index(c)
+    return ((n >> 23) + 1314220021721) / 1000
+
+
+def por_horas(linhas, lida=None):
+    """Põe em cada linha as 'horas' de vida na hora da leitura (a mediana dos que mostram "N h", por arquivo)."""
+    est = {}
+    for r in linhas:
+        m, p = re.search(r'(\d+)\s*h', str(r.get('idade') or '').lower()), hora_do_link(r.get('link'))
+        if m and p:
+            est.setdefault(r.get('arq'), []).append(p + (int(m.group(1)) + .5) * 3600)
+    todas = [x for v in est.values() for x in v]
+    for r in linhas:
+        p = hora_do_link(r.get('link'))
+        ref = lida or (statistics.median(est.get(r.get('arq')) or todas) if todas else None)
+        r['horas'] = (ref - p) / 3600 if p and ref else None
+    return lida or (statistics.median(todas) if todas else None)
 
 
 def fmt(n):
@@ -147,7 +180,10 @@ def avaliar(r):
 
 def main():
     args = sys.argv[1:]
-    top = 15
+    top, lida = 15, None
+    if '--lida' in args:
+        i = args.index('--lida'); fuso = datetime.timezone(datetime.timedelta(hours=-3))
+        lida = datetime.datetime.strptime(args[i + 1], '%d/%m/%Y %H:%M').replace(tzinfo=fuso).timestamp(); del args[i:i + 2]
     if '--top' in args:
         i = args.index('--top'); top = int(args[i + 1]); del args[i:i + 2]
     linhas = []
@@ -163,16 +199,21 @@ def main():
             if r and r[0].lower() == 'conta':
                 cab = [c.lower() for c in r]; continue
             if cab and any(r):
-                linhas.append(dict(zip(cab, r + [''] * (len(cab) - len(r)))))
+                linhas.append(dict(zip(cab, r + [''] * (len(cab) - len(r))), arq=arq))
     sem_link = {}
     for r in linhas:
         if not r.get('link'):
             sem_link.setdefault(r.get('idade', '') or 'sem idade', set()).add(r['conta'])
     _vistos = set()
     linhas = [r for r in linhas if r.get('link') and not (r['link'] in _vistos or _vistos.add(r['link']))]
+    ref = por_horas(linhas, lida)
     res = []
     for r in linhas:
         v, mot, forca, info = avaliar(r)
+        if r['horas'] is not None and r['horas'] > LIMITE and v != 'nao':
+            v, mot = 'nao', f"mais de {LIMITE} h ({r['horas']:.0f} h pelo link)"
+        if info and r['horas'] is not None:
+            info['idt'] = f"{r['horas']:.0f} h"
         res.append(dict(r=r, v=v, mot=mot, forca=forca, info=info, same=False))
     # a mesma legenda em outra conta (a receita da maioria)
     for a in res:
@@ -190,7 +231,8 @@ def main():
         if a['same'] and a['v'] in ('baixar', 'talvez'):
             a['forca'] += 0.5  # só desempata: na web, a legenda do nicho é quase sempre o CTA e as hashtags
             # (11/12, lote 03: "Check out my Stories right now…" em 2 contas), e não o roteiro; não sobe o "talvez"
-    bons = sorted([a for a in res if a['v'] == 'baixar'], key=lambda a: -a['forca'])
+    novo = lambda a: 0 if (a['r']['horas'] if a['r']['horas'] is not None else 99) <= 24 else 1  # os de até 24 h primeiro
+    bons = sorted([a for a in res if a['v'] == 'baixar'], key=lambda a: (novo(a), -a['forca']))
     por_conta, final = {}, []
     for a in bons:
         c = a['r']['conta'].lower()
@@ -202,17 +244,22 @@ def main():
         else:
             final.append(a)
     print(f'# Mineração, régua v3: {len(linhas)} Reels lidos; {len(final)} para baixar '
-          f'(no máximo {top}, 2 por conta)\n')
+          f'(no máximo {top}, 2 por conta)')
+    if ref:
+        q = datetime.datetime.fromtimestamp(ref, datetime.timezone(datetime.timedelta(hours=-3)))
+        fora = sum(1 for r in linhas if r['horas'] is not None and r['horas'] > LIMITE)
+        print(f'Lida em {q:%d/%m/%Y %H:%M}; {fora} com mais de {LIMITE} h ficaram fora; os de até 24 h primeiro.')
+    print()
     for i, a in enumerate(final, 1):
         r, inf = a['r'], a['info']
         x = f" ({inf['x']:.0f}x o normal)" if inf['x'] else (f" ({inf['xs']:.0f}x os seguidores; sem o normal)" if inf['xs'] else '')
         print(f"{i}. BAIXAR · força {a['forca']:.1f} · @{r['conta'].lstrip('@')} · {fmt(inf['V'])} views{x} · "
               f"{inf['idt']} · {inf['eng']}{' · legenda repetida em outra conta' if a['same'] else ''}\n   {r['link']}")
-    tal = sorted([a for a in res if a['v'] == 'talvez'], key=lambda a: -a['forca'])
+    tal = sorted([a for a in res if a['v'] == 'talvez'], key=lambda a: (novo(a), -a['forca']))
     if tal:
         print('\n## Talvez (só se faltar vídeo)')
         for a in tal:
-            print(f"- @{a['r']['conta'].lstrip('@')} · {fmt(a['info']['V'])} views · força {a['forca']:.1f} · {a['mot']} · {a['r']['link']}")
+            print(f"- @{a['r']['conta'].lstrip('@')} · {fmt(a['info']['V'])} views · {a['info']['idt']} · força {a['forca']:.1f} · {a['mot']} · {a['r']['link']}")
     nao = [a for a in res if a['v'] == 'nao']
     for idt, contas in sorted(sem_link.items()):
         print(f'\n## Sem Reel para avaliar ("{idt}"): {len(contas)} perfis ({", ".join(sorted(contas))})')

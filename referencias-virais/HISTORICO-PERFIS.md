@@ -7,7 +7,7 @@ Gerado pelo `ferramentas-painel/mineracao/historico_perfis.py`. O veredito está
 | perfil | seguidores | normal_12 (o maior) | minerações |
 |---|---|---|---|
 | celesteblairmystic | 27,4 mil | 324 | 12/12 sem destaque · 14/12 sem destaque · 16/12 sem destaque · 24/12 sem destaque |
-| itsoliviasinclair_ | 8.624 | 484 | 11/12 avaliado · 12/12 sem destaque · 14/12 avaliado · 16/12 sem destaque · 24/12 não abre |
+| soymateogarcia_ | 8.624 | 484 | 11/12 avaliado · 12/12 sem destaque · 14/12 avaliado · 16/12 sem destaque · 24/12 não abre |
 | hannahmorgan.official | 3.255 | 690 | 11/12 avaliado · 12/12 sem destaque · 14/12 +2d · 16/12 +2d |
 | susanbrooksmirn | 9.148 | 810 | 11/12 avaliado · 12/12 sem destaque · 14/12 +2d · 16/12 +2d · 24/12 sem destaque |
 | claire.bennettii | 4.667 | 834 | 11/12 avaliado · 12/12 sem destaque · 14/12 sem destaque · 16/12 sem destaque · 24/12 sem destaque |
