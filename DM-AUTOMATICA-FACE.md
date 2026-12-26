@@ -80,3 +80,5 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 - **O combinado:** 1 tentativa só por pessoa (copiar e abrir no Chrome ou no Safari); se não for, agradecer e parar. A linha das automações fica a de ~15h04.
 
 **★ 26/12/2026 ~15h09, o briza respondeu no #chat-appyon (15h06; o aluno postou o erro às ~15h):** "mano isso é normal, tem gente q tem o android mt antigo, tem gente q fica numa região q n abre mesmo / maioria é público q n compraria". Bate com o Gustavo (05/11: o aparelho da pessoa). A Página da Nora só aparece em 5 países, então aqui deve ser mais o Android antigo (dedução minha). **O que fica:** 1 tentativa por pessoa e seguir; não é defeito da DM nem do link.
+
+**26/12/2026 ~15h19, o "Reply YES" confunde:** 2 pessoas seguidas (15h12 e 15h18) responderam "Yes" com coração, sem dizer que o link falhou; este público diz "yes" para aceitar a mensagem. **A sugestão:** tirar só o "Still nothing? Reply YES" das 2 automações; fica "If the page doesn't load, copy the link and open it in Chrome or Safari 💜". **A volta para todo "Yes":** pedir que diga se a página abriu, e lembrar das 3 cartas e de ver até o fim.
