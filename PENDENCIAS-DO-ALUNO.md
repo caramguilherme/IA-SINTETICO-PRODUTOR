@@ -10,7 +10,7 @@ Responda pelo número ou pelo nome do item.
 2. **[RESOLVIDO, 26/12/2026 ~09h39] O Insta secundário voltou.**
 3. **[DECIDIDO, 26/12/2026 ~09h09] A DM automática fica ligada** ("nao vou desligar").
 4. O vídeo do limão saiu em 25/12 às 22h49 (o story às 22h44, vence 26/12, 22h44): os números de 24 h em 26/12, 22h49.
-5. **[RESOLVIDO, 26/12/2026 ~10h15] O rótulo de IA nos vídeos antigos do Face:** já estão marcados, sem você ter marcado. Só conferir por amostra os 3 mais vistos (nora76, nora55, nora77) e o nora91.
+5. **★ (em andamento, 26/12/2026 ~10h16) O rótulo de IA nos vídeos antigos do Face:** só os primeiros vídeos estão com o rótulo (ele marcava e depois parou); dali em diante, não. Marcar do 1º sem rótulo até o nora91 (03/12, 02h14). Anotar a data do 1º sem rótulo e o dia em que terminar.
 
 ## ★ A queda de 25/12 (posto em dia em 25/12/2026 ~12h09: a restrição de Páginas acabou)
 1. **[VISTO, 26/12/2026 ~09h05] A Campeonatos do Caram:** só não é recomendada para menores de 18; não é a causa da queda.
