@@ -1236,6 +1236,12 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A hipótese para olhar no próximo hook mudo** (1 caso): 8,5 s é longo para a conta da Nora; a H2 fala em até ~5 s. O viral tinha 8,6 s e fez 1,1 milhão, então pode ser só a distribuição.
 - **Falta:** a leitura de 24 h (~22h55 de 26/12) e os números do Face, quando a Página abrir.
 
+## 26/12/2026 09h10, a Biblioteca do Face (28 dias; o print do aluno, `MATERIAIS-PRINTS-METRICAS-26-12/face-biblioteca-0910.png`; anotado em 26/12/2026 ~09h11)
+**O nora102 (a chave no limão): 3.353 views em 10h21**, 3.022 pessoas, 187 engajamentos, **47 comentários, 22 seguidores**, 20 s de média, 56,2% aos 3 s, 7,7% com 1 minuto. **O começo mais rápido da Página:** com ~10 h, o nora76 (o da venda) tinha 492 e o nora55, 910 com ~9 h; o nora77, 3.373 com ~17 h. É o 4º em views (nora76 4.531, nora55 4.243, nora77 3.650), o 2º em comentários (o nora55, 59), o 3º em seguidores e o 1º dos grandes em tempo médio (o nora76, 14 s) e na % aos 3 s (o nora55, 53,9%).
+- **No Insta, o mesmo vídeo: 118 views, 49% aos 3 s, 5 s de média.** O hook mudo de 8,5 s segura no Face e não segura no Insta (1 caso).
+- **Os outros:** nora101 526 (5 comentários, 17 s), nora100 310 (10 comentários), nora99 243, **noraaq05 2.565** (o maior aquecimento do Face, com 39 comentários e 20 seguidores; ninguém tinha lido), nora98 31, nora93 43. O story do limão no Face: 7 views.
+- **A régua da Ane & Clécia (~100 comentários por venda):** 47 no nora102. **O que decide:** os cliques do FACE no Tracker de 25 e 26/12, que somam a DM e o comentário fixado.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
