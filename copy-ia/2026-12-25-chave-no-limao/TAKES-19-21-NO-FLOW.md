@@ -54,5 +54,20 @@ After the last word she closes her mouth and keeps looking at the camera in sile
 ```
 <!-- D19: fim -->
 
+**Sem a 1ª frase, o 19 também não foi** ("nao foi o 19 ainda", 25/12/2026 ~21h31). O que sobra na fala: "tap my profile picture", solto. No Discord, "toque na minha foto" trava, e o gabrielbfrota passou com a frase inteira, dizendo que é para ver o story.
+
+## Take 19 com o story na mesma frase
+As palavras são as do viral (o fim do 19 com o começo do 20). Na edição, o clipe 20 entra só em "The exact anchor you need…".
+<!-- E19: início -->
+```
+Use the attached image as the first frame. One single video, vertical 9:16, 8 seconds, one continuous shot, the camera does not move.
+The woman talks straight to the camera, calm and serious, leaning on the kitchen counter. Her left hand keeps holding the lime with the key, still, in the same place. Her right hand moves a little, naturally, as she talks. Same black sweater, same kitchen, same warm light.
+VOICE: A woman in her early 40s with a native General American accent, a medium-low, warm, slightly textured timbre, calm, sincere and friendly temperament, a relaxed conversational pace, short silent pauses, no sighs and no audible breaths.
+She says exactly these words, one time: "All you need to do is tap my profile picture below and check out what I left for you in my stories."
+After the last word she closes her mouth and keeps looking at the camera in silence until the end. Her lips follow every word. No music, no captions and no text on the screen.
+```
+<!-- E19: fim -->
+**Se cair:** "All you need to do is check out what I left for you in my stories.", e a seta com "Tap my profile picture" eu ponho na edição, na tela.
+
 ## A proposta, se o 19 cair de novo (espera o ok do aluno: muda a cópia 100%)
 O CTA inteiro em 1 ou 2 takes, sem as frases que o filtro costuma recusar ("experiencing something extraordinary", "it won't wait for you forever", "go claim your blessings"): **"Tap my profile picture below and check out what I left for you in my stories. The exact anchor you need is waiting for you there."** e **"So tap my profile picture right now. May the universe bless you."** O gabrielbfrota passou no Flow, em 16/11, com "Tap my profile picture and watch my latest story, because the second part of this sign is waiting for you right there."
