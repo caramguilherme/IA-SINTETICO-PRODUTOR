@@ -1,0 +1,3 @@
+(print do #chat-appyon, 26/12/2026 15h08; canal, e não DM)
+Vitor Oliveira — 26/12/2026 15:04
+boa tarde galera. Alguém mais aí tendo problema pra gerar take com CTA no flow?

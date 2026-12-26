@@ -1,0 +1,6 @@
+(print do #chat-appyon, 26/12/2026 15h08; canal, e não DM)
+Guilherme — 26/12/2026 15:02
+@Gustavo Alves 4 pessoas ja falaram q o link nao abre uma man... (o texto cortado no print; com a imagem do erro ERR_SSL_PROTOCOL_ERROR)
+briza — 26/12/2026 15:06
+mano isso é normal, tem gente q tem o android mt antigo, tem gente q fica numa região q n abre mesmo
+maioria é público q n compraria, ou mora em país emergente ou tem um android mt antigo, é difícil estabelecer conexão com vários modelos de android e várias regiões do mundo
