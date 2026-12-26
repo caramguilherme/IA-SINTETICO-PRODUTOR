@@ -1242,6 +1242,13 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os outros:** nora101 526 (5 comentários, 17 s), nora100 310 (10 comentários), nora99 243, **noraaq05 2.565** (o maior aquecimento do Face, com 39 comentários e 20 seguidores; ninguém tinha lido), nora98 31, nora93 43. O story do limão no Face: 7 views.
 - **A régua da Ane & Clécia (~100 comentários por venda):** 47 no nora102. **O que decide:** os cliques do FACE no Tracker de 25 e 26/12, que somam a DM e o comentário fixado.
 
+## 26/12/2026 ~09h14, os Insights do nora102 no Face (~10h30; 2 prints e o texto da página, com os nomes de quem comentou fora do git)
+**O público certo: EUA 72,6%, Canadá 10,5%, Austrália 7,4%, Reino Unido 7,3%, Nova Zelândia 1,3%; 45+ 75,8%.** 3.362 views, 87 reações, 41 cliques, 49 comentários (com o fixado), 6 compartilhamentos, 22 seguidores.
+- **A retenção: 56,1% aos 3 s, 22,4% aos 20 s, 7,7% com 1 minuto;** a maior queda aos 0:04, ainda dentro do hook. Aos 20 s, passa os do pacote de novembro (nora83 21,1%, nora80 19,4%, nora81 18,9%). **No Insta, o mesmo vídeo tinha 6% aos 15 s:** a diferença entre as redes é enorme (idade e país ajudam a explicar: no Insta, 45+ 39,7% e 14,4% de 18 a 24).
+- **Os comentários:** nos 9 primeiros de outras pessoas, os 9 são "222", de 00h23 a 04h24. O pedido da fala funciona no Face.
+- **A DM automática saiu para 8 dos 9;** a de 02h23 não recebeu (o botão "Enviar mensagem" ainda aparece). Faltam 39 comentários por olhar.
+- **Falta:** os cliques do FACE no Tracker e a leitura de 24 h (22h49).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
