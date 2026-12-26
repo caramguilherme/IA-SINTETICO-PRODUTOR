@@ -15871,3 +15871,22 @@ nesse outro perfil teu que vendeu, foi no insta ou no face?
 aqui é 222 tb
 e na legenda do post vc escreve algo ou deixa vazia?
 ```
+
+## RECEBIDO (26/12/2026 ~18h13; Yago Huann, o WhatsApp privado de 23 a 26/12, em 6 prints das 18h11, `MATERIAIS-DMS-COLADAS/2026-12-26-yago-huann-18h11.txt`)
+- **Recebido (26/12 17h53 a 18h05):** os parabéns pelas vendas; "a copy q vc ta usando é igual a dos scoped? e jogando gancho visual na frente ?" (o aluno respondeu às 18h00: minerou no Insta e copiou 100%, o hook visual e o corpo); "quais principais insight de forma resumida que te fez destravar?"; "500 pila".
+- **O que fica:** nada novo do processo dele. Em 24/12 ele tinha pedido o post do Twitter sobre aquecimento, e o aluno passou as palavras que pesquisou.
+
+## SUGERIDO (26/12/2026 ~18h13; WhatsApp ao Yago Huann, a volta às 2 mensagens das 18h05; conta como enviada, o 2r)
+- **Sugerido (o que destravou, pelo que foi para o nora102: a imagem pelo prompt do Felps, a cópia 100%, o hook visual e a DM automática; o ★ 15, a Página de pé, numa pergunta; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com o `--manter` do prompt do grupo, porque ele mesmo falou do grupo hoje):**
+  - **Responde a:** "fico feliz mano, quais principais insight de forma resumida que te fez destravar?"
+```
+mano, a imagem base bem realista, usei aquele prompt de cenario do felps que rolou no grupo
+copiar 100% o viral e parar de inventar, so mudei a data
+hook visual mudo na frente, com o som subindo
+e no face a dm automatica pra quem comenta 222
+```
+  - **Responde a:** "500 pila"
+```
+quase isso kkkkkk bora buscar os 4 digitos
+agora q viralizou to com medo da pagina cair, vc ja perdeu alguma no face?
+```
