@@ -1314,6 +1314,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os cliques aceleraram:** 56 às 13h46, mais de 100 agora (~94 por hora).
 - **2 checkouts em ~100 cliques** (a média daria ~5). **Parte dos cliques ainda não teve tempo:** o botão de compra aparece aos 16:00 do vídeo, ~19 min 30 s depois do clique no teste de hoje. Contra os 56 cliques das 13h46, 2 checkouts são ~3,6%, perto da média (até 2 em 60 acontece ~42 a 49% das vezes).
 
+## 26/12/2026 14h27, 148 cliques e 3 checkouts (o print `MATERIAIS-PRINTS-METRICAS-26-12/tracker-2612-1427.jpg`; anotado em 26/12/2026 ~14h30)
+- **148 cliques, 143 páginas vistas, 3 checkouts, 0 vendas** (o total; não abriu por rede). De 13h46 a 14h27, 92 cliques em 41 min (~135 por hora).
+- **3 em 148 (2,0%) está abaixo da média (~7), mas ainda não dá para julgar:** o checkout só vem ~20 min depois do clique. Contra os ~88 cliques que já tiveram esse tempo (os de até ~14h07, estimados pelo ritmo entre 13h46 e 14h14), são ~3,4%; até 3 em 88 acontece ~35 a 44% das vezes. **O que decide:** se com ~200 cliques já maduros houver 4 ou menos.
+- **0 venda em 3 checkouts é o mais comum** (~74% das vezes, com 9,5% de venda por checkout).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
