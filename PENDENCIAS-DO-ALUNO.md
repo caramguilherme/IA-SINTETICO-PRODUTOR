@@ -12,7 +12,7 @@ Responda pelo número ou pelo nome do item.
 4. O vídeo do limão saiu em 25/12, entre ~22h e ~23h: pegar a hora exata no post e os números de 24 h, na noite de 26/12.
 
 ## ★ A queda de 25/12 (posto em dia em 25/12/2026 ~12h09: a restrição de Páginas acabou)
-1. **A Campeonatos do Caram:** no "Status da conta", ver se ainda tem problema e se há post que não foi seu.
+1. **[VISTO, 26/12/2026 ~09h05] A Campeonatos do Caram:** só não é recomendada para menores de 18; não é a causa da queda.
 2. **A DM automática:** destravada (25/12/2026 ~12h19). Só olhar se o próximo "222" recebe a mensagem.
 3. **O Insta da Nora:** o Status da conta, pelo GeeLark.
 4. **O Insta pessoal já saiu da Central do Face** (25/12/2026 ~12h35). O Threads fica onde está (decisão sua, 25/12/2026 ~12h36: "eu nem uso"). Falta, daqui a uns dias, trocar o e-mail e o telefone do Insta, que são os mesmos do Face.
