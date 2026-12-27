@@ -93,3 +93,5 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 **Quem conta um aperto de dinheiro ou um azar** recebe só carinho, sem link e sem promessa (o combinado de ~15h36).
 
 **★ 26/12/2026 ~18h07, DECISÃO DO ALUNO: o link vai em toda mensagem** ("Quero mandar o link sim, o link tem que ir nas mensagens pras pessoas, sempre"). Vale também para quem conta um aperto; a minha sugestão de só carinho, das ~18h05, sai. **Como eu escrevo nesses casos:** sem dizer que o link traz dinheiro, sorte ou bênção, e dizendo que a parte paga no fim é opcional. Quem pede para parar ("Stop", "No thank you") não recebe resposta.
+
+**26/12/2026 ~21h57, a minha sugestão para 1 caso, a decisão é do aluno:** uma pessoa que já viu a oferta, disse que não tem dinheiro e contou que está passando por um momento difícil. A resposta que escrevi vai sem o link e sem nada para vender, só com carinho e o telefone de apoio dos EUA e do Canadá (o 988). A decisão das ~18h07 (o link em toda mensagem) segue para todas as outras.
