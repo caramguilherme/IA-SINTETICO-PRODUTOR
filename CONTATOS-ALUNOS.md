@@ -16002,3 +16002,26 @@ boaaa, marcha
 >> Já achei melhor que todas as 3 anteriores
 melhor em que irmao? a avatar ou ja veio view boa?
 ```
+
+## RECEBIDO (27/12/2026 ~19h48; th (th04264), pelo WhatsApp, as respostas de 27/12 11h11 e 15h55, em print, `MATERIAIS-DMS-COLADAS/2026-12-27-th-19h48.txt`)
+- **Enviado (09h53 a 09h55), na versão do aluno:** as 7 vendas, os 2 vídeos de 70 mil, a call de segunda à tarde com o Marcus e "que hrs fica bom p vc??".
+- **Recebido (11h11, à pergunta da hora da call; o 7):** "to on dia todo irmao / vamo se ajuda / preciso de ajuda com o claude / automatizar algumas coidas / não acertei mais nada / usou qual copy / vou mudar avatar eu acho".
+- **Recebido (15h55):** "irmao / hoje tu fica on ou só amanhã mesmo ?"
+- **O que fica:** ele está livre o dia todo na segunda; quer ajuda para automatizar com o Claude; nenhum vídeo dele pegou de novo e ele pensa em trocar a avatar; pergunta qual copy o aluno usou.
+
+## SUGERIDO (27/12/2026 ~19h50; WhatsApp ao th (th04264), a volta às de 27/12 11h11 e 15h55 (4 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (a call amanhã, 17h30, a hora que o aluno disse ao Marcus em 23/12; a edição pelo Claude, que ele pediu no áudio de 26/12; as 2 copies, com os perfis de onde vieram; a avatar, com o caso da Nora; o 2l, as views por vídeo, de 22/12 23h41 sem resposta; a conversa inteira lida; passou no `conferir_volta.py`, com 2 `--manter`):**
+```
+>> hoje tu fica on ou só amanhã mesmo ?
+amanha mesmo irmao! com o marcus combinei umas 17h30, fechou pra vc?
+
+>> preciso de ajuda com o claude
+te mostro na call, a ediçao dos meus ja ta saindo toda por ele
+
+>> usou qual copy
+copiei 2 igualzinho, so mudei a data. a das letras do nome (@antoiinehayes) e a da chave no limao (@claire_mayaus)
+
+>> vou mudar avatar eu acho
+testa outra copy nela antes. a minha tava em 100 e pouco no insta, mantive ela, mudei a copy e deixei a imagem mais real, ai foi
+a tua ta dando qts views agora?
+```
