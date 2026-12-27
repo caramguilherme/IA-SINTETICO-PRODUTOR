@@ -32,3 +32,8 @@ O hook com "be careful / this only works once..." e o som aprovado; o "222" no a
 
 ## No post
 **A palavra da fala é "amen", e a DM automática não tem essa palavra:** criar uma 3ª automação, "amen", com outro texto (serve também ao assunto 17, o texto que muda por vídeo).
+
+## Na fila do app (27/12/2026, 12h13 a 12h15)
+- **O V03 (C003) está em produção**, com as 8 contas do Flow livres; os 15 takes conferidos contra o arquivo: iguais; nas cenas 2 a 15, "Mesma imagem da cena 1". **"7 ângulo(s)" no log não quer dizer 7 imagens** (o alarme falso meu das 12h16); nos 2 anteriores era 2.
+- **O C002 (o nora102) voltou a rascunho antes:** estava "aprovado", com 4 clipes por fazer, e entraria na fila gastando até 96 créditos. **Antes de ligar a fila, olhar se há roteiro antigo "aprovado".**
+- **A olhar nos primeiros clipes:** se a câmera fica parada, a voz igual à dos vídeos postados e o limão na mão.

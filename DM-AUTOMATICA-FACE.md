@@ -148,3 +148,13 @@ Trocar o texto da automação "222" a cada vídeo novo, com 4 textos prontos em 
 3. Quantos comentários ela responde num dia bom, e o que aconteceu nesse dia?
 4. Os vídeos têm todos o rótulo de IA?
 **Quem perguntar primeiro:** o briza, o Thiago, o Pedro⚡, o Vitor Kretzer, o dudupm e o Vinicius B.
+
+## Automação 3, "amen" (o nora104, a loteria: a fala pede "comment amen"; 27/12/2026 ~12h17)
+**Palavras (até 10):** amen | amen. | amen! | amen 🙏 | amen amen | ameen | amén | i receive it | i claim it | yes amen
+**Mensagem** (outro texto, de propósito: o assunto 17):
+[NOME], your amen was received 🙏
+The second part of your blessing is ready, and it starts with 3 cards.
+Open it here 👇
+https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+If the page doesn't load, copy the link and open it in Chrome or Safari 💜
+**Como as outras 2:** só o Messenger marcado, o Instagram desmarcado, a resposta ao comentário vazia. **Estado:** entregue ao aluno; falta ele criar no notebook, antes de postar o nora104.

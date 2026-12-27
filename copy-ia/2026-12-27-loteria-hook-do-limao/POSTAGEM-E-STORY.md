@@ -1,0 +1,23 @@
+# O nora104 (a loteria com o hook do limão): as legendas, os comentários fixados, o story e a DM do "amen" (27/12/2026)
+
+O mesmo vídeo nas 2 redes. As promessas são as da fala: a bênção que tem uma 2ª parte no story. Sem data (a 3.9). A palavra pedida na fala é "amen", e não "222".
+
+## Insta
+**Legenda:**
+If this video found you, don't scroll past it ✨ The second part of your blessing is waiting in my story 🔮
+Comment amen to confirm it
+#manifestation #1111 #abundance #usreels #godblessamerica
+
+**Comentário fixado:** Did you say amen? 🙏 Then tap my profile picture above, the second part of your blessing is waiting in my story
+
+## Face
+**Legenda:**
+If this video found you, don't scroll past it ✨ The second part of your blessing is waiting in the first comment 🔮
+Tell me what you are calling into your life: money, love, peace or purpose.
+#manifestation #1111 #abundance
+
+**Comentário fixado (o link FACE inteiro, sem a prévia):** The second part of your blessing is right here ✨ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+
+## Story (a imagem é a do vídeo, com o texto já posto: `story-nora104.jpg`; o aluno só cola o adesivo de link)
+**O texto (no estilo nativo, `texto_story_nativo.py`):** "The second part of your blessing ✨" e "Tap below to see what 2027 is holding for you 👇".
+**O adesivo de link:** "SEE MY 2027 ✨", com o STORYIG no Insta (https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=instagram&utm_content=STORYIG&aff=dl7zx6ks); no Face, a mesma imagem com o botão do link FACE. Música calma e o rótulo de IA nos dois.
