@@ -1,10 +1,10 @@
 # O nora103 (as letras do nome, o nora101 espelhado): a legenda, o comentário fixado e o story (26/12/2026)
 
-**O vídeo vai só no Face** (o nora101 passou de 79 mil views lá em 26/12). O story vai nas 2 redes. A seção do Insta fica de reserva, sem ir ao ar. As promessas são as da fala: as letras do nome e o "frequency aligner" do CTA. Sem data (a 3.9).
+**O vídeo vai nas 2 redes** (o aluno, 27/12/2026 ~00h53: "vou postar no insta tb"; a minha sugestão era só o Face, porque no Insta um corpo repetido com outro hook caiu de 1.382 para 178 views em outubro). O story vai nas 2 redes. As promessas são as da fala: as letras do nome e o "frequency aligner" do CTA. Sem data (a 3.9).
 
 ## Insta
 **Legenda:**
-If your name starts with A, J, M, K, C, E, S, L, R, T or H, this message found you for a reason ✨ Your frequency aligner is waiting in my story 🔮
+If your name starts with A, J, M, K, C, E, S, L, R, T or H, you were meant to stop here ✨ Your frequency aligner is waiting in my story 🔮
 Comment 222 so I know you activated the three seals
 #manifestation #1111 #numerology #usreels #godblessamerica
 
