@@ -95,3 +95,8 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 **★ 26/12/2026 ~18h07, DECISÃO DO ALUNO: o link vai em toda mensagem** ("Quero mandar o link sim, o link tem que ir nas mensagens pras pessoas, sempre"). Vale também para quem conta um aperto; a minha sugestão de só carinho, das ~18h05, sai. **Como eu escrevo nesses casos:** sem dizer que o link traz dinheiro, sorte ou bênção, e dizendo que a parte paga no fim é opcional. Quem pede para parar ("Stop", "No thank you") não recebe resposta.
 
 **26/12/2026 ~21h57, a minha sugestão para 1 caso, a decisão é do aluno:** uma pessoa que já viu a oferta, disse que não tem dinheiro e contou que está passando por um momento difícil. A resposta que escrevi vai sem o link e sem nada para vender, só com carinho e o telefone de apoio dos EUA e do Canadá (o 988). A decisão das ~18h07 (o link em toda mensagem) segue para todas as outras.
+
+**★ 26/12/2026 ~22h05, o 2º print com o erro igual, e num celular novo** (`MATERIAIS-PRINTS-METRICAS-26-12/dm-erro-ssl-2612-2201.png`, só o erro, sem o nome): Android, dentro do Messenger, `net::ERR_SSL_PROTOCOL_ERROR` no `app.auralyapp.com`, o mesmo das 14h53. A barra de cima mostra o Wi-Fi com o número 7 (Wi-Fi 7, que só existe em aparelho recente).
+- **Aqui o "aparelho antigo" (o Gustavo e o briza) não explica.** O que sobra é a rede: o Wi-Fi da pessoa ou o provedor barrando o endereço de rastreio (hipótese minha, sem prova).
+- **O teste, só para quem mandar este erro e tiver sinal de celular:** desligar o Wi-Fi por um minuto e tocar no link de novo. Se abrir, é a rede. Não volta para a mensagem automática (às 15h04 confundiu quem só tem Wi-Fi).
+- **Para a Appyon, em 28/12:** os 2 prints iguais, com a hora.
