@@ -4,6 +4,17 @@ Responda pelo número ou pelo nome do item.
 
 ---
 
+## ★ HOJE, 27/12/2026 (~12h24), na troca de conta
+1. **O vídeo da loteria (nora104):** quando os 15 clipes acabarem, o vídeo final e a pasta dos clipes no Drive, e o link na conta nova.
+2. **A automação do "amen"** no Messenger, antes de postar (o texto no `DM-AUTOMATICA-FACE.md`, "Automação 3").
+3. **O Insta da Nora:** olhar o resultado do recurso das 12h07. Quando voltar: 24 h só com post e story; depois, trocar a senha dele e a do Gmail dela.
+4. **Olhar o crédito das 8 contas do Flow** e a hora em que cada uma renova.
+5. **A imagem do limão amarelo (nora105)**, pelo prompt entregue às ~11h19.
+6. **Escolher se o texto da DM automática muda a cada vídeo** (4 textos no `DM-AUTOMATICA-FACE.md`).
+7. **O story vence em 28/12, ~00h37.** Segunda, 28/12: a call com o Marcus e o th; o suporte da Appyon (os 2 prints do erro SSL; se a renovação soma no prêmio; a Appyon Pay).
+
+---
+
 ## ★ O Insta pessoal caiu de novo em 26/12 (26/12/2026 ~08h11)
 0. **A origem: o Face pessoal, suspenso às 08h06** (26/12/2026 ~08h42). **[FEITO, 26/12/2026 ~08h45] O recurso enviado;** **voltou (26/12/2026 ~08h52), sem poder mexer em Páginas até 25/01/2027.** Tocar nas 3 linhas de "Página removida", a da Nora está no ar, sem violação e sem restrição.
 1. **[RESOLVIDO, 26/12/2026 ~08h19] O Insta voltou**, depois da apelação, da selfie e do documento.

@@ -1,0 +1,93 @@
+{
+ "nome": "nora104",
+ "o_que_e": "a loteria (m02 de 24/12, @oliviabennetmanifest), cópia 100% menos o 'tap my profile picture' falado, com o hook do limão (o do nora102) na frente; Insta e Face",
+ "FALTA_PREENCHER": "1) 'entradas': o vídeo final do app (o V03, já em 1,05x) baixado do Drive; 2) o 'pico_em' dos 4 sons: hoje é o segundo no VIRAL; trocar pelo segundo da mesma frase na fala da Nora (a 'na_frase' de cada um), contado sem o hook, como no editar_video.py; 3) 'saida'. Apagar esta linha e as 'na_frase' depois",
+ "entradas": [
+  "<PREENCHER: …/V03-FINAL.mp4>"
+ ],
+ "hook": "copy-ia/2026-12-27-loteria-hook-do-limao/edicao/hook-visual-final.mov",
+ "copy": "copy-ia/2026-12-27-loteria-hook-do-limao/TAKES-GS-FOCUS-HUB.txt",
+ "preset": "nora",
+ "mudar": {
+  "legenda": {
+   "desce_ate": 0.74
+  },
+  "seta": {
+   "x": 0.1,
+   "de": 0.735,
+   "ate": 0.845,
+   "cor": "#F5081E",
+   "borda": "#FFFFFF",
+   "pula": {
+    "cada": 0.6,
+    "altura": 0.029
+   }
+  }
+ },
+ "textos": [
+  {
+   "linhas": [
+    "be careful",
+    "this only works once..."
+   ],
+   "y": 0.215,
+   "ini": 0,
+   "fim": "hook",
+   "tamanho": 80
+  },
+  {
+   "linhas": [
+    "tap my profile picture"
+   ],
+   "y": 0.205,
+   "ini": "cta",
+   "tamanho": 80
+  }
+ ],
+ "clarao": true,
+ "numeros": [
+  {
+   "t": "222",
+   "x": 0.133,
+   "y": 0.35,
+   "ini": 0,
+   "fim": 999,
+   "tamanho": 74
+  }
+ ],
+ "cta_frase": "Go to my stories",
+ "som_do_hook": true,
+ "estalo_mais": 5,
+ "hook_db": -5,
+ "sons": [
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-coracao-17,1s.m4a",
+   "pico_em": 17.05,
+   "db": -16,
+   "na_frase": "'is right beside you right now' (o take 3)"
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-som-que-sobe-67,9s.m4a",
+   "pico_em": 67.9,
+   "db": -17,
+   "na_frase": "'pay attention. If you leave without doing what I'm about to ask' (o take 9)"
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-estalo-85,1s.m4a",
+   "pico_em": 85.1,
+   "db": -19,
+   "na_frase": "'in shock and you're going to come back here' (os takes 11 e 12)"
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-som-que-sobe-108,3s.m4a",
+   "pico_em": 108.3,
+   "db": -20,
+   "na_frase": "'Go to my stories' (o take 15)"
+  }
+ ],
+ "sons_de": "os 4 sons do viral (o m02 no ONDE-ENTRAM-OS-SONS.md de 24/12), na mesma frase; no hook, o som aprovado pelo aluno em 24/12/2026",
+ "musica": "ferramentas-painel/ferramentas/musicas/08-last-hope-slowed.mp3",
+ "musica_no_hook": true,
+ "musica_de": "a do viral não é das nossas; a mais parecida é a 08, a Last Hope lenta (5,5, no MUSICAS.md de 24/12)",
+ "saida": "<PREENCHER: uma pasta do scratchpad>"
+}

@@ -13,7 +13,7 @@
 - **A copy:** o m02 de 24/12 (@oliviabennetmanifest, 408 mil; o m12, a mesma, 75 mil), 100% igual, menos o "Tap my profile picture" falado (o Flow recusa; vai escrito na tela). 306 palavras, **15 takes de até 8 s = 360 créditos**; sobra 1 take para refazer.
 - **O prazo:** a fala diz "before this year ends": postar até 31/12.
 - **A imagem:** `copy-ia/2026-12-25-chave-no-limao/imagem-nora.webp`.
-- **O hook:** o arquivo do nora102 (`hook-visual-final.mov`, no scratchpad), com o som aprovado.
+- **O hook:** o arquivo do nora102, no git desde 27/12/2026: `edicao/hook-visual-final.mov` (8,5 s); o som aprovado, o editor põe sozinho.
 
 ## No GS Focus Hub, campo por campo
 - **Meu roteiro:** os 15 takes do `TAKES-GS-FOCUS-HUB.txt`, estilo Tarot, inglês. **A imagem:** a do nora102.
@@ -37,3 +37,11 @@ O hook com "be careful / this only works once..." e o som aprovado; o "222" no a
 - **O V03 (C003) está em produção**, com as 8 contas do Flow livres; os 15 takes conferidos contra o arquivo: iguais; nas cenas 2 a 15, "Mesma imagem da cena 1". **"7 ângulo(s)" no log não quer dizer 7 imagens** (o alarme falso meu das 12h16); nos 2 anteriores era 2.
 - **O C002 (o nora102) voltou a rascunho antes:** estava "aprovado", com 4 clipes por fazer, e entraria na fila gastando até 96 créditos. **Antes de ligar a fila, olhar se há roteiro antigo "aprovado".**
 - **A olhar nos primeiros clipes:** se a câmera fica parada, a voz igual à dos vídeos postados e o limão na mão.
+
+## A edição, passo a passo (para quem for editar, em qualquer conta; 27/12/2026 ~12h24)
+1. **As ferramentas:** `python3 -I ferramentas-painel/ferramentas/checar_edicao.py` e instalar o que faltar (o aluno já aprovou: faster-whisper, opencv-python-headless 4.14.0.94, gdown, scipy, librosa, soundfile). As músicas: `python3 -I ferramentas-painel/ferramentas/musicas/baixar.py`.
+2. **O vídeo:** o V03 final do app, do Drive dele (e a pasta dos clipes, para trocar um take). O app já entrega em 1,05x.
+3. **Conferir a fala** take por take contra o `TAKES-GS-FOCUS-HUB.txt`; **a voz**, contra `edicao/voz-de-referencia-nora102.m4a` (a do nora102, sem música): o tom médio e se muda de um clipe para outro; **os olhos, as mãos e o limão** em todas as emendas. Voz ou olhos fora: o `preparar_clipes.py`.
+4. **O pedido está pronto:** `ferramentas-painel/ferramentas/specs/pedido-nora104.json`; só trocar o que está em "FALTA_PREENCHER".
+5. **Amostra de ~10 s** (`--amostra 0-10`, o hook e o começo da fala) para o aluno aprovar; depois o vídeo inteiro, com o QA.
+6. **Entregar junto:** o vídeo, o `story-nora104.jpg` e os textos do `POSTAGEM-E-STORY.md`. Antes de postar no Face, a automação do "amen" criada (o `DM-AUTOMATICA-FACE.md`).
