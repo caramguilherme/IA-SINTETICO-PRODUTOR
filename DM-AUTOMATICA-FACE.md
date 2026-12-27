@@ -159,6 +159,8 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 **Como as outras 2:** só o Messenger marcado, o Instagram desmarcado, a resposta ao comentário vazia. **Estado:** entregue ao aluno; falta ele criar no notebook, antes de postar o nora104.
 
+**27/12/2026 ~20h59, um "2 2" sem a DM automática** (o print do aluno, um comentário das 17h00 no vídeo das letras; tem nome e foto, fora do git): "2 2" não está nas 10 palavras da automação "222". Mandar à mão o texto 5, abaixo. **A sugestão, no notebook, junto com a criação da "amen":** trocar "222 done" por "2 2" (o limite é de 10, e as 10 estão em uso).
+
 ## As respostas prontas às pessoas do Face (as que o aluno usou em 26 e 27/12/2026; juntadas na passagem de conta, 27/12/2026 ~12h38)
 **A ordem dele (26/12/2026 ~18h07): o link vai em toda mensagem.** Só fica sem link quem pede para parar, quem diz que não tem dinheiro e está mal, e quem fala em morrer. LINK = `https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks`. [nome] = o primeiro nome da pessoa. Sem os nomes de ninguém aqui.
 
