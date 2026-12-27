@@ -35,6 +35,7 @@ Só se você quiser, mais para a frente:
 3. **Os prompts de imagem e de hook** (a 4d, a 10.15 e a 10.16), que perderam a trava com o painel.
 
 ## Para você fazer
+- **Trocar a senha do Gmail e do Insta da Nora (27/12/2026 ~12h05),** cada um com a sua, depois que a verificação do Insta passar.
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
 - **A DM automática do Face: ligada (25/12/2026 ~03h31).** Falta só me dizer se aparecer aviso de restrição. **Em 01/01/2027:** o print do Tracker (o Face) e das conversas da Caixa de entrada, para decidir se a DM fica ou se entra a Europa na Página (a D1c da `FILA`; "Testar a DM primeiro"). Agora podem voltar, se você quiser: o link do comentário 1 a 3 h depois do post (a F3 da `FILA`) e o link separado do story da Página (o W1).
 - **O teste do 360p no Flow** (o mesmo take da Nora em 360p e em 720p, ~32 créditos de um Gmail): adiado em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"); só quando ele pedir.
