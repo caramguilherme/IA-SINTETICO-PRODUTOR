@@ -53,7 +53,7 @@ def main():
         c, s = py('quem_apareceu.py', *H, '--saida', d)
         tx = open(os.path.join(d, 'apareceram.md'), encoding='utf-8').read()
         quem = set(re.findall(r'(?m)^### (.+?) \(', tx))
-        ok('as 12 pessoas da leitura real e a plantada estão na lista', {'Caio1094', 'Vinicius B', 'Maycon Douglas', 'ThaísFrias', 'Zeca Teste'} <= quem and len(quem) == 13)
+        ok('as 12 pessoas da leitura real e a plantada estão na lista', {'Caio1094', 'Vinicius B', 'Maycon Douglas', 'ThaísFrias', 'Zeca Teste'} <= quem and len(quem) >= 13)  # o CONTATOS cresce: a mesma leitura antiga passa a achar mais gente (27/12/2026)
         bloco = lambda n: tx.split(f'### {n} (', 1)[1].split('\n### ', 1)[0]
         ok('quem respondeu e está sem volta aparece como a nossa vez', 'A vez: NOSSA: a pessoa respondeu' in bloco('Zeca Teste'))
         ok('a volta salva dentro do RECEBIDO não dá alarme falso (Vinicius B)', 'A vez: da pessoa' in bloco('Vinicius B'))
