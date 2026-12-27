@@ -15971,3 +15971,18 @@ ainda to vendo se assino msm
 vc ta usando o avatar 3 ou o 4 la? gasta mt credito por video?
 ```
 - **Não confundir com o Pedro⚡** (os áudios de 23/12 12h49): a busca junta os 2 pelo nome.
+
+## RECEBIDO (27/12/2026 ~10h46; Pedro Ferraz, pelo WhatsApp, as respostas de 27/12 10h41 a 10h43, em print, `MATERIAIS-DMS-COLADAS/2026-12-27-pedro-ferraz-b.txt`)
+- **Enviado (10h41):** a volta de ~10h38, igual, e, por conta do aluno, "e como é a qualidade do avatar 3? converte em venda?".
+- **Recebido (à pergunta do Avatar 3 ou 4 e do gasto; relato de 1 pessoa, regra 1.9; o 11):** "Eu estou usando o avatar 4 / Da uma média de 28 creditos por 1m43s / Gasta nessa média de 20 a 30 créditos por vídeo / dependendo do tamanho da copy".
+- **O que fica:** **o Avatar 4 do HeyGen, ~28 créditos em 1min43 (16 por minuto), de 20 a 30 por vídeo.** Do Avatar 3 (a qualidade e a venda), ele não falou, porque usa o 4.
+
+## SUGERIDO (27/12/2026 ~10h47; WhatsApp ao Pedro Ferraz, a volta às de 27/12 10h41 a 10h43 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (a conta dos vídeos da Nora, de ~2min25: 16 créditos por minuto, uns 39; o Avatar 3 não volta, porque ele usa o 4; a pergunta, quantos ele posta por dia com o Avatar 4; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> Da uma média de 28 creditos por 1m43s
+boa, valeu demais, era isso que eu queria saber
+os meus tem mais de 2 min, ia dar quase 40 credito cada
+>> Eu estou usando o avatar 4
+e com ele vc ta conseguindo postar quantos por dia?
+```

@@ -1881,7 +1881,8 @@ Relatos (regra 1.9: cada um é 1 pessoa; vale o que se repete em muitos). As fon
   - **A taxa de venda:** o Baran, de 0,5% a 1%, conforme o dia (G2712-M0340); o dia 26/12 da Nora: 7 vendas para ~1.154 cliques, ~0,6%.
   - **O dinheiro:** o saque do Josué pela Appyon Pay, pedido em 24/12, não tinha caído em 26/12 às 22h50 (G2712-M0302, G2712-M0304); a Appyon Pay aceita empresa de fora, não pessoa física de fora (G2712-M0123, G2712-M0127); o Alessandro abriu o MEI com o contador indicado pelo MVM (G2712-M0143).
   - **A proxy fora do ar:** a do Caio1094 (IPRoyal, Canadá), há 2 dias, e o perfil bom dele parado (G2712-M0073); ninguém respondeu.
-- **Quadro em dia com o CONTATOS: 653 entradas com fala da pessoa** (desde 22/12/2026, só as seções que trazem a fala da pessoa, pelo conteúdo; até então, RECEBIDO, SUGERIDO ou ENVIADO; o marcador do `conferir_volta.py`: com mais entradas no CONTATOS que isso, a volta trava até o quadro ser posto em dia).
+- **O Pedro Ferraz (WhatsApp, 27/12 10h41 a 10h43; relato de 1 pessoa), o HeyGen:** usa o Avatar 4; ~28 créditos num vídeo de 1min43, de 20 a 30 por vídeo, conforme a copy. Pela conta dele, um vídeo de ~2min25 como os da Nora gastaria uns 39, e 600 créditos dariam uns 15 (conta minha).
+- **Quadro em dia com o CONTATOS: 654 entradas com fala da pessoa** (desde 22/12/2026, só as seções que trazem a fala da pessoa, pelo conteúdo; até então, RECEBIDO, SUGERIDO ou ENVIADO; o marcador do `conferir_volta.py`: com mais entradas no CONTATOS que isso, a volta trava até o quadro ser posto em dia).
 - **Para a Nora (o que pesa, nada muda sem o aluno):** o dinheiro na copy do Face (a pendência de 16/12); o hook da tesoura (o T1, 100% aos 3 s) na frente da Família no céu; o clique pelo comentário fixado (3 relatos) contra o story (1); o volume de 4 por dia, já decidido (16/12).
 
 ### A LEGENDA DO POST E O COMENTÁRIO FIXADO, POR ALUNO (feito em 25/12/2026 ~03h48; ★; a `ficha_aluno.py` lê esta tabela)
