@@ -1,0 +1,36 @@
+{
+ "takes_sha1": "e3d70344c62df621dbff19cbaa92dbbb2f03e3c4",
+ "quando": "27/12/2026 00h55",
+ "viral": "referencias-virais/2026-12-24-mineracao/transcricoes/m03.txt",
+ "bloco": null,
+ "postagem": "2026-12-27",
+ "trocas": [
+  {
+   "de": "December 25th",
+   "para": "January 1st",
+   "motivo": "a data do nora102, decisão do aluno em 25/12/2026"
+  },
+  {
+   "de": "You're really close to experiencing something extraordinary. All you need to do is tap my profile picture below and check out",
+   "para": "All you need to do is check out",
+   "motivo": "o Flow recusa o tap my profile picture (25/12/2026); igual ao nora102"
+  },
+  {
+   "de": "forever. So tap my profile picture and go claim your blessings right now. May",
+   "para": "forever. May",
+   "motivo": "o Flow recusa o tap my profile picture (25/12/2026); igual ao nora102"
+  }
+ ],
+ "manter": [
+  "January 1st|decisão do aluno, 25/12/2026"
+ ],
+ "repete": {
+  "lugar": 2,
+  "contas": 2,
+  "videos": 3,
+  "conta": "@claire_mayaus",
+  "views": 1100000
+ },
+ "fora_da_lista": "o aluno, 27/12/2026: pega um video bom nas nossas mineraçoes, e copiamos a roupa e o cenario dele, com a copy do limao",
+ "max_palavras": 25
+}
