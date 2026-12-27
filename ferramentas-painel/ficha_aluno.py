@@ -67,7 +67,7 @@ ASSUNTOS = [
     ('15. a Página e o perfil do Face de pé (já caiu? por qual motivo? voltou? o que fazem para não cair: os pedidos e a ameaça na copy, o rótulo de IA, quantos posts por dia, o perfil pessoal ou comprado, outro administrador)', r'(pagina|perfi|conta|face)\w*.{0,60}\b(cai|caiu|cair|caem|caiam|caindo|caiu|derrub\w*|suspen\w*|bloque\w*|restri\w*|de pe|estour\w*|desativ\w*)\b|\b(cai|caiu|cair|caem|caindo|derrub\w*|suspen\w*|restri\w*)\b.{0,60}(pagina|perfi|conta|face)|contingencia|engajamento nao autentico'),
     # 27/12/2026 (o aluno: "um assunto prioritario tb é saber sobre o avatar 3 no heygen, precisamos descobrir isso"): como o 4, o 14 e
     # o 15, só conta a fala da pessoa nas nossas DMs, sem as linhas com "?".
-    ('16. o Avatar 3 do HeyGen (usam? vende? a qualidade, e o que fazem para ficar real; quantos créditos ou minutos por vídeo, quantos vídeos por dia, qual plano e quanto custa)', r'avatar ?(3|iii|tres)\b|(heygen|hygen|hey gen).{0,60}\b(v3|iii|3)\b(?! ?(contas|dias|vezes|meses))'),
+    ('16. o Avatar 3 do HeyGen (usam? vende? o que fazem para ficar real: a foto base, a boca aberta ou fechada, a voz, a repetição depois de 30 s, o 4k; quantos créditos ou minutos por vídeo, quantos vídeos por dia, qual plano e quanto custa)', r'avatar ?(3|iii|tres)\b|(heygen|hygen|hey gen).{0,60}\b(v3|iii|3)\b(?! ?(contas|dias|vezes|meses))'),
 ]
 
 # A prioridade (21/12/2026; o aluno: "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia
