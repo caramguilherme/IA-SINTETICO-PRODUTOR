@@ -158,3 +158,75 @@ Open it here 👇
 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 **Como as outras 2:** só o Messenger marcado, o Instagram desmarcado, a resposta ao comentário vazia. **Estado:** entregue ao aluno; falta ele criar no notebook, antes de postar o nora104.
+
+## As respostas prontas às pessoas do Face (as que o aluno usou em 26 e 27/12/2026; juntadas na passagem de conta, 27/12/2026 ~12h38)
+**A ordem dele (26/12/2026 ~18h07): o link vai em toda mensagem.** Só fica sem link quem pede para parar, quem diz que não tem dinheiro e está mal, e quem fala em morrer. LINK = `https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks`. [nome] = o primeiro nome da pessoa. Sem os nomes de ninguém aqui.
+
+**1. Respondeu "yes" na DM, ou o link não abre:**
+Hi [nome] 💜 The page doesn't load on some phones.
+If you have another phone, a tablet or a computer, open this link there. Your message will be waiting ✨
+LINK
+
+**2. Não abre, 2ª tentativa (o Wi-Fi bloqueando):**
+Thank you for showing me 💜 I think it's the Wi-Fi blocking the page, not your phone.
+If you have mobile data, turn the Wi-Fi off for a minute and tap the link again 👇
+LINK
+And if it still doesn't open, no worries at all ✨
+
+**3. Desistiu porque não abre:**
+That is so kind of you, thank you 💜
+Please don't take it as a sign, it's only the page not working on your phone.
+I wish you a beautiful 2027, full of love and peace ✨
+
+**4. Comentou outra coisa, sem "222", "amen", "11:11" ou "yes":**
+[nome], I love that this video found you ✨
+Your 2027 message is here, pick your 3 cards 👇
+LINK
+Watch it to the end, the most important part comes last 💜
+
+**5. Comentou "222" e a DM automática não chegou:**
+Hi [nome] 💜 I saw your 222 ✨
+Your 2027 message is ready, pick your 3 cards 👇
+LINK
+If the page doesn't load, copy the link and open it in Chrome or Safari.
+
+**6. Agradeceu:**
+You're so welcome, [nome] 💜
+Here it is again, in case you haven't opened it yet 👇
+LINK
+Watch it to the end, the most important part comes last ✨
+
+**7. Mandou o e-mail ou perguntou o que falta fazer:**
+You're so welcome, [nome] 💜
+No need to send your email here, your message opens right at this link 👇
+LINK
+Watch it to the end, the most important part comes last ✨
+
+**8. Perguntou o que é:**
+It's a tarot message about your 2027, [nome] ✨
+You pick 3 cards and a video explains what they say about your year.
+Watching is free, and there's an optional paid reading at the end if you want to go deeper 💜
+LINK
+
+**9. Contou a história dela, difícil mas sem perigo:**
+[nome], thank you for sharing your story with me 💜
+You went through all of that, you kept going, and you still help other people. That says a lot about you.
+I really hope things get lighter for you soon.
+If you'd like to see your 2027 message, it's here 👇
+LINK
+The video is free to watch. There's a paid reading at the end, and it's totally optional ✨
+
+**10. Disse que não tem dinheiro (sem link):**
+I'm sorry things are tight right now 💜 I truly hope they get lighter for you soon.
+Take good care of yourself.
+
+**11. Fala em morrer ou em não querer viver (sem link, sem venda; é a mais urgente):**
+I saw your comment, and I'm really glad you wrote it. I'm so sorry you're in this much pain.
+If you are in danger right now, please call 911 (999 in the UK, 000 in Australia, 111 in New Zealand).
+If you need someone to talk to, day or night, it's free:
+US and Canada: call or text 988
+UK: call 116 123
+Australia: call 13 11 14
+New Zealand: call or text 1737
+Please don't stay alone with this. Is there someone who can be with you right now?
+
