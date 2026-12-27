@@ -1,6 +1,6 @@
 # O nora104: a copy do limão, com o limão amarelo e outra cozinha (27/12/2026)
 
-**27/12/2026 ~11h12: passa para a 2ª rodada** (a minha sugestão, espera o ok do aluno): primeiro a réplica fiel, `copy-ia/2026-12-27-limao-replica/`.
+**27/12/2026 ~11h16: volta a ser o próximo** (o R1 da `FILA`). Sugestão, espera o ok do aluno: trocar a imagem pela cena do m03 (debruçada na bancada, o suéter preto, a cozinha branca, o dedo apontando), que foi o que a criadora manteve.
 
 **Por que:** no Face, o nora102 (o limão verde) segura o dobro das letras (34 s contra 17 s, 16% no 1º minuto contra 6%) e faz comentar 3,5 vezes mais por view (`METRICAS-NORA-LEIA.md`, 27/12/2026 ~00h42). O pedido do aluno, ~00h46: "sim, pode ser. pega um video bom nas nossas mineraçoes, e copiamos a roupa e o cenario dele, com a copy do limao". E, ~00h48: "na vdd da pra fazer um video agr, antes da 12h15. e outro dps".
 

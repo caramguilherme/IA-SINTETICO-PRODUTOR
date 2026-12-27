@@ -1381,7 +1381,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 | nora103, o hook do limão + a gravação das letras | ~10 h | 50 | 42% | 4% | 10 s | 1 | | 0 |
 | nora100, a família no céu | ~12 dias | 450 | 53% | 7,3% | 18 s | 14 | | 1 |
 - **Os 2 fortes freiaram:** desde as 00h42, o limão ganhou 1.167 views e as letras, 2.210, em ~10 h; em 26/12, entre 09h10 e 22h44, tinham ganhado ~68 mil e ~78 mil. O Face ficou suspenso parte da manhã; a causa não é certa.
-- **O nora103 é cedo, mas o sinal é ruim:** 50 views em ~10 h, contra 3.353 do limão na mesma idade. É a 3ª vez que um corpo já postado para nesse tamanho (o nora36-VEL, 26; o nora50, 23). As letras tinham 526 com 29 h, então vale olhar de novo com 48 h.
+- **O nora103 é cedo, mas o sinal é ruim:** 50 views em ~10 h, contra 3.353 do limão na mesma idade. É a 3ª vez que um corpo já postado para nesse tamanho (o nora36-VEL, 26; o nora50, 23). **Mas não prova a causa:** o nora76-FACE, com o corpo gravado do nora75-FACE e um take novo na frente, fez 4.531. As letras tinham 526 com 29 h, então vale olhar de novo com 48 h.
 - **O limão é o que mais vale repetir:** segura o dobro do tempo, 2,5 vezes mais gente no 1º minuto e 3,3 vezes mais comentários por view.
 - **O plano:** o R1 da `FILA`.
 
