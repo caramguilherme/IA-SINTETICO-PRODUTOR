@@ -1353,6 +1353,20 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **De view para clique:** os 2 vídeos somam 150 mil views, ~7,7 cliques a cada mil. Relatos para comparar: o erick civinelli, 50 mil views e 152 cliques (~3); a Eduarda Kelly, 16 mil e 103 (~6,4).
 - **De 18h58 a 22h45:** +281 cliques, +6 checkouts e nenhuma venda. Pelo ritmo do dia, 1 venda era o esperado: pouco para concluir algo.
 
+## ★ 27/12/2026 ~00h42, a Biblioteca do Face: o limão segura e faz comentar muito mais que as letras (`MATERIAIS-PRINTS-METRICAS-27-12/face-biblioteca-0042.png`)
+| | nora102, o limão (~26 h) | nora101, as letras (~45 h) |
+|---|---|---|
+| Views | 72.940 | **85.687** |
+| Passou dos 3 s | **65,4%** | 49,7% |
+| Passou de 1 minuto | **15,9%** | 6,4% |
+| Tempo médio | **34 s** | 17 s |
+| Comentários | **2.760 (3,8%)** | 976 (1,1%) |
+| Seguidores | **679** | 436 |
+- **A leitura:** as letras têm mais views, mas o limão é o vídeo mais forte: o dobro do tempo, 2,5 vezes mais gente no 1º minuto e 3,5 vezes mais comentários por view. O comentário "222" é o que dispara a DM com o link, então é provável que ele traga a maior parte dos cliques (dedução: o Tracker não separa por vídeo).
+- **O que não dá para saber ainda:** se o que segura é o hook mudo ou a copy. O nora103 (o hook do limão na copy das letras) responde: perto de 34 s, é o hook; perto de 17 s, é a copy.
+- **Os 2 somam** 158.627 views, 1.115 seguidores e 3.736 comentários. Os outros quase não mexeram: nora100 448, nora99 319, aq05 2.619, nora98 69, nora93 79.
+- **O story novo no Face em 27/12 às 00h37.** A Página aceita post, mesmo com o aviso do perfil.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

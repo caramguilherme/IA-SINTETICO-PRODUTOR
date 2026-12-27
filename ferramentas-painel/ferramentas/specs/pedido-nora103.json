@@ -2,9 +2,9 @@
  "nome": "nora103",
  "o_que_e": "a ideia do aluno (27/12/2026 ~00h37): o hook do limão (o do nora102) na frente da copy das letras do nome (o nora101), com a imagem da fala espelhada; só no Face",
  "entradas": [
-  "/tmp/claude-0/s/226976155520/scratchpad/nora101esp/V01-105-esp.mp4"
+  "/tmp/claude-0/s/226976155520/scratchpad/nora103/corpo-var.mp4"
  ],
- "o_ritmo": "o V01-FINAL remontado pelo aluno com a velocidade do app em 1,05 (25/12/2026): o ritmo do viral, a opção B",
+ "o_ritmo": "a fala do nora101 a 1,05x (vídeo e voz, sem mudar o tom)",
  "copy": "copy-ia/2026-12-24-letras-do-nome/TAKES-GS-FOCUS-HUB.txt",
  "preset": "nora",
  "mudar": {
@@ -31,10 +31,10 @@
  ],
  "cta_frase": "tap my profile picture",
  "cortes_a_mao": {
-  "V01-105-esp.mp4": [
+  "corpo-var.mp4": [
    [
-    109.012,
-    109.243
+    103.821,
+    104.041
    ]
   ]
  },
@@ -42,7 +42,7 @@
   {
    "era": "2222",
    "fica": "222",
-   "ini": 108.69
+   "ini": 103.514
   }
  ],
  "por_que_o_corte": "ela falou two 4 vezes na cena 18; a copy pede 3",
@@ -68,5 +68,6 @@
  "musica_no_hook": true,
  "som_do_hook": true,
  "estalo_mais": 5,
- "hook_db": -5
+ "hook_db": -5,
+ "a_variacao": "pedido do aluno, 27/12/2026 ~00h41 (\"algum efeito e acelerar um pouco a voz\"): a imagem espelhada, zoom de 5%, um pouco mais clara e com mais cor, 1,05x, outra música e outro começo, para o Face não tratar como repetido (em 10/11/2026 a Página travou o nora50, de corpo repetido, em 23 views)"
 }
