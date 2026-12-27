@@ -105,3 +105,46 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA.md`). A decisão dele de 26/12 ~09h09 (deixar ligada) foi tomada depois da 2ª; a 3ª é fato novo, e a pergunta volta a ele 1 vez, quando o Face voltar. **As opções:** desligar e deixar o link no comentário fixado e no story; ou ligar só depois de tirar a Página do perfil pessoal.
 **A pessoa que comentou que queria morrer (26/12, 18h17):** a mensagem de apoio não foi, e o comentário não foi mais achado. Quando o Face voltar, procurar o nome na Caixa de entrada.
 
+## ★ 27/12/2026 ~11h08, DECISÃO DO ALUNO, depois da 3ª queda: "a dm vai ficar ligada"
+"a dm vai ficar ligada, vamos ter que descobrir outro jeito pra nao cair. varios alunos deixam ligada e nao cai, pq? é isso que temos que saber e descobrir, mais um assunto prioritario ai". A pergunta de desligar foi feita e respondida: não voltar a ela. É o assunto prioritário 17.
+
+### Quem deixa ligada e segue de pé (cada um, relato de 1 pessoa)
+| Quem | O que faz ou disse |
+|---|---|
+| briza | a do Business Suite; "aqui eu uso e nunca caiu" (chat-appyon, 11/12 14h39); a Página no perfil pessoal; em 09/12 levou 1 restrição só de DM, numa noite em que bombou |
+| Thiago | só com a palavra certa ("222"), o link na 1ª mensagem; nenhuma restrição (DM, 23/12) |
+| Pedro⚡ | a da Meta, sem restrição por ela; é de onde vem mais clique (DM, 23/12) |
+| Lívia | sem falar de dinheiro na mensagem; só pediu para confirmar a identidade (DM, 22/12) |
+| Castanho | o link na 1ª mensagem, encurtado; só "pedido de verificação de id" (DM, 23/12) |
+| th | nenhuma restrição, só a verificação (DM, 22/12) |
+| Juliano | "a que caiu não uso automação e a que está de pé uso" (11/12 15h53) |
+| Isadora | tomou restrição de DM, "mudei um pouco a msg e deixei", e vendeu pela DM (DM, 23/12) |
+| Vitor Kretzer | "eu deixo ativo sempre" (DM, 23/12); se já tomou restrição, falta saber |
+
+### Quem caiu ou culpa a DM
+O Chefinho (o perfil e a Página, ao configurar), o Beto (19/12, o perfil inteiro, 1 dia depois do 1º vídeo de venda), o Guilherme Ferreira (parou de ativar, 2 Faces de pé há 2 semanas em 21/12), o Bruno (11/12), a Larissa (desligou em 23/12; o resultado, em 28/12). **A maior parte dos outros casos não é queda: é a restrição de mandar mensagem** (21 a 30 dias, ou o pedido de identidade): o Marcelo [MVM], a Belle, o Romulo, o Thales, o Maycon, o Vitor Oliveira, o Eddie, o Pablo.
+
+### O que as pessoas dizem que segura, contra o que a Nora faz
+| O que dizem | Quem | A Nora |
+|---|---|---|
+| Só a DM, sem a resposta pública | o Ricardo Júnior (a aula 35), o Maycon | igual |
+| Nada de dinheiro na mensagem | a Lívia, o Caio1094, o Maycon | igual |
+| A identidade confirmada no perfil | o Bruno Freitas (03/11), o th, a Lívia, o Castanho | feito em 25/12 |
+| **Mudar a palavra do CTA e o texto da DM** | o Bruno Freitas (05/12 18h01): "imagina tu postar 10 videos todos os dias pedindo pras pessoas comentarem "222", e a tua automação sempre responder a mesma coisa"; o Adão Gomes (17/11, 14/12); o Caio1094 | **diferente: os 3 últimos vídeos pedem o "222", e a mesma mensagem saiu para centenas de pessoas** |
+| **O rótulo de IA em todos os vídeos, também nos antigos** | o Josué (26/12): as quedas dele pararam | **diferente: 107 antigos sem, e o rótulo não salvou em 26/12** |
+| Menos pedidos na copy (compartilha, salva, segue) | o Caio1094, o Pablo Kelson | diferente: a cópia 100% leva os do viral |
+| A Página aquecida antes de um vídeo estourar | o LeandroRio (05/12), o carloscs | a Página é de outubro e ficou 10 dias parada antes de 25/12 |
+Contra o rótulo: o Caio1094 sempre pôs e caiu. Nenhuma destas coisas está provada.
+
+### O que não combina com a DM ser a causa
+O motivo escrito em 13, 26 e 27/12 é **"integridade da conta"** (identidade, contas falsas), e em 13/12 não havia DM. O Thales Cruz e o Taques caíram por esse motivo. A página da Meta sobre identidade lista, entre o proibido, a conta de um personagem de ficção; a Nora é uma Página dentro do perfil dele, marcada "Página gerada por IA" desde 03/12.
+
+### A minha sugestão (espera o ok do aluno)
+Trocar o texto da automação "222" a cada vídeo novo, com 4 textos prontos em rodízio; e tentar de novo o rótulo de IA nos vídeos antigos pelo notebook. As regras oficiais da DM por comentário: 1 mensagem por comentário, até 7 dias depois dele (developers.facebook.com, "Private Replies").
+
+### As perguntas que faltam (1 por volta)
+1. A mensagem é igual para todo mundo, ou muda por vídeo?
+2. A Página fica no perfil pessoal ou em outro? Desde quando existe?
+3. Quantos comentários ela responde num dia bom, e o que aconteceu nesse dia?
+4. Os vídeos têm todos o rótulo de IA?
+**Quem perguntar primeiro:** o briza, o Thiago, o Pedro⚡, o Vitor Kretzer, o dudupm e o Vinicius B.
