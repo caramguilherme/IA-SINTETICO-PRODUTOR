@@ -1,0 +1,36 @@
+{
+ "takes_sha1": "bc264d8349554d33f2b22df51afe83b2dfb05f2f",
+ "quando": "27/12/2026 11h11",
+ "viral": "/home/user/IA-SINTETICO-PRODUTOR/referencias-virais/2026-12-24-mineracao/transcricoes/m05.txt",
+ "bloco": null,
+ "postagem": "2026-12-27",
+ "trocas": [
+  {
+   "de": "December 25th",
+   "para": "January 1st",
+   "motivo": "a data do nora102, decisao do aluno em 25/12/2026"
+  },
+  {
+   "de": "You're really close to experiencing something extraordinary All you need to do is tap my profile picture below and check out",
+   "para": "All you need to do is check out",
+   "motivo": "igual ao nora102: o Flow recusa o tap my profile picture (25/12/2026)"
+  },
+  {
+   "de": "forever So tap my profile picture and go claim your blessings right now. May",
+   "para": "forever May",
+   "motivo": "igual ao nora102: o Flow recusa o tap my profile picture (25/12/2026)"
+  }
+ ],
+ "manter": [
+  "January 1st|decisao do aluno, 25/12/2026"
+ ],
+ "repete": {
+  "lugar": 2,
+  "contas": 2,
+  "videos": 3,
+  "conta": "@claire_mayaus",
+  "views": 1100000
+ },
+ "fora_da_lista": "o aluno, 27/12/2026 ~11h09: como iremos fazer com os dois videos da nora que foram bem?",
+ "max_palavras": 25
+}

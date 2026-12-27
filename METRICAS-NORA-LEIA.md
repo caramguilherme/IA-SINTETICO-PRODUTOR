@@ -1373,6 +1373,18 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **As vendas:** mais 1 na madrugada, 8 no total.
 - **Falta:** o dashboard e o placar do Hub, junto com o print do nora103.
 
+## 27/12/2026 ~11h11, o Face: os 2 vídeos fortes quase pararam, e o nora103 em 50 views (o print da Biblioteca, 28 dias; `MATERIAIS-PRINTS-METRICAS-27-12/face-biblioteca-1109.png`)
+| Vídeo | Vida | Views | 3 s | 1 min | Média | Comentários | Por mil views | Seguidores |
+|---|---|---|---|---|---|---|---|---|
+| nora102, o limão | ~36 h | 74.107 | 65% | 15,9% | 33 s | 2.791 | 38 | 686 |
+| nora101, as letras | ~55 h | 87.897 | 50% | 6,4% | 17 s | 1.008 | 11 | 444 |
+| nora103, o hook do limão + a gravação das letras | ~10 h | 50 | 42% | 4% | 10 s | 1 | | 0 |
+| nora100, a família no céu | ~12 dias | 450 | 53% | 7,3% | 18 s | 14 | | 1 |
+- **Os 2 fortes freiaram:** desde as 00h42, o limão ganhou 1.167 views e as letras, 2.210, em ~10 h; em 26/12, entre 09h10 e 22h44, tinham ganhado ~68 mil e ~78 mil. O Face ficou suspenso parte da manhã; a causa não é certa.
+- **O nora103 é cedo, mas o sinal é ruim:** 50 views em ~10 h, contra 3.353 do limão na mesma idade. É a 3ª vez que um corpo já postado para nesse tamanho (o nora36-VEL, 26; o nora50, 23). As letras tinham 526 com 29 h, então vale olhar de novo com 48 h.
+- **O limão é o que mais vale repetir:** segura o dobro do tempo, 2,5 vezes mais gente no 1º minuto e 3,3 vezes mais comentários por view.
+- **O plano:** o R1 da `FILA`.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
