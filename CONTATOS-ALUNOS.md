@@ -15986,3 +15986,17 @@ os meus tem mais de 2 min, ia dar quase 40 credito cada
 >> Eu estou usando o avatar 4
 e com ele vc ta conseguindo postar quantos por dia?
 ```
+
+## RECEBIDO (27/12/2026 ~10h47; Yago Huann, pelo WhatsApp, as respostas de 27/12 10h41 e 10h45, em print, `MATERIAIS-DMS-COLADAS/2026-12-27-yago-huann-b.txt`)
+- **Enviado (10h40), na versão do aluno:** "salve irmao, bom dia!!", o riser sem a linha do YouTube, e "tmj demais irmao!! e as contas novas, ja subiu?". Ele pôs um coração na explicação do riser.
+- **Recebido (à pergunta das contas novas; relato de 1 pessoa, regra 1.9):** "Subir 1 hj nova no insta" (editada) e "Já achei melhor que todas as 3 anteriores".
+- **O que fica:** **subiu 1 conta nova no Insta hoje, a 4ª dele, e já acha melhor que as 3 de antes.** Melhor em quê (a avatar, as views, a conta), não disse.
+
+## SUGERIDO (27/12/2026 ~10h48; WhatsApp ao Yago Huann, a volta às de 27/12 10h41 e 10h45 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 pergunta só, em que a conta nova é melhor: serve às contas novas que o aluno quer subir; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 1 `--manter`, porque o único achado era a minha nota):**
+```
+>> Subir 1 hj nova no insta
+boaaa, marcha
+>> Já achei melhor que todas as 3 anteriores
+melhor em que irmao? a avatar ou ja veio view boa?
+```
