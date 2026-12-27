@@ -1,0 +1,47 @@
+{
+ "video": "m15-leve.mp4",
+ "sha256": "91f90961dd8c8a1b4a722733e563dfd203b663b94647e0b0777bdea170255484",
+ "duracao_s": 76.2,
+ "quadros_olhados": 77,
+ "quadros_medidos": 381,
+ "itens": {
+  "maos": "a mão do lado esquerdo da foto segura o papel na frente do peito o vídeo todo, quase parada; a outra solta o papel aos 0,4 s, fica abaixada fora do quadro e sobe um instante na beirada direita (5, 14, 20, 22,6, 25,8, 39 a 40, 49,4, 52, 57 e 69 s)",
+  "olhar": "na câmera o vídeo todo; só pisca (5, 8, 14, 30, 32, 43, 53,8, 70 e 74 s)",
+  "rosto": "calma e séria o vídeo todo; a sobrancelha sobe nas palavras fortes; um meio sorriso leve ao falar (18, 26, 34, 62 s)",
+  "cabeca": "quase parada o vídeo todo, inclina pouco para os lados; não chega perto",
+  "corpo": "em pé, de frente, do peito para cima, o vídeo todo",
+  "objetos": "só o papel com os 3 signos, na mão, o vídeo todo",
+  "camera": "parada o vídeo todo, sem zoom e sem corte à vista",
+  "lugar": "a cozinha de azulejo branco, 2 prateleiras de madeira com potes, a bandeira pequena à direita, luz do dia fria, o vídeo todo",
+  "roupa": "suéter verde-sálvia de tricô, gola redonda, manga comprida, o vídeo todo; sem brinco, colar ou óculos à vista",
+  "tela": "a frase dos signos no topo de 0,5 a 4,5 s; o 11:11 à esquerda desde 3 s; legenda pequena com a palavra amarela o vídeo todo; a mão apontando para baixo de 70 s ao fim"
+ },
+ "eventos": {
+  "0": "a outra mão solta o papel e desce",
+  "4.8": "o papel balança e a outra mão passa na beirada direita",
+  "22.6": "a outra mão abre embaixo, à direita, no but if you skip",
+  "25.8": "a outra mão na beirada direita, no send everything",
+  "28": "o papel sobe e volta",
+  "31.6": "o papel mexe no I don't know who you are",
+  "35.6": "o papel sobe um pouco no prosperity coming",
+  "49.4": "a outra mão passa aberta na beirada, no don't stop watching",
+  "51.8": "a outra mão começa a subir; aos 52 s, o dedo levantado no this is the final",
+  "53.8": "pisca e a mão já desceu",
+  "59.4": "o papel mexe no your second seal",
+  "70": "pisca, e entra o emoji da mão apontando para baixo"
+ },
+ "visual": "Every take: she stands in the same kitchen as in the first image, facing the camera, framed from the chest up. The hand on the left side of the picture holds the half lemon with the silver key standing in it in front of her chest, and keeps it at the same height and in the same place. Her other arm hangs down, out of the picture, and only now and then that open, relaxed hand comes up a little at the edge of the picture as she talks, and goes back down. She looks straight into the camera the whole time, calm and serious, like a personal message for one person, and her eyebrows rise a little on the important words. Her head moves gently as she talks, and she blinks naturally. She wears the same sage green knitted sweater with long sleeves and small gold hoop earrings, no other jewelry, no glasses. Same soft daylight, same white tile wall, same wooden shelves with glass jars and same small American flag behind her. The camera does not move. No cards, candles, crystals, phone, text or any other object appears.",
+ "visual_marca": "89cb4963f599e5c2e329a3100d7bdbc77aa308fbdd8057098fafe71908cb99bd",
+ "frases": {
+  "Every take: she stands in the same kitchen as in the first image, facing the camera, framed from the chest up.": "igual: corpo e lugar, em pé, do peito para cima",
+  "The hand on the left side of the picture holds the half lemon with the silver key standing in it in front of her chest, and keeps it at the same height and in the same place.": "de propósito: o meio limão com a chave no lugar do papel, porque a copy é a do limão",
+  "Her other arm hangs down, out of the picture, and only now and then that open, relaxed hand comes up a little at the edge of the picture as she talks, and goes back down.": "igual: maos, a outra sobe na beirada; sem o dedo levantado, que o filtro do Flow já recusou",
+  "She looks straight into the camera the whole time, calm and serious, like a personal message for one person, and her eyebrows rise a little on the important words.": "igual: olhar e rosto, calma e séria",
+  "Her head moves gently as she talks, and she blinks naturally.": "igual: cabeca, mexe pouco",
+  "She wears the same sage green knitted sweater with long sleeves and small gold hoop earrings, no other jewelry, no glasses.": "de propósito: a roupa é a mesma; as argolinhas douradas são da Nora, na folha dela",
+  "Same soft daylight, same white tile wall, same wooden shelves with glass jars and same small American flag behind her.": "igual: lugar, a mesma cozinha",
+  "The camera does not move.": "igual: camera, parada",
+  "No cards, candles, crystals, phone, text or any other object appears.": "igual: objetos e tela, os textos entram na edição"
+ },
+ "quando": 1798375618.080471
+}

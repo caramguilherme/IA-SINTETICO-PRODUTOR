@@ -15919,3 +15919,22 @@ e no face, a promessa de dinheiro da copy vc deixa igual ao viral ou tira? agora
 aqui ta o contrario kkkk o mesmo video deu quase 60k no face, e no insta tava com 118 hj cedo
 e no face, a promessa de dinheiro da copy vc deixa igual ao viral ou tira? agora q estourou to com medo de cair
 ```
+
+## RECEBIDO (27/12/2026 ~09h42; th (th04264), pelo WhatsApp, as mensagens de 26/12 14h16 a 27/12 08h13, em 3 prints das 09h40, `MATERIAIS-DMS-COLADAS/2026-12-27-th-09h40.txt`; o telefone ficou de fora)
+- **26/12 14h16, um áudio de 0:20, na transcrição do próprio WhatsApp (com erros):** "Irmão é uma viado deixa o rosto mais realista vamos entrar no Macau aí mano hoje ou amanhã ou segunda eu tô passando ao Cláudio e eu quero mano ver com você como faz pra mim. automatizar mano umas parada tá ligado. editar os vídeos sozinho fazer umas parada diferente diferente não né automatizar os processos né."
+- **O que eu entendi (leitura minha):** o Krea é uma IA que deixa o rosto mais realista; ele chama para uma call (26, 27 ou 28/12); está passando para o Claude e quer ver com o aluno como automatizar, a começar pela edição dos vídeos.
+- **26/12 15h40, à foto da venda no grupo:** "boaa caralhowww / pra cima tio / falei pra tu / só aplicar". **27/12 08h13:** "salve irmão".
+- **O que fica:** o convite para a call de segunda, 28/12, com o Marcus (a sugestão de 24/12 ~19h34) não aparece no print: ainda não foi feito. No quadro vivo (as ferramentas, o Krea).
+
+## SUGERIDO (27/12/2026 ~09h44; WhatsApp ao th (th04264), a volta às de 26/12 14h16 a 27/12 08h13 (~1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 3 blocos: o "salve irmão"; o parabéns pela venda, com o número do dia (6 vendas em 26/12, os 2 vídeos acima de 70 mil no Face); o áudio, com o convite para a call de segunda, 28/12, com o Marcus, que nunca tinha sido feito, e a troca que ele propôs, o Krea dele pela edição no Claude; a hora fica com ele, porque o Marcus disse "QQ horario"; ficam para a próxima: se ele voltou a vender e o Ricardo do M2M; o assunto e a conversa inteira lidos; passou no `conferir_volta.py`, com 1 `--manter`):**
+```
+>> salve irmão
+salve irmao, bom dia!!
+>> boaa caralhowww
+vc avisou msm kkkkk foi 6 venda ontem, os 2 videos passaram de 70k no face
+>> deixa o rosto mais realista
+bora! segunda a tarde eu ja tenho uma call com o marcus, parceiro meu do mvm, cola com nois
+la te mostro como o claude edita os meus, e vc me mostra esse krea
+qual horario fica bom pra vc?
+```

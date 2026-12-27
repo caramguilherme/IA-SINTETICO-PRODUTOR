@@ -6,3 +6,19 @@
 - **A copy:** a do m03 de 24/12 (@claire_mayaus, 1 milhão), que é a mesma do m05 (o nora102) com outra fruta: "Why do you think I put a lemon with a key stuck in it in the fridge?".
 - **A cena e a roupa:** o m15 de 24/12 (@anne.b.blessings, 53 mil em 1 dia). O que se vê na folha: cozinha com azulejo branco de metrô, 2 prateleiras de madeira com potes de vidro, a bandeira dos EUA atrás, à direita; luz do dia, fria; suéter verde-sálvia de tricô canelado, gola redonda, manga comprida; a mão do lado esquerdo da foto segura um papel na frente do peito; a outra mão abaixada; a câmera parada, do peito para cima.
 - **O hook:** o do m03, mudo, ~8,5 s, só as mãos: a tesoura corta o limão amarelo, a chave prateada entra no meio limão, a geladeira abre, o limão vai para a porta, a geladeira fecha. Texto: "use it wisely / this only works once...".
+
+## No GS Focus Hub, pelo Flow (27/12/2026 ~09h47)
+- **Os takes:** 22, de até 7,5 s de fala estimada, para caber nos 8 s do Flow; a copy inteira, sem cortar frase. No nora102, o Flow falou 20 palavras em 6,3 s e em 6,9 s.
+- **A conta dos créditos:** 22 × 24 = 528. As 8 contas dão 16 takes antes de ~12h15; os 6 que sobram, o hook e os refeitos saem com os créditos novos.
+- **A prioridade:** Ajustes → Geração → Google Flow. **As contas:** as 8 marcadas. Se ele parar numa conta sem crédito: parar, desmarcar essa conta e iniciar de novo (o Victor Hugo, 24/12 14h52).
+- **"retornou sem base64" no log** é o filtro do Flow recusando a fala: parar e fazer esse take no site.
+- **"Palavra para comentar": vazia. Pré hook: não. Headline: desligada. Sem música.**
+- **Objeto na mão:** `half a yellow lemon with a small silver key standing in it`. **Objetos da mesa:** vazio.
+- **Animação: "Padrão do estilo"; "Objeto fixo"; "Só a imagem inicial"; nenhum ângulo.** Velocidade do vídeo final em 1,05.
+- **A cena vem do m15, assistido inteiro** (o `ASSISTIDO.json`); o m03, também inteiro: o hook de 0 a 8,6 s e a fala debruçada na bancada, apontando o dedo, que não entra aqui.
+- **A Ideia visual:**
+```
+Every take: she stands in the same kitchen as in the first image, facing the camera, framed from the chest up. The hand on the left side of the picture holds the half lemon with the silver key standing in it in front of her chest, and keeps it at the same height and in the same place. Her other arm hangs down, out of the picture, and only now and then that open, relaxed hand comes up a little at the edge of the picture as she talks, and goes back down. She looks straight into the camera the whole time, calm and serious, like a personal message for one person, and her eyebrows rise a little on the important words. Her head moves gently as she talks, and she blinks naturally. She wears the same sage green knitted sweater with long sleeves and small gold hoop earrings, no other jewelry, no glasses. Same soft daylight, same white tile wall, same wooden shelves with glass jars and same small American flag behind her. The camera does not move. No cards, candles, crystals, phone, text or any other object appears.
+```
+- **O hook (depois dos 16 takes):** o do m03, com as mãos e a manga verde da Nora na cozinha branca dele; em 2 partes, como no nora102: (1) 0 a 5 s, a tesoura corta o limão e a chave entra; (2) 5 a 8,6 s, a geladeira, começando com a mão já no puxador.
+
