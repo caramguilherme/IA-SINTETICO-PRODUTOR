@@ -1342,6 +1342,12 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Contra a régua:** 1 checkout a cada ~32 cliques (a régua, ~20: abaixo); 1 venda a cada 4,5 checkouts (a régua, ~10: o dobro); **1 venda a cada ~146 cliques** (a dos alunos, ~200; a oficial, ~300). Com 6 vendas, a taxa ainda balança muito.
 - **O ritmo:** de 14h27 a 15h14, +416 cliques em 47 min; de 15h14 a 18h58, +309 em 3 h 44 (~83 por hora). A chegada caiu depois do pico; a causa não aparece no print.
 
+## ★ 26/12/2026 ~22h44, os 2 vídeos da volta estouraram no Face: o nora101 com 79 mil e o nora102 com 71 mil (o aluno: "O video da letra estourou / Ta com 79k / O do limao com 71k")
+- **O nora101 (as letras do nome) é o novo recorde da Nora.** Às 09h10 de 26/12, com ~29h30 de vida, tinha 526 views; ~13h30 depois, 79 mil. O nora102 foi de ~60 mil (~17h48) a 71 mil.
+- **O que isso muda na leitura:** no Face, um vídeo parado às 29 h ainda estoura. A régua de 24 h não serve para dar um vídeo do Face como morto. Pode ter sido o nora102 puxando gente para a Página (hipótese, sem prova).
+- **Os 2 são cópias 100% da mineração de 24/12,** com a avatar de ~40 anos. Antes deles, o recorde do Face era o nora76, 4.531.
+- **Falta:** os prints do Insights dos 2 no Face, o Tracker das ~22h49 e a tela de Vendas.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
