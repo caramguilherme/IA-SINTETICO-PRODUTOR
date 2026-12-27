@@ -11,6 +11,7 @@ def _cv():
 
 L = [('ffmpeg e ffprobe', shutil.which('ffmpeg') and shutil.which('ffprobe'), 'obrigatório'), ('numpy', iu.find_spec('numpy'), 'obrigatório'), ('Pillow', iu.find_spec('PIL'), 'obrigatório'),
      ('faster-whisper (transcrição grátis, aqui)', iu.find_spec('faster_whisper'), 'pip, PyPI, ~2 MB, e o modelo small, huggingface.co, ~480 MB'),
+     ('os 2 modelos da transcrição grátis (o editor roda sem internet: têm de estar baixados)', all(os.path.isdir(os.path.expanduser('~/.cache/huggingface/hub/models--' + m)) for m in ('Systran--faster-whisper-small', 'mobiuslabsgmbh--faster-whisper-large-v3-turbo')), 'huggingface.co, 2 GB, ~10 s: python3 -c "from huggingface_hub import snapshot_download as d; d(\'Systran/faster-whisper-small\'); d(\'mobiuslabsgmbh/faster-whisper-large-v3-turbo\')"'),
      ('opencv-python-headless (achar o rosto, para a legenda não cobrir)', _cv(), 'APROVADO: pip install "opencv-python-headless==4.14.0.94" (PyPI, 62 MB; a versão 5 não traz o detector)'),
      ('assemblyai (a transcrição escolhida pelo aluno, 23/12/2026)', iu.find_spec('assemblyai'), 'APROVADO: pip install assemblyai (PyPI, 0,2 MB); a chave, só pelo formulário seguro'),
      ('Inter e Poppins (os números e a caixa)', F('Inter-SemiBold.otf') and F('Poppins-Bold.ttf'), 'no repositório'),
