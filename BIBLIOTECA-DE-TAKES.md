@@ -799,3 +799,7 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **A edição:** `specs/pedido-nora101-espelhado.json`: a imagem espelhada; a fala, a legenda, a música e a seta iguais (a seta segue à esquerda, onde fica a foto do perfil); o "11:11 ✨" passou para a esquerda. 151,2 s, sem crédito. O QA passou, a fala saiu igual à do nora101 e a tira foi aberta.
 - **Os textos e o story:** `copy-ia/2026-12-27-letras-do-nome-espelhado/POSTAGEM-E-STORY.md` e `story-nora103.jpg` (o story vai nas 2 redes).
 - **A medir:** com 24 h, contra o nora101 na mesma idade (526 com 29 h) e com 48 h. Falta: a hora em que subiu.
+
+**27/12/2026 ~00h52, o nora103 mudou: o hook do limão na copy das letras** (a ideia do aluno, 27/12/2026 ~00h37; o só espelhado, de cima, não vai ao ar). `specs/pedido-nora103.json`: o hook mudo do nora102 (8,5 s, com o som aprovado e o "be careful / this only works once..."), o clarão, e a fala do nora101 espelhada, com zoom de 5%, um pouco mais clara e com mais cor, a 1,05x, com a MUSICA 02. 152,9 s, sem crédito. O QA passou, a fala saiu igual à do nora101 (443 palavras) e a tira foi aberta.
+- **Barrado no caminho:** ao acelerar, o som ficava 0,2 s fora da boca no fim (o relógio dos clipes colados); acertado antes de acelerar. E um respiro de 0,12 s, sem palavra, saiu.
+- **A medir:** o tempo médio no Face, contra 34 s (o limão) e 17 s (as letras): diz se o que segura é o hook ou a copy.
