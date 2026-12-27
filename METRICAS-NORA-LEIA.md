@@ -1348,6 +1348,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os 2 são cópias 100% da mineração de 24/12,** com a avatar de ~40 anos. Antes deles, o recorde do Face era o nora76, 4.531.
 - **Falta:** os prints do Insights dos 2 no Face, o Tracker das ~22h49 e a tela de Vendas.
 
+## 26/12/2026 ~22h46, o Tracker das 22h45: 1.154 cliques, 33 checkouts e 6 vendas no dia (`MATERIAIS-PRINTS-METRICAS-26-12/tracker-2612-2245.jpg`)
+- **Contra a régua do checkout:** 1 checkout a cada 35 cliques (2,9%; os alunos, ~5%; a Central, de 3,2 a 4,5%); 18% dos checkouts viram venda (os alunos, ~10%; o Iorhan: "18% a 20% é o ideal"); **1 venda a cada 192 cliques** (os alunos, ~200; a Central, ~300).
+- **De view para clique:** os 2 vídeos somam 150 mil views, ~7,7 cliques a cada mil. Relatos para comparar: o erick civinelli, 50 mil views e 152 cliques (~3); a Eduarda Kelly, 16 mil e 103 (~6,4).
+- **De 18h58 a 22h45:** +281 cliques, +6 checkouts e nenhuma venda. Pelo ritmo do dia, 1 venda era o esperado: pouco para concluir algo.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
