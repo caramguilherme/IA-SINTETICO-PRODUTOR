@@ -1,7 +1,7 @@
 {
  "nome": "nora104",
  "o_que_e": "a loteria (m02 de 24/12, @oliviabennetmanifest), cópia 100% menos o 'tap my profile picture' falado, com o hook do limão (o do nora102) na frente; Insta e Face",
- "FALTA_PREENCHER": "1) 'entradas': o vídeo final do app (o V03, já em 1,05x) baixado do Drive; 2) o 'pico_em' dos 4 sons: hoje é o segundo no VIRAL; trocar pelo segundo da mesma frase na fala da Nora (a 'na_frase' de cada um), contado sem o hook, como no editar_video.py; 3) 'saida'. Apagar esta linha e as 'na_frase' depois",
+ "FALTA_PREENCHER": "1) 'entradas': o vídeo final do app (o V03, já em 1,05x) baixado do Drive; 2) o 'pico_em' dos 4 sons: hoje é o segundo no VIRAL; trocar pelo segundo da mesma frase na fala da Nora (a 'na_frase' de cada um), contado no vídeo MONTADO: com os 8,5 s do hook na frente e depois dos cortes de silêncio (medir na base que o editor monta na amostra); 3) 'saida'. Apagar esta linha e as 'na_frase' depois",
  "entradas": [
   "<PREENCHER: …/V03-FINAL.mp4>"
  ],
