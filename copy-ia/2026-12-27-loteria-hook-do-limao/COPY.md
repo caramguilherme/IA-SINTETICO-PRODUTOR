@@ -52,3 +52,4 @@ O hook com "be careful / this only works once..." e o som aprovado; o "222" no a
 4. **O pedido está pronto:** `ferramentas-painel/ferramentas/specs/pedido-nora104.json`; só trocar o que está em "FALTA_PREENCHER".
 5. **Amostra de ~10 s** (`--amostra 0-10`, o hook e o começo da fala) para o aluno aprovar; depois o vídeo inteiro, com o QA.
 6. **Entregar junto:** o vídeo, o `story-nora104.jpg` e os textos do `POSTAGEM-E-STORY.md`. Antes de postar no Face, a automação do "amen" criada (o `DM-AUTOMATICA-FACE.md`).
+- **27/12/2026 ~20h42: o take 2 passou no app com a fala cortada** (o aluno: "o take 2 passou na ferramenta com as sugestoes que vc deu pra fazer"), e os 15 clipes estão saindo. A linha 2 do `TAKES-GS-FOCUS-HUB.txt` trocada pela gravada, "before this year ends. But if you leave this video, you lose this blessing", e o `conferir_copy.py` rodado de novo: passou (15 takes, 300 palavras, 2 trocas declaradas).

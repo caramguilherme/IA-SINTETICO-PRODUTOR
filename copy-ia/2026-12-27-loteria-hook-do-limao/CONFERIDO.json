@@ -1,7 +1,7 @@
 {
- "takes_sha1": "5d127f85e42aa4675833aa87ad7fb48145484cc3",
- "quando": "27/12/2026 11h29",
- "viral": "/home/user/IA-SINTETICO-PRODUTOR/referencias-virais/2026-12-24-mineracao/transcricoes/m02.txt",
+ "takes_sha1": "3f43c852e67dab97f348b8782d5fc7aea102becf",
+ "quando": "27/12/2026 20h41",
+ "viral": "referencias-virais/2026-12-24-mineracao/transcricoes/m02.txt",
  "bloco": null,
  "postagem": "2026-12-27",
  "trocas": [
@@ -9,6 +9,11 @@
    "de": "Tap my profile picture and go to my stories.",
    "para": "Go to my stories.",
    "motivo": "o Flow recusa o tap my profile picture falado (25/12/2026); vai escrito na tela, como no nora102"
+  },
+  {
+   "de": "But don't you dare leave this video because if you do, you lose this money blessing",
+   "para": "But if you leave this video, you lose this blessing",
+   "motivo": "o Flow recusou a fala do take 2 (27/12/2026, 12h56, retornou sem base64); a versão cortada passou (o aluno, 27/12/2026 ~20h40)"
   }
  ],
  "manter": [],
