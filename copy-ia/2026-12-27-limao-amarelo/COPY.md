@@ -24,3 +24,8 @@ Every take: she stands in the same kitchen as in the first image, facing the cam
 ```
 - **O hook (depois dos 16 takes):** o do m03, com as mãos e a manga verde da Nora na cozinha branca dele; em 2 partes, como no nora102: (1) 0 a 5 s, a tesoura corta o limão e a chave entra; (2) 5 a 8,6 s, a geladeira, começando com a mão já no puxador.
 
+## A cena nova, a do m03 (27/12/2026 ~11h19; o aluno: "Fazer o prompt")
+- **O que se vê no m03 (o quadro de 43,7 s e mais 11, de 23 a 129 s):** debruçada na bancada de mármore claro, o meio limão amarelo com a chave prateada em pé na mão esquerda, do lado direito da foto, a direita apontando o dedo para a câmera; séria; a câmera parada; a bancada vazia na frente; atrás, os armários brancos e a geladeira de inox; a luz quente do teto.
+- **A roupa do m03:** suéter preto de tricô, gola alta, manga comprida.
+- **O prompt:** `PROMPT-IMAGEM.md`; a referência, `viral-m03-para-o-flow.jpg`. **Depois da imagem:** assistir o m03 pelo `assistir_viral.py` e refazer a Ideia visual (a de cima é a do m15) e o "Objeto na mão".
+- **O hook:** segue o do m03; a manga passa de verde a preta.
