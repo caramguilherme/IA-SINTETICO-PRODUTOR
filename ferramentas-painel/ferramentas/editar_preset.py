@@ -279,7 +279,7 @@ def main():
         print(f'hook: {base_t:.1f} s, inteiro, com o som dele' + ('' if base_t <= 5.05 else ' (passa dos ~5 s da H2: na cópia, só se o do viral for desse tamanho)'))
     hd = base_t
     for ne, e in enumerate(ent):
-        v = som(e); cache = os.path.join(tmp, f'palavras-{os.path.basename(e)}-{len(v)}-{o.modelo}.json')
+        v = som(e); cache = os.path.join(tmp, f'palavras-{os.path.basename(e)}-{len(v)}-{o.modelo.replace("/", "_")}.json')
         if not os.path.exists(cache): json.dump(QA.transcrever(v, o.modelo, copy[ne] if len(ent) == len(copy) else ' '.join(copy)), open(cache, 'w'))
         pal = json.load(open(cache))
         for x in P.get('palavra_certa', []):  # a palavra que o corte à mão mudou: a transcrição é de antes do corte
