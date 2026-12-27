@@ -65,13 +65,16 @@ ASSUNTOS = [
     # 26/12/2026 (o aluno: "e tb saber sobre as paginas no face, dm automatica, o que eles fazem pro perfil/pagina nao cairem"): como o 4 e o
     # 14, só conta a fala da pessoa nas nossas DMs, sem as linhas com "?".
     ('15. a Página e o perfil do Face de pé (já caiu? por qual motivo? voltou? o que fazem para não cair: os pedidos e a ameaça na copy, o rótulo de IA, quantos posts por dia, o perfil pessoal ou comprado, outro administrador)', r'(pagina|perfi|conta|face)\w*.{0,60}\b(cai|caiu|cair|caem|caiam|caindo|caiu|derrub\w*|suspen\w*|bloque\w*|restri\w*|de pe|estour\w*|desativ\w*)\b|\b(cai|caiu|cair|caem|caindo|derrub\w*|suspen\w*|restri\w*)\b.{0,60}(pagina|perfi|conta|face)|contingencia|engajamento nao autentico'),
+    # 27/12/2026 (o aluno: "um assunto prioritario tb é saber sobre o avatar 3 no heygen, precisamos descobrir isso"): como o 4, o 14 e
+    # o 15, só conta a fala da pessoa nas nossas DMs, sem as linhas com "?".
+    ('16. o Avatar 3 do HeyGen (usam? vende? a qualidade, e o que fazem para ficar real; quantos créditos ou minutos por vídeo, quantos vídeos por dia, qual plano e quanto custa)', r'avatar ?(3|iii|tres)\b|(heygen|hygen|hey gen).{0,60}\b(v3|iii|3)\b(?! ?(contas|dias|vezes|meses))'),
 ]
 
 # A prioridade (21/12/2026; o aluno: "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia
 # 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o
 # hook chamar atençao, os cenarios, o formato, etc"): só estes entram na cobrança da volta (o 2h1 do conferir_volta.py);
 # os outros vão quando cabem no que a pessoa contou, e o 10 (as datas) só se ela tocar no assunto.
-PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.', '15.', '9.', '9b.')  # o 4 e o 14 desde 22/12/2026; o 9 e o 9b desde 25/12/2026; o 15 desde 26/12/2026
+PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.', '15.', '16.', '9.', '9b.')  # o 4 e o 14 desde 22/12/2026; o 9 e o 9b desde 25/12/2026; o 15 desde 26/12/2026; o 16 desde 27/12/2026
 
 
 def tabela_legenda(com, nomes):
@@ -346,7 +349,7 @@ def main():
             marcados.update(re.findall(r'2n|9b|\d{1,2}', grupo))
     leg = tabela_legenda(com, nomes)
     for nome_a, pad in ASSUNTOS:
-        so_dm = nome_a.startswith(('4.', '14.', '15.', '9.', '9b.'))
+        so_dm = nome_a.startswith(('4.', '14.', '15.', '16.', '9.', '9b.'))
         base = linhas_dm if so_dm else linhas
         n = sum(1 for l in base if re.search(pad, l) and not (so_dm and '?' in l))
         if not n and nome_a.split('.', 1)[0] in marcados:
