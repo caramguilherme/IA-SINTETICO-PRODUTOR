@@ -41,7 +41,9 @@ O hook com "be careful / this only works once..." e o som aprovado; o "222" no a
 ## A 1ª tentativa parou em 2 de 15 clipes (27/12/2026, 12h47)
 - **O log:** a 1ª tentativa (12h15 a 12h47, na Conta 3) fez os takes 1 e 3 e disse "Geração incompleta: faltam 13 clipes"; às 12h47 começou a 2ª, na Conta 4, pelo take 2. O gasto na tela: 48 créditos, 2 clipes.
 - **2 causas possíveis, sem prova ainda:** (1) o crédito da conta acabou (50 = 2 clipes), e o app não troca de conta no meio (o Victor Hugo, 24/12); a cada tentativa nova ele pega a conta seguinte; (2) o Flow recusa a fala do take 2 (aparece "FLOW_GEN_VIDEO retornou sem base64" uns 8 min depois de "devolveu só o mediaId", como nos takes 19 a 21 do nora102). O take 3 saiu e o 2 não: por isso a recusa do 2 é provável.
-- **Falta:** as linhas de erro do log da 1ª tentativa.
+- **PROVADO às 12h56:** "FLOW_GEN_VIDEO retornou sem base64 para clip_2.mp4": o Flow recusa a fala do take 2. Os tempos da 1ª tentativa fecham com isso: o take 1 (~2 min), as 3 tentativas do 2 (~8 min cada), o 3 (~2 min) e os outros 12 falhando em segundos, que combina com o crédito da conta ter acabado (dedução minha, não aparece no log).
+- **A saída entregue (12h59; cortar, não disfarçar, a regra de 24/10):** o take 2 vira **"before this year ends. But if you leave this video, you lose this blessing"**, sem o "don't you dare", o "because if you do" e o "money"; emenda no take 3 já pronto ("and someone else takes it"). Qual das 3 partes o Flow recusa, não se sabe. **Se for essa a gravada:** trocar a linha 2 do `TAKES-GS-FOCUS-HUB.txt` antes da edição, senão a conferência da fala acusa.
+- **Se outro take cair igual:** os que mais se parecem com ele são o 5, o 9 e o 10 (a ameaça de perder). Pausar na 1ª recusa: cada uma custa ~8 min.
 
 ## A edição, passo a passo (para quem for editar, em qualquer conta; 27/12/2026 ~12h24)
 1. **As ferramentas:** `python3 -I ferramentas-painel/ferramentas/checar_edicao.py` e instalar o que faltar (o aluno já aprovou: faster-whisper, opencv-python-headless 4.14.0.94, gdown, scipy, librosa, soundfile). As músicas: `python3 -I ferramentas-painel/ferramentas/musicas/baixar.py`.
