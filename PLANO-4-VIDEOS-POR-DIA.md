@@ -15,6 +15,7 @@
 A sua conta era 28 vídeos × 18 takes = 504 takes por semana. Duas coisas mudam ela:
 
 1. **O Flow grátis renova todo dia.** São 50 créditos por conta. No Omni 1.2 Flash em 360p, 10 segundos custam 10 créditos: 5 takes por conta, **40 takes por dia nas suas 8**. O Muse dá mais 48 por semana, ~7 por dia. Total: ~47 takes por dia.
+   - **★ 27/12/2026 ~11h25, CORRIGIDO: as "12h15" não valem para todas as contas.** Vieram do print de um aluno só (o F Lopes, 18/11, a conta dele). A página do Google: 50 créditos por dia em cada conta, "Your daily credit refresh is triggered by your first generation" (quem gasta no dia 12 recebe os próximos no dia 13), e o que não se usa não acumula. Então cada conta tem a sua hora, escrita no Flow, junto do saldo. **Erro meu:** passei as 12h15 ao aluno como certas para as 8. (support.google.com/flow/answer/16526234)
 2. **Nem todo viral é longo.** Dos 15 vídeos da mineração de 14/12, as 4 copies mais curtas somam **39 takes** (7, 10, 10 e 12, com ~26 palavras por take): @soma_chhaya (2,3 milhões), @dresmith001 (153 mil), @hellenmanifest (130 mil) e @aurelia.vance0 (112 mil). As que a gente copiou por último tinham de 17 a 18.
 
 ## 3. O passo a passo sem gastar

@@ -29,3 +29,9 @@ Every take: she stands in the same kitchen as in the first image, facing the cam
 - **A roupa do m03:** suéter preto de tricô, gola alta, manga comprida.
 - **O prompt:** `PROMPT-IMAGEM.md`; a referência, `viral-m03-para-o-flow.jpg`. **Depois da imagem:** assistir o m03 pelo `assistir_viral.py` e refazer a Ideia visual (a de cima é a do m15) e o "Objeto na mão".
 - **O hook:** segue o do m03; a manga passa de verde a preta.
+
+## Os créditos (27/12/2026 ~11h25; o aluno: "é um video com 400 creditos agora, e outro com os 400 pos 12h15" e "tem que ver se as outras contas entram creditos dps da 12h15")
+- **O pedido dele é 1 vídeo por lote de 400, e eu não segui isso:** a fala inteira são 22 takes de 8 s (528 créditos), mais o hook (24 a 48).
+- **Um lote = 16 takes de 8 s**, sem sobra para refazer. Só tirando frases, sem mudar palavra, a fala cai para 326 palavras e 17 takes: ainda passa.
+- **O que cabe num lote, 100% igual:** a loteria, a 3ª copy que mais se repete na mineração de 24/12 (o m02, @oliviabennetmanifest, 408 mil; o m12, 75 mil), 311 palavras, 16 takes, sem hook mudo.
+- **A hora de cada conta renovar:** a de cada uma, não 12h15. Falta ele olhar no Flow.
