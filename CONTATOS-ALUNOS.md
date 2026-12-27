@@ -15938,3 +15938,36 @@ bora! segunda a tarde eu ja tenho uma call com o marcus, parceiro meu do mvm, co
 la te mostro como o claude edita os meus, e vc me mostra esse krea
 qual horario fica bom pra vc?
 ```
+
+## RECEBIDO (27/12/2026 ~10h36; Yago Huann, o WhatsApp privado inteiro, exportado pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-27-yago-huann-wpp.txt`; o novo é de 26/12 18h16)
+- **Enviado (26/12 18h14 e 18h15), na versão do aluno:** a volta de ~18h13, com "o riser no caso" e "quase isso kkkkkk bora buscar os 4 digitos".
+- **Recebido (18h16):** "q isso riser?" e "brabo kkkk, fico feliz mano de ter ajudado".
+- **O áudio dele de 24/12 14h49 (3 s), transcrito aqui:** "Só, você botou como, mais ou menos?", à busca do aquecimento no Twitter; o aluno respondeu na hora com os termos.
+
+## RECEBIDO (27/12/2026 ~10h36; Pedro Ferraz, pelo WhatsApp, a 1ª conversa no privado, `MATERIAIS-DMS-COLADAS/2026-12-27-pedro-ferraz-wpp.txt`)
+- **26/12 15h41, minutos depois das vendas do aluno e de ele falar em assinar o HeyGen no grupo:** "Big / Se for assinar o hygen / Da ideia que te mando um link / Você ganha 200 de créditos e eu também / Criando conta pelo link". Sem resposta do aluno até a exportação.
+
+## ENVIADO (27/12/2026 ~10h36; th (th04264), pelo WhatsApp, em 27/12 das 09h53 às 09h55, pela exportação do aluno)
+- **Na versão do aluno:** "salve zika, bom dia!! / vc avisou msm kkkkk foi 6 venda ontem, e uma hj de madrugada / fiquei sem postar uns 7/9 dias, ai voltei / e os 2 videos passaram de 70k no face / bora! segunda a tarde eu tinha marcado uma call com o marcus, um maninho do mvm / ai comentei com ele que ia te chamar, mas ia te dar o salve amanhã cedo / que hrs fica bom p vc??". A parte do Claude e do Krea não foi. **A vez é do th.**
+- **O áudio dele de 26/12 14h16, transcrito aqui em 2 modelos:** "Irmão, é uma IA, viado. Deixar o rosto mais realista. Vamos entrar no Meet aí, mano, hoje ou amanhã, ou segunda. Eu tô passando ao Claude, eu quero ver com você como faz pra mim automatizar umas paradas, tá ligado? Editar os vídeos sozinhos…". Confirma o que eu tinha entendido.
+
+## SUGERIDO (27/12/2026 ~10h38; WhatsApp ao Yago Huann, a volta às 2 mensagens de 26/12 18h16 (16 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o que é o riser, com o estalo que ele mesmo pediu no grupo em 23/12 (G2412-M0056); as 2 contas novas que ele disse no grupo que ia começar em 26/12 (G2712-M0048); a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> q isso riser?
+é aquele som que vai subindo, tipo suspense
+começa junto com o hook e vai crescendo, ai no corte entra aquele estralo e ela ja começa a falar
+joga "riser sound effect" no youtube que aparece um monte
+>> brabo kkkk, fico feliz mano de ter ajudado
+tmj demais irmao!! e as 2 contas novas, ja subiu?
+```
+
+## SUGERIDO (27/12/2026 ~10h38; WhatsApp ao Pedro Ferraz, a 1ª resposta, ao convite do HeyGen de 26/12 15h41 (19 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (sem prometer o link dele: em 22/12 a volta sugerida ao Yago Huann já dizia que o aluno entraria pelo link do Yago se assinasse; o aluno ainda não decidiu o HeyGen; a pergunta é a dúvida dele, o Avatar 3 ou o 4 e o gasto; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> Da ideia que te mando um link
+opa pedro, valeu irmao!! só vi agr
+ainda to vendo se assino msm
+vc ta usando o avatar 3 ou o 4 la? gasta mt credito por video?
+```
+- **Não confundir com o Pedro⚡** (os áudios de 23/12 12h49): a busca junta os 2 pelo nome.

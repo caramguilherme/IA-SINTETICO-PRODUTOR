@@ -5,7 +5,7 @@ A 1ª coluna é o nome como aparece no grupo (vários jeitos separados por ";");
 | Como aparece no grupo | Nome no Discord | O que sabemos |
 |---|---|---|
 | Guilherme; Guilherme Caram; Você; final 4643 | Guilherme (o aluno) | |
-| Yago Huann; Yago; final 1649 | Yago Huann | admin do grupo; o mesmo nome do Discord |
+| Yago Huann; Yago; 🎰; final 1649 | Yago Huann | admin do grupo; o mesmo nome do Discord; na exportação de 27/12/2026 o nome virou só "🎰" (a DM com o final 1649 confirma) |
 | .; pablo kelson_; final 3905 | Pablo Kelson | admin do grupo; o nome está no recado do perfil ("pablo kelson_"); ~387 mensagens nas leituras do Discord e nenhuma DM nossa |
 | Thiago Caramico; final 4792 | th | o print que o th mandou na DM em 16/12 23h44 tinha uma notificação da AliExpress com "thiago.gomes caramico"; não é o Thiago (thiagomachado7196), da DM |
 | Felipe Benfica; Felps; final 4087 | Felps | na aula 39 (LegacyTalk 04, 0:49:02): "O Felps é o Felipe Benfica ou não? Ele mesmo." |

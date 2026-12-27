@@ -146,7 +146,19 @@ def chave_autor(a):
     if len(d) >= 8 and not re.search(r'[a-zA-Z]', a):
         return 'final ' + d[-4:]
     m = re.match(r'(?:n[uú]mero )?final (\d{4})$', a, re.I)
-    return 'final ' + m.group(1) if m else norm(a)
+    return 'final ' + m.group(1) if m else (norm(a) or a)  # o nome só com emoji (o Yago virou "🎰", 27/12/2026) fica como está
+
+
+def nomes_da_pessoa(a):
+    """Os outros jeitos em que a mesma pessoa já apareceu, pela linha dela no QUEM-E-QUEM.md, como saem na exportação."""
+    eu, r = chave_autor(a) if a else None, []
+    if eu and os.path.exists(QUEM):
+        for l in open(QUEM, encoding='utf-8'):
+            c = [x.strip() for x in l.strip().strip('|').split('|')]
+            jeitos = [j.strip() for j in c[0].split(';')] if l.strip().startswith('|') and len(c) >= 2 else []
+            if any(chave_autor(j) == eu for j in jeitos):
+                r += [f'{pre}{j}' for j in jeitos for pre in ('~ ', '', '~') if f'{pre}{j}' != a]
+    return r
 
 
 def sem_dado(t, conta):
@@ -246,10 +258,21 @@ def ja_lidas(msgs, antes, ult):
         corpo.append(c)
     usadas = {h for h in impressoes if h in antes}
     lidas = [h in antes for h in impressoes]
+    # quem trocou de nome no WhatsApp entre 2 exportações (27/12/2026: 278 mensagens antigas do Yago voltaram como novas)
+    outros = {au: nomes_da_pessoa(au) for au in {c[1] for c in corpo} if au}
+    vez2 = collections.Counter()
+    for i, (q, au, tx) in enumerate(corpo):
+        for nome in outros.get(au, ()):
+            k = f'{q:%Y-%m-%d %H:%M}|{nome}|{tx}'
+            vez2[k] += 1
+            h = sha(f'{k}|{vez2[k]}')[:20]
+            if not lidas[i] and h in antes and h not in usadas:
+                usadas.add(h)
+                lidas[i] = True
     for i, (q, au, tx) in enumerate(corpo):
         if lidas[i] or not ult or f'{q:%Y-%m-%d %H:%M}' > ult:
             continue
-        for d in (-1, 1):
+        for d, au in [(d, n) for d in (-1, 1) for n in [au, *outros.get(au, ())]]:
             k = f'{q + datetime.timedelta(minutes=d):%Y-%m-%d %H:%M}|{au}|{tx}'
             par = next((h for h in (sha(f'{k}|{v}')[:20] for v in range(1, 9)) if h in antes and h not in usadas), None)
             if par:
@@ -879,6 +902,33 @@ def blocos_velhos(inv):
             if digital(inv, expande(f'{b["de"]}-{b["a"]}')) != b['texto']]
 
 
+def sigilo(a):
+    """Tira do que vai para o git a mensagem com assunto pessoal de terceiro (dívida, imposto, saúde; 27/12/2026, com o repositório
+    público), DEPOIS de lida no bloco. O original fica em midia/, fora do git; a nota dela só pode ser "conversa"."""
+    P = pasta(a.pasta); inv = abre(P); bom = [digital(inv, expande(f'{b["de"]}-{b["a"]}')) == b['texto'] for b in inv['blocos']]
+    if not inv['blocos'] or not all(bom):
+        sys.exit('TRAVA: o sigilo só entra depois dos blocos lidos, com eles em dia.')
+    orig = os.path.join(P, 'midia', 'inventario-antes-do-sigilo.json')
+    if not os.path.exists(orig):
+        grava(orig, inv)
+    marca, por_id = f'[assunto pessoal, fora do git: {a.motivo}]', {m['id']: m for m in inv['mensagens']}
+    for i in [x for faixa in a.ids.split(',') for x in expande(faixa.strip())]:
+        m = por_id[i]
+        m['texto'] = marca
+        for x in m['midias']:
+            y = inv['midias'][x]
+            for k in ('modelos', 'divergencias', 'duvida', 'texto'):
+                y.pop(k, None)
+            for k in ('transcricao', 'descricao'):
+                if y.get(k):
+                    y[k] = marca
+        inv.setdefault('fora_do_git', []).append(i)
+    for b in inv['blocos']:
+        b['texto'] = digital(inv, expande(f'{b["de"]}-{b["a"]}'))
+    fecha(P, inv)
+    print(f'{len(inv["fora_do_git"])} mensagem(ns) fora do git; o original em {orig}')
+
+
 def poe_nomes(P, inv):
     mapa, mudou = quem(), False
     for k, v in inv['autores'].items():
@@ -1218,6 +1268,7 @@ def main():
     c = s.add_parser('audio'); c.add_argument('pasta'); c.add_argument('id'); c.add_argument('--texto', required=True); c.add_argument('--duvida'); c.add_argument('--corrigi'); c.set_defaults(f=audio)
     c = s.add_parser('ver'); c.add_argument('pasta'); c.set_defaults(f=ver)
     c = s.add_parser('olhei'); c.add_argument('pasta'); c.add_argument('id'); c.add_argument('--codigo', required=True); c.add_argument('--descricao', required=True); c.add_argument('--texto'); c.add_argument('--git', choices=('sim', 'nao')); c.set_defaults(f=olhei)
+    c = s.add_parser('sigilo'); c.add_argument('pasta'); c.add_argument('ids'); c.add_argument('--motivo', required=True); c.set_defaults(f=sigilo)
     c = s.add_parser('resolver'); c.add_argument('pasta'); c.add_argument('id'); c.add_argument('--motivo', required=True); c.add_argument('--mesmo-assim', action='store_true'); c.set_defaults(f=resolver)
     c = s.add_parser('link'); c.add_argument('pasta'); c.add_argument('id'); c.add_argument('--estado', choices=('aberto', 'nao-abre', 'nao-abri'), required=True); c.add_argument('--nota', required=True); c.set_defaults(f=link)
     c = s.add_parser('blocos'); c.add_argument('pasta'); c.add_argument('--de-novo', action='store_true'); c.set_defaults(f=blocos)

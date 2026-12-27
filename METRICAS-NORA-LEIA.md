@@ -1369,7 +1369,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 
 ## O nora103 no Face com 40 views na madrugada, e a 8ª venda (27/12/2026 ~10h25; dito pelo aluno, sem print)
 - **O nora103** (o hook do limão na fala gravada do nora101, espelhada, com zoom, 1,05x e outra música) tinha 40 views na madrugada de 27/12. O nora102 passou de 2.000 na madrugada em que foi ao ar.
-- **É a mesma faixa dos corpos repetidos de novembro** (16 a 26 views). Mas o Face caiu na mesma manhã, então não dá para separar as 2 coisas. A leitura que fica, com pouca certeza: as 6 mudanças não bastaram para a Página tratar como vídeo novo.
+- **É a mesma faixa dos corpos repetidos de novembro** (16 a 26 views). Mas o Face caiu na mesma manhã, então não dá para separar as 2 coisas. A leitura que fica, com pouca certeza: as 6 mudanças não bastaram para a Página tratar como vídeo novo. **Corrigido em 27/12/2026 ~10h38:** é cedo para dizer. O nora101 tinha 526 views com ~29 h e foi a 85 mil no mesmo dia; o nora103 se julga com 2 dias, e com a Página de pé.
 - **As vendas:** mais 1 na madrugada, 8 no total.
 - **Falta:** o dashboard e o placar do Hub, junto com o print do nora103.
 
