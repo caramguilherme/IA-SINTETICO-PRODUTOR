@@ -2,7 +2,15 @@
 
 O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
-## 0-AGORA (27/12/2026 ~12h24, na contatocaram; ler esta primeiro)
+## 0-AGORA (27/12/2026 ~12h24, posto em dia em 27/12/2026 ~19h55, na contatocaram; ler esta primeiro)
+**★ O QUE MUDOU DEPOIS DAS 12h24 (vale por cima do que está abaixo; 27/12/2026 ~19h55):**
+- **O nora104 (a loteria):** a 1ª tentativa do app parou em 2 de 15 clipes (o 1 e o 3). O Flow recusa a fala do take 2 (provado às 12h56). Às ~13h o aluno trocou a Fala no app por "before this year ends. But if you leave this video, you lose this blessing"; faltava trocar também dentro do "Prompt do vídeo" da Cena 2. **Não sei se o clipe 2 passou nem quantos saíram: ver com ele.** Se a frase nova for a gravada, trocar a linha 2 do `TAKES-GS-FOCUS-HUB.txt` antes da edição. O detalhe: o `COPY.md` da pasta, "A 1ª tentativa parou".
+- **O vídeo das letras espelhado, sem o hook do limão, só no Face:** entregue às ~16h57 com a legenda e o fixado (`copy-ia/2026-12-27-letras-espelhado-sem-hook/POSTAGEM-E-STORY.md`). Ele disse "vou postar ele no face agr"; **a hora do post não foi confirmada, e a linha na planilha falta.**
+- **O Insta da Nora:** às 13h05 ainda em análise (o recurso das 12h07). Sem notícia depois.
+- **A AssemblyAI na outra conta:** às ~13h01, a chave salva com "Bearer" no Prefixo, e o envio do áudio dava 401; falta esvaziar o Prefixo (o diário do `CLAUDE.md`, 12h58).
+- **O th (WhatsApp, 27/12 11h11 e 15h55):** a volta entregue às ~19h50. **A call de segunda, 28/12: 17h30, com o Marcus**, a hora que o aluno disse ao Marcus em 23/12; o th ainda não respondeu, e o Marcus ainda não confirmou de novo. Na call o th quer ver o Claude editando vídeo; não passar a ele o repositório.
+- **As automações da DM:** a do "amen" não foi confirmada como criada; precisa existir antes de postar o nora104.
+
 **A contatocaram parou no limite semanal, que renova na segunda, 28/12, às 02h. A outra conta edita o nora104.**
 1. **A branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`. **O commit vai para a branch e para a `main`** (a 1.16). O envio está autorizado sempre ("Enviar sempre", 24/12/2026 ~11h43): depois do commit, `python3 -I ferramentas-painel/trava_envio.py --ok-do-aluno "Enviar sempre"` e o push, sem perguntar e sem falar de repositório público ou privado.
 2. **Ler:** o `CLAUDE.md` inteiro (as seções 0, 1 e as entradas de 26 e 27/12 da 4), o `PENDENCIAS-DO-ALUNO.md`, e, para editar, a skill `editar-video-nora` com a `referencias/instrucao-jean-lucas.md`.
