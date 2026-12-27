@@ -793,3 +793,9 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Aprovado pelo aluno na amostra:** o som do hook ("Som aprovado") e a voz ("melhorou, da pra passar").
 - **Falta:** ele postar o story e o vídeo; as horas e os números de 24 h.
 - **Postado em 25/12/2026 às 22h49, Insta e Face; o story às 22h44, nas 2** (a Biblioteca do Face; 26/12/2026 ~09h13). Por volta da 1h de 26/12, o do Face tinha **mais de 2.000 views** e muitos comentários: em ~2 a 3 h, mais do que o recorde dos falados do Insta (o nora49, 2.043).
+
+## nora103 (o nora101 espelhado, as letras do nome), só no Face (26/12/2026 ~22h54)
+- **Por que:** o nora101 passou de 79 mil views no Face em 26/12; o espelhado de um vídeo que pegou é relato do Bruno Freitas (100 mil e 70 mil) e do Caio1094 (54 mil e 46 mil), só no Face. Aprovado pelo aluno às ~22h48 ("Sim").
+- **A edição:** `specs/pedido-nora101-espelhado.json`: a imagem espelhada; a fala, a legenda, a música e a seta iguais (a seta segue à esquerda, onde fica a foto do perfil); o "11:11 ✨" passou para a esquerda. 151,2 s, sem crédito. O QA passou, a fala saiu igual à do nora101 e a tira foi aberta.
+- **Os textos e o story:** `copy-ia/2026-12-27-letras-do-nome-espelhado/POSTAGEM-E-STORY.md` e `story-nora103.jpg` (o story vai nas 2 redes).
+- **A medir:** com 24 h, contra o nora101 na mesma idade (526 com 29 h) e com 48 h. Falta: a hora em que subiu.
