@@ -100,3 +100,8 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 - **Aqui o "aparelho antigo" (o Gustavo e o briza) não explica.** O que sobra é a rede: o Wi-Fi da pessoa ou o provedor barrando o endereço de rastreio (hipótese minha, sem prova).
 - **O teste, só para quem mandar este erro e tiver sinal de celular:** desligar o Wi-Fi por um minuto e tocar no link de novo. Se abrir, é a rede. Não volta para a mensagem automática (às 15h04 confundiu quem só tem Wi-Fi).
 - **Para a Appyon, em 28/12:** os 2 prints iguais, com a hora.
+
+## 27/12/2026 ~10h25: a 3ª manhã de queda com ela ligada
+O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA.md`). A decisão dele de 26/12 ~09h09 (deixar ligada) foi tomada depois da 2ª; a 3ª é fato novo, e a pergunta volta a ele 1 vez, quando o Face voltar. **As opções:** desligar e deixar o link no comentário fixado e no story; ou ligar só depois de tirar a Página do perfil pessoal.
+**A pessoa que comentou que queria morrer (26/12, 18h17):** a mensagem de apoio não foi, e o comentário não foi mais achado. Quando o Face voltar, procurar o nome na Caixa de entrada.
+

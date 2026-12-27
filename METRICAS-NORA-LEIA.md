@@ -1367,6 +1367,12 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os 2 somam** 158.627 views, 1.115 seguidores e 3.736 comentários. Os outros quase não mexeram: nora100 448, nora99 319, aq05 2.619, nora98 69, nora93 79.
 - **O story novo no Face em 27/12 às 00h37.** A Página aceita post, mesmo com o aviso do perfil.
 
+## O nora103 no Face com 40 views na madrugada, e a 8ª venda (27/12/2026 ~10h25; dito pelo aluno, sem print)
+- **O nora103** (o hook do limão na fala gravada do nora101, espelhada, com zoom, 1,05x e outra música) tinha 40 views na madrugada de 27/12. O nora102 passou de 2.000 na madrugada em que foi ao ar.
+- **É a mesma faixa dos corpos repetidos de novembro** (16 a 26 views). Mas o Face caiu na mesma manhã, então não dá para separar as 2 coisas. A leitura que fica, com pouca certeza: as 6 mudanças não bastaram para a Página tratar como vídeo novo.
+- **As vendas:** mais 1 na madrugada, 8 no total.
+- **Falta:** o dashboard e o placar do Hub, junto com o print do nora103.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
