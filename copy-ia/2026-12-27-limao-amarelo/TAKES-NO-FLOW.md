@@ -1,6 +1,7 @@
 # Os takes do nora104 no Flow (27/12/2026)
 
 **A conta dos créditos (o `FATOS`, a tabela de 18/11 e a de 12/11):** no Omni 1.2 Flash, 720p custa 3 créditos por segundo (10 s = 30: cada conta de 50 faz 16 s, e as 8 fazem 128 s); 360p custa 10 créditos por 10 s, e baixar em 720p não cobrava. A copy inteira tem ~120 s de fala em 20 takes: em 720p não cabe nem encurtada; em 360p são 200 créditos, e sobram 200 para o hook e o 2º vídeo.
+**27/12/2026 ~01h02: o teste saiu, por decisão do aluno** ("nao vou testar e gastar credito no flow / vamos fazer pela ferramenta do gu, mas dps"); o que segue fica de reserva.
 **O teste primeiro:** 1 take em 360p, o 3, que a Nora já falou igual no nora102 (dá para comparar a voz). O aluno não gostou do 360p em 18/11, com a avatar antiga.
 **No Flow:** Omni 1.2 Flash, 360p, 10 s, x1, 9:16; a `imagem-nora.webp` como quadro inicial.
 
