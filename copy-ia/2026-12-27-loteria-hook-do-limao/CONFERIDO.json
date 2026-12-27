@@ -1,0 +1,24 @@
+{
+ "takes_sha1": "5d127f85e42aa4675833aa87ad7fb48145484cc3",
+ "quando": "27/12/2026 11h29",
+ "viral": "/home/user/IA-SINTETICO-PRODUTOR/referencias-virais/2026-12-24-mineracao/transcricoes/m02.txt",
+ "bloco": null,
+ "postagem": "2026-12-27",
+ "trocas": [
+  {
+   "de": "Tap my profile picture and go to my stories.",
+   "para": "Go to my stories.",
+   "motivo": "o Flow recusa o tap my profile picture falado (25/12/2026); vai escrito na tela, como no nora102"
+  }
+ ],
+ "manter": [],
+ "repete": {
+  "lugar": 3,
+  "contas": 2,
+  "videos": 2,
+  "conta": "@oliviabennetmanifest",
+  "views": 408000
+ },
+ "fora_da_lista": "o aluno, 27/12/2026 ~11h26: a loteria, com o hook do limao que ja temos pra nao ter que fazer video de hook, ja usa o que temos",
+ "max_palavras": 25
+}

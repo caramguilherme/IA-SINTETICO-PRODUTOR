@@ -1,4 +1,4 @@
-# O nora104: a copy do limão, com o limão amarelo e outra cozinha (27/12/2026)
+# O nora105 (era o nora104 até 27/12/2026 ~11h30): a copy do limão, com o limão amarelo e outra cozinha (27/12/2026)
 
 **27/12/2026 ~11h16: volta a ser o próximo** (o R1 da `FILA`). Sugestão, espera o ok do aluno: trocar a imagem pela cena do m03 (debruçada na bancada, o suéter preto, a cozinha branca, o dedo apontando), que foi o que a criadora manteve.
 
