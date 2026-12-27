@@ -1385,6 +1385,20 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O limão é o que mais vale repetir:** segura o dobro do tempo, 2,5 vezes mais gente no 1º minuto e 3,3 vezes mais comentários por view.
 - **O plano:** o R1 da `FILA`.
 
+## 27/12/2026 ~20h57, o Face: o espelhado sem o hook andou (383 views em ~2 h 25), e o nora103 segue parado (o print da Biblioteca das ~20h55; `MATERIAIS-PRINTS-METRICAS-27-12/face-biblioteca-2055.png`)
+| Vídeo | Vida | Views | 3 s | 1 min | Média | Comentários | Por mil views | Seguidores |
+|---|---|---|---|---|---|---|---|---|
+| nora101-espelhado (só no Face, 27/12 18h30) | ~2 h 25 | 383 | 36% | 3,7% | 13 s | 4 | 10 | 0 |
+| nora103, o hook do limão + a gravação das letras | ~20 h | 70 | 41% | 2,9% | 10 s | 1 | | 0 |
+| nora102, o limão | ~46 h | 75.653 | 65% | 15,8% | 33 s | 2.824 | 37 | 693 |
+| nora101, as letras | ~65 h | 88.870 | 50% | 6,4% | 17 s | 1.022 | 11 | 448 |
+- **O espelhado é o 2º começo mais rápido da Página**, entre os que têm leitura de até ~4 h na planilha: só o nora102 foi mais rápido (mais de 2.000 em ~2 h, de cabeça); os outros ficaram em até 285. O próprio nora101 tinha 526 com 29 h.
+- **Vai contra o que eu dizia** (27/12 ~00h42, "o só espelhado não vai", pelos corpos repetidos de 26 e 23 views). Com 1 vídeo e 2 h, é pista, não prova. O nora103, com o mesmo corpo e mais mudanças, ficou em 70.
+- **O ponto fraco dele:** 36% passam dos 3 s, contra 50% do original; a média é de 13 s, contra 17 s.
+- **Os 2 fortes seguem quase parados:** em ~9 h 45, o limão ganhou 1.546 views e as letras, 973.
+- **O story no Face:** 29 views, 26 pessoas; vence em 28/12, 00h37.
+- **A régua do espelhado:** 28/12, 18h30.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
