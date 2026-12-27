@@ -38,6 +38,11 @@ O hook com "be careful / this only works once..." e o som aprovado; o "222" no a
 - **O C002 (o nora102) voltou a rascunho antes:** estava "aprovado", com 4 clipes por fazer, e entraria na fila gastando até 96 créditos. **Antes de ligar a fila, olhar se há roteiro antigo "aprovado".**
 - **A olhar nos primeiros clipes:** se a câmera fica parada, a voz igual à dos vídeos postados e o limão na mão.
 
+## A 1ª tentativa parou em 2 de 15 clipes (27/12/2026, 12h47)
+- **O log:** a 1ª tentativa (12h15 a 12h47, na Conta 3) fez os takes 1 e 3 e disse "Geração incompleta: faltam 13 clipes"; às 12h47 começou a 2ª, na Conta 4, pelo take 2. O gasto na tela: 48 créditos, 2 clipes.
+- **2 causas possíveis, sem prova ainda:** (1) o crédito da conta acabou (50 = 2 clipes), e o app não troca de conta no meio (o Victor Hugo, 24/12); a cada tentativa nova ele pega a conta seguinte; (2) o Flow recusa a fala do take 2 (aparece "FLOW_GEN_VIDEO retornou sem base64" uns 8 min depois de "devolveu só o mediaId", como nos takes 19 a 21 do nora102). O take 3 saiu e o 2 não: por isso a recusa do 2 é provável.
+- **Falta:** as linhas de erro do log da 1ª tentativa.
+
 ## A edição, passo a passo (para quem for editar, em qualquer conta; 27/12/2026 ~12h24)
 1. **As ferramentas:** `python3 -I ferramentas-painel/ferramentas/checar_edicao.py` e instalar o que faltar (o aluno já aprovou: faster-whisper, opencv-python-headless 4.14.0.94, gdown, scipy, librosa, soundfile). As músicas: `python3 -I ferramentas-painel/ferramentas/musicas/baixar.py`.
 2. **O vídeo:** o V03 final do app, do Drive dele (e a pasta dos clipes, para trocar um take). O app já entrega em 1,05x.
