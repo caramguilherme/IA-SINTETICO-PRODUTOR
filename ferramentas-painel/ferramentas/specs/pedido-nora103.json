@@ -2,7 +2,7 @@
  "nome": "nora103",
  "o_que_e": "a ideia do aluno (27/12/2026 ~00h37): o hook do limão (o do nora102) na frente da copy das letras do nome (o nora101), com a imagem da fala espelhada; só no Face",
  "entradas": [
-  "/tmp/claude-0/s/226976155520/scratchpad/nora103/corpo-var.mp4"
+  "/tmp/claude-0/s/226976155520/scratchpad/nora103/corpo-certo.mov"
  ],
  "o_ritmo": "a fala do nora101 a 1,05x (vídeo e voz, sem mudar o tom)",
  "copy": "copy-ia/2026-12-24-letras-do-nome/TAKES-GS-FOCUS-HUB.txt",
@@ -31,7 +31,7 @@
  ],
  "cta_frase": "tap my profile picture",
  "cortes_a_mao": {
-  "corpo-var.mp4": [
+  "corpo-certo.mov": [
    [
     103.821,
     104.041
