@@ -6,7 +6,7 @@ Responda pelo número ou pelo nome do item.
 
 ## ★ HOJE, 27/12/2026 (~12h24), na troca de conta
 0. **Posto em dia em 27/12/2026 ~20h42:** [FEITO] o clipe 2 passou e os 15 estão saindo; [FEITO] o Insta da Nora voltou; a call com o th é hoje, e ele chama o Marcus. **Falta:** a hora em que o vídeo das letras espelhado subiu no Face ("dps mando"); contar o que saiu da call.
-0. **A chave da AssemblyAI (27/12/2026 ~13h01):** salva nesta conta, mas com "Bearer" no Prefixo; esvaziar o Prefixo no menu do ambiente → Edit → Network secrets → AssemblyAI. Até lá, a legenda sai pela transcrição grátis.
+0. **[FEITO, 27/12/2026 ~20h51] A chave da AssemblyAI** funciona nesta conta (o Prefixo vazio; o envio do áudio passou).
 1. **O vídeo da loteria (nora104):** quando os 15 clipes acabarem, o vídeo final e a pasta dos clipes no Drive, e o link na conta nova.
 2. **A automação do "amen"** no Messenger, antes de postar (o texto no `DM-AUTOMATICA-FACE.md`, "Automação 3").
 3. **O Insta da Nora voltou (27/12/2026 ~20h42):** até a noite de 28/12, só post e story; depois, trocar a senha dele e a do Gmail dela.
