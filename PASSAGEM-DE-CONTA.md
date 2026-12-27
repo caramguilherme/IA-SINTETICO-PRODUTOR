@@ -43,24 +43,35 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 - **A pausa do limite de 5 horas** (volta no mesmo dia): na outra conta, o que o aluno pedir. Levar os dados do Hub (abaixo); não criar agentes. Abrir a sessão no ambiente "ia-sintetico-produtor".
 - **A troca de semana** (o limite semanal acabou): os 2 prompts abaixo e o passo a passo da conta nova.
 
-## Os 2 prompts da troca (17/12/2026 ~15h36; o aluno: "que prompt eu posso usar pra te mandar quando eu for trocar de conta? que seja algo que eu possa usar, independente do dia")
-**Na conta velha, antes de sair (aos ~98% do limite semanal):**
+## Os 2 prompts da troca (refeitos em 27/12/2026 ~12h48; o aluno: "outro pra deixar salvo toda vez que for mudar de conta, pra eu mandar e vc saber tudo que precisa fazer, pra salvar tudo no github, e nao ficar nada pra tras")
+**O de sair, na conta que está acabando (o ideal é antes dos ~90% do limite, porque a conferência também gasta):**
 ```
-Vou trocar de conta agora. Antes, deixa tudo pronto para a conta nova:
-1. Passa os dados do Hub desta conta para o git, com o hub_troca.py, até dar "TUDO IGUAL".
-2. Escreve no PASSAGEM-DE-CONTA.md um bloco 0-AGORA novo, com a data de hoje: o que foi feito desde a última troca, o que ficou em andamento e o passo a passo da conta nova.
-3. Põe em dia a seção 1 do CLAUDE.md, o topo do PENDENCIAS-DO-ALUNO.md, as conversas dos alunos no CONTATOS e o quadro vivo do COMUNIDADE.
-4. Confere que está salvo no git tudo o que conversamos desde a última troca: as copies e os roteiros (copy-ia/), as minerações e os sons (referencias-virais/ e a galeria), os hooks e os prompts de imagem, as métricas (o METRICAS-NORA.csv e o METRICAS-NORA-LEIA.md), a FILA, o FATOS, as LICOES, as regras, as travas e as skills. O que estiver só na conversa, salva agora.
-5. Confere que os .py e os .js funcionam, faz commit e push na branch e iguala a main.
-Me diz em 3 linhas o que ficou feito e o que só a conta nova consegue fazer.
+Vou trocar de conta. Deixa tudo pronto para a outra conta continuar sem perder nada. Faz nesta ordem e só me diz que está salvo depois de conferir:
+
+1. PRIMEIRO, faz commit e envia para o GitHub (branch e main) o que já tem, porque o limite pode acabar no meio.
+2. Roda o ferramentas-painel/conferir_passagem.py: ele compara tudo o que eu colei aqui e as respostas que você me sugeriu com o que está salvo. Completa o que faltar das conversas com alunos, do WhatsApp, dos canais e do fórum do Discord, das respostas prontas e das minhas decisões.
+3. Procura o que existe só nesta máquina e a outra conta vai precisar: hook, imagem, voz de referência, pedido de edição, prompt, script. Põe no GitHub.
+4. Põe em dia: CLAUDE.md (a seção 1 e o diário), PENDENCIAS-DO-ALUNO, FATOS-DO-ALUNO, CONTATOS-ALUNOS, o quadro dos alunos no COMUNIDADE, o ASSUNTOS-POR-ALUNO (roda o assuntos_por_aluno.py), a FILA, as métricas, o dashboard, as regras, as skills e o LEIA-TUDO-ANTES.
+5. Leva o Hub para o GitHub com o hub_troca.py, até dar "TUDO IGUAL".
+6. Escreve um 0-AGORA novo no PASSAGEM-DE-CONTA.md: onde paramos, o próximo passo explicado um por um, o que eu já aprovei e não é para mudar, o que falta de mim, o que só a outra conta resolve e até que hora o Discord e o grupo foram lidos.
+7. Testa numa cópia limpa do projeto, como a outra conta vai receber: os arquivos do trabalho de agora existem, as músicas baixam, os testes e as travas passam.
+8. Confere que a branch, a main e o GitHub estão iguais e que não sobrou nada sem salvar.
+9. Não põe no GitHub senha, chave, dado pessoal nem o que alguém me pediu segredo. Me diz o que ficou de fora e por quê.
+
+No fim, me responde curto: o que estava faltando e entrou agora, o que ficou de fora, o que eu preciso fazer, e o PROMPT PRONTO para eu colar na outra conta, já com o trabalho do momento e com as chaves que ela vai ter que me pedir.
 ```
-**Na conta nova, a 1ª mensagem:**
+**O de chegar, na conta nova (o genérico; o de sair já entrega um com o trabalho do momento):**
 ```
 Continuar o projeto da Nora, que vem de outra conta do Claude.
+
 1. Use a branch claude/lucid-planck-zz5ob8: faça git fetch origin claude/lucid-planck-zz5ob8 e git merge --ff-only FETCH_HEAD antes de tudo.
-2. Leia o CLAUDE.md inteiro e o PASSAGEM-DE-CONTA.md, o bloco 0-AGORA mais recente, e siga a ordem dele: o ambiente, o Hub (trazer os dados do git com o hub_troca.py, até dar "TUDO IGUAL"), os agentes (só quando eu pedir) e o PENDENCIAS-DO-ALUNO.md.
-3. Me responda em até 5 linhas: onde estamos, o que foi ao ar por último, o que ficou em andamento e qual é o próximo passo. E me manda o link do Hub desta conta.
+2. Leia o CLAUDE.md inteiro, o 0-AGORA do PASSAGEM-DE-CONTA.md e o PENDENCIAS-DO-ALUNO.md, e siga a ordem do 0-AGORA.
+3. Confira o ambiente: a internet abre o Drive e o Hugging Face, as ferramentas da edição estão instaladas (checar_edicao.py; instale as que eu já aprovei) e as minhas músicas baixam (baixar.py).
+4. A chave da AssemblyAI não vem sozinha: teste e, se não funcionar, abra o formulário seguro para mim (api.assemblyai.com, cabeçalho Authorization, Prefixo VAZIO), me explique onde pegar a chave e teste depois. Não me peça a chave no chat nem escreva ela em arquivo.
+5. Traga os dados do Hub com o hub_troca.py, até dar "TUDO IGUAL", e me mande o link do Hub desta conta.
+6. Me responda em até 5 linhas: onde estamos, o que falta de mim e qual é o próximo passo.
 ```
+**O que a troca de 27/12/2026 ensinou:** eu disse que estava tudo salvo, e não estava: o hook, a voz e o pedido de edição só existiam na máquina, uma conversa estava pela metade, as respostas às pessoas do Face não tinham entrado, e 70 menções a assuntos estavam fora da lista. Por isso o passo 2 é uma ferramenta, e não a memória. E o que alguém pediu segredo quase foi junto: reler o que entra antes do commit.
 
 ## Na conta nova, o passo a passo
 1. `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD` (se o clone for raso, `git fetch --unshallow` antes de comparar com a `main`).
