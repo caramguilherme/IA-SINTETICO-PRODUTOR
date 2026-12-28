@@ -50,6 +50,19 @@ OBVIAS = [
      'perguntar se a ferramenta do Gustavo usa o Flow ou o Muse: ela é o Flow + o Muse (só aceita os 2)'),
 ]
 
+# O 2x (28/12/2026 ~00h19; o aluno: "nao tem que deixar assunto nenhum pra call, temos que perguntar na conversa do discord
+# pra termos a resposta do que ele falou salva aqui, no historico"). O erro: "ai a gente ve junto esse avatar 3" na volta ao Marcus.
+_VERBO = r'(a gente (ja )?(ve|fala|conversa|olha|resolve)|(te|lhe) (pergunto|explico|conto|mostro|falo)|(me|nos) (explica|conta|mostra|fala|ensina)|(vc|voce) (me |nos )?(explica|conta|mostra|ensina|fala)|deixa(mos)?|guard(o|a|amos)|falamos|conversamos)'
+PRA_CALL = (rf'\bcall\b.*\b{_VERBO}\b', rf'\b{_VERBO}\b.*\b(na|pra|para a|pela|nossa) (nossa )?call\b')
+
+
+def adia_pra_call(linha, anterior=''):
+    """True se a linha deixa um assunto para a call, no lugar de perguntar na DM (o 2x). Marcar a call pode."""
+    l, a = norm(linha).strip(), norm(anterior).strip()
+    if any(re.search(p, l) for p in PRA_CALL):
+        return True
+    return bool(re.search(r'\bcall\b', a) and re.match(rf'(e )?(ai|la|dai)\b.*\b{_VERBO}\b', l))
+
 
 
 def e_o_aluno(nome):
@@ -660,6 +673,12 @@ def main():
             trava = True
             obvias_vistas.add(l)
             print(f'\nPERGUNTA OU PEDIDO QUE NÃO SE FAZ (nem com --manter): "{l}": {obvia}')
+    ant = ''
+    for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:
+        if adia_pra_call(l, ant):
+            trava = True
+            print(f'\nASSUNTO DEIXADO PRA CALL (o 2x, nem com --manter): "{l}". Pergunte aqui, na DM: a resposta tem de ficar salva. Marcar a hora da call pode.')
+        ant = l
     # O --manter só depois do alarme e o motivo com "nunca" conferido (22/12/2026, o 2 e o 3 das mudanças aprovadas; o erro
     # no th: o --manter já na 1ª rodada, com o motivo "no Face… nunca", e ele tinha dito "tenho os 3 / story / comentario /
     # e dm" em 19/12). Cada alarme fica guardado em fichas/.alarmes.json; um --manter sem o alarme antes, ou para uma

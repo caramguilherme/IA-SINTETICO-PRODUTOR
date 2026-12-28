@@ -70,6 +70,10 @@ def main():
                              '" não passou no conferir_volta.py com este texto exato. Rode o conferir_volta.py com ele e só salve depois de ler "passou".')
             i = j
         i += 1
+    # 1b. assunto guardado para a call (28/12/2026, o 2x): a pergunta sai na DM, para a resposta ficar salva
+    for l in novas:
+        if re.match(r'\s*- \*\*(Para|Perguntar na|Ficam? para) (a )?call\b', l):
+            erros.append(f'ASSUNTO DEIXADO PRA CALL (o 2x): "{l[:90]}". Ponha em "- **Próximas perguntas, na DM:**".')
     # 2. a hora dos títulos
     now = agora()
     for l in novas:
