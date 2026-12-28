@@ -275,4 +275,5 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `MATERIAIS-NORA-V5/nora-v5b-blueprint.png` e `nora-v5b-foto.png` (25/12/2026 ~14h38): a folha e a foto da Nora em uso.
 - `ferramentas-painel/conferir_prompt_imagem.py` (25/12/2026 ~14h51): a trava do prompt da imagem na cópia de um viral (a 9.9).
 - `MATERIAIS-NORA-V5/AVATAR-NO-APP.md` (25/12/2026 ~14h56): os campos da Nora na tela Avatares do GS Focus Hub.
+- `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md` e `MENSAGEM-28-12-DM.md` (28/12/2026 ~09h51): a outra IA sobre as 2 copies e a DM automática, a conferência, a mensagem com as 2 automações e a 2ª linha nova sugerida para a "222".
 - `ASSUNTOS-POR-ALUNO.md` (27/12/2026 ~12h44): por assunto prioritário, quem já falou e quem falta, das conversas salvas; feito pelo `ferramentas-painel/assuntos_por_aluno.py`.
