@@ -1596,6 +1596,12 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O efeito no clique:** a DM parece chegar em 52% do público dele, contra ~84% nos outros 2.
 - **A decisão dos países:** não mexer hoje; o espelhado foi postado antes de abrir a Página e pega os 2 jeitos misturados. O próximo vídeo, postado inteiro com os 20 países, é o que responde. Dos novos, 1 venda até aqui (a Suécia).
 
+## 28/12/2026 ~17h31, 360 cliques no dia, e os países ficam ou não (o aluno, em texto: "Fez 2 vendas pra europa, mas deu 35% dos eua e teve so 360 cliques hj")
+- **O clique quase parou:** 321 às ~13h28, 360 às ~17h30: ~10 por hora (eram ~54). As 200 a 300 a mais que a minha conta das ~13h34 pedia para 1 ou 2 vendas não vieram. 3 vendas em 360 cliques: 120 por venda, melhor que o sábado (170).
+- **Das 2 vendas da Europa, só a Suécia é país novo;** o Reino Unido já estava nos 5 de antes. Por views, pela conta das ~13h36: os novos, 1 venda em ~15,6 mil; os 5 de antes, 2 em ~83,8 mil. É 1 venda só: não prova.
+- **Tirar o tier 2 não traz os 70% de volta:** sem os novos, os EUA iriam a ~41%.
+- **O que segura o clique é a copy:** as letras dão ~4 cliques por mil views, o limão deu ~11.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
