@@ -18,7 +18,7 @@ Does your name start with A, J, M, K, C, E, S, L, R, T or H? Then stay until the
 Tell me what you are calling into your life: money, love, peace or purpose.
 #manifestation #1111 #abundance
 
-**Comentário fixado (o link FACE inteiro, sem a prévia; a edição sugerida em 28/12/2026 ~09h34, para quem comentou e não recebeu a DM):** Commented 222 but my message didn't reach you? Your frequency aligner is right here ✨ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+**Comentário fixado (o link FACE inteiro, sem a prévia; no ar desde 28/12/2026 ~09h35, para quem comentou e não recebeu a DM):** Commented 222 but my message didn't reach you? Your frequency aligner is right here ✨ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 
 ## Story (novo, 28/12/2026 ~00h39, pedido do aluno: "imagem e texto novo do story / nao quero repetir o ultimo"; `story-2812-sala.jpg`, com o texto já posto; o aluno só cola o adesivo de link)
 **A imagem:** a Nora na sala, com o suéter verde (a `MATERIAIS-NORA-V5/nora-v5b-foto.png`, levada de 756×1344 a 1080×1920), que nunca foi story. A do limão amarelo ficou guardada para o vídeo dela.
