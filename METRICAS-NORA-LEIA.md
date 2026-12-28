@@ -1440,7 +1440,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 | 45+ | 89% | 93% | 89% |
 | EUA | 38,7% | 65,5% | 76,7% |
 - **★ O público separa os 2:** o limão vai para mulher (~94%); as letras, mais para homem (~60%), 65+. O mesmo vídeo espelhado está em ~64% de mulheres.
-- **★ As vendas de 26/12 apontam para o limão:** 5 das 7 saíram até as 17h48, quando o limão tinha quase 60 mil views e as letras, ~7 mil (medido no gráfico). Enquanto as letras iam de ~16 mil (18h58) a 79 mil (22h44), saiu 1 (a das 23h44), e os cliques foram de 873 a 1.154. Poucas vendas e o Tracker não separa: é pista forte, não prova. Bate com o Marcus (DM, 22/12 09h16): a conta dele que ia "so pros veio (homem)" "n compra muito" (a Ju do suporte).
+- **★ As vendas de 26/12 apontam para o limão:** 5 das 7 saíram até as 17h48, quando o limão tinha quase 60 mil views e as letras, ~7 mil (medido no gráfico). Enquanto as letras iam de ~16 mil (18h58) a 79 mil (22h44), saiu 1 (a das 23h36, pela lista de vendas da Appyon de 28/12; aqui dizia 23h44, a hora da mensagem no grupo), e os cliques foram de 873 a 1.154. Poucas vendas e o Tracker não separa: é pista forte, não prova. Bate com o Marcus (DM, 22/12 09h16): a conta dele que ia "so pros veio (homem)" "n compra muito" (a Ju do suporte).
 - **A subida dura ~6 a 8 h:** o limão subiu de ~13h30 a ~20h40 de 26/12 e as letras, de ~17h a ~0h20; depois, quase nada. O espelhado passou de 10 mil às ~08h10: no mesmo desenho, freia entre ~14h e ~16h.
 - **O ritmo do espelhado é o das letras** (de 10 a 20 mil em ~1 h 15; o limão foi de 11 a ~47 mil em ~1 h). **A aposta:** fechar perto das letras (~80 a 90 mil); passar o limão em views é possível, em venda por view, não. Corrige o "pode passar os dois em views" das ~09h30, dito antes de medir o ritmo.
 - **A Página aberta já rende um pouco:** o limão tem 0,8% da Irlanda (~600 views), que não entrava antes da 0h39 de 28/12.
@@ -1484,6 +1484,22 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 ## 28/12/2026 10h27, a 3ª venda do dia, da Nova Zelândia: 12 no total (o aluno, por escrito; anotado em 28/12/2026 ~10h28)
 - **As 11 desde sábado, por país:** Estados Unidos 6, Austrália 1, Canadá 1, Reino Unido 1, Suécia 1, Nova Zelândia 1.
 - **As 3 de hoje são todas de fora dos EUA**, com a manhã começando lá (10h27 daqui são 8h27 em Nova York). No fim de semana, 6 das 8 foram dos EUA. A Nova Zelândia já estava aberta antes de 28/12 (é um dos 5 países de antes).
+
+## 28/12/2026 ~10h30, a lista de vendas com a hora e o valor, e o país de cada uma (a lista colada pelo aluno; o print dos países, `MATERIAIS-PRINTS-METRICAS-28-12/tracker-paises-tempo-todo.png`)
+| Dia e hora | Comissão | País |
+|---|---|---|
+| 28/12 10h27 | R$ 72,48 | Nova Zelândia (o aluno) |
+| 28/12 09h46 | R$ 77,67 | Suécia (dedução: valor em dólar) |
+| 28/12 09h34 | R$ 78,36 | Reino Unido (dedução: valor em libra) |
+| 27/12 06h55 | R$ 71,98 | Austrália (dedução) |
+| 26/12 23h36, 18h03, 17h39, 16h14, 15h40 e 15h19 | R$ 77,67 cada | Estados Unidos, as 6 (dedução) |
+| 26/12 15h36 | R$ 76,95 | Canadá (dedução) |
+| 24/12 22h36 | R$ 7,37 | renovação (5%) da venda de 25/11 |
+| 25/11 00h35 | R$ 80,78 | Estados Unidos (os 7 do "Tempo todo" menos os 6 do fim de semana) |
+- **Soma: R$ 931,61**, 12 vendas de front e 1 renovação. Hoje, R$ 228,51 até as 10h27; sábado, R$ 542,97; domingo, R$ 71,98.
+- **★ O valor entrega o país:** no sábado e no domingo, 6 vendas têm o mesmo valor (R$ 77,67) e 6 foram dos EUA; as 2 de valor diferente são o Canadá e a Austrália. Entre as duas, a hora desempata: 27/12 06h55 daqui são 20h55 em Sydney e 4h55 em Toronto; 26/12 15h36 são 5h36 em Sydney e 13h36 em Toronto. Muda quando o câmbio da Appyon mudar.
+- **O print "Tempo todo":** EUA 7 (58,3%), Austrália, Canadá, Reino Unido e Nova Zelândia 1 cada; soma 11, e a 12ª é a Suécia, que não cabe no top 5.
+- **"SERA QUE AINDA HJ MELHORA?" (o aluno):** no sábado, a 1ª venda saiu às 15h19 e as 7 entre 15h19 e 23h36, depois de o vídeo acelerar; hoje já são 3 às 10h27, com o espelhado subindo e os EUA acordando. **A conta, aproximada:** as letras e o limão deram 1 venda a cada ~21 mil views (8 em ~170 mil); se o espelhado fechar em 80 a 90 mil, faltam ~55 a 65 mil, ou seja, ~3 vendas a mais nesse ritmo, e até ~6 ou 7 no ritmo desta manhã (1 a cada ~9 mil). **Contra:** no sábado eram 2 vídeos subindo, e hoje é 1; a manhã tem só 3 vendas.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
