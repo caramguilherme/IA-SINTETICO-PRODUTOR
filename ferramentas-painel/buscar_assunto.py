@@ -44,7 +44,9 @@ TEMAS = [(n.split('(')[0].strip(), p) for n, p in F.ASSUNTOS if not n.startswith
     ('trocar o avatar', r'(troc|mud)\w* (de |o |a |do |da |meu |minha )?(avatar|skin)|avatar nov|skin (nova|antiga)|apeg'),
     ('conta nova que viraliza', r'contas? nov\w+.{0,40}(viral|melhor|bomba|entreg|pega)|subo uma nova|sobe uma (conta|nova)|abrir outra|conta do zero'),
     ('proxy, IP e aparelho', r'prox(y|ies)|\bisp\b|scamal|ipqual|residencial|geelark|mesmo ip|\bwifi\b|dolphin|adspower|multilogin'),
-    ('restrição, queda e contestação', r'restri|suspens|desativ|contest|recorr|derrub|(pagina|conta|perfil|perfis|paginas)\w* .{0,25}cai|cai\w* .{0,25}(pagina|conta|perfil)|shadow|banid|bloque|voltou'),
+    ('restrição, queda e contestação', r'restri|suspens|desativ|contest|recorr|derrub|(pagina|conta|perfil|perfis|paginas)\w* .{0,25}cai|cai\w* .{0,25}(pagina|conta|perfil)|shadow|banid|bloque|voltou'
+     # 28/12/2026, a Juliana Kli: "minhas paginas perderam a recomendacao e 2 perfis foram de F" não casava com nada
+     r'|recomendac(ao|oes)|nao autentic|\b(foi|foram|vai|ir) de f\b|perd\w+ .{0,20}(paginas?|perfi[ls]|perfis|contas?)\b'),
     ('as views caíram', r'(views?|alcance|entrega|visualiza\w*)\b.{0,30}\b(cai|caiu|cair|cairam|caem|caindo|despenc\w*|baix\w*|diminu\w*|morre\w*)\b|\b(cai|caiu|cair|cairam|caem|caindo|queda)\b.{0,30}(views?|alcance|entrega)|flop'),
     ('postar na mão ou por ferramenta', r'extens(ao|oes)|agenda\w*|na mao|automatiz\w* (os )?post|business suite|buffer|postagem auto|publer|postiz'),
     ('a automação ligada ou desligada', r'automa(cao|coes|tic\w*)\b.{0,45}(ativ|ligad|deslig|\bdm\b|direct|coment|face|pagina|meta|insta|mensag)|(ativ\w*|ligad\w*|deslig\w*|sem|tem|uso|usa|usar|com|configur\w*|disparar) .{0,14}automa(cao|coes|tic)'),

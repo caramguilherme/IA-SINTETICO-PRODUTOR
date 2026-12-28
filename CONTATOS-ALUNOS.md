@@ -16060,3 +16060,28 @@ tipo prompt, foto base com a boca aberta ou fechada, passar em 4k
 aqui to vendo como deixar a qualidade boa nele, pq o pessoal fala que só mexe a boca
 ```
 - **Próximas perguntas, na DM:** (1) como esconde a repetição do Avatar 3 depois de ~30 s, e se voltou a gerar (o ★ 16); (2) se já tomou restrição de mensagem com a DM automática (o ★ 14 e o 17, perguntado em 23/12); (3) o que põe na legenda do post (o ★ 9); (4) o hook visual, como monta (o ★ 12); (5) a conta nova aberta ao mundo todo, se está viralizando mais; (6) se mudou o nome e a foto da Página de 5 mil ao trocar o avatar (perguntado em 24/12); (7) se o avatar homem foi na mesma conta; (8) como monta o Flow + HeyGen "quase no automático".
+
+
+
+## RECEBIDO (28/12/2026 ~00h29; Juliana Kli (jbklimovicz), a 1ª resposta dela, de 27/12 21h15, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-juliana-kli-00h.txt`)
+- **Enviado (20/12 22h57), na versão do aluno:** a 1ª DM do ranking ("oii ju, tudo bem?"; o parabéns pelo prêmio; quantas contas e em que rede; em que gera os vídeos; como cria as contas).
+- **Recebido (27/12 21h15; relato de 1 pessoa, regra 1.9; o ★ 15):** "to viajando entro pouco aqui"; **"Tava no face, mas minhas paginas perderam a recomendacao e 2 perfis foram de F... entao to recomeçando"**.
+- **Sem resposta (o 2l):** em que gera os vídeos (o 11) e como cria as contas (o 2n).
+- **O que ela já tinha dito no Discord (de histórico; não entra na volta, o 2t):** 05/12 10h14, 2 Páginas com as recomendações suspensas por "engajamento não autêntico"; 09/12 11h11 a 14h32, todas as Páginas de um perfil, 3 meses de gancho, a análise negada, mais de 30 mil seguidores nelas, 1 venda depois da suspensão; variava o CTA, não respondia comentário, e a DM automática ia sempre igual, com o nome da pessoa; a palavra-chave da DM eram os números de 0 a 9; perfis comprados, e uma Página perdida por não ter outro administrador.
+
+
+
+## SUGERIDO (28/12/2026 ~00h31; DM à Juliana Kli (jbklimovicz), a volta à de 27/12 21h15 (3 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (4 blocos, 6 linhas; o caso do aluno: o Face caiu 4 vezes no mês (13, 25, 26 e 27/12) e a dúvida da DM automática (o ★ 15 e o 17); em troca, os que largaram o Face depois da queda (o joaozmp e o Mattias), sem os nomes; o que ela contou só no chat não entra (o 2t); a ferramenta de novo (o 2l), com o Avatar 3 (o ★ 16); a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> to viajando entro pouco aqui
+relaxa ju, aproveita a viagem ai!!
+>> minhas paginas perderam a recomendacao e 2 perfis foram de F
+putz, q foda.. o meu face caiu 4 vezes esse mes, sorte que voltou
+fico na duvida se é a dm automatica que derruba.. vc descobriu oq foi nas tuas?
+>> entao to recomeçando
+vai recomeçar com perfil novo no face ou só no insta? uns manos aqui largaram o face dps que caiu
+>> mensagem nova
+outra duvida kkk, vc gera os videos em que? muse, flow ou heygen no avatar 3?
+```
+- **Próximas perguntas, na DM:** (1) se usa o HeyGen no Avatar 3, a qualidade na mesma hora (o macete, o prompt, a foto base, a boca, o 4k; o ★ 16); (2) quantas contas do Muse e como cria (o 2n, perguntado em 20/12); (3) se o texto da DM automática mudava por vídeo e se a Página era em perfil comprado (o ★ 17); (4) a legenda do post e o comentário fixado (o ★ 9 e o 9b); (5) a promessa de dinheiro na copy do Face (o ★ 4).
