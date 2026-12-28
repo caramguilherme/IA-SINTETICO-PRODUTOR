@@ -16306,3 +16306,27 @@ outra duvida irmao
 vc ja testou o avatar 3 do heygen? a qualidade é boa msm?
 ```
 - **Próximas perguntas, na DM:** o ★ 9b (o texto do comentário fixado) e o ★ 9 (a legenda).
+
+## RECEBIDO (28/12/2026 ~01h53; Caio1094 (caio1094_62164), as respostas de 26/12 13h03 e 13h04 às de 26/12 11h44 a 11h46, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-caio1094-01h52.txt`)
+- **Enviado (26/12 11h44 e 11h45):** a sugestão de ~11h43; e, por conta do aluno (11h46), como ele faz com as contas compradas do Muse.
+- **Recebido (13h04, à Página nova; relato de 1 pessoa, regra 1.9; o ★ 15 e o ★ 4):** "Segurando mas mano view baixou muito.. ta mto ruim / Tô uma semana sem vender então não sei axo q não deu certo lkkkkkk / Voltei hoje as copys tradicionais / Tinha tirado o seguir, curtir, compartilhar, promessa / Mas caiu MT".
+- **Recebido (13h04, a "poe oq no lugar? amor, paz, ou só corta a frase?"):** "Boto os 3 juntos" (o amor, a paz e o dinheiro, pelo que entendi; ele não disse quais são os 3).
+- **Recebido (13h03 e 13h04, às contas do Muse; o 2n):** "Sim / Só entrar na configuração / E ir na parte meta / Eu tô sem pc aqui mas dps tiro foto blz / Ai te mostro".
+- **O que fica:** **o teste dele de tirar da copy o seguir, o curtir, o compartilhar e a promessa: a Página nova ficou de pé, mas as views caíram muito e ele passou uma semana sem vender; em 26/12 voltou às copys tradicionais.** **Para a Nora:** reforça a copy 100% igual à do viral. **Falta dele:** se as views voltaram com as copys tradicionais e se a Página segurou.
+
+## SUGERIDO (28/12/2026 ~01h55; DM ao Caio1094 (caio1094_62164), a volta às de 26/12 13h04 (~37 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ 4, 15 e 17; o caso das 3 quedas contado inteiro, o 2m12; em troca, as views de hoje dos 2 vídeos com a copy igual à do viral e as 8 vendas; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`):**
+```
+>> Tô uma semana sem vender então não sei axo q não deu certo lkkkkkk
+salve irmao, desculpa a demora kkk
+pqp, foda isso
+>> Voltei hoje as copys tradicionais
+aqui segue igual ao viral, aquele de 3,3k foi pra 75k e outro fez 88k no face
+deu 8 vendas no fds
+mas liguei a dm automatica dia 25, e caiu a pagina, meu face e meu insta 3 dias seguidos
+voltou tudo no msm dia, dps de pedir analise
+a view ja subiu com as tradicionais?
+e na pagina nova vc ligou a dm automatica, ou ta só fixado e story?
+```
+- **Sem volta, de propósito:** as falas sobre as contas compradas do Muse ("dps tiro foto blz / Ai te mostro"); o aluno foi avisado.
+- **Próximas perguntas, na DM:** o ★ 16 (o Avatar 3 do HeyGen) e o ★ 9b (o texto do fixado; ele só disse que "colocava um texto").
