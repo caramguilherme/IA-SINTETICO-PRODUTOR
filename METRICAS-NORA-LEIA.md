@@ -1585,6 +1585,17 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A curva (medida no gráfico; `ler_curva.py`):** 3 s 49%, 8 s 43%, 11 s 28%, 15 s 25%, a metade 8%. Forma BODY, a mesma das 11h28. 45+ 84,8%; mulheres ~63%.
 - **Os outros:** o limão +228, as letras +380, o nora103 163 (+30) desde as 11h21. O story, 54 views, igual.
 
+## 28/12/2026 ~13h36, por que o espelhado tem 34% dos EUA (o aluno: "os outros videos estao com eua acima de 70%. esse ta com 35% ne")
+| | EUA | Reino Unido | Views dos EUA | EUA + Canadá + Austrália |
+|---|---|---|---|---|
+| Limão | 76,7% | 14,2% | ~59 mil | 84% |
+| Letras | 65,5% | 12,8% | ~61,5 mil | 84% |
+| Espelhado | 34,2% | 28,9% | ~34 mil | 52% |
+- **Os 15 países novos explicam a parte menor:** são ~16% das views (Holanda 3,9% + "outros" 15,0%, menos ~3% que as letras já tinham fora dos 4 maiores). Sem eles, os EUA seriam ~41%.
+- **A hora, a parte maior (dedução minha, com 3 vídeos):** o espelhado subiu das ~8h às ~12h daqui, 6h às 10h em Nova York e 11h às 15h em Londres; o limão, das ~14h às ~18h de sábado, meio-dia às 16h em Nova York.
+- **O efeito no clique:** a DM parece chegar em 52% do público dele, contra ~84% nos outros 2.
+- **A decisão dos países:** não mexer hoje; o espelhado foi postado antes de abrir a Página e pega os 2 jeitos misturados. O próximo vídeo, postado inteiro com os 20 países, é o que responde. Dos novos, 1 venda até aqui (a Suécia).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
