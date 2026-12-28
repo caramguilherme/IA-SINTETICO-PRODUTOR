@@ -1529,6 +1529,21 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O checkout está normal:** 1 a cada 27 cliques (a régua, ~20), e 3 vendas em 7.
 - **Olhar na próxima:** se os cliques sobem para a faixa de ~100 por hora com o atraso; se não, o gargalo é a DM.
 
+## 28/12/2026 ~11h28, os Insights do espelhado no Face: 60.725 views em ~17 h (2 prints, `MATERIAIS-PRINTS-METRICAS-28-12/espelhado-face-insights-1128-*.png`; anotado em 28/12/2026 ~11h29)
+| Por mil views | 09h27 (19.350) | 11h28 (60.725) | Letras (~78 h) | Limão (~59 h) |
+|---|---|---|---|---|
+| Comentários | 26 | 20 | 12 | 37 |
+| Reações | 36 | 31 | 22 | 49 |
+| Cliques | 17 | 14 | 10 | 34 |
+| Compartilhamentos | 2,8 | 1,8 | 1,9 | 4,7 |
+| Seguidores | 7,0 | 5,6 | 5,1 | 9,1 |
+| 20 s | 18,9% | 17,0% | 16,8% | 31,2% |
+- **Os países:** EUA 35,3% (era 38,7%), Reino Unido 27,2% (24,2%), Austrália 14,8% (18,4%), Canadá 7,4% (6,3%), **Holanda 2,9% (aberta só à 0h39 de hoje, já no top 5)**, outros 12,4%. **Erro meu às ~11h27:** eu disse que a fatia dos EUA podia subir com eles acordando; até aqui caiu. Das ~41 mil views novas, ~34% foram dos EUA e ~29% do Reino Unido.
+- **★ A conta bate com a DM:** EUA + Austrália + Canadá = 57,5% das views, e 59% dos comentários recebem a DM; Reino Unido, Holanda e outros = 42,5%, e 40% não recebem. É a melhor pista até agora de que o corte é por país, com o Reino Unido dentro. **Contra:** são views, e não comentários; os "outros" têm a Nova Zelândia; e uma pessoa com a bandeira do Reino Unido na foto recebeu.
+- **Aos 3 s, 50,5%** (23.766 em 47.045, as 2 na mesma base), igual às letras (50%): espelhar não mudou o gancho. **A curva (medida no gráfico, aproximada; `ler_curva.py`):** 3 s 52%, 8 s 43%, 11 s 27%, 15 s 23%, a metade 7%. Forma BODY, a mesma das 09h27.
+- **Quanto mais espalha, mais parecido fica com as letras** nas taxas; só comenta ~70% a mais.
+- **O público:** 45+ 87,8% (55-64 36,0%, 65+ 30,0%); mulheres ~64%.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
