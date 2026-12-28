@@ -175,7 +175,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - **Venda:** as 3 de hoje saíram antes da troca; depois, 58 cliques sem venda e 1 checkout. A 133 cliques por venda, ficar sem nenhuma em 58 acontece ~2 em cada 3 vezes.
 - **O texto mudou pouco:** o "3 seals" e o "3 cards" são da outra IA; o "What I promised you in the video" é meu. A 1ª linha e o link são os mesmos.
 - **O limite da conta:** a DM, o fixado e o story usam o link FACE; o clique não diz de onde veio.
-- **A régua:** com mais ~300 comentários, comparar de novo; abaixo de 0,11, voltar ao texto antigo.
+- **A régua:** com mais ~300 comentários, comparar de novo; abaixo de 0,11, voltar ao texto antigo. **FEITO (28/12/2026 ~13h31): 0,21 clique por comentário novo das 11h23 às 13h28 (131 cliques em ~638 comentários). O texto novo fica.**
 
 **27/12/2026 ~20h59, um "2 2" sem a DM automática** (o print do aluno, um comentário das 17h00 no vídeo das letras; tem nome e foto, fora do git): "2 2" não está nas 10 palavras da automação "222". Mandar à mão o texto 5, abaixo. **A sugestão, no notebook, junto com a criação da "amen":** trocar "222 done" por "2 2" (o limite é de 10, e as 10 estão em uso).
 

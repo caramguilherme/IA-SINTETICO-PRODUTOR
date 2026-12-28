@@ -1569,6 +1569,22 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A leitura:** muita view com pouco clique é da copy (as aulas 9 e 13, no `COMUNIDADE`), somada à DM que não chega a ~40%. Nada a mexer no post que está no ar.
 - **A planilha, o Hub e o dashboard esperam o print:** as views novas com os comentários das 11h28 dariam taxas erradas.
 
+## ★ 28/12/2026 ~13h28, o Face e o Tracker: o espelhado com 99.377 views, o recorde, e freando; 321 cliques, 9 checkouts e 3 vendas (4 prints, `MATERIAIS-PRINTS-METRICAS-28-12/*-1328*.png`; anotado em 28/12/2026 ~13h31)
+| Por mil views | Espelhado 11h28 (60.725) | Espelhado ~13h28 (99.377) | Letras (93.956) | Limão (76.925) |
+|---|---|---|---|---|
+| Comentários | 20 | 17 | 12 | 37 |
+| Reações | 31 | 27 | 22 | 49 |
+| Cliques no post | 14 | 16 | 10 | 34 |
+| Compartilhamentos | 1,8 | 2,2 | 1,9 | 4,7 |
+| Seguidores | 5,6 | 5,9 | 5,1 | 9,1 |
+| 3 s | 50,5% | 49,4% | 49,7% | 65,1% |
+- **Freou:** ~94 mil às ~12h15 (medido no gráfico), 99.377 às ~13h28: ~4 a 5 mil views por hora, contra ~30 mil antes. As colunas da Biblioteca, que atrasavam na subida, já batem com as views. É a freada esperada de manhã ("entre ~14h e ~16h"), um pouco antes.
+- **O Tracker:** 321 cliques, 313 páginas vistas, 9 checkouts, 3 vendas: 3,2 cliques por mil views, 107 por venda, 1 checkout a cada 36. Desde as 11h47, +91 cliques (~54 por hora, eram ~100) e +1 checkout: o clique cai junto com as views. Sem venda desde as 10h27, ~190 cliques; com 1 a cada 142, acontece ~26% das vezes. **Os 3 dias:** 1.657 cliques, 46 checkouts, 11 vendas (151 por venda).
+- **★ O texto novo da "222" fica:** das 11h23 às 13h28, 0,21 clique por comentário novo (131 em ~638), contra 0,11 do texto antigo e 0,15 da 1ª medida. Parte é atraso dos cliques de antes.
+- **Os países:** EUA 34,2%, Reino Unido 28,9%, Austrália 10,6%, Canadá 7,4%, Holanda 3,9%, outros 15,0%. Das ~38,7 mil views novas, ~32% dos EUA, ~32% do Reino Unido, ~4% da Austrália (madrugada lá). EUA + Austrália + Canadá, onde a DM parece chegar, caíram de 57,5% para 52,2% das views.
+- **A curva (medida no gráfico; `ler_curva.py`):** 3 s 49%, 8 s 43%, 11 s 28%, 15 s 25%, a metade 8%. Forma BODY, a mesma das 11h28. 45+ 84,8%; mulheres ~63%.
+- **Os outros:** o limão +228, as letras +380, o nora103 163 (+30) desde as 11h21. O story, 54 views, igual.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
