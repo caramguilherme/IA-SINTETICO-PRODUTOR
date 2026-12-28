@@ -230,6 +230,11 @@ It's free to watch, and the paid reading at the end is totally optional ✨
 I'm sorry things are tight right now 💜 I truly hope they get lighter for you soon.
 Take good care of yourself.
 
+**10a. Só escreveu "I got no money", logo depois do link (sugerida em 28/12/2026 ~00h40, sem link):**
+I'm sorry things are tight right now 💜
+You don't have to pay for anything, so please don't worry about that.
+I truly hope things get lighter for you soon. Take good care of yourself ✨
+
 **10b. Elogia a aparência da Nora ou fala com ela como se fosse uma mulher de verdade (sugerida em 27/12/2026 ~21h48, sem link; a decisão do link é do aluno):**
 Thank you, [nome], that's very kind of you 💜
 I want to be honest with you: Nora is an AI character, so there's no real woman in these photos.
