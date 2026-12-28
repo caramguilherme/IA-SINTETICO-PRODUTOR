@@ -1555,6 +1555,13 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O que é estimativa:** as views do limão às 18h58 (entre os ~60 mil das 17h48 e os 71 mil das 22h44) e as das letras na mesma hora (~16 mil, medido no gráfico). O Tracker não separa por vídeo.
 - **O resto da diferença** (3,4 contra ~4) cabe na DM que não chega a ~40%.
 
+## 28/12/2026 ~11h47, o Tracker: 230 cliques, 8 checkouts e 3 vendas (o print, `MATERIAIS-PRINTS-METRICAS-28-12/tracker-2812-1147.png`; anotado em 28/12/2026 ~11h47)
+- **Os cliques aceleraram:** +40 em ~24 min, ~100 por hora (eram ~64 das 10h30 às 11h23 e ~44 das 10h11 às 10h30). Era a pergunta das 11h23: parte do clique baixo era atraso, e não só a DM que não chega.
+- **Por venda e por checkout:** 77 cliques por venda; 1 checkout a cada 29. Contra o domingo inteiro (143, 2 e 1), +60,8%, +300% e +200%, como no print.
+- **Sem venda desde as 10h27,** ~100 cliques: com 1 a cada 133, acontece ~47% das vezes. Os cliques dos últimos ~20 min ainda não chegaram ao botão (aos 16:00 do vídeo).
+- **Os 3 dias somados:** 1.566 cliques, 45 checkouts e 11 vendas (142 cliques por venda).
+- **O texto novo da "222":** o clique por hora subiu com ele no ar. A conta por comentário espera o número de comentários desta hora (a Biblioteca).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
