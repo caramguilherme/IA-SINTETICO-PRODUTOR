@@ -35,3 +35,6 @@ Open it here 👇
 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 
 If the page doesn't load, copy the link and open it in Chrome or Safari. Still nothing? Reply YES 💜
+
+# A 3ª resposta dela, sobre o texto final (colada pelo aluno, 28/12/2026 ~09h55)
+Aprova o texto ("Pode colar ela mesmo") e dá 1 ajuste opcional: "The frequency activator / manifestation anchor I mentioned is inside your 2027 message, and it starts with 3 cards." **Não entra:** a mesma mensagem sai para todos os posts, e cada vídeo promete uma coisa só; com a barra, a pessoa lê um nome que não ouviu, e fica com cara de modelo. O texto final segue o de cima.
