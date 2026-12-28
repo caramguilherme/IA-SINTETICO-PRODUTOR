@@ -167,6 +167,9 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 
 **28/12/2026 ~10h59, mais uma pessoa que não abre o link, na "amen"** ("No can't open", às ~10h55; o print tem nome e foto, fora do git): vai o texto 1 das respostas prontas, uma vez só. **E o espaço antes da vírgula é de verdade:** a mensagem que chegou diz "[nome] , your amen was received". Tirar nas automações "amen" e "222" quando ele abrir; é só detalhe.
 
+**28/12/2026 ~11h05, não há opção de país na automação** (a pergunta do João Vitor no grupo; conferido na tela inteira da "222" e na lista das automações, coladas pelo aluno): dá para mexer no nome, no canal, nas palavras, na mensagem, na mídia e na resposta ao comentário. **As 3 ("amen", "money" e "222") seguem na lista**, ~10 h 30 depois de abrir os países da Europa: na Marcela (06/11) o "comentar para enviar" sumiu do menu. O texto colado não diz quais estão ligadas.
+**Guardado, sem fazer:** a lista oferece "Palavras-chave personalizadas" ("Responda a uma mensagem que contiver palavras-chave específicas"): serviria para responder sozinha o "YES" de quem não abriu o link, com o texto 1. Só se vier "yes" demais.
+
 **27/12/2026 ~20h59, um "2 2" sem a DM automática** (o print do aluno, um comentário das 17h00 no vídeo das letras; tem nome e foto, fora do git): "2 2" não está nas 10 palavras da automação "222". Mandar à mão o texto 5, abaixo. **A sugestão, no notebook, junto com a criação da "amen":** trocar "222 done" por "2 2" (o limite é de 10, e as 10 estão em uso).
 
 **★ 28/12/2026 ~09h34, no espelhado, a maioria do print não recebeu a DM** (o aluno: "muita gente nao ta recebendo a dm, e ta comentando certo"; "uns recebem, os outros nao"; o print tem nomes e fotos, fora do git): dos 6 "222" inteiros na tela, de 3 a 4 minutos antes, 2 receberam ("See Chat") e 4 não ("Enviar mensagem"). No limão, 8 de 9 (26/12, 09h14) e 8 de 11 (17h45) recebiam.

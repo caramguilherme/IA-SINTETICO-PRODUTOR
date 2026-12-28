@@ -16853,3 +16853,23 @@ vc poe algum prompt de movimento pro avatar, ou so a imagem e a voz ja fica bom?
 
 ## ENVIADO (28/12/2026 ~03h14; as 12 retomadas do HeyGen: Mary, Adão Gomes, joaozmp, Davi Lopes, Raissa Cedro, Ricardo Júnior, Guilherme Garbellotto, BH Scale, Vitor Kretzer, Chefinho, gustavintrem e Felps; o aluno: "mandei pra todos eles")
 - **Enviado:** os textos das SUGERIDO de ~02h54 e, para o BH Scale, o Vitor Kretzer e o Felps, os de ~03h08. Se ele mudou alguma palavra, aparece quando ele colar a conversa. A vez é deles.
+
+
+## RECEBIDO (28/12/2026 ~11h05; o grupo do WhatsApp, João Vitor, 28/12/2026 11h00, o print do aluno)
+- **O aluno contou no grupo (10h55 e 10h56):** a Meta não manda a DM automática para europeus; pôs países novos na madrugada, vêm muitos comentários deles e a DM não vai; só vai para EUA, Canadá, etc.
+- **Recebido (11h00):** "Isso não tem como editar lá?".
+- **O que fica:** nada dele ainda sobre a DM automática (os itens 14 e 17 da ficha).
+
+
+## SUGERIDO (28/12/2026 ~11h05; o grupo do WhatsApp, a resposta ao João Vitor; conta como enviada, o 2r)
+- **Sugerido (a pergunta dele e, em troca, o ★ 14 e a DM na Europa; a ficha, a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> Isso não tem como editar lá?
+nao tem mano, olhei la e nao tem opção de pais
+so da pra mexer nas palavras e na msg
+mas mandando na mao vai normal
+a meta nao explica o motivo, a europa é o q eu acho ne kkk
+vc usa a dm automatica no face?
+se sim, chega pra quem é da europa?
+```
+
