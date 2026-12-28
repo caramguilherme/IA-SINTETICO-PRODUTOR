@@ -170,6 +170,13 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 **28/12/2026 ~11h05, não há opção de país na automação** (a pergunta do João Vitor no grupo; conferido na tela inteira da "222" e na lista das automações, coladas pelo aluno): dá para mexer no nome, no canal, nas palavras, na mensagem, na mídia e na resposta ao comentário. **As 3 ("amen", "money" e "222") seguem na lista**, ~10 h 30 depois de abrir os países da Europa: na Marcela (06/11) o "comentar para enviar" sumiu do menu. O texto colado não diz quais estão ligadas.
 **Guardado, sem fazer:** a lista oferece "Palavras-chave personalizadas" ("Responda a uma mensagem que contiver palavras-chave específicas"): serviria para responder sozinha o "YES" de quem não abriu o link, com o texto 1. Só se vier "yes" demais.
 
+**28/12/2026 ~11h37, o texto novo da "222" está piorando a conversão?** (o aluno: "sera que a msg da outra ia, que ela sugeriu, ta sendo ruim na conversao? ou nada a ver?"). **Nada indica isso, com pouca amostra:**
+- **Cliques por comentário novo do espelhado** (o Tracker e a Biblioteca, com os comentários estimados entre os prints): 0,11 das 10h11 às 10h30, com o texto antigo; 0,15 das 10h30 às 11h23, quase tudo com o novo (trocado até ~10h46). A queda contra o fim de semana (0,36) já existia antes da troca.
+- **Venda:** as 3 de hoje saíram antes da troca; depois, 58 cliques sem venda e 1 checkout. A 133 cliques por venda, ficar sem nenhuma em 58 acontece ~2 em cada 3 vezes.
+- **O texto mudou pouco:** o "3 seals" e o "3 cards" são da outra IA; o "What I promised you in the video" é meu. A 1ª linha e o link são os mesmos.
+- **O limite da conta:** a DM, o fixado e o story usam o link FACE; o clique não diz de onde veio.
+- **A régua:** com mais ~300 comentários, comparar de novo; abaixo de 0,11, voltar ao texto antigo.
+
 **27/12/2026 ~20h59, um "2 2" sem a DM automática** (o print do aluno, um comentário das 17h00 no vídeo das letras; tem nome e foto, fora do git): "2 2" não está nas 10 palavras da automação "222". Mandar à mão o texto 5, abaixo. **A sugestão, no notebook, junto com a criação da "amen":** trocar "222 done" por "2 2" (o limite é de 10, e as 10 estão em uso).
 
 **★ 28/12/2026 ~09h34, no espelhado, a maioria do print não recebeu a DM** (o aluno: "muita gente nao ta recebendo a dm, e ta comentando certo"; "uns recebem, os outros nao"; o print tem nomes e fotos, fora do git): dos 6 "222" inteiros na tela, de 3 a 4 minutos antes, 2 receberam ("See Chat") e 4 não ("Enviar mensagem"). No limão, 8 de 9 (26/12, 09h14) e 8 de 11 (17h45) recebiam.
