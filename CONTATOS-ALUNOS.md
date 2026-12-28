@@ -16434,3 +16434,24 @@ os 70 takes por dia no lower priority aguenta, com todo mundo usando?
 e da pra usar com a ferramenta do gustavo ou só na mao, la no adspower?
 ```
 - **Quando ele responder:** comparar o valor com os que já ouvimos: R$ 250 por mês (o Thiago, 20/12), R$ 160 em 5 pessoas (o plano do marcelomasters, que acabou, 21/12) e ~R$ 149 (o do th, 25/11). A decisão é do aluno.
+
+## RECEBIDO (28/12/2026 ~02h06; Marcelo (marcelomasters), a resposta de 25/12 18h48 às de 21/12 18h49, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-marcelo-marcelomasters.txt`)
+- **Enviado (21/12 18h49), na versão do aluno:** a sugestão de ~18h49, sem o "só mais uma kkkk".
+- **Recebido (25/12 18h48; relato de 1 pessoa, regra 1.9):** "Fala gui como ta mano / saiu as primeiras vendas irmão / no facebook acrdita mano kkk / muito resiliencia mano mais agora tamo no game entendendo o jogo vamo pra cima irmao".
+- **Recebido (25/12 18h48, à copy e à mineração; os ★ 7, 6 e 12):** "oque eu faço e pegar sempre os top influencer e tentar pegar o gancho deles e adptar para mim entendeu nao copiar 100 por cento pegar o gancho visual e mudar o objeto ou o ambiente mais sempre com a ideia de prender a pessoa nos primeiros segundos / e a copy eu to pegando so as copy validada / so to minerando no insta mesmo mano".
+- **O que fica:** **as primeiras vendas, no Face** (em 21/12, nenhuma; a única Página que sobrou, com repost do Insta); **o gancho visual dos maiores influencers, mudando o objeto ou o ambiente; a copy, só a já validada; minera só no Insta.** **O post do #vitórias-dólar de 25/12 11h18 ("primeira venda que veio acompahada da segunda") parece ser do outro Marcelo, o `malu.shop`:** ele agradece ao Caio1094 e ao Delian pela ajuda com documentos, e quem falou de documento com o Caio em 06/12 foi o Marcelo sem o [MVM]; naquela leitura ninguém saiu com o [MVM], então a tag não decide. O clique no nome do post confirma. Este aqui contou as vendas dele na DM, às 18h48 do mesmo dia. **O combinado de 23/10 ("o primeiro que destravar avisa o outro") fechou dos 2 lados.** **Falta dele:** o que mudou para vender; o ★ 16 pela qualidade (usa o Avatar 3 desde 21/12); os ★ 4, 9, 14, 15 e 17.
+
+## SUGERIDO (28/12/2026 ~02h08; DM ao Marcelo (marcelomasters), a volta à de 25/12 18h48 (~55 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; o parabéns pelas primeiras vendas e o combinado de 23/10; o "vc tava certo" é a DM dele de 21/12 09h57, "e so nos viralizar um video logo"; o caso do aluno inteiro, com os dias, o 2m12; o ★ 15, a Página que vendeu, e o ★ 16, os macetes do Avatar 3, que ele usa desde 21/12; ficam sem resposta a mineração no Insta e o gancho com o objeto trocado, já registrados; a conversa inteira, o Discord dele e o assunto em tudo lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> saiu as primeiras vendas irmão
+caraca marcelo, que noticia boa mano, parabéns!! desculpa a demora kkk
+e vc tava certo, aqui 2 videos viralizaram no face, 80k cada, e deu 8 vendas no fds
+mas liguei a dm automatica, e a pagina caiu 3 dias seguidos (sexta, sabado e domingo)
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+a tua que vendeu ta de pé?
+>> e a copy eu to pegando so as copy validada
+aqui tb, copiei os 2 quase iguais
+esses que venderam foram no avatar 3? tem algum macete pra ficar mais real nele?
+```
+- **Próximas perguntas, na DM:** quantas views e cliques deu o vídeo que vendeu; o ★ 4, o dinheiro na copy; o ★ 9, a legenda e o fixado; o ★ 14, a DM automática.
