@@ -1450,6 +1450,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **11 no total;** 2 no dia, com o espelhado, as letras e o limão no ar no Face. O país de cada horário ele não disse.
 - **A Suécia é do tier 2,** aberto em 28/12 ~00h39: a 1ª venda desse grupo saiu menos de 10 horas depois de abrir.
 - **De onde vieram, dedução minha:** como a DM automática não chegou aos 3 da Europa que conferimos, o caminho mais provável é o comentário fixado ou o story; o Tracker não separa, porque o link é o mesmo no Face.
+- **As vendas por país nos últimos 7 dias** (28/12/2026 ~10h10, o print do Tracker, `MATERIAIS-PRINTS-METRICAS-28-12/tracker-paises-7-dias.png`): Estados Unidos 6 (60%), Austrália 1, Canadá 1, Reino Unido 1, Suécia 1. São 10, e fecham com as 8 do fim de semana e as 2 de hoje: as 8 foram 6 dos EUA, 1 da Austrália e 1 do Canadá, nenhuma da Europa.
 - **O que muda:** a Página segue aberta para o tier 1 e o tier 2; e mandar à mão para quem é da Europa passa a valer mais.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
