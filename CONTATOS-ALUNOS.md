@@ -16025,3 +16025,8 @@ copiei 2 igualzinho, so mudei a data. a das letras do nome (@antoiinehayes) e a 
 testa outra copy nela antes. a minha tava em 100 e pouco no insta, mantive ela, mudei a copy e deixei a imagem mais real, ai foi
 a tua ta dando qts views agora?
 ```
+
+## RECEBIDO (27/12/2026 ~22h10; th (th04264), pelo WhatsApp, as mensagens de 27/12 22h02, em print e contadas pelo aluno)
+- **O aluno:** "o th assinou o claude, ele quer editar os videos la / ele me mandou a fonte e o estilo / ele vai mandar o video viral pro claude dele, e quer editar igual".
+- **Do th (22h02):** "montserrat" e o print do estilo predefinido do CapCut, com a letra branca de contorno preto marcada.
+- **Entregue ao aluno, para ele repassar:** o `MATERIAIS-PROMPT-EDICAO-CLAUDE/PROMPT-EDITAR-IGUAL-AO-VIRAL.txt`. **Falta saber:** se funcionou no computador dele.

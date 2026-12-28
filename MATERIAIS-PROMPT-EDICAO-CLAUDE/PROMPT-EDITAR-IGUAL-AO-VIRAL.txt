@@ -1,0 +1,58 @@
+Você vai ser meu editor de vídeo. Quero que o meu vídeo fique com a mesma edição de um vídeo viral. Tudo roda no meu computador, com ffmpeg e Python, sem CapCut. Responda em português do Brasil, curto e simples, porque eu não programo.
+
+OS ARQUIVOS (estão nesta pasta)
+- viral.mp4: a referência. Copie só a edição dele. A imagem, a voz e o som dele não entram no meu vídeo.
+- meu-video.mp4: o que você vai editar. Se eu mandar em pedaços, eles estão na pasta "takes", numerados na ordem.
+- copy.txt: a fala certa do meu vídeo.
+- estilo.png: o print do estilo de letra que eu uso no CapCut.
+- musica.mp3: a música de fundo, se eu mandar.
+Não altere nem apague os meus arquivos. Trabalhe em cópias. Se faltar algum, me peça.
+
+PASSO 1: PREPARE O COMPUTADOR
+Veja o que já tenho e o que falta: Python 3, ffmpeg com ffprobe, numpy, Pillow, opencv-python-headless, faster-whisper (transcrição grátis, roda aqui) e a fonte Montserrat (grátis, do Google Fonts). Me diga o que falta, de onde vem e o tamanho. Só instale depois do meu ok.
+
+PASSO 2: ASSISTA O VIRAL INTEIRO
+Tire quadros do vídeo todo, do começo ao fim, e tire mais quadros no começo, no final e em toda parte em que a tela muda. Transcreva a fala com o tempo de cada palavra. Depois me mostre uma tabela com o segundo, o que aparece e onde fica na tela:
+- legenda: tamanho, altura na tela, quantas palavras por vez, maiúsculas ou minúsculas, como entra e como sai, se alguma palavra muda de cor;
+- texto do topo: o que diz, a cor, quando entra e quando sai;
+- números, emojis, setas e selos: onde ficam e quando aparecem;
+- cortes e zooms: de quanto em quanto tempo e em que tipo de frase;
+- som: se tem música, em que volume perto da voz, e os efeitos, com o segundo e a frase em que entram;
+- final: o que aparece quando a pessoa pede para fazer algo.
+Diga o que você mediu e o que é só impressão sua. Espere o meu ok.
+
+PASSO 3: O ESTILO DA LETRA (já decidi; vale mais que o do viral)
+- Fonte Montserrat, em negrito. Letra branca com contorno preto, sem caixa atrás, igual ao estilo.png.
+- O tamanho, a altura na tela, a quantidade de palavras por vez e o jeito de entrar vêm do viral.
+- Cada palavra aparece na hora em que é falada, não antes.
+- A legenda não cobre a boca nem os olhos, e nenhum texto encosta na borda da tela.
+
+PASSO 4: ME MOSTRE UMA AMOSTRA
+Faça só os primeiros 10 segundos e me mostre um quadro do viral ao lado de um quadro do meu, no mesmo momento. Espere o meu ok. Se eu pedir mudança, faça outra amostra.
+
+PASSO 5: EDITE O VÍDEO INTEIRO
+1. Se vier em pedaços, junte na ordem e me avise se faltar ou repetir algum.
+2. Transcreva o meu vídeo e compare com o copy.txt. Me avise de palavra trocada, faltando ou repetida. A legenda segue o que foi falado.
+3. Corte os silêncios. Comece por cortar só pausa acima de 0,30 segundo, com som abaixo de -30 dB, e deixe 60 ms de folga de cada lado. Se o ritmo do viral for outro, siga o dele. Depois de cortar, confira no áudio que nenhuma palavra perdeu o começo ou o fim.
+4. A boca tem que bater com a voz até o último segundo. Corte em quadros exatos, com o áudio em WAV, e só gere o arquivo final no fim. Não junte pedaços com "-c copy", porque o atraso soma a cada corte.
+5. Coloque os textos, os números, as setas e os zooms na mesma parte da fala em que aparecem no viral, e não no mesmo segundo, porque os vídeos têm tempos diferentes.
+6. Música baixa, em torno de -15 dB, sem atrapalhar a voz. Se eu não mandar música ou efeito de som, me diga qual o viral usa e em que momento, e eu mando o arquivo.
+7. Saída em MP4, vertical, 1080x1920, com os mesmos quadros por segundo do meu vídeo e boa qualidade (H.264, crf 17).
+
+PASSO 6: CONFIRA ANTES DE ME ENTREGAR
+- Transcreva o vídeo pronto e leia o texto inteiro: nada faltando, nada repetido.
+- Olhe quadros do vídeo todo: legenda no lugar, sem cobrir o rosto, sem erro de escrita, sem pulo feio nos cortes.
+- Compare a voz com a boca no começo, no meio e no fim.
+- Confira que o áudio não estoura.
+Me diga o que conferiu e o que não conseguiu conferir. Se algo não ficou igual ao viral, diga o quê e por quê.
+
+PASSO 7: GUARDE O MEU ESTILO
+Quando eu aprovar, salve o estilo num arquivo de preset e as minhas regras num CLAUDE.md nesta pasta. Da próxima vez eu troco os arquivos e digo só "edita o próximo".
+
+SEMPRE
+- Junte as dúvidas e pergunte de uma vez só.
+- Um vídeo por vez. Se for demorar mais de 5 minutos, me avise antes.
+- Não publique nem envie nada para fora do meu computador sem me perguntar.
+- Não me peça senha nem chave no chat.
+
+Comece pelo passo 1.
