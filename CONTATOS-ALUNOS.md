@@ -16205,3 +16205,25 @@ boa, aqui to fazendo assim tb, a cozinha do meu que bateu 75k no face saiu de um
 e esses videos vc acha onde? segue uns perfis ou vai pelo explorar msm?
 ```
 - **Próximas perguntas, na DM:** o ★ 15 (a Página já caiu?); o ★ 9 e o 9b (a legenda e o texto do fixado). Sem resposta, sem cobrar: com quantos avatares ele está e se os créditos do Pro duram o mês.
+
+## RECEBIDO (28/12/2026 ~01h40; Baran (baran.1), as respostas de 26/12 23h49 e 23h50 às de 11h47 e 11h48, com 1 áudio, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-baran-01h40.txt`)
+- **Enviado (26/12 11h47 e 11h48), na versão do aluno:** a volta sugerida e, por conta dele, que o Claude não ajuda a criar as contas do Muse e "se vc souber algum macete pra isso, me ajudaria mto".
+- **Recebido (23h49, à voz do Lite; relato de 1 pessoa, regra 1.9; o 11):** "ela fica meio robótica / mas se nao me engano em uma das ferramentas que o gustavo disponibilizou ele espelha a voz com a que tu escolheu / Ai fica muito melhor". Pela descrição, é o GS FusionVoice (o S1 da `FILA`).
+- **Recebido (23h50, ao macete das contas do Muse; o 2n):** "pior que nao sei / até agora nao criei uma conta no muse kkk / Até criei uma mas perdi o acesso pq nao lembro qual email foi".
+- **Recebido (23h50, áudio de 45 s):** sugere "enganar" o Claude: a automação dele no Flow dá "direto" o erro de atividade incomum, o Claude recusou um contorno e fez quando ele contou outro motivo. Se resolveu o erro, ele não sabe ("não testei"). **Não usamos:** a minha posição sobre as contas em massa é a de 17 e 24/12 (o `FATOS`), qualquer que seja o jeito de pedir.
+- **O que fica:** **a voz do Veo 3.1 Lite é robótica, e o espelhamento da voz melhora muito; ele não usa o Muse; tem uma automação própria do Flow, que cai no aviso de atividade incomum**, o mesmo que o GS Focus Hub deu nas contas do aluno em 27/12.
+
+## SUGERIDO (28/12/2026 ~01h42; DM ao Baran (baran.1), a volta às de 26/12 23h49 e 23h50 e ao áudio (26 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (6 linhas; o 2h2, uma pergunta só, porque ele é do topo: o ★ 16, a qualidade do Avatar 3, o 2h6, porque ele usa o HeyGen e isso nunca foi perguntado; em troca, a resposta ao "ta saindo venda ai?" de 24/12: os 2 vídeos com ~80 mil cada no Face e as 8 vendas do fim de semana; o erro de atividade incomum nas 2 contas do Flow do aluno em 27/12; de fora, o "enganar" o Claude do áudio; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com os `--manter` depois do alarme):**
+```
+>> mas se nao me engano em uma das ferramentas que o gustavo disponibilizou ele espelha a voz com a que tu escolheu
+salve irmao, desculpa a demora kkk
+deve ser o fusionvoice, bem lembrado
+>> áudio de 23h50
+kkkkkk esse erro de atividade incomum deu aqui ontem tb, em 2 contas do flow
+>> mensagem nova
+aqueles 2 videos foram pra 80k cada no face, fechou 8 vendas no fds!!
+outra duvida irmao
+no avatar 3 do heygen, tem algum macete pra ficar bem real? na foto ou na voz?
+```
+- **Próximas perguntas, na DM:** o ★ 9 (a legenda do post no Insta) e o ★ 4 só se ele voltar ao Face (parou, com o perfil caído há um mês; o grupo, 27/12 09h51).
