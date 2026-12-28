@@ -16085,3 +16085,47 @@ vai recomeçar com perfil novo no face ou só no insta? uns manos aqui largaram 
 outra duvida kkk, vc gera os videos em que? muse, flow ou heygen no avatar 3?
 ```
 - **Próximas perguntas, na DM:** (1) se usa o HeyGen no Avatar 3, a qualidade na mesma hora (o macete, o prompt, a foto base, a boca, o 4k; o ★ 16); (2) quantas contas do Muse e como cria (o 2n, perguntado em 20/12); (3) se o texto da DM automática mudava por vídeo e se a Página era em perfil comprado (o ★ 17); (4) a legenda do post e o comentário fixado (o ★ 9 e o 9b); (5) a promessa de dinheiro na copy do Face (o ★ 4).
+
+## RECEBIDO (28/12/2026 ~00h53; Yago Huann, pelo WhatsApp, de 27/12 10h55 a 20h08, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-yago-huann-wpp.txt`)
+- **Enviado (27/12 10h49):** a volta de ~10h48, igual ("boaaa, marcha" e "melhor em que irmao? a avatar ou ja veio view boa?").
+- **Recebido (10h55, áudio de 23 s, transcrito aqui em 2 modelos; à pergunta de em que a conta nova é melhor; relato de 1 pessoa, regra 1.9):** "essa conta nova é um avatar que eu não usei ainda, e os 3 primeiros vídeos, mano, pegou 100 e poucas visualizações e bateu só Estados Unidos e Canadá, a maior parte… essa conta tá entregando pros países certos e o avatar tá qualificando também".
+- **Recebido (20h08, depois de o aluno contar no grupo, às 19h47, que a réplica flopou):** "Como vc tentou / Pra me te dar ideias". **A vez é do aluno.**
+- **O que fica:** a conta nova dele no Insta, com avatar que nunca usou: os 3 primeiros vídeos com 100 e poucas views, quase tudo EUA e Canadá.
+
+## RECEBIDO (28/12/2026 ~00h53; Pedro Ferraz, pelo WhatsApp, de 27/12 10h49 a 10h51, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-pedro-ferraz-wpp.txt`)
+- **Enviado (27/12 10h48 e 10h49):** a volta de ~10h47, igual, e, por conta do aluno, "pq vem 600 creditos na conta ne? o plano creator eu acho".
+- **Recebido (à pergunta de quantos por dia e do plano; relato de 1 pessoa, regra 1.9; o 11 e o 16):** "vi aqui um vídeo de 2m e pouco / e deu 35 / eu posto 4 vídeos dia / Da pra começar bem / não sei como ta sua demanda ai / eu peguei esse mês / o plano Pro". **A vez é do aluno.**
+- **O que fica:** **o HeyGen no plano Pro, assinado em dezembro; 4 vídeos por dia no Avatar 4; um de 2 min e pouco deu 35 créditos.** Se os créditos do mês chegam, falta saber.
+
+## RECEBIDO (28/12/2026 ~00h53; th (th04264), pelo WhatsApp, de 27/12 20h00 a 22h13, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-th-wpp.txt`; um assunto fica de fora, a pedido)
+- **Enviado (27/12 19h52 a 19h54), na versão do aluno:** a volta de ~19h50 (as 2 copies, testar outra copy antes de trocar a avatar, "A sua ta dando qts views agora?"). Os 2 fizeram a call às 21h15 (o link do Meet), depois do áudio e das fotos.
+- **Recebido (relato de 1 pessoa, regra 1.9):** o vídeo de 27/12 no Face "não tá dando nem view"; copiou o cenário e não a roupa; o painel dele às 20h05, 11 cliques e 0 checkout; a avatar "bombou 1 vez só"; pensa numa careca, numa grisalha e em mais 2; perguntou se ficar uns dias sem postar dá certo (o aluno contou o caso da Nora).
+- **O plano dele:** o hook no Flow (~10 min cada), o corpo no HeyGen, a edição no Claude, o post na mão; 3 avatares com 3 vídeos cada, 9 por dia.
+- **O conselho dele ao aluno, por causa das 3 quedas do perfil pessoal (áudio de 20h05):** pôr outra conta do Facebook como administradora da Página, "Senão você vai perder"; ele fala em comprar uma.
+- **O aluno a ele:** ficar com a avatar que bombou e abrir contas novas com as outras; quer 5 avatares, 4 vídeos cada, 20 por dia; o Avatar 3 primeiro e, dando certo, o 4 ou o 6; edita no Claude em ~10 min; às 22h18 repassou o prompt de edição, e às 23h26 as palavras das 3 automações. **A vez é do th;** falta saber se o prompt funcionou no computador dele.
+
+## SUGERIDO (28/12/2026 ~00h55; WhatsApp ao Yago Huann, a volta às de 27/12 10h55 (áudio) e 20h08 (5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o que o aluno fez na réplica, como ele pediu, com os números do print de 27/12 ~20h55; a conta nova, com 1 pergunta; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 2 `--manter`, porque a réplica nunca foi contada a ele no privado):**
+```
+>> bateu só Estados Unidos e Canadá, a maior parte
+boaaa mano, essa ja nasceu certa entao
+vc fez alguma coisa diferente nela ou foi so o avatar msm?
+>> Como vc tentou
+peguei o das letras, que ta com 88k no face. espelhei, botei 1,05x e coloquei na frente o hook do limao, que é do outro que foi bem
+deu 70 view kkkkkk
+ai postei o msm so espelhado, sem trocar o hook, e em 2h ja tava com 383
+acha que foi o hook que matou?
+```
+- **Próximas perguntas, na DM:** o ★ 9b (o que fixa no comentário) e o ★ 16 (já testou o Avatar 3?).
+
+## SUGERIDO (28/12/2026 ~00h55; WhatsApp ao Pedro Ferraz, a volta às de 27/12 10h49 a 10h51 (14 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os 4 por dia dos 2, o limite do Muse e do Flow do aluno, se os créditos do Pro duram o mês e o macete da qualidade no Avatar 4, o 2h6; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> eu posto 4 vídeos dia
+boa, 4 por dia é a meta aqui tb
+hj faço no muse e no flow, mas acaba o limite antes de fechar os 4, por isso to olhando o heygen
+>> o plano Pro
+e os creditos dele tao dando pro mes todo com 4 por dia, ou tem que comprar mais?
+outra duvida kkk, pra avatar ficar bem real no 4, tem algum macete na foto ou no prompt?
+```
+- **Próximas perguntas, na DM:** quantos dias ficou sem postar antes do "voltei a postar e deu bom" (o grupo, 27/12 14h58; só com menos de 24 h ou se ele voltar ao assunto) e o ★ 15 (a Página já caiu?).

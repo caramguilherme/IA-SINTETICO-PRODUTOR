@@ -174,6 +174,13 @@ def impressao(nomes):
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
+    # 28/12/2026 ~01h10: apelido só de emoji ("🎰🃏💵", o Yago) vira texto vazio e casava com TODAS as mensagens (ficha de 2,3 MB)
+    sem_letra = [n for n in sys.argv[1:] if not re.search('[a-z0-9]', norm(n))]
+    if sem_letra:
+        print('Fora da busca, porque não tem letra nem número: ' + ', '.join(sem_letra))
+        sys.argv = [x for x in sys.argv if x not in sem_letra]
+        if len(sys.argv) < 2:
+            sys.exit('Falta um nome com letra.')
     nomes = [norm(n).strip() for n in sys.argv[1:]]
     principal = sys.argv[1]
     out = []

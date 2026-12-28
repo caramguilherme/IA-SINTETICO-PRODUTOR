@@ -1,0 +1,1188 @@
+{
+ "origem": {
+  "arquivo": "z1.zip",
+  "sha256": "19a244fc8fcae12957a0defeba506eb78ea5674d4525c78cfc5bad0a1dda6e6e",
+  "linhas": 2351,
+  "mensagens_no_txt": 2179,
+  "repetidas_da_leitura_anterior": 2081,
+  "orfas": 0,
+  "primeira": "2026-12-12 20:09",
+  "ultima": "2026-12-28 00:17"
+ },
+ "autores": {
+  ".": {
+   "nome": "Pablo Kelson",
+   "mensagens": 10
+  },
+  "🎰🃏💵": {
+   "nome": "Yago Huann",
+   "mensagens": 30
+  },
+  "baran": {
+   "nome": "Baran",
+   "mensagens": 17
+  },
+  "arthur brisolara": {
+   "nome": "briza",
+   "mensagens": 8
+  },
+  "pedro ferraz": {
+   "nome": "Pedro Ferraz",
+   "mensagens": 12
+  },
+  "thiago caramico": {
+   "nome": "th",
+   "mensagens": 2
+  },
+  "guilherme": {
+   "nome": "Guilherme (o aluno)",
+   "mensagens": 7
+  },
+  "bernardo athaide": {
+   "nome": "BH Scale",
+   "mensagens": 1
+  },
+  "jean lucas": {
+   "nome": "Jean Lucas (não identificado)",
+   "mensagens": 8
+  },
+  "caio latorre": {
+   "nome": "Caio1094",
+   "mensagens": 1
+  }
+ },
+ "mensagens": [
+  {
+   "id": "M0001",
+   "quando": "2026-12-22 21:58",
+   "autor": ".",
+   "texto": "faz teu avatar assim @~🎰🃏💵",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0002",
+   "quando": "2026-12-24 13:24",
+   "autor": null,
+   "texto": "~ Vinicius Berlatto: ~ 🎰🃏💵 adicionou ~ Vinicius Berlatto.",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0003",
+   "quando": "2026-12-25 11:37",
+   "autor": null,
+   "texto": "~ Baran: ~ 🎰🃏💵 adicionou ~ Baran.",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0004",
+   "quando": "2026-12-27 10:37",
+   "autor": "🎰🃏💵",
+   "texto": "https://www.instagram.com/reel/DhdCYljxA64/?jplx=NjZ4ZThpcnJmcng5",
+   "midias": [],
+   "links": [
+    "L001"
+   ]
+  },
+  {
+   "id": "M0005",
+   "quando": "2026-12-27 10:37",
+   "autor": "🎰🃏💵",
+   "texto": "Escutem isso",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0006",
+   "quando": "2026-12-27 10:43",
+   "autor": "🎰🃏💵",
+   "texto": "Tô vendo vários influenciadores , com esse tema...\n\nMais um mito caindo por água abaixo.  \n\nRealmente postar varios reels um atras do outro não vai flopar a conta kk",
+   "midias": [
+    "I001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0007",
+   "quando": "2026-12-27 10:44",
+   "autor": "🎰🃏💵",
+   "texto": "O que faz um video pegar 1M e 99view\n\nRealmente é um gancho forte e um body que se conecta com ele",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0008",
+   "quando": "2026-12-27 10:45",
+   "autor": "baran",
+   "texto": "Teve tempo que eu postava 12-16 vídeos",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0009",
+   "quando": "2026-12-27 10:45",
+   "autor": "baran",
+   "texto": "Hoje começou a dar uma flopada aí diminui pra uns 6",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0010",
+   "quando": "2026-12-27 10:45",
+   "autor": "baran",
+   "texto": "Mas fiquei um bom tempo vendendo com 12",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0011",
+   "quando": "2026-12-27 10:45",
+   "autor": "arthur brisolara",
+   "texto": "Não flopa, mas se a conta for nova dá ruim",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0012",
+   "quando": "2026-12-27 10:46",
+   "autor": "arthur brisolara",
+   "texto": "Dps de um tempo a conta aceita bastante vídeo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0013",
+   "quando": "2026-12-27 10:46",
+   "autor": "arthur brisolara",
+   "texto": "Já cheguei a postar 12 entre 17h e 21h",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0014",
+   "quando": "2026-12-27 10:46",
+   "autor": "🎰🃏💵",
+   "texto": "Pode crer",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0015",
+   "quando": "2026-12-27 10:46",
+   "autor": "arthur brisolara",
+   "texto": "Tem aquele influencer Romariz que posta uns 100 no dia",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0016",
+   "quando": "2026-12-27 10:46",
+   "autor": "🎰🃏💵",
+   "texto": "Iae escalou mt nessa epoca?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0017",
+   "quando": "2026-12-27 10:47",
+   "autor": "arthur brisolara",
+   "texto": "Deu boa mas dps perdeu tração e voltei pra 6",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0018",
+   "quando": "2026-12-27 10:47",
+   "autor": "arthur brisolara",
+   "texto": "Ai melhorou",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0019",
+   "quando": "2026-12-27 10:47",
+   "autor": "🎰🃏💵",
+   "texto": "Hmm interessante",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0020",
+   "quando": "2026-12-27 10:48",
+   "autor": "🎰🃏💵",
+   "texto": "E se o cara comprar conta que foi criada há mais de 2 meses?👀",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0021",
+   "quando": "2026-12-27 10:48",
+   "autor": "arthur brisolara",
+   "texto": "Num sei",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0022",
+   "quando": "2026-12-27 10:48",
+   "autor": "arthur brisolara",
+   "texto": "Acho q n compensa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0023",
+   "quando": "2026-12-27 10:54",
+   "autor": "🎰🃏💵",
+   "texto": "Tomar no cu, alguém tentou entrar em meu perfil pessoal do insta",
+   "midias": [
+    "I002"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0024",
+   "quando": "2026-12-27 10:55",
+   "autor": "🎰🃏💵",
+   "texto": "Pq n men, n sua visão?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0025",
+   "quando": "2026-12-27 10:55",
+   "autor": ".",
+   "texto": "os cara tão encima do teto",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0026",
+   "quando": "2026-12-27 10:55",
+   "autor": ".",
+   "texto": "cuidado",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0027",
+   "quando": "2026-12-27 10:56",
+   "autor": "🎰🃏💵",
+   "texto": "",
+   "midias": [
+    "F001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0028",
+   "quando": "2026-12-27 10:56",
+   "autor": "pedro ferraz",
+   "texto": "vão roubar sua makita",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0029",
+   "quando": "2026-12-27 10:56",
+   "autor": "🎰🃏💵",
+   "texto": "Ja pensou alguem hackeia o insta de vcs\n\nE começa a postar ft no storie e feed com i.a realista beijando outro cara man <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0030",
+   "quando": "2026-12-27 10:57",
+   "autor": "🎰🃏💵",
+   "texto": "Ai era papo de mudar de cidade",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0031",
+   "quando": "2026-12-27 10:58",
+   "autor": ".",
+   "texto": "pensou longe agr",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0032",
+   "quando": "2026-12-27 11:00",
+   "autor": "🎰🃏💵",
+   "texto": "Isso aqui dá pra colocar no cta dos criativos",
+   "midias": [
+    "I003"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0033",
+   "quando": "2026-12-27 11:45",
+   "autor": "🎰🃏💵",
+   "texto": "coé tempo médio de visu 21 seg, é alto ne não? e essa porra pegou só 80 view pq",
+   "midias": [
+    "I004"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0034",
+   "quando": "2026-12-27 13:38",
+   "autor": "🎰🃏💵",
+   "texto": "manossss to sentindo que nos proximos dias vou acertar um vídeo na veiaaaa to sentindo essa porra $$$$$$$$$$$$$",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0035",
+   "quando": "2026-12-27 14:05",
+   "autor": "thiago caramico",
+   "texto": "ficar sem postar por alguns dias e dar uma reaquecida na página pode funcionar tbm ou melhor já mudar o avatar para ver se melhora algo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0036",
+   "quando": "2026-12-27 14:09",
+   "autor": "🎰🃏💵",
+   "texto": "Ja muda o avatar mano",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0037",
+   "quando": "2026-12-27 14:10",
+   "autor": "🎰🃏💵",
+   "texto": "N tem isso de reaquecida",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0038",
+   "quando": "2026-12-27 14:10",
+   "autor": "🎰🃏💵",
+   "texto": "Ontem na call que a gente fez \n\nVimos contas postando venda direto no primeiro post e deu certo. <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0039",
+   "quando": "2026-12-27 14:10",
+   "autor": "🎰🃏💵",
+   "texto": "Tem caô não",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0040",
+   "quando": "2026-12-27 14:57",
+   "autor": "guilherme",
+   "texto": "Eu fiquei 8/9 dias sem postar, ai voltei e deu 80k em dois videos no face",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0041",
+   "quando": "2026-12-27 14:57",
+   "autor": "guilherme",
+   "texto": "Mas o insta ta zoado, nao passa de 200 views",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0042",
+   "quando": "2026-12-27 14:58",
+   "autor": "pedro ferraz",
+   "texto": "Aqui também",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0043",
+   "quando": "2026-12-27 14:58",
+   "autor": "pedro ferraz",
+   "texto": "Voltei a postar e deu bom",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0044",
+   "quando": "2026-12-27 14:58",
+   "autor": "pedro ferraz",
+   "texto": "O insta aqui tá entregando",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0045",
+   "quando": "2026-12-27 15:08",
+   "autor": "bernardo athaide",
+   "texto": "",
+   "midias": [
+    "N001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0046",
+   "quando": "2026-12-27 15:10",
+   "autor": "pedro ferraz",
+   "texto": "Vivendo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0047",
+   "quando": "2026-12-27 17:48",
+   "autor": "🎰🃏💵",
+   "texto": "Mano isso é bizarro kkk\nEm dezembro do proximo ano\nA appyon vai ta fazendo mais de 10 mil vendas por dia",
+   "midias": [
+    "I005"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0048",
+   "quando": "2026-12-27 18:40",
+   "autor": "🎰🃏💵",
+   "texto": "alguém aqui agenda os vídeos pelo geelark de forma automática? e pode me passar a visão como que faz",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0049",
+   "quando": "2026-12-27 19:31",
+   "autor": "jean lucas",
+   "texto": "rapaziada, vcs tão marcando todos os posts do insta como ia ou deixa só o perfil como ia?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0050",
+   "quando": "2026-12-27 19:31",
+   "autor": "jean lucas",
+   "texto": "no fb só deixo o perfil",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0051",
+   "quando": "2026-12-27 19:33",
+   "autor": "pedro ferraz",
+   "texto": "Eu marquei a página",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0052",
+   "quando": "2026-12-27 19:33",
+   "autor": "pedro ferraz",
+   "texto": "E os vídeos",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0053",
+   "quando": "2026-12-27 19:33",
+   "autor": "pedro ferraz",
+   "texto": "Também",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0054",
+   "quando": "2026-12-27 19:33",
+   "autor": "pedro ferraz",
+   "texto": "Coloco a TAG de IA",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0055",
+   "quando": "2026-12-27 19:36",
+   "autor": "🎰🃏💵",
+   "texto": "Ngm  aqui automatizou?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0056",
+   "quando": "2026-12-27 19:36",
+   "autor": "🎰🃏💵",
+   "texto": "Pela nova lei tem que marcar tudo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0057",
+   "quando": "2026-12-27 19:37",
+   "autor": "jean lucas",
+   "texto": "já postei marcando msm, melhor evitar",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0058",
+   "quando": "2026-12-27 19:46",
+   "autor": "guilherme",
+   "texto": "Qual a dica pra replicar os video que deu bom?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0059",
+   "quando": "2026-12-27 19:46",
+   "autor": "guilherme",
+   "texto": "Fui replicar aqui os que deram bom no fb",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0060",
+   "quando": "2026-12-27 19:47",
+   "autor": "guilherme",
+   "texto": "Mas nao sei se repliquei e fiz certo kkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0061",
+   "quando": "2026-12-27 19:47",
+   "autor": "guilherme",
+   "texto": "Flopou",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0062",
+   "quando": "2026-12-27 19:47",
+   "autor": "guilherme",
+   "texto": "",
+   "midias": [
+    "F002"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0063",
+   "quando": "2026-12-27 19:54",
+   "autor": "jean lucas",
+   "texto": "ambiente, copy, roupa....",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0064",
+   "quando": "2026-12-27 19:54",
+   "autor": "jean lucas",
+   "texto": "mas te falar, já postei o mesmo video",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0065",
+   "quando": "2026-12-27 19:54",
+   "autor": "jean lucas",
+   "texto": "ja postei espelhando",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0066",
+   "quando": "2026-12-27 19:54",
+   "autor": "jean lucas",
+   "texto": "tem vezes que viraliza igual e tem vezes que não",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0067",
+   "quando": "2026-12-27 19:55",
+   "autor": "jean lucas",
+   "texto": "acho que varia conforme o primeiro publico que é testado tlgdo?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0068",
+   "quando": "2026-12-27 20:22",
+   "autor": "🎰🃏💵",
+   "texto": "coé o mesmo video, n deu b.o de conteudo repetido n ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0069",
+   "quando": "2026-12-27 20:25",
+   "autor": "caio latorre",
+   "texto": "Se tu posta o mesmo igual no insta vai, no face não\n\nAgora se vc espelha, acelera 1,05 e coloca um filtro, já é um vídeo novo e aí passa nos 2",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0070",
+   "quando": "2026-12-27 20:27",
+   "autor": "🎰🃏💵",
+   "texto": "pode crer então pivete !",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0071",
+   "quando": "2026-12-27 20:28",
+   "autor": "🎰🃏💵",
+   "texto": "o insta é mais liberado essas fitas né",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0072",
+   "quando": "2026-12-27 20:29",
+   "autor": ".",
+   "texto": "eu tive um vídeo com 24k de visu",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0073",
+   "quando": "2026-12-27 20:29",
+   "autor": ".",
+   "texto": "repostei o mesmo vídeo a dois dias atrás e deu 13K de visu",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0074",
+   "quando": "2026-12-27 20:30",
+   "autor": "🎰🃏💵",
+   "texto": "entendi",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0075",
+   "quando": "2026-12-27 21:15",
+   "autor": ".",
+   "texto": "aqui na appyon mostra 11 clique no meu link no instagram em 7 dias",
+   "midias": [
+    "I006"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0076",
+   "quando": "2026-12-27 21:15",
+   "autor": ".",
+   "texto": "mas no encurtado falar que teve 89 clique em 7 dias",
+   "midias": [
+    "I007"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0077",
+   "quando": "2026-12-27 21:15",
+   "autor": ".",
+   "texto": "que porra é essa mesmo?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0078",
+   "quando": "2026-12-27 21:15",
+   "autor": ".",
+   "texto": "ta certo isso?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0079",
+   "quando": "2026-12-27 21:23",
+   "autor": "baran",
+   "texto": "Queria umas 100 pra mim, é pedir muito?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0080",
+   "quando": "2026-12-27 21:24",
+   "autor": "baran",
+   "texto": "Lança pro claude kk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0081",
+   "quando": "2026-12-27 21:24",
+   "autor": "baran",
+   "texto": "Eu programava tudo a mão pela automação deles no marketplace",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0082",
+   "quando": "2026-12-27 21:24",
+   "autor": "baran",
+   "texto": "Dei acesso ao geelark pela API",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0083",
+   "quando": "2026-12-27 21:24",
+   "autor": "baran",
+   "texto": "Agora só deixo os vídeos na pasta e ele posta",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0084",
+   "quando": "2026-12-27 21:24",
+   "autor": "baran",
+   "texto": "Ele já identifica qual vídeo é de cada avatar e posta certo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0085",
+   "quando": "2026-12-27 21:26",
+   "autor": "🎰🃏💵",
+   "texto": "qual nome dela pra eu pesquisar aqui",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0086",
+   "quando": "2026-12-27 21:26",
+   "autor": "🎰🃏💵",
+   "texto": "oxen , ai é filé",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0087",
+   "quando": "2026-12-27 21:26",
+   "autor": "baran",
+   "texto": "É post insta, reels insta, alguma coisa assim",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0088",
+   "quando": "2026-12-27 21:26",
+   "autor": "baran",
+   "texto": "É só treinar o claude",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0089",
+   "quando": "2026-12-27 21:27",
+   "autor": "baran",
+   "texto": "Aqui eu jogo tudo meus hooks e os vídeos numa pasta só",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0090",
+   "quando": "2026-12-27 21:27",
+   "autor": "baran",
+   "texto": "E ele organiza qual corresponde a qual",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0091",
+   "quando": "2026-12-27 21:27",
+   "autor": "baran",
+   "texto": "Joga no capcut e une cada vídeo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0092",
+   "quando": "2026-12-27 21:27",
+   "autor": "baran",
+   "texto": "Bota tudo os efeitos e música, cria clipe composto",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0093",
+   "quando": "2026-12-27 21:27",
+   "autor": "baran",
+   "texto": "Só entro ali pra exportar mesmo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0094",
+   "quando": "2026-12-27 21:48",
+   "autor": "thiago caramico",
+   "texto": "e esses paises aqui é suave te deixar ou melhor deixar so os top 4",
+   "midias": [
+    "I008"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0095",
+   "quando": "2026-12-27 21:58",
+   "autor": "baran",
+   "texto": "Eu usava todos do tier 1 e tier 2 que tão no mapa mental",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0096",
+   "quando": "2026-12-28 00:17",
+   "autor": "pedro ferraz",
+   "texto": "Maneiro @~Baran  <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0097",
+   "quando": "2026-12-28 00:17",
+   "autor": "pedro ferraz",
+   "texto": "Deu uma clareada nas ideias aqui",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0098",
+   "quando": "2026-12-28 00:17",
+   "autor": "pedro ferraz",
+   "texto": "Sobre escala e automação na operação",
+   "midias": [],
+   "links": []
+  }
+ ],
+ "midias": {
+  "I001": {
+   "tipo": "imagem",
+   "arquivo": "00005087-PHOTO-2026-12-27-10-43-49.jpg",
+   "mensagem": "M0006",
+   "estado": "ok",
+   "sha256": "f59555b778ad030dd1e5c424e71a94867de67d6804cf2c1842fd72ceca4ce584",
+   "codigos": [
+    "d05dbd2c258a7916a718b0f0cbbae93766737a14172b07edb2eab6ac998e7986",
+    "7d94276274c094eba55692248ad5d5d3f262d4dd0032f0d213b66819b201151c"
+   ],
+   "telas": [
+    "I001-01.png",
+    "I001-02.png"
+   ],
+   "descricao": "Um Reel do @caiomktviral (verificado) que o Yago viu: homem com a mão no rosto, a caixa no topo; 192 curtidas, 36 comentários",
+   "texto": "POSTEI 100 REELS HOJE 🙌❤️🔥 / caiomktviral / Siga @caiomktviral …",
+   "git": "nao"
+  },
+  "I002": {
+   "tipo": "imagem",
+   "arquivo": "00005104-PHOTO-2026-12-27-10-54-57.jpg",
+   "mensagem": "M0023",
+   "estado": "ok",
+   "sha256": "61499fa85aa7be8d2fcb41480b629beec635eb2d3f9a2de86b72032cda91507b",
+   "codigos": [
+    "deaccca191eb9cdcf5a7b8bce3ae0001657d4864999cf4604264adb5fc08d8dd",
+    "c5d2549ac9a8529bd7240d63a4436767911bf40696bc56ab34e347ba940e46f8"
+   ],
+   "telas": [
+    "I002-01.png",
+    "I002-02.png"
+   ],
+   "descricao": "O aviso do Instagram do Yago: alguém com os dados dele tentou entrar de um iPad e o login foi impedido",
+   "texto": "Yago Huann • Instagram / Impedimos uma tentativa de login / Alguém usou seus dados para tentar acessar sua conta, mas impedimos o login. / Tentativa de login de iPad / Araçoiaba da Serra, SP, Brasil / Hoje às 05:42 / Impedido em 27 de dez de 2026 às 05:51 / Altere sua senha agora mesmo / Alguém tem acesso aos seus dados de login e pode tentar entrar novamente.",
+   "git": "nao"
+  },
+  "F001": {
+   "tipo": "figurinha",
+   "arquivo": "00005108-STICKER-2026-12-27-10-56-11.webp",
+   "mensagem": "M0027",
+   "estado": "ok",
+   "sha256": "e472105f3d95d65d8b6d16957ad32397036ef23dff4ea3c09952c908a096dae2",
+   "codigos": [
+    "cfe7d800916ead02a2494b20e23a47ebf5a3a4d18d0e497fea5f27ef7c2f3fd8"
+   ],
+   "telas": [
+    "F001-01.png"
+   ],
+   "descricao": "Figurinha de um rato de terno e chapéu fumando",
+   "texto": "",
+   "git": "nao"
+  },
+  "I003": {
+   "tipo": "imagem",
+   "arquivo": "00005113-PHOTO-2026-12-27-11-00-14.jpg",
+   "mensagem": "M0032",
+   "estado": "ok",
+   "sha256": "f600105e10973078348dd27c4a824d62c8a718cae5d418f001dbd2aa7e64080a",
+   "codigos": [
+    "fc8db728b7f4a5b901ff4b8bb9f0111f2785dde75df0719866876baf12b05ea2",
+    "007b9c326e2fe716284031e44e924db175262fd3ffd3bdd94acbf5697f0352ad"
+   ],
+   "telas": [
+    "I003-01.png",
+    "I003-02.png"
+   ],
+   "descricao": "Um carrossel do @aj.identidade no feed do Yago, que ele sugere pôr no CTA dos criativos; 28,4 mil curtidas, 17,7 mil envios",
+   "texto": "Se você fala de mais liberdade e tempo / Você atrai audiência disposta a pagar",
+   "git": "nao"
+  },
+  "I004": {
+   "tipo": "imagem",
+   "arquivo": "00005114-PHOTO-2026-12-27-11-45-08.jpg",
+   "mensagem": "M0033",
+   "estado": "ok",
+   "sha256": "e4f08403d371a13c74a2f7892ee853b26f96fbdfaa6f6b41de8ece32aeefe50e",
+   "codigos": [
+    "94aa4e6e0a1c11318e8bd4f2feeeafd8fd377d521ff49a17e67a16daca2dec71"
+   ],
+   "telas": [
+    "I004-01.png"
+   ],
+   "descricao": "O Reel insights de um vídeo do Yago no GeeLark: as mãos seguram uma panelinha com alho, lavanda e cravo; 80 views, 62 pessoas, 21 s de média, 1 curtida, 0 comentário, 1 salvo, 1 follow",
+   "texto": "Reel insights / Burn garlic, lavender, and cloves before the end of the year / Views 80 / Viewers 62 / Average watch time 21s / Follows 1",
+   "git": "sim",
+   "no_git": "imagens/I004.jpg"
+  },
+  "N001": {
+   "tipo": "nao-veio",
+   "arquivo": null,
+   "mensagem": "M0045",
+   "estado": "nao-lido",
+   "nota": "\"imagem ocultada\": a exportação não trouxe a mídia",
+   "motivo": "não veio na exportação: a mídia do BH Scale de 27/12 15h08"
+  },
+  "I005": {
+   "tipo": "imagem",
+   "arquivo": "00005128-PHOTO-2026-12-27-17-48-09.jpg",
+   "mensagem": "M0047",
+   "estado": "ok",
+   "sha256": "8f5379138327cf2abeda7641bd7710d7c2877255baf0a40cd2f005e9e8f5d337",
+   "codigos": [
+    "df194d6a2f4f3a85600d25883a25e59c4b57059cdeefed8cd97aa6ebdd5c5adf",
+    "7626453de4c9e63cb7dfea9bb4fef476605142e5bda578c39fcd128a37a2f367"
+   ],
+   "telas": [
+    "I005-01.png",
+    "I005-02.png"
+   ],
+   "descricao": "O story do Diogo Kobata, 27/12, com o painel da Appyon ao vivo: 1.176 vendas aprovadas e 64 países no domingo, até ~15h47; vendas em Portugal (US$ 27,87) e na Irlanda (US$ 25,72)",
+   "texto": "Atividade de vendas / Auraly App Portugal + US$ 27,87 / Auraly App Irlanda + US$ 25,72 / 64 países com vendas hoje / 1.176 vendas aprovadas hoje / Que era linda pra empreender / 1.176 vendas em 64 países em um domingo (Sem investimento em tráfego pago) / @appyon.io",
+   "git": "sim",
+   "no_git": "imagens/I005.jpg"
+  },
+  "F002": {
+   "tipo": "figurinha",
+   "arquivo": "00005143-STICKER-2026-12-27-19-47-10.webp",
+   "mensagem": "M0062",
+   "estado": "ok",
+   "sha256": "3cdb805ee11b9eb55a93d075f6be92e4efe33ae866af92f34fc371fd3a5166e5",
+   "codigos": [
+    "9f1417d8b846a1ca1610d516b59117b214b5e8143bb9e302c0da3c3990bcae00"
+   ],
+   "telas": [
+    "F002-01.png"
+   ],
+   "descricao": "Figurinha do programa A Grande Família, um homem subindo na janela",
+   "texto": "Lineuzinho eu vo pula",
+   "git": "nao"
+  },
+  "I006": {
+   "tipo": "imagem",
+   "arquivo": "00005156-PHOTO-2026-12-27-21-15-14.jpg",
+   "mensagem": "M0075",
+   "estado": "ok",
+   "sha256": "838439d864712f6e085e2ee6539902ff462f4ed444a0bf9030a2f52dfc926fe1",
+   "codigos": [
+    "6a9ac0c07aedacdbc3686d08256a86b1496b331a81382ffb7b83155b2ab6c757"
+   ],
+   "telas": [
+    "I006-01.png"
+   ],
+   "descricao": "O Tracker da Appyon do Pablo Kelson, o link do Insta: 11 cliques e 0 checkout em 7 dias (o nome riscado por ele)",
+   "texto": "JE / Instagram / 11 cliques · 0 checkout / 0",
+   "git": "sim",
+   "no_git": "imagens/I006.jpg"
+  },
+  "I007": {
+   "tipo": "imagem",
+   "arquivo": "00005157-PHOTO-2026-12-27-21-15-38.jpg",
+   "mensagem": "M0076",
+   "estado": "ok",
+   "sha256": "9e7af36118c9fb6f613d9e4bd076be1773cce519a1e5da8cee008076f8df8fcf",
+   "codigos": [
+    "f27f4a6236a87083d1d1c5cc7ff4324e147db1335ce7c412a5e5efb2fcccc333"
+   ],
+   "telas": [
+    "I007-01.png"
+   ],
+   "descricao": "O painel do encurtador do Pablo Kelson, o mesmo link do Insta: 89 cliques e 0 conversões em 7 dias (o nome riscado por ele)",
+   "texto": "Link original / Manifestação - Insta / app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=J… / 89 / 0",
+   "git": "sim",
+   "no_git": "imagens/I007.jpg"
+  },
+  "I008": {
+   "tipo": "imagem",
+   "arquivo": "00005175-PHOTO-2026-12-27-21-48-03.jpg",
+   "mensagem": "M0094",
+   "estado": "ok",
+   "sha256": "a6585e1aa0ef1ef4b3f4605c4211f6b517988df8c08fa441eebdd08dc914cc85",
+   "codigos": [
+    "f034612d724e5dc140fb83397f9ac75c13f277a8c84d7d48d1a0876ec25857dc"
+   ],
+   "telas": [
+    "I008-01.png"
+   ],
+   "descricao": "Os países na restrição da Página do Face do th",
+   "texto": "Pesquisar países: Estados Unidos, Canadá, Reino Unido, Austrália, Nova Zelândia, Irlanda, Malta, Bélgica, Países Baixos, Islândia",
+   "git": "sim",
+   "no_git": "imagens/I008.jpg"
+  },
+  "D001": {
+   "tipo": "documento",
+   "arquivo": "00003561-Instrucoes de Edição com Claude Code.md",
+   "mensagem": null,
+   "estado": "ok",
+   "nota": "veio no .zip e nenhuma mensagem cita",
+   "sha256": "458b251491ab86068f3b6ed46959a24bf43faa255dbc5200bf743cbbebb0a665",
+   "codigos": [
+    "8e098d6b7764ad13034b21ce921e795870b49d2f7ae181bd648ba62a6cf2be04",
+    "5592f1901a01bf7aa69f43e719b70d666232ca455a15dd9a5cf3eb33ad80ed36",
+    "a056038ca03e3d9fa196c6297e7602a6c84b93c8b5d2b86a10e5d29c2d00ff00"
+   ],
+   "telas": [
+    "D001.txt"
+   ],
+   "texto_inteiro": "textos/D001.txt",
+   "descricao": "A instrução do Jean Lucas para o Claude editar vídeo; idêntica, byte a byte, à já lida em 23/12 e 27/12",
+   "texto": "",
+   "git": "sim",
+   "no_git": "imagens/D001.md"
+  }
+ },
+ "links": {
+  "L001": {
+   "url": "https://www.instagram.com/reel/DhdCYljxA64/?jplx=NjZ4ZThpcnJmcng5",
+   "mensagens": [
+    "M0004"
+   ],
+   "estado": "aberto",
+   "nota": "Reel do @the.filemon: a legenda pede para comentar 360 e receber 19 ângulos de anúncio e uma skill que escreve 5 anúncios para cada um. A fala do vídeo não deu para ouvir: o servidor do vídeo não abre daqui (scontent-iad3-2.cdninstagram.com)"
+  }
+ },
+ "blocos": [
+  {
+   "n": 1,
+   "de": "M0001",
+   "a": "M0098",
+   "codigo": "d9ec2b6b6fe638237b52753b82af8caa962676748b3171c8ef8fa7adfa0d297b",
+   "texto": "4f7fe8d75e7d482273a1e04237eacfc0dadbe4dd56c0e3869815ceef9ddf7bb8"
+  }
+ ],
+ "impressoes": [
+  "a77b55b33b881d23c503",
+  "39ef4f1fb77673e3e5ce",
+  "ce98ba978a3cc111e886",
+  "2de9a04163f1e70114b6",
+  "208ae58aa3178f89f1fc",
+  "cc187875d3b7f49b07df",
+  "ce62297e0d4dbe61fe16",
+  "f937f41823486ffb1b9e",
+  "0e395bbfbd1a86110091",
+  "7268c7047054bc842295",
+  "566101a1d9222ecc0652",
+  "00099de28602829b105a",
+  "146ccd869a13dcfc45ef",
+  "d6f2e6b91b91165d113a",
+  "652d288918595d62e297",
+  "497298ab389ac9260aaa",
+  "c8540bde906ffef20a3b",
+  "9e64bb4f180accf1a1ab",
+  "3f31fb35a2066d2297b3",
+  "3ae20de819fd96e33208",
+  "74e70debd80eddfb6b20",
+  "bc6d36b31a26267ffb20",
+  "2f9b2af55409b548e4f2",
+  "0baaff084dee906c07ac",
+  "34b98bb999e1b1e2c736",
+  "cde8932238a9c43716d7",
+  "0c2c2cb94c53ab58e5af",
+  "3a53a28b842b1b770d93",
+  "3971d1fd76ec2d76b0ae",
+  "e72eb9836005fc7b89c9",
+  "3dea4803b05e405c10bd",
+  "79532b4bdd0fcd096fce",
+  "2f36c2ebf57793d7d028",
+  "150fdcb190d78b50893c",
+  "39c3c173ca64c25805f3",
+  "53dbd9237124628ed6a8",
+  "a4513d222038ddbba72a",
+  "9cda482ddcebeffb6b74",
+  "d175080a6cb6d0cad492",
+  "b5f89fe263961cbe6fa1",
+  "c47d719cfd7b8308f930",
+  "da5bc35981d3dbbb15e6",
+  "57a86728c7c6a9a6692d",
+  "4ca15615e1d555057bbe",
+  "df3aa8d2d40ef2c17b7c",
+  "d7061bbb2725b9e6900d",
+  "4268666bd4ec8cb8821a",
+  "7d6cf0f43156e3d0f66d",
+  "bd762d5b3e92713244c2",
+  "621b2299b47ef4a7dcb2",
+  "1bba948e64c86d22c12c",
+  "7ed7e2245ad5f21792ec",
+  "b9ca5505790fab3e557b",
+  "efb3aed2e9cd021e633e",
+  "921c3592970d7df8a62b",
+  "23bbc383f80633d8121e",
+  "3232c6ee63a4fa6052b5",
+  "04cbf27bdc92041d979c",
+  "1df186431482d8ef9c32",
+  "f4750740cf962f5c0617",
+  "baf3347a56237b84b336",
+  "30baba49c5312c601ce0",
+  "f1f774207f23f8976c2e",
+  "8a9a0c4a31368e1fa06a",
+  "8f0fd6395f5bd7ab9f03",
+  "2c78f4fb71ada1c29df4",
+  "3fae5d02828f0b4bd4db",
+  "c9db3e7b5f02fa2bc9ef",
+  "b0a600cced1e12298856",
+  "68ddf73017acda5b8f69",
+  "ff67d44814f536a0338d",
+  "1291c5aef3f3fb048b80",
+  "e4db45139eec307ec253",
+  "8cd168efda24a210c662",
+  "9bc7a7bf5902dcc02561",
+  "583bf08bad17606640c2",
+  "3a0770ee5ce3d224c6a9",
+  "bccd15e40261b82e2fe4",
+  "9641f891ee7a6edccb30",
+  "923b0840840c55106bd4",
+  "da5797614c234ff00e61",
+  "6195ee80e15125dc0bb3",
+  "1225b38f9870adb32c80",
+  "5f82bde5fecc2de044c1",
+  "32c80cbeede79a5613ac",
+  "d369b172d19847c8417d",
+  "271b4a6203f066500315",
+  "2cd81701eb7e367a0d8a",
+  "647e444c3454c873d38c",
+  "6e0e10bc39966019df43",
+  "9b29aa018814d0010ff5",
+  "8c0623baf1e837368578",
+  "bbcfa2099e5fea23c3d2",
+  "7ce7de0438e67634cdac",
+  "022fbfd01dc4934a996d",
+  "ee2b9bce25a4b55f500e",
+  "ccf7da7ed68bb5318b08",
+  "059af8b20dc908d2869b"
+ ],
+ "tirados": {}
+}

@@ -24,3 +24,10 @@
 
 ### O que ficou de fora daqui, de propósito
 26 mensagens com problema pessoal de outras pessoas (a dívida e a situação de imposto de alguém, e o estado de uma pessoa num canal). Foram lidas; o que servia de informação está acima, sem dizer de quem é o problema.
+
+## Do grupo do WhatsApp, a leitura de 27 e 28/12/2026 (`MATERIAIS-GRUPO-WPP-APPYON/2026-12-28/`; anotado em 28/12/2026 ~00h51)
+- **Os 19 ângulos de anúncio do @the.filemon** (G2812-M0004, https://www.instagram.com/reel/DhdCYljxA64/): comentando "360" no Reel, a pessoa recebe os 19 ângulos e uma skill que escreve 5 anúncios para cada um, "De graça". A legenda abriu daqui; a fala do vídeo não. Serve quando a Nora voltar a modelar copy (hoje é a cópia 100%).
+- **"Se você fala de mais liberdade e tempo, você atrai audiência disposta a pagar"** (o carrossel do @aj.identidade, G2812-M0032): o Yago quer isso no CTA. Serve para um CTA próprio, também quando voltar a modelar.
+- **Postar sozinho pelo GeeLark** (o Baran, G2812-M0081 a G2812-M0088): a automação do marketplace, ou o Claude com a API do GeeLark, uma pasta por avatar. Serve quando forem 5 avatares e ~20 vídeos por dia. A chave da API é senha: nunca no chat.
+- **O Claude montando dentro do CapCut** (o Baran, G2812-M0089 a G2812-M0093): serve se um dia a edição daqui não bastar.
+- **As contas que começam com venda no 1º post** (o Yago, G2812-M0038): serve no dia de abrir as contas novas de Insta; o briza aquece 3 dias, 30 minutos por dia (26/12).

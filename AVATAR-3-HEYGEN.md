@@ -42,6 +42,8 @@ O aluno: "temos que descobrir os macetes do avatar 3, dicas pra uma qualidade bo
 5. O Avatar 3 de vídeo (4 créditos): alguém usa um vídeo curto do Flow ou do Muse como base? O HeyGen aceita com avatar de IA?
 6. Quantas views e vendas faz hoje perto do Muse e do Flow?
 
+**O Avatar 4, para comparar (o Pedro Ferraz, no WhatsApp, 27/12/2026 10h41 a 10h51; relato de 1 pessoa, regra 1.9):** ~28 créditos em 1min43 e 35 num de 2 min e pouco; 4 vídeos por dia, no plano Pro. Se os créditos duram o mês e o macete da qualidade, perguntados em 28/12/2026 ~00h55.
+
 **Quem perguntar primeiro:** a ThaísFrias, a Joana, o Baran, o Caio1094 (a foto bem perto), o joao (Sargento), o BH Scale, o Felps (a voz). **O Marcus:** a pergunta da qualidade sugerida em 28/12/2026 ~00h26; dele já sabemos: 720p, "fica bom tbm", mas o Avatar 6 "é muito superior" (17/12), e a voz, que ele copia de um vídeo de 10 s feito no Omni (02/12).
 
 **Fontes oficiais, lidas em 27/12/2026 ~10h57:** https://help.heygen.com/en/articles/15544929-avatar-voice-faq-troubleshooting-best-practices-and-credits · https://help.heygen.com/en/articles/15126059-how-to-use-credits · https://developers.heygen.com/avatar-iii.md · https://developers.heygen.com/photo-avatar.md · https://developers.heygen.com/docs/avatar-from-photo.md
