@@ -16196,7 +16196,7 @@ e os de engajamento aqui dao mais view msm, uns 600 no insta contra 100 e pouco 
 - **Recebido (01h28, a como faz o cenário; relato de 1 pessoa, regra 1.9; o ★ 13 e o 11):** "O cenário eu garimpo / Pinterest ou algum vídeo".
 - **O que fica:** **o cenário dele sai de uma referência garimpada, no Pinterest ou num vídeo**, e não de descrição. **Sem resposta (o 2l):** com quantos avatares ele está hoje (01h10) e se os créditos do Pro duram o mês com 4 por dia (00h59).
 
-## SUGERIDO (28/12/2026 ~01h39; WhatsApp ao Pedro Ferraz, a volta às de 28/12 01h28 (minutos, sem a desculpa); conta como enviada, o 2r)
+## NÃO ENVIADA (28/12/2026 ~01h39; WhatsApp ao Pedro Ferraz, a volta às de 28/12 01h28: na exportação das 01h40 ela não estava, e ele mandou mais 2 áudios às 01h34; trocada pela de baixo)
 - **Sugerido (2 linhas; em troca, a cozinha do nora102, que saiu do quadro de um viral e fez 75.653 no Face; a pergunta, o ★ 6, a mineração, ligada aos vídeos de onde ele tira o cenário; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
 ```
 >> O cenário eu garimpo
@@ -16227,3 +16227,21 @@ outra duvida irmao
 no avatar 3 do heygen, tem algum macete pra ficar bem real? na foto ou na voz?
 ```
 - **Próximas perguntas, na DM:** o ★ 9 (a legenda do post no Insta) e o ★ 4 só se ele voltar ao Face (parou, com o perfil caído há um mês; o grupo, 27/12 09h51).
+
+## RECEBIDO (28/12/2026 ~01h43; Pedro Ferraz, pelo WhatsApp, 2 áudios de 28/12 01h34, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-pedro-ferraz-wpp-d.txt`)
+- **Recebido (01h34, áudio de 16 s, a quantos avatares ele tem; relato de 1 pessoa, regra 1.9):** "Quando eu pegar as manhas mesmo de rodar liso 2 avatar, daqui uns dias eu já vou subir mais. É isso, mete marcha". Uma parte ficou em dúvida entre os 2 modelos (a `TRANSCRICAO.md`).
+- **Recebido (01h34, áudio de 14 s):** "A galera que tem bastante resultado assim expressivo, os cara tem tudo mais de 5, 10, galera que tem 15 aí rodando, até mais".
+- **O que fica:** **ele roda 2 avatares hoje e sobe mais quando os 2 estiverem rodando liso**; pelo que ele vê, quem tem resultado expressivo roda de 5 a 15. **Sem resposta (o 2l):** se os créditos do Pro duram o mês com 4 por dia.
+
+## SUGERIDO (28/12/2026 ~01h44; WhatsApp ao Pedro Ferraz, a volta às de 28/12 01h28 e aos 2 áudios de 01h34 (minutos, sem a desculpa), no lugar da de ~01h39; conta como enviada, o 2r)
+- **Sugerido (4 linhas; as 2 da versão não enviada, a cozinha do nora102, com 75.653 no Face, e o ★ 6, a mineração; e a reação aos 15 avatares com o ★ 15, a Página, com as 3 quedas seguidas do aluno em troca; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme, um deles pelo Pedro⚡, que é outra pessoa):**
+```
+>> O cenário eu garimpo
+boa, aqui to fazendo assim tb, a cozinha do meu que bateu 75k no face saiu de um print de video viral
+>> Pinterest ou algum vídeo
+e esses videos vc acha onde? segue uns perfis ou vai pelo explorar msm?
+>> áudio de 01h34
+15 rodando é outro nivel kkkkk
+e com os 2, tua pagina no face ja caiu alguma vez? a minha caiu 3 dias seguidos, mas voltou
+```
+- **Próximas perguntas, na DM:** o ★ 9 e o 9b (a legenda e o texto do fixado). Sem resposta, sem cobrar: se os créditos do Pro duram o mês.
