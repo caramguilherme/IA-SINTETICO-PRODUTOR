@@ -1614,6 +1614,12 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os outros:** o nora103, 172; o nora100, 495; o nora99, 354; o aq05, 2.648. As views de 1 minuto das letras e do limão caíram um pouco (6.151 → 5.619; 12.101 → 12.023): o Face refez a conta.
 - Faltam os Insights dos 3 e o Tracker do dia; a leitura completa sai depois deles.
 
+## 28/12/2026 ~18h57, os Insights das letras (nora101) no Face, com ~87 h (2 prints, `MATERIAIS-PRINTS-METRICAS-28-12/letras-face-insights-1857-*.png`; anotado em 28/12/2026 ~18h58)
+- **95.713 views** (+2.426 desde as 09h29), 2.156 reações, 980 cliques, 1.140 comentários, 184 compartilhamentos, 492 seguidores. Por mil views: 23, 10, 12, 1,9 e 5,1, iguais às da manhã.
+- **Os países:** EUA 64,9%, Reino Unido 13,0%, Canadá 10,8%, Austrália 7,6%, Nova Zelândia 1,6%, outros 2,0%. Das ~2,4 mil views novas do dia, ~42% dos EUA (com a Página já aberta ao tier 2) e ~21% do Reino Unido.
+- **O público:** 45+ 92,6% (65+ 41,0%); mulheres ~40%.
+- **A curva não mudou** (`ler_curva.py`): 3 s 50%, 8 s 44%, 11 s 28%, 15 s 24%, 20 s 16,8%, a metade 6%. Forma BODY.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
