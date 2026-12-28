@@ -16647,3 +16647,47 @@ no fds 2 videos deram 80k cada no face e 8 vendas, mas criar conta no muse cansa
 vc ja testou o avatar 3 de la?
 ```
 - **Próximas perguntas, na DM:** se a copy de signo promete dinheiro ou amor; se fixa algum comentário no Insta (o 9b); o que achou da skill de hook visual (ele ficou de ver em 24/12).
+
+
+
+## SUGERIDO (28/12/2026 ~02h43; DM à Joana (joanaagds), a retomada: a última é nossa, de 21/12 ~20h45, sem resposta (o 4k e o Muse); ela já conversou antes, então pode (o item 2)); conta como enviada, o 2r)
+- **Sugerido (a novidade dele (os 2 vídeos de 80 mil e as 8 vendas) e o ★ 16, o macete da qualidade do Avatar 3; o aluno, ~02h36: "tem mais algum aluno que precisamos saber do heygen? avatar 3? dicas, macetes, prompts, etc?"; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`; do topo, uma pergunta só (o 2h2): a imagem da avatar e o prompt):**
+```
+>> mensagem nova
+oi joana, tudo bem?
+fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen e ir de avatar 3 igual vc
+a imagem da tua avatar vc faz onde? usa algum prompt pra ela ficar mais real no avatar 3?
+```
+- **Próximas perguntas, na DM:** a voz (a do HeyGen ou outra); o 4k com o Claude, já perguntado em 21/12.
+
+
+
+## SUGERIDO (28/12/2026 ~02h43; DM ao joao (Sargento) (joao00527), a retomada: a conversa fechou em 21/12 ~19h08); conta como enviada, o 2r)
+- **Sugerido (a novidade dele (os 2 vídeos de 80 mil e as 8 vendas) e o ★ 16, o macete da qualidade do Avatar 3; o aluno, ~02h36: "tem mais algum aluno que precisamos saber do heygen? avatar 3? dicas, macetes, prompts, etc?"; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`; em troca, o macete de quebrar a fala em partes de ~30 s (sem o nome de quem contou)):**
+```
+>> mensagem nova
+fala joao, tudo certo mano?
+fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face, 8 vendas no fim de semana
+um deles foi com hook visual, igual vc me falou kkk
+to pra assinar o heygen e ir de avatar 3
+vi o pessoal quebrando a fala em partes de uns 30s, pra ele nao repetir o movimento
+vc faz isso tb? ou tem outro macete pra ele ficar mais real?
+```
+- **Próximas perguntas, na DM:** a foto base (a boca, a distância) e a voz. **Atenção:** a ficha dele marca vazio o que ele já respondeu, porque nos arquivos ele aparece só como "joao"; ler a conversa inteira.
+
+
+
+## SUGERIDO (28/12/2026 ~02h43; DM à Ane & Clécia (1993_ane), a retomada: a conversa fechou em 22/12 ~08h48); conta como enviada, o 2r)
+- **Sugerido (a novidade dele (os 2 vídeos de 80 mil e as 8 vendas) e o ★ 16, o macete da qualidade do Avatar 3; o aluno, ~02h36: "tem mais algum aluno que precisamos saber do heygen? avatar 3? dicas, macetes, prompts, etc?"; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`; em troca, o mesmo macete; ela acha o Avatar 3 "horrível" (17/12)):**
+```
+>> mensagem nova
+oii ane, tudo bem?
+fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb e ir de avatar 3
+vi o pessoal quebrando a fala em partes de uns 30s, pra ele nao repetir o movimento
+vc ja faz isso? e achou algum jeito dele ficar menos ruim? na imagem, na voz?
+```
+- **Próximas perguntas, na DM:** se a prévia grátis do HeyGen deu certo; a foto base.
