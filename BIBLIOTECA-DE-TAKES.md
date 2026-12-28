@@ -811,4 +811,5 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **A edição:** `specs/pedido-nora102-espelhado.json`: os 21 clipes prontos do nora102 e o hook, espelhados; só o "222" trocou de lado (da esquerda para a direita). A fala, a legenda, a música, o som do hook, o ritmo e a seta são os do postado. 144,8 s, sem crédito.
 - **A conferência:** o QA passou (pico -2,0 dB, -20,3 LUFS); a fala igual ao `FALA-FINAL.txt`; o som medido contra o postado, de meio em meio segundo, igual (a menor semelhança, 0,996); a imagem é a do postado virada, do começo ao fim; as tiras abertas. A seta passa por cima dos dedos que seguram o limão, porque ele agora fica à esquerda; não cobre a chave nem a legenda.
 - **Os textos e o story:** `copy-ia/2026-12-28-limao-espelhado/POSTAGEM-E-STORY.md` e `story-2812-limao.jpg` (a Nora com o limão amarelo e o suéter verde, 1ª vez como story).
-- **Falta:** a hora do story e do vídeo em cada rede; os números de 24 h, contra o nora102 e o espelhado das letras na mesma idade.
+- **Postado em 28/12/2026 às 19h35, Insta e Face, com o story novo nas 2** (o aluno: "postei o story e o video no face e no insta / 19h35"). O story vence em 29/12, ~19h35.
+- **Falta:** os números de 24 h (29/12, 19h35), contra o nora102 e o espelhado das letras na mesma idade.
