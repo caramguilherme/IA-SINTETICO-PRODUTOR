@@ -2,6 +2,8 @@
 
 **Fonte do passo a passo:** a aula do Gustavo de 03/12 (o sprint 4, 0:36:39 a 0:41:49). **Só a DM, sem a resposta pública** (a aula 35, 0:26 a 0:29; a do sprint, 0:41:11). **Os relatos:** o assunto 14 do quadro vivo (`COMUNIDADE`) e o `FATOS`, 22/12.
 
+**★ 28/12/2026 ~00h39, a Página passou a mostrar também para a Europa (o tier 2):** conferir se as automações "222" e "money" seguem na lista do Business Suite, agora e em 1 ou 2 dias. A Juliana Kli (06/11 e uma vez entre 14 e 17/12) e a Teffynha (16/10) contam que as opções da automação sumiram com a Europa nos países e voltaram de 2 dias a alguns dias depois de tirar. **A aula de 03/12 diz o contrário** (0:37:49: liberar todos os países para as opções aparecerem). Se sumirem: tirar os da Europa e esperar.
+
 ## O caminho
 A Página da Nora → Meta Business Suite → Caixa de entrada → Automações → Criar automação → "Comentar para enviar mensagem".
 

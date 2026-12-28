@@ -13,7 +13,7 @@ Responda pelo número ou pelo nome do item.
 4. **Olhar o crédito das 8 contas do Flow** e a hora em que cada uma renova.
 5. **A imagem do limão amarelo (nora105)**, pelo prompt entregue às ~11h19.
 6. **Escolher se o texto da DM automática muda a cada vídeo** (4 textos no `DM-AUTOMATICA-FACE.md`).
-7. **O story vence em 28/12, ~00h37.** Segunda, 28/12: a call com o Marcus e o th; o suporte da Appyon (os 2 prints do erro SSL; se a renovação soma no prêmio; a Appyon Pay).
+7. **O story de 27/12 venceu em 28/12, ~00h37; o novo está pronto (28/12/2026 ~00h40): `copy-ia/2026-12-27-letras-espelhado-sem-hook/story-2812-sala.jpg`.** Falta a hora em que subiu nas 2 redes. **Os países da Página (tier 1 e tier 2 desde 28/12/2026 ~00h40):** ver se as automações "222" e "money" seguem na lista, agora e amanhã. Segunda, 28/12: a call com o Marcus e o th; o suporte da Appyon (os 2 prints do erro SSL; se a renovação soma no prêmio; a Appyon Pay).
 
 ---
 
@@ -50,7 +50,7 @@ Só se você quiser, mais para a frente:
 ## Para você fazer
 - **Trocar a senha do Gmail e do Insta da Nora (27/12/2026 ~12h05),** cada um com a sua, depois que a verificação do Insta passar.
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
-- **A DM automática do Face: ligada (25/12/2026 ~03h31).** Falta só me dizer se aparecer aviso de restrição. **Em 01/01/2027:** o print do Tracker (o Face) e das conversas da Caixa de entrada, para decidir se a DM fica ou se entra a Europa na Página (a D1c da `FILA`; "Testar a DM primeiro"). Agora podem voltar, se você quiser: o link do comentário 1 a 3 h depois do post (a F3 da `FILA`) e o link separado do story da Página (o W1).
+- **A DM automática do Face: ligada (25/12/2026 ~03h31).** Falta só me dizer se aparecer aviso de restrição. **Em 01/01/2027:** o print do Tracker (o Face) e das conversas da Caixa de entrada, para decidir se a DM fica (a Europa entrou em 28/12/2026 ~00h40, por decisão dele; a D1c da `FILA`). Agora podem voltar, se você quiser: o link do comentário 1 a 3 h depois do post (a F3 da `FILA`) e o link separado do story da Página (o W1).
 - **O teste do 360p no Flow** (o mesmo take da Nora em 360p e em 720p, ~32 créditos de um Gmail): adiado em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"); só quando ele pedir.
 - **A folha nova da Nora no GS Focus Hub** (feita em 25/12/2026 ~14h38): Avatares → a Nora → trocar a imagem pela `nora-v5b-blueprint.png` e "Ler da foto", antes do vídeo do limão.
 - **O nora99 e o nora100:** as views do Insta já entraram pelo perfil lido em 24/12/2026 (131 e 112); faltam só a retenção, os países e o Face, se ele quiser mandar.

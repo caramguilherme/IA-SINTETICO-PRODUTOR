@@ -20,6 +20,7 @@ Tell me what you are calling into your life: money, love, peace or purpose.
 
 **Comentário fixado (o link FACE inteiro, sem a prévia):** Found your letter? Your frequency aligner is right here ✨ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 
-## Story (a foto do story do nora101 espelhada, com o texto já posto: `story-nora103.jpg`; o aluno só cola o adesivo de link)
-**O texto (no estilo nativo, `texto_story_nativo.py`):** "Your frequency aligner is ready ✨" e "Tap below to see what 2027 is holding for you 👇".
-**O adesivo de link:** "SEE MY 2027 ✨", com o STORYIG no Insta (https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=instagram&utm_content=STORYIG&aff=dl7zx6ks); no Face, a mesma imagem com o botão do link FACE (https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks). Música calma e o rótulo de IA nos dois.
+## Story (novo, 28/12/2026 ~00h39, pedido do aluno: "imagem e texto novo do story / nao quero repetir o ultimo"; `story-2812-sala.jpg`, com o texto já posto; o aluno só cola o adesivo de link)
+**A imagem:** a Nora na sala, com o suéter verde (a `MATERIAIS-NORA-V5/nora-v5b-foto.png`, levada de 756×1344 a 1080×1920), que nunca foi story. A do limão amarelo ficou guardada para o vídeo dela.
+**O texto (no estilo nativo, `texto_story_nativo.py`, --topo 0.63):** "You stayed. That means something ✨" (branco) e "Your frequency aligner is below, with your message for 2027 👇" (coral). A promessa é a do CTA das letras; a linha de 2027 mudou de palavras para não repetir os 3 últimos.
+**O adesivo de link:** "OPEN MY MESSAGE ✨", com o STORYIG no Insta (https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=instagram&utm_content=STORYIG&aff=dl7zx6ks); no Face, a mesma imagem com o botão do link FACE (https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks). Música calma e o rótulo de IA nos dois.
