@@ -176,6 +176,17 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - **A minha sugestão:** não mexer nos países agora; o comentário fixado atende quem é da Europa, e o Tracker diz se o clique vira venda. Se as automações sumirem da lista, aí sim tirar o tier 2 (a Juliana Kli: voltou em 2 dias).
 - **O teste que decide o resto:** mandar o texto 5 à mão para a pessoa do Reino Unido. Se for, a Europa se atende à mão; se der erro, só pelo fixado.
 
+**28/12/2026 ~09h52, o texto novo da "222", entregue; falta o aluno trocar no notebook** (de onde veio: `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md`; serve às letras, ao espelhado e ao limão):
+[NOME], I saw your 222 ✨
+
+Your 3 seals are complete. What I promised you in the video is inside your 2027 message, and it starts with 3 cards.
+
+Open it here 👇
+https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+
+If the page doesn't load, copy the link and open it in Chrome or Safari. Still nothing? Reply YES 💜
+Na mesma tela, trocar a palavra "222 done" por "2 2". A resposta ao comentário segue vazia, e a "money" fica como está.
+
 ## As respostas prontas às pessoas do Face (as que o aluno usou em 26 e 27/12/2026; juntadas na passagem de conta, 27/12/2026 ~12h38)
 **A ordem dele (26/12/2026 ~18h07): o link vai em toda mensagem.** Só fica sem link quem pede para parar, quem diz que não tem dinheiro e está mal, e quem fala em morrer. LINK = `https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks`. [nome] = o primeiro nome da pessoa. Sem os nomes de ninguém aqui.
 
