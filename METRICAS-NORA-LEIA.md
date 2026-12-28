@@ -1467,6 +1467,20 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Na mesma idade do vídeo forte** (o limão, às 14h27 de sábado, com ~15 h 40: 148 cliques, 3 checkouts, 0 vendas; o espelhado, às ~10h11 de hoje, com ~15 h 40: 118, 5 e 2): quase os mesmos cliques, com mais checkouts. No sábado, os cliques foram de 148 para 564 entre 14h27 e 15h14. Os números são da Página inteira, e não só do vídeo.
 - **As setas do Tracker comparam com o dia anterior inteiro** (confere com o print de 27/12).
 
+## 28/12/2026 ~10h13, o Face: o espelhado com 26.485 views em ~15 h 40 (o print da Biblioteca, `MATERIAIS-PRINTS-METRICAS-28-12/face-biblioteca-1013.png`; anotado em 28/12/2026 ~10h14)
+| | Espelhado (~15 h 40) | Limão (~59 h) | Letras (~78 h) | nora103 (~33 h) |
+|---|---|---|---|---|
+| Views | 26.485 (18.561 às 09h20) | 76.606 (+65) | 93.362 (+93) | 108 (+11) |
+| Comentários | 554 | 2.835 | 1.119 | 1 |
+| Seguidores | 189 | 697 | 481 | 0 |
+| Engajamentos por mil views | 78 | 127 | 47 | |
+- **O ritmo:** +7.924 views em ~53 min, ~9 mil por hora (de 10 mil às ~08h10 a 19.350 às ~09h27 eram ~7 mil por hora). Segue acelerando, mas já não dobra a cada hora.
+- **Na mesma idade:** o limão tinha 11 mil com ~15 h 25 (26/12, ~14h14), e depois foi a quase 60 mil às 17h48. O espelhado está na frente em views; o salto do limão foi mais rápido.
+- **Mantida a aposta das ~09h31:** freia entre ~14h e ~16h e fecha perto das letras (~80 a 90 mil).
+- **★ Corrige os "43,6% aos 3 s" do espelhado (09h20):** as views de 3 s, as de 1 minuto, os visualizadores e as impressões não mudaram desde as 09h20, com as views subindo 43%: essas colunas atrasam. A conta das 09h20 já dividia um número velho por um novo. Pelas impressões (nas letras, 93 impressões para cada 100 views), os 14.698 valem ~15,7 mil views, e os 3 s seriam ~51%, iguais aos 50% das letras (dedução minha). Só ler a % quando o vídeo parar de subir.
+- **Os 2 antigos pararam:** as letras e o limão somam ~160 views em ~53 min.
+- **O story de hoje (0h42):** 43 views, 28 pessoas, 1 seguidor em ~9 h 30.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
