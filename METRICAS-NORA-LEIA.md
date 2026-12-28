@@ -1404,6 +1404,20 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O domingo sozinho, até as 21h03** (menos o sábado das 22h45, que tinha 1.154, 33 e 6): no máximo 165 cliques e 4 checkouts; 2 vendas depois das 22h45 de sábado.
 - **A Página do Face foi de ~150 para ~1.200 seguidores** nos 2 dias (o aluno ao Marcus, 21h03). Só com os 5 países da restrição.
 
+## 28/12/2026 ~09h22, o Face: o espelhado com 18.561 views em ~14 h 50, e as letras voltaram a subir (o print da Biblioteca das ~09h20; `MATERIAIS-PRINTS-METRICAS-28-12/face-biblioteca-0920.png`)
+| Vídeo | Vida | Views | Por pessoa | 3 s | 1 min | Média | Comentários | Por mil views | Engajamento | Seguidores |
+|---|---|---|---|---|---|---|---|---|---|---|
+| nora101-espelhado | ~14 h 50 | 18.561 | 1,49 | 44% | 7,0% | 19 s | 424 | 23 | 8,0% | 134 |
+| nora102, o limão | ~58 h | 76.541 | 1,17 | 65% | 15,8% | 33 s | 2.834 | 37 | 12,7% | 697 |
+| nora101, as letras | ~78 h | 93.269 | 1,10 | 50% | 6,6% | 17 s | 1.117 | 12 | 4,7% | 479 |
+| nora103, o hook do limão + a gravação das letras | ~32 h | 97 | 1,20 | 45% | 2,1% | 10 s | 1 | | 6,2% | 0 |
+- **Na mesma idade, o espelhado está na frente dos 2:** com ~15 h, o limão tinha de 7,3 a 11 mil (e quase 60 mil com ~18 h); as letras tinham 526 com ~29 h. Desde as 20h55 de 27/12, ganhou 18.178 views em ~12 h 25.
+- **A qualidade é melhor que a das letras e pior que a do limão:** comentários por view, o dobro das letras e 40% abaixo do limão; os 3 s subiram de 36% para 44%, ainda abaixo do que as letras têm hoje (50%).
+- **O que isso diz:** pode chegar às letras ou passar; passar o limão em comentários e em vendas é menos provável. Pista, não prova: 1 leitura de manhã, sem saber se está acelerando ou freando.
+- **As letras voltaram a subir:** +4.399 views em ~12 h 25, contra +973 nas ~9 h 45 de antes. O limão, não: +888, contra +1.546. A causa não é certa (a Página aberta para mais países desde a 0h39, ou gente que vem do espelhado).
+- **O story novo no Face:** 28/12, 0h42 (31 views, 28 pessoas, 1 seguidor); vence em 29/12, 0h42.
+- **Falta:** os Insights do espelhado (a curva, os países, a idade), o Tracker de hoje e uma leitura no começo da tarde; a régua de 24 h, 18h30.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

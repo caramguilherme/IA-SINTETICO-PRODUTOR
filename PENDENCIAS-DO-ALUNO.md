@@ -14,7 +14,7 @@ Responda pelo número ou pelo nome do item.
 5. **A imagem do limão amarelo (nora105)**, a da cena do m03, com o suéter preto na bancada, pelo prompt entregue às ~11h19. A que já existe é a da cena do m15, com o suéter verde.
 5c. **O print do prêmio da Appyon (28/12/2026 ~01h22):** a barra do Hub segue em US$ 19, de quando era 1 venda; hoje são 9.
 6. **Escolher se o texto da DM automática muda a cada vídeo** (4 textos no `DM-AUTOMATICA-FACE.md`).
-7. **O story de 27/12 venceu em 28/12, ~00h37; o novo está pronto (28/12/2026 ~00h40): `copy-ia/2026-12-27-letras-espelhado-sem-hook/story-2812-sala.jpg`.** Falta a hora em que subiu nas 2 redes. **Os países da Página (tier 1 e tier 2 desde 28/12/2026 ~00h40):** ver se as automações "222" e "money" seguem na lista, agora e amanhã. Segunda, 28/12: a call com o Marcus e o th; o suporte da Appyon (os 2 prints do erro SSL; se a renovação soma no prêmio; a Appyon Pay).
+7. **O story de 27/12 venceu em 28/12, ~00h37; o novo está pronto (28/12/2026 ~00h40): `copy-ia/2026-12-27-letras-espelhado-sem-hook/story-2812-sala.jpg`.** **[FEITO no Face, 28/12, 0h42; vence em 29/12, 0h42]** (o print das ~09h20); falta a hora do Insta. **Os países da Página (tier 1 e tier 2 desde 28/12/2026 ~00h40):** ver se as automações "222" e "money" seguem na lista, agora e amanhã. Segunda, 28/12: a call com o Marcus e o th; o suporte da Appyon (os 2 prints do erro SSL; se a renovação soma no prêmio; a Appyon Pay).
 
 ---
 
