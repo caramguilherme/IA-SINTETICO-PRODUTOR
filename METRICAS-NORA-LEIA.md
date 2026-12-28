@@ -1481,6 +1481,10 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os 2 antigos pararam:** as letras e o limão somam ~160 views em ~53 min.
 - **O story de hoje (0h42):** 43 views, 28 pessoas, 1 seguidor em ~9 h 30.
 
+## 28/12/2026 10h27, a 3ª venda do dia, da Nova Zelândia: 12 no total (o aluno, por escrito; anotado em 28/12/2026 ~10h28)
+- **As 11 desde sábado, por país:** Estados Unidos 6, Austrália 1, Canadá 1, Reino Unido 1, Suécia 1, Nova Zelândia 1.
+- **As 3 de hoje são todas de fora dos EUA**, com a manhã começando lá (10h27 daqui são 8h27 em Nova York). No fim de semana, 6 das 8 foram dos EUA. A Nova Zelândia já estava aberta antes de 28/12 (é um dos 5 países de antes).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
