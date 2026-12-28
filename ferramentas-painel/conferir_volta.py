@@ -122,9 +122,9 @@ CAB_CLAUDE = re.compile(r'^\*\*(\d{1,2}h\d{2}) · (.+?)\*\*\s*$')
 CAB_COLADO = re.compile(r'^(?:\d+\.\s+)?(.+?)\s+—\s+((?:ontem|hoje)\b.*|\d{1,2}/\d{1,2}/\d{4}.*|\d{1,2}:\d{2}.*)$', re.I)
 
 
-def falas_do_texto(texto, nome):
+def falas_do_texto(texto, nome, nossas=False):
     """As linhas faladas pela pessoa num texto de conversa (o colado do Discord, "Nome — hora"; o .md do claude.ai,
-    "**HHhMM · Nome**"), cada uma com a hora do cabeçalho; as do aluno e as de outras pessoas ficam de fora."""
+    "**HHhMM · Nome**"), cada uma com a hora do cabeçalho; as do aluno e as de outras pessoas ficam de fora (nossas=True: só as do aluno)."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from ficha_aluno import casa
     n = norm(nome).strip()
@@ -137,7 +137,7 @@ def falas_do_texto(texto, nome):
             autor = m.group(2) if m.re is CAB_CLAUDE else m.group(1)
             # O nome com ponto (22/12, o Lito.Miguelito): o norm() tira o ponto do nome procurado, então o autor é visto
             # também limpo do mesmo jeito; antes, nenhuma fala original dele entrava.
-            dela = (casa(n, _deacc(autor)) or casa(n, norm(autor).strip())) and not e_o_aluno(autor)
+            dela = e_o_aluno(autor) if nossas else (casa(n, _deacc(autor)) or casa(n, norm(autor).strip())) and not e_o_aluno(autor)
             continue
         if re.match(r'^\d+\.\s*(\[mvm\],?)?\s*$', s, re.I) or not s or s.startswith(('#', '```', '> respondendo')):
             continue
@@ -736,6 +736,28 @@ def main():
         meus['so pergunta'] = agora
         print(f'\nSÓ PERGUNTA, o 2t: {demais[0]} pergunta(s) para {demais[1]} linha(s) de conversa. Reaja ao que a pessoa contou, conte algo do aluno, e deixe a pergunta que '
               'mais importa (ou --manter "so pergunta|<motivo>").')
+    # O que nós já contamos (27/12/2026, o 2w; o aluno: "e falar dos takes do muse dnv? e se eu ja falei disso com a pessoa?… nem falar de
+    # assunto que ja foi falado e resolvido"): até aqui só a pergunta era comparada; agora toda linha da volta, com tudo o que já saiu para ela.
+    spec_j = importlib.util.spec_from_file_location('ja_contamos', os.path.join(RAIZ, 'ferramentas-painel', 'ja_contamos.py'))
+    jc = importlib.util.module_from_spec(spec_j); spec_j.loader.exec_module(jc)
+    ditas = jc.falas_nossas(nome, sys.modules[__name__], texto_sug)
+    print(f'\no que nós já dissemos a "{nome}": {len(ditas)} falas comparadas com cada linha')
+    for l in [x.strip() for x in texto_sug.split('\n') if x.strip()]:
+        if l in obvias_vistas or re.search(CUMPRIMENTO, re.sub(r'\s+', ' ', norm(l.split('?', 1)[0])).strip()):
+            continue
+        rep = jc.repete(l, ditas, sys.modules[__name__])
+        chave = norm('contado ' + l).strip()
+        if rep and chave in manter:
+            recusa = confere_manter(chave, [])
+            trava = trava or bool(recusa)
+            print(f'\n{recusa} ("{l}")' if recusa else f'\nMANTIDA (já contado) "{l}": {manter[chave]}')
+        elif rep:
+            trava = True
+            meus[chave] = agora
+            print(f'\nJÁ FALAMOS DISSO COM ELA, o 2w: "{l}"')
+            for por, d, f in rep[-4:]:
+                print(f'   · {d} ({por}): {f[:200]}')
+            print('   Tire a linha, ou conte só o que mudou; se é mesmo novo, --manter "contado <a linha>|<o que mudou desde a data>".')
     for q in perguntas:
         if q in obvias_vistas:
             continue
