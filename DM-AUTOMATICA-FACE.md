@@ -163,6 +163,13 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 
 **27/12/2026 ~20h59, um "2 2" sem a DM automática** (o print do aluno, um comentário das 17h00 no vídeo das letras; tem nome e foto, fora do git): "2 2" não está nas 10 palavras da automação "222". Mandar à mão o texto 5, abaixo. **A sugestão, no notebook, junto com a criação da "amen":** trocar "222 done" por "2 2" (o limite é de 10, e as 10 estão em uso).
 
+**★ 28/12/2026 ~09h34, no espelhado, a maioria do print não recebeu a DM** (o aluno: "muita gente nao ta recebendo a dm, e ta comentando certo"; "uns recebem, os outros nao"; o print tem nomes e fotos, fora do git): dos 6 "222" inteiros na tela, de 3 a 4 minutos antes, 2 receberam ("See Chat") e 4 não ("Enviar mensagem"). No limão, 8 de 9 (26/12, 09h14) e 8 de 11 (17h45) recebiam.
+- **O que não é:** a automação desligada (2 receberam no mesmo minuto) nem a palavra (todas "222"). **O volume não combina:** o limão tinha muito mais comentários por hora em 26/12, e a maioria recebia.
+- **A suspeita, sem prova: o país.** O espelhado tem 24,2% de views do Reino Unido, 2,4% da Irlanda e 10,1% de outros; o limão tinha 7,3% do Reino Unido em 26/12. Guias de fora dizem que a Meta lista a resposta automática como indisponível para quem está na Europa ou no Japão (reachlee.co, breakreach.com e outros; lidos só na busca); nenhum cita o Reino Unido, e a página da Meta não abre daqui. A lista técnica da Meta para a Europa põe as "private replies" entre as que não mudaram, o que pesa contra.
+- **O teste:** abrir o perfil de 3 que receberam e de 3 que não, e ver o país.
+- **Tirar a Europa da Página não resolve:** o Reino Unido já estava nos 5 países de antes.
+- **O que fazer:** (1) editar o comentário fixado do vídeo, para pegar quem ficou sem a DM (o texto no `POSTAGEM-E-STORY.md` da pasta do espelhado); (2) mandar à mão o texto 5, 1 primeiro, para ver se chega, e depois aos poucos: o Lucas foi bloqueado com 30 mensagens em menos de 1 hora (a leitura do Discord de 03 a 07/12). O prazo é de 7 dias por comentário.
+
 ## As respostas prontas às pessoas do Face (as que o aluno usou em 26 e 27/12/2026; juntadas na passagem de conta, 27/12/2026 ~12h38)
 **A ordem dele (26/12/2026 ~18h07): o link vai em toda mensagem.** Só fica sem link quem pede para parar, quem diz que não tem dinheiro e está mal, e quem fala em morrer. LINK = `https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks`. [nome] = o primeiro nome da pessoa. Sem os nomes de ninguém aqui.
 
