@@ -219,6 +219,14 @@ Your 2027 message is here, pick your 3 cards 👇
 LINK
 Watch it to the end, the most important part comes last.
 
+**4c. Comentou "yes" no vídeo (não recebeu DM nenhuma: "yes" não é palavra de nenhuma automação; sugerida em 28/12/2026 ~10h02). Não é o caso do texto 1, que é de quem recebeu a DM e respondeu "yes" lá:**
+Hi [nome] 💜 I saw your yes ✨
+Your 2027 message is ready, and it starts with 3 cards 👇
+LINK
+Watch it to the end, the most important part comes last.
+If the page doesn't load, copy the link and open it in Chrome or Safari.
+(Nome que não dá para saber qual é o primeiro, como os chineses, em que o sobrenome vem antes: sem o nome.) **Se vier muito "yes" nos comentários:** criar uma automação só para ele, com este texto; as 10 palavras da "222" estão em uso.
+
 **5. Comentou "222" e a DM automática não chegou:**
 Hi [nome] 💜 I saw your 222 ✨
 Your 2027 message is ready, pick your 3 cards 👇
