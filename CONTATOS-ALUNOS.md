@@ -16539,3 +16539,24 @@ fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
 tuas 4 paginas tao no msm perfil ou cada uma num separado?
 ```
 - **Próximas perguntas, na DM:** a conta da Risely (feita em 24/12, sem resposta); se o texto da DM é o mesmo nas 4 Páginas; quando ela for fazer a conta de avatar, em que ferramenta (o ★ 16).
+
+## RECEBIDO (28/12/2026 ~02h19; Diego Lima (diegolima_53120), as respostas de 24/12 18h42, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-diego-lima.txt`)
+- **Enviado (24/12 17h10 e 17h11), igual à sugestão de ~17h09, em 2 mensagens.**
+- **Recebido (18h42, a se os vídeos das letras com 85% de retenção no gancho deram venda; relato de 1 pessoa, regra 1.9; o ★ 7 e o ★ 12):** "Vendeu sim, foram as primeiras vendas / Foi 7 vendas no primeiro dia de venda kkk".
+- **Recebido (18h42, a se ainda usa ou se já saturou):** "Uso também / Pra ver isso, é só ver se os outros fazem".
+- **O que fica:** **as primeiras vendas dele, 7 no primeiro dia, saíram da copy das letras do nome ("if your name a, j, k…"), e ele ainda usa ela; para saber se uma copy saturou, olha se os outros ainda fazem.** Bate com a Nora: o nora101, das letras, com 88.870 views no Face.
+
+## SUGERIDO (28/12/2026 ~02h20; DM ao Diego Lima (diegolima_53120), a volta às de 24/12 18h42 (~79 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; em troca, as 7 vendas de sábado, 26/12, com o nora101, o das letras do nome, em 88.870 views no Face (o limão, o nora102, estava forte no mesmo dia; não dá para saber qual vendeu); o que ele muda quando repete o dele, que serve à réplica do nora101 (o R1 da `FILA`); o caso das quedas inteiro, com os dias, o 2m12; o ★ 15, se as Páginas dele já caíram; ele não usa a DM automática, o clique dele é do story (22/12); a conversa e o assunto inteiros lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> Foi 7 vendas no primeiro dia de venda kkk
+fala irmao, desculpa a demora kkk
+sabado fiz 7 tb kkkkk postei o das letras dia 25 e deu 88k no face
+>> Pra ver isso, é só ver se os outros fazem
+quero repetir ele aqui, qnd vc repete o teu, muda oq? as letras, o cenario?
+outra duvida irmao
+liguei a dm automatica dia 25, e a pagina caiu 3 dias seguidos (sexta, sabado e domingo)
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+as tuas do face ja cairam alguma vez?
+```
+- **Próximas perguntas, na DM:** o ★ 16, se já usou o Avatar 3 do HeyGen; quantos vídeos por dia nas 4 contas, agora com o Face e o Insta.
