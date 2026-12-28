@@ -1418,6 +1418,14 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O story novo no Face:** 28/12, 0h42 (31 views, 28 pessoas, 1 seguidor); vence em 29/12, 0h42.
 - **Falta:** os Insights do espelhado (a curva, os países, a idade), o Tracker de hoje e uma leitura no começo da tarde; a régua de 24 h, 18h30.
 
+## 28/12/2026 ~09h28, os Insights do espelhado no Face (~15 h; 2 prints em `MATERIAIS-PRINTS-METRICAS-28-12/`)
+- **Está acelerando:** ~5 mil views com ~12 h 30 de vida, ~10 mil com ~13 h 40, 19.350 com ~15 h (os 2 primeiros medidos no gráfico): dobra a cada ~1 h.
+- **Contra o limão na mesma fase** (3.362 views, 26/12 ~09h15, antes de estourar), por mil views: comentários 26 × 15; reações 36 × 26; compartilhamentos 2,8 × 1,8; cliques 17 × 12; seguidores 7,0 × 6,5. Só a retenção é menor: 20 s, 18,9% × 22,4%; média de 19 s × 20 s. **Corrige a minha leitura das ~09h22 ("passar o limão em comentários é menos provável"):** os 37 por mil do limão vieram depois do estouro; na mesma fase, o espelhado está na frente.
+- **Os países:** EUA 38,7%, Reino Unido 24,2%, Austrália 18,4%, Canadá 6,3%, Irlanda 2,4%, outros 10,1%. O limão tinha 72,6% de EUA à mesma hora do dia. **Não é a Página aberta que explica a queda:** o Reino Unido e a Austrália já entravam antes; os países novos cabem nos 12,5% da Irlanda + outros (com a Nova Zelândia dentro). O mais provável é a hora: o vídeo acelerou de madrugada para os EUA e de dia para os 2. Os 3 são os que mais vendem, nessa ordem (a aula 46, 0:31:48).
+- **O público:** 45+ 89,4% (65+ 35,7%, 55-64 34,8%), contra 75,8% do limão.
+- **A curva (medida no gráfico, aproximada; `ler_curva.py`):** 3 s 62%, 8 s 42%, 11 s 27%, 15 s 25%, a metade 9%, no CTA 5%. Forma BODY: perde de 8 a 11 s (~15 pontos). O conserto dele é gancho novo a cada poucos segundos; na cópia 100%, sem teste até vender (a 13.3b), só fica anotado.
+- **Falta:** os Insights das letras e do limão de hoje (pedidos), o Tracker de hoje, e se a DM automática está saindo nos comentários de hoje (a Europa entrou na Página à 0h39).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
