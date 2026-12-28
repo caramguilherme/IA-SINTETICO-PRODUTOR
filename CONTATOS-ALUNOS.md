@@ -16190,3 +16190,18 @@ gancho pesa mt msm, voltei a postar com 2 que ja tinham viralizado e deu 80k cad
 e os de engajamento aqui dao mais view msm, uns 600 no insta contra 100 e pouco dos de venda kkk
 ```
 - **Próximas perguntas, na DM:** como ele faz os 3 de engajamento por semana; o ★ 16 (o Avatar 3); o ★ 9 (a legenda do post).
+
+## RECEBIDO (28/12/2026 ~01h38; Pedro Ferraz, pelo WhatsApp, as respostas de 28/12 01h28 às de 01h10, em print, `MATERIAIS-DMS-COLADAS/2026-12-28-pedro-ferraz-wpp-c.txt`)
+- **Enviado (01h10):** a volta sugerida, igual.
+- **Recebido (01h28, a como faz o cenário; relato de 1 pessoa, regra 1.9; o ★ 13 e o 11):** "O cenário eu garimpo / Pinterest ou algum vídeo".
+- **O que fica:** **o cenário dele sai de uma referência garimpada, no Pinterest ou num vídeo**, e não de descrição. **Sem resposta (o 2l):** com quantos avatares ele está hoje (01h10) e se os créditos do Pro duram o mês com 4 por dia (00h59).
+
+## SUGERIDO (28/12/2026 ~01h39; WhatsApp ao Pedro Ferraz, a volta às de 28/12 01h28 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 linhas; em troca, a cozinha do nora102, que saiu do quadro de um viral e fez 75.653 no Face; a pergunta, o ★ 6, a mineração, ligada aos vídeos de onde ele tira o cenário; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> O cenário eu garimpo
+boa, aqui to fazendo assim tb, a cozinha do meu que bateu 75k no face saiu de um print de video viral
+>> Pinterest ou algum vídeo
+e esses videos vc acha onde? segue uns perfis ou vai pelo explorar msm?
+```
+- **Próximas perguntas, na DM:** o ★ 15 (a Página já caiu?); o ★ 9 e o 9b (a legenda e o texto do fixado). Sem resposta, sem cobrar: com quantos avatares ele está e se os créditos do Pro duram o mês.
