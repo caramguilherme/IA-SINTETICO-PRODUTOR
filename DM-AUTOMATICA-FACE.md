@@ -170,6 +170,11 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - **Tirar a Europa da Página não resolve:** o Reino Unido já estava nos 5 países de antes.
 - **O que fazer:** (1) editar o comentário fixado do vídeo, para pegar quem ficou sem a DM (o texto no `POSTAGEM-E-STORY.md` da pasta do espelhado); (2) mandar à mão o texto 5, 1 primeiro, para ver se chega, e depois aos poucos: o Lucas foi bloqueado com 30 mensagens em menos de 1 hora (a leitura do Discord de 03 a 07/12). O prazo é de 7 dias por comentário.
 
+**★ 28/12/2026 ~09h41, os perfis: os 3 que mostram onde a pessoa mora são da Europa** (o aluno: "abri uns 10, so 3 aparecia o local que a pessoa morava/era"; os prints têm dados pessoais, fora do git): 1 da Itália, 1 do Reino Unido e 1 da Dinamarca. **Falta saber se esses 3 receberam a DM ou não:** ele não disse. Se não receberam, a suspeita do país fica forte (3 de 3), mas ainda não é prova.
+- **Corrige a nota de cima ("tirar a Europa não resolve"):** só o Reino Unido e a Irlanda já estavam abertos; a Itália e a Dinamarca entraram com o tier 2, em 28/12 ~00h39. Parte de quem fica sem a DM veio dessa abertura.
+- **A minha sugestão:** não mexer nos países agora; o comentário fixado atende quem é da Europa, e o Tracker diz se o clique vira venda. Se as automações sumirem da lista, aí sim tirar o tier 2 (a Juliana Kli: voltou em 2 dias).
+- **O teste que decide o resto:** mandar o texto 5 à mão para a pessoa do Reino Unido. Se for, a Europa se atende à mão; se der erro, só pelo fixado.
+
 ## As respostas prontas às pessoas do Face (as que o aluno usou em 26 e 27/12/2026; juntadas na passagem de conta, 27/12/2026 ~12h38)
 **A ordem dele (26/12/2026 ~18h07): o link vai em toda mensagem.** Só fica sem link quem pede para parar, quem diz que não tem dinheiro e está mal, e quem fala em morrer. LINK = `https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks`. [nome] = o primeiro nome da pessoa. Sem os nomes de ninguém aqui.
 
