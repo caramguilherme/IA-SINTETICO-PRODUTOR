@@ -56,7 +56,9 @@ TEMAS = [(n.split('(')[0].strip(), p) for n, p in F.ASSUNTOS if not n.startswith
     ('limite do Muse', r'limite (do|no) muse|muse.{0,30}(limite|trav|indispon|nao disponivel)|takes? por conta|servico de video'),
     ('qualidade da imagem e do vídeo', r'360p|720p|1080|4k\b|upscal|sharpen|\bflash\b|realis|qualidade|nitid|cara de ia'),
     ('retenção e gancho', r'reten|gancho|\bhook|3 ?s(eg)?\b|swipe|pular|assistind'),
-    ('quantos vídeos por dia e a hora', r'videos? (por|no|ao) dia|\d+ por dia|horario|\b\d{1,2}h da|de manha|madrugada|constancia'),
+    ('quantos vídeos por dia e a hora', r'videos? (por|no|ao) dia|\d+ por dia|horario|\b\d{1,2}h da|de manha|madrugada|constancia|intervalo|de \d+ em \d+ ?h|a cada \d+ ?h'),
+    # 28/12/2026, o marcos costa: "signo irmaooo" (do que falam as copys que mais vendem) nao casava com nada
+    ('do que a copy fala (signo, parente, letras do nome)', r'\bsignos?\b|zodiac|astrolog|numerolog|parente (que|no)|familia no ceu|letras do nome|\bloteria\b|lottery'),
     ('funil, VSL e checkout', r'funil|\bvsl|checkout|love read|manifest|soulmate|life path|abundance|quiz|risely|upsell'),
     ('cliques por venda', r'cliques? .{0,20}(venda|por)|venda .{0,25}cliques?|convers(ao|ão|oes)|converte'),
     ('primeira venda e resultado', r'(primeira|1a|1ª|primeiras) venda|comec\w* (a )?vend|vendeu|vendas? (no|em|num) (dia|mes)|bateu .{0,12}\d+k'),

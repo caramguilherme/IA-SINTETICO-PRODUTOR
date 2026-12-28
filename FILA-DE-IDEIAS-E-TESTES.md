@@ -53,7 +53,7 @@
 ### 5. Saiu (não propor de novo sem fato novo)
 | O quê | Quando e por quê |
 |---|---|
-| A série dos signos | 23/12/2026 ~10h47: parada desde 27/11; se um viral de signo aparecer na mineração, ele entra como qualquer outro |
+| A série dos signos | 23/12/2026 ~10h47: parada desde 27/11; se um viral de signo aparecer na mineração, ele entra como qualquer outro. **28/12/2026, 2 relatos que se contradizem:** o marcos costa (só o Insta), as copies que mais lhe venderam são as de signo (DM, 24/12 17h41); o Caio1094 testou em 2 avatares e não deu (14/12). Na Nora, de 26/10 a 10/11, muita view e 0 checkout |
 | Os Trial Reels | 23/12/2026 ~10h47: a opção não existe na conta (procurada em 02/12); volta se o Instagram liberar |
 | A divisão 3 Manifestation + 2 Risely | 23/12/2026 ~10h47: o plano das 5 avatares fica, sem a divisão |
 | O CTA falado mandando para o comentário; o "free" e o "Me siga" como testes | 22/12: o CTA é o do viral, então não há o que testar nele |

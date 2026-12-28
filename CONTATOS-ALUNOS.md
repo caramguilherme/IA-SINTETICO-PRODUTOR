@@ -16627,3 +16627,23 @@ to pra assinar o heygen, como ativa esse avatar 4?
 oq ele falou pra nao ficar com cara de desenho?
 ```
 - **Próximas perguntas, na DM:** como foram os vídeos de venda no Insta, que ela ficou de contar na segunda, 28/12; o ★ 9 e 9b, a legenda e o texto do comentário fixado; se nos vídeos de agora ela já tirou o dinheiro da copy (22/12: "Vou começar a tirar então").
+
+## RECEBIDO (28/12/2026 ~02h31; marcos costa (marcoscosta0814), as respostas de 24/12 17h41, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-marcos-costa.txt`)
+- **Enviado (24/12 17h27), em 2 mensagens:** a volta de ~17h27 (vídeo com muita view e 0 venda; a Nora copia 100%, só a data; do que falam as copies que mais venderam; se os 6 vão na mesma conta; o "amém"), igual.
+- **Recebido (17h41, a do que falam as copies que mais lhe venderam; relato de 1 pessoa, regra 1.9; o ★ 7):** **"signo irmãooo"**.
+- **Recebido (17h41, a se os 6 vão na mesma conta ou divide):** **"posto na mesma conta com um intervalo de 2 horas"**.
+- **O que fica:** **no Insta (ele só roda o Insta), as copies que mais venderam para ele são as de signo**; **6 vídeos por dia na mesma conta, um a cada 2 horas** (3 com hook visual e 3 que já começam na fala, 24/12 16h06). Se o vídeo fala de 1 signo só ou de vários, não disse.
+
+## SUGERIDO (28/12/2026 ~02h33; DM ao marcos costa (marcoscosta0814), a volta às de 24/12 17h41 (~81 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 6 linhas; ao "signo", o que aconteceu na Nora: de 26/10 a 10/11 os de signo deram as maiores views do Insta e 0 checkout (a `FILA`, a série dos signos), e a pergunta que explica a diferença, 1 signo só ou 3 no mesmo vídeo; ao ritmo de 6 por dia, a meta da Nora, 4; o assunto novo no fim da última resposta, o 2m12: os 2 vídeos de 80 mil, as 8 vendas do fim de semana e o motivo de perguntar do Avatar 3 (o ★ 16, sem nada com ele ainda); a conversa e o assunto inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> signo irmãooo
+fala marcos, desculpa a demora kkk
+de outubro pra novembro postei uns de signo, deu view no insta mas nenhum checkout
+os teus falam de um signo só ou de uns 3 no msm video?
+>> posto na mesma conta com um intervalo de 2 horas
+6 por dia é brabo, minha meta aqui é 4 kkk
+no fds 2 videos deram 80k cada no face e 8 vendas, mas criar conta no muse cansa, to pra assinar o heygen
+vc ja testou o avatar 3 de la?
+```
+- **Próximas perguntas, na DM:** se a copy de signo promete dinheiro ou amor; se fixa algum comentário no Insta (o 9b); o que achou da skill de hook visual (ele ficou de ver em 24/12).
