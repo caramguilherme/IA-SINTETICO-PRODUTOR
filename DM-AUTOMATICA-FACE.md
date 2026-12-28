@@ -124,7 +124,7 @@ O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA
 | Vitor Kretzer | "eu deixo ativo sempre" (DM, 23/12); se já tomou restrição, falta saber |
 
 ### Quem caiu ou culpa a DM
-O Chefinho (o perfil e a Página, ao configurar), o Beto (19/12, o perfil inteiro, 1 dia depois do 1º vídeo de venda), o Guilherme Ferreira (parou de ativar, 2 Faces de pé há 2 semanas em 21/12), o Bruno (11/12), a Larissa (desligou em 23/12; o resultado, em 28/12). **A maior parte dos outros casos não é queda: é a restrição de mandar mensagem** (21 a 30 dias, ou o pedido de identidade): o Marcelo [MVM], a Belle, o Romulo, o Thales, o Maycon, o Vitor Oliveira, o Eddie, o Pablo.
+O Chefinho (o perfil e a Página, ao configurar), o Beto (19/12, o perfil inteiro, 1 dia depois do 1º vídeo de venda), o Guilherme Ferreira (parou de ativar, 2 Faces de pé há 2 semanas em 21/12), o Bruno (11/12), a Larissa (desligou em 23/12 e **a conta caiu de novo em 24/12, já sem a automação**, áudio de 24/12 17h56: no caso dela, não era só a DM). **A maior parte dos outros casos não é queda: é a restrição de mandar mensagem** (21 a 30 dias, ou o pedido de identidade): o Marcelo [MVM], a Belle, o Romulo, o Thales, o Maycon, o Vitor Oliveira, o Eddie, o Pablo.
 
 ### O que as pessoas dizem que segura, contra o que a Nora faz
 | O que dizem | Quem | A Nora |

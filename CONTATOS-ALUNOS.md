@@ -16603,3 +16603,27 @@ fiz assim tb, 2 videos deram 80k cada no face, 8 vendas no fds kkk
 essas tuas ficaram mt reais, no avatar 3 é melhor assim, de boca fechada? tem mais algum macete?
 ```
 - **Próximas perguntas, na DM:** o ★ 17, se as Páginas dele ficam no perfil pessoal ou em perfis separados e se o texto da DM muda; o ★ 9 e 9b, a legenda e o comentário fixado; a voz no Avatar 3, a do HeyGen ou a do ElevenLabs.
+
+## RECEBIDO (28/12/2026 ~02h28; Larissa vilaca (larissavilaca), 3 áudios de 24/12 17h56 às de 24/12 17h20, com a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-larissa-vilaca.txt` e `MATERIAIS-DMS-COLADAS/2026-12-28-larissa-audios-24-12-17h56/`)
+- **Enviado (24/12 17h20 e 17h21), em 3 mensagens:** a volta de ~17h20 (deixar a automação do Face desligada até segunda; o Muse barrando a conta nova; o GS Focus Hub com o Flow na prioridade; de onde vieram os 4 cliques), igual.
+- **Recebido (17h56, ao teste da automação; relato de 1 pessoa, regra 1.9; os ★ 14, 15 e 17):** **"minha conta caiu hoje de novo… E tá sem automação no Facebook lá"**; "Eu nem vou postar nela esses dias, vou deixar ela ali do jeito que tá para ver, porque tá vindo clique". Se voltou, não disse.
+- **Recebido (17h56, a de onde vêm os cliques; o 5):** dos 2, "do Face, do vídeo que viralizou" e "do Instagram, de um vídeo que eu já postei lá também"; em 24/12, "já deu 7, 6 cliques".
+- **Recebido (17h56, ao GS Focus Hub com o Flow na prioridade; o 11):** "eu não testei não, tô fazendo tudo na mão mesmo, no HeyGen, no Flow mesmo".
+- **Recebido (17h56, assunto dela; o ★ 16 e o 13):** o Felps explicou a ela como ativar o Avatar 4 no HeyGen; ela modelou um vídeo dele sem saber que era dele; ele disse que a avatar dela "tava muito meio desenho" e deu dicas de imagem e de música: "cada vídeo, quanto mais limpo, melhor".
+- **O que fica:** **a conta do Face dela caiu em 24/12 com a automação de DM já desligada desde 23/12**: no caso dela, desligar não bastou (1 pessoa; a conta já vinha de 2 ou 3 quedas).
+
+## SUGERIDO (28/12/2026 ~02h29; DM à Larissa vilaca (larissavilaca), a volta aos 3 áudios de 24/12 17h56 (~80 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; o caso das quedas inteiro, com os dias, o 2m12, porque em 24/12 a DM da Nora estava desligada e o teste dela servia de comparação: a dela caiu sem a automação, a da Nora com ela; em troca, as 8 vendas do fim de semana e os 2 vídeos fortes, ao "uma hora eu vou começar a vender"; os ★ 15 e 17, se a conta voltou e o que ela acha que derrubou; o Avatar 4 e a dica do Felps, o 2m11 (querendo saber mais), com o motivo: ele disse no grupo em 26/12 15h39 que vai precisar assinar o HeyGen; a conversa e o assunto inteiros lidos; passou no `conferir_volta.py`, com 10 `--manter` depois do alarme):**
+```
+>> áudio de 17h56 (a conta que caiu de novo)
+oii lari, desculpa a demora kkk
+liguei a dm dia 25 e a pagina caiu 3 dias seguidos tb (sexta, sabado e domingo)
+caiu meu face e insta pessoal junto, mas voltou tudo dps de pedir analise
+msm caindo saiu 8 vendas no fds, 2 videos deram 80k no face, a tua sai tb
+tua conta voltou? sem a automaçao, acha que foi oq?
+>> áudio de 17h56 (o felps e o avatar 4)
+kkkkk modelou o video do felps
+to pra assinar o heygen, como ativa esse avatar 4?
+oq ele falou pra nao ficar com cara de desenho?
+```
+- **Próximas perguntas, na DM:** como foram os vídeos de venda no Insta, que ela ficou de contar na segunda, 28/12; o ★ 9 e 9b, a legenda e o texto do comentário fixado; se nos vídeos de agora ela já tirou o dinheiro da copy (22/12: "Vou começar a tirar então").
