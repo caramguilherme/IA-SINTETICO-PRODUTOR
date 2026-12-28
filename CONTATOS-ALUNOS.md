@@ -16283,3 +16283,26 @@ com ela ligada nas tuas 4, alguma ja caiu?
 vc muda o texto dela a cada video ou deixa o msm?
 ```
 - **O que o aluno mudou:** juntou a mensagem solta na 2ª resposta, contou o caso inteiro (o que caiu e como voltou) e tirou o "!!" (o 2m12).
+
+## RECEBIDO (28/12/2026 ~01h51; Lucas Guitel (lucasg28), as respostas de 26/12 13h53 e 13h54 às de 22/12 22h43, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-lucas-guitel-01h50.txt`)
+- **Enviado (22/12 22h42 e 22h43):** a sugestão de ~22h41, com "outra duvida irmao".
+- **Recebido (13h54, a onde acha os vídeos que já viralizaram; relato de 1 pessoa, regra 1.9; o ★ 6):** "Explorando os perfis, seguindo e tal, aos poucos vai aparecendo".
+- **Recebido (13h54, à DM automática nas contas que caíram; o ★ 14 e o ★ 15):** "No face usava automação de DM, mas no insta não".
+- **O que fica:** **as contas dele do Face caíram com a DM automática ligada, e as do Insta caíram também, sem ela** ("caiu tudo minhas contas", 21/12; todas com o aviso das diretrizes, e com promessa na copy, 22/12): no caso dele, a DM não explica sozinha as quedas. **Não disse:** se alguma voltou nem se já recomeçou.
+
+## SUGERIDO (28/12/2026 ~01h52; DM ao Lucas Guitel (lucasg28), a volta às de 26/12 13h53 e 13h54 (36 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (em 2 mensagens, no jeito do 2m12: o caso do aluno inteiro antes da pergunta, 8 linhas e 89 palavras; em troca, a mineração dele, os 2 vídeos de 80 mil e as 8 vendas; o ★ 15, se alguma conta voltou ou se recomeçou do zero; o ★ 16, se já testou o Avatar 3 e a qualidade; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com os `--manter` depois do alarme):**
+```
+>> Explorando os perfis, seguindo e tal, aos poucos vai aparecendo
+salve irmao, desculpa a demora tb kkk
+boa, aqui minero uns 150 perfis com a extensao do claude
+>> No face usava automação de DM, mas no insta não
+po, aqui foi parecido kkk
+voltei a postar dia 25, 2 videos deram 80k cada no face, 8 vendas no fds
+liguei a dm no msm dia, e a pagina caiu 3 dias seguidos
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+alguma das tuas voltou tb, ou recomeçou do zero?
+outra duvida irmao
+vc ja testou o avatar 3 do heygen? a qualidade é boa msm?
+```
+- **Próximas perguntas, na DM:** o ★ 9b (o texto do comentário fixado) e o ★ 9 (a legenda).
