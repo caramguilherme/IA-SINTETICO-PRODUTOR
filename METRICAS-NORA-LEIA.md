@@ -1626,6 +1626,25 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O público:** 45+ 89,1%; mulheres ~95%.
 - **A curva não mudou** (`ler_curva.py`): 3 s 65%, 8 s 61%, 11 s 55%, 15 s 48%, 20 s 31,2%, a metade 15%, no CTA 9%. Forma BOA, a única dos 3: desce devagar e só cai no fim.
 
+## ★ 28/12/2026 ~18h59, os Insights do espelhado no Face, as 24 h, e os 3 lado a lado (2 prints, `MATERIAIS-PRINTS-METRICAS-28-12/espelhado-face-insights-1859-*.png`; anotado em 28/12/2026 ~19h00)
+| Por mil views | Espelhado (~24 h 30) | Letras (~87 h) | Limão (~68 h) |
+|---|---|---|---|
+| Views | 102.305 | 95.713 | 77.389 |
+| Reações | 27 | 23 | 49 |
+| Comentários | 17 | 12 | 36 |
+| Compartilhamentos | 2,2 | 1,9 | 4,6 |
+| Cliques no post | 16 | 10 | 34 |
+| Seguidores | 5,8 | 5,1 | 9,1 |
+| Passou dos 3 s | 49,5% | 49,6% | 65,1% |
+| Chegou aos 20 s | 17,3% | 16,8% | 31,2% |
+| Mulheres (medido nas barras) | ~63% | ~40% | ~95% |
+| 45+ | 84,7% | 92,6% | 89,1% |
+| EUA | 34,0% | 64,9% | 76,6% |
+| Views dos EUA | ~34,8 mil | ~62,1 mil | ~59,3 mil |
+- **Os países do espelhado:** EUA 34,0%, Reino Unido 28,9%, Austrália 10,3%, Canadá 7,4%, Holanda 4,0%, outros 15,4%. Com o vídeo parado, a fatia dos EUA não subiu à tarde: das ~2,9 mil views novas desde as 13h28, ~27% dos EUA.
+- **A curva não mudou** (`ler_curva.py`): 3 s 49,5%, 8 s 43%, 11 s 28%, 15 s 24%, 20 s 17,3%, a metade 7%. Forma BODY, igual à das letras.
+- **Para somar por view:** o limão rende mais em tudo; o espelhado, um pouco mais que as letras em tudo menos nos EUA.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
