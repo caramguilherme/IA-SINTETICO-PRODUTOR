@@ -149,6 +149,7 @@ Trocar o texto da automação "222" a cada vídeo novo, com 4 textos prontos em 
 2. A Página fica no perfil pessoal ou em outro? Desde quando existe?
 3. Quantos comentários ela responde num dia bom, e o que aconteceu nesse dia?
 4. Os vídeos têm todos o rótulo de IA?
+5. (28/12/2026) Para quem tem a Europa aberta: a DM chega para quem é de lá, ou só para EUA, Canadá e Austrália? (o Baran usava todo o tier 1 e 2)
 **Quem perguntar primeiro:** o briza, o Thiago, o Pedro⚡, o Vitor Kretzer, o dudupm e o Vinicius B.
 
 ## Automação 3, "amen" (o nora104, a loteria: a fala pede "comment amen"; 27/12/2026 ~12h17)
@@ -170,7 +171,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - **Tirar a Europa da Página não resolve:** o Reino Unido já estava nos 5 países de antes.
 - **O que fazer:** (1) editar o comentário fixado do vídeo, para pegar quem ficou sem a DM (o texto no `POSTAGEM-E-STORY.md` da pasta do espelhado); (2) mandar à mão o texto 5, 1 primeiro, para ver se chega, e depois aos poucos: o Lucas foi bloqueado com 30 mensagens em menos de 1 hora (a leitura do Discord de 03 a 07/12). O prazo é de 7 dias por comentário.
 
-**★ 28/12/2026 ~09h41, os perfis: os 3 que mostram onde a pessoa mora são da Europa** (o aluno: "abri uns 10, so 3 aparecia o local que a pessoa morava/era"; os prints têm dados pessoais, fora do git): 1 da Itália, 1 do Reino Unido e 1 da Dinamarca. **Falta saber se esses 3 receberam a DM ou não:** ele não disse. Se não receberam, a suspeita do país fica forte (3 de 3), mas ainda não é prova.
+**★ 28/12/2026 ~09h41, os perfis: os 3 que mostram onde a pessoa mora são da Europa** (o aluno: "abri uns 10, so 3 aparecia o local que a pessoa morava/era"; os prints têm dados pessoais, fora do git): 1 da Itália, 1 do Reino Unido e 1 da Dinamarca. **28/12/2026 ~09h42: "Nenhum dos 3 recebeu".** São 3 de 3, em 3 países diferentes, e os relatos da Juliana Kli e da Teffynha apontam para o mesmo lado: **passa a ser a explicação mais provável, e é com ela que trabalhamos.** O que derruba: alguém da Europa com "See Chat". **O tamanho, conta minha pela % das views (não dos comentários):** só o Reino Unido e a Irlanda são 26,6%, então mais de 1 em cada 4 pessoas que comentam no espelhado fica sem a DM.
 - **Corrige a nota de cima ("tirar a Europa não resolve"):** só o Reino Unido e a Irlanda já estavam abertos; a Itália e a Dinamarca entraram com o tier 2, em 28/12 ~00h39. Parte de quem fica sem a DM veio dessa abertura.
 - **A minha sugestão:** não mexer nos países agora; o comentário fixado atende quem é da Europa, e o Tracker diz se o clique vira venda. Se as automações sumirem da lista, aí sim tirar o tier 2 (a Juliana Kli: voltou em 2 dias).
 - **O teste que decide o resto:** mandar o texto 5 à mão para a pessoa do Reino Unido. Se for, a Europa se atende à mão; se der erro, só pelo fixado.
