@@ -16849,3 +16849,7 @@ agr to vendo a parte da fala, no heygen
 vc poe algum prompt de movimento pro avatar, ou so a imagem e a voz ja fica bom?
 ```
 - **Próximas perguntas, na DM:** de onde tira os hooks que troca.
+
+
+## ENVIADO (28/12/2026 ~03h14; as 12 retomadas do HeyGen: Mary, Adão Gomes, joaozmp, Davi Lopes, Raissa Cedro, Ricardo Júnior, Guilherme Garbellotto, BH Scale, Vitor Kretzer, Chefinho, gustavintrem e Felps; o aluno: "mandei pra todos eles")
+- **Enviado:** os textos das SUGERIDO de ~02h54 e, para o BH Scale, o Vitor Kretzer e o Felps, os de ~03h08. Se ele mudou alguma palavra, aparece quando ele colar a conversa. A vez é deles.
