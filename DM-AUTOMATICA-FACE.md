@@ -179,6 +179,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
   - **Responder em público a cada comentário:** a aula 35, derruba a conta. **Não.**
   - **O que fica:** o comentário fixado, que alcança todo mundo sozinho, e a mensagem à mão só para os mais novos, em 2 ou 3 rodadas de ~10, enquanto o vídeo sobe; o resto fica sem. Em novembro, a 2ª leva de mensagens à mão fechou o dia com 0 clique (12/11): não vale dias de trabalho. O fixado do nora104 já sai com a linha "Said amen but my message didn't reach you?".
   - **Falta:** alguém com a Europa aberta dizer se chega (a pergunta para o grupo do WhatsApp, entregue ao aluno nesta hora).
+- **★ 28/12/2026 ~10h36, uma pista CONTRA a explicação da Europa:** uma pessoa com a bandeira do Reino Unido na foto recebeu a DM automática (a do "amen", que já está no ar) e respondeu "Hello!" (o print tem nome e foto, fora do git). A bandeira não prova onde ela mora; falta ver o perfil. Se for do Reino Unido, a Europa não é a explicação inteira, e o próximo a conferir é se a falha é só da automação "222".
 - **★ 28/12/2026 ~10h09: 2 vendas na mesma manhã, uma do Reino Unido e uma da Suécia.** Os países ficam, e mandar à mão para a Europa vale mais.
 - **A minha sugestão:** não mexer nos países agora; o comentário fixado atende quem é da Europa, e o Tracker diz se o clique vira venda. Se as automações sumirem da lista, aí sim tirar o tier 2 (a Juliana Kli: voltou em 2 dias).
 - **O teste que decide o resto:** mandar o texto 5 à mão para a pessoa do Reino Unido. Se for, a Europa se atende à mão; se der erro, só pelo fixado.
@@ -285,8 +286,8 @@ If you'd like to see your 2027 message, it's here 👇
 LINK
 The video is free to watch. There's a paid reading at the end, and it's totally optional ✨
 
-**9b. Já recebeu o link e só cumprimentou ("Hi"; sugerida em 27/12/2026 ~21h13, sem uso ainda):**
-Hi [nome] 💜 It's so good to hear from you again.
+**9b. Já recebeu o link e só cumprimentou ("Hi"; sugerida em 27/12/2026 ~21h13; entregue pela 1ª vez em 28/12/2026 ~10h36, sem o "again", porque era a 1ª mensagem dela):**
+Hi [nome] 💜 It's so good to hear from you.
 Did your 2027 message open for you? You pick 3 cards, and a video explains what they say about your year 👇
 LINK
 It's free to watch, and the paid reading at the end is totally optional ✨
