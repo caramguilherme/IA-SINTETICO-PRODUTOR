@@ -1455,8 +1455,17 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 
 ## 28/12/2026 ~10h11, o Tracker de hoje: 118 cliques, 5 checkouts e 2 vendas (o print, `MATERIAIS-PRINTS-METRICAS-28-12/tracker-2812-1011.png`; anotado em 28/12/2026 ~10h12)
 - **118 cliques, 115 visualizações de página, 5 checkouts, 2 vendas:** 59 cliques por venda (o fim de semana, ~165; os alunos, ~200; a Central, ~300); 1 checkout a cada ~24 cliques, 4,2% (o fim de semana, ~36; os alunos, ~20). Com 2 vendas, a conta por venda balança muito; o checkout é o que já dá para ler, e está na média dos alunos.
-- **Desde sábado:** ~1.437 cliques, 42 checkouts e 10 vendas, ~144 cliques por venda (sem os cliques de 27/12 depois das 21h03).
-- **As setas (dedução minha: comparam com ontem):** cliques −17,5% (ontem, ~143), checkouts +150% (ontem, 2) e vendas +100% (ontem, 1).
+- **Os 3 dias, com os prints dos dias inteiros** (28/12/2026 ~10h12; `tracker-2612-dia-inteiro.png` e `tracker-2712-dia-inteiro.png`, na mesma pasta):
+
+| | Cliques | Páginas vistas | Checkouts | Vendas | Cliques por venda | 1 checkout a cada |
+|---|---|---|---|---|---|---|
+| Sábado, 26/12 | 1.193 | 1.157 | 35 | 7 | 170 | 34 cliques |
+| Domingo, 27/12 | 143 | 136 | 2 | 1 | 143 | 72 cliques |
+| Segunda, 28/12, até ~10h11 | 118 | 115 | 5 | 2 | 59 | 24 cliques |
+| **Os 3** | **1.454** | **1.408** | **42** | **10** | **145** | **35 cliques** |
+
+- **Na mesma idade do vídeo forte** (o limão, às 14h27 de sábado, com ~15 h 40: 148 cliques, 3 checkouts, 0 vendas; o espelhado, às ~10h11 de hoje, com ~15 h 40: 118, 5 e 2): quase os mesmos cliques, com mais checkouts. No sábado, os cliques foram de 148 para 564 entre 14h27 e 15h14. Os números são da Página inteira, e não só do vídeo.
+- **As setas do Tracker comparam com o dia anterior inteiro** (confere com o print de 27/12).
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
