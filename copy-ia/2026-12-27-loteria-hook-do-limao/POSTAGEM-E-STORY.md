@@ -16,7 +16,7 @@ If this video found you, don't scroll past it ✨ The second part of your blessi
 Tell me what you are calling into your life: money, love, peace or purpose.
 #manifestation #1111 #abundance
 
-**Comentário fixado (o link FACE inteiro, sem a prévia):** The second part of your blessing is right here ✨ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+**Comentário fixado (o link FACE inteiro, sem a prévia):** Said amen but my message didn't reach you? The second part of your blessing is right here ✨ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 
 ## Story (a imagem é a do vídeo, com o texto já posto: `story-nora104.jpg`; o aluno só cola o adesivo de link)
 **O texto (no estilo nativo, `texto_story_nativo.py`):** "The second part of your blessing ✨" e "Tap below to see what 2027 is holding for you 👇".
