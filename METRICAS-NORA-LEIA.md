@@ -1645,6 +1645,24 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A curva não mudou** (`ler_curva.py`): 3 s 49,5%, 8 s 43%, 11 s 28%, 15 s 24%, 20 s 17,3%, a metade 7%. Forma BODY, igual à das letras.
 - **Para somar por view:** o limão rende mais em tudo; o espelhado, um pouco mais que as letras em tudo menos nos EUA.
 
+## ★ 28/12/2026 ~19h00, o Tracker e a leitura do dia: 376 cliques, 10 checkouts e 3 vendas (o print, `MATERIAIS-PRINTS-METRICAS-28-12/tracker-2812-1901.png`; anotado em 28/12/2026 ~19h01)
+| | Sábado 26/12 | Domingo 27/12 | Segunda 28/12, até ~19h |
+|---|---|---|---|
+| Views ganhas no Face | ~146 mil | ~6 mil (0h42 a 20h55) | ~111 mil |
+| Cliques | 1.193 | 143 | 376 |
+| Cliques por mil views | ~8 | – | ~3,4 |
+| Checkouts | 35 | 2 | 10 |
+| Vendas | 7 | 1 | 3 |
+| Cliques por venda | 170 | 143 | 125 |
+- **O dia perdeu no clique, não na venda:** quem clicou comprou um pouco mais que no sábado (125 cliques por venda contra 170; 3 vendas é pouco para dizer que melhorou). O que caiu foi o clique por view.
+- **A copy decide o clique:** as letras deram ~4 por mil views no sábado, o espelhado delas, ~3,4 hoje, e o limão, ~11. Conta: 102 mil views na taxa do limão dariam ~1.100 cliques e, a 1 venda a cada 156, ~7 vendas.
+- **Os países pesam, mas menos:** EUA, Canadá e Austrália, onde a DM parece chegar, são 51,7% das views do espelhado, contra ~84% das letras e do limão.
+- **À tarde:** ~10 cliques por hora desde as 13h28 (55 em ~5 h 30) e 1 checkout. Sem venda desde as 10h27, ~245 cliques: com 1 a cada 156, acontece ~21% das vezes.
+- **Os 3 dias:** 1.712 cliques, 47 checkouts, 11 vendas (156 cliques por venda). 1 checkout a cada 36 cliques; a régua dos alunos é ~20, então a tela de compra ainda abre menos que a deles.
+- **Ainda pinga amanhã:** no domingo, com ~6 mil views novas, vieram 143 cliques e 1 venda dos vídeos de sábado.
+- **A hora do post e a hora da subida (pista, 3 casos):** o espelhado, postado às 18h30, subiu das ~8h às ~12h do dia seguinte (~14 a 17 h depois), com os EUA acordando; o limão, às 22h49, subiu das ~13h30 às ~20h40 (~15 a 22 h depois), com os EUA acordados; as letras, às 3h42, só no outro dia, das ~17h à 0h (~37 h depois). Por isso a 0h é melhor que as 19h para o próximo.
+- **O próximo:** o limão espelhado (a R1b da `FILA`), sem crédito, até 31/12, à 0h; espera os clipes no Drive.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
