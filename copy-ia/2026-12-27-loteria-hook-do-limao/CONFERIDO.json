@@ -1,19 +1,24 @@
 {
- "takes_sha1": "3f43c852e67dab97f348b8782d5fc7aea102becf",
- "quando": "27/12/2026 20h41",
+ "takes_sha1": "acd6e09f1af4ac6dab470d1034caea9cb35ddcb2",
+ "quando": "28/12/2026 00h00",
  "viral": "referencias-virais/2026-12-24-mineracao/transcricoes/m02.txt",
  "bloco": null,
- "postagem": "2026-12-27",
+ "postagem": "2026-12-28",
  "trocas": [
   {
    "de": "Tap my profile picture and go to my stories.",
    "para": "Go to my stories.",
-   "motivo": "o Flow recusa o tap my profile picture falado (25/12/2026); vai escrito na tela, como no nora102"
+   "motivo": "o Flow recusa o tap my profile picture falado"
   },
   {
    "de": "But don't you dare leave this video because if you do, you lose this money blessing",
    "para": "But if you leave this video, you lose this blessing",
-   "motivo": "o Flow recusou a fala do take 2 (27/12/2026, 12h56, retornou sem base64); a versão cortada passou (o aluno, 27/12/2026 ~20h40)"
+   "motivo": "o Flow recusou a fala do take 2"
+  },
+  {
+   "de": "pay attention. If you leave without doing what I'm about to ask, this connection breaks. Send",
+   "para": "pay attention to what I'm about to ask. Send",
+   "motivo": "o Flow recusou a fala do take 9"
   }
  ],
  "manter": [],
@@ -24,6 +29,6 @@
   "conta": "@oliviabennetmanifest",
   "views": 408000
  },
- "fora_da_lista": "o aluno, 27/12/2026 ~11h26: a loteria, com o hook do limao que ja temos pra nao ter que fazer video de hook, ja usa o que temos",
+ "fora_da_lista": "o aluno, 27/12/2026 ~11h26: a loteria, com o hook do limao que ja temos",
  "max_palavras": 25
 }

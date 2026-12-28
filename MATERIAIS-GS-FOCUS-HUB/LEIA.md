@@ -79,4 +79,5 @@
 
 ## 27/12/2026 ~22h01: o Omni recusa 2 vezes e o app passa sozinho para o Veo Lite, que falha em tudo (o log do nora104)
 - **O sinal:** "o Omni 1.2 Flash falhou 2 vezes seguidas — sigo no Veo 3.1 - Lite [Lower Priority] por enquanto"; daí em diante todos os takes falham em ~2 s com "o Flow recusou por pessoa famosa". Por baixo, o erro é "O serviço de geração de vídeos está indisponível". O Lower Priority é só do Ultra 20x e de quem paga o plano de família (a página oficial do Flow). **Não é a imagem da Nora nem a fala desses takes** (dedução minha): só o 1º, o que falhou no Omni, foi recusado.
+- **2 causas para a mesma tela (28/12/2026 ~00h01):** se antes aparece "o Omni falhou 2 vezes seguidas", é a fala daquele take (abaixo); se aparece **"o Omni 1.2 Flash chegou ao limite nesta conta"**, é o crédito: não mexer na fala, parar a fila, deixar marcadas só as contas com 24 créditos ou mais e iniciar de novo.
 - **O que fazer:** pausar a fila, trocar a fala do take que falhou no Omni (na Fala e no "Prompt do vídeo") e ligar de novo; cada tentativa nova começa outra vez no Omni 1.2.
