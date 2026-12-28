@@ -16392,3 +16392,26 @@ as tuas do face tao de pé?
 vc usa dm automatica nelas?
 ```
 - **Próximas perguntas, na DM:** o ★ 16 (o Avatar 3 do HeyGen, a qualidade), o ★ 4 (o dinheiro na copy) e o ★ 9 (a legenda e o fixado).
+
+## RECEBIDO (28/12/2026 ~02h02; Dudu Moletta (dudumoletta_), as respostas de 25/12 23h07 e 23h08 às de 24/12 16h47 a 16h52, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-dudu-moletta-02h02.txt`)
+- **Enviado (24/12 16h47 e 16h52):** a sugestão de ~16h49, igual, em 3 mensagens.
+- **Recebido (25/12 23h07, a se o "dream" é o DreamFace e se ele só faz a boca; relato de 1 pessoa, regra 1.9; o 11):** "isso irmao / uso omni para fazer o avatar interagindo / e uso o dream face so pra fazer o lipsync".
+- **Recebido (25/12 23h08, ao limite do Muse):** "feraa, quero testar aq".
+- **Recebido (25/12 23h08, a se validar é vender ou pegar view; o ★ 7):** "ent / como a gente n consegue metrificar / qual video vende / minha base é a viralização / me baseio por isso".
+- **O que fica:** **o "dream" é o DreamFace: o vídeo sai do Omni, no Flow, com a avatar interagindo, e o DreamFace só sincroniza a boca**; **validar, para ele, é viralizar, porque não dá para saber qual vídeo vende.** No quadro vivo. **Falta dele:** onde posta; os ★ 14 a 17; o ★ 16 pelo lado do HeyGen que ele usou.
+
+## SUGERIDO (28/12/2026 ~02h03; DM ao Dudu Moletta (dudumoletta_), a volta às de 25/12 23h07 e 23h08 (~51 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; o ★ 16, a boca do DreamFace contra a do Avatar 3; o caso do aluno inteiro, com os dias, o 2m12; onde ele posta e o ★ 14; o "feraa, quero testar aq" do Muse fica sem resposta, porque o limite já foi contado em 24/12; a conversa inteira, a ficha e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> e uso o dream face so pra fazer o lipsync
+salve irmao, desculpa a demora kkk
+era o avatar 3 que vc usava no heygen? a boca no dreamface fica mais real que nele?
+>> minha base é a viralização
+aqui os 2 que viralizaram deram 80k cada no face, e 8 vendas no fds
+mas liguei a dm automatica, e a pagina caiu 3 dias seguidos (sexta, sabado e domingo)
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+vc posta no face, no insta ou nos dois?
+e usa dm automatica nas tuas?
+```
+- **Próximas perguntas, na DM:** quantas contas do Flow e como cria (o 11 e o 2n); se já caiu alguma Página ou perfil (o ★ 15); o ★ 6, de onde tira as copies que mistura; o ★ 4, o dinheiro na copy; o ★ 9, a legenda e o fixado.
+- **Para a próxima volta ao Marcus:** o aluno disse em 24/12 17h25 "ja perguntei pra ele, qnd responder te falo"; a resposta chegou: é o DreamFace, só para a boca (sem o nome do Dudu).
