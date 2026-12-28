@@ -16130,3 +16130,21 @@ e os creditos dele tao dando pro mes todo com 4 por dia, ou tem que comprar mais
 outra duvida kkk, pra avatar ficar bem real no 4, tem algum macete na foto ou no prompt?
 ```
 - **Próximas perguntas, na DM:** quantos dias ficou sem postar antes do "voltei a postar e deu bom" (o grupo, 27/12 14h58; só com menos de 24 h ou se ele voltar ao assunto) e o ★ 15 (a Página já caiu?).
+
+## RECEBIDO (28/12/2026 ~01h07; Pedro Ferraz, pelo WhatsApp, de 28/12 01h00 e 01h01, com 2 áudios, `MATERIAIS-DMS-COLADAS/2026-12-28-pedro-ferraz-wpp-b.txt`)
+- **Enviado (28/12 00h58 e 00h59), na versão do aluno:** no lugar da linha do Muse e do Flow, "mas quero criar mais avatares e trabalhar com 5 / hj to rodando com 1 só"; "outra duvida irmao" no lugar do "outra duvida kkk"; o resto igual.
+- **Recebido (01h01, áudio de 28 s, aos 5 avatares do aluno; relato de 1 pessoa, regra 1.9):** "você tá rodando um avatar, aí você já manda dois, aí depois você manda de dois pra quatro, e aí vai dobrando, que é muito difícil sair de um pra cinco… o custo operacional, ele sobe".
+- **Recebido (01h01, áudio de 31 s, ao macete da qualidade; o ★ 16 e o 13):** "eu tenho focado muito na imagem… aquele prompt que o Gustavo soltou lá, a skill no Claude… Se a imagem vai ficar massa, o vídeo vai ficar foda também… eu melhorei muito a qualidade do realismo no meu avatar quando eu comecei a fazer assim".
+- **O que fica:** **subir os avatares dobrando, de 1 para 2 e de 2 para 4**; **o realismo sai da imagem, com a skill de imagem do Gustavo no Claude** (pelo que ele descreve, a `prompt-nano-banana`, que já é a nossa). **Sem resposta (o 2l):** se os créditos do Pro duram o mês com 4 por dia.
+
+## SUGERIDO (28/12/2026 ~01h09; WhatsApp ao Pedro Ferraz, a volta aos 2 áudios de 28/12 01h01 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o macete de subir dobrando, com a vontade do aluno de ir direto para 5; quantos ele tem hoje; a skill do Gustavo, que o aluno também usa, e como ele faz o cenário, o ★ 13; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> é muito difícil sair de um pra cinco
+boa mano, e eu querendo ir direto pros 5 kkk
+vc ta com quantos hj? ja subiu o 2º ou ta firmando o 1º ainda?
+>> eu tenho focado muito na imagem
+essa skill dele eu uso aqui tb, ajuda mt
+e o cenario, vc descreve pra ela ou usa um print de video viral?
+```
+- **Próximas perguntas, na DM:** se os créditos do Pro duram o mês com 4 por dia (perguntado às 00h59, sem resposta) e o ★ 15 (a Página já caiu?).
