@@ -228,6 +228,11 @@ It's free to watch, and the paid reading at the end is totally optional ✨
 I'm sorry things are tight right now 💜 I truly hope they get lighter for you soon.
 Take good care of yourself.
 
+**10b. Elogia a aparência da Nora ou fala com ela como se fosse uma mulher de verdade (sugerida em 27/12/2026 ~21h48, sem link; a decisão do link é do aluno):**
+Thank you, [nome], that's very kind of you 💜
+I want to be honest with you: Nora is an AI character, so there's no real woman in these photos.
+But a real person here did read your message, and we truly wish you a lighter year. Take good care of yourself ✨
+
 **11. Fala em morrer ou em não querer viver (sem link, sem venda; é a mais urgente):**
 I saw your comment, and I'm really glad you wrote it. I'm so sorry you're in this much pain.
 If you are in danger right now, please call 911 (999 in the UK, 000 in Australia, 111 in New Zealand).
