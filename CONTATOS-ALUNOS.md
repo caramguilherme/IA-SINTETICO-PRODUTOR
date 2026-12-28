@@ -16581,3 +16581,25 @@ agr que saiu mais venda to olhando o heygen, qual vc usa la, o avatar 3?
 e oq vc faz pra ficar com qualidade boa? foto base, prompt, voz?
 ```
 - **Próximas perguntas, na DM:** quantos créditos do HeyGen gasta por vídeo e se esconde a repetição depois dos 30 s (o ★ 16); o ★ 6, onde ela minera; o ★ 9 e 9b, a legenda e o comentário fixado; o ★ 13, o cenário e a roupa.
+
+## RECEBIDO (28/12/2026 ~02h25; Vinicius B (douthzs), as respostas de 24/12 17h57 e 17h58 e 2 imagens das 18h, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-vinicius-b.txt`)
+- **Enviado (24/12 16h58):** a volta de ~16h56 (a Página dele que caiu e voltou; as promessas de dinheiro; a imagem da carta na testa; a foto de referência ou só o prompt).
+- **Recebido (17h57, às promessas de dinheiro da copy no Face; relato de 1 pessoa, regra 1.9; o ★ 4):** "sss / so ne / tem q metrificar o TANTO q fica pesado isso" (deixa, cuidando do tanto).
+- **Recebido (17h58, à foto de referência; o ★ 16):** "geeeralmente eu mando a foto do frame q quero fazer + a do meu avatar e o prompt pra isso / mas as vezes tbm so do avatar e o prompt do jeito q quero".
+- **Recebido (17h58, à pele lisa do Nano Banana):** ir ajustando com o GPT ou o Claude, dizendo o problema a resolver; no prompt, "photo looking like it was taken from an iPhone 11 and maintaining rainy and raw quality" (o "rainy" é "grainy", com grão, pelo sentido), "ja ajuda dms o output"; se não ficou bom, mandar de novo e ajustar o que não gostou.
+- **As 2 imagens dele (a avatar de IA, fora do git), vistas inteiras:** meio corpo atrás da mesa, à noite, luz quente, Natal desfocado no fundo, a pele com sardas e brilho, **a boca fechada nas 2**, a carta na mão.
+- **O que fica:** **o jeito dele de fazer a imagem é o mesmo do nora101 e do nora102: o quadro do viral + a foto da avatar + o prompt**; deixa a promessa de dinheiro, medindo o quanto pesa.
+
+## SUGERIDO (28/12/2026 ~02h25; DM ao Vinicius B (douthzs), a volta às de 24/12 17h57 e 17h58 (~80 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; o caso das quedas inteiro, com os dias, o 2m12, e o "de novo", porque em 24/12 ele já soube da queda de 13/12; o ★ 4: o que ele corta da copy quando acha pesado; em troca, o nora101 e o nora102, com a imagem feita do mesmo jeito dele (o quadro do viral + a avatar + o prompt), 88.870 e 75.653 views no Face, e as 8 vendas do fim de semana; o ★ 16: a boca fechada, que se vê nas 2 imagens, e o macete do Avatar 3; a conversa e o assunto inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> tem q metrificar o TANTO q fica pesado isso
+salve vini, desculpa a demora kkk
+aqui deixei igual, mas liguei a dm e a pagina caiu de novo, 3 dias seguidos (sexta, sabado e domingo)
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+qnd vc acha que ta pesado, oq vc corta da copy?
+>> geeeralmente eu mando a foto do frame q quero fazer + a do meu avatar e o prompt pra isso
+fiz assim tb, 2 videos deram 80k cada no face, 8 vendas no fds kkk
+essas tuas ficaram mt reais, no avatar 3 é melhor assim, de boca fechada? tem mais algum macete?
+```
+- **Próximas perguntas, na DM:** o ★ 17, se as Páginas dele ficam no perfil pessoal ou em perfis separados e se o texto da DM muda; o ★ 9 e 9b, a legenda e o comentário fixado; a voz no Avatar 3, a do HeyGen ou a do ElevenLabs.
