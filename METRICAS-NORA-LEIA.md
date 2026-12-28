@@ -1602,6 +1602,18 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Tirar o tier 2 não traz os 70% de volta:** sem os novos, os EUA iriam a ~41%.
 - **O que segura o clique é a copy:** as letras dão ~4 cliques por mil views, o limão deu ~11.
 
+## ★ 28/12/2026 ~18h55, a Biblioteca do Face: o espelhado fecha as 24 h com 102.299 views (`MATERIAIS-PRINTS-METRICAS-28-12/face-biblioteca-1855.png`; anotado em 28/12/2026 ~18h56)
+| | Views | Desde ~13h28 | Por hora | Comentários | Seguidores | 3 s | 1 minuto |
+|---|---|---|---|---|---|---|---|
+| Espelhado (~24 h 25) | 102.299 | +2.973 | ~545 | 1.743 (17 por mil) | 591 (5,8 por mil) | 49,5% | 7,6% |
+| Letras (~87 h) | 95.713 | +1.757 | ~322 | 1.153 (12) | 492 (5,1) | 49,6% | 5,9% |
+| Limão (~68 h) | 77.385 | +460 | ~84 | 2.849 (37) | 702 (9,1) | 65,1% | 15,5% |
+- **Nas 24 h:** o espelhado, 102.299; o limão, ~71 mil (26/12 ~22h44); as letras, 526 às ~29 h (só estouraram depois) e 85.687 às ~45 h. É o melhor 1º dia da Página.
+- **Parou de correr:** ~545 views por hora, contra ~30 mil no pico. As letras seguem somando, mais que o limão.
+- **O story de 28/12, 0h42:** 181 views, 153 pessoas e 2 seguidores (54 views às 13h28).
+- **Os outros:** o nora103, 172; o nora100, 495; o nora99, 354; o aq05, 2.648. As views de 1 minuto das letras e do limão caíram um pouco (6.151 → 5.619; 12.101 → 12.023): o Face refez a conta.
+- Faltam os Insights dos 3 e o Tracker do dia; a leitura completa sai depois deles.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
