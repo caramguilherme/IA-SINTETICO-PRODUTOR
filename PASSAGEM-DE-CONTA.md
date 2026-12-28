@@ -53,7 +53,7 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 9. **O jeito do aluno:** minúsculas, uma pergunta por linha, o porquê com o caso dele, 2 assuntos = 2 mensagens, nunca "bizu" nem "do viral"; a desculpa da demora só com 24 h ou mais; com os do topo, uma pergunta por volta; o Muse primeiro; no HeyGen, nunca "como cria". Toda sugestão conta como enviada (o 2r).
 9b. **A conversa é de 2 pessoas (24/12/2026, o 2t, com trava):** partir só do que foi dito na DM; o que a pessoa disse em canal ou grupo, só com menos de 24 h; reagir, contar algo do aluno e uma pergunta por volta; a amizade também conta. Na 1ª DM, o motivo de chamar pode ter até 7 dias.
 9c. **Volta curta (24/12/2026, o 2u, com trava):** de 5 a 6 linhas e até 90 palavras (era 4 e 65 até 24/12/2026 ~16h49): reagir, dar algo nosso, perguntar; maior só em assunto técnico que a pessoa pediu (`--detalhado`). O modelo é a do Diego Lima, no 2u.
-9d. **Cada trecho com a mensagem que ele responde (24/12/2026, o 2v, com trava):** a sugestão sai em blocos, um por mensagem respondida, com **Responde a:** "a fala da pessoa" em cima; no arquivo, a linha `>> <a fala>` antes de cada trecho.
+9d. **Cada trecho com a mensagem que ele responde (24/12/2026, o 2v, com trava):** a sugestão sai em blocos, um por mensagem respondida, com **Responde a:** "a fala da pessoa" em cima; no arquivo, a linha `>> <a fala>` antes de cada trecho. **O assunto novo vai no fim da última resposta, nunca numa mensagem à parte, e o caso do aluno é contado inteiro antes da pergunta (28/12/2026, o 2m12, com trava).**
 10. **Ler uma DM inteira pelo claude.ai:** o modelo é `MATERIAIS-DMS-COLADAS/prompts/PROMPT-DM-LITO-21-12.md`, com o `-FONTES.md` ao lado.
 
 ## Os 2 tipos de troca

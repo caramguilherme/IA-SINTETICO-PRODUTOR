@@ -7,7 +7,7 @@ cada trecho diz a que fala ele responde:
     kkkk ansiedade que vende ta valendo
     >> áudio de 17h39
     …
-    >> mensagem nova            (a 1ª DM, a retomada, o que vai solto)
+    >> mensagem nova            (só a 1ª DM ou a retomada; com outra resposta na volta, não: o 2m12)
 
 O conferir_volta.py barra a sugestão sem a marca e a marca que não é fala da pessoa; a trava_contatos_commit.py aceita o bloco com as marcas;
 a trava_resposta.py barra a resposta ao aluno em que um bloco da DM sai sem o "Responde a" em cima."""
@@ -53,6 +53,10 @@ def confere(partes, falas):
             continue
         elif not any(' ' + n + ' ' in t for t in textos):
             erros.append(f'a marca "{marca[:80]}" não é fala da pessoa em nenhum arquivo das DMs: copie a fala como ela escreveu')
+    # 28/12/2026 (o aluno, com a volta ao Castanho: "mandei assim pra vc entender o jeito de escrever/perguntar/responder"; o 2m10 e o 2m12):
+    # o assunto novo não vai numa mensagem à parte, entra na última resposta. A "mensagem nova" só vale quando a volta não responde a nada.
+    if any(NOVA.match(norm(m)) for m, _ in partes) and any(m and not NOVA.match(norm(m)) for m, _ in partes):
+        erros.append('a "mensagem nova" junto com respostas (o 2m12): ponha as linhas dela no fim da última resposta, sem mensagem à parte')
     return erros
 
 

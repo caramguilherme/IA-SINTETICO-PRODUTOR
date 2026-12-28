@@ -26,6 +26,8 @@ ok('passa a fala cortada com reticências', c('>> Já subo vídeo de venda…\nk
 ok('passa a mensagem nova', c('>> mensagem nova\nfala irmao') == [])
 ok('passa o áudio pela hora', c('>> áudio de 17h39\nboa') == [])
 ok('barra o áudio com a hora errada', c('>> áudio de 11h02\nboa'))
+ok('barra a mensagem nova junto com uma resposta (o 2m12, a volta ao Castanho de 28/12)', c('>> Agr criei uma avatar nova\nboa\n>> mensagem nova\na tua pagina ja caiu?'))
+ok('passa o assunto novo no fim da última resposta', c('>> Agr criei uma avatar nova\nboa\na tua pagina ja caiu?') == [])
 F = {'h': {'texto': limpo, 'partes': partes}}
 BOA = '**Responde a:** "Já subo vídeo de venda kkk mas é por ansiedade msm"\n```\nkkkk ansiedade que vende ta valendo\n```\n**Responde a:** "Agr criei uma avatar nova"\n```\nnessa tua, vc vai começar com qual copy?\nfeliz natal irmao!!\n```'
 ok('passa a resposta com cada bloco marcado', ra.no_final(BOA, F) == [])

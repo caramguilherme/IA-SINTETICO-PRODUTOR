@@ -741,10 +741,12 @@ def main():
     longa = cn.comprida(texto_sug, CUMPRIMENTO)
     if longa and '--detalhado' in a and len(a[a.index('--detalhado') + 1].split()) >= 4:
         print(f'\nMANTIDA comprida ({longa[0]} linhas, {longa[1]} palavras), assunto técnico: {a[a.index("--detalhado") + 1]}')
+    elif longa and longa[0] <= cn.LINHAS_COM_CASO and longa[1] <= cn.MAX_PALAVRAS and '--caso' in a and len(a[a.index('--caso') + 1].split()) >= 4:
+        print(f'\nMANTIDA com {longa[0]} linhas ({longa[1]} palavras), o caso do aluno contado inteiro (o 2m12): {a[a.index("--caso") + 1]}')
     elif longa:
         trava = True
         print(f'\nCOMPRIDA, o 2u: {longa[0]} linhas e {longa[1]} palavras (o limite é {cn.MAX_LINHAS} e {cn.MAX_PALAVRAS}). Corte a explicação: reagir, 1 informação que serve, 1 pergunta. '
-              'Só passa maior se a pessoa pediu ajuda num assunto técnico: --detalhado "<o que ela pediu>".')
+              'Só passa maior se a pessoa pediu ajuda num assunto técnico: --detalhado "<o que ela pediu>"; ou, até 8 linhas e 90 palavras, com o caso do aluno contado inteiro antes da pergunta: --caso "<o que aconteceu com ele>".')
     demais = cn.so_pergunta(texto_sug, perguntas, CUMPRIMENTO)
     if demais and 'so pergunta' in manter:
         recusa = confere_manter('so pergunta', [])

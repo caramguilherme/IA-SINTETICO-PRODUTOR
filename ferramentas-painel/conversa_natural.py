@@ -97,6 +97,7 @@ def so_pergunta(texto, perguntas, cumprimento):
 
 
 MAX_LINHAS, MAX_PALAVRAS = 6, 90  # era 4 e 65 até 24/12/2026 ~16h49
+LINHAS_COM_CASO = 8  # 28/12/2026, o 2m12: o caso do aluno contado inteiro (o que caiu e como voltou), com o --caso do conferir_volta.py
 
 
 def comprida(texto, cumprimento):
