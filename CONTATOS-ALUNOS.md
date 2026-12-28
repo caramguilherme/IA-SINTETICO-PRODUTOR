@@ -16032,3 +16032,27 @@ a tua ta dando qts views agora?
 - **O aluno:** "o th assinou o claude, ele quer editar os videos la / ele me mandou a fonte e o estilo / ele vai mandar o video viral pro claude dele, e quer editar igual".
 - **Do th (22h02):** "montserrat" e o print do estilo predefinido do CapCut, com a letra branca de contorno preto marcada.
 - **Entregue ao aluno, para ele repassar:** o `MATERIAIS-PROMPT-EDICAO-CLAUDE/PROMPT-EDITAR-IGUAL-AO-VIRAL.txt`. **Falta saber:** se funcionou no computador dele.
+
+## RECEBIDO (28/12/2026 ~00h16; Marcus (chin4503), as respostas de 24/12 17h54 e 18h06, coladas pelo aluno com 2 imagens, `MATERIAIS-DMS-COLADAS/2026-12-28-marcus-00h14.txt`)
+- **Enviado (24/12 17h49 e 17h50), na versão do aluno:** a volta de ~17h48, com "uma mina ai me falou" no lugar de "uma amiga".
+- **Recebido (17h54, a em qual avatar vai gastar os créditos do HeyGen; relato de 1 pessoa, regra 1.9; o ★ 16):** **"n ta dando p gerar no 3 / vou ver q q ta rolando aq / so fiz os videos p postar agr"**.
+- **Recebido (17h54 e 18h06; relato de 2ª mão, de quem o chamou, sem o nome; os países da Página):** a conta de Face que ele já tinha mostrado (alice.monroe.301945) "provavelmente n fez aquela parada de marcar os paises tier 1… ele fez 40 vendas ate agora"; a pessoa "rodou algumas contas assim, viraliza muito facil / e vc consegue alguams vendas / mas dps disso n vende mais / ai tem q ficar criando conta nova". O print dela: **"é bom mundo todo pra fazer as primeiras vendas… a pagina fazz no maximo umas 15 vendas e dps ela simplesmente nao vende mais, msm virlaizando 500k 800k / ai tem q trocar pra proxima / n sei pq"**.
+- **A conclusão do Marcus (18h06):** as abertas ao mundo fazem um caixa, "enquanto vc tem as suas tier 1 / q sao mais dificieis de viralizar, mas qnd acerta vc vende todo dia"; os prints de muitos cliques com "80 checkouts e 15 vendas / deve ser tudo conta aberta".
+- **O que ele vai fazer:** "vou testar isso / to criando uma conta nova agora p fz isso".
+- **Enviado (27/12, 21h01 a 21h03), por conta do aluno:** "fiquei off esses dias / consegue calzinha agora? o th ta on"; os 2 vídeos de 80 mil no Face "dps de 8 dias sem postar"; o Tracker de 26 e 27/12; "37 checkout e 8 vendas / ontem foram 7 vendas e hj uma / so com tier 1 / de 150 seguidor fui pra 1,2k". **Sem resposta dele até a colada; à dica dos países o aluno ainda não tinha respondido.**
+- **O que fica:** o Avatar 3 não estava gerando na conta dele; ele abriu uma conta nova para o mundo todo; a hora da call de segunda (17h30) nunca foi dita a ele (24/12 17h02, só "segunda a tarde"). No quadro vivo.
+
+
+
+## SUGERIDO (28/12/2026 ~00h18; DM ao Marcus (chin4503), a volta às de 24/12 17h54 e 18h06, que ficaram sem resposta, e a hora da call; conta como enviada, o 2r)
+- **Sugerido (2 blocos; a Página da Nora fica nos 5 países, porque é a única e as 8 vendas do fim de semana vieram só deles: é a minha recomendação, e o aluno troca se decidir outra coisa; a call de hoje às 17h30, hora que nunca foi dita a ele; o Avatar 3 (o ★ 16) saiu das perguntas, por ter pergunta demais, e vai para a call; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> to criando uma conta nova agora p fz isso
+dica boa demais mano, nao sabia dessa de travar nas 15 vendas
+a minha pagina é uma só, entao vou deixar ela no tier 1 msm
+ja postou nela? ta pegando mais view que as tier 1?
+>> mensagem nova
+nossa call é hj ne, 17h30 fica bom pra vc?
+ai a gente ve junto esse avatar 3 que nao tava gerando
+```
+- **Para a call (o que ainda não sabemos dele):** se o Avatar 3 voltou a gerar e como ele cuida da qualidade (o ★ 16); se já tomou restrição de mensagem com a DM automática (o ★ 14, perguntado em 23/12); a legenda do post (o ★ 9); se mudou o nome e a foto da Página ao trocar a avatar na conta de 5 mil (perguntado em 24/12); se as 15 vendas são por Página ou por avatar.

@@ -1399,6 +1399,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O story no Face:** 29 views, 26 pessoas; vence em 28/12, 00h37.
 - **A régua do espelhado:** 28/12, 18h30.
 
+## 27/12/2026 21h03: o Tracker do fim de semana fechado (26 e 27/12; o print que o aluno mandou ao Marcus, colado em 28/12/2026 ~00h16)
+- **1.319 cliques, 1.278 visualizações de página, 37 checkouts, 8 vendas:** ~165 cliques por venda, 1 checkout a cada ~36 cliques, 1 venda a cada ~4,6 checkouts. Confirma as 8 vendas (7 no sábado, 1 no domingo).
+- **O domingo sozinho, até as 21h03** (menos o sábado das 22h45, que tinha 1.154, 33 e 6): no máximo 165 cliques e 4 checkouts; 2 vendas depois das 22h45 de sábado.
+- **A Página do Face foi de ~150 para ~1.200 seguidores** nos 2 dias (o aluno ao Marcus, 21h03). Só com os 5 países da restrição.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
