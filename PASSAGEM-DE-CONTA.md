@@ -10,7 +10,7 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 - **As conversas:** entregues hoje as voltas ao Marcus, à Juliana Kli, ao Yago Huann e ao Pedro Ferraz (2). O th e o briza, a vez é deles. Ele cola na ordem que quiser (o 2y do `CONTATOS`), e nada fica para a call (o 2x).
 - **A call com o th foi feita em 27/12;** dela saiu o Krea, em teste (o G2 da `FILA`): espera a imagem.
 - **O nora105:** existe a imagem da cena do m15 (o suéter verde); a da cena do m03 (o suéter preto) ainda não foi gerada.
-- **O Hub e o dashboard desta conta** ainda não foram postos em dia (ele pediu depois do nora104). Os dados estão no git.
+- **O Hub e o dashboard desta conta** estão iguais ao git desde 28/12/2026 ~01h22 (os links na seção 1 do `CLAUDE.md`). **Na contatocaram,** rodar o `hub_troca.py` na volta: ela recebe a ficha do dia 27/12 e as tabelas do nora99 e do nora100; o dashboard dela está parado no nora102.
 
 **★ O QUE MUDOU DEPOIS DAS 12h24 (vale por cima do que está abaixo; 27/12/2026 ~19h55):**
 - **O nora104 (a loteria):** a 1ª tentativa do app parou em 2 de 15 clipes (o 1 e o 3). O Flow recusa a fala do take 2 (provado às 12h56). Às ~13h o aluno trocou a Fala no app por "before this year ends. But if you leave this video, you lose this blessing"; faltava trocar também dentro do "Prompt do vídeo" da Cena 2. **28/12/2026 ~00h01: 10 de 15 clipes prontos (a 9 e a 10 com a fala cortada); faltam as cenas 11 a 15, por falta de crédito no Flow.** **27/12/2026 ~20h42: o clipe 2 passou com a frase nova, e os 15 estão saindo** (o aluno); a linha 2 do `TAKES-GS-FOCUS-HUB.txt` já trocada e a copy conferida de novo. Falta o vídeo no Drive. O detalhe: o `COPY.md` da pasta, "A 1ª tentativa parou".

@@ -1,6 +1,6 @@
 # Painel de métricas da Nora
 
-O aluno acompanha as métricas no dashboard "Métricas da Nora" da 6ª conta (link privado): https://claude.ai/artifact/HDHhSEAgHf82TWckygZFSx (o asset do CSV e a versão do dataset em uso ficam na seção 1 do `CLAUDE.md`; os dashboards das contas antigas, que não são mais atualizados, estão no `arquivo/HISTORICO-METRICAS-LEIA.md`).
+**Na tiklojinhadogui, em dia em 28/12/2026 ~01h22:** https://claude.ai/artifact/QqLHtw2UyY2L4rntoRFkv5. O aluno acompanha as métricas no dashboard "Métricas da Nora" da 6ª conta (link privado): https://claude.ai/artifact/HDHhSEAgHf82TWckygZFSx (o asset do CSV e a versão do dataset em uso ficam na seção 1 do `CLAUDE.md`; os dashboards das contas antigas, que não são mais atualizados, estão no `arquivo/HISTORICO-METRICAS-LEIA.md`).
 
 - Os dados vêm de `METRICAS-NORA.csv` (anexado ao painel). Quando o aluno mandar números novos, o agente atualiza o CSV do projeto e **sobe o arquivo novo no painel** (nova versão do dataset `metricas`), com o horário da leitura.
 - Cada leitura registra o horário (os vídeos recentes só entregam depois de 2 a 3 dias).

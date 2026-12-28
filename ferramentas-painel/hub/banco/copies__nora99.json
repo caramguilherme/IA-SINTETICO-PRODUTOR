@@ -12,7 +12,23 @@
  "olhar": "Views e retenção com 24 h no Insta e no Face; a régua para comparar com o nora100.",
  "ordem": 1,
  "pt": "",
- "tabela": {},
+ "tabela": {
+  "Nora · Insta": {
+   "Postado em": "13/12 15h44",
+   "Views": "131 (24/12, 11 dias)",
+   "Comentários": "1",
+   "Curtidas": "1",
+   "Observações": "Lido como visitante em 24/12; o print de 24 h não veio."
+  },
+  "Nora · Face": {
+   "Postado em": "13/12 15h42",
+   "Views": "323 (27/12, 14 dias)",
+   "Comentários": "1",
+   "Seguidores ganhos": "2",
+   "Retenção / tempo médio": "3 s 43% / 17 s",
+   "Observações": "287 pessoas. Estava em 243 em 26/12, 09h10."
+  }
+ },
  "tela": "a legenda · os números na tela · a seta do CTA",
  "tipo": "Variação de copy validada (cópia 100%), avatar Nora v5. No Face, a versão sem a ameaça (a seção 4 de então).",
  "titulo": "Copy 1 — Inglês: Família no céu + 3 selos (nora99)"

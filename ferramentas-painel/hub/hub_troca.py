@@ -56,6 +56,9 @@ def main(args, raiz=AQUI):
     for r, l in (('do Hub para o git', salva), ('gravar no Hub (gravar/GRAVAR.json)', [x['path'] for x in lista])): print(f' {r}:', ', '.join(l)) if l else None
     for p, k in briga: print(f' CONFLITO {p}: mudou nos 2 lados, campos {", ".join(k)[:200] or "(apagado de um lado)"}')
     for p, x in soltas: print(f' IMAGEM {p}: {x}')
+    todos = {**git, **{p: hub[p] for p in salva}}  # 28/12/2026: a página só mostra a copy do dia que tem a ficha dias/<dia>; os 2 vídeos de 27/12 ficaram escondidos
+    for p in sorted(todos):
+        if p.startswith('copies/') and (dia := todos[p].get('dia')) and f'dias/{dia}' not in todos: print(f' COPY ESCONDIDA {p}: falta a ficha dias/{dia}')
     print('TUDO IGUAL' if not (salva or lista or briga or soltas) else 'depois de gravar, ler o Hub de novo e repetir até dar TUDO IGUAL' if lista else '')
     return igual, salva, [x['path'] for x in lista], [p for p, _ in briga]
 
