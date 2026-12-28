@@ -16372,3 +16372,23 @@ outra duvida irmao
 vc ja testou o avatar 3 do heygen? a qualidade é boa msm?
 ```
 - **O que o aluno mudou:** só pôs os dias, "(sexta, sabado e domingo)"; o resto, igual à sugestão de ~01h52 (o 2m12, o 4).
+
+## RECEBIDO (28/12/2026 ~02h00; Lari (larialmeida1201), a resposta de 26/12 10h24 às de 21/12 19h36, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-lari-02h01.txt`)
+- **Enviado (21/12 19h36), na versão do aluno:** a sugestão de ~19h35, sem o "só mais uma" e com "como é sua regra" numa linha à parte.
+- **Recebido (26/12 10h24, a como escolhe o viral e até quantos dias de postado; relato de 1 pessoa, regra 1.9; o ★ 6):** "Oii Gui / Bom dia / Eu não tenho regra não / Só minero e comparo entre os que eu minerei / E vc?".
+- **O que fica:** **não tem regra de views, de comentários nem de dias; compara entre os que minerou.** Devolveu a pergunta: responder como o aluno faz. **Falta dela:** o ★ 4, os ★ 9 e 9b, os ★ 14 a 17; como estão as contas hoje.
+
+## SUGERIDO (28/12/2026 ~02h01; DM à Lari (larialmeida1201), a volta à de 26/12 10h24 (~40 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (a resposta ao "E vc?", como o aluno minera; o caso dele inteiro, com os dias, o 2m12; os ★ 15 e 17, as Páginas dela e a DM automática; a conversa inteira, o Discord dela e o assunto em tudo lidos; passou no `conferir_volta.py`):**
+```
+>> E vc?
+oii lari, desculpa a demora kkk
+aqui minero uns 150 perfis com a extensao do claude, so viral de ate 48h
+e copio a copy que mais se repete entre eles, so mudo a data
+2 videos assim deram 80k cada no face, 8 vendas no fds
+mas liguei a dm automatica, e a pagina caiu 3 dias seguidos (sexta, sabado e domingo)
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+as tuas do face tao de pé?
+vc usa dm automatica nelas?
+```
+- **Próximas perguntas, na DM:** o ★ 16 (o Avatar 3 do HeyGen, a qualidade), o ★ 4 (o dinheiro na copy) e o ★ 9 (a legenda e o fixado).
