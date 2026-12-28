@@ -5,7 +5,7 @@ Responda pelo número ou pelo nome do item.
 ---
 
 ## ★ HOJE, 27/12/2026 (~12h24), na troca de conta
-0. **Posto em dia em 27/12/2026 ~20h42:** [FEITO] o clipe 2 passou e os 15 estão saindo; [FEITO] o Insta da Nora voltou; a call com o th é hoje, e ele chama o Marcus. [FEITO] o espelhado subiu no Face às 18h30 (o print, 27/12/2026 ~20h57). **Falta:** contar o que saiu da call; o print do Face com os números de 24 h do espelhado, em 28/12, 18h30.
+0. **Posto em dia em 27/12/2026 ~20h42:** [FEITO] o clipe 2 passou e os 15 estão saindo; [FEITO] o Insta da Nora voltou; a call com o th é hoje, e ele chama o Marcus. [FEITO] o espelhado subiu no Face às 18h30 (o print, 27/12/2026 ~20h57). **Falta:** contar o que saiu da call; o print do Face com os números de 24 h do espelhado, em 28/12, 18h30. **27/12/2026 ~21h40: [FEITO] o espelhado subiu também no Insta (~21h39);** o print do Insta (os Insights do Reel) em 28/12, ~21h39, e, se der, o do nora103 junto, que nunca foi lido lá.
 0. **[FEITO, 27/12/2026 ~20h51] A chave da AssemblyAI** funciona nesta conta (o Prefixo vazio; o envio do áudio passou).
 1. **O vídeo da loteria (nora104):** quando os 15 clipes acabarem, o vídeo final e a pasta dos clipes no Drive, e o link na conta nova.
 2. **A automação do "amen"** no Messenger, antes de postar (o texto no `DM-AUTOMATICA-FACE.md`, "Automação 3"). Na mesma hora, na automação "222", trocar "222 done" por "2 2" (27/12/2026 ~20h59: um "2 2" ficou sem a mensagem).

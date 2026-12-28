@@ -1,5 +1,6 @@
 {
  "cols": [
+  "Nora · Insta",
   "Nora · Face"
  ],
  "dia": "2026-12-27",
@@ -13,15 +14,19 @@
  "pt": "A mesma fala do nora101 (as letras do nome), a gravação dele, espelhada.",
  "tabela": {
   "Nora · Face": {
-   "Postado em": "27/12 18h30",
-   "Views": "383 (~2 h 25)",
-   "Observações": "17 engajamentos, 265 pessoas. Os números de 24 h em 28/12, 18h30.",
    "Comentários": "4",
+   "Observações": "17 engajamentos, 265 pessoas. Os números de 24 h em 28/12, 18h30.",
+   "Postado em": "27/12 18h30",
+   "Retenção / tempo médio": "3 s 36% · 1 min 3,7% / 13 s",
    "Seguidores ganhos": "0",
-   "Retenção / tempo médio": "3 s 36% · 1 min 3,7% / 13 s"
+   "Views": "383 (~2 h 25)"
+  },
+  "Nora · Insta": {
+   "Observações": "O mesmo arquivo, com legenda e fixado novos. Os números de 24 h em 28/12, ~21h39.",
+   "Postado em": "27/12 ~21h39"
   }
  },
  "tela": "A mesma do nora101: a legenda, o 11:11 e a seta no CTA",
  "tipo": "Reaproveitamento de vídeo já postado, avatar Nora v5b",
- "titulo": "Copy 2 — Inglês: As letras do nome, espelhado, sem o hook (só no Face)"
+ "titulo": "Copy 2 — Inglês: As letras do nome, espelhado, sem o hook (Insta e Face)"
 }
