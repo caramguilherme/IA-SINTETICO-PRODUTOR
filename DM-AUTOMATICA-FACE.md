@@ -265,6 +265,12 @@ Did your 2027 message open for you? You pick 3 cards, and a video explains what 
 LINK
 It's free to watch, and the paid reading at the end is totally optional ✨
 
+**9c. Já recebeu a DM e mandou de volta um vídeo de outra página, sem escrever nada (sugerida em 28/12/2026 ~10h04):**
+Thank you for sharing this with me, [nome] 💜
+Did your 2027 message open for you? You pick 3 cards, and a video explains what they say about your year 👇
+LINK
+Watch it to the end, the most important part comes last ✨
+
 **10. Disse que não tem dinheiro (sem link):**
 I'm sorry things are tight right now 💜 I truly hope they get lighter for you soon.
 Take good care of yourself.
