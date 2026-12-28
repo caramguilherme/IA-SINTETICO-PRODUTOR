@@ -16691,3 +16691,165 @@ vi o pessoal quebrando a fala em partes de uns 30s, pra ele nao repetir o movime
 vc ja faz isso? e achou algum jeito dele ficar menos ruim? na imagem, na voz?
 ```
 - **Próximas perguntas, na DM:** se a prévia grátis do HeyGen deu certo; a foto base.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM à Mary, a retomada; a nossa última, de 22/12 ~02h04, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; em troca, o macete de quebrar a fala em ~30 s, sem o nome de quem contou; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+oii mary, tudo bem?
+voltei a postar e 2 videos deram 80k cada no face, um deles com hook visual, igual vc falou pra fazer
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb e ir de avatar 3
+vi o pessoal quebrando a fala em partes de uns 30s, pra ele nao repetir o movimento
+vc faz isso tb? e na imagem e na voz, tem algum macete pra ele ficar mais real?
+```
+- **Próximas perguntas, na DM:** o dinheiro na copy (o ★ 4).
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao Adão Gomes, a retomada; a nossa última, de 24/12 ~02h05, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; ele nunca disse qual avatar usa; o hook das mãos do nora102 é o que ele aconselhou; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala adao, tudo certo mano?
+fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face
+um deles com o hook so das maos e dps a avatar falando, igual vc me falou
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb, o video falado vc faz no avatar 3 ou no 4?
+e tem algum macete na imagem ou na voz pra ele ficar mais real?
+```
+- **Próximas perguntas, na DM:** o que ajudou a tomar menos restrição; o dinheiro na copy; se já tomou restrição por responder no automático.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao joaozmp, a retomada; a nossa última, de 22/12 ~14h40, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; em troca, o macete de quebrar a fala em ~30 s, sem o nome; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala irmao, tudo certo?
+fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb e ir de avatar 3
+vi o pessoal quebrando a fala em partes de uns 30s, pra ele nao repetir o movimento
+vc ja faz isso? e tem algum macete na imagem ou na voz pra ele ficar mais real?
+```
+- **Próximas perguntas, na DM:** de onde vem o clique no Insta; o dinheiro na copy dos perfis que caíram.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao Davi Lopes, a retomada; a nossa última, de 21/12 ~13h05, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; parte do "tô pegando o jeito, avatar 3" dele, de 20/12; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala davi, tudo certo mano?
+fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb
+vc falou que tava pegando o jeito no avatar 3, ja pegou? kkk
+oq vc mudou pra ele ficar melhor? a imagem, a voz ou o tamanho da fala?
+```
+- **Próximas perguntas, na DM:** o plano do HeyGen; o Face devagar.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM à Raissa Cedro, a retomada; a nossa última, de 23/12 13h42, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; parte do "Tá ruim não" dela, sobre o Avatar 3; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+oii raissa, tudo bem?
+fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb, lembro que vc falou que o avatar 3 ta ruim nao kkk
+vc faz algum macete nele? quebra a fala em partes, capricha na imagem, troca a voz?
+```
+- **Próximas perguntas, na DM:** a partir de quantas views ela copia.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao Ricardo Júnior, a retomada; a nossa última, de 23/12 ~15h56, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; 1 pergunta só, o 2h2; ele roda ~200 vídeos por dia no Avatar 3; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala ricardo, tudo certo mano?
+falei que te chamava qnd começasse a girar kkk
+2 videos deram 80k cada no face e sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra ir pro heygen agr, mas vi gente achando o avatar 3 bem ruim
+vc que roda 200 por dia nele, oq mais ajuda a ficar real? a imagem, a voz ou a ediçao?
+```
+- **Próximas perguntas, na DM:** as 3 quedas da Página com a DM ligada (o ★ 17); se o link vai na 1ª mensagem.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao Guilherme Garbellotto, a retomada; a nossa última, de 22/12 ~23h16, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; ele nunca disse qual avatar usa; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala chará, tudo certo?
+fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb
+vc usa o avatar 3 ou o 4? e oq mais ajuda ele a ficar real, a imagem ou a voz?
+```
+- **Próximas perguntas, na DM:** o que é "mto potencial"; a conta do agente.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao BH Scale, a retomada; a nossa última, de 22/12 ~22h58, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; parte do "meio paia" dele, sobre o Avatar 3, e das vendas no Face; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+salve irmao, tudo certo?
+fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb, lembro que vc vendeu bem com o avatar 3 no fb
+oq vc fez pra ele nao ficar tao paia? kkk
+mexeu na imagem, na voz, ou quebra a fala em partes?
+```
+- **Próximas perguntas, na DM:** o motivo da queda de 09/12; a conta presa.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao Vitor Kretzer, a retomada; a nossa última, de 23/12 ~16h43, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; 1 pergunta só, o 2h2; 13 avatares, voltou ao HeyGen em 21/12; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala vitor, tudo certo mano?
+voltei a postar e 2 videos deram 80k cada no face
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb, o muse ja era kkk
+vc que roda 13 avatares, oq mais ajuda o avatar 3 a ficar real? a imagem, a voz ou a ediçao?
+```
+- **Próximas perguntas, na DM:** se a automação responde o comentário em público; se já tomou restrição.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao Chefinho, a retomada; a nossa última, de 24/12 ~01h52, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; assinou o HeyGen em 22/12, sem dizer qual avatar; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala chefinho, tudo certo mano?
+voltei a postar e 2 videos deram 80k cada no face
+um deles com hook visual do flow e dps a avatar falando, o padrao que vc falou
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen tb, vc ta usando o avatar 3 ou o 4 nele?
+e fez algum macete na imagem ou na voz pra ele ficar mais real?
+```
+- **Próximas perguntas, na DM:** quantos dias duram os vencedores dele; o curto que entrega e o de venda que não.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao gustavintrem, a retomada; a nossa última, de 21/12 ~10h31, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; a 4ª nossa seguida sem resposta foi em 21/12; ele fala no HeyGen e disse que "a qualidade eh inferior"; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala irmao, blz?
+2 videos meus deram 80k cada no face e sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+um deles com o gancho visual antes da fala, igual vc faz
+to pra assinar o heygen tb
+qual avatar vc usa na fala, e oq ajudou ele a ficar melhor?
+```
+- **Próximas perguntas, na DM:** os horários; as contas do Muse; o plano do HeyGen.
+
+
+## SUGERIDO (28/12/2026 ~02h54; DM ao Felps, a retomada; a nossa última, de 21/12 ~18h22, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; 1 pergunta só, o 2h2: a imagem e a voz ele já contou, falta o prompt de movimento; nunca citar a conta dele; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala felps, tudo certo mano?
+fiz a imagem com cara de foto de iphone, igual vc me falou, e 2 videos deram 80k cada no face
+sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
+to pra assinar o heygen agr
+nele vc poe algum prompt de movimento pro avatar, ou so a imagem e a voz ja fica bom?
+```
+- **Próximas perguntas, na DM:** de onde tira os hooks que troca.
