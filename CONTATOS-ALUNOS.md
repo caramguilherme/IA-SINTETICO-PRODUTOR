@@ -16496,3 +16496,25 @@ na tua caiu a pagina ou só travou as mensagens?
 e dps vc mudou algo na dm pra nao cair mais?
 ```
 - **Próximas perguntas, na DM:** se a resposta vier com 1 palavra de novo, agradecer e voltar mais para a frente (o 2h); depois, o ★ 6, onde acha os hooks que funcionaram, e o ★ 9b, o texto do fixado.
+
+## RECEBIDO (28/12/2026 ~02h15; Thiago (thiagomachado7196), as respostas de 24/12 19h56, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-thiago.txt`)
+- **Enviado (24/12 17h41), igual à sugestão de ~17h40.**
+- **Recebido (19h56, aos 2% que chegam no final com 140 a 500 views; o 3):** "noa mano / mas nao ta ruim / se sua viws nao passam de 500 / porem tem q fazer algo pra passar mano".
+- **Recebido (19h56, ao tempo dos validados dele; relato de 1 pessoa, regra 1.9; os 3 e 7):** "tem de 40seg, 1:30, 2min / o tempo nao muda muito mano / tenta caprichar ao maximo no hook e na copy / ai desenvolve o body pra ficar bom pra pessoa assistir, e ficar no video".
+- **O que fica:** **os validados dele vão de 40 s a 2 min; o tempo muda pouco, o que pesa é o hook e a copy.** Bate com a R54 (40 a 60 s) só em parte, e com os 2 da Nora de 25/12, os 2 com mais de 2 min.
+- **Segue sem resposta (o 2l):** de cada 10 que comentam, quantos clicam no link da DM.
+
+## SUGERIDO (28/12/2026 ~02h16; DM ao Thiago (thiagomachado7196), a volta às de 24/12 19h56 (~78 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; o resultado depois do conselho dele: o nora101 (2:31) e o nora102 (2:25), 88.870 e 75.653 views no Face, e as 8 vendas do fim de semana; o caso das quedas inteiro, com os dias, o 2m12; os ★ 15 e 17: ele roda o mesmo funil e a mesma palavra da Nora, o "222", sem nenhuma restrição até 23/12; onde está a Página e se o texto da DM muda; "o tempo nao muda muito" fica respondido pelos 2:30; segue o 2l, de cada 10 que comentam, quantos clicam; a conversa e o assunto inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> porem tem q fazer algo pra passar mano
+opa mano, desculpa a demora kkk
+passou, 2 videos deram 80k cada no face, os 2 com uns 2:30, e 8 vendas no fds
+>> tenta caprichar ao maximo no hook e na copy
+foi isso msm, copiei a copy quase igual
+mas liguei a dm automatica, e a pagina caiu 3 dias seguidos (sexta, sabado e domingo)
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+a tua pagina ta no perfil pessoal ou num separado?
+e o texto da dm, é sempre o msm ou vc muda a cada video?
+```
+- **Próximas perguntas, na DM:** de cada 10 que comentam, quantos clicam no link da DM (feita em 23/12, sem resposta); o ★ 9b, o texto do link no comentário de cada vídeo; o ★ 9, a legenda.
