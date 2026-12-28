@@ -16560,3 +16560,24 @@ fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
 as tuas do face ja cairam alguma vez?
 ```
 - **Próximas perguntas, na DM:** o ★ 16, se já usou o Avatar 3 do HeyGen; quantos vídeos por dia nas 4 contas, agora com o Face e o Insta.
+
+## RECEBIDO (28/12/2026 ~02h21; ThaísFrias (thaisfrias0861), as respostas de 24/12 18h08, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-thaisfrias.txt`)
+- **Enviado (24/12 17h32), em 2 mensagens:** o medo de falar de dinheiro no Face; se deixa a ameaça a quem pula o vídeo; os ganchos mudos do Flow, copiados ou inventados.
+- **Recebido (18h08, à ameaça a quem pula; relato de 1 pessoa, regra 1.9; o ★ 4):** "Em alguns eu deixo sim".
+- **Recebido (18h08, aos ganchos mudos do Flow; o ★ 12):** "Algumas eu copio, outras eu mudo algumas coisas e outras faço da cabeça mesmo / Um pouco de tudo".
+- **O que fica:** **deixa a promessa de dinheiro, e a ameaça em alguns, com 1 Página no Face que nunca tomou restrição (24/12)**; **o gancho mudo: uma parte copiada, uma parte mudada e uma parte inventada**. O corpo dos vídeos é no HeyGen (24/12 07h29); falta saber com qual avatar.
+
+## SUGERIDO (28/12/2026 ~02h22; DM à ThaísFrias (thaisfrias0861), a volta às de 24/12 18h08 (~80 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; em troca, o nora101 e o nora102, os 2 com a ameaça a quem pula, igual ao viral, 88.870 e 75.653 views no Face, e as 8 vendas do fim de semana; o caso das quedas inteiro, com os dias, o 2m12; os ★ 14, 15 e 17: se ela usa a DM automática, porque a Página dela nunca tomou restrição; o ★ 16, o HeyGen: qual avatar e a qualidade (a foto base, o prompt, a voz), partindo do que ele disse em 24/12, "qnd sair mais venda aqui eu invisto em ia tb"; a conversa e o assunto inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> Em alguns eu deixo sim
+oii thais, desculpa a demora kkk
+deixei tb nos meus 2 que viralizaram, 80k cada no face e 8 vendas no fds
+mas liguei a dm automatica, e a pagina caiu 3 dias seguidos (sexta, sabado e domingo)
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+vc usa a dm automatica ai tb?
+>> Um pouco de tudo
+agr que saiu mais venda to olhando o heygen, qual vc usa la, o avatar 3?
+e oq vc faz pra ficar com qualidade boa? foto base, prompt, voz?
+```
+- **Próximas perguntas, na DM:** quantos créditos do HeyGen gasta por vídeo e se esconde a repetição depois dos 30 s (o ★ 16); o ★ 6, onde ela minera; o ★ 9 e 9b, a legenda e o comentário fixado; o ★ 13, o cenário e a roupa.
