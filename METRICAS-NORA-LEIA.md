@@ -1506,6 +1506,21 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os 3 dias:** 1.468 cliques, 43 checkouts, 11 vendas: 133 cliques por venda.
 - **★ Hoje vem menos clique por view, e o clique compra mais** (conta aproximada, com as views somadas dos 3 vídeos entre as leituras): sábado, ~150 mil views até ~22h44 para 1.154 cliques, ~7,7 por mil; hoje, ~31 mil views (das 20h55 de ontem às 10h13) para 118 cliques, ~3,7 por mil. Uma explicação possível é a DM automática, que não chega a parte das pessoas (a Europa, hoje com mais peso); a outra é o vídeo: o limão leva 9% ao CTA e o espelhado, 5%. Não dá para separar as duas.
 
+## 28/12/2026 ~11h21, o Face: o espelhado com 56.417 views em ~16 h 50, ~26 mil por hora (o print da Biblioteca, `MATERIAIS-PRINTS-METRICAS-28-12/face-biblioteca-1121.png`; anotado em 28/12/2026 ~11h22)
+| | Espelhado (~16 h 50) | Limão (~60 h 30) | Letras (~79 h 40) | nora103 (~34 h) |
+|---|---|---|---|---|
+| Views | 56.417 (26.485 às 10h13) | 76.697 (+91) | 93.576 (+214) | 133 (+25) |
+| Comentários | 996 | 2.838 | 1.120 | 4 |
+| Seguidores | 339 | 698 | 481 | 0 |
+| Comentários por mil views | 18 | 37 | 12 | |
+| Engajamentos por mil views | 68 | 126 | 47 | |
+- **O ritmo triplicou:** +29.932 views em ~68 min, ~26 mil por hora (eram ~9 mil às 10h13). É o mais rápido da Página nos prints que temos: o limão fez de 11 mil (26/12, ~14h14) a quase 60 mil (~17h48), ~14 mil por hora.
+- **★ A aposta das ~09h31 (fechar em ~80 a 90 mil) ficou baixa:** nesse ritmo ele passa o limão perto das 12h10 e as letras, o recorde (93.576), perto das 12h50. Onde para, não dá para saber.
+- **Comenta 50% mais que as letras por view** (18 contra 12 por mil) e metade do limão (37).
+- **Os 3 s, pela conta das impressões (dedução minha):** os 23.766 valem para ~47,4 mil views (44.068 impressões ÷ 0,93), ~50%, iguais às letras. Os visualizadores (12.464) seguem parados desde as 09h20.
+- **O story de hoje (0h42):** 54 views, 28 pessoas, 1 seguidor em ~10 h 40.
+- **Falta:** o Tracker desta hora, para ver se os cliques subiram junto (às 10h30, 132 cliques e 3 vendas).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
