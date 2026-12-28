@@ -1453,6 +1453,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **As vendas por país nos últimos 7 dias** (28/12/2026 ~10h10, o print do Tracker, `MATERIAIS-PRINTS-METRICAS-28-12/tracker-paises-7-dias.png`): Estados Unidos 6 (60%), Austrália 1, Canadá 1, Reino Unido 1, Suécia 1. São 10, e fecham com as 8 do fim de semana e as 2 de hoje: as 8 foram 6 dos EUA, 1 da Austrália e 1 do Canadá, nenhuma da Europa.
 - **O que muda:** a Página segue aberta para o tier 1 e o tier 2; e mandar à mão para quem é da Europa passa a valer mais.
 
+## 28/12/2026 ~10h11, o Tracker de hoje: 118 cliques, 5 checkouts e 2 vendas (o print, `MATERIAIS-PRINTS-METRICAS-28-12/tracker-2812-1011.png`; anotado em 28/12/2026 ~10h12)
+- **118 cliques, 115 visualizações de página, 5 checkouts, 2 vendas:** 59 cliques por venda (o fim de semana, ~165; os alunos, ~200; a Central, ~300); 1 checkout a cada ~24 cliques, 4,2% (o fim de semana, ~36; os alunos, ~20). Com 2 vendas, a conta por venda balança muito; o checkout é o que já dá para ler, e está na média dos alunos.
+- **Desde sábado:** ~1.437 cliques, 42 checkouts e 10 vendas, ~144 cliques por venda (sem os cliques de 27/12 depois das 21h03).
+- **As setas (dedução minha: comparam com ontem):** cliques −17,5% (ontem, ~143), checkouts +150% (ontem, 2) e vendas +100% (ontem, 1).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
