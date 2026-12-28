@@ -34,3 +34,7 @@
   - **O que olhar antes:** gasta os minutos do GeeLark do mesmo jeito; o Vitor Garcia viu a tarefa acabar sem postar com a Proxy-Cheap lenta (a proxy da Nora é dessa empresa), e o Adonias, com a IPRoyal, não tem falha; é só para o Insta da Nora, porque a Página do Face está no perfil dele, fora do GeeLark; o token entra no computador ou no segredo do ambiente, nunca no chat.
 - **O Claude montando dentro do CapCut** (o Baran, G2812-M0089 a G2812-M0093): serve se um dia a edição daqui não bastar.
 - **As contas que começam com venda no 1º post** (o Yago, G2812-M0038): serve no dia de abrir as contas novas de Insta; o briza aquece 3 dias, 30 minutos por dia (26/12).
+
+## Dos testes nossos
+
+- **O Krea, para dar cara de foto de verdade a uma imagem** (28/12/2026 ~01h30; a dica do th; os 2 testes no G2 da `FILA`): serve quando uma imagem da Nora sair com pele lisa, de plástico; numa imagem que já é boa, ele apaga as sardas e o tricô. **Os ajustes do 2º teste, o melhor:** Enhancer, modelo Krea Enhance, 2x, sem prompt, AI Strength 3%, Resemblance 70%, Clarity 0%, Sharpness no mínimo, Match Color ligado; 12 unidades por uso. Depois, comparar com a de antes pelas sardas, pela íris e pela roupa.
