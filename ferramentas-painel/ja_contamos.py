@@ -7,7 +7,10 @@ que o aluno já contou passava. O conferir_volta.py chama daqui:
   1. falas_nossas(nome, cv): tudo o que saiu do nosso lado para a pessoa (as mensagens do aluno nos arquivos colados, os textos das SUGERIDO
      e ENVIADO, também os das seções com várias pessoas, e as linhas "Enviado"), com a data;
   2. repete(linha, falas, cv): as falas nossas que já disseram o mesmo que a linha (metade ou mais das palavras de conteúdo, 2 no mínimo) ou
-     que já contaram o mesmo caso do aluno (os CASOS abaixo).
+     que já contaram o mesmo caso do aluno (os CASOS abaixo);
+  3. o grupo do WhatsApp (28/12/2026; o aluno: "nao precisa repetir pra ele, algo que ja falei no grupo e ele deve ter visto, que foi as
+     vendas, os videos terem ido bem etc"; o 2z do CONTATOS): para quem está no QUEM-E-QUEM.md, o que o aluno disse lá depois de a pessoa
+     entrar conta como já contado. O erro que criou isto: a volta ao BH Scale, ao Vitor Kretzer e ao Felps com as vendas de novo.
 
 Sozinho, mostra o que cada pessoa já sabe do aluno:  python3 -I ferramentas-painel/ja_contamos.py "<nome>" ["<nome>" ...]
 """
@@ -19,12 +22,49 @@ CASOS = [
     ('as contas do Muse que ele tem', [r'\bmuse\b', r'\b(3|4|tres|quatro)( contas?)?\b|\bcontas?\b']),
     ('ficou sem postar', [r'\b(sem postar|parad[oa]|voltei a postar|voltei tb|hj to voltando|voltei)\b']),
     ('pensa em ir para o HeyGen', [r'\bheygen\b', r'\b(assinar|pensando|ir pro|ir pra|testar|usar)\b']),
-    ('os vídeos que andaram no Face', [r'\b(passaram|pegou|pegaram|fez|deu|ta com|fizeram|k)\b', r'\bface\b', r'\b\d+([.,]\d+)?k\b|\bmil\b']),
-    ('as vendas dele', [r'\b(minha|deu|foi|fiz|saiu|tive|vendi|veio)\b', r'\bvendas?\b|\bvendi\b', r'\b(\d+|unica|primeira|segunda)\b']),
+    ('os vídeos que andaram no Face', [r'\b(passaram|pegou|pegaram|fez|deu|deram|bateram|foram|ta com|fizeram|k)\b', r'\b(face|fb|videos?)\b', r'\b\d+([.,]\d+)?k\b|\bmil\b']),
+    ('as vendas dele', [r'\b(minha|deu|deram|foi|foram|fiz|saiu|sairam|tive|vendi|veio|vieram|fechou)\b', r'\bvendas?\b|\bvendi\b', r'\b(\d+|unica|primeira|segunda)\b']),
     ('copia 100% de vídeo viral', [r'\bcopi\w+\b', r'\b100\b']),
     ('a DM automática dele', [r'\b(dm|msg|automacao)\b', r'\b(liguei|ligar|desliguei|desligada|ligada)\b']),
     ('a Página ou a conta dele que caiu', [r'\b(caiu|cairam|restricao|derrubou)\b', r'\b(minha|meu|aqui|a gente)\b']),
 ]
+
+# No grupo o aluno conta em pedaços ("Veio mais uma" / "7" / "Chama mais"): para cada caso, o que já basta na fala dele lá.
+CASOS_GRUPO = [
+    ('as vendas dele', r'\bvei+o+\b|\bvendas?\b|\bnotificacao boa\b|\bprimeira veio\b'),
+    ('os vídeos que andaram no Face', r'\b\d+([.,]\d+)?k\b|\bestourou\b|\bbombando\b|\bindo bem\b'),
+    ('ficou sem postar', r'\bsem postar\b|\bvoltei\b'),
+    ('pensa em ir para o HeyGen', r'\bheygen\b'),
+    ('o limite do Muse', r'\bmuse\b'),
+    ('a DM automática dele', r'\bdm automatica\b'),
+    ('a Página ou a conta dele que caiu', r'\bpagina out\b|\bcaiu\b|\bcairam\b'),
+]
+
+
+def no_grupo(nome, cv):
+    """[(data, fala, casos)] do que o aluno disse no grupo do WhatsApp depois de a pessoa entrar nele; [] se ela não está no QUEM-E-QUEM.md."""
+    base = os.path.join(cv.RAIZ, 'MATERIAIS-GRUPO-WPP-APPYON')
+    n, desde = cv.norm(nome).strip(), None
+    for l in open(os.path.join(base, 'QUEM-E-QUEM.md'), encoding='utf-8'):
+        c = [x.strip() for x in l.split('|')]
+        if len(c) >= 5 and 'aluno' not in c[2] and cv.norm(re.sub(r'\(.*?\)|\[.*?\]', '', c[2])).strip() == n:
+            m = re.search(r'(?:entrou|adicionad[oa]|pôs)\b.*?(\d{2})/(\d{2})/(\d{4})', c[3]) or re.search(r'(\d{2})/(\d{2})/(\d{4}).*?\bpôs\b', c[3])
+            desde = m.group(3) + m.group(2) + m.group(1) if m else ''
+    if desde is None:
+        return []
+    falas = []
+    for f in sorted(glob.glob(os.path.join(base, '*', 'conversa.md'))):
+        dia, dele = '', False
+        for l in open(f, encoding='utf-8'):
+            md, ma = re.match(r'## (\d{2})/(\d{2})/(\d{4})', l), re.match(r'\*\*(\d{2}h\d{2}) · (.+?)\*\*', l)
+            if md:
+                dia, dele = md.group(3) + md.group(2) + md.group(1), False
+            elif ma:
+                hora, dele = ma.group(1), ma.group(2).startswith('Guilherme')
+            elif dele and dia >= desde and l.startswith('[M'):
+                s = re.sub(r'^\[M\d+\]\s*', '', l.strip())
+                falas.append((f'{dia[6:]}/{dia[4:6]} {hora}, no grupo', s, [c for c, p in CASOS_GRUPO if re.search(p, cv.norm(s))]))
+    return falas
 
 
 def casos(l, cv):
@@ -91,6 +131,7 @@ def falas_nossas(nome, cv, sugestao=''):
             tx = open(f, encoding='utf-8', errors='ignore').read()
             if cv.falas_do_texto(tx, nome):  # a conversa é mesmo com ela
                 falas += [((re.search(r'\d{1,2}/\d{1,2}', h) or [''])[0], s, 'dm') for h, s in cv.falas_do_texto(tx, nome, nossas=True)]
+    falas += [(d, l, 'grupo') for d, l, _ in no_grupo(nome, cv)]
     vistas, unicas = set(), []
     for d, l, _ in falas:
         k = cv.norm(l).strip()
@@ -103,7 +144,8 @@ def repete(l, falas, cv):
     """[(por que, data, fala)] das nossas falas que já disseram o que a linha diz."""
     rz, meus, achados = cv.raizes(l), casos(l, cv), []
     for d, f in falas:
-        iguais = [c for c in casos(f, cv) if c in meus]
+        cf = [c for c, p in CASOS_GRUPO if re.search(p, cv.norm(f))] if d.endswith('no grupo') else casos(f, cv)
+        iguais = [c for c in cf if c in meus]
         hit = [r for r in rz if cv.tem_raiz(r, cv.norm(f))]
         if iguais:
             achados.append((iguais[0], d, f))

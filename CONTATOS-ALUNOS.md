@@ -52,6 +52,7 @@ Criado em 03/11/2026 a pedido do aluno: "o foco das conversas é criar laços e 
 - **2w (27/12/2026 ~23h57, com trava; o aluno: "e se eu ja falei disso com a pessoa?… ler a conversa toda pra nao fazer pergunta repetida, nem falar de assunto que ja foi falado e resolvido"):** a volta também não conta de novo o que o aluno já contou. O `conferir_volta.py` chama o `ferramentas-painel/ja_contamos.py`, que junta tudo o que saiu do nosso lado para a pessoa e barra a linha repetida ("JÁ FALAMOS DISSO COM ELA"), com a data e a fala antiga. Só passa tirando a linha, ou com `--manter "contado <a linha>|<o que mudou desde a data>"`. Antes, só a pergunta era comparada. Sozinho, mostra o que a pessoa já sabe do aluno: `python3 -I ferramentas-painel/ja_contamos.py "<nome>"`. O teste: `testes/testar_ja_contamos.py`, 19 checagens.
 - **2x (28/12/2026 ~00h22, com trava; o aluno: "nao tem que deixar assunto nenhum pra call, temos que perguntar na conversa do discord pra termos a resposta do que ele falou salva aqui, no historico"):** nenhum assunto fica para a call: a pergunta sai na DM, onde a resposta fica salva; o que não couber na volta entra em "- **Próximas perguntas, na DM:**", na ordem. O `conferir_volta.py` barra a linha que adia ("na call vc me explica", "ai a gente ve junto"), e o commit barra a lista "Para a call". **E não cobrar a call já chamada:** ele chamou o Marcus em 27/12 às 21h01 e a pessoa não respondeu; a volta seguinte não pergunta de novo (o aluno: "nao precisa perguntar de call tb, deixa ele resp a msg que eu ja chamei"). O teste: `testes/testar_pra_call.py`, 12 checagens.
 - **2y (28/12/2026 ~00h25; o aluno: "vou colar na ordem que eu quiser, quando chegar da larissa vc vai saber e responder"):** ele cola as conversas na ordem dele. Não pedir a próxima, não sugerir ordem nem lembrar de quem falta; responder a que chegar.
+- **2z (28/12/2026 ~03h08, com trava; o aluno: "O bh scale ja ta no grupo de wpp, e la o pessoal sabe doa videos, das minhas vendas, etc… nao precisa repetir pra ele, algo que ja falei no grupo e ele deve ter visto"):** quem está no grupo do WhatsApp (a tabela do `QUEM-E-QUEM.md`) já sabe o que o aluno contou lá: as vendas, os vídeos, os dias sem postar, as quedas da Página, o HeyGen. Com essas pessoas, a volta vai direto à pergunta, com um macete em troca; o "contar o caso inteiro" do 2m12 vale para quem não está no grupo. O `ja_contamos.py` junta agora o que o aluno disse no grupo depois de a pessoa entrar, e o `conferir_volta.py` barra a linha repetida. O teste: `testes/testar_ja_contamos.py`, 38 checagens.
 - **2j1 (21/12/2026, com trava; o aluno: "o heygen vc nao precisa ficar criando conta ne, vc assina os planos… nao tem macetes pra criar igual flow e muse, que no flow precisa criar gmail e no muse precisa ter emails disponiveis (gmail, hotmail, temporario etc)"):** no HeyGen, a pergunta é o plano e quantas contas assinadas, **nunca como cria**; o "como cria" (e-mail, IP, aparelho) é só do Muse e do Flow. O `conferir_volta.py` trava a linha que junta o HeyGen e o "cria" e não pede o "como cria" quando a volta só fala do HeyGen.
 - **2n1 (21/12/2026, a prioridade; o aluno: "mas meu foco é farmar muse"):** em toda volta, **o Muse vem primeiro**: quantas contas, como cria, com que e-mail, com que IP, quantas por dia, se compra. O HeyGen e o resto só entram como anotação, ou depois do Muse, se a pessoa só usa o HeyGen.
 - **2p1 (21/12/2026; o aluno: "o claude fica abrindo minha pasta de downloads e eu tenho que clicar pra salvar? se eu sair, vai ficar travado… o claude que tem que baixar e salvar no zip, e nao depender de mim"):** todo prompt para o claude.ai baixar arquivos do Discord leva o "Como baixar, sem depender de mim": nada do botão de baixar nem da janela "Salvar como"; a URL do anexo inteira, o Python da sandbox ou o fetch em base64 (o jeito da skill leitura-discord-mvm), e o .zip montado lá. Já vai sozinho no prompt do `achar_audios.py`; nos prompts de leitura de DM (`MATERIAIS-DMS-COLADAS/prompts/`), também.
@@ -16788,33 +16789,6 @@ vc usa o avatar 3 ou o 4? e oq mais ajuda ele a ficar real, a imagem ou a voz?
 - **Próximas perguntas, na DM:** o que é "mto potencial"; a conta do agente.
 
 
-## SUGERIDO (28/12/2026 ~02h54; DM ao BH Scale, a retomada; a nossa última, de 22/12 ~22h58, ficou sem resposta); conta como enviada, o 2r)
-- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; parte do "meio paia" dele, sobre o Avatar 3, e das vendas no Face; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
-```
->> mensagem nova
-salve irmao, tudo certo?
-fiquei mais de uma semana sem postar, voltei e 2 videos deram 80k cada no face
-sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
-to pra assinar o heygen tb, lembro que vc vendeu bem com o avatar 3 no fb
-oq vc fez pra ele nao ficar tao paia? kkk
-mexeu na imagem, na voz, ou quebra a fala em partes?
-```
-- **Próximas perguntas, na DM:** o motivo da queda de 09/12; a conta presa.
-
-
-## SUGERIDO (28/12/2026 ~02h54; DM ao Vitor Kretzer, a retomada; a nossa última, de 23/12 ~16h43, ficou sem resposta); conta como enviada, o 2r)
-- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; 1 pergunta só, o 2h2; 13 avatares, voltou ao HeyGen em 21/12; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
-```
->> mensagem nova
-fala vitor, tudo certo mano?
-voltei a postar e 2 videos deram 80k cada no face
-sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
-to pra assinar o heygen tb, o muse ja era kkk
-vc que roda 13 avatares, oq mais ajuda o avatar 3 a ficar real? a imagem, a voz ou a ediçao?
-```
-- **Próximas perguntas, na DM:** se a automação responde o comentário em público; se já tomou restrição.
-
-
 ## SUGERIDO (28/12/2026 ~02h54; DM ao Chefinho, a retomada; a nossa última, de 24/12 ~01h52, ficou sem resposta); conta como enviada, o 2r)
 - **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; assinou o HeyGen em 22/12, sem dizer qual avatar; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
 ```
@@ -16842,14 +16816,36 @@ qual avatar vc usa na fala, e oq ajudou ele a ficar melhor?
 - **Próximas perguntas, na DM:** os horários; as contas do Muse; o plano do HeyGen.
 
 
-## SUGERIDO (28/12/2026 ~02h54; DM ao Felps, a retomada; a nossa última, de 21/12 ~18h22, ficou sem resposta); conta como enviada, o 2r)
-- **Sugerido (a novidade: os 2 vídeos de 80 mil e as 8 vendas; e o ★ 16, a qualidade no HeyGen; o aluno, 28/12: "mary, adao, joao paulo, mais ngm eu devo chamar pra perguntar nada?"; 1 pergunta só, o 2h2: a imagem e a voz ele já contou, falta o prompt de movimento; nunca citar a conta dele; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+## SUGERIDO (28/12/2026 ~03h08; DM ao BH Scale, a retomada, no lugar da de ~02h54, que não vale; a nossa última, de 22/12 ~22h58, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (sem os vídeos, as vendas e o "vou assinar o HeyGen": ele está no grupo do WhatsApp e viu, o 2z; o ★ 16; parte do "consegui vender bem com o avatar 3 no fb" dele (18/12) e, em troca, o macete de quebrar a fala em ~30 s, sem o nome; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+salve irmao, tudo certo?
+lembro que vc vendeu bem com o avatar 3 do heygen no fb
+vi gente quebrando a fala em partes de uns 30s, pra ele nao repetir o movimento
+vc faz isso tb? ou mexe mais na imagem e na voz pra ele nao ficar paia?
+```
+- **Próximas perguntas, na DM:** o motivo da queda de 09/12; a conta presa.
+
+
+## SUGERIDO (28/12/2026 ~03h08; DM ao Vitor Kretzer, a retomada, no lugar da de ~02h54, que não vale; a nossa última, de 23/12 ~16h43, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (sem os vídeos, as vendas e o "vou assinar o HeyGen": ele está no grupo do WhatsApp e viu, o 2z; o ★ 16; 1 pergunta só, o 2h2; em troca, o mesmo macete; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> mensagem nova
+fala vitor, tudo certo mano?
+vi gente quebrando a fala em partes de uns 30s, pro avatar 3 do heygen nao repetir o movimento
+vc que roda 13 avatares, oq mais ajuda ele a ficar real? a imagem, a voz ou a ediçao?
+```
+- **Próximas perguntas, na DM:** se a automação responde o comentário em público; se já tomou restrição.
+
+
+## SUGERIDO (28/12/2026 ~03h08; DM ao Felps, a retomada, no lugar da de ~02h54, que não vale; a nossa última, de 21/12 ~18h22, ficou sem resposta); conta como enviada, o 2r)
+- **Sugerido (sem os vídeos, as vendas e o "vou assinar o HeyGen": ele está no grupo do WhatsApp e viu, o 2z; o ★ 16; 1 pergunta só, o 2h2: a imagem e a voz ele já contou, falta o prompt de movimento; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
 ```
 >> mensagem nova
 fala felps, tudo certo mano?
-fiz a imagem com cara de foto de iphone, igual vc me falou, e 2 videos deram 80k cada no face
-sairam 8 vendas no fim de semana, 7 no sabado e 1 no domingo
-to pra assinar o heygen agr
-nele vc poe algum prompt de movimento pro avatar, ou so a imagem e a voz ja fica bom?
+a imagem eu ja to fazendo com cara de foto de iphone, igual vc me falou
+agr to vendo a parte da fala, no heygen
+vc poe algum prompt de movimento pro avatar, ou so a imagem e a voz ja fica bom?
 ```
 - **Próximas perguntas, na DM:** de onde tira os hooks que troca.
