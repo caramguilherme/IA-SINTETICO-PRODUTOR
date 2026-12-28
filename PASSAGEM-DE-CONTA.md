@@ -3,6 +3,15 @@
 O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
 ## 0-AGORA (27/12/2026 ~12h24, posto em dia em 27/12/2026 ~19h55, na contatocaram; ler esta primeiro)
+**★ A NOITE DE 27 PARA 28/12, NA TIKLOJINHADOGUI (vale por cima de tudo abaixo; 28/12/2026 ~01h17):**
+- **O nora104:** 10 de 15 clipes; ele gera os 5 que faltam (as cenas 11 a 15) quando quiser. Não pedir o saldo das contas do Flow. Postar até 31/12.
+- **As letras espelhado, sem o hook:** no Face às 18h30 e no Insta às ~21h39 de 27/12. **O story novo:** `story-2812-sala.jpg`; falta a hora em que subiu.
+- **A Página da Nora:** aberta para o tier 1 e o tier 2 (20 países) desde 28/12/2026 ~00h39, em teste. **O 2º administrador:** "Agora não" (não voltar à pergunta).
+- **As conversas:** entregues hoje as voltas ao Marcus, à Juliana Kli, ao Yago Huann e ao Pedro Ferraz (2). O th e o briza, a vez é deles. Ele cola na ordem que quiser (o 2y do `CONTATOS`), e nada fica para a call (o 2x).
+- **A call com o th foi feita em 27/12;** dela saiu o Krea, em teste (o G2 da `FILA`): espera a imagem.
+- **O nora105:** existe a imagem da cena do m15 (o suéter verde); a da cena do m03 (o suéter preto) ainda não foi gerada.
+- **O Hub e o dashboard desta conta** ainda não foram postos em dia (ele pediu depois do nora104). Os dados estão no git.
+
 **★ O QUE MUDOU DEPOIS DAS 12h24 (vale por cima do que está abaixo; 27/12/2026 ~19h55):**
 - **O nora104 (a loteria):** a 1ª tentativa do app parou em 2 de 15 clipes (o 1 e o 3). O Flow recusa a fala do take 2 (provado às 12h56). Às ~13h o aluno trocou a Fala no app por "before this year ends. But if you leave this video, you lose this blessing"; faltava trocar também dentro do "Prompt do vídeo" da Cena 2. **28/12/2026 ~00h01: 10 de 15 clipes prontos (a 9 e a 10 com a fala cortada); faltam as cenas 11 a 15, por falta de crédito no Flow.** **27/12/2026 ~20h42: o clipe 2 passou com a frase nova, e os 15 estão saindo** (o aluno); a linha 2 do `TAKES-GS-FOCUS-HUB.txt` já trocada e a copy conferida de novo. Falta o vídeo no Drive. O detalhe: o `COPY.md` da pasta, "A 1ª tentativa parou".
 - **O vídeo das letras espelhado, sem o hook do limão, só no Face:** entregue às ~16h57 com a legenda e o fixado (`copy-ia/2026-12-27-letras-espelhado-sem-hook/POSTAGEM-E-STORY.md`). Ele disse "vou postar ele no face agr"; **postado às 18h30, 383 views em ~2 h 25; na planilha e no `banco/` do Hub (27/12/2026 ~20h57).**

@@ -11,7 +11,8 @@ Responda pelo número ou pelo nome do item.
 2. **A automação do "amen"** no Messenger, antes de postar (o texto no `DM-AUTOMATICA-FACE.md`, "Automação 3"). Na mesma hora, na automação "222", trocar "222 done" por "2 2" (27/12/2026 ~20h59: um "2 2" ficou sem a mensagem). **28/12/2026 ~00h55:** no print de 27/12 23h26 que ele mandou ao th, as palavras do "amen" já estão digitadas; falta ele dizer se salvou e ligou, e a "222" ainda mostra "222 done".
 3. **O Insta da Nora voltou (27/12/2026 ~20h42):** até a noite de 28/12, só post e story; depois, trocar a senha dele e a do Gmail dela.
 4. **Olhar o crédito das 8 contas do Flow** e a hora em que cada uma renova.
-5. **A imagem do limão amarelo (nora105)**, pelo prompt entregue às ~11h19.
+5. **A imagem do limão amarelo (nora105)**, a da cena do m03, com o suéter preto na bancada, pelo prompt entregue às ~11h19. A que já existe é a da cena do m15, com o suéter verde.
+5b. **O teste do Krea (28/12/2026 ~01h17):** a imagem que sair, com o AI Strength em 3% (os ajustes no G2 da `FILA`), e quantas unidades sobraram.
 6. **Escolher se o texto da DM automática muda a cada vídeo** (4 textos no `DM-AUTOMATICA-FACE.md`).
 7. **O story de 27/12 venceu em 28/12, ~00h37; o novo está pronto (28/12/2026 ~00h40): `copy-ia/2026-12-27-letras-espelhado-sem-hook/story-2812-sala.jpg`.** Falta a hora em que subiu nas 2 redes. **Os países da Página (tier 1 e tier 2 desde 28/12/2026 ~00h40):** ver se as automações "222" e "money" seguem na lista, agora e amanhã. Segunda, 28/12: a call com o Marcus e o th; o suporte da Appyon (os 2 prints do erro SSL; se a renovação soma no prêmio; a Appyon Pay).
 
