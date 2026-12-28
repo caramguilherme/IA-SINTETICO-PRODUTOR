@@ -1544,6 +1544,17 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Quanto mais espalha, mais parecido fica com as letras** nas taxas; só comenta ~70% a mais.
 - **O público:** 45+ 87,8% (55-64 36,0%, 65+ 30,0%); mulheres ~64%.
 
+## ★ 28/12/2026 ~11h46, os cliques por mil views de sábado, separados por vídeo: hoje está no nível das letras (o aluno: "200 cliques pra 56k de views… ta ruim o de hj?")
+| Quando | Quem subia | Views novas | Cliques | Por mil views |
+|---|---|---|---|---|
+| 26/12 até as 18h58 | quase só o limão | ~80 mil | 873 | ~11 |
+| 26/12, 18h58 às 22h45 | quase só as letras | ~70 mil | 281 | ~4 |
+| 28/12 até as 11h23 | o espelhado (a copy das letras) | ~56 mil | 190 | 3,4 |
+- **Contra o sábado inteiro (~7,7), hoje é menos da metade; contra as letras no próprio sábado, quase igual.** O limão puxou a média: comenta 37 por mil views, contra 18 a 20 do espelhado e 12 das letras.
+- **Em venda, hoje não está pior:** 3 em ~56 mil views (1 a cada ~19 mil); no sábado, 7 em ~150 mil (1 a cada ~21 a 23 mil). 63 cliques por venda, contra 170. Com 3 vendas, ainda balança.
+- **O que é estimativa:** as views do limão às 18h58 (entre os ~60 mil das 17h48 e os 71 mil das 22h44) e as das letras na mesma hora (~16 mil, medido no gráfico). O Tracker não separa por vídeo.
+- **O resto da diferença** (3,4 contra ~4) cabe na DM que não chega a ~40%.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
