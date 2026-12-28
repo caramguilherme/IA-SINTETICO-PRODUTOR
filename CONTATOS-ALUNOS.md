@@ -16149,3 +16149,25 @@ essa skill dele eu uso aqui tb, ajuda mt
 e o cenario, vc descreve pra ela ou usa um print de video viral?
 ```
 - **Próximas perguntas, na DM:** se os créditos do Pro duram o mês com 4 por dia (perguntado às 00h59, sem resposta) e o ★ 15 (a Página já caiu?).
+
+## RECEBIDO (28/12/2026 ~01h31; Lucas Dusi (lucasdusi), as respostas de 27/12 14h17 e 14h18 às de 26/12 11h54, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-lucas-dusi-01h30.txt`)
+- **Enviado (26/12 11h54):** a volta sugerida, igual, em 3 mensagens.
+- **Recebido (14h17, ao "bora!! aqui voltei tb"):** "Salve irmão / Eu to mto desfocado man / Esse final de ano / Só aparece rolê slko, churrasco, essas coisas / Eu preciso focar mais / Mas ano q vem vou voltar com tudo".
+- **Recebido (14h18, à rede em que as letras do nome venderam; relato de 1 pessoa, regra 1.9):** "Só uso insta irmão".
+- **Recebido (14h18, ao ★ 9, a legenda do post):** "Escrevo smp mandando pro story e coloco hashtags".
+- **O que fica:** **a venda das letras do nome foi no Insta** (a copy do nora101; as vendas daqui, no fim de semana dele, sem saber de qual vídeo); **a legenda dele sempre manda para o story e leva hashtags;** só trabalha no Insta. Está parado até o ano novo. **A vez é do aluno.**
+
+## SUGERIDO (28/12/2026 ~01h33; DM ao Lucas Dusi (lucasdusi), a volta às de 27/12 14h17 e 14h18 (11 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (6 linhas; em troca, a novidade desde a de 26/12, em que ele soube de "venda 0": os 2 vídeos de 25/12 com ~80 mil cada no Face e as 8 vendas do fim de semana; o ★ 9b, o comentário fixado no Insta, que ninguém contou ainda; o ★ 16, a qualidade do Avatar 3; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com os `--manter` depois do alarme):**
+```
+>> Mas ano q vem vou voltar com tudo
+kkkkk fim de ano é foda msm, aproveita os churrasco
+e volta msm irmao, aqueles 2 do dia 25 bateram 80k cada no face, deu 8 vendas no fds
+>> Escrevo smp mandando pro story e coloco hashtags
+boa, e vc fixa algum comentario la no insta tb ou deixa sem?
+>> mensagem nova
+outra duvida irmao kkk
+ja testou o avatar 3 do heygen? a qualidade presta?
+```
+- **Fica sem resposta, de propósito:** "Só uso insta irmão" (fecha sozinha: a venda das letras dele foi no Insta).
+- **Próximas perguntas, na DM:** quais hashtags; o 3 (o hook prende e o corpo não segura); se contesta a restrição.
