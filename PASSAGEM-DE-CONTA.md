@@ -8,7 +8,7 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 - **As letras espelhado, sem o hook:** no Face às 18h30 e no Insta às ~21h39 de 27/12. **O story novo:** `story-2812-sala.jpg`; falta a hora em que subiu.
 - **A Página da Nora:** aberta para o tier 1 e o tier 2 (20 países) desde 28/12/2026 ~00h39, em teste. **O 2º administrador:** "Agora não" (não voltar à pergunta).
 - **As conversas:** entregues hoje as voltas ao Marcus, à Juliana Kli, ao Yago Huann e ao Pedro Ferraz (2). O th e o briza, a vez é deles. Ele cola na ordem que quiser (o 2y do `CONTATOS`), e nada fica para a call (o 2x).
-- **A call com o th foi feita em 27/12;** dela saiu o Krea, em teste (o G2 da `FILA`): a 1ª imagem (28/12/2026 ~01h25) riscou a pele e não entra no vídeo; falta o 2º teste, se ele quiser.
+- **A call com o th foi feita em 27/12;** dela saiu o Krea, em teste (o G2 da `FILA`): a 1ª imagem (28/12/2026 ~01h25) riscou a pele, e a 2ª (28/12/2026 ~01h29) melhorou mas apaga as sardas; a original fica, e o Krea fica guardado.
 - **O nora105:** existe a imagem da cena do m15 (o suéter verde); a da cena do m03 (o suéter preto) ainda não foi gerada.
 - **O Hub e o dashboard desta conta** estão iguais ao git desde 28/12/2026 ~01h22 (os links na seção 1 do `CLAUDE.md`). **Na contatocaram,** rodar o `hub_troca.py` na volta: ela recebe a ficha do dia 27/12 e as tabelas do nora99 e do nora100; o dashboard dela está parado no nora102.
 
