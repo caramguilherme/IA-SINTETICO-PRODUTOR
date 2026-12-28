@@ -16245,3 +16245,24 @@ e esses videos vc acha onde? segue uns perfis ou vai pelo explorar msm?
 e com os 2, tua pagina no face ja caiu alguma vez? a minha caiu 3 dias seguidos, mas voltou
 ```
 - **Próximas perguntas, na DM:** o ★ 9 e o 9b (a legenda e o texto do fixado). Sem resposta, sem cobrar: se os créditos do Pro duram o mês.
+
+## RECEBIDO (28/12/2026 ~01h44; Castanho (cvstv8624), as respostas de 26/12 20h11 e 20h12 às de 23/12 13h51, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-castanho-01h44.txt`)
+- **Enviado (23/12 13h51):** a volta sugerida, em 2 mensagens, com "uns 150 perfis".
+- **Recebido (20h12, a rateio com vaga; o 11):** "ve no canal "chat ia"" (o #chat-ia do Discord, que a nossa leitura não abre).
+- **Recebido (20h12, ao que muda ao remodelar; relato de 1 pessoa, regra 1.9; os ★ 7 e 13):** "cenario avatar e detalhes como a cta...".
+- **O que fica:** **ao remodelar um viral, ele muda o cenário, a avatar e detalhes como o CTA; pelo que disse, o resto da copy fica.** **Sem resposta (o 2l):** se a conta do rateio já caiu alguma vez.
+
+## SUGERIDO (28/12/2026 ~01h45; DM ao Castanho (cvstv8624), a volta às de 26/12 20h11 e 20h12 (30 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (6 linhas em 3 mensagens; em troca, a novidade desde o "Ce tá vendendo já?" de 22/12: os 2 vídeos com ~80 mil cada no Face e as 8 vendas do fim de semana; o ★ 17, a DM ligada nas 4 Páginas dele sem cair, com as 3 quedas seguidas do aluno, e se o texto da DM muda por vídeo; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com os `--manter` depois do alarme):**
+```
+>> ve no canal "chat ia"
+salve irmao, desculpa a demora kkk
+fechou, vou olhar la, valeu
+>> cenario avatar e detalhes como a cta...
+boa, aqui copiei 2 virais quase iguais e deu 80k cada no face, 8 vendas no fds!!
+>> mensagem nova
+liguei aquela automaçao da dm no dia 25, e minha pagina caiu 3 dias seguidos, mas voltou
+com ela ligada nas tuas 4, alguma ja caiu?
+vc muda o texto dela a cada video ou deixa o msm?
+```
+- **Próximas perguntas, na DM:** o ★ 9b (o texto do comentário fixado) e o ★ 9 (a legenda). Sem resposta, sem cobrar: se a conta do rateio já caiu.
