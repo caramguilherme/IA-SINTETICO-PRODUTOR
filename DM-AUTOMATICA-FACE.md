@@ -8,8 +8,9 @@
 A Página da Nora → Meta Business Suite → Caixa de entrada → Automações → Criar automação → "Comentar para enviar mensagem".
 
 ## Automação 1, "222" (o vídeo pede "comment 222")
-**Palavras (até 10):** 222 | 2 2 2 | 222. | 222! | 2222 | 22 | 2-2-2 | two two two | done | 222 done
+**Palavras (até 10):** 222 | 2 2 2 | 222. | 222! | 2222 | 22 | 2-2-2 | two two two | done | 2 2 *(até 28/12/2026, a 10ª era "222 done")*
 **Mensagem** ([NOME] = Personalizar → Nome do destinatário):
+*(O texto de 25 a 28/12/2026; **o que vale desde 28/12/2026 ~10h46 é o de "o texto novo da "222"", mais abaixo.**)*
 [NOME], I saw your 222 ✨
 Your seals are complete, and your 2027 message is ready.
 [NOME], open it here 👇
@@ -186,7 +187,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - **A minha sugestão:** não mexer nos países agora; o comentário fixado atende quem é da Europa, e o Tracker diz se o clique vira venda. Se as automações sumirem da lista, aí sim tirar o tier 2 (a Juliana Kli: voltou em 2 dias).
 - **O teste que decide o resto:** mandar o texto 5 à mão para a pessoa do Reino Unido. Se for, a Europa se atende à mão; se der erro, só pelo fixado.
 
-**28/12/2026 ~09h52, o texto novo da "222", entregue; falta o aluno trocar no notebook** (de onde veio: `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md`; serve às letras, ao espelhado e ao limão):
+**28/12/2026 ~09h52, o texto novo da "222". [TROCADO: 28/12/2026 ~10h46, o aluno colou a tela inteira, e eu conferi: ativado, só o Messenger, as 10 palavras com "2 2", o texto e o link iguais, a mídia e a resposta ao comentário vazias; a tela conta 399 letras, que batem com o nome automático e não com "Guilherme" digitado (dedução pela conta). Na tela aparece um espaço antes da 1ª vírgula; é só detalhe]** (de onde veio: `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md`; serve às letras, ao espelhado e ao limão):
 [NOME], I saw your 222 ✨
 
 Your 3 seals are complete. What I promised you in the video is inside your 2027 message, and it starts with 3 cards.
