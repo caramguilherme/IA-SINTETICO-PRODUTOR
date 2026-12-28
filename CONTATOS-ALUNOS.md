@@ -16415,3 +16415,22 @@ e usa dm automatica nas tuas?
 ```
 - **Próximas perguntas, na DM:** quantas contas do Flow e como cria (o 11 e o 2n); se já caiu alguma Página ou perfil (o ★ 15); o ★ 6, de onde tira as copies que mistura; o ★ 4, o dinheiro na copy; o ★ 9, a legenda e o fixado.
 - **Para a próxima volta ao Marcus:** o aluno disse em 24/12 17h25 "ja perguntei pra ele, qnd responder te falo"; a resposta chegou: é o DreamFace, só para a boca (sem o nome do Dudu).
+
+## RECEBIDO (28/12/2026 ~02h03; Marcelo das vagas (malu.shop), a 1ª resposta, de 25/12 21h08, colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-malu-shop-02h04.txt`)
+- **Enviado (23/12 13h55), na versão do aluno:** a 1ª DM (as vagas do Flow Ultra: se ainda tem, o valor, quantas pessoas, ~70 takes por dia no Lower Priority, se repõe).
+- **Recebido (25/12 21h08; relato de 1 pessoa, regra 1.9):** "Fala mano, usamos via adspower / Não reponho conta, pois não vendo / E sim usamos via adspower, somo 4 pessoas, contigo seriamos 5 / Se tiver ainda interesse me avisa".
+- **O que fica:** **não é venda: são 4 pessoas dividindo a conta do Flow Ultra, pelo AdsPower, e o aluno seria a 5ª; se cair, ninguém repõe.** **Sem resposta (o 2l):** o valor por mês; se os ~70 takes por dia no Lower Priority cabem ou se tem limite por pessoa.
+
+## SUGERIDO (28/12/2026 ~02h05; DM ao Marcelo das vagas (malu.shop), a volta à de 25/12 21h08 (~53 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; o rateio do Flow Ultra: de novo o valor e os 70 takes, que ficaram sem resposta (o 2l), e a pergunta nova, se dá para usar com o GS Focus Hub dentro do AdsPower, que muda se compensa; sem o caso das quedas, porque a conversa é da vaga; a conversa inteira, a ficha e o assunto em tudo lidos; passou no `conferir_volta.py`, com 6 `--manter` depois do alarme):**
+```
+>> Não reponho conta, pois não vendo
+fala irmao, desculpa a demora kkk
+tranquilo, perguntei pq em novembro cairam as minhas 4 do ultra
+>> Se tiver ainda interesse me avisa
+tenho sim, aqui deu 8 vendas no fds e quero aumentar os videos
+quanto fica por mes com 5 pessoas?
+os 70 takes por dia no lower priority aguenta, com todo mundo usando?
+e da pra usar com a ferramenta do gustavo ou só na mao, la no adspower?
+```
+- **Quando ele responder:** comparar o valor com os que já ouvimos: R$ 250 por mês (o Thiago, 20/12), R$ 160 em 5 pessoas (o plano do marcelomasters, que acabou, 21/12) e ~R$ 149 (o do th, 25/11). A decisão é do aluno.
