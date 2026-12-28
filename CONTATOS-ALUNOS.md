@@ -16518,3 +16518,24 @@ a tua pagina ta no perfil pessoal ou num separado?
 e o texto da dm, é sempre o msm ou vc muda a cada video?
 ```
 - **Próximas perguntas, na DM:** de cada 10 que comentam, quantos clicam no link da DM (feita em 23/12, sem resposta); o ★ 9b, o texto do link no comentário de cada vídeo; o ★ 9, a legenda.
+
+## RECEBIDO (28/12/2026 ~02h17; Isadora Tolentino (asingular), as respostas de 24/12 18h47 e 18h48, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-isadora.txt`)
+- **Enviado (24/12 17h31 e 17h32), igual à sugestão de ~17h29.**
+- **Recebido (18h47, à data na copy; o 10):** "isso da data é ruim pq passa rápido né".
+- **Recebido (18h48, a por quanto tempo repete uma copy que deu certo; relato de 1 pessoa, regra 1.9; o ★ 7):** "preciso repetir mais na verdade. vejo gente postando igual uma atrás da outra. mas não acho legal".
+- **O que fica:** **repete pouco a copy que deu certo, e acha que devia repetir mais; não gosta de postar igual uma atrás da outra.** A copy com data vence rápido.
+- **Segue sem resposta (o 2l):** se a conta da Risely subiu.
+
+## SUGERIDO (28/12/2026 ~02h19; DM à Isadora Tolentino (asingular), a volta às de 24/12 18h47 e 18h48 (~79 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; em troca, o nora101 e o nora102, 88.870 e 75.653 views no Face, os 2 com "January 1st" na fala, que vencem em 01/01, e as 8 vendas do fim de semana; o nora101 repetido só espelhado em 27/12; o caso das quedas inteiro, com os dias, o 2m12; os ★ 15 e 17: as 4 Páginas dela num perfil só ou separadas; a restrição, já perguntada 3 vezes, não volta; a conversa e o assunto inteiros lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> isso da data é ruim pq passa rápido né
+oii isa, desculpa a demora kkk
+passa msm, 2 videos deram 80k cada no face, 8 vendas no fds, e os 2 falam do dia 1 de janeiro kkk
+>> preciso repetir mais na verdade. vejo gente postando igual uma atrás da outra. mas não acho legal
+eu repeti um deles ontem, só espelhado, dps te conto se pegou
+mas liguei a dm dia 25, e a pagina caiu 3 dias seguidos (sexta, sabado e domingo)
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+tuas 4 paginas tao no msm perfil ou cada uma num separado?
+```
+- **Próximas perguntas, na DM:** a conta da Risely (feita em 24/12, sem resposta); se o texto da DM é o mesmo nas 4 Páginas; quando ela for fazer a conta de avatar, em que ferramenta (o ★ 16).
