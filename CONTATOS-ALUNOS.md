@@ -16330,3 +16330,28 @@ e na pagina nova vc ligou a dm automatica, ou ta só fixado e story?
 ```
 - **Sem volta, de propósito:** as falas sobre as contas compradas do Muse ("dps tiro foto blz / Ai te mostro"); o aluno foi avisado.
 - **Próximas perguntas, na DM:** o ★ 16 (o Avatar 3 do HeyGen) e o ★ 9b (o texto do fixado; ele só disse que "colocava um texto").
+
+## RECEBIDO (28/12/2026 ~01h56; Kassio Nunes (kkassios), as respostas de 26/12 11h19 a 11h23 às de 23/12 14h02 e 14h03, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-kassio-nunes-01h57.txt`)
+- **Enviado (23/12 14h02 e 14h03):** a sugestão de ~14h01, igual.
+- **Recebido (11h19, ao Flow, rateio ou contas grátis, e quantas; relato de 1 pessoa, regra 1.9; o 11):** "O flow eu comprei naquele canal do telegram GGsoma saca / Mas to com uma conta só".
+- **Recebido (11h20, ao Gmail que trava no 4º do dia):** "Tenta criar pelo celular tbm, aqui eu consegui criar mais pelo celular do que pelo PC".
+- **Recebido (11h21, a de onde vem a ideia dos hooks novos; o ★ 12):** "alguns eu tiro da cabeça mesmo, inventando algo maluco kkkkk / Mas eu tbm uso o GPT pra me dar ideias saca".
+- **Recebido (11h23, a qual dá mais view, o copiado ou o criado; o ★ 12):** "Man os dois já deram bastantes views saca. Mas não é sempre que dá bom não / Acho que a parada é sair testando de tudo mesmo".
+- **O que fica:** **1 conta só do Flow, comprada**; **a ideia dos hooks sai da cabeça dele e do GPT; o copiado e o criado já deram view, nenhum dá sempre**. No quadro vivo. **Falta dele:** se posta no Face, no Insta ou nos 2; o ★ 4, o ★ 9, os ★ 14 a 17.
+
+## SUGERIDO (28/12/2026 ~01h58; DM ao Kassio Nunes (kkassios), a volta às de 26/12 11h19 a 11h23 (~39 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (os ★ 15 e 16; o caso das 3 quedas contado inteiro, o 2m12; em troca, os 2 vídeos fortes, um com o hook da chave no limão, e as 8 vendas; a conversa inteira, a ficha e o assunto em tudo lidos; passou no `conferir_volta.py`):**
+```
+>> Tenta criar pelo celular tbm, aqui eu consegui criar mais pelo celular do que pelo PC
+salve irmao, desculpa a demora kkk
+aqui foi pelo celular tb que consegui
+>> Man os dois já deram bastantes views saca. Mas não é sempre que dá bom não
+aqui copiei 2 virais quase iguais, um deles com hook da chave no limao
+deu 88k e 75k no face, 8 vendas no fds
+mas liguei a dm automatica dia 25, e caiu a pagina, meu face e insta 3 dias seguidos, ja voltou tudo
+vc posta no face, no insta ou nos dois?
+ja caiu alguma conta tua?
+outra duvida irmao
+vc ja testou o avatar 3 do heygen? a qualidade é boa msm?
+```
+- **Próximas perguntas, na DM:** o que ele manda para o GPT dar as ideias de hook (o ★ 12), o ★ 4 (o dinheiro na copy) e o ★ 9 (a legenda e o fixado).
