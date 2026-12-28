@@ -1562,6 +1562,13 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os 3 dias somados:** 1.566 cliques, 45 checkouts e 11 vendas (142 cliques por venda).
 - **O texto novo da "222":** o clique por hora subiu com ele no ar. A conta por comentário espera o número de comentários desta hora (a Biblioteca).
 
+## ★ 28/12/2026 ~12h38, o espelhado com ~95 mil views e ~300 cliques no dia: o recorde da Nora em views, e o clique no mesmo nível (o aluno, em texto: "O video ta com 95k e so 300 cliques")
+- **O recorde:** passou as letras (93.576 às 11h21) em ~18 h de vida. De 60.725 (11h28) a ~95 mil, ~30 mil views por hora.
+- **~3,2 cliques por mil views** (3,4 às 11h23): a taxa não mudou com o volume. É a da copy das letras (~4 no sábado); a do limão foi ~11. O erick civinelli relatou 50 mil views e 152 cliques, ~3.
+- **O que isso quer dizer em venda:** a 142 cliques por venda, ~1 venda a cada ~44 mil views; 300 cliques dariam ~2, e hoje são 3. As mesmas 95 mil views no ritmo do limão seriam ~1.000 cliques, ~7 vendas (conta minha, com a estimativa das 11h46).
+- **A leitura:** muita view com pouco clique é da copy (as aulas 9 e 13, no `COMUNIDADE`), somada à DM que não chega a ~40%. Nada a mexer no post que está no ar.
+- **A planilha, o Hub e o dashboard esperam o print:** as views novas com os comentários das 11h28 dariam taxas erradas.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
