@@ -1446,6 +1446,12 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A Página aberta já rende um pouco:** o limão tem 0,8% da Irlanda (~600 views), que não entrava antes da 0h39 de 28/12.
 - **O próximo:** o limão espelhado (a pista do repost só espelhado, na `FILA`, passou da régua de ~1.000), sem crédito; a data "Friday, January 1st" manda postar até 31/12. Espera o ok do aluno e os clipes do limão no Drive.
 
+## ★ 28/12/2026 ~10h09, 2 vendas de manhã, às 9h34 e às 9h46, uma do Reino Unido e uma da Suécia: a Europa compra (o aluno, em texto)
+- **11 no total;** 2 no dia, com o espelhado, as letras e o limão no ar no Face. O país de cada horário ele não disse.
+- **A Suécia é do tier 2,** aberto em 28/12 ~00h39: a 1ª venda desse grupo saiu menos de 10 horas depois de abrir.
+- **De onde vieram, dedução minha:** como a DM automática não chegou aos 3 da Europa que conferimos, o caminho mais provável é o comentário fixado ou o story; o Tracker não separa, porque o link é o mesmo no Face.
+- **O que muda:** a Página segue aberta para o tier 1 e o tier 2; e mandar à mão para quem é da Europa passa a valer mais.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

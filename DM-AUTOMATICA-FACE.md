@@ -173,6 +173,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 
 **★ 28/12/2026 ~09h41, os perfis: os 3 que mostram onde a pessoa mora são da Europa** (o aluno: "abri uns 10, so 3 aparecia o local que a pessoa morava/era"; os prints têm dados pessoais, fora do git): 1 da Itália, 1 do Reino Unido e 1 da Dinamarca. **28/12/2026 ~09h42: "Nenhum dos 3 recebeu".** São 3 de 3, em 3 países diferentes, e os relatos da Juliana Kli e da Teffynha apontam para o mesmo lado: **passa a ser a explicação mais provável, e é com ela que trabalhamos.** O que derruba: alguém da Europa com "See Chat". **O tamanho, conta minha pela % das views (não dos comentários):** só o Reino Unido e a Irlanda são 26,6%, então mais de 1 em cada 4 pessoas que comentam no espelhado fica sem a DM.
 - **Corrige a nota de cima ("tirar a Europa não resolve"):** só o Reino Unido e a Irlanda já estavam abertos; a Itália e a Dinamarca entraram com o tier 2, em 28/12 ~00h39. Parte de quem fica sem a DM veio dessa abertura.
+- **★ 28/12/2026 ~10h09: 2 vendas na mesma manhã, uma do Reino Unido e uma da Suécia.** Os países ficam, e mandar à mão para a Europa vale mais.
 - **A minha sugestão:** não mexer nos países agora; o comentário fixado atende quem é da Europa, e o Tracker diz se o clique vira venda. Se as automações sumirem da lista, aí sim tirar o tier 2 (a Juliana Kli: voltou em 2 dias).
 - **O teste que decide o resto:** mandar o texto 5 à mão para a pessoa do Reino Unido. Se for, a Europa se atende à mão; se der erro, só pelo fixado.
 
