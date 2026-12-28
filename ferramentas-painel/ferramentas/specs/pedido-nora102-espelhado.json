@@ -1,0 +1,90 @@
+{
+ "nome": "nora102-espelhado",
+ "o_que_e": "o nora102 (a chave no limão) com a imagem espelhada, para o Face: a fala, a legenda, a seta, a música, o som do hook e o ritmo iguais aos do postado; só o 222 trocou de lado",
+ "hook": "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/hook-visual-final.mov",
+ "entradas": [
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_01.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_02.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_03.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_04.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_05.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_06.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_07.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_08.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_09.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_10.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_11.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_12.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_13.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_14.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_15.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_16.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_17.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_18.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_19.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_20.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/limao/esp/clip_21.mov"
+ ],
+ "copy": "copy-ia/2026-12-25-chave-no-limao/FALA-FINAL.txt",
+ "preset": "nora",
+ "cortar": false,
+ "por_que_nao_corta": "os clipes já vêm cortados e com o ritmo do viral (scripts/prontos.py; o COPY.md, 'A edição')",
+ "mudar": {
+  "legenda": {
+   "desce_ate": 0.74
+  },
+  "seta": {
+   "x": 0.1,
+   "de": 0.735,
+   "ate": 0.845,
+   "cor": "#F5081E",
+   "borda": "#FFFFFF",
+   "pula": {
+    "cada": 0.6,
+    "altura": 0.029
+   }
+  }
+ },
+ "textos": [
+  {
+   "linhas": [
+    "be careful",
+    "this only works once..."
+   ],
+   "y": 0.215,
+   "ini": 0,
+   "fim": "hook",
+   "tamanho": 80
+  },
+  {
+   "linhas": [
+    "tap my profile picture"
+   ],
+   "y": 0.205,
+   "ini": "cta",
+   "tamanho": 80
+  }
+ ],
+ "clarao": true,
+ "numeros": [
+  {
+   "t": "222",
+   "x": 0.867,
+   "y": 0.35,
+   "ini": 0,
+   "fim": 999,
+   "tamanho": 74
+  }
+ ],
+ "cta_frase": "All you need to do is",
+ "musica": "ferramentas-painel/ferramentas/musicas/10-musica-02.mp3",
+ "musica_ini": 0.1,
+ "musica_no_hook": true,
+ "musica_de": "a MUSICA 02, a do viral, do mesmo segundo dela",
+ "saida": "/tmp/claude-0/s/125978655175/scratchpad/limao/final",
+ "som_do_hook": true,
+ "estalo_mais": 5,
+ "hook_db": -5,
+ "sem_sons": "o hook leva o som aprovado pelo aluno em 24/12/2026 (os 2 risers dele e o estalo do TikTok), no lugar das subidas e do estalo do viral (\"nao parece com os sons de hook que eu te falei que tinha aprovado\", 25/12/2026); o viral não tem efeito fora do hook",
+ "de_onde_vem": "os 21 clipes prontos do nora102 (voz, olhos, cortes e ritmo já feitos), que o aluno mandou pelo Drive em 28/12/2026, e o hook do git, os 2 com o hflip"
+}
