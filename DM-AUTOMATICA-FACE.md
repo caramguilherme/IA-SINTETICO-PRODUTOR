@@ -234,6 +234,18 @@ Your 2027 message is ready, pick your 3 cards 👇
 LINK
 If the page doesn't load, copy the link and open it in Chrome or Safari.
 
+**5b. O mesmo caso, para qualquer comentário (222, yes, amen, um coração), sem precisar mudar o texto (28/12/2026 ~10h20; o aluno: "PQ PRECISA POR O NOME DA PESSOA?"):** o nome não é obrigatório; serve para nenhuma mensagem sair igual à outra (o ASAF, 03/11, sobre a DM automática) e para parecer pessoal. Com o nome, começar por "Hi [nome] 💜 I saw your comment ✨"; sem o nome, alternar os 2:
+Hi 💜 I saw your comment ✨
+Your 2027 message is ready, pick your 3 cards 👇
+LINK
+If the page doesn't load, copy the link and open it in Chrome or Safari.
+(2º texto)
+Hey there ✨ Thank you for your comment on my video 💜
+Here is your 2027 message. It starts with 3 cards 👇
+LINK
+If it doesn't open, copy the link and paste it in Chrome or Safari.
+**O ritmo à mão: ~10 por hora, 30 a 40 por dia, espaçadas, nunca 5 em 2 minutos** (o anotado em 12/11 no `FATOS`, Link e respostas; os números são do Clone, sem aula citada). **Erro meu em 28/12/2026:** eu disse "15 a 20 por hora", sem olhar o que já estava anotado. Não vai para quem está mal, falou em morrer, reclamou ou disse que não tem dinheiro.
+
 **6. Agradeceu:**
 You're so welcome, [nome] 💜
 Here it is again, in case you haven't opened it yet 👇
