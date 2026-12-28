@@ -3,7 +3,7 @@
 nada pra tras"). Lê a conversa inteira da sessão e compara, linha a linha (as 4 primeiras palavras), com os .md/.txt/.json/.csv do git:
 1. o que o aluno colou (conversas, textos); 2. as respostas prontas que eu sugeri. Mostra só o que tem menos de 70% salvo; também lista o que está
 sem commit e se a branch, a main e o GitHub estão iguais. Não julga: tela de app, extrato e e-mail não precisam entrar; conversa de aluno, sim.
-Não vai para o git: senha, chave, dado pessoal e o que alguém pediu segredo.   Uso: python3 ferramentas-painel/conferir_passagem.py [--desde AAAA-MM-DD]"""
+Não vai para o git: senha, chave, dado pessoal e o que alguém pediu segredo.   Uso: python3 ferramentas-painel/conferir_passagem.py [--desde AAAA-MM-DD ou AAAA-MM-DDTHH:MM, em UTC]"""
 import argparse, glob, json, os, re, subprocess, unicodedata
 from multiprocessing import Pool
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); K = 4; N = set()

@@ -60,6 +60,28 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 - **A pausa do limite de 5 horas** (volta no mesmo dia): na outra conta, o que o aluno pedir. Levar os dados do Hub (abaixo); não criar agentes. Abrir a sessão no ambiente "ia-sintetico-produtor".
 - **A troca de semana** (o limite semanal acabou): os 2 prompts abaixo e o passo a passo da conta nova.
 
+## O prompt "Salva tudo", para mandar durante o dia (28/12/2026 ~01h18; o aluno: "quero um promtp pra smp mandar durante o dia, a cada 2/3 hrs, pra vc nunca esquecer de salvar as coisas no seu devido lugar")
+**Vale nas 2 contas. Quem recebe:** usar o `--desde` com a hora da linha abaixo, fazer só o que mudou, e trocar a hora no fim. Tela de app, extrato e volta que ele recusou não precisam entrar.
+**A última conferência geral (UTC, para o `--desde`):** 2026-12-28T04:18
+```
+Salva tudo. Olha a nossa conversa inteira desde a última vez que te mandei isto e confere se cada coisa está no lugar certo. Não confia na memória: roda o ferramentas-painel/conferir_passagem.py, relê as minhas mensagens uma por uma e abre os arquivos para ver se está lá mesmo.
+
+1. PRIMEIRO, commit e envio para o GitHub (branch e main) do que já tem, porque o limite pode acabar no meio.
+2. Conversas: os alunos (o que eles mandaram, as respostas que você sugeriu e o que eu mudei nelas), o grupo do WhatsApp, o Discord e as pessoas do Face, com as respostas prontas. Refaz o ASSUNTOS-POR-ALUNO.
+3. Regras e travas: tudo o que eu decidi, aprovei, recusei ou corrigi. O que eu corrigi mais de uma vez vira trava testada.
+4. Fatos: o que eu contei das contas, do funil, das vendas e da minha rotina, no FATOS-DO-ALUNO.
+5. Vídeos e stories: o que foi gerado, editado e postado, com a hora e a rede, a copy, a legenda, o comentário fixado, o story e o que falta em cada um.
+6. Métricas: todo número e print que eu mandei, na planilha, no dashboard e no placar do Hub, com os valores iguais nos 3.
+7. Ideias, dicas e testes: na FILA, ou no GUARDADO-PARA-UM-DIA se não for para agora.
+8. Ferramentas, skills, prompts e agentes: o que mudou está salvo, os testes das travas passam e nada importante existe só nesta máquina. Não cria nem abre agente sem eu pedir.
+9. Hub: hub_troca.py até dar "TUDO IGUAL". Se der conflito, me mostra e eu decido.
+10. Põe em dia o CLAUDE.md (o estado e o diário), o PENDENCIAS-DO-ALUNO, o 0-AGORA do PASSAGEM-DE-CONTA e o LEIA-TUDO-ANTES. O que venceu vai para o histórico, sem apagar.
+11. Não põe no GitHub senha, chave, dado pessoal nem o que alguém pediu segredo.
+12. Commit e envio, e confere que a branch, a main e o GitHub estão iguais e que não sobrou nada sem salvar.
+
+O que não mudou, não refaz. No fim, me responde curto: o que estava faltando e entrou agora, o que ficou de fora e por quê, e o que falta de mim.
+```
+
 ## Os 2 prompts da troca (refeitos em 27/12/2026 ~12h48; o aluno: "outro pra deixar salvo toda vez que for mudar de conta, pra eu mandar e vc saber tudo que precisa fazer, pra salvar tudo no github, e nao ficar nada pra tras")
 **O de sair, na conta que está acabando (o ideal é antes dos ~90% do limite, porque a conferência também gasta):**
 ```
