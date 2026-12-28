@@ -239,6 +239,13 @@ Here it is again, in case you haven't opened it yet 👇
 LINK
 Watch it to the end, the most important part comes last ✨
 
+**6b. Agradeceu, mas ainda não recebeu o link (não há DM nossa na conversa; sugerida em 28/12/2026 ~10h04):**
+You're so welcome, [nome] 💜
+Your 2027 message is ready, pick your 3 cards 👇
+LINK
+Watch it to the end, the most important part comes last ✨
+(Se ela assinar com uma letra que está no vídeo: "And [letra] is one of the letters from the video ✨", na 2ª linha.)
+
 **7. Mandou o e-mail ou perguntou o que falta fazer:**
 You're so welcome, [nome] 💜
 No need to send your email here, your message opens right at this link 👇
