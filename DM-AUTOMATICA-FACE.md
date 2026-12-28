@@ -218,6 +218,12 @@ If you'd like to see your 2027 message, it's here 👇
 LINK
 The video is free to watch. There's a paid reading at the end, and it's totally optional ✨
 
+**9b. Já recebeu o link e só cumprimentou ("Hi"; sugerida em 27/12/2026 ~21h13, sem uso ainda):**
+Hi [nome] 💜 It's so good to hear from you again.
+Did your 2027 message open for you? You pick 3 cards, and a video explains what they say about your year 👇
+LINK
+It's free to watch, and the paid reading at the end is totally optional ✨
+
 **10. Disse que não tem dinheiro (sem link):**
 I'm sorry things are tight right now 💜 I truly hope they get lighter for you soon.
 Take good care of yourself.
