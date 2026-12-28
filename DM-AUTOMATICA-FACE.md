@@ -260,6 +260,7 @@ Here is your 2027 message. It starts with 3 cards 👇
 LINK
 If it doesn't open, copy the link and paste it in Chrome or Safari.
 **O ritmo à mão: ~10 por hora, 30 a 40 por dia, espaçadas, nunca 5 em 2 minutos** (o anotado em 12/11 no `FATOS`, Link e respostas; os números são do Clone, sem aula citada). **Erro meu em 28/12/2026:** eu disse "15 a 20 por hora", sem olhar o que já estava anotado. Não vai para quem está mal, falou em morrer, reclamou ou disse que não tem dinheiro.
+**Por que a automação manda várias por minuto e à mão não (28/12/2026 ~10h52, a pergunta do aluno):** a automação é a ferramenta do próprio Meta, feita para volume; à mão, o mesmo texto com link, várias vezes seguidas, parece robô. **A prova que temos é 1 relato:** o Lucas (04/12, 11h02), pelo que ele respondeu, mandando pelo Muse, e não à mão nem pela automação do Meta: "tomei block quando chegou em 30msg em menos de uma hora… só não deixou mais mandar mensagem… acho que tem um limite bem menor". O número 10 é margem minha e do Clone, sem fonte oficial. **O que pesa:** o bloqueio ("Confirme sua identidade para enviar mensagens", o da Nora em 25/12) para também a automação, que hoje atende mais da metade.
 
 **6. Agradeceu:**
 You're so welcome, [nome] 💜
