@@ -446,9 +446,12 @@ def main():
                 out.extend(linhas)
                 total += n
         resto.sort(reverse=True)
+        # 28/12/2026: com o ★ 17 novo, a busca da DM automática passou de 500 trechos e a dica do Ricardo Júnior ("só a DM") ficou
+        # abaixo das 24 linhas; no assunto grande, 20 linhas a mais.
+        lim = sobra + 20 if len(resto) > 300 else sobra
         if resto:
-            P(f'\nTambém tocam no assunto ({len(resto)}; os {min(len(resto), sobra)} mais próximos, em 1 linha):')
-            for s, i in resto[:sobra]:
+            P(f'\nTambém tocam no assunto ({len(resto)}; os {min(len(resto), lim)} mais próximos, em 1 linha):')
+            for s, i in resto[:lim]:
                 _, orig, quem, dia, txt = B.U[i][:5]
                 P(f'  · {quem + ", " if quem else ""}{dia + ", " if dia else ""}{orig}: {re.sub(chr(92) + "s+", " ", txt)[:160]}')
     c = hashlib.sha1(('assunto' + cod + '\n'.join(f[1] for f in falas)).encode()).hexdigest()[:6]
