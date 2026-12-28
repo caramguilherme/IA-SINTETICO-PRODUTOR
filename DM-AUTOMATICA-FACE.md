@@ -212,6 +212,13 @@ Your 2027 message is here, pick your 3 cards 👇
 LINK
 Watch it to the end, the most important part comes last 💜
 
+**4b. Trabalha com numerologia, runas ou tarot e conta os números ou as iniciais dela (sugerida em 28/12/2026 ~09h59; conferir se as iniciais estão mesmo nas letras do vídeo):**
+Hi [nome] 💜 A numerologist with [os números] in his own birth date, that's beautiful.
+And [as iniciais] are all letters from the video ✨
+Your 2027 message is here, pick your 3 cards 👇
+LINK
+Watch it to the end, the most important part comes last.
+
 **5. Comentou "222" e a DM automática não chegou:**
 Hi [nome] 💜 I saw your 222 ✨
 Your 2027 message is ready, pick your 3 cards 👇
