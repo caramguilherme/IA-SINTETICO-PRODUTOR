@@ -1521,6 +1521,14 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O story de hoje (0h42):** 54 views, 28 pessoas, 1 seguidor em ~10 h 40.
 - **Falta:** o Tracker desta hora, para ver se os cliques subiram junto (às 10h30, 132 cliques e 3 vendas).
 
+## 28/12/2026 ~11h23, o Tracker: 190 cliques, 7 checkouts e 3 vendas (o print, `MATERIAIS-PRINTS-METRICAS-28-12/tracker-2812-1123.png`; anotado em 28/12/2026 ~11h24)
+- **Já passou o domingo inteiro** (143 cliques, 2 checkouts, 1 venda; os +32,9%, +250% e +200% do print batem). Desde as 10h30: +58 cliques, +1 checkout, nenhuma venda nova.
+- **Os cliques não subiram junto com as views:** de ~44 para ~64 por hora, com as views de ~9 mil para ~26 mil por hora. Parte é atraso (a pessoa assiste, comenta, recebe e só depois abre).
+- **Por view, o espelhado rende menos da metade de sábado:** 3,4 cliques por mil views (190 em 56.417), contra ~8 em 26/12 (1.193 cliques, com ~146 mil views ganhas pelo limão e pelas letras no dia).
+- **A DM que não chega explica quase tudo (conta minha, com o Tracker sem separar a origem):** 0,19 clique por comentário hoje, contra 0,36 no fim de semana; contando só os 59% que recebem a DM, dá 0,32. Os ~400 sem DM seriam ~130 cliques: 1 venda na média dos 3 dias (133), 2 no ritmo de hoje (63).
+- **O checkout está normal:** 1 a cada 27 cliques (a régua, ~20), e 3 vendas em 7.
+- **Olhar na próxima:** se os cliques sobem para a faixa de ~100 por hora com o atraso; se não, o gargalo é a DM.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
