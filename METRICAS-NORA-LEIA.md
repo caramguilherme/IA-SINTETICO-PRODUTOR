@@ -1501,6 +1501,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O print "Tempo todo":** EUA 7 (58,3%), Austrália, Canadá, Reino Unido e Nova Zelândia 1 cada; soma 11, e a 12ª é a Suécia, que não cabe no top 5.
 - **"SERA QUE AINDA HJ MELHORA?" (o aluno):** no sábado, a 1ª venda saiu às 15h19 e as 7 entre 15h19 e 23h36, depois de o vídeo acelerar; hoje já são 3 às 10h27, com o espelhado subindo e os EUA acordando. **A conta, aproximada:** as letras e o limão deram 1 venda a cada ~21 mil views (8 em ~170 mil); se o espelhado fechar em 80 a 90 mil, faltam ~55 a 65 mil, ou seja, ~3 vendas a mais nesse ritmo, e até ~6 ou 7 no ritmo desta manhã (1 a cada ~9 mil). **Contra:** no sábado eram 2 vídeos subindo, e hoje é 1; a manhã tem só 3 vendas.
 
+## 28/12/2026 10h30, o Tracker: 132 cliques, 6 checkouts e 3 vendas (o print, `MATERIAIS-PRINTS-METRICAS-28-12/tracker-2812-1030.png`; anotado em 28/12/2026 ~10h31)
+- **132 cliques, 129 visualizações de página, 6 checkouts, 3 vendas, tudo do Face:** 44 cliques por venda, 1 checkout a cada 22 cliques, metade dos checkouts virou venda. Em ~20 min: +14 cliques, +1 checkout, +1 venda.
+- **Os 3 dias:** 1.468 cliques, 43 checkouts, 11 vendas: 133 cliques por venda.
+- **★ Hoje vem menos clique por view, e o clique compra mais** (conta aproximada, com as views somadas dos 3 vídeos entre as leituras): sábado, ~150 mil views até ~22h44 para 1.154 cliques, ~7,7 por mil; hoje, ~31 mil views (das 20h55 de ontem às 10h13) para 118 cliques, ~3,7 por mil. Uma explicação possível é a DM automática, que não chega a parte das pessoas (a Europa, hoje com mais peso); a outra é o vídeo: o limão leva 9% ao CTA e o espelhado, 5%. Não dá para separar as duas.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
