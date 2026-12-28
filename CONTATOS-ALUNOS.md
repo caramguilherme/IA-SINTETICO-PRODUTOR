@@ -16171,3 +16171,22 @@ ja testou o avatar 3 do heygen? a qualidade presta?
 ```
 - **Fica sem resposta, de propósito:** "Só uso insta irmão" (fecha sozinha: a venda das letras dele foi no Insta).
 - **Próximas perguntas, na DM:** quais hashtags; o 3 (o hook prende e o corpo não segura); se contesta a restrição.
+
+## RECEBIDO (28/12/2026 ~01h36; Khalil (khalil_olive), 2 áudios de 27/12 13h39 às de 22/12 22h39, com a conversa colada pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-khalil-01h33.txt` e `MATERIAIS-DMS-COLADAS/2026-12-28-khalil-audios-27-12-13h39/`)
+- **Enviado (22/12 22h39):** já estava salvo (de onde vem o clique; a conta presa em 100/200 views).
+- **Recebido (áudio de 34 s, a de onde vem o clique; relato de 1 pessoa, regra 1.9; o 5 e o ★ 14):** "como eu posto com automação na DM, no comentário fixado e nos stories, aí intercala. Mas ela geralmente vem mais do comentário fixado… que é onde o pessoal vê primeiro. Porque as DM, pelo que eu reparei no Facebook, eles não olham muito, porque geralmente acaba indo para mensagens arquivadas, que eles têm que olhar para poder aceitar a mensagem que chega". Ele se enrola entre a DM e o fixado; pelo motivo que dá, é o fixado (dedução).
+- **Recebido (áudio de 43 s, à conta presa em 100/200 views; o 2, o 7 e o 1):** "aqui eu não passei por essa questão de conta travada, mas se assim pega umas 100, umas 200 views, a conta em si ela tá boa. Aí vai questão mesmo de copy… uma parada que você pode fazer é postar vídeo de venda e de engajamento junto… você posta, digamos, os 5 vídeos por dia na semana, e no período todo da semana você posta ali uns 3 de engajamento, pelo menos, para manter aquela naturalidade na conta. Isso pode ajudar um pouco também a dar uma segurança maior a ela. Mas questão dessas de 100, 200, 300, aí é mais questão de copy e principalmente de gancho".
+- **O que fica:** **usa a DM automática, o fixado e o story juntos no Face; o clique vem mais do fixado, porque a DM cai nas mensagens que a pessoa precisa aceitar**; **100 a 200 views não é conta travada, é copy e, principalmente, gancho**; **a dica (de uma conversa dele com outros, sem resultado contado): uns 3 vídeos de engajamento por semana no meio dos de venda**. Não disse se já vendeu depois de 16/12.
+
+## SUGERIDO (28/12/2026 ~01h37; DM ao Khalil (khalil_olive), a volta aos 2 áudios de 27/12 13h39 (12 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas; o 1º bloco responde ao áudio de 34 s, o 2º ao de 43 s; o ★ 9b, o texto do fixado, de onde vem o clique dele; o ★ 17, a Página com a DM ligada; em troca, os 2 vídeos de ~80 mil, as 8 vendas do fim de semana e os aquecimentos do Insta (622, 577, 1.221, 790 e 234 no CSV; os de venda, de 112 a 131); a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> áudio de 13h39
+tranquilo irmao, tem que aproveitar as festas msm kkk
+no fixado vc poe só o link ou escreve algo junto?
+e com a dm ligada, tua pagina ja caiu alguma vez? a minha caiu 3 dias seguidos, mas voltou
+>> áudio de 13h39
+gancho pesa mt msm, voltei a postar com 2 que ja tinham viralizado e deu 80k cada no face, 8 vendas no fds
+e os de engajamento aqui dao mais view msm, uns 600 no insta contra 100 e pouco dos de venda kkk
+```
+- **Próximas perguntas, na DM:** como ele faz os 3 de engajamento por semana; o ★ 16 (o Avatar 3); o ★ 9 (a legenda do post).
