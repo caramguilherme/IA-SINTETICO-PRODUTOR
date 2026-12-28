@@ -15797,7 +15797,7 @@ e se for pegar o ultra, ve se é o de 20x, o de 5x nao tem o low priority
 >> Postando aqui minha primeira venda que veio acompahada da segunda
 aeee marcelo, parabéns!! 2 de uma vez é bom demais kkk 🚀
 ```
-- **Qual Marcelo (não confirmado):** o post saiu sem o usuário. Deve ser o marcelomasters (21/12: nenhuma venda ainda; 2 Instas e 1 Página, e o print mostra "3 perfis no período"); o outro é o `malu.shop`, das vagas do Flow. O clique no nome confirma. Se for ele, vale a DM do combinado de 23/10 ("o primeiro que destravar avisa o outro"), depois que o aluno mandar a conversa dele.
+- **Qual Marcelo: o marcelomasters (confirmado pelo aluno em 28/12/2026 ~02h11).** O que eu tinha em 26/12, sem confirmar: o post saiu sem o usuário. Deve ser o marcelomasters (21/12: nenhuma venda ainda; 2 Instas e 1 Página, e o print mostra "3 perfis no período"); o outro é o `malu.shop`, das vagas do Flow. O clique no nome confirma. Se for ele, vale a DM do combinado de 23/10 ("o primeiro que destravar avisa o outro"), depois que o aluno mandar a conversa dele.
 
 ## SUGERIDO (26/12/2026 ~11h18; Tati Marques, os parabéns no #vitórias-dólar à 1ª venda (24/12 17h39); conta como enviada, o 2r)
 - **Sugerido (o aluno: "no vitorias nao parabenizo ngm? nem o marcelo?"; só o parabéns, o 2e; passou no `conferir_volta.py`):**
@@ -16439,7 +16439,7 @@ e da pra usar com a ferramenta do gustavo ou só na mao, la no adspower?
 - **Enviado (21/12 18h49), na versão do aluno:** a sugestão de ~18h49, sem o "só mais uma kkkk".
 - **Recebido (25/12 18h48; relato de 1 pessoa, regra 1.9):** "Fala gui como ta mano / saiu as primeiras vendas irmão / no facebook acrdita mano kkk / muito resiliencia mano mais agora tamo no game entendendo o jogo vamo pra cima irmao".
 - **Recebido (25/12 18h48, à copy e à mineração; os ★ 7, 6 e 12):** "oque eu faço e pegar sempre os top influencer e tentar pegar o gancho deles e adptar para mim entendeu nao copiar 100 por cento pegar o gancho visual e mudar o objeto ou o ambiente mais sempre com a ideia de prender a pessoa nos primeiros segundos / e a copy eu to pegando so as copy validada / so to minerando no insta mesmo mano".
-- **O que fica:** **as primeiras vendas, no Face** (em 21/12, nenhuma; a única Página que sobrou, com repost do Insta); **o gancho visual dos maiores influencers, mudando o objeto ou o ambiente; a copy, só a já validada; minera só no Insta.** **O post do #vitórias-dólar de 25/12 11h18 ("primeira venda que veio acompahada da segunda") parece ser do outro Marcelo, o `malu.shop`:** ele agradece ao Caio1094 e ao Delian pela ajuda com documentos, e quem falou de documento com o Caio em 06/12 foi o Marcelo sem o [MVM]; naquela leitura ninguém saiu com o [MVM], então a tag não decide. O clique no nome do post confirma. Este aqui contou as vendas dele na DM, às 18h48 do mesmo dia. **O combinado de 23/10 ("o primeiro que destravar avisa o outro") fechou dos 2 lados.** **Falta dele:** o que mudou para vender; o ★ 16 pela qualidade (usa o Avatar 3 desde 21/12); os ★ 4, 9, 14, 15 e 17.
+- **O que fica:** **as primeiras vendas, no Face** (em 21/12, nenhuma; a única Página que sobrou, com repost do Insta); **o gancho visual dos maiores influencers, mudando o objeto ou o ambiente; a copy, só a já validada; minera só no Insta.** O post do #vitórias-dólar de 25/12 11h18 ("primeira venda que veio acompahada da segunda") **é dele, confirmado pelo aluno em 28/12/2026 ~02h11** ("o marcelo do post do vitorias é esse que eu te mandei (marcelomasters)"); eu tinha trocado para o `malu.shop` por dedução, e errei. **O combinado de 23/10 ("o primeiro que destravar avisa o outro") fechou dos 2 lados.** **Falta dele:** o que mudou para vender; o ★ 16 pela qualidade (usa o Avatar 3 desde 21/12); os ★ 4, 9, 14, 15 e 17.
 
 ## SUGERIDO (28/12/2026 ~02h08; DM ao Marcelo (marcelomasters), a volta à de 25/12 18h48 (~55 h, com a desculpa); conta como enviada, o 2r)
 - **Sugerido (2 mensagens; o parabéns pelas primeiras vendas e o combinado de 23/10; o "vc tava certo" é a DM dele de 21/12 09h57, "e so nos viralizar um video logo"; o caso do aluno inteiro, com os dias, o 2m12; o ★ 15, a Página que vendeu, e o ★ 16, os macetes do Avatar 3, que ele usa desde 21/12; ficam sem resposta a mineração no Insta e o gancho com o objeto trocado, já registrados; a conversa inteira, o Discord dele e o assunto em tudo lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
@@ -16477,3 +16477,22 @@ esse video do pote que vc mandou foi no low priority? ficou mt real mano
 e a voz, vc deixa a do veo msm ou troca dps? me falaram que sai meio robotica
 ```
 - **Próximas perguntas, na DM:** se o curto leva ao story com o link ou é só engajamento; o ★ 4, o dinheiro na copy; o ★ 9, a legenda; o ★ 14, se ele responder que roda o Face.
+
+## RECEBIDO (28/12/2026 ~02h11; dudupm (eu.dudupm), as respostas de 24/12 21h44, coladas pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-28-dudupm.txt`)
+- **Enviado (24/12 16h54), na versão do aluno:** a sugestão de ~16h54, com "a tua vc faz pelo meta busines msm?" no lugar de "pelo manychat ou pela do meta msm?".
+- **Recebido (21h44, "ss"; pela ordem, a se a DM automática dele é pelo Meta Business; o ★ 14):** é pela do Meta.
+- **Recebido (21h44, "aconteceu já"; pela ordem, a se já deu restrição por causa dela; os ★ 14, 15 e 17; relato de 1 pessoa, regra 1.9):** já aconteceu com ele. Não disse o quê (a Página, a conta ou só as mensagens), quando, nem como voltou.
+- **O que fica:** **quem fez ~20 vendas num dia usa a DM automática do Meta e já teve problema por causa dela.** **Falta dele:** o que caiu, e o que mudou depois para seguir com ela ligada.
+
+## SUGERIDO (28/12/2026 ~02h12; DM ao dudupm (eu.dudupm), a volta às de 24/12 21h44 (~76 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 mensagem; o caso do aluno inteiro, com os dias, o 2m12, porque em 24/12 ele tinha dito que ainda ia ligar a DM; os ★ 14, 15 e 17, em 2 perguntas de resposta curta: o que caiu na dele e se mudou algo depois; não fechei com o agradecimento, como estava anotado em 24/12, porque o "aconteceu já" é a resposta que faltava do ★ 17; o "ss" fica sem resposta, só confirma; ficam o e-mail e o IP das 50 contas e o ★ 6; a conversa e o assunto inteiros lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> aconteceu já
+salve mano, desculpa a demora kkk
+liguei a minha dia 25, e no msm dia a pagina caiu, 3 dias seguidos (sexta, sabado e domingo)
+fora ela, caiu meu face e insta pessoal, mas voltou tudo dps de pedir analise
+e msm assim 2 videos deram 80k cada nela, 8 vendas no fds, entao deixei ligada
+na tua caiu a pagina ou só travou as mensagens?
+e dps vc mudou algo na dm pra nao cair mais?
+```
+- **Próximas perguntas, na DM:** se a resposta vier com 1 palavra de novo, agradecer e voltar mais para a frente (o 2h); depois, o ★ 6, onde acha os hooks que funcionaram, e o ★ 9b, o texto do fixado.
