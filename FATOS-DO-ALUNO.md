@@ -4,7 +4,7 @@ Regra (P38, 22/10/2026): tudo que o aluno confirmar fica aqui no mesmo turno. Nu
 
 ## HOJE (posto em dia em 25/12/2026 ~14h14): o que vale agora
 > O resto do arquivo é o detalhe e o histórico, com a data de cada fato. **Onde uma linha antiga discordar desta parte, vale esta.** Fato que muda: acertar aqui também.
-- **Contas:** 1 avatar, com o Insta @norakensleytarot (só pelo GeeLark, com a proxy de Los Angeles paga até 09/01/2027) e a Página "Nora Kensley" no perfil pessoal do aluno, restrita a EUA, Canadá, Reino Unido, Austrália e Nova Zelândia. Insta e Face não vinculados. Nada de Página nova da Nora.
+- **Contas:** 1 avatar, com o Insta @norakensleytarot (só pelo GeeLark, com a proxy de Los Angeles paga até 09/01/2027) e a Página "Nora Kensley" no perfil pessoal do aluno, aberta aos 20 países do tier 1 e do tier 2 desde 28/12/2026 ~00h39 (antes, EUA, Canadá, Reino Unido, Austrália e Nova Zelândia). Um administrador só, o perfil dele; o 2º, "Agora não" (decisão dele, 28/12/2026 ~01h01). Insta e Face não vinculados. Nada de Página nova da Nora.
 - **Avatar:** a v5, ~40 anos; a folha desde 25/12/2026 ~14h38 é a `MATERIAIS-NORA-V5/nora-v5b-blueprint.png` (a mesma mulher). A v5 tem 10 vídeos no Insta, do nora92 ao nora101 (o 1º com a v5b será o do limão).
 - **Funil:** o Manifestation (Auraly); 2 links, o STORYIG e o FACE, na seção "Postagem e métricas"; copiar sempre o link inteiro, com o `aff`.
 - **Postagem:** 4 vídeos por dia, 13h, 17h, 19h e 0h, o mesmo no Insta e no Face (23/12/2026 ~12h29), quando a produção destravar. O último post foi o nora101, em 25/12 às 03h41, o 1º da volta.
