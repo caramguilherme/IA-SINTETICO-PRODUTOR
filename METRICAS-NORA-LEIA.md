@@ -1426,6 +1426,26 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A curva (medida no gráfico, aproximada; `ler_curva.py`):** 3 s 62%, 8 s 42%, 11 s 27%, 15 s 25%, a metade 9%, no CTA 5%. Forma BODY: perde de 8 a 11 s (~15 pontos). O conserto dele é gancho novo a cada poucos segundos; na cópia 100%, sem teste até vender (a 13.3b), só fica anotado.
 - **Falta:** os Insights das letras e do limão de hoje (pedidos), o Tracker de hoje, e se a DM automática está saindo nos comentários de hoje (a Europa entrou na Página à 0h39).
 
+## 28/12/2026 ~09h31, os 3 vídeos lado a lado no Face: as letras dão view, o limão vende (os Insights dos 3; `MATERIAIS-PRINTS-METRICAS-28-12/`)
+| Por mil views | Espelhado (~15 h) | Letras (~78 h) | Limão (~59 h) |
+|---|---|---|---|
+| Views | 19.350 | 93.287 | 76.547 |
+| Reações | 36 | 22 | 49 |
+| Comentários | 26 | 12 | 37 |
+| Compartilhamentos | 2,8 | 1,9 | 4,7 |
+| Cliques | 17 | 10 | 34 |
+| Seguidores | 7,0 | 5,1 | 9,1 |
+| Chegou aos 20 s | 18,9% | 16,8% | 31,2% |
+| Mulheres (medido nas barras) | ~64% | ~40% | ~94% |
+| 45+ | 89% | 93% | 89% |
+| EUA | 38,7% | 65,5% | 76,7% |
+- **★ O público separa os 2:** o limão vai para mulher (~94%); as letras, mais para homem (~60%), 65+. O mesmo vídeo espelhado está em ~64% de mulheres.
+- **★ As vendas de 26/12 apontam para o limão:** 5 das 7 saíram até as 17h48, quando o limão tinha quase 60 mil views e as letras, ~7 mil (medido no gráfico). Enquanto as letras iam de ~16 mil (18h58) a 79 mil (22h44), saiu 1 (a das 23h44), e os cliques foram de 873 a 1.154. Poucas vendas e o Tracker não separa: é pista forte, não prova. Bate com o Marcus (DM, 22/12 09h16): a conta dele que ia "so pros veio (homem)" "n compra muito" (a Ju do suporte).
+- **A subida dura ~6 a 8 h:** o limão subiu de ~13h30 a ~20h40 de 26/12 e as letras, de ~17h a ~0h20; depois, quase nada. O espelhado passou de 10 mil às ~08h10: no mesmo desenho, freia entre ~14h e ~16h.
+- **O ritmo do espelhado é o das letras** (de 10 a 20 mil em ~1 h 15; o limão foi de 11 a ~47 mil em ~1 h). **A aposta:** fechar perto das letras (~80 a 90 mil); passar o limão em views é possível, em venda por view, não. Corrige o "pode passar os dois em views" das ~09h30, dito antes de medir o ritmo.
+- **A Página aberta já rende um pouco:** o limão tem 0,8% da Irlanda (~600 views), que não entrava antes da 0h39 de 28/12.
+- **O próximo:** o limão espelhado (a pista do repost só espelhado, na `FILA`, passou da régua de ~1.000), sem crédito; a data "Friday, January 1st" manda postar até 31/12. Espera o ok do aluno e os clipes do limão no Drive.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
