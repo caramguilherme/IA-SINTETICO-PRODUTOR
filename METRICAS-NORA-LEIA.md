@@ -1620,6 +1620,12 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O público:** 45+ 92,6% (65+ 41,0%); mulheres ~40%.
 - **A curva não mudou** (`ler_curva.py`): 3 s 50%, 8 s 44%, 11 s 28%, 15 s 24%, 20 s 16,8%, a metade 6%. Forma BODY.
 
+## 28/12/2026 ~18h58, os Insights do limão (nora102) no Face, com ~68 h (2 prints, `MATERIAIS-PRINTS-METRICAS-28-12/limao-face-insights-1858-*.png`; anotado em 28/12/2026 ~18h59)
+- **77.389 views** (+842 desde as 09h29), 3.787 reações, 2.604 cliques, 2.818 comentários, 356 compartilhamentos, 705 seguidores. Por mil views: 49, 34, 36, 4,6 e 9,1, iguais às da manhã.
+- **Os países:** EUA 76,6%, Reino Unido 14,3%, Canadá 6,1%, Austrália 1,6%, Irlanda 0,9%, outros 0,6%.
+- **O público:** 45+ 89,1%; mulheres ~95%.
+- **A curva não mudou** (`ler_curva.py`): 3 s 65%, 8 s 61%, 11 s 55%, 15 s 48%, 20 s 31,2%, a metade 15%, no CTA 9%. Forma BOA, a única dos 3: desce devagar e só cai no fim.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
