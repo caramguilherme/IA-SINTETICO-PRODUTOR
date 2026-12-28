@@ -16455,3 +16455,25 @@ aqui tb, copiei os 2 quase iguais
 esses que venderam foram no avatar 3? tem algum macete pra ficar mais real nele?
 ```
 - **Próximas perguntas, na DM:** quantas views e cliques deu o vídeo que vendeu; o ★ 4, o dinheiro na copy; o ★ 9, a legenda e o fixado; o ★ 14, a DM automática.
+
+## RECEBIDO (28/12/2026 ~02h10; victor rhea (rheavictor), as respostas de 25/12 01h03 às de 23/12 13h25, coladas pelo aluno com o vídeo que ele anexou, `MATERIAIS-DMS-COLADAS/2026-12-28-victor-rhea.txt`)
+- **Enviado (23/12 13h25), na versão do aluno:** a sugestão de ~13h24, em 2 mensagens, com "infinitos?" e "nao consigo criar mais".
+- **Recebido (25/12 01h03, aos curtos só com o hook; relato de 1 pessoa, regra 1.9; o ★ 12):** "Só um hook, texto na tela, ta ligado? Peguei essa dica de algúem ali do grupo e po, deu uma engajada até que legal nas contas mesmo, mas nada absurdo". **O exemplo, em vídeo (8 s, visto inteiro):** a avatar numa varanda mexendo num pote, a boca mexe e não há voz, só música; no topo "Look in the mirror and say this 5 times, don't blink:", no meio 4 afirmações ("I am the prize…"), embaixo "Comment MINE if you feel it".
+- **Recebido (à proporção; o 1 e o 2):** "eu to postando tipo 3-4 de vendas e aí posto 1 de engajamento… é bom meter um engajamento aqui e ali pra nao ficar só batendo em vendas".
+- **Recebido (ao Low Priority; o 11):** "low priority aí tu vai tudo no veo 3.1 e custa 0 créditos. até agora nao peguei limite… Ele só gera numa qualidade um pouco pior num geral, mas assim, custo x benefício sem igual".
+- **Recebido (ao Muse; o ★ 2n):** "O Muse eu até tenho conta, mas po na época eu nao conseguia fazer a parada andar com Muse e nao tinha o GS Focus hub ai eu fui usando o flow mesmo e tá bem bom pro meu fluxo".
+- **O que fica:** **1 vídeo curto de engajamento a cada 3 ou 4 de venda; o curto é 1 take de 8 s, sem voz, com música e texto na tela; tudo no Veo 3.1 em Low Priority, 0 crédito, sem limite até agora, com a qualidade um pouco pior.** A conta Ultra é a de R$ 1.000, assinada por ele em 18/11 (o #chat-appyon, 18/11 10h33). **Falta dele:** a voz no Veo; onde posta; os ★ 4, 9, 14 a 17.
+
+## SUGERIDO (28/12/2026 ~02h11; DM ao victor rhea (rheavictor), a volta às de 25/12 01h03 (~73 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; o resultado do conselho dele de 23/12, insistir na conta: o nora101 no Insta, 2.154 views em ~29 h, contra os ~117 dos de venda de dezembro; os 2 do Face e as 8 vendas do fim de semana; se ele roda também o Face, perguntado como quem não sabe, porque o "Facebook nao consigo pegar tração" é do canal, de 22/12, o 2t; o vídeo do pote e a voz do Veo 3.1, que o Baran disse sair "meio robótica" em 26/12, sem o nome; fica sem resposta a do Muse, já registrada; a conversa, a ficha e o assunto inteiros lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> To vendo assim essa proorção, mas sim é bom meter um engajamento aqui e ali pra nao ficar só batendo em vendas e tal
+salve mano, desculpa a demora kkk
+insisti na conta igual vc falou, e um de venda bateu 2,1k no insta, antes travava em 100/200
+e no face 2 videos deram 80k cada, 8 vendas no fds
+vc ta rodando só insta ou face tb?
+>> Ele só gera numa qualidade um pouco pior num geral, mas assim, custo x benefício sem igual mano kk
+esse video do pote que vc mandou foi no low priority? ficou mt real mano
+e a voz, vc deixa a do veo msm ou troca dps? me falaram que sai meio robotica
+```
+- **Próximas perguntas, na DM:** se o curto leva ao story com o link ou é só engajamento; o ★ 4, o dinheiro na copy; o ★ 9, a legenda; o ★ 14, se ele responder que roda o Face.
