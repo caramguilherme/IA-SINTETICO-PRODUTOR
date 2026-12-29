@@ -813,3 +813,12 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Os textos e o story:** `copy-ia/2026-12-28-limao-espelhado/POSTAGEM-E-STORY.md` e `story-2812-limao.jpg` (a Nora com o limão amarelo e o suéter verde, 1ª vez como story).
 - **Postado em 28/12/2026 às 19h35, Insta e Face, com o story novo nas 2** (o aluno: "postei o story e o video no face e no insta / 19h35"). O story vence em 29/12, ~19h35.
 - **Falta:** os números de 24 h (29/12, 19h35), contra o nora102 e o espelhado das letras na mesma idade.
+
+## nora104 (a loteria), para o Insta e o Face (29/12/2026 ~15h13)
+- **Por que:** a cópia do m02 de 24/12 (@oliviabennetmanifest), com a roupa e a cozinha do nora102; **sem o hook mudo, nas 2 redes** (o aluno, 29/12/2026 ~13h28: "Sem hook nas 2"): começa em "You're gonna win the lottery".
+- **De onde vem:** 15 cenas do Flow pelo GS Focus Hub (456 créditos). 5 falas cortadas em relação ao viral, porque o Flow recusava; o "Comment AMEN" e o "tap my profile picture" vão escritos na tela.
+- **A edição:** `specs/pedido-nora104.json`: a legenda B, o 222, os 4 sons do viral na mesma frase, a música 08 (Last Hope) a -15 dB, a seta aos 75,7 s. 80,1 s. A gagueira da cena 9 cortada; o ritmo a 0,90.
+- **A voz:** o 1º vídeo com a voz trocada (o `trocar_voz.py`, o Chatterbox): a do Flow era outra, e o aluno ouviu na 1ª amostra ("ta um pouco diferente sim"); refeita com a voz do limão, a 2ª amostra aprovada ("Fazer o vídeo inteiro").
+- **A conferência:** o QA passou (pico -2,8 dB, -17,2 LUFS, 256 palavras, 14 emendas); a fala lida inteira, igual à copy (só "gonna" no lugar de "going to" em 4 pontos); as tiras, o AMEN, o fim e as mãos de 23 a 28 s abertos.
+- **Os textos e o story:** `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md` e `story-nora104.jpg`, conferidos para 29/12.
+- **Falta:** a hora do post (a sugestão, 17h de 29/12) e os números de 24 h.
