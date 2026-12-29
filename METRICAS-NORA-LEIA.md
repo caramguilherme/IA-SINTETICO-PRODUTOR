@@ -1725,6 +1725,19 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O espelhado das letras no Insta:** 1.468 views, 40 curtidas, 30 comentários (o original, 14), 21 compartilhamentos.
 - **Os outros 103 não andam:** somaram 35 views em 5 dias. O perfil: 108 publicações, 210 seguidores (185 em 24/12), segue 42.
 
+## ★ 29/12/2026 ~13h25, o hook visual mudo contra a fala desde o 1º quadro, em todos os vídeos falados do Manifestation (28/10 a 28/12; a planilha; a pergunta do aluno)
+| | Hook mudo na frente | Fala desde o 1º quadro |
+|---|---|---|
+| **Insta, até 10/11** | 11 vídeos: mediana 693; 9 acima de 400 (nora49 2.043, nora50 1.678, nora48 1.638, nora40 1.416) | (só depois) |
+| **Insta, desde 10/11** | 20 vídeos: mediana 127; **nenhum acima de 192** | 27 vídeos: mediana 151; **7 acima de 490** (nora101 2.164, o espelhado 1.468, nora81 1.410, nora51 889, nora75 695, nora83 615, nora84 497) |
+| **Face** | 30 vídeos: mediana 227; 2 acima de 500 (nora102 78.071, nora55 4.243) | 30 vídeos: mediana 226; 5 acima de 500 (o espelhado 105.078, nora101 96.352, nora76 4.531, nora77 3.650, nora75 644) |
+- **No Insta, ele tem razão desde 11/11:** 0 de 20 contra 7 de 27; ao acaso, isso daria ~1 vez em 70. **Mas não foi sempre assim:** até 10/11, os hooks mudos (o tsunami, o geodo, a pedra) eram os melhores falados da conta. O que mudou na virada não está provado (nela mudaram também a cena e a copy, e o arquivo do tsunami voltou várias vezes).
+- **Falar desde o começo não garante:** 20 dos 27 também pararam abaixo de 250. O que mais pesa é a copy das letras do nome: 5 dos 9 vídeos que só têm ela passaram de 490; dos outros 18 falando direto, 2.
+- **Os pares com a mesma fala:** as letras sem o hook, 2.164 e 1.468; com o hook do limão, 121. A fala dos 3 sinais com a canela muda na frente, 142; com a frase das letras antes da canela, 246.
+- **Não é o começo que perde gente:** aos 3 s, o hook mudo segura mais (mediana 49% contra 43%). A perda vem quando ele acaba (o limão, 20% aos 9 s).
+- **No Face, não dá para dizer que atrapalha:** a mediana é a mesma, e 2 dos 7 maiores têm hook mudo. O que morre é o arquivo repetido: o limão foi na 1ª vez (78.071) e parou na 2ª e na 3ª (191 e 278).
+- **Fora da conta:** os textos na tela sem fala, os aquecimentos (que falam desde o começo: 4 de 5 acima de 570 no Insta), o nora88 do Insta (3 views, falha de envio) e as variações só do Face. No nora93 a voz entra aos 2,5 s; contei como hook mudo.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
