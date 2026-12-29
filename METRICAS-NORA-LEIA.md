@@ -1681,6 +1681,23 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os outros:** o nora103, 191; o nora100, 499; o nora99, 357.
 - **Pedidos ao aluno:** os 2 prints dos Insights do limão espelhado (os países e a retenção) e o Tracker de 28/12 fechado e o de hoje.
 
+## 29/12/2026 ~12h48, os Insights do limão espelhado no Face, com ~17 h (2 prints, `MATERIAIS-PRINTS-METRICAS-29-12/limao-espelhado-face-insights-1248-*.png`; anotado em 29/12/2026 ~12h49)
+| | Limão espelhado (~17 h) | Limão original (~10 h 30) |
+|---|---|---|
+| Views | 278 | 3.362 |
+| 3 s | 48,6% | 56,2% |
+| 20 s | 20,8% | 22,4% |
+| Assistido | 12% | 14% |
+| Curtidas | 4,25% | 2,54% |
+| 45+ | 71,8% | 75,8% |
+| Não seguidores | 86,6% | 99,2% |
+- **Os sinais são parecidos com os do original no começo; o que mudou foi a entrega.** O original saiu para 3 mil pessoas de fora em ~10 h; este parou em ~240 views com ~6 h de vida e fez só ~40 nas 11 horas seguintes, no ritmo do conteúdo típico da Página.
+- **Os países:** EUA 60,0%, Reino Unido 13,3%, Canadá 10,4%, Austrália 5,2%, Nova Zelândia 3,0%, outros 8,1%. Acima da linha de ~50% de EUA que pediria voltar aos 5 países; com 278 views, é só o começo.
+- **De onde veio:** Reels 72,6%, Feed 23,5% (o Feed é parte dos 37 dos seguidores); 9 reações, 4 cliques, 5 comentários, 1 compartilhamento, 2 seguidores.
+- **A curva** (`ler_curva.py`): 3 s 48,6%, 8 s 36%, 11 s 30%, 15 s 24%, 20 s 20,8%, a metade 7%. Forma BODY; o sintoma, "não viralizou, o 1º suspeito é o hook". **Não mudo a fala por isso:** é a mesma do original, que com o público certo chegou a 65% aos 3 s e 31% aos 20 s.
+- **O que decide:** as 24 h, às 19h35. As letras ficaram em 526 até as ~29 h e subiram na tarde.
+- O Tracker que ele disse que mandava não veio na mensagem.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
