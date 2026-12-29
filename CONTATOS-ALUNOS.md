@@ -16923,3 +16923,25 @@ variar formato vc fala tipo aquele de desenho que vc mandou no grupo? vai testar
 aqui as 12 de sabado pra ca foram no das cartas
 ```
 - **Próximas perguntas, na DM:** o ★ 9b (o que fixa no comentário) e o ★ 16 (já testou o Avatar 3?).
+
+## RECEBIDO (29/12/2026 ~14h43; Yago Huann, pelo WhatsApp, as respostas de 29/12 14h21 a 14h24, em print, `MATERIAIS-DMS-COLADAS/2026-12-29-yago-huann-b.txt`)
+- **Enviado (14h19 e 14h20):** a volta de ~13h38, menos a última parte (as 12 vendas no das cartas, a pergunta dele no grupo).
+- **Recebido (14h21, a se vai testar o formato de desenho):** "vou nada, vou continuar no básico / e melhorar 1% todo dia".
+- **Recebido (14h23 e 14h24; relato de 1 pessoa, regra 1.9; o ★ 11 e o 13):** "formato que eu digo é formato do vídeo / tela divida, ugc, gancho visual".
+- **Recebido (14h24, a se o cenário simples é só uma parede atrás):** "é , ambiente real". **A vez é do aluno.**
+- **O que fica:** variar o formato, para ele, é a tela dividida, o UGC e o gancho visual, com a mesma avatar no básico, e não o desenho; o cenário da conta nova é uma parede, num ambiente real.
+
+## SUGERIDO (29/12/2026 ~14h44; WhatsApp ao Yago Huann, a volta às de 29/12 14h21 a 14h24 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (os formatos que ele varia; o hook mudo no Insta da Nora, medido hoje: 0 de 20 acima de 192 views desde 11/11, contra 2.164 do nora101; o ★ 9, a legenda do post, no fim da última resposta, o 2m12; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> vou nada, vou continuar no básico
+isso ai, basico bem feito todo dia kkk
+>> tela divida, ugc, gancho visual
+ah ta, entendi agr
+o proximo eu vou postar sem gancho visual. no insta, de 11/11 pra ca, nenhum com gancho passou de 200 view, e ela ja começando a falar um foi pra 2,1k
+desses 3 formatos, qual ta indo melhor pra vc?
+>> é , ambiente real
+boa
+e na legenda do post, vc poe texto e hashtag ou deixa vazia?
+```
+- **Próximas perguntas, na DM:** se já fixou algum comentário no Insta (o ★ 9b) e o Avatar 3 (o ★ 16; ele usa o 4).
