@@ -1,11 +1,10 @@
 {
  "nome": "nora104",
- "o_que_e": "a loteria (m02 de 24/12, @oliviabennetmanifest), cópia 100% menos o 'tap my profile picture' falado, com o hook do limão (o do nora102) na frente; Insta e Face",
- "FALTA_PREENCHER": "1) 'entradas': o vídeo final do app (o V03, já em 1,05x) baixado do Drive; 2) o 'pico_em' dos 4 sons: hoje é o segundo no VIRAL; trocar pelo segundo da mesma frase na fala da Nora (a 'na_frase' de cada um), contado no vídeo MONTADO: com os 8,5 s do hook na frente e depois dos cortes de silêncio (medir na base que o editor monta na amostra); 3) 'saida'. Apagar esta linha e as 'na_frase' depois",
+ "o_que_e": "a loteria (m02 de 24/12, @oliviabennetmanifest), cópia 100% menos o 'tap my profile picture' e o 'comment amen' falados (vão escritos na tela), SEM o hook do limão: começa na fala, como o viral (o aluno, 29/12/2026: 'Sem hook nas 2'); Insta e Face",
+ "FALTA_PREENCHER": "1) 'entradas': o vídeo final do app (o V03, já em 1,05x) baixado do Drive; 2) o 'pico_em' dos 4 sons: hoje é o segundo no VIRAL; trocar pelo segundo da mesma frase na fala da Nora (a 'na_frase' de cada um), contado no vídeo MONTADO, sem hook na frente e depois dos cortes de silêncio (medir na base que o editor monta na amostra); 3) o 'ini' e o 'fim' do 'Comment AMEN' (só se ela não falar 'comment amen'); 4) 'saida'. Apagar esta linha e as 'na_frase' depois",
  "entradas": [
   "<PREENCHER: …/V03-FINAL.mp4>"
  ],
- "hook": "copy-ia/2026-12-27-loteria-hook-do-limao/edicao/hook-visual-final.mov",
  "copy": "copy-ia/2026-12-27-loteria-hook-do-limao/TAKES-GS-FOCUS-HUB.txt",
  "preset": "nora",
  "mudar": {
@@ -27,12 +26,11 @@
  "textos": [
   {
    "linhas": [
-    "be careful",
-    "this only works once..."
+    "Comment AMEN"
    ],
-   "y": 0.215,
-   "ini": 0,
-   "fim": "hook",
+   "y": 0.205,
+   "ini": "FALTA: o segundo de That's the third (o take 11)",
+   "fim": "FALTA: o fim do 'come back here to tell me about it' (o take 12)",
    "tamanho": 80
   },
   {
@@ -44,7 +42,6 @@
    "tamanho": 80
   }
  ],
- "clarao": true,
  "numeros": [
   {
    "t": "222",
@@ -56,9 +53,6 @@
   }
  ],
  "cta_frase": "Go to my stories",
- "som_do_hook": true,
- "estalo_mais": 5,
- "hook_db": -5,
  "sons": [
   {
    "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-coracao-17,1s.m4a",
@@ -76,7 +70,7 @@
    "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-estalo-85,1s.m4a",
    "pico_em": 85.1,
    "db": -19,
-   "na_frase": "'in shock and you're going to come back here' (os takes 11 e 12)"
+   "na_frase": "'going to come back here' (o take 12; o 'in shock' do viral saiu)"
   },
   {
    "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-som-que-sobe-108,3s.m4a",
@@ -85,9 +79,8 @@
    "na_frase": "'Go to my stories' (o take 15)"
   }
  ],
- "sons_de": "os 4 sons do viral (o m02 no ONDE-ENTRAM-OS-SONS.md de 24/12), na mesma frase; no hook, o som aprovado pelo aluno em 24/12/2026",
+ "sons_de": "os 4 sons do viral (o m02 no ONDE-ENTRAM-OS-SONS.md de 24/12), na mesma frase",
  "musica": "ferramentas-painel/ferramentas/musicas/08-last-hope-slowed.mp3",
- "musica_no_hook": true,
  "musica_de": "a do viral não é das nossas; a mais parecida é a 08, a Last Hope lenta (5,5, no MUSICAS.md de 24/12)",
  "saida": "<PREENCHER: uma pasta do scratchpad>"
 }

@@ -28,7 +28,8 @@ Every take: she leans forward with her forearms on the same white marble kitchen
 - **"retornou sem base64" no log:** o filtro do Flow recusou a fala; parar e me mandar.
 
 ## Na edição
-O hook com "be careful / this only works once..." e o som aprovado; o "222" no alto à esquerda (o viral tem o vídeo todo); a legenda; a seta e o "tap my profile picture" no fim; outra música que a do nora102.
+**★ SEM O HOOK DO LIMÃO, nas 2 redes (DECISÃO DELE, 29/12/2026 ~13h28: "Sem hook nas 2"):** o vídeo começa na fala, no segundo 0, como o viral. O `pedido-nora104.json` já está sem o hook, sem o som dele e sem o "be careful"; a amostra de 10 s é o começo da fala. Vale por cima do que segue e do passo 5 mais abaixo.
+(Antes, o plano de 27/12:) O hook com "be careful / this only works once..." e o som aprovado; o "222" no alto à esquerda (o viral tem o vídeo todo); a legenda; a seta e o "tap my profile picture" no fim; outra música que a do nora102.
 
 ## No post
 **A palavra da fala é "amen", e a DM automática não tem essa palavra:** criar uma 3ª automação, "amen", com outro texto (serve também ao assunto 17, o texto que muda por vídeo).
