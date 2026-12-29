@@ -1,9 +1,9 @@
 {
- "takes_sha1": "acd6e09f1af4ac6dab470d1034caea9cb35ddcb2",
- "quando": "28/12/2026 00h00",
+ "takes_sha1": "02fcd06116e0eaa270eef6bbf0bdf713cfb1bebe",
+ "quando": "29/12/2026 14h16",
  "viral": "referencias-virais/2026-12-24-mineracao/transcricoes/m02.txt",
  "bloco": null,
- "postagem": "2026-12-28",
+ "postagem": "2026-12-29",
  "trocas": [
   {
    "de": "Tap my profile picture and go to my stories.",
@@ -19,6 +19,11 @@
    "de": "pay attention. If you leave without doing what I'm about to ask, this connection breaks. Send",
    "para": "pay attention to what I'm about to ask. Send",
    "motivo": "o Flow recusou a fala do take 9"
+  },
+  {
+   "de": "And comment amen to confirm it. When that money arrives, you're going to look at your bank account in shock and you're going to come back",
+   "para": "you're going to come back",
+   "motivo": "o Flow recusou o take 11, 2 vezes"
   }
  ],
  "manter": [],
