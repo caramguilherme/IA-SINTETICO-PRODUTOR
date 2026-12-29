@@ -2026,7 +2026,7 @@
    "tipo": "documento",
    "arquivo": "00003561-Instrucoes de Edição com Claude Code.md",
    "mensagem": null,
-   "estado": "pendente",
+   "estado": "ok",
    "nota": "veio no .zip e nenhuma mensagem cita",
    "sha256": "458b251491ab86068f3b6ed46959a24bf43faa255dbc5200bf743cbbebb0a665",
    "codigos": [
@@ -2037,11 +2037,30 @@
    "telas": [
     "D001.txt"
    ],
-   "texto_inteiro": "textos/D001.txt"
+   "texto_inteiro": "textos/D001.txt",
+   "descricao": "A instrução do Jean Lucas para o Claude editar vídeo; idêntica, byte a byte (o mesmo sha256), à já lida em 23/12, 27/12 e 28/12",
+   "texto": "",
+   "git": "sim",
+   "no_git": "imagens/D001.md"
   }
  },
  "links": {},
- "blocos": [],
+ "blocos": [
+  {
+   "n": 1,
+   "de": "M0001",
+   "a": "M0184",
+   "codigo": "ad6c8cb19493b04d58fe6c5d519966c7d5d31df0d98eb7b963dab3a14cb6d5e4",
+   "texto": "5c5f4e78af2c1996804e2836480daa3fe5ac6422c92e3d6a59f7be79c8e91df3"
+  },
+  {
+   "n": 2,
+   "de": "M0185",
+   "a": "M0205",
+   "codigo": "b63ea0b159e9c37408780d22e2d103d84ebd1edde07be3905f33be4d4d149d57",
+   "texto": "073cc888f1d6e0f4ebba340bca19eb4c06f97e352d903233491679e47fdc0a26"
+  }
+ ],
  "impressoes": [
   "b5cb74c77cb078483c15",
   "43bc457238e9401c0fde",
