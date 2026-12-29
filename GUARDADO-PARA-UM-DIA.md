@@ -35,6 +35,11 @@
 - **O Claude montando dentro do CapCut** (o Baran, G2812-M0089 a G2812-M0093): serve se um dia a edição daqui não bastar.
 - **As contas que começam com venda no 1º post** (o Yago, G2812-M0038): serve no dia de abrir as contas novas de Insta; o briza aquece 3 dias, 30 minutos por dia (26/12).
 
+## Do grupo do WhatsApp, a leitura de 28 e 29/12/2026 (`MATERIAIS-GRUPO-WPP-APPYON/2026-12-29/`; anotado em 29/12/2026 ~13h35)
+- **O "Aprimorar qualidade" do CapCut** (o Baran, G2912-M0159; a tela do Yago, G2912-M0184, mostra que é um recurso pago, com o losango roxo): serve se um dia o corpo sair do HeyGen e a imagem vier ruim.
+- **O som de "tintin" da notificação de venda** no iPhone, pelo GarageBand (o briza, G2912-M0081 a G2912-M0085): só diversão.
+- **O acesso de 1 ano ao Scoped** para quem entrou na oferta "black" (o Yago, G2912-M0201): serve para achar viral; o aluno não disse se tem.
+
 ## Dos testes nossos
 
 - **O Krea, para dar cara de foto de verdade a uma imagem** (28/12/2026 ~01h30; a dica do th; os 2 testes no G2 da `FILA`): serve quando uma imagem da Nora sair com pele lisa, de plástico; numa imagem que já é boa, ele apaga as sardas e o tricô. **Os ajustes do 2º teste, o melhor:** Enhancer, modelo Krea Enhance, 2x, sem prompt, AI Strength 3%, Resemblance 70%, Clarity 0%, Sharpness no mínimo, Match Color ligado; 12 unidades por uso. Depois, comparar com a de antes pelas sardas, pela íris e pela roupa.

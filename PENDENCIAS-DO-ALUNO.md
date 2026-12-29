@@ -60,7 +60,7 @@ Só se você quiser, mais para a frente:
 - **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia em que cada uma renova).
 - **O checkout: o botão aparece** (testado por mim em 26/12/2026, pelo link do Insta, até o "YES! PLANT MY SEED NOW"; o `MATERIAIS-FUNIL-TAROT-MANIFEST-24-12/LEIA.md`). Só falta a tela do pagamento, se ele quiser ver: tocar no botão no celular, sem pôr o cartão.
 - **O suporte do MVM em recesso de 24 a 27/12** (volta em 28/12): o que precisar deles, mandar em 23/12.
-- **A Appyon Pay, 3 de 4 passos feitos (26/12/2026 ~09h35):** dados, CNPJ e termos prontos; falta só a equipe deles validar a conta de recebimento (Pix, a chave CNPJ da Nubank PJ, conferida no app). Depois de validada, o saque tem de ser pedido.
+- **A Appyon Pay: a conta de recebimento foi aprovada em 28/12/2026 (~11h32); falta ele pedir o saque** (anotado em 29/12/2026 ~13h35; no máximo 1 por dia). O registro de antes, 3 de 4 passos feitos (26/12/2026 ~09h35): dados, CNPJ e termos prontos; falta só a equipe deles validar a conta de recebimento (Pix, a chave CNPJ da Nubank PJ, conferida no app). Depois de validada, o saque tem de ser pedido.
 - **O rótulo de IA** no perfil e em cada post, no Insta e no Face (o Gustavo, 14 e 16/12).
 - **Segunda, 28/12: a call com o Marcus** (ele, 24/12 16h50: "QQ horario man / Fechou"; combinado "segunda a tarde", 24/12 17h02; falta a hora certa e chamar o th). O que perguntar: se o avatar homem foi na mesma conta ou numa Página nova, e como ele monta o Flow + HeyGen "quase no automático". **Responder ao Lito** sobre rodar junto ("ainda não", 21/12).
 - **A foto de perfil nova** (a Nora com ~40 anos; o prompt foi mandado em 10/12).

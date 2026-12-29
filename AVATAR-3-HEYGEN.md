@@ -43,6 +43,7 @@ O aluno: "temos que descobrir os macetes do avatar 3, dicas pra uma qualidade bo
 5. O Avatar 3 de vídeo (4 créditos): alguém usa um vídeo curto do Flow ou do Muse como base? O HeyGen aceita com avatar de IA?
 6. Quantas views e vendas faz hoje perto do Muse e do Flow?
 
+- **29/12/2026 ~13h35:** o Baran acha a imagem que sai do HeyGen "muito ruim" e passa tudo no "aprimorar qualidade" do CapCut (o grupo, G2912-M0159); o Yago exporta em 1080p (G2912-M0184).
 ## 7. Os macetes que já estavam no Discord (achados em 28/12/2026 ~02h43, pela pergunta do aluno; cada um é relato de 1 pessoa, regra 1.9; nenhum testado na Nora)
 - **Quebrar a fala em partes curtas, para não repetir o movimento:** o Marcos Daniel (#chat-appyon, 16/12 22h13): "dividir o áudio em partes de 30s, aí nunca vai ficar estranho"; o Joao Paulo (#chat-appyon, 17/12 18h16): "Flow é só pre hook, o corpo quebra takes de 20 segundos e adiciona os angulos la nas transições, vai melhorar no heygen". O Joao Paulo juntou isso com o corte e a edição do GS Focus Hub: "melhorou a produção do avatar 3 aqui em 1000000%" (17/12 15h34); em 17/12 15h33, voltou para o Flow + HeyGen.
 - **A foto quase só do rosto e poucos gestos:** o Henrique Mendes (#chat-appyon, 16/12 17h57): "não ter muitos gestos, expressões, etc, e usar uma foto quase só do rosto, sem mostrar muito corpo, mãos"; para ele, o 6 fica muito melhor. Bate com o Caio1094 (a avatar bem perto).

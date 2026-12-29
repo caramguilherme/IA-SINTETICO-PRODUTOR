@@ -16873,3 +16873,53 @@ vc usa a dm automatica no face?
 se sim, chega pra quem é da europa?
 ```
 
+## RECEBIDO (29/12/2026 ~13h34; Pedro Ferraz, pelo WhatsApp, de 28/12 01h45 a 15h50, com 2 áudios, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-29-pedro-ferraz-wpp.txt`)
+- **Enviado (28/12 01h45 e 01h46), na versão do aluno:** a volta de ~01h44, com "o cenário e a roupa, igualzinhos" e "segue varios perfis que rodam appyon".
+- **Recebido (01h45, a como o aluno copia o cenário; relato de 1 pessoa, regra 1.9; os ★ 7 e 13):** "Eu mudo algum detalhe".
+- **Recebido (01h46 e 01h47, à Página; o ★ 15):** "Até o momento não caiu / Não teve dor de cabeça com nada ainda / Mas se cair / Já tô ligado que faz parte do game".
+- **Recebido (01h47, áudio de 15 s, a onde ele acha os vídeos; o ★ 6):** "Eu dou uma garimpada no que a galera tá rodando, a galera da Appyon, e também o nicho de pessoas reais mesmo, pra buscar o realismo e ficar parecendo influencer mesmo".
+- **Recebido (15h32, à DM automática):** "tu ta usando automação no DM?"; e o áudio de 12 s das 15h39 (o ★ 14 e o 17): "Desde quando eu subi a página eu não fiz nenhuma automação no DM. Vou fazer. Fiquei com receio de tomar ban, cair alguma parada, porque eu tenho outras operações nesse Face".
+- **O aluno, na hora (15h33 e 15h49):** usa a do Meta Business; caiu sexta, sábado e domingo, pediu análise e voltou em minutos; e prometeu: "Dps dou uma atenção nas msg da madrugada". **A vez é do aluno, com as da madrugada.**
+- **O que fica:** **a Página dele nunca caiu, e ele não usa a DM automática** (a 1ª pista a favor de que ela pesa, de 1 pessoa); minera os que rodam Appyon e também gente de verdade, para o realismo; muda sempre um detalhe do que copia.
+
+## RECEBIDO (29/12/2026 ~13h34; Yago Huann, pelo WhatsApp, de 28/12 09h12, com 1 áudio, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-29-yago-huann-wpp.txt`)
+- **Enviado (28/12 00h57 e 00h58):** a volta de ~00h55, igual.
+- **Recebido (09h12, ao que mudou na conta nova; relato de 1 pessoa, regra 1.9; os ★ 11 e 13):** "Avatar é diferente / Cenário simples".
+- **Recebido (09h12, áudio de 19 s, a se foi o hook que matou o nora103):** "É como os caras falou, pô, que postar o mesmo vídeo, mesmo espelhado, botando filtro, no Facebook não dá muito bom, não. Aí tem que testar, variar mesmo, fazer variação aí, variação de formato". **A vez é do aluno.**
+- **O que fica:** para ele, o que mata no Face é o vídeo repetido, e não o hook; a saída é variar o formato. Na Nora, um repetido foi a 105.078 (as letras) e o outro parou em 278 (o limão).
+
+## RECEBIDO (29/12/2026 ~13h34; th (th04264), pelo WhatsApp, de 28/12 11h28 a 15h38, com 2 áudios, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-29-th-wpp.txt`)
+- **Recebido (15h35 a 15h38; relato de 1 pessoa, regra 1.9):** perguntou de que países vieram as 3 vendas do dia, porque pensa em mexer nos da Página dele; ao ver a Suécia: "venda na suecia / vai tirar para q". Para usar o Claude, sobe os arquivos no Drive.
+- **O aluno a ele:** as 3 vendas; "Eua caiu pra 35% / Mas vou tirar dps / E deixar so tier 1"; "35k de view dos eua / E zero venda"; a conta (a Appyon Pay) foi aprovada (11h32). **A última é do aluno; nada a responder.**
+
+## RECEBIDO (29/12/2026 ~13h34; briza (Arthur Brisolara), pelo WhatsApp, na exportação do aluno)
+- Nada novo desde 26/12 18h26, a última do aluno.
+
+## SUGERIDO (29/12/2026 ~13h38; WhatsApp ao Pedro Ferraz, a volta às da madrugada de 28/12 e ao áudio das 15h39, como o aluno prometeu ("Dps dou uma atenção nas msg da madrugada"); conta como enviada, o 2r)
+- **Sugerido (o detalhe que ele muda na cópia; os perfis de gente real, o ★ 6; e a DM automática, com o caso do Insta pessoal que caiu junto do Face; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> Eu mudo algum detalhe
+salve irmao, voltei kkk
+e qual detalhe vc costuma mudar? a roupa, o fundo?
+>> áudio de 01h47
+boa essa de olhar gente real tb, eu so olhava quem roda appyon
+esses de pessoa real vc pega de que nicho?
+>> áudio de 15h39
+sobre a dm, pensa bem por causa das outras operaçoes
+aqui qnd o face caiu, o insta pessoal foi junto
+```
+- **Próximas perguntas, na DM:** o ★ 9 e o 9b (a legenda e o texto do fixado).
+
+## SUGERIDO (29/12/2026 ~13h38; WhatsApp ao Yago Huann, a volta às de 28/12 09h12 (28 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (o cenário simples; os 2 espelhados da Nora, 278 contra 105.078 views; o vídeo de desenho que ele pôs no grupo hoje às 09h20; e a pergunta dele no grupo, 09h41, do funil que mais vende: as 12 vendas do Tracker de 26 a 28/12 são do Tarot Manifest; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> Cenário simples
+salve irmao, desculpa a demora kkk
+simples tipo so uma parede atras?
+>> áudio de 09h12
+verdade mano, o do limao so espelhado parou em 278 view, e o das letras espelhado foi pra 105k, vai entender kkkkk
+variar formato vc fala tipo aquele de desenho que vc mandou no grupo? vai testar?
+>> qual o funil que mais tá vendendo
+aqui as 12 de sabado pra ca foram no das cartas
+```
+- **Próximas perguntas, na DM:** o ★ 9b (o que fixa no comentário) e o ★ 16 (já testou o Avatar 3?).
