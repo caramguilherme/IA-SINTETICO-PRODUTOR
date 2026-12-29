@@ -1705,7 +1705,8 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 | Checkouts | 35 | 2 | 11 | 2 | 50 |
 | Vendas | 7 | 1 | 4 | 0 | 12 |
 | Cliques por venda | 170 | 143 | 105 | – | 149 |
-- **A 4ª venda de 28/12 saiu depois das ~19h01** (às 19h01 eram 376 cliques, 10 checkouts e 3 vendas): da noite vieram 43 cliques, 1 checkout e 1 venda. Foi a noite das 20 a 30 mensagens à mão (~19h47) e do limão espelhado (19h35). O link é o mesmo, então não dá para provar de onde veio; o limão espelhado tinha só 170 views às ~23h17. A hora e o valor da venda estão na lista da Appyon.
+- **A 4ª venda de 28/12 saiu depois das ~19h01** (às 19h01 eram 376 cliques, 10 checkouts e 3 vendas): da noite vieram 43 cliques, 1 checkout e 1 venda. Foi a noite das 20 a 30 mensagens à mão (~19h47) e do limão espelhado (19h35). O link é o mesmo, então não dá para provar de onde veio; o limão espelhado tinha só 170 views às ~23h17.
+- **A venda foi às 22h14, R$ 77,54** (a lista da Appyon, `MATERIAIS-PRINTS-METRICAS-29-12/vendas-2812-lista.png`; 29/12/2026 ~12h59), ~2 h 27 depois de ele contar das mensagens. O dia: 4 vendas, R$ 306,05. **A soma de tudo: R$ 1.009,15** (13 de front e 1 renovação), acima de R$ 1.000 pela 1ª vez.
 - **Hoje:** 36 cliques sem venda é normal (a 1 venda a cada 149 cliques, acontece ~78% das vezes). O que falta é clique: nenhum vídeo está correndo.
 - **1 checkout a cada 36 cliques** nos 4 dias; a régua dos alunos é ~20.
 
