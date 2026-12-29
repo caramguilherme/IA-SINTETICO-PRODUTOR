@@ -1698,6 +1698,17 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O que decide:** as 24 h, às 19h35. As letras ficaram em 526 até as ~29 h e subiram na tarde.
 - O Tracker que ele disse que mandava não veio na mensagem.
 
+## ★ 29/12/2026 12h53, o Tracker: 28/12 fechou com 4 vendas (13 no total), e hoje, 36 cliques e 2 checkouts (2 prints, `MATERIAIS-PRINTS-METRICAS-29-12/tracker-2812-dia-inteiro.png` e `tracker-2912-1253.png`; anotado em 29/12/2026 ~12h54)
+| | Sáb. 26/12 | Dom. 27/12 | Seg. 28/12 | Ter. 29/12, até 12h53 | Os 4 dias |
+|---|---|---|---|---|---|
+| Cliques | 1.193 | 143 | 419 | 36 | 1.791 |
+| Checkouts | 35 | 2 | 11 | 2 | 50 |
+| Vendas | 7 | 1 | 4 | 0 | 12 |
+| Cliques por venda | 170 | 143 | 105 | – | 149 |
+- **A 4ª venda de 28/12 saiu depois das ~19h01** (às 19h01 eram 376 cliques, 10 checkouts e 3 vendas): da noite vieram 43 cliques, 1 checkout e 1 venda. Foi a noite das 20 a 30 mensagens à mão (~19h47) e do limão espelhado (19h35). O link é o mesmo, então não dá para provar de onde veio; o limão espelhado tinha só 170 views às ~23h17. A hora e o valor da venda estão na lista da Appyon.
+- **Hoje:** 36 cliques sem venda é normal (a 1 venda a cada 149 cliques, acontece ~78% das vezes). O que falta é clique: nenhum vídeo está correndo.
+- **1 checkout a cada 36 cliques** nos 4 dias; a régua dos alunos é ~20.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
