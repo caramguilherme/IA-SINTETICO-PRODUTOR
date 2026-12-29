@@ -1,6 +1,6 @@
 {
- "takes_sha1": "02fcd06116e0eaa270eef6bbf0bdf713cfb1bebe",
- "quando": "29/12/2026 14h16",
+ "takes_sha1": "103c798868c19f1741bf73e214fc0c13d342926d",
+ "quando": "29/12/2026 14h31",
  "viral": "referencias-virais/2026-12-24-mineracao/transcricoes/m02.txt",
  "bloco": null,
  "postagem": "2026-12-29",
@@ -24,6 +24,11 @@
    "de": "And comment amen to confirm it. When that money arrives, you're going to look at your bank account in shock and you're going to come back",
    "para": "you're going to come back",
    "motivo": "o Flow recusou o take 11, 2 vezes"
+  },
+  {
+   "de": "And what unblocks that path and lets the money come in is a cleansing ritual that instantly activates your prosperity magnet.",
+   "para": "And what unblocks that path is a cleansing ritual.",
+   "motivo": "o Flow recusou o take 14"
   }
  ],
  "manter": [],
