@@ -1663,6 +1663,11 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A hora do post e a hora da subida (pista, 3 casos):** o espelhado, postado às 18h30, subiu das ~8h às ~12h do dia seguinte (~14 a 17 h depois), com os EUA acordando; o limão, às 22h49, subiu das ~13h30 às ~20h40 (~15 a 22 h depois), com os EUA acordados; as letras, às 3h42, só no outro dia, das ~17h à 0h (~37 h depois). Por isso a 0h é melhor que as 19h para o próximo.
 - **O próximo:** o limão espelhado (a R1b da `FILA`), sem crédito, até 31/12, à 0h; espera os clipes no Drive.
 
+## 28/12/2026 ~23h17, o limão espelhado com 170 views em ~3 h 40 (o aluno, em texto: "Ta com 170 views o limão espelhado"; sem print e sem dizer a rede, presumo o Face)
+- **Atrás dos 2 fortes na mesma fase:** o limão original tinha mais de 2.000 em ~2 h (de cabeça) e o espelhado das letras, 383 em ~2 h 25.
+- **Não decide nada ainda:** as letras originais tinham 526 com ~29 h e foram a 95 mil; os que travaram em 200 a 300 também tinham ~200 nessa idade (o nora71, 235 com ~4 h; o nora84, 193 com ~5 h 40). Com 3 h 40, os 2 casos são iguais.
+- **O que decide:** a leitura de 29/12, entre ~9h30 e ~17h30, e a de 24 h, às 19h35. A planilha e o dashboard entram com o print.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
@@ -2488,9 +2493,3 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **A hora não separa:** de 15h a 19h, mediana de 180; de 19h a 22h, 172; de 22h a 0h, 161; de 0h a 4h, 141; de 8h a 15h, 137.
 - **2 que quase não saíram:** o nora88 (7 views, 30/11 23h49) e o nora93 (11, 10/12 23h56). O aq04, postado às 23h49 de 09/12, fez 798: a hora não explica.
 - **O que o visitante não vê:** a retenção, os países, os salvos, as visitas ao perfil.
-
-## 28/12/2026 ~23h17, o limão espelhado com 170 views em ~3 h 40 (o aluno, em texto: "Ta com 170 views o limão espelhado"; sem print e sem dizer a rede, presumo o Face)
-- **Atrás dos 2 fortes na mesma fase:** o limão original tinha mais de 2.000 em ~2 h (de cabeça) e o espelhado das letras, 383 em ~2 h 25.
-- **Não decide nada ainda:** as letras originais tinham 526 com ~29 h e foram a 95 mil; os que travaram em 200 a 300 também tinham ~200 nessa idade (o nora71, 235 com ~4 h; o nora84, 193 com ~5 h 40). Com 3 h 40, os 2 casos são iguais.
-- **O que decide:** a leitura de 29/12, entre ~9h30 e ~17h30, e a de 24 h, às 19h35. A planilha e o dashboard entram com o print.
-
