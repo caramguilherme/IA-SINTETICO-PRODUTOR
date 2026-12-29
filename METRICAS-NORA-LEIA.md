@@ -1668,6 +1668,19 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Não decide nada ainda:** as letras originais tinham 526 com ~29 h e foram a 95 mil; os que travaram em 200 a 300 também tinham ~200 nessa idade (o nora71, 235 com ~4 h; o nora84, 193 com ~5 h 40). Com 3 h 40, os 2 casos são iguais.
 - **O que decide:** a leitura de 29/12, entre ~9h30 e ~17h30, e a de 24 h, às 19h35. A planilha e o dashboard entram com o print.
 
+## 29/12/2026 ~12h43, a Biblioteca do Face: o limão espelhado com 278 views em ~17 h (`MATERIAIS-PRINTS-METRICAS-29-12/face-biblioteca-1243.png`; anotado em 29/12/2026 ~12h45)
+| | Views | Desde 28/12 ~18h55 | Comentários | Seguidores | Média | 3 s | 1 minuto |
+|---|---|---|---|---|---|---|---|
+| Limão espelhado (~17 h) | 278 | novo | 5 (18 por mil) | 1 | 17 s | 47,8% | 8,6% |
+| Espelhado das letras (~42 h) | 105.078 | +2.773 | 1.768 (17) | 599 | 19 s | 49,5% | 7,6% |
+| Letras (~105 h) | 96.352 | +639 | 1.165 (12) | 492 | 17 s | 49,6% | 6,6% |
+| Limão (~86 h) | 78.071 | +682 | 2.863 (37) | 707 | 33 s | 65,0% | 15,7% |
+- **Contra os outros na mesma idade:** o limão original tinha 3.353 em ~10 h (3 s 56,2%, 20 s de média); o espelhado das letras, 18.561 em ~14 h 50; as letras, 526 em ~29 h (3 s 42,2%, 17 s) e só estouraram depois; o nora103, 70 em ~20 h (3 s 41,4%) e não andou.
+- **O que é:** o começo lento, no tamanho dos que travam em ~240 a ~320, mas com o 3 s acima do das letras quando elas ainda estavam em 526. Não decide; a régua é a das 24 h, às 19h35 de 29/12.
+- **O story de 28/12, 19h30, no Face:** 19 views, 16 pessoas (o de 28/12, 0h42, fez 181).
+- **Os outros:** o nora103, 191; o nora100, 499; o nora99, 357.
+- **Pedidos ao aluno:** os 2 prints dos Insights do limão espelhado (os países e a retenção) e o Tracker de 28/12 fechado e o de hoje.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
