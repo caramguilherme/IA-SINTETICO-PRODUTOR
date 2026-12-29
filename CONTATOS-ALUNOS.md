@@ -16945,3 +16945,23 @@ boa
 e na legenda do post, vc poe texto e hashtag ou deixa vazia?
 ```
 - **Próximas perguntas, na DM:** se já fixou algum comentário no Insta (o ★ 9b) e o Avatar 3 (o ★ 16; ele usa o 4).
+
+## RECEBIDO (29/12/2026 ~14h50; briza, pelo WhatsApp, as mensagens de 29/12 14h40 a 14h45, em 2 prints, `MATERIAIS-DMS-COLADAS/2026-12-29-briza.txt`; um assunto fica de fora a pedido dele)
+- **Enviado (14h44 e 14h45), escrito pelo aluno:** "vc ta usando o avatar 3 tb? ou usa algum melhor?"; "e tem algum macete no prompt, alguma dica, pra qualidade ficar melhorzinha? / vi uma galera falando que a imagem tem que ta com a boca semi aberta".
+- **Recebido (14h43):** "to fazendo de core pq quero ver vc alavancar".
+- **Recebido (14h44, o ★ 16; relato de 1 pessoa, regra 1.9):** "ss uso o avatar 3 / aí dps q uma conta engaja bem começo a melhorar a qualidade / usando avatar 4 e etc".
+- **Recebido (14h45, à da boca semiaberta):** "tbm é legal". Ao macete do prompt, ainda não respondeu. **A vez é do aluno.**
+- **O que fica:** ele começa a conta no Avatar 3 e só passa ao Avatar 4 quando ela engaja; a imagem de base com a boca semiaberta, para ele, também funciona.
+
+## SUGERIDO (29/12/2026 ~14h54; WhatsApp ao briza, a volta às de 29/12 14h43 a 14h45 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o que o aluno vai fazer com a dica, e 1 pergunta só do ★ 16, porque ele prefere "quem faz e pede ajuda no caminho" (G2312b-M0066); a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> to fazendo de core pq quero ver vc alavancar
+kkkkk vou alavancar sim, pode deixar
+>> aí dps q uma conta engaja bem começo a melhorar a qualidade
+boa, vou fazer assim tb. abro no 3 e só a que andar vai pro 4
+>> tbm é legal
+fechou, vou testar com ela meio aberta
+e nos video de 2 min no avatar 3, vc deixa rodar direto ou quebra a fala em partes?
+```
+- **Próximas perguntas, na DM:** quantas views é "engajar bem" (quando ele passa ao 4) e o ★ 4 (o dinheiro na copy do Face).

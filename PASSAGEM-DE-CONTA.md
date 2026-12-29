@@ -4,7 +4,7 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 
 ## 0-AGORA (27/12/2026 ~12h24, posto em dia em 27/12/2026 ~19h55, na contatocaram; ler esta primeiro)
 **★ A NOITE DE 27 PARA 28/12, NA TIKLOJINHADOGUI (vale por cima de tudo abaixo; 28/12/2026 ~01h17):**
-- **O nora104:** 15 de 15 clipes (29/12/2026 ~14h31); a amostra de 10 s entregue (29/12/2026 ~14h42); espera o ok dele para o vídeo inteiro (o fim do `COPY.md` da pasta). Não pedir o saldo das contas do Flow. Postar até 31/12.
+- **O nora104:** 15 de 15 clipes (29/12/2026 ~14h31); a amostra de 10 s entregue (29/12/2026 ~14h42); música e legenda aprovadas, a voz não (29/12/2026 ~14h54); espera o ok dele para baixar o conversor de voz, refazer a amostra e só depois o vídeo inteiro (o fim do `COPY.md` da pasta). Não pedir o saldo das contas do Flow. Postar até 31/12.
 - **As letras espelhado, sem o hook:** no Face às 18h30 e no Insta às ~21h39 de 27/12. **O story novo:** `story-2812-sala.jpg`; no Face, 28/12 às 0h42 (vence 29/12, 0h42); falta a hora do Insta. **O espelhado: 18.561 views no Face em ~14 h 50 (28/12 ~09h20).**
 - **A Página da Nora:** aberta para o tier 1 e o tier 2 (20 países) desde 28/12/2026 ~00h39, em teste. **O 2º administrador:** "Agora não" (não voltar à pergunta).
 - **As conversas:** entregues hoje as voltas ao Marcus, à Juliana Kli, ao Yago Huann e ao Pedro Ferraz (2). O th e o briza, a vez é deles. **29/12/2026 ~13h38: as voltas novas ao Pedro Ferraz e ao Yago Huann prontas; o th e o briza, nada a responder.** Ele cola na ordem que quiser (o 2y do `CONTATOS`), e nada fica para a call (o 2x).
