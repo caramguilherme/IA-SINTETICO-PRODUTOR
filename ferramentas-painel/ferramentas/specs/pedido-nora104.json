@@ -1,9 +1,22 @@
 {
  "nome": "nora104",
  "o_que_e": "a loteria (m02 de 24/12, @oliviabennetmanifest), cópia 100% menos o 'tap my profile picture' e o 'comment amen' falados (vão escritos na tela), SEM o hook do limão: começa na fala, como o viral (o aluno, 29/12/2026: 'Sem hook nas 2'); Insta e Face",
- "FALTA_PREENCHER": "1) 'entradas': o vídeo final do app (o V03, já em 1,05x) baixado do Drive; 2) o 'pico_em' dos 4 sons: hoje é o segundo no VIRAL; trocar pelo segundo da mesma frase na fala da Nora (a 'na_frase' de cada um), contado no vídeo MONTADO, sem hook na frente e depois dos cortes de silêncio (medir na base que o editor monta na amostra); 3) o 'ini' e o 'fim' do 'Comment AMEN' (só se ela não falar 'comment amen'); 4) 'saida'. Apagar esta linha e as 'na_frase' depois",
  "entradas": [
-  "<PREENCHER: …/V03-FINAL.mp4>"
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_01.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_02.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_03.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_04.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_05.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_06.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_07.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_08.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_09.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_10.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_11.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_12.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_13.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_14.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104/prontos/clip_15.mov"
  ],
  "copy": "copy-ia/2026-12-27-loteria-hook-do-limao/TAKES-GS-FOCUS-HUB.txt",
  "preset": "nora",
@@ -29,8 +42,8 @@
     "Comment AMEN"
    ],
    "y": 0.205,
-   "ini": "FALTA: o segundo de That's the third (o take 11)",
-   "fim": "FALTA: o fim do 'come back here to tell me about it' (o take 12)",
+   "ini": 58.83,
+   "fim": 61.71,
    "tamanho": 80
   },
   {
@@ -56,25 +69,25 @@
  "sons": [
   {
    "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-coracao-17,1s.m4a",
-   "pico_em": 17.05,
+   "pico_em": 14.78,
    "db": -16,
    "na_frase": "'is right beside you right now' (o take 3)"
   },
   {
    "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-som-que-sobe-67,9s.m4a",
-   "pico_em": 67.9,
+   "pico_em": 50.26,
    "db": -17,
    "na_frase": "'pay attention to what I'm about to ask' (o take 9, a fala cortada, gravada em 27/12)"
   },
   {
    "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-estalo-85,1s.m4a",
-   "pico_em": 85.1,
+   "pico_em": 60.33,
    "db": -19,
    "na_frase": "'going to come back here' (o take 12; o 'in shock' do viral saiu)"
   },
   {
    "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-som-que-sobe-108,3s.m4a",
-   "pico_em": 108.3,
+   "pico_em": 75.99,
    "db": -20,
    "na_frase": "'Go to my stories' (o take 15)"
   }
@@ -82,5 +95,7 @@
  "sons_de": "os 4 sons do viral (o m02 no ONDE-ENTRAM-OS-SONS.md de 24/12), na mesma frase",
  "musica": "ferramentas-painel/ferramentas/musicas/08-last-hope-slowed.mp3",
  "musica_de": "a do viral não é das nossas; a mais parecida é a 08, a Last Hope lenta (5,5, no MUSICAS.md de 24/12)",
- "saida": "<PREENCHER: uma pasta do scratchpad>"
+ "saida": "/tmp/claude-0/s/125978655175/scratchpad/n104/saida",
+ "cortar": false,
+ "por_que_nao_corta": "as cenas já vêm cortadas, com o tom (195 Hz) e o ritmo do nora102, do preparar_clipes.py; o \"I'm about\" repetido da cena 9 tirado ali (ela gaguejou)"
 }

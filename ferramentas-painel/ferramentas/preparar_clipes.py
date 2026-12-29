@@ -5,7 +5,7 @@ madrugada": o tom estava em 184 Hz contra 196, e variava de 165 a 200 de um clip
 (cor_dos_olhos.py) e põe os do Flow no enquadramento dos do Muse. O original não é alterado.
 Uso:  python3 preparar_clipes.py <config.json> medir | <1,2,3…>      ("medir" primeiro: transcreve não; calcula o tom e o brilho e grava o voz.json)
 config: {"clipes": "<pasta com clip_N.mp4>", "palavras": "<pasta com N.json: {\"words\": [[palavra, ini, fim], …]}>", "saida": "<pasta>",
- "referencia_voz": "<o vídeo postado, sem música>", "flow": [17, 19], "quadro_de_referencia": 16, "velocidade": 1.05, "velocidade_flow": 0.90, "pausa": 0.18,
+ "referencia_voz": "<o vídeo postado, sem música>", "flow": [17, 19], "quadro_de_referencia": 16, "velocidade": 1.05, "velocidade_flow": 0.90, "pausa": 0.18, "olhos": false (não mexer nos olhos: já estão na cor),
  "ini": {"7": 1.38}, "fim": {"1": 5.03}, "tira": {"16": [[4.236, 4.819]]}}      ini/fim/tira em segundos do clipe; o "tira" em quadros inteiros (1/24)
 Depois: transcrever os prontos de novo e comparar com a fala; olhar os olhos e as emendas; no pedido do editor, "cortar": false."""
 import importlib.util, json, os, subprocess, sys
@@ -83,14 +83,14 @@ class Clipes:
         return T if inl.sum() > 60 and .9 < np.hypot(T[0, 0], T[1, 0]) < 1.12 else None
 
     def fazer(s, i, ref):
-        V = json.load(open(s.vj)); F = s.quadros(i); S = s.segs(i); v = s.vel(i); n = round(sum(q - p for p, q in S) / v * FPS); T = s.alinha(ref, F[0]) if i in s.flow else None; O = None if i in s.flow else OLHOS.centros(F)[0]
+        V = json.load(open(s.vj)); F = s.quadros(i); S = s.segs(i); v = s.vel(i); n = round(sum(q - p for p, q in S) / v * FPS); T = s.alinha(ref, F[0]) if i in s.flow else None; O = None if i in s.flow or not s.c.get('olhos', True) else OLHOS.centros(F)[0]
         y = s.muda(i, s.fala(i), V['pitch'][str(i)], V['flow' if i in s.flow else 'muse']); y *= 10 ** ((ALVO - nivel(y)) / 20); m = int(n / FPS * SR); y = np.pad(y, (0, max(0, m - len(y))))[:m]; w = os.path.join(s.c['saida'], f'{i}.f32'); y.astype(np.float32).tofile(w)
         pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', '1080x1920', '-r', str(FPS), '-i', '-', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', w, '-af', 'alimiter=limit=0.89:level=false', '-c:v', 'libx264', '-crf', '12',
                                '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-threads', '2', '-c:a', 'pcm_s16le', '-shortest', os.path.join(s.c['saida'], f'clip_{i:02}.mov')], stdin=subprocess.PIPE); lim = np.cumsum([0] + [q - p for p, q in S])
         for k in range(n):
             t = (k + .5) / FPS * v; j = min(np.searchsorted(lim, t, 'right') - 1, len(S) - 1); q = min(max(int((S[j][0] + t - lim[j]) * FPS), 0), len(F) - 1); f = F[q] if O is None else OLHOS.corrigir(F[q], O[q])
             pr.stdin.write((f if T is None else cv2.warpAffine(f, T, (1080, 1920), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REPLICATE)).tobytes())
-        pr.stdin.close(); pr.wait(); os.remove(w); print(f'clip {i}: {n / FPS:.2f} s' + ('' if T is None else ', no quadro do Muse') + ('' if i in s.flow or O is not None else ', AVISO: não achei os olhos'), flush=True)
+        pr.stdin.close(); pr.wait(); os.remove(w); print(f'clip {i}: {n / FPS:.2f} s' + ('' if T is None else ', no quadro do Muse') + ('' if i in s.flow or O is not None or not s.c.get('olhos', True) else ', AVISO: não achei os olhos'), flush=True)
 
 
 if __name__ == '__main__':

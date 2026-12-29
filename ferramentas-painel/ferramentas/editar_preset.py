@@ -56,10 +56,14 @@ def acertar_relogio(arq, pasta):
     transcrição e o silêncio eram medidos nessa conta e o corte era feito na hora marcada no arquivo: 3 palavras ("now", "that", "yet")
     foram cortadas, e o QA deixou passar como "pode ser o transcritor". Aqui o som sai com a hora marcada, amostra por amostra."""
     os.makedirs(pasta, exist_ok=True); sai = os.path.join(pasta, os.path.basename(arq))
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', arq, '-map', '0:v:0', '-map', '0:a:0', '-c:v', 'copy', '-af', 'aresample=48000:async=1:min_hard_comp=0.004:first_pts=0', '-c:a', 'pcm_s16le', '-f', 'mov', sai], check=True)
-    d = float(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=duration', '-of', 'csv=p=0', arq]).decode().strip().split(',')[0])
-    antes, depois = len(som(arq)) / SR - d, len(som(sai)) / SR - d
-    if abs(antes) > .03: print(f'{os.path.basename(arq)}: o som passava {antes * 1000:+.0f} ms da imagem; acertado para {depois * 1000:+.0f} ms')
+    dur = lambda q: float(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', q, '-show_entries', 'stream=duration', '-of', 'csv=p=0', arq]).decode().strip().split(',')[0])
+    d, da = dur('v:0'), dur('a:0'); sobra = max(0.0, da - d)  # o som que continua depois da última imagem (29/12/2026, o nora104: 0,11 s no fim do último clipe): não é atraso, é rabo; sai
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', arq, '-map', '0:v:0', '-map', '0:a:0', '-c:v', 'copy', '-af', 'aresample=48000:async=1:min_hard_comp=0.004:first_pts=0' + (f',atrim=end={d:.4f}' if sobra > .02 else ''), '-c:a', 'pcm_s16le', '-f', 'mov', sai], check=True)
+    antes, depois = len(som(arq)) / SR - da, len(som(sai)) / SR - min(d, da)
+    if abs(antes) > .03: print(f'{os.path.basename(arq)}: o som passava {antes * 1000:+.0f} ms da hora marcada; acertado para {depois * 1000:+.0f} ms')
+    if sobra > .02:
+        r = som(arq)[-int(sobra * SR):]; nv = 20 * np.log10(np.sqrt((r ** 2).mean()) + 1e-9); print(f'{os.path.basename(arq)}: {sobra * 1000:.0f} ms de som depois da última imagem ({nv:.0f} dB), cortados')
+        if sobra > .3 or nv > -36: sys.exit(f'{os.path.basename(arq)}: o som que sobra depois da última imagem é longo demais ou tem voz: ouvir antes de cortar')
     if abs(depois) > .06: sys.exit(f'{os.path.basename(arq)}: o som e a imagem não fecham ({depois * 1000:+.0f} ms) nem depois do acerto: não dá para cortar com segurança')
     return sai
 
