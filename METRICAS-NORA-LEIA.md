@@ -1710,6 +1710,21 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Hoje:** 36 cliques sem venda é normal (a 1 venda a cada 149 cliques, acontece ~78% das vezes). O que falta é clique: nenhum vídeo está correndo.
 - **1 checkout a cada 36 cliques** nos 4 dias; a régua dos alunos é ~20.
 
+## ★ 29/12/2026 ~13h05, o Insta da Nora lido inteiro como visitante: os 2 sem o hook do limão passaram de mil, os 3 com ele pararam em ~120 (os 108 Reels; `MATERIAIS-METRICAS-PERFIL-29-12/`; anotado em 29/12/2026 ~13h07)
+| Desde 25/12 | Hook mudo do limão | Insta | Face (~12h43) |
+|---|---|---|---|
+| Letras (nora101) | não | 2.164 | 96.352 |
+| Letras espelhado | não | 1.468 | 105.078 |
+| Limão (nora102) | sim | 127 | 78.071 |
+| Letras com o hook do limão (nora103) | sim | 121 | 191 |
+| Limão espelhado | sim | 123 | 278 |
+- **O padrão:** sem o hook, 4 de 4 posts foram longe (os 2 nas 2 redes); com o hook, 1 de 6 (só o limão original, no Face). A mesma copy das letras fez 2.164 e 1.468 sem ele e 121 com ele. **O limite da prova:** são 5 vídeos; no nora103 e no limão espelhado o corpo também era repetido. Mas o espelhado das letras era repetido e foi. E os de venda de antes, sem hook mudo e com outra copy, também pararam em ~120 a 130 no Insta (o nora99, 133; o nora100, 118): parte da diferença é a copy das letras. O caso que mais isola o hook é o nora103.
+- **Por quê, no Insta (os Insights de 26/12):** o limão tinha 20% aos 9 s, quando o hook acaba, e 6% aos 15 s; as letras, 41% aos 8 s e 23% aos 15 s.
+- **O arquivo do hook já saiu 3 vezes em cada rede.** Na 2ª e na 3ª, no Face, 191 e 278.
+- **Para o nora104:** o viral da loteria (o m02 de 24/12) começa falando no segundo 0,0, sem hook mudo. Sem o hook é a cópia 100%. **Proposta ao aluno em 29/12/2026 ~13h07: sem o hook, nas 2 redes; espera ele.**
+- **O espelhado das letras no Insta:** 1.468 views, 40 curtidas, 30 comentários (o original, 14), 21 compartilhamentos.
+- **Os outros 103 não andam:** somaram 35 views em 5 dias. O perfil: 108 publicações, 210 seguidores (185 em 24/12), segue 42.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

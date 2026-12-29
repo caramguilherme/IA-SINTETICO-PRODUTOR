@@ -161,7 +161,7 @@ The second part of your blessing is ready, and it starts with 3 cards.
 Open it here 👇
 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 If the page doesn't load, copy the link and open it in Chrome or Safari 💜
-**Como as outras 2:** só o Messenger marcado, o Instagram desmarcado, a resposta ao comentário vazia. **Estado:** entregue ao aluno; falta ele criar no notebook, antes de postar o nora104.
+**Como as outras 2:** só o Messenger marcado, o Instagram desmarcado, a resposta ao comentário vazia. **Estado:** criada; está na lista das automações que o aluno colou em 28/12/2026 (~11h05).
 
 **★ 28/12/2026 ~10h43, a Página respondeu em público, sozinha: "Enviei uma mensagem para você!"** (o aluno, com o print de um "222 amen": "eu nunca mandei isso, ja apaguei"; o print tem nome e foto, fora do git). É o texto que já vem escrito no campo "Resposta ao comentário (recomendado)" de toda automação nova; sai em todo comentário que bate com a palavra. A "222" foi conferida vazia em 25/12; a mais provável é a "amen", criada depois (dedução minha; no 2º print, minutos depois, o comentário também tem "amen" junto do "222"). **O conserto:** nas 3 automações, abrir, apagar esse campo e salvar; apagar o comentário não para os próximos. O Gustavo manda apagar "para não tomar spam" (a aula de 03/12, 0:41:11). **RESOLVIDO (28/12/2026 ~10h44, o aluno: "pronto, era isso, ja resolvi").** Não cobrar de novo. **Toda vez que ele salvar uma automação, conferir esse campo.**
 
