@@ -2489,3 +2489,8 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **2 que quase não saíram:** o nora88 (7 views, 30/11 23h49) e o nora93 (11, 10/12 23h56). O aq04, postado às 23h49 de 09/12, fez 798: a hora não explica.
 - **O que o visitante não vê:** a retenção, os países, os salvos, as visitas ao perfil.
 
+## 28/12/2026 ~23h17, o limão espelhado com 170 views em ~3 h 40 (o aluno, em texto: "Ta com 170 views o limão espelhado"; sem print e sem dizer a rede, presumo o Face)
+- **Atrás dos 2 fortes na mesma fase:** o limão original tinha mais de 2.000 em ~2 h (de cabeça) e o espelhado das letras, 383 em ~2 h 25.
+- **Não decide nada ainda:** as letras originais tinham 526 com ~29 h e foram a 95 mil; os que travaram em 200 a 300 também tinham ~200 nessa idade (o nora71, 235 com ~4 h; o nora84, 193 com ~5 h 40). Com 3 h 40, os 2 casos são iguais.
+- **O que decide:** a leitura de 29/12, entre ~9h30 e ~17h30, e a de 24 h, às 19h35. A planilha e o dashboard entram com o print.
+
