@@ -223,7 +223,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 | Cliques por checkout | 35 | 34 |
 | Checkouts por venda | 3,9 | 6,5 |
 - A mensagem leva ao clique; o clique vira checkout igual. A diferença está depois do checkout, na tela de compra, e cabe no acaso: 2 vendas ou menos em 13 checkouts, ~32% das vezes; 1 ou menos em 8, ~35%.
-- **Hoje a "222" nem é a principal suspeita:** a loteria pede "amen", que tem outra automação e outro texto.
+- **[ERRADO, corrigido em 30/12/2026 ~09h40]** ~~Hoje a "222" nem é a principal suspeita: a loteria pede "amen", que tem outra automação e outro texto.~~
 - **30/12/2026 ~08h45, com a 15ª venda (08h39):** desde a troca, 446 cliques, 14 checkouts e 3 vendas: 1 venda a cada 4,7 checkouts (antes, 3,9) e a cada 149 cliques (antes, 135). Quase igual.
 - **A régua:** aos 25 checkouts desde a troca, com 2 vendas ou menos (~3% ao acaso), voltar ao texto antigo.
 
@@ -236,7 +236,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 | A loteria, até ~08h41 de 30/12, com a mensagem do "amen" | ~15 |
 - **A trocada não derrubou:** o mesmo vídeo, no mesmo dia, clicou igual ou um pouco mais depois dela (parte é atraso dos cliques de antes).
 - **De sábado para segunda, o que mudou foi quem recebe:** 8 de 9 e 8 de 11 comentários com a DM no sábado, 59% na segunda, depois de abrir a Europa (28/12, 00h39). Por pessoa que recebe, dá ~36 a 44 no sábado e ~40 na segunda: igual (conta minha; o Tracker não separa a DM do fixado).
-- **A loteria nem usa a "222":** usa a "amen", outro texto, que nunca foi medido. Na mesma fase do vídeo, 15 contra 18 a 21, com mais gente em país que recebe. **É a única mensagem que ainda pode ser culpada.** O que decide: a lista dos comentários dela (quem recebeu) e o Tracker de agora.
+- **[ERRADO, erro meu, corrigido em 30/12/2026 ~09h40 pela lista dos comentários: 69% das pessoas escreveram "222" e recebem a "222"; o "222" fica na tela da loteria o vídeo inteiro.]** ~~A loteria nem usa a "222": usa a "amen", outro texto, que nunca foi medido.~~ Na mesma fase do vídeo, 15 contra 18 a 21, com mais gente em país que recebe. **É a única mensagem que ainda pode ser culpada.** O que decide: a lista dos comentários dela (quem recebeu) e o Tracker de agora.
 - **Se a maioria recebeu e pouca gente clicou,** trocar a "amen" por este texto, no molde do de sábado (guardado, não entregue):
 [NOME], I saw your amen ✨
 
@@ -246,6 +246,39 @@ Open it here 👇
 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 
 If the page doesn't load, copy the link and open it in Chrome or Safari. Still nothing? Reply YES 💜
+
+**★ 30/12/2026 ~09h40, os comentários da loteria contados (837, de 803 pessoas, colados pelo aluno; os nomes ficam fora do git): a "222" é a mensagem que quase todo mundo recebe, e ela não combina com esse vídeo.**
+| O que a pessoa escreveu | Pessoas | |
+|---|---|---|
+| "222" (com ou sem "amen") | 551 (69%) | recebe a "222" |
+| só "amen" | 156 (19%) | recebe a "amen" |
+| outra coisa ("I accept", "claim it", "thank you") | 96 (12%) | quase nenhuma recebe |
+- **A entrega está boa:** de quem escreveu a palavra, ~78% têm a mensagem (medido das 05h24 em diante, onde ele ainda não tinha mandado à mão; o print colado mostra uma à mão às 09h34, para um comentário das 05h23). Na segunda eram 59%.
+- **O clique está baixo:** 112 cliques até as 08h41 (o Tracker do dia inteiro, todos os vídeos) para 571 pessoas com a mensagem: **~20 a cada 100**, contra ~40 no sábado e na segunda. É a régua que eu tinha combinado: a maioria recebeu e pouca gente clicou.
+- **O motivo que dá para ver:** a "222" diz "Your 3 seals are complete. What I promised you in the video…". As letras e o limão falam dos 3 selos; **a loteria não fala de selo nenhum**: fala das 3 bênçãos e termina em "The second part of this blessing is waiting for you there". Quem lê não reconhece o vídeo. Na segunda, o mesmo texto, num vídeo com os selos, deu ~40.
+- **O que não está provado:** que o texto é a causa. O público também é outro, e o "tap my profile picture" não é falado nela. O texto antigo da "222" também falava em "seals".
+- **O texto novo da "222" (entregue em 30/12/2026 ~09h40; espera o aluno trocar):** sem os selos, com a "blessing", que os 3 vídeos falam ("seal all these blessings", "lock this blessing", "the second part of this blessing"), e curto como o de sábado:
+[NOME], I saw your 222 ✨
+
+The second part of your blessing is ready. It's inside your 2027 message.
+
+Open it here 👇
+https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+
+If the page doesn't load, copy the link and open it in Chrome or Safari. Still nothing? Reply YES 💜
+- **A "amen" fica como está:** já diz "The second part of your blessing is ready", igual ao vídeo. O texto reserva dela, acima, não é mais preciso.
+- **À mão, para quem comentou na loteria (qualquer comentário):**
+Hi [nome] 💜 I saw your comment ✨
+
+The second part of your blessing is ready. It's inside your 2027 message.
+
+Open it here 👇
+https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+
+If the page doesn't load, copy the link and open it in Chrome or Safari 💜
+- **Quantos sobram:** 213 pessoas sem mensagem nenhuma, 139 que escreveram a palavra e 74 que não. No clique de hoje, as 139 dariam ~27 cliques.
+- **As palavras da "amen" (opcional, 1 minuto):** a automação aceita a palavra no meio da frase ("Amen thank you lord" recebeu), então "amen.", "amen!", "amen 🙏", "amen amen" e "yes amen" sobram. No lugar: claim, accept, receive, received, claiming. Pegaria ~30 das 74.
+- **Como medir:** a hora da troca, o Tracker nela e os cliques a cada 100 comentários novos; e o próximo vídeo, que já sai com o texto que combina.
 
 **28/12/2026 ~09h52, o texto novo da "222". [TROCADO: 28/12/2026 ~10h46, o aluno colou a tela inteira, e eu conferi: ativado, só o Messenger, as 10 palavras com "2 2", o texto e o link iguais, a mídia e a resposta ao comentário vazias; a tela conta 399 letras, que batem com o nome automático e não com "Guilherme" digitado (dedução pela conta). Na tela aparece um espaço antes da 1ª vírgula, que sai na mensagem de verdade (visto na "amen" às ~10h55)]** (de onde veio: `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md`; serve às letras, ao espelhado e ao limão):
 [NOME], I saw your 222 ✨

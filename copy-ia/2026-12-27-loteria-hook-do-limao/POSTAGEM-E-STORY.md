@@ -1,6 +1,6 @@
 # O nora104 (a loteria com o hook do limão): as legendas, os comentários fixados, o story e a DM do "amen" (27/12/2026)
 
-O mesmo vídeo nas 2 redes. As promessas são as da fala: a bênção que tem uma 2ª parte no story. Sem data (a 3.9). A palavra pedida na fala é "amen", e não "222".
+O mesmo vídeo nas 2 redes. As promessas são as da fala: a bênção que tem uma 2ª parte no story. Sem data (a 3.9). ~~A palavra pedida na fala é "amen", e não "222".~~ (Corrigido em 30/12/2026 ~09h40: a fala não pede palavra nenhuma; a tela mostra "222" o vídeo inteiro e "Comment AMEN" por ~3 s; 69% das pessoas comentaram "222".)
 
 ## Insta
 **Legenda:**
