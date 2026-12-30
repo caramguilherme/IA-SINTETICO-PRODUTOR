@@ -1775,6 +1775,29 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O limão espelhado não andou:** 480 em ~37 h, com 42 comentários (eram 5 às ~17 h; parte pode ser resposta dele, a conferir).
 - **O story, no Face:** 29/12, 21h03, 117 views, 107 pessoas; vence em 30/12, 21h03.
 
+## ★ 30/12/2026 ~09h07, os Insights da loteria (nora104) no Face, com ~12 h (2 prints, `MATERIAIS-PRINTS-METRICAS-30-12/loteria-face-insights-*.png`; anotado em 30/12/2026 ~09h09)
+| Por mil views | Loteria (~12 h) | Espelhado (~24 h 30) | Letras (~87 h) | Limão (~68 h) |
+|---|---|---|---|---|
+| Views | 51.985 | 102.305 | 95.713 | 77.389 |
+| Reações | 66 | 27 | 23 | 49 |
+| Comentários | 16 | 17 | 12 | 36 |
+| Compartilhamentos | 2,3 | 2,2 | 1,9 | 4,6 |
+| Cliques no post | 15 | 16 | 10 | 34 |
+| Seguidores | 11,0 | 5,8 | 5,1 | 9,1 |
+| Passou dos 3 s | 35,4% | 49,5% | 49,6% | 65,1% |
+| Chegou aos 20 s | 14,6% | 17,3% | 16,8% | 31,2% |
+| Chegou a 1 minuto | 9,7% | 7,6% | 6,6% | 15,6% |
+| Dos que chegaram aos 20 s, chegou a 1 minuto | 67% | 44% | 39% | 50% |
+| Mulheres (medido nas barras) | ~51% | ~63% | ~40% | ~95% |
+| 45+ | 77,4% | 84,7% | 92,6% | 89,1% |
+| EUA | 39,2% | 34,0% | 64,9% | 76,6% |
+- **O problema é o começo, não a copy:** a curva (`ler_curva.py`: 3 s 35%, 8 s 25%, 15 s 19%, 20 s 15%, a metade 14%, 1 minuto 10%) tem a forma HOOK, com a maior queda aos 0:02. Quem chega aos 20 s fica mais do que nos outros 3.
+- **O "sem hook" no Face:** as views são a favor, os 3 s não (35%, o mais baixo dos 4). As letras também começam falando e seguram 50%: o que pesa é a 1ª fala ("You're going to win the lottery"), e não só o hook mudo. Dedução minha, com 1 vídeo de cada.
+- **Os países:** EUA 39,2%, Austrália 21,9%, Reino Unido 13,6%, Canadá 8,4%, Nova Zelândia 4,6%, outros 12,2%. EUA, Austrália, Canadá e Nova Zelândia, onde a DM parece chegar, somam 74% (o espelhado, ~52%).
+- **A subida, medida no gráfico:** ~5 mil views até as ~3h50; depois ~10 mil às 4h50, ~21 mil às 5h50, ~35 mil às 6h50, ~50 mil às 7h50. **Dali em diante freou:** ~1 a 2 mil por hora (era ~14 mil). A venda das 04h52 saiu no começo da subida.
+- **A hora:** subiu de madrugada nos EUA (1h50 a 5h50 em Nova York) e de noite em Sydney (17h50 a 21h50), o que combina com os 22% da Austrália. O espelhado subiu das ~8h às ~12h, com os EUA acordando: pode vir outra onda, sem garantia.
+- **O que decide:** as 24 h, às 21h06 de 30/12, e o Tracker do dia fechado.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
