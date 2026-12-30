@@ -17503,3 +17503,27 @@ na tua pagina vc deixa só o tier 1 ou os 2?
 ```
 - **O erro (o aluno, ~16h56: "Minha conta nao parou de cair dps do domingo. Ela caiu ontem, lembra?"):** a versão das ~16h54 dizia "a minha parou de cair dps daquele domingo". Se ele já tiver mandado essa, vai só a linha certa em seguida.
 - **Próximas perguntas, na DM:** quantos créditos por vídeo no Avatar 3; o ★ 6, onde minera; o ★ 9 e o 9b, a legenda e o fixado; o ★ 13, o cenário e a roupa.
+
+## RECEBIDO (30/12/2026 ~18h10; Marcelo (marcelomasters), as respostas de 30/12 17h42 e 17h45 às de 28/12 ~02h09, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-marcelo-marcelomasters.txt`)
+- **Enviado (28/12 ~02h09), na versão do aluno, em 2 mensagens:** os 2 vídeos de 80 mil e as 8 vendas; "até cenario e roupa copiei kkkk"; se os que venderam foram no Avatar 3 e o macete para ficar real. (O começo e a hora não aparecem no print.)
+- **Recebido (17h42, a pergunta dele):** "Fala guizera desculpa a demora… / **como esta sendo seu processo man conseguindo vender no facebook ?**".
+- **Recebido (17h42, às vendas; relato de 1 pessoa, regra 1.9):** **"aqui foram 5 vendas irmao / foi 3 dias seguidos vendendo e parou agora"**.
+- **Recebido (17h42, à conta; o ★ 15):** **"eu acabei levando restriçao no insta e no face tambem / o insta nao aprovou o recurso / mais o facebook aprovou estou esperando agora voltar a conta"**.
+- **Recebido (17h45, ao HeyGen; o ★ 16):** **"foram no avatar 3 mesmo / tem um esquema de fazer no avatar 5 / avatar 4 *"** (corrigiu para o 4; não contou qual é o esquema).
+- **O que fica:** **5 vendas em 3 dias seguidos, com o Avatar 3, e parou; restrição no Insta (recurso negado) e no Face (recurso aprovado, esperando a conta voltar).** Não disse o motivo, nem se usa a DM automática.
+
+## SUGERIDO (30/12/2026 ~18h11; DM ao Marcelo (marcelomasters), a volta às de 30/12 17h42 e 17h45 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (3 mensagens, 7 linhas; à pergunta dele, as 17 vendas, todas do Face, e a loteria; à restrição, a queda de 29/12 e o motivo que apareceu na dele (o ★ 15); ao esquema do Avatar 4, o que o Chefinho contou, sem o nome: pedir ao suporte do HeyGen (o ★ 16); a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 8 `--manter` depois do alarme):**
+```
+>> como esta sendo seu processo man conseguindo vender no facebook ?
+fala marcelo, relaxa mano kkk
+to sim, ja deu 17 vendas e todas vieram do face
+o ultimo video bateu 58k la
+>> eu acabei levando restriçao no insta e no face tambem
+que merda mano, logo qnd tava vendendo
+a minha caiu de novo ontem, mas pedi analise e voltou
+na tua apareceu qual motivo?
+>> tem um esquema de fazer no avatar 5
+um parceiro falou que o 4 é so pedir no suporte do heygen, é esse?
+```
+- **Próximas perguntas, na DM:** o ★ 14 e o 17, se a DM automática estava ligada quando caiu; o ★ 18, os países (em 11/12, usava a restrição de país no Face); o ★ 4, o dinheiro na copy; quantas views e cliques deu o vídeo que vendeu.
