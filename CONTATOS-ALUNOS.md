@@ -17444,3 +17444,22 @@ e nas paginas vc deixa só o tier 1 ou os 2?
 ```
 - **Fica de fora, pela regra do canal (o 2t):** em 24/11 (10h24 a 10h50) ele contou no chat que chamou outro administrador "justamente para me blindar", e caíram uma Página e o perfil; o perfil voltou na hora. Em 21/12 09h44: "cai 2x por dia", a Página suspensa de recomendação, "estou com várias aqui assim".
 - **Próximas perguntas, na DM:** o ★ 9b (o texto do fixado); o ★ 9 (a legenda); o 2 (a conta presa em 100/200 views). Sem cobrar: se a conta do rateio já caiu.
+
+## RECEBIDO (30/12/2026 ~16h43; Ricardo Júnior (ricardo.junior09), a resposta de 28/12 15h13 à retomada de 28/12 ~03h14, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-ricardo-junior.txt`)
+- **Enviado (28/12 ~03h14):** a retomada (os 2 vídeos de 80 mil, as 8 vendas, o que mais ajuda o Avatar 3 a ficar real). O começo e a hora não aparecem no print.
+- **Recebido (15h13, a ir para o HeyGen; relato de 1 pessoa, regra 1.9; o ★ 16 e o 11):** "O Gustavo trouxe uma solução muito boa pra poucos vídeos. **Acho que dá pra usar o muse ali bem até decidir ir pro heygen hein** / Ainda mais tu que tá começando"; "se quiser testar, tenta dividir. Da pra logar em até 2 ips diferentes o heygen com avatar 3 / Mas ele tem um “limite” de uns 90 vídeos a cada 24 horas… / Hoje o heygen varia de R$400-430. 30’dias de conta mas só com 25 de garantia".
+- **Recebido (15h13, à qualidade; o ★ 16):** **"a qualidade depende de quantos elementos/objetos, se tem muita coisa em cima de mesa, na mão do avatar... o ângulo tmb / Os meus vídeos ficam bons, mas foram muitos testes até acertar kkkk / Ent os primeiros ali você vai sofrer. Mas quando acertar a geração de imagens, já era"**.
+- **O que fica:** **no Avatar 3, o que faz ficar real é a imagem: poucos objetos na mesa, nada na mão, e o ângulo; para poucos vídeos, ele ficaria no Muse.** A compra ou a divisão de conta é decisão do aluno.
+
+## SUGERIDO (30/12/2026 ~16h44; DM ao Ricardo Júnior (ricardo.junior09), a volta à de 28/12 15h13 (49 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 5 linhas; o 2h2, uma pergunta só, porque ele é do topo: o ângulo da imagem no Avatar 3 (o ★ 16); em troca, as 17 vendas, a loteria, feita toda no Flow, e o limão com a chave na mão; nada sobre comprar ou dividir conta; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> Acho que dá pra usar o muse ali bem até decidir ir pro heygen hein
+fala irmao, desculpa a demora kkk
+to no muse e no flow ainda, ja deu 17 vendas assim
+o ultimo video fiz todo no flow e bateu 58k no face
+>> Agora sobre a qualidade, varia muito. Pq a qualidade depende de quantos elementos/objetos, se tem muita coisa em cima de mesa, na mão do avatar... o ângulo tmb
+a minha segurava um limao com chave no video de 80k, no avatar 3 ia bugar kkk
+e o angulo, qual fica mais real? do peito pra cima ou mais afastado?
+```
+- **Próximas perguntas, na DM, uma por volta:** o ★ 17 (a DM ligada sem a Página cair; é o tema da aula dele); se o link vai na 1ª mensagem (sem resposta desde 23/12); o ★ 18, os países; o ★ 4, o dinheiro na copy.
