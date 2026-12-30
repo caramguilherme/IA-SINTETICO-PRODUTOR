@@ -17212,6 +17212,7 @@ no meu ultimo video o flow mudou a voz dela
 - **O que fica:** **perfil comprado e aquecido não deu view; as Páginas novas estão no perfil dele, com a DM ligada, e com ~20 posts nenhuma pegou; voltar às copys tradicionais não subiu a view.**
 
 ## SUGERIDO (30/12/2026 ~02h12; DM ao Felps, a volta à de 28/12 08h59 (41 h, com a desculpa); conta como enviada, o 2r)
+- **ENVIADA (30/12/2026 ~02h13, o aluno: "mandei pra todos eles"). A vez é da pessoa.**
 - **Sugerido (1 pergunta só, o 2h2: o ★ 16, se o Avatar 3 serve para começar conta nova; o plano das 5 avatares, que ele ainda não sabia; pelo Yago, 17/12, ele escala com o 4; escrita pelo 2m13; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
 ```
 >> Não coloco nenhum prompt mano
@@ -17223,6 +17224,7 @@ pra começar conta nova, o avatar 3 ja serve ou vc iria direto no 4?
 - **Próximas perguntas, na DM:** de onde ele tira os hooks que troca (sem resposta desde 21/12 18h23).
 
 ## SUGERIDO (30/12/2026 ~02h12; DM ao Baran (baran.1), a volta à de 30/12 01h25 (menos de 1 h, sem a desculpa); conta como enviada, o 2r)
+- **ENVIADA (30/12/2026 ~02h13, o aluno: "mandei pra todos eles"). A vez é da pessoa.**
 - **Sugerido (1 pergunta só, o 2h2: se a mesma copy sai no mesmo dia em todas as avatares, que é o que decide a agenda das 5; escrita pelo 2m13; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
 ```
 >> eu uso o mesmo em todos, só que as vozes ficam diferentes pq espelho a voz de cada avatar
@@ -17233,6 +17235,7 @@ ai a msm copy sai em todas no msm dia ou vc espaça?
 - **Próximas perguntas, na DM:** o ★ 9 (a legenda no Insta); se o Avatar 4 chega perto do Flow. Não repetir de onde vem o áudio base.
 
 ## SUGERIDO (30/12/2026 ~02h12; DM ao Caio1094 (caio1094_62164), a volta às de 28/12 09h24 a 09h26 (41 h, com a desculpa); conta como enviada, o 2r)
+- **ENVIADA (30/12/2026 ~02h13, o aluno: "mandei pra todos eles"). A vez é da pessoa.**
 - **Sugerido (a pergunta dele, o motivo das 3 quedas, respondida pelos prints de 25 a 27/12, `MATERIAIS-PRINTS-CONTA-25-12/LEIA.md`: 25/12, a Página, "bullying and harassment"; 26 e 27/12, o perfil, "integridade da conta"; os 20 posts dele contra os 117 do Face da Nora antes de 25/12; o ★ 16; escrita pelo 2m13; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
 ```
 >> Qual erro q deu na página pra liberar?
