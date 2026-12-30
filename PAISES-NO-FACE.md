@@ -47,7 +47,7 @@ marcelomasters (11/12), Vitor Kretzer (30/10), Stefany [MVM] (08/12), Mateus (20
 2. **Fechar depois de abrir derruba as views:** o Joao Paulo, o Chefinho e o Mateus (o dele voltou no 2º vídeo). Contra: o Herick faz isso de propósito e diz que funciona.
 3. **Aberta ao mundo viraliza mais e vende menos por view** (o Joao Paulo, o conhecido do Marcus). Contra: o briza, 70% EUA e entre os que mais vendem.
 4. **O tier 2 mexe na DM automática:** some (a Juliana, a Teffynha, a MJ COMPANY, "não sempre") ou não chega na Europa (o Jean Lucas, a Nora).
-5. **Para as Páginas das 4 avatares novas (minha sugestão, espera o ok do aluno):** só os 6 do tier 1 desde o 1º dia, para não ter de mudar depois.
+5. **Para as Páginas das 4 avatares novas (minha sugestão; o aluno, 30/12/2026 ~10h23: "nao sei"):** só os 6 do tier 1 desde o 1º dia, para não ter de mudar depois.
 
 ## Para quem falta perguntar (vendem ou postam no Face; na próxima volta de cada um, 1 pergunta)
 - **Primeiro:** Felps, Isadora, Vinicius B, marcelomasters, Vitor Kretzer, Yago Huann (ele mesmo perguntou isso no chat, 23/12 14h27).

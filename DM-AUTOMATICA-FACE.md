@@ -277,7 +277,12 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 
 If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - **Quantos sobram:** 213 pessoas sem mensagem nenhuma, 139 que escreveram a palavra e 74 que não. No clique de hoje, as 139 dariam ~27 cliques.
-- **As palavras da "amen" (opcional, 1 minuto):** a automação aceita a palavra no meio da frase ("Amen thank you lord" recebeu), então "amen.", "amen!", "amen 🙏", "amen amen" e "yes amen" sobram. No lugar: claim, accept, receive, received, claiming. Pegaria ~30 das 74.
+- **★ As palavras da "amen", a lista nova (30/12/2026 ~10h23; o aluno: "nao tem como adicionar a letra a? ai todo mundo que escrever algo com o a, receberia"; opcional, 1 minuto):**
+  - **A automação pega a palavra como pedaço, e não só solta.** Das 05h24 em diante (sem mensagem à mão), com a palavra sozinha, 303 de 385 receberam (79%); no meio da frase, 122 de 157 (78%); colada em outra coisa ("222Amen", "❤️amen7777"), 2 de 3; sem palavra nenhuma, 1 de 82. Então a letra "a" funcionaria. A Maraisa Pinheiro faz isso (DM, 12/12 09h40: "é so configurar pelas letras do alfabeto e os numeros, assim dispara para qualquer comentario"), e a Juliana Kli, com os números (chat, 09/12 17h45: "eu coloco assim 1,2,3,4,5,6,7,8,9,0 pega todos os numeros").
+  - **O ganho é pequeno:** só 73 das 803 pessoas não escreveram palavra nenhuma e ficaram sem mensagem. A letra "a" pega 50 delas; as palavras certas, 48. O que só a letra pega: "get a job", "are you sure… you are not Jesus", "I am a man", "we don't have lottery". No clique de hoje (20 a cada 100), ~10 cliques a cada 800 comentários.
+  - **As 10 palavras para pôr na "amen":** amen | ameen | amén | claim | accept | receive | yes | thank | manifest | 1111. (As de hoje sobram, porque "amen" já pega "amen!", "amen 🙏" e "yes amen".) **E a 1ª linha da mensagem:** "[NOME], I saw your comment 🙏" no lugar de "[NOME], your amen was received 🙏", para servir a quem escreveu outra coisa. Vale só para comentário novo.
+  - **A perda maior é outra:** 139 escreveram a palavra e não receberam; nenhuma palavra resolve. A Europa explica uma parte; o Gustavo dá outra (a mentoria de 12/10, 0:39:39: "não entrega pra todo mundo que comenta, porque chega um momento que é muito comentário… o próprio meta tem uma trava contra isso pra não virar spam").
+  - **Estado:** sugerida, espera o aluno fazer.
 - **A base para comparar:** 837 comentários na loteria às ~09h34 e 112 cliques às 08h41 (o Tracker do dia); falta o Tracker da hora da troca.
 - **Como medir:** a hora da troca, o Tracker nela e os cliques a cada 100 comentários novos; e o próximo vídeo, que já sai com o texto que combina.
 
