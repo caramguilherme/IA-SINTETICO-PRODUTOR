@@ -17193,3 +17193,56 @@ no meu ultimo video o flow mudou a voz dela
 ```
 - **Fica sem resposta, de propósito:** "eu faço inteiro mesmo" (fecha sozinha).
 - **Próximas perguntas, na DM:** o ★ 4 (o dinheiro na copy) e o ★ 9 (a legenda).
+
+## RECEBIDO (30/12/2026 ~02h07; Felps, a resposta de 28/12 08h59 à retomada de 28/12 03h13, do print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-felps.txt`)
+- **Enviado (28/12 03h13):** a retomada de ~03h08, igual.
+- **Recebido (08h59, ao prompt de movimento no HeyGen; relato de 1 pessoa, regra 1.9; top 3 em comissão; o ★ 16):** "Não coloco nenhum prompt mano / Nem precisa ficar muito preocupado com isso". **A vez é do aluno.**
+- **O que fica:** **no HeyGen, só a imagem e a voz, sem prompt de movimento.** Sem resposta desde 21/12 18h23: de onde ele tira os hooks que troca.
+
+## RECEBIDO (30/12/2026 ~02h08; Baran (baran.1), a resposta de 30/12 01h25 à volta de 01h23, do print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-baran-c.txt`)
+- **Enviado (01h23), na versão do aluno:** se é o mesmo áudio em todas as avatares, com "ou isso tanto faz?" no fim.
+- **Recebido (01h25; relato de 1 pessoa, regra 1.9; o ★ 16):** "eu uso o mesmo em todos, só que as vozes ficam diferentes pq espelho a voz de cada avatar". **A vez é do aluno.**
+- **O que fica:** **1 áudio para todas as avatares, com a voz de cada uma espelhada.** De onde vem o áudio base, não disse (perguntado em 30/12 01h03; não repetir).
+
+## RECEBIDO (30/12/2026 ~02h09; Caio1094, as respostas de 28/12 09h24 a 09h26 às de 28/12 01h57 e 01h58, dos 2 prints do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-caio1094.txt`)
+- **Enviado (28/12 01h57 e 01h58), na versão do aluno:** o caso dele inteiro ("aquele de 3,3k foi pra 75k e outro fez 88k no face / deu 8 vendas no fds / mas liguei a dm automatica dia 25, e caiu a pagina, meu face e meu insta 3 dias seguidos / voltou tudo no msm dia, dps de pedir analise") e as 2 perguntas.
+- **Recebido (09h24, às quedas):** "Caramba mano / Pior q fica num looping as vezes a cada 24h caindo / **Qual erro q deu na página pra liberar?**" (pergunta dele, a responder).
+- **Recebido (09h25, à DM automática na Página nova; relato de 1 pessoa, regra 1.9; os ★ 14, 15 e 17):** "Eu liguei sim / Mas tá bem fraco a nova página / Eu comprei um perfil, aqueci mas não ia.. não dava view / Ai mandei minhas página banida pra um outro perfil / E criei novas páginas no meu perfil que ia bem / Ai subind dnv / 15-20 posts só / Nenhum viral / Axo q o começo no face eh triste mesmo n".
+- **Recebido (09h26, a se a view subiu com as tradicionais):** "Não mano.. tá bem ruim o face, não sei se precisa pegar tração a pagina pq só tem 20 post / Mas tá fraco de view / 100 seguidor só / As antigas uma tinha 30k e a outra 20". **A vez é do aluno.**
+- **O que fica:** **perfil comprado e aquecido não deu view; as Páginas novas estão no perfil dele, com a DM ligada, e com ~20 posts nenhuma pegou; voltar às copys tradicionais não subiu a view.**
+
+## SUGERIDO (30/12/2026 ~02h12; DM ao Felps, a volta à de 28/12 08h59 (41 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 pergunta só, o 2h2: o ★ 16, se o Avatar 3 serve para começar conta nova; o plano das 5 avatares, que ele ainda não sabia; pelo Yago, 17/12, ele escala com o 4; escrita pelo 2m13; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> Não coloco nenhum prompt mano
+salve irmao, desculpa a demora kkk
+boa, uma coisa a menos pra quebrar a cabeça
+vou criar 5 avatar novo agr
+pra começar conta nova, o avatar 3 ja serve ou vc iria direto no 4?
+```
+- **Próximas perguntas, na DM:** de onde ele tira os hooks que troca (sem resposta desde 21/12 18h23).
+
+## SUGERIDO (30/12/2026 ~02h12; DM ao Baran (baran.1), a volta à de 30/12 01h25 (menos de 1 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 pergunta só, o 2h2: se a mesma copy sai no mesmo dia em todas as avatares, que é o que decide a agenda das 5; escrita pelo 2m13; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> eu uso o mesmo em todos, só que as vozes ficam diferentes pq espelho a voz de cada avatar
+boa demais, um audio so serve pra todas
+vou fazer assim qnd subir as outras
+ai a msm copy sai em todas no msm dia ou vc espaça?
+```
+- **Próximas perguntas, na DM:** o ★ 9 (a legenda no Insta); se o Avatar 4 chega perto do Flow. Não repetir de onde vem o áudio base.
+
+## SUGERIDO (30/12/2026 ~02h12; DM ao Caio1094 (caio1094_62164), a volta às de 28/12 09h24 a 09h26 (41 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (a pergunta dele, o motivo das 3 quedas, respondida pelos prints de 25 a 27/12, `MATERIAIS-PRINTS-CONTA-25-12/LEIA.md`: 25/12, a Página, "bullying and harassment"; 26 e 27/12, o perfil, "integridade da conta"; os 20 posts dele contra os 117 do Face da Nora antes de 25/12; o ★ 16; escrita pelo 2m13; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> Qual erro q deu na página pra liberar?
+fala irmao, foi mal a demora kkk
+na pagina foi bullying e assedio, no 1º dia
+nos outros 2 foi no meu perfil, integridade da conta
+>> Não mano.. tá bem ruim o face, não sei se precisa pegar tração a pagina pq só tem 20 post
+20 é pouco ainda, aqui foram mais de 100 posts ate um bombar
+vou criar 5 avatar novo agr
+vc roda no heygen tb? se sim, avatar 3 ou 4?
+```
+- **Fica sem resposta, de propósito:** as Páginas banidas mandadas para outro perfil (no grupo, 29/12 20h26, ele já disse o porquê: "Já joguei pra um perfil lixo pq postar não compensa"); "Axo q o começo no face eh triste mesmo n".
+- **Próximas perguntas, na DM:** o ★ 9b (o texto do fixado).

@@ -59,6 +59,8 @@ O aluno: "temos que descobrir os macetes do avatar 3, dicas pra uma qualidade bo
 **De 28/12/2026, mandado em 30/12 (registrado em 30/12/2026 ~01h56; cada um é relato de 1 pessoa):**
 - **O Vitor Kretzer** (roda vários avatares; DM, 08h31 e 08h32): o que deixa real é "a imagem e a voz, e o estilo do avatar que voce faz ser uma pessoa comum"; clona a voz que o próprio Flow cria para o avatar; roda a fala inteira, "não ligo muito pra isso não". Com o briza, são 2 que não quebram.
 - **O Lucas Dusi** (DM, 07h50): testou e acha a qualidade "mto baixa"; para ele, "no mínimo avatar 4".
+- **O Felps** (DM, 28/12 08h59; registrado em 30/12/2026 ~02h07): não põe prompt de movimento nenhum no avatar; "nem precisa ficar muito preocupado com isso". Pelo Yago (áudio de 17/12 16h52), ele escala com o Avatar 4; se o 3 serve para começar conta nova, perguntado a ele em 30/12/2026.
+- **O Baran** (DM, 30/12 01h25; registrado em 30/12/2026 ~02h08): **um áudio só para todas as avatares**; a voz sai diferente em cada uma porque ele espelha a voz de cada avatar.
 
 ## 7. Os macetes que já estavam no Discord (achados em 28/12/2026 ~02h43, pela pergunta do aluno; cada um é relato de 1 pessoa, regra 1.9; nenhum testado na Nora)
 - **Quebrar a fala em partes curtas, para não repetir o movimento:** o Marcos Daniel (#chat-appyon, 16/12 22h13): "dividir o áudio em partes de 30s, aí nunca vai ficar estranho"; o Joao Paulo (#chat-appyon, 17/12 18h16): "Flow é só pre hook, o corpo quebra takes de 20 segundos e adiciona os angulos la nas transições, vai melhorar no heygen". O Joao Paulo juntou isso com o corte e a edição do GS Focus Hub: "melhorou a produção do avatar 3 aqui em 1000000%" (17/12 15h34); em 17/12 15h33, voltou para o Flow + HeyGen.
