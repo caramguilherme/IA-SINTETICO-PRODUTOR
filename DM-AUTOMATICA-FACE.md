@@ -115,7 +115,7 @@ O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA
 | Quem | O que faz ou disse |
 |---|---|
 | briza | a do Business Suite; "aqui eu uso e nunca caiu" (chat-appyon, 11/12 14h39); a Página no perfil pessoal; em 09/12 levou 1 restrição só de DM, numa noite em que bombou |
-| Thiago | só com a palavra certa ("222"), o link na 1ª mensagem; nenhuma restrição (DM, 23/12) |
+| Thiago | só com a palavra certa ("222"), o link na 1ª mensagem; nenhuma restrição (DM, 23/12); **3 meses ligada desde o começo, nunca caiu, a Página no perfil pessoal e o texto sempre o mesmo (DM, 28/12 10h14)** |
 | Pedro⚡ | a da Meta, sem restrição por ela; é de onde vem mais clique (DM, 23/12) |
 | Lívia | sem falar de dinheiro na mensagem; só pediu para confirmar a identidade (DM, 22/12) |
 | Castanho | o link na 1ª mensagem, encurtado; só "pedido de verificação de id" (DM, 23/12) |

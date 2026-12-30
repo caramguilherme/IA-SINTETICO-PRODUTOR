@@ -17335,3 +17335,25 @@ ja deu 16 vendas aqui, hj sairam 3
 esse tratamento da imagem no claude, vc usa um prompt pronto?
 ```
 - **Próximas perguntas, na DM:** o curto que entrega e o de venda que não (sem resposta desde 24/12); o ★ 9, a legenda no Insta; se já aqueceu a Página nova do Face.
+
+## RECEBIDO (30/12/2026 ~15h45; Thiago (thiagomachado7196), as respostas de 28/12 10h13 a 10h15 às de 28/12 02h18 e 02h19, em 2 prints do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-thiago.txt`)
+- **Enviado (28/12 02h18 e 02h19), em 2 mensagens:** os 2 vídeos de 80 mil e as 8 vendas; as 3 quedas com a DM automática ligada; se a Página está no perfil pessoal e se o texto da DM muda por vídeo.
+- **Recebido (10h13, aos 2 vídeos de 80 mil):** "parabéns irmão / vai voar agr / fazer o básico q da certo".
+- **Recebido (10h14, às quedas com a DM automática; relato de 1 pessoa, regra 1.9; os ★ 14, 15 e 17):** **"em 3 meses que estou rodando, desde o começo com DM automatica / nunca caiu aqui / e nem deu restrição"**.
+- **Recebido (10h14, a se o texto da DM muda por vídeo; o ★ 17):** **"sempre o mesmo"**.
+- **Recebido (10h15, a onde está a Página; o ★ 15):** **"pessoal mesmo"**.
+- **O que fica:** **3 meses com a DM automática ligada, a Página no perfil pessoal e o mesmo texto em todo vídeo, sem queda nem restrição.** É o mesmo arranjo do aluno (o perfil pessoal, o texto fixo). O que o dele diz, ele ainda não contou.
+
+## SUGERIDO (30/12/2026 ~15h46; DM ao Thiago (thiagomachado7196), a volta às de 28/12 10h13 a 10h15 (54 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 7 linhas; as 16 vendas; a Página de pé desde domingo, 27/12, com a DM ligada; o ★ 18, com o caso do aluno inteiro: os 2 tiers desde 28/12, as vendas da Suécia (28/12) e da Espanha (30/12) e a DM automática que não chega na Europa (o Jean Lucas, 29/12); escrita pelo 2m13; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 6 `--manter` depois do alarme):**
+```
+>> parabéns irmão
+opa mano, desculpa a demora kkk
+ja deu 16 vendas aqui, hj sairam 3
+>> nunca caiu aqui
+3 meses é brabo, a minha nao caiu mais dps de domingo
+abri a pagina pro tier 2, saiu venda da espanha e da suecia
+mas a dm automatica nao chega na europa
+na tua vc deixa só o tier 1 ou os 2?
+```
+- **Próximas perguntas, na DM:** o ★ 9b, o texto do link no comentário de cada vídeo; de cada 10 que comentam, quantos clicam no link da DM (sem resposta desde 23/12); o ★ 9, a legenda.
