@@ -17008,3 +17008,23 @@ e vc ainda ta com aquela copy que vendia ou ja trocou?
 quem fez 1k num dia faz de novo, logo volta
 ```
 - **Próximas perguntas, na DM:** o dinheiro na copy (o ★ 4, sem resposta desde 22/12), o ★ 9 e o 9b (a legenda e o fixado).
+
+## RECEBIDO (30/12/2026 ~01h16; joaozmp, as respostas de 28/12 07h12 à retomada de 02h58, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-joaozmp.txt`)
+- **Enviado (28/12 02h58):** a retomada sugerida, igual. A pergunta da promessa de dinheiro nas copys dos perfis do Face que caíram segue sem resposta dele.
+- **Recebido (07h12, aos 2 vídeos de 80 mil e às 8 vendas):** "boa irmão".
+- **Recebido (07h12, a quebrar a fala em partes de ~30 s; relato de 1 pessoa, regra 1.9):** "mano / nunca vi isso nao / nem sabia q tinha como".
+- **Recebido (07h12, ao macete da imagem ou da voz, o ★ 16):** "eu uso o elevenlabs v4". **A vez é do aluno.**
+- **O que fica:** **no HeyGen, a voz dele vem do ElevenLabs v4**, e ele manda a fala inteira, sem quebrar; da imagem, não falou.
+
+## SUGERIDO (30/12/2026 ~01h17; DM ao joaozmp, a volta às de 28/12 07h12 (42 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (ao "nem sabia q tinha como", o jeito de quebrar a fala, em troca, sem o nome de quem contou (o Marcos Daniel e o Joao Paulo, no #chat-appyon de 16 e 17/12); e o ★ 16, a voz e a foto base; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> nem sabia q tinha como
+salve irmao, desculpa a demora kkk
+da sim, vc gera a fala em pedaços de 20/30s, cada um com um angulo diferente da avatar, e junta na ediçao
+ainda nao testei, mas quem faz fala que fica bem melhor
+>> eu uso o elevenlabs v4
+boa, e a voz la vc clonou de algum video ou pegou uma pronta?
+e na foto da avatar, vc deixa a boca fechada ou meio aberta?
+```
+- **Próximas perguntas, na DM:** a DM automática no Insta e o dinheiro na copy dos perfis do Face que caíram (as 2 sem resposta desde 22/12; não repetir igual).
