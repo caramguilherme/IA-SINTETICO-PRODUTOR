@@ -466,7 +466,7 @@ I truly hope things get lighter for you soon. Take good care of yourself ✨
 That's completely okay, [nome] 💜 You don't have to pay for anything.
 What you already saw in your reading is yours to keep, and if one day you want to come back to it, you know where to find me ✨
 I hope 2027 brings you lighter days. Take good care of yourself 💜
-(O aluno, 30/12/2026 ~14h27: "falar que ta com oferta especial, convencer ela a comprar". Não entregue: não há oferta especial, e ela disse que não tem dinheiro. O preço também não entra, pela 2.2.)
+(O aluno, 30/12/2026 ~14h27: "falar que ta com oferta especial, convencer ela a comprar". Não entregue: ela disse que não tem dinheiro, e não há oferta que a gente possa prometer. O que existe é o downsell do próprio funil: no cartão que não passa no valor cheio, ele cobra a metade (o `COMUNIDADE`, "Venda de US$ 7 = downsell": relatos de alunos, com a explicação do Gustavo repassada por um deles); quem decide é a página, não a mensagem. O preço não entra, pela 2.2.)
 
 **10b. Elogia a aparência da Nora ou fala com ela como se fosse uma mulher de verdade (sugerida em 27/12/2026 ~21h48, sem link; a decisão do link é do aluno):**
 Thank you, [nome], that's very kind of you 💜
