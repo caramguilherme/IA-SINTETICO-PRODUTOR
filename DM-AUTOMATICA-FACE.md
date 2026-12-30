@@ -447,6 +447,12 @@ If you stopped before the end, or want to see it again, it's right here 👇
 LINK
 The most important part comes last ✨
 
+**9f. Contou o que mais bateu na leitura (sugerida em 30/12/2026 ~14h18; a mesma pessoa da 9e respondeu: "Each card and what it represented. The angel numbers. The fact that I feel like I'm reliving things that already happened…"; são as cartas, os números, aos 4:12, e o déjà vu do vídeo, então ela viu pelo menos até ali; o botão só aparece aos 16:00):**
+I love that you noticed all of that, [nome] 💜 The cards, the angel numbers, that feeling of reliving a moment. The reading puts them together.
+Did you get to the end of the video? That's where she shows how to have a guide with you day by day in 2027 👇
+LINK
+That last part is paid and totally optional, so only if it feels right to you ✨
+
 **10. Disse que não tem dinheiro (sem link):**
 I'm sorry things are tight right now 💜 I truly hope they get lighter for you soon.
 Take good care of yourself.
