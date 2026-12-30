@@ -50,3 +50,4 @@
 ## Dos testes nossos
 
 - **O Krea, para dar cara de foto de verdade a uma imagem** (28/12/2026 ~01h30; a dica do th; os 2 testes no G2 da `FILA`): serve quando uma imagem da Nora sair com pele lisa, de plástico; numa imagem que já é boa, ele apaga as sardas e o tricô. **Os ajustes do 2º teste, o melhor:** Enhancer, modelo Krea Enhance, 2x, sem prompt, AI Strength 3%, Resemblance 70%, Clarity 0%, Sharpness no mínimo, Match Color ligado; 12 unidades por uso. Depois, comparar com a de antes pelas sardas, pela íris e pela roupa.
+- **A monetização do Face (30/12/2026 ~12h01):** a Página da Nora passou a "Qualificado". Pode servir quando a Página não estiver mais no perfil pessoal dele, ou quando houver outra Página de pé; hoje fica desligada (o `FATOS`, "Status da Página").
