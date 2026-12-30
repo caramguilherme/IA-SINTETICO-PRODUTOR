@@ -1753,6 +1753,12 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **29/12 fechou em 64 cliques, 4 checkouts e 0 vendas** (às ~18h, 53, 2 e 0).
 - **1 checkout a cada 34 cliques** nos 5 dias (hoje, 1 a cada 28); a régua dos alunos é ~20.
 
+## ★ 30/12/2026 08h41, o painel: a 15ª venda, 2 no dia (04h52 e 08h39), e o GMV do prêmio em US$ 545,49 (colado pelo aluno, `MATERIAIS-PRINTS-METRICAS-30-12/vendas-7-dias-e-painel-0841.md`; anotado em 30/12/2026 ~08h45)
+- **112 cliques, 5 checkouts e 2 vendas**, tudo do Face: 56 cliques por venda. R$ 77,68 e R$ 78,32; uma do Reino Unido e uma dos Estados Unidos (o painel não diz qual é qual).
+- **Os 5 dias (26 a 30/12):** 1.931 cliques, 57 checkouts, 14 vendas: 138 cliques por venda. **Com a de 25/11, 15 no total, e R$ 1.165,15 de comissão** com a renovação.
+- **A de 04h52 saiu ~3 h 45 depois de a loteria entrar.** Reforça a suspeita; a prova é o print da Biblioteca.
+- **O prêmio:** faltam US$ 4.454,51 para os AirPods 4; na média de hoje (~US$ 36 de GMV por venda), umas 122 vendas.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

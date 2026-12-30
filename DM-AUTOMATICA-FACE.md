@@ -224,6 +224,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 | Checkouts por venda | 3,9 | 6,5 |
 - A mensagem leva ao clique; o clique vira checkout igual. A diferença está depois do checkout, na tela de compra, e cabe no acaso: 2 vendas ou menos em 13 checkouts, ~32% das vezes; 1 ou menos em 8, ~35%.
 - **Hoje a "222" nem é a principal suspeita:** a loteria pede "amen", que tem outra automação e outro texto.
+- **30/12/2026 ~08h45, com a 15ª venda (08h39):** desde a troca, 446 cliques, 14 checkouts e 3 vendas: 1 venda a cada 4,7 checkouts (antes, 3,9) e a cada 149 cliques (antes, 135). Quase igual.
 - **A régua:** aos 25 checkouts desde a troca, com 2 vendas ou menos (~3% ao acaso), voltar ao texto antigo.
 
 **28/12/2026 ~09h52, o texto novo da "222". [TROCADO: 28/12/2026 ~10h46, o aluno colou a tela inteira, e eu conferi: ativado, só o Messenger, as 10 palavras com "2 2", o texto e o link iguais, a mídia e a resposta ao comentário vazias; a tela conta 399 letras, que batem com o nome automático e não com "Guilherme" digitado (dedução pela conta). Na tela aparece um espaço antes da 1ª vírgula, que sai na mensagem de verdade (visto na "amen" às ~10h55)]** (de onde veio: `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md`; serve às letras, ao espelhado e ao limão):
