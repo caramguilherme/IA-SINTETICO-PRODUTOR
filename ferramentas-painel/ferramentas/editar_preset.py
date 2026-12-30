@@ -264,6 +264,10 @@ def blocos(ws, n):
 def main():
     os.nice(10)
     ap = argparse.ArgumentParser(); ap.add_argument('pedido'); ap.add_argument('--amostra'); ap.add_argument('--fontes'); ap.add_argument('--modelo', default='assemblyai'); o = ap.parse_args()
+    sys.path.insert(0, os.path.dirname(AQUI))  # 30/12/2026: o documento da edição lido inteiro antes, pela prova do registro da sessão
+    import lido_inteiro
+    if f := lido_inteiro.falta(lido_inteiro.EDICAO, horas=24):
+        sys.exit('TRAVA DA LEITURA DA EDIÇÃO: leia inteiro com o Read e rode de novo. ' + '; '.join(f))
     P = json.load(open(o.pedido, encoding='utf-8')); C = json.load(open(os.path.join(AQUI, 'presets', P.get('preset', 'nora') + '.json'), encoding='utf-8'))
     for k, v in P.get('mudar', {}).items(): C[k].update(v)
     W, H = C['tela']['largura'], C['tela']['altura']; out = P['saida']; tmp = os.path.join(out, 'trabalho'); os.makedirs(tmp, exist_ok=True)

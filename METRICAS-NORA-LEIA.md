@@ -1741,6 +1741,18 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 ## 29/12/2026 ~18h, o Tracker contado pelo aluno no grupo (G3012; anotado em 30/12/2026 ~01h39)
 - **53 cliques, 2 checkouts e 0 vendas até ~18h** (às 12h53, eram 36, 2 e 0). Em 28/12, o dia inteiro deu 419, 11 e 4. O dia caiu junto com os 2 vídeos fortes, que frearam; o limão espelhado não pegou (278 views em ~17 h).
 
+## ★ 30/12/2026 ~08h26, o Tracker: a 14ª venda, e 110 cliques até as 8h26, mais que o dia inteiro de ontem (2 prints, `MATERIAIS-PRINTS-METRICAS-30-12/`; anotado em 30/12/2026 ~08h29)
+| | Sáb. 26/12 | Dom. 27/12 | Seg. 28/12 | Ter. 29/12 | Qua. 30/12, até ~08h26 | Os 5 dias |
+|---|---|---|---|---|---|---|
+| Cliques | 1.193 | 143 | 419 | 64 | 110 | 1.929 |
+| Checkouts | 35 | 2 | 11 | 4 | 4 | 56 |
+| Vendas | 7 | 1 | 4 | 0 | 1 | 13 |
+| Cliques por venda | 170 | 143 | 105 | – | 110 | 148 |
+- **14 no total**, com a de 25/11. A hora, o valor e a rede da venda: a conferir na lista da Appyon.
+- **O que mudou de ontem para hoje:** a loteria (o nora104, sem o hook mudo) entrou à ~1h06. É a suspeita, sem prova: o Tracker não diz o vídeo, e falta o print da Biblioteca.
+- **29/12 fechou em 64 cliques, 4 checkouts e 0 vendas** (às ~18h, 53, 2 e 0).
+- **1 checkout a cada 34 cliques** nos 5 dias (hoje, 1 a cada 28); a régua dos alunos é ~20.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

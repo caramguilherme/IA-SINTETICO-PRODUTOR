@@ -368,35 +368,33 @@ def discord_da_pessoa(ficha):
     return out
 
 
-def leitura_do_discord(nome, ficha, saida, dado, agora, registro):
-    """(ok, aviso). 30/12/2026 ~02h40 (o aluno: "e pq a gente le o resumo da conversa com o caio, e nao a conversa toda?"): a regra já mandava ler a
-    ficha inteira, e nada cobrava; eu lia a DM inteira e, do Discord, só o resumo. O que a pessoa escreveu lá vai num arquivo só, com código em 3
-    partes; lido uma vez, vale 7 dias, ou até ela escrever algo novo (uma leitura nova do Discord), quando o código muda."""
+DISCORD_GRANDE = 40_000
+
+
+def leitura_do_discord(nome, ficha, saida, agora, registro, falta):
+    """(ok, aviso). 30/12/2026 (o aluno: "e pq a gente le o resumo da conversa com o caio, e nao a conversa toda?"; "precisa ter algo que te obrigue
+    sim"): tudo o que a pessoa escreveu no Discord vai num arquivo só, e a volta só passa com ele lido inteiro, pela prova do lido_inteiro.py (o
+    registro da sessão), de novo a cada compactação. Só quem escreveu muito (mais de 40 KB: o briza, o Yago…) vale 7 dias, ou até escrever algo novo."""
     import datetime, hashlib, json
     falas = discord_da_pessoa(ficha)
     if not falas:
         return True, 'discord: nada escrito por essa pessoa nas leituras'
-    c = hashlib.sha1('\n'.join(falas).encode()).hexdigest()[:9]
+    c, chave = hashlib.sha1('\n'.join(falas).encode()).hexdigest()[:9], os.path.basename(ficha)[:-3]
+    arq = os.path.join(saida, f'discord-{chave}.md')
+    open(arq, 'w', encoding='utf-8').write(f'# Tudo o que {nome} escreveu no Discord ({len(falas)} mensagens)\n\n' + '\n'.join(falas) + '\n')
     try:
         reg = json.load(open(registro, encoding='utf-8'))
     except Exception:
         reg = {}
-    chave = os.path.basename(ficha)[:-3]
-    r = reg.get(chave, {})
-    if dado.strip().lower() == c:
+    f = falta([arq])
+    if not f:
         reg[chave] = {'codigo': c, 'quando': agora.isoformat()}
         json.dump(reg, open(registro, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        return True, f'discord: as {len(falas)} mensagens lidas (o código confere)'
-    if r.get('codigo') == c and (agora - datetime.datetime.fromisoformat(r['quando'])).days < DIAS_DISCORD:
+        return True, f'discord: as {len(falas)} mensagens lidas (provado pelo registro da sessão)'
+    r, kb = reg.get(chave, {}), os.path.getsize(arq)
+    if kb > DISCORD_GRANDE and r.get('codigo') == c and (agora - datetime.datetime.fromisoformat(r['quando'])).days < DIAS_DISCORD:
         return True, f'discord: as {len(falas)} mensagens já lidas em {r["quando"][:16]}, e nada novo desde então'
-    arq = os.path.join(saida, f'discord-{chave}.md')
-    ls, n = [f'# Tudo o que {nome} escreveu no Discord ({len(falas)} mensagens)', ''] + falas, len(falas)
-    ls.insert(2 + (2 * n) // 3, f'[CÓDIGO DO DISCORD, parte 2 de 3: {c[3:6]}]')
-    ls.insert(2 + n // 3, f'[CÓDIGO DO DISCORD, parte 1 de 3: {c[:3]}]')
-    ls.append(f'[CÓDIGO DO DISCORD, parte 3 de 3: {c[6:]}] (a volta passa com --discord <parte1><parte2><parte3>)')
-    open(arq, 'w', encoding='utf-8').write('\n'.join(ls) + '\n')
-    return False, (f'TRAVA DO DISCORD: leia inteiro, com o Read, tudo o que "{nome}" escreveu no Discord ({arq}, {n} mensagens, {os.path.getsize(arq) // 1000} KB) '
-                   'e rode de novo com --discord <parte1><parte2><parte3>.' + (' O código dado não confere.' if dado else ''))
+    return False, f'TRAVA DO DISCORD: leia inteiro, com o Read, tudo o que "{nome}" escreveu no Discord ({max(1, kb // 1000)} KB) e rode de novo. {f[0]}'
 
 
 def main():
@@ -600,9 +598,14 @@ def main():
                  'ela tem um código de leitura em 3 partes espalhadas pelo texto. Rode de novo com --li <parte1><parte2><parte3>. '
                  + ('O código dado não confere (a conversa mudou ou faltou uma parte).' if li else ''))
     print('leitura: a conversa inteira foi lida (o código confere)')
-    ok_d, aviso_d = leitura_do_discord(nome, os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md'), saida,
-                                       a[a.index('--discord') + 1] if '--discord' in a and a.index('--discord') + 1 < len(a) else '',
-                                       agora_brt(), os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.discord-lido.json'))
+    # 30/12/2026: o código acima passa de uma conversa para a outra no resumo da compactação; a prova é o que apareceu para mim desde a última.
+    import lido_inteiro as li_
+    f_ = li_.falta([arq])
+    if f_:
+        sys.exit(f'TRAVA DA LEITURA (a prova): desde a última compactação eu não li a conversa inteira de "{nome}". Leia com o Read e rode de novo. {f_[0]}')
+    print('leitura: provada pelo registro da sessão')
+    ok_d, aviso_d = leitura_do_discord(nome, os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md'), saida, agora_brt(),
+                                       os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.discord-lido.json'), li_.falta)
     if not ok_d:
         sys.exit(aviso_d)
     print(aviso_d)
@@ -621,6 +624,9 @@ def main():
         if ass.strip().lower() != reg['codigo']:
             sys.exit(f'TRAVA DO ASSUNTO: leia inteiro o assunto-{fa.slug(nome)}.md (o código está em 2 partes, no meio e no fim) e rode de novo com --assunto <parte1><parte2>.'
                      + (' O código dado não confere.' if ass else ''))
+        f_ = li_.falta([os.path.join(saida, f'assunto-{fa.slug(nome)}.md')])
+        if f_:
+            sys.exit(f'TRAVA DO ASSUNTO (a prova): desde a última compactação eu não li o assunto inteiro. Leia com o Read e rode de novo. {f_[0]}')
         print('assunto: procurado em tudo e lido (o código confere)')
     lpath = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.leitura.json')
     try:

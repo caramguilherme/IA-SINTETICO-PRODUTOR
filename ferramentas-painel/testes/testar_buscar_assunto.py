@@ -113,8 +113,14 @@ def travas(d):
     import json, subprocess
     P = lambda *a: subprocess.run([sys.executable, '-I', *a], cwd=d, capture_output=True, text=True).stdout + subprocess.run(['true'], capture_output=True, text=True).stdout
     def V_(*a):
-        r = subprocess.run([sys.executable, '-I', 'ferramentas-painel/conferir_volta.py', 'Zeca Teste', 'sug.txt', '--saida', d, *a], cwd=d, capture_output=True, text=True)
+        r = subprocess.run([sys.executable, '-I', 'ferramentas-painel/conferir_volta.py', 'Zeca Teste', 'sug.txt', '--saida', d, *a], cwd=d, capture_output=True, text=True, env={**os.environ, 'HOME': casa})
         return r.stdout + r.stderr
+    casa = tempfile.mkdtemp()  # fora do projeto de mentira, que tem o .claude ligado ao de verdade
+    def li_de_verdade(*nomes):  # 30/12/2026: a prova da leitura é o registro da sessão; aqui, um de mentira, com os arquivos lidos
+        os.makedirs(os.path.join(casa, '.claude/projects/t'), exist_ok=True)
+        with open(os.path.join(casa, '.claude/projects/t/s.jsonl'), 'w', encoding='utf-8') as g:
+            for n in nomes:
+                g.write(json.dumps({'message': {'content': [{'type': 'tool_result', 'content': open(os.path.join(d, n), encoding='utf-8').read()}]}}) + '\n')
     open(os.path.join(d, 'sug.txt'), 'w').write('boa irmao\nvc postava pelo celular antes?\n')
     # a hora de agora (25/12/2026): com a data fixa de 24/12, depois de 24 h a trava da demora parava antes da leitura
     import datetime, zoneinfo
@@ -124,12 +130,16 @@ def travas(d):
     P('ferramentas-painel/achar_audios.py', 'zeca.txt', '--pessoa', 'Zeca Teste')
     V_()
     li = ''.join(re.findall(r'CÓDIGO DE LEITURA, parte \d de 3: (\w+)', open(os.path.join(d, 'conversa-zeca-teste.md'), encoding='utf-8').read()))
-    r1 = V_('--li', li)
+    li_de_verdade(); r0 = V_('--li', li)
+    li_de_verdade('conversa-zeca-teste.md'); r5 = V_('--li', li)
+    li_de_verdade('conversa-zeca-teste.md', 'discord-zeca-teste.md'); r1 = V_('--li', li)
     P('ferramentas-painel/buscar_assunto.py', 'Zeca Teste', 'zeca.txt', '--saida', d)
     r2 = V_('--li', li)
     ca = ''.join(re.findall(r'CÓDIGO DO ASSUNTO, parte \d de 2: (\w+)', open(os.path.join(d, 'assunto-zeca-teste.md'), encoding='utf-8').read()))
-    r3 = V_('--li', li, '--assunto', ca)
-    return [('sem a busca do assunto, trava', 'TRAVA DO ASSUNTO: falta procurar' in r1), ('com a busca e sem ler, trava', 'TRAVA DO ASSUNTO: leia inteiro' in r2),
+    r4 = V_('--li', li, '--assunto', ca)
+    li_de_verdade('conversa-zeca-teste.md', 'discord-zeca-teste.md', 'assunto-zeca-teste.md'); r3 = V_('--li', li, '--assunto', ca)
+    return [('a DM lida e o Discord não, trava', 'TRAVA DO DISCORD' in r5), ('só o código da conversa, sem ler, trava', 'TRAVA DA LEITURA (a prova)' in r0), ('só o código do assunto, sem ler, trava', 'TRAVA DO ASSUNTO (a prova)' in r4),
+            ('sem a busca do assunto, trava', 'TRAVA DO ASSUNTO: falta procurar' in r1), ('com a busca e sem ler, trava', 'TRAVA DO ASSUNTO: leia inteiro' in r2),
             ('com o código certo, passa adiante', 'assunto: procurado em tudo e lido' in r3), ('a citação no meio da frase entra', B.V.cita_no_meio('Baran', 'tu ve o Baran falando demorou')),
             ('outra pessoa com o mesmo 1º nome não entra', not B.V.cita_no_meio('Pedro', 'o Pedro Ferraz vendeu ontem')),
             ('os áudios no formato "Áudio 1" entram', len(B.V.falas_da_transcricao('- **Áudio 1 (9 s):** "oi"\n- **a_1.ogg (x, 26 s):** ó\n- **b.ogg**: ei\n> ah')) == 4),

@@ -6,6 +6,7 @@ Roda sozinha pelo hook PreToolUse do Claude Code (.claude/settings.json) antes d
 mudado (git status), não tiver ao lado o `CONFERIDO.json` do `conferir_copy.py` com a impressão daqueles takes exatos
 (a copy mudou depois da conferência, ou nunca foi conferida). As pastas de antes de 22/12 ficam como estão.
 Desde 24/12/2026 barra também a Ideia visual, num .md de copy-ia, que não esteja num ASSISTIDO.json (o assistir_viral.py: o viral inteiro visto).
+Desde 30/12/2026 a copy nova só passa com a leitura obrigatória inteira nas últimas 24 h (o lido_inteiro.py copy).
 Desde 23/12/2026 chama também a trava do grupo do WhatsApp (trava_grupo.py commit).
 Teste: echo '{"tool_input": {"command": "git commit -m x"}}' | python3 -I ferramentas-painel/trava_copy_commit.py
 """
@@ -51,6 +52,14 @@ def main():
         arq = os.path.join(RAIZ, caminho)
         sha = hashlib.sha1(open(arq, 'rb').read()).hexdigest()
         conf = os.path.join(os.path.dirname(arq), 'CONFERIDO.json')
+        if l[:2].strip() in ('??', 'A'):  # 30/12/2026: copy nova só com a leitura obrigatória provada pelo registro da sessão
+            try:
+                s = importlib.util.spec_from_file_location('lido_inteiro', os.path.join(RAIZ, 'ferramentas-painel', 'lido_inteiro.py'))
+                li = importlib.util.module_from_spec(s); s.loader.exec_module(li)
+                falta = li.falta(li.da_copy(), d.get('transcript_path') or '', horas=24)
+            except Exception as e:  # a trava que quebra tem de parar o commit, e não deixar passar
+                falta = [f'a conferência deu erro ({e!r}); olhar antes do commit']
+            erros += [f'A LEITURA OBRIGATÓRIA DA COPY: {x}' for x in falta]
         if not os.path.exists(conf):
             erros.append(f'{caminho}: sem o CONFERIDO.json (rode o conferir_copy.py e leia o "passou")')
             continue
