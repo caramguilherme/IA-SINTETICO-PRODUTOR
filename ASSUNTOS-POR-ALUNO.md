@@ -1,4 +1,4 @@
-# Os assuntos, por aluno: quem já falou e quem falta (30/12/2026 ~00h51)
+# Os assuntos, por aluno: quem já falou e quem falta (30/12/2026 ~01h08)
 
 Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 69 alunos com DM. **"Já falou" = tocou no assunto, não que respondeu tudo:** o que cada um disse está no "O QUE FALTA, POR ASSUNTO" do `COMUNIDADE-E-ESTRATEGIA.md` e na ficha da pessoa. Uma pergunta por volta.
 
@@ -16,7 +16,7 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 | ★ 6. mineração | 48 | 21 |
 | ★ 7. a copy: do zero ou do viral | 49 | 20 |
 | 10. as datas na copy | 25 | 44 |
-| 2. conta presa entre 100 e 200 views | 30 | 39 |
+| 2. conta presa entre 100 e 200 views | 31 | 38 |
 | 3. hook prende e o corpo não segura | 36 | 33 |
 | 8. o story | 44 | 25 |
 | 1. aquecimento | 50 | 19 |
@@ -72,8 +72,8 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 **Faltam (44):** adao gomes, allan mayer, baran, bh scale, briza, cardoso, cardoso.eth, carloscs, castanho, chefinho, dudu moletta, dudupm, eduarda fernandes, eduardo pinaffi, evair, guilherme garbellotto, gustavintrem, herick, jessica bento, joana, joao chubs, joao (sargento, kassio nunes, lari, larissa vilaca, lito.miguelito, livia, lucas dusi, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcus, matheus baffa, mattias, pedro, pedro ferraz, ricardo junior, th, th [mvm], thaisfrias, thales, vinicius almeida, vitor kretzer, wendell.
 
 ## 2. conta presa entre 100 e 200 views
-**Já falaram (30):** baran, briza, caio1094, cassia y, chefinho, diego lima, felps, gabriel, isadora tolentino, joao, joaozmp, kaike de lima, khalil, larissa vilaca, lucas dusi, lucas guitel, marcos costa, marcus, matheus baffa, maycon douglas, pedro, pedro ferraz, raissa cedro, ricardo santana, thales, thales cruz, thiago, victor rhea, vinicius b, yago huann.
-**Faltam (39):** adao gomes, allan mayer, ane & clecia, bh scale, cardoso, cardoso.eth, carloscs, castanho, davi lopes, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, guilherme garbellotto, gustavintrem, herick, jessica bento, joana, joao chubs, joao (sargento, kassio nunes, lari, lito.miguelito, livia, lucas mascarenhas, maraisa pinheiro, marcelo, mary, mattias, ricardo junior, th, th [mvm], thaisfrias, vinicius almeida, vitor kretzer, wendell, wendell vieira.
+**Já falaram (31):** baran, briza, caio1094, cassia y, chefinho, diego lima, felps, gabriel, isadora tolentino, joao, joaozmp, kaike de lima, khalil, larissa vilaca, lucas dusi, lucas guitel, marcos costa, marcus, mary, matheus baffa, maycon douglas, pedro, pedro ferraz, raissa cedro, ricardo santana, thales, thales cruz, thiago, victor rhea, vinicius b, yago huann.
+**Faltam (38):** adao gomes, allan mayer, ane & clecia, bh scale, cardoso, cardoso.eth, carloscs, castanho, davi lopes, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, guilherme garbellotto, gustavintrem, herick, jessica bento, joana, joao chubs, joao (sargento, kassio nunes, lari, lito.miguelito, livia, lucas mascarenhas, maraisa pinheiro, marcelo, mattias, ricardo junior, th, th [mvm], thaisfrias, vinicius almeida, vitor kretzer, wendell, wendell vieira.
 
 ## 3. hook prende e o corpo não segura
 **Já falaram (36):** adao gomes, ane & clecia, baran, briza, caio1094, castanho, chefinho, davi lopes, diego lima, eduarda kelly, felps, herick, isadora tolentino, joao, joaozmp, kaike de lima, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcos costa, marcus, maycon douglas, pedro ferraz, raissa cedro, ricardo santana, th, th [mvm], thaisfrias, thales, thales cruz, thiago, victor rhea, vinicius b, yago huann.

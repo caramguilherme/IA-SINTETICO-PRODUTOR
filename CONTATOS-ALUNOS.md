@@ -16986,3 +16986,25 @@ no heygen, a tua vc clona ou pega pronta do elevenlabs?
 boa saber disso antes de assinar, valeu
 ```
 - **Próximas perguntas, na DM:** o ★ 9 (a legenda do post no Insta) e se o Avatar 4 ou o 6 chega perto do Flow, porque ele disse "nao no avatar 3".
+
+## RECEBIDO (30/12/2026 ~01h07; Mary, as respostas de 28/12 03h38 à retomada de 02h57, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-mary.txt`)
+- **Enviado (28/12 02h57):** a retomada sugerida, igual. A pergunta do dinheiro na copy (o ★ 4), de 22/12, segue sem resposta dela.
+- **Recebido (03h38, aos 2 vídeos de 80 mil e às 8 vendas):** "Oiii Gui, tudo bem? Nossa que top, fico feliz por ti".
+- **Recebido (03h38, ao ★ 16, quebrar a fala e o macete da imagem e da voz; relato de 1 pessoa, regra 1.9):** "Cara, eu não quebro cabeça com tantooo detalhe assim não viu, o felps que é fanático, kkkk / Mais se quiser tentar".
+- **Recebido (03h38, por conta dela; o 2):** "Tu acredita q o meu parou de vender como antes? / Agora é pegar tração dinovo kkkk". **A vez é do aluno.**
+- **O que fica:** **no HeyGen, ela não quebra a fala nem usa macete de imagem ou voz**, e indica o Felps para isso; **as vendas dela caíram** (não disse desde quando, em qual rede nem o que mudou) e ela vai buscar tração de novo.
+
+## SUGERIDO (30/12/2026 ~01h08; DM à Mary, a volta às de 28/12 03h38 (46 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (parte do que ela contou por conta própria, as vendas que caíram: se foi a view ou só a venda, e se ela segue na copy que vendia, porque em 19/12 ela disse "você deve usar até não vender mais essa copy"; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`):**
+```
+>> Nossa que top, fico feliz por ti
+oii mary, desculpa a demora kkk
+brigado mesmo, segunda sairam mais 4 aqui
+>> Cara, eu não quebro cabeça com tantooo detalhe assim não viu, o felps que é fanático, kkkk
+kkkk de boa, vou começar pelo simples entao
+>> Tu acredita q o meu parou de vender como antes?
+putz, foi do nada? caiu a view junto ou so a venda parou?
+e vc ainda ta com aquela copy que vendia ou ja trocou?
+quem fez 1k num dia faz de novo, logo volta
+```
+- **Próximas perguntas, na DM:** o dinheiro na copy (o ★ 4, sem resposta desde 22/12), o ★ 9 e o 9b (a legenda e o fixado).
