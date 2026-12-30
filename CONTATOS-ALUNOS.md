@@ -17527,3 +17527,21 @@ na tua apareceu qual motivo?
 um parceiro falou que o 4 é so pedir no suporte do heygen, é esse?
 ```
 - **Próximas perguntas, na DM:** o ★ 14 e o 17, se a DM automática estava ligada quando caiu; o ★ 18, os países (em 11/12, usava a restrição de país no Face); o ★ 4, o dinheiro na copy; quantas views e cliques deu o vídeo que vendeu.
+
+## RECEBIDO (30/12/2026 ~18h30; Ane & Clécia, a resposta de 28/12 20h47 à retomada de 28/12 02h45, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-ane-clecia.txt`)
+- **Enviado (28/12 02h45), igual ao sugerido:** a semana sem postar, os 2 vídeos de 80 mil, as 8 vendas (7 no sábado e 1 no domingo), o Avatar 3, a fala quebrada em ~30 s e o jeito de ficar menos ruim.
+- **Recebido (20h47, ao Avatar 3; relato de 1 dupla, regra 1.9; o ★ 16):** **"sim, é exatamente assim que fazemos, quebramos em partes que fique no máximo 30 segundos por cena.. é o único truque que conheço pra ele ficar menos ruim, e se tu quiser economizar usa o prévias gratuitas.. a voz é bom pegar uma do eleven labs que combine com tua avatar, aí clona essa voz no heygen"**.
+- **O que fica:** **quebram a fala em cenas de no máximo 30 s, e a voz é uma do ElevenLabs que combine com a avatar, clonada no HeyGen.** As prévias gratuitas, citadas como economia, são o esquema que outros contaram que parou (o Marcus, 24/12); se com elas ainda funciona, não disseram.
+
+## SUGERIDO (30/12/2026 ~18h31; DM à Ane & Clécia (1993_ane), a volta à de 28/12 20h47 (46 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 6 linhas; à fala em cenas de 30 s, se a imagem muda de uma para a outra (o ★ 16; o Joao Paulo muda o ângulo); à voz, a da Nora dos vídeos já postados; as 17 vendas; se voltaram a vender com o Avatar 3; as prévias gratuitas ficam sem resposta, de propósito; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> sim, é exatamente assim que fazemos, quebramos em partes que fique no máximo 30 segundos por cena
+oii meninas, desculpa a demora kkk
+e em cada cena vcs mudam o angulo da avatar ou é a msm imagem?
+>> a voz é bom pegar uma do eleven labs que combine com tua avatar
+a minha ja tem voz dos videos que postei, vou clonar de um deles
+ja deu 17 vendas aqui, tudo pelo face
+e vcs, com o avatar 3 ja voltaram a vender bem?
+```
+- **Próximas perguntas, na DM:** a foto base; se voltaram ao Face (em 14/12, só o Insta), e aí os ★ 17, 18 e 9b.
