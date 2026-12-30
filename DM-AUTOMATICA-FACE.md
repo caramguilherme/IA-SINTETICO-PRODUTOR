@@ -118,7 +118,6 @@ O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA
 | Thiago | só com a palavra certa ("222"), o link na 1ª mensagem; nenhuma restrição (DM, 23/12); **3 meses ligada desde o começo, nunca caiu, a Página no perfil pessoal e o texto sempre o mesmo (DM, 28/12 10h14)** |
 | Pedro⚡ | a da Meta, sem restrição por ela; é de onde vem mais clique (DM, 23/12) |
 | Lívia | sem falar de dinheiro na mensagem; só pediu para confirmar a identidade (DM, 22/12) |
-| Castanho | o link na 1ª mensagem, encurtado; só "pedido de verificação de id" (DM, 23/12) |
 | th | nenhuma restrição, só a verificação (DM, 22/12) |
 | Juliano | "a que caiu não uso automação e a que está de pé uso" (11/12 15h53) |
 | Isadora | tomou restrição de DM, "mudei um pouco a msg e deixei", e vendeu pela DM (DM, 23/12) |
@@ -126,6 +125,8 @@ O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA
 | Vitor Kretzer | "eu deixo ativo sempre" (DM, 23/12); só a DM, sem a resposta pública, "pra ser menos spam": testou os 2 jeitos e não sentiu muita diferença (DM, 28/12 08h31); se já tomou restrição, falta saber |
 
 ### Quem caiu ou culpa a DM
+**O Castanho (30/12/2026 ~16h36, saiu da tabela de cima):** em 23/12 só tinha o "pedido de verificação de id"; em 28/12 14h17, com a DM ligada nas 4 Páginas, "caiu ja sim", e ele muda o texto dela a cada vídeo ("mudo"). O Thiago usa sempre o mesmo texto há 3 meses e não caiu: **2 relatos contra a ideia de que é o texto repetido que derruba.** Ele manda ver a call de contingência (a aula 35, do Ricardo Júnior).
+
 O Chefinho (o perfil e a Página, ao configurar), o Beto (19/12, o perfil inteiro, 1 dia depois do 1º vídeo de venda), o Guilherme Ferreira (parou de ativar, 2 Faces de pé há 2 semanas em 21/12), o Bruno (11/12), a Larissa (desligou em 23/12 e **a conta caiu de novo em 24/12, já sem a automação**, áudio de 24/12 17h56: no caso dela, não era só a DM). **A maior parte dos outros casos não é queda: é a restrição de mandar mensagem** (21 a 30 dias, ou o pedido de identidade): o Marcelo [MVM], a Belle, o Romulo, o Thales, o Maycon, o Vitor Oliveira, o Eddie, o Pablo.
 
 ### O que as pessoas dizem que segura, contra o que a Nora faz

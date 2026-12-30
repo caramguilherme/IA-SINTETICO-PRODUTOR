@@ -17423,3 +17423,24 @@ na tua pagina vc deixa só o tier 1 ou os 2?
 e ai, ja saiu a primeira venda?
 ```
 - **Próximas perguntas, na DM:** como ele faz os 3 de engajamento por semana; o ★ 9 (a legenda do post); o ★ 16 (o Avatar 3); o 3 (o hook prende e o corpo não segura).
+
+## RECEBIDO (30/12/2026 ~16h35; Castanho, as respostas de 28/12 14h17 às de 28/12 01h47, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-castanho.txt`)
+- **Enviado (28/12 01h47), em 2 mensagens:** "fechou, vou olhar la, valeu" (o começo não aparece no print); os 2 virais de 80 mil e as 8 vendas; as 3 quedas da Página, do Face pessoal e do Insta pessoal, que voltaram; se alguma das 4 dele já caiu com a DM ligada; se ele muda o texto dela a cada vídeo.
+- **Recebido (14h17, às quedas; relato de 1 pessoa, regra 1.9; os ★ 14, 15 e 17):** **"caiu ja sim, vai cair de novo provavelmente man, assiste a call de contingência"**.
+- **Recebido (14h17, a se muda o texto da DM a cada vídeo; o ★ 17):** **"mudo"**.
+- **O que fica:** **com a DM automática ligada, já caiu Página dele, mesmo mudando o texto a cada vídeo; acha que a da Nora vai cair de novo; recomenda a call de contingência.** Não disse quantas das 4 caíram nem se voltaram.
+
+## SUGERIDO (30/12/2026 ~16h37; DM ao Castanho (cvstv8624), a volta às de 28/12 14h17 (50 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 6 linhas; às quedas, as 17 vendas e se ele separa o perfil administrador do que posta, como ensina a call (o ★ 15); ao "mudo", o nosso texto, igual em todo vídeo; o ★ 18, os países das Páginas; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> caiu ja sim, vai cair de novo provavelmente man, assiste a call de contingência
+salve irmao, desculpa a demora kkk
+tomara que nao, ja deu 17 vendas nela
+essa call é a do ricardo, vou ver la, valeu
+vc faz igual ele ensina, um perfil só de adm e outro pra postar?
+>> mudo
+aqui ta o msm texto em todo video ainda
+e nas paginas vc deixa só o tier 1 ou os 2?
+```
+- **Fica de fora, pela regra do canal (o 2t):** em 24/11 (10h24 a 10h50) ele contou no chat que chamou outro administrador "justamente para me blindar", e caíram uma Página e o perfil; o perfil voltou na hora. Em 21/12 09h44: "cai 2x por dia", a Página suspensa de recomendação, "estou com várias aqui assim".
+- **Próximas perguntas, na DM:** o ★ 9b (o texto do fixado); o ★ 9 (a legenda); o 2 (a conta presa em 100/200 views). Sem cobrar: se a conta do rateio já caiu.
