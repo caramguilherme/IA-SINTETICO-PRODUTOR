@@ -122,7 +122,7 @@ O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA
 | th | nenhuma restrição, só a verificação (DM, 22/12) |
 | Juliano | "a que caiu não uso automação e a que está de pé uso" (11/12 15h53) |
 | Isadora | tomou restrição de DM, "mudei um pouco a msg e deixei", e vendeu pela DM (DM, 23/12) |
-| Vitor Kretzer | "eu deixo ativo sempre" (DM, 23/12); se já tomou restrição, falta saber |
+| Vitor Kretzer | "eu deixo ativo sempre" (DM, 23/12); só a DM, sem a resposta pública, "pra ser menos spam": testou os 2 jeitos e não sentiu muita diferença (DM, 28/12 08h31); se já tomou restrição, falta saber |
 
 ### Quem caiu ou culpa a DM
 O Chefinho (o perfil e a Página, ao configurar), o Beto (19/12, o perfil inteiro, 1 dia depois do 1º vídeo de venda), o Guilherme Ferreira (parou de ativar, 2 Faces de pé há 2 semanas em 21/12), o Bruno (11/12), a Larissa (desligou em 23/12 e **a conta caiu de novo em 24/12, já sem a automação**, áudio de 24/12 17h56: no caso dela, não era só a DM). **A maior parte dos outros casos não é queda: é a restrição de mandar mensagem** (21 a 30 dias, ou o pedido de identidade): o Marcelo [MVM], a Belle, o Romulo, o Thales, o Maycon, o Vitor Oliveira, o Eddie, o Pablo.

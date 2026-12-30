@@ -24,6 +24,11 @@ fazer faz fez sim nao tb tambem ainda ja so entao depois antes hoje ontem dia di
 quer queria pode posso consegue vai vou foi era sao ser seria acha achou'''.split())
 
 
+def ponto_no_meio(linha):
+    """True se a linha junta 2 frases com ponto ("boa, vou fazer igual. no ultimo…"); site, número e reticências não contam."""
+    return bool(re.search(r'[^\W_][!?)]?(?<!\.)\. +[^\W_]', linha))
+
+
 # As perguntas que não se fazem a um aluno do MVM, nem com --manter (o aluno, 15/12/2026 ~16h10: "obvio que sao os horarios de
 # brasilia ne kkkk o cara é br, estamos no brasil, vc faz umas perguntas que pelo amor... e eu ja falei isso outra vez"; a 1ª vez
 # foi em 13/12, quando ele trocou a pergunta do horário de Brasília do th pela do intervalo). Cada uma: (o padrão, o porquê).
@@ -656,6 +661,12 @@ def main():
         if ruim:
             trava = True
             print(f'\nPALAVRA QUE O ALUNO NÃO USA (o 2m6): "{l}". Reescreva a linha no jeito dele (sem "bizu"; "de video viral", não "do viral").')
+    # O ponto no meio da linha (30/12/2026, o 2m13; o aluno: "vai aprendendo meu jeito de escrever, responder etc"): em ~3.000 linhas
+    # dele nas DMs, no grupo e com o th, 7 têm ponto no meio (e parte delas é fala de outra pessoa); ele quebra em 2 linhas. Eu juntei 2 ideias na volta ao th, e ele separou.
+    for l in [x.strip() for x in texto_sug.split('\n') if x.strip() and not x.startswith('>>')]:
+        if ponto_no_meio(l):
+            trava = True
+            print(f'\nPONTO NO MEIO DA LINHA (o 2m13): "{l}". Ele escreve uma ideia por linha: quebre em 2 linhas, sem o ponto.')
     # O fato vencido (23/12/2026; o aluno: "eu tenho 4 contas, nao sei pq vc fica falando que criei 3 e travei na 4ª. isso faz
     # tempo. eu ja criei a 4ª, e nao tentei mais dps"): o número de contas do Muse dele sai do FATOS ("As contas do Muse do aluno").
     # 23/12/2026, o pente fino: a 1ª versão barrava "quero fazer 3 videos por dia"; agora só o que fala de conta.

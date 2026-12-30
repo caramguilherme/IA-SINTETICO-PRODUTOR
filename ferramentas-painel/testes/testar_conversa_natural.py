@@ -26,6 +26,10 @@ for l in ('vi um cara no vitorias com 1 venda a cada 100 cliques', 'na aula 35 d
           'vc me falou que ia voltar dps do natal', 'vi no chat que so quem assinou antes de maio tem'):
     ok('passa: ' + l, not cn.cita_canal(l))
 ok('os números sem data, hora e numeração', cn.numeros('3. fiz 1,8k e 1.800 em 20/12/2026 às 15h12, 18 vendas') == {1800.0, 18.0})
+for l in ('fui ver e da sim, o heygen tem conector. so que gasta credito', 'fez 80k cada. foi bom', 'boa, vou fazer igual. no ultimo o flow mudou a voz'):
+    ok('ponto no meio, barra: ' + l, cv.ponto_no_meio(l))
+for l in ('olha no heygen.com/mcp', 'deu 1.193 cliques', 'pera... ja te falo', 'e a call, fica pra hj? que hrs da pra vc?', 'boa irmao'):
+    ok('ponto no meio, passa: ' + l, not cv.ponto_no_meio(l))
 ag = datetime.datetime(2026, 12, 24, 2, 0)
 with tempfile.TemporaryDirectory() as d:
     p = os.path.join(d, 'f.md')

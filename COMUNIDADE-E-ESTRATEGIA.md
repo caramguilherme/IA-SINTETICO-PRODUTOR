@@ -1930,7 +1930,9 @@ Relatos (regra 1.9: cada um é 1 pessoa; vale o que se repete em muitos). As fon
 - **O Yago Huann (WhatsApp, 29/12 14h50 e 14h51; relato de 1 pessoa), o gancho visual e a legenda (os ★ 12 e 9):** o gancho visual "chama mais atenção", mas testa "dos 2 jeitos", porque é o que vê nas contas que vendem mais de 30 mil por mês; a legenda do post, vazia.
 - **O briza (WhatsApp, o áudio de 29/12 18h25; relato de 1 pessoa), o vídeo de 2 min no Avatar 3 (o ★ 16):** roda direto, sem quebrar a fala: "tem que fazer escala"; a qualidade, só na conta que estourar.
 - **O Baran (um áudio ao th, 29/12 20h38; relato de 1 pessoa), o Claude que não esquece:** o Obsidian, em que o Claude anota o que deu certo e o que não deu e lê antes de cada automação nova; antes dele, refazia por outro caminho, que não funcionava.
-- **Quadro em dia com o CONTATOS: 711 entradas com fala da pessoa** (desde 22/12/2026, só as seções que trazem a fala da pessoa, pelo conteúdo; até então, RECEBIDO, SUGERIDO ou ENVIADO; o marcador do `conferir_volta.py`: com mais entradas no CONTATOS que isso, a volta trava até o quadro ser posto em dia).
+- **O Vitor Kretzer (DM, 28/12 08h31 e 08h32; relato de 1 pessoa), a DM automática e o Avatar 3 (os ★ 14, 17 e 16):** testou com e sem a resposta pública no comentário e "não senti muita diferença"; hoje, só a DM, "pra ser menos spam". No Avatar 3, o que pesa é a imagem, a voz (clonada da que o Flow cria para o avatar) e parecer uma pessoa comum; roda a fala inteira.
+- **O Lucas Dusi (DM, 28/12 07h49 e 07h50; relato de 1 pessoa), o fixado e o Avatar 3 (os ★ 9b e 16):** no Insta, não fixa comentário; acha a qualidade do Avatar 3 "mto baixa", do 4 para cima; pensa em começar no Face.
+- **Quadro em dia com o CONTATOS: 713 entradas com fala da pessoa** (desde 22/12/2026, só as seções que trazem a fala da pessoa, pelo conteúdo; até então, RECEBIDO, SUGERIDO ou ENVIADO; o marcador do `conferir_volta.py`: com mais entradas no CONTATOS que isso, a volta trava até o quadro ser posto em dia).
 - **Para a Nora (o que pesa, nada muda sem o aluno):** o dinheiro na copy do Face (a pendência de 16/12); o hook da tesoura (o T1, 100% aos 3 s) na frente da Família no céu; o clique pelo comentário fixado (3 relatos) contra o story (1); o volume de 4 por dia, já decidido (16/12).
 
 ### A LEGENDA DO POST E O COMENTÁRIO FIXADO, POR ALUNO (feito em 25/12/2026 ~03h48; ★; a `ficha_aluno.py` lê esta tabela)
@@ -1958,7 +1960,7 @@ O aluno: "um dos assuntos importantes/prioritarios com os alunos, era saber o qu
 | **victor rhea** | hashtags americanas no aquecimento; "nao precisa mais" nos outros | em aberto | Discord, 27/11 e 08/12 |
 | **Gabriel Fratucci** | hashtags no título do Reel do Face; "não senti que isso aumentou as views" | em aberto | Discord, 14/12 17h31 |
 | **ThZanetti** | sem link | o link no 1º comentário; o texto, em aberto | Discord, 14/12 20h24 |
-| **Lucas Dusi** | só Insta: sempre manda para o story e põe hashtags; quais, em aberto | não usa: o clique é só do story | DM, 23/12 13h16 e 27/12 14h18 |
+| **Lucas Dusi** | só Insta: sempre manda para o story e põe hashtags; quais, em aberto | não fixa nada no Insta ("deixo sem"): o clique é só do story | DM, 23/12 13h16, 27/12 14h18 e 28/12 07h50 |
 | **Guilherme Garbellotto** | em aberto | não usa: "100% stories" | DM, 22/12 15h09 |
 | **Herick** | em aberto | não usa: "nunca coloquei link nos comentários" | Discord, 09/12 16h30 |
 | **Vitor Oliveira** | em aberto | o CTA principal dele no Face, "é por onde mais vendo"; o texto, em aberto | Discord, 15/12 08h59 |

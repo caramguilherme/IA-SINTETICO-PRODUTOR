@@ -56,6 +56,10 @@ O aluno: "temos que descobrir os macetes do avatar 3, dicas pra uma qualidade bo
 - **O HeyGen novo:** os modos são Pro e Padrão (os 2 no Avatar 6) e "Sincronização labial" ("Gestos e expressão não se adaptam ao seu roteiro"), que só mexe a boca (G3012-M0014). Pelo jeito é onde ficou o Avatar 3 (dedução minha). O Pro gasta muito mais crédito (G3012-M0018, G3012-M0023); dá para baixar em até 4K (G3012-M0015).
 - **O HeyGen ligado no Claude** (a pergunta do th): existe o conector oficial (heygen.com/mcp, visto em 30/12/2026 ~01h36): entra com o login do HeyGen, sem chave, e gasta os créditos do plano. Se o Avatar 3 sai de graça por ele, a página não diz: testar com 1 vídeo curto.
 
+**De 28/12/2026, mandado em 30/12 (registrado em 30/12/2026 ~01h56; cada um é relato de 1 pessoa):**
+- **O Vitor Kretzer** (roda vários avatares; DM, 08h31 e 08h32): o que deixa real é "a imagem e a voz, e o estilo do avatar que voce faz ser uma pessoa comum"; clona a voz que o próprio Flow cria para o avatar; roda a fala inteira, "não ligo muito pra isso não". Com o briza, são 2 que não quebram.
+- **O Lucas Dusi** (DM, 07h50): testou e acha a qualidade "mto baixa"; para ele, "no mínimo avatar 4".
+
 ## 7. Os macetes que já estavam no Discord (achados em 28/12/2026 ~02h43, pela pergunta do aluno; cada um é relato de 1 pessoa, regra 1.9; nenhum testado na Nora)
 - **Quebrar a fala em partes curtas, para não repetir o movimento:** o Marcos Daniel (#chat-appyon, 16/12 22h13): "dividir o áudio em partes de 30s, aí nunca vai ficar estranho"; o Joao Paulo (#chat-appyon, 17/12 18h16): "Flow é só pre hook, o corpo quebra takes de 20 segundos e adiciona os angulos la nas transições, vai melhorar no heygen". O Joao Paulo juntou isso com o corte e a edição do GS Focus Hub: "melhorou a produção do avatar 3 aqui em 1000000%" (17/12 15h34); em 17/12 15h33, voltou para o Flow + HeyGen.
 - **A foto quase só do rosto e poucos gestos:** o Henrique Mendes (#chat-appyon, 16/12 17h57): "não ter muitos gestos, expressões, etc, e usar uma foto quase só do rosto, sem mostrar muito corpo, mãos"; para ele, o 6 fica muito melhor. Bate com o Caio1094 (a avatar bem perto).
