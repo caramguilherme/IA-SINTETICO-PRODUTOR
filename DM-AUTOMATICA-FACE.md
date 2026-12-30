@@ -230,7 +230,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - A mensagem leva ao clique; o clique vira checkout igual. A diferença está depois do checkout, na tela de compra, e cabe no acaso: 2 vendas ou menos em 13 checkouts, ~32% das vezes; 1 ou menos em 8, ~35%.
 - **[ERRADO, corrigido em 30/12/2026 ~09h40]** ~~Hoje a "222" nem é a principal suspeita: a loteria pede "amen", que tem outra automação e outro texto.~~
 - **30/12/2026 ~08h45, com a 15ª venda (08h39):** desde a troca, 446 cliques, 14 checkouts e 3 vendas: 1 venda a cada 4,7 checkouts (antes, 3,9) e a cada 149 cliques (antes, 135). Quase igual.
-- **A régua:** aos 25 checkouts desde a troca, com 2 vendas ou menos (~3% ao acaso), voltar ao texto antigo. **30/12/2026 14h31: 16 checkouts e 4 vendas; já passou da régua, o texto novo fica** (anotado em 30/12/2026 ~14h32).
+- **A régua:** aos 25 checkouts desde a troca, com 2 vendas ou menos (~3% ao acaso), voltar ao texto antigo. **30/12/2026 14h31: 16 checkouts e 4 vendas; já passou da régua, o texto novo fica (16h04: 17 e 5)** (anotado em 30/12/2026 ~14h32).
 
 **★ 30/12/2026 ~09h32, a mensagem trocada derrubou os cliques? (o aluno: "por isso eu to achando que tem a ver com a msg que a pessoa recebe, que a gnt alterou anteontem"; é a 3ª vez que ele levanta isso)** A troca foi na segunda, 28/12, ~10h46, e só na "222".
 | Cliques a cada 100 comentários | |

@@ -1867,6 +1867,20 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O texto novo da "222" (a régua dos 25 checkouts, no `DM-AUTOMATICA-FACE.md`):** 16 checkouts e 4 vendas desde a troca de 28/12, contra a régua de 2 ou menos em 25: já passou.
 - **O total:** 16 vendas e 1 renovação, R$ 1.239,21 de comissão. O GMV do prêmio: US$ 563,53 de US$ 5.000 (faltam US$ 4.436,47).
 
+## ★ 30/12/2026 16h04, o Tracker: a 17ª venda (15h21, do Reino Unido), 4 no dia, 196 cliques e 8 checkouts (3 prints, `MATERIAIS-PRINTS-METRICAS-30-12/2026-12-30-16h04-tracker.jpg`, `-vendas.jpg` e `-paises.jpg`; anotado em 30/12/2026 ~16h05)
+| | Sáb. 26/12 | Dom. 27/12 | Seg. 28/12 | Ter. 29/12 | Qua. 30/12, até 16h04 | Os 5 dias |
+|---|---|---|---|---|---|---|
+| Cliques | 1.193 | 143 | 419 | 64 | 196 | 2.015 |
+| Checkouts | 35 | 2 | 11 | 4 | 8 | 60 |
+| Vendas | 7 | 1 | 4 | 0 | 4 | 16 |
+| Cliques por venda | 170 | 143 | 105 | – | 49 | 126 |
+- **As 4 de hoje:** 04h52 (R$ 77,68), 08h39 (R$ 78,32), 12h20 (R$ 74,06) e 15h21 (R$ 78,02); R$ 308,08 no dia. Países: Reino Unido 2, Espanha 1, Estados Unidos 1. A das 15h21 é do Reino Unido: às 14h31 ele tinha 1.
+- **3 das 4 de hoje são da Europa, onde a DM automática não chega** (o Jean Lucas, 29/12; e a conta de 28/12, com o Reino Unido dentro, uma pista forte e não uma prova). Então essas devem ter vindo do comentário fixado, do story ou das mensagens à mão. O link é o mesmo em todos, então não dá para separar.
+- **As 16 desde sábado, por país:** Estados Unidos 7, Reino Unido 3, Austrália 1, Canadá 1, Suécia 1, Nova Zelândia 1, Espanha 1 e 1 sem o país (28/12, 22h14).
+- **O ritmo do clique caiu à tarde:** 12 cliques das 14h31 às 16h04 (~8 por hora), contra ~13 por hora das 11h43 às 14h31.
+- **O texto novo da "222":** 17 checkouts e 5 vendas desde a troca de 28/12.
+- **O total:** 17 vendas e 1 renovação, R$ 1.317,23 de comissão. O GMV do prêmio não aparece nos prints (US$ 563,53 às 14h31).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
