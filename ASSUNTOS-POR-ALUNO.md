@@ -1,10 +1,11 @@
-# Os assuntos, por aluno: quem já falou e quem falta (30/12/2026 ~02h22)
+# Os assuntos, por aluno: quem já falou e quem falta (30/12/2026 ~10h17)
 
 Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 69 alunos com DM. **"Já falou" = tocou no assunto, não que respondeu tudo:** o que cada um disse está no "O QUE FALTA, POR ASSUNTO" do `COMUNIDADE-E-ESTRATEGIA.md` e na ficha da pessoa. Uma pergunta por volta. **Quem está com "(já falou no Discord ou no grupo)" não respondeu na DM, mas o trecho está na ficha: ler antes de perguntar.**
 
 | Assunto | Já falaram | Faltam |
 |---|---|---|
 | ★ 9b. o texto do comentário fixado | 6 | 63 |
+| ★ 18. os países da Página do Face | 11 | 58 |
 | ★ 9. a legenda do post no Insta e no Face | 15 | 54 |
 | ★ 17. a DM automática ligada sem a Página cair | 15 | 54 |
 | ★ 4. dinheiro na copy do Face | 24 | 45 |
@@ -26,6 +27,10 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 ## ★ 9b. o texto do comentário fixado (o que escrevem junto do link no Face; se fixam algo no Insta)
 **Já falaram (6):** diego lima, guilherme garbellotto, herick, isadora tolentino, lucas dusi, marcus.
 **Faltam (63):** adao gomes, allan mayer, ane & clecia, baran, bh scale, briza, caio1094, cardoso, cardoso.eth, carloscs, cassia y, castanho, chefinho, davi lopes, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, felps, gabriel, gustavintrem, jessica bento, joana, joao, joao chubs, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, lari, larissa vilaca, lito.miguelito, livia, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcelo, marcos costa, mary, matheus baffa, mattias, maycon douglas, pedro, pedro ferraz, raissa cedro, ricardo junior, ricardo santana, th, th [mvm], thaisfrias, thales, thales cruz, thiago, victor rhea, vinicius almeida, vinicius b, vitor kretzer, wendell, wendell vieira, yago huann.
+
+## ★ 18. os países da Página do Face (só o tier 1, os 2 tiers, aberto ou outra lista? já mudou, e o que aconteceu com as views e a venda? de onde vêm as vendas?)
+**Já falaram (11):** adao gomes, baran, briza, caio1094, chefinho, herick, joao, marcelo, marcus, pedro, pedro ferraz.
+**Faltam (58):** allan mayer, ane & clecia, bh scale, cardoso, cardoso.eth, carloscs, cassia y, castanho, davi lopes, diego lima, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi (já falou no Discord ou no grupo), evair, felps, gabriel, guilherme garbellotto, gustavintrem, isadora tolentino, jessica bento, joana, joao chubs, joao (sargento, joaozmp (já falou no Discord ou no grupo), kaike de lima, kassio nunes, khalil (já falou no Discord ou no grupo), lari, larissa vilaca, lito.miguelito (já falou no Discord ou no grupo), livia, lucas dusi, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcos costa, mary, matheus baffa, mattias, maycon douglas, raissa cedro, ricardo junior, ricardo santana, th (já falou no Discord ou no grupo), th [mvm] (já falou no Discord ou no grupo), thaisfrias, thales, thales cruz, thiago, victor rhea, vinicius almeida, vinicius b (já falou no Discord ou no grupo), vitor kretzer (já falou no Discord ou no grupo), wendell, wendell vieira, yago huann.
 
 ## ★ 9. a legenda do post no Insta e no Face (vazia, texto com CTA, hashtags)
 **Já falaram (15):** ane & clecia, briza, caio1094, diego lima, isadora tolentino, joao chubs, joaozmp, livia, marcos costa, matheus baffa, maycon douglas, thales, thales cruz, victor rhea, yago huann.

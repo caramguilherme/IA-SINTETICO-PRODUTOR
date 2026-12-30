@@ -70,13 +70,16 @@ ASSUNTOS = [
     ('16. o Avatar 3 do HeyGen (usam? vende? o que fazem para ficar real: a foto base, a boca aberta ou fechada, a voz, a repetição depois de 30 s, o 4k; quantos créditos ou minutos por vídeo, quantos vídeos por dia, qual plano e quanto custa)', r'avatar ?(3|iii|tres)\b|(heygen|hygen|hey gen).{0,60}\b(v3|iii|3)\b(?! ?(contas|dias|vezes|meses))'),
     # 27/12/2026 (o aluno: "varios alunos deixam ligada e nao cai, pq? é isso que temos que saber e descobrir"): só a fala dela nas DMs, sem "?".
     ('17. a DM automática ligada sem a Página cair (o que faz de diferente: o texto muda por vídeo? a Página no perfil pessoal? quantos comentários por dia? o rótulo de IA em todos?)', r'(automa\w*|\bdms?\b|messenger).{0,90}(nunca|sem restri|n(ao)? (caiu|cai|tomei|deu)|de pe|muda\w*|vari[ao]\w*|deixo (ativ|ligad))|(nunca|sem restri|n(ao)? (caiu|tomei)|deixo (ativ|ligad)\w*).{0,90}(automa\w*|\bdms?\b|messenger)'),
+    # 30/12/2026 (o aluno: "um assunto prioritario que precisamos saber, é quais paises cada aluno deixa no face… tier 1, tier 2, os dois, ou
+    # diferente"): só a fala dela nas DMs, sem "?"; a do Discord ou do grupo sai embaixo. O "tier" da comissão (100 vendas) não conta.
+    ('18. os países da Página do Face (só o tier 1, os 2 tiers, aberto ou outra lista? já mudou, e o que aconteceu com as views e a venda? de onde vêm as vendas?)', r'^(?!.*(comiss|recorrenc|\d+ vendas|renova|patente|\bproxy\b)).*(\btiers? ?(1|2|um|dois)\b|(restri\w*|filtro|bloque\w*|marc\w*|abri\w*|deix\w*|coloq\w*|coloc\w*|bot\w*|libera\w*).{0,30}\bpais(es)?\b|\bpais(es)?\b.{0,30}(restri|bloque|filtro)|\b(pro|pra o|para o|ao|foi|bom) mundo todo\b|mundo todo pra|nem boto restric|n aparecer (as )?filipinas)'),
 ]
 
 # A prioridade (21/12/2026; o aluno: "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia
 # 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o
 # hook chamar atençao, os cenarios, o formato, etc"): só estes entram na cobrança da volta (o 2h1 do conferir_volta.py);
 # os outros vão quando cabem no que a pessoa contou, e o 10 (as datas) só se ela tocar no assunto.
-PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.', '15.', '16.', '17.', '9.', '9b.')  # o 4 e o 14 desde 22/12/2026; o 9 e o 9b desde 25/12/2026; o 15 desde 26/12/2026; o 16 e o 17 desde 27/12/2026
+PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.', '15.', '16.', '17.', '18.', '9.', '9b.')  # o 4 e o 14 desde 22/12/2026; o 9 e o 9b desde 25/12/2026; o 15 desde 26/12/2026; o 16 e o 17 desde 27/12/2026; o 18 desde 30/12/2026
 
 
 def tabela_legenda(com, nomes):
@@ -358,7 +361,7 @@ def main():
             marcados.update(re.findall(r'2n|9b|\d{1,2}', grupo))
     leg = tabela_legenda(com, nomes)
     for nome_a, pad in ASSUNTOS:
-        so_dm = nome_a.startswith(('4.', '14.', '15.', '16.', '17.', '9.', '9b.'))
+        so_dm = nome_a.startswith(('4.', '14.', '15.', '16.', '17.', '18.', '9.', '9b.'))
         base = linhas_dm if so_dm else linhas
         n = sum(1 for l in base if re.search(pad, l) and not (so_dm and '?' in l))
         if not n and nome_a.split('.', 1)[0] in marcados:
