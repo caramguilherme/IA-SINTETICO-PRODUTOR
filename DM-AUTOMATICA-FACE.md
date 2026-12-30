@@ -331,6 +331,8 @@ If you have mobile data, turn the Wi-Fi off for a minute and tap this again 👇
 LINK
 If it still won't open, could you send me a screenshot of what you see? I'll pass it on so they can fix it ✨
 
+(**30/12/2026 ~14h43:** o ticket do link que não abre está aberto na Appyon, com os 2 prints. Se vier outro link que conte a venda, ele entra nos textos 1, 2 e 2b, e vai para as 3 pessoas de 30/12.)
+
 **3. Desistiu porque não abre:**
 That is so kind of you, thank you 💜
 Please don't take it as a sign, it's only the page not working on your phone.
