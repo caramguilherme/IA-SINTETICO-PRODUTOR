@@ -822,4 +822,5 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **A conferência:** o QA passou (pico -2,8 dB, -17,2 LUFS, 256 palavras, 14 emendas); a fala lida inteira, igual à copy (só "gonna" no lugar de "going to" em 4 pontos); as tiras, o AMEN, o fim e as mãos de 23 a 28 s abertos.
 - **Os textos e o story:** `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md` e `story-nora104.jpg`, conferidos para 29/12.
 - **Postado no Insta e no Face** (o aluno, 30/12/2026 ~01h06: "postei a loteria no insta e no face"); o story novo subiu junto com o vídeo (30/12/2026 ~01h16, o aluno: "ja subi o story junto com o video"; vence 24 h depois do post).
-- **Falta:** a hora do post (sai do print) e os números de 24 h.
+- **Subiu às 21h06 de 29/12 no Face, com o story às 21h03** (a Biblioteca, 30/12/2026 ~08h50); 51.444 views em ~11 h 45.
+- **Falta:** a hora no Insta e os números de 24 h (21h06 de 30/12).

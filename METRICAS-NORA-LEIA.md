@@ -1749,15 +1749,31 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 | Vendas | 7 | 1 | 4 | 0 | 1 | 13 |
 | Cliques por venda | 170 | 143 | 105 | – | 110 | 148 |
 - **14 no total**, com a de 25/11. A hora, o valor e a rede da venda: a conferir na lista da Appyon.
-- **O que mudou de ontem para hoje:** a loteria (o nora104, sem o hook mudo) entrou à ~1h06. É a suspeita, sem prova: o Tracker não diz o vídeo, e falta o print da Biblioteca.
+- **O que mudou de ontem para hoje:** a loteria (o nora104, sem o hook mudo) entrou às 21h06 de 29/12 (a Biblioteca; eu tinha escrito ~1h06, a hora em que ele contou; corrigido em 30/12/2026 ~08h51). É a suspeita, sem prova: o Tracker não diz o vídeo, e falta o print da Biblioteca.
 - **29/12 fechou em 64 cliques, 4 checkouts e 0 vendas** (às ~18h, 53, 2 e 0).
 - **1 checkout a cada 34 cliques** nos 5 dias (hoje, 1 a cada 28); a régua dos alunos é ~20.
 
 ## ★ 30/12/2026 08h41, o painel: a 15ª venda, 2 no dia (04h52 e 08h39), e o GMV do prêmio em US$ 545,49 (colado pelo aluno, `MATERIAIS-PRINTS-METRICAS-30-12/vendas-7-dias-e-painel-0841.md`; anotado em 30/12/2026 ~08h45)
 - **112 cliques, 5 checkouts e 2 vendas**, tudo do Face: 56 cliques por venda. R$ 77,68 e R$ 78,32; uma do Reino Unido e uma dos Estados Unidos (o painel não diz qual é qual).
 - **Os 5 dias (26 a 30/12):** 1.931 cliques, 57 checkouts, 14 vendas: 138 cliques por venda. **Com a de 25/11, 15 no total, e R$ 1.165,15 de comissão** com a renovação.
-- **A de 04h52 saiu ~3 h 45 depois de a loteria entrar.** Reforça a suspeita; a prova é o print da Biblioteca.
+- **A de 04h52 saiu ~7 h 45 depois de a loteria entrar (21h06), e a de 08h39, ~11 h 30.** Reforça a suspeita; a prova é o print da Biblioteca.
 - **O prêmio:** faltam US$ 4.454,51 para os AirPods 4; na média de hoje (~US$ 36 de GMV por venda), umas 122 vendas.
+
+## ★ 30/12/2026 ~08h50, a Biblioteca do Face: a loteria sem o hook com 51.444 views em ~11 h 45, o começo mais rápido da Página (`MATERIAIS-PRINTS-METRICAS-30-12/2026-12-30-face-biblioteca.png`; anotado em 30/12/2026 ~08h51)
+| | Views | Desde 29/12 ~12h43 | Comentários (por mil views) | Seguidores (por mil) | Média | 3 s | 1 minuto |
+|---|---|---|---|---|---|---|---|
+| **Loteria (nora104, 21h06 de 29/12)** | 51.444 | novo | 809 (16) | 486 (9,4) | 15 s | 35,3% | 9,7% |
+| Limão espelhado (~37 h) | 480 | +202 | 42 (88) | 2 | 34 s | 54,8% | 17,5% |
+| Espelhado das letras (~62 h) | 106.439 | +1.361 | 1.798 (17) | 605 (5,7) | 19 s | 49,4% | 7,6% |
+| Letras (~5 dias) | 96.570 | +218 | 1.167 (12) | 493 (5,1) | 17 s | 49,6% | 6,6% |
+| Limão (~4 dias) | 78.833 | +762 | 2.883 (37) | 709 (9,0) | 33 s | 64,8% | 15,6% |
+- **Na mesma idade:** o limão tinha 3.353 em ~10 h e ~11 mil em ~15 h 25; o espelhado das letras, 18.561 em ~14 h 50; as letras, 526 em ~29 h.
+- **As 2 vendas de hoje saíram com ela no alto**, e os outros vídeos somam ~2,6 mil views novas em ~20 h: a loteria é, quase com certeza, de onde vêm os cliques e as vendas (dedução; o Tracker não diz o vídeo).
+- **Os cliques por view são poucos:** ~120 cliques desde as 21h06 (112 hoje e até 11 na noite de ontem) em 51 mil views, ~2,3 por mil; o espelhado, ~3,2; o sábado, ~8.
+- **O 3 s é o mais baixo dos 4 fortes** (35,3%): mais gente passa direto, mas quem fica, fica (9,7% chegam a 1 minuto).
+- **O teste do "sem hook":** no Face, a favor, com 1 vídeo; a copy também é nova, então não separa uma coisa da outra. Falta o Insta.
+- **O limão espelhado não andou:** 480 em ~37 h, com 42 comentários (eram 5 às ~17 h; parte pode ser resposta dele, a conferir).
+- **O story, no Face:** 29/12, 21h03, 117 views, 107 pessoas; vence em 30/12, 21h03.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
