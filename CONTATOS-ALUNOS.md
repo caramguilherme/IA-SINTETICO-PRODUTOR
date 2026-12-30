@@ -16965,3 +16965,24 @@ fechou, vou testar com ela meio aberta
 e nos video de 2 min no avatar 3, vc deixa rodar direto ou quebra a fala em partes?
 ```
 - **Próximas perguntas, na DM:** quantas views é "engajar bem" (quando ele passa ao 4) e o ★ 4 (o dinheiro na copy do Face).
+
+## RECEBIDO (30/12/2026 ~00h49; Baran (baran.1), as respostas de 28/12 03h19 às de 01h42 e 01h43, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-baran.txt`)
+- **Enviado (28/12 01h42 e 01h43), na versão do aluno:** a volta sugerida, igual, sem o "!!" depois das 8 vendas.
+- **Recebido (03h19, aos 2 vídeos de ~80 mil no Face e às 8 vendas):** "boa / facebook escala dms qdo acerta video".
+- **Recebido (03h19, ao ★ 16, a qualidade do Avatar 3; relato de 1 pessoa, regra 1.9):** "a voz é como tu faz ela / a imagem eu nao acho q pega a qualidade do flow/muse / nao no avatar 3". **A vez é do aluno.**
+- **O que fica:** **para ele, a imagem do Avatar 3 não chega à do Flow nem à do Muse**, e a voz depende de como ela é feita; ele não disse como faz a dele. Bate com o que ele disse no grupo (a imagem do HeyGen "muito ruim", G2912-M0159).
+
+## SUGERIDO (30/12/2026 ~00h51; DM ao Baran (baran.1), a volta às de 28/12 03h19 (46 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (6 linhas; o 2h2, uma pergunta só: como ele faz a voz no HeyGen (o ★ 16), que é o que faltou na resposta dele; em troca, o caso de 29/12: o nora104, feito no Flow, saiu com outra voz e foi refeito com a da Nora, a dica de espelhar que ele deu em 26/12; de fora, as vendas e as views, porque ele está no grupo do WhatsApp (o 2z), e o perfil novo do Face, que ele só contou no grupo (o 2t); a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> facebook escala dms qdo acerta video
+foi mal a demora irmao
+demais kkk, qnd acerta vai longe, qnd erra fica em 200
+>> a voz é como tu faz ela
+ontem fiz um video todo no flow e a voz saiu diferente da dos outros, que eram do muse
+troquei pela voz dela, igual vc falou de espelhar, e ficou bem melhor
+no heygen, a tua vc clona ou pega pronta do elevenlabs?
+>> a imagem eu nao acho q pega a qualidade do flow/muse
+boa saber disso antes de assinar, valeu
+```
+- **Próximas perguntas, na DM:** o ★ 9 (a legenda do post no Insta) e se o Avatar 4 ou o 6 chega perto do Flow, porque ele disse "nao no avatar 3".

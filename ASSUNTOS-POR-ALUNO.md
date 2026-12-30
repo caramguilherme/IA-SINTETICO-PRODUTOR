@@ -1,4 +1,4 @@
-# Os assuntos, por aluno: quem já falou e quem falta (28/12/2026 ~03h08)
+# Os assuntos, por aluno: quem já falou e quem falta (30/12/2026 ~00h51)
 
 Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 69 alunos com DM. **"Já falou" = tocou no assunto, não que respondeu tudo:** o que cada um disse está no "O QUE FALTA, POR ASSUNTO" do `COMUNIDADE-E-ESTRATEGIA.md` e na ficha da pessoa. Uma pergunta por volta.
 
@@ -9,15 +9,15 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 | ★ 17. a DM automática ligada sem a Página cair | 14 | 55 |
 | ★ 16. o Avatar 3 do HeyGen | 21 | 48 |
 | ★ 4. dinheiro na copy do Face | 24 | 45 |
-| ★ 15. a Página e o perfil do Face de pé | 29 | 40 |
 | ★ 14. a automação de DM | 30 | 39 |
+| ★ 15. a Página e o perfil do Face de pé | 30 | 39 |
 | ★ 13. o vídeo congruente: o cenário, a roupa e o formato ligados à copy | 44 | 25 |
-| ★ 6. mineração | 46 | 23 |
 | ★ 12. o hook visual: como montam | 47 | 22 |
+| ★ 6. mineração | 48 | 21 |
 | ★ 7. a copy: do zero ou do viral | 49 | 20 |
 | 10. as datas na copy | 25 | 44 |
 | 2. conta presa entre 100 e 200 views | 30 | 39 |
-| 3. hook prende e o corpo não segura | 35 | 34 |
+| 3. hook prende e o corpo não segura | 36 | 33 |
 | 8. o story | 44 | 25 |
 | 1. aquecimento | 50 | 19 |
 | 5. de onde vem o clique | 55 | 14 |
@@ -43,25 +43,25 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 **Já falaram (24):** ane & clecia, bh scale, caio1094, castanho, chefinho, diego lima, guilherme garbellotto, isadora tolentino, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcos costa, marcus, mattias, maycon douglas, pedro, raissa cedro, thaisfrias, thales cruz, thiago, vinicius b, yago huann.
 **Faltam (45):** adao gomes, allan mayer, baran, briza, cardoso, cardoso.eth, carloscs, cassia y, davi lopes, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, felps, gabriel, gustavintrem, herick, jessica bento, joana, joao, joao chubs, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, lari, lito.miguelito, lucas mascarenhas, marcelo, mary, matheus baffa, pedro ferraz, ricardo junior, ricardo santana, th, th [mvm], thales, victor rhea, vinicius almeida, vitor kretzer, wendell, wendell vieira.
 
-## ★ 15. a Página e o perfil do Face de pé (já caiu? por qual motivo? voltou? o que fazem para não cair: os pedidos e a ameaça na copy, o rótulo de IA, quantos posts por dia, o perfil pessoal ou comprado, outro administrador)
-**Já falaram (29):** ane & clecia, baran, briza, caio1094, chefinho, dudupm, eduarda fernandes, evair, guilherme garbellotto, isadora tolentino, larissa vilaca, lucas dusi, lucas guitel, maraisa pinheiro, marcelo, marcus, mattias, maycon douglas, pedro, raissa cedro, ricardo junior, ricardo santana, th, th [mvm], thaisfrias, thales, thales cruz, vinicius b, wendell vieira.
-**Faltam (40):** adao gomes, allan mayer, bh scale, cardoso, cardoso.eth, carloscs, cassia y, castanho, davi lopes, diego lima, dudu moletta, eduarda kelly, eduardo pinaffi, felps, gabriel, gustavintrem, herick, jessica bento, joana, joao, joao chubs, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, lari, lito.miguelito, livia, lucas mascarenhas, marcos costa, mary, matheus baffa, pedro ferraz, thiago, victor rhea, vinicius almeida, vitor kretzer, wendell, yago huann.
-
 ## ★ 14. a automação de DM (usam? qual ferramenta, o ManyChat ou a do Meta? tomaram restrição de mensagem, e quanto tempo depois? quanto converte?)
 **Já falaram (30):** adao gomes, ane & clecia, carloscs, castanho, chefinho, diego lima, dudupm, guilherme garbellotto, isadora tolentino, khalil, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcos costa, marcus, mattias, maycon douglas, pedro, raissa cedro, ricardo junior, th, th [mvm], thales, thales cruz, thiago, vinicius b, vitor kretzer, yago huann.
 **Faltam (39):** allan mayer, baran, bh scale, briza, caio1094, cardoso, cardoso.eth, cassia y, davi lopes, dudu moletta, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, felps, gabriel, gustavintrem, herick, jessica bento, joana, joao, joao chubs, joao (sargento, joaozmp, kaike de lima, kassio nunes, lari, lito.miguelito, lucas mascarenhas, marcelo, mary, matheus baffa, pedro ferraz, ricardo santana, thaisfrias, victor rhea, vinicius almeida, wendell, wendell vieira.
+
+## ★ 15. a Página e o perfil do Face de pé (já caiu? por qual motivo? voltou? o que fazem para não cair: os pedidos e a ameaça na copy, o rótulo de IA, quantos posts por dia, o perfil pessoal ou comprado, outro administrador)
+**Já falaram (30):** ane & clecia, baran, briza, caio1094, chefinho, dudupm, eduarda fernandes, evair, guilherme garbellotto, isadora tolentino, larissa vilaca, lucas dusi, lucas guitel, maraisa pinheiro, marcelo, marcus, mattias, maycon douglas, pedro, pedro ferraz, raissa cedro, ricardo junior, ricardo santana, th, th [mvm], thaisfrias, thales, thales cruz, vinicius b, wendell vieira.
+**Faltam (39):** adao gomes, allan mayer, bh scale, cardoso, cardoso.eth, carloscs, cassia y, castanho, davi lopes, diego lima, dudu moletta, eduarda kelly, eduardo pinaffi, felps, gabriel, gustavintrem, herick, jessica bento, joana, joao, joao chubs, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, lari, lito.miguelito, livia, lucas mascarenhas, marcos costa, mary, matheus baffa, thiago, victor rhea, vinicius almeida, vitor kretzer, wendell, yago huann.
 
 ## ★ 13. o vídeo congruente: o cenário, a roupa e o formato ligados à copy (o que trocam e o que mantêm)
 **Já falaram (44):** adao gomes, allan mayer, ane & clecia, baran, briza, caio1094, cassia y, castanho, chefinho, diego lima, eduarda kelly, evair, felps, guilherme garbellotto, gustavintrem, herick, isadora tolentino, joao, joaozmp, kassio nunes, khalil, lari, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcos costa, marcus, mary, maycon douglas, pedro, pedro ferraz, raissa cedro, ricardo santana, th, th [mvm], thales, thales cruz, thiago, vinicius b, vitor kretzer, wendell vieira, yago huann.
 **Faltam (25):** bh scale, cardoso, cardoso.eth, carloscs, davi lopes, dudu moletta, dudupm, eduarda fernandes, eduardo pinaffi, gabriel, jessica bento, joana, joao chubs, joao (sargento, kaike de lima, lito.miguelito, lucas mascarenhas, marcelo, matheus baffa, mattias, ricardo junior, thaisfrias, victor rhea, vinicius almeida, wendell.
 
-## ★ 6. mineração
-**Já falaram (46):** ane & clecia, baran, bh scale, briza, caio1094, castanho, chefinho, davi lopes, diego lima, eduardo pinaffi, evair, guilherme garbellotto, gustavintrem, isadora tolentino, joana, joao, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, lari, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcelo, marcos costa, marcus, mary, mattias, maycon douglas, raissa cedro, ricardo santana, th, th [mvm], thales, thales cruz, thiago, victor rhea, vinicius b, vitor kretzer, wendell, wendell vieira, yago huann.
-**Faltam (23):** adao gomes, allan mayer, cardoso, cardoso.eth, carloscs, cassia y, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, felps, gabriel, herick, jessica bento, joao chubs, lito.miguelito, lucas mascarenhas, matheus baffa, pedro, pedro ferraz, ricardo junior, thaisfrias, vinicius almeida.
-
 ## ★ 12. o hook visual: como montam (de onde tiram a ideia, a ferramenta, quantos cortes e segundos, mudo ou com fala, o som)
 **Já falaram (47):** adao gomes, allan mayer, ane & clecia, baran, bh scale, briza, caio1094, cassia y, castanho, chefinho, diego lima, dudu moletta, dudupm, eduarda kelly, gabriel, guilherme garbellotto, gustavintrem, isadora tolentino, joana, joao, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, lari, larissa vilaca, lito.miguelito, livia, lucas dusi, lucas guitel, marcelo, marcos costa, mary, mattias, maycon douglas, pedro, raissa cedro, ricardo santana, thaisfrias, thales, thales cruz, thiago, victor rhea, vinicius b, vitor kretzer, yago huann.
 **Faltam (22):** cardoso, cardoso.eth, carloscs, davi lopes, eduarda fernandes, eduardo pinaffi, evair, felps, herick, jessica bento, joao chubs, lucas mascarenhas, maraisa pinheiro, marcus, matheus baffa, pedro ferraz, ricardo junior, th, th [mvm], vinicius almeida, wendell, wendell vieira.
+
+## ★ 6. mineração
+**Já falaram (48):** ane & clecia, baran, bh scale, briza, caio1094, castanho, chefinho, davi lopes, diego lima, eduardo pinaffi, evair, guilherme garbellotto, gustavintrem, isadora tolentino, joana, joao, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, lari, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcelo, marcos costa, marcus, mary, mattias, maycon douglas, pedro, pedro ferraz, raissa cedro, ricardo santana, th, th [mvm], thales, thales cruz, thiago, victor rhea, vinicius b, vitor kretzer, wendell, wendell vieira, yago huann.
+**Faltam (21):** adao gomes, allan mayer, cardoso, cardoso.eth, carloscs, cassia y, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, felps, gabriel, herick, jessica bento, joao chubs, lito.miguelito, lucas mascarenhas, matheus baffa, ricardo junior, thaisfrias, vinicius almeida.
 
 ## ★ 7. a copy: do zero ou do viral
 **Já falaram (49):** adao gomes, ane & clecia, baran, bh scale, briza, caio1094, cassia y, castanho, chefinho, davi lopes, diego lima, dudu moletta, dudupm, eduarda kelly, evair, guilherme garbellotto, gustavintrem, herick, isadora tolentino, joana, joao, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, larissa vilaca, lito.miguelito, lucas dusi, lucas guitel, maraisa pinheiro, marcelo, marcos costa, marcus, mary, maycon douglas, pedro, pedro ferraz, raissa cedro, ricardo santana, th, th [mvm], thaisfrias, thales cruz, thiago, victor rhea, vinicius b, vitor kretzer, yago huann.
@@ -76,8 +76,8 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 **Faltam (39):** adao gomes, allan mayer, ane & clecia, bh scale, cardoso, cardoso.eth, carloscs, castanho, davi lopes, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, guilherme garbellotto, gustavintrem, herick, jessica bento, joana, joao chubs, joao (sargento, kassio nunes, lari, lito.miguelito, livia, lucas mascarenhas, maraisa pinheiro, marcelo, mary, mattias, ricardo junior, th, th [mvm], thaisfrias, vinicius almeida, vitor kretzer, wendell, wendell vieira.
 
 ## 3. hook prende e o corpo não segura
-**Já falaram (35):** adao gomes, ane & clecia, briza, caio1094, castanho, chefinho, davi lopes, diego lima, eduarda kelly, felps, herick, isadora tolentino, joao, joaozmp, kaike de lima, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcos costa, marcus, maycon douglas, pedro ferraz, raissa cedro, ricardo santana, th, th [mvm], thaisfrias, thales, thales cruz, thiago, victor rhea, vinicius b, yago huann.
-**Faltam (34):** allan mayer, baran, bh scale, cardoso, cardoso.eth, carloscs, cassia y, dudu moletta, dudupm, eduarda fernandes, eduardo pinaffi, evair, gabriel, guilherme garbellotto, gustavintrem, jessica bento, joana, joao chubs, joao (sargento, kassio nunes, khalil, lari, lito.miguelito, lucas mascarenhas, marcelo, mary, matheus baffa, mattias, pedro, ricardo junior, vinicius almeida, vitor kretzer, wendell, wendell vieira.
+**Já falaram (36):** adao gomes, ane & clecia, baran, briza, caio1094, castanho, chefinho, davi lopes, diego lima, eduarda kelly, felps, herick, isadora tolentino, joao, joaozmp, kaike de lima, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcos costa, marcus, maycon douglas, pedro ferraz, raissa cedro, ricardo santana, th, th [mvm], thaisfrias, thales, thales cruz, thiago, victor rhea, vinicius b, yago huann.
+**Faltam (33):** allan mayer, bh scale, cardoso, cardoso.eth, carloscs, cassia y, dudu moletta, dudupm, eduarda fernandes, eduardo pinaffi, evair, gabriel, guilherme garbellotto, gustavintrem, jessica bento, joana, joao chubs, joao (sargento, kassio nunes, khalil, lari, lito.miguelito, lucas mascarenhas, marcelo, mary, matheus baffa, mattias, pedro, ricardo junior, vinicius almeida, vitor kretzer, wendell, wendell vieira.
 
 ## 8. o story
 **Já falaram (44):** adao gomes, ane & clecia, baran, bh scale, briza, caio1094, cassia y, castanho, chefinho, davi lopes, diego lima, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, gabriel, guilherme garbellotto, gustavintrem, herick, isadora tolentino, joao, joaozmp, kaike de lima, khalil, larissa vilaca, livia, lucas dusi, lucas guitel, marcelo, marcos costa, marcus, mary, mattias, maycon douglas, pedro, raissa cedro, ricardo santana, thales cruz, thiago, victor rhea, vinicius b, vitor kretzer, wendell vieira, yago huann.
