@@ -32,6 +32,12 @@ O aluno: "temos que descobrir os macetes do avatar 3, dicas pra uma qualidade bo
 - **Na Nora (conta minha):** 2min25 no Avatar 3 de foto dá ~17 créditos; os 600 créditos do plano de US$ 29, ~35 vídeos.
 - **O ilimitado** só existe em conta antiga (a ajuda oficial: "There is no separate Photo Avatar Unlimited mode anymore"). O Ricardo Júnior (23/12): 2 contas, ~200 vídeos de 2 min por dia, com limite de quantidade.
 
+- **2 pessoas na mesma conta, ao mesmo tempo (30/12/2026 ~18h20; a pergunta do aluno: ele e o th, em 2 projetos):**
+  - **Entrar, dá:** até 2 IPs diferentes (o Ricardo Júnior, DM, 28/12; relato de 1 pessoa). A Mary divide com 1 pessoa (21/12) e diz que demora, porque a outra tem muitos avatares.
+  - **Gerar, é uma fila só:** pela ajuda do HeyGen, o Creator e o Pro processam 3 vídeos por vez, e o resto espera ("Pending"); prioridade nos 100 primeiros vídeos do mês, e depois um vídeo pode levar de horas a 36 h. **Só pelo resumo da busca:** as páginas (help.heygen.com, artigo 9655503) não abrem daqui. Se vale igual na conta com o Avatar 3 ilimitado, não se sabe; o Ricardo faz ~200 por dia em 2 contas Pro.
+  - **O teto do dia é somado:** ~90 vídeos a cada 24 h (o Ricardo). O plano dele, 20 por dia, mais os 9 do th, dá 29.
+  - **A regra do HeyGen:** a ajuda pede para não dividir o login e convidar a pessoa para o workspace (a mesma busca; o texto dos termos eu não li).
+
 ## 5. Vende?
 - **Sim:** o BH Scale ("consegui vender bem com o avatar 3 no fb"), o joao (Sargento) ("vendia normal com avatar 3 tbm"), a Joana (7ª do ranking em dezembro; "Eu não fiz absolutamente nada só faço tudo normal / Mas exporto tudo em 4k ajuda muito na qualidade").
 - **Não, ou com ressalva:** o Joao Paulo (outubro), avatar de qualidade baixa "não tá vendendo mais"; o briza (novembro), 9 de 10 contas floparam; no #chat-geral, 08/12 12h08, o próprio briza: "avatar 3 é bom po, pra quem tá iniciando"; a Ane & Clécia, "horrível".
