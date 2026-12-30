@@ -490,6 +490,15 @@ But a real person here did read your message, and we truly wish you a lighter ye
 Hi [nome] 💜 I want to be honest with you: Nora is an AI character, so there's no real woman to send you a picture of.
 But a real person here reads these messages, and I truly wish you a beautiful 2027 ✨
 
+**10d. Elogia a IA e pergunta qual é ("great AI btw, may I ask which you use?"; sugerida em 30/12/2026 ~17h14; é a pessoa do link que não abria, das 14h29, que respondeu às 15h23 "Ok , seed is planted"):** confirma que é IA, sem dizer o nome das ferramentas, e pergunta se o link abriu.
+Thank you, [nome] 😊 Yes, Nora is an AI character. I use a mix of a few AI video tools, plus a lot of editing.
+
+Did your 2027 message open this time? 👇
+
+https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+
+If not, just tell me what shows up on your screen ✨
+
 **11. Fala em morrer ou em não querer viver (sem link, sem venda; é a mais urgente):**
 I saw your comment, and I'm really glad you wrote it. I'm so sorry you're in this much pain.
 If you are in danger right now, please call 911 (999 in the UK, 000 in Australia, 111 in New Zealand).
