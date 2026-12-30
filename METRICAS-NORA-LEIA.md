@@ -1798,6 +1798,21 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A hora:** subiu de madrugada nos EUA (1h50 a 5h50 em Nova York) e de noite em Sydney (17h50 a 21h50), o que combina com os 22% da Austrália. O espelhado subiu das ~8h às ~12h, com os EUA acordando: pode vir outra onda, sem garantia.
 - **O que decide:** as 24 h, às 21h06 de 30/12, e o Tracker do dia fechado.
 
+## ★ 30/12/2026 ~09h31, "to achando poucos cliques": o clique por view caiu, a venda por view quase não (a pergunta do aluno: "sabado foi mais de 1k / dps nao passou de 400/500")
+| Dia | Views novas no Face | Cliques | Por mil views | Vendas | 1 venda a cada |
+|---|---|---|---|---|---|
+| Sábado 26/12 | ~146 mil | 1.193 | ~8 | 7 | ~21 mil views, 170 cliques |
+| Segunda 28/12 | ~111 mil | 419 | ~3,8 | 4 | ~28 mil views, 105 cliques |
+| Terça 29/12 | sem vídeo forte | 64 | – | 0 | – |
+| Quarta 30/12, até 08h41 | ~52 mil | 112 | ~2,4 (com os ~11 da noite de 29/12) | 2 | ~26 mil views, 56 cliques |
+- **O sábado foi o limão:** até as 18h58, quase só com ele, 873 cliques em ~80 mil views (~11 por mil). As letras deram ~4; o espelhado, 3,4 a 3,7.
+- **A loteria está abaixo até das letras** (~2,4, contra 3,4 do espelhado com as mesmas ~55 mil views), mesmo com 74% do público onde a DM parece chegar. Por comentário: 0,15 clique, contra ~0,2 do espelhado e ~0,3 do limão e das letras. Parte é atraso: na segunda, o clique acelerou depois das views.
+- **O que ela tem de diferente (fato):** o "comment amen" e o "tap my profile picture" não são falados, porque o Flow recusava; ficaram só escritos, o 1º aos 58,8 s, onde restam ~10% das pessoas. O limão fala os 2 ("drop two two two in the comments", e o "tap my profile picture" 2 vezes); as letras também. **Que isso explica o clique baixo é dedução minha.**
+- **O fixado dela só fala com quem comentou "amen";** texto novo, para todos, no `POSTAGEM-E-STORY.md` da pasta. O Gustavo: "muita gente vê o comentário fixado e clica" (a aula de 03/12, 1:00:59).
+- **Não conferido no post dela:** se o fixado está no ar com o link e se quem escreveu "amen" está recebendo a DM.
+- **Em venda, não está pior:** com 2 a 7 vendas por dia, a diferença por view cabe no acaso.
+- **Para o próximo:** a copy do limão é a que mais dá clique; o Muse, que fala as 2 frases, volta em 31/12, ~20h.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
