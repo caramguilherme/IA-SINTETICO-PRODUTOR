@@ -1,4 +1,4 @@
-# Os assuntos, por aluno: quem já falou e quem falta (30/12/2026 ~18h32)
+# Os assuntos, por aluno: quem já falou e quem falta (30/12/2026 ~18h36)
 
 Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 69 alunos com DM. **"Já falou" = tocou no assunto, não que respondeu tudo:** o que cada um disse está no "O QUE FALTA, POR ASSUNTO" do `COMUNIDADE-E-ESTRATEGIA.md` e na ficha da pessoa. Uma pergunta por volta. **Quem está com "(já falou no Discord ou no grupo)" não respondeu na DM, mas o trecho está na ficha: ler antes de perguntar.**
 
@@ -9,7 +9,7 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 | ★ 9. a legenda do post no Insta e no Face | 15 | 54 |
 | ★ 17. a DM automática ligada sem a Página cair | 17 | 52 |
 | ★ 4. dinheiro na copy do Face | 24 | 45 |
-| ★ 16. o Avatar 3 do HeyGen | 27 | 42 |
+| ★ 16. o Avatar 3 do HeyGen | 28 | 41 |
 | ★ 14. a automação de DM | 34 | 35 |
 | ★ 15. a Página e o perfil do Face de pé | 34 | 35 |
 | ★ 13. o vídeo congruente: o cenário, a roupa e o formato ligados à copy | 44 | 25 |
@@ -45,8 +45,8 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 **Faltam (45):** adao gomes, allan mayer, baran, briza (já falou no Discord ou no grupo), cardoso, cardoso.eth, carloscs, cassia y, davi lopes, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, felps, gabriel, gustavintrem (já falou no Discord ou no grupo), herick, jessica bento, joana, joao (já falou no Discord ou no grupo), joao chubs, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, lari, lito.miguelito, lucas mascarenhas, marcelo, mary, matheus baffa, pedro ferraz, ricardo junior, ricardo santana, th, th [mvm], thales, victor rhea, vinicius almeida, vitor kretzer, wendell, wendell vieira.
 
 ## ★ 16. o Avatar 3 do HeyGen (usam? vende? o que fazem para ficar real: a foto base, a boca aberta ou fechada, a voz, a repetição depois de 30 s, o 4k; quantos créditos ou minutos por vídeo, quantos vídeos por dia, qual plano e quanto custa)
-**Já falaram (27):** adao gomes, ane & clecia, baran, bh scale, briza, chefinho, davi lopes, dudu moletta, felps, joana, joao, joao (sargento, joaozmp, larissa vilaca, lucas dusi, marcelo, marcus, pedro, pedro ferraz, raissa cedro, ricardo junior, ricardo santana, thaisfrias, thiago, vinicius b, vitor kretzer, yago huann.
-**Faltam (42):** allan mayer, caio1094 (já falou no Discord ou no grupo), cardoso, cardoso.eth, carloscs, cassia y, castanho, diego lima, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, gabriel (já falou no Discord ou no grupo), guilherme garbellotto, gustavintrem, herick, isadora tolentino, jessica bento, joao chubs, kaike de lima, kassio nunes, khalil, lari (já falou no Discord ou no grupo), lito.miguelito, livia, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcos costa, mary, matheus baffa, mattias, maycon douglas, th, th [mvm], thales, thales cruz, victor rhea, vinicius almeida, wendell, wendell vieira.
+**Já falaram (28):** adao gomes, allan mayer, ane & clecia, baran, bh scale, briza, chefinho, davi lopes, dudu moletta, felps, joana, joao, joao (sargento, joaozmp, larissa vilaca, lucas dusi, marcelo, marcus, pedro, pedro ferraz, raissa cedro, ricardo junior, ricardo santana, thaisfrias, thiago, vinicius b, vitor kretzer, yago huann.
+**Faltam (41):** caio1094 (já falou no Discord ou no grupo), cardoso, cardoso.eth, carloscs, cassia y, castanho, diego lima, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, gabriel (já falou no Discord ou no grupo), guilherme garbellotto, gustavintrem, herick, isadora tolentino, jessica bento, joao chubs, kaike de lima, kassio nunes, khalil, lari (já falou no Discord ou no grupo), lito.miguelito, livia, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcos costa, mary, matheus baffa, mattias, maycon douglas, th, th [mvm], thales, thales cruz, victor rhea, vinicius almeida, wendell, wendell vieira.
 
 ## ★ 14. a automação de DM (usam? qual ferramenta, o ManyChat ou a do Meta? tomaram restrição de mensagem, e quanto tempo depois? quanto converte?)
 **Já falaram (34):** adao gomes, ane & clecia, caio1094, carloscs, castanho, chefinho, diego lima, dudu moletta, dudupm, guilherme garbellotto, isadora tolentino, khalil, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcos costa, marcus, mattias, maycon douglas, pedro, pedro ferraz, raissa cedro, ricardo junior, th, th [mvm], thaisfrias, thales, thales cruz, thiago, vinicius b, vitor kretzer, yago huann.

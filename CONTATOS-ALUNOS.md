@@ -17545,3 +17545,20 @@ ja deu 17 vendas aqui, tudo pelo face
 e vcs, com o avatar 3 ja voltaram a vender bem?
 ```
 - **Próximas perguntas, na DM:** a foto base; se voltaram ao Face (em 14/12, só o Insta), e aí os ★ 17, 18 e 9b.
+
+## RECEBIDO (30/12/2026 ~18h35; Allan Mayer, a resposta de 29/12 01h41 às de 19/12 13h10 e 21/12 11h53, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-allan-mayer.txt`)
+- **Enviado (19/12 13h10 e 21/12 11h53):** qual ferramenta ele usa para gerar os vídeos; o limite do Muse; quantas contas e qual plano, no Muse ou no HeyGen.
+- **Recebido (29/12 01h41, à ferramenta; relato de 1 pessoa, regra 1.9; o ★ 16 e o 11):** "Salve mano! Desculpa a demora / **aqui uso 100% heygen, mas o plano ilimitado / da pra gerar uns 150 videos por dia**".
+- **O que fica:** **só o HeyGen, no plano ilimitado, ~150 vídeos por dia.** Não disse em quantas contas, com qual avatar (o ilimitado que conhecemos é o do Avatar 3) nem se divide com alguém.
+
+## SUGERIDO (30/12/2026 ~18h36; DM ao Allan Mayer, a volta à de 29/12 01h41 (41 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (5 linhas; o resultado do conselho dele de 12/12, a copy viral igual na avatar nova: 16 vendas de 26 a 30/12, todas do Face; a dúvida do aluno de hoje, se 2 pessoas geram ao mesmo tempo na mesma conta; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> aqui uso 100% heygen, mas o plano ilimitado
+salve irmao, desculpa a demora kkk
+fiz o q vc me falou, copy viral igual na avatar nova
+em 5 dias sairam 16 vendas, tudo pelo face
+150 por dia é coisa demais kkk
+nesse ilimitado, 2 pessoas conseguem gerar ao msm tempo na msm conta?
+```
+- **Próximas perguntas, na DM:** o que ele faz para o avatar ficar real (o ★ 16); de onde tira os hooks; o ★ 18 (os países da Página).

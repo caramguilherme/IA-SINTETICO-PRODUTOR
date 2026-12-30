@@ -35,7 +35,7 @@ O aluno: "temos que descobrir os macetes do avatar 3, dicas pra uma qualidade bo
 - **2 pessoas na mesma conta, ao mesmo tempo (30/12/2026 ~18h20; a pergunta do aluno: ele e o th, em 2 projetos):**
   - **Entrar, dá:** até 2 IPs diferentes (o Ricardo Júnior, DM, 28/12; relato de 1 pessoa). A Mary divide com 1 pessoa (21/12) e diz que demora, porque a outra tem muitos avatares.
   - **Gerar, é uma fila só:** pela ajuda do HeyGen, o Creator e o Pro processam 3 vídeos por vez, e o resto espera ("Pending"); prioridade nos 100 primeiros vídeos do mês, e depois um vídeo pode levar de horas a 36 h. **Só pelo resumo da busca:** as páginas (help.heygen.com, artigo 9655503) não abrem daqui. Se vale igual na conta com o Avatar 3 ilimitado, não se sabe; o Ricardo faz ~200 por dia em 2 contas Pro.
-  - **O teto do dia é somado:** ~90 vídeos a cada 24 h (o Ricardo). O plano dele, 20 por dia, mais os 9 do th, dá 29.
+  - **O teto do dia é somado:** ~90 vídeos a cada 24 h (o Ricardo); ~150 por dia no plano ilimitado (o Allan Mayer, DM, 29/12 01h41, vista em 30/12/2026 ~18h35). O plano dele, 20 por dia, mais os 9 do th, dá 29.
   - **A regra do HeyGen:** a ajuda pede para não dividir o login e convidar a pessoa para o workspace (a mesma busca; o texto dos termos eu não li).
 
 ## 5. Vende?
