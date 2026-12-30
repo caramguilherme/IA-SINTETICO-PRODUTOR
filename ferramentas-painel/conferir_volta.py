@@ -353,6 +353,52 @@ def codigo_da_conversa(nome, inteiras=None, originais=None):
     return hashlib.sha1(base.encode()).hexdigest()[:9]
 
 
+DIAS_DISCORD = 7
+
+
+def discord_da_pessoa(ficha):
+    """Tudo o que a pessoa escreveu no Discord, da seção 3 da ficha, 1 vez cada, com a fala citada encurtada (o grupo do WhatsApp já entra na conversa)."""
+    if not os.path.exists(ficha):
+        return []
+    out = []
+    for m in re.finditer(r'(?m)^- (\d\d/\d\d \d\dh\d\d) · ([^\n:]*?\.md): (.*)$', open(ficha, encoding='utf-8').read()):
+        fala = re.sub(r'(> respondendo a:.{160}).*?(?= / |$)', r'\1…', m.group(3))
+        if fala not in [o.split('] ', 1)[1] for o in out[-3:]]:
+            out.append(f'- [{m.group(1)}] {fala}')
+    return out
+
+
+def leitura_do_discord(nome, ficha, saida, dado, agora, registro):
+    """(ok, aviso). 30/12/2026 ~02h40 (o aluno: "e pq a gente le o resumo da conversa com o caio, e nao a conversa toda?"): a regra já mandava ler a
+    ficha inteira, e nada cobrava; eu lia a DM inteira e, do Discord, só o resumo. O que a pessoa escreveu lá vai num arquivo só, com código em 3
+    partes; lido uma vez, vale 7 dias, ou até ela escrever algo novo (uma leitura nova do Discord), quando o código muda."""
+    import datetime, hashlib, json
+    falas = discord_da_pessoa(ficha)
+    if not falas:
+        return True, 'discord: nada escrito por essa pessoa nas leituras'
+    c = hashlib.sha1('\n'.join(falas).encode()).hexdigest()[:9]
+    try:
+        reg = json.load(open(registro, encoding='utf-8'))
+    except Exception:
+        reg = {}
+    chave = os.path.basename(ficha)[:-3]
+    r = reg.get(chave, {})
+    if dado.strip().lower() == c:
+        reg[chave] = {'codigo': c, 'quando': agora.isoformat()}
+        json.dump(reg, open(registro, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        return True, f'discord: as {len(falas)} mensagens lidas (o código confere)'
+    if r.get('codigo') == c and (agora - datetime.datetime.fromisoformat(r['quando'])).days < DIAS_DISCORD:
+        return True, f'discord: as {len(falas)} mensagens já lidas em {r["quando"][:16]}, e nada novo desde então'
+    arq = os.path.join(saida, f'discord-{chave}.md')
+    ls, n = [f'# Tudo o que {nome} escreveu no Discord ({len(falas)} mensagens)', ''] + falas, len(falas)
+    ls.insert(2 + (2 * n) // 3, f'[CÓDIGO DO DISCORD, parte 2 de 3: {c[3:6]}]')
+    ls.insert(2 + n // 3, f'[CÓDIGO DO DISCORD, parte 1 de 3: {c[:3]}]')
+    ls.append(f'[CÓDIGO DO DISCORD, parte 3 de 3: {c[6:]}] (a volta passa com --discord <parte1><parte2><parte3>)')
+    open(arq, 'w', encoding='utf-8').write('\n'.join(ls) + '\n')
+    return False, (f'TRAVA DO DISCORD: leia inteiro, com o Read, tudo o que "{nome}" escreveu no Discord ({arq}, {n} mensagens, {os.path.getsize(arq) // 1000} KB) '
+                   'e rode de novo com --discord <parte1><parte2><parte3>.' + (' O código dado não confere.' if dado else ''))
+
+
 def main():
     a = sys.argv[1:]
     if len(a) < 2:
@@ -554,6 +600,12 @@ def main():
                  'ela tem um código de leitura em 3 partes espalhadas pelo texto. Rode de novo com --li <parte1><parte2><parte3>. '
                  + ('O código dado não confere (a conversa mudou ou faltou uma parte).' if li else ''))
     print('leitura: a conversa inteira foi lida (o código confere)')
+    ok_d, aviso_d = leitura_do_discord(nome, os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md'), saida,
+                                       a[a.index('--discord') + 1] if '--discord' in a and a.index('--discord') + 1 < len(a) else '',
+                                       agora_brt(), os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.discord-lido.json'))
+    if not ok_d:
+        sys.exit(aviso_d)
+    print(aviso_d)
     # A trava do assunto (24/12/2026; o aluno: "meu medo eh vc nao ler tudo, e deixar passar coisas importantes que servem pra
     # conversa que to mandando"): se a última coisa da pessoa é uma conversa recebida, a volta só passa depois do
     # buscar_assunto.py (o mesmo assunto em todas as outras conversas, no Discord, no grupo, nas aulas e nos fatos), lido.

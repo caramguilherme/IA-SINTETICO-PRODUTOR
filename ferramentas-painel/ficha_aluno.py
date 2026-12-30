@@ -306,7 +306,7 @@ def main():
     else:
         P(f'{len(msgs)} mensagem(ns) dela; a 1ª em {msgs[0][1]} {msgs[0][2]} ({msgs[0][0]}); a última em {msgs[-1][1]} {msgs[-1][2]} ({msgs[-1][0]}). Pela data:')
         for a, d, h, au, c in msgs:
-            P(f'- {d} {h} · {a}: ' + ' / '.join(x for x in c.splitlines() if x.strip())[:700])
+            P(f'- {d} {h} · {a}: ' + ' / '.join(x for x in c.splitlines() if x.strip())[:3000])
     if marcada:
         P(f'\nMarcada por outros ({len(marcada)}):')
         for a, d, h, au, c in marcada[-30:]:
