@@ -121,6 +121,7 @@ O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA
 | th | nenhuma restrição, só a verificação (DM, 22/12) |
 | Juliano | "a que caiu não uso automação e a que está de pé uso" (11/12 15h53) |
 | Isadora | tomou restrição de DM, "mudei um pouco a msg e deixei", e vendeu pela DM (DM, 23/12) |
+| ThaísFrias | "Sim, nunca deu nada, o Gustavo mesmo indica" (DM, 28/12 20h06) |
 | Khalil | não caiu "até o momento"; 3 automações, com a palavra-chave mudando de um vídeo para o outro (DM, 28/12 12h18) |
 | Vitor Kretzer | "eu deixo ativo sempre" (DM, 23/12); só a DM, sem a resposta pública, "pra ser menos spam": testou os 2 jeitos e não sentiu muita diferença (DM, 28/12 08h31); se já tomou restrição, falta saber |
 

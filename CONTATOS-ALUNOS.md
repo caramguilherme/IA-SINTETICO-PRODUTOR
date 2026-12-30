@@ -17481,3 +17481,23 @@ qnd vc saiu do avatar 3 pro 4 ou 6, a venda mudou ou foi igual?
 ```
 - **Para as travas:** o nome dele nos arquivos é "joao"; com "joao (Sargento)" a ficha sai vazia. O "joao" junta também o João da fábrica de vídeos (14/10) e o João Chubs, que são outras pessoas.
 - **Próximas perguntas, na DM, uma por volta:** o ★ 14 e o ★ 17 (a DM automática no Face); o ★ 18, os países; o ★ 4, o dinheiro na copy; o ★ 9b, o texto do fixado.
+
+## RECEBIDO (30/12/2026 ~16h53; ThaísFrias, as respostas de 28/12 20h05 e 20h06 às de 28/12 02h25, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-thaisfrias.txt`)
+- **Enviado (28/12 02h25), em 2 mensagens:** os 2 vídeos de 80 mil e as 8 vendas; as 3 quedas; se ela usa a DM automática; qual avatar do HeyGen e o que faz para a qualidade ficar boa. (O começo da 1ª não aparece no print.)
+- **Recebido (20h05, ao HeyGen; relato de 1 pessoa, regra 1.9; o ★ 16):** **"Uso o avatar 3 mesmo pra não comer muitos creditos, fica ótimo o video"**.
+- **Recebido (20h06, à qualidade; o ★ 16):** **"Foto boa e sempre mesma voz"**.
+- **Recebido (20h06, à DM automática; os ★ 14, 15 e 17):** **"Sim, nunca deu nada, o Gustavo mesmo indica"**.
+- **O que fica:** **vende com o Avatar 3 e acha que fica ótimo, com uma foto boa e sempre a mesma voz; usa a DM automática, sem queda nem restrição.**
+
+## SUGERIDO (30/12/2026 ~16h54; DM à ThaísFrias (thaisfrias0861), a volta às de 28/12 20h05 e 20h06 (45 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 5 linhas; ao Avatar 3, se a voz é do HeyGen ou clonada (o ★ 16); à DM automática, a Página da Nora, sem queda desde 27/12 e com 17 vendas, e o ★ 18, os países; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 7 `--manter` depois do alarme):**
+```
+>> Foto boa e sempre mesma voz
+oii thais, desculpa a demora kkk
+vi gente falando mal do avatar 3, mas se vc vende com ele ja anima kkk
+essa voz é do proprio heygen ou vc clonou?
+>> Sim, nunca deu nada, o Gustavo mesmo indica
+a minha parou de cair dps daquele domingo, e ja deu 17 vendas nela
+na tua pagina vc deixa só o tier 1 ou os 2?
+```
+- **Próximas perguntas, na DM:** quantos créditos por vídeo no Avatar 3; o ★ 6, onde minera; o ★ 9 e o 9b, a legenda e o fixado; o ★ 13, o cenário e a roupa.
