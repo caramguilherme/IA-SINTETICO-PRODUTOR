@@ -490,7 +490,7 @@ This page is here for the readings, and I truly wish you a lighter year. Take go
 Hi [nome] 💜 I don't send pictures here, this page is just for the readings.
 I truly wish you a beautiful 2027 ✨
 
-**10d. Elogia o vídeo ou a IA e pergunta qual é ("great AI btw, may I ask which you use?"; sugerida em 30/12/2026 ~17h14; é a pessoa do link que não abria, das 14h29, que respondeu às 15h23 "Ok , seed is planted"; refeita em 30/12/2026 ~17h16, sem falar de IA):** agradece, não responde qual é, e pergunta se o link abriu.
+**10d. Elogia o vídeo ou a IA e pergunta qual é ("great AI btw, may I ask which you use?"; sugerida em 30/12/2026 ~17h14; é a pessoa do link que não abria, das 14h29, que respondeu às 15h23 "Ok , seed is planted"; refeita em 30/12/2026 ~17h16, sem falar de IA):** agradece, não responde qual é, e pergunta se o link abriu. **Erro meu (30/12/2026 ~17h17):** a 1ª versão, que dizia "Yes, Nora is an AI character", já tinha sido mandada por ele quando a ordem chegou. A pessoa já tinha dito "great AI" antes; não mandar outra por cima, esperar a resposta dela.
 Thank you, [nome] 😊 So glad you liked it ✨
 
 Did your 2027 message open this time? 👇
