@@ -227,6 +227,26 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - **30/12/2026 ~08h45, com a 15ª venda (08h39):** desde a troca, 446 cliques, 14 checkouts e 3 vendas: 1 venda a cada 4,7 checkouts (antes, 3,9) e a cada 149 cliques (antes, 135). Quase igual.
 - **A régua:** aos 25 checkouts desde a troca, com 2 vendas ou menos (~3% ao acaso), voltar ao texto antigo.
 
+**★ 30/12/2026 ~09h32, a mensagem trocada derrubou os cliques? (o aluno: "por isso eu to achando que tem a ver com a msg que a pessoa recebe, que a gnt alterou anteontem"; é a 3ª vez que ele levanta isso)** A troca foi na segunda, 28/12, ~10h46, e só na "222".
+| Cliques a cada 100 comentários | |
+|---|---|
+| O espelhado, segunda, antes da troca (até ~10h11) | 18 a 21 |
+| O espelhado, segunda, depois da troca (das 11h23 às 19h) | 24 a 25 |
+| Sábado inteiro, com o texto antigo | ~32 |
+| A loteria, até ~08h41 de 30/12, com a mensagem do "amen" | ~15 |
+- **A trocada não derrubou:** o mesmo vídeo, no mesmo dia, clicou igual ou um pouco mais depois dela (parte é atraso dos cliques de antes).
+- **De sábado para segunda, o que mudou foi quem recebe:** 8 de 9 e 8 de 11 comentários com a DM no sábado, 59% na segunda, depois de abrir a Europa (28/12, 00h39). Por pessoa que recebe, dá ~36 a 44 no sábado e ~40 na segunda: igual (conta minha; o Tracker não separa a DM do fixado).
+- **A loteria nem usa a "222":** usa a "amen", outro texto, que nunca foi medido. Na mesma fase do vídeo, 15 contra 18 a 21, com mais gente em país que recebe. **É a única mensagem que ainda pode ser culpada.** O que decide: a lista dos comentários dela (quem recebeu) e o Tracker de agora.
+- **Se a maioria recebeu e pouca gente clicou,** trocar a "amen" por este texto, no molde do de sábado (guardado, não entregue):
+[NOME], I saw your amen ✨
+
+Your blessing is confirmed, and your 2027 message is ready.
+
+Open it here 👇
+https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+
+If the page doesn't load, copy the link and open it in Chrome or Safari. Still nothing? Reply YES 💜
+
 **28/12/2026 ~09h52, o texto novo da "222". [TROCADO: 28/12/2026 ~10h46, o aluno colou a tela inteira, e eu conferi: ativado, só o Messenger, as 10 palavras com "2 2", o texto e o link iguais, a mídia e a resposta ao comentário vazias; a tela conta 399 letras, que batem com o nome automático e não com "Guilherme" digitado (dedução pela conta). Na tela aparece um espaço antes da 1ª vírgula, que sai na mensagem de verdade (visto na "amen" às ~10h55)]** (de onde veio: `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md`; serve às letras, ao espelhado e ao limão):
 [NOME], I saw your 222 ✨
 
