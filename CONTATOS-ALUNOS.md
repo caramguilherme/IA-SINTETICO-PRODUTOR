@@ -17312,3 +17312,26 @@ vc troca take por take ou do video inteiro de uma vez?
 ```
 - **Não perguntei, de propósito:** com o que ele troca a voz: no Discord ele indica o voice changer do ElevenLabs (07/12 17h36 e 10/12 15h38). E o "só insta ou face tb?" não volta: ele não respondeu, e em 22/12 disse no Discord que no Face não pega tração e a Página cai.
 - **Próximas perguntas, na DM:** o ★ 4, o dinheiro na copy; o ★ 9, a legenda no Insta; o ★ 13, o cenário e a roupa.
+
+## RECEBIDO (30/12/2026 ~15h15; Chefinho (cecconnn), 3 áudios de 28/12 10h07 às de 24/12 01h54 e 28/12 03h09, com o print da conversa, `MATERIAIS-DMS-COLADAS/2026-12-30-chefinho.txt` e `MATERIAIS-DMS-COLADAS/2026-12-30-chefinho-audios-28-12-10h07/`)
+- **Enviado (28/12 03h09):** a retomada de ~02h54, com "fala bro" no lugar de "fala chefinho".
+- **Recebido (10h07, a quantos dias dura um vencedor; relato de 1 pessoa, regra 1.9; o 7):** **"ele explode nos 2 primeiros, no terceiro ele pega um tanto… no quarto, quinto, ele já tá pegando bem pouco"**; "não tem como comprovar quantos dias uma copy vende, porque não dá para trackear"; **"tem que ter vários vídeos viralizando basicamente o tempo todo para você vender bem com consistência"**; 50 a 150 mil views "já dá para vender legal"; **um de mais de 1 milhão, "domingo passado", "não vendeu nada"**.
+- **Recebido (10h07, ao HeyGen; o ★ 16):** usa o **Avatar 3** ("dá para vender bem no 3, sim"); **o Avatar 4 "não vem em todas as contas, tem que pedir para o suporte liberar"**, e ele vai começar a usar.
+- **Recebido (10h07, aos macetes do Avatar 3; o ★ 16):** **não mostrar as mãos**, porque o movimento repete e a mão buga; se elas aparecerem, paradas, num ângulo que foque no rosto; **a imagem no Flow e depois no Claude, "tirar um pouco do contraste e deixar a pele mais realista"**; **a voz do próprio HeyGen, "um pouquinho mais monótono"**, porque o rosto não acompanha uma voz com muita emoção.
+- **Recebido (10h07):** a desculpa pela demora, o feliz Natal e os parabéns pelas vendas.
+- **Sem resposta:** o curto que entrega e o de venda que não (24/12).
+- **O que fica:** **a vida de um vídeo dele é de 3 a 5 dias, com o grosso nos 2 primeiros; o que segura a venda é ter sempre um novo viralizando.**
+
+## SUGERIDO (30/12/2026 ~15h16; DM ao Chefinho (cecconnn), a volta aos 3 áudios de 28/12 10h07 (53 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 6 linhas; à vida do vídeo, o nora101-espelhado: 102.305 views em 24 h e 106.933 em ~68 h; se o de 1 milhão sem venda deu clique, para saber se o problema é o público ou a copy; aos macetes do Avatar 3, o texto que ele usa no Claude para tratar a imagem; as 16 vendas; escrita pelo 2m13; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> áudio de 10h07 (quantos dias dura um video)
+fala bro, desculpa a demora, feliz natal pra vcs tb kkk
+aqui é igual, o que mais deu fez 100k no 1º dia e morreu no 2º
+esse de 1 milhao que nao vendeu, deu clique pelo menos?
+>> áudio de 10h07 (o avatar 3)
+top demais esses macetes mano, vou fazer sem mostrar a mao
+ja deu 16 vendas aqui, hj sairam 3
+esse tratamento da imagem no claude, vc usa um prompt pronto?
+```
+- **Próximas perguntas, na DM:** o curto que entrega e o de venda que não (sem resposta desde 24/12); o ★ 9, a legenda no Insta; se já aqueceu a Página nova do Face.
