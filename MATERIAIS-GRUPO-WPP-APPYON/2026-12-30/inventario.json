@@ -1,0 +1,2587 @@
+{
+ "origem": {
+  "arquivo": "WhatsApp Chat - Networking Appyon | Call.zip",
+  "sha256": "d70856ca4c6f7070346827b633101f6490a626340eba87c6048cc1d8c5feb5e7",
+  "linhas": 2804,
+  "mensagens_no_txt": 2612,
+  "repetidas_da_leitura_anterior": 2384,
+  "orfas": 0,
+  "primeira": "2026-12-12 20:09",
+  "ultima": "2026-12-30 01:11"
+ },
+ "autores": {
+  "baran": {
+   "nome": "Baran",
+   "mensagens": 26
+  },
+  "🎰": {
+   "nome": "Yago Huann",
+   "mensagens": 36
+  },
+  "arthur brisolara": {
+   "nome": "briza",
+   "mensagens": 54
+  },
+  "pedro ferraz": {
+   "nome": "Pedro Ferraz",
+   "mensagens": 11
+  },
+  ".": {
+   "nome": "Pablo Kelson",
+   "mensagens": 35
+  },
+  "guilherme": {
+   "nome": "Guilherme (o aluno)",
+   "mensagens": 26
+  },
+  "matheus": {
+   "nome": "Matheus (não identificado)",
+   "mensagens": 8
+  },
+  "alessandro": {
+   "nome": "Alessandro [MVM]",
+   "mensagens": 12
+  },
+  "vitor kretzer": {
+   "nome": "Vitor Kretzer",
+   "mensagens": 2
+  },
+  "joao vitor": {
+   "nome": "João Vitor (não identificado)",
+   "mensagens": 3
+  },
+  "bruno avelino": {
+   "nome": "Bruno Avelino",
+   "mensagens": 2
+  },
+  "thiago caramico": {
+   "nome": "th",
+   "mensagens": 3
+  },
+  "caio latorre": {
+   "nome": "Caio1094",
+   "mensagens": 10
+  }
+ },
+ "mensagens": [
+  {
+   "id": "M0001",
+   "quando": "2026-12-29 12:56",
+   "autor": "baran",
+   "texto": "",
+   "midias": [
+    "I001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0002",
+   "quando": "2026-12-29 12:57",
+   "autor": "baran",
+   "texto": "Vale sempre o teste, mas tem que lembrar que nem sempre que viraliza vende",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0003",
+   "quando": "2026-12-29 12:57",
+   "autor": "baran",
+   "texto": "Só ver em espanhol que as vezes dá clique pra caramba e não vende nada, da mesma forma que as vezes vende bem pra caramba",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0004",
+   "quando": "2026-12-29 13:01",
+   "autor": "🎰",
+   "texto": "Peguei o insight",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0005",
+   "quando": "2026-12-29 13:09",
+   "autor": "arthur brisolara",
+   "texto": "validar é uma palavra mt forte, mas ja criei vários assim, só falta as contas q tão aquecendo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0006",
+   "quando": "2026-12-29 13:09",
+   "autor": "arthur brisolara",
+   "texto": "mas tem q ver a conversão",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0007",
+   "quando": "2026-12-29 13:10",
+   "autor": "🎰",
+   "texto": "Vc chegou a ver?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0008",
+   "quando": "2026-12-29 13:11",
+   "autor": "🎰",
+   "texto": "Brisa qual melhor forma mais rápida de aquecimento que vc encontrou ai?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0009",
+   "quando": "2026-12-29 13:11",
+   "autor": "arthur brisolara",
+   "texto": "a do gus",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0010",
+   "quando": "2026-12-29 13:11",
+   "autor": "baran",
+   "texto": "Mas isso do heygen né, muse e flow já saem com uma qualidade absurda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0011",
+   "quando": "2026-12-29 13:11",
+   "autor": "arthur brisolara",
+   "texto": "só criei uns videos mas as contas tão aquecendo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0012",
+   "quando": "2026-12-29 13:12",
+   "autor": "baran",
+   "texto": "Ou o heygen se você tiver o plano pra baixar em 4k",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0013",
+   "quando": "2026-12-29 14:12",
+   "autor": "🎰",
+   "texto": "@~Baran  então seus vídeos vc exporta modo pro ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0014",
+   "quando": "2026-12-29 14:12",
+   "autor": "🎰",
+   "texto": "",
+   "midias": [
+    "I002"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0015",
+   "quando": "2026-12-29 14:12",
+   "autor": "🎰",
+   "texto": "",
+   "midias": [
+    "I003"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0016",
+   "quando": "2026-12-29 14:12",
+   "autor": "🎰",
+   "texto": "dessa forma ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0017",
+   "quando": "2026-12-29 14:13",
+   "autor": "🎰",
+   "texto": "percebeu diferença na conversão depois disso?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0018",
+   "quando": "2026-12-29 14:13",
+   "autor": "🎰",
+   "texto": "pq tipo gasta mt mais créditos né...",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0019",
+   "quando": "2026-12-29 14:20",
+   "autor": "arthur brisolara",
+   "texto": "Assim quebra a firma",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0020",
+   "quando": "2026-12-29 14:20",
+   "autor": "🎰",
+   "texto": "n entendi?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0021",
+   "quando": "2026-12-29 14:22",
+   "autor": "arthur brisolara",
+   "texto": "Tá louco esse aí eh o mais poca",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0022",
+   "quando": "2026-12-29 14:22",
+   "autor": "arthur brisolara",
+   "texto": "Pica",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0023",
+   "quando": "2026-12-29 14:22",
+   "autor": "arthur brisolara",
+   "texto": "Gasta mt crédito",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0024",
+   "quando": "2026-12-29 14:23",
+   "autor": "🎰",
+   "texto": "",
+   "midias": [
+    "A001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0025",
+   "quando": "2026-12-29 14:23",
+   "autor": "🎰",
+   "texto": "",
+   "midias": [
+    "A002"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0026",
+   "quando": "2026-12-29 14:25",
+   "autor": "baran",
+   "texto": "",
+   "midias": [
+    "A003"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0027",
+   "quando": "2026-12-29 14:25",
+   "autor": "baran",
+   "texto": "Essa gatinha se tivesse aqui na região era vapo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0028",
+   "quando": "2026-12-29 14:25",
+   "autor": "🎰",
+   "texto": "testo do homi tá alta kkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0029",
+   "quando": "2026-12-29 14:25",
+   "autor": "pedro ferraz",
+   "texto": "Se ela existisse era faca",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0030",
+   "quando": "2026-12-29 14:26",
+   "autor": "arthur brisolara",
+   "texto": "ela n existe ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0031",
+   "quando": "2026-12-29 14:26",
+   "autor": "arthur brisolara",
+   "texto": "",
+   "midias": [
+    "F001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0032",
+   "quando": "2026-12-29 14:26",
+   "autor": "🎰",
+   "texto": "existe sim, quer o whats dela? ela vende conteúdo personalizado",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0033",
+   "quando": "2026-12-29 14:26",
+   "autor": ".",
+   "texto": "eu sabia que iam falar dessa avatar kkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0034",
+   "quando": "2026-12-29 14:26",
+   "autor": ".",
+   "texto": "slk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0035",
+   "quando": "2026-12-29 14:27",
+   "autor": ".",
+   "texto": "nem avatar escapa aqui",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0036",
+   "quando": "2026-12-29 14:27",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0037",
+   "quando": "2026-12-29 14:27",
+   "autor": "🎰",
+   "texto": "então  mano, ai vc exporta em 1080p e dps isso só aprimora qualidade no capcut, apenas isso? e vc escala full avatar 3 ? <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0038",
+   "quando": "2026-12-29 14:27",
+   "autor": "arthur brisolara",
+   "texto": "namoral o dia q vcs adicionar uma mina do gp me avisem",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0039",
+   "quando": "2026-12-29 14:27",
+   "autor": ".",
+   "texto": "",
+   "midias": [
+    "F002"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0040",
+   "quando": "2026-12-29 14:27",
+   "autor": "🎰",
+   "texto": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0041",
+   "quando": "2026-12-29 14:27",
+   "autor": ".",
+   "texto": "sio, eu até colocaria",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0042",
+   "quando": "2026-12-29 14:27",
+   "autor": ".",
+   "texto": "mas não dar não",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0043",
+   "quando": "2026-12-29 14:27",
+   "autor": ".",
+   "texto": "os cara perdem a linha",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0044",
+   "quando": "2026-12-29 14:27",
+   "autor": ".",
+   "texto": "rápido",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0045",
+   "quando": "2026-12-29 14:28",
+   "autor": "pedro ferraz",
+   "texto": "Roubou a Aura",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0046",
+   "quando": "2026-12-29 14:28",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0047",
+   "quando": "2026-12-29 14:28",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0048",
+   "quando": "2026-12-29 14:28",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [
+    "F003"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0049",
+   "quando": "2026-12-29 14:28",
+   "autor": "pedro ferraz",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0050",
+   "quando": "2026-12-29 14:28",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0051",
+   "quando": "2026-12-29 14:28",
+   "autor": "🎰",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0052",
+   "quando": "2026-12-29 14:28",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0053",
+   "quando": "2026-12-29 14:28",
+   "autor": "pedro ferraz",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0054",
+   "quando": "2026-12-29 14:28",
+   "autor": "🎰",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0055",
+   "quando": "2026-12-29 14:28",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0056",
+   "quando": "2026-12-29 14:29",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0057",
+   "quando": "2026-12-29 14:29",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0058",
+   "quando": "2026-12-29 14:29",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0059",
+   "quando": "2026-12-29 14:29",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0060",
+   "quando": "2026-12-29 14:29",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0061",
+   "quando": "2026-12-29 14:29",
+   "autor": "🎰",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0062",
+   "quando": "2026-12-29 14:30",
+   "autor": "🎰",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0063",
+   "quando": "2026-12-29 14:30",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0064",
+   "quando": "2026-12-29 14:30",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0065",
+   "quando": "2026-12-29 14:31",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0066",
+   "quando": "2026-12-29 14:31",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [
+    "F004"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0067",
+   "quando": "2026-12-29 14:31",
+   "autor": "arthur brisolara",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0068",
+   "quando": "2026-12-29 14:33",
+   "autor": "🎰",
+   "texto": "",
+   "midias": [
+    "F005"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0069",
+   "quando": "2026-12-29 14:33",
+   "autor": "arthur brisolara",
+   "texto": "kkkkkkkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0070",
+   "quando": "2026-12-29 14:37",
+   "autor": "guilherme",
+   "texto": "claudinho meu amor imagem ocultada",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0071",
+   "quando": "2026-12-29 14:37",
+   "autor": "arthur brisolara",
+   "texto": "claude é fd",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0072",
+   "quando": "2026-12-29 14:37",
+   "autor": "guilherme",
+   "texto": "preciso aprender mt coisa ainda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0073",
+   "quando": "2026-12-29 14:38",
+   "autor": "guilherme",
+   "texto": "pra automatizar mais ainda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0074",
+   "quando": "2026-12-29 14:59",
+   "autor": "pedro ferraz",
+   "texto": "Claudete",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0075",
+   "quando": "2026-12-29 15:11",
+   "autor": "matheus",
+   "texto": "vocês tão usando face ainda ou só insta?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0076",
+   "quando": "2026-12-29 15:12",
+   "autor": "matheus",
+   "texto": "aqui ta caindo quase todas as minhas contas do face",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0077",
+   "quando": "2026-12-29 15:12",
+   "autor": "guilherme",
+   "texto": "Aqui caiu meu face pessoal, a pagina da avatar e meu insta pessoal",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0078",
+   "quando": "2026-12-29 15:12",
+   "autor": "guilherme",
+   "texto": "desde sexta",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0079",
+   "quando": "2026-12-29 15:12",
+   "autor": "guilherme",
+   "texto": "so ontem que nao caiu",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0080",
+   "quando": "2026-12-29 15:13",
+   "autor": "guilherme",
+   "texto": "mas peco analise e volta em minutos",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0081",
+   "quando": "2026-12-29 15:13",
+   "autor": "guilherme",
+   "texto": "preciso pegar um fb aquecido e jogar a pagina la",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0082",
+   "quando": "2026-12-29 15:14",
+   "autor": "matheus",
+   "texto": "então, tava acontecendo isso com o meu pessoal e agora ta rolando com os outros perfis também",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0083",
+   "quando": "2026-12-29 15:16",
+   "autor": "alessandro",
+   "texto": "aconteceu isso comigo tbm, ate que nao voltou mais",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0084",
+   "quando": "2026-12-29 15:16",
+   "autor": "guilherme",
+   "texto": "foda que meu fb pessoal eh desde quando lançou o fb",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0085",
+   "quando": "2026-12-29 15:16",
+   "autor": "guilherme",
+   "texto": "epoca que tava acabando o orkut ainda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0086",
+   "quando": "2026-12-29 15:16",
+   "autor": "guilherme",
+   "texto": "e ta caindo direto",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0087",
+   "quando": "2026-12-29 15:18",
+   "autor": "alessandro",
+   "texto": "O meu tbm era bem antigo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0088",
+   "quando": "2026-12-29 15:19",
+   "autor": "baran",
+   "texto": "Isso",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0089",
+   "quando": "2026-12-29 15:19",
+   "autor": "baran",
+   "texto": "Em breve vou tá no muse tb",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0090",
+   "quando": "2026-12-29 15:19",
+   "autor": "matheus",
+   "texto": "será que o recurso é ir trocando de perfil? Ir jogando a página para outros perfis",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0091",
+   "quando": "2026-12-29 15:19",
+   "autor": "baran",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0092",
+   "quando": "2026-12-29 15:20",
+   "autor": "baran",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0093",
+   "quando": "2026-12-29 15:20",
+   "autor": "baran",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0094",
+   "quando": "2026-12-29 15:22",
+   "autor": "🎰",
+   "texto": "Varias contas do muse pra usar a ferramenta do gustavo?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0095",
+   "quando": "2026-12-29 15:22",
+   "autor": "🎰",
+   "texto": "Kkkkkkkkkkkkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0096",
+   "quando": "2026-12-29 15:22",
+   "autor": "baran",
+   "texto": "",
+   "midias": [
+    "F006"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0097",
+   "quando": "2026-12-29 15:23",
+   "autor": "🎰",
+   "texto": "Vc fazia oq da vida mano\nNesse ano de caos?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0098",
+   "quando": "2026-12-29 15:24",
+   "autor": "baran",
+   "texto": "Appyon kkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0099",
+   "quando": "2026-12-29 15:24",
+   "autor": ".",
+   "texto": "se for de vasco já deixa as conta pra nós 😏",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0100",
+   "quando": "2026-12-29 15:24",
+   "autor": "baran",
+   "texto": "Não é pq não tava vendendo nada que eu não tava fazendo kk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0101",
+   "quando": "2026-12-29 15:33",
+   "autor": "alessandro",
+   "texto": "100k zero vendas, inglês tmnc os americanos não gosta de comprar na terça feira",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0102",
+   "quando": "2026-12-29 15:48",
+   "autor": "🎰",
+   "texto": "Nn carai\n\nAppyon só tem 6 meses vc fazia oq da vida antes",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0103",
+   "quando": "2026-12-29 15:48",
+   "autor": "🎰",
+   "texto": "Ox como assim irmão",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0104",
+   "quando": "2026-12-29 15:49",
+   "autor": "baran",
+   "texto": "desenvolvimento de sites, dps monetização no tiktok",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0105",
+   "quando": "2026-12-29 15:51",
+   "autor": "🎰",
+   "texto": "Tendi",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0106",
+   "quando": "2026-12-29 15:51",
+   "autor": "🎰",
+   "texto": "Cheguei agr aqui na academia pra trabalhar \n\nTinha logo na minha frente uma porshe vermelha estacionada <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0107",
+   "quando": "2026-12-29 16:04",
+   "autor": "vitor kretzer",
+   "texto": "Po ja fiz monetização do tiktok um tempo também, tinha uma época que era tao bom",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0108",
+   "quando": "2026-12-29 16:33",
+   "autor": "baran",
+   "texto": "montização do tiktok levei ban em 18 contas no mesmo dia",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0109",
+   "quando": "2026-12-29 16:46",
+   "autor": "vitor kretzer",
+   "texto": "Bah dai é triste, e dai eles não te pagam né, não é mamata igual appyon haha",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0110",
+   "quando": "2026-12-29 16:49",
+   "autor": "baran",
+   "texto": "sim, perde toda a grana",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0111",
+   "quando": "2026-12-29 16:50",
+   "autor": "pedro ferraz",
+   "texto": "Tiktok foi sacana nessa em",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0112",
+   "quando": "2026-12-29 16:50",
+   "autor": "pedro ferraz",
+   "texto": "Várias pessoas",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0113",
+   "quando": "2026-12-29 16:50",
+   "autor": "pedro ferraz",
+   "texto": "Perderam grana alta",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0114",
+   "quando": "2026-12-29 16:51",
+   "autor": "pedro ferraz",
+   "texto": "Preju alto?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0115",
+   "quando": "2026-12-29 16:55",
+   "autor": "baran",
+   "texto": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0116",
+   "quando": "2026-12-29 16:55",
+   "autor": "baran",
+   "texto": "fora as contas que foram desqualificadas do programa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0117",
+   "quando": "2026-12-29 16:56",
+   "autor": "pedro ferraz",
+   "texto": "Foda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0118",
+   "quando": "2026-12-29 17:18",
+   "autor": "arthur brisolara",
+   "texto": "Me lembro desse dia kkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0119",
+   "quando": "2026-12-29 17:19",
+   "autor": "arthur brisolara",
+   "texto": "Inimigo número 1 do grok e do tiktok",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0120",
+   "quando": "2026-12-29 17:31",
+   "autor": "joao vitor",
+   "texto": "Q isso mn, que doideira",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0121",
+   "quando": "2026-12-29 17:31",
+   "autor": "joao vitor",
+   "texto": "Entrei finalzinho do ttk eua",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0122",
+   "quando": "2026-12-29 17:32",
+   "autor": "joao vitor",
+   "texto": "Pessoal reclamando mt",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0123",
+   "quando": "2026-12-29 17:57",
+   "autor": "guilherme",
+   "texto": "Aqui deu 105k e fez 4 vendas ontem",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0124",
+   "quando": "2026-12-29 17:57",
+   "autor": "guilherme",
+   "texto": "Desde sabado vendendo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0125",
+   "quando": "2026-12-29 17:57",
+   "autor": "guilherme",
+   "texto": "Hj nao veio nenhuma ainda, mas o video nao entregou ainda",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0126",
+   "quando": "2026-12-29 17:58",
+   "autor": "🎰",
+   "texto": "https://youtu.be/UNLwVT5_0mQ?is=R-xaVLZYaShJGF0D",
+   "midias": [],
+   "links": [
+    "L001"
+   ]
+  },
+  {
+   "id": "M0127",
+   "quando": "2026-12-29 17:59",
+   "autor": "🎰",
+   "texto": "Acabei de assistir esse video, esse mano manja pra krl de operação no organico com i.a",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0128",
+   "quando": "2026-12-29 17:59",
+   "autor": "🎰",
+   "texto": "Pra quem quiser assistir aí",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0129",
+   "quando": "2026-12-29 17:59",
+   "autor": "🎰",
+   "texto": "Ele no video fala que todas as contas dele ele posta apenas 3 videos por dia.\n\n2 de engajamento e 1 de venda . <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0130",
+   "quando": "2026-12-29 18:00",
+   "autor": "guilherme",
+   "texto": "Teve 2 checkout com 53 cliques, mas nao saiu a famosa notificação",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0131",
+   "quando": "2026-12-29 19:51",
+   "autor": "alessandro",
+   "texto": "Demorou mais saiu",
+   "midias": [
+    "I004"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0132",
+   "quando": "2026-12-29 19:54",
+   "autor": ".",
+   "texto": "é como se fosse a primeira venda <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0133",
+   "quando": "2026-12-29 19:54",
+   "autor": ".",
+   "texto": "show demais",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0134",
+   "quando": "2026-12-29 19:58",
+   "autor": "alessandro",
+   "texto": "Sensação boa pra caramba",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0135",
+   "quando": "2026-12-29 20:00",
+   "autor": "bruno avelino",
+   "texto": "vamoooooooo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0136",
+   "quando": "2026-12-29 20:00",
+   "autor": "thiago caramico",
+   "texto": "marcha chefe",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0137",
+   "quando": "2026-12-29 20:00",
+   "autor": "thiago caramico",
+   "texto": "pra cima",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0138",
+   "quando": "2026-12-29 20:01",
+   "autor": "arthur brisolara",
+   "texto": "Que que deu",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0139",
+   "quando": "2026-12-29 20:07",
+   "autor": "baran",
+   "texto": "Kkkkkkkk inimigo das IA",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0140",
+   "quando": "2026-12-29 20:07",
+   "autor": "baran",
+   "texto": "Ainda bem que passou",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0141",
+   "quando": "2026-12-29 20:07",
+   "autor": "pedro ferraz",
+   "texto": "",
+   "midias": [
+    "F007"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0142",
+   "quando": "2026-12-29 20:07",
+   "autor": "baran",
+   "texto": "Mas hoje agradeço o claude ao invés de chamar ele de jumento",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0143",
+   "quando": "2026-12-29 20:10",
+   "autor": "alessandro",
+   "texto": "Entrega não foi das melhores",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0144",
+   "quando": "2026-12-29 20:10",
+   "autor": "arthur brisolara",
+   "texto": "aq diminui pq meu facebook perdeu engajamento por engajamento não autentico",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0145",
+   "quando": "2026-12-29 20:13",
+   "autor": "alessandro",
+   "texto": "Face cachorro",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0146",
+   "quando": "2026-12-29 20:26",
+   "autor": "caio latorre",
+   "texto": "Nossa isso aí acabou c minhas página :(( \n\nJá joguei pra um perfil lixo pq postar não compensa, não entrega nada, foda mano \n\nTodas suas deu isso?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0147",
+   "quando": "2026-12-29 20:28",
+   "autor": "thiago caramico",
+   "texto": "onde eu vejo se o meu tá assim tb. ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0148",
+   "quando": "2026-12-29 20:33",
+   "autor": "guilherme",
+   "texto": "Queria saber tb kkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0149",
+   "quando": "2026-12-29 20:34",
+   "autor": "caio latorre",
+   "texto": "Configurações e privacidade -> configurações-> escreve status da página",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0150",
+   "quando": "2026-12-29 20:34",
+   "autor": "caio latorre",
+   "texto": "Vai abrir o Statud da página e na aba Recomendações vai estar lá",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0151",
+   "quando": "2026-12-29 20:34",
+   "autor": "caio latorre",
+   "texto": "Mas tu teria um aviso na página quando abrisse",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0152",
+   "quando": "2026-12-29 20:34",
+   "autor": "caio latorre",
+   "texto": "E os vídeos não vão bater view pq não entregam pra fora",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0153",
+   "quando": "2026-12-29 20:34",
+   "autor": "caio latorre",
+   "texto": "E acaba banindo por 3 meses a página",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0154",
+   "quando": "2026-12-29 20:36",
+   "autor": ".",
+   "texto": "",
+   "midias": [
+    "N001"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0155",
+   "quando": "2026-12-29 20:36",
+   "autor": ".",
+   "texto": "",
+   "midias": [
+    "I005"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0156",
+   "quando": "2026-12-29 20:36",
+   "autor": ".",
+   "texto": "",
+   "midias": [
+    "I006"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0157",
+   "quando": "2026-12-29 20:36",
+   "autor": ".",
+   "texto": "acabei de descobrir o motivo das view baixa",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0158",
+   "quando": "2026-12-29 20:36",
+   "autor": ".",
+   "texto": "alguns vídeo não tá recomendando",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0159",
+   "quando": "2026-12-29 20:37",
+   "autor": "bruno avelino",
+   "texto": "eu sempre tive problemas maiores com instagram, desde o inicio do projeto\nMas o facebook tá insuportável ultimamente",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0160",
+   "quando": "2026-12-29 20:38",
+   "autor": "caio latorre",
+   "texto": "Tá vacilandooooo \nSó clicar ali que vai liberar pra vc colocar selo de ia nos posts\nMas todo post tu tem que colocar agora",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0161",
+   "quando": "2026-12-29 20:39",
+   "autor": ".",
+   "texto": "o pior é que eu sempre coloquei",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0162",
+   "quando": "2026-12-29 20:39",
+   "autor": ".",
+   "texto": "eu acho q postei 1 vídeo sem querer e n tô sabendo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0163",
+   "quando": "2026-12-29 20:39",
+   "autor": ".",
+   "texto": "clicar onde?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0164",
+   "quando": "2026-12-29 20:39",
+   "autor": ".",
+   "texto": "“ver detalhes” ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0165",
+   "quando": "2026-12-29 20:39",
+   "autor": "caio latorre",
+   "texto": "Isso",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0166",
+   "quando": "2026-12-29 20:39",
+   "autor": "caio latorre",
+   "texto": "Vai ter os vídeos que não tão c selo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0167",
+   "quando": "2026-12-29 20:40",
+   "autor": "caio latorre",
+   "texto": "Mas aí ele só não entrega qual vc não selecionou",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0168",
+   "quando": "2026-12-29 20:43",
+   "autor": ".",
+   "texto": "me liguei aqui agora",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0169",
+   "quando": "2026-12-29 20:43",
+   "autor": ".",
+   "texto": "vlw",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0170",
+   "quando": "2026-12-29 20:44",
+   "autor": ".",
+   "texto": "foi 1 video q eu esqueci de colocar",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0171",
+   "quando": "2026-12-29 22:00",
+   "autor": "arthur brisolara",
+   "texto": "1 conta muse cria 1 video de 60 segundos ne ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0172",
+   "quando": "2026-12-29 22:01",
+   "autor": ".",
+   "texto": "no tempo que eu gerava vídeo com ele era 12 takes de 10s por semana",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0173",
+   "quando": "2026-12-29 22:01",
+   "autor": ".",
+   "texto": "não sei se mudou",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0174",
+   "quando": "2026-12-29 22:01",
+   "autor": "arthur brisolara",
+   "texto": "btf",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0175",
+   "quando": "2026-12-29 22:01",
+   "autor": ".",
+   "texto": "isso se cada take sair certo",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0176",
+   "quando": "2026-12-29 22:01",
+   "autor": "arthur brisolara",
+   "texto": "criar conta muse é difícil p krai tmnc",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0177",
+   "quando": "2026-12-29 22:01",
+   "autor": "arthur brisolara",
+   "texto": "em larga escala",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0178",
+   "quando": "2026-12-29 22:01",
+   "autor": ".",
+   "texto": "abandonou o o heygen?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0179",
+   "quando": "2026-12-29 22:01",
+   "autor": "arthur brisolara",
+   "texto": "nn",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0180",
+   "quando": "2026-12-29 22:02",
+   "autor": ".",
+   "texto": "ou só vai testar o muse msm",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0181",
+   "quando": "2026-12-29 22:02",
+   "autor": "arthur brisolara",
+   "texto": "só quero expandir",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0182",
+   "quando": "2026-12-29 22:02",
+   "autor": ".",
+   "texto": "tlgd",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0183",
+   "quando": "2026-12-29 22:02",
+   "autor": ".",
+   "texto": "assina o ultra do flow",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0184",
+   "quando": "2026-12-29 22:02",
+   "autor": ".",
+   "texto": "veo 3 tá mt bom",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0185",
+   "quando": "2026-12-29 22:02",
+   "autor": ".",
+   "texto": "n sei se tu já gera vídeo por lá tbm",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0186",
+   "quando": "2026-12-29 22:02",
+   "autor": "arthur brisolara",
+   "texto": "tenho meu próprio",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0187",
+   "quando": "2026-12-29 22:03",
+   "autor": "arthur brisolara",
+   "texto": "a automação do gus faz tipo, cada cena gerar uma imagem nova ou é o muse que fica gerando com base no roteiro ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0188",
+   "quando": "2026-12-29 22:04",
+   "autor": ".",
+   "texto": "nem sei",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0189",
+   "quando": "2026-12-29 22:04",
+   "autor": ".",
+   "texto": "não cheguei a usar por causa da bomba do meu note",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0190",
+   "quando": "2026-12-29 22:04",
+   "autor": "matheus",
+   "texto": "Da pra escolher criar um frame por take ou um frame pra todos os takes",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0191",
+   "quando": "2026-12-29 22:05",
+   "autor": "arthur brisolara",
+   "texto": "no caso frame pra todos os takes ele mantem sempre o msm cenário ne ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0192",
+   "quando": "2026-12-29 22:05",
+   "autor": "arthur brisolara",
+   "texto": "agr um frame por take",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0193",
+   "quando": "2026-12-29 22:05",
+   "autor": "arthur brisolara",
+   "texto": "ele cria mesmo no flow ?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0194",
+   "quando": "2026-12-29 22:05",
+   "autor": "arthur brisolara",
+   "texto": "com base no roteiro",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0195",
+   "quando": "2026-12-29 22:05",
+   "autor": "matheus",
+   "texto": "É pra manter o mesmo cenário sim. Eu criei o meu hub aqui pra sempre manter kkkk não uso o dele não",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0196",
+   "quando": "2026-12-29 22:06",
+   "autor": "matheus",
+   "texto": "Isso, cria no nano banana com base no roteiro",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0197",
+   "quando": "2026-12-29 22:06",
+   "autor": "arthur brisolara",
+   "texto": "btf é igual o q o meu faz ent",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0198",
+   "quando": "2026-12-29 22:06",
+   "autor": "arthur brisolara",
+   "texto": "n precisa de muse",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0199",
+   "quando": "2026-12-29 22:06",
+   "autor": "arthur brisolara",
+   "texto": "",
+   "midias": [
+    "F008"
+   ],
+   "links": []
+  },
+  {
+   "id": "M0200",
+   "quando": "2026-12-29 22:06",
+   "autor": "alessandro",
+   "texto": "Mais pra dar menos bug acho w e melhor manter mesmo. <Mensagem editada>",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0201",
+   "quando": "2026-12-29 22:06",
+   "autor": "matheus",
+   "texto": "Sim, eu só troco os frames no gancho mesmo e corpo mantenho um só",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0202",
+   "quando": "2026-12-29 22:07",
+   "autor": "alessandro",
+   "texto": "Pseh",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0203",
+   "quando": "2026-12-29 22:17",
+   "autor": "🎰",
+   "texto": "https://www.instagram.com/laabuelanatural/reels/",
+   "midias": [],
+   "links": [
+    "L002"
+   ]
+  },
+  {
+   "id": "M0204",
+   "quando": "2026-12-29 22:18",
+   "autor": "🎰",
+   "texto": "perfil sinistro escaladão",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0205",
+   "quando": "2026-12-29 22:19",
+   "autor": "arthur brisolara",
+   "texto": "espanhol ne",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0206",
+   "quando": "2026-12-29 22:22",
+   "autor": "🎰",
+   "texto": "ss",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0207",
+   "quando": "2026-12-29 22:22",
+   "autor": "arthur brisolara",
+   "texto": "mais fácil",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0208",
+   "quando": "2026-12-29 22:23",
+   "autor": "arthur brisolara",
+   "texto": "mas videos com mt qualidade",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0209",
+   "quando": "2026-12-29 22:25",
+   "autor": "🎰",
+   "texto": "esse mano deve usar qual i.a",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0210",
+   "quando": "2026-12-29 22:43",
+   "autor": ".",
+   "texto": "tem cara de flow",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0211",
+   "quando": "2026-12-29 22:44",
+   "autor": "arthur brisolara",
+   "texto": "é flow",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0212",
+   "quando": "2026-12-30 00:40",
+   "autor": "guilherme",
+   "texto": "Minha conta do insta não entrega com hook visual",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0213",
+   "quando": "2026-12-30 00:40",
+   "autor": "guilherme",
+   "texto": "Mas entrega acima de 1k sem o hook",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0214",
+   "quando": "2026-12-30 00:41",
+   "autor": "guilherme",
+   "texto": "Continua tentando alguns videos com o hook ou nao compensa?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0215",
+   "quando": "2026-12-30 00:41",
+   "autor": "guilherme",
+   "texto": "Nenhum estourou",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0216",
+   "quando": "2026-12-30 00:41",
+   "autor": "guilherme",
+   "texto": "Sem o hook fica em 1k",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0217",
+   "quando": "2026-12-30 00:41",
+   "autor": "guilherme",
+   "texto": "2k",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0218",
+   "quando": "2026-12-30 00:41",
+   "autor": "guilherme",
+   "texto": "Por ai",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0219",
+   "quando": "2026-12-30 00:41",
+   "autor": "guilherme",
+   "texto": "Com o hook chega em 200 views no max",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0220",
+   "quando": "2026-12-30 00:41",
+   "autor": "guilherme",
+   "texto": "Oq vcs fariam?",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0221",
+   "quando": "2026-12-30 00:43",
+   "autor": "arthur brisolara",
+   "texto": "sem hulk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0222",
+   "quando": "2026-12-30 00:44",
+   "autor": "alessandro",
+   "texto": "ja a minha e o contrario",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0223",
+   "quando": "2026-12-30 00:44",
+   "autor": "alessandro",
+   "texto": "desde que tenho ela tento viralizar sem hook visual mas nao vai",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0224",
+   "quando": "2026-12-30 00:45",
+   "autor": "guilherme",
+   "texto": "Loucura ne kkkkkk",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0225",
+   "quando": "2026-12-30 00:45",
+   "autor": "alessandro",
+   "texto": "de mais",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0226",
+   "quando": "2026-12-30 01:11",
+   "autor": "baran",
+   "texto": "Tem que sentir o que performa melhor na conta",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0227",
+   "quando": "2026-12-30 01:11",
+   "autor": "baran",
+   "texto": "Se tá indo melhor sem hook mete marcha",
+   "midias": [],
+   "links": []
+  },
+  {
+   "id": "M0228",
+   "quando": "2026-12-30 01:11",
+   "autor": "baran",
+   "texto": "Aqui sem hook não passa de 500 views",
+   "midias": [],
+   "links": []
+  }
+ ],
+ "midias": {
+  "I001": {
+   "tipo": "imagem",
+   "arquivo": "00005385-PHOTO-2026-12-29-12-56-42.jpg",
+   "mensagem": "M0001",
+   "estado": "ok",
+   "sha256": "b20fbfbf3430ed828cc129a486eb7b70b6baabe837420c6d6cc04cfab3acd116",
+   "codigos": [
+    "07993e14e8299f5ce6bae0cf0ba43c369ee4041044f8715ea14f00fcabf1a665",
+    "9834978fe5c5fbfd33cc965d3ac30a24b9b6de0c309bf3497f5279a4dc5f8d65"
+   ],
+   "telas": [
+    "I001-01.png",
+    "I001-02.png"
+   ],
+   "descricao": "a tela do WhatsApp com a imagem que o Yago mandou em 29/12 09h04 (o CapCut), circulado o Aprimorar qualidade",
+   "texto": "Mistura / Estabilização / Aprimorar qualidade / Reduzir ruído de imagem / Fluxo óptico / Remoção de IA",
+   "git": "sim",
+   "no_git": "imagens/I001.jpg"
+  },
+  "I002": {
+   "tipo": "imagem",
+   "arquivo": "00005398-PHOTO-2026-12-29-14-12-38.jpg",
+   "mensagem": "M0014",
+   "estado": "ok",
+   "sha256": "9cd8a0bc5e988deb96f17ab57b7a7ef124687324b11befda86da4995b0f866f0",
+   "codigos": [
+    "221a6d2c7de6845ce2842fe822962ddbd7ebec13b1fe11a849cb07705a90cc29"
+   ],
+   "telas": [
+    "I002-01.png"
+   ],
+   "descricao": "o HeyGen de alguém: a avatar 'teste nova branca', a voz Bailey, e o Modo aberto",
+   "texto": "Modo: Pro (Fidelidade máxima, com tecnologia do Avatar 6), Padrão (Movimento realista, com tecnologia do Avatar 6), Sincronização labial (Aplica apenas a sincronização labial. Gestos e expressão não se adaptam ao seu roteiro)",
+   "git": "nao"
+  },
+  "I003": {
+   "tipo": "imagem",
+   "arquivo": "00005399-PHOTO-2026-12-29-14-12-47.jpg",
+   "mensagem": "M0015",
+   "estado": "ok",
+   "sha256": "bd6a379aa17b7ec5183aa158981eabb7b366d9fc0278a95387295e28063d6a50",
+   "codigos": [
+    "01087a70324b9612bb5f609fdb191f1c188ae530743b775d5ec6bc82202867cd"
+   ],
+   "telas": [
+    "I003-01.png"
+   ],
+   "descricao": "o Gerar vídeo do HeyGen, com as resoluções",
+   "texto": "Resolução: 720p, 1080p (marcada), 2K, 4k; Formato MP4; Marca d'água HeyGen: Desligado",
+   "git": "sim",
+   "no_git": "imagens/I003.jpg"
+  },
+  "A001": {
+   "tipo": "audio",
+   "arquivo": "00005408-AUDIO-2026-12-29-14-23-05.opus",
+   "mensagem": "M0024",
+   "estado": "ok",
+   "sha256": "9c3991dad0324808e38f0a905c8db1d57cb70810f6f2b374961ef049416bddba",
+   "segundos": 10.1,
+   "modelos": {
+    "large-v3-turbo": "Então, Guilherme, eu queria saber como que o Barão está fazendo aí, porque ele falou que sobe em 4K, e em 4K tem que usar o Pro do Regen.",
+    "medium": "Então, viado, eu queria saber como que o Vareon tá fazendo aí, porque ele falou que sobe em 4K e em 4K tem que ir e usar o Pro do Rentime."
+   },
+   "divergencias": [
+    {
+     "a": "então [guilherme] eu queria",
+     "b": "viado",
+     "critica": false
+    },
+    {
+     "a": "como que o [barão] está fazendo",
+     "b": "vareon",
+     "critica": false
+    },
+    {
+     "a": "4k tem que [] usar o",
+     "b": "ir e",
+     "critica": false
+    },
+    {
+     "a": "o pro do [regen] ",
+     "b": "rentime",
+     "critica": false
+    }
+   ],
+   "falta_fim": false,
+   "repete": false,
+   "transcricao": "Então, viado, eu queria saber como que o Baran tá fazendo aí, porque ele falou que sobe em 4K, e em 4K tem que ir e usar o Pro do HeyGen.",
+   "fala_conferida": true,
+   "corrigi": "ouvido por um 3o modelo (AssemblyAI); os nomes, pelo contexto: ele marcou o Baran na M0013 e mandou a tela do Modo Pro do HeyGen na M0014"
+  },
+  "A002": {
+   "tipo": "audio",
+   "arquivo": "00005409-AUDIO-2026-12-29-14-23-26.opus",
+   "mensagem": "M0025",
+   "estado": "ok",
+   "sha256": "1b3e2785c558111eef61566b30b2307117ae856a10a03734251fad2bf700c5bb",
+   "segundos": 10.6,
+   "modelos": {
+    "large-v3-turbo": "Eu acho que ele usou o Avatar 4, sobe e exporta em 1080p mesmo, e aí só no Capcom ele coloca aquela parada de aprimorar a qualidade, acho que é isso. Espero responder.",
+    "medium": "Ou acho que ele usa o Avatar 4, sobe e exporta em 1080p mesmo, e aí só no capital ele coloca aquela parada de aprimorar a qualidade, acho que é isso. Espero ele responder."
+   },
+   "divergencias": [
+    {
+     "a": " [eu] acho que",
+     "b": "ou",
+     "critica": false
+    },
+    {
+     "a": "acho que ele [usou] o avatar",
+     "b": "usa",
+     "critica": false
+    },
+    {
+     "a": "aí só no [capcom] ele coloca",
+     "b": "capital",
+     "critica": false
+    },
+    {
+     "a": "é isso espero [] responder",
+     "b": "ele",
+     "critica": false
+    }
+   ],
+   "falta_fim": false,
+   "repete": false,
+   "transcricao": "Ou acho que ele usa o Avatar 4, sobe e exporta em 1080p mesmo, e aí só no CapCut ele coloca aquela parada de aprimorar a qualidade, acho que é isso. Espero ele responder.",
+   "fala_conferida": true,
+   "corrigi": "o 3o modelo (AssemblyAI) ouviu CapCut"
+  },
+  "A003": {
+   "tipo": "audio",
+   "arquivo": "00005410-AUDIO-2026-12-29-14-25-00.opus",
+   "mensagem": "M0026",
+   "estado": "ok",
+   "sha256": "97d6343dcdea659f89c697c2ea68f4a300502e4c1660e5d347eec2e938470b49",
+   "segundos": 18.4,
+   "modelos": {
+    "large-v3-turbo": "Cara, o meu HeyGen, ele tá no formato antigo ainda, então ele não tem sincronização labial, prós, coisas assim, ele ainda é lá tipo Avatar 4, Avatar 3, Avatar 6, né, então aí eu faço ele no Avatar 3, que o meu é ilimitado, e aí eu aperto pra exportar, né, exportar ele dá a opção se eu quero exportar em 720p ou 1080p.",
+    "medium": "Cara, o meu Heijen, ele tá no formato antigo ainda, então ele não tem sincronização labial, prós, coisas assim, ele ainda é lá, tipo Avatar 4, Avatar 3, Avatar 6, né, então aí eu faço ele no Avatar 3, que o meu é ilimitado, e aí eu aperto o portal e ele dá a opção se eu quero exportar em 720p ou 1080p."
+   },
+   "divergencias": [
+    {
+     "a": "cara o meu [heygen] ele tá",
+     "b": "heijen",
+     "critica": false
+    },
+    {
+     "a": "aí eu aperto [pra exportar né exportar] ele dá",
+     "b": "o portal e",
+     "critica": true
+    }
+   ],
+   "falta_fim": false,
+   "repete": false,
+   "transcricao": "Cara, o meu HeyGen, ele tá no formato antigo ainda, então ele não tem sincronização labial, pro, coisas assim, ele ainda é lá tipo Avatar 4, Avatar 3, Avatar 6, né, então aí eu faço ele no Avatar 3, que o meu é ilimitado, e aí eu aperto pra exportar, né, exportar ele dá a opção se eu quero exportar em 720p ou 1080p.",
+   "fala_conferida": true,
+   "corrigi": "o pro e o Modo Pro da tela que o Yago mandou (I002); os 2 modelos ouviram pros"
+  },
+  "F001": {
+   "tipo": "figurinha",
+   "arquivo": "00005415-STICKER-2026-12-29-14-26-14.webp",
+   "mensagem": "M0031",
+   "estado": "ok",
+   "sha256": "268fbea27203b566d944201ee22f891e147372859523f32d632b35fc1508e3c3",
+   "codigos": [
+    "e474c96f8c624c40b75dde915ebd33e1b06f93a4a0d353e53e222a0cc9ecb7f2"
+   ],
+   "telas": [
+    "F001-01.png"
+   ],
+   "descricao": "um macaco chorando, brincadeira",
+   "texto": "",
+   "git": "nao"
+  },
+  "F002": {
+   "tipo": "figurinha",
+   "arquivo": "00005423-STICKER-2026-12-29-14-27-23.webp",
+   "mensagem": "M0039",
+   "estado": "ok",
+   "sha256": "84262ef94befbecbfc2eb07b95af4c13f6cb44758a625e46711555823371d037",
+   "codigos": [
+    "88ea3192450273e08b6acfe5b126a523685326fa3c86bec419a8055b54800249"
+   ],
+   "telas": [
+    "F002-01.png"
+   ],
+   "descricao": "um rapaz de fone rindo, brincadeira",
+   "texto": "",
+   "git": "nao"
+  },
+  "F003": {
+   "tipo": "figurinha",
+   "arquivo": "00005432-STICKER-2026-12-29-14-28-20.webp",
+   "mensagem": "M0048",
+   "estado": "ok",
+   "sha256": "fabca3bb994b8b48aedffff85ed7b470e27df129ed41d25c59f44b849fceb2c8",
+   "codigos": [
+    "689deaa6c52529e62b4e14c9f449969a8d2553c9fdf1ddc26ae4543fbede67d8"
+   ],
+   "telas": [
+    "F003-01.png"
+   ],
+   "descricao": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "git": "nao"
+  },
+  "F004": {
+   "tipo": "figurinha",
+   "arquivo": "00005450-STICKER-2026-12-29-14-31-28.webp",
+   "mensagem": "M0066",
+   "estado": "ok",
+   "sha256": "268fbea27203b566d944201ee22f891e147372859523f32d632b35fc1508e3c3",
+   "descricao": "[assunto pessoal, fora do git: saúde, hábito ou dinheiro de terceiro]",
+   "git": "nao"
+  },
+  "F005": {
+   "tipo": "figurinha",
+   "arquivo": "00005452-STICKER-2026-12-29-14-33-41.webp",
+   "mensagem": "M0068",
+   "estado": "ok",
+   "sha256": "9af3c02270d1534fc5c4f8ad140a8bf8fc9df49da755bb05853b84bb836beeca",
+   "codigos": [
+    "0a1ab21e121d4c79ded23d7ff1b66d74e1755ca5b46f9c4217e06af1907d9e92"
+   ],
+   "telas": [
+    "F005-01.png"
+   ],
+   "descricao": "a frase de um ministro sobre não expor um colega, brincadeira",
+   "texto": "",
+   "git": "nao"
+  },
+  "F006": {
+   "tipo": "figurinha",
+   "arquivo": "00005480-STICKER-2026-12-29-15-22-27.webp",
+   "mensagem": "M0096",
+   "estado": "ok",
+   "sha256": "f8292b6860a1aff2204cf171f138ea886955cda42fe7fdaaa1747bb0398a1b05",
+   "codigos": [
+    "0bbdcb6c82ab92e9cf49bbee0138f02511de24ba5902499191789fc3010cb443"
+   ],
+   "telas": [
+    "F006-01.png"
+   ],
+   "descricao": "um cachorro no banho com uma interrogação, brincadeira",
+   "texto": "",
+   "git": "nao"
+  },
+  "I004": {
+   "tipo": "imagem",
+   "arquivo": "00005515-PHOTO-2026-12-29-19-51-03.jpg",
+   "mensagem": "M0131",
+   "estado": "ok",
+   "sha256": "737ccabce35f08163537332425ad3df5a745438bd20d1ff9be167f3890152e1d",
+   "codigos": [
+    "a906b95ba5771cf4a8278333906472f2fc3fb20452df4f9d0f57b351f3cd414d"
+   ],
+   "telas": [
+    "I004-01.png"
+   ],
+   "descricao": "o resumo de hoje na Appyon de alguém do grupo: a comissão, as vendas, os cliques e os checkouts",
+   "texto": "Comissão recebida, Hoje -51,3%: $13,71; Vendas front $13,71, 1 venda; Recorrência $0,00, 0 renovações; Cliques 271 (+54,9%); Views 274 (+49,7%); Checkouts 15 (-21,1%); Vendas 1 (-50,0%)",
+   "git": "sim",
+   "no_git": "imagens/I004.jpg"
+  },
+  "F007": {
+   "tipo": "figurinha",
+   "arquivo": "00005525-STICKER-2026-12-29-20-07-31.webp",
+   "mensagem": "M0141",
+   "estado": "ok",
+   "sha256": "e0de1493f1e00dc72a2f74f52819f1286177c1e819c782fc7b40b9fef013da17",
+   "codigos": [
+    "8ddcbeaae46181faa34f3777d0ac9a51578f2c2c9a7bed55690c860ba373d114"
+   ],
+   "telas": [
+    "F007-01.png"
+   ],
+   "descricao": "um menino de peruca e óculos, brincadeira",
+   "texto": "",
+   "git": "nao"
+  },
+  "N001": {
+   "tipo": "nao-veio",
+   "arquivo": null,
+   "mensagem": "M0154",
+   "estado": "nao-lido",
+   "nota": "visualização única, capa de álbum ou mensagem vazia: a exportação não traz",
+   "motivo": "a capa do álbum das 2 imagens que o Pablo Kelson mandou às 20h36 (a I005 e a I006, que vieram)"
+  },
+  "I005": {
+   "tipo": "imagem",
+   "arquivo": "00005539-PHOTO-2026-12-29-20-36-20.jpg",
+   "mensagem": "M0155",
+   "estado": "ok",
+   "sha256": "5182a248b1e0c9fc966c7787559f656c80411179f974f5cb6a348a1a0ca9931a",
+   "codigos": [
+    "8d8c3772968203e6870faef26d3f5efaf06f0685a26945102e955986a14af330",
+    "e9dd5431c7dc92523fb016186a2f86d37de53ddd76f296a854461b1ceb38908e"
+   ],
+   "telas": [
+    "I005-01.png",
+    "I005-02.png"
+   ],
+   "descricao": "a Recomendação de uma Página do Face, Recomendável, com o aviso do rótulo de IA",
+   "texto": "Recomendação da Página: Recomendável. Parte do conteúdo na sua Página não está sendo recomendado: Você compartilhou conteúdo de IA realista na sua Página sem os rótulos de IA obrigatórios. Ver detalhes",
+   "git": "nao"
+  },
+  "I006": {
+   "tipo": "imagem",
+   "arquivo": "00005540-PHOTO-2026-12-29-20-36-20.jpg",
+   "mensagem": "M0156",
+   "estado": "ok",
+   "sha256": "058d5d70896c9bef7d659359146c952bb8bd2c73db17168a182669901be26564",
+   "codigos": [
+    "8ac7fb9672d32ab2f5fc1a7f5492c4a28b00e1f89f411eee7bd26de35f13f1e5"
+   ],
+   "telas": [
+    "I006-01.png"
+   ],
+   "descricao": "2 Reels da mesma Página com 8 e 10 views",
+   "texto": "8 / 10",
+   "git": "sim",
+   "no_git": "imagens/I006.jpg"
+  },
+  "F008": {
+   "tipo": "figurinha",
+   "arquivo": "00005583-STICKER-2026-12-29-22-06-22.webp",
+   "mensagem": "M0199",
+   "estado": "ok",
+   "sha256": "5e2364f3fa18690ff0608b215058c2bb6ecfbfcf466311fa3d05c80196b1cd02",
+   "codigos": [
+    "d392dfd552a50a4047d933b82f79ab844506d6d79b285f377ff49637904996cd"
+   ],
+   "telas": [
+    "F008-01.png"
+   ],
+   "descricao": "um cachorro com um biscoito, brincadeira",
+   "texto": "",
+   "git": "nao"
+  },
+  "D001": {
+   "tipo": "documento",
+   "arquivo": "00003561-Instrucoes de Edição com Claude Code.md",
+   "mensagem": null,
+   "estado": "ok",
+   "nota": "veio no .zip e nenhuma mensagem cita",
+   "sha256": "458b251491ab86068f3b6ed46959a24bf43faa255dbc5200bf743cbbebb0a665",
+   "codigos": [
+    "f376f114898ed28c0c19edc1694914757ebca0ce8503f6206a0f9300ee457aef",
+    "e515c89e4b7b91e0d29689f568f4e9bfa6b94e7fce2c19a5a86a0381174387bd",
+    "e370a05a1f2ce4253883032fa7aff2c6796500a168d79b3e9e86b1aac2c04365"
+   ],
+   "telas": [
+    "D001.txt"
+   ],
+   "texto_inteiro": "textos/D001.txt",
+   "descricao": "a instrução de edição do Jean Lucas com o Claude Code, o mesmo arquivo de 23/12 (igual byte a byte ao de 29/12), já inteiro na skill editar-video-nora",
+   "texto": "",
+   "git": "nao"
+  }
+ },
+ "links": {
+  "L001": {
+   "url": "https://youtu.be/UNLwVT5_0mQ?is=R-xaVLZYaShJGF0D",
+   "mensagens": [
+    "M0126"
+   ],
+   "estado": "nao-abre",
+   "nota": "o vídeo do YouTube que o Yago recomendou: a rede desta sessão não abre o youtu.be; pela mensagem dele (M0127 a M0129), é sobre operação no orgânico com IA, com 3 vídeos por dia em cada conta, 2 de engajamento e 1 de venda"
+  },
+  "L002": {
+   "url": "https://www.instagram.com/laabuelanatural/reels/",
+   "mensagens": [
+    "M0203"
+   ],
+   "estado": "nao-abre",
+   "nota": "o Instagram pede login daqui; pelo grupo (M0204 a M0211), um perfil em espanhol, de avatar feita no Flow, com muito volume"
+  }
+ },
+ "blocos": [
+  {
+   "n": 1,
+   "de": "M0001",
+   "a": "M0179",
+   "codigo": "729575395c6738a4b78ef61d34c130c8029d9235a8f2f2f15311dda3adebbb76",
+   "texto": "611bf3aff77eea7c7df7626494cd17f315f761026aa315e09b5ccc212da625e1"
+  },
+  {
+   "n": 2,
+   "de": "M0180",
+   "a": "M0228",
+   "codigo": "2a05b7ef57cc6d9273d38ed124045a88443165c0c46c50e50d0bae69d9ec5522",
+   "texto": "66bab56eef575a49f05645a51bb7f7a0fc5eb1256ad66159713986faec328541"
+  }
+ ],
+ "impressoes": [
+  "74e8cb6b4bdace83b686",
+  "510d64e7f762b905bc5d",
+  "67145923831299b6ca73",
+  "756cfaf3ae0722fc98e8",
+  "e9c3e29e387ac748528d",
+  "a1737702720c4454453e",
+  "1bc208f7188bfc8263e4",
+  "a27bad04497031c3569d",
+  "3da416818e8690700506",
+  "f614c7f0c43b969d9f28",
+  "836a5025195eb75ade4e",
+  "4f184f75d2674c274576",
+  "5740f7aeee274c6ccbc4",
+  "5539b004e566b51290d2",
+  "1887d13b74513eec8124",
+  "043b55f862f08dc54563",
+  "0490224bb33ce1e9862d",
+  "f25596197d91113bee14",
+  "52a765fcb2459dc778b0",
+  "af4840f90b27bc126de0",
+  "efa2d27ec01a5b3fe7b8",
+  "fd9bc0b4f7c2c32c9db1",
+  "d4bbe5f010e363d9e7d1",
+  "3437bfeb08761a0c32d1",
+  "e19a901158f9fed37903",
+  "b0444a80c8c986795c66",
+  "90035bf9e8fa957e4f54",
+  "56dcb8c6f833ae42b0bc",
+  "d2259c0403f3470b547d",
+  "e7245045c178e60fbad3",
+  "3334fb5487ffd0c4e983",
+  "c103d82ba9f7f8253c79",
+  "5a2e873c2e4a5c6eae65",
+  "80fe034386e1c123573f",
+  "6823dcf43b97025eea94",
+  "68107814d5b6f8695d1d",
+  "dd03e99dd7bfcab21a4d",
+  "92743a59556aff975032",
+  "670e39ff7962d099f533",
+  "7c56039fc75815abe06d",
+  "f74ae902687adb4c5b47",
+  "1eeaef093055fb2395d2",
+  "1bdb1d04a40e6a0f186d",
+  "5ca312b23c7c9f3e0288",
+  "58eb4a00a1199588e474",
+  "186f4b4f17b6e032abf9",
+  "c9de94405543c773eb37",
+  "1919ba41cb9d78a5ba20",
+  "9f2941b368b47cb9bb15",
+  "f92ae98926525d64e211",
+  "0b63dca2ec9260bc778b",
+  "bc9221427849caf732bc",
+  "f318d3868919dada3292",
+  "7bf7ab6b88ee423e19a2",
+  "5e50f73c452d6b4b5cb3",
+  "7b683bd9f75853d17b07",
+  "a17c05acc15f326444e1",
+  "4c10496ab7214b760c61",
+  "671ade7fb5bd95030dde",
+  "66912449ebef25b94649",
+  "dcb83bef60ea3b525746",
+  "ec78a17085ac18315960",
+  "0c94f7b1bd574503acac",
+  "83f8329c9bf4109d7a7d",
+  "f23d2a22898914118c57",
+  "48e55229b136968c6afa",
+  "298bd12e399b46017180",
+  "1f6bbb293ba07ea13def",
+  "cd02aed7ac02d810a5e6",
+  "1bd4039ba858bb4098e0",
+  "36fe44b9bca4129ea65a",
+  "68500bd459c2d5102d47",
+  "30c7ca62e2e7538a87de",
+  "a016f0787442385f219d",
+  "1ae447aa7ccf10046701",
+  "5a8fe0c978e61f6c2249",
+  "1f0aacc26a0fa487ea98",
+  "e8d10a5c940683e22f57",
+  "82cbd07386c37d4cffa6",
+  "1cefffcebbcf16b8764a",
+  "ca778ed7148c64ed2ef1",
+  "d39e576a2b7cb0c6708c",
+  "850e15e1bacdd8845d65",
+  "192cf31577afec295943",
+  "f2b982b6dae4c06bcbcc",
+  "c56ac52c35c71cdc17fe",
+  "4a99f38dd5b03b836917",
+  "e9d6323f69af3725970e",
+  "a984f4df5b640b5a6efc",
+  "93448e6de98f38b3ec71",
+  "b3279fda86294417209d",
+  "b68545872a4e86fa9bbf",
+  "79609bf1e8a06030bf0b",
+  "d648e2a998c80c59b9f9",
+  "431a309d59d07eb412f4",
+  "f3afc61df3828adc9d73",
+  "2f23bea76d357c57f5fc",
+  "0c729b0fae6a1326a182",
+  "dac5acc91a386e0e3da9",
+  "71691e387f766365925b",
+  "f162d7481c10cf7b32f7",
+  "1d022d4d5a5e23a5d138",
+  "b5cd1188d322f93471e9",
+  "9165969ef30dcb05c331",
+  "1d8cbebdcc13a5f589e2",
+  "6bcca81fbbface175171",
+  "a82dccff02c41d73443d",
+  "4a993b61376abbf8679a",
+  "8889fab4435eb8503f40",
+  "f28885326314fac6eeea",
+  "a0cb03bac6019dc8f439",
+  "e2216d7ed156c6d96d48",
+  "45a361889818db233aff",
+  "c921e1cdac67a32e0809",
+  "1ec38e37950558eac545",
+  "7b8f9bdcdeb779b78f67",
+  "91e2a0e64a1b5ebc44a5",
+  "bb3b42636cd11194c399",
+  "d393aa1f80af4d48775d",
+  "f991b5bcceca821fc6c5",
+  "9ccba8f500bc42077148",
+  "b9b7c6eca7e4af29dd42",
+  "ab4aef333ae87ebc19f7",
+  "93747e8d361bc32cc446",
+  "f836293e18a082627c36",
+  "046a9f44d4a236886ea3",
+  "91e1739fe513c2f2366f",
+  "0e655dbc617c864f0959",
+  "f4af26d3d9eadd1552b2",
+  "e4271f4270e45fd631e8",
+  "c84b0c5b273ce1fc27f7",
+  "cf7d409904bd3506b9b9",
+  "88980443ab8293445d23",
+  "eccbd4e8617cd47c017b",
+  "539f97b6f031e05cef91",
+  "340e5a0c858a946fb214",
+  "05d73d1c13a03aef1efa",
+  "5bdf86f03075de2c8802",
+  "51755cf2bd9cb5ef51c6",
+  "ae69bb9ba517119e00a2",
+  "33fdaad7d0aee033cd06",
+  "adcc024c89602f2f5f80",
+  "b92c4fb5d9ca233129e4",
+  "768a3b0d5314f80eecc0",
+  "4f5c659c3debc49e21ca",
+  "9f4b9ff6cfc859336d4c",
+  "2400c8c0b965530c9b9e",
+  "59f329bfb86d94937062",
+  "604c82ff9ce4f17f460c",
+  "26a8f9479b25333c07c9",
+  "513e9eacd0c825cacb00",
+  "485826c278c2c54711a7",
+  "f40a6423522c0aeae21a",
+  "826fec4e7de757cf2f50",
+  "ce02da78134490c61a64",
+  "a29bc0298376c4a37cfa",
+  "b5f7fd53b1cfaab9ee73",
+  "9ef2155277a7efe2471e",
+  "53b0366380b071e97cd9",
+  "f4eb3fde2935251586ef",
+  "167c03827e4a654752a2",
+  "c68bb49fc5905c030357",
+  "984f7b1bd0e9cbb0f34c",
+  "f2060744e8a7d4ff1437",
+  "7f339ba603c5645c6cb2",
+  "4ab48b6d67612bec4c1f",
+  "e4ef0e1958daa9805d42",
+  "317433fd90afe91fa326",
+  "1ff5d9387edff7dfeb9a",
+  "4d912a83e7b2c2874129",
+  "868ce46b6b31f4976662",
+  "ad564973b2aaab8bcb96",
+  "faaa1be57da6a79df903",
+  "8fcf0e7f57f66e6e8701",
+  "6319390abd122f7303b2",
+  "efe0941afd0db04011d7",
+  "ab1d4904b03828762f64",
+  "678e8b484f29ca08c5dc",
+  "61938379ae5e70cbc029",
+  "17056ca9ff78b47e7b95",
+  "b65bc751fc866b185730",
+  "658c76780a6fc0f95a22",
+  "d6537fedf8e47f5706a8",
+  "6cf6f22e05cd1e5622d6",
+  "93ca23fe29c839fb0e8e",
+  "7722889920606ba85000",
+  "bf7f8f490067fe777830",
+  "f7a4d54cda829a9abd12",
+  "5664be7a714932c61635",
+  "dfb7208b8d353db36e01",
+  "607a48681bd704610990",
+  "163674f7b24eba26863c",
+  "b3c87d37897e801abfde",
+  "0befe0419accfb56d586",
+  "d9ac882ad38eaaacdc06",
+  "7c07e3b46623e649a89d",
+  "b586d5bbf1b11c9abab2",
+  "c66da0548792e4e76023",
+  "cc31e0e358f79fc7b0c6",
+  "7539090f6f55ff3ec091",
+  "775b85ff3867933a88be",
+  "812526cedba3e6bac05c",
+  "1053424c50b61d0dfe4f",
+  "199eabea98850f8193fd",
+  "52d86ff2c4207d11b253",
+  "dbefad941827c42a86c0",
+  "f6edc93e716ba6f157ad",
+  "a38e1eb7fff05e7eeb5c",
+  "7089d4e0916f8bbc64c8",
+  "18058859262510f15602",
+  "f2f800e15311b49711b9",
+  "c5bb549067f2f5c97099",
+  "329f2de12523c9c1b5a4",
+  "44d0f5c4cd6f7f328143",
+  "154744477ae88293f8cd",
+  "2b249bc2dc39caaa3994",
+  "864bb3928bdb56eee048",
+  "628daac1989925690684",
+  "cd5d58ea2c14418bc381",
+  "34f8c2dae9d33affd546",
+  "95e484d9cc3d20ad75f9",
+  "ba3720e83b08bdde3dca",
+  "4bcbd0709a988601db87",
+  "31c3560e726ba268720b",
+  "2cd41b277bbb1ce48498",
+  "cd3d6bf2a4f80ebe37d0",
+  "7f59d25c49c109c07c8f",
+  "523c629d2a897d049ff5"
+ ],
+ "tirados": {},
+ "fora_do_git": [
+  "M0036",
+  "M0046",
+  "M0047",
+  "M0048",
+  "M0049",
+  "M0050",
+  "M0051",
+  "M0052",
+  "M0053",
+  "M0054",
+  "M0055",
+  "M0056",
+  "M0057",
+  "M0058",
+  "M0059",
+  "M0060",
+  "M0061",
+  "M0062",
+  "M0063",
+  "M0064",
+  "M0065",
+  "M0066",
+  "M0067",
+  "M0091",
+  "M0092",
+  "M0093",
+  "M0115"
+ ]
+}

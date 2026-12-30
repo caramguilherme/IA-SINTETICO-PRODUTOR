@@ -40,6 +40,13 @@
 - **O som de "tintin" da notificação de venda** no iPhone, pelo GarageBand (o briza, G2912-M0081 a G2912-M0085): só diversão.
 - **O acesso de 1 ano ao Scoped** para quem entrou na oferta "black" (o Yago, G2912-M0201): serve para achar viral; o aluno não disse se tem.
 
+## Do grupo do WhatsApp, a leitura de 29 e 30/12/2026 (`MATERIAIS-GRUPO-WPP-APPYON/2026-12-30/`; anotado em 30/12/2026 ~01h35)
+- **O vídeo do YouTube sobre operação no orgânico com IA** (o Yago, G3012-M0126 a G3012-M0129): https://youtu.be/UNLwVT5_0mQ. Não abriu daqui; serve quando for montar a rotina das contas novas (ele diz 3 vídeos por dia em cada uma, 2 de engajamento e 1 de venda).
+- **O perfil em espanhol @laabuelanatural** (o Yago, G3012-M0203, G3012-M0204): uma avó de IA feita no Flow, "com mt qualidade" (o briza, G3012-M0208, G3012-M0211). Serve de referência de realismo, ou se um dia houver uma conta em espanhol, que o briza acha "mais fácil" (G3012-M0207).
+- **O "Aprimorar qualidade" do CapCut**, de novo (o Baran, G3012-M0001): serve quando o corpo sair do HeyGen.
+- **A monetização do TikTok:** o Baran perdeu 18 contas no mesmo dia, sem receber (G3012-M0108, G3012-M0110). Serve de aviso, se alguém sugerir esse caminho.
+- **O hub próprio do Matheus** (G3012-M0195): serve de exemplo, se um dia o app do Gustavo não bastar.
+
 ## Dos testes nossos
 
 - **O Krea, para dar cara de foto de verdade a uma imagem** (28/12/2026 ~01h30; a dica do th; os 2 testes no G2 da `FILA`): serve quando uma imagem da Nora sair com pele lisa, de plástico; numa imagem que já é boa, ele apaga as sardas e o tricô. **Os ajustes do 2º teste, o melhor:** Enhancer, modelo Krea Enhance, 2x, sem prompt, AI Strength 3%, Resemblance 70%, Clarity 0%, Sharpness no mínimo, Match Color ligado; 12 unidades por uso. Depois, comparar com a de antes pelas sardas, pela íris e pela roupa.

@@ -17078,3 +17078,65 @@ que raiva kkk, aqui no sabado deu uns 11 checkouts ate sair a primeira
 o teu deu quantos? e era mais eua ou vinha de outros paises?
 ```
 - **Próximas perguntas, na DM:** se o texto da DM é o mesmo nas 4 Páginas; a conta da Risely; em que ferramenta vai fazer a conta de avatar.
+
+## RECEBIDO (30/12/2026 ~01h36; Pedro Ferraz, pelo WhatsApp, as respostas de 29/12 14h16 a 14h23, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-pedro-ferraz-wpp.txt`)
+- **Enviado (29/12 14h20 e 14h21):** a volta de ~13h38, igual, sem o "voltei kkk".
+- **Recebido (14h16, às quedas e às vendas):** "Saquei mano / Tá voando em / Altas vendas".
+- **Recebido (14h22, à DM automática; relato de 1 pessoa, regra 1.9; os ★ 14, 15 e 17):** "Não vou arriscar o perfil não / Mas comprei outro pra fazer isso".
+- **Recebido (14h23, ao nicho das pessoas reais e ao detalhe que muda; o ★ 6 e o 7):** "Sempre do mesmo nicho / Roupa e cenário". **A vez é do aluno.**
+- **O que fica:** **não liga a DM automática no perfil que tem as outras operações: pegou outro perfil do Face só para isso**; na cópia, muda a roupa e o cenário; as pessoas reais que ele olha são do mesmo nicho.
+
+## RECEBIDO (30/12/2026 ~01h36; Yago Huann, pelo WhatsApp, as respostas de 29/12 14h50 e 14h51, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-yago-huann-wpp.txt`)
+- **Enviado (29/12 14h46 a 14h48), na versão do aluno:** a volta de ~14h44, com "de 11/11 pra ca, nenhum com gancho passou de 200 view".
+- **Recebido (14h50, a qual formato vai melhor; relato de 1 pessoa, regra 1.9; o ★ 12):** "com gancho visual acho que chama mais atenção / mas sempre teste dos 2 jeitos / é oq vejo em contas que tao vendendo mais de 30 mil por mes".
+- **Recebido (14h51, à legenda do post; o ★ 9):** "deixe vazio". **A vez é do aluno.**
+- **O que fica:** **o gancho visual chama mais atenção, mas ele testa com e sem, porque é o que vê nas contas que vendem mais de 30 mil por mês; a legenda do post, vazia.**
+
+## RECEBIDO (30/12/2026 ~01h36; th (th04264), pelo WhatsApp, de 29/12 15h17 a 20h38, com 6 áudios, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-th-wpp.txt`; um assunto fica de fora, a pedido)
+- **Recebido (15h25, áudio):** quer uma call ("Hoje ou amanhã?") e perguntou se dá para ligar o HeyGen no Claude. **O aluno (15h26):** a call, em 29 ou 30/12 à noite; o HeyGen faz o vídeo todo, e o Claude só edita. **O th (18h06):** "verdade / não precisa fazer take por take".
+- **Recebido (18h06, áudio):** se dá para pôr o CapCut no Claude, para o "aprimoramento de qualidade". **O aluno (20h20):** acha que dá, tem de testar.
+- **Recebido (20h21, áudio):** se o aluno usa sempre a mesma conversa do Claude. **O aluno (20h34 e 20h35, áudio):** a mesma, e a cada 4 ou 5 dias pede para atualizar tudo e abre outra com um prompt de passagem.
+- **Recebido (20h38, um áudio do Baran encaminhado; relato de 1 pessoa, regra 1.9; o 11):** para o Claude não esquecer, o Baran usa o Obsidian, um aplicativo de anotações: o Claude anota o que deu certo e o que não deu, e lê antes de cada automação nova; a 2ª já reaproveita a 1ª. **A vez é do aluno.**
+- **O que fica:** o th vai começar a montar as automações no Claude, com o corpo no HeyGen. **Para a Nora:** o Obsidian não acrescenta, porque os arquivos daqui (as regras, o `CONTATOS`, o quadro vivo) já são essa anotação.
+
+## RECEBIDO (30/12/2026 ~01h36; briza (Arthur Brisolara), pelo WhatsApp, o áudio de 29/12 18h25, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-briza-wpp.txt`; um assunto fica de fora, a pedido dele)
+- **Enviado (29/12 14h57), na versão do aluno:** a volta de ~14h54 ("se Deus quiser vou alavancar sim").
+- **Recebido (18h25, áudio de 13 s, a se quebra a fala do vídeo de 2 min no Avatar 3; relato de 1 pessoa, regra 1.9; o ★ 16):** "eu deixo direto, mano… tem que estourar as contas… Então tem que fazer escala, não tem que ficar tipo, ah, tem que ter qualidade… A partir do momento que estourar muito a conta, aí sim, mano, faz com qualidade".
+- **O aluno (30/12 00h46):** "Boa irmao / Vou fazer isso"; e perguntou se as vendas de sábado só caem na quinta, "5 dias dps". **A vez é do briza.**
+- **O que fica:** **no Avatar 3, ele roda os 2 minutos direto, sem quebrar em partes: primeiro o volume, e a qualidade só na conta que estourar.** É o contrário da dica de quebrar em 20 a 30 s com ângulos diferentes.
+
+## SUGERIDO (30/12/2026 ~01h39; WhatsApp ao Pedro Ferraz, a volta às de 29/12 14h22 e 14h23 (11 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o outro perfil para a DM, e se a Página vai para ele; o ★ 9, a legenda; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> Mas comprei outro pra fazer isso
+boa irmao, assim nao mistura com as outras operaçoes
+vai passar a tua pagina pra esse perfil ou abrir outra nele?
+>> Roupa e cenário
+show, aqui eu copio os 2 iguais
+e na legenda do post, vc poe texto e hashtag ou deixa vazia?
+```
+- **Próximas perguntas, na DM:** o ★ 9b (o texto do fixado). Sem resposta, sem cobrar: se os créditos do Pro duram o mês.
+
+## SUGERIDO (30/12/2026 ~01h39; WhatsApp ao Yago Huann, a volta às de 29/12 14h50 e 14h51 (11 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (as contas de mais de 30 mil por mês que ele citou, com ou sem gancho; o nora104 sem hook, no ar desde a madrugada de 30/12; o ★ 9b, o fixado; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> é oq vejo em contas que tao vendendo mais de 30 mil por mes
+caraca, e nessas ai aparece mais com gancho ou sem?
+o meu sem gancho subiu hj de madrugada, dps te conto se andou
+>> deixe vazio
+boa, vou testar assim tb
+e no comentario fixado, vc poe algo ou deixa sem nada?
+```
+- **Próximas perguntas, na DM:** o Avatar 3 (o ★ 16; ele usa o 4).
+
+## SUGERIDO (30/12/2026 ~01h39; WhatsApp ao th (th04264), a volta às de 29/12 15h25 e 20h38 (5 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (o Obsidian do Baran; o conector oficial do HeyGen para o Claude, conferido no heygen.com/mcp; a hora da call que ele pediu; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> áudio de 20h38
+boa, é tipo um caderno pro claude ne, ele anota e le dps
+aqui eu peço pra ele salvar tudo em arquivo, da no msm
+>> Você acha que vai dar para conectar o HeyGen com o Claude
+fui ver e da sim, o heygen tem um conector oficial pro claude. so que gasta credito do heygen
+e a call, fica pra hj a noite? que hrs da pra vc?
+```
+- **Próximas perguntas, na DM:** se o prompt de edição funcionou no computador dele.

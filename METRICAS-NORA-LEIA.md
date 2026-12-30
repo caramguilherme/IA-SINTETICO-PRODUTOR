@@ -1738,6 +1738,9 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **No Face, não dá para dizer que atrapalha:** a mediana é a mesma, e 2 dos 7 maiores têm hook mudo. O que morre é o arquivo repetido: o limão foi na 1ª vez (78.071) e parou na 2ª e na 3ª (191 e 278).
 - **Fora da conta:** os textos na tela sem fala, os aquecimentos (que falam desde o começo: 4 de 5 acima de 570 no Insta), o nora88 do Insta (3 views, falha de envio) e as variações só do Face. No nora93 a voz entra aos 2,5 s; contei como hook mudo.
 
+## 29/12/2026 ~18h, o Tracker contado pelo aluno no grupo (G3012; anotado em 30/12/2026 ~01h39)
+- **53 cliques, 2 checkouts e 0 vendas até ~18h** (às 12h53, eram 36, 2 e 0). Em 28/12, o dia inteiro deu 419, 11 e 4. O dia caiu junto com os 2 vídeos fortes, que frearam; o limão espelhado não pegou (278 views em ~17 h).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
