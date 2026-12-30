@@ -54,4 +54,4 @@ marcelomasters (11/12), Vitor Kretzer (30/10), Stefany [MVM] (08/12), Mateus (20
 - **Depois:** Lívia, Diego Lima, Ane & Clécia, Mary, dudupm, Pedro⚡, Juliano, Josué.
 - **Já disseram, falta o resultado:** Baran (hoje), th (se mudou), Pablo Kelson (se abriu), Marcus (a conta nova aberta), Jean Lucas (a lista).
 - **Já responderam, não perguntar de novo:** Pedro Ferraz, Caio1094, Juliana Kli, Joao Paulo, Chefinho, briza, Herick.
-- **Perguntado, esperando a resposta (30/12/2026 ~16h32):** Larissa vilaca, Thiago, Khalil, Castanho e ThaísFrias.
+- **Perguntado, esperando a resposta (30/12/2026 ~18h39):** Larissa vilaca, Thiago, Khalil, Castanho, ThaísFrias e marcos costa (vai começar no Face agora).

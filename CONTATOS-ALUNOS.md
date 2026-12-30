@@ -17562,3 +17562,23 @@ em 5 dias sairam 16 vendas, tudo pelo face
 nesse ilimitado, 2 pessoas conseguem gerar ao msm tempo na msm conta?
 ```
 - **Próximas perguntas, na DM:** o que ele faz para o avatar ficar real (o ★ 16); de onde tira os hooks; o ★ 18 (os países da Página).
+
+## RECEBIDO (30/12/2026 ~18h38; marcos costa, a resposta de 29/12 08h24 às de 28/12, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-marcos-costa.txt`)
+- **Enviado (28/12 02h34 e antes):** se os vídeos de signo falam de um signo só ou de uns 3; os 2 vídeos de 80 mil no Face, as 8 vendas e se já testou o Avatar 3 do HeyGen.
+- **Recebido (29/12 08h24, aos signos; relato de 1 pessoa, regra 1.9; o ★ 12):** "isso mano / **eu mudei agora / estou fazendo mais gancho falado / mudo**". Não dá para saber se o "mudo" corrige o "falado" nem qual das 2 opções dos signos é o "isso".
+- **Recebido (29/12 08h24, às vendas e ao HeyGen; os ★ 15, 16 e 2n):** "caralhoooooo / **vou começar a subir facebook agora / eu usava o avatar 3 quando eu usava heygen / to usando muse / tenho bastante conta / ai da pra usar legal**".
+- **O que fica:** **vai começar no Face (até aqui, só o Insta); usou o Avatar 3 e hoje faz tudo no Muse, com várias contas.**
+
+## SUGERIDO (30/12/2026 ~18h39; DM ao marcos costa (marcoscosta0814), a volta às de 29/12 08h24 (34 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 6 linhas; ao gancho, se é mais o falado ou o mudo, porque ele escreveu os dois, e o que a Nora mostrou no Insta (29/12: falando desde o 1º quadro, 7 de 27 passaram de 490; com hook mudo, 0 de 20 passaram de 192); ao Face, as 17 vendas, os países da Página da Nora e o ★ 18; o Muse e o Avatar 3 fecham sozinhos; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 6 `--manter` depois do alarme):**
+```
+>> estou fazendo mais gancho falado
+salve irmao, desculpa a demora kkk
+fiquei na duvida, agr vc ta fazendo mais falado ou mais mudo?
+no meu insta os q ja começam falando foram bem melhor
+>> vou começar a subir facebook agora
+boa, ja deu 17 vendas aqui, todas do face
+a minha pagina ta nos paises do tier 1 e 2
+na tua vc vai deixar só tier 1 ou aberta pra todos?
+```
+- **Próximas perguntas, na DM:** se vai usar os mesmos vídeos do Insta no Face; o texto do fixado (o 9b); se liga a DM automática (o ★ 17); se a copy de signo promete dinheiro ou amor.
