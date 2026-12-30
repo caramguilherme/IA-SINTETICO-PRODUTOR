@@ -1854,6 +1854,19 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os comentários para a conta da "222" nova:** 998 agora; eram 929 às 11h42 (148 cliques no Tracker das 11h43). Ele parou de mandar à mão a quem só comentou às ~11h26, mas mandou algumas depois (as dos prints das 11h40 às 14h20). Falta o Tracker desta hora.
 - **O story, no Face:** 138 views, 126 pessoas, 2 seguidores; parado desde as 11h42. Vence às 21h03 de hoje.
 
+## ★ 30/12/2026 14h31, o Tracker: a 16ª venda (12h20, da Espanha), 3 no dia, 184 cliques e 7 checkouts (o painel colado pelo aluno; anotado em 30/12/2026 ~14h32)
+| | Sáb. 26/12 | Dom. 27/12 | Seg. 28/12 | Ter. 29/12 | Qua. 30/12, até 14h31 | Os 5 dias |
+|---|---|---|---|---|---|---|
+| Cliques | 1.193 | 143 | 419 | 64 | 184 | 2.003 |
+| Checkouts | 35 | 2 | 11 | 4 | 7 | 59 |
+| Vendas | 7 | 1 | 4 | 0 | 3 | 15 |
+| Cliques por venda | 170 | 143 | 105 | – | 61 | 134 |
+- **As 3 de hoje:** 04h52 (R$ 77,68), 08h39 (R$ 78,32) e 12h20 (R$ 74,06); R$ 230,06 no dia (US$ 40,51). Países: Reino Unido, Estados Unidos e Espanha. A Espanha é a das 12h20: às 08h41 só havia Reino Unido e Estados Unidos.
+- **É a 2ª venda do tier 2** (a 1ª, a Suécia, em 28/12); os 2 países só entraram na Página em 28/12 ~00h39. O país da venda de 28/12, 22h14, falta.
+- **Os cliques a cada 100 comentários da loteria:** das 11h43 às 14h31, 36 cliques para 69 comentários novos (929 para 998, a Biblioteca das 11h42 e das 14h25) = **~52**; das 08h41 às 11h43, ~32; antes das 08h41, ~15. **O que mudou no caminho:** a "222" nova (~10h00), as 30 palavras (~11h58) e as mensagens à mão. Não dá para separar qual foi, e são só 36 cliques.
+- **O texto novo da "222" (a régua dos 25 checkouts, no `DM-AUTOMATICA-FACE.md`):** 16 checkouts e 4 vendas desde a troca de 28/12, contra a régua de 2 ou menos em 25: já passou.
+- **O total:** 16 vendas e 1 renovação, R$ 1.239,21 de comissão. O GMV do prêmio: US$ 563,53 de US$ 5.000 (faltam US$ 4.436,47).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

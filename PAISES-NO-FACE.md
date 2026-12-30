@@ -29,7 +29,7 @@ Aberto em 30/12/2026 ~10h15. O aluno: "um assunto prioritario que precisamos sab
 | Baran | "Eu usava todos do tier 1 e tier 2" (falta saber hoje) | nada do resultado | 27/12 21h58, grupo |
 | th | tier 1 + Malta, Bélgica, Holanda e Islândia; "vou mudar o meu tbm, deixar so tier 1" (falta saber se mudou) | nada do resultado | 27/12 21h48 e 28/12 15h32, grupo |
 | Jean Lucas | não disse a lista; vende na Bélgica e na Noruega, então elas estão abertas (dedução) | EUA, depois Reino Unido, Bélgica, Noruega, Austrália e Canadá | 23/12 14h54, grupo |
-| **Nora** | os 2 desde 28/12 ~00h39; antes, 5 do tier 1 | EUA de 69 a 84% para 34 a 39% (o limão espelhado, 60%); 2 vendas da Europa na 1ª manhã; a DM automática não chega na Europa | `FATOS`, D1b da `FILA` |
+| **Nora** | os 2 desde 28/12 ~00h39; antes, 5 do tier 1 | EUA de 69 a 84% para 34 a 39% (o limão espelhado, 60%); 2 vendas da Europa na 1ª manhã (Reino Unido e Suécia); em 30/12, até as 14h31, 3 vendas: Reino Unido, Estados Unidos e Espanha; a DM automática não chega na Europa | `FATOS`, D1b da `FILA` |
 
 ## Quem deixa aberto
 | Aluno | O que deixa | O que contou | Quando e onde |
