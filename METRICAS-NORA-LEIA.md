@@ -1841,6 +1841,19 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **0 venda em 36 cliques é normal** (a 1 a cada ~140, acontece ~77% das vezes). Os 5 dias: 1.967 cliques, 58 checkouts, 14 vendas, 1 venda a cada ~140 cliques.
 - **O dia já tem 2,3 vezes os cliques de ontem inteiro** (148 contra 64).
 
+## 30/12/2026 ~14h25, a Biblioteca do Face: a loteria com 58.921 views em ~17 h 20, no mesmo ritmo desde as 9h (`MATERIAIS-PRINTS-METRICAS-30-12/2026-12-30-14h25-face-biblioteca.png`; anotado em 30/12/2026 ~14h26)
+| | Views | Desde as 11h42 | Comentários | Seguidores | 3 s | 1 minuto |
+|---|---|---|---|---|---|---|
+| **Loteria (nora104)** | 58.921 | +3.475 | 998 (+69) | 688 (+51) | 35,5% | 9,7% |
+| Limão espelhado | 525 | +20 | 49 (+3) | 2 | 55,0% | 18,7% |
+| Espelhado das letras | 106.933 | +274 | 1.808 (+4) | 607 (+2) | 49,3% | 7,6% |
+| nora103 | 264 | +4 | 4 | 0 | 46,6% | 4,2% |
+| Limão | 79.053 | +98 | 2.890 | 710 | 64,8% | 15,6% |
+| Letras | 96.617 | +21 | 1.167 | 493 | 49,6% | 6,6% |
+- **O ritmo: ~1.280 views por hora** entre 11h42 e 14h25 (eram ~1.340 das ~9h07 às 11h42): não caiu à tarde. O espelhado das letras, nessa fase, fazia ~545 por hora. Nesse ritmo, ~67 mil às 21h06 (conta minha; as minhas contas de views já erraram para os 2 lados).
+- **Os comentários para a conta da "222" nova:** 998 agora; eram 929 às 11h42 (148 cliques no Tracker das 11h43). Ele parou de mandar à mão a quem só comentou às ~11h26, mas mandou algumas depois (as dos prints das 11h40 às 14h20). Falta o Tracker desta hora.
+- **O story, no Face:** 138 views, 126 pessoas, 2 seguidores; parado desde as 11h42. Vence às 21h03 de hoje.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
