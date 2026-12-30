@@ -17289,3 +17289,26 @@ como ativa esse avatar 4? e qnts creditos vai num video teu?
 ```
 - **Fora da volta, de propósito:** o macete de "renderizar a cena" para gastar menos crédito. Pelo `PLANO-MVM` (13/10, a Júlia Freitas, pelo suporte do HeyGen), o esquema de renderizar a cena e baixar sem gerar acabou; não perguntei como se faz.
 - **Próximas perguntas, na DM:** se já tirou o dinheiro da copy (22/12: "Vou começar a tirar então"); o ★ 9 e 9b (a legenda e o texto do fixado); como foram os vídeos de venda no Insta.
+
+## RECEBIDO (30/12/2026 ~15h08; victor rhea (rheavictor), as respostas de 28/12 10h04 às de 28/12 02h13, no print mandado pelo aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-victor-rhea.txt`)
+- **Enviado (28/12 02h13), em 2 mensagens:** a volta de ~02h11, igual. (A hora da 1ª não aparece no print.)
+- **Recebido (10h04, ao "insisti na conta igual vc falou"; relato de 1 pessoa, regra 1.9; o 2):** "é isso po, to tentando insistir mais nas contas tambem. Baran falou que postou não sei quantos vídeos até o primeiro vingar na mesma conta e tal, to levando como mantra".
+- **Recebido (10h04, a se o vídeo do pote foi no Low Priority; o 11):** "Mano isso foi acho que omni; mas no low dá pra fazer tambem".
+- **Recebido (10h04, à voz do Veo; o 11):** **"No low eu troco a voz depois se eu noto que ela flutua demais entre takes, mas no omni fica suave ai nao preciso"**. Com o que troca, não disse.
+- **Sem resposta:** se roda só o Insta ou o Face também.
+- **O que fica:** **no Low Priority (o Veo 3.1), a voz muda de um take para o outro, e ele a troca depois; no Omni, não precisa**; e insistir na mesma conta, pelo que o Baran contou.
+
+## SUGERIDO (30/12/2026 ~15h09; DM ao victor rhea (rheavictor), a volta às de 28/12 10h04 (53 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 6 linhas; ao mantra de insistir na conta, o Face da Nora: 118 posts na planilha antes do nora101, o 1º que bombou; as 16 vendas; a nota de US$ 100 na calcinha, que ele ia testar em 23/12 e não contou; à voz do Low Priority, a loteria (as 15 cenas no Flow, a voz trocada pela da Nora, 58.921 views no Face), e se ele troca por take ou o vídeo inteiro; escrita pelo 2m13; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 7 `--manter` depois do alarme):**
+```
+>> kkkk daora mano, é isso po, to tentando insistir mais nas contas tambem
+salve mano, desculpa a demora kkk
+aqui foi igual, mais de 100 posts no face ate bombar, e ja deu 16 vendas
+e a nota de 100 na calcinha, vc postou? kkk
+>> No low eu troco a voz depois se eu noto que ela flutua demais entre takes
+meu ultimo foi todo no flow, a voz saiu diferente da avatar
+troquei ela inteira e deu 58k no face
+vc troca take por take ou do video inteiro de uma vez?
+```
+- **Não perguntei, de propósito:** com o que ele troca a voz: no Discord ele indica o voice changer do ElevenLabs (07/12 17h36 e 10/12 15h38). E o "só insta ou face tb?" não volta: ele não respondeu, e em 22/12 disse no Discord que no Face não pega tração e a Página cai.
+- **Próximas perguntas, na DM:** o ★ 4, o dinheiro na copy; o ★ 9, a legenda no Insta; o ★ 13, o cenário e a roupa.
