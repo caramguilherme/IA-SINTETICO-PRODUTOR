@@ -17401,3 +17401,25 @@ e faz mais 2 com o msm gancho, ainda faz assim?
 ```
 - **Fica sem resposta, de propósito:** "o ngc é comprar conta msm": a decisão é do aluno.
 - **Próximas perguntas, na DM:** o ★ 18, os países; o ★ 4, o dinheiro na copy; o ★ 6, de onde tira as copies que mistura; o ★ 9 e o 9b.
+
+## RECEBIDO (30/12/2026 ~16h30; Khalil, as respostas de 28/12 12h17 a 12h19 às de 28/12 01h38, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-khalil.txt`)
+- **Enviado (28/12 01h38), em 2 mensagens:** o que ele escreve no fixado; se a Página já caiu com a DM ligada; os 2 vídeos de 80 mil e as 8 vendas; os de engajamento, ~600 views no Insta. (A hora e o começo da 1ª não aparecem no print; as 2 primeiras linhas saem das respostas dele, que as citam.)
+- **Recebido (12h17, ao fixado; relato de 1 pessoa, regra 1.9; o ★ 9b):** **"Escrevo uma cta rápido tb e coloco o link"**.
+- **Recebido (12h18, a se a Página já caiu com a DM ligada; os ★ 14, 15 e 17):** **"Até o momento não, mas eu crio 3 automações para dm e vou variando as palavras chaves nos vídeos"**.
+- **Recebido (12h19, aos de engajamento; o 1 e o 2):** "Ai vai intercalando desse jeito irmão, vai ajudar a manter a conta mais 'saudável'".
+- **O que fica:** **com a DM automática ligada, a Página dele não caiu; ele cria 3 automações e varia a palavra-chave de um vídeo para o outro; no fixado, um CTA rápido e o link; segue intercalando os de engajamento.**
+
+## SUGERIDO (30/12/2026 ~16h32; DM ao Khalil (khalil_olive), a volta às de 28/12 12h17 a 12h19 (52 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 7 linhas; às 3 automações, as 3 daqui e se ele troca a palavra em todo vídeo (o ★ 17); ao fixado, as 17 vendas e as 3 de 4 de hoje da Europa, onde a DM automática não chega; o ★ 18, os países da Página; se já saiu a 1ª venda dele (em 16/12, não); escrita pelo 2m13; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 6 `--manter` depois do alarme):**
+```
+>> Até o momento não, mas eu crio 3 automações para dm e vou variando as palavras chaves nos vídeos
+fala irmao, desculpa a demora kkk
+aqui tb tenho 3, mas quase todo video é o 222
+vc troca a palavra em todo video ou só de vez em qnd?
+>> Escrevo uma cta rápido tb e coloco o link
+acho que o fixado ta salvando aqui, ja deu 17 vendas
+a dm nao chega na europa, e hj 3 das 4 foram de la
+na tua pagina vc deixa só o tier 1 ou os 2?
+e ai, ja saiu a primeira venda?
+```
+- **Próximas perguntas, na DM:** como ele faz os 3 de engajamento por semana; o ★ 9 (a legenda do post); o ★ 16 (o Avatar 3); o 3 (o hook prende e o corpo não segura).

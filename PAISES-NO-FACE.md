@@ -51,6 +51,7 @@ marcelomasters (11/12), Vitor Kretzer (30/10), Stefany [MVM] (08/12), Mateus (20
 
 ## Para quem falta perguntar (vendem ou postam no Face; na próxima volta de cada um, 1 pergunta)
 - **Primeiro:** Felps, Isadora, Vinicius B, marcelomasters, Vitor Kretzer, Yago Huann (ele mesmo perguntou isso no chat, 23/12 14h27).
-- **Depois:** Thiago, Castanho, Lívia, Diego Lima, Khalil, Ane & Clécia, Mary, dudupm, ThaísFrias, Pedro⚡, Juliano, Josué.
+- **Depois:** Castanho, Lívia, Diego Lima, Ane & Clécia, Mary, dudupm, ThaísFrias, Pedro⚡, Juliano, Josué.
 - **Já disseram, falta o resultado:** Baran (hoje), th (se mudou), Pablo Kelson (se abriu), Marcus (a conta nova aberta), Jean Lucas (a lista).
 - **Já responderam, não perguntar de novo:** Pedro Ferraz, Caio1094, Juliana Kli, Joao Paulo, Chefinho, briza, Herick.
+- **Perguntado, esperando a resposta (30/12/2026 ~16h32):** Larissa vilaca, Thiago e Khalil.
