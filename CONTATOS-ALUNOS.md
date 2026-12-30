@@ -17140,3 +17140,6 @@ fui ver e da sim, o heygen tem um conector oficial pro claude. so que gasta cred
 e a call, fica pra hj a noite? que hrs da pra vc?
 ```
 - **Próximas perguntas, na DM:** se o prompt de edição funcionou no computador dele.
+
+## ENVIADO (30/12/2026 ~01h55; WhatsApp: as voltas ao Pedro Ferraz, ao Yago Huann e ao th (th04264); o aluno: "mandei pra todos eles")
+- **O texto:** o das 3 SUGERIDO de 30/12/2026 ~01h39. **A vez é deles.** O que cada resposta traz: o Pedro, se a Página muda de perfil e o que ele põe na legenda; o Yago, se as contas grandes usam gancho e o que ele põe no fixado; o th, a hora da call de hoje à noite.
