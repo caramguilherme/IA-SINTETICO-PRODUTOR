@@ -461,6 +461,10 @@ Thank you, [nome], that's very kind of you 💜
 I want to be honest with you: Nora is an AI character, so there's no real woman in these photos.
 But a real person here did read your message, and we truly wish you a lighter year. Take good care of yourself ✨
 
+**10c. Pede uma foto da Nora (sugerida em 30/12/2026 ~14h15; sem foto nenhuma e sem link, que a pessoa já recebeu):**
+Hi [nome] 💜 I want to be honest with you: Nora is an AI character, so there's no real woman to send you a picture of.
+But a real person here reads these messages, and I truly wish you a beautiful 2027 ✨
+
 **11. Fala em morrer ou em não querer viver (sem link, sem venda; é a mais urgente):**
 I saw your comment, and I'm really glad you wrote it. I'm so sorry you're in this much pain.
 If you are in danger right now, please call 911 (999 in the UK, 000 in Australia, 111 in New Zealand).
