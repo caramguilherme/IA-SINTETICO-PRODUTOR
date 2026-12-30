@@ -65,6 +65,24 @@ def falas_do_canal(ficha, agora):
     return out
 
 
+def ja_disse_no_canal(q, canal, raizes, tem_raiz):
+    """As mensagens da pessoa no Discord e no grupo que podem já responder à pergunta `q`, da que mais bate para a que menos bate.
+    A linha inteira entra (com o trecho citado), porque a resposta curta ("Eu crio com avatar 3 e 6") depende do que ela respondeu."""
+    rz = raizes(q)
+    if len(rz) < 2:
+        return []
+    nq = {x for x in numeros(q)}
+    out = []
+    for quando, t in canal:
+        nt = norm(t)
+        bate = [r for r in rz if tem_raiz(r, nt)]
+        propria = norm(' '.join(p for p in t.split(' / ') if 'respondendo a:' not in p))
+        if len(bate) >= max(2, (len(rz) + 2) // 3) and any(tem_raiz(r, propria) for r in bate):
+            out.append((len(bate) + (1 if nq & numeros(t) else 0), quando, t))
+    out.sort(key=lambda o: (o[0], o[1]), reverse=True)
+    return [(quando, t) for _, quando, t in out]
+
+
 def so_no_canal(l, dm, canal, agora, raizes, tem_raiz):
     """A mensagem do canal (com mais de 24 h) de onde a linha saiu, ou None. `dm` é o texto só do que foi trocado na DM."""
     n = norm(l)

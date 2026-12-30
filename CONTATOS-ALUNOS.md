@@ -17249,3 +17249,16 @@ vc roda no heygen tb? se sim, avatar 3 ou 4?
 ```
 - **Fica sem resposta, de propósito:** as Páginas banidas mandadas para outro perfil (no grupo, 29/12 20h26, ele já disse o porquê: "Já joguei pra um perfil lixo pq postar não compensa"); "Axo q o começo no face eh triste mesmo n".
 - **Próximas perguntas, na DM:** o ★ 9b (o texto do fixado).
+- **★ Erro meu (30/12/2026 ~02h19; o aluno: "O caio ja nao falou que usa o muse na ferramenta do gu? Pq vc perguntou do heygen?"):** a pergunta "avatar 3 ou 4?" ele já tinha respondido no Discord (03/12 11h21: "Eu crio com avatar 3 e 6 / Pra alternar qualidade"; 20/12: o app do Gustavo, com o Muse, em 1 ou 2 avatares, e os outros 2 perfis no HeyGen e no Flow). A ficha mostrava, e eu não li essa linha; a trava só comparava a pergunta com a DM. **Desde agora o `conferir_volta.py` compara também com o que a pessoa disse no Discord e no grupo.** O "5 avatar novo" que saiu para ele e para o Felps são 4.
+
+## SUGERIDO (30/12/2026 ~02h20; DM ao Baran (baran.1), para puxar o assunto do Claude; mensagem nova, no fim da volta à próxima resposta dele; só conta como enviada quando o aluno confirmar)
+- **O pedido do aluno:** "o baran eu queria conversar mais de claude com ele, pq ele demonstrou que sabe. Ai queria puxar algum assunto e ir desenrolando sabe?"
+- **Sugerido (o post pelo GeeLark com o Claude, que ele contou no grupo em 27/12 21h24, G2812-M0081 a G2812-M0088; o que ele ainda não contou é se o PC fica ligado; em troca, o que o Claude do aluno já faz; escrita pelo 2m13; passou no `conferir_volta.py`):**
+```
+outra coisa irmao, queria falar de claude contigo kkk
+o meu ja edita o video inteiro, so que postar ainda é na mao
+vou subir mais 4 avatar agr, ai na mao nao vai dar conta
+to pensando em ligar ele no geelark, igual vc faz
+o pc tem que ficar ligado pra ele postar, ou vc agenda tudo antes?
+```
+- **Para ir desenrolando, uma pergunta por volta:** (1) como ele ligou os 2 e se o Claude põe também a legenda, o story e o rótulo de IA; (2) como ele faz o Claude não esquecer o que já aprendeu (o th mandou um áudio dele sobre o Obsidian; não citar o th); (3) se a mineração ou as métricas também são do Claude. **Em troca:** a edição sem o CapCut, a voz trocada pela da avatar e a conferência da copy, contando o que faz e sem passar arquivo nosso.

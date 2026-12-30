@@ -62,5 +62,13 @@ nos de desenho, qnd o pessoal sai antes do story, vc encurta o video ou muda a c
 ok('passa a do Diego, que ele gostou', cn.comprida(DIEGO, C) is None)
 ok('passa a do Diego com o cumprimento e a ponte', cn.comprida('fala irmao, tudo certo mano?\noutra duvida irmao kkk\n' + DIEGO, C) is None)
 ok('barra a da Isadora, que ele achou grande', cn.comprida(ISA, C))
+# A pergunta que a pessoa já respondeu no Discord ou no grupo (30/12/2026; o Caio1094 e o "avatar 3 ou 4?").
+import datetime as _dt
+CD = [(_dt.datetime(2026, 12, 3, 11, 21), '> respondendo a: @Caio1094 nem no avatar 3 tu consegue usar 1k créditos Eu uso Heygen + flow / Eu crio com avatar 3 e 6 / Pra alternar qualidade'),
+      (_dt.datetime(2026, 12, 12, 7, 53), 'Mano eh assim mesmo no face / Vídeo pegando view e nada de clique')]
+g = lambda q: cn.ja_disse_no_canal(q, CD, cv.raizes, cv.tem_raiz)
+ok('pega a pergunta do avatar 3 ou 4, já respondida no Discord', g('vc roda no heygen tb? se sim, avatar 3 ou 4?'))
+ok('passa a pergunta que ninguém respondeu', not g('a msm copy sai em todas no msm dia ou vc espaça?'))
+ok('não conta o que é só da fala citada', not cn.ja_disse_no_canal('vc usa o heygen com qual avatar?', [(CD[0][0], '> respondendo a: @Fulano alguém usa o heygen com avatar 4? / Boa pergunta')], cv.raizes, cv.tem_raiz))
 print(f'{sum(R)} de {len(R)}')
 sys.exit(0 if all(R) else 1)

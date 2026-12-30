@@ -14,6 +14,7 @@ O aluno: "temos que descobrir os macetes do avatar 3, dicas pra uma qualidade bo
 | Boca fechada, com meio sorriso | o Vinicius B, nas 2 imagens dele (DM, 24/12; vistas inteiras), que faz os vídeos no Avatar 3 |
 | Boca fechada, sem sorriso e sem dentes | a ajuda do HeyGen, para o Avatar 6 (o sorriso e os dentes deixam a boca larga). A mesma página chama a "slightly open mouth" de boa prática no Avatar V |
 | Avatar bem perto da câmera | o Caio1094 (#chat-geral, 08/12 11h49): "Coloca avatar sempre MT próximo a câmera para gerar o avatar 3". O Bruno diz distância média |
+| O Avatar 3 ou outro | o Caio1094 (#chat-geral, 03/12 11h21): "Eu crio com avatar 3 e 6 / Pra alternar qualidade"; o hook no Flow, o resto no HeyGen; o Muse, só no perfil que testa pelo app do Gustavo (20/12) |
 | Mãos | o Caio: "1 mão apontando ou nenhuma aparecendo"; a Stefany: nenhuma mão ou objeto perto do rosto, "porque fica uma bosta"; o Bruno: uma mão livre, longe do rosto |
 | Rosto reto para a câmera, luz igual, cabeça inteira, 1 pessoa só, expressão neutra, a maior resolução | os documentos oficiais; o Bruno também |
 | Fundo simples, sem gente, sem carro, sem pingente ou carta meio virada | o Bruno |

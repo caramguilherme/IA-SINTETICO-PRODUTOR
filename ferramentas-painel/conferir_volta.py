@@ -825,6 +825,25 @@ def main():
                 trava = True
                 print(f'\nMANTER SEM ALARME: a trava não barrou "{q}"; tire o --manter dela.')
             print(f'\nok "{q}"')
+    # A pergunta que a pessoa já respondeu no Discord ou no grupo (30/12/2026 ~02h20; o aluno: "O caio ja nao falou que usa o muse na
+    # ferramenta do gu? Pq vc perguntou do heygen?"): perguntei ao Caio "avatar 3 ou 4?", e em 03/12 ele tinha escrito "Eu crio com avatar
+    # 3 e 6" no chat-geral. A ficha mostrava, e esta trava só comparava a pergunta com a DM.
+    for q in perguntas:
+        if q in obvias_vistas:
+            continue
+        ditos = cn.ja_disse_no_canal(q, canal, raizes, tem_raiz)
+        chave = norm('discord ' + q).strip()
+        if ditos and chave in manter:
+            recusa = confere_manter(chave, [])
+            trava = trava or bool(recusa)
+            print(f'\n{recusa} ("{q}")' if recusa else f'\nMANTIDA (o Discord) "{q}": {manter[chave]}')
+        elif ditos:
+            trava = True
+            meus[chave] = agora
+            print(f'\nTALVEZ JÁ DISSE NO DISCORD OU NO GRUPO: "{q}"')
+            for quando, fala in ditos[:5]:
+                print(f'   · {quando:%d/%m %Hh%M}: {fala[:260]}')
+            print('   Se uma delas responde, troque a pergunta pela que ainda falta; senão, --manter "discord <a pergunta>|<por que nenhuma responde>".')
     # O que falta saber da pessoa: a lista dos assuntos fica só na ficha (a seção 4 da ficha_aluno.py), que conta só as falas
     # dela e tem os ★; a cópia que estava aqui (os 11 de 17/12) contava as nossas perguntas e saiu no pente fino de 23/12.
     # O quadro vivo (16/12/2026; o aluno: "vc nao ta atualizando aquele documento sobre as infos que a gente ta tirando dos
