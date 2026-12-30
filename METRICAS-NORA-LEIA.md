@@ -1813,6 +1813,20 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Em venda, não está pior:** com 2 a 7 vendas por dia, a diferença por view cabe no acaso.
 - **Para o próximo:** a copy do limão é a que mais dá clique; o Muse, que fala as 2 frases, volta em 31/12, ~20h.
 
+## 30/12/2026 ~11h42, a Biblioteca do Face: a loteria com 55.446 views em ~14 h 35, andando devagar (`MATERIAIS-PRINTS-METRICAS-30-12/2026-12-30-11h42-face-biblioteca.png`; anotado em 30/12/2026 ~11h43)
+| | Views | Desde a leitura da manhã | Comentários | Seguidores | 3 s | 1 minuto |
+|---|---|---|---|---|---|---|
+| **Loteria (nora104)** | 55.446 | +3.461 desde ~09h07 | 929 (+94) | 637 (+65) | 35,7% | 9,8% |
+| Limão espelhado | 505 | +25 desde ~08h50 | 46 (+4) | 2 | 55,2% | 18,2% |
+| Espelhado das letras | 106.659 | +220 | 1.804 (+6) | 605 | 49,4% | 7,6% |
+| nora103 | 260 | +3 | 4 | 0 | 46,2% | 3,8% |
+| Limão | 78.955 | +122 | 2.890 (+7) | 710 (+1) | 64,7% | 15,6% |
+| Letras | 96.596 | +26 | 1.167 | 493 | 49,6% | 6,6% |
+- **O ritmo da loteria: ~1.340 views por hora entre ~09h07 e 11h42.** Freou às ~7h50, como as outras 3; o espelhado das letras, depois de frear, ficou em ~545 por hora (28/12, 13h28 às 18h55), e fechou as 24 h em 102.305.
+- **As 24 h da loteria, às 21h06:** conta minha, se cair como o espelhado, ~60 a 65 mil. As minhas contas de views já erraram para os 2 lados: é só uma ideia.
+- **A "222" nova (trocada às ~10h):** de ~09h34 a 11h42 entraram ~92 comentários; com o Tracker desta hora, dá a 1ª medida (a base, 112 cliques às 08h41 e 837 comentários às ~09h34). Falta o Tracker.
+- **O story, no Face:** 138 views, 126 pessoas, 1 seguidor (117 às ~08h50); vence às 21h03 de hoje.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
