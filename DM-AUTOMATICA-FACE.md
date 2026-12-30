@@ -440,6 +440,13 @@ You pick 3 cards, and a video explains what they say about your year 👇
 LINK
 Watch it to the end, the most important part comes last ✨
 
+**9e. Já fez a leitura e diz que bateu com a vida dela (sugerida em 30/12/2026 ~14h14; o caso: a DM automática da "money" de segunda, 28/12, 09h49, respondida em 30/12 às 13h24, "This hit home on so many levels of my life in the reading"; não dá para saber se comprou):**
+[nome], thank you so much for telling me this 💜
+Which part hit home the most for you?
+If you stopped before the end, or want to see it again, it's right here 👇
+LINK
+The most important part comes last ✨
+
 **10. Disse que não tem dinheiro (sem link):**
 I'm sorry things are tight right now 💜 I truly hope they get lighter for you soon.
 Take good care of yourself.
