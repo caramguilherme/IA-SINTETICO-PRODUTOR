@@ -17357,3 +17357,24 @@ mas a dm automatica nao chega na europa
 na tua vc deixa só o tier 1 ou os 2?
 ```
 - **Próximas perguntas, na DM:** o ★ 9b, o texto do link no comentário de cada vídeo; de cada 10 que comentam, quantos clicam no link da DM (sem resposta desde 23/12); o ★ 9, a legenda.
+
+## RECEBIDO (30/12/2026 ~15h49; Juliana Kli, as respostas de 28/12 10h14 às de 28/12 00h41, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-juliana-kli.txt`)
+- **Enviado (28/12 00h41), em 2 mensagens:** o Face do aluno caiu 4 vezes no mês; se ela descobriu o que derrubou os dela; se recomeça no Face ou só no Insta; em que gera os vídeos.
+- **Recebido (10h14, ao que derrubou; relato de 1 pessoa, regra 1.9; os ★ 15 e 14):** **"a recomendacao das paginas disse que foi engajamento falso, dai a queda dos perfis ainda nao consegui entender... 1 voltou com o doc, outras nao...."**. Se usava a DM automática, não disse aqui.
+- **Recebido (10h14, a se recomeça no Face ou só no Insta):** "nao me acertei no insta, tava so no face"; **"agora vou testar youtube pq o face ta muito chato..."**.
+- **Recebido (10h14, a em que gera os vídeos; os ★ 16 e 11):** **"usava heigen avatar 3, nao fiz ainda no muse nem flow... nao me acerto muito, gostava mesmo do heigen"**.
+- **O que fica:** **as Páginas dela perderam a recomendação por "engajamento falso"; dos perfis que caíram, 1 voltou com o documento e os outros não; usava o Avatar 3; vai testar o YouTube.**
+
+## SUGERIDO (30/12/2026 ~15h50; DM à Juliana Kli (jbklimovicz), a volta às de 28/12 10h14 (54 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 5 linhas; ao YouTube, o que foi dito na LegacyTalk de Bali (18/12, 0:29:15 a 0:29:41: alguém "no YouTube Shorts destruindo", "no top 5 ali, top 3 de vendas") e o L3 da `FILA`, que o aluno achou "uma boa ideia"; o ★ 16, o macete do Avatar 3; escrita pelo 2m13; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> agora vou testar youtube pq o face ta muito chato...
+oi ju, desculpa a demora kkk
+na live de bali falaram que tem gente no shorts no top 5 de vendas
+quero testar la tb, vc ja postou algum?
+>> usava heigen avatar 3, nao fiz ainda no muse nem flow
+to pra assinar o heygen tb
+no avatar 3 vc fazia algum macete na imagem ou na voz pra ficar mais real?
+```
+- **Fica sem resposta, de propósito:** o "engajamento falso": já falamos das quedas em 28/12, e não temos saída para dar a ela.
+- **Próximas perguntas, na DM:** como foi no YouTube (as views, o link na bio, se pediu verificação); o ★ 4, o dinheiro na copy; o ★ 17, se a DM automática estava ligada quando os perfis caíram.
