@@ -217,7 +217,7 @@ Os números aqui são marcadores. Só entram números reais do material do usuá
 
 Antes de entregar, cada hook passa pelas regras em vigor (ler o `REGRAS-DA-NORA.md` inteiro antes):
 - **A fala é para o Muse:** até 25 palavras por take (a 3.3), números e datas por extenso, sem data com prazo (3.9), sem dois-pontos nem abertura curta antes da vírgula (10.13), em inglês dos EUA.
-- **No Face:** é o mesmo vídeo do Insta (15/12/2026, a seção 4 do `REGRAS-DA-NORA.md`); a ameaça e o dinheiro vão como estão no viral (15 e 22/12); a legenda do Face, sem pedido de palavra. A copy pode seguir a maioria ou ser nova (3.1, 07/12), e o teste é 1 por dia (13.3b).
+- **No Face:** é o mesmo vídeo do Insta (15/12/2026, a seção 4 do `REGRAS-DA-NORA.md`); a ameaça e o dinheiro vão como estão no viral (15 e 22/12); a legenda do Face, sem pedido de palavra. Se há teste no ar, e quantos, é a 13.3b que diz.
 - **A regra 2.6 da seção 2 da skill ("só números reais", "urgência e escassez só se forem reais") vale para o produto e para os resultados:** nada de depoimento, venda, cliente ou resultado inventado (a HONESTIDADE). **O mecanismo espiritual da narrativa** (o Arcanjo, os números de anjo, a "frequência", os 7 minutos) segue liberado pelo aluno (27/11, a aula 8 do Kobata); a promessa da leitura nunca vai além do que o quiz entrega (a pesquisa oficial: "NUNCA NO VÍDEO… promessa de dinheiro… garantida").
 - **O hook visual** (regra 4c: as 2 perguntas do aluno, surpresa e curiosidade, em 4 ou 5 clipes): em vídeo, a linha "o que aparece na tela" segue a 4c, não um objeto parado.
 - **O 70-20-10:** os "hooks que já funcionaram" são os nossos, pela planilha (o nora81, o aq02, o aq09 e os outros), e os da mineração mais recente; a fonte de cada um vai na tabela.

@@ -1,7 +1,7 @@
 """Quantos Reels passam na régua v3 com cada corte de idade; a hora exata do post sai do código do link (26/12/2026).\nUso: python3 -I ferramentas-painel/mineracao/medir_corte.py"""
 import sys,re,csv,glob,datetime,statistics as st,importlib.util
 from zoneinfo import ZoneInfo
-R='/home/user/IA-SINTETICO-PRODUTOR/'
+R=__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))))+'/'
 sp=importlib.util.spec_from_file_location('r',R+'ferramentas-painel/mineracao/regua_v3.py'); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
 Z=ZoneInfo('America/Sao_Paulo'); A='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'
 def hora(u):

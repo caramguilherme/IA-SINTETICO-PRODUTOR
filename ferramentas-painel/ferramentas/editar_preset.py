@@ -324,7 +324,9 @@ def main():
     if P.get('seta', True):
         fr = [AC._limpa(x) for x in P.get('cta_frase', '').split()]; lw = [AC._limpa(w[0]) for w in ws]
         cta = next((ws[i][1] for i in range(len(lw)) if fr and lw[i:i + len(fr)] == fr), None) if fr else AC.achar_cta(ws)
-        if cta is None: print('AVISO: não achei o começo do CTA: a seta fica fora; ponha "cta_frase" ou "seta": false')
+        if cta is None:  # a 5.1: o vídeo de venda não sai sem o começo do CTA; na amostra, só avisa (30/12/2026: aqui só avisava)
+            print(f'não achei o começo do CTA{" (a cta_frase não está na fala)" if fr else ""}: a seta ficaria fora; ponha a "cta_frase" como ela é dita, ou "seta": false se o vídeo não tem CTA')
+            if not o.amostra: sys.exit(1)
     dur = base_t; A, B = (0.0, dur)
     if o.amostra:
         A, B = [float(x) for x in o.amostra.split('-')]; B = min(B, dur); t = 0; k2 = []

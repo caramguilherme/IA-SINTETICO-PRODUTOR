@@ -335,7 +335,7 @@ class Planilha:
             if (rede != "todas" and not i.endswith("-" + rede)) or i in sem:
                 continue
             dp = self.data_postado(r)
-            if dp is None or not (a <= dp <= b):
+            if dp is None or not (a <= dp <= b if a <= b else dp >= a or dp <= b):  # "28/12..03/01" atravessa o ano (30/12/2026)
                 continue
             ok = True
             for campo, nao, texto in filtros:

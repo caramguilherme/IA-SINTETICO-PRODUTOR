@@ -363,3 +363,8 @@ Até aqui, na cópia 100% o hook levava o som do viral, se ele tivesse. Agora le
 
 ## 26/12/2026 ~09h43, a idade dos virais na mineração (a 13.3b)
 Até aqui valiam "virais de até 2 dias", pelo que a tela do Insta mostra; o "2 d" chegava a 72 h. Agora, até 48 h exatas, contadas pelo link do Reel, com os de até 24 h primeiro. O aluno tinha proposto 24 h; nas 3 últimas minerações, sobrariam de 1 a 4 vídeos.
+
+## 30/12/2026 ~12h25, a auditoria: a sobra da 12.4a e 3 fatos vencidos (nenhuma regra nova)
+- **A 12.4a tinha 2 ordens contrárias.** Saiu a de 24/12: Na cópia 100%, se o viral já tiver som no hook, fica o dele, pela regra de baixo, até você mandar trocar. Vale a decisão de 25/12/2026 ~22h31, que já estava na mesma linha: no hook, é sempre o som aprovado por você, também na cópia 100%.
+- **A seção 4 e a 5.6** diziam que o aluno ia configurar a DM automática: ela está ligada desde 25/12/2026 ~03h31.
+- **A 5.1** citava a trava do `spec_simples_2311.py`, que está no arquivo; no editor de hoje, a falta do CTA só dava um aviso. Agora ele para.

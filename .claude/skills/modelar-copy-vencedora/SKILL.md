@@ -153,7 +153,7 @@ Não escreva nada depois disso.
 
 **Obrigatória quando a Nora voltar a modelar** (regra 4b do `REGRAS-DA-NORA.md`, mudada em 23/12/2026 ~10h47); na cópia 100% da mineração, não: a fala vai igual. O resultado vai para `copy-ia/<data>-<base>/2-MODELAGEM.md`, com o Gancho A e o Gancho B, conferido por mim antes de a copy ir para o app.
 
-Antes de virar roteiro, a NOVA COPY passa pelas regras do `CLAUDE.md` (seção 2, "Copy") e do `REGRAS-DO-AGENTE.md`:
+Antes de virar roteiro, a NOVA COPY passa pelo `REGRAS-DA-NORA.md`, o único documento de regras:
 - **P42:** sem ameaça, medo, "antes que desapareça" nem loop antes do CTA. Se o fundamento vencedor da original for uma ameaça, o esqueleto fica e a ameaça sai, e isso vai escrito na seção 3 como CORTADO. **Desde 15/12 o vídeo da Nora pode levar a ameaça do viral, nas 2 redes** (decisão do aluno): na hora de modelar, ele decide se ela fica.
 - **HONESTIDADE:** prova nova só real (o Trustpilot de `provas-trustpilot/`); o colchete da skill é preenchido com isso ou sai. Nada de nome do app, preço, "free" ou cartas antes do quiz; "your private reading".
 - **O CTA** segue a 5.1 do `REGRAS-DA-NORA.md` (na cópia, o do viral; fora dela, o padrão do story).

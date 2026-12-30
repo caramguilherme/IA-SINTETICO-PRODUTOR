@@ -73,5 +73,5 @@ A copy (ou a transcrição do vídeo) e o modelo escolhido vêm na mensagem do u
 ## NO PROJETO DA NORA (acrescentado em 23/11/2026; o resto é o original do Copy Hub, de 12/11)
 
 - **Obrigatória quando a Nora voltar a modelar** (regra 4b do `REGRAS-DA-NORA.md`, mudada em 23/12/2026 ~10h47); na cópia 100% da mineração, não: a fala vai igual. O resultado vai para `copy-ia/<data>-<base>/1-ESTRUTURA-INVISIVEL.md`, conferido por mim antes de a copy ir para o app.
-- Uso principal: a mineração dos vídeos das últimas 24 h que o aluno manda (`FILA-DE-IDEIAS-E-TESTES.md`, 23/11). Cada transcrição passa por esta skill no Modelo 2, e o resultado vai para a `BIBLIOTECA-VIDEOS-VIRAIS.md`.
+- Na cópia 100% da mineração, só quando for preciso entender por que uma copy funciona: Modelo 2, e o resultado vai para a `BIBLIOTECA-VIDEOS-VIRAIS.md`.
 - A tabela segue a regra da skill (não critica). A conferência com as regras da Nora vem **depois da tabela, fora dela, no registro da mineração**: o que bate com a P42, com a HONESTIDADE (depoimento, celebridade, número inventado) e com as regras do Face, e o que não bate. No exemplo oficial (`MATERIAIS-COPY-HUB-23-11/exemplo-pratico-estrutura-invisivel.txt`), a celebridade e os números de resultado são rotulados como PROVA SOCIAL sem aviso; para a Nora, isso fica fora.

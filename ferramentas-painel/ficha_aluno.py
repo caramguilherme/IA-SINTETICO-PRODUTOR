@@ -18,6 +18,7 @@ A trava: a ficha grava a impressão digital das seções da pessoa no CONTATOS (
 não deixa passar a volta se a ficha não existe ou se o CONTATOS da pessoa mudou depois dela (a continuação salva depois
 da ficha): aí roda de novo a ficha.
 """
+import datetime
 import glob
 import hashlib
 import json
@@ -93,6 +94,14 @@ def tabela_legenda(com, nomes):
         if l.startswith('| **') and len(c) == 4 and any(casa(n, norm(c[0].strip('* '))) for n in nomes):
             return {'9': 'em aberto' not in norm(c[1]), '9b': 'em aberto' not in norm(c[2])}
     return {}
+
+
+def com_ano(mes, dia, hoje=None):
+    """(ano, mês, dia) de um "dd/mm" sem o ano: o que ainda não chegou é do ano passado (30/12/2026). Sem isso, de 01/01/2027 em
+    diante janeiro vinha antes de dezembro, e "a última mensagem" da pessoa era a de 31/12."""
+    hoje = hoje or (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=3)).date()
+    m, d = int(mes), int(dia)
+    return (hoje.year - ((m, d) > (hoje.month, hoje.day)), m, d)
 
 
 def norm(s):
@@ -301,7 +310,7 @@ def main():
 
     def quando(x):
         d = x[1] if re.match(r'\d\d/\d\d', x[1] or '') else '00/00'
-        return (d[3:5], d[0:2], x[2])
+        return (*com_ano(d[3:5], d[0:2]), x[2])
     msgs.sort(key=quando)
     marcada.sort(key=quando)
     if not msgs:

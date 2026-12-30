@@ -3,13 +3,7 @@
 **Para que serve:** o conteúdo que o aluno manda (aulas, transcrições, docs, PDFs, quadros, Discord) fica guardado inteiro nas pastas (veja "Onde está cada coisa", no fim). Mas a ideia que sai dele e ainda não virou vídeo se perde se ficar só lá. Esta fila junta essas ideias num lugar só.
 
 **Regras:**
-1. **Ler este arquivo inteiro antes de:**
-   - todo roteiro;
-   - todo painel;
-   - toda pergunta ao Clone;
-   - toda escolha do próximo teste.
-
-   (CLAUDE.md, seção 0.)
+1. **Antes de todo roteiro, copy, pergunta ao Clone ou escolha do próximo teste,** ler inteira "A página de hoje", abaixo (o `CLAUDE.md`, seção 0, item 1). O resto do arquivo é o banco, consultado pelo assunto.
 2. **Todo material novo:** guardar o original inteiro, escrever o `LEIA.md` (o que li inteiro, o que não deu para ler e por quê) e trazer para cá, no mesmo turno, cada ideia que entra, com a fonte.
 3. **Quando um item vira vídeo:** marcar "feito (noraNN)" com o resultado. **Quando sai:** "fora", com o motivo.
 4. **Uma variável por vez:** a ordem da página do topo vale; o resto espera a vez.
@@ -17,15 +11,17 @@
 ## ★ A PÁGINA DE HOJE (feita em 23/12/2026 ~10h47; o aluno: "Aprovo tudo como sugeriu")
 **Esta página é o quadro que vale.** Tudo o que está abaixo dela é o banco de ideias e o histórico, sem nada apagado. Ideia que muda de situação muda aqui no mesmo turno. As letras se repetem no arquivo; por isso cada uma leva a data.
 
-**O que roda hoje:** a cópia 100% da mineração (só virais de até 48 h exatas, desde 26/12/2026), com as datas trocadas e o CTA do viral. O próximo vídeo sai de uma mineração nova, quando o aluno voltar a postar.
+**O que roda hoje:** a cópia 100% da mineração (só virais de até 48 h exatas, desde 26/12/2026), com as datas trocadas e o CTA do viral. A Nora voltou a postar em 25/12; a copy nova sai de uma mineração nova (a última é de 26/12/2026).
 
 **Desde 23/12/2026 ~20h30, nenhum teste até a Nora começar a vender (a 13.3b do `REGRAS-DA-NORA.md`; o aluno: "para não fazer nenhum teste no começo, até validar e começar a vender").** Todo dia, as 4 copies que mais se repetem na mineração, 100% iguais (copy, roupa e cenário). Tudo o que é teste nesta página espera. Ficam o que é só jeito de fazer: o V1 e o H1 (o hook copiado quadro a quadro), o cenário pelo prompt do Felps, a edição (E1 a E3) e a legenda (L1). O H2 (o hook só com ASMR) entra agora só quando o próprio viral for assim.
 
 ### 1. No ar, esperando os números
 | O quê | O que olhar |
 |---|---|
-| nora100 (15/12, 14h20, Insta e Face): a 1ª cópia pelo GS Focus Hub | os números de 24 h no Hub; contra o nora99 |
-| nora99 (13/12): a cópia da "Família no céu" pelo vídeo inteiro no Muse | os números de 24 h, a hora e as redes |
+| nora104 (29/12, 21h06, Insta e Face): a loteria sem o hook mudo | as 24 h, em 30/12, 21h06; o Insta |
+| nora102-espelhado (28/12, 19h35): o limão só espelhado | 505 views no Face em ~40 h; falta o Insta |
+| D1b (28/12 ~00h39): a Página aberta ao tier 1 e ao tier 2 | a % dos EUA e os cliques por venda; decidir em 01/01/2027 |
+| A mensagem "222" nova (30/12 ~10h) e as 30 palavras das automações (30/12 ~11h58) | os cliques a cada 100 comentários (~25 ou mais, fica) |
 | C2 (11/12): #usreels e #godblessamerica na legenda do Insta | a % dos EUA e da Índia, contra o aq09 (9,3% e 39,3%) e o aq04 (18,6% e 41,6%) |
 | C1 (11/12): bloquear aos poucos, à mão, as contas da Índia que curtem ou seguem | a mesma % |
 
@@ -33,8 +29,8 @@
 - **V1 (23/12):** o último quadro do hook mudo vira a imagem do 1º take falado (a regra 4d), quando o viral tiver hook mudo.
 - **H1 (16/12):** o hook mudo do viral copiado quadro a quadro, com os mesmos cortes e sons.
 - **H2 (23/12/2026 ~14h59): o hook visual só com o som ASMR do objeto, sem a voz da Nora por cima; ela só fala depois do corte** (o aluno: "gostei do asmr, pq muita gente gosta disso, do barulinho ne / ai nao teria a voz dela por cima do hook visual / interessante essa dica em, gostei muito"). O som sai no próprio Flow, pelo prompt (o Vitor Kretzer, DM de 23/12 14h30), sem música no hook. **Quando:** no viral que abre com hook mudo (a 4c não muda: se o viral fala desde o 1º quadro, a cópia também). **A favor:** o Thales, a tesoura só com o ASMR, 100% aos 3 s; o alho dele, mudo por 4,6 s, vendeu. **Contra, na nossa conta:** o nora92, mudo por 6,9 s, caiu de 41% aos 3 s para 7% aos 8 s; por isso, até ~4 a 5 s (a minha sugestão). **Decidido em 23/12/2026 ~15h01, sem preferência na mineração** (o aluno: "nao, nao tem preferencia. a mineração vai seguir nossas regras, pra baixar 15 videos. se tiver algo com hook visual nos 15, beleza"): os 15 saem pelas regras de sempre; o ASMR só entra se um deles abrir com hook mudo. **24/12/2026 ~11h39:** o pedido do som está na skill `hooks-visuais`, e o editor tem o campo `"hook"` (até aqui ele poria a música por cima e cortaria o som baixo como silêncio).
-- **A edição pelo documento do Jean Lucas (E1 a E3, 23/12/2026 ~19h50):** no próximo vídeo; tudo instalado; falta o arquivo da música.
-- **L1 (21/12):** a legenda do joao (Sargento), a Merriweather: virou a legenda padrão (a 12.3, 23/12/2026 ~20h15); entra no próximo vídeo.
+- **A edição pelo documento do Jean Lucas (E1 a E3, 23/12/2026 ~19h50):** em uso desde o nora101 (25/12).
+- **L1 (21/12):** a legenda do joao (Sargento), a Merriweather: é a legenda padrão (a 12.3), em uso desde o nora101.
 - **Q1 (21/12):** exportar em 4K, depois que a Joana disser como faz.
 - **L3 (19/12):** o mesmo vídeo no YouTube Shorts; falta abrir o canal.
 

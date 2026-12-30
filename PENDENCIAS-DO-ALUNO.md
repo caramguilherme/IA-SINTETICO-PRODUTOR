@@ -1,51 +1,32 @@
-# O que espera você (refeito em 23/12/2026 ~02h28 e posto em dia às ~18h08: só o que ainda está aberto; a versão anterior inteira, com os feitos e os decididos, está no `HISTORICO-CLAUDE-MD.md`, "Movido do PENDENCIAS em 23/12/2026")
+# O que espera você (refeito em 30/12/2026 ~12h24: só o que está aberto; a versão anterior inteira está no `HISTORICO-CLAUDE-MD.md`, "Movido do PENDENCIAS em 30/12/2026")
 
 Responda pelo número ou pelo nome do item.
 
 ---
 
-## ★ HOJE, 27/12/2026 (~12h24), na troca de conta
-0. **Posto em dia em 27/12/2026 ~20h42:** [FEITO] o clipe 2 passou e os 15 estão saindo; [FEITO] o Insta da Nora voltou; a call com o th é hoje, e ele chama o Marcus. [FEITO] o espelhado subiu no Face às 18h30 (o print, 27/12/2026 ~20h57). **Falta:** contar o que saiu da call; [FEITO] o print do Face com os números de 24 h do espelhado (28/12/2026 ~18h55). **27/12/2026 ~21h40: [FEITO] o espelhado subiu também no Insta (~21h39);** o print do Insta (os Insights do Reel) em 28/12, ~21h39, e, se der, o do nora103 junto, que nunca foi lido lá.
-0. **[FEITO, 27/12/2026 ~20h51] A chave da AssemblyAI** funciona nesta conta (o Prefixo vazio; o envio do áudio passou).
-0b. **As 4 avatares novas, que com a Nora fazem 5 (30/12/2026 ~02h00, o seu plano; corrigido em 30/12/2026 ~02h18):** criar os 4 Instas e as 4 Páginas em 30/12, aquecer até 03/01/2027 e postar em todas na segunda, 04/01. Falta você: quais 4 (quantas do Manifestation e quantas do Risely) e a hora da call com o th.
-1. **O vídeo da loteria (nora104), no ar** (contado em 30/12/2026 ~01h06): o story novo subiu junto com o vídeo (30/12/2026 ~01h16, o aluno: "ja subi o story junto com o video"; vence 24 h depois do post). **Subiu às 21h06 de 29/12, com o story às 21h03 (a Biblioteca, 30/12/2026 ~08h50): o story novo tem de subir até as 21h03 de 30/12.** Os Insights do Face chegaram (30/12/2026 ~09h07). Faltam o Insta e, às 21h06 de 30/12, as 24 h.
-1b. **O fixado da loteria no Face (30/12/2026 ~09h31):** trocar pelo texto novo (o `POSTAGEM-E-STORY.md` da pasta dela); em 30/12/2026 ~09h40 ainda estava o antigo. **30/12/2026 ~10h53: "nao to conseguindo trocar, ta dando erro / vou tentar pelo app dps". Não cobrar; se der erro no app também, comentar de novo pela Página, tirar a prévia e fixar o novo (o `FATOS`, 14/11).** ~~Colar a lista dos comentários dela~~ **[FEITO, 30/12/2026 ~09h40]**.
-1c. ~~**A automação "222":** trocar a mensagem pelo texto novo, sem os "3 seals"~~ **[FEITO, 30/12/2026 ~10h00: "Troquei a 222"]**. O Tracker das 11h43 veio; falta o do fim do dia, junto com as 24 h da loteria (21h06).
-1d. ~~**As palavras das 3 automações**~~ **[FEITO, 30/12/2026 ~11h58: as 3 telas coladas e conferidas ("222", "amen" e "all", ex-"money")].** Falta ver um comentário novo com "claim", "accept", "thank" ou "hope" receber sozinho.
-2. ~~A automação do "amen"~~ **[FEITA: no ar, vista num print de 28/12/2026 ~10h36, já com a linha do Chrome ou Safari]**. ~~Na mesma hora, na automação "222", trocar "222 done" por "2 2"~~ **[FEITO: 28/12/2026 ~10h46]** (27/12/2026 ~20h59: um "2 2" ficou sem a mensagem). **28/12/2026 ~00h55:** no print de 27/12 23h26 que ele mandou ao th, as palavras do "amen" já estão digitadas; falta ele dizer se salvou e ligou, e a "222" ainda mostra "222 done".
-3. **O Insta da Nora voltou (27/12/2026 ~20h42):** até a noite de 28/12, só post e story; depois, trocar a senha dele e a do Gmail dela.
-4. **Olhar o crédito das 8 contas do Flow** e a hora em que cada uma renova.
-5. **A imagem do limão amarelo (nora105)**, a da cena do m03, com o suéter preto na bancada, pelo prompt entregue às ~11h19. A que já existe é a da cena do m15, com o suéter verde.
-5d. **O limão espelhado:** as 24 h fecharam em 29/12, 19h35, e falta o print: a Biblioteca do Face (mostra os 2) e o Insta. O story dele venceu na mesma hora.
-5c. **[FEITO em 30/12/2026 ~08h45: US$ 545,49]** **O print do prêmio da Appyon (28/12/2026 ~01h22):** a barra do Hub segue em US$ 19, de quando era 1 venda; hoje são 13.
-6. **Escolher se o texto da DM automática muda a cada vídeo** (28/12/2026 ~09h51: o texto novo da "222" está pronto no `DM-AUTOMATICA-FACE.md`; **[TROCADO: 28/12/2026 ~10h46, com a "2 2"]**).
-7. **O story de 27/12 venceu em 28/12, ~00h37; o novo está pronto (28/12/2026 ~00h40): `copy-ia/2026-12-27-letras-espelhado-sem-hook/story-2812-sala.jpg`.** **[FEITO no Face, 28/12, 0h42; vence em 29/12, 0h42]** (o print das ~09h20); falta a hora do Insta. **Os países da Página (tier 1 e tier 2 desde 28/12/2026 ~00h40):** ver se as automações "222" e "money" seguem na lista, agora e amanhã. Segunda, 28/12: a call com o Marcus e o th; o suporte da Appyon (os 2 prints do erro SSL; se a renovação soma no prêmio; a Appyon Pay).
+## ★ HOJE, 30/12/2026
+1. **Às 21h03 vence o story;** o novo, com outra imagem e outro texto, eu faço quando você for postar.
+2. **Às 21h06, as 24 h da loteria:** a Biblioteca do Face e o Tracker, juntos.
+3. **O Insta, que nunca veio:** os Insights da loteria e do limão espelhado (e o nora103, se der).
+4. **O fixado da loteria no Face:** trocar pelo app, quando der (no notebook deu erro). O texto está no `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md`. Não cobrar.
+5. **As 3 automações do Face:** ver um comentário novo com "claim", "accept", "thank" ou "hope" receber a mensagem sozinho.
+6. **A 52ª leitura do Discord:** o prompt está entregue; faltam os .md, o .zip e o resumo.
+7. **As 4 avatares novas:** quais são, e quantas do Risely. O seu plano: criar os Instas e as Páginas em 30/12, aquecer até 03/01/2027 e postar em todas em 04/01.
+8. **As decisões da auditoria** (`arquivo/auditorias/AUDITORIA-30-12-2026.md`, "O que espera você").
 
----
+## Do próximo vídeo
+- **O crédito das 8 contas do Flow** e a hora em que cada uma renova.
+- **A imagem do limão amarelo (nora105)**, a da cena do m03, com o suéter preto na bancada (`copy-ia/2026-12-27-limao-amarelo/PROMPT-IMAGEM.md`). A que existe é a do suéter verde. A copy tem hook mudo: reavaliar antes, pela decisão de 29/12.
 
-## ★ O Insta pessoal caiu de novo em 26/12 (26/12/2026 ~08h11)
-0. **A origem: o Face pessoal, suspenso às 08h06** (26/12/2026 ~08h42). **[FEITO, 26/12/2026 ~08h45] O recurso enviado;** **voltou (26/12/2026 ~08h52), sem poder mexer em Páginas até 25/01/2027.** Tocar nas 3 linhas de "Página removida", a da Nora está no ar, sem violação e sem restrição.
-1. **[RESOLVIDO, 26/12/2026 ~08h19] O Insta voltou**, depois da apelação, da selfie e do documento.
-2. **[RESOLVIDO, 26/12/2026 ~09h39] O Insta secundário voltou.**
-3. **[DECIDIDO, 26/12/2026 ~09h09] A DM automática fica ligada** ("nao vou desligar").
-4. O vídeo do limão saiu em 25/12 às 22h49 (o story às 22h44, vence 26/12, 22h44): os números de 24 h em 26/12, 22h49.
-5. **(sem pressa desde 30/12/2026 ~11h59: a "Recomendação da Página" da Nora diz "Recomendável", sem o aviso do rótulo) O rótulo de IA nos vídeos antigos do Face:** só os primeiros vídeos estão com o rótulo (ele marcava e depois parou); dali em diante, não. Marcar do 1º sem rótulo até o nora91 (03/12, 02h14). Anotar a data do 1º sem rótulo e o dia em que terminar. **26/12/2026 ~10h19: não está salvando** ("eu marco, salvo… ele volta pra conteúdo de IA desativado"). Hipótese minha, sem prova: a restrição do perfil pessoal, "Você não pode criar nem gerenciar Páginas" até 25/01/2027 (a de 25/12 acabou no mesmo dia). O teste, com 1 vídeo só: recarregar; ver se a restrição ainda aparece; tentar pelo facebook.com no notebook, como a Página (ele fez pelo app do celular, 26/12/2026 ~10h20; o Business Suite não tem a opção do rótulo, 3 alunos no Discord). **O caminho novo (30/12/2026 ~01h39; o Caio1094 no grupo, 29/12):** na Página, Configurações e privacidade → Configurações → "Status da Página" → Recomendações → "Ver detalhes": ali aparecem os vídeos sem o rótulo, e dá para marcar. O aviso do Pablo Kelson veio de 1 vídeo que ele esqueceu de marcar; pelo que disseram no grupo, só o vídeo sem o rótulo deixa de ser entregue, e não a Página toda.
-
-## ★ A queda de 25/12 (posto em dia em 25/12/2026 ~12h09: a restrição de Páginas acabou)
-1. **[VISTO, 26/12/2026 ~09h05] A Campeonatos do Caram:** só não é recomendada para menores de 18; não é a causa da queda.
-2. **A DM automática:** destravada (25/12/2026 ~12h19). Só olhar se o próximo "222" recebe a mensagem.
-3. **[VISTO, 26/12/2026 ~09h39] O Insta da Nora:** o Status da conta está ok.
-4. **O Insta pessoal já saiu da Central do Face** (25/12/2026 ~12h35). O Threads fica onde está (decisão sua, 25/12/2026 ~12h36: "eu nem uso"). Falta, daqui a uns dias, trocar o e-mail e o telefone do Insta, que são os mesmos do Face.
-5. **As senhas, pelo celular, quando você quiser** (25/12/2026 ~14h14: "depois a gente altera as senhas"): o Gmail, o Face, a Hotmart e a Appyon. A do Insta secundário já foi.
-
----
-
-## Do 4º pente fino (23/12/2026 ~18h08): o que ainda falta
-O que eu tinha certeza já corrigi (o diário do `CLAUDE.md`, 23/12 ~18h08). Estes mexem em regra ou em coisa sua, então esperam você:
-1. **A edição pelo Claude (o documento do Jean Lucas):** a legenda B, o opencv, a Merriweather e a AssemblyAI estão decididos e instalados (23/12/2026 ~20h15). **A chave da AssemblyAI funciona desde ~20h25.** **Falta você:** (a) se a chave salva for a que foi colada no chat, criar outra no painel da AssemblyAI, trocar no mesmo lugar (Prefixo vazio) e apagar a antiga; (b) mandar 1 vez o arquivo da música de sempre; (c) se quiser, de 2 a 5 vídeos com a edição que você gosta.
-2. **Quando os testes voltam?** Desde 23/12/2026 ~20h31 vale a sua decisão: nenhum teste até a Nora começar a vender (a 13.3b). **Minha sugestão:** voltar a testar na 3ª venda, porque 1 ou 2 podem ser sorte.
-3. **A leitura do Discord e o arquivo das conversas:** decidido e feito em 24/12/2026 ~01h07 (a ordem trocada, com as 3 proteções).
-4. **O Hub nas 2 contas:** resolvido, os dados vão e voltam pelo git. **Falta você:** na próxima vez que entrar na tiklojinhadogui, mandar a mensagem de troca (o `PASSAGEM-DE-CONTA.md`, "Os 2 prompts da troca"), para eu trazer o que foi preenchido lá e levar o que mudou aqui.
+## Da conta
+- **As senhas, pelo celular, quando você quiser** ("depois a gente altera as senhas"): o Gmail e o Insta da Nora, cada um com a sua; o seu Gmail, o Face, a Hotmart e a Appyon. A do Insta secundário já foi.
+- **A chave da AssemblyAI:** se a que está salva for a que foi colada no chat em 23/12, criar outra no painel deles, trocar no mesmo lugar (Prefixo vazio) e apagar a antiga.
+- **O Insta pessoal:** trocar o e-mail e o telefone, que são os mesmos do Face.
+- **O perfil do Face** não cria nem gerencia Página nova até 25/01/2027. A Página da Nora está limpa (30/12/2026 ~12h01).
+- **(sem pressa desde 30/12/2026 ~11h59: a "Recomendação da Página" da Nora diz "Recomendável", sem o aviso do rótulo) O rótulo de IA nos vídeos antigos do Face:** só os primeiros vídeos estão com o rótulo (ele marcava e depois parou); dali em diante, não. Marcar do 1º sem rótulo até o nora91 (03/12, 02h14). Anotar a data do 1º sem rótulo e o dia em que terminar. **26/12/2026 ~10h19: não está salvando** ("eu marco, salvo… ele volta pra conteúdo de IA desativado"). Hipótese minha, sem prova: a restrição do perfil pessoal, "Você não pode criar nem gerenciar Páginas" até 25/01/2027 (a de 25/12 acabou no mesmo dia). O teste, com 1 vídeo só: recarregar; ver se a restrição ainda aparece; tentar pelo facebook.com no notebook, como a Página (ele fez pelo app do celular, 26/12/2026 ~10h20; o Business Suite não tem a opção do rótulo, 3 alunos no Discord). **O caminho novo (30/12/2026 ~01h39; o Caio1094 no grupo, 29/12):** na Página, Configurações e privacidade → Configurações → "Status da Página" → Recomendações → "Ver detalhes": ali aparecem os vídeos sem o rótulo, e dá para marcar. O aviso do Pablo Kelson veio de 1 vídeo que ele esqueceu de marcar; pelo que disseram no grupo, só o vídeo sem o rótulo deixa de ser entregue, e não a Página toda.
+- **Em 01/01/2027:** o Tracker (o Face) e a Caixa de Entrada, para decidir se a DM automática e os 20 países ficam (a D1b e a D1c da `FILA`).
+- **O suporte da Appyon** (voltou em 28/12): os 2 prints do erro do link que não abre (ERR_SSL_PROTOCOL_ERROR) e se a renovação soma no prêmio.
+- **A call com o Marcus,** marcada para 28/12: me conta se aconteceu e o que saiu dela. **Responder ao Lito** sobre rodar junto ("ainda não", 21/12).
 
 ## As regras que seguem sem trava (as 6 primeiras foram feitas em 24/12/2026 ~01h26)
 Só se você quiser, mais para a frente:
@@ -54,19 +35,14 @@ Só se você quiser, mais para a frente:
 3. **Os prompts de imagem e de hook** (a 4d, a 10.15 e a 10.16), que perderam a trava com o painel.
 
 ## Para você fazer
-- **Trocar a senha do Gmail e do Insta da Nora (27/12/2026 ~12h05),** cada um com a sua, depois que a verificação do Insta passar.
 - **Limpar o destaque "Part 2" do Insta** (no GeeLark): tirar dele os stories antigos, os que falam do 11:11 como uma data que ainda vai chegar ("waiting for you on 11:11") e os do Love Chart, o funil de antes.
-- **A DM automática do Face: ligada (25/12/2026 ~03h31).** Falta só me dizer se aparecer aviso de restrição. **Em 01/01/2027:** o print do Tracker (o Face) e das conversas da Caixa de entrada, para decidir se a DM fica (a Europa entrou em 28/12/2026 ~00h40, por decisão dele; a D1c da `FILA`). Agora podem voltar, se você quiser: o link do comentário 1 a 3 h depois do post (a F3 da `FILA`) e o link separado do story da Página (o W1).
 - **O teste do 360p no Flow** (o mesmo take da Nora em 360p e em 720p, ~32 créditos de um Gmail): adiado em 23/12/2026 ~15h26 (o aluno: "depois vemos isso"); só quando ele pedir.
 - **A folha nova da Nora no GS Focus Hub** (feita em 25/12/2026 ~14h38): Avatares → a Nora → trocar a imagem pela `nora-v5b-blueprint.png` e "Ler da foto", antes do vídeo do limão.
 - **O nora99 e o nora100:** as views do Insta já entraram pelo perfil lido em 24/12/2026 (131 e 112); faltam só a retenção, os países e o Face, se ele quiser mandar.
-- **Fechar e abrir o GS Focus Hub** antes do próximo vídeo: a 1.0.50 (22/12 23h27) resolveu o erro que refazia o mesmo clipe e gastava os créditos do Flow.
 - **A checagem das 4 contas do Muse no GS Focus Hub:** Ajustes → Contas do Muse → Rodar checagem (o uso da semana e o dia em que cada uma renova).
 - **O checkout: o botão aparece** (testado por mim em 26/12/2026, pelo link do Insta, até o "YES! PLANT MY SEED NOW"; o `MATERIAIS-FUNIL-TAROT-MANIFEST-24-12/LEIA.md`). Só falta a tela do pagamento, se ele quiser ver: tocar no botão no celular, sem pôr o cartão.
-- **O suporte do MVM em recesso de 24 a 27/12** (volta em 28/12): o que precisar deles, mandar em 23/12.
 - **A Appyon Pay: a conta de recebimento foi aprovada em 28/12/2026 (~11h32); falta ele pedir o saque** (anotado em 29/12/2026 ~13h35; no máximo 1 por dia). **O prazo (30/12/2026 ~01h39):** pelas anotações do curso (o `PLANO-MVM`, de quando era pela Stripe), a comissão cai 5 a 6 dias depois, entre 7h e 10h: as de sábado, 26/12, em 31/12 ou 01/01. Na Appyon Pay o saque é pedido à mão; o aluno perguntou ao briza (30/12 00h46). O registro de antes, 3 de 4 passos feitos (26/12/2026 ~09h35): dados, CNPJ e termos prontos; falta só a equipe deles validar a conta de recebimento (Pix, a chave CNPJ da Nubank PJ, conferida no app). Depois de validada, o saque tem de ser pedido.
 - **O rótulo de IA** no perfil e em cada post, no Insta e no Face (o Gustavo, 14 e 16/12).
-- **Segunda, 28/12: a call com o Marcus** (ele, 24/12 16h50: "QQ horario man / Fechou"; combinado "segunda a tarde", 24/12 17h02; falta a hora certa e chamar o th). O que perguntar: se o avatar homem foi na mesma conta ou numa Página nova, e como ele monta o Flow + HeyGen "quase no automático". **Responder ao Lito** sobre rodar junto ("ainda não", 21/12).
 - **A foto de perfil nova** (a Nora com ~40 anos; o prompt foi mandado em 10/12).
 
 ## As mensagens que faltam mandar
