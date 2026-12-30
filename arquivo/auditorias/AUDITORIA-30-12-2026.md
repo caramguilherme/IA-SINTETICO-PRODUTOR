@@ -11,7 +11,7 @@ O aluno: "Leia este projeto inteiro e encontre tudo o que está quebrado, incons
 ## Corrigido
 ### Quebrado
 1. **A virada do ano.** Com as datas "dd/mm" sem o ano, de 01/01/2027 em diante: a `ficha_aluno.py` poria janeiro antes de dezembro, e "a última mensagem" da pessoa seria a de 31/12; o `conferir_fatos.py` não acharia nada numa faixa como 28/12 a 03/01; a leitura do perfil do Insta tinha 2026 escrito no código. Os 3 consertados, com teste novo (`testes/testar_virada_do_ano.py`, 9 checagens).
-2. **A trava do CTA não travava.** A regra 5.1 diz que o vídeo não sai sem o começo do CTA, que é onde entra a seta. No editor de hoje, a falta só dava um aviso. Agora ele para (`"seta": false` libera; na amostra, só avisa).
+2. **A trava do CTA não travava.** A regra 5.1 diz que o vídeo não sai sem o começo do CTA, que é onde entra a seta. No editor de hoje, a falta só dava um aviso. Agora ele para (`"seta": false` libera; na amostra, só avisa). Testado com os 15 clipes da loteria e uma frase de CTA errada de propósito: parou antes de renderizar.
 3. **`mineracao/ler_perfil_nora.py` e `medir_corte.py`** só rodavam nesta máquina, com o caminho fixo. O 1º foi refeito e está no guia.
 
 ### Inconsistente
