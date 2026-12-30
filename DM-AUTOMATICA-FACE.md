@@ -257,7 +257,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari. Still n
 - **O clique está baixo:** 112 cliques até as 08h41 (o Tracker do dia inteiro, todos os vídeos) para 571 pessoas com a mensagem: **~20 a cada 100**, contra ~40 no sábado e na segunda. É a régua que eu tinha combinado: a maioria recebeu e pouca gente clicou.
 - **O motivo que dá para ver:** a "222" diz "Your 3 seals are complete. What I promised you in the video…". As letras e o limão falam dos 3 selos; **a loteria não fala de selo nenhum**: fala das 3 bênçãos e termina em "The second part of this blessing is waiting for you there". Quem lê não reconhece o vídeo. Na segunda, o mesmo texto, num vídeo com os selos, deu ~40.
 - **O que não está provado:** que o texto é a causa. O público também é outro, e o "tap my profile picture" não é falado nela. O texto antigo da "222" também falava em "seals".
-- **O texto novo da "222" (entregue em 30/12/2026 ~09h40; espera o aluno trocar):** sem os selos, com a "blessing", que os 3 vídeos falam ("seal all these blessings", "lock this blessing", "the second part of this blessing"), e curto como o de sábado:
+- **O texto novo da "222" (entregue em 30/12/2026 ~09h40). [TROCADO, contado pelo aluno em 30/12/2026 ~10h00: "Troquei a 222"; entre ~09h40 e essa hora. A tela salva não veio, então o texto, o link e a "Resposta ao comentário" vazia não foram conferidos por mim]:** sem os selos, com a "blessing", que os 3 vídeos falam ("seal all these blessings", "lock this blessing", "the second part of this blessing"), e curto como o de sábado:
 [NOME], I saw your 222 ✨
 
 The second part of your blessing is ready. It's inside your 2027 message.
@@ -278,9 +278,10 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - **Quantos sobram:** 213 pessoas sem mensagem nenhuma, 139 que escreveram a palavra e 74 que não. No clique de hoje, as 139 dariam ~27 cliques.
 - **As palavras da "amen" (opcional, 1 minuto):** a automação aceita a palavra no meio da frase ("Amen thank you lord" recebeu), então "amen.", "amen!", "amen 🙏", "amen amen" e "yes amen" sobram. No lugar: claim, accept, receive, received, claiming. Pegaria ~30 das 74.
+- **A base para comparar:** 837 comentários na loteria às ~09h34 e 112 cliques às 08h41 (o Tracker do dia); falta o Tracker da hora da troca.
 - **Como medir:** a hora da troca, o Tracker nela e os cliques a cada 100 comentários novos; e o próximo vídeo, que já sai com o texto que combina.
 
-**28/12/2026 ~09h52, o texto novo da "222". [TROCADO: 28/12/2026 ~10h46, o aluno colou a tela inteira, e eu conferi: ativado, só o Messenger, as 10 palavras com "2 2", o texto e o link iguais, a mídia e a resposta ao comentário vazias; a tela conta 399 letras, que batem com o nome automático e não com "Guilherme" digitado (dedução pela conta). Na tela aparece um espaço antes da 1ª vírgula, que sai na mensagem de verdade (visto na "amen" às ~10h55)]** (de onde veio: `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md`; serve às letras, ao espelhado e ao limão):
+**28/12/2026 ~09h52, o texto da "222" que valeu até 30/12/2026 (contado em 30/12/2026 ~10h00; o de hoje é o de cima, sem os selos). [TROCADO: 28/12/2026 ~10h46, o aluno colou a tela inteira, e eu conferi: ativado, só o Messenger, as 10 palavras com "2 2", o texto e o link iguais, a mídia e a resposta ao comentário vazias; a tela conta 399 letras, que batem com o nome automático e não com "Guilherme" digitado (dedução pela conta). Na tela aparece um espaço antes da 1ª vírgula, que sai na mensagem de verdade (visto na "amen" às ~10h55)]** (de onde veio: `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md`; serve às letras, ao espelhado e ao limão):
 [NOME], I saw your 222 ✨
 
 Your 3 seals are complete. What I promised you in the video is inside your 2027 message, and it starts with 3 cards.
