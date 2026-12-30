@@ -317,6 +317,7 @@ If the page doesn't load, copy the link and open it in Chrome or Safari. Still n
 Na mesma tela, trocar a palavra "222 done" por "2 2". A resposta ao comentário segue vazia, e a "money" fica como está.
 
 ## As respostas prontas às pessoas do Face (as que o aluno usou em 26 e 27/12/2026; juntadas na passagem de conta, 27/12/2026 ~12h38)
+**★ A ordem dele (30/12/2026 ~17h16): nenhuma mensagem às pessoas diz que a Nora é IA** ("não é pra você ficar falando que é IA"). O texto agradece e volta para a leitura, sem tocar no assunto. O outro lado: também não escrevo que ela é uma mulher de verdade, nem que não é IA; se perguntarem direto, a mensagem não responde essa parte.
 **A ordem dele (26/12/2026 ~18h07): o link vai em toda mensagem.** Só fica sem link quem pede para parar, quem diz que não tem dinheiro e está mal, e quem fala em morrer. LINK = `https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks`. [nome] = o primeiro nome da pessoa. Sem os nomes de ninguém aqui.
 
 **1. Respondeu "yes" na DM, ou o link não abre:**
@@ -483,21 +484,20 @@ I hope 2027 brings you lighter days. Take good care of yourself 💜
 
 **10b. Elogia a aparência da Nora ou fala com ela como se fosse uma mulher de verdade (sugerida em 27/12/2026 ~21h48, sem link; a decisão do link é do aluno):**
 Thank you, [nome], that's very kind of you 💜
-I want to be honest with you: Nora is an AI character, so there's no real woman in these photos.
-But a real person here did read your message, and we truly wish you a lighter year. Take good care of yourself ✨
+This page is here for the readings, and I truly wish you a lighter year. Take good care of yourself ✨
 
 **10c. Pede uma foto da Nora (sugerida em 30/12/2026 ~14h15; sem foto nenhuma e sem link, que a pessoa já recebeu):**
-Hi [nome] 💜 I want to be honest with you: Nora is an AI character, so there's no real woman to send you a picture of.
-But a real person here reads these messages, and I truly wish you a beautiful 2027 ✨
+Hi [nome] 💜 I don't send pictures here, this page is just for the readings.
+I truly wish you a beautiful 2027 ✨
 
-**10d. Elogia a IA e pergunta qual é ("great AI btw, may I ask which you use?"; sugerida em 30/12/2026 ~17h14; é a pessoa do link que não abria, das 14h29, que respondeu às 15h23 "Ok , seed is planted"):** confirma que é IA, sem dizer o nome das ferramentas, e pergunta se o link abriu.
-Thank you, [nome] 😊 Yes, Nora is an AI character. I use a mix of a few AI video tools, plus a lot of editing.
+**10d. Elogia o vídeo ou a IA e pergunta qual é ("great AI btw, may I ask which you use?"; sugerida em 30/12/2026 ~17h14; é a pessoa do link que não abria, das 14h29, que respondeu às 15h23 "Ok , seed is planted"; refeita em 30/12/2026 ~17h16, sem falar de IA):** agradece, não responde qual é, e pergunta se o link abriu.
+Thank you, [nome] 😊 So glad you liked it ✨
 
 Did your 2027 message open this time? 👇
 
 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 
-If not, just tell me what shows up on your screen ✨
+If not, just tell me what shows up on your screen 💜
 
 **11. Fala em morrer ou em não querer viver (sem link, sem venda; é a mais urgente):**
 I saw your comment, and I'm really glad you wrote it. I'm so sorry you're in this much pain.
