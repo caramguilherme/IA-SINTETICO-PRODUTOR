@@ -17263,3 +17263,29 @@ to pensando em ligar ele no geelark, igual vc faz
 o pc tem que ficar ligado pra ele postar, ou vc agenda tudo antes?
 ```
 - **Para ir desenrolando, uma pergunta por volta:** (1) como ele ligou os 2 e se o Claude põe também a legenda, o story e o rótulo de IA; (2) como ele faz o Claude não esquecer o que já aprendeu (o th mandou um áudio dele sobre o Obsidian; não citar o th); (3) se a mineração ou as métricas também são do Claude. **Em troca:** a edição sem o CapCut, a voz trocada pela da avatar e a conferência da copy, contando o que faz e sem passar arquivo nosso.
+
+## RECEBIDO (30/12/2026 ~14h59; Larissa vilaca (larissavilaca), 2 áudios de 28/12 09h36 às de 28/12 02h31 e 02h33, com o print da conversa, `MATERIAIS-DMS-COLADAS/2026-12-30-larissa-vilaca.txt` e `MATERIAIS-DMS-COLADAS/2026-12-30-larissa-audios-28-12-09h36/`)
+- **Enviado (28/12 02h31 e 02h33), em 3 mensagens:** a volta de ~02h29, com 3 linhas do aluno a mais: "eu sei a avatar dele, e ele nunca me falou", "é uma de 2m de seguidores, uma senhora de cabelo grisalho" e "e o que ele falou da música?". (O começo da 1ª mensagem não aparece no print.)
+- **Recebido (09h36, a se a conta voltou e o que derrubou; relato de 1 pessoa, regra 1.9; os ★ 14, 15 e 17):** **"depois que eu desliguei a automação do Facebook, não caiu não… Esse fim de semana a minha página não caiu não"**. O que ela acha que derrubou em 24/12, não disse.
+- **Recebido (09h36, assunto dela, o pedido de ajuda):** **"só que eu não tô conseguindo vender. Não sei se eu tô errando na copy, não sei, ainda não vendi. Tenho cliques, mas tipo, não consegui vender"**; "Tô com 2 Instagram e 2 Facebook". Quantos cliques, não disse.
+- **Recebido (09h36, a como ativa o Avatar 4 e a cara de desenho; o ★ 16):** o Felps mandou "colocar sempre no Avatar 4"; ela tem o HeyGen assinado, e o Avatar 4 gasta crédito; **o macete que o Juliano ensinou (ela acha que foi ele): "renderizar a cena, que tipo diminui um pouco o gasto do crédito. Às vezes você consegue fazer sincronização labial de graça"**. Como ativa e o que ele disse da cara de desenho, não disse.
+- **Recebido (09h36, à avatar do Felps):** "a velha não, então ele tem outra página, porque é uma mais ou menos jovem de cabelo curto" (não citar isso a ele).
+- **Recebido (09h36, à música):** "ele falou para deixar sempre baixa".
+- **O que fica:** **a Página dela passou o fim de semana de 26 e 27/12 de pé com a automação de DM desligada desde 23/12** (em 24/12 tinha caído uma vez, já sem ela).
+
+## SUGERIDO (30/12/2026 ~15h01; DM à Larissa vilaca (larissavilaca), a volta aos 2 áudios de 28/12 09h36 (53 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens; ao pedido de ajuda dela, "não sei se eu tô errando na copy", a conta da Nora de 26 a 30/12, 2.003 cliques e 15 vendas (o Tracker das 14h31), e quantos cliques ela já somou, porque o recorde dela era 12 num dia (23/12); o ★ 18, os países, que também explica clique sem venda; o ★ 16, como ativa o Avatar 4 (sem resposta desde 28/12) e quantos créditos gasta, para o plano do aluno de assinar o HeyGen; escrita pelo 2m13; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 7 `--manter` depois do alarme):**
+```
+>> áudio de 09h36 (a página que não caiu e a venda)
+oii lari, desculpa a demora kkk
+boaa, fds inteiro de pé
+de sabado pra ca deu 2 mil cliques e 15 vendas aqui, uns 130 por venda
+qnts cliques vc ja somou no total?
+pode nem ser a copy, só pouco clique ainda
+e na pagina do face, vc deixa só o tier 1 ou o tier 2 tb?
+>> áudio de 09h36 (o avatar 4, a avatar do felps e a música)
+musica baixa aqui tb, e o felps entao tem outra alem da velha kkk
+como ativa esse avatar 4? e qnts creditos vai num video teu?
+```
+- **Fora da volta, de propósito:** o macete de "renderizar a cena" para gastar menos crédito. Pelo `PLANO-MVM` (13/10, a Júlia Freitas, pelo suporte do HeyGen), o esquema de renderizar a cena e baixar sem gerar acabou; não perguntei como se faz.
+- **Próximas perguntas, na DM:** se já tirou o dinheiro da copy (22/12: "Vou começar a tirar então"); o ★ 9 e 9b (a legenda e o texto do fixado); como foram os vídeos de venda no Insta.
