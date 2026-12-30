@@ -28,7 +28,7 @@ try:
         fs = sorted((os.path.join(P, f) for f in os.listdir(P) if f.endswith('.md')), key=os.path.getmtime) if os.path.isdir(P) else []
         s = open(fs[-1], encoding='utf-8').read() if fs else r.stdout + r.stderr
         def le(n):
-            m = re.search(r'^- (★ )?(já tocou|NADA AINDA) \(\d+\) · ' + re.escape(n) + r'\. .*$', s, re.M)
+            m = re.search(r'^- (★ )?(já tocou|NADA AINDA(?: NA DM)?) \(\d+\) · ' + re.escape(n) + r'\. .*$', s, re.M)
             return (bool(m and m.group(1)), 1 if m and m.group(2) == 'já tocou' else 0) if m else (False, None)
         a, b = le('9'), le('9b'); ok = a == (True, q9) and b == (True, q9b); ruim += not ok
         print('ok  ' if ok else 'ERRO', nome, a, b, '' if ok else f'esperado {q9} {q9b}')

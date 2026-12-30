@@ -366,7 +366,18 @@ def main():
         num = nome_a.split('.', 1)[0]
         if num in leg:
             n = max(n, 1) if leg[num] else 0
-        P(f'- {"★ " if nome_a.startswith(PRIORIDADE) else ""}{"já tocou" if n else "NADA AINDA"} ({n}) · {nome_a}')
+        # 30/12/2026 ~02h25 (o aluno: "Toda vez vc erra e esquece"): nos assuntos contados só pela DM, a ficha dizia "NADA AINDA" para o que a
+        # pessoa já tinha escrito no Discord ou no grupo (o Caio1094, 03/12: "Eu crio com avatar 3 e 6"), e eu perguntava de novo. A conta
+        # da DM fica como está; o que ela disse fora da DM aparece aqui embaixo, com a data.
+        fora = []
+        if so_dm and not n:
+            for _, d_f, h_f, _, c_f in msgs:
+                for l_f in c_f.splitlines():
+                    if l_f.strip() and '?' not in l_f and not l_f.lstrip().startswith('>') and 'respondendo a:' not in l_f and re.search(pad, norm(l_f)):
+                        fora.append(f'{d_f} {h_f}: "{l_f.strip()[:180]}"')
+        P(f'- {"★ " if nome_a.startswith(PRIORIDADE) else ""}{"já tocou" if n else "NADA AINDA NA DM" if fora else "NADA AINDA"} ({n}) · {nome_a}')
+        if fora:
+            P(f'  → JÁ FALOU DISSO NO DISCORD OU NO GRUPO ({len(fora)}): ' + ' | '.join(fora[-4:]))
     i = com.find('O QUE FALTA, POR ASSUNTO')
     if i >= 0:
         P('\nNo "O QUE FALTA, POR ASSUNTO" do COMUNIDADE, as linhas com a pessoa:')
@@ -404,7 +415,7 @@ def main():
     print('\n4. O QUE FALTA:')
     i4 = next(k for k, l in enumerate(out) if l.lstrip().startswith('## 4. O QUE FALTA'))
     for l in out[i4 + 1:]:
-        if l.startswith('- ') and ('NADA AINDA' in l or 'já tocou' in l):
+        if (l.startswith('- ') and ('NADA AINDA' in l or 'já tocou' in l)) or l.startswith('  → JÁ FALOU'):
             print('   ' + l)
 
 
