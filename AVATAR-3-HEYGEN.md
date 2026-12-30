@@ -68,6 +68,7 @@ O aluno: "temos que descobrir os macetes do avatar 3, dicas pra uma qualidade bo
   - **A imagem:** feita no Flow e depois passada no Claude, "tirar um pouco do contraste e deixar a pele mais realista".
   - **A voz:** a do próprio HeyGen, um pouco mais monótona, porque o rosto não acompanha uma voz com muita emoção.
   - **O Avatar 4 não vem em toda conta: "tem que pedir para o suporte liberar".** Responde o que o aluno perguntou à Larissa em 28/12 (como ativa).
+- **30/12/2026 ~16h15, o Dudu Moletta (DM, 28/12 10h48; relato de 1 pessoa, regra 1.9):** usava o Avatar 3, e ele "tava bem ruim / separando os dentes, etc"; a boca no DreamFace "fica a msm coisa praticamente".
 
 ## 7. Os macetes que já estavam no Discord (achados em 28/12/2026 ~02h43, pela pergunta do aluno; cada um é relato de 1 pessoa, regra 1.9; nenhum testado na Nora)
 - **Quebrar a fala em partes curtas, para não repetir o movimento:** o Marcos Daniel (#chat-appyon, 16/12 22h13): "dividir o áudio em partes de 30s, aí nunca vai ficar estranho"; o Joao Paulo (#chat-appyon, 17/12 18h16): "Flow é só pre hook, o corpo quebra takes de 20 segundos e adiciona os angulos la nas transições, vai melhorar no heygen". O Joao Paulo juntou isso com o corte e a edição do GS Focus Hub: "melhorou a produção do avatar 3 aqui em 1000000%" (17/12 15h34); em 17/12 15h33, voltou para o Flow + HeyGen.

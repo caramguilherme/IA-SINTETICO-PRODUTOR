@@ -32,6 +32,7 @@
 - **A edição pelo documento do Jean Lucas (E1 a E3, 23/12/2026 ~19h50):** em uso desde o nora101 (25/12).
 - **L1 (21/12):** a legenda do joao (Sargento), a Merriweather: é a legenda padrão (a 12.3), em uso desde o nora101.
 - **Q1 (21/12):** exportar em 4K, depois que a Joana disser como faz.
+- **R4 (30/12/2026 ~16h16, ideia minha, espera o ok dele): repostar o que estourou, no dia seguinte.** O Dudu Moletta (12º no total; LegacyTalk #04, 13/08, 0:40:13 a 0:41:26): no dia seguinte, o mesmo vídeo de novo, 2 com o mesmo gancho e o corpo novo, e 2 copies diferentes. Na Nora: as letras repostadas espelhadas fizeram 106.933 views no Face; o limão espelhado, 525. Para a loteria: o mesmo vídeo espelhado sai sem crédito, porque os 15 clipes já existem. Perguntado a ele se ainda faz assim.
 - **L3 (19/12):** o mesmo vídeo no YouTube Shorts; falta abrir o canal.
 
 ### 3. Espera o ok do aluno

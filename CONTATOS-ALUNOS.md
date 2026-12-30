@@ -17378,3 +17378,26 @@ no avatar 3 vc fazia algum macete na imagem ou na voz pra ficar mais real?
 ```
 - **Fica sem resposta, de propósito:** o "engajamento falso": já falamos das quedas em 28/12, e não temos saída para dar a ela.
 - **Próximas perguntas, na DM:** como foi no YouTube (as views, o link na bio, se pediu verificação); o ★ 4, o dinheiro na copy; o ★ 17, se a DM automática estava ligada quando os perfis caíram.
+
+## RECEBIDO (30/12/2026 ~16h15; Dudu Moletta, as respostas de 28/12 10h48 e 10h49 às de 28/12 02h04 e 02h05, em 2 prints do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-dudu-moletta.txt`)
+- **Enviado (28/12 02h04 e 02h05), em 2 mensagens:** se era o Avatar 3 no HeyGen e se a boca no DreamFace fica mais real; os 2 vídeos de 80 mil e as 8 vendas; as 3 quedas; se posta no Face, no Insta ou nos 2; se usa a DM automática.
+- **Recebido (10h48, ao Avatar 3 e ao DreamFace; relato de 1 pessoa, regra 1.9; os ★ 16 e o 11):** **era o Avatar 3; a boca no DreamFace "fica a msm coisa praticamente"; "avatar 3 do heygen tava bem ruim / separando os dentes, etc"**.
+- **Recebido (10h49, às quedas do aluno; o ★ 15):** **"ja tira tudo que da irmao kkkkkkk / quase perdi meu instagram nessa tmb / o ngc é comprar conta msm / conta pessoal é mt arriscado / perdi dos meus familiares tudo ja"**.
+- **Recebido (10h49, a onde posta):** "nos 2 irmao".
+- **Recebido (10h49, à DM automática; o ★ 14):** **"uso, fb uso da propria meta / e insta do super profile"**.
+- **O que fica:** **posta nas 2 redes, com a DM automática ligada nas 2 (a da Meta no Face, o SuperProfile no Insta); não usa mais perfil pessoal, porque perdeu os da família e quase perdeu o Insta dele; no Avatar 3, os dentes saíam separados.** Se a DM deu restrição, não disse.
+
+## SUGERIDO (30/12/2026 ~16h16; DM ao Dudu Moletta (dudumoletta_), a volta às de 28/12 10h48 e 10h49 (53 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 7 linhas; aos perfis da família, a Página da Nora no perfil pessoal; à DM da Meta, se já deu restrição (o ★ 17); as 17 vendas e a loteria, 58.921 views no Face; o que ele contou na LegacyTalk #04 (13/08, 0:40:13): no dia seguinte, reposta o vídeo que estourou e faz 2 com o mesmo gancho e o corpo novo; escrita pelo 2m13; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 6 `--manter` depois do alarme):**
+```
+>> perdi dos meus familiares tudo ja
+salve irmao, desculpa a demora kkk
+dos familiares é foda, a minha pagina ta no pessoal ainda
+>> uso, fb uso da propria meta
+aqui é a da meta tb, ja deu restriçao na tua por causa dela?
+ja deu 17 vendas aqui, e mais um video estourou, 58k no face
+na talkyon vc falou que reposta o que estoura no dia seguinte
+e faz mais 2 com o msm gancho, ainda faz assim?
+```
+- **Fica sem resposta, de propósito:** "o ngc é comprar conta msm": a decisão é do aluno.
+- **Próximas perguntas, na DM:** o ★ 18, os países; o ★ 4, o dinheiro na copy; o ★ 6, de onde tira as copies que mistura; o ★ 9 e o 9b.
