@@ -1004,15 +1004,25 @@ def main():
     json.dump(alarmes, open(apath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if trava:
         sys.exit('\nTRAVA: leia as linhas acima. Tire a pergunta óbvia; a já respondida, tire ou mantenha com --manter "<pergunta>|<motivo>".')
+    # 30/12/2026 (o aluno: "garante que eu li, não que entendi certo… entao resolve"): cada pergunta e o que eu entendi, com a fala da pessoa como prova.
+    import entendi as en
+    f_ent = a[a.index('--entendi') + 1] if '--entendi' in a and a.index('--entendi') + 1 < len(a) else ''
+    if not f_ent or not os.path.exists(f_ent):
+        sys.exit('TRAVA DO ENTENDI: falta a prova de que eu entendi a pessoa: --entendi <arquivo>, com as linhas E: e P: (o começo do entendi.py explica).')
+    dc = discord_da_pessoa(os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md'))
+    e_ent, entendi_ = en.confere(open(f_ent, encoding='utf-8').read(), perguntas, originais + dc)
+    if e_ent:
+        sys.exit('TRAVA DO ENTENDI:\n- ' + '\n- '.join(e_ent))
     # A marca do "passou" (21/12/2026, a trava de salvar só depois de passar; o aluno: "Pôr as duas travas"): grava a
     # impressão do texto exato que passou; o trava_contatos_commit.py não deixa o commit levar uma SUGERIDO sem ela.
     import hashlib
     marca_p = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.passou.json')
     feitas = json.load(open(marca_p)) if os.path.exists(marca_p) else {}
     imp = hashlib.sha256('\n'.join(l.rstrip() for l in texto_sug.strip().split('\n')).encode()).hexdigest()
-    feitas[imp] = {'nome': nome, 'quando': agora_brt().strftime('%Y-%m-%d %H:%M'), 'texto': texto_sug, 'partes': partes_sug}
+    feitas[imp] = {'nome': nome, 'quando': agora_brt().strftime('%Y-%m-%d %H:%M'), 'texto': texto_sug, 'partes': partes_sug, 'entendi': entendi_}
     os.makedirs(os.path.dirname(marca_p), exist_ok=True)
     json.dump(feitas, open(marca_p, 'w'), ensure_ascii=False, indent=1)
+    print('\nna resposta, em cima dos blocos: **O que eu entendi:** ' + '; '.join(entendi_))
     print('\npassou: nenhuma pergunta repete o que já foi respondido')
 
 

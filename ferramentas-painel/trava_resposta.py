@@ -122,6 +122,10 @@ def conferir(dados):
     if not final.strip():
         return ''
     erros, t = [], limpa(final)
+    s = importlib.util.spec_from_file_location('lido_inteiro', os.path.join(RAIZ, 'ferramentas-painel', 'lido_inteiro.py'))
+    li = importlib.util.module_from_spec(s); s.loader.exec_module(li)
+    for f in li.sessao_nova(caminho, dados.get('cwd') or ''):
+        erros.append(f'A SESSÃO NOVA (o item 6 da seção 0): leia inteiro com o Read antes de responder: {f}')
     pede = '?' in t or PEDE.search(norm(t))
     if pede and not procurou(cmds, dele, final):
         erros.append('A BUSCA (a 1.1): a resposta tem pergunta, sugestão ou "não achei", e nada foi procurado neste turno. Rode python3 -I '

@@ -11,7 +11,9 @@ cada trecho diz a que fala ele responde:
 
 O conferir_volta.py barra a sugestão sem a marca e a marca que não é fala da pessoa; a trava_contatos_commit.py aceita o bloco com as marcas;
 a trava_resposta.py barra a resposta ao aluno em que um bloco da DM sai sem o "Responde a" em cima."""
-import re, unicodedata
+import os, re, sys, unicodedata
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # o hook abre este arquivo por fora, sem a pasta no caminho
 
 NOVA = re.compile(r'^\(?(mensagem nova|1a dm|primeira dm|solta)\)?$')
 MIDIA = re.compile(r'^(audio|imagem|figurinha|foto|print|video)\b.*?(\d{1,2}) ?[h: ] ?(\d{2})\b')
@@ -74,6 +76,8 @@ def no_final(final, feitas):
         # do fim noutra fala, dava alarme falso na versão nova)
         bate = [(sum(l in {x.strip() for x in (f.get('texto') or '').split('\n')} for l in ls), i, f) for i, f in enumerate(feitas.values())]
         for f in [max(bate, key=lambda x: x[:2])[2]] if bate and max(bate, key=lambda x: x[:2])[0] else []:
+            import entendi  # 30/12/2026: o que eu entendi da pessoa sai junto, para o aluno pegar o erro antes de mandar
+            erros += [x for x in entendi.no_final(final, f) if x not in erros]
             marcas = [norm(m.replace('…', ' ').replace('...', ' ')) for m, linhas in f['partes'] if any(l.strip() in ls for l in linhas)]
             topo = norm(antes)
             if len(marcas) > 1:

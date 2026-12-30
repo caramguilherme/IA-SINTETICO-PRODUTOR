@@ -3,7 +3,7 @@
 documentos e tem de voltar; e 6 dicas inventadas, plantadas numa cópia do CONTATOS (no meio, sem nome no título), do FATOS e
 do Discord. Roda tudo em paralelo; não grava nada no projeto.
 Uso: python3 -I ferramentas-painel/testes/testar_buscar_assunto.py"""
-import contextlib, io, os, re, sys, tempfile
+import contextlib, io, os, re, shutil, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(AQUI))
@@ -126,6 +126,7 @@ def travas(d):
     import datetime, zoneinfo
     q = lambda m: (datetime.datetime.now(zoneinfo.ZoneInfo('America/Sao_Paulo')) - datetime.timedelta(minutes=m)).strftime('%d/%m/%Y %H:%M')
     open(os.path.join(d, 'zeca.txt'), 'w').write(f'Guilherme [MVM] — {q(20)}\ne como vc posta hj?\n\nZeca Teste — {q(10)}\na extensão de postar sozinho derrubou 3 paginas minhas, hj posto na mão\n')
+    os.makedirs(os.path.join(d, 'MATERIAIS-PRINTS-DMS-teste')); shutil.copy(os.path.join(d, 'zeca.txt'), os.path.join(d, 'MATERIAIS-PRINTS-DMS-teste', 'zeca-teste.txt'))
     P('ferramentas-painel/ficha_aluno.py', 'Zeca Teste')
     P('ferramentas-painel/achar_audios.py', 'zeca.txt', '--pessoa', 'Zeca Teste')
     V_()
@@ -138,7 +139,18 @@ def travas(d):
     ca = ''.join(re.findall(r'CÓDIGO DO ASSUNTO, parte \d de 2: (\w+)', open(os.path.join(d, 'assunto-zeca-teste.md'), encoding='utf-8').read()))
     r4 = V_('--li', li, '--assunto', ca)
     li_de_verdade('conversa-zeca-teste.md', 'discord-zeca-teste.md', 'assunto-zeca-teste.md'); r3 = V_('--li', li, '--assunto', ca)
-    return [('a DM lida e o Discord não, trava', 'TRAVA DO DISCORD' in r5), ('só o código da conversa, sem ler, trava', 'TRAVA DA LEITURA (a prova)' in r0), ('só o código do assunto, sem ler, trava', 'TRAVA DO ASSUNTO (a prova)' in r4),
+    # 30/12/2026: a volta de ponta a ponta, até a prova do que eu entendi (o entendi.py)
+    open(os.path.join(d, 'sug.txt'), 'w', encoding='utf-8').write('>> a extensão de postar sozinho derrubou 3 paginas minhas, hj posto na mão\ncaramba, 3 de uma vez\ne o hook, vc troca em todo video?\n')
+    li_de_verdade('conversa-zeca-teste.md', 'discord-zeca-teste.md', 'assunto-zeca-teste.md')
+    fim = ('--li', li, '--assunto', ca, '--quadro-em-dia', 'nada novo')
+    e1 = V_(*fim)
+    pr = lambda t: open(os.path.join(d, 'prova.txt'), 'w', encoding='utf-8').write(t)
+    pr('E: posta na mão | "hj posto na mão"\nP: vc troca em todo video? | nada dito | hook, extensao, troca\n'); e2 = V_(*fim, '--entendi', 'prova.txt')
+    pr('E: posta na mão | "hj posto na mão"\nP: vc troca em todo video? | nada dito | hook, gancho, troca\n'); e3 = V_(*fim, '--entendi', 'prova.txt')
+    if 'TRAVA DO ENTENDI' not in e1 or 'passou:' not in e3:
+        print(e1[-1200:], '\n-----\n', e3[-600:])
+    return [('a volta inteira sem a prova do que entendi, trava', 'TRAVA DO ENTENDI: falta' in e1), ('dizer "nada dito" do que ela já disse, trava', 'ELA JÁ FALOU DISSO' in e2), ('com a prova certa, passa e mostra o que entendi', 'passou:' in e3 and 'O que eu entendi:** posta na mão' in e3),
+            ('a DM lida e o Discord não, trava', 'TRAVA DO DISCORD' in r5), ('só o código da conversa, sem ler, trava', 'TRAVA DA LEITURA (a prova)' in r0), ('só o código do assunto, sem ler, trava', 'TRAVA DO ASSUNTO (a prova)' in r4),
             ('sem a busca do assunto, trava', 'TRAVA DO ASSUNTO: falta procurar' in r1), ('com a busca e sem ler, trava', 'TRAVA DO ASSUNTO: leia inteiro' in r2),
             ('com o código certo, passa adiante', 'assunto: procurado em tudo e lido' in r3), ('a citação no meio da frase entra', B.V.cita_no_meio('Baran', 'tu ve o Baran falando demorou')),
             ('outra pessoa com o mesmo 1º nome não entra', not B.V.cita_no_meio('Pedro', 'o Pedro Ferraz vendeu ontem')),

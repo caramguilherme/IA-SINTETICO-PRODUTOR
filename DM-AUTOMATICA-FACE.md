@@ -216,6 +216,16 @@ If the page doesn't load, copy the link and open it in Chrome or Safari 💜
 - **A minha sugestão:** não mexer nos países agora; o comentário fixado atende quem é da Europa, e o Tracker diz se o clique vira venda. Se as automações sumirem da lista, aí sim tirar o tier 2 (a Juliana Kli: voltou em 2 dias).
 - **O teste que decide o resto:** mandar o texto 5 à mão para a pessoa do Reino Unido. Se for, a Europa se atende à mão; se der erro, só pelo fixado.
 
+**★ 30/12/2026 ~08h41, o texto novo rende menos venda? (o aluno: "8 checkouts de ontem pra hj, e so 1 venda")** Do Tracker, com a troca às ~10h46 de 28/12 (~149 cliques e 6 checkouts do dia, estimados entre os prints das 10h30 e das 11h23):
+| | Antes da troca (26/12 a 28/12 10h46) | Depois (até 30/12 ~08h26) |
+|---|---|---|
+| Cliques / checkouts / vendas | ~1.485 / 43 / 11 | ~444 / 13 / 2 |
+| Cliques por checkout | 35 | 34 |
+| Checkouts por venda | 3,9 | 6,5 |
+- A mensagem leva ao clique; o clique vira checkout igual. A diferença está depois do checkout, na tela de compra, e cabe no acaso: 2 vendas ou menos em 13 checkouts, ~32% das vezes; 1 ou menos em 8, ~35%.
+- **Hoje a "222" nem é a principal suspeita:** a loteria pede "amen", que tem outra automação e outro texto.
+- **A régua:** aos 25 checkouts desde a troca, com 2 vendas ou menos (~3% ao acaso), voltar ao texto antigo.
+
 **28/12/2026 ~09h52, o texto novo da "222". [TROCADO: 28/12/2026 ~10h46, o aluno colou a tela inteira, e eu conferi: ativado, só o Messenger, as 10 palavras com "2 2", o texto e o link iguais, a mídia e a resposta ao comentário vazias; a tela conta 399 letras, que batem com o nome automático e não com "Guilherme" digitado (dedução pela conta). Na tela aparece um espaço antes da 1ª vírgula, que sai na mensagem de verdade (visto na "amen" às ~10h55)]** (de onde veio: `MATERIAIS-ANALISE-COPY-OUTRA-IA/RESPOSTA-28-12-DM.md`; serve às letras, ao espelhado e ao limão):
 [NOME], I saw your 222 ✨
 

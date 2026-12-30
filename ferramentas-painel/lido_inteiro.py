@@ -5,8 +5,9 @@ O código escondido no arquivo prova pouco: dá para achar só ele, e ele passa 
 o registro da sessão: cada linha do arquivo tem de ter aparecido para mim (no Read ou na saída de um comando). O que faltar, a trava diz quais linhas são.
 - Conversa, assunto e Discord de um aluno (conferir_volta.py): lidos depois da última compactação, porque ela apaga o que eu li.
 - Copy nova (trava_copy_commit.py): os documentos de COPY, nas últimas 24 h (1 vez vale para as copies do dia).
+- Sessão nova (trava_resposta.py): os documentos de SESSAO, antes da 1ª resposta ao aluno.
 - Edição (editar_preset.py): o documento de EDICAO, nas últimas 24 h.
-Uso: python3 -I ferramentas-painel/lido_inteiro.py copy | edicao | <arquivo> [<arquivo> ...]
+Uso: python3 -I ferramentas-painel/lido_inteiro.py copy | edicao | sessao | <arquivo> [<arquivo> ...]
 """
 import datetime, glob, json, os, re, sys
 
@@ -15,6 +16,9 @@ NUM = re.compile(r'^\s*\d+(?:\t|→)')
 COPY = ['REGRAS-DA-NORA.md', 'MATERIAIS-MANIFESTATION-OFICIAL/PESQUISA-TAROT-MANIFESTATION.md', 'FILA-DE-IDEIAS-E-TESTES.md#★ A PÁGINA DE HOJE', 'LICOES-ATIVAS.md',
         'CLONE-ATIVO.md', 'AULAS-COPY-KOBATA-MISSAO-3.md', 'MATERIAIS-AULA-27-11-IORHAN/LEIA.md',
         'MATERIAIS-AULA-27-11-IORHAN/prompts-estrutura-invisivel-modelagem-variacoes-doc.txt']
+# A sessão nova (a troca de conta): o item 6 do CLAUDE.md. '#^' = do começo até a 1ª seção; '#-2' = as 2 últimas seções.
+SESSAO = ['PASSAGEM-DE-CONTA.md', 'PENDENCIAS-DO-ALUNO.md', 'REGRAS-DA-NORA.md', 'FATOS-DO-ALUNO.md#HOJE', 'CONTATOS-ALUNOS.md#^', 'COMUNIDADE-E-ESTRATEGIA.md#-2']
+SESSAO_DESDE = '2026-12-30T11:50'  # a que já estava aberta fica fora
 EDICAO = ['.claude/skills/editar-video-nora/referencias/instrucao-jean-lucas.md']
 
 
@@ -60,7 +64,11 @@ def linhas(arquivo):
     cam, _, sec = arquivo.partition('#')
     ls = open(cam if os.path.isabs(cam) else os.path.join(RAIZ, cam), encoding='utf-8-sig').read().split('\n')
     a, b = 0, len(ls)
-    if sec:
+    if sec == '^':
+        b = next((i for i, l in enumerate(ls) if l.startswith('## ')), len(ls))
+    elif re.fullmatch(r'-\d+', sec):
+        a = ([0] * 9 + [i for i, l in enumerate(ls) if l.startswith('## ')])[int(sec)]
+    elif sec:
         a = next((i for i, l in enumerate(ls) if l.startswith('## ') and sec in l), 0)
         b = next((i for i in range(a + 1, len(ls)) if ls[i].startswith('## ')), len(ls))
     return [(i + 1, ls[i].strip()) for i in range(a, b) if ls[i].strip()]
@@ -90,9 +98,34 @@ def falta(arquivos, transcript='', horas=None, agora=None):
     return out
 
 
+def sessao_nova(transcript, cwd=''):
+    """O que falta ler numa sessão nova, antes da 1ª resposta (30/12/2026; o aluno: "entao resolve"). As conversas dos agentes têm as próprias regras."""
+    if '/agentes/' in cwd + '/':
+        return []
+    marca = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', '.sessao-lida.json')
+    nome = os.path.basename(transcript)
+    try:
+        lidas = json.load(open(marca, encoding='utf-8'))
+    except Exception:
+        lidas = []
+    if nome in lidas:
+        return []
+    ini = ''
+    with open(transcript, encoding='utf-8', errors='replace') as g:
+        for l in g:
+            if m := re.search(r'"timestamp":\s*"([^"]+)"', l):
+                ini = m[1]
+                break
+    f = falta(SESSAO, transcript, horas=24 * 365) if ini >= SESSAO_DESDE else []
+    if not f:
+        os.makedirs(os.path.dirname(marca), exist_ok=True)
+        json.dump(lidas + [nome], open(marca, 'w', encoding='utf-8'))
+    return f
+
+
 if __name__ == '__main__':
     a = sys.argv[1:] or sys.exit(__doc__)
-    q, h = (da_copy(), 24) if a[0] == 'copy' else (EDICAO, 24) if a[0] == 'edicao' else (a, None)
+    q, h = (da_copy(), 24) if a[0] == 'copy' else (SESSAO, 24 * 365) if a[0] == 'sessao' else (EDICAO, 24) if a[0] == 'edicao' else (a, None)
     r = falta(q, horas=h)
     print('\n'.join('- ' + x for x in r) if r else f'LIDO INTEIRO: {len(q)} arquivo(s)')
     sys.exit(1 if r else 0)
