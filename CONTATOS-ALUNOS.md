@@ -17035,7 +17035,7 @@ e na foto da avatar, vc deixa a boca fechada ou meio aberta?
 - **O que fica:** **deixa a imagem de cada avatar salva no HeyGen e só espelha a voz em cima** (o espelhamento de voz); de onde vem o áudio (clonado ou pronto), não disse.
 
 ## SUGERIDO (30/12/2026 ~01h21; DM ao Baran (baran.1), a volta à de 30/12 01h06 (minutos, sem a desculpa); conta como enviada, o 2r)
-- **Sugerido (curta, porque ele respondeu em 2 linhas; o 2h2, uma pergunta só: se o mesmo áudio serve para todas as avatares, já que no #chat o Vitor Oliveira disse "nunca o mesmo áudio" e ele roda 5 contas ou mais; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+- **Sugerido (curta, porque ele respondeu em 2 linhas; o 2h2, uma pergunta só: se o mesmo áudio serve para todas as avatares, já que no #chat, em 18/11, o Vitor Oliveira contou que usa "a mesma copy a cada 2 contas, mesmo audio não" (o jeito dele, não uma regra; nenhum professor falou disso) e o Baran roda 5 contas ou mais; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
 ```
 >> ai só espelho
 boa, ai é so trocar a imagem e ja era
