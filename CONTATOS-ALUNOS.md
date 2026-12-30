@@ -17463,3 +17463,21 @@ a minha segurava um limao com chave no video de 80k, no avatar 3 ia bugar kkk
 e o angulo, qual fica mais real? do peito pra cima ou mais afastado?
 ```
 - **Próximas perguntas, na DM, uma por volta:** o ★ 17 (a DM ligada sem a Página cair; é o tema da aula dele); se o link vai na 1ª mensagem (sem resposta desde 23/12); o ★ 18, os países; o ★ 4, o dinheiro na copy.
+
+## RECEBIDO (30/12/2026 ~16h47; joao (Sargento) (joao00527), a resposta de 28/12 19h06 à retomada de 28/12 02h44, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-joao-sargento.txt`)
+- **Enviado (28/12 02h44):** a retomada (os 2 vídeos de 80 mil, as 8 vendas, o hook visual que ele tinha sugerido, o Avatar 3 e se ele quebra a fala em partes de ~30 s).
+- **Recebido (19h06, ao Avatar 3; relato de 1 pessoa, regra 1.9; o ★ 16):** **"Fala irmão, quando usava eu deixava repetindo o movimento mesmo kkk"**.
+- **O que fica:** **no Avatar 3, ele não quebrava a fala: deixava o movimento repetir, e não usa mais o 3** ("quando usava"). Igual ao briza (29/12), que roda os 2 minutos direto. Não disse outro macete.
+
+## SUGERIDO (30/12/2026 ~16h49; DM ao joao (Sargento) (joao00527), a volta à de 28/12 19h06 (46 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (1 mensagem, 5 linhas; o 2h2, uma pergunta só, porque ele é do topo: se a venda mudou quando largou o Avatar 3 (o ★ 16); em troca, a legenda dele, em uso na Nora desde 23/12, as 17 vendas e a loteria sem hook visual; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 6 `--manter` depois do alarme):**
+```
+>> Fala irmão, quando usava eu deixava repetindo o movimento mesmo kkk
+fala irmao, desculpa a demora kkk
+aquela legenda tua to usando em todos os videos, ficou mt boa
+ja deu 17 vendas aqui
+o ultimo video foi sem hook visual e bateu 58k no face
+qnd vc saiu do avatar 3 pro 4 ou 6, a venda mudou ou foi igual?
+```
+- **Para as travas:** o nome dele nos arquivos é "joao"; com "joao (Sargento)" a ficha sai vazia. O "joao" junta também o João da fábrica de vídeos (14/10) e o João Chubs, que são outras pessoas.
+- **Próximas perguntas, na DM, uma por volta:** o ★ 14 e o ★ 17 (a DM automática no Face); o ★ 18, os países; o ★ 4, o dinheiro na copy; o ★ 9b, o texto do fixado.
