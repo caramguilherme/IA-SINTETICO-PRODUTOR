@@ -1824,8 +1824,22 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 | Letras | 96.596 | +26 | 1.167 | 493 | 49,6% | 6,6% |
 - **O ritmo da loteria: ~1.340 views por hora entre ~09h07 e 11h42.** Freou às ~7h50, como as outras 3; o espelhado das letras, depois de frear, ficou em ~545 por hora (28/12, 13h28 às 18h55), e fechou as 24 h em 102.305.
 - **As 24 h da loteria, às 21h06:** conta minha, se cair como o espelhado, ~60 a 65 mil. As minhas contas de views já erraram para os 2 lados: é só uma ideia.
-- **A "222" nova (trocada às ~10h):** de ~09h34 a 11h42 entraram ~92 comentários; com o Tracker desta hora, dá a 1ª medida (a base, 112 cliques às 08h41 e 837 comentários às ~09h34). Falta o Tracker.
+- **A "222" nova (trocada às ~10h):** de ~09h34 a 11h42 entraram ~92 comentários; com o Tracker desta hora, dá a 1ª medida (a base, 112 cliques às 08h41 e 837 comentários às ~09h34): na entrada de baixo.
 - **O story, no Face:** 138 views, 126 pessoas, 1 seguidor (117 às ~08h50); vence às 21h03 de hoje.
+
+## ★ 30/12/2026 11h43, o Tracker: 148 cliques, 6 checkouts e 2 vendas; o clique por comentário dobrou desde as 08h41 (`MATERIAIS-PRINTS-METRICAS-30-12/2026-12-30-11h43-tracker-hoje.png`; anotado em 30/12/2026 ~11h45)
+| | Até 08h41 | 08h41 a 11h43 | O dia |
+|---|---|---|---|
+| Cliques | 112 | 36 | 148 |
+| Checkouts | 5 | 1 | 6 |
+| Vendas | 2 | 0 | 2 |
+| Comentários novos na loteria | ~815 | ~114 | 929 |
+| **Cliques a cada 100 comentários** | **~15** (com os ~11 cliques da noite de 29/12) | **~32** | ~17 |
+| Cliques por mil views da loteria | ~2,4 | ~8,5 | ~2,9 |
+- **É o nível de sábado (~32 e ~8).** A favor da "222" nova, que entrou às ~10h, mas não prova: no mesmo pedaço entraram as mensagens à mão dele (das ~10h20 às ~11h40, mais de uma dezena), 1 h 20 ainda com o texto antigo e cliques atrasados de quem comentou às 6h e às 7h.
+- **O que decide, sem mensagem à mão no meio (ele parou às ~11h26):** o Tracker e os comentários no fim do dia. Com ~25 ou mais a cada 100, a "222" nova fica; com ~15, a mensagem não era o problema.
+- **0 venda em 36 cliques é normal** (a 1 a cada ~140, acontece ~77% das vezes). Os 5 dias: 1.967 cliques, 58 checkouts, 14 vendas, 1 venda a cada ~140 cliques.
+- **O dia já tem 2,3 vezes os cliques de ontem inteiro** (148 contra 64).
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
