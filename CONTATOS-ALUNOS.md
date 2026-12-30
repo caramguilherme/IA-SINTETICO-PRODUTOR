@@ -17028,3 +17028,17 @@ boa, e a voz la vc clonou de algum video ou pegou uma pronta?
 e na foto da avatar, vc deixa a boca fechada ou meio aberta?
 ```
 - **Próximas perguntas, na DM:** a DM automática no Insta e o dinheiro na copy dos perfis do Face que caíram (as 2 sem resposta desde 22/12; não repetir igual).
+
+## RECEBIDO (30/12/2026 ~01h20; Baran (baran.1), a resposta de 30/12 01h06 à volta de 01h02, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-baran-b.txt`)
+- **Enviado (30/12 01h02 a 01h04), na versão do aluno:** o "foi mal a demora irmao" sozinho, numa mensagem; "demais kkkkk / problema é quando alguns bombam, e outros não passam de 300 view / a meta tira com a nossa cara" no lugar do "qnd acerta vai longe, qnd erra fica em 200"; a da voz, igual; "bom saber disso antes de assinar", sem o "valeu".
+- **Recebido (01h06, à voz no HeyGen, o ★ 16; relato de 1 pessoa, regra 1.9):** "tenho as img de cada avatar no heygen / ai só espelho". **A vez é do aluno.**
+- **O que fica:** **deixa a imagem de cada avatar salva no HeyGen e só espelha a voz em cima** (o espelhamento de voz); de onde vem o áudio (clonado ou pronto), não disse.
+
+## SUGERIDO (30/12/2026 ~01h21; DM ao Baran (baran.1), a volta à de 30/12 01h06 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (curta, porque ele respondeu em 2 linhas; o 2h2, uma pergunta só: se o mesmo áudio serve para todas as avatares, já que no #chat o Vitor Oliveira disse "nunca o mesmo áudio" e ele roda 5 contas ou mais; a conversa inteira e o assunto em tudo lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> ai só espelho
+boa, ai é so trocar a imagem e ja era
+vc usa o mesmo audio em todas as avatares, ou faz um pra cada?
+```
+- **Próximas perguntas, na DM:** o ★ 9 (a legenda do post no Insta) e se o Avatar 4 ou o 6 chega perto do Flow.
