@@ -55,6 +55,8 @@ TEMAS = [(n.split('(')[0].strip(), p) for n, p in F.ASSUNTOS if not n.startswith
     ('Flow, créditos e Gmail', r'\bflow\b|lower priority|ultra|\bgmails?\b|omni|\bveo\b|creditos?'),
     ('limite do Muse', r'limite (do|no) muse|muse.{0,30}(limite|trav|indispon|nao disponivel)|takes? por conta|servico de video'),
     ('qualidade da imagem e do vídeo', r'360p|720p|1080|4k\b|upscal|sharpen|\bflash\b|realis|qualidade|nitid|cara de ia'),
+    # 30/12/2026, o Adão Gomes: "Só clonar voz de pessoa real" não casava com nada
+    ('a voz do avatar', r'clon\w* .{0,20}\bvoz|\bvoz(es)?\b .{0,25}(clon|real|robotic|pront|espelh|avatar|flow|muse|heygen)|espelh\w* .{0,12}\bvoz|voice (mirror|clon|changer)|eleven ?labs|fusion ?voice'),
     ('retenção e gancho', r'reten|gancho|\bhook|3 ?s(eg)?\b|swipe|pular|assistind'),
     ('quantos vídeos por dia e a hora', r'videos? (por|no|ao) dia|\d+ por dia|horario|\b\d{1,2}h da|de manha|madrugada|constancia|intervalo|de \d+ em \d+ ?h|a cada \d+ ?h'),
     # 28/12/2026, o marcos costa: "signo irmaooo" (do que falam as copys que mais vendem) nao casava com nada

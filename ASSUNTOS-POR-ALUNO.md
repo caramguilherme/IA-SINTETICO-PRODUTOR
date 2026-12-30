@@ -1,4 +1,4 @@
-# Os assuntos, por aluno: quem já falou e quem falta (30/12/2026 ~01h21)
+# Os assuntos, por aluno: quem já falou e quem falta (30/12/2026 ~01h27)
 
 Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 69 alunos com DM. **"Já falou" = tocou no assunto, não que respondeu tudo:** o que cada um disse está no "O QUE FALTA, POR ASSUNTO" do `COMUNIDADE-E-ESTRATEGIA.md` e na ficha da pessoa. Uma pergunta por volta.
 
@@ -7,7 +7,7 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 | ★ 9b. o texto do comentário fixado | 6 | 63 |
 | ★ 9. a legenda do post no Insta e no Face | 14 | 55 |
 | ★ 17. a DM automática ligada sem a Página cair | 14 | 55 |
-| ★ 16. o Avatar 3 do HeyGen | 21 | 48 |
+| ★ 16. o Avatar 3 do HeyGen | 22 | 47 |
 | ★ 4. dinheiro na copy do Face | 24 | 45 |
 | ★ 14. a automação de DM | 30 | 39 |
 | ★ 15. a Página e o perfil do Face de pé | 30 | 39 |
@@ -36,8 +36,8 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 **Faltam (55):** allan mayer, ane & clecia, baran, bh scale, cardoso, cardoso.eth, carloscs, cassia y, chefinho, davi lopes, diego lima, dudu moletta, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, felps, gabriel, guilherme garbellotto, gustavintrem, herick, isadora tolentino, jessica bento, joana, joao, joao chubs, joao (sargento, joaozmp, kaike de lima, kassio nunes, khalil, lari, lito.miguelito, lucas dusi, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcelo, marcos costa, mary, matheus baffa, mattias, pedro ferraz, raissa cedro, ricardo junior, ricardo santana, thaisfrias, thales, thales cruz, victor rhea, vinicius almeida, vinicius b, wendell, wendell vieira, yago huann.
 
 ## ★ 16. o Avatar 3 do HeyGen (usam? vende? o que fazem para ficar real: a foto base, a boca aberta ou fechada, a voz, a repetição depois de 30 s, o 4k; quantos créditos ou minutos por vídeo, quantos vídeos por dia, qual plano e quanto custa)
-**Já falaram (21):** ane & clecia, baran, bh scale, briza, chefinho, davi lopes, joana, joao, joao (sargento, joaozmp, larissa vilaca, marcelo, marcus, pedro, pedro ferraz, raissa cedro, ricardo junior, ricardo santana, thiago, vinicius b, yago huann.
-**Faltam (48):** adao gomes, allan mayer, caio1094, cardoso, cardoso.eth, carloscs, cassia y, castanho, diego lima, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, felps, gabriel, guilherme garbellotto, gustavintrem, herick, isadora tolentino, jessica bento, joao chubs, kaike de lima, kassio nunes, khalil, lari, lito.miguelito, livia, lucas dusi, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcos costa, mary, matheus baffa, mattias, maycon douglas, th, th [mvm], thaisfrias, thales, thales cruz, victor rhea, vinicius almeida, vitor kretzer, wendell, wendell vieira.
+**Já falaram (22):** adao gomes, ane & clecia, baran, bh scale, briza, chefinho, davi lopes, joana, joao, joao (sargento, joaozmp, larissa vilaca, marcelo, marcus, pedro, pedro ferraz, raissa cedro, ricardo junior, ricardo santana, thiago, vinicius b, yago huann.
+**Faltam (47):** allan mayer, caio1094, cardoso, cardoso.eth, carloscs, cassia y, castanho, diego lima, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, felps, gabriel, guilherme garbellotto, gustavintrem, herick, isadora tolentino, jessica bento, joao chubs, kaike de lima, kassio nunes, khalil, lari, lito.miguelito, livia, lucas dusi, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcos costa, mary, matheus baffa, mattias, maycon douglas, th, th [mvm], thaisfrias, thales, thales cruz, victor rhea, vinicius almeida, vitor kretzer, wendell, wendell vieira.
 
 ## ★ 4. dinheiro na copy do Face (deixam a promessa de dinheiro igual ao viral ou tiram? já tomaram restrição por isso?)
 **Já falaram (24):** ane & clecia, bh scale, caio1094, castanho, chefinho, diego lima, guilherme garbellotto, isadora tolentino, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcos costa, marcus, mattias, maycon douglas, pedro, raissa cedro, thaisfrias, thales cruz, thiago, vinicius b, yago huann.

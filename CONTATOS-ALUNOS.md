@@ -17042,3 +17042,39 @@ boa, ai é so trocar a imagem e ja era
 vc usa o mesmo audio em todas as avatares, ou faz um pra cada?
 ```
 - **Próximas perguntas, na DM:** o ★ 9 (a legenda do post no Insta) e se o Avatar 4 ou o 6 chega perto do Flow.
+
+## RECEBIDO (30/12/2026 ~01h24; Adão Gomes, a resposta de 28/12 07h13 à retomada de 03h07, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-adao-gomes.txt`)
+- **Enviado (28/12 03h07):** a retomada sugerida (os 2 vídeos de 80 mil, as 8 vendas, o Avatar 3 ou o 4, e o macete da imagem ou da voz).
+- **Recebido (07h13, ao macete do HeyGen, o ★ 16; relato de 1 pessoa, regra 1.9):** "Opa / Só clonar voz de pessoa real". **A vez é do aluno.**
+- **O que fica:** **no HeyGen, o macete dele é a voz: clonada de uma pessoa real** (de quem, não disse). **Sem resposta dele:** se o vídeo falado é no Avatar 3 ou no 4 (28/12); se caiu mais alguma Página e a promessa de dinheiro (24/12).
+
+## RECEBIDO (30/12/2026 ~01h26; Isadora Tolentino, as respostas de 28/12 07h42 e 07h43 à volta de 02h21, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-isadora-tolentino.txt`)
+- **Enviado (28/12 02h21):** a volta sugerida (repetiu um dos vídeos só espelhado, "dps te conto se pegou"; as 3 quedas com a DM ligada; se as 4 Páginas dela estão no mesmo perfil).
+- **Recebido (07h42, aos vídeos e às vendas):** "que demais!! parabéns / vai voar"; **(07h43, à Página que caiu 3 dias)** "que merda ein"; **(07h43, ao Face e ao Insta pessoal)** "pesadelo".
+- **Recebido (07h43, ao ★ 15, onde ficam as 4 Páginas; relato de 1 pessoa, regra 1.9):** "eu tenho outro face separado e posto por ele com as 4 páginas / não quero arriscar minha pessoal".
+- **Recebido (07h43, por conta dela; o resultado):** "teve um vídeo no insta que bateu 143k tb muitos chechouts mas 0 vendas / achei que ia sair viu". **A vez é do aluno.**
+- **O que fica:** **as 4 Páginas dela ficam num perfil do Face só para isso, separado do pessoal**; **um vídeo do Insta com 143 mil views, muitos checkouts e 0 vendas** (o número de checkouts, o funil e os países, não disse). Ela espera saber se o espelhado pegou: pegou, 105.078 views no Face até 29/12 ~12h43.
+
+## SUGERIDO (30/12/2026 ~01h27; DM ao Adão Gomes, a volta à de 28/12 07h13 (42 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (o ★ 16, a voz: a Nora já tem a dela, tirada dos próprios vídeos, então não clona ninguém; a pergunta é do MiniMax, que ele contou em 17/12 14h48; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 1 `--manter` depois do alarme):**
+```
+>> Só clonar voz de pessoa real
+salve irmao, desculpa a demora kkk
+boa, a minha ja tem a voz dela, vou clonar de um video que ja postei
+vc clona no minimax ne? quantos segundos de audio vc sobe pra ficar boa?
+```
+- **Próximas perguntas, na DM:** se o vídeo falado é no Avatar 3 ou no 4; o que ajudou a tomar menos restrição; o dinheiro na copy.
+
+## SUGERIDO (30/12/2026 ~01h27; DM à Isadora Tolentino, a volta às de 28/12 07h42 e 07h43 (42 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (a promessa de 28/12, "dps te conto se pegou": o espelhado, 105.078 views no Face até 29/12 ~12h43; as 4 Páginas no Face separado; o vídeo de 143 mil com 0 vendas, com o caso da Nora de 26/12, 11 checkouts às 15h14 e a 1ª venda do dia às ~15h21; a conversa inteira e o assunto lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> que demais!! parabéns
+oii isa, desculpa a demora kkk
+aquele espelhado pegou, passou de 100k no face, foi o maior que ja tive
+>> eu tenho outro face separado e posto por ele com as 4 páginas
+boa, a minha ta no meu pessoal, ai qnd cai vai tudo junto
+>> teve um vídeo no insta que bateu 143k tb muitos chechouts mas 0 vendas
+que raiva kkk, aqui no sabado deu uns 11 checkouts ate sair a primeira
+o teu deu quantos? e era mais eua ou vinha de outros paises?
+```
+- **Próximas perguntas, na DM:** se o texto da DM é o mesmo nas 4 Páginas; a conta da Risely; em que ferramenta vai fazer a conta de avatar.
