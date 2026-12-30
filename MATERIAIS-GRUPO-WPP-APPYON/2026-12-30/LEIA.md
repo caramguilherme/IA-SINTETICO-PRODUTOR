@@ -14,6 +14,7 @@
 - **O hook visual no Insta, a pergunta do aluno:** o briza e o Baran dizem para ele seguir sem (M0221, M0227); nas contas do Baran e do Alessandro é o contrário, só vai com o hook (M0228; o Alessandro [MVM], M0223). Depende da conta (M0226).
 - **O vídeo sem o rótulo de IA deixa de ser entregue, e só ele (o Caio1094, G3012-M0167):** o Pablo Kelson descobriu assim os vídeos com 8 e 10 views (M0155 a M0158); no "Ver detalhes" aparecem os que faltam, e dá para marcar ali (M0160, M0166, M0170).
 - **Onde ver a restrição da Página:** Configurações e privacidade → Configurações → "status da página" → Recomendações (o Caio1094, M0149, M0150).
+- **A queda de 29/12 do próprio aluno (M0077, M0079 e M0080), que eu não tinha levado (corrigido em 30/12/2026 ~16h59):** "so ontem que nao caiu" (M0079); e "mas peco analise e volta em minutos" (M0080).
 - **O Face pessoal que cai e volta:** o do Alessandro, antigo como o do aluno, um dia não voltou (M0083, M0087); o Matheus (não identificado) está com quase todas caindo (M0076).
 - **O Avatar 3:** o Baran faz tudo nele, baixa em 1080p e melhora no CapCut (M0026, M0037; as perguntas do Yago, G3012-M0024 e G3012-M0025); se a conversão mudou, o Yago perguntou e ele não disse (G3012-M0017); o que sai do Muse e do Flow não precisa disso (M0010).
 

@@ -806,6 +806,25 @@ def main():
             _, quando, fala, ns, rs = achou
             print(f'\nSÓ NO CANAL, o 2t: "{l}" usa o que a pessoa só contou no Discord ou no grupo, em {quando:%d/%m %Hh%M} ({", ".join([f"{x:g}" for x in ns] + rs)}): "{fala[:200]}". '
                   'Tire, ou pergunte como quem não sabe; se ela disse na DM também, ou se é coincidência, --manter "canal <a linha>|<onde ela disse>".')
+    # A queda da conta do aluno (30/12/2026; "Ela caiu ontem, lembra?"): a linha para até eu ler a lista do FATOS e citar a última data.
+    import quedas as qd
+    da_queda = [x.strip() for x in texto_sug.split('\n') if x.strip() and qd.da_queda_dele(x)]
+    if da_queda:
+        dq = qd.datas()
+        for l in da_queda:
+            chave = norm('queda ' + l).strip()
+            if chave in manter:
+                usados.add(chave)
+                recusa = confere_manter(chave, [])
+                if not recusa and dq[-1][:5] not in manter[chave]:
+                    recusa = f'O MOTIVO TEM DE CITAR A ÚLTIMA QUEDA ({dq[-1][:5]})'
+                trava = trava or bool(recusa)
+                print(f'\n{recusa} ("{l}")' if recusa else f'\nMANTIDA (a queda) "{l}": {manter[chave]}')
+            else:
+                trava = True
+                meus[chave] = agora
+                print(f'\nA QUEDA DA CONTA DO ALUNO: "{l}". As quedas, pelo FATOS: {", ".join(dq)}; A ÚLTIMA: {dq[-1]}. A linha está certa com essa data? '
+                      'Se não, corrija; se sim, --manter "queda <a linha>|<o motivo, com a data da última queda>".')
     # O tamanho (24/12/2026 ~02h09, o 2u; o aluno: "respostas mt grandes, querendo explicar demais… isso passa um ar de IA").
     longa = cn.comprida(texto_sug, CUMPRIMENTO)
     if longa and '--detalhado' in a and len(a[a.index('--detalhado') + 1].split()) >= 4:

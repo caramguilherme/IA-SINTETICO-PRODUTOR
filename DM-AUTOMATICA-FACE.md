@@ -111,6 +111,8 @@ O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA
 ## ★ 27/12/2026 ~11h08, DECISÃO DO ALUNO, depois da 3ª queda: "a dm vai ficar ligada"
 "a dm vai ficar ligada, vamos ter que descobrir outro jeito pra nao cair. varios alunos deixam ligada e nao cai, pq? é isso que temos que saber e descobrir, mais um assunto prioritario ai". A pergunta de desligar foi feita e respondida: não voltar a ela. É o assunto prioritário 17.
 
+**A 4ª queda, em 29/12/2026 (registrada em 30/12/2026 ~16h59):** o Face pessoal, a Página e o Insta pessoal, "desde sexta / so ontem que nao caiu"; voltou em minutos. A decisão de deixar ligada continua; não voltar à pergunta.
+
 ### Quem deixa ligada e segue de pé (cada um, relato de 1 pessoa)
 | Quem | O que faz ou disse |
 |---|---|

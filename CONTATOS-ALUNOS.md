@@ -17356,6 +17356,7 @@ abri a pagina pro tier 2, saiu venda da espanha e da suecia
 mas a dm automatica nao chega na europa
 na tua vc deixa só o tier 1 ou os 2?
 ```
+- **Erro meu, achado em 30/12/2026 ~16h59:** a linha "a minha nao caiu mais dps de domingo" está errada: a Página caiu de novo em 29/12. A volta já tinha ido; na próxima, contar certo.
 - **Próximas perguntas, na DM:** o ★ 9b, o texto do link no comentário de cada vídeo; de cada 10 que comentam, quantos clicam no link da DM (sem resposta desde 23/12); o ★ 9, a legenda.
 
 ## RECEBIDO (30/12/2026 ~15h49; Juliana Kli, as respostas de 28/12 10h14 às de 28/12 00h41, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-30-juliana-kli.txt`)
@@ -17489,15 +17490,16 @@ qnd vc saiu do avatar 3 pro 4 ou 6, a venda mudou ou foi igual?
 - **Recebido (20h06, à DM automática; os ★ 14, 15 e 17):** **"Sim, nunca deu nada, o Gustavo mesmo indica"**.
 - **O que fica:** **vende com o Avatar 3 e acha que fica ótimo, com uma foto boa e sempre a mesma voz; usa a DM automática, sem queda nem restrição.**
 
-## SUGERIDO (30/12/2026 ~16h54; DM à ThaísFrias (thaisfrias0861), a volta às de 28/12 20h05 e 20h06 (45 h, com a desculpa); conta como enviada, o 2r)
-- **Sugerido (2 mensagens, 5 linhas; ao Avatar 3, se a voz é do HeyGen ou clonada (o ★ 16); à DM automática, a Página da Nora, sem queda desde 27/12 e com 17 vendas, e o ★ 18, os países; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 7 `--manter` depois do alarme):**
+## SUGERIDO (30/12/2026 ~16h59; DM à ThaísFrias (thaisfrias0861), a volta às de 28/12 20h05 e 20h06 (45 h, com a desculpa), corrigida; conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 5 linhas; ao Avatar 3, se a voz é do HeyGen ou clonada (o ★ 16); à DM automática, a queda de 29/12 e as 17 vendas, e o ★ 18, os países; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com os `--manter` depois do alarme):**
 ```
 >> Foto boa e sempre mesma voz
 oii thais, desculpa a demora kkk
 vi gente falando mal do avatar 3, mas se vc vende com ele ja anima kkk
 essa voz é do proprio heygen ou vc clonou?
 >> Sim, nunca deu nada, o Gustavo mesmo indica
-a minha parou de cair dps daquele domingo, e ja deu 17 vendas nela
+a minha caiu de novo ontem, mas voltou, e ja deu 17 vendas nela
 na tua pagina vc deixa só o tier 1 ou os 2?
 ```
+- **O erro (o aluno, ~16h56: "Minha conta nao parou de cair dps do domingo. Ela caiu ontem, lembra?"):** a versão das ~16h54 dizia "a minha parou de cair dps daquele domingo". Se ele já tiver mandado essa, vai só a linha certa em seguida.
 - **Próximas perguntas, na DM:** quantos créditos por vídeo no Avatar 3; o ★ 6, onde minera; o ★ 9 e o 9b, a legenda e o fixado; o ★ 13, o cenário e a roupa.

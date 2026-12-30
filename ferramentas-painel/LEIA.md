@@ -118,3 +118,6 @@ Só ficam aqui as ferramentas em uso. Os scripts antigos (painéis de 22/10 a 10
 - **`mineracao/ler_perfil_nora.py` (24/12; refeito em 30/12/2026 ~12h25):** junta o `perfil-da-nora.md` da extensão com a planilha, vídeo por vídeo: `python3 -I ferramentas-painel/mineracao/ler_perfil_nora.py MATERIAIS-METRICAS-PERFIL-<dd-mm>/perfil-da-nora.md`. Não grava nada.
 - **Os testes, todos de uma vez:** um processo por arquivo de `testes/`, mais o `testar_ler_grupo.py` e o `hub/testar_hub_troca.py`. Nunca 2 cópias do mesmo teste ao mesmo tempo: alguns criam arquivos com o mesmo nome. O `testar_buscar_assunto.py` é o único demorado (mais de 1 min).
 - **No arquivo desde 30/12/2026 ~12h25:** `corrigir_horas_pelo_commit.py` e `som_parecido_espectro.py` (`arquivo/ferramentas-antigas/`), `backup_para_seed.py`, `backup-2026-12-17/` e `conta-nova-1912/` (`arquivo/hub/`).
+
+## As quedas da Página (`quedas.py`, 30/12/2026 ~16h59)
+O `conferir_volta.py` barra toda linha da volta que fala da queda da conta do aluno e mostra a lista da parte HOJE do `FATOS` ("As quedas da Página"). Só passa com `--manter "queda <a linha>|<motivo com a data da última queda, dd/mm>"`. Sem a linha no `FATOS`, para tudo. Teste: `testes/testar_quedas.py`.
