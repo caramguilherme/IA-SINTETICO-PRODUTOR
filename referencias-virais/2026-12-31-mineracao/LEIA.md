@@ -14,4 +14,6 @@
 
 **A conversa da extensão sumiu e voltou (31/12/2026 ~20h04):** ele não tinha baixado os 4 arquivos; achou a conversa em seguida ("achei"). De reserva, só com os perfis que faltam: `prompts/resto/PROMPT-DO-101.md` (60 perfis) e `PROMPT-DO-126.md` (35), conferidos na 1.9b.
 
+**Os 4 primeiros arquivos (31/12/2026 ~20h05; em `lotes/`):** conferidos: os perfis 1 a 100, iguais à lista, 88 Reels em destaque, nenhum repetido, nenhum com mais de 48 h; 1 perfil que não abre (mila.manifests). A leitura foi das ~18h34 às ~19h20. **Só com eles, a régua já dá 15** (o parcial, que ainda pode mudar com os 05 a 07): @richardhaletarot (2), @he.thompson.usa (2), @chloestarlingtarot, @scarlletmorgantarot (2), @margaret.readsme, @avaokafor, @margarawill, @marlowe.reed1, @sherryp.selara, @midnight.tarot1, @maya.astor e @soymercedes.rodriguez. **Faltam os 05, 06 e 07.**
+
 **Para que serve agora:** a copy do próximo vídeo. O Muse volta em 31/12, ~20h (27 vagas); a última mineração era de 26/12, com mais de 3 dias.
