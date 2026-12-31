@@ -1949,6 +1949,21 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A régua para um vídeo novo, com mil views:** ~18 comentários é o nível da loteria; ~35, o do limão, que também foi o que mais deu clique (~11 por mil).
 - **O limite:** o total do Face pode contar os comentários da própria Página.
 
+## 31/12/2026 ~08h01, a loteria espelhada no Face com ~6 h 45: 260 views (o aluno, em texto: "Nao foi bem o espelhado da loteria. Parou em 260 views"; anotado em 31/12/2026 ~08h02)
+| Vídeo | Views na mesma fase | Onde chegou |
+|---|---|---|
+| **Loteria espelhada** | **260 com ~6 h 45** | |
+| Loteria | ~5 mil com ~6 h 45 (o gráfico dos Insights) | 67.243 |
+| Limão | 3.353 com ~10 h | 79.230 |
+| Letras espelhado | 383 com ~2 h 25; 18.561 com ~14 h 50 | 107.307 |
+| Letras | 526 com ~29 h 30 | 96.691 |
+| Limão espelhado | 278 com ~17 h | 578 |
+| nora103 | 50 com ~10 h | 275 |
+- **O começo está fraco:** ~20 vezes menos que a loteria na mesma idade, e perto do limão espelhado e do nora103, que não andaram.
+- **Ainda não fecha:** as letras tinham 526 com ~29 h e foram a 85 mil com ~45 h; o espelhado delas estourou das ~8h às ~12h, com os EUA acordando, a mesma hora de agora.
+- **A minha sugestão de postar (31/12 ~00h49) pode ter sido errada;** fica para as 24 h. Se não andar, o placar dos espelhados no Face é 1 de 3 (4 com o nora103, que era outra montagem), e o reaproveitado deixa de ser aposta.
+- **A caixa do topo:** com 260 views não dá para julgar os 3 s.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
