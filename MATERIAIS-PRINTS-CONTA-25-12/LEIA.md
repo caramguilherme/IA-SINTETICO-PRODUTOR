@@ -118,6 +118,7 @@ O aluno, no grupo do WhatsApp, em 29/12 às 15h12 (G3012-M0077 a M0080 e o das 1
 
 ## ★ 31/12, quinta: a 5ª queda desde sexta, a 6ª de dezembro (anotada em 31/12/2026 ~11h47)
 O aluno: "Meu face e meu insta pessoal cairam dnv hj, mas ja pedi analise e voltou ambos". Dias desde sexta: 25, 26, 27, 29 e 31/12; 28 e 30/12 sem queda anotada.
-- **O que não se sabe:** a hora, o motivo da tela, quanto tempo ficou fora e se a Página caiu junto (nas outras, caiu). Às 11h46 o Messenger da Página abria no celular dele.
-- **A loteria espelhada** (01h15) tinha 260 views às ~8h01. Se a queda foi nesse intervalo, a Página pode ter ficado fora do ar no começo do vídeo; sem a hora, não dá para dizer.
+- **A hora: entre ~9h e 10h** (o aluno, 31/12/2026 ~11h48: "Caiu hj cedo, por volta das 9/10 hrs"). Todas as que têm hora são de manhã: 25/12, antes das 10h01; 26/12, 08h06; 27/12, vista às ~10h25; a de 13/12, vista às ~12h43. A causa segue sem prova.
+- **O que não se sabe:** o motivo da tela, quanto tempo ficou fora e se a Página caiu junto (nas outras, caiu). Às 11h46 o Messenger da Página abria no celular dele.
+- **A loteria espelhada** (01h15) tinha 260 views às ~8h01. A queda veio depois: **os 260 não são culpa dela.** Ela pegou a janela em que o espelhado das letras estourou (~8h às ~12h de 28/12), então pode ter atrapalhado dali em diante.
 - **A decisão da DM automática ligada continua;** não voltar à pergunta.
