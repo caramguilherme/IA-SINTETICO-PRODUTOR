@@ -116,3 +116,8 @@ O aluno, no grupo do WhatsApp, em 29/12 às 15h12 (G3012-M0077 a M0080 e o das 1
 - **O que não se sabe:** a hora, o motivo que a tela mostrou e quanto tempo ficou fora. A loteria subiu às 21h06, então à noite a Página já estava de volta. Em 29/12 o Tracker deu 64 cliques e 0 vendas; a queda pode ter pesado, sem prova.
 - **Agora tem trava:** a lista das quedas na parte HOJE do `FATOS` e o `quedas.py`, no `conferir_volta.py`.
 
+## ★ 31/12, quinta: a 5ª queda desde sexta, a 6ª de dezembro (anotada em 31/12/2026 ~11h47)
+O aluno: "Meu face e meu insta pessoal cairam dnv hj, mas ja pedi analise e voltou ambos". Dias desde sexta: 25, 26, 27, 29 e 31/12; 28 e 30/12 sem queda anotada.
+- **O que não se sabe:** a hora, o motivo da tela, quanto tempo ficou fora e se a Página caiu junto (nas outras, caiu). Às 11h46 o Messenger da Página abria no celular dele.
+- **A loteria espelhada** (01h15) tinha 260 views às ~8h01. Se a queda foi nesse intervalo, a Página pode ter ficado fora do ar no começo do vídeo; sem a hora, não dá para dizer.
+- **A decisão da DM automática ligada continua;** não voltar à pergunta.

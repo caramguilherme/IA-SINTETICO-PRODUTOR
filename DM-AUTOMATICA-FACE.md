@@ -111,7 +111,7 @@ O Face e um Insta caíram de novo em 27/12 (o `MATERIAIS-PRINTS-CONTA-25-12/LEIA
 ## ★ 27/12/2026 ~11h08, DECISÃO DO ALUNO, depois da 3ª queda: "a dm vai ficar ligada"
 "a dm vai ficar ligada, vamos ter que descobrir outro jeito pra nao cair. varios alunos deixam ligada e nao cai, pq? é isso que temos que saber e descobrir, mais um assunto prioritario ai". A pergunta de desligar foi feita e respondida: não voltar a ela. É o assunto prioritário 17.
 
-**A 4ª queda, em 29/12/2026 (registrada em 30/12/2026 ~16h59):** o Face pessoal, a Página e o Insta pessoal, "desde sexta / so ontem que nao caiu"; voltou em minutos. A decisão de deixar ligada continua; não voltar à pergunta.
+**A 4ª queda, em 29/12/2026 (registrada em 30/12/2026 ~16h59):** o Face pessoal, a Página e o Insta pessoal, "desde sexta / so ontem que nao caiu"; voltou em minutos. A decisão de deixar ligada continua; não voltar à pergunta. **A 5ª desde sexta, em 31/12/2026** (o aluno, 31/12/2026 ~11h47): o Face e o Insta pessoal; já voltaram.
 
 ### Quem deixa ligada e segue de pé (cada um, relato de 1 pessoa)
 | Quem | O que faz ou disse |
@@ -430,6 +430,13 @@ LINK
 [nome], thank you for sharing your story with me 💜
 You went through all of that, you kept going, and you still help other people. That says a lot about you.
 I really hope things get lighter for you soon.
+If you'd like to see your 2027 message, it's here 👇
+LINK
+The video is free to watch. There's a paid reading at the end, and it's totally optional ✨
+
+**9-2. Pede para ver alguém da família que já se foi ("Show me pops…", na loteria; sugerida em 31/12/2026 ~11h47; a conversa foi aberta pelo Face a partir do comentário, sem link ainda):** não promete contato nem que a pessoa vai aparecer.
+Hi [nome] 💜 I saw your comment about your pops.
+I can't show him to you, but I'm sending you a lot of love. I hope this new year is gentle with you.
 If you'd like to see your 2027 message, it's here 👇
 LINK
 The video is free to watch. There's a paid reading at the end, and it's totally optional ✨
