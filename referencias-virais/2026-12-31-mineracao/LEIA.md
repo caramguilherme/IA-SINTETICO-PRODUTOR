@@ -18,4 +18,6 @@
 
 **O `mineracao-lote-05-fim.md` (31/12/2026 ~20h17):** os 7 últimos perfis do lote 05, na ordem, 4 Reels em destaque; o @deannamason__ entrou na lista parcial com 2 (154 mil e 146 mil views, 39x e 37x o normal). **Falta o `mineracao-lote-05-inicio.md`, com os 18 primeiros do lote (do yesalba_92 ao carmenmontesreadings),** e os lotes 06 e 07.
 
+**O `05-inicio` e o `06` (31/12/2026 ~20h18):** conferidos; já são 150 dos 160 perfis, 104 Reels em destaque, nenhum repetido. Entraram no parcial o @danihaywoodmanifestation e o @deannamason__ (2), no lugar do @midnight.tarot1, da @maya.astor e do @soymercedes.rodriguez. **Falta só o 07, com 10 perfis.**
+
 **Para que serve agora:** a copy do próximo vídeo. O Muse volta em 31/12, ~20h (27 vagas); a última mineração era de 26/12, com mais de 3 dias.
