@@ -10,4 +10,6 @@
 
 **O prompt:** `prompts/PROMPT-UNICO.md`, 160 perfis, 7 arquivos de volta; igual ao de 26/12, só muda a lista; passou na 1.9b. **Quando os 7 chegarem:** conferir a data e a lista de perfis de cada um, rodar o `regua_v3.py` (48 h exatas pelo link) e devolver até 15 para baixar.
 
+**A pausa (31/12/2026 ~19h30):** 4 dos 7 arquivos prontos às ~19h28; ele sai e continua da casa da namorada, com o `PROMPT-PARAR.md` e o `PROMPT-CONTINUAR.md`. O lote cortado chega em 2 arquivos (`-inicio` e `-fim`): passar os 2 separados para o `regua_v3.py`, que calcula a hora da leitura por arquivo (testado: em pedaços dá o mesmo resultado).
+
 **Para que serve agora:** a copy do próximo vídeo. O Muse volta em 31/12, ~20h (27 vagas); a última mineração era de 26/12, com mais de 3 dias.
