@@ -455,6 +455,12 @@ Did your 2027 message open for you? You pick 3 cards, and a video explains what 
 LINK
 Watch it to the end, the most important part comes last ✨
 
+**9b-3. Já recebeu o link e mandou "Happy New Year" (sugerida em 31/12/2026 ~11h49; serve para a virada, 31/12 e os primeiros dias de janeiro):**
+Happy New Year, [nome] 🎆 Thank you for the beautiful wish. I hope 2027 brings you good health and so much peace.
+Did your 2027 message open for you? You pick 3 cards, and a video explains what they say about your year 👇
+LINK
+It's free to watch, and the paid reading at the end is totally optional ✨
+
 **9b-2. Já recebeu o link e perguntou "How are you today" (sugerida em 30/12/2026 ~11h38):**
 Hi [nome] 💜 Thank you for asking, I hope your day is going beautifully.
 Did your 2027 message open for you? You pick 3 cards, and a video explains what they say about your year 👇
