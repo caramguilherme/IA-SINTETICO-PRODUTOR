@@ -26,3 +26,20 @@
 **★ Os vídeos, eu mesmo baixei:** o Instagram voltou a entregar o Reel sem login pela página de incorporar; faltavam 3 endereços, que o aluno liberou no ambiente. Os 17 em 7 s. A ferramenta: `ferramentas-painel/mineracao/baixar_reels.py`. O aluno: "Que delicia vc conseguir baixar os reels ai. Muito melhor e menos trabalho pra mim".
 
 **Para que serve agora:** a copy do próximo vídeo. O Muse volta em 31/12, ~20h (27 vagas); a última mineração era de 26/12, com mais de 3 dias.
+
+## A análise dos 17 (31/12/2026 ~20h36; as falas lidas inteiras em `transcricoes/`, as folhas olhadas; a conta no `MAIS-REPETIDAS.md`; o som ainda rodando)
+**(a) As copies que mais se repetem:**
+1. **"Uma pessoa da sua família que está no céu" + o portal 1111 em 33 minutos + "vão cochichar que você faz algo errado": 4 contas, 5 vídeos** (m09, 638 mil, com "Pick a card"; m12, Escorpião, 386 mil, 135x o normal; m01, Gêmeos, 285 mil; m04, Aquário, 68 mil em 13 h; m06, Áries, 18 mil em 12 h). Em 4 dos 5, um signo e a estátua dele na mão, falando desde o 1º segundo.
+2. **"O arcanjo Miguel me pediu para te achar" + 7 minutos + as correntes quebrando: 4 contas, 5 vídeos** (m08, a mão com canela, 154 mil; m03, Touro, 151 mil em 18 h; m13, 3 signos no papel, 146 mil; m14, Libra, 114 mil; m05, Sagitário, 47 mil). Também quase toda por signo.
+3. **A copy do limão da Nora (o nora102), com outros ganchos: 3 contas, 3 vídeos** (m16, @deniseb.tarot, 1,2 mi; m17, @sherryp.selara, 897 mil; m11, a escova com canela, 114 mil). A fala do m16 e do m17 é 82% e 83% igual à do nora102; a do m11, 69%. **O gancho novo dos 2 maiores:** ~18 s mudos de "câmera escondida" em preto e branco, com o relógio 03:33 AM e a caixa "I set up a hidden camera and found out what my wife does at 3:33 AM 😳": ela põe a calcinha no copo de sal grosso, enfia a tesoura e guarda na geladeira; depois fala na cozinha com o copo na mão (`folhas/hook-m16-0-a-24s.jpg`).
+4. **O perfume na planta do pé (a loteria e a festa), em espanhol: 1 conta** (m07, 1,3 mi, 104x o normal, o maior dos 17).
+5. Uma vez cada: o Powerball (m10), "se me ignorar de novo" (m02, 45 s) e **a loteria do nora104, 90% igual (m15, 88 mil)**.
+
+**A ressalva:** o m16 e o m17 entraram por escolha minha, fora da régua (engajamento por view menor); sem eles, a 3 teria 1 conta só.
+
+**(b) O gancho:** 4 dos 17 abrem mudos (m08, 7 s; m11, 6 s; m16 e m17, 18 s); os outros 13 falam desde o começo. Em 24/12 eram 6 de 15.
+
+**(c) As datas:** quase todos têm prazo até 1º/01; o m03 já usa 5/01 e o m11, sábado 2/01. Na cópia, a data vira a do dia do post (a 3.9).
+
+**(d) A minha sugestão para o próximo vídeo: a 3, com o m16.** É a copy que mais vendeu na Nora (5 das 7 vendas de sábado saíram com o limão no alto; ~11 cliques por mil views, contra ~4 das letras e ~2,4 da loteria), agora com um gancho que passou de 800 mil em 2 contas em ~1 dia. **Espera o ok do aluno,** porque pela ordem da regra seria a 1.
+
