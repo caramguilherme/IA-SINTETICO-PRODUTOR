@@ -1881,6 +1881,23 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O texto novo da "222":** 17 checkouts e 5 vendas desde a troca de 28/12.
 - **O total:** 17 vendas e 1 renovação, R$ 1.317,23 de comissão. O GMV do prêmio não aparece nos prints (US$ 563,53 às 14h31).
 
+## ★ 31/12/2026 ~01h10, a Biblioteca do Face: a loteria com 67.233 views em ~28 h e 827 seguidores, o maior número de seguidores de um vídeo da Nora (`MATERIAIS-PRINTS-METRICAS-31-12/2026-12-31-01h10-face-biblioteca.png`; anotado em 31/12/2026 ~01h10)
+| | Views | Desde as 14h25 de 30/12 | Comentários | Seguidores | 3 s | 1 minuto |
+|---|---|---|---|---|---|---|
+| **Loteria (nora104)** | 67.233 | +8.312 | 1.210 (+212) | 827 (+139) | 35,4% | 9,7% |
+| Limão espelhado | 578 | +53 | 56 (+7) | 2 | 55,4% | 19,4% |
+| Espelhado das letras | 107.307 | +374 | 1.814 (+6) | 611 (+4) | 49,3% | 7,6% |
+| nora103 | 275 | +11 | 4 | 0 | 46,9% | 4,0% |
+| Limão | 79.230 | +177 | 2.895 (+5) | 712 (+2) | 64,7% | 15,6% |
+| Letras | 96.691 | +74 | 1.168 (+1) | 493 | 49,6% | 6,6% |
+| nora100 | 538 | +5 | 16 (+1) | 2 | 52,6% | 6,9% |
+| nora99 | 395 | +38 (desde 29/12) | 2 (+1) | 2 | 42,5% | 7,6% |
+- **O ritmo:** ~770 views por hora entre 14h25 e ~1h10 (eram ~1.280 das 11h42 às 14h25): segue freando, mas ainda anda; os outros 3 fortes estão quase parados.
+- **As 24 h (21h06) ficaram sem print:** pela conta reta, ~64 mil. No mesmo ponto, o limão tinha ~71 mil, e o espelhado das letras, 102.305.
+- **Os seguidores:** 12,3 a cada mil views, contra 9,0 do limão, 5,7 do espelhado e 5,1 das letras.
+- **A comparação para a loteria espelhada:** 35,4% aos 3 s, igual desde a 1ª leitura (35,3% com 11 h 45). Neste print ela ainda não aparece: não tinha sido postada.
+- **Pedido ao aluno (~01h12):** os Insights da loteria (os países e a retenção) e o Tracker de 30/12 fechado.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
