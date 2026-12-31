@@ -831,5 +831,5 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Por que a caixa:** a loteria perde 65% nos 3 primeiros segundos (35,5% ficam; as letras, 49,6%; o limão, 64,8%, o único dos fortes com texto no topo do começo). É palpite, sem prova: no limão, o começo também era outro.
 - **Como medir:** a % aos 3 s no Face contra os 35,5% da loteria.
 - **Os textos e o story:** `copy-ia/2026-12-31-loteria-espelhada/POSTAGEM-E-STORY.md` e `story-3112-sofa.jpg` (a `nora-v5-foto.png`, 1ª vez como story).
-- **POSTADO em 31/12/2026 às 01h15, Insta e Face** (o aluno: "postei a loteria espelhada no face e no insta / 01h15"). Do story novo, ele não falou.
+- **POSTADO em 31/12/2026 às 01h15, Insta e Face** (o aluno: "postei a loteria espelhada no face e no insta / 01h15"). O story novo no ar nas 2 (o aluno, 31/12/2026 ~01h29: "o story novo ja ta no ar nas 2"; a hora em que subiu ele não disse, então vence na madrugada de 01/01/2027).
 
