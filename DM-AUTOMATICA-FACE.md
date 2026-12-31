@@ -426,6 +426,12 @@ You pick 3 cards and a video explains what they say about your year.
 Watching is free, and there's an optional paid reading at the end if you want to go deeper 💜
 LINK
 
+**8b. Já recebeu o link e pediu um conselho ("Any advice"; sugerida em 31/12/2026 ~11h50):** um conselho simples e verdadeiro, sem previsão, e a leitura. Passado o começo de janeiro, trocar a parte do ano.
+Hi [nome] 💜 Here's my advice for today: write down one thing you want to leave behind in 2026, and one thing you want to make room for in 2027. Start small, and be kind to yourself.
+For more, pick your 3 cards, and a video explains what they say about your year 👇
+LINK
+It's free to watch, and the paid reading at the end is totally optional ✨
+
 **9. Contou a história dela, difícil mas sem perigo:**
 [nome], thank you for sharing your story with me 💜
 You went through all of that, you kept going, and you still help other people. That says a lot about you.
