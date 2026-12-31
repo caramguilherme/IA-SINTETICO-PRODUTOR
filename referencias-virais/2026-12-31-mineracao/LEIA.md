@@ -12,4 +12,6 @@
 
 **A pausa (31/12/2026 ~19h30):** 4 dos 7 arquivos prontos às ~19h28; ele sai e continua da casa da namorada, com o `PROMPT-PARAR.md` e o `PROMPT-CONTINUAR.md`. O lote cortado chega em 2 arquivos (`-inicio` e `-fim`): passar os 2 separados para o `regua_v3.py`, que calcula a hora da leitura por arquivo (testado: em pedaços dá o mesmo resultado).
 
+**A conversa da extensão sumiu e voltou (31/12/2026 ~20h04):** ele não tinha baixado os 4 arquivos; achou a conversa em seguida ("achei"). De reserva, só com os perfis que faltam: `prompts/resto/PROMPT-DO-101.md` (60 perfis) e `PROMPT-DO-126.md` (35), conferidos na 1.9b.
+
 **Para que serve agora:** a copy do próximo vídeo. O Muse volta em 31/12, ~20h (27 vagas); a última mineração era de 26/12, com mais de 3 dias.

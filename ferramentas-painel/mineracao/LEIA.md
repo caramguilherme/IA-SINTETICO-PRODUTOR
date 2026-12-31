@@ -62,6 +62,9 @@ O aluno: "salva esse prompt, que depois eu vou te mandar todos os perfis que eu 
 3. mandar ao aluno um lote por vez; cada `mineracao-lote-NN.md` que volta vai para `referencias-virais/<data>-mineracao/lotes/`;
 4. `python3 -I ferramentas-painel/mineracao/regua_v3.py referencias-virais/<data>-mineracao/lotes/*.md` (lê a tabela do bloco de código; junta os lotes; o mesmo link entra uma vez só).
 
+### A conversa da extensão que some (31/12/2026 ~20h04)
+A barra nova da extensão é uma sessão do Cowork, e a conversa fica no histórico da conta: dá para abrir de novo no claude.ai, no aplicativo do computador ou no celular (https://claude.com/changelog/chrome-side-panel-is-cowork; só pelo resumo da busca; no plano Pro, ainda chegando aos poucos). Na barra antiga ("classic"), há relatos de que não salva. **Baixar cada `mineracao-lote-NN.md` assim que ele sai.** Para parar e continuar: `referencias-virais/2026-12-31-mineracao/prompts/PROMPT-PARAR.md` e `PROMPT-CONTINUAR.md`.
+
 ### O prompt único (24/12/2026 ~11h39)
 O aluno: "vai ser um prompt só, com todos os perfis. pode ser? pq ai nao preciso ficar enviando varios prompts, de varios lotes". É o jeito de hoje; os lotes ficam como reserva (saem iguais aos de antes, conferidos byte a byte).
 1. `python3 -I ferramentas-painel/mineracao/montar_lista.py <following.json> referencias-virais/<a última>-mineracao referencias-virais/<data>-mineracao <dd/mm>` (24/12/2026): faz o `perfis-seguidos.txt` sem as contas pessoais, as 3 do curso e as que não abriram na última vez; acha quem trocou de nome, pela hora em que o aluno seguiu, e leva o histórico junto; põe quem já deu vídeo primeiro e os fracos no fim. O `following.json` inteiro não vai para o git (tem as contas pessoais);
