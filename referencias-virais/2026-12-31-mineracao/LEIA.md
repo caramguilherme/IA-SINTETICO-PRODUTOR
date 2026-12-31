@@ -1,0 +1,13 @@
+# A mineração de 31/12/2026 (régua v3, o prompt único, até 48 h exatas)
+
+**A exportação (31/12/2026 ~08h18):** o `instagram-_guilherme4real-2026-12-31`, 199 seguidos, mandada sem palavras, como a de 24 e a de 26/12. No git, só os perfis da mineração; as contas pessoais, os seguidores, os pedidos e quem ele deixou de seguir não foram salvos.
+
+**A conta (199 → 160), pelo `montar_lista.py`:**
+- **Fora:** 20 pessoais, as 3 do curso e 16 que não abriram na última vez.
+- **13 novos:** 8 seguidos em 28/12, da 1h22 à 1h53 (jason_scott171, huntteer.dawson1, susanhalecards, carmenmontesreadings, thompson.eugene_, carolynmadison981, kaito.ren.oficial, emma.sullyvan), e 5 em 30/12, ao meio-dia (elenasoltarot, deannamason__, celestesoulreader, jhontarotcards, luci.enveil).
+- **1 trocou de nome:** soy.alessandra.perez virou alessandra.perez.eua.
+- **Os 23 "deixar de seguir" e os 4 "olhar"** ficam no fim da lista.
+
+**O prompt:** `prompts/PROMPT-UNICO.md`, 160 perfis, 7 arquivos de volta; igual ao de 26/12, só muda a lista; passou na 1.9b. **Quando os 7 chegarem:** conferir a data e a lista de perfis de cada um, rodar o `regua_v3.py` (48 h exatas pelo link) e devolver até 15 para baixar.
+
+**Para que serve agora:** a copy do próximo vídeo. O Muse volta em 31/12, ~20h (27 vagas); a última mineração era de 26/12, com mais de 3 dias.

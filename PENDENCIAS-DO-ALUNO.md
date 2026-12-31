@@ -15,6 +15,7 @@ Responda pelo número ou pelo nome do item.
 8. **As decisões da auditoria** (`arquivo/auditorias/AUDITORIA-30-12-2026.md`, "O que espera você").
 
 ## Do próximo vídeo
+- **★ A mineração de 31/12** (o prompt único entregue em 31/12/2026 ~08h18, 160 perfis): colar na extensão do Claude, no Chrome do Insta de mineração, e mandar os 7 arquivos `mineracao-lote-01.md` a `07`.
 - **O crédito das 8 contas do Flow** e a hora em que cada uma renova.
 - **A imagem do limão amarelo (nora105)**, a da cena do m03, com o suéter preto na bancada (`copy-ia/2026-12-27-limao-amarelo/PROMPT-IMAGEM.md`). A que existe é a do suéter verde. A copy tem hook mudo: reavaliar antes, pela decisão de 29/12.
 
