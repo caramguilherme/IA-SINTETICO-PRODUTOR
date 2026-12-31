@@ -1917,7 +1917,21 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A curva não mexeu:** a forma HOOK (`ler_curva.py`), a maior queda aos 0:02; dos que chegam aos 20 s, 67% chegam a 1 minuto, o melhor dos 4 fortes.
 - **Os países onde a DM parece chegar** (EUA, Austrália, Canadá e Nova Zelândia): 76,5% (eram 74%).
 - **A régua para a loteria espelhada** (a caixa do topo de 0 a 4 s): 35,4% aos 3 s e 14,5% aos 20 s.
-- **Falta:** o Tracker de 30/12 fechado.
+- **O Tracker de 30/12 fechado:** chegou às 01h13, abaixo.
+
+## ★ 31/12/2026 01h13, o Tracker de 30/12 fechado: 241 cliques, 10 checkouts e 4 vendas (o painel colado em texto; anotado em 31/12/2026 ~01h15)
+| | Sáb. 26/12 | Dom. 27/12 | Seg. 28/12 | Ter. 29/12 | Qua. 30/12 | Os 5 dias |
+|---|---|---|---|---|---|---|
+| Cliques | 1.193 | 143 | 419 | 64 | 241 | 2.060 |
+| Checkouts | 35 | 2 | 11 | 4 | 10 | 62 |
+| Vendas | 7 | 1 | 4 | 0 | 4 | 16 |
+| Cliques por venda | 170 | 143 | 105 | – | 60 | 129 |
+- **Das 16h04 à meia-noite:** 45 cliques (~6 por hora) e 2 checkouts, sem venda. As 4 saíram até as 15h21 (04h52, 08h39, 12h20 e 15h21).
+- **Por países:** Reino Unido 2, Espanha 1, Estados Unidos 1. R$ 308,08 (US$ 54,19) no dia.
+- **O clique da loteria, no dia inteiro:** 241 cliques em ~64 mil views do dia, ~3,7 por mil (conta minha: a parte de 29/12 e a hora depois da meia-noite são estimadas); era ~2,4 de manhã e ~2,9 às 11h43. As letras deram ~4, e o limão ~11. **Por comentário:** das 14h31 à meia-noite, 57 cliques para ~200 comentários novos, ~28 a cada 100 (eram ~52 das 11h43 às 14h31 e ~15 de manhã).
+- **A venda vai bem, o que falta é clique:** 1 venda a cada 60 cliques, a melhor taxa dos 5 dias, mas são só 4 vendas para dizer isso.
+- **O texto novo da "222":** 19 checkouts e 5 vendas desde a troca de 28/12.
+- **O total:** 17 vendas e 1 renovação, R$ 1.317,23 de comissão. O GMV do prêmio: US$ 582,58 de US$ 5.000 (12%; faltam US$ 4.417,42).
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.

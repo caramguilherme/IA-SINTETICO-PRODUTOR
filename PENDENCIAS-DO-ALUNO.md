@@ -6,7 +6,7 @@ Responda pelo número ou pelo nome do item.
 
 ## ★ HOJE, 31/12/2026
 1. **A loteria espelhada** (entregue às ~01h01, com o story e os textos em `copy-ia/2026-12-31-loteria-espelhada/`): a hora em que subiu, o vídeo e o story. A fala vale até 31/12.
-2. **O Tracker de 30/12, o dia inteiro.** A Biblioteca e os Insights da loteria chegaram (31/12/2026, ~01h10 e ~01h12).
+2. ~~O Tracker de 30/12, o dia inteiro.~~ Chegou (31/12/2026 01h13), com a Biblioteca e os Insights da loteria.
 3. **O Insta, que nunca veio:** os Insights da loteria e do limão espelhado (e o nora103, se der).
 4. **O fixado da loteria no Face:** trocar pelo app, quando der (no notebook deu erro). O texto está no `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md`. Não cobrar.
 5. **As 3 automações do Face:** ver um comentário novo com "claim", "accept", "thank" ou "hope" receber a mensagem sozinho.
