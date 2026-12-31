@@ -1935,7 +1935,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 
 ## 31/12/2026 ~01h25, a loteria espelhada no Face com 10 minutos: 94 views e 1 comentário (o aluno, em texto; anotado em 31/12/2026 ~01h29)
 - **O começo mais rápido que temos anotado no Face:** nas leituras de até ~20 minutos, a maior era a do nora78 (78 views em ~18 min, 25/11); as outras, de 0 a 4. O espelhado das letras tinha 383 em ~2 h 25; o limão, mais de 2.000 em ~2 h.
-- **O que não dá para concluir:** a Página tinha ~150 seguidores antes de 25/12 e hoje tem milhares, então o começo já sai mais alto; e o 1 comentário pode ser o fixado dele. Só vai para a planilha a leitura da manhã.
+- **O que não dá para concluir:** a Página tinha ~150 seguidores antes de 25/12 e hoje tem 2,8 mil (o aluno, 31/12/2026 ~01h30), então o começo já sai mais alto. **O 1 comentário é de outra pessoa, "amen"** (o aluno; eu tinha dito que podia ser o fixado dele). Só vai para a planilha a leitura da manhã.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
