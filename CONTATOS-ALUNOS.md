@@ -17629,3 +17629,23 @@ vai no status da pagina, recomendaçoes, ver detalhes
 la aparece o motivo, oq ta escrito na tua?
 ```
 - **Próximas perguntas, na DM:** se a DM automática estava ligada quando caiu (o ★ 17; no Discord, 16/11 21h48: levou 21 dias de restrição de mensagem com a automação da Meta); o que faz depois que um vídeo dá bom (o 19); o texto do fixado (o 9b).
+
+## RECEBIDO (31/12/2026 ~16h37; Marcelo (marcelomasters), as respostas de 31/12 16h33 e 16h34, ao vivo, em 2 prints do aluno, `MATERIAIS-DMS-COLADAS/2026-12-31-marcelo-marcelomasters-b.txt`)
+- **Enviado (31/12 16h33):** a volta de ~16h32, igual, e, por conta do aluno, "opa opa irmao / de boa?".
+- **Recebido (16h34, à Página; relato de 1 pessoa, regra 1.9; o ★ 15):** "**face ta atacando geral as contas sem dó**" e "**face a pagina eu recuperei, mas nao aparece pra ninguem / fala que eles não recomendam ela mais.**" O motivo escrito na tela, ele não disse.
+- **Recebido (16h34, ao que vai fazer):** "**eu vou arriscar uns videos no youtube / e insta**".
+- **O que fica:** **a Página dele voltou, mas fora da recomendação, e não aparece para ninguém; vai para o YouTube e o Insta.** O passo a passo do Avatar 4 ainda não veio.
+
+## SUGERIDO (31/12/2026 ~16h38; DM ao Marcelo (marcelomasters), a volta às de 31/12 16h33 e 16h34 (minutos, ao vivo); conta como enviada, o 2r)
+- **Sugerido (3 mensagens, 5 linhas; às contas caindo, as 5 quedas desde sexta; à Página fora da recomendação, que às vezes a tela traz a data do fim (o print do Caio1094 de 14/12: "Termina em 12 de mar de 2027"), e se a DM automática estava ligada nela (o ★ 17); ao YouTube, contar depois; e o passo a passo do Avatar 4 (o ★ 16), que ele ainda não mandou; o que é novo na conversa e no assunto lido; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> face ta atacando geral as contas sem dó
+real mano, a minha ja foi 5 vezes desde sexta
+>> fala que eles não recomendam ela mais.
+as vezes la mostra ate que dia vai, ve se tem data
+a dm automatica tava ligada nela?
+>> eu vou arriscar uns videos no youtube
+boa, dps me conta como foi la
+e o passo a passo do avatar 4, consegue mandar agr?
+```
+- **Próximas perguntas, na DM:** o motivo escrito na tela, se ele não disser; o que faz depois que um vídeo dá bom (o 19); o texto do fixado (o 9b).
