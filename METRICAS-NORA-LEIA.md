@@ -1933,6 +1933,10 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O texto novo da "222":** 19 checkouts e 5 vendas desde a troca de 28/12.
 - **O total:** 17 vendas e 1 renovação, R$ 1.317,23 de comissão. O GMV do prêmio: US$ 582,58 de US$ 5.000 (12%; faltam US$ 4.417,42).
 
+## 31/12/2026 ~01h25, a loteria espelhada no Face com 10 minutos: 94 views e 1 comentário (o aluno, em texto; anotado em 31/12/2026 ~01h29)
+- **O começo mais rápido que temos anotado no Face:** nas leituras de até ~20 minutos, a maior era a do nora78 (78 views em ~18 min, 25/11); as outras, de 0 a 4. O espelhado das letras tinha 383 em ~2 h 25; o limão, mais de 2.000 em ~2 h.
+- **O que não dá para concluir:** a Página tinha ~150 seguidores antes de 25/12 e hoje tem milhares, então o começo já sai mais alto; e o 1 comentário pode ser o fixado dele. Só vai para a planilha a leitura da manhã.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
