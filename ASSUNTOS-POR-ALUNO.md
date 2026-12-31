@@ -1,4 +1,4 @@
-# Os assuntos, por aluno: quem já falou e quem falta (31/12/2026 ~16h14)
+# Os assuntos, por aluno: quem já falou e quem falta (31/12/2026 ~16h26)
 
 Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 69 alunos com DM. **"Já falou" = tocou no assunto, não que respondeu tudo:** o que cada um disse está no "O QUE FALTA, POR ASSUNTO" do `COMUNIDADE-E-ESTRATEGIA.md` e na ficha da pessoa. Uma pergunta por volta. **Quem está com "(já falou no Discord ou no grupo)" não respondeu na DM, mas o trecho está na ficha: ler antes de perguntar.**
 
@@ -10,7 +10,7 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 | 3º do foco · 16. o Avatar 3 do HeyGen | 29 | 40 |
 | 4º do foco · 9b. o texto do comentário fixado | 7 | 62 |
 | 5º do foco · 18. os países da Página do Face | 11 | 58 |
-| ★ 9. a legenda do post no Insta e no Face | 15 | 54 |
+| ★ 9. a legenda do post no Insta e no Face | 17 | 52 |
 | ★ 4. dinheiro na copy do Face | 24 | 45 |
 | ★ 14. a automação de DM | 34 | 35 |
 | ★ 13. o vídeo congruente: o cenário, a roupa e o formato ligados à copy | 44 | 25 |
@@ -50,8 +50,8 @@ Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 6
 **Faltam (58):** allan mayer, ane & clecia, bh scale, cardoso, cardoso.eth, carloscs, cassia y, castanho, davi lopes, diego lima, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi (já falou no Discord ou no grupo), evair, felps, gabriel, guilherme garbellotto, gustavintrem, isadora tolentino, jessica bento, joana, joao chubs, joao (sargento, joaozmp (já falou no Discord ou no grupo), kaike de lima, kassio nunes, khalil (já falou no Discord ou no grupo), lari, larissa vilaca, lito.miguelito (já falou no Discord ou no grupo), livia, lucas dusi, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcos costa, mary, matheus baffa, mattias, maycon douglas, raissa cedro, ricardo junior, ricardo santana, th (já falou no Discord ou no grupo), th [mvm] (já falou no Discord ou no grupo), thaisfrias, thales, thales cruz, thiago, victor rhea, vinicius almeida, vinicius b (já falou no Discord ou no grupo), vitor kretzer (já falou no Discord ou no grupo), wendell, wendell vieira, yago huann.
 
 ## ★ 9. a legenda do post no Insta e no Face (vazia, texto com CTA, hashtags)
-**Já falaram (15):** ane & clecia, briza, caio1094, diego lima, isadora tolentino, joao chubs, joaozmp, livia, marcos costa, matheus baffa, maycon douglas, thales, thales cruz, victor rhea, yago huann.
-**Faltam (54):** adao gomes, allan mayer, baran, bh scale, cardoso, cardoso.eth, carloscs, cassia y, castanho, chefinho, davi lopes, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, felps, gabriel, guilherme garbellotto, gustavintrem, herick, jessica bento, joana, joao, joao (sargento, kaike de lima, kassio nunes, khalil, lari, larissa vilaca, lito.miguelito, lucas dusi, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcelo, marcus, mary, mattias, pedro, pedro ferraz, raissa cedro (já falou no Discord ou no grupo), ricardo junior, ricardo santana, th, th [mvm], thaisfrias, thiago, vinicius almeida, vinicius b (já falou no Discord ou no grupo), vitor kretzer, wendell, wendell vieira.
+**Já falaram (17):** ane & clecia, briza, caio1094, diego lima, isadora tolentino, joao chubs, joaozmp, livia, marcos costa, matheus baffa, maycon douglas, pedro, pedro ferraz, thales, thales cruz, victor rhea, yago huann.
+**Faltam (52):** adao gomes, allan mayer, baran, bh scale, cardoso, cardoso.eth, carloscs, cassia y, castanho, chefinho, davi lopes, dudu moletta, dudupm, eduarda fernandes, eduarda kelly, eduardo pinaffi, evair, felps, gabriel, guilherme garbellotto, gustavintrem, herick, jessica bento, joana, joao, joao (sargento, kaike de lima, kassio nunes, khalil, lari, larissa vilaca, lito.miguelito, lucas dusi, lucas guitel, lucas mascarenhas, maraisa pinheiro, marcelo, marcus, mary, mattias, raissa cedro (já falou no Discord ou no grupo), ricardo junior, ricardo santana, th, th [mvm], thaisfrias, thiago, vinicius almeida, vinicius b (já falou no Discord ou no grupo), vitor kretzer, wendell, wendell vieira.
 
 ## ★ 4. dinheiro na copy do Face (deixam a promessa de dinheiro igual ao viral ou tiram? já tomaram restrição por isso?)
 **Já falaram (24):** ane & clecia, bh scale, caio1094, castanho, chefinho, diego lima, guilherme garbellotto, isadora tolentino, larissa vilaca, livia, lucas dusi, lucas guitel, maraisa pinheiro, marcos costa, marcus, mattias, maycon douglas, pedro, raissa cedro, thaisfrias, thales cruz, thiago, vinicius b, yago huann.

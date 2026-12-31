@@ -1952,7 +1952,8 @@ Relatos (regra 1.9: cada um é 1 pessoa; vale o que se repete em muitos). As fon
 - **A Ane & Clécia (DM, 28/12 20h47, vista em 30/12/2026 ~18h30; relato de 1 dupla; o ★ 16):** no Avatar 3, a fala em cenas de "no máximo 30 segundos", "o único truque que conheço pra ele ficar menos ruim"; a voz, "uma do eleven labs que combine com tua avatar, aí clona essa voz no heygen"; citam as prévias gratuitas para economizar.
 - **O Allan Mayer (DM, 29/12 01h41, vista em 30/12/2026 ~18h35; relato de 1 pessoa; o ★ 16 e o 11):** "aqui uso 100% heygen, mas o plano ilimitado / da pra gerar uns 150 videos por dia".
 - **O marcos costa (DM, 29/12 08h24, vista em 30/12/2026 ~18h38; relato de 1 pessoa; os ★ 12, 16 e 2n):** "vou começar a subir facebook agora"; usava o Avatar 3 e hoje usa o Muse, "tenho bastante conta / ai da pra usar legal"; o gancho mudou ("estou fazendo mais gancho falado / mudo": qual dos dois, não ficou claro).
-- **Quadro em dia com o CONTATOS: 734 entradas com fala da pessoa** (desde 22/12/2026, só as seções que trazem a fala da pessoa, pelo conteúdo; até então, RECEBIDO, SUGERIDO ou ENVIADO; o marcador do `conferir_volta.py`: com mais entradas no CONTATOS que isso, a volta trava até o quadro ser posto em dia).
+- **O Pedro Ferraz (WhatsApp, 30/12 04h53, vista em 31/12/2026 ~16h23; relato de 1 pessoa; os ★ 15, 7 e 9):** vai passar a Página para um perfil comprado só para isso, longe das outras operações dele, "Mas vou ficar mais no insta"; copiar a roupa e o cenário iguais "rola também"; a legenda, "pequena e as vezes hashtag".
+- **Quadro em dia com o CONTATOS: 735 entradas com fala da pessoa** (desde 22/12/2026, só as seções que trazem a fala da pessoa, pelo conteúdo; até então, RECEBIDO, SUGERIDO ou ENVIADO; o marcador do `conferir_volta.py`: com mais entradas no CONTATOS que isso, a volta trava até o quadro ser posto em dia).
 - **Para a Nora (o que pesa, nada muda sem o aluno):** o dinheiro na copy do Face (a pendência de 16/12); o hook da tesoura (o T1, 100% aos 3 s) na frente da Família no céu; o clique pelo comentário fixado (3 relatos) contra o story (1); o volume de 4 por dia, já decidido (16/12).
 
 ### A LEGENDA DO POST E O COMENTÁRIO FIXADO, POR ALUNO (feito em 25/12/2026 ~03h48; ★; a `ficha_aluno.py` lê esta tabela)
@@ -1960,6 +1961,7 @@ O aluno: "um dos assuntos importantes/prioritarios com os alunos, era saber o qu
 
 | Quem | A legenda do post | O comentário fixado | De onde veio |
 |---|---|---|---|
+| **Pedro Ferraz** | um texto curto e, às vezes, hashtag ("Um legenda pequena e as vezes hashtag") | em aberto | WhatsApp, 30/12 04h53 |
 | **Yago Huann** | vazia ("deixe vazio") | em aberto | WhatsApp, 29/12 14h51 |
 | **Isadora Tolentino** | texto, CTA e hashtags ("coloco texto e cta + #") | no Face: "👉🏼 Didn't get it? Your message starts here: [link fixo]" | DM, 23/12 17h19 e 16h24 |
 | **Thales Cruz** | com texto e hashtag na conta nova, a que vendeu; vazia nas outras 2 ("vale o teste") | põe o link no Face desde dezembro, "Deu bom sim"; o texto, em aberto | DM, 22/12 23h47 e 23/12 00h15 |

@@ -17583,3 +17583,24 @@ a minha pagina ta nos paises do tier 1 e 2
 na tua vc vai deixar só tier 1 ou aberta pra todos?
 ```
 - **Próximas perguntas, na DM:** se vai usar os mesmos vídeos do Insta no Face; o texto do fixado (o 9b); se liga a DM automática (o ★ 17); se a copy de signo promete dinheiro ou amor.
+
+## RECEBIDO (31/12/2026 ~16h23; Pedro Ferraz, pelo WhatsApp, as respostas de 30/12 04h53, em 3 prints do aluno, `MATERIAIS-DMS-COLADAS/2026-12-31-pedro-ferraz-wpp.txt`)
+- **Enviado (30/12 01h54):** igual ao sugerido (o outro perfil para a DM; copiar a roupa e o cenário iguais; a legenda do post).
+- **Recebido (04h53, à Página, se vai para o outro perfil; relato de 1 pessoa, regra 1.9; o ★ 15):** "**Vou passar a página pro outro perfil novo / Mas vou ficar mais no insta**".
+- **Recebido (04h53, a copiar a roupa e o cenário iguais; o ★ 7):** "**Rola também**".
+- **Recebido (04h53, à legenda do post; o ★ 9):** "**Um legenda pequena e as vezes hashtag**". Não disse se é igual no Insta e no Face.
+- **O que fica:** **vai tirar a Página do perfil das outras operações e ficar mais no Insta; na legenda, um texto curto e, às vezes, hashtag.**
+
+## SUGERIDO (31/12/2026 ~16h25; WhatsApp ao Pedro Ferraz, a volta às de 30/12 04h53 (36 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 6 linhas; ao foco no Insta, a queda de hoje, 31/12, e se vende melhor lá; à legenda, que a da Nora é igual, curta; e o foco, o Avatar 3 (o ★ 16), que o aluno vai precisar para os 5 avatares: em 27/12 ele só disse que usa o 4; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> Mas vou ficar mais no insta
+salve irmao, desculpa a demora kkk
+boa, hj meu face caiu dnv com o insta pessoal junto
+mas pq mais no insta, ta vendendo melhor la?
+>> Um legenda pequena e as vezes hashtag
+boa, aqui é assim tb
+pra rodar os 5 avatar vou ter que ir de avatar 3, gasta menos
+vc chegou a testar ele ou foi direto pro 4?
+```
+- **Próximas perguntas, na DM:** o que faz depois que um vídeo dá bom (o 19; no grupo, 22/12: "Modelar o vídeo que deu bom pra pegar outros angulos"); o HeyGen ligado no Claude (Discord, 16/12 22h10: "Conecta via mcp no claude/gtp e é sucesso"); se fixa algum comentário no Insta (o 9b).
