@@ -327,6 +327,15 @@ LINK
 
 (Entregue de novo em 31/12/2026 ~00h35: "Nothing yes", às 20h33 de 30/12, à DM automática da "222" com o texto dos selos, que saiu entre 25/12 e as ~10h46 de 28/12; mais 1 pessoa em que o link não abre, a somar ao ticket da Appyon. E em 31/12/2026 ~00h36, outra: "Yes", às 20h46 de 30/12, à "222" com o texto novo.)
 
+**1b. Recebeu o link e disse que não entende de tecnologia, que tem medo de errar ("I am not a IT person"; sugerida em 31/12/2026 ~11h52):** o passo a passo, pelas telas do quiz (`MATERIAIS-FUNIL-TAROT-MANIFEST-24-12/LEIA.md`).
+Hi [nome] 💜 You haven't missed anything, and you can't get this wrong. It's just 4 little steps:
+1. Tap the blue link below
+2. Tap any 3 cards you like
+3. Answer 3 short questions
+4. Watch the video
+LINK
+Take your time. If you get stuck, tell me what you see on the screen and I'll help you. It's free to watch, and the paid reading at the end is totally optional ✨
+
 **2. Não abre, 2ª tentativa (o Wi-Fi bloqueando):**
 Thank you for showing me 💜 I think it's the Wi-Fi blocking the page, not your phone.
 If you have mobile data, turn the Wi-Fi off for a minute and tap the link again 👇
