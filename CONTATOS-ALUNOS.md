@@ -17654,7 +17654,7 @@ e o passo a passo do avatar 4, consegue mandar agr?
 - **Recebido (16h37, o motivo da Página, em print, e o que vai fazer; relato de 1 pessoa, regra 1.9; o ★ 15):** o aviso do Facebook, "**Suspendemos sua Página. Isso ocorreu porque Prosperidad Cards vai contra nossos Padrões da Comunidade.**", e "**só que tem uma parte la que eles falam, que restauraram a pagina, mas nao consigo por story mas, acho que foi de F, nem vou ficar perdendo tempo nisso ai.**"
 - **O que fica:** **a Página dele foi suspensa pelos Padrões da Comunidade; diz que voltou, mas não deixa pôr story, e ele largou.** O nome dela fala de prosperidade, e os ganchos mostram dinheiro (dedução minha, sem prova de que foi isso).
 
-## SUGERIDO (31/12/2026 ~16h39; DM ao Marcelo (marcelomasters), a volta às de 31/12 16h34 e 16h37 (minutos, ao vivo), no lugar da de ~16h38; conta como enviada, o 2r)
+## NÃO ENVIADA (31/12/2026 ~16h39; DM ao Marcelo (marcelomasters), a volta às de 31/12 16h34 e 16h37; o aluno, 31/12/2026 ~16h41: "Ele tá respondendo ainda. Quando ele mandar tudo, eu te mando os prints, mas eu não respondi nada ainda"; refazer com tudo o que ele mandar)
 - **Sugerido (2 mensagens, 4 linhas; à Página que ele largou, as 5 quedas desde sexta e se a DM automática estava ligada nela (o ★ 17); ao YouTube, contar depois; e o passo a passo do Avatar 4 (o ★ 16); saiu a linha da data da recomendação, porque ele desistiu da Página; o que é novo na conversa e o assunto lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
 ```
 >> acho que foi de F, nem vou ficar perdendo tempo nisso ai.
