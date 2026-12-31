@@ -503,6 +503,15 @@ https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_so
 
 If not, just tell me what shows up on your screen 💜
 
+**10e. Diz que já abriu e fecha a conversa ("Yes I did, like I said the seed is planted x"; sugerida em 31/12/2026 ~00h39; é a pessoa da 10d):** às 14h29 de 30/12 o link não abria para ela, e às 21h33 ela disse que abriu; como conseguiu, não contou. Não cobra a compra; lembra só do fim do vídeo.
+I love that, [nome] 🌱 I'm so glad it opened for you.
+
+The most important part comes at the very end of the video. If you stopped before that, you can open it again here 👇
+
+LINK
+
+I wish you a beautiful 2027 ✨
+
 **11. Fala em morrer ou em não querer viver (sem link, sem venda; é a mais urgente):**
 I saw your comment, and I'm really glad you wrote it. I'm so sorry you're in this much pain.
 If you are in danger right now, please call 911 (999 in the UK, 000 in Australia, 111 in New Zealand).
