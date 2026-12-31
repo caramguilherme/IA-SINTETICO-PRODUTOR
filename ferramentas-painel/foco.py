@@ -7,7 +7,7 @@ import re
 
 # (posição, os números do assunto na ficha, o nome curto, a pista na pergunta que NÓS fazemos)
 FOCO = [
-    (1, ('15', '17'), 'a Página de pé, mesmo com a DM ligada', r'\bcai(u|ram|r)?\b|\bderrub\w*|\bsuspen\w*|restri[cç]\w*|de pe\b|so de adm|outro perfil|qual motivo|\bpagina\b.{0,40}(perfil pessoal|voltou|segue)|rotulo|automa\w*|\bdms?\b.{0,40}(ligad|muda|igual|por dia)'),
+    (1, ('15', '17'), 'a Página de pé, mesmo com a DM ligada', r'\bcai(u|ram|r)?\b|\bderrub\w*|\bsuspen\w*|restri[cç]\w*|de pe\b|so de adm|outro perfil|\bmotivo\b|recomendac\w*|status da pagina|\bpagina\b.{0,40}(perfil pessoal|voltou|segue)|rotulo|automa\w*|\bdms?\b.{0,40}(ligad|muda|igual|por dia)'),
     (2, ('19',), 'o que fazem depois que um vídeo estoura', r'\brepet\w*|\brepit\w*|\breplic\w*|\brepost\w*|\bespelh\w*|\bregrav\w*|(viraliz|estour|bomb|deu bom|da bom|deu certo|foi bem)\w*.{0,70}(faz|posta|troca|muda|depois|dps|dnv|de novo|msm|mesm)|msm (gancho|copy|video)|mesm[ao] (gancho|copy|video)'),
     (3, ('16',), 'o Avatar 3 do HeyGen', r'heygen|avatar ?(3|4|5|6|iii|iv)\b|\bno (3|4)\b'),
     (4, ('9b',), 'o texto do comentário fixado', r'fixad|fixa\b|fixar'),

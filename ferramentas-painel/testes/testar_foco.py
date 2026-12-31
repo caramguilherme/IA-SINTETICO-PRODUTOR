@@ -14,7 +14,7 @@ def ok(nome, c):
 
 
 # as perguntas de verdade das voltas de 30/12: em que ponto do foco cada uma toca
-for q, p in (('na tua vc deixa só o tier 1 ou os 2?', 5), ('na tua vc vai deixar só tier 1 ou aberta pra todos?', 5), ('na tua apareceu qual motivo?', 1),
+for q, p in (('na tua vc deixa só o tier 1 ou os 2?', 5), ('na tua vc vai deixar só tier 1 ou aberta pra todos?', 5), ('na tua apareceu qual motivo?', 1), ('la aparece o motivo, oq ta escrito na tua?', 1),
              ('aqui é a da meta tb, ja deu restriçao na tua por causa dela?', 1), ('vc faz igual ele ensina, um perfil só de adm e outro pra postar?', 1),
              ('e faz mais 2 com o msm gancho, ainda faz assim?', 2), ('qnd um video estoura, vc posta ele dnv igual ou muda algo?', 2), ('vc espelha ele ou grava outro?', 2),
              ('e vcs, com o avatar 3 ja voltaram a vender bem?', 3), ('qnd vc saiu do avatar 3 pro 4 ou 6, a venda mudou ou foi igual?', 3), ('oq vc escreve no comentario fixado?', 4)):
