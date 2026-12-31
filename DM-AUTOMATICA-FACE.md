@@ -325,7 +325,7 @@ Hi [nome] 💜 The page doesn't load on some phones.
 If you have another phone, a tablet or a computer, open this link there. Your message will be waiting ✨
 LINK
 
-(Entregue de novo em 31/12/2026 ~00h35: "Nothing yes", às 20h33 de 30/12, à DM automática da "222" com o texto dos selos, que saiu entre 25/12 e as ~10h46 de 28/12; mais 1 pessoa em que o link não abre, a somar ao ticket da Appyon.)
+(Entregue de novo em 31/12/2026 ~00h35: "Nothing yes", às 20h33 de 30/12, à DM automática da "222" com o texto dos selos, que saiu entre 25/12 e as ~10h46 de 28/12; mais 1 pessoa em que o link não abre, a somar ao ticket da Appyon. E em 31/12/2026 ~00h36, outra: "Yes", às 20h46 de 30/12, à "222" com o texto novo.)
 
 **2. Não abre, 2ª tentativa (o Wi-Fi bloqueando):**
 Thank you for showing me 💜 I think it's the Wi-Fi blocking the page, not your phone.
