@@ -1,0 +1,48 @@
+{
+ "video": "viral.mp4",
+ "sha256": "459f1b313fda90b1c64ef58b67041ef2b8b95b5dba1d9d66feed5554c6df4d3c",
+ "duracao_s": 128.4,
+ "quadros_olhados": 153,
+ "quadros_medidos": 642,
+ "itens": {
+  "maos": "de 0 a 5,8 s a mão direita borrifa o perfume na sola do pé; de 5,9 s ao fim a esquerda fica aberta no joelho com o perfume e a direita na frente do peito, com o indicador levantado, balançando nas palavras fortes",
+  "olhar": "para a câmera de 5,9 s ao fim; só pisca",
+  "rosto": "simpática e segura, meio sorriso, a sobrancelha sobe nas palavras fortes, de 5,9 s ao fim",
+  "cabeca": "balança e inclina um pouco o vídeo todo, sem chegar perto",
+  "corpo": "sentada na cadeira de balanço, um pouco inclinada para a frente, sem mudar, de 5,9 s ao fim",
+  "objetos": "o vidro redondo de perfume vermelho na mão o vídeo todo; a imagem de Guadalupe, os vasos e a cadeira parados",
+  "camera": "parada o vídeo todo; a cada ~5 s um corte com zoom leve, para dentro ou para fora",
+  "lugar": "a mesma varanda de tábuas amarelas, grade branca e árvores, luz do dia, o vídeo todo",
+  "roupa": "suéter azul-petróleo canelado de gola V, manga abaixo do cotovelo, calça jeans azul-escura, turbante da bandeira dos EUA e argolas finas, o vídeo todo",
+  "tela": "222 à esquerda e 333 à direita de 5,9 s ao fim; legenda branca no meio o vídeo todo; seta vermelha embaixo à esquerda de 124 s ao fim"
+ },
+ "eventos": {
+  "1.8": "a mão com o perfume se mexe para a 1ª borrifada na sola e afasta",
+  "3.4": "a 2ª borrifada, a névoa na sola do pé",
+  "5.8": "o corte do pé para ela sentada, com um clarão branco como névoa",
+  "27": "a mão direita sobe e desce no 'viernes'",
+  "36.6": "corte com zoom, e a mão direita sobe no 'Todo lo que'",
+  "39.8": "o corpo e a cabeça balançam no 'llega antes de'",
+  "78.2": "o corpo balança no 'lista', e a mão direita segue levantada",
+  "91.2": "a mão direita sobe no 'confianza', antes do corte",
+  "94.2": "a cabeça e a mão mexem no 'para que yo'",
+  "97.8": "o corpo se inclina e o perfume mexe junto, no 'mañana a las 11:11'",
+  "98.6": "a mão direita sobe no '11:11', e o corpo volta",
+  "115": "a mão direita sobe no 'se te escapa', antes do corte"
+ },
+ "visual": "Every take: she sits in the same dark wooden rocking chair on the same porch as in the first image, leaning slightly forward and facing the camera. Her left hand rests open on her knee, palm up, at the bottom left of the frame, holding the round red perfume bottle with the gold spray top, and keeps it still in the same place the whole time. Her right hand stays in front of her with the index finger raised, and it bounces a little on the strong words and comes back to the same place. She looks straight into the camera the whole time, warm and confident, with a small smile, like a friend telling a secret, and her eyebrows rise on the important words. Her head nods and tilts a little as she talks, and she blinks naturally. She wears the same teal ribbed V-neck sweater with the sleeves pulled up below the elbows, dark blue jeans, the same American flag head wrap and thin hoop earrings. The small Our Lady of Guadalupe statue on the wooden side table on the right and the red flowers in clay pots on the white railing on the left stay still. Same soft daylight, same yellow wooden wall and same trees behind her. The camera does not move. No text, cards, candles, phone or any other object appears.",
+ "visual_marca": "cfe4c3d0aed3d2122c7a50ab6e76f04ef818e140c26196949d52c71e9be740b7",
+ "frases": {
+  "Every take: she sits in the same dark wooden rocking chair on the same porch as in the first image, leaning slightly forward and facing the camera.": "igual: corpo, sentada na mesma cadeira e no mesmo lugar",
+  "Her left hand rests open on her knee, palm up, at the bottom left of the frame, holding the round red perfume bottle with the gold spray top, and keeps it still in the same place the whole time.": "igual: maos, a esquerda com o perfume no joelho",
+  "Her right hand stays in front of her with the index finger raised, and it bounces a little on the strong words and comes back to the same place.": "igual: maos, a direita com o indicador levantado",
+  "She looks straight into the camera the whole time, warm and confident, with a small smile, like a friend telling a secret, and her eyebrows rise on the important words.": "igual: olhar na câmera e rosto simpático",
+  "Her head nods and tilts a little as she talks, and she blinks naturally.": "igual: cabeca, balança e ela pisca",
+  "She wears the same teal ribbed V-neck sweater with the sleeves pulled up below the elbows, dark blue jeans, the same American flag head wrap and thin hoop earrings.": "igual: roupa, peça por peça",
+  "The small Our Lady of Guadalupe statue on the wooden side table on the right and the red flowers in clay pots on the white railing on the left stay still.": "igual: objetos parados da varanda",
+  "Same soft daylight, same yellow wooden wall and same trees behind her.": "igual: lugar e luz do dia",
+  "The camera does not move.": "igual: camera parada; o zoom dos cortes é da edição",
+  "No text, cards, candles, phone or any other object appears.": "de propósito: os números, a legenda e a seta entram na edição, e não no Muse"
+ },
+ "quando": 1798761304.292462
+}
