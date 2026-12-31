@@ -13,6 +13,16 @@ FOCO = [
     (4, ('9b',), 'o texto do comentário fixado', r'fixad|fixa\b|fixar'),
     (5, ('18',), 'os países da Página', r'\btiers?\b|\bpais(es)?\b|mundo todo|aberta (pra|para) todos'),
 ]
+# Os macetes do Avatar 3 (31/12/2026 ~16h21; o aluno: "pra escalar vou precisar usar ele, e ai a qualidade tem que ser ok, entao temos que aprender os
+# macetes. Se corta em 30s, se faz o video todo, prompts, etc"). O "já tocou" do 16 não basta: com quem usa o HeyGen, a ficha diz quais ela já contou.
+MACETES = [
+    ('corta a fala em partes ou roda o vídeo inteiro', r'\b(20|25|30) ?s(eg\w*)?\b|(quebr|divid|cort)\w*.{0,40}(fala|audio|parte|cena|take|video)|(cenas?|partes?|takes?) de|(fala|video|texto) (inteir|tod|diret)\w*|direto|repet\w*.{0,30}movimento|movimento.{0,30}repet'),
+    ('o prompt e o jeito da foto (boca, distância, mãos)', r'\bprompt|\bboca\b|\bmaos?\b|\bangulo|foto (base|boa)|(imagem|foto).{0,50}(perto|longe|realis|contraste|elemento|qualidade|flow|iphone)|poucos elementos'),
+    ('a voz (do HeyGen, do ElevenLabs ou clonada)', r'\bvoz(es)?\b|eleven|clon\w*'),
+    ('a qualidade do arquivo (4k, melhorar no CapCut ou no Claude)', r'\b4 ?k\b|1080|720|aprimor|upscal|exporta'),
+    ('quanto gasta e quantos faz por dia', r'credito|(videos|vids) por dia|\bplano\b|limite'),
+    ('se vende e quantas views faz', r'\bvend\w*|\bviews?\b|viraliz'),
+]
 NUMEROS = tuple(n for _, ns, _, _ in FOCO for n in ns)
 
 
@@ -24,6 +34,15 @@ def posicao(num):
 def no_foco(pergunta_norm):
     """Os itens do foco em que a pergunta (já sem acento, em minúsculas) toca."""
     return [p for p, _, _, pad in FOCO if re.search(pad, pergunta_norm)]
+
+
+def macetes(linhas_norm):
+    """([os que ela já contou], [os que faltam]) do Avatar 3, nas linhas dela que falam do HeyGen e nas 2 vizinhas; ([], []) se ela não usa."""
+    ids = [i for i, l in enumerate(linhas_norm) if re.search(r'hey ?gen|avatar ?(3|4|5|6|iii|iv)\b', l)]
+    if not ids: return [], []
+    perto = ' \n '.join(linhas_norm[i] for i in sorted({j for i in ids for j in range(max(0, i - 2), min(len(linhas_norm), i + 3))}))
+    ja = [n for n, pad in MACETES if re.search(pad, perto)]
+    return ja, [n for n, _ in MACETES if n not in ja]
 
 
 def faltando(linhas_da_ficha):

@@ -29,6 +29,10 @@ ok('volta sem pergunta: não é daqui (é o fechamento)', not foco.fora_do_foco(
 ok('ficha com o foco todo tocado: passa', not foco.fora_do_foco(['vc usa um prompt pronto?'], ['- ★ já tocou (1) · 15. a Página', '- ★ NADA AINDA (0) · 4. dinheiro']))
 ok('lê a linha de cima da pergunta', not foco.fora_do_foco(foco.com_a_linha_de_cima(['vc troca em todo video?'], 'boa irmao\ne o texto da tua dm automatica\nvc troca em todo video?'), FICHA))
 ok('a linha de cima fora do foco segue parando', len(foco.fora_do_foco(foco.com_a_linha_de_cima(['vc troca em todo video?'], 'boa irmao\ne o gancho visual\nvc troca em todo video?'), FICHA)) == 4)
+ja, fal = foco.macetes([F.norm(x) for x in ('oi mano', 'uso o avatar 3 no heygen', 'corto em partes de 30s pra nao repetir o movimento', 'a voz eu pego no elevenlabs')])
+ok('macetes: o que ela contou', [x.split(' ')[0] for x in ja] == ['corta', 'a'] and any('voz' in x for x in ja))
+ok('macetes: o que falta', len(fal) == 4 and any('prompt' in x for x in fal))
+ok('macetes: quem não usa o HeyGen não aparece', foco.macetes(['faço tudo no muse', 'a voz é do flow']) == ([], []))
 nums = {n.split('.', 1)[0] for n, _ in F.ASSUNTOS}
 ok('todo número do foco existe na ficha e é ★', all(n in nums and (n + '.') in F.PRIORIDADE for n in foco.NUMEROS))
 pad = next(p for n, p in F.ASSUNTOS if n.startswith('19.'))

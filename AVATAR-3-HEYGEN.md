@@ -2,6 +2,11 @@
 
 O aluno: "temos que descobrir os macetes do avatar 3, dicas pra uma qualidade boa, prompts que ajudam na qualidade, jeito da foto base, com a boca meio aberta ou fechada, etc. e tb a voz ne, se usa do heygen, sse precisa assinar algo". É o assunto prioritário 16 (o "O QUE FALTA" do `COMUNIDADE`; o 2h6 do `CONTATOS`). A resposta nova de cada aluno entra aqui, com o dia e o nome. Relato de 1 pessoa é relato de 1 pessoa (regra 1.9). Nenhum teste foi feito na Nora; o HeyGen não está assinado.
 
+**★ 31/12/2026 ~16h21, por que importa mais agora (o aluno):** "pra escalae vou precisar usar ele, e ai a qualidade tem que ser ok, entao temos que aprender os macetes. Se corta em 30s, se faz o video todo, prompts, etc". Com quem usa o HeyGen, é a 1ª pergunta (o 2h10 do `CONTATOS`).
+- **Cortar ou não:** **cortam** em até 30 s a Ane & Clécia, o Marcos Daniel e o Joao Paulo; **rodam inteiro** o briza, o Vitor Kretzer, o joao (Sargento), a Mary e o joaozmp. O joao vendia assim.
+- **O prompt:** o Avatar 3 não aceita prompt de movimento; o que conta é o da foto. **O texto exato de um prompt de foto que funcione no 3, ninguém contou ainda.** É a pergunta nº 1.
+- **O gasto do plano dele (conta minha):** 5 avatares × 4 por dia = 20 vídeos; com 2 min e 7 créditos por minuto, 280 créditos por dia, ~8.400 por mês; o plano de US$ 29 tem 600. Com a base em vídeo (4 por minuto), ~4.800.
+
 ## 1. O que ele é
 - **Só mexe a boca.** No menu "Mode" do site, ele se chama "Lip sync" (a ajuda oficial). A tela do HeyGen: "Avatar III: Aplica apenas a sincronização labial. Movimento e expressão não se adaptam ao seu roteiro" (o print do Juliano, #chat-appyon, 21/12 13h53). A ajuda oficial: "it loops your footage and applies lip sync".
 - **Repete o movimento depois de ~30 s** ("depois de 30 segundos, ele lupa até o vídeo, cara, eu não vejo problema", o Gustavo, aula 54, 0:57:30). Nos chats: os "bugzinho no olhar, nos gestos" (Clider Vinicius, 07 a 11/12), o "looping estranho" (Aline BSW).

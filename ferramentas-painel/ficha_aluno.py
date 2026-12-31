@@ -399,6 +399,9 @@ def main():
     # 31/12/2026 ~16h14: o foco de agora, na ordem, em cima da lista (o foco.py; o 2h10 do CONTATOS)
     falta_foco = foco.faltando(out[ini_4:])
     out.insert(ini_4, '**O FOCO AGORA, na ordem (perguntar destes primeiro, um por volta), o que falta com esta pessoa:** ' + ('; '.join(f'{p}º, {n}' for p, n in falta_foco) or 'nada, os 5 já tocados: ler o que ela disse antes de voltar neles') + '.\n')
+    ja_m, falta_m = foco.macetes(linhas)
+    if ja_m or falta_m:
+        out.insert(ini_4 + 1, '**O AVATAR 3 com esta pessoa (ela fala do HeyGen: esta pergunta vem primeiro, o 2h10):** já tocou em: ' + ('; '.join(ja_m) or 'nada') + '. **Falta:** ' + ('; '.join(falta_m) or 'nada: ler as falas dela e aprofundar') + '.\n')
     i = com.find('O QUE FALTA, POR ASSUNTO')
     if i >= 0:
         P('\nNo "O QUE FALTA, POR ASSUNTO" do COMUNIDADE, as linhas com a pessoa:')
