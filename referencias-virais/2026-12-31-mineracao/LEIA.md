@@ -20,4 +20,9 @@
 
 **O `05-inicio` e o `06` (31/12/2026 ~20h18):** conferidos; já são 150 dos 160 perfis, 104 Reels em destaque, nenhum repetido. Entraram no parcial o @danihaywoodmanifestation e o @deannamason__ (2), no lugar do @midnight.tarot1, da @maya.astor e do @soymercedes.rodriguez. **Falta só o 07, com 10 perfis.**
 
+**Os 7 chegaram (31/12/2026 ~20h25):** os 160 perfis da lista, nenhum a mais nem repetido; 105 Reels em destaque em 67 perfis, 92 sem destaque e 1 que não abre (mila.manifests). A extensão avisou de um possível erro em 4 perfis (serenavalencaeu, niloseffo, giovanna.visnardi, pagetkagy: o ícone de "Produtos" contado como fixado), reabriu os 4 e **estavam certos**.
+**A lista:** `RESULTADO-FINAL.md` (a régua inteira) e `PARA-BAIXAR.tsv` (os 15 e 2 a mais). Nenhum dos 15 estava numa mineração anterior.
+**Os 2 a mais, meus (fora da régua), o 16 (@deniseb.tarot, 1,2 mi) e o 17 (@sherryp.selara, 897 mil):** a legenda dos 2 é a mesma cena, a câmera às 3h33 da manhã com o sal; em 26/12 ela já estava em 2 contas (a @danihaywoodmanifestation, 326 mil, e a @sherryp.selara). A régua os deixou de fora por ter 1 número forte só (os comentários no 16) ou nenhum (o 17).
+**★ Os vídeos, eu mesmo baixei:** o Instagram voltou a entregar o Reel sem login pela página de incorporar; faltavam 3 endereços, que o aluno liberou no ambiente. Os 17 em 7 s. A ferramenta: `ferramentas-painel/mineracao/baixar_reels.py`. O aluno: "Que delicia vc conseguir baixar os reels ai. Muito melhor e menos trabalho pra mim".
+
 **Para que serve agora:** a copy do próximo vídeo. O Muse volta em 31/12, ~20h (27 vagas); a última mineração era de 26/12, com mais de 3 dias.

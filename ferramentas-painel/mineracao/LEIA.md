@@ -65,6 +65,10 @@ O aluno: "salva esse prompt, que depois eu vou te mandar todos os perfis que eu 
 ### A conversa da extensão que some (31/12/2026 ~20h04)
 A barra nova da extensão é uma sessão do Cowork, e a conversa fica no histórico da conta: dá para abrir de novo no claude.ai, no aplicativo do computador ou no celular (https://claude.com/changelog/chrome-side-panel-is-cowork; só pelo resumo da busca; no plano Pro, ainda chegando aos poucos). Na barra antiga ("classic"), há relatos de que não salva. **Baixar cada `mineracao-lote-NN.md` assim que ele sai.** Para parar e continuar: `referencias-virais/2026-12-31-mineracao/prompts/PROMPT-PARAR.md` e `PROMPT-CONTINUAR.md`.
 
+### ★ Os Reels, eu baixo (31/12/2026 ~20h25): o aluno não baixa mais nada pelo SnapInsta
+`python3 -I ferramentas-painel/mineracao/baixar_reels.py referencias-virais/<data>-mineracao/PARA-BAIXAR.tsv <pasta>` e depois o `minerar.py <pasta> …` (aceita a pasta daqui no lugar do Drive). Sem login: lê a página pública de incorporar. Testado com 17 (7 s). "BLOQUEADO <endereço>" = outro endereço do Instagram: pedir a liberação (`update_environment`). "SEM VIDEO" = só o aluno. Entre 06/11 e 31/12 isso não funcionava ("o Insta não entrega reel sem login para este servidor"); se parar de novo, o SnapInsta segue de reserva.
+**A ordem da mineração, desde então:** ele exporta e roda a extensão; o resto é meu.
+
 ### O prompt único (24/12/2026 ~11h39)
 O aluno: "vai ser um prompt só, com todos os perfis. pode ser? pq ai nao preciso ficar enviando varios prompts, de varios lotes". É o jeito de hoje; os lotes ficam como reserva (saem iguais aos de antes, conferidos byte a byte).
 1. `python3 -I ferramentas-painel/mineracao/montar_lista.py <following.json> referencias-virais/<a última>-mineracao referencias-virais/<data>-mineracao <dd/mm>` (24/12/2026): faz o `perfis-seguidos.txt` sem as contas pessoais, as 3 do curso e as que não abriram na última vez; acha quem trocou de nome, pela hora em que o aluno seguiu, e leva o histórico junto; põe quem já deu vídeo primeiro e os fracos no fim. O `following.json` inteiro não vai para o git (tem as contas pessoais);

@@ -13,16 +13,19 @@ Uso (rodar com python3 -I; os arquivos baixados ficam fora do repositório):
   (sem ela, o mapa fica em TRABALHO/som/ e a DATA é a de hoje: copiar o mapa para a pasta da mineração depois).
 
 - PASTA_ID: o id da pasta do Drive (a parte depois de /folders/).
+  Desde 31/12/2026, também uma pasta daqui, com os vídeos do baixar_reels.py.
 - TRABALHO: uma pasta no scratchpad (os vídeos leves, os .wav, os .json e as folhas).
 - REGISTRO.tsv: o registro do repositório (n, id do Drive, nome do arquivo, lote). Quem já está
   nele não é baixado de novo; os novos continuam a numeração (m59, m60…).
 """
-import sys, os, re, html, json, subprocess, datetime
+import sys, os, re, html, json, subprocess, datetime, shutil
 
 def sh(args, **kw):
     return subprocess.run(args, capture_output=True, text=True, **kw)
 
 def listar(pasta):
+    if os.path.isdir(pasta):  # 31/12/2026: os vídeos já baixados pelo baixar_reels.py, numa pasta daqui
+        return [(os.path.join(os.path.abspath(pasta), a), a) for a in sorted(os.listdir(pasta)) if a.endswith('.mp4')]
     r = sh(['curl', '-sS', '-L', f'https://drive.google.com/embeddedfolderview?id={pasta}'])
     ents = re.findall(r'id="entry-([A-Za-z0-9_-]+)".*?flip-entry-title">([^<]*)', r.stdout, re.S)
     return [(i, html.unescape(t)) for i, t in ents]
@@ -39,7 +42,9 @@ def do_aluno(novos, usados):
 
 def baixar(i, n, w):
     v = os.path.join(w, f'_m{n}.mp4')
-    for _ in range(3):
+    if os.path.isfile(i):
+        shutil.copy(i, v)
+    for _ in range(0 if os.path.isfile(i) else 3):
         if sh(['curl', '-sS', '-L', '-o', v, f'https://drive.usercontent.google.com/download?id={i}&export=download&confirm=t']).returncode == 0:
             break
     sh(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', v, '-vn', '-ac', '1', '-ar', '16000', os.path.join(w, f'm{n}.wav')])
@@ -134,7 +139,7 @@ def main():
     lote = datetime.datetime.now(ZoneInfo('America/Sao_Paulo')).strftime('%d/%m %H:%M')
     novos = []
     for i, nome in listar(pasta):
-        if i not in feitos:
+        if i not in feitos and nome not in feitos:
             novos.append((f'{prox:02d}', i, nome)); prox += 1
     novos = do_aluno(novos, [p[0] for p in feitos.values()])
     print(len(novos), 'novos', flush=True)
@@ -155,7 +160,7 @@ def main():
         if novo_reg:
             f.write('n\tid_drive\tarquivo\tlote\tduracao_s\n')
         for n, i, nome in novos:
-            f.write(f'{n}\t{i}\t{nome}\t{lote}\t{durs[n]:.0f}\n')
+            f.write(f'{n}\t{i if not os.path.isfile(i) else nome}\t{nome}\t{lote}\t{durs[n]:.0f}\n')
     print('FIM', flush=True)
 
 if __name__ == '__main__':
