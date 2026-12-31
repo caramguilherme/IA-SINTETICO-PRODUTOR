@@ -9,7 +9,7 @@ pedido: Pode continuar a tarefa de ond || FIM
 doc: Pode continuar a tarefa de onde você parou, nesta mesma conversa.
 doc: 1. Comece pelo primeiro perfil da lista que ainda não está em nenhum arquivo entregue. Não repita os que já foram.
 doc: 2. As regras são as mesmas do começo: só leitura, um perfil por vez com pausa, e só os destaques que mostrarem horas ou 1 dia.
-doc: 3. O que falta do lote em que você parou vai num arquivo com "-fim" no fim (exemplo: mineracao-lote-05-fim.md). Os lotes seguintes seguem iguais: um arquivo a cada 25 perfis, até o último perfil da lista.
+doc: 3. O que falta do lote em que você parou vai num arquivo com "-fim" no nome (exemplo: mineracao-lote-05-fim.md). Os lotes seguintes seguem iguais: um arquivo a cada 25 perfis, até o último perfil da lista.
 doc: 4. Se o Instagram mostrar "Tente novamente mais tarde", um aviso de atividade, um pedido de login ou de código, pare na hora, entregue o arquivo com o que já fez e diga em que perfil parou.
 doc: Comece agora.
 fonte: referencias-virais/2026-12-31-mineracao/prompts/PROMPT-UNICO.md
