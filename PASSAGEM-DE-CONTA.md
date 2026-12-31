@@ -2,17 +2,17 @@
 
 O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre na mesma branch. **Todo o conhecimento do projeto está no repositório** (`caramguilherme/ia-sintetico-produtor`, branch `claude/lucid-planck-zz5ob8`). Fora dele ficam só os Artifacts (o Hub de Copies e o dashboard), as conversas dos agentes e o ambiente do Claude Code, que são de cada conta.
 
-## 0-AGORA (30/12/2026 ~12h24, na tiklojinhadogui; ler esta primeiro)
+## 0-AGORA (31/12/2026 ~01h36, na tiklojinhadogui; ler esta primeiro)
 1. **A branch:** `git fetch origin claude/lucid-planck-zz5ob8` e `git merge --ff-only FETCH_HEAD`. O commit vai para a branch e para a `main` (a 1.16), com o envio autorizado sempre ("Enviar sempre", 24/12/2026 ~11h43): depois do commit, `python3 -I ferramentas-painel/trava_envio.py --ok-do-aluno "Enviar sempre"` e o push, sem perguntar e sem falar de repositório público ou privado.
 2. **Ler** (com trava: a 1ª resposta só sai com tudo lido; `python3 -I ferramentas-painel/lido_inteiro.py sessao` diz o que falta): o `CLAUDE.md`, este arquivo, o `PENDENCIAS-DO-ALUNO.md`, o `REGRAS-DA-NORA.md`, o "HOJE" do `FATOS`, o começo do `CONTATOS` e as 2 últimas entradas do `COMUNIDADE`.
-3. **No ar:** o nora104 (a loteria, sem hook mudo), desde 29/12 às 21h06, no Insta e no Face; o story venceu ou vence às 21h03 de 30/12. Os números de cada vídeo estão na seção 1 do `CLAUDE.md`. **Nenhum vídeo em produção.**
-4. **O próximo passo:** as 24 h da loteria (30/12, 21h06), com a Biblioteca e o Tracker juntos, para fechar a conta da mensagem "222" nova (a régua está no fim do `METRICAS-NORA-LEIA.md`: ~25 cliques ou mais a cada 100 comentários, ela fica). Depois, o próximo vídeo: a minha recomendação é a copy do limão, pelo Muse, a partir de 31/12, ~20h (27 vagas; mais 23 em 01/01, ~15h); a copy nova pede uma mineração nova (a última é de 26/12).
+3. **No ar:** a loteria espelhada (o nora104-espelhado, com a caixa do topo nos 4 primeiros segundos), desde 31/12 às 01h15, no Insta e no Face, com o story novo nas 2 (vence na madrugada de 01/01/2027); e a loteria, desde 29/12 às 21h06 (67.243 views no Face em ~28 h). Os números de cada vídeo estão na seção 1 do `CLAUDE.md`. **Nenhum vídeo em produção.**
+4. **O próximo passo:** a Biblioteca do Face na manhã de 31/12 (~9h a 10h) e as 24 h da espelhada, às 01h15 de 01/01/2027, com os Insights: a % aos 3 s contra os 35,4% da loteria diz se a caixa do topo ajudou. Fazer o próximo story quando ele mandar esses números. Em 01/01, decidir com ele se a DM automática e os 20 países ficam (a D1b e a D1c da `FILA`). Depois, o próximo vídeo: a minha recomendação é a copy do limão, pelo Muse, a partir de 31/12, ~20h (27 vagas; mais 23 em 01/01, ~15h); a copy nova pede uma mineração nova (a última é de 26/12).
 5. **As 4 avatares novas** (com a Nora, 5): criar os Instas e as Páginas em 30/12, aquecer até 03/01/2027 e postar em todas em 04/01. Falta ele dizer quais. Nada de vídeo de aquecimento com a copy de venda ("nao", 30/12/2026 ~02h06).
 6. **O que ele já decidiu, e não é para voltar à pergunta:** a DM automática fica ligada; mandar mensagem à mão a quem comentou, parou (30/12/2026 ~11h26); o 2º administrador da Página, "Agora não"; os países das 4 Páginas novas, "nao sei"; nada pelo site do Flow, só pela ferramenta; sem hook mudo nas 2 redes, na loteria.
 7. **O que ele já aprovou na edição, para não mudar:** a legenda B, com cada palavra surgindo na hora em que é dita; o som do hook (`"som_do_hook": true`, `"estalo_mais": 5`, `"hook_db": -5`); a música a -15 dB; a seta que pula; a voz trocada pela da Nora do limão quando os clipes vêm do Flow (o `trocar_voz.py`); a amostra de 10 s antes do vídeo inteiro.
 8. **As pessoas do Face:** as respostas prontas no fim do `DM-AUTOMATICA-FACE.md`. **Os alunos:** o `ASSUNTOS-POR-ALUNO.md`, a ficha de cada um e as travas de "O jeito das conversas", abaixo. O que o briza pediu segredo está no `FATOS`, com a OBS.
 9. **As leituras:** a 51ª do Discord (os marcadores na seção 1 do `CLAUDE.md`; o prompt da 52ª já foi entregue) e a 9ª do grupo do WhatsApp (30/12, `MATERIAIS-GRUPO-WPP-APPYON/2026-12-30/`).
-10. **O Hub e o dashboard da tiklojinhadogui** estão iguais ao git em 30/12/2026. **Na contatocaram,** o Hub recebe tudo pelo `hub_troca.py` (abaixo), e o dashboard está parado no nora102: subir a planilha de novo.
+10. **O Hub e o dashboard da tiklojinhadogui** estão iguais ao git em 31/12/2026 ~01h36 ("TUDO IGUAL", 83 fichas). **Na contatocaram,** o Hub recebe tudo pelo `hub_troca.py` (abaixo), e o dashboard está parado no nora102: subir a planilha de novo.
 11. **O que cada conta tem de seu:** a chave da AssemblyAI (nas 2 já está salva; para trocar, o menu do ambiente → Edit → Network secrets, com o **Prefixo vazio**; o campo vem preenchido com "Bearer"). **O que fica só na máquina:** as fichas (a `ficha_aluno.py` refaz), as músicas (o `baixar.py` traz), os vídeos editados (ele tem os arquivos) e os originais do grupo do WhatsApp (têm telefone).
 
 ## O jeito das conversas (as regras inteiras no topo do `CONTATOS-ALUNOS.md`, os itens 2 a 2v)
@@ -37,7 +37,7 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 
 ## O prompt "Salva tudo", para mandar durante o dia (28/12/2026 ~01h18; o aluno: "quero um promtp pra smp mandar durante o dia, a cada 2/3 hrs, pra vc nunca esquecer de salvar as coisas no seu devido lugar")
 **Vale nas 2 contas. Quem recebe:** usar o `--desde` com a hora da linha abaixo, fazer só o que mudou, e trocar a hora no fim. Tela de app, extrato e volta que ele recusou não precisam entrar.
-**A última conferência geral (UTC, para o `--desde`):** 2026-12-28T04:18
+**A última conferência geral (UTC, para o `--desde`):** 2026-12-31T04:36
 ```
 Salva tudo. Olha a nossa conversa inteira desde a última vez que te mandei isto e confere se cada coisa está no lugar certo. Não confia na memória: roda o ferramentas-painel/conferir_passagem.py, relê as minhas mensagens uma por uma e abre os arquivos para ver se está lá mesmo.
 

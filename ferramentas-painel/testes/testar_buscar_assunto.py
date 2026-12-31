@@ -69,6 +69,10 @@ def copia_com(d, plantas):
     for x in os.listdir(B.RAIZ):
         if x not in ('.git', 'ferramentas-painel'):
             os.symlink(os.path.join(B.RAIZ, x), os.path.join(d, x))
+    # 31/12/2026: o conferir_volta.py soma 1 no marcador do quadro; pelo link, a soma caía no COMUNIDADE de verdade
+    c = os.path.join(d, 'COMUNIDADE-E-ESTRATEGIA.md')
+    if os.path.islink(c):
+        os.unlink(c); shutil.copy(os.path.join(B.RAIZ, 'COMUNIDADE-E-ESTRATEGIA.md'), c)
     os.makedirs(os.path.join(d, 'ferramentas-painel', 'fichas'))
     for x in os.listdir(os.path.join(B.RAIZ, 'ferramentas-painel')):
         if x.endswith('.py'):

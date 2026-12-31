@@ -386,6 +386,8 @@ If it doesn't open, copy the link and paste it in Chrome or Safari.
 **O ritmo à mão: ~10 por hora, 30 a 40 por dia, espaçadas, nunca 5 em 2 minutos** (o anotado em 12/11 no `FATOS`, Link e respostas; os números são do Clone, sem aula citada). **Erro meu em 28/12/2026:** eu disse "15 a 20 por hora", sem olhar o que já estava anotado. Não vai para quem está mal, falou em morrer, reclamou ou disse que não tem dinheiro.
 **Por que a automação manda várias por minuto e à mão não (28/12/2026 ~10h52, a pergunta do aluno):** a automação é a ferramenta do próprio Meta, feita para volume; à mão, o mesmo texto com link, várias vezes seguidas, parece robô. **A prova que temos é 1 relato:** o Lucas (04/12, 11h02), pelo que ele respondeu, mandando pelo Muse, e não à mão nem pela automação do Meta: "tomei block quando chegou em 30msg em menos de uma hora… só não deixou mais mandar mensagem… acho que tem um limite bem menor". O número 10 é margem minha e do Clone, sem fonte oficial. **O que pesa:** o bloqueio ("Confirme sua identidade para enviar mensagens", o da Nora em 25/12) para também a automação, que hoje atende mais da metade.
 
+(Entregue de novo em 31/12/2026 ~01h36: o comentário era só "Like", na loteria, à 0h56 de 31/12; o Face abriu a conversa sozinho e a automática não foi, porque "like" não está nas 30 palavras. O texto: "Hi [nome] 💜 I saw your comment ✨", a 2ª parte da "blessing" e o link. Se "like" aparecer mais vezes, contar antes de trocar uma palavra.)
+
 **6. Agradeceu:**
 You're so welcome, [nome] 💜
 Here it is again, in case you haven't opened it yet 👇

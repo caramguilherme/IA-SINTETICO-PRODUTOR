@@ -1937,6 +1937,18 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O começo mais rápido que temos anotado no Face:** nas leituras de até ~20 minutos, a maior era a do nora78 (78 views em ~18 min, 25/11); as outras, de 0 a 4. O espelhado das letras tinha 383 em ~2 h 25; o limão, mais de 2.000 em ~2 h.
 - **O que não dá para concluir:** a Página tinha ~150 seguidores antes de 25/12 e hoje tem 2,8 mil (o aluno, 31/12/2026 ~01h30), então o começo já sai mais alto. **O 1 comentário é de outra pessoa, "amen"** (o aluno; eu tinha dito que podia ser o fixado dele). Só vai para a planilha a leitura da manhã.
 
+## 31/12/2026 ~01h27, quantas views para cada comentário, nos 4 fortes do Face (a pergunta dele: "quantas visualizações para cada comentário"; os números de 31/12, ~01h10; anotado em 31/12/2026 ~01h36)
+| Vídeo | Views | Comentários | 1 comentário a cada |
+|---|---|---|---|
+| Limão | 79.230 | 2.895 | 27 views |
+| Loteria | 67.243 | 1.210 | 56 views |
+| Letras espelhado | 107.307 | 1.814 | 59 views |
+| Letras | 96.691 | 1.168 | 83 views |
+| Os 4 juntos | 350.471 | 7.087 | 49 views |
+- **Os que não bombaram:** nos 55 do Face entre 200 e 5 mil views, 1 comentário a cada 107.
+- **A régua para um vídeo novo, com mil views:** ~18 comentários é o nível da loteria; ~35, o do limão, que também foi o que mais deu clique (~11 por mil).
+- **O limite:** o total do Face pode contar os comentários da própria Página.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

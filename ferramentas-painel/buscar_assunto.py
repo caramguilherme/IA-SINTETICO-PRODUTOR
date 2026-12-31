@@ -455,6 +455,16 @@ def main():
         # 28/12/2026: com o ★ 17 novo, a busca da DM automática passou de 500 trechos e a dica do Ricardo Júnior ("só a DM") ficou
         # abaixo das 24 linhas; no assunto grande, 20 linhas a mais.
         lim = sobra + 20 if len(resto) > 300 else sobra
+        # 31/12/2026: a dica do Ricardo Júnior sumiu de novo, porque 25 das 68 linhas eram do COMUNIDADE, que repete o que já está na
+        # conversa de cada um. No assunto grande, cada documento nosso tem no máximo 8 linhas e cada pessoa, 2; o resto da lista é de
+        # quem ainda não apareceu.
+        if len(resto) > 300:
+            por, fica, sai = {}, [], []
+            for r in resto:
+                q = F.norm(B.U[r[1]][2]) or B.U[r[1]][1].split(':')[0]
+                por[q] = por.get(q, 0) + 1
+                (fica if por[q] <= (2 if B.U[r[1]][2] else 8) else sai).append(r)
+            resto = fica + sai
         if resto:
             P(f'\nTambém tocam no assunto ({len(resto)}; os {min(len(resto), lim)} mais próximos, em 1 linha):')
             for s, i in resto[:lim]:
