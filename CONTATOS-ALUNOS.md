@@ -17665,3 +17665,26 @@ boa, dps me conta como foi la
 e o passo a passo do avatar 4, consegue mandar agr?
 ```
 - **Próximas perguntas, na DM:** o que faz depois que um vídeo dá bom (o 19); o texto do fixado (o 9b).
+
+## RECEBIDO (31/12/2026 ~16h46; Marcelo (marcelomasters), as de 31/12 16h38 a 16h44, ao vivo, em 5 prints do aluno e 3 telas, `MATERIAIS-DMS-COLADAS/2026-12-31-marcelo-marcelomasters-d.txt`)
+- **Recebido (16h38 a 16h42, o passo a passo do Avatar 4 que o Felps passou a ele; relato de 1 pessoa, regra 1.9; o ★ 16):** no editor do HeyGen, trocar o avatar próprio por um público ("**escolha essa annie e depois troca de volta para o seu avatar que e para liberar o avatar 4**"). E: "**olha mano na real eu fiz esse passo a passo mais ai agora fui tentar de volta nao deu certo tenta ai**".
+- **Recebido (16h44):** "**agora no meu fico travado aqui nao sei pq nao deu mais certo**".
+- **O que fica:** **o jeito de liberar o Avatar 4 pelo editor funcionou com ele em 28/12 e em 31/12 não funciona mais.** Quantos vídeos fez assim e se a qualidade compensou, ele não disse. **O aluno ainda não respondeu nada desde as 16h34.**
+
+## SUGERIDO (31/12/2026 ~16h47; DM ao Marcelo (marcelomasters), a volta às de 31/12 16h34 a 16h44 (minutos, ao vivo), no lugar das 2 não enviadas; conta como enviada, o 2r)
+- **Sugerido (5 respostas curtas, 7 linhas, uma por mensagem, como o aluno pediu; às contas caindo, as 5 quedas desde sexta; à Página, se a DM automática estava ligada (o ★ 17); ao YouTube, contar depois; ao passo a passo, o agradecimento e que o aluno ainda não assinou o HeyGen; ao que travou, o caminho do suporte (o Chefinho, sem o nome) e se a qualidade do 4 compensava perto do 3 (o ★ 16); o que é novo na conversa e o assunto lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> face ta atacando geral as contas sem dó
+é foda mano, a minha ja foi 5 vezes desde sexta
+>> acho que foi de F, nem vou ficar perdendo tempo nisso ai.
+a dm automatica tava ligada nela?
+>> eu vou arriscar uns videos no youtube
+boa, dps me conta como foi la
+>> escolha essa annie e depois troca de volta para o seu avatar que e para liberar o avatar 4
+valeu demais mano, mandou ate os prints
+ainda nao assinei o heygen, qnd assinar eu testo e te falo
+>> agora no meu fico travado aqui nao sei pq nao deu mais certo
+tenta pedir no suporte entao, falaram que eles liberam la
+qnd dava certo, ficava mt melhor que o 3?
+```
+- **Próximas perguntas, na DM:** o que faz depois que um vídeo dá bom (o 19); o texto do fixado (o 9b); os macetes do Avatar 3 dele, com que fez as 5 vendas (a foto, a fala cortada ou inteira).
