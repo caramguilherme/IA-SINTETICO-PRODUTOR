@@ -824,3 +824,12 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Postado no Insta e no Face** (o aluno, 30/12/2026 ~01h06: "postei a loteria no insta e no face"); o story novo subiu junto com o vídeo (30/12/2026 ~01h16, o aluno: "ja subi o story junto com o video"; vence 24 h depois do post).
 - **Subiu às 21h06 de 29/12 no Face, com o story às 21h03** (a Biblioteca, 30/12/2026 ~08h50); 51.444 views em ~11 h 45.
 - **Falta:** a hora no Insta e os números de 24 h (21h06 de 30/12).
+
+## O nora104 espelhado, a loteria (31/12/2026)
+- **Entregue em 31/12/2026 ~01h01** (o aluno, ~00h52: "Faz, mas vou postar agora quando vc terminar ai"): `nora104-espelhado-final.mp4`, 80,1 s, o QA passou. O pedido: `ferramentas-painel/ferramentas/specs/pedido-nora104-espelhado.json`.
+- **O que mudou do nora104:** a imagem espelhada; o 222 do lado direito; a caixa do topo de 0 a 4 s, "SOMEONE IN [HEAVEN] / SENT YOU THIS" (a fala do take 3 diz o mesmo: "someone from your family who's already passed… asked… for this video to reach you"). O som é idêntico ao do postado, amostra por amostra.
+- **Por que a caixa:** a loteria perde 65% nos 3 primeiros segundos (35,5% ficam; as letras, 49,6%; o limão, 64,8%, o único dos fortes com texto no topo do começo). É palpite, sem prova: no limão, o começo também era outro.
+- **Como medir:** a % aos 3 s no Face contra os 35,5% da loteria.
+- **Os textos e o story:** `copy-ia/2026-12-31-loteria-espelhada/POSTAGEM-E-STORY.md` e `story-3112-sofa.jpg` (a `nora-v5-foto.png`, 1ª vez como story).
+- **Espera ele:** a hora do post e do story.
+

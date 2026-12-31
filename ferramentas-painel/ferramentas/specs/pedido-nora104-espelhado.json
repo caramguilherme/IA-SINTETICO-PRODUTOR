@@ -1,0 +1,108 @@
+{
+ "nome": "nora104-espelhado",
+ "o_que_e": "o nora104 (a loteria) com a imagem espelhada, para o Face e o Insta: a fala, a legenda, a música, os sons e a velocidade iguais aos do postado; o 222 trocou de lado e entrou a caixa do topo nos 4 primeiros segundos (o aluno, 31/12/2026: 'Acha que compensa por alguma frase de topo/headline nos primeiros segundos?')",
+ "entradas": [
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_01.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_02.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_03.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_04.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_05.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_06.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_07.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_08.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_09.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_10.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_11.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_12.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_13.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_14.mov",
+  "/tmp/claude-0/s/125978655175/scratchpad/n104esp/clips/clip_15.mov"
+ ],
+ "copy": "copy-ia/2026-12-27-loteria-hook-do-limao/TAKES-GS-FOCUS-HUB.txt",
+ "preset": "nora",
+ "mudar": {
+  "legenda": {
+   "desce_ate": 0.74
+  },
+  "seta": {
+   "x": 0.1,
+   "de": 0.735,
+   "ate": 0.845,
+   "cor": "#F5081E",
+   "borda": "#FFFFFF",
+   "pula": {
+    "cada": 0.6,
+    "altura": 0.029
+   }
+  },
+  "caixa": {
+   "altura": 0.13
+  }
+ },
+ "textos": [
+  {
+   "linhas": [
+    "Comment AMEN"
+   ],
+   "y": 0.205,
+   "ini": 58.83,
+   "fim": 61.71,
+   "tamanho": 80
+  },
+  {
+   "linhas": [
+    "tap my profile picture"
+   ],
+   "y": 0.205,
+   "ini": "cta",
+   "tamanho": 80
+  }
+ ],
+ "numeros": [
+  {
+   "t": "222",
+   "x": 0.867,
+   "y": 0.35,
+   "ini": 0,
+   "fim": 999,
+   "tamanho": 74
+  }
+ ],
+ "cta_frase": "Go to my stories",
+ "sons": [
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-coracao-17,1s.m4a",
+   "pico_em": 14.78,
+   "db": -16,
+   "na_frase": "'is right beside you right now' (o take 3)"
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-som-que-sobe-67,9s.m4a",
+   "pico_em": 50.26,
+   "db": -17,
+   "na_frase": "'pay attention to what I'm about to ask' (o take 9, a fala cortada, gravada em 27/12)"
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-estalo-85,1s.m4a",
+   "pico_em": 60.33,
+   "db": -19,
+   "na_frase": "'going to come back here' (o take 12; o 'in shock' do viral saiu)"
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-24/2026-12-24-m02-som-que-sobe-108,3s.m4a",
+   "pico_em": 75.99,
+   "db": -20,
+   "na_frase": "'Go to my stories' (o take 15)"
+  }
+ ],
+ "sons_de": "os 4 sons do viral (o m02 no ONDE-ENTRAM-OS-SONS.md de 24/12), na mesma frase",
+ "musica": "ferramentas-painel/ferramentas/musicas/08-last-hope-slowed.mp3",
+ "musica_de": "a do viral não é das nossas; a mais parecida é a 08, a Last Hope lenta (5,5, no MUSICAS.md de 24/12)",
+ "saida": "/tmp/claude-0/s/125978655175/scratchpad/n104esp/saida",
+ "cortar": false,
+ "por_que_nao_corta": "as cenas já vêm cortadas, com o tom (195 Hz) e o ritmo do nora102, do preparar_clipes.py; o \"I'm about\" repetido da cena 9 tirado ali (ela gaguejou)",
+ "caixa": [
+  "SOMEONE IN [HEAVEN]",
+  "SENT YOU THIS"
+ ]
+}
