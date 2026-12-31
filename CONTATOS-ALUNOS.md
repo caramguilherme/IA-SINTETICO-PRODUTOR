@@ -17636,7 +17636,7 @@ la aparece o motivo, oq ta escrito na tua?
 - **Recebido (16h34, ao que vai fazer):** "**eu vou arriscar uns videos no youtube / e insta**".
 - **O que fica:** **a Página dele voltou, mas fora da recomendação, e não aparece para ninguém; vai para o YouTube e o Insta.** O passo a passo do Avatar 4 ainda não veio.
 
-## SUGERIDO (31/12/2026 ~16h38; DM ao Marcelo (marcelomasters), a volta às de 31/12 16h33 e 16h34 (minutos, ao vivo); conta como enviada, o 2r)
+## NÃO ENVIADA (31/12/2026 ~16h38; DM ao Marcelo (marcelomasters), a volta às de 31/12 16h33 e 16h34: no print das 16h38 ela não estava, e ele já tinha escrito de novo; trocada pela de baixo)
 - **Sugerido (3 mensagens, 5 linhas; às contas caindo, as 5 quedas desde sexta; à Página fora da recomendação, que às vezes a tela traz a data do fim (o print do Caio1094 de 14/12: "Termina em 12 de mar de 2027"), e se a DM automática estava ligada nela (o ★ 17); ao YouTube, contar depois; e o passo a passo do Avatar 4 (o ★ 16), que ele ainda não mandou; o que é novo na conversa e no assunto lido; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
 ```
 >> face ta atacando geral as contas sem dó
@@ -17649,3 +17649,19 @@ boa, dps me conta como foi la
 e o passo a passo do avatar 4, consegue mandar agr?
 ```
 - **Próximas perguntas, na DM:** o motivo escrito na tela, se ele não disser; o que faz depois que um vídeo dá bom (o 19); o texto do fixado (o 9b).
+
+## RECEBIDO (31/12/2026 ~16h39; Marcelo (marcelomasters), a de 31/12 16h37, ao vivo, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-31-marcelo-marcelomasters-c.txt`)
+- **Recebido (16h37, o motivo da Página, em print, e o que vai fazer; relato de 1 pessoa, regra 1.9; o ★ 15):** o aviso do Facebook, "**Suspendemos sua Página. Isso ocorreu porque Prosperidad Cards vai contra nossos Padrões da Comunidade.**", e "**só que tem uma parte la que eles falam, que restauraram a pagina, mas nao consigo por story mas, acho que foi de F, nem vou ficar perdendo tempo nisso ai.**"
+- **O que fica:** **a Página dele foi suspensa pelos Padrões da Comunidade; diz que voltou, mas não deixa pôr story, e ele largou.** O nome dela fala de prosperidade, e os ganchos mostram dinheiro (dedução minha, sem prova de que foi isso).
+
+## SUGERIDO (31/12/2026 ~16h39; DM ao Marcelo (marcelomasters), a volta às de 31/12 16h34 e 16h37 (minutos, ao vivo), no lugar da de ~16h38; conta como enviada, o 2r)
+- **Sugerido (2 mensagens, 4 linhas; à Página que ele largou, as 5 quedas desde sexta e se a DM automática estava ligada nela (o ★ 17); ao YouTube, contar depois; e o passo a passo do Avatar 4 (o ★ 16); saiu a linha da data da recomendação, porque ele desistiu da Página; o que é novo na conversa e o assunto lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> acho que foi de F, nem vou ficar perdendo tempo nisso ai.
+é foda mano, a minha ja foi 5 vezes desde sexta
+a dm automatica tava ligada nela?
+>> eu vou arriscar uns videos no youtube
+boa, dps me conta como foi la
+e o passo a passo do avatar 4, consegue mandar agr?
+```
+- **Próximas perguntas, na DM:** o que faz depois que um vídeo dá bom (o 19); o texto do fixado (o 9b).
