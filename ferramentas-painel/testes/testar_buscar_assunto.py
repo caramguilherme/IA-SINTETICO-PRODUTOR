@@ -144,13 +144,13 @@ def travas(d):
     r4 = V_('--li', li, '--assunto', ca)
     li_de_verdade('conversa-zeca-teste.md', 'discord-zeca-teste.md', 'assunto-zeca-teste.md'); r3 = V_('--li', li, '--assunto', ca)
     # 30/12/2026: a volta de ponta a ponta, até a prova do que eu entendi (o entendi.py)
-    open(os.path.join(d, 'sug.txt'), 'w', encoding='utf-8').write('>> a extensão de postar sozinho derrubou 3 paginas minhas, hj posto na mão\ncaramba, 3 de uma vez\ne o hook, vc troca em todo video?\n')
+    open(os.path.join(d, 'sug.txt'), 'w', encoding='utf-8').write('>> a extensão de postar sozinho derrubou 3 paginas minhas, hj posto na mão\ncaramba, 3 de uma vez\ne o fixado, vc troca em todo video?\n')
     li_de_verdade('conversa-zeca-teste.md', 'discord-zeca-teste.md', 'assunto-zeca-teste.md')
     fim = ('--li', li, '--assunto', ca, '--quadro-em-dia', 'nada novo')
     e1 = V_(*fim)
     pr = lambda t: open(os.path.join(d, 'prova.txt'), 'w', encoding='utf-8').write(t)
-    pr('E: posta na mão | "hj posto na mão"\nP: vc troca em todo video? | nada dito | hook, extensao, troca\n'); e2 = V_(*fim, '--entendi', 'prova.txt')
-    pr('E: posta na mão | "hj posto na mão"\nP: vc troca em todo video? | nada dito | hook, gancho, troca\n'); e3 = V_(*fim, '--entendi', 'prova.txt')
+    pr('E: posta na mão | "hj posto na mão"\nP: vc troca em todo video? | nada dito | fixado, extensao, troca\n'); e2 = V_(*fim, '--entendi', 'prova.txt')
+    pr('E: posta na mão | "hj posto na mão"\nP: vc troca em todo video? | nada dito | fixado, fixar, troca\n'); e3 = V_(*fim, '--entendi', 'prova.txt')
     if 'TRAVA DO ENTENDI' not in e1 or 'passou:' not in e3:
         print(e1[-1200:], '\n-----\n', e3[-600:])
     return [('a volta inteira sem a prova do que entendi, trava', 'TRAVA DO ENTENDI: falta' in e1), ('dizer "nada dito" do que ela já disse, trava', 'ELA JÁ FALOU DISSO' in e2), ('com a prova certa, passa e mostra o que entendi', 'passou:' in e3 and 'O que eu entendi:** posta na mão' in e3),

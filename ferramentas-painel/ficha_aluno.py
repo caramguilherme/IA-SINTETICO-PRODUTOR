@@ -27,6 +27,9 @@ import re
 import sys
 import unicodedata
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import foco  # noqa: E402
+
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 PASTA = os.path.join(RAIZ, 'ferramentas-painel', 'fichas')
 MARCAS = os.path.join(PASTA, '.marcas.json')
@@ -74,13 +77,16 @@ ASSUNTOS = [
     # 30/12/2026 (o aluno: "um assunto prioritario que precisamos saber, é quais paises cada aluno deixa no face… tier 1, tier 2, os dois, ou
     # diferente"): só a fala dela nas DMs, sem "?"; a do Discord ou do grupo sai embaixo. O "tier" da comissão (100 vendas) não conta.
     ('18. os países da Página do Face (só o tier 1, os 2 tiers, aberto ou outra lista? já mudou, e o que aconteceu com as views e a venda? de onde vêm as vendas?)', r'^(?!.*(comiss|recorrenc|\d+ vendas|renova|patente|\bproxy\b)).*(\btiers? ?(1|2|um|dois)\b|(restri\w*|filtro|bloque\w*|marc\w*|abri\w*|deix\w*|coloq\w*|coloc\w*|bot\w*|libera\w*).{0,30}\bpais(es)?\b|\bpais(es)?\b.{0,30}(restri|bloque|filtro)|\b(pro|pra o|para o|ao|foi|bom) mundo todo\b|mundo todo pra|nem boto restric|n aparecer (as )?filipinas)'),
+    # 31/12/2026 ~16h14 (o ok do aluno: "Pode"): dos nossos 3 espelhados, só 1 foi bem. Só a fala dela nas DMs, sem "?"; fica fora o espelhar a voz
+    # (o FusionVoice, o Baran), o print espelhado e o avatar que repete o movimento.
+    ('19. o que fazem depois que um vídeo estoura (postam igual, espelham, trocam o gancho, a roupa ou o corpo, regravam? em quantos dias? quantas vezes até parar? vendeu de novo?)', r'^(?!.*(\bvoz\b|iphone|\btela\b|moviment|gesto|fusion|clon)).*((replic|repost|espelh|repit|repet|regrav|refaz|refac)\w*.{0,70}(video|copy|gancho|hook|roda|pega|valid|(deu|dado) (bom|certo)|da (bom|certo)|viraliz|estour|bomb|roupa|cenario)|(video|copy|gancho|hook|valid\w*|(deu|dado) (bom|certo)|da (bom|certo)|viraliz\w*|estour\w*|bomb\w*).{0,70}(replic|repost|espelh|repit|repet|regrav|refac)|(estour|bomb|deu bom|da bom)\w*.{0,60}(troc(o|a|ar|ei|ando|amos)|mud(a|ar|ei|ando|amos))\b)'),
 ]
 
 # A prioridade (21/12/2026; o aluno: "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia
 # 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o
 # hook chamar atençao, os cenarios, o formato, etc"): só estes entram na cobrança da volta (o 2h1 do conferir_volta.py);
 # os outros vão quando cabem no que a pessoa contou, e o 10 (as datas) só se ela tocar no assunto.
-PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.', '15.', '16.', '17.', '18.', '9.', '9b.')  # o 4 e o 14 desde 22/12/2026; o 9 e o 9b desde 25/12/2026; o 15 desde 26/12/2026; o 16 e o 17 desde 27/12/2026; o 18 desde 30/12/2026
+PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.', '15.', '16.', '17.', '18.', '9.', '9b.', '19.')  # o 4 e o 14 desde 22/12/2026; o 9 e o 9b desde 25/12/2026; o 15 desde 26/12/2026; o 16 e o 17 desde 27/12/2026; o 18 desde 30/12/2026; o 19 desde 31/12/2026. A ordem de agora entre os ★: o foco.py
 
 
 def tabela_legenda(com, nomes):
@@ -368,9 +374,9 @@ def main():
         cab_r = re.match(r'\s*- \*\*Recebid\w* \((.*?)\)?:\*\*', l)
         for grupo in re.findall(r'(?:;|,|e) os? (?:★ )?((?:2n|9b|\d{1,2})(?:(?:, | e )(?:o )?(?:★ )?(?:2n|9b|\d{1,2})\b)*)(?=[;,)]|$| e )', cab_r.group(1)) if cab_r else []:
             marcados.update(re.findall(r'2n|9b|\d{1,2}', grupo))
-    leg = tabela_legenda(com, nomes)
+    leg = tabela_legenda(com, nomes); ini_4 = len(out)
     for nome_a, pad in ASSUNTOS:
-        so_dm = nome_a.startswith(('4.', '14.', '15.', '16.', '17.', '18.', '9.', '9b.'))
+        so_dm = nome_a.startswith(('4.', '14.', '15.', '16.', '17.', '18.', '19.', '9.', '9b.'))
         base = linhas_dm if so_dm else linhas
         n = sum(1 for l in base if re.search(pad, l) and not (so_dm and '?' in l))
         if not n and nome_a.split('.', 1)[0] in marcados:
@@ -390,6 +396,9 @@ def main():
         P(f'- {"★ " if nome_a.startswith(PRIORIDADE) else ""}{"já tocou" if n else "NADA AINDA NA DM" if fora else "NADA AINDA"} ({n}) · {nome_a}')
         if fora:
             P(f'  → JÁ FALOU DISSO NO DISCORD OU NO GRUPO ({len(fora)}): ' + ' | '.join(fora[-4:]))
+    # 31/12/2026 ~16h14: o foco de agora, na ordem, em cima da lista (o foco.py; o 2h10 do CONTATOS)
+    falta_foco = foco.faltando(out[ini_4:])
+    out.insert(ini_4, '**O FOCO AGORA, na ordem (perguntar destes primeiro, um por volta), o que falta com esta pessoa:** ' + ('; '.join(f'{p}º, {n}' for p, n in falta_foco) or 'nada, os 5 já tocados: ler o que ela disse antes de voltar neles') + '.\n')
     i = com.find('O QUE FALTA, POR ASSUNTO')
     if i >= 0:
         P('\nNo "O QUE FALTA, POR ASSUNTO" do COMUNIDADE, as linhas com a pessoa:')

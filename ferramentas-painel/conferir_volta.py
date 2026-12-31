@@ -1015,6 +1015,23 @@ def main():
                 print(f'\n{recusa} (o fechamento)')
             else:
                 print(f'\nMANTIDO o fechamento com assunto faltando: {manter["fechar"]}')
+    # O foco (31/12/2026 ~16h14, o 2h10; o aluno: "Ta seguindo eles pra saber oq responder pra cada um?"): nas 15 voltas de 30/12 o comentário
+    # fixado não foi perguntado nenhuma vez. A volta com pergunta e nenhuma do foco para, se a ficha ainda tem foco vazio.
+    import foco as fo
+    f_foco = os.path.join(RAIZ, 'ferramentas-painel', 'fichas', fa.slug(nome) + '.md')
+    fora_f = fo.fora_do_foco(fo.com_a_linha_de_cima([norm(q) for q in perguntas], '\n'.join(norm(l) for l in texto_sug.split('\n') if not l.lstrip().startswith('>'))), open(f_foco, encoding='utf-8').read().split('\n') if os.path.exists(f_foco) else [])
+    if fora_f and 'foco' not in manter:
+        trava = True
+        meus['foco'] = agora
+        print('\nFORA DO FOCO (o 2h10): nenhuma pergunta da volta é do foco de agora, e com esta pessoa ainda falta: ' + '; '.join(f'{p}º, {n}' for p, n in fora_f) +
+              '. Troque a pergunta, ou ponha uma destas; se o que ela contou agora vale mais (ou ela não usa o Face), --manter "foco|<motivo>".')
+    elif fora_f:
+        recusa = confere_manter('foco', [])
+        if recusa:
+            trava = True
+            print(f'\n{recusa} (o foco)')
+        else:
+            print(f'\nMANTIDA a volta fora do foco: {manter["foco"]}')
     sobra = [k for k in manter if k not in usados]
     if sobra:
         trava = True

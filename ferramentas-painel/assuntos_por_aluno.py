@@ -41,8 +41,9 @@ if __name__ == '__main__':
             q = PESSOAS[k][0]; cita = n not in ('9', '9b') and len(F.norm(q)) > 3 and re.search(r'\b' + re.escape(F.norm(q)) + r'\b', it.get(n, ''))
             (sim if D[k].get(n) or cita else nao).append(q + (' (já falou no Discord ou no grupo)' if not (D[k].get(n) or cita) and n in D[k].get('fora', ()) else ''))
         O.append((nome.startswith(F.PRIORIDADE), n, tit, sim, nao))
+    import foco; ordem = lambda x: (foco.posicao(x[1]) or 9, not x[0], len(x[3])); marca = lambda n, e: f'{foco.posicao(n)}º do foco · ' if foco.posicao(n) else '★ ' if e else ''
     H = datetime.datetime.now(ZoneInfo('America/Sao_Paulo')).strftime('%d/%m/%Y ~%Hh%M')
     L = [f'# Os assuntos, por aluno: quem já falou e quem falta ({H})', '', f'Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de {len(D)} alunos com DM. **"Já falou" = tocou no assunto, não que respondeu tudo:** o que cada um disse está no "O QUE FALTA, POR ASSUNTO" do `COMUNIDADE-E-ESTRATEGIA.md` e na ficha da pessoa. Uma pergunta por volta. **Quem está com "(já falou no Discord ou no grupo)" não respondeu na DM, mas o trecho está na ficha: ler antes de perguntar.**', '', '| Assunto | Já falaram | Faltam |', '|---|---|---|']
-    L += [f'| {"★ " if e else ""}{n}. {t.split(" (")[0]} | {len(s)} | {len(f)} |' for e, n, t, s, f in sorted(O, key=lambda x: (not x[0], len(x[3])))]
-    for e, n, t, s, f in sorted(O, key=lambda x: (not x[0], len(x[3]))): L += ['', f'## {"★ " if e else ""}{n}. {t}', f'**Já falaram ({len(s)}):** {", ".join(s) or "ninguém"}.', f'**Faltam ({len(f)}):** {", ".join(f) or "ninguém"}.']
+    L += [f'| {marca(n, e)}{n}. {t.split(" (")[0]} | {len(s)} | {len(f)} |' for e, n, t, s, f in sorted(O, key=ordem)]
+    for e, n, t, s, f in sorted(O, key=ordem): L += ['', f'## {marca(n, e)}{n}. {t}', f'**Já falaram ({len(s)}):** {", ".join(s) or "ninguém"}.', f'**Faltam ({len(f)}):** {", ".join(f) or "ninguém"}.']
     open(os.path.join(R, 'ASSUNTOS-POR-ALUNO.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n'); print(len(D), 'alunos;', 'sem leitura:', vazios, '| já falou fora da DM:', sum(x.count('(já falou no Discord') for _, _, _, _, f in O for x in f), 'casos')
