@@ -17688,3 +17688,23 @@ tenta pedir no suporte entao, falaram que eles liberam la
 qnd dava certo, ficava mt melhor que o 3?
 ```
 - **Próximas perguntas, na DM:** o que faz depois que um vídeo dá bom (o 19); o texto do fixado (o 9b); os macetes do Avatar 3 dele, com que fez as 5 vendas (a foto, a fala cortada ou inteira).
+
+## RECEBIDO (31/12/2026 ~16h52; Lucas Dusi (lucasdusi), as respostas de 31/12 00h33 às de 30/12 02h02, em 2 prints do aluno, `MATERIAIS-DMS-COLADAS/2026-12-31-lucas-dusi.txt`)
+- **Enviado (30/12 02h02):** as vendas, todas do Face, e o Insta em 0; se leva a mesma avatar do Insta para o Face ou cria outra; se no Avatar 4 faz o vídeo inteiro ou só uma parte.
+- **Recebido (00h33, à avatar no Face; relato de 1 pessoa, regra 1.9):** "**Eu vou ver man, acho que vou levar pq daí diminui o trabalho e pode dar o mesmo resultado**".
+- **Recebido (00h33, ao HeyGen; o ★ 16 e o 11):** "**Qnd eu fazia com Heygen fazia o vídeo inteiro / Mas oq mais me deu resultado mesmo foi o flow**".
+- **O que fica:** **deve levar a mesma avatar do Insta para o Face; no HeyGen, rodava o vídeo inteiro, sem quebrar; o que mais deu resultado para ele foi o Flow, e o HeyGen ele não usa mais.**
+
+## SUGERIDO (31/12/2026 ~16h54; DM ao Lucas Dusi (lucasdusi), a volta às de 31/12 00h33 (16 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (3 mensagens, 5 linhas, 1 pergunta só, o 2h2: do topo; ao Face, levar o vídeo de 16 milhões, que é datado ("Oct 2, 3 or 4"), e não pôr a Página no perfil pessoal, com a queda de hoje, 31/12; ao Flow, se o vídeo inteiro saía dele ou só o hook, porque a resposta ajuda a escolher entre o Flow e o HeyGen para os 5 avatares; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 5 `--manter` depois do alarme):**
+```
+>> Opa man perdão n ter respondido
+relaxa irmao, aqui ta corrido tb kkk
+>> Eu vou ver man, acho que vou levar pq daí diminui o trabalho e pode dar o mesmo resultado
+boa, leva aquele de 16m pra la tb, só troca a data
+so nao poe a pagina no teu face pessoal, o meu caiu dnv hj
+>> Mas oq mais me deu resultado mesmo foi o flow
+entendii, eu vou de heygen mais pela quantidade, sao 5 avatar
+no flow vc fazia o video inteiro com ela falando ou so o hook?
+```
+- **Próximas perguntas, na DM:** quando abrir a Página, os países (o ★ 18) e se liga a DM automática (o 17); o que faz depois que um vídeo estoura (o 19); o 3 (o hook prende e o corpo não segura).
