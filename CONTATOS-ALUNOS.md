@@ -17708,3 +17708,24 @@ entendii, eu vou de heygen mais pela quantidade, sao 5 avatar
 no flow vc fazia o video inteiro com ela falando ou so o hook?
 ```
 - **Próximas perguntas, na DM:** quando abrir a Página, os países (o ★ 18) e se liga a DM automática (o 17); o que faz depois que um vídeo estoura (o 19); o 3 (o hook prende e o corpo não segura).
+
+## RECEBIDO (31/12/2026 ~17h20; Pedro Ferraz, pelo WhatsApp, as respostas de 31/12 17h11 a 17h16, no print do aluno, `MATERIAIS-DMS-COLADAS/2026-12-31-pedro-ferraz-wpp-b.txt`)
+- **Enviado (31/12 16h27):** a volta de ~16h25 (o print mostra as 2 últimas linhas e, nas respostas dele, as outras).
+- **Recebido (17h11, à queda de hoje):** "Vish mano / ai é foda".
+- **Recebido (17h13, ao HeyGen; relato de 1 pessoa, regra 1.9; o ★ 16):** "**Eu comecei fazer os primeiros vídeos no 3 / Ai aprendi a usar o avatar 4 / e to fazendo por ele**"; e, a ir de Avatar 3 para rodar os 5 avatares, "**Tava pensando nisso**".
+- **Recebido (17h15 e 17h16, a por que mais no Insta):** "**Vou rodar os 2 / To vendo que a galera ta vendendo bem la no insta**".
+- **O que fica:** **os primeiros vídeos dele foram no Avatar 3, passou para o 4 e pensa em voltar ao 3 para ter volume; vai rodar o Insta e o Face.** Se os do 3 venderam, falta saber.
+
+## SUGERIDO (31/12/2026 ~17h21; WhatsApp ao Pedro Ferraz, a volta às de 31/12 17h11 a 17h16 (minutos, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (3 mensagens, 4 linhas; ao Avatar 3, o ★ 16: se a primeira venda dele, de 22/12, saiu de um vídeo no 3 ou no 4, e se rodava a fala inteira; a ir de 3 também, trocar o que cada um descobrir; ao Insta, que as vendas da Nora só saíram do Face; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> Eu comecei fazer os primeiros vídeos no 3
+boa, e tua primeira venda saiu de um no 3 ou ja no 4?
+no 3 vc rodava a fala inteira ou cortava em partes?
+>> Tava pensando nisso
+vamo junto entao, oq eu descobrir dele te falo
+>> To vendo que a galera ta vendendo bem la no insta
+aqui é o contrario, só o face vendeu ate agr kkk
+```
+- **Fica sem resposta, de propósito:** "Vish mano / ai é foda" e "Vou rodar os 2" (fecham sozinhas).
+- **Próximas perguntas, na DM:** o HeyGen ligado no Claude (Discord, 16/12 22h10); a foto que ele usa no Avatar (o prompt); o que faz depois que um vídeo dá bom (o 19); se fixa algum comentário (o 9b).
