@@ -1896,7 +1896,28 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **As 24 h (21h06) ficaram sem print:** pela conta reta, ~64 mil. No mesmo ponto, o limão tinha ~71 mil, e o espelhado das letras, 102.305.
 - **Os seguidores:** 12,3 a cada mil views, contra 9,0 do limão, 5,7 do espelhado e 5,1 das letras.
 - **A comparação para a loteria espelhada:** 35,4% aos 3 s, igual desde a 1ª leitura (35,3% com 11 h 45). Neste print ela ainda não aparece: não tinha sido postada.
-- **Pedido ao aluno (~01h12):** os Insights da loteria (os países e a retenção) e o Tracker de 30/12 fechado.
+- **Pedido ao aluno (~01h12):** os Insights da loteria (os países e a retenção; chegaram às ~01h12, abaixo) e o Tracker de 30/12 fechado.
+
+## ★ 31/12/2026 ~01h12, os Insights da loteria (nora104) no Face, com ~28 h: 66% das views novas são dos EUA (2 prints, `MATERIAIS-PRINTS-METRICAS-31-12/loteria-face-insights-*.png`; anotado em 31/12/2026 ~01h13)
+| | ~12 h (30/12 ~09h07) | ~28 h (31/12 ~01h12) | Só as 15.258 views novas (conta minha) |
+|---|---|---|---|
+| Views | 51.985 | 67.243 | |
+| EUA | 39,2% | **45,2%** | **66%** |
+| Austrália | 21,9% | 18,1% | 5% |
+| Reino Unido | 13,6% | 12,7% | 10% |
+| Canadá | 8,4% | 9,4% | 13% |
+| Nova Zelândia | 4,6% | 3,8% | 1% |
+| Outros | 12,2% | 10,9% | 6% |
+| Passou dos 3 s | 35,4% | 35,4% | |
+| Chegou aos 20 s | 14,6% | 14,5% | |
+| Chegou a 1 minuto | 9,7% | 9,7% | |
+| 45+ | 77,4% | 78,3% | |
+| Mulheres (medido nas barras) | ~51% | ~53% | |
+- **Por mil views:** 71 reações (eram 66), 18 comentários (16), 2,7 compartilhamentos (2,3), 17 cliques no post (15), 12,3 seguidores (11,0): tudo subiu um pouco com o público americano. Curtidas 7,00%, ocultações 0%.
+- **A curva não mexeu:** a forma HOOK (`ler_curva.py`), a maior queda aos 0:02; dos que chegam aos 20 s, 67% chegam a 1 minuto, o melhor dos 4 fortes.
+- **Os países onde a DM parece chegar** (EUA, Austrália, Canadá e Nova Zelândia): 76,5% (eram 74%).
+- **A régua para a loteria espelhada** (a caixa do topo de 0 a 4 s): 35,4% aos 3 s e 14,5% aos 20 s.
+- **Falta:** o Tracker de 30/12 fechado.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
