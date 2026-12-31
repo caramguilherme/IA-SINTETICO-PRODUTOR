@@ -1,0 +1,24 @@
+{
+ "takes_sha1": "6fa40e6c092ed4632fae481b2fc78ef4de9c1b6a",
+ "quando": "31/12/2026 20h53",
+ "viral": "referencias-virais/2026-12-31-mineracao/traducoes/m07-em-ingles.txt",
+ "bloco": null,
+ "postagem": "2026-12-31",
+ "trocas": [
+  {
+   "de": "this Wednesday, Thursday, or Friday",
+   "para": "this Thursday, Friday, or Saturday",
+   "motivo": "a data: o viral saiu na quarta, 30/12, e fala do dia do post e dos 2 seguintes; o nosso sai na quinta, 31/12 (a 3.9)"
+  }
+ ],
+ "manter": [],
+ "repete": {
+  "lugar": 4,
+  "contas": 1,
+  "videos": 1,
+  "conta": "@margaret.readsme",
+  "views": 1300000
+ },
+ "fora_da_lista": "",
+ "max_palavras": 25
+}

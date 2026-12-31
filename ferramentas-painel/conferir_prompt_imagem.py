@@ -21,7 +21,7 @@ PARTES = [('a folha da avatar como 1ª imagem', r'primeira imagem e a folha da m
           ('o flash / sharpen do Lucas, com a luz da referência', r'sharpen.{0,60}luz da segunda imagem'),
           ('o fundo nítido', r'fundo aparece nitido')]
 # o 1º quadro de um hook em 1ª pessoa, só com as mãos dela: não tem rosto, então as partes são outras
-MAOS = [('"em primeira pessoa", só as mãos e os antebraços', r'primeira pessoa.{0,140}(so|somente) as duas maos'),
+MAOS = [('"em primeira pessoa", só as mãos e os antebraços (ou só o pé e a mão, desde 31/12/2026)', r'primeira pessoa.{0,140}(so|somente) (as duas maos|o pe descalco)'),
         ('as mãos, a pele e as unhas da imagem da Nora', r'primeira imagem.{0,80}as maos.{0,60}unhas'), PARTES[3],
         ('não copiar as mãos e as unhas da outra pessoa', r'nao copie as maos, as unhas'), ('cinco dedos em cada mão', r'cinco dedos'),
         ('tirar o que está escrito por cima da referência', r'tire tudo o que esta escrito'), PARTES[12], PARTES[13]]
