@@ -436,6 +436,8 @@ Did your 2027 message open for you? You pick 3 cards, and a video explains what 
 LINK
 It's free to watch, and the paid reading at the end is totally optional ✨
 
+(Entregue de novo em 31/12/2026 ~00h34: uma pessoa recebeu a DM automática do "amen" e respondeu "Hi" às 19h55 de 30/12; o print tem nome e foto, fora do git.)
+
 **9c. Já recebeu a DM e mandou de volta um vídeo de outra página, sem escrever nada (sugerida em 28/12/2026 ~10h04):**
 Thank you for sharing this with me, [nome] 💜
 Did your 2027 message open for you? You pick 3 cards, and a video explains what they say about your year 👇
