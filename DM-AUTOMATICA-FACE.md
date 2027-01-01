@@ -542,6 +542,8 @@ LINK
 
 I wish you a beautiful 2027 ✨
 
+**10f. Aparece "Você não pode mais enviar mensagens para essa pessoa" (01/01/2027 ~12h33; o caso: a mesma pessoa da 10d e da 10e, que já abriu a leitura e mandou "Happy new year!!! X"):** não tem o que responder, a conversa está fechada do lado dela (bloqueou, saiu ou teve a conta suspensa) ou a Página está sem poder mandar mensagem; pelo aviso não dá para saber qual. **O teste:** abrir outra conversa qualquer. Se nela dá para escrever, é só essa pessoa. **Se aparecer em todas, é a Página:** ver o Status da Página, porque a DM automática também para. Se a caixa voltar a abrir, vai a 9b-3 sem o link (ela já abriu).
+
 **11. Fala em morrer ou em não querer viver (sem link, sem venda; é a mais urgente):**
 I saw your comment, and I'm really glad you wrote it. I'm so sorry you're in this much pain.
 If you are in danger right now, please call 911 (999 in the UK, 000 in Australia, 111 in New Zealand).
