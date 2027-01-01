@@ -41,3 +41,10 @@ Every take: she is standing in the same small dim bathroom as in the first image
 - **A ordem nova no app (01/01/2027 ~12h19), com o pedido de ir ao story, os selos e as ameaças no começo, para saírem no Muse:** 1, 24, 25, 20, 21, 19, 18, 22, 11, 12, 10, 8, 16, 17, 15, 5, 7, 2, 14, 23, 4, 3, 9, 6, 13. **Vale esta**, no lugar da que está mais acima. Na edição, pôr na ordem do `TAKES-GS-FOCUS-HUB.txt`.
 - **O story:** `story-0101-gemeos.jpg`, com a mesma foto.
 - **7 contas do Muse (01/01/2027 ~12h27, o print das 12h24):** entraram a Muse 11 (0%) e a Muse 12 (logada, sem o uso lido). Com a 10, são 3 contas sem nenhum vídeo: ~39 vagas, mais ~5 na 8. **O vídeo cabe inteiro no Muse agora** (25 e os refeitos, ~35), sem o Flow e sem esperar as 15h45.
+- **A Muse 12 lida (01/01/2027 ~12h30, o print das 12h29): 0%.** As 7 no rodízio. Ele avisa quando começar ("quando eu for começar o video eu te aviso").
+
+## A edição, preparada antes de o vídeo chegar (01/01/2027 ~12h30)
+- **A música:** a do viral é uma das 17 do aluno, a `11-musica-03.mp3` (71 coincidências no `que_musica.py`; o mínimo é 15). É ela, a -15 dB.
+- **O som:** o que sobe, do viral (`2026-12-31-m01-riser-3,2s.m4a`, de 3,2 a 5,7 s, por baixo da fala).
+- **A tela:** "11:11" à esquerda e "222" à direita, brancos e pequenos, a partir de ~6,3 s (no "Keep your mouth shut"); a seta vermelha de borda branca embaixo à esquerda no "So tap my profile picture"; sem caixa no topo; a legenda fixa do aluno.
+- **A ordem das cenas:** voltar à do `TAKES-GS-FOCUS-HUB.txt`.
