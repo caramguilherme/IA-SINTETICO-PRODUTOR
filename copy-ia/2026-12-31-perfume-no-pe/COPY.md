@@ -38,5 +38,5 @@ Every take: she sits in the same dark wooden rocking chair on the same porch as 
 1. **Antes do editor:** o clipe do pé por cima do take 1 (a voz fica), o clarão branco na virada e o zoom leve alternado a cada corte, como no viral (o `montar.py`, testado no próprio viral).
 2. **A tela:** "222" (x 0,139, y 0,295) e "333" (x 0,833, y 0,248), brancos, só depois do pé; a seta vermelha de borda branca em x 0,12, no "Tap my profile picture"; sem frase no topo.
 3. **A borrifada:** a do viral (aos ~4,05 s, sem a música), nas 2 borrifadas do nosso (~2,2 s e ~3,7 s).
-4. **A música:** a do viral não é nenhuma das nossas; a mais parecida, a `14-nostalgia-955.mp3` (5,3).
+4. **A música (31/12/2026 ~21h24): a do próprio viral,** tirada de baixo da fala (o `m07-fundo-sem-voz` da análise do som, 128 s): a voz dela não se ouve nem se entende (correlação 0,03; a transcrição do fundo deu vazia), e o volume é parado do começo ao fim. Falta tirar os efeitos dela com o `separar_efeitos.py` e esticar, se o vídeo passar de 128 s. **Não está entre as nossas 17**, e o nome não aparece (o Reel diz "Áudio original"). O plano B: a `05-idea-7-slowed.mp3` (6,1). **Erro meu:** eu tinha escolhido a `14-nostalgia-955.mp3` (5,3), que fica em silêncio depois de 1:35.
 5. **Os textos e o story:** `POSTAGEM-E-STORY.md` (passou) e `story-3112-perfume.jpg`.
