@@ -1978,7 +1978,9 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O começo do perfume segura mais que o da loteria:** 48,4% contra 35,5% aos 3 s, no nível das letras (amostra pequena, 341 views).
 - **A caixa do topo não ajudou a loteria espelhada:** 30,7% aos 3 s, contra 35,5% da original (398 views; o vídeo parou).
 - **Reação boa não garante entrega:** o limão espelhado tem 1 comentário a cada 10 views e 19% chegam a 1 minuto, e parou em 603.
-- **O detalhe que vale pedir agora:** os Insights do perfume (a curva, os países, homem e mulher), no Face e no Insta.
+- **Os Insights do perfume no Face (01/01/2027 ~12h32; ~12 h 40):** 16,7% chegam aos 20 s, igual às letras (16,8%) e acima da loteria (14,5%); 8,2% a 1 minuto; a maior queda aos 0:03. **EUA 60,6%,** contra 45% na loteria e ~34% no espelhado das letras; mulheres ~76% (medido nas barras), 45+ 77%. 26% das views são de seguidores (nos que estouraram, ~1%): ele ainda está na 1ª amostra, e a distribuição não abriu. 0 compartilhamentos.
+- **A forma da curva (`ler_curva.py`):** BODY, "segura o hook, vai perdendo e despenca antes da metade" (48% aos 3 s, ~33% aos 8 s, ~8% na metade, ~5% no CTA; os pontos do meio, medidos no gráfico). O conserto dela é um gancho novo a cada poucos segundos. **Mas as letras têm a mesma forma e fizeram 97 e 108 mil:** pela retenção, não há o que explique o perfume ficar em 341.
+- **Falta:** os Insights do perfume no Insta.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
