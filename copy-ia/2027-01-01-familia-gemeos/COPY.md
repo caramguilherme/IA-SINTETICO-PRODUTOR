@@ -40,3 +40,4 @@ Every take: she is standing in the same small dim bathroom as in the first image
 - **A 5ª conta do Muse (01/01/2027 ~12h19, o print das 12h17):** ele acrescentou a Muse 10, com 0% (renova em 08/01). **As vagas agora: ~18** (13 na 10 e ~5 na 8); depois das 15h43, ~25 a mais. Dá para começar já.
 - **A ordem nova no app (01/01/2027 ~12h19), com o pedido de ir ao story, os selos e as ameaças no começo, para saírem no Muse:** 1, 24, 25, 20, 21, 19, 18, 22, 11, 12, 10, 8, 16, 17, 15, 5, 7, 2, 14, 23, 4, 3, 9, 6, 13. **Vale esta**, no lugar da que está mais acima. Na edição, pôr na ordem do `TAKES-GS-FOCUS-HUB.txt`.
 - **O story:** `story-0101-gemeos.jpg`, com a mesma foto.
+- **7 contas do Muse (01/01/2027 ~12h27, o print das 12h24):** entraram a Muse 11 (0%) e a Muse 12 (logada, sem o uso lido). Com a 10, são 3 contas sem nenhum vídeo: ~39 vagas, mais ~5 na 8. **O vídeo cabe inteiro no Muse agora** (25 e os refeitos, ~35), sem o Flow e sem esperar as 15h45.
