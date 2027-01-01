@@ -1981,6 +1981,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os Insights do perfume no Face (01/01/2027 ~12h32; ~12 h 40):** 16,7% chegam aos 20 s, igual às letras (16,8%) e acima da loteria (14,5%); 8,2% a 1 minuto; a maior queda aos 0:03. **EUA 60,6%,** contra 45% na loteria e ~34% no espelhado das letras; mulheres ~76% (medido nas barras), 45+ 77%. 26% das views são de seguidores (nos que estouraram, ~1%): ele ainda está na 1ª amostra, e a distribuição não abriu. 0 compartilhamentos.
 - **A forma da curva (`ler_curva.py`):** BODY, "segura o hook, vai perdendo e despenca antes da metade" (48% aos 3 s, ~33% aos 8 s, ~8% na metade, ~5% no CTA; os pontos do meio, medidos no gráfico). O conserto dela é um gancho novo a cada poucos segundos. **Mas as letras têm a mesma forma e fizeram 97 e 108 mil:** pela retenção, não há o que explique o perfume ficar em 341.
 - **Falta:** os Insights do perfume no Insta.
+- **★ 01/01/2027 ~12h44, a Página fora da recomendação** (o `FATOS`, o HOJE): 92,9% das views do perfume vieram de Sugestões, então é por aí que ele cresceria. É a explicação mais provável para ele ter parado em ~15 views por hora e para os 26% de seguidores, mas sem prova: a hora da suspensão não se sabe, e a loteria espelhada já estava parada em 260 às ~8h de 31/12.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
