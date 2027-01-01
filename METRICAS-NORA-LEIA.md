@@ -1964,6 +1964,22 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A minha sugestão de postar (31/12 ~00h49) pode ter sido errada;** fica para as 24 h. Se não andar, o placar dos espelhados no Face é 1 de 3 (4 com o nora103, que era outra montagem), e o reaproveitado deixa de ser aposta.
 - **A caixa do topo:** com 260 views não dá para julgar os 3 s.
 
+## 01/01/2027 ~12h30, a Biblioteca do Face: o perfume com ~12 h 40 e a loteria espelhada com ~35 h (01/01/2027 ~12h31; o print em `MATERIAIS-PRINTS-METRICAS-01-01/`)
+| Vídeo | Views | Passam dos 3 s | Chegam a 1 min | Comentários (1 a cada) |
+|---|---|---|---|---|
+| **nora106, o perfume (~12 h 40)** | 341 | 48,4% | 8,2% | 8 (43 views) |
+| nora104-espelhado (~35 h) | 398 | 30,7% | 6,5% | 8 (50) |
+| nora104, a loteria (~63 h) | 69.483 | 35,5% | 9,8% | 1.271 (55) |
+| nora101-espelhado, as letras (~5 dias) | 107.769 | 49,3% | 7,5% | 1.819 (59) |
+| nora102, o limão (~6 dias e meio) | 79.578 | 64,7% | 15,6% | 2.905 (27) |
+| nora102-espelhado (~89 h) | 603 | 55,1% | 19,1% | 58 (10) |
+| nora103 (~5 dias e meio) | 281 | 46,6% | 4,3% | 5 (56) |
+- **O perfume ainda não estourou.** Na mesma idade, o limão tinha 3.353 (~10 h), o espelhado das letras, 18.561 (~14 h 50) e a loteria, 51.444 (~11 h 45). **As letras (nora101) tinham 526 com ~29 h e foram a 85.687 com ~45 h:** é 1 caso, e por ele ainda não dá para dar o perfume por parado.
+- **O começo do perfume segura mais que o da loteria:** 48,4% contra 35,5% aos 3 s, no nível das letras (amostra pequena, 341 views).
+- **A caixa do topo não ajudou a loteria espelhada:** 30,7% aos 3 s, contra 35,5% da original (398 views; o vídeo parou).
+- **Reação boa não garante entrega:** o limão espelhado tem 1 comentário a cada 10 views e 19% chegam a 1 minuto, e parou em 603.
+- **O detalhe que vale pedir agora:** os Insights do perfume (a curva, os países, homem e mulher), no Face e no Insta.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
