@@ -1375,5 +1375,465 @@
     "db": -9
    }
   ]
+ },
+ "2026-12-31": {
+  "m01": [
+   {
+    "tipo": "RISER",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "3,16 s a 5,66 s",
+    "arq": "2026-12-31-m01-riser-3,2s.m4a",
+    "db": 0
+   }
+  ],
+  "m02": [],
+  "m03": [
+   {
+    "tipo": "RISER",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "0,64 s a 2,14 s",
+    "arq": "2026-12-14/2026-12-14-m04-riser-0,0s.m4a",
+    "db": -3
+   }
+  ],
+  "m04": [
+   {
+    "tipo": "RISER",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "3,93 s a 5,93 s",
+    "arq": "2026-12-31-m04-riser-3,9s.m4a",
+    "db": -4
+   }
+  ],
+  "m05": [
+   {
+    "tipo": "BRILHO",
+    "momento": "no corpo",
+    "quando": "(por baixo da fala) 43,62 s",
+    "arq": "2026-12-31-m05-brilho-43,7s.m4a",
+    "db": -19
+   },
+   {
+    "tipo": "SOM QUE SOBE",
+    "momento": "no corpo",
+    "quando": "1:54,5 a 1:55,0",
+    "arq": "2026-12-31-m05-som-que-sobe-114,5s.m4a",
+    "db": -14
+   },
+   {
+    "tipo": "SINO",
+    "momento": "no corpo",
+    "quando": "(por baixo da fala) 1:54,9",
+    "arq": "2026-12-31-m05-sino-115,0s.m4a",
+    "db": -16
+   }
+  ],
+  "m06": [
+   {
+    "tipo": "SINO",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "(por baixo da fala) 1,00 s",
+    "arq": "2026-12-31-m06-sino-1,0s.m4a",
+    "db": -24
+   },
+   {
+    "tipo": "SOM QUE SOBE",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "7,18 s a 7,68 s",
+    "arq": "2026-12-31-m06-som-que-sobe-7,2s.m4a",
+    "db": -2
+   },
+   {
+    "tipo": "IMPACTO",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "(por baixo da fala) 7,60 s",
+    "arq": "2026-12-31-m06-impacto-7,6s.m4a",
+    "db": -2
+   },
+   {
+    "tipo": "SOM QUE SOBE",
+    "momento": "no corpo",
+    "quando": "1:08,6 a 1:09,1",
+    "arq": "2026-12-31-m06-som-que-sobe-68,6s.m4a",
+    "db": -5
+   },
+   {
+    "tipo": "SINO",
+    "momento": "no corpo",
+    "quando": "1:21,6 a 1:22,9",
+    "arq": "2026-12-31-m06-sino-81,6s.m4a",
+    "db": -14
+   }
+  ],
+  "m07": [
+   {
+    "tipo": "RISER",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "5,46 s a 5,96 s",
+    "arq": "2026-12-31-m07-riser-5,5s.m4a",
+    "db": -2
+   }
+  ],
+  "m08": [
+   {
+    "tipo": "RISER",
+    "momento": "antes da 1ª palavra",
+    "quando": "0,30 s a 1,80 s",
+    "arq": "2026-12-31-m08-riser-0,3s.m4a",
+    "db": -16
+   },
+   {
+    "tipo": "RISER",
+    "momento": "antes da 1ª palavra",
+    "quando": "4,67 s a 5,67 s",
+    "arq": "2026-12-31-m08-riser-4,7s.m4a",
+    "db": -16
+   },
+   {
+    "tipo": "RISER",
+    "momento": "no corpo",
+    "quando": "2:19,8 a 2:20,6",
+    "arq": "2026-12-31-m08-riser-139,8s.m4a",
+    "db": -18
+   }
+  ],
+  "m09": [
+   {
+    "tipo": "CORAÇÃO",
+    "momento": "antes da 1ª palavra",
+    "quando": "0,00 s a 0,50 s",
+    "arq": "2026-12-31-m09-coracao-0,0s.m4a",
+    "db": -3
+   },
+   {
+    "tipo": "IMPACTO",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "(por baixo da fala) 0,27 s",
+    "arq": "2026-12-31/2026-12-31-m09-coracao-0,0s.m4a",
+    "db": -2
+   },
+   {
+    "tipo": "WHOOSH",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "1,28 s",
+    "arq": "2026-12-31-m09-whoosh-1,3s.m4a",
+    "db": -6
+   },
+   {
+    "tipo": "WHOOSH",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "2,71 s a 3,21 s",
+    "arq": "2026-12-31-m09-whoosh-2,7s.m4a",
+    "db": -1
+   },
+   {
+    "tipo": "IMPACTO",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "3,05 s",
+    "arq": "2026-12-31-m09-impacto-3,2s.m4a",
+    "db": -2
+   },
+   {
+    "tipo": "SOM QUE SOBE",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "5,66 s a 7,66 s",
+    "arq": "2026-12-31-m09-som-que-sobe-5,7s.m4a",
+    "db": 4
+   },
+   {
+    "tipo": "IMPACTO",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "6,48 s",
+    "arq": "2026-12-31-m09-impacto-6,6s.m4a",
+    "db": 5
+   },
+   {
+    "tipo": "RISER",
+    "momento": "no corpo",
+    "quando": "1:20,0 a 1:20,7",
+    "arq": "2026-12-31-m09-riser-80,0s.m4a",
+    "db": -25
+   }
+  ],
+  "m10": [
+   {
+    "tipo": "RISER",
+    "momento": "no corpo",
+    "quando": "23,25 s a 24,50 s",
+    "arq": "2026-12-16/2026-12-16-m13-riser-45,6s.m4a",
+    "db": -17
+   },
+   {
+    "tipo": "ESTALO",
+    "momento": "no corpo",
+    "quando": "28,45 s",
+    "arq": "2026-12-16/2026-12-16-m13-riser-40,1s.m4a",
+    "db": -15
+   },
+   {
+    "tipo": "SOM QUE SOBE",
+    "momento": "no corpo",
+    "quando": "28,82 s a 30,07 s",
+    "arq": "2026-12-16/2026-12-16-m13-riser-40,1s.m4a",
+    "db": -14
+   },
+   {
+    "tipo": "RELÓGIO",
+    "momento": "no corpo",
+    "quando": "(por baixo da fala) 29,20 s",
+    "arq": "2026-12-31-m10-relogio-29,3s.m4a",
+    "db": -16
+   },
+   {
+    "tipo": "FOGO",
+    "momento": "no corpo",
+    "quando": "(por baixo da fala) 39,61 s",
+    "arq": "2026-12-16/2026-12-16-m13-coracao-6,2s.m4a",
+    "db": -14
+   },
+   {
+    "tipo": "CORAÇÃO",
+    "momento": "no corpo",
+    "quando": "41,83 s a 42,58 s",
+    "arq": "2026-12-31-m10-coracao-41,8s.m4a",
+    "db": -15
+   },
+   {
+    "tipo": "CORAÇÃO",
+    "momento": "nos selos / no pedido de comentário",
+    "quando": "54,65 s a 55,15 s",
+    "arq": "2026-12-16/2026-12-16-m13-estalo-15,7s.m4a",
+    "db": -13
+   },
+   {
+    "tipo": "WHOOSH",
+    "momento": "no corpo",
+    "quando": "1:00,3 a 1:01,3",
+    "arq": "2026-12-31-m10-whoosh-60,3s.m4a",
+    "db": -19
+   },
+   {
+    "tipo": "SOM QUE SOBE",
+    "momento": "no CTA (story, link, perfil)",
+    "quando": "1:26,4 a 1:27,6",
+    "arq": "2026-12-31-m10-som-que-sobe-86,4s.m4a",
+    "db": -10
+   },
+   {
+    "tipo": "CORAÇÃO",
+    "momento": "no CTA (story, link, perfil)",
+    "quando": "1:28,1 a 1:28,6",
+    "arq": "2026-12-31-m10-coracao-88,1s.m4a",
+    "db": -12
+   },
+   {
+    "tipo": "CORAÇÃO",
+    "momento": "no CTA (story, link, perfil)",
+    "quando": "1:31,0 a 1:31,5",
+    "arq": "2026-12-31-m10-coracao-91,0s.m4a",
+    "db": -20
+   }
+  ],
+  "m11": [
+   {
+    "tipo": "RISER",
+    "momento": "antes da 1ª palavra",
+    "quando": "0,14 s a 1,39 s",
+    "arq": "2026-12-05/2026-12-05-m17-riser-0,1s.m4a",
+    "db": -11
+   },
+   {
+    "tipo": "SOM QUE SOBE",
+    "momento": "nos selos / no pedido de comentário",
+    "quando": "2:09,5 a 2:10,0",
+    "arq": "2026-12-31-m11-som-que-sobe-129,5s.m4a",
+    "db": -6
+   }
+  ],
+  "m12": [
+   {
+    "tipo": "RISER",
+    "momento": "no corpo",
+    "quando": "17,92 s a 18,42 s",
+    "arq": "2026-12-31-m12-riser-17,9s.m4a",
+    "db": -20
+   },
+   {
+    "tipo": "RISER",
+    "momento": "no corpo",
+    "quando": "23,37 s a 23,87 s",
+    "arq": "2026-12-31-m12-riser-23,4s.m4a",
+    "db": -19
+   },
+   {
+    "tipo": "SINO",
+    "momento": "no corpo",
+    "quando": "1:06,1 a 1:09,1",
+    "arq": "2026-12-31-m12-sino-66,1s.m4a",
+    "db": -14
+   }
+  ],
+  "m13": [],
+  "m14": [],
+  "m15": [
+   {
+    "tipo": "RISER",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "0,56 s a 2,06 s",
+    "arq": "2026-12-31-m15-riser-0,6s.m4a",
+    "db": -9
+   },
+   {
+    "tipo": "IMPACTO",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "(por baixo da fala) 2,01 s",
+    "arq": "2026-12-31-m15-impacto-2,1s.m4a",
+    "db": -15
+   },
+   {
+    "tipo": "RISER",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "4,71 s a 5,21 s",
+    "arq": "2026-12-31-m15-riser-4,7s.m4a",
+    "db": -3
+   },
+   {
+    "tipo": "BRILHO",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "(por baixo da fala) 4,89 s",
+    "arq": "2026-12-31/2026-12-31-m15-riser-4,7s.m4a",
+    "db": -2
+   },
+   {
+    "tipo": "WHOOSH",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "7,38 s a 7,88 s",
+    "arq": "2026-12-24/2026-12-24-m12-som-que-sobe-7,4s.m4a",
+    "db": -3
+   },
+   {
+    "tipo": "IMPACTO",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "(por baixo da fala) 7,72 s",
+    "arq": "2026-12-24/2026-12-24-m12-impacto-7,8s.m4a",
+    "db": -2
+   },
+   {
+    "tipo": "IMPACTO",
+    "momento": "no gancho (os 10 s da fala)",
+    "quando": "7,82 s a 9,82 s",
+    "arq": "2026-12-24/2026-12-24-m12-impacto-7,8s.m4a",
+    "db": -2
+   },
+   {
+    "tipo": "RISER",
+    "momento": "no CTA (story, link, perfil)",
+    "quando": "1:39,0 a 1:40,0",
+    "arq": "2026-12-31-m15-riser-99,0s.m4a",
+    "db": -11
+   }
+  ],
+  "m16": [
+   {
+    "tipo": "FOGO",
+    "momento": "antes da 1ª palavra",
+    "quando": "5,48 s",
+    "arq": "2026-12-31-m16-fogo-5,5s.m4a",
+    "db": -3
+   },
+   {
+    "tipo": "RELÓGIO",
+    "momento": "antes da 1ª palavra",
+    "quando": "6,12 s a 6,62 s",
+    "arq": "2026-12-31-m16-relogio-6,1s.m4a",
+    "db": -4
+   },
+   {
+    "tipo": "SOM QUE SOBE",
+    "momento": "no corpo",
+    "quando": "1:11,3 a 1:12,5",
+    "arq": "2026-12-31-m16-som-que-sobe-71,3s.m4a",
+    "db": -11
+   },
+   {
+    "tipo": "RELÓGIO",
+    "momento": "no corpo",
+    "quando": "(por baixo da fala) 1:11,6",
+    "arq": "2026-12-31-m16-relogio-71,6s.m4a",
+    "db": -19
+   }
+  ],
+  "m17": [
+   {
+    "tipo": "RISER",
+    "momento": "antes da 1ª palavra",
+    "quando": "5,08 s a 5,83 s",
+    "arq": "2026-12-31-m17-riser-5,1s.m4a",
+    "db": -7
+   },
+   {
+    "tipo": "ESTALO",
+    "momento": "antes da 1ª palavra",
+    "quando": "6,85 s",
+    "arq": "2026-12-31-m17-estalo-6,8s.m4a",
+    "db": 0
+   },
+   {
+    "tipo": "RISER",
+    "momento": "antes da 1ª palavra",
+    "quando": "8,11 s a 8,86 s",
+    "arq": "2026-12-31-m17-riser-8,1s.m4a",
+    "db": -9
+   },
+   {
+    "tipo": "RISER",
+    "momento": "antes da 1ª palavra",
+    "quando": "9,38 s a 9,88 s",
+    "arq": "2026-12-31-m17-riser-9,4s.m4a",
+    "db": -2
+   },
+   {
+    "tipo": "RISER",
+    "momento": "antes da 1ª palavra",
+    "quando": "10,20 s a 10,70 s",
+    "arq": "2026-12-31-m17-riser-10,2s.m4a",
+    "db": -3
+   },
+   {
+    "tipo": "RISER",
+    "momento": "antes da 1ª palavra",
+    "quando": "11,45 s a 12,95 s",
+    "arq": "2026-12-31-m17-riser-11,4s.m4a",
+    "db": 5
+   },
+   {
+    "tipo": "ESTALO",
+    "momento": "antes da 1ª palavra",
+    "quando": "16,89 s a 17,39 s",
+    "arq": "2026-12-31-m17-estalo-16,9s.m4a",
+    "db": 5
+   },
+   {
+    "tipo": "IMPACTO",
+    "momento": "antes da 1ª palavra",
+    "quando": "17,29 s",
+    "arq": "2026-12-31-m17-impacto-17,4s.m4a",
+    "db": 5
+   },
+   {
+    "tipo": "ESTALO",
+    "momento": "no CTA (story, link, perfil)",
+    "quando": "2:53,3 a 2:54,1",
+    "arq": "2026-12-31-m17-estalo-173,3s.m4a",
+    "db": 4
+   },
+   {
+    "tipo": "ESTALO",
+    "momento": "no corpo",
+    "quando": "(por baixo da fala) 2:55,2",
+    "arq": "2026-12-31-m17-estalo-175,2s.m4a",
+    "db": 4
+   }
+  ]
  }
 }

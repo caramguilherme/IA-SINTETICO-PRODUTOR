@@ -27,7 +27,7 @@
 
 **Para que serve agora:** a copy do próximo vídeo. O Muse volta em 31/12, ~20h (27 vagas); a última mineração era de 26/12, com mais de 3 dias.
 
-## A análise dos 17 (31/12/2026 ~20h36; as falas lidas inteiras em `transcricoes/`, as folhas olhadas; a conta no `MAIS-REPETIDAS.md`; o som ainda rodando)
+## A análise dos 17 (31/12/2026 ~20h36; as falas lidas inteiras em `transcricoes/`, as folhas olhadas; a conta no `MAIS-REPETIDAS.md`; o som em `som/`)
 **(a) As copies que mais se repetem:**
 1. **"Uma pessoa da sua família que está no céu" + o portal 1111 em 33 minutos + "vão cochichar que você faz algo errado": 4 contas, 5 vídeos** (m09, 638 mil, com "Pick a card"; m12, Escorpião, 386 mil, 135x o normal; m01, Gêmeos, 285 mil; m04, Aquário, 68 mil em 13 h; m06, Áries, 18 mil em 12 h). Em 4 dos 5, um signo e a estátua dele na mão, falando desde o 1º segundo.
 2. **"O arcanjo Miguel me pediu para te achar" + 7 minutos + as correntes quebrando: 4 contas, 5 vídeos** (m08, a mão com canela, 154 mil; m03, Touro, 151 mil em 18 h; m13, 3 signos no papel, 146 mil; m14, Libra, 114 mil; m05, Sagitário, 47 mil). Também quase toda por signo.
@@ -45,3 +45,5 @@
 
 **(e) ★ O critério dele (31/12/2026 ~20h46):** "quero fazer o melhor video dos 15 / copiar igual / igual fizemos com o limao, nao foi?". **Conferido:** o limão veio da mineração de 24/12 (não da de 26/12, que nunca foi baixada): 1,1 mi, o 2º em views dos 15 e o maior em inglês (o 1º, 1,6 mi, em português). **O melhor dos 15 de hoje, por esse critério, é o m07, o perfume no pé (@margaret.readsme):** 1,3 mi em 38 h, o dobro do 2º (638 mil), 104x o normal, e os 3 números fortes (curtidas 8,5%, comentários 4,6%, 1 a cada 22 views; compartilhamentos 2,6%). Fala desde o começo (0,5 s), 2:08. O Gustavo, na aula de 16/12: "Tudo que você fala de pé funciona" (perfume, vaselina, canela), e o perfume nos pés foi um dos exemplos dele. O m16 (a câmera escondida), que eu tinha sugerido, não está entre os 15. **Falta o ok dele:** a fala é em espanhol, então vai traduzida.
 
+**(f) Os sons (31/12/2026 ~21h40):** o mapa em `som/ONDE-ENTRAM-OS-SONS.md` e a galeria `2026-12-31/`. **A música:** só a do m07 foi comparada com as 17 dele (nenhuma; as mais parecidas, a Nostalgia, 5,3, a Idea 7, 6,1, e a Idea 10, 6,9). A comparação dos outros 16 parou por falta de memória e fica para depois do post: `que_musica.py --parecida`, poucos vídeos por vez.
+**(g) O Hub:** os 17 cartões e a copy A10 gravados em 31/12/2026 ~21h30, na conta tiklojinhadogui.
