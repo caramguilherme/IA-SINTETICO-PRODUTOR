@@ -840,3 +840,4 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **O som:** as 2 borrifadas e o som que sobe no corte, do viral; a música, a do próprio viral (a escolha do aluno).
 - **A conferência:** o QA passou; a fala inteira igual à copy (só "gonna" no lugar de "going to", dito assim por ela); as 15 emendas e a tira olhadas. **Pelos meus olhos, não por medida:** a mesma pessoa, a boca com o som e a legenda fora do rosto.
 - **Os textos e o story:** `copy-ia/2026-12-31-perfume-no-pe/POSTAGEM-E-STORY.md` e `story-3112-perfume.jpg`.
+- **POSTADO em 31/12/2026 às 23h50, Insta e Face, com o story** (o aluno: "postei video e story insta e face / 23h50").
