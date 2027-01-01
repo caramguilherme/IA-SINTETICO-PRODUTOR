@@ -1983,6 +1983,23 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Falta:** os Insights do perfume no Insta.
 - **★ 01/01/2027 ~12h44, a Página fora da recomendação** (o `FATOS`, o HOJE): 92,9% das views do perfume vieram de Sugestões, então é por aí que ele cresceria. É a explicação mais provável para ele ter parado em ~15 views por hora e para os 26% de seguidores, mas sem prova: a hora da suspensão não se sabe, e a loteria espelhada já estava parada em 260 às ~8h de 31/12.
 
+## ★ 01/01/2027 ~13h02, a grade do Insta: a loteria passou de mil nas 2 versões, e o perfume está em 354 com ~13 h (01/01/2027 ~13h03; só as views; o print `2027-01-01-13h02-insta-grade.webp` na pasta de 01/01)
+| Desde 25/12 | Hook mudo | Insta | Face (~12h30) |
+|---|---|---|---|
+| Letras (nora101) | não | 2.166 | 96.691 (31/12) |
+| Letras espelhado | não | 1.478 | 107.769 |
+| **Loteria espelhada (~36 h)** | não | **1.426** | 398 |
+| **Loteria (nora104, ~64 h)** | não | **1.290** | 69.483 |
+| **Perfume (nora106, ~13 h)** | não | **354** | 341 |
+| Limão (nora102) | sim | 131 | 79.578 |
+| Limão espelhado | sim | 129 | 603 |
+| Letras com o hook do limão (nora103) | sim | 124 | 281 |
+- **O "sem hook nas 2" se confirmou no Insta:** os 5 posts sem hook mudo passaram de 350, e os 3 com ele pararam em ~130. Somando à conta de 29/12: desde 10/11, 0 de 20 com hook mudo acima de 192, e 9 de 30 sem ele acima de 490 (o perfume ainda tem só ~13 h).
+- **Espelhar funciona no Insta nos 2 pares sem hook:** as letras, 2.166 e 1.478; a loteria, 1.290 e 1.426. No Face, 1 de 2 (a loteria espelhada parou em 398).
+- **A caixa do topo não segurou a loteria espelhada no Insta:** ela passou da original em menos tempo. Se ajudou, a curva diz.
+- **Os antigos não andam:** de 3 a 8 views a mais desde 24/12.
+- **Falta:** a curva, os países e homem e mulher do perfume, da loteria e das letras espelhado, que ele está mandando; e o Tracker de 31/12 e de 01/01.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
