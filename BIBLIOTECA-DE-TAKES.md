@@ -833,3 +833,10 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **Os textos e o story:** `copy-ia/2026-12-31-loteria-espelhada/POSTAGEM-E-STORY.md` e `story-3112-sofa.jpg` (a `nora-v5-foto.png`, 1ª vez como story).
 - **POSTADO em 31/12/2026 às 01h15, Insta e Face** (o aluno: "postei a loteria espelhada no face e no insta / 01h15"). O story novo no ar nas 2 (o aluno, 31/12/2026 ~01h29: "o story novo ja ta no ar nas 2"; a hora em que subiu ele não disse, então vence na madrugada de 01/01/2027).
 
+## nora106 (31/12/2026): o perfume no pé, a cópia 100% da @margaret.readsme (m07 de 31/12, 1,3 mi), traduzida do espanhol
+- **O vídeo:** 126,2 s, 1080x1920, 24 quadros, 120 MB; entregue em 31/12/2026 ~22h56. Os 21 clipes do Muse pelo GS Focus Hub (o V02) e o clipe do pé do Flow (Omni 1.2 Flash, 6 s).
+- **A cena:** os 4 primeiros segundos, o pé descalço e 2 borrifadas de perfume na sola, com a fala por cima; um clarão branco; depois a Nora na cadeira de balanço da varanda, de suéter azul-petróleo, jeans e turbante da bandeira dos EUA, com o perfume na mão.
+- **Na tela:** 222 à esquerda e 333 à direita depois do pé; a seta vermelha de borda branca no "Tap my profile picture" (122,7 s); sem frase no topo; a legenda fixa (a Merriweather), a 55% da altura.
+- **O som:** as 2 borrifadas e o som que sobe no corte, do viral; a música, a do próprio viral (a escolha do aluno).
+- **A conferência:** o QA passou; a fala inteira igual à copy (só "gonna" no lugar de "going to", dito assim por ela); as 15 emendas e a tira olhadas. **Pelos meus olhos, não por medida:** a mesma pessoa, a boca com o som e a legenda fora do rosto.
+- **Os textos e o story:** `copy-ia/2026-12-31-perfume-no-pe/POSTAGEM-E-STORY.md` e `story-3112-perfume.jpg`.
