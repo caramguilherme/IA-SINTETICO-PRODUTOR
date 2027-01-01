@@ -1,0 +1,69 @@
+{
+ "takes_sha1": "81b84b15d07dc4863315526612a0113cdc8eae82",
+ "quando": "01/01/2027 11h06",
+ "viral": "referencias-virais/2026-12-31-mineracao/traducoes/m01-conferida.txt",
+ "bloco": null,
+ "postagem": "2027-01-01",
+ "trocas": [
+  {
+   "de": "in your life before New Year's",
+   "para": "in your life before January 3rd",
+   "motivo": "a data: o viral é de 30/12 e fala até o Ano-Novo, 2 dias depois; o nosso sai em 01/01 (a 3.9)"
+  },
+  {
+   "de": "on December 30th or 31st",
+   "para": "on January 1st or 2nd",
+   "motivo": "a data: o dia do post e o seguinte, como no viral (a 3.9)"
+  },
+  {
+   "de": "see this before New Year's",
+   "para": "see this before January 3rd",
+   "motivo": "a data (a 3.9)"
+  },
+  {
+   "de": "walk into 2027 carrying what you carried this year",
+   "para": "walk through 2027 carrying what you carried last year",
+   "motivo": "a data: 2027 já começou e o ano do peso ficou para trás (a 3.9)"
+  },
+  {
+   "de": "Before New Year's, something",
+   "para": "Before January 3rd, something",
+   "motivo": "a data (a 3.9)"
+  },
+  {
+   "de": "Before the year ends",
+   "para": "Before the week ends",
+   "motivo": "a data: o ano acabou; a semana acaba no dia 3 (a 3.9)"
+  },
+  {
+   "de": "The 11:11 portal",
+   "para": "The 11 11 portal",
+   "motivo": "só o jeito de escrever o número para o Muse falar"
+  },
+  {
+   "de": "Then type 222",
+   "para": "Then type 2 2 2",
+   "motivo": "só o jeito de escrever o número"
+  },
+  {
+   "de": "the 4th time",
+   "para": "the fourth time",
+   "motivo": "só o jeito de escrever o número"
+  },
+  {
+   "de": "the 3 magnetic",
+   "para": "the three magnetic",
+   "motivo": "só o jeito de escrever o número"
+  }
+ ],
+ "manter": [],
+ "repete": {
+  "lugar": 2,
+  "contas": 4,
+  "videos": 5,
+  "conta": "@richardhaletarot",
+  "views": 285000
+ },
+ "fora_da_lista": "",
+ "max_palavras": 25
+}

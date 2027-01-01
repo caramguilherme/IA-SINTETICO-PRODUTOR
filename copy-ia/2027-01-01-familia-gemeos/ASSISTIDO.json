@@ -1,0 +1,48 @@
+{
+ "video": "01-richardhaletarot.mp4",
+ "sha256": "7319f990c7044b1b9b2b1befa860513ca5e2cd8d2a3b8b95468a426c21c6c7bb",
+ "duracao_s": 137.8,
+ "quadros_olhados": 138,
+ "quadros_medidos": 689,
+ "itens": {
+  "maos": "a esquerda segura a estátua pela base, do lado direito da tela, parada o vídeo todo; a direita fica fora da tela e passa rápido embaixo, no meio, em 6,4, 13, 37, 40, 46, 60, 67, 90, 92,5, 100, 113 e 121 s",
+  "olhar": "para a câmera o vídeo todo; só pisca",
+  "rosto": "sério e seguro o vídeo todo, a sobrancelha sobe nas palavras fortes, um meio sorriso em alguns segundos (56 a 58 s)",
+  "cabeca": "balança e inclina um pouco o vídeo todo, às vezes levanta o queixo (60 e 67 s)",
+  "corpo": "em pé, do peito para cima, como numa selfie, sem mudar o vídeo todo",
+  "objetos": "a estátua dourada dos gêmeos na mão esquerda o vídeo todo; a cortina e a toalha paradas",
+  "camera": "como selfie, com um balanço bem leve o vídeo todo, sem corte e sem zoom",
+  "lugar": "o mesmo banheiro escuro o vídeo todo: parede de cimento, varão preto, cortina bege, luz quente e baixa no rosto",
+  "roupa": "camisa branca aberta no peito, manga dobrada, colar comprido de contas marrons, pulseira preta, óculos de armação fina e argola, o vídeo todo",
+  "tela": "legenda branca no meio o vídeo todo; 11:11 à esquerda e 222 à direita de 6,3 s ao fim; seta vermelha de borda branca embaixo à esquerda de 131 s ao fim"
+ },
+ "eventos": {
+  "6.4": "a mão direita passa embaixo no 'Keep your mouth shut'",
+  "12.8": "a mão direita e a sombra dela embaixo no 'If you pass it by one more time'",
+  "38.4": "a mão desce depois do 'So prepare yourself', no 'Before the year ends'",
+  "39.8": "a mão direita passa embaixo no 'into your life'",
+  "46.2": "a mão direita passa 2 vezes embaixo no 'and it won't take long'",
+  "59.6": "a mão direita passa embaixo no 'locked in your name'",
+  "66.2": "a mão direita aparece embaixo no 'get up the next morning'",
+  "90": "a mão direita passa embaixo no 'your love life'",
+  "93": "a mão direita embaixo no 'So prove you're ready'",
+  "99.8": "a mão direita passa embaixo no 'that's your first seal'",
+  "112.8": "a mão direita passa embaixo no 'arrives in less than 33 minutes'",
+  "120.8": "a mão direita e a sombra embaixo no 'the energy of not having enough'"
+ },
+ "visual": "Every take: she is standing in the same small dim bathroom as in the first image, very close to the camera, framed from the chest up, like a selfie video on a phone. Her left hand holds the small gold statue of the twins by its round base, next to her face, on the right side of the frame, and keeps it still the whole time. Her right arm stays down, out of the frame; only now and then, on a strong word, her right hand passes quickly across the very bottom of the frame and goes back down. She looks straight into the camera the whole time, serious and sure, like she is giving a real warning, and her eyebrows rise on the important words. Her head nods and tilts a little as she talks, and she blinks naturally. She wears the same white button-up cotton shirt with the sleeves rolled up to the forearm, a long necklace of dark brown wooden beads over the shirt, a black bracelet on her left wrist and thin hoop earrings. Same dark plaster walls, same shower rod and same beige shower curtain behind her, same warm low light on her face. The camera does not move. No text, cards, candles, mirror or any other object appears.",
+ "visual_marca": "764b2e68840eaadc1b6370f8991dfa0a6b4d22450c582bd9bc5dbdb14e2de880",
+ "frases": {
+  "Every take: she is standing in the same small dim bathroom as in the first image, very close to the camera, framed from the chest up, like a selfie video on a phone.": "igual: corpo, em pé do peito para cima, e lugar",
+  "Her left hand holds the small gold statue of the twins by its round base, next to her face, on the right side of the frame, and keeps it still the whole time.": "igual: maos e objetos, a estátua parada na esquerda",
+  "Her right arm stays down, out of the frame;": "igual: maos, a direita fica fora da tela",
+  "only now and then, on a strong word, her right hand passes quickly across the very bottom of the frame and goes back down.": "igual: maos, a direita passa embaixo só às vezes",
+  "She looks straight into the camera the whole time, serious and sure, like she is giving a real warning, and her eyebrows rise on the important words.": "igual: olhar na câmera e rosto sério, a sobrancelha sobe",
+  "Her head nods and tilts a little as she talks, and she blinks naturally.": "igual: cabeca, balança e inclina um pouco",
+  "She wears the same white button-up cotton shirt with the sleeves rolled up to the forearm, a long necklace of dark brown wooden beads over the shirt, a black bracelet on her left wrist and thin hoop earrings.": "de propósito: a camisa vai fechada e sem os óculos; o resto da roupa é igual",
+  "Same dark plaster walls, same shower rod and same beige shower curtain behind her, same warm low light on her face.": "igual: lugar, as paredes, o varão, a cortina e a luz",
+  "The camera does not move.": "de propósito: a dele balança bem de leve, na mão; no Muse a câmera parada erra menos",
+  "No text, cards, candles, mirror or any other object appears.": "igual: tela sem texto na gravação e objetos, nada além da estátua"
+ },
+ "quando": 1798812452.797223
+}
