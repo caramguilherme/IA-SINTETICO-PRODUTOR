@@ -33,3 +33,10 @@ Every take: she sits in the same dark wooden rocking chair on the same porch as 
 ## O que chegou
 - **O vídeo do pé (31/12/2026 ~21h17):** do Flow, de 1ª, 6,04 s, 720x1280; 2 borrifadas, aos ~2,2 s e ~3,7 s (o viral, ~2 s e ~4 s); o pé e a mão com 5 dedos do começo ao fim, sem texto. **O som veio quase mudo (-45 dB, só o ambiente):** o da borrifada sai do viral ou da galeria, na edição.
 - **O app:** os 21 takes conferidos contra o arquivo, iguais (31/12/2026 ~21h04).
+
+## A edição, preparada antes de o vídeo chegar (31/12/2026 ~21h20); o nome: nora106 (o nora105 é o limão amarelo, guardado)
+1. **Antes do editor:** o clipe do pé por cima do take 1 (a voz fica), o clarão branco na virada e o zoom leve alternado a cada corte, como no viral (o `montar.py`, testado no próprio viral).
+2. **A tela:** "222" (x 0,139, y 0,295) e "333" (x 0,833, y 0,248), brancos, só depois do pé; a seta vermelha de borda branca em x 0,12, no "Tap my profile picture"; sem frase no topo.
+3. **A borrifada:** a do viral (aos ~4,05 s, sem a música), nas 2 borrifadas do nosso (~2,2 s e ~3,7 s).
+4. **A música:** a do viral não é nenhuma das nossas; a mais parecida, a `14-nostalgia-955.mp3` (5,3).
+5. **Os textos e o story:** `POSTAGEM-E-STORY.md` (passou) e `story-3112-perfume.jpg`.
