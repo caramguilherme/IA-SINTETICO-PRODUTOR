@@ -1,0 +1,91 @@
+{
+ "nome": "nora106",
+ "o_que_e": "o perfume no pé (m07 de 31/12, @margaret.readsme), cópia 100%, traduzida do espanhol, só os dias trocados; a tela do viral: 222 à esquerda e 333 à direita depois do pé, a seta de figurinha que pula no CTA, sem frase no topo",
+ "entradas": [
+  "/tmp/claude-0/s/125978655175/scratchpad/perf/app-pronto.mp4"
+ ],
+ "antes_do_editor": "o clipe do pé por cima do take 1, o clarão e o zoom alternado nos cortes (montar.py)",
+ "copy": "copy-ia/2026-12-31-perfume-no-pe/TAKES-GS-FOCUS-HUB.txt",
+ "preset": "nora",
+ "mudar": {
+  "seta": {
+   "x": 0.12,
+   "de": 0.712,
+   "ate": 0.79,
+   "cor": "#F5081E",
+   "borda": "#FFFFFF",
+   "pula": {
+    "cada": 0.6,
+    "altura": 0.012
+   }
+  }
+ },
+ "numeros": [
+  {
+   "t": "222",
+   "x": 0.139,
+   "y": 0.295,
+   "ini": 4.05,
+   "fim": 999,
+   "tamanho": 54
+  },
+  {
+   "t": "333",
+   "x": 0.833,
+   "y": 0.248,
+   "ini": 4.05,
+   "fim": 999,
+   "tamanho": 54
+  }
+ ],
+ "cta_frase": "Tap my profile picture",
+ "sons": [
+  {
+   "arquivo": "/tmp/claude-0/s/125978655175/scratchpad/perf/borrifada.wav",
+   "pico_em": 1.84,
+   "db": -12,
+   "na_frase": "a 1ª borrifada, em \"bottom of your foot\""
+  },
+  {
+   "arquivo": "/tmp/claude-0/s/125978655175/scratchpad/perf/borrifada.wav",
+   "pico_em": 3.36,
+   "db": -12,
+   "na_frase": "a 2ª borrifada, em \"keep your mouth shut\""
+  },
+  {
+   "arquivo": "galeria-mineracao/2026-12-31/2026-12-31-m07-riser-5,5s.m4a",
+   "pico_em": 4.05,
+   "db": -4,
+   "na_frase": "termina no corte do pé para ela sentada"
+  }
+ ],
+ "musica": "/tmp/claude-0/s/125978655175/scratchpad/perf/musica-viral-155.wav",
+ "musica_de": "a do próprio viral, sem a voz e sem os efeitos, esticada (a escolha do aluno, 31/12/2026: \"A do viral\")",
+ "saida": "/tmp/claude-0/s/125978655175/scratchpad/perf/final",
+ "cortes_a_mao": {
+  "app-pronto.mp4": [
+   [
+    11.6,
+    12.4
+   ],
+   [
+    95.32,
+    95.61
+   ]
+  ]
+ },
+ "por_que_o_corte": "a cena 3 falou \"the you\" a mais depois de \"lottery\" (o aviso do app); a cena 16 falou \"two\" 4 vezes, a copy pede 3",
+ "palavra_certa": [
+  {
+   "era": "2222",
+   "fica": "222",
+   "ini": 94.96
+  },
+  {
+   "era": "spiritual",
+   "fica": "spiritual world",
+   "ini": 57.4
+  }
+ ],
+ "sons_de": "os do viral (o m07 no ONDE-ENTRAM-OS-SONS.md de 31/12): o som que sobe no corte e a borrifada"
+}

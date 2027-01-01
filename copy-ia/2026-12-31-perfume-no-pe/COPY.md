@@ -40,3 +40,10 @@ Every take: she sits in the same dark wooden rocking chair on the same porch as 
 3. **A borrifada:** a do viral (aos ~4,05 s, sem a música), nas 2 borrifadas do nosso (~2,2 s e ~3,7 s).
 4. **A música (31/12/2026 ~21h25); o aluno escolheu a A, ouvindo as 2 amostras ("A do viral", 31/12/2026 ~21h27):** (A) **a do próprio viral,** tirada de baixo da fala (o `m07-fundo-sem-voz` da análise do som, 128 s; a voz dela não se entende; os efeitos dela tirados com o `separar_efeitos.py`, e esticada a 155 s); (B) **a `05-idea-7-slowed.mp3`,** das 17 dele. **Por que é dele:** em 24/12 ele disse "se for uma musica diferente, que a gente nao tem, ai vai ser algo parecido", e o `agentes/editor/CLAUDE.md` diz "nunca recortada do vídeo do viral"; hoje ele pediu a cópia "100%… tudo". O nome da música não aparece. **Erro meu:** eu tinha escolhido a `14-nostalgia-955.mp3` (5,3), que fica em silêncio depois de 1:35.
 5. **Os textos e o story:** `POSTAGEM-E-STORY.md` (passou) e `story-3112-perfume.jpg`.
+
+## O vídeo do app e a edição (31/12/2026 ~22h50)
+- **O V02 do app (pelo Drive, 130,9 s, 720x1280):** os 21 clipes no Muse, 209% da semana somando as 4 contas; refeitos, 9 (o 2, 3, 5, 6, 8, 15, 16, 18 e 21, com "×2").
+- **Consertado aqui, sem refazer nada:** a cena 3, "the you" a mais depois de "lottery" (o aviso do app), cortada; a cena 16, 4 "two" em vez de 3, cortado 1; o "world" da cena 10 existe (2 transcritores discordaram) e voltou para a legenda; o tom da voz em 10 cenas levado a 195 Hz (iam de 171 a 225; a mediana do vídeo era 192, e a do último, 193 a 199).
+- **Na tela:** o pé nos 4 primeiros segundos, com a voz por cima; o clarão; o 222 e o 333; o zoom leve a cada corte; a legenda fixa do aluno; a seta no fim. **O som:** as 2 borrifadas e o som que sobe no corte, do viral; a música do viral.
+- **O pedido:** `ferramentas-painel/ferramentas/specs/pedido-nora106.json`.
+
