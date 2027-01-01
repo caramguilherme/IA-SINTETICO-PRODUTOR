@@ -2,63 +2,9 @@
  "data": "2026-12-31",
  "copias": [
   {
-   "videos": [
-    "m01",
-    "m04",
-    "m06",
-    "m09",
-    "m12"
-   ],
-   "contas": [
-    "@avaokafor",
-    "@richardhaletarot",
-    "@scarlletmorgantarot",
-    "@sherryp.selara"
-   ],
-   "escolhido": "m09",
-   "conta": "@avaokafor",
-   "views": 638000,
-   "idade_dias": 0,
-   "comeco": "pick a card are you ready stop scrolling immediately this is an"
-  },
-  {
-   "videos": [
-    "m03",
-    "m05",
-    "m08",
-    "m13",
-    "m14"
-   ],
-   "contas": [
-    "@chloestarlingtarot",
-    "@danihaywoodmanifestation",
-    "@deannamason__",
-    "@he.thompson.usa"
-   ],
-   "escolhido": "m08",
-   "conta": "@deannamason__",
-   "views": 154000,
-   "idade_dias": 0,
-   "comeco": "why do you think i wash my hands with cinnamon this video"
-  },
-  {
-   "videos": [
-    "m11",
-    "m16",
-    "m17"
-   ],
-   "contas": [
-    "@deniseb.tarot",
-    "@marlowe.reed1",
-    "@sherryp.selara"
-   ],
-   "escolhido": "m16",
-   "conta": "@deniseb.tarot",
-   "views": 1200000,
-   "idade_dias": 0,
-   "comeco": "why do you think i put a pair of panties in a"
-  },
-  {
+   "nota": 87.4,
+   "melhor": "m07",
+   "nota_do_escolhido": 87.4,
    "videos": [
     "m07"
    ],
@@ -72,6 +18,55 @@
    "comeco": "echate perfume en la planta del fiesta noche y mant n la"
   },
   {
+   "nota": 79.3,
+   "melhor": "m01",
+   "nota_do_escolhido": 79.3,
+   "videos": [
+    "m01",
+    "m04",
+    "m06",
+    "m09",
+    "m12"
+   ],
+   "contas": [
+    "@avaokafor",
+    "@richardhaletarot",
+    "@scarlletmorgantarot",
+    "@sherryp.selara"
+   ],
+   "escolhido": "m01",
+   "conta": "@richardhaletarot",
+   "views": 285000,
+   "idade_dias": 0,
+   "comeco": "if you're a gemini woman and this blessing doesn't happen in your"
+  },
+  {
+   "nota": 74.4,
+   "melhor": "m18",
+   "nota_do_escolhido": 59.9,
+   "videos": [
+    "m11",
+    "m16",
+    "m17",
+    "m18",
+    "m22"
+   ],
+   "contas": [
+    "@deniseb.tarot",
+    "@itsdannygrayy",
+    "@marlowe.reed1",
+    "@sherryp.selara"
+   ],
+   "escolhido": "m11",
+   "conta": "@marlowe.reed1",
+   "views": 114000,
+   "idade_dias": 0,
+   "comeco": "why do you think i sprinkled cinnamon on my hairbrush there's a"
+  },
+  {
+   "nota": 76.3,
+   "melhor": "m10",
+   "nota_do_escolhido": 76.3,
    "videos": [
     "m10"
    ],
@@ -85,19 +80,34 @@
    "comeco": "you're going to win the powerball there's going to be some kind"
   },
   {
+   "nota": 66.8,
+   "melhor": "m19",
+   "nota_do_escolhido": 65.4,
    "videos": [
-    "m02"
+    "m03",
+    "m05",
+    "m08",
+    "m13",
+    "m14",
+    "m19"
    ],
    "contas": [
-    "@he.thompson.usa"
+    "@chloestarlingtarot",
+    "@danihaywoodmanifestation",
+    "@deannamason__",
+    "@he.thompson.usa",
+    "@heathermystic"
    ],
-   "escolhido": "m02",
-   "conta": "@he.thompson.usa",
-   "views": 96000,
+   "escolhido": "m08",
+   "conta": "@deannamason__",
+   "views": 154000,
    "idade_dias": 0,
-   "comeco": "if you ignore me again i may have no choice but to"
+   "comeco": "why do you think i wash my hands with cinnamon this video"
   },
   {
+   "nota": 64.5,
+   "melhor": "m15",
+   "nota_do_escolhido": 64.5,
    "videos": [
     "m15"
    ],
@@ -109,11 +119,62 @@
    "views": 88000,
    "idade_dias": 0,
    "comeco": "you're going to win the lottery i'm telling you for real sweetheart"
+  },
+  {
+   "nota": 61.9,
+   "melhor": "m20",
+   "nota_do_escolhido": 61.9,
+   "videos": [
+    "m20"
+   ],
+   "contas": [
+    "@midnight.tarot1"
+   ],
+   "escolhido": "m20",
+   "conta": "@midnight.tarot1",
+   "views": 87000,
+   "idade_dias": 0,
+   "comeco": "you will make a huge mistake if you scroll past this video"
+  },
+  {
+   "nota": 60.6,
+   "melhor": "m21",
+   "nota_do_escolhido": 60.6,
+   "videos": [
+    "m21"
+   ],
+   "contas": [
+    "@he.thompson.usa"
+   ],
+   "escolhido": "m21",
+   "conta": "@he.thompson.usa",
+   "views": 760000,
+   "idade_dias": 0,
+   "comeco": "if your name starts with the letter a j m k c"
+  },
+  {
+   "nota": 52.9,
+   "melhor": "m02",
+   "nota_do_escolhido": 52.9,
+   "videos": [
+    "m02"
+   ],
+   "contas": [
+    "@he.thompson.usa"
+   ],
+   "escolhido": "m02",
+   "conta": "@he.thompson.usa",
+   "views": 96000,
+   "idade_dias": 0,
+   "comeco": "if you ignore me again i may have no choice but to"
   }
  ],
- "juntar": {},
+ "juntar": {
+  "m18=m11": "a mesma copy em espanhol: a escova com canela, a mulher de óculos, o arcanjo Miguel, o parente que já partiu, antes de sábado, 2 de janeiro",
+  "m22=m18": "a mesma fala em espanhol, 98% igual; outra gravação"
+ },
  "separar": {
-  "m07": "li os 17: o começo (o perfume na planta do pé, a loteria e a festa) não está em nenhum outro; o corpo tem as mesmas peças do m09 (o portal 1111, os 3 selos, o dinheiro que escapa), mas com frases próprias"
+  "m07": "li os 17: o começo (o perfume na planta do pé, a loteria e a festa) não está em nenhum outro; o corpo tem as mesmas peças do m09, mas com frases próprias"
  },
  "velhos": []
 }

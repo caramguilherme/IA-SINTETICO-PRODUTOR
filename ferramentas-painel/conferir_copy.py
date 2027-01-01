@@ -8,8 +8,8 @@ Confere, na cópia 100% de um vídeo minerado (a 3.1b e a 2.6 suspensa):
    nora99, com ajustes, e não da transcrição);
 2. as datas: o dia da semana bate com a data, e toda data cai entre a véspera do post e 3 dias depois dele;
 3. o tamanho dos takes: nenhum take vazio nem acima de --max-palavras (25, a 3.3, desde 24/12/2026) nem de 8,5 s de fala estimada (o ritmo do dividir_takes.py);
-4. (24/12/2026, a trava 6 das 6) a copy é uma das 4 que mais se repetem na mineração (o MAIS-REPETIDAS.json, do
-   `mineracao/mais_repetidas.py`), do vídeo escolhido, e a mineração é de até 2 dias antes do post (a 13.3b e a 1.6).
+4. (24/12/2026, a trava 6 das 6; pela nota de conjunto desde 01/01/2027) a copy é uma das 4 primeiras da mineração (o MAIS-REPETIDAS.json,
+   do `mineracao/mais_repetidas.py`), do vídeo escolhido, e a mineração é de até 2 dias antes do post (a 13.3b e a 1.6).
    Só por ordem do aluno: --fora-da-lista "<o que ele disse>".
 Passou: grava `CONFERIDO.json` na pasta, com a impressão dos takes; o hook do commit (`trava_copy_commit.py`) barra os
 takes de uma pasta de 22/12 em diante sem ela ou com ela velha.
@@ -133,16 +133,16 @@ def da_lista(viral, bloco, post):
     raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     arq = os.path.join(raiz, 'referencias-virais', m.group(0), 'MAIS-REPETIDAS.json')
     if not os.path.exists(arq):
-        return [f'falta a tabela das que mais se repetem: rode o mineracao/mais_repetidas.py referencias-virais/{m.group(0)}'], None
+        return [f'falta a tabela das copies do dia: rode o mineracao/mais_repetidas.py referencias-virais/{m.group(0)}'], None
     j, erros = json.load(open(arq, encoding='utf-8')), []
     lugar = next((k for k, c in enumerate(j['copias'], 1) if n.group(0) in c['videos']), None)
     if lugar is None:
         return [f'o {n.group(0)} não está na tabela (tem mais de 2 dias ou não é desta mineração)'], None
     c = j['copias'][lugar - 1]
     if lugar > 4:
-        erros.append(f'o {n.group(0)} é o {lugar}º da lista: só as 4 que mais se repetem viram vídeo (a 13.3b)')
+        erros.append(f'o {n.group(0)} é o {lugar}º da lista: só as 4 primeiras viram vídeo (a 13.3b)')
     elif c['escolhido'] != n.group(0):
-        erros.append(f'nesta copy, o de mais views é o {c["escolhido"]} ({c["conta"]}), não o {n.group(0)}')
+        erros.append(f'nesta copy, o vídeo escolhido pela nota é o {c["escolhido"]} ({c["conta"]}), não o {n.group(0)}')
     d = (post - datetime.date.fromisoformat(m.group(1))).days
     if d > 2 or d < 0:
         erros.append(f'a mineração é de {m.group(1)} e o post, de {post}: só virais de até 2 dias')

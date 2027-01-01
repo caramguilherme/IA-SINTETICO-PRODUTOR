@@ -13,7 +13,7 @@
 
 **O que roda hoje:** a cópia 100% da mineração (só virais de até 48 h exatas, desde 26/12/2026), com as datas trocadas e o CTA do viral. A Nora voltou a postar em 25/12; a copy nova sai de uma mineração nova (a última é de 26/12/2026).
 
-**Desde 23/12/2026 ~20h30, nenhum teste até a Nora começar a vender (a 13.3b do `REGRAS-DA-NORA.md`; o aluno: "para não fazer nenhum teste no começo, até validar e começar a vender").** Todo dia, as 4 copies que mais se repetem na mineração, 100% iguais (copy, roupa e cenário). Tudo o que é teste nesta página espera. Ficam o que é só jeito de fazer: o V1 e o H1 (o hook copiado quadro a quadro), o cenário pelo prompt do Felps, a edição (E1 a E3) e a legenda (L1). O H2 (o hook só com ASMR) entra agora só quando o próprio viral for assim.
+**Desde 23/12/2026 ~20h30, nenhum teste até a Nora começar a vender (a 13.3b do `REGRAS-DA-NORA.md`; o aluno: "para não fazer nenhum teste no começo, até validar e começar a vender").** Todo dia, as 4 primeiras copies da mineração pela nota de conjunto (desde 01/01/2027), 100% iguais (copy, roupa e cenário). Tudo o que é teste nesta página espera. Ficam o que é só jeito de fazer: o V1 e o H1 (o hook copiado quadro a quadro), o cenário pelo prompt do Felps, a edição (E1 a E3) e a legenda (L1). O H2 (o hook só com ASMR) entra agora só quando o próprio viral for assim.
 
 ### 1. No ar, esperando os números
 | O quê | O que olhar |

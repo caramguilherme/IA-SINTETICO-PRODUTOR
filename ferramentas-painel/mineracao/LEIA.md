@@ -60,7 +60,7 @@ O aluno: "salva esse prompt, que depois eu vou te mandar todos os perfis que eu 
 1. salvar a lista em `referencias-virais/<data>-mineracao/perfis-seguidos.txt`;
 2. `python3 -I ferramentas-painel/mineracao/montar_lotes.py <perfis-seguidos.txt> referencias-virais/<data>-mineracao/prompts --por 20` (um `PROMPT-LOTE-NN.md` por lote, com o "Lote NN de MM", a lista e o nome do arquivo `mineracao-lote-NN.md`; o texto é o do prompt conferido, só com a lista dele no lugar);
 3. mandar ao aluno um lote por vez; cada `mineracao-lote-NN.md` que volta vai para `referencias-virais/<data>-mineracao/lotes/`;
-4. `python3 -I ferramentas-painel/mineracao/regua_v3.py referencias-virais/<data>-mineracao/lotes/*.md` (lê a tabela do bloco de código; junta os lotes; o mesmo link entra uma vez só).
+4. `python3 -I ferramentas-painel/mineracao/nota_geral.py referencias-virais/<data>-mineracao --gravar` (lê os `lotes/*.md`; grava a ordem do 1 ao 15, o `PARA-BAIXAR.tsv` e o `contas.tsv`). O `regua_v3.py` fica só para ver por que um vídeo não entrou.
 
 ### A conversa da extensão que some (31/12/2026 ~20h04)
 A barra nova da extensão é uma sessão do Cowork, e a conversa fica no histórico da conta: dá para abrir de novo no claude.ai, no aplicativo do computador ou no celular (https://claude.com/changelog/chrome-side-panel-is-cowork; só pelo resumo da busca; no plano Pro, ainda chegando aos poucos). Na barra antiga ("classic"), há relatos de que não salva. **Baixar cada `mineracao-lote-NN.md` assim que ele sai.** Para parar e continuar: `referencias-virais/2026-12-31-mineracao/prompts/PROMPT-PARAR.md` e `PROMPT-CONTINUAR.md`.
@@ -74,7 +74,7 @@ O aluno: "vai ser um prompt só, com todos os perfis. pode ser? pq ai nao precis
 1. `python3 -I ferramentas-painel/mineracao/montar_lista.py <following.json> referencias-virais/<a última>-mineracao referencias-virais/<data>-mineracao <dd/mm>` (24/12/2026): faz o `perfis-seguidos.txt` sem as contas pessoais, as 3 do curso e as que não abriram na última vez; acha quem trocou de nome, pela hora em que o aluno seguiu, e leva o histórico junto; põe quem já deu vídeo primeiro e os fracos no fim. O `following.json` inteiro não vai para o git (tem as contas pessoais);
 2. `python3 -I ferramentas-painel/mineracao/montar_lotes.py <perfis-seguidos.txt> referencias-virais/<data>-mineracao/prompts --unico`: um `PROMPT-UNICO.md` com a lista inteira e o `-FONTES.md` (passou na 1.9b com os 142 de 16/12);
 3. a extensão salva **um arquivo a cada 25 perfis** (`mineracao-lote-01.md`, `02`…), para não perder o que já foi feito se a conversa parar; se parar, o aluno escreve "continue";
-4. os arquivos vão para `lotes/` e para o `regua_v3.py`, como antes.
+4. os arquivos vão para `lotes/` e para o `nota_geral.py --gravar`.
 **O consumo:** medido só uma vez, 14% do limite de 5 h para 18 perfis (11/12); já com a versão econômica; por essa conta, 142 perfis passariam de um limite inteiro. **Mas em 16/12 os mesmos 142 rodaram em ~2h30, em 5 conversas, sem parada anotada**, e o gasto não foi medido: a conta pode estar alta. Numa conversa só, cada passo relê o que já passou, então pode gastar mais que os 5 lotes. Anotar aqui o de hoje e, se for demais, dividir em 2 prompts.
 
 ## Ler o Insta da Nora como visitante (24/12/2026 ~17h43; o aluno: "a extensao do claude podia entrar no perfil da nora e fazer a analise do insta dela ne… como se fosse um convidado")
@@ -97,7 +97,10 @@ O aluno: "a mineração vai ser das ultimas 24h. se aparecer 1 dia atras, nao va
 | até 48 h | 7 | 15 | 15 |
 | até 72 h (o de hoje, com o "2 d") | 14 | 15 | 15 |
 - **Os 2 vídeos da volta vieram de virais de mais de 24 h** na hora da mineração: o nora102 (o maior no Face), ~46 h; o nora101 (o maior falado do Insta), ~66 h. São 2 casos.
-- **O que vale:** 48 h exatas pelo link, com os de até 24 h primeiro. O `regua_v3.py` faz sozinho; se nenhum Reel mostrar horas, dizer a hora da leitura com `--lida "26/12/2026 14:30"`.
+- **O que vale:** 48 h exatas pelo link (os de até 24 h na frente valeram até 01/01/2027, quando a nota entrou). O `nota_geral.py` faz sozinho; no `regua_v3.py`, se nenhum Reel mostrar horas, dizer a hora da leitura com `--lida "26/12/2026 14:30"`.
 
-## A nota de conjunto (01/01/2027 ~10h15; proposta, espera o ok do aluno)
-`python3 -I ferramentas-painel/mineracao/nota_geral.py referencias-virais/<data>-mineracao` ordena toda a mineração do 1 ao 15 (os pesos e a escala no começo do arquivo). Com o `COPIAS-POR-LINK.tsv` na pasta (o código do link, tabulação, o nome da copy), dá também a ordem das copies. O teste: `python3 -I ferramentas-painel/testes/testar_nota_geral.py`.
+## ★ A nota de conjunto (a 13.3b; aprovada pelo aluno em 01/01/2027 ~10h54: "Sim")
+**O caminho de toda mineração:** os lotes em `lotes/` → `nota_geral.py <pasta> --gravar` → `baixar_reels.py <pasta>/PARA-BAIXAR.tsv <scratchpad>` → `minerar.py` → `mais_repetidas.py <pasta>` (as copies na ordem) → a resposta ao aluno, com a nota e os números de cada uma.
+- Os pesos, a escala e o empate estão no começo do `nota_geral.py`. Mudar um peso só com o ok do aluno.
+- **O que a régua v3 perdia:** sem salvos na tela, as "2 reações fortes" viravam comentário e compartilhamento, sempre os 2; em 31/12 isso deixou fora o de 2,0 mi.
+- **O teste:** `python3 -I ferramentas-painel/testes/testar_nota_geral.py` (14 checagens). Em 24/12 a regra dá as letras (o mesmo vídeo que a Nora copiou), a chave no limão (o outro vídeo da mesma conta, o de 1,0 mi) e a loteria (o mesmo).

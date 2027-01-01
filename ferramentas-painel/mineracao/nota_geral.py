@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""A nota de conjunto (01/01/2027; PROPOSTA, espera o ok do aluno): a ordem do 1 ao 15 de toda a mineração.
+"""A nota de conjunto: a ordem do 1 ao 15 de toda a mineração (a 13.3b; aprovada pelo aluno em 01/01/2027: "Sim").
 
 O aluno: "eu não quero que você escolha o vídeo com mais visualização. Eu quero que você escolha o melhor vídeo com base em tudo".
 
-Uso: python3 -I nota_geral.py referencias-virais/<data>-mineracao [--top 15]
-Lê os lotes/*.md. Se a pasta tiver o COPIAS-POR-LINK.tsv (código do link, tabulação, o nome da copy), dá também a ordem das copies.
+Uso: python3 -I nota_geral.py referencias-virais/<data>-mineracao [--top 15] [--gravar]
+Lê os lotes/*.md. Com --gravar, escreve na pasta o ORDEM-PELA-NOTA.md, o PARA-BAIXAR.tsv (para o baixar_reels.py) e o contas.tsv (para o
+mais_repetidas.py, que dá a ordem das copies depois de transcritas). Não escreve por cima do PARA-BAIXAR.tsv que já existe.
 
 A nota vai de 0 a 100. Cada número vale de 0 a 10 numa escala de multiplicar (dobrar conta igual em qualquer tamanho):
 0 é o dos 10% mais fracos dos 325 destaques de 24, 26 e 31/12/2026; 10 é o dos 2% mais fortes. Os pesos:
@@ -89,25 +90,34 @@ def das_copies(itens):
     return saida
 
 
+def por_codigo(pasta):
+    """{código do link: nota} de toda a mineração; vazio sem os lotes."""
+    return {r['cod']: r['nota'] for r in ler(pasta)}
+
+
 def main():
-    a = sys.argv[1:]; top = 15
+    a = sys.argv[1:]; top = 15; gravar = '--gravar' in a
+    if gravar:
+        a.remove('--gravar')
     if '--top' in a:
         i = a.index('--top'); top = int(a[i + 1]); del a[i:i + 2]
     if len(a) != 1:
         sys.exit(__doc__)
     P = a[0].rstrip('/'); L = ler(P); F = ordenar(L, top); v = lambda n, c=2: f'{n:.{c}f}'.replace('.', ',')
-    nomes = {}
-    if os.path.exists(P + '/COPIAS-POR-LINK.tsv'):
-        nomes = dict(l.rstrip('\n').split('\t')[:2] for l in open(P + '/COPIAS-POR-LINK.tsv', encoding='utf-8') if '\t' in l)
-    print(f'# A ordem pela nota de conjunto ({len(L)} Reels lidos)\n\n| | Nota | Conta | Views | Vezes o normal | Comentários | Compart. | Curtidas | Idade | A copy |\n|---|---|---|---|---|---|---|---|---|---|')
+    S = [f'# A ordem pela nota de conjunto ({len(L)} Reels lidos)\n\n| | Nota | Conta | Views | Vezes o normal | Comentários | Compart. | Curtidas | Idade |\n|---|---|---|---|---|---|---|---|---|']
     for i, r in enumerate(F, 1):
-        print(f"| {i} | {v(r['nota'], 1)} | @{r['conta'].lstrip('@')} ({r['cod']}) | {R.fmt(r['V'])} | {r['x']:.0f}x | {v(r['p_comentarios'])}% | {v(r['p_compartilhamentos'])}% | {v(r['p_curtidas'])}% | {(r['horas'] or 0):.0f} h | {nomes.get(r['cod'], '')} |")
-    if nomes:
-        # as contas e os vídeos contam em toda a mineração lida; a nota, no melhor da copy
-        it = [(nomes[r['cod']], r['conta'].lower().lstrip('@'), r['nota'], '@' + r['conta'].lstrip('@') + ' ' + r['cod']) for r in L if r['cod'] in nomes]
-        print('\n## A ordem das copies (até 5 pontos é empate: ganha a que está em mais contas)\n\n| | A copy | Nota do melhor | O melhor vídeo | Contas | Vídeos |\n|---|---|---|---|---|---|')
-        for i, g in enumerate(das_copies(it), 1):
-            print(f"| {i} | {g['copy']} | {v(g['nota'], 1)} | {g['melhor']} | {g['contas']} | {g['videos']} |")
+        S.append(f"| {i} | {v(r['nota'], 1)} | @{r['conta'].lstrip('@')} ({r['cod']}) | {R.fmt(r['V'])} | {r['x']:.0f}x | {v(r['p_comentarios'])}% | {v(r['p_compartilhamentos'])}% | {v(r['p_curtidas'])}% | {(r['horas'] or 0):.0f} h |")
+    print('\n'.join(S))
+    if gravar:
+        open(P + '/ORDEM-PELA-NOTA.md', 'w', encoding='utf-8').write('\n'.join(S) + '\n')
+        d = re.search(r'\d{4}-(\d\d)-(\d\d)', os.path.basename(P)); d = f'{d.group(2)}/{d.group(1)}' if d else ''
+        if os.path.exists(P + '/PARA-BAIXAR.tsv'):
+            sys.exit('\nO PARA-BAIXAR.tsv já existe: não mexi nele (os números mNN já estão em uso). Gravei só o ORDEM-PELA-NOTA.md.')
+        idade = lambda r: f"{(r['horas'] or 0):.0f} h"
+        open(P + '/PARA-BAIXAR.tsv', 'w', encoding='utf-8').write(f'nº\tconta\tviews em {d}\tvezes o normal\tidade\tlink\tnota\n' + ''.join(
+            f"{i:02d}\t{r['conta'].lstrip('@')}\t{R.fmt(r['V'])}\t{r['x']:.0f}x\t{idade(r)}\t{r['link']}\t{v(r['nota'], 1)}\n" for i, r in enumerate(F, 1)))
+        open(P + '/contas.tsv', 'w', encoding='utf-8').write('n\tconta\tviews\tidade\n' + ''.join(f"{i:02d}\t@{r['conta'].lstrip('@')}\t{R.fmt(r['V'])}\t{idade(r)}\n" for i, r in enumerate(F, 1)))
+        print('\nGravei o ORDEM-PELA-NOTA.md, o PARA-BAIXAR.tsv e o contas.tsv.')
 
 
 if __name__ == '__main__':

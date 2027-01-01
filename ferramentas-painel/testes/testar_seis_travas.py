@@ -141,7 +141,7 @@ def main():
         c, s = MR(); ok('6. vídeo sem a conta: para', c == 1 and 'SEM A CONTA' in s, s)
         esc(f'{M}/contas.tsv', ''.join(f'{i:02d}\t{contas[i - 1]}\t{vw[i - 1]} mil\t{"3 d" if i == 10 else "1 d"}\n' for i in range(1, 11)))
         c, s = MR(); j = json.load(open(os.path.join(P, M, 'MAIS-REPETIDAS.json'))) if c == 0 else {'copias': []}
-        ok('6. a ordem: contas, depois vídeos, depois views; de cada copy, o de mais views', [x['escolhido'] for x in j['copias']] == ['m02', 'm05', 'm07', 'm08', 'm09'], s)
+        ok('6. mineração antiga, sem os lotes: a ordem de antes (contas, vídeos, views)', [x['escolhido'] for x in j['copias']] == ['m02', 'm05', 'm07', 'm08', 'm09'], s)
         ok('6. o de 3 dias fica de fora', 'm10' in s and 'mais de 2 dias' in s, s)
         esc(f'{M}/transcricoes/m09.txt', '[en; x] ' + ' '.join(copias['D'][:60] + copias['E'][60:])); c, s = MR(); ok('6. a copy parecida pela metade: manda ler e decidir', c == 1 and 'm08 e m09' in s, s)
         ok('6. decidida com o motivo: segue', MR('--separar', 'm08=m09', 'outro corpo')[0] == 0)

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""A régua v3 da mineração (11/12/2026): lê a tabela que a extensão do Claude no Chrome
+"""(Desde 01/01/2027 a lista que vale é a do nota_geral.py; aqui, só para ver por que um vídeo não entrou.)
+A régua v3 da mineração (11/12/2026): lê a tabela que a extensão do Claude no Chrome
 junta (um Reel por linha) e devolve o que baixar, do mais forte para o mais fraco.
 
 Uso: python3 -I regua_v3.py lote-01.md [lote-02.md ...] [--top 15]  (ou .csv)
