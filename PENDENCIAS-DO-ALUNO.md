@@ -5,7 +5,7 @@ Responda pelo número ou pelo nome do item.
 ---
 
 ## ★ HOJE, 31/12/2026
-000. **★ A Página da Nora SUSPENSA (01/01/2027 ~12h46):** no "Status da Página", clicar em "Sua Página foi suspensa", mandar o print do motivo e clicar em "Corrigir" (o caminho que funcionou com o Tomas em 21/12). Depois que voltar: F5, o print do Status e da Recomendação, e as 3 automações ligadas. Até lá, nada novo no Face; o Gêmeos segue para o Insta.
+000. **★ A Página da Nora voltou (01/01/2027 ~12h50):** F5 e os prints do "Status da Página" e da "Recomendação da Página"; ver se as 3 automações seguem ligadas. O Gêmeos sai no Face quando estiver "Recomendável".
 00. **O vídeo de Gêmeos (o nora107), para postar em 01/01/2027:** a foto está conferida; rodar no app com o `ORDEM-NO-APP.txt` e me mandar o vídeo pelo Drive.
 0. **O perfume no pé (o nora106), postado às 23h50 de 31/12:** a Biblioteca chegou (01/01/2027, 12h30). Os Insights do Face também (12h33). Faltam os do Insta e as 24 h, às 23h50 de 01/01/2027. O story vence às 23h50 de 01/01/2027.
 1. ~~A loteria espelhada.~~ Lida em 01/01/2027, 12h30: 398 views no Face, parada.
