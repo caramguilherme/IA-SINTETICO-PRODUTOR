@@ -12,6 +12,7 @@ fonte: .claude/skills/hooks-visuais/SKILL.md
 trecho: Omni, que aceita 4, 6, 8 e 10 segundos
 fonte: .claude/skills/prompt-nano-banana/SKILL.md
 trecho: foto vertical 9:16 de celular, rosto fiel à foto de referência
+pedido: 1 video, 6s
 
 ## as 2 borrifadas
 doc: 0.0-1.6s: Starts exactly on the attached image. Her hand brings the bottle a little closer to the sole of the foot.
