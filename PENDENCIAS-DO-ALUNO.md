@@ -8,7 +8,7 @@ Responda pelo número ou pelo nome do item.
 00. **O vídeo de Gêmeos (o nora107), para postar em 01/01/2027:** a foto está conferida; rodar no app com o `ORDEM-NO-APP.txt` e me mandar o vídeo pelo Drive.
 0. **O perfume no pé (o nora106), postado às 23h50 de 31/12:** a Biblioteca chegou (01/01/2027, 12h30). Os Insights do Face também (12h33). Faltam os do Insta e as 24 h, às 23h50 de 01/01/2027. O story vence às 23h50 de 01/01/2027.
 1. ~~A loteria espelhada.~~ Lida em 01/01/2027, 12h30: 398 views no Face, parada.
-1b. **A caixa de escrever do Messenger fechada (01/01/2027 ~12h37):** abrir a conversa de alguém, fora a do "Happy new year", que tenha escrito nas últimas 24 h e ver se dá para responder (a 10f do `DM-AUTOMATICA-FACE.md`).
+1b. **A caixa de escrever do Messenger fechada (01/01/2027 ~12h41):** pelos prints, sem restrição na Página. Falta só o "Status da conta" no Status da Página e, quando alguém novo responder, ver se a caixa abre (a 10f do `DM-AUTOMATICA-FACE.md`).
 2. ~~O Tracker de 30/12, o dia inteiro.~~ Chegou (31/12/2026 01h13), com a Biblioteca e os Insights da loteria.
 3. **O Insta, que nunca veio:** os Insights da loteria e do limão espelhado (e o nora103, se der).
 4. **O fixado da loteria no Face:** trocar pelo app, quando der (no notebook deu erro). O texto está no `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md`. Não cobrar.
