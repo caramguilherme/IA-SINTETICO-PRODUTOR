@@ -542,7 +542,11 @@ LINK
 
 I wish you a beautiful 2027 ✨
 
-**10f. Aparece "Você não pode mais enviar mensagens para essa pessoa" (01/01/2027 ~12h33; o caso: a mesma pessoa da 10d e da 10e, que já abriu a leitura e mandou "Happy new year!!! X"):** não tem o que responder, a conversa está fechada do lado dela (bloqueou, saiu ou teve a conta suspensa) ou a Página está sem poder mandar mensagem; pelo aviso não dá para saber qual. **O teste:** abrir outra conversa qualquer. Se nela dá para escrever, é só essa pessoa. **Se aparecer em todas, é a Página:** ver o Status da Página, porque a DM automática também para. Se a caixa voltar a abrir, vai a 9b-3 sem o link (ela já abriu).
+**10f. Aparece "Você não pode mais enviar mensagens para essa pessoa" (01/01/2027 ~12h33; corrigido em 01/01/2027 ~12h37, com 3 prints do aluno: "a msg automatica chega, mas a opçao de enviar nao aparece"; têm nome e foto, fora do git):** são 2 casos.
+- **A pessoa só recebeu a automática e não respondeu (os 3 prints):** é a regra da Meta, e não defeito: a Página manda 1 mensagem por comentário, até 7 dias depois dele, e só continua a conversa se a pessoa responder, nas 24 h seguintes (developers.facebook.com, "Private replies", pela busca; a página não abre daqui). Com a resposta dela, a caixa abre. Não tem o que fazer.
+- **A pessoa escreveu há menos de 24 h e a caixa está fechada (a da 10d e da 10e, que mandou "Happy new year!!! X" às 08h38 de 01/01/2027):** a regra não explica. Pode ser só ela (bloqueou, saiu) ou uma restrição de mensagens na Página. Não provado. Em 25/12 o bloqueio da Página vinha com outro aviso, "Confirme sua identidade para enviar mensagens", e a automática parava junto; em 01/01/2027 a automática saiu às 08h49, 09h26 e 11h28.
+- **O teste certo:** abrir a conversa de OUTRA pessoa que escreveu nas últimas 24 h. Aberta: é só aquela. Fechada também: é a Página, e quem responder "YES" fica sem resposta; aí, o app do Messenger no celular, como a Página, mostra o botão de confirmar (o caminho no "Estado", 25/12). **O teste que eu dei às 12h33 ("abre outra conversa qualquer") estava errado:** quem nunca respondeu aparece fechado de qualquer jeito.
+- Se a caixa dela voltar a abrir, vai a 9b-3 sem o link (ela já abriu).
 
 **11. Fala em morrer ou em não querer viver (sem link, sem venda; é a mais urgente):**
 I saw your comment, and I'm really glad you wrote it. I'm so sorry you're in this much pain.
