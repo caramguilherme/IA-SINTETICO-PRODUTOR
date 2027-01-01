@@ -20,7 +20,7 @@
 ## No GS Focus Hub, campo por campo (os mesmos do perfume, que deu certo)
 - **Meu roteiro:** os 25 takes do `ORDEM-NO-APP.txt` (os mesmos, com 5 no fim), estilo Tarot, inglês. **A imagem:** a da Nora no banheiro, depois de conferida.
 - **"Palavra para comentar": vazia. Pré hook: não. Headline: desligada** (o 11:11, o 222 e a seta entram na edição). **Sem música.**
-- **Objeto na mão:** `a small gold statue of twin boys standing side by side on a round base, held in her left hand`. **Objetos da mesa:** `nothing`.
+- **Objeto na mão:** `a small gold statue of the Gemini twins standing side by side on a round base, held in her left hand`. **Objetos da mesa:** `nothing`.
 - **Animação: "Padrão do estilo"; "Objeto fixo"; "Só a imagem inicial"; nenhum ângulo.** Velocidade do vídeo final em 1,05.
 - **A Ideia visual** (a do `ASSISTIDO.json`):
 ```
@@ -33,3 +33,6 @@ Every take: she is standing in the same small dim bathroom as in the first image
 **A ordem no app, para o Flow pegar só fala que ele aceita:** o app faz na ordem das linhas, e as últimas são o CTA, que o Flow recusou no limão ("tap my profile picture"). O `ORDEM-NO-APP.txt` põe no fim os takes 4, 3, 9, 6 e 13 (a 6 e a 13 são parecidas com 2 falas da loteria que o Flow aceitou, o parente que já partiu e as noites que o universo viu). **Na edição, pôr na ordem do `TAKES-GS-FOCUS-HUB.txt`:** a ordem no app é 1, 2, 5, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 4, 3, 9, 6, 13.
 **A troca no app:** quando o Muse parar, Ajustes → Geração → prioridade Google Flow → Iniciar fila; se travar, Parar tudo, fechar, abrir e Iniciar fila (`MATERIAIS-GS-FOCUS-HUB/LEIA.md`, 25/12/2026 ~16h04). A voz do Flow sai um pouco diferente: eu troco na edição, como na loteria.
 **As 4 contas, pelo print das 12h04 (01/01/2027 ~12h05):** Muse 6, 71%, sem aviso de limite; Muse 7, 55%, limite de vídeos atingido em 31/12, 21h40; Muse 8, 48%, sem aviso; Muse 9, 52%, limite em 31/12, 21h37. **Corrige o que eu disse às ~11h10 ("praticamente sem vaga"):** a 7 e a 9 estão paradas, a 6 e a 8 não. Pela % gasta no perfume (~6,9% por pedido), a 7, a 6 e a 9 fizeram ~8 cada e a 8, ~3. Contando os de 25/12, agora cabem ~5, na 8; depois das 15h43, ~25 nas 4 (5 na 6, na 7 e na 9, e 10 na 8). **A 6 passou da conta dos 13** (8 em 25/12 mais ~8 em 31/12) e o app não marcou limite: a régua dos 13 não é exata, ou a % engana.
+
+## O que chegou
+- **A 1ª imagem (01/01/2027 ~12h12), do Muse, de 1ª, 1125x2000:** 9 dos 10 pontos passaram (a mesma Nora, a mão com 5 dedos, a pele, a luz, o banheiro, a estátua e a pose iguais aos do viral). **Reprovada só na camisa:** aberta até o meio do peito. O pedido de correção: `PROMPT-CAMISA.md`. As tatuagens do antebraço não aparecem, na luz baixa: deixei passar.
