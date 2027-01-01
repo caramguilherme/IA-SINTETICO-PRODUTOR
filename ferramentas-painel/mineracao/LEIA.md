@@ -98,3 +98,6 @@ O aluno: "a mineração vai ser das ultimas 24h. se aparecer 1 dia atras, nao va
 | até 72 h (o de hoje, com o "2 d") | 14 | 15 | 15 |
 - **Os 2 vídeos da volta vieram de virais de mais de 24 h** na hora da mineração: o nora102 (o maior no Face), ~46 h; o nora101 (o maior falado do Insta), ~66 h. São 2 casos.
 - **O que vale:** 48 h exatas pelo link, com os de até 24 h primeiro. O `regua_v3.py` faz sozinho; se nenhum Reel mostrar horas, dizer a hora da leitura com `--lida "26/12/2026 14:30"`.
+
+## A nota de conjunto (01/01/2027 ~10h15; proposta, espera o ok do aluno)
+`python3 -I ferramentas-painel/mineracao/nota_geral.py referencias-virais/<data>-mineracao` ordena toda a mineração do 1 ao 15 (os pesos e a escala no começo do arquivo). Com o `COPIAS-POR-LINK.tsv` na pasta (o código do link, tabulação, o nome da copy), dá também a ordem das copies. O teste: `python3 -I ferramentas-painel/testes/testar_nota_geral.py`.
