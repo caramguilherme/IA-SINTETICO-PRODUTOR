@@ -26,6 +26,8 @@
 | C2 (11/12): #usreels e #godblessamerica na legenda do Insta | a % dos EUA e da Índia, contra o aq09 (9,3% e 39,3%) e o aq04 (18,6% e 41,6%) |
 | C1 (11/12): bloquear aos poucos, à mão, as contas da Índia que curtem ou seguem | a mesma % |
 
+**Esperando o ok do aluno (01/01/2027 ~23h33):** a linha do vídeo na "222" ("watch your video until the end…"), para mais gente chegar ao checkout; a medida está no `DM-AUTOMATICA-FACE.md`.
+
 ### 2. Aprovado, entra no próximo vídeo que servir
 - **V1 (23/12):** o último quadro do hook mudo vira a imagem do 1º take falado (a regra 4d), quando o viral tiver hook mudo.
 - **H1 (16/12):** o hook mudo do viral copiado quadro a quadro, com os mesmos cortes e sons.

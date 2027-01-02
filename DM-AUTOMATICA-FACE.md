@@ -279,6 +279,7 @@ Open it here 👇
 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 
 If the page doesn't load, copy the link and open it in Chrome or Safari. Still nothing? Reply YES 💜
+- **[SUGERIDO em 01/01/2027 ~23h33, espera o ok dele; trocar fora do pico]** a mesma "222" com 1 linha a mais, antes do "Open it here": "Pick your 3 cards, then watch your video until the end. The most important part comes last." O motivo: o botão só aparece aos 16 min do vídeo, e nada avisa. **A medida:** checkouts a cada 100 cliques (hoje 3); depois de ~500 cliques, 4 ou mais, fica; 3 ou menos, volta. Ideia minha: nenhum aluno contou que faz. Ao salvar, olhar se a "Resposta ao comentário" continua vazia.
 - **A "amen" fica como está:** já diz "The second part of your blessing is ready", igual ao vídeo. O texto reserva dela, acima, não é mais preciso.
 - **À mão, para quem comentou na loteria (qualquer comentário):**
 Hi [nome] 💜 I saw your comment ✨

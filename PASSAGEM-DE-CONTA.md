@@ -11,6 +11,7 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
    b. **O story do perfume vence às 23h50 de 01/01/2027:** ele repõe (o de Gêmeos sobe junto com o vídeo).
    c. **Os números:** a Biblioteca do Face e o Tracker perto das 23h50 (as 24 h do perfume) e de manhã. Anotar na planilha, no Hub e no dashboard no mesmo turno.
    d. **As pessoas do Face que ele colar:** a resposta pronta antes de qualquer outro trabalho, com a tradução (o `DM-AUTOMATICA-FACE.md`; com trava).
+   d2. **Espera o ok dele (01/01/2027 ~23h33):** 1 linha na automação "222" avisando do vídeo, para mais gente chegar ao checkout (o `DM-AUTOMATICA-FACE.md`, "SUGERIDO").
    e. **O vídeo depois:** a copy do limão com a escova de canela (o m11 de 31/12, 74,4 na nota), só depois de ele aceitar; a mineração vale até 02/01/2027.
 5. **As 4 avatares novas** (com a Nora, 5): o plano dele era aquecer até 03/01/2027 e postar em todas em 04/01. Falta ele dizer quais.
 6. **O que ele já decidiu, e não é para voltar à pergunta:** a DM automática fica ligada; mandar mensagem à mão em massa, parou (ele responde quem escreve); o 2º administrador da Página, "Agora não"; os países das 4 Páginas novas, "nao sei"; os vídeos de aquecimento com a copy de venda, "nao"; o Krea; nada pelo site do Flow, só pela ferramenta; sem hook mudo nas 2 redes; **a camisa da foto de Gêmeos fica como está**; a cópia é 100% (cenário, roupa, fala); **a escolha do vídeo é pela nota de conjunto (a 13.3b), nunca só pelas views**; nenhuma mensagem diz que a Nora é IA.
