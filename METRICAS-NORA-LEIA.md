@@ -2051,10 +2051,23 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 | Cliques | 1.193 | 143 | 419 | 64 | 241 | 46 | 65 | 2.171 |
 | Checkouts | 35 | 2 | 11 | 4 | 10 | 1 | 3 | 66 |
 | Vendas | 7 | 1 | 4 | 0 | 4 | 0 | 0 | 16 |
-- **A venda segue o vídeo que estoura no Face:** 15 das 16 saíram nos 3 dias com um vídeo no alto (26, o limão e as letras; 28, as letras espelhado; 30, a loteria). Em 31/12 e em 01/01 nenhum estourou, e os cliques caíram para ~55 por dia.
+- **A venda segue o vídeo que estoura no Face:** 15 das 16 saíram nos 3 dias com um vídeo no alto (26, o limão e as letras; 28, as letras espelhado; 30, a loteria). Em 31/12 nenhum estourou, e os cliques caíram para ~55 por dia. **[CORRIGIDO em 01/01/2027 ~21h36: em 01/01 estourou, o perfume, à noite; ver abaixo]**
 - **O funil não piorou:** 1 venda a cada 136 cliques e a cada 4,1 checkouts nos 7 dias. 0 venda em 111 cliques acontece ~44% das vezes, e em 4 checkouts, ~33%. Falta clique.
 - **Em 01/01 a Página ficou suspensa das ~11h28 às ~12h50,** sem a DM automática; quanto isso tirou, não dá para medir.
 - **O total segue em 17 vendas.**
+
+## ★★ 01/01/2027 ~21h36, O PERFUME ESTOUROU NO FACE: de 341 para 12.731 views em ~9 h (01/01/2027 ~21h36; a Biblioteca, na pasta de 01/01)
+| Face | Na mesma idade (~20 a 24 h) | O que virou |
+|---|---|---|
+| **Perfume (nora106)** | **12.731 com ~21 h 45** | subindo |
+| Letras espelhado | 99.326 com ~19 h; 102.299 com ~24 h | 107.833 |
+| Loteria | 58.921 com ~17 h 20; 67.233 com ~28 h | 69.612 |
+| Limão | 72.940 com ~26 h | 79.679 |
+| Letras (nora101) | 526 com ~29 h; 85.687 com ~45 h | 96.691 (31/12) |
+- **A subida é de agora:** eram 341 às 12h30. 168 comentários e 42 seguidores. Os visualizadores (2.753), as impressões (5.222) e as views de 3 s (2.894) são de uma base menor que as views: o Face atualiza as views primeiro, como no espelhado em 28/12. A % dos 3 s não sai deste print.
+- **Ele só voltou a ser sugerido às ~12h50, quando a Página saiu da suspensão.** As views vieram depois disso; se foi por isso, não dá para provar. Sem o conserto, a DM automática também estaria parada nos 168 comentários.
+- **Erro meu às ~21h35:** disse que hoje nenhum vídeo estourou; eu só tinha o Face das 12h30.
+- **O que olhar:** os comentários novos recebendo a DM; o Tracker de hoje à meia-noite e o de amanhã cedo; a próxima Biblioteca, às 23h50 (as 24 h).
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.

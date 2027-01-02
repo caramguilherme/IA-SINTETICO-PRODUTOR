@@ -6,7 +6,7 @@ Responda pelo número ou pelo nome do item.
 
 ## ★ HOJE, 31/12/2026
 00. **O vídeo de Gêmeos (o nora107), para postar em 01/01/2027:** a foto está conferida; rodar no app com o `ORDEM-NO-APP.txt` e me mandar o vídeo pelo Drive.
-0. **O perfume no pé (o nora106), postado às 23h50 de 31/12:** a Biblioteca chegou (01/01/2027, 12h30). Os Insights do Face também (12h33). Faltam os do Insta e as 24 h, às 23h50 de 01/01/2027. O story vence às 23h50 de 01/01/2027.
+0. **★ O perfume no pé estourou no Face (12.731 views em 01/01/2027 ~21h36):** ver se os comentários novos recebem a DM; a Biblioteca e o Tracker às 23h50 de 01/01/2027 (as 24 h) e de manhã. O story vence às 23h50 de 01/01/2027: pôr outro no lugar.
 0b. **A 1ª tela do quiz depois da virada (01/01/2027 ~12h58):** abrir o link FACE e ver se ainda aparece a contagem de dias até o Ano-Novo ("A new cycle begins in … days").
 1. ~~A loteria espelhada.~~ Lida em 01/01/2027, 12h30: 398 views no Face, parada.
 2. ~~O Tracker de 30/12, o dia inteiro.~~ Chegou (31/12/2026 01h13), com a Biblioteca e os Insights da loteria.
