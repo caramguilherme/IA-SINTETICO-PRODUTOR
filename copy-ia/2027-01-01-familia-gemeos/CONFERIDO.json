@@ -1,6 +1,6 @@
 {
- "takes_sha1": "a57130b08686b06dd8e9824027eed5589972093c",
- "quando": "02/01/2027 00h14",
+ "takes_sha1": "4883ea457d049a7bd9dcfbd168700143ca29c757",
+ "quando": "02/01/2027 08h22",
  "viral": "referencias-virais/2026-12-31-mineracao/traducoes/m01-conferida.txt",
  "bloco": null,
  "postagem": "2027-01-02",
@@ -54,6 +54,11 @@
    "de": "the 3 magnetic",
    "para": "the three magnetic",
    "motivo": "só o jeito de escrever o número"
+  },
+  {
+   "de": "because the second part of this sign is waiting for you there",
+   "para": "because your reading is there, and it shows what's been blocking you",
+   "motivo": "ordem do aluno, 02/01/2027: \"troca a frase\" (o CTA dá nome ao que o funil entrega; o Copy Hub de 23/11)"
   }
  ],
  "manter": [],
