@@ -9,6 +9,8 @@ def r(L,n):
     L=[x[-3:] for x in L]; C,K,V=map(sum,zip(*L)); a=[k/c*100 for c,k,v in L]; b=[v/k*100 for c,k,v in L]; z=[v/c*100 for c,k,v in L]
     print(f'{n}: {len(L)} painéis | {C:,} cliques {K:,} ck {V:,} vendas | ck/clique soma {K/C*100:.1f}% mediana {st.median(a):.1f}% faixa {min(a):.1f}-{max(a):.1f} | venda/ck soma {V/K*100:.1f}% mediana {st.median(b):.1f}% faixa {min(b):.1f}-{max(b):.1f} | venda/clique {V/C*100:.2f}% = 1 a cada {C/V:.0f}; 1 ck a cada {C/K:.0f}')
 r(OUT,'OUT'); r(NOV,'NOV'); r(DEZ,'DEZ'); r(OUT+[x[1:] for x in NOV],'MESES'); 
+M=[('',)+x for x in OUT]+NOV   # por tamanho (01/01/2027)
+for t,a,b in (('200+ vendas no mês',200,9e9),('100 a 199',100,200),('menos de 100',0,100)): r([x for x in M if a<=x[-1]<b],t)
 for n,c,k,v in [x for x in NOV+DEZ]: print(f'  {n:20s} {c:7d} {k:6d} {v:5d}  ck {k/c*100:4.1f}%  venda/ck {v/k*100:4.1f}%  1 venda a cada {c/v:.0f}')
 for q,k in ((51.5,6.2),(58.4,6.8),(61.4,None),(62.7,7.2)):
     if k: print(q,k,'->',round(q*k/100,2),'% 1 a cada',round(10000/(q*k)))
