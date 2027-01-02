@@ -589,6 +589,18 @@ Did you get to the end of the video? That's where she shows how to have a guide 
 LINK
 That last part is paid and totally optional, so only if it feels right to you ✨
 
+**★ 10-padrão. Sem dinheiro: sempre esta (DECISÃO DELE, 02/01/2027 ~9h03: "manda a da metade sempre, quando quer e nao tem saldo, e quando fala de conta, ou que nao tem nada"); vale no lugar da 10, da 10a, da 10a-2, da 10a-3 e da 10a-4. Ficam de fora só quem fala em morrer (a 11) e quem pediu para parar. Não promete a metade: quem decide é a página, e só depois que o cartão recusa os US$ 19 (o Gustavo, sprint 2, 01/12, 0:57:08); com saldo, cobra os 19. Não dizer "consegui um extra para você": não existe.**
+[nome], your bills and your needs come first, always 💜
+
+You don't have to pay for anything, and what you already saw in your reading is yours to keep.
+
+I just want you to have all the information. The full reading is $19 for the first 30 days, then $29 every 30 days until you cancel. When a card doesn't cover the $19, the page can sometimes take a smaller first payment on its own, around half. I can't promise it, and if there is enough on the card, it charges the full $19.
+
+If one day it fits your budget, it's here 👇
+LINK
+
+And if it doesn't, that's perfectly okay. Take care of yourself first ✨
+
 **10. Disse que não tem dinheiro (sem link):**
 I'm sorry things are tight right now 💜 I truly hope they get lighter for you soon.
 Take good care of yourself.
@@ -681,3 +693,15 @@ Australia: call 13 11 14
 New Zealand: call or text 1737
 Please don't stay alone with this. Is there someone who can be with you right now?
 
+## Os casos novos da caixa de não lidas (02/01/2027, das ~7h55 às ~9h03; 43 conversas coladas, sem nome; LINK = o do FACE)
+- **O placar:** 14 das 43 não conseguiram abrir o link (os "Yes" que ele respondeu sozinho ficam de fora); 5 chegaram na parte paga e disseram que não têm dinheiro, 1 delas "I don't have any money on my card"; 1 comentou "Seed planted" (a frase do botão); 1 pediu para parar; 1 reparou na voz mudando.
+- **"Yes", "Y", "Nothing", "Won't load", "It doesn't open up" ou "blank page" embaixo da nossa mensagem:** a 1-padrão, ou a de 3 passos: 1. tirar o Wi-Fi por um minuto e tocar de novo; 2. copiar e colar no Chrome ou no Safari; 3. outro celular, tablet ou computador; "tell me which one worked for you". Copiou a nossa mensagem inteira e mandou de volta: mandar o link sozinho, numa 2ª mensagem.
+- **"222" de novo na DM:** Got it, [nome] ✨ Your 222 is in, and there's nothing else you need to type 💜 The next step is just to tap the blue link below. You pick 3 cards, answer a few easy questions, and a video explains what they say about your 2027 👇 LINK Watch it to the end, the most important part comes last 🌙
+- **Só 👍, coração ou 🙏:** Thank you, [nome] 💜 I'm so happy it reached you. If you haven't opened it yet, your 3 cards are waiting for you here 👇 LINK It's free to watch, and the most important part comes at the very end of the video ✨
+- **"I'm ready" ou "Ready for change":** You're ready, [nome], and so is your 2027 message ✨ Just tap the link, pick 3 cards, answer a few easy questions, and a video explains what they say about your year 👇 LINK Watch it to the end, the most important part comes last 💜
+- **Comentário solto que a automática não pegou ("Like", "Ranked", "Waiting"):** Hi [nome] 💜 Thank you for your comment on my video ✨ Your 2027 message is ready. You pick 3 cards, and a video explains what they say about your year 👇 LINK It's free to watch, and the paid reading at the end is totally optional. If the page doesn't load, copy the link and open it in Chrome or Safari 🌙
+- **Já tem a nossa mensagem azul e só comentou "Like", "Liked", "Saved" ou um emoji:** pular.
+- **"No":** pode ser "não abriu" ou "não quero": perguntar qual, sem repetir o link. **"Stop":** uma despedida curta, sem link, e mais nada depois.
+- **"Same thing happened every time":** perguntar onde para: 1. a página não abre; 2. o vídeo não roda; 3. pede pagamento no fim.
+- **Reparou na voz mudando:** You have a good ear, [nome] 😊 That video was put together from many short clips, so the sound changes a little between them. Thank you for noticing, I'll make the next one smoother. (e o convite)
+- **Perguntou do lenço da cabeça:** explicar em 4 passos (o meio na nuca, as pontas na testa, uma torcida, prender atrás) e voltar para a mensagem dela.
