@@ -342,6 +342,15 @@ LINK
 
 If it still doesn't open, tell me what you see on your screen.
 
+**1c-2. A página abriu, mas a pessoa não sabe o que fazer ("I see a star and purple around it"; a mesma da 1c; sugerida em 01/01/2027 ~22h35):** é a capa do quiz, as cartas roxas com a estrela dourada. Sem o link de novo, para ela não sair da página.
+That's it, [nome], you're in the right place! ✨
+
+The purple cards with the star are yours. Tap any 3 of them, one at a time.
+
+Then scroll down a little and tap the button that says "REVEAL MY 2027 MESSAGE" 💜
+
+After a few easy questions, your video will start. Watch it until the end, the most important part comes last.
+
 **1d. Comentou em espanhol e não recebeu a automática ("Lo acepto"; o Face abriu a conversa a partir do comentário; sugerida em 01/01/2027 ~22h32):** a resposta vai em espanhol e avisa que a leitura é em inglês.
 [nome], vi tu comentario ✨
 
