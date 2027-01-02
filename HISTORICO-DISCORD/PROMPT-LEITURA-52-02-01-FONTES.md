@@ -1,8 +1,8 @@
-# As fontes do prompt da 52ª leitura do Discord (30/12/2026 ~12h02)
+# As fontes do prompt da 52ª leitura do Discord (02/01/2027 ~9h28; as de 30/12 valem, os pontos de partida são os mesmos)
 
-O arquivo de conferência da regra 1.9b para o texto entre os marcadores COLAR de `PROMPT-LEITURA-52-30-12.md`.
+O arquivo de conferência da regra 1.9b para o texto entre os marcadores COLAR de `PROMPT-LEITURA-52-02-01.md`.
 
-    python3 -I ferramentas-painel/conferir_fatos.py HISTORICO-DISCORD/PROMPT-LEITURA-52-30-12.md --fontes HISTORICO-DISCORD/PROMPT-LEITURA-52-30-12-FONTES.md --entre "<!-- COLAR: início -->" "<!-- COLAR: fim -->" --mutar
+    python3 -I ferramentas-painel/conferir_fatos.py HISTORICO-DISCORD/PROMPT-LEITURA-52-02-01.md --fontes HISTORICO-DISCORD/PROMPT-LEITURA-52-02-01-FONTES.md --entre "<!-- COLAR: início -->" "<!-- COLAR: fim -->" --mutar
 
 ## regioes
 pedido: Me entregar: || FIM
@@ -20,6 +20,12 @@ trecho: # Resumo da leitura 51 (26/12/2026, das 09h50 às 10h10)
 fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
 trecho: São 6 canais e 17 posts do fórum
 conta: 51 + 1 = 52
+
+## As datas dos pontos de partida
+doc: As datas dos pontos de partida abaixo são todas de 2026. Hoje já é 2027: ler tudo até agora, passando pela virada do ano.
+fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
+trecho: # Resumo da leitura 51 (26/12/2026, das 09h50 às 10h10)
+pedido: a virada do ano; o relógio de hoje, 02/01/2027.
 
 ## Como conferir: veja cada mensagem colada
 doc: Como conferir: veja cada mensagem colada na anterior na tela do Discord, sem buraco, do ponto de partida até a última.
@@ -277,14 +283,20 @@ trecho: - um arquivo .zip com as imagens e anexos novos dos canais e dos 17 post
 pedido: a mesma linha da 51ª.
 
 ## o resumo
-doc: - o resumo da leitura, curto: o período lido em cada canal e em cada post, quantas mensagens e imagens, os resultados com número, o que ficou de fora e por quê. E, numa parte só, com quem falou, o dia e a hora: (a) quais países cada um deixa na Página do Facebook (tier 1, tier 2 ou aberta) e o que aconteceu depois; (b) Página do Facebook que caiu ou parou de entregar, e a DM automática; (c) o Avatar 3 do HeyGen; (d) o saque da Appyon Pay: em quantos dias caiu; (e) versão nova do GS Focus Hub; (f) se alguém respondeu ou marcou o Guilherme, com o texto inteiro.
+doc: - o resumo da leitura, curto: o período lido em cada canal e em cada post, quantas mensagens e imagens, os resultados com número, o que ficou de fora e por quê. E, numa parte só, com quem falou, o dia e a hora, e a fala copiada igual: (a) números de venda: a cada quantos cliques sai um checkout e a cada quantos checkouts sai uma venda, e o que a pessoa mudou quando dava muito checkout e pouca venda; comissão que veio pela metade (~US$ 7); venda melhor ou pior depois da virada do ano; (b) o que a pessoa fez depois que um vídeo estourou; (c) Página do Facebook que caiu ou parou de entregar, e a DM automática; (d) o link do funil que não abre ou abre em branco para os leads; (e) o Avatar 3 do HeyGen, e a voz que muda de um clipe para outro no Muse; (f) o comentário fixado no Facebook; (g) quais países cada um deixa na Página (tier 1, tier 2 ou aberta); (h) o saque da Appyon Pay: em quantos dias caiu; (i) versão nova do GS Focus Hub e limite novo do Muse; (j) se alguém respondeu ou marcou o Guilherme, com o texto inteiro.
+fonte: TRANSCRICOES/2026-12-01-sprint2-pilares-gustavo.md
+trecho: Melhor sete dólares do que zero.
+fonte: FATOS-DO-ALUNO.md
+trecho: A 18ª e a das 05h52, pela metade
 fonte: AVATAR-3-HEYGEN.md
 trecho: # O Avatar 3 do HeyGen: o que
 fonte: PAISES-NO-FACE.md
 trecho: - **Tier 1 (6):** Estados Unidos, Canadá
 fonte: PAISES-NO-FACE.md
 trecho: - **Tier 2 (14):** Alemanha, F
-pedido: o resumo de sempre, mais os 6 assuntos que o projeto acompanha.
+fonte: METRICAS-NORA-LEIA.md
+trecho: - **A venda de US$ 7,08 foi mesmo pela metade:**
+pedido: o resumo de sempre, mais os 10 assuntos que o projeto acompanha; US$ 7 é a comissão da venda pela metade (US$ 7,08 na 18ª); o 3 é o Avatar 3.
 
 ## Não mexer no doc do MVM.
 doc: Não mexer no doc do MVM.

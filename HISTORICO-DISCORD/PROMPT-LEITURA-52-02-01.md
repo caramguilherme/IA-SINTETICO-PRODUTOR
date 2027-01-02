@@ -1,11 +1,13 @@
-# O prompt da 52ª leitura do Discord (30/12/2026 ~12h02)
+# O prompt da 52ª leitura do Discord (02/01/2027 ~9h28; refeito do de 30/12/2026 ~12h02, que não chegou a ser rodado)
 
-O aluno, 30/12: "prompt da prox leitura do discord / nem lembro quando foi feito a ultima". A última foi a 51ª, em 26/12, das 09h50 às 10h10 (registrada em 26/12/2026 ~11h08). Os pontos de partida são os do `resumo-leitura_23-12_17h14_a_26-12_09h32.md` e dos .md dela, os mesmos do "Discord lido até" do `CLAUDE.md`. Mudou no resumo: saíram o Caio1094 e o checkout (já respondidos) e entraram os 6 assuntos do projeto, com os países da Página (o ★ 18) e o prazo do saque da Appyon Pay. As fontes no `PROMPT-LEITURA-52-30-12-FONTES.md`.
+O aluno, 02/01/2027: "prompt pra leitura no discord / faz tempo que nao fazemos a leitura ne". A última foi a 51ª, em 26/12/2026. Os pontos de partida são os mesmos do de 30/12 (os do "Discord lido até" do `CLAUDE.md`), porque nada foi lido depois. Mudou: o ano das datas (a leitura atravessa a virada) e o que o resumo junta, agora na ordem do foco de 02/01/2027 (as métricas primeiro). As fontes no `PROMPT-LEITURA-52-02-01-FONTES.md`.
 
 <!-- COLAR: início -->
 Use a skill leitura-discord-mvm.
 
 Esta é a 52ª leitura. A anterior, a 51ª, foi feita em 26/12, das 09h50 às 10h10. São 6 canais e 17 posts do fórum, a partir da última mensagem já lida.
+
+As datas dos pontos de partida abaixo são todas de 2026. Hoje já é 2027: ler tudo até agora, passando pela virada do ano.
 
 Como conferir: veja cada mensagem colada na anterior na tela do Discord, sem buraco, do ponto de partida até a última.
 
@@ -52,7 +54,7 @@ Me entregar:
 - 6 arquivos .md, um por canal, com a conversa completa do período (autor, data, hora, texto e a descrição das imagens como acima);
 - um arquivo .md para cada post do fórum que tiver algo novo;
 - um arquivo .zip com as imagens e anexos novos dos canais e dos 17 posts;
-- o resumo da leitura, curto: o período lido em cada canal e em cada post, quantas mensagens e imagens, os resultados com número, o que ficou de fora e por quê. E, numa parte só, com quem falou, o dia e a hora: (a) quais países cada um deixa na Página do Facebook (tier 1, tier 2 ou aberta) e o que aconteceu depois; (b) Página do Facebook que caiu ou parou de entregar, e a DM automática; (c) o Avatar 3 do HeyGen; (d) o saque da Appyon Pay: em quantos dias caiu; (e) versão nova do GS Focus Hub; (f) se alguém respondeu ou marcou o Guilherme, com o texto inteiro.
+- o resumo da leitura, curto: o período lido em cada canal e em cada post, quantas mensagens e imagens, os resultados com número, o que ficou de fora e por quê. E, numa parte só, com quem falou, o dia e a hora, e a fala copiada igual: (a) números de venda: a cada quantos cliques sai um checkout e a cada quantos checkouts sai uma venda, e o que a pessoa mudou quando dava muito checkout e pouca venda; comissão que veio pela metade (~US$ 7); venda melhor ou pior depois da virada do ano; (b) o que a pessoa fez depois que um vídeo estourou; (c) Página do Facebook que caiu ou parou de entregar, e a DM automática; (d) o link do funil que não abre ou abre em branco para os leads; (e) o Avatar 3 do HeyGen, e a voz que muda de um clipe para outro no Muse; (f) o comentário fixado no Facebook; (g) quais países cada um deixa na Página (tier 1, tier 2 ou aberta); (h) o saque da Appyon Pay: em quantos dias caiu; (i) versão nova do GS Focus Hub e limite novo do Muse; (j) se alguém respondeu ou marcou o Guilherme, com o texto inteiro.
 
 Não mexer no doc do MVM.
 <!-- COLAR: fim -->
