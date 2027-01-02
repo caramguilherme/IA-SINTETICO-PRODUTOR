@@ -2011,6 +2011,16 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O público é mais novo que o do Face:** 45+ 31% no Insta contra 77% no Face. Os países são bons (EUA, Canadá, Austrália e Reino Unido, 57%; a Índia fora dos 5 primeiros).
 - **O ritmo:** ~300 nas primeiras horas e devagar depois; o dobro do reel típico (~180). 8 curtidas, 4 comentários, 2 salvos, 1 envio, 1 seguidor.
 
+## 01/01/2027 ~21h24, os Insights da loteria espelhada no Insta, com ~44 h (01/01/2027 ~21h25; 5 prints e a curva em texto; a pasta de 01/01)
+| Insta | Views | 3 s | 8 s | 15 s | Média | EUA | 45+ | Chegam aos 15 s (pessoas, a conta) |
+|---|---|---|---|---|---|---|---|---|
+| **Loteria espelhada (~44 h)** | 1.426 | 28% | 13% | 8% | 6 s | 46,7% | 42% | ~114 |
+| Letras (nora101, ~29 h) | 2.154 | 55% | 41% | 23% | 21 s | 24,5% | 63% | ~495 |
+| Perfume (~21 h 30) | 385 | 53% | 25% | 14% | 10 s | 32,7% | 31% | ~54 |
+- **Muita view, pouca gente assistindo:** o Insta mostrou ~1.400 vezes no 1º dia e parou (1.426 às 13h02 e às 21h24), com o pior começo dos 3: 74,8% pulam. 2 visitas ao perfil, 3 seguidores, 1 comentário (pode ser o fixado dele).
+- **Os países são os melhores dos 3:** EUA 46,7% e os 4 de língua inglesa com 70%.
+- **A caixa do topo:** no Face, 31% aos 3 s contra 36% da original. No Insta, 28%, e falta a original para comparar: **os Insights do nora104 no Insta (o de 1.290) dizem se a caixa atrapalha.** Por enquanto, sem ganho nas 2 redes.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
