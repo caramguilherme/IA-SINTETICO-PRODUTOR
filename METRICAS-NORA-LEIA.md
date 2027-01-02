@@ -2204,6 +2204,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Com os mesmos cliques, faltaram 11 vendas** (2.128 ÷ 133 = 16, e saíram 5), ~US$ 148 de comissão (a média de dezembro, US$ 13,44). Dezembro: US$ 216,26, com 1 renovação de US$ 1,29.
 - **A meta é alta:** 20% é o dobro dos tops. Dezembro foi 25% com 63 checkouts só; a taxa de verdade pode estar entre ~16% e ~37%.
 - **O que separa, nos dados da Nora:** os 4 vídeos que venderam em dezembro dão nome a uma coisa no story ("manifestation anchor", "frequency aligner", "cleansing ritual"); o perfume, não. **O medo sozinho não separa:** as letras ameaçam tanto quanto o perfume ("final warning", "huge mistake") e fecharam 4 em 11.
+- **"Janeiro vende menos" não dá para dizer (corrigido por ele, 02/01/2027 ~9h44: "mas janeiro começou ontem"):** são 2 dias, e 01/01 é feriado. A 53ª leitura só mostra se outros alunos também fecharam mal em 01 e 02/01/2027; para o mês, só com uma semana ou mais. **O que mudou para todo mundo na virada:** a capa do funil, de "A NEW CYCLE BEGINS IN 11 DAYS" para "YOUR NEW CYCLE HAS BEGUN" (sem a contagem).
 - **A régua para o próximo vídeo, aos 25 checkouts:** 5 vendas ou mais, está na meta (a 6%, aconteceria ~2% das vezes); 2 ou menos, é como o perfume (a 20%, ~10%).
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
