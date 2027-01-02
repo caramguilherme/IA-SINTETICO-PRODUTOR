@@ -1,4 +1,4 @@
-# Os assuntos, por aluno: quem já falou e quem falta (02/01/2027 ~09h37)
+# Os assuntos, por aluno: quem já falou e quem falta (02/01/2027 ~09h54)
 
 Feito pelo `ferramentas-painel/assuntos_por_aluno.py`, das conversas salvas de 69 alunos com DM. **"Já falou" = tocou no assunto, não que respondeu tudo:** o que cada um disse está no "O QUE FALTA, POR ASSUNTO" do `COMUNIDADE-E-ESTRATEGIA.md` e na ficha da pessoa. Uma pergunta por volta. **Quem está com "(já falou no Discord ou no grupo)" não respondeu na DM, mas o trecho está na ficha: ler antes de perguntar.**
 

@@ -199,6 +199,14 @@ def main():
         c, s = tk(' '.join(['bad', 'dog'] * 12) + ' ran.'); ok('3.3. take de 25 palavras curtas: passa', c == 0, s)
         c, s = tk(' '.join(['bad', 'dog'] * 12) + ' ran far.'); ok('3.3. take de 26 palavras: barra', c == 1 and '26 palavras' in s, s)
         c, s = tk('Something extremely unusual is manifesting an extraordinary financial opportunity immediately, and everybody around you is going to celebrate it.'); ok('3.3. take de poucas palavras e fala longa: barra pelo tempo', c == 1 and 's de fala' in s, s)
+        # 9. quem não tem dinheiro recebe sempre a da metade (02/01/2027): as falas são as da caixa daquele dia
+        cab = 'You are responding to a user comment to a post on your Page.\n'; seco = '```\nPlease take care of yourself 💜\n```'; meta = '```\nWhen a card does not cover it, the page can sometimes take a smaller first payment on its own.\n```'
+        for fala in ("I truly don’t have the money 💰", 'Sorry, I have absolutely no money right now.', 'im broke with not even 2 pennies to rub together', "I don't have any money on my card", "I do not have the extra funds. I have to figure out how I'm going to pay the remaining of my bills."):
+            c, s = resp(seco, dele=cab + fala); ok(f'9. sem dinheiro ("{fala[:28]}") sem a metade: barra', c == 2 and 'A DA METADE' in s, s)
+            c, s = resp(meta, dele=cab + fala); ok(f'9. sem dinheiro ("{fala[:28]}") com a metade: passa', 'A DA METADE' not in s, s)
+        for fala in ('Stop\nI have no money', 'I have no money and I want to die', '222', 'I sure hope i could use some extra blessing money'):
+            c, s = resp(seco, dele=cab + fala); ok(f'9. não é o caso ("{fala[:28]!r}"): passa', 'A DA METADE' not in s, s)
+        c, s = resp(seco, dele='to sem dinheiro, no money'); ok('9. não é conversa do Face: passa', 'A DA METADE' not in s, s)
     print('TODOS PASSARAM' if all(R) else f'{R.count(False)} FALTANDO', f'({len(R)} checagens)')
     sys.exit(not all(R))
 

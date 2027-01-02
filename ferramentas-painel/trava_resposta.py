@@ -13,6 +13,8 @@ de cada resposta. Barra a mensagem final (o que vem depois da última ferramenta
 7. (25/12/2026, a 9.9) ela leva um prompt de imagem da Nora na cópia sem uma das partes do que deu certo (conferir_prompt_imagem.py).
 8. (01/01/2027; o aluno, 2 vezes: "cade a sugestao de msg pra ela?") ele colou a conversa de uma pessoa do Face, ou pediu o que responder, e a resposta
    sai sem o texto pronto. Vê também a mensagem que ele manda no meio do trabalho. A conversa que chega só em print, sem texto, ela não enxerga.
+9. (02/01/2027; o aluno, 3 vezes: "manda a da metade sempre, quando quer e nao tem saldo, e quando fala de conta, ou que nao tem nada") a pessoa do Face diz que não
+   tem dinheiro e o texto sai sem a parte da cobrança menor (a 10-padrão do DM-AUTOMATICA-FACE.md). Fora: quem pediu para parar e quem fala em morrer.
 O que ela NÃO garante: que eu entendi o que a busca achou.
 Teste: python3 -I ferramentas-painel/testes/testar_seis_travas.py
 """
@@ -100,6 +102,17 @@ def pessoa_sem_texto(caminho):
         elif papel == 'assistant' and ('```' in t or SEM_TEXTO.search(norm(t))):
             pend = []
     return pend
+
+
+SEM_DINHEIRO = re.compile(r"\b(no|any|enough|extra|the|more) (money|funds|cash)\b|\bbroke\b|\bmy bills\b|\b(can'?t|cannot|couldn'?t) afford\b|\bpennies\b|\bmoney\b.{0,30}\b(card|account)\b")
+FORA_DA_METADE = re.compile(r"\bstop (messag|text|send|writ)|^\s*stop\W*$|\bunsubscribe\b|\b(want|going|ready) to die\b|\bkill myself\b|\bsuicid|\bend my life\b", re.M)
+
+
+def sem_a_metade(dele, final):
+    """A pessoa do Face diz que não tem dinheiro, e o texto pronto não leva a parte da cobrança menor."""
+    d = norm(re.sub(r'<system-reminder>.*?</system-reminder>', '', dele, flags=re.S)).replace('’', "'")
+    blocos = norm(' '.join(re.findall(r'```\w*\n(.*?)```', final, re.S)))
+    return bool(PESSOA.search(d) and SEM_DINHEIRO.search(d) and not FORA_DA_METADE.search(d) and blocos and 'smaller first payment' not in blocos)
 
 
 def limpa(t):
@@ -194,6 +207,9 @@ def conferir(dados):
     for x in pessoa_sem_texto(caminho):
         erros.append(f'O TEXTO PARA A PESSOA: ele mandou "{x}" e ainda não recebeu a resposta pronta. Dê o texto num bloco para copiar, com a tradução (o '
                      'DM-AUTOMATICA-FACE.md), ou escreva que não precisa responder e por quê.')
+    if sem_a_metade(dele, final):
+        erros.append('A DA METADE (decisão dele, 02/01/2027): a pessoa diz que não tem dinheiro, e o texto não leva a parte da cobrança menor. Use a 10-padrão do '
+                     'DM-AUTOMATICA-FACE.md, sem prometer a metade e com as contas dela em primeiro lugar.')
     falta = faltam_contar(final)
     if falta:
         erros.append('FALTA CONTAR AO ALUNO: ' + '; '.join(f'{i["chave"]} ({i["o_que"][:90]})' for i in falta[:15]) + '. Ponha cada um na mensagem final, também o '
