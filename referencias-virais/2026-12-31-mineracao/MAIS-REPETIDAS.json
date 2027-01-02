@@ -38,7 +38,12 @@
    "conta": "@richardhaletarot",
    "views": 285000,
    "idade_dias": 0,
-   "comeco": "if you're a gemini woman and this blessing doesn't happen in your"
+   "comeco": "if you're a gemini woman and this blessing doesn't happen in your",
+   "funil": {
+    "bate": true,
+    "cta": "finding out what's blocking you",
+    "no_funil": "discover exactly where that block is"
+   }
   },
   {
    "nota": 74.4,
@@ -61,7 +66,12 @@
    "conta": "@marlowe.reed1",
    "views": 114000,
    "idade_dias": 0,
-   "comeco": "why do you think i sprinkled cinnamon on my hairbrush there's a"
+   "comeco": "why do you think i sprinkled cinnamon on my hairbrush there's a",
+   "funil": {
+    "bate": true,
+    "cta": "all you need is an abundance aligner",
+    "no_funil": "raise your energetic vibration"
+   }
   },
   {
    "nota": 76.3,
@@ -77,7 +87,12 @@
    "conta": "@margarawill",
    "views": 114000,
    "idade_dias": 0,
-   "comeco": "you're going to win the powerball there's going to be some kind"
+   "comeco": "you're going to win the powerball there's going to be some kind",
+   "funil": {
+    "bate": false,
+    "cta": "there's one last thing you need to do",
+    "no_funil": "não diz o que é, como o perfume (4 vendas em 72 checkouts)"
+   }
   },
   {
    "nota": 66.8,

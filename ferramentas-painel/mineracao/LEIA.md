@@ -100,7 +100,7 @@ O aluno: "a mineração vai ser das ultimas 24h. se aparecer 1 dia atras, nao va
 - **O que vale:** 48 h exatas pelo link (os de até 24 h na frente valeram até 01/01/2027, quando a nota entrou). O `nota_geral.py` faz sozinho; no `regua_v3.py`, se nenhum Reel mostrar horas, dizer a hora da leitura com `--lida "26/12/2026 14:30"`.
 
 ## ★ A nota de conjunto (a 13.3b; aprovada pelo aluno em 01/01/2027 ~10h54: "Sim")
-**O caminho de toda mineração:** os lotes em `lotes/` → `nota_geral.py <pasta> --gravar` → `baixar_reels.py <pasta>/PARA-BAIXAR.tsv <scratchpad>` → `minerar.py` → `mais_repetidas.py <pasta>` (as copies na ordem) → a resposta ao aluno, com a nota e os números de cada uma.
+**O caminho de toda mineração:** os lotes em `lotes/` → `nota_geral.py <pasta> --gravar` → `baixar_reels.py <pasta>/PARA-BAIXAR.tsv <scratchpad>` → `minerar.py` → `mais_repetidas.py <pasta>` (no empate, com o `--funil`, desde 02/01/2027: o trecho do CTA e o do funil) (as copies na ordem) → a resposta ao aluno, com a nota e os números de cada uma.
 - Os pesos, a escala e o empate estão no começo do `nota_geral.py`. Mudar um peso só com o ok do aluno.
 - **O que a régua v3 perdia:** sem salvos na tela, as "2 reações fortes" viravam comentário e compartilhamento, sempre os 2; em 31/12 isso deixou fora o de 2,0 mi.
 - **O teste:** `python3 -I ferramentas-painel/testes/testar_nota_geral.py` (14 checagens). Em 24/12 a regra dá as letras (o mesmo vídeo que a Nora copiou), a chave no limão (o outro vídeo da mesma conta, o de 1,0 mi) e a loteria (o mesmo).

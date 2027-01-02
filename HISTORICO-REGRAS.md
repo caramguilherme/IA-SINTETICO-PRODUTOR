@@ -376,3 +376,8 @@ O aluno, 01/01/2027: "eu não quero que você escolha o vídeo com mais visualiz
 > - **Como eu conto (você corrige):** primeiro, em quantas contas diferentes a copy aparece (a mesma conta repostando conta 1); depois, em quantos vídeos; no empate, as views. Copio o vídeo com mais views de cada copy. Se menos de 4 se repetirem, completa com o de mais views que sobrou.
 >
 > - **A ordem:** a mais repetida primeiro. Se o dia não der para 4, saem as primeiras da lista (a 10.8).
+
+## 13.3b, o empate entre copies (valeu de 01/01/2027 a 02/01/2027 ~7h43)
+> **Até 5 pontos é empate:** entre copies, ganha a que está em mais contas, depois em mais vídeos; dentro da mesma copy, o vídeo de mais views.
+
+O que mudou: no empate, primeiro ganha a copy cujo CTA dá nome a algo que o funil entrega (o aluno, 02/01/2027: "sim, pode usar o desempate").

@@ -15,8 +15,8 @@ Os salvos ficam fora: o Instagram não mostra os dos outros (0 dos 325). Os peso
 postadas na Nora para tirar deles os números (o teste com pesos ao acaso está no LEIA da mineração de 31/12).
 
 Quem entra: fora da curva (5x o normal e o piso de views da régua v3), até 48 h pelo link, no máximo 2 por conta.
-A ordem das copies: a mesma copy conta uma vez, pelo melhor vídeo dela. Até 5 pontos de diferença é empate, e ganha a que
-está em mais contas, depois em mais vídeos, depois a maior nota.
+A ordem das copies: a mesma copy conta uma vez, pelo melhor vídeo dela. Até 5 pontos de diferença é empate, e ganha a que o CTA dá
+nome a algo que o funil entrega (02/01/2027, o ok do aluno), depois a que está em mais contas, em mais vídeos e a maior nota.
 """
 import csv, glob, math, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -76,8 +76,10 @@ def ordenar(L, top=15):
     return F[:top]
 
 
-def das_copies(itens):
-    """itens: [(nome da copy, conta, nota, rótulo)] -> a ordem das copies, com o empate de 5 pontos."""
+def das_copies(itens, funil=None):
+    """itens: [(nome da copy, conta, nota, rótulo)] -> a ordem das copies, com o empate de 5 pontos. funil: {nome da copy: True ou False}, se o CTA
+    dela dá nome a algo que o funil entrega. Cada copy sai com o "empate": os nomes das que disputaram aquele lugar com ela."""
+    funil = funil or {}
     G = {}
     for n, conta, nt, rot in itens:
         G.setdefault(n, []).append((nt, conta, rot))
@@ -85,8 +87,9 @@ def das_copies(itens):
     saida = []
     while G:
         teto = max(g['nota'] for g in G)
-        e = max((g for g in G if teto - g['nota'] <= EMPATE), key=lambda g: (g['contas'], g['videos'], g['nota']))
-        saida.append(e); G.remove(e)
+        D = [g for g in G if teto - g['nota'] <= EMPATE]
+        e = max(D, key=lambda g: (funil.get(g['copy']) is True, g['contas'], g['videos'], g['nota']))
+        e['empate'] = [g['copy'] for g in D if g is not e]; saida.append(e); G.remove(e)
     return saida
 
 
