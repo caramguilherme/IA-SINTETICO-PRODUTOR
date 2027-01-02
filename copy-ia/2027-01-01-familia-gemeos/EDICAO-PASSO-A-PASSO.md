@@ -12,4 +12,4 @@
 9. **Entregar juntos:** o vídeo, `story-0101-gemeos.jpg` e os textos do `POSTAGEM-E-STORY.md` (legenda e fixado do Insta e do Face, o adesivo e os 2 links), lembrando o rótulo de IA.
 10. **Registrar:** o pedido em `ferramentas-painel/ferramentas/specs/`, a `BIBLIOTECA-DE-TAKES.md`; depois do post, as 2 linhas na planilha, o Hub (`copies/nora107` e `dias/<dia>`) e o dashboard.
 
-**As datas da fala:** valem até ~2h de Brasília de 02/01/2027 (ainda 1º de janeiro em Nova York). Passou disso **e o vídeo ainda não foi gerado**, trocar antes: "January 1st or 2nd" por "January 2nd or 3rd", e "before January 3rd" (3 vezes) por "before January 4th"; passar de novo no `conferir_copy.py`. Gerado e não postado: perguntar a ele.
+**As datas da fala (trocadas em 02/01/2027 ~0h14, antes de ele gerar):** "January 2nd or 3rd" e "before January 4th" (3 vezes); valem até ~2h de Brasília de 03/01/2027 (ainda 2 de janeiro em Nova York). Passou disso e o vídeo ainda não foi gerado, trocar antes e passar de novo no `conferir_copy.py`. Gerado e não postado: perguntar a ele. **Ao chegar o vídeo, conferir que os takes 1, 4, 5 e 7 saíram com as datas novas.**

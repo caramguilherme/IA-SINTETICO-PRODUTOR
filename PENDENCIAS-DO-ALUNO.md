@@ -5,8 +5,8 @@ Responda pelo número ou pelo nome do item.
 ---
 
 ## ★ HOJE, 01/01/2027, à noite
-00. **O vídeo de Gêmeos (o nora107), para postar hoje à noite (01/01/2027 ~21h46, "Gêmeos sai hoje"):** rodar no app e mandar o vídeo pelo Drive.
-0. **★ O perfume no pé no alto (91.639 views em 02/01/2027 ~0h10):** a Biblioteca, o Tracker e os Insights do perfume (os países e a curva) de manhã. O story venceu às 23h50 de 01/01/2027: pôr outro no lugar. ~~As 24 h.~~ Chegaram.
+00. **O vídeo de Gêmeos (o nora107):** rodar no app com as datas novas da fala (os takes 1, 4, 5 e 7; 02/01/2027 ~0h14) e mandar pelo Drive. A minha sugestão, à espera do ok: postar em 02/01/2027 às 13h.
+0. **★ O perfume no pé no alto (91.639 views em 02/01/2027 ~0h10):** a Biblioteca, o Tracker e os Insights do perfume (os países e a curva) de manhã. O story novo no ar no Face desde ~0h13 de 02/01/2027 (o aluno: "o story eu ja postei agora no fb"); do Insta ele não falou. ~~As 24 h.~~ Chegaram.
 0b. ~~O ticket na Appyon.~~ Não precisa: vendeu às 23h14 de 01/01/2027, a cobrança passa.
 1. **A mensagem ao Ricardo Santana** (oferecida em 01/01/2027 ~23h40, espera o ok dele; 02/01/2027 ~0h09): o que ele escreve na DM automática antes do link, porque o texto dele "melhorou absurdamente" (21/10) e ele não mostrou. A última da conversa é do aluno, de 20/12 15h39 (as contas do Muse duram 30 dias?), sem resposta na colagem de 21/12. Não citar o post de 21/10 (o 2q).
 4. **O fixado da loteria no Face:** trocar pelo app, quando der (no notebook deu erro). O texto está no `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md`. Não cobrar.

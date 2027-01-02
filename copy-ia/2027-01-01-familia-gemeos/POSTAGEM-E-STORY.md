@@ -1,6 +1,6 @@
 # O vídeo de Gêmeos: as legendas, os comentários fixados e o story (01/01/2027)
 
-O mesmo vídeo nas 2 redes. A promessa é a da fala: a 2ª parte deste sinal está no story. A fala diz "January 1st or 2nd" e "before January 3rd": postar em 01/01/2027.
+O mesmo vídeo nas 2 redes. A promessa é a da fala: a 2ª parte deste sinal está no story. A fala diz "January 2nd or 3rd" e "before January 4th": postar em 02/01/2027 (até ~2h de Brasília de 03/01; as datas trocadas em 02/01/2027 ~0h14).
 
 ## Insta
 **Legenda:**

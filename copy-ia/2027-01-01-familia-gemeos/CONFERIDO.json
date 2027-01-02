@@ -1,23 +1,23 @@
 {
- "takes_sha1": "81b84b15d07dc4863315526612a0113cdc8eae82",
- "quando": "01/01/2027 11h06",
+ "takes_sha1": "a57130b08686b06dd8e9824027eed5589972093c",
+ "quando": "02/01/2027 00h14",
  "viral": "referencias-virais/2026-12-31-mineracao/traducoes/m01-conferida.txt",
  "bloco": null,
- "postagem": "2027-01-01",
+ "postagem": "2027-01-02",
  "trocas": [
   {
    "de": "in your life before New Year's",
-   "para": "in your life before January 3rd",
-   "motivo": "a data: o viral é de 30/12 e fala até o Ano-Novo, 2 dias depois; o nosso sai em 01/01 (a 3.9)"
+   "para": "in your life before January 4th",
+   "motivo": "a data: o post passou para 02/01/2027; a mesma distância do viral, 2 dias depois (a 3.9)"
   },
   {
    "de": "on December 30th or 31st",
-   "para": "on January 1st or 2nd",
+   "para": "on January 2nd or 3rd",
    "motivo": "a data: o dia do post e o seguinte, como no viral (a 3.9)"
   },
   {
    "de": "see this before New Year's",
-   "para": "see this before January 3rd",
+   "para": "see this before January 4th",
    "motivo": "a data (a 3.9)"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "de": "Before New Year's, something",
-   "para": "Before January 3rd, something",
+   "para": "Before January 4th, something",
    "motivo": "a data (a 3.9)"
   },
   {
