@@ -30,6 +30,8 @@ m = os.path.join(L.RAIZ, 'ferramentas-painel/fichas/.sessao-lida.json'); antes =
 sessao('2027-01-02T10:00:00Z', L.SESSAO); ok('tudo lido: passa', not L.sessao_nova(t)); sessao('2027-01-02T10:00:00Z'); ok('e não pede de novo na mesma sessão', not L.sessao_nova(t)); open(m, 'w').write(antes)
 sessao('2026-12-27T10:00:00Z'); ok('a que já estava aberta fica fora', not L.sessao_nova(t)); open(m, 'w').write(antes)
 sys.path.insert(0, A); import conferir_volta as cv
+if not os.path.exists(os.path.join(A, 'fichas', 'caio1094.md')):   # conta nova: as fichas ficam fora do git (01/01/2027)
+    import subprocess; subprocess.run([sys.executable, '-I', os.path.join(A, 'ficha_aluno.py'), 'Caio1094'], capture_output=True)
 caio = cv.falas_originais('Caio1094') + cv.discord_da_pessoa(os.path.join(A, 'fichas', 'caio1094.md'))
 ok('no arquivo DE VERDADE do Caio, a pergunta do Avatar 3 trava', any('JÁ FALOU DISSO' in x for x in en.confere('P: vc usa o avatar 3 ou o 4? | nada dito | avatar 3, avatar 4, heygen', q, caio)[0]), len(caio))
 print(f'{sum(R)} de {len(R)}'); sys.exit(0 if all(R) else 1)
