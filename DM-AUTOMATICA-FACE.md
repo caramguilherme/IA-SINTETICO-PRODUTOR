@@ -342,14 +342,16 @@ LINK
 
 If it still doesn't open, tell me what you see on your screen.
 
-**1c-2. A página abriu, mas a pessoa não sabe o que fazer ("I see a star and purple around it"; a mesma da 1c; sugerida em 01/01/2027 ~22h35):** é a capa do quiz, as cartas roxas com a estrela dourada. Sem o link de novo, para ela não sair da página.
-That's it, [nome], you're in the right place! ✨
+**1c-2. A página abriu, mas a pessoa não sabe o que fazer ("I see a star and purple around it"; a mesma da 1c; sugerida em 01/01/2027 ~22h35):** a capa do quiz tem 7 cartas roxas com uma estrela dourada. Sem o link de novo, para ela não sair da página.
+You're almost there, [nome]! ✨
 
-The purple cards with the star are yours. Tap any 3 of them, one at a time.
+If you see just one picture with a star, tap on it and your page will open.
 
-Then scroll down a little and tap the button that says "REVEAL MY 2027 MESSAGE" 💜
+If you see 7 purple cards with a star on them, tap any 3, one at a time. Then scroll down a little and tap the button under the cards 💜
 
 After a few easy questions, your video will start. Watch it until the end, the most important part comes last.
+
+(Pode ser a figura do link na conversa, que também é roxa, ou a capa do quiz: o texto serve às 2. O nome do botão muda com a capa, por isso não entra.)
 
 **1d. Comentou em espanhol e não recebeu a automática ("Lo acepto"; o Face abriu a conversa a partir do comentário; sugerida em 01/01/2027 ~22h32):** a resposta vai em espanhol e avisa que a leitura é em inglês.
 [nome], vi tu comentario ✨
