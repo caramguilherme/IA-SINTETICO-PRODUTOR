@@ -287,6 +287,7 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - As ferramentas de 01/01/2027 (a voz, a ordem das cenas, o teste do funil, a contagem dos comentários): `ferramentas-painel/LEIA.md`.
 - **`MATERIAIS-LINK-NAO-ABRE/`** (02/01/2027 ~8h29): os casos e os prints de quem não consegue abrir o link do funil, para o ticket da Appyon.
 - `MATERIAIS-PRINTS-METRICAS-02-01/` (02/01/2027): os 20 prints do dia (a Biblioteca, o Tracker, as Vendas, os Insights do perfume, os painéis de dezembro e de janeiro); os números no fim do `METRICAS-NORA-LEIA.md`.
+- **A escova de canela, o nora108** (02/01/2027): `copy-ia/2027-01-02-escova-de-canela/` (a copy, os takes, o prompt da imagem, os textos do post e o story).
 - **A voz igual em todas as cenas** (02/01/2027): `ferramentas-painel/ferramentas/cortes_das_cenas.py`, `voz_unica.py` e a trava no `editar_preset.py`; o passo no `copy-ia/2027-01-01-familia-gemeos/EDICAO-PASSO-A-PASSO.md`.
 - **A 52ª leitura do Discord** (26 a 30/12/2026), `HISTORICO-DISCORD/*_26-12_a_30-12.md` e `CONTAR_26-12_a_30-12.md`; o prompt da 53ª, `PROMPT-LEITURA-53-02-01.md`.
 - **Os textos prontos da caixa do Face de 02/01/2027:** `DM-AUTOMATICA-FACE.md`, da 1-padrão e da 10-padrão à 12v.

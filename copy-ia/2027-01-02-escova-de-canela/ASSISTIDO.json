@@ -1,0 +1,50 @@
+{
+ "video": "11-marlowe.reed1-DhlMV5FxodI.mp4",
+ "sha256": "61ad15be88732a278e9e91b57bd042bed56214e1dcbcc782e7343f5237a91f9a",
+ "duracao_s": 161.4,
+ "quadros_olhados": 173,
+ "quadros_medidos": 807,
+ "itens": {
+  "maos": "de 6 s ao fim, a direita (à esquerda da tela) segura a escova em pé, esticada para a câmera; a esquerda fica aberta na altura do ombro, com a palma para a câmera, e fecha ou desce em 21, 25, 52, 58, 66, 73, 75, 91, 98, 114 a 116, 120, 138, 147 e 156 s",
+  "olhar": "de 6 s ao fim, para a câmera, só pisca; no hook, de 0,9 a 2 s, para o espelho, de lado",
+  "rosto": "sério e acolhedor de 6 s ao fim; a sobrancelha sobe nas palavras fortes; um meio sorriso em 76 e 130 s",
+  "cabeca": "balança e inclina um pouco de 6 s ao fim",
+  "corpo": "em pé atrás da bancada, da coxa para cima, sem mudar de 6 s ao fim",
+  "objetos": "a escova com canela na mão de 6 s ao fim; o pote de canela aberto parado na bancada, embaixo, no meio; no hook, de 0 a 6 s, ela joga canela na escova, escova o cabelo e espalha a canela na pia",
+  "camera": "parada de 6 s ao fim, um pouco de baixo para cima; no hook, 6 planos com corte seco até 6 s e um clarão amarelo em 6,3 s",
+  "lugar": "o mesmo banheiro o vídeo todo: parede terracota, luminária de lâmpadas redondas, espelho redondo preto, toalhas dobradas na prateleira, bancada branca com a toalha azul, cesto de palha; luz quente, 0 a 161 s",
+  "roupa": "camisa social preta de manga dobrada, corrente fina de prata com pingente redondo vazado, brinco pequeno de gota, óculos de tartaruga, de 0 a 161 s",
+  "tela": "caixa branca no topo 'BRUSH YOUR HAIR WITH CINNAMON, AND DON'T SAY A WORD TO ANYONE...' de 0 a 6,3 s; 222 branco à esquerda de 6,4 s ao fim; legenda branca no meio de 6,4 s ao fim; seta vermelha embaixo à esquerda de 134 s ao fim"
+ },
+ "eventos": {
+  "11.4": "a escova vem para perto dela e volta, no 'holding her phone right now'",
+  "34.4": "a escova volta para perto dela, no 'It reaches you'",
+  "51": "a mão esquerda fecha, no 'send it to yourself'",
+  "72.8": "a mão esquerda desce, no 'with a stroke of luck'",
+  "74.2": "a mão esquerda varre e fecha, no 'putting money back into your hands'",
+  "90.2": "a mão esquerda desce e abre, no 'And in 33 minutes, you'll receive news'",
+  "113.2": "a mão esquerda abre para o lado, no 'That's your third seal'",
+  "114.6": "a palma vira para cima, no 'Now type 222 in the comments'",
+  "119": "a mão esquerda desce aberta, no 'If you've done everything right'",
+  "137.6": "a escova e a mão descem, no 'the frequency of scarcity'",
+  "142.2": "a escova balança, no 'it slips away'",
+  "155.2": "a escova e a mão esquerda se mexem, no 'the exact abundance aligner'"
+ },
+ "visual": "Every take: she is standing in the same bathroom as in the first image, behind the white counter, facing the camera like a video on a phone that is propped up in front of her. Her right hand, on the left side of the frame, holds the big wooden hairbrush upright by the handle, stretched toward the camera, with the bristles full of cinnamon facing the lens; it stays there the whole time and only moves a little closer or farther on a strong word. Her left hand, on the right side of the frame, is raised at shoulder height with the palm open toward the camera and the five fingers spread; on a strong word it closes or comes down for a moment, and then it goes back up to the same place. She looks straight into the camera the whole time, serious and caring, like she is giving an important message, and her eyebrows rise on the important words. Her head nods and tilts a little as she talks, and she blinks naturally. She wears the same black button-up shirt with the sleeves rolled up, the same thin silver chain with the small round pendant and the same earrings as in the first image the whole time. The open jar of cinnamon stays on the counter in front of her, at the bottom of the frame, and she never touches it. Same terracotta walls, same round light bulbs, same round mirror and same folded towels behind her, same warm light. The camera does not move. No text, cards, candles or any other object appears.",
+ "visual_marca": "eea4f89945136cf56e2ad305c31cfd27fa482fa34ca11f86f9dd938fb6ece335",
+ "frases": {
+  "Every take: she is standing in the same bathroom as in the first image, behind the white counter, facing the camera like a video on a phone that is propped up in front of her.": "igual: lugar e corpo, em pé atrás da bancada, no mesmo enquadramento",
+  "Her right hand, on the left side of the frame, holds the big wooden hairbrush upright by the handle, stretched toward the camera, with the bristles full of cinnamon facing the lens;": "igual: maos e objetos, a direita com a escova em pé, esticada para a câmera",
+  "it stays there the whole time and only moves a little closer or farther on a strong word.": "igual: objetos, a escova só vai e volta um pouco nas palavras fortes",
+  "Her left hand, on the right side of the frame, is raised at shoulder height with the palm open toward the camera and the five fingers spread;": "igual: maos, a esquerda aberta na altura do ombro",
+  "on a strong word it closes or comes down for a moment, and then it goes back up to the same place.": "igual: maos, a esquerda fecha ou desce e volta, como nos eventos",
+  "She looks straight into the camera the whole time, serious and caring, like she is giving an important message, and her eyebrows rise on the important words.": "igual: olhar e rosto, na câmera, sério e acolhedor",
+  "Her head nods and tilts a little as she talks, and she blinks naturally.": "igual: cabeca, balança e inclina um pouco",
+  "She wears the same black button-up shirt with the sleeves rolled up, the same thin silver chain with the small round pendant and the same earrings as in the first image the whole time.": "de propósito: a roupa é a mesma do viral, mas sem os óculos, que a Nora não usa",
+  "The open jar of cinnamon stays on the counter in front of her, at the bottom of the frame, and she never touches it.": "igual: objetos, o pote de canela aberto parado na bancada",
+  "Same terracotta walls, same round light bulbs, same round mirror and same folded towels behind her, same warm light.": "igual: lugar, a parede, as lâmpadas, o espelho e as toalhas",
+  "The camera does not move.": "igual: camera, parada o tempo todo",
+  "No text, cards, candles or any other object appears.": "de propósito: os textos da tela entram na edição, e não no clipe"
+ },
+ "quando": 1798895935.904361
+}
