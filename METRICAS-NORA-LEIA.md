@@ -2000,6 +2000,17 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os antigos não andam:** de 3 a 8 views a mais desde 24/12.
 - **Falta:** a curva, os países e homem e mulher do perfume, da loteria e das letras espelhado, que ele está mandando; e o Tracker de 31/12 e de 01/01.
 
+## 01/01/2027 ~21h22, os Insights do perfume no Insta, com ~21 h 30 (01/01/2027 ~21h23; 4 prints e a curva em texto; a pasta de 01/01)
+| Insta | Views | 3 s | 8 s | 15 s | Média | EUA | 45+ |
+|---|---|---|---|---|---|---|---|
+| **Perfume (~21 h 30)** | 385 | 53% | 25% | 14% | 10 s | 32,7% | 31% |
+| Letras (nora101, ~29 h) | 2.154 | 55% | 41% | 23% | 21 s | 24,5% | 63% |
+| Limão (nora102, ~10 h) | 118 | 49% | 20% (9 s) | 6% | 5 s | 31,4% | 40% |
+- **A forma (`ler_curva.py`):** BODY no começo, "passa do hook e despenca entre 3 e 8 s"; o conserto dela: a frase dos 3 aos 8 s tem de prender de novo, sem pedido nem enrolação ali.
+- **Onde perde, e a minha leitura (2 casos, sem prova):** é aos 4,0 s (medido no vídeo) que a imagem passa do pé para a Nora sentada, num clarão. O limão também perdeu metade na troca do hook para a fala. As letras não trocam de cena e perderam só 1 em cada 4 no mesmo trecho. **O que testa:** o Gêmeos, que fica na mesma cena do começo ao fim: se os 8 s passarem de ~35%, a troca de cena pesa no Insta.
+- **O público é mais novo que o do Face:** 45+ 31% no Insta contra 77% no Face. Os países são bons (EUA, Canadá, Austrália e Reino Unido, 57%; a Índia fora dos 5 primeiros).
+- **O ritmo:** ~300 nas primeiras horas e devagar depois; o dobro do reel típico (~180). 8 curtidas, 4 comentários, 2 salvos, 1 envio, 1 seguidor.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
