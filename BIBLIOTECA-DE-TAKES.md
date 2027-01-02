@@ -840,8 +840,10 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **O som:** as 2 borrifadas e o som que sobe no corte, do viral; a música, a do próprio viral (a escolha do aluno).
 - **A conferência:** o QA passou; a fala inteira igual à copy (só "gonna" no lugar de "going to", dito assim por ela); as 15 emendas e a tira olhadas. **Pelos meus olhos, não por medida:** a mesma pessoa, a boca com o som e a legenda fora do rosto.
 - **Os textos e o story:** `copy-ia/2026-12-31-perfume-no-pe/POSTAGEM-E-STORY.md` e `story-3112-perfume.jpg`.
-- **POSTADO em 31/12/2026 às 23h50, Insta e Face, com o story** (o aluno: "postei video e story insta e face / 23h50").
+- **POSTADO em 31/12/2026 às 23h50, Insta e Face, com o story** (o aluno: "postei video e story insta e face / 23h50"). **O story de novo no Face em 02/01/2027, 00h09** (720 views às ~9h10). **O fixado do Face trocado em 02/01/2027 ~9h20** ("The perfume only opens the way. Pick your 3 cards…"; o texto no `POSTAGEM-E-STORY.md`).
+- **O recorde da Nora:** 232.611 views, 9.376 comentários e 3.760 seguidores no Face em ~33 h 30 (02/01/2027 ~9h20), com 5 vendas em 84 checkouts. **O que não repetir:** a voz muda de uma cena para outra (as pessoas comentaram), e o CTA não diz o que tem no story.
 
 ## nora107 (em produção, 01/01/2027 ~23h13): a família no céu para Gêmeos, a cópia 100% do @richardhaletarot (m01 de 31/12)
 - **Pronto:** a copy (25 takes), a foto da Nora no banheiro (`imagem-nora.webp`, a camisa aberta aceita por ele), o story, os textos do post, o pedido e o passo a passo da edição, em `copy-ia/2027-01-01-familia-gemeos/`.
-- **Falta:** ele rodar no app (o Muse, 7 contas) e mandar o vídeo pelo Drive.
+- **Mudou em 02/01/2027:** as datas da fala (~0h14: "January 2nd or 3rd", "before January 4th"; valem até ~2h de 03/01); o take 25 ("because your reading is there, and it shows what's been blocking you", ~8h22), com a legenda, os fixados e o story (`story-0201-gemeos.jpg`) iguais; a voz refeita em todas as cenas na edição (~8h57).
+- **Falta (02/01/2027 ~9h57):** ele gerar no app e mandar pelo Drive. Ainda não começou; ele avisa.

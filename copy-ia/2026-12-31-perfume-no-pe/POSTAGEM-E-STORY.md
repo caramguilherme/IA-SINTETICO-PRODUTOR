@@ -16,7 +16,9 @@ Perfume on the bottom of your foot tonight, and don't tell anyone ✨ What you d
 Tell me what you are calling into your life: money, love, peace or purpose.
 #manifestation #1111 #abundance
 
-**Comentário fixado (o link FACE inteiro, sem a prévia; fala com todo mundo):** The perfume only opens the way. What you do right after is here ✨ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+**Comentário fixado (o que está no ar desde 02/01/2027 ~9h20, trocado por ele: "troquei o fixado do perfume"; diz o que a pessoa vai ver):** The perfume only opens the way. Pick your 3 cards and see what 2027 is holding for you, and what's been blocking you ✨ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
+
+**O fixado de antes (31/12/2026 23h50 a 02/01/2027 ~9h20; o link FACE inteiro, sem a prévia; fala com todo mundo):** The perfume only opens the way. What you do right after is here ✨ 👉 https://app.auralyapp.com/6a90ad82719e8d2b35da8a7c?rt_ad=norakensleytarot&utm_source=facebook&utm_content=FACE&aff=dl7zx6ks
 
 ## Story (novo; a imagem é a do vídeo, com o texto já posto: `story-3112-perfume.jpg`; o aluno só cola o adesivo de link)
 **O texto (no estilo nativo, `texto_story_nativo.py`):** "Right after the perfume, do this ✨" (branco) e "Tap below to see what 2027 is holding for you 👇" (coral).

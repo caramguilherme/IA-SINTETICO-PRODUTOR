@@ -712,3 +712,181 @@ Please don't stay alone with this. Is there someone who can be with you right no
 - **Contou o que quer ("A car $$$"):** repetir o desejo dela, sem prometer, e apontar o link de cima.
 - **Contou um acidente, uma doença ou um luto:** só carinho, sem link e sem leitura; o link só se a pessoa pedir.
 - **"No thank you":** Happy New Year to you too, [nome] 💜 Thank you for your kindness. I wish you a beautiful 2027 ✨
+
+### Os textos inteiros dos casos novos (guardados em 02/01/2027 ~9h56, na conferência do "Salva tudo": até aqui só havia o resumo; sem nome nem detalhe de ninguém)
+**12a. iPhone com "Website can't be reached" e o Wi-Fi ligado no print (um passo de cada vez):**
+Thank you so much, [nome], that screenshot really helps 💜
+
+I can see your Wi-Fi is still on, and I think that's what is blocking the page. Let's try one more time:
+1. Swipe down from the top right corner of your screen
+2. Tap the Wi-Fi symbol to turn it off
+3. Go back to that page and tap "Try again"
+
+You can turn your Wi-Fi back on right after. Tell me if it opens ✨
+
+**12b. Já tentou os 2 jeitos e reclamou (pede desculpa e dá a saída):**
+Thank you for trying both ways, [nome], and I'm sorry for the trouble 💜 You did everything right, it's the page not loading on your phone.
+
+One last thing you can try: open the link on another phone, a tablet or a computer. It usually works there.
+
+If you have a second, send me a screenshot of that message, so I can pass it on and get it fixed. And if you'd rather leave it for today, that's perfectly okay. I wish you a beautiful 2027 ✨
+
+**12c. Não tem computador (a 2ª tentativa):**
+No computer needed, [nome] 💜
+
+Sometimes it's the Wi-Fi blocking the page, not your phone. Turn the Wi-Fi off for a minute, use your mobile data, and tap the link again 👇
+LINK
+
+If it still doesn't open, tell me what you see on your screen and I'll help you ✨
+
+**12d. Abre em branco ("blank page"):**
+Thank you for telling me what you see, [nome], that helps a lot 💜 A blank page means it started to open and got stuck.
+
+Close it, turn off your Wi-Fi for a minute, and open the link again. Then give it about 10 seconds to load 👇
+LINK
+
+If it's still blank, copy the link and paste it in Chrome or Safari, or try another phone or a computer. And tell me if it works ✨
+
+**12e. Confirmou por escrito que não abre (os 3 passos):**
+Thank you for letting me know, [nome] 💜 Let's get it to open. It's the page acting up on some phones, not you.
+
+Try it in this order:
+1. Turn off your Wi-Fi for a minute and tap the link again
+2. If it still doesn't open, press and hold the link, tap Copy, and paste it in Chrome or Safari
+3. If that doesn't work either, try another phone, a tablet or a computer
+
+LINK
+
+Tell me which one worked for you ✨
+
+**12f. Copiou a nossa mensagem inteira e mandou de volta (2 mensagens; a 2ª é só o LINK):**
+You're so close, [nome] 💜 I'll send you just the link by itself, so it's easy to copy.
+
+Press and hold it, tap Copy, then open Chrome or Safari, paste it in the bar at the very top and tap Go ✨
+
+**12g. "Same thing happened every time" (descobrir onde para):**
+Thank you for telling me, [nome], and I'm sorry it keeps happening 💜
+
+Tell me where it stops for you, so I can help:
+1. The page doesn't open, or it's blank
+2. It opens, but the video doesn't play
+3. You watch the video and it asks for a payment at the end
+
+If it's number 1, turn off your Wi-Fi for a minute and tap the link above again, that fixes it for a lot of people. If it's number 3, that part is totally optional, and what you heard in the video is already yours ✨
+
+**12h. Só "No":**
+That's okay, [nome] 💜
+
+If you mean the page didn't open, turn off your Wi-Fi for a minute and tap the link above again, or paste it in Chrome or Safari. Tell me what you see and I'll help you.
+
+And if it's just not for you, no worries at all. Thank you for your comment, and I wish you a beautiful 2027 ✨
+
+**12i. "Stop" (sem link, e mais nada depois):**
+Of course, [nome]. I won't send you any more messages. Thank you for letting me know, and take care 💜
+
+**12j. "Seed planted" (a frase do botão de compra: pode ter comprado):**
+I love that, [nome] 🌱 Thank you for telling me!
+
+If you finished it, look for an email with your access, and check your spam folder too, just in case. Your daily guidance is waiting inside the app.
+
+If you stopped before the end, you can open it again here 👇
+LINK
+
+I wish you a beautiful 2027 ✨
+
+**12k. "I claim this" (a frase do vídeo do funil, aos ~7 min: viu até ali):**
+I love that, [nome] ✨ It's beautiful to see you say yes to your own year.
+
+If you stopped before the end of the video, go back and finish it, because the most important part comes last 👇
+LINK
+
+It's free to watch, and the paid part at the end is totally optional 💜
+
+**12l. Também lê cartas, e não confia no próprio dom:**
+It makes sense to me, [nome] 💜 You see so much in other people, and it's always harder to trust what you see for yourself.
+
+Maybe this time you can let someone else turn the cards for you. Pick your 3 cards here, and a video explains what they say about your 2027 👇
+LINK
+
+It's free to watch, and the paid reading at the end is totally optional. You'll know better than anyone if it speaks to you ✨
+
+**12m. Queria um dinheiro extra (não promete dinheiro):**
+I hope so too, [nome] 💜 I truly wish you a lighter year, with a little more room to breathe.
+
+Your 2027 message is here. Pick your 3 cards, and a video explains what they say about your year 👇
+LINK
+
+It's free to watch. There's a paid reading at the end, and it's totally optional ✨
+
+**12n. Contou o que quer para o ano (um carro, uma casa); já tem o link:**
+A car of your own, [nome] 🚗 I love that you know exactly what you want. I hope this is the year you get there 💜
+
+Your 2027 message is in the link just above. Pick your 3 cards, answer a few easy questions, and a video explains what they say about your year.
+
+It's free to watch, and the most important part comes last. If the page doesn't open, tell me and I'll help you ✨
+
+**12o. Cobrou a bênção que o vídeo prometeu:**
+I hear you, [nome], and I'm sorry you felt let down 💜
+
+I can't promise an exact day or how a blessing will arrive. Sometimes it's small and quiet at first, and I never want you to feel you did something wrong.
+
+What I do have for you is your 2027 message. Open the link I sent you above, pick 3 cards, and a video explains what they say about your year. It's free to watch, and the paid part at the end is totally optional.
+
+Did the page open for you when you tapped it? If not, tell me and I'll help you ✨
+
+**12p. Brincalhão e cético ("the others didn't work"), sem DM nossa:**
+Ha! Fair enough, [nome] 😄 I like your honesty.
+
+No perfume needed for this one. You pick 3 cards, and a video explains what they say about your 2027. It's free to watch, so the worst that can happen is a good story to tell 👇
+LINK
+
+There's a paid reading at the end, and it's totally optional. If the page doesn't load, copy the link and open it in Chrome or Safari ✨
+
+**12q. Comentou em vários vídeos na mesma noite e disse a inicial ou o signo (lead quente):**
+Hi [nome] 💜 A Libra whose name starts with T, I see you ♎✨
+
+You found 3 of my videos in one night, so don't stop now. Your 2027 message is ready: pick 3 cards, answer a few easy questions, and a video explains what they say about your year 👇
+LINK
+
+If the page didn't open for you before, turn off your Wi-Fi for a minute and try again. And watch it to the end, the most important part comes last 🌙
+
+**12r. Comentário de quem é cristão e está orando (sugerida às ~9h24; respeita a fé e não promete):**
+Hi [nome] 💜 Thank you for your beautiful comment. Your faith shines through every word, and I pray this year is full of blessings for you and the people you love.
+
+I also have a 2027 message for you. You pick 3 cards, and a video explains what they say about your year 👇
+LINK
+
+It's free to watch, and the paid reading at the end is totally optional. Open it only if it feels right in your heart ✨
+(Só no comentário, sem link: "What a beautiful heart, [nome] 💜 May this year bring you and your family so many blessings 🙏")
+
+**12s. Espiritual, rica "in spirit", sem dinheiro (a da metade, adaptada):**
+Loving life right back to you, [nome] 💜 And rich in spirit is the best kind of rich ✨
+
+Your 2027 message is free to watch. Pick 3 cards, and a video explains what they say about your year 👇
+LINK
+
+At the end there's a full reading, and it's totally optional. It's $19 for the first 30 days, then $29 every 30 days until you cancel. When a card doesn't cover the $19, the page can sometimes take a smaller first payment on its own, around half. I can't promise it, and if there is enough on the card, it charges the full $19.
+
+Your needs come first, always. The free part is already yours 🌙
+
+**12t. Perguntou como amarra o lenço da cabeça (conferido na foto do perfume):**
+Hi [nome] 💜 Thank you, it's easier than it looks! Use a long scarf and do this:
+1. Put the middle of the scarf at the back of your neck
+2. Bring both ends up to your forehead
+3. Cross them once, like a little twist
+4. Take the ends back around your head and tuck them in at the neck
+
+Your 2027 message is in the link I sent you. Pick your 3 cards and watch the video to the end, the most important part comes last 🌙
+
+**12u. Passou por um acidente ou está se recuperando (só carinho, sem link e sem leitura; trocar o que a pessoa contou):**
+Oh [nome], thank you for telling me this 💜 I'm so glad you're alive and back home.
+
+You've been through so much, and you're still getting up and trying. That takes real strength. Please go slow and let your body heal. The low days don't mean you're doing anything wrong.
+
+I hope you have family or a friend close by these days. You don't have to do it all alone. I'm wishing you a gentle recovery ❤️‍🩹
+
+**12v. Já tem a nossa mensagem azul e só comentou "Liked", "Myself" ou "Sent" (o certo é pular; se quiser mandar algo):**
+Thank you, [nome] 💜 Your 2027 message is in the link just above. Pick your 3 cards and watch the video to the end, the most important part comes last ✨
+
+- **A tela "Permitir que a Meta use atividades comerciais para melhorar os anúncios" (02/01/2027 ~9h06, colada por ele da caixa de entrada):** a resposta foi não permitir. Serve só para anúncio pago, que afiliado não roda (o Lucas Mascarenhas, 04/10), e ao tocar em "Permitir" ele confirmaria que tem a permissão das pessoas para passar os dados delas. Pelo texto, recusar não mexe na DM automática; é leitura minha, sem fonte da turma. Se ele permitiu, desliga em Configurações, na caixa de entrada. Ele não disse o que tocou.
+- **Desde 02/01/2027 ~9h56, trava (a 9 do `trava_resposta.py`):** a resposta a quem diz que não tem dinheiro não sai sem a parte da cobrança menor.

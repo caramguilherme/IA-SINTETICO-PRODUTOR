@@ -4,11 +4,15 @@ Responda pelo número ou pelo nome do item.
 
 ---
 
-## ★ HOJE, 01/01/2027, à noite
-00. **O vídeo de Gêmeos (o nora107):** rodar no app com as datas novas da fala (os takes 1, 4, 5 e 7; 02/01/2027 ~0h14) e mandar pelo Drive. **AINDA NÃO COMEÇOU** (ele, 02/01/2027 ~9h12: "nem comecei a gerar o video dos gemeos… quando eu for começar eu te aviso"); não perguntar: ele avisa. Ao avisar, lembrar que a linha 3 já vai com a frase nova, e contar ~2 h até o vídeo pronto.
-0. **★ O perfume no pé no alto (231.153 views em 02/01/2027 ~9h10; a Biblioteca chegou):** o Tracker de mais tarde, para comparar o fixado novo (trocado ~9h20). ~~Os Insights, a Biblioteca, o Tracker das 09h13 e o fixado.~~ Feitos. O Tracker e as Vendas das 07h49 chegaram. O story novo no ar no Face desde ~0h13 de 02/01/2027 (o aluno: "o story eu ja postei agora no fb"); do Insta ele não falou. ~~As 24 h.~~ Chegaram.
-0b. ~~O ticket na Appyon.~~ Não precisa: vendeu às 23h14 de 01/01/2027, a cobrança passa.
-0c. **Mandar o texto e o print novo dentro do ticket da Appyon** (o link que não abre; 02/01/2027 ~9h10): o texto está no `MATERIAIS-LINK-NAO-ABRE/LEIA.md`. E o total dos "yes" que você respondeu sozinho.
+## ★ HOJE, 02/01/2027 (posto em dia às ~9h58)
+1. **O vídeo de Gêmeos (o nora107):** você gera no app e manda o link do Drive. Ainda não começou ("quando eu for começar eu te aviso"); não perguntar. Os campos e os 25 takes, já com a linha 3 nova, foram mandados de novo às ~9h51. As datas da fala valem até ~2h de 03/01. Do link ao vídeo pronto, ~1 h (a voz de todas as cenas refeita, com a amostra para você ouvir).
+2. **O Tracker de mais tarde,** para ver se o fixado novo do perfume mudou alguma coisa. O ponto de partida: 2.082 cliques, 82 checkouts e 5 vendas às 09h13 (2.128, 84 e 5 às 09h39).
+3. **O texto e o print do iPhone dentro do ticket da Appyon** (o link que não abre): o texto está no `MATERIAIS-LINK-NAO-ABRE/LEIA.md`. E quantos "yes" você respondeu sozinho, se lembrar.
+4. **A DM da Belle:** o texto foi entregue às ~9h37 (o `CONTATOS`); quando ela responder, me manda a conversa.
+5. **O story do Insta:** o do perfume venceu em 01/01, 23h50, e você só falou do Face (o novo vence em 03/01, 00h09). O de Gêmeos sobe nas 2 com o vídeo.
+6. **Depois do Gêmeos:** a escova de canela (o m11). Não perguntar antes.
+
+## Os outros de antes
 1. **A mensagem ao Ricardo Santana** (oferecida em 01/01/2027 ~23h40, espera o ok dele; 02/01/2027 ~0h09): o que ele escreve na DM automática antes do link, porque o texto dele "melhorou absurdamente" (21/10) e ele não mostrou. A última da conversa é do aluno, de 20/12 15h39 (as contas do Muse duram 30 dias?), sem resposta na colagem de 21/12. Não citar o post de 21/10 (o 2q).
 4. **O fixado da loteria no Face:** trocar pelo app, quando der (no notebook deu erro). O texto está no `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md`. Não cobrar.
 5. **As 3 automações do Face:** ver um comentário novo com "claim", "accept", "thank" ou "hope" receber a mensagem sozinho.
