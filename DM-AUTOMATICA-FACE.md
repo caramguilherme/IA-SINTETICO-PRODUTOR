@@ -340,6 +340,26 @@ LINK
 
 (Entregue de novo em 31/12/2026 ~00h35: "Nothing yes", às 20h33 de 30/12, à DM automática da "222" com o texto dos selos, que saiu entre 25/12 e as ~10h46 de 28/12; mais 1 pessoa em que o link não abre, a somar ao ticket da Appyon. E em 31/12/2026 ~00h36, outra: "Yes", às 20h46 de 30/12, à "222" com o texto novo.)
 
+**★ 1-padrão. Respondeu "Yes" à DM automática (decisão dele, 02/01/2027 ~8h00: "vou [usar] essa da cathy pra todos os yes que comentaram, apos receberem a dm automatica"); trocar só o [nome]; a 2ª versão é para alternar:**
+Hi [nome] 💜 Thank you for letting me know. It's the page acting up on some phones, you did everything right.
+
+Two things that usually help: switch from Wi-Fi to your mobile data, or copy the link and paste it in Chrome or Safari 👇
+
+LINK
+
+If neither works, just tell me what shows up on your screen and I'll help you from there ✨
+
+(2ª versão)
+Thank you for your yes, [nome] 💜 Some phones have trouble loading the page, so let's try another way.
+
+Turn off your Wi-Fi for a minute and tap the link again, or paste it in Chrome or Safari 👇
+
+LINK
+
+If it stays blank, tell me what you see and I'll help you ✨
+
+(Na manhã de 02/01/2027, das 7 primeiras não lidas, 5 eram o link que não abre: somar ao ticket da Appyon.)
+
 **1c. Diz que não tem Chrome nem Safari, só o Google ("I dont have chrome or safari all I got is Google"; sugerida em 01/01/2027 ~22h32):**
 Google works too, [nome] 💜
 
