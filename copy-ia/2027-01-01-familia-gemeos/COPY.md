@@ -48,3 +48,4 @@ Every take: she is standing in the same small dim bathroom as in the first image
 - **O som:** o que sobe, do viral (`2026-12-31-m01-riser-3,2s.m4a`, de 3,2 a 5,7 s, por baixo da fala).
 - **A tela:** "11:11" à esquerda e "222" à direita, brancos e pequenos, a partir de ~6,3 s (no "Keep your mouth shut"); a seta vermelha de borda branca embaixo à esquerda no "So tap my profile picture"; sem caixa no topo; a legenda fixa do aluno.
 - **A ordem das cenas:** voltar à do `TAKES-GS-FOCUS-HUB.txt`.
+- **★ DECISÃO DELE (01/01/2027 ~21h46, à pergunta "hoje à noite ou amanhã?"): "Gêmeos sai hoje".** As datas ficam como estão (até ~2h de Brasília ainda é 1º de janeiro em Nova York). Os 25 takes e a foto reenviados; a música esticada para 2:45 e o pedido da edição escritos, esperando o vídeo.
