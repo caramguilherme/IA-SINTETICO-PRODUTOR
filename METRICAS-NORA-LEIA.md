@@ -2163,7 +2163,17 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os 3 s subiram** de 48,4% (~12 h 40) para 59,4%.
 - **Ele puxa os outros:** os 13 posts antigos da tela também subiram de madrugada (o nora98, de 69 para 201; o aq04, de 71 para 207; o nora93, de 79 para 177), e a loteria espelhada dobrou, de 782 para 1.591. É gente entrando na Página.
 - **O story do perfume no Face** (00h09): 720 views, 593 pessoas.
-- **Falta o Tracker desta hora:** o último é o das 07h49 (1.989 cliques, 75 checkouts, 5 vendas), e não dá para dividir por estas views.
+
+### O Tracker das 09h13 (02/01/2027 ~9h14; 3 prints, `2027-01-02-09h13-tracker-…` na mesma pasta)
+| | Cliques | Visualizações | Checkouts | Vendas |
+|---|---|---|---|---|
+| 01/01/2027 (fechado) | 599 | 574 | 16 | 1 |
+| 02/01/2027 até 09h13 | 1.481 | 1.443 | 66 | 4 |
+| **Os 2 dias, no mesmo print** | **2.082** | **2.019** | **82** | **5** |
+- **Desde as 07h49:** +93 cliques em 84 min (~66 por hora), +7 checkouts, nenhuma venda nova. 7 sem venda acontece ~48% das vezes até na média dos tops: não diz nada sozinho.
+- **O perfume (fora o teste dele):** 1 checkout a cada ~26 cliques, 1 venda a cada ~16 checkouts e a cada ~416 cliques. Contra os tops (1 em 10), 5 ou menos em 81 acontece ~17% das vezes; contra os vídeos fortes de dezembro (15 em 56), não é azar.
+- **O clique é bom, a venda por view é que não:** ~9 cliques por mil views (o limão ~11, as letras ~4, a loteria ~2,4) e 1 venda a cada ~46 mil views, contra 1 a cada ~21 a 28 mil nos dias fortes de dezembro.
+- **A sugestão (ideia minha, sem fonte; espera o ok dele):** trocar o fixado do perfume no Face, que promete "what you do right after is here" (o mesmo CTA sem nome), por um que diga o que o link entrega: "The perfume only opens the way. Pick your 3 cards and see what 2027 is holding for you, and what's been blocking you ✨ 👉 LINK". Pelo app (no notebook o da loteria deu erro).
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
