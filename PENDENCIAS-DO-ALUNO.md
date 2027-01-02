@@ -5,7 +5,7 @@ Responda pelo número ou pelo nome do item.
 ---
 
 ## ★ HOJE, 01/01/2027, à noite
-00. **O vídeo de Gêmeos (o nora107):** rodar no app com as datas novas da fala (os takes 1, 4, 5 e 7; 02/01/2027 ~0h14) e mandar pelo Drive. **Rodando desde 02/01/2027 ~7h42** ("vou rodar o gemeos agora"); falta o link do Drive. Para postar às 13h.
+00. **O vídeo de Gêmeos (o nora107):** rodar no app com as datas novas da fala (os takes 1, 4, 5 e 7; 02/01/2027 ~0h14) e mandar pelo Drive. **AINDA NÃO COMEÇOU** (ele, 02/01/2027 ~9h12: "nem comecei a gerar o video dos gemeos… quando eu for começar eu te aviso"); não perguntar: ele avisa. Ao avisar, lembrar que a linha 3 já vai com a frase nova, e contar ~2 h até o vídeo pronto.
 0. **★ O perfume no pé no alto (231.153 views em 02/01/2027 ~9h10; a Biblioteca chegou):** os Insights do perfume (a idade e a curva) e o Tracker de agora. O Tracker e as Vendas das 07h49 chegaram. O story novo no ar no Face desde ~0h13 de 02/01/2027 (o aluno: "o story eu ja postei agora no fb"); do Insta ele não falou. ~~As 24 h.~~ Chegaram.
 0b. ~~O ticket na Appyon.~~ Não precisa: vendeu às 23h14 de 01/01/2027, a cobrança passa.
 0c. **Mandar o texto e o print novo dentro do ticket da Appyon** (o link que não abre; 02/01/2027 ~9h10): o texto está no `MATERIAIS-LINK-NAO-ABRE/LEIA.md`. E o total dos "yes" que você respondeu sozinho.
