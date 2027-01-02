@@ -333,6 +333,25 @@ LINK
 
 (Entregue de novo em 31/12/2026 ~00h35: "Nothing yes", às 20h33 de 30/12, à DM automática da "222" com o texto dos selos, que saiu entre 25/12 e as ~10h46 de 28/12; mais 1 pessoa em que o link não abre, a somar ao ticket da Appyon. E em 31/12/2026 ~00h36, outra: "Yes", às 20h46 de 30/12, à "222" com o texto novo.)
 
+**1c. Diz que não tem Chrome nem Safari, só o Google ("I dont have chrome or safari all I got is Google"; sugerida em 01/01/2027 ~22h32):**
+Google works too, [nome] 💜
+
+Press and hold the link below and tap Copy. Then open Google, paste it in the search bar and tap Go ✨
+
+LINK
+
+If it still doesn't open, tell me what you see on your screen.
+
+**1d. Comentou em espanhol e não recebeu a automática ("Lo acepto"; o Face abriu a conversa a partir do comentário; sugerida em 01/01/2027 ~22h32):** a resposta vai em espanhol e avisa que a leitura é em inglês.
+[nome], vi tu comentario ✨
+
+La segunda parte de tu bendición está lista. Está dentro de tu mensaje de 2027.
+
+Ábrelo aquí 👇
+LINK
+
+La lectura está en inglés. Si la página no carga, escríbeme aquí 💜
+
 **1b. Recebeu o link e disse que não entende de tecnologia, que tem medo de errar ("I am not a IT person"; sugerida em 31/12/2026 ~11h52):** o passo a passo, pelas telas do quiz (`MATERIAIS-FUNIL-TAROT-MANIFEST-24-12/LEIA.md`).
 Hi [nome] 💜 You haven't missed anything, and you can't get this wrong. It's just 4 little steps:
 1. Tap the blue link below
