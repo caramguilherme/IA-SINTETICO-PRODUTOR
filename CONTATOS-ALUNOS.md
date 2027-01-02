@@ -17743,3 +17743,31 @@ no começo vc ja vendia assim ou mudou algo na copy pra converter melhor?
 ```
 - **O que eu entendi:** começou a vender no fim de novembro ou no começo de dezembro e fechou o mês com 102 vendas; a automação de DM do Face dela foi bloqueada por 28 dias em 04/12.
 - **Próximas perguntas, na DM:** a Página de pé depois do bloqueio da DM (o 15 e o 17); o que faz depois que um vídeo estoura (o 19); o texto do fixado (o 9b), que em 04/12 ela disse usar ("comentário mestre").
+
+## RECEBIDO (02/01/2027 ~10h09; Yago Huann, pelo WhatsApp, as respostas de 01/01 22h45 e, no grupo, de 02/01 09h45, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2027-01-02-yago-huann-wpp.txt`)
+- **Enviado (30/12 01h53), na versão do aluno:** "porra, e nessas ai aparece mais com gancho ou sem? / que contas são essas? / boa, vou testar assim tb / sempre usei legenda com texto e hashtags / e no comentario fixado, vc poe algo ou deixa sem nada? / no insta e face".
+- **Recebido (01/01 22h45, à conversa do grupo sobre os 10 checkouts sem venda):** "Era qual copy mano? / A da loteria, ou outra".
+- **Recebido (01/01 22h45, ao comentário fixado; relato de 1 pessoa, regra 1.9; o ★ 9b):** "**Só jogo pra storie**".
+- **Recebido (02/01 09h45, no grupo, G0201-M0285):** "vc mudou 100% a copy?". **A vez é do aluno.**
+- **O que fica:** no fixado, ele só manda para o story, sem link. Se é no Insta, no Face ou nos 2, não disse; as contas grandes e se elas usam gancho, também não.
+
+## RECEBIDO (02/01/2027 ~10h09; Pedro Ferraz, pelo WhatsApp, as respostas de 31/12 17h23 a 19h08, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2027-01-02-pedro-ferraz-wpp.txt`)
+- **Enviado (31/12 17h22):** a volta de ~17h21, igual.
+- **Recebido (17h23, à fala inteira no Avatar 3; relato de 1 pessoa, regra 1.9; o ★ 16):** "**Eu tava fazendo inteiro o video mesmo**".
+- **Recebido (17h23, à primeira venda; o ★ 16):** "**Acho que foi no video que viralizei / usei o avatar 4**".
+- **Recebido (17h28):** "**Como voce ta fazendo pra editar no claude?**" **A vez é do aluno.**
+- **Recebido (19h08; o ★ 16):** "**Tem uns videos vei que o 3 ja da conta ja / o negocio é deixar a sincronização labial certinha e boa / criar uma imagem foda no nano / Fiz um aqui no 3 e ficou bom quanto o 4**".
+- **O que fica:** **a 1ª venda dele saiu de um vídeo no Avatar 4, o que viralizou; no 3, a fala vai inteira; para ele o 3 já fica tão bom quanto o 4, com a boca certinha e uma imagem muito boa do Nano Banana.**
+
+## RECEBIDO (02/01/2027 ~10h09; th (th04264), pelo WhatsApp, de 30/12 15h33 a 01/01 18h49, com 1 áudio e 2 fotos, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2027-01-02-th-wpp.txt`)
+- **Recebido (30/12 15h33 e 15h34; relato de 1 pessoa, regra 1.9; o 20):** o painel dele, 56 cliques e 5 checkouts, com um vídeo de 14 mil views; só os países do tier 1 (15h41; o 18).
+- **Recebido (15h42, áudio; o 20):** a cada quantos checkouts sai uma venda. **O aluno (15h44):** de 8 a 10.
+- **Recebido (19h35):** o Insta pediu o número ao criar a conta. **O aluno (23h22):** compra um número dos EUA.
+- **Recebido (31/12 0h17; o 20):** "**vendi nada / teve 9 checkout**". **O aluno (0h27):** a média é essa, 1 a cada 8 a 10.
+- **Recebido (01/01 18h49):** "fala meu irmão / feliz ano novo chefe / bora para cima nesse 2027". **A vez é do aluno.**
+- **Recebido no grupo (01/01 14h37, G0201-M0233; o ★ 12):** com o mesmo avatar, o Insta dele vai melhor sem hook e o Face, com hook.
+- **O que fica:** 9 checkouts e nenhuma venda em 30/12, com ~14 mil views e só tier 1.
+
+## RECEBIDO (02/01/2027 ~10h09; briza (Arthur Brisolara), pelo WhatsApp, o áudio de 31/12 18h48, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2027-01-02-briza-wpp.txt`)
+- **Recebido (18h48, áudio, a em quantos dias cai a venda de sábado):** "Não faço a menor ideia, não fico contando não, só fico vendo ele cair"; pediu desculpa por não ter visto.
+- **O que fica:** nada novo do prazo. Não pede volta; a próxima pergunta a ele espera um assunto novo.
