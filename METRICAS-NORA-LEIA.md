@@ -2112,6 +2112,20 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A causa, ainda sem prova.** O que a turma aponta quando há checkout e pouca venda: o público (a idade e os países; o Vinicius B, o ℌ𝔢𝔫𝔯𝔦𝔮𝔲𝔢 e o Gustavo, sprint 1, 0:09:14), a copy que não casa com a promessa do funil (o Allan, o Vinicius B) e o cartão sem limite (a 18ª venda foi pela metade). **O que separa as 3:** a aba Vendas (a hora, o valor e o país de cada uma) e os Insights do perfume (os países e a idade).
 - **A semana, de 26/12/2026 até 02/01/2027 07h23:** 20 vendas em 136 checkouts, 1 a cada 6,8.
 
+## ★ 02/01/2027 ~7h39, o perfume é congruente com o funil? No assunto sim, no CTA não (o aluno: "Oq fala no video do perfume? E oq fala no funil? São congruentes?… 4 vendas em 73, e 2 delas por 50% do valor. Nunca teve venda assim")
+| Vídeo | O que o CTA diz que está no story | O que o funil entrega | Fecha |
+|---|---|---|---|
+| Limão e letras (26/12) | "the exact anchor you need"; "the exact frequency aligner" | o presente 3, The Energy Anchor (17:44); "raise your vibration", "the right frequency" (12:3x) | 7 em 35 |
+| Letras espelhado (28/12) | "the exact frequency aligner" | igual | 4 em 11 |
+| Loteria (30/12) | "a cleansing ritual" | o presente 1, o banho de limpeza (16:36) | 4 em 10 |
+| **Perfume (01 e 02/01/2027)** | **"there's something you have to do right after"**, sem dizer o quê | 3 cartas de 2027, um vídeo de ~16 min e a semente de US$ 19; nada de perfume nem do passo seguinte | **4 em 72** |
+| Gêmeos (o próximo) | "what's blocking you… you don't have to do that alone"; "the second part of this sign" | o bloqueio, os sinais (11:11, 222) e a guia (o Hierophant, 7:35) | – |
+- **O que bate no perfume:** o dinheiro travado, a energia, o 11:11, o 222. **O que não bate:** o CTA promete o resto de um ritual grátis, e só fala de dinheiro (o limão e as letras falam também de amor).
+- **★ A fala do Gustavo que eu não tinha citado (sprint 1, 30/11, 0:08:09 a 0:09:07):** muito checkout e pouca venda é copy "muito clickbait": "você tá atraindo o curioso, a pessoa só ficou porque teve curiosidade… chegou e falou, tem que pagar; ela não viu o valor no que você prometeu". No sprint 5 (0:06:35 a 0:06:57), 26 mil cliques deram 260 vendas e 186 mil deram 249, pela copy congruente. **Corrige o item 4 de 01/01/2027 ~23h33** ("não parece a causa principal"): valia para os vídeos de dezembro, não para o perfume.
+- **Não é azar:** 15 vendas em 56 checkouts nos 3 dias fortes de dezembro (1 a cada 3,7) contra 4 em 72 (1 a cada 18); uma diferença assim, por acaso, menos de 1 em 500.
+- **As 2 vendas pela metade (ele, 02/01/2027):** as 17 primeiras foram todas de preço cheio; 2 das 4 do perfume, não. A cobrança pela metade só entra quando o cartão não passa nos US$ 19: é gente sem dinheiro. Por acaso seria ~3%. Na noite de 01/01, 2 pessoas responderam à DM que estavam sem dinheiro (o `DM-AUTOMATICA-FACE.md`, 10a-2 e 10a-4).
+- **O que não dá para separar ainda:** a copy, o começo de janeiro (a carteira vazia depois do Natal; em 29/10 o Herick já via vendas de US$ 7 no fim do mês) e o funil, que mudou (a V1.36, nova em 01/01/2027). **O Gêmeos responde:** mesmo dia, mesmo funil, mesma DM, outra copy. Por isso a "222" não muda hoje. Comparar com ~30 a 40 checkouts dele.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

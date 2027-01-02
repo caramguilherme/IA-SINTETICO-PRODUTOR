@@ -48,6 +48,9 @@ Comparadas frase por frase: 321 de 355 frases são iguais. Mudou: tudo fala de *
 - **O story** (o vídeo não muda, é a cópia 100%): **Mudei a proposta em 24/12/2026 ~16h30, quando o aluno perguntou "vc acha que é mais congruente com o funil?":** a ponte é o **2027**, sem dizer "3 cards". A linha de baixo: "Tap below to see what 2027 is holding for you 👇", e em cima a promessa do vídeo do dia. **Por quê:** (a) serve às 3 capas, que falam todas de 2027; (b) o Gustavo, na DM de 03/11, não curte falar de cartas antes do quiz, nem no story, e o briefing de 21/12 pede "três cartas e uma mensagem sobre 2027": o 2027 atende aos 2; (c) os 2 stories com mais toque no link falavam de 2027 (o story-1211, 8 de 27 pessoas; o story-1811, 8 de 31), contra 13 de 85 nos 3 de "pick 3 cards" (27, 28 e 29/10). **É pouca gente:** o repost do story-1211 de 16/11 teve 0 de 19, quase só seguidores.
 - **A pergunta da legenda do Face:** "money, love, peace or purpose".
 
+## O CTA de cada vídeo contra o que o funil entrega (02/01/2027 ~7h39)
+A tabela inteira está no `METRICAS-NORA-LEIA.md`, 02/01/2027. Os que dizem o nome de uma coisa que existe na VSL (a "anchor", a "frequency", o "cleansing ritual") fecharam 15 vendas em 56 checkouts; o perfume, que só diz "something you have to do right after", 4 em 72.
+
 ## O que não serve, e por quê
 - **"Only 1 in 100,000", "less than 1%", o 1º avanço "before next weekend" e o dinheiro em 14 dias:** são promessas do produto; a Nora não repete (a HONESTIDADE do `REGRAS-DA-NORA.md`). Numa cópia 100%, a fala do viral vai como é.
 - **Os clientes famosos sem nome** e os números da Sarah (18 anos, 50.000 leituras): são da vidente do funil, não da Nora.
