@@ -17771,3 +17771,34 @@ no começo vc ja vendia assim ou mudou algo na copy pra converter melhor?
 ## RECEBIDO (02/01/2027 ~10h09; briza (Arthur Brisolara), pelo WhatsApp, o áudio de 31/12 18h48, na exportação do aluno, `MATERIAIS-DMS-COLADAS/2027-01-02-briza-wpp.txt`)
 - **Recebido (18h48, áudio, a em quantos dias cai a venda de sábado):** "Não faço a menor ideia, não fico contando não, só fico vendo ele cair"; pediu desculpa por não ter visto.
 - **O que fica:** nada novo do prazo. Não pede volta; a próxima pergunta a ele espera um assunto novo.
+
+## SUGERIDO (02/01/2027 ~10h13; WhatsApp ao Yago Huann, a volta às de 01/01 22h45 e, no grupo, de 02/01 09h45 (12 h, sem a desculpa); conta como enviada, o 2r)
+- **Sugerido (qual copy vendia e qual é a de agora; por que veio curioso; no fixado, que o aluno faz igual no Insta; e o 20, as métricas, 1º do foco: se ele já tem checkout; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 3 `--manter` depois do alarme):**
+```
+>> A da loteria, ou outra
+a que vendia era a do limao e a das letras
+essa agr é a do perfume no pé
+>> vc mudou 100% a copy?
+mudei sim, acho que veio curioso pq ela nao fala oq tem no story
+vou rodar uma quase igual a do limao pra tirar a duvida
+>> Só jogo pra storie
+boa, no insta faço igual
+e na tua, ja ta caindo checkout ou so clique?
+```
+- **Próximas perguntas, na DM:** a Página de pé (o 15); se a conta nova do Insta passou das 100 e poucas views.
+
+## SUGERIDO (02/01/2027 ~10h13; WhatsApp ao Pedro Ferraz, a volta às de 31/12 17h28 e 19h08 (39 h, com a desculpa); conta como enviada, o 2r)
+- **Sugerido (como o aluno edita no Claude, com o `MATERIAIS-PROMPT-EDICAO-CLAUDE/PROMPT-EDITAR-IGUAL-AO-VIRAL.txt` para mandar junto; e o ★ 16, como ele deixa a boca certinha no Avatar 3; a conversa, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 4 `--manter` depois do alarme):**
+```
+>> Como voce ta fazendo pra editar no claude?
+salve mano, feliz ano novo!! desculpa a demora
+mando o video pronto e o viral que eu copiei, e peço pra ele editar igual
+ele corta o silencio, poe a legenda, a musica e os sons
+tenho um prompt pronto disso, vou te mandar aqui
+>> o negocio é deixar a sincronização labial certinha e boa
+boaa, bom saber que o 3 ta ficando igual o 4
+e pra boca ficar certinha, vc muda alguma configuraçao ou é a imagem msm?
+```
+- **Próximas perguntas, na DM:** as métricas (o 20); o que faz depois que um vídeo dá bom (o 19); se fixa algum comentário (o 9b).
+
+- **O th (02/01/2027 ~10h13):** só mandou feliz ano novo; sem volta sugerida, o aluno responde do jeito dele.

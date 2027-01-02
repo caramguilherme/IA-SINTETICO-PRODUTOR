@@ -290,3 +290,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - **A voz igual em todas as cenas** (02/01/2027): `ferramentas-painel/ferramentas/cortes_das_cenas.py`, `voz_unica.py` e a trava no `editar_preset.py`; o passo no `copy-ia/2027-01-01-familia-gemeos/EDICAO-PASSO-A-PASSO.md`.
 - **A 52ª leitura do Discord** (26 a 30/12/2026), `HISTORICO-DISCORD/*_26-12_a_30-12.md` e `CONTAR_26-12_a_30-12.md`; o prompt da 53ª, `PROMPT-LEITURA-53-02-01.md`.
 - **Os textos prontos da caixa do Face de 02/01/2027:** `DM-AUTOMATICA-FACE.md`, da 1-padrão e da 10-padrão à 12v.
+- `MATERIAIS-GRUPO-WPP-APPYON/2027-01-02/` (02/01/2027 ~10h13): a 10ª leitura do grupo do WhatsApp (30/12 a 02/01), com o `LEIA.md`.
