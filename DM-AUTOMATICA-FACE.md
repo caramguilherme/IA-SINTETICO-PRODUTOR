@@ -391,6 +391,13 @@ That is so kind of you, thank you 💜
 Please don't take it as a sign, it's only the page not working on your phone.
 I wish you a beautiful 2027, full of love and peace ✨
 
+**3b. Desistiu irritada, depois de 2 tentativas ("let's just forget it because I dont have time to be fooling around with it!"; "Web page not available"; a mesma da 1c e da 1c-2; sugerida em 01/01/2027 ~22h48):** sem link e sem pedir mais nada; ela pediu para parar. A estrela com roxo era a figura do link na conversa, não a capa do quiz.
+I completely understand, [nome], and I'm sorry for the trouble 💜
+
+It's the page not working on your phone. You did everything right.
+
+Thank you for trying, and for your patience with me. I wish you a wonderful 2027 ✨
+
 **4. Comentou outra coisa, sem "222", "amen", "11:11" ou "yes":**
 [nome], I love that this video found you ✨
 Your 2027 message is here, pick your 3 cards 👇
