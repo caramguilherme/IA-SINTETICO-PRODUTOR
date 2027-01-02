@@ -1,4 +1,6 @@
-# O prompt da 52ª leitura do Discord (02/01/2027 ~9h28; refeito do de 30/12/2026 ~12h02, que não chegou a ser rodado)
+# O prompt da 52ª leitura do Discord (02/01/2027 ~9h28)
+
+**★ NÃO USAR (02/01/2027 ~9h30): ele rodou a 52ª em 30/12/2026, com o prompt de 30/12, e não tinha mandado** ("eu rodei uma leitura dia 30 e nao te mandei / vou te mandar, ai dps vc gera um novo prompt, pra continuar da ultima leitura"). Este vira a base do prompt da 53ª, com os pontos de partida novos.
 
 O aluno, 02/01/2027: "prompt pra leitura no discord / faz tempo que nao fazemos a leitura ne". A última foi a 51ª, em 26/12/2026. Os pontos de partida são os mesmos do de 30/12 (os do "Discord lido até" do `CLAUDE.md`), porque nada foi lido depois. Mudou: o ano das datas (a leitura atravessa a virada) e o que o resumo junta, agora na ordem do foco de 02/01/2027 (as métricas primeiro). As fontes no `PROMPT-LEITURA-52-02-01-FONTES.md`.
 
