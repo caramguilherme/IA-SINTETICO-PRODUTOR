@@ -285,3 +285,4 @@ Os documentos de origem do Manual e do pet (`Prompts.txt`, `CHECKLIST-DE-PRODUCA
 - `MATERIAIS-GRUPO-WPP-APPYON/2027-01-01-conversa-das-22h43.md`: o pedaço do grupo sobre 10 checkouts e nenhuma venda.
 - `referencias-virais/2026-12-31-mineracao/` (31/12/2026): a mineração em uso, com a `ORDEM-PELA-NOTA.md`.
 - As ferramentas de 01/01/2027 (a voz, a ordem das cenas, o teste do funil, a contagem dos comentários): `ferramentas-painel/LEIA.md`.
+- **`MATERIAIS-LINK-NAO-ABRE/`** (02/01/2027 ~8h29): os casos e os prints de quem não consegue abrir o link do funil, para o ticket da Appyon.
