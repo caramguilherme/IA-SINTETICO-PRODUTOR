@@ -12,7 +12,8 @@ Responda pelo número ou pelo nome do item.
 1. **A mensagem ao Ricardo Santana** (oferecida em 01/01/2027 ~23h40, espera o ok dele; 02/01/2027 ~0h09): o que ele escreve na DM automática antes do link, porque o texto dele "melhorou absurdamente" (21/10) e ele não mostrou. A última da conversa é do aluno, de 20/12 15h39 (as contas do Muse duram 30 dias?), sem resposta na colagem de 21/12. Não citar o post de 21/10 (o 2q).
 4. **O fixado da loteria no Face:** trocar pelo app, quando der (no notebook deu erro). O texto está no `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md`. Não cobrar.
 5. **As 3 automações do Face:** ver um comentário novo com "claim", "accept", "thank" ou "hope" receber a mensagem sozinho.
-6. **A 52ª leitura do Discord** (a última foi em 26/12): o prompt refeito e entregue em 02/01/2027 ~9h28 (`HISTORICO-DISCORD/PROMPT-LEITURA-52-02-01.md`); faltam os .md, o .zip e o resumo. **02/01/2027 ~9h30: ele já rodou essa leitura em 30/12/2026 e vai mandar;** ao chegar, ler, registrar e gerar o prompt da 53ª a partir da última mensagem dela (com o resumo por assunto do prompt de 02/01).
+6. **A 53ª leitura do Discord:** o prompt entregue em 02/01/2027 ~9h37 (`HISTORICO-DISCORD/PROMPT-LEITURA-53-02-01.md`); faltam os .md, o .zip e o resumo. A 52ª chegou e está registrada.
+6b. **O sprint da Risely:** segunda, 04/01/2027, às 20h, no Discord, o mesmo dia em que as avatares novas começam a postar.
 7. **As 4 avatares novas:** quais são, e quantas do Risely. O seu plano: criar os Instas e as Páginas em 30/12, aquecer até 03/01/2027 e postar em todas em 04/01.
 8. **As decisões da auditoria** (`arquivo/auditorias/AUDITORIA-30-12-2026.md`, "O que espera você").
 

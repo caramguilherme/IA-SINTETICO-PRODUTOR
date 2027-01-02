@@ -1,44 +1,42 @@
-# O prompt da 52ª leitura do Discord (02/01/2027 ~9h28)
+# O prompt da 53ª leitura do Discord (02/01/2027 ~9h36)
 
-**★ NÃO USAR (02/01/2027 ~9h30): ele rodou a 52ª em 30/12/2026, com o prompt de 30/12, e não tinha mandado** ("eu rodei uma leitura dia 30 e nao te mandei / vou te mandar, ai dps vc gera um novo prompt, pra continuar da ultima leitura"). Este vira a base do prompt da 53ª, com os pontos de partida novos.
-
-O aluno, 02/01/2027: "prompt pra leitura no discord / faz tempo que nao fazemos a leitura ne". A última foi a 51ª, em 26/12/2026. Os pontos de partida são os mesmos do de 30/12 (os do "Discord lido até" do `CLAUDE.md`), porque nada foi lido depois. Mudou: o ano das datas (a leitura atravessa a virada) e o que o resumo junta, agora na ordem do foco de 02/01/2027 (as métricas primeiro). As fontes no `PROMPT-LEITURA-52-02-01-FONTES.md`.
+O aluno, 02/01/2027: "eu rodei uma leitura dia 30 e nao te mandei / vou te mandar, ai dps vc gera um novo prompt, pra continuar da ultima leitura". A 52ª foi feita em 30/12/2026, das 12h10 às 12h31 (registrada em 02/01/2027 ~9h36, `COMUNIDADE`). Os pontos de partida saem do `resumo-leitura_26-12_a_30-12.md` e dos .md dela. O resumo junta os assuntos na ordem do foco de 02/01/2027, as métricas primeiro. As fontes no `PROMPT-LEITURA-53-02-01-FONTES.md`.
 
 <!-- COLAR: início -->
 Use a skill leitura-discord-mvm.
 
-Esta é a 52ª leitura. A anterior, a 51ª, foi feita em 26/12, das 09h50 às 10h10. São 6 canais e 17 posts do fórum, a partir da última mensagem já lida.
+Esta é a 53ª leitura. A anterior, a 52ª, foi feita em 30/12, das 12h10 às 12h31. São 6 canais e 17 posts do fórum, a partir da última mensagem já lida.
 
 As datas dos pontos de partida abaixo são todas de 2026. Hoje já é 2027: ler tudo até agora, passando pela virada do ano.
 
 Como conferir: veja cada mensagem colada na anterior na tela do Discord, sem buraco, do ponto de partida até a última.
 
 Nos 6 canais, ler a partir da mensagem logo depois da última já lida até agora, sem pular mensagem (a última já lida fica de fora):
-- chat-appyon: depois de 26/12 08h51 (Rodrigo Augusto, "tá gerando bem mesmo?")
-- chat-geral: depois de 25/12 18h20 (PF, "oi Sabrina, eu.")
-- vitórias-dólar: depois de 26/12 09h32 (Chefinho, "🐐", respondendo ao briza)
-- anúncios: depois de 25/12 03h40 (Kadu Sousa, o Feliz Natal do suporte)
-- avisos-appyon: depois de 21/12 23h51 (Gustavo Alves, o limite das contas do Muse)
+- chat-appyon: depois de 30/12 12h11 (Chefinho, "vou fazer um teste novo agora e nao configurar automaçao de dm")
+- chat-geral: depois de 30/12 11h12 (Cleber Pereira, "1 avatar não pode estar m mais de uma conta na mesma rede")
+- vitórias-dólar: depois de 30/12 12h19 (briza, "Voce é uma lenda irmão", respondendo ao Felipe Peres)
+- anúncios: depois de 28/12 14h00 (Gustavo Alves, o sprint da Risely)
+- avisos-appyon: depois de 28/12 23h26 (Gustavo Alves, o vídeo do app de saúde)
 - #gs-focus-hub (o do ícone 🔥, com cadeado): depois de 21/12 19h29 (Gustavo Alves, o instalador novo para Windows)
 
 O #sprint-legacy não precisa ser procurado.
 
 Nos 17 posts do fórum abaixo, ler SÓ o que é novo depois do último comentário já lido: os comentários novos, as imagens e anexos novos e os links de sites novos escritos por extenso, exatamente como aparecem. Não repetir o post de abertura nem os comentários já lidos. Só dizer se o post de abertura foi editado ou apagado depois da última leitura e, se foi, copiar só o trecho que mudou. O post sem nada novo não ganha arquivo: entra só na tabela do resumo.
-1. MUSE???? — depois de 23/12 15h17 (Anderson lucinda)
+1. MUSE???? — depois de 29/12 21h21 (Andres Felipe)
 2. Economize 2h por dia automatizando suas postagens no Geelark — depois de 01/12 12h21 (Isadora Tolentino)
 3. 🏭 Fábrica de Vídeos com IA — tutorial passo a passo (do zero ao lote automático) — depois de 08/12 13h36 (Kyk.)
 4. COMO CRIAR GMAIL SEM NECESSIDADE DE NÚMERO DE TELEFONE — depois de 25/12 10h37 (Rodrigo Augusto)
 5. Mapa de Gestão de Páginas do Facebook (contigência) 🛡️ — depois de 14/12 20h13 (Beto). Dizer se o Beto pôs o mapa novo na abertura.
 6. Programe Seu Aquecimento Apenas uma Vez e Vá Trabalhar #godmode — depois de 28/07 18h30 (Juliana Kli)
 7. MUSE: COMO CRIAR CONTA E FAZER VÍDEOS — depois de 02/12 15h38 (Marcelo Domingues [MVM]). A abertura já estava apagada.
-8. GS FOCUS HUB (o tópico de bugs, https://discord.com/channels/1295051181344952427/1582204840182812774) — depois de 25/12 15h48 (Juliano)
+8. GS FOCUS HUB (o tópico de bugs, https://discord.com/channels/1295051181344952427/1582204840182812774) — depois de 30/12 11h56 (Matheus.Sozza)
 9. 🚨 CLAIM 4 BILLION MUSE AI TOKENS 100% FREE! (https://discord.com/channels/1295051181344952427/1582080926425292861) — depois de 17/12 01h45 (Gerson Jr)
 10. 1 BILHÃO DE TOKENS DO MUSE POR APENAS R$0,34!!! — depois de 18/12 15h04 (Lucas Guitel)
 11. MUSE !!!!!!!! 30 BILHOES de CREDITOS POR 20 PILA — depois de 16/12 22h39 (Eduardo & Sabrina)
 12. COMO VARRER OS INDIANOS DA FACE DO TEU INSTAGRAM - this is a sign! — depois de 23/12 17h39 (Sergay Popov)
 13. Aquecimento AUTOMATICO de instragram NO GEELARK???? (https://discord.com/channels/1295051181344952427/1503037040953135227; não o "...NO VMOS????") — depois de 09/12 18h19 (Delian)
 14. CRIAR CONTA INSTAGRAM USANDO MULTILOGIN (https://discord.com/channels/1295051181344952427/1547689307660091482) — depois de 22/12 14h08 (briza)
-15. TUTORIAL | Agendamento automático de Stories pelo GeeLark (https://discord.com/channels/1295051181344952427/1583121386581393468) — depois de 18/12 15h00 (Lucas Guitel). A abertura já estava apagada.
+15. TUTORIAL | Agendamento automático de Stories pelo GeeLark (https://discord.com/channels/1295051181344952427/1583121386581393468) — depois de 30/12 05h29 (Jamilelimma). A abertura já estava apagada.
 16. PROMPT PARA SABER A FICHA TÉCNICA DO SEU PC (https://discord.com/channels/1295051181344952427/1583195414440706201) — depois de 17/12 15h53 (Diego Ecom)
 17. Como Criar 4 Variações De Vídeo (o do Adão Gomes, https://discord.com/channels/1295051181344952427/1562514610182037625) — depois de 23/12 20h56 (Juliano)
 
@@ -56,7 +54,7 @@ Me entregar:
 - 6 arquivos .md, um por canal, com a conversa completa do período (autor, data, hora, texto e a descrição das imagens como acima);
 - um arquivo .md para cada post do fórum que tiver algo novo;
 - um arquivo .zip com as imagens e anexos novos dos canais e dos 17 posts;
-- o resumo da leitura, curto: o período lido em cada canal e em cada post, quantas mensagens e imagens, os resultados com número, o que ficou de fora e por quê. E, numa parte só, com quem falou, o dia e a hora, e a fala copiada igual: (a) números de venda: a cada quantos cliques sai um checkout e a cada quantos checkouts sai uma venda, e o que a pessoa mudou quando dava muito checkout e pouca venda; comissão que veio pela metade (~US$ 7); venda melhor ou pior depois da virada do ano; (b) o que a pessoa fez depois que um vídeo estourou; (c) Página do Facebook que caiu ou parou de entregar, e a DM automática; (d) o link do funil que não abre ou abre em branco para os leads; (e) o Avatar 3 do HeyGen, e a voz que muda de um clipe para outro no Muse; (f) o comentário fixado no Facebook; (g) quais países cada um deixa na Página (tier 1, tier 2 ou aberta); (h) o saque da Appyon Pay: em quantos dias caiu; (i) versão nova do GS Focus Hub e limite novo do Muse; (j) se alguém respondeu ou marcou o Guilherme, com o texto inteiro.
+- o resumo da leitura, curto: o período lido em cada canal e em cada post, quantas mensagens e imagens, os resultados com número, o que ficou de fora e por quê. E, numa parte só, com quem falou, o dia e a hora, e a fala copiada igual: (a) números de venda: a cada quantos cliques sai um checkout e a cada quantos checkouts sai uma venda, e o que a pessoa mudou quando dava muito checkout e pouca venda; comissão que veio pela metade (~US$ 7); venda melhor ou pior depois da virada do ano; (b) o que a pessoa fez depois que um vídeo estourou; (c) Página do Facebook que caiu ou parou de entregar, e a DM automática (o Chefinho ia testar sem ela: o que deu); (d) o link do funil que não abre ou abre em branco para os leads; (e) o Avatar 3 do HeyGen, e a voz que muda de um clipe para outro no Muse; (f) o comentário fixado no Facebook; (g) quais países cada um deixa na Página (tier 1, tier 2 ou aberta); (h) o saque da Appyon Pay: em quantos dias caiu; (i) versão nova do GS Focus Hub e limite novo do Muse; (j) se alguém respondeu ou marcou o Guilherme, com o texto inteiro.
 
 Não mexer no doc do MVM.
 <!-- COLAR: fim -->

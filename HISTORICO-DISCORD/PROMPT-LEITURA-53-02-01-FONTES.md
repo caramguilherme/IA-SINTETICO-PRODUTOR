@@ -1,8 +1,8 @@
-# As fontes do prompt da 52ª leitura do Discord (02/01/2027 ~9h28; as de 30/12 valem, os pontos de partida são os mesmos)
+# As fontes do prompt da 53ª leitura do Discord (02/01/2027 ~9h36; os pontos de partida, da 52ª)
 
-O arquivo de conferência da regra 1.9b para o texto entre os marcadores COLAR de `PROMPT-LEITURA-52-02-01.md`.
+O arquivo de conferência da regra 1.9b para o texto entre os marcadores COLAR de `PROMPT-LEITURA-53-02-01.md`.
 
-    python3 -I ferramentas-painel/conferir_fatos.py HISTORICO-DISCORD/PROMPT-LEITURA-52-02-01.md --fontes HISTORICO-DISCORD/PROMPT-LEITURA-52-02-01-FONTES.md --entre "<!-- COLAR: início -->" "<!-- COLAR: fim -->" --mutar
+    python3 -I ferramentas-painel/conferir_fatos.py HISTORICO-DISCORD/PROMPT-LEITURA-53-02-01.md --fontes HISTORICO-DISCORD/PROMPT-LEITURA-53-02-01-FONTES.md --entre "<!-- COLAR: início -->" "<!-- COLAR: fim -->" --mutar
 
 ## regioes
 pedido: Me entregar: || FIM
@@ -13,18 +13,18 @@ fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
 trecho: Use a skill leitura-discord-mvm.
 pedido: a mesma linha da 51ª.
 
-## Esta é a 51ª
-doc: Esta é a 52ª leitura. A anterior, a 51ª, foi feita em 26/12, das 09h50 às 10h10. São 6 canais e 17 posts do fórum, a partir da última mensagem já lida.
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: # Resumo da leitura 51 (26/12/2026, das 09h50 às 10h10)
+## Esta é a
+doc: Esta é a 53ª leitura. A anterior, a 52ª, foi feita em 30/12, das 12h10 às 12h31. São 6 canais e 17 posts do fórum, a partir da última mensagem já lida.
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: # Resumo da 52ª leitura — 30/12/2026, das 12h10 às 12h31
 fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
 trecho: São 6 canais e 17 posts do fórum
-conta: 51 + 1 = 52
+conta: 52 + 1 = 53
 
-## As datas dos pontos de partida
+## As datas dos pontos
 doc: As datas dos pontos de partida abaixo são todas de 2026. Hoje já é 2027: ler tudo até agora, passando pela virada do ano.
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: # Resumo da leitura 51 (26/12/2026, das 09h50 às 10h10)
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: # Resumo da 52ª leitura — 30/12/2026, das 12h10 às 12h31
 pedido: a virada do ano; o relógio de hoje, 02/01/2027.
 
 ## Como conferir: veja cada mensagem colada
@@ -40,49 +40,39 @@ trecho: Nos 6 canais, ler a partir da mensagem logo depois da última já lida a
 pedido: a mesma linha da 51ª.
 
 ## chat-appyon
-doc: - chat-appyon: depois de 26/12 08h51 (Rodrigo Augusto, "tá gerando bem mesmo?")
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: | chat-appyon | 23/12 17h21 a 26/12 08h51 | 332 |
-fonte: HISTORICO-DISCORD/chat-appyon_23-12_17h14_a_26-12_09h32.md
-trecho: **08h51 · Rodrigo Augusto**
-fonte: HISTORICO-DISCORD/chat-appyon_23-12_17h14_a_26-12_09h32.md
-trecho: tá gerando bem mesmo?
+doc: - chat-appyon: depois de 30/12 12h11 (Chefinho, "vou fazer um teste novo agora e nao configurar automaçao de dm")
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: | chat-appyon | 26/12 11h07, Zagui | 30/12 12h11, Chefinho |
+fonte: HISTORICO-DISCORD/chat-appyon_26-12_a_30-12.md
+trecho: vou fazer um teste novo agora e nao configurar automaçao de dm
 
 ## chat-geral
-doc: - chat-geral: depois de 25/12 18h20 (PF, "oi Sabrina, eu.")
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: | chat-geral | 23/12 18h04 a 25/12 18h20 | 43 |
-fonte: HISTORICO-DISCORD/chat-geral_23-12_17h14_a_26-12_09h32.md
-trecho: **18h20 · PF**
-fonte: HISTORICO-DISCORD/chat-geral_23-12_17h14_a_26-12_09h32.md
-trecho: oi Sabrina, eu.
+doc: - chat-geral: depois de 30/12 11h12 (Cleber Pereira, "1 avatar não pode estar m mais de uma conta na mesma rede")
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: | chat-geral | 26/12 11h08, Bernardo Soares | 30/12 11h12, Cleber Pereira |
+fonte: HISTORICO-DISCORD/chat-geral_26-12_a_30-12.md
+trecho: 1 avatar não pode estar m mais de uma conta na mesma rede
 
 ## vitórias
-doc: - vitórias-dólar: depois de 26/12 09h32 (Chefinho, "🐐", respondendo ao briza)
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: | vitórias-dólar | 23/12 17h53 a 26/12 09h32 | 33 |
-fonte: HISTORICO-DISCORD/vitorias-dolar_23-12_17h14_a_26-12_09h32.md
-trecho: **09h32 · Chefinho**
-fonte: HISTORICO-DISCORD/vitorias-dolar_23-12_17h14_a_26-12_09h32.md
-trecho: 🐐
-fonte: HISTORICO-DISCORD/vitorias-dolar_23-12_17h14_a_26-12_09h32.md
-trecho: > respondendo a: @briza Mais uma semana
+doc: - vitórias-dólar: depois de 30/12 12h19 (briza, "Voce é uma lenda irmão", respondendo ao Felipe Peres)
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: | vitórias-dólar | 26/12 10h12, Caio1094 | 30/12 12h19, briza |
+fonte: HISTORICO-DISCORD/vitorias-dolar_26-12_a_30-12.md
+trecho: Voce é uma lenda irmão
 
 ## anúncios
-doc: - anúncios: depois de 25/12 03h40 (Kadu Sousa, o Feliz Natal do suporte)
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: | anúncios | 25/12 03h40 | 1 | 1 |
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: **Suporte (Kadu, 25/12):** só o post de Feliz Natal.
-fonte: HISTORICO-DISCORD/anuncios_23-12_17h14_a_26-12_09h32.md
-trecho: anun_25-12_03h40_KaduSousa_1.png
+doc: - anúncios: depois de 28/12 14h00 (Gustavo Alves, o sprint da Risely)
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: | anúncios | 28/12 14h00, Gustavo Alves | a mesma |
+fonte: HISTORICO-DISCORD/anuncios_26-12_a_30-12.md
+trecho: SPRINT RISELY
 
 ## avisos
-doc: - avisos-appyon: depois de 21/12 23h51 (Gustavo Alves, o limite das contas do Muse)
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: | avisos-appyon | nada novo (última: 21/12 23h51) | 0 | 0 |
-fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
-trecho: - avisos-appyon: depois de 21/12 23h51 (Gustavo Alves, o limite das contas do Muse)
+doc: - avisos-appyon: depois de 28/12 23h26 (Gustavo Alves, o vídeo do app de saúde)
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: | avisos-appyon | 28/12 23h26, Gustavo Alves | a mesma |
+fonte: HISTORICO-DISCORD/avisos-appyon_26-12_a_30-12.md
+trecho: app de saúde em teste
 
 ## #gs-focus
 doc: - #gs-focus-hub (o do ícone 🔥, com cadeado): depois de 21/12 19h29 (Gustavo Alves, o instalador novo para Windows)
@@ -103,12 +93,10 @@ fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
 trecho: Nos 17 posts do fórum abaixo, ler SÓ o que é novo depois do último comentário já lido: os comentários novos, as imagens e anexos novos e os links de sites novos escritos por extenso, exatamente como aparecem. Não repetir o post de abertura nem os comentários já lidos. Só dizer se o post de abertura foi editado ou apagado depois da última leitura e, se foi, copiar só o trecho que mudou. O post sem nada novo não ganha arquivo: entra só na tabela do resumo.
 pedido: a mesma linha da 51ª.
 
-## 1. MUSE???? — depois de 23/12 15h17 (And
-doc: 1. MUSE???? — depois de 23/12 15h17 (Anderson lucinda)
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: | 1 | MUSE???? | nada | sem edição |
-fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
-trecho: 1. MUSE???? — depois de 23/12 15h17 (Anderson lucinda)
+## 1. MUSE
+doc: 1. MUSE???? — depois de 29/12 21h21 (Andres Felipe)
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: | 1 | MUSE???? | 3 comentários | 29/12 21h21, Andres Felipe |
 
 ## 2. Economize 2h por dia automatizando su
 doc: 2. Economize 2h por dia automatizando suas postagens no Geelark — depois de 01/12 12h21 (Isadora Tolentino)
@@ -155,11 +143,9 @@ fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
 trecho: 7. MUSE: COMO CRIAR CONTA E FAZER VÍDEOS — depois de 02/12 15h38 (Marcelo Domingues [MVM]). A abertura já estava apagada.
 
 ## 8. GS
-doc: 8. GS FOCUS HUB (o tópico de bugs, https://discord.com/channels/1295051181344952427/1582204840182812774) — depois de 25/12 15h48 (Juliano)
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: | 8 | GS FOCUS HUB (bugs) | 10 comentários (23/12 17h25 a 25/12 15h48) | sem edição |
-fonte: HISTORICO-DISCORD/forum-gs-focus-hub_23-12_17h14_a_26-12_09h32.md
-trecho: **15h48 · Juliano**
+doc: 8. GS FOCUS HUB (o tópico de bugs, https://discord.com/channels/1295051181344952427/1582204840182812774) — depois de 30/12 11h56 (Matheus.Sozza)
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: | 8 | GS FOCUS HUB (bugs) | 60 comentários, 5 imagens | 30/12 11h56, Matheus.Sozza |
 fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
 trecho: 8. GS FOCUS HUB (o tópico de bugs, https://discord.com/channels/1295051181344952427/1582204840182812774)
 
@@ -207,12 +193,12 @@ trecho: | 14 | Instagram com Multilogin | nada | sem edição |
 fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
 trecho: 14. CRIAR CONTA INSTAGRAM USANDO MULTILOGIN (https://discord.com/channels/1295051181344952427/1547689307660091482) — depois de 22/12 14h08 (briza)
 
-## 15. TUTORIAL  Agendamento automático de 
-doc: 15. TUTORIAL | Agendamento automático de Stories pelo GeeLark (https://discord.com/channels/1295051181344952427/1583121386581393468) — depois de 18/12 15h00 (Lucas Guitel). A abertura já estava apagada.
-fonte: HISTORICO-DISCORD/resumo-leitura_23-12_17h14_a_26-12_09h32.md
-trecho: | 15 | Stories pelo GeeLark | nada | continua apagada |
+## 15. TUTORIAL
+doc: 15. TUTORIAL | Agendamento automático de Stories pelo GeeLark (https://discord.com/channels/1295051181344952427/1583121386581393468) — depois de 30/12 05h29 (Jamilelimma). A abertura já estava apagada.
+fonte: HISTORICO-DISCORD/resumo-leitura_26-12_a_30-12.md
+trecho: | 15 | Stories pelo GeeLark | 1 comentário (abertura segue apagada) | 30/12 05h29, Jamilelimma |
 fonte: HISTORICO-DISCORD/PROMPT-LEITURA-51-26-12.md
-trecho: 15. TUTORIAL | Agendamento automático de Stories pelo GeeLark (https://discord.com/channels/1295051181344952427/1583121386581393468) — depois de 18/12 15h00 (Lucas Guitel). A abertura já estava apagada.
+trecho: 15. TUTORIAL | Agendamento automático de Stories pelo GeeLark (https://discord.com/channels/1295051181344952427/1583121386581393468)
 
 ## 16. PROMPT PARA SABER A FICHA TÉCNICA DO
 doc: 16. PROMPT PARA SABER A FICHA TÉCNICA DO SEU PC (https://discord.com/channels/1295051181344952427/1583195414440706201) — depois de 17/12 15h53 (Diego Ecom)
@@ -283,7 +269,7 @@ trecho: - um arquivo .zip com as imagens e anexos novos dos canais e dos 17 post
 pedido: a mesma linha da 51ª.
 
 ## o resumo
-doc: - o resumo da leitura, curto: o período lido em cada canal e em cada post, quantas mensagens e imagens, os resultados com número, o que ficou de fora e por quê. E, numa parte só, com quem falou, o dia e a hora, e a fala copiada igual: (a) números de venda: a cada quantos cliques sai um checkout e a cada quantos checkouts sai uma venda, e o que a pessoa mudou quando dava muito checkout e pouca venda; comissão que veio pela metade (~US$ 7); venda melhor ou pior depois da virada do ano; (b) o que a pessoa fez depois que um vídeo estourou; (c) Página do Facebook que caiu ou parou de entregar, e a DM automática; (d) o link do funil que não abre ou abre em branco para os leads; (e) o Avatar 3 do HeyGen, e a voz que muda de um clipe para outro no Muse; (f) o comentário fixado no Facebook; (g) quais países cada um deixa na Página (tier 1, tier 2 ou aberta); (h) o saque da Appyon Pay: em quantos dias caiu; (i) versão nova do GS Focus Hub e limite novo do Muse; (j) se alguém respondeu ou marcou o Guilherme, com o texto inteiro.
+doc: - o resumo da leitura, curto: o período lido em cada canal e em cada post, quantas mensagens e imagens, os resultados com número, o que ficou de fora e por quê. E, numa parte só, com quem falou, o dia e a hora, e a fala copiada igual: (a) números de venda: a cada quantos cliques sai um checkout e a cada quantos checkouts sai uma venda, e o que a pessoa mudou quando dava muito checkout e pouca venda; comissão que veio pela metade (~US$ 7); venda melhor ou pior depois da virada do ano; (b) o que a pessoa fez depois que um vídeo estourou; (c) Página do Facebook que caiu ou parou de entregar, e a DM automática (o Chefinho ia testar sem ela: o que deu); (d) o link do funil que não abre ou abre em branco para os leads; (e) o Avatar 3 do HeyGen, e a voz que muda de um clipe para outro no Muse; (f) o comentário fixado no Facebook; (g) quais países cada um deixa na Página (tier 1, tier 2 ou aberta); (h) o saque da Appyon Pay: em quantos dias caiu; (i) versão nova do GS Focus Hub e limite novo do Muse; (j) se alguém respondeu ou marcou o Guilherme, com o texto inteiro.
 fonte: TRANSCRICOES/2026-12-01-sprint2-pilares-gustavo.md
 trecho: Melhor sete dólares do que zero.
 fonte: FATOS-DO-ALUNO.md

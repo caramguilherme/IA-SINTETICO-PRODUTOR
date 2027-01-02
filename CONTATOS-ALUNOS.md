@@ -17730,3 +17730,16 @@ aqui é o contrario, só o face vendeu ate agr kkk
 ```
 - **Fica sem resposta, de propósito:** "Vish mano / ai é foda" e "Vou rodar os 2" (fecham sozinhas).
 - **Próximas perguntas, na DM:** o HeyGen ligado no Claude (Discord, 16/12 22h10); a foto que ele usa no Avatar (o prompt); o que faz depois que um vídeo dá bom (o 19); se fixa algum comentário (o 9b).
+
+## SUGERIDO (02/01/2027 ~9h37; 1ª DM à Belle, pelo resultado dela de 29/12 no #vitórias-dólar; conta como enviada, o 2r)
+- **Sugerido (1 pergunta só, o assunto 20, o 1º do foco; os números dela são públicos, 862 checkouts e 102 vendas; os da Nora, o Tracker das 09h13 de hoje; a ficha, o assunto e o Discord inteiros lidos; passou no `conferir_volta.py`, com 2 `--manter` depois do alarme):**
+```
+>> mensagem nova
+oii belle, tudo bem? sou o guilherme do mvm
+vi teu post das 102 vendas no mes, parabens dms!!
+aqui estourou um video no face essa noite, deu 82 checkout e só 5 vendas
+a tua ta uma a cada 8 e pouco
+no começo vc ja vendia assim ou mudou algo na copy pra converter melhor?
+```
+- **O que eu entendi:** começou a vender no fim de novembro ou no começo de dezembro e fechou o mês com 102 vendas; a automação de DM do Face dela foi bloqueada por 28 dias em 04/12.
+- **Próximas perguntas, na DM:** a Página de pé depois do bloqueio da DM (o 15 e o 17); o que faz depois que um vídeo estoura (o 19); o texto do fixado (o 9b), que em 04/12 ela disse usar ("comentário mestre").

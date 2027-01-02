@@ -47,6 +47,14 @@
 - **A monetização do TikTok:** o Baran perdeu 18 contas no mesmo dia, sem receber (G3012-M0108, G3012-M0110). Serve de aviso, se alguém sugerir esse caminho.
 - **O hub próprio do Matheus** (G3012-M0195): serve de exemplo, se um dia o app do Gustavo não bastar.
 
+## Do Discord, a 52ª leitura (26 a 30/12/2026; anotado em 02/01/2027 ~9h37)
+- **O hub próprio da Og Company** (29/12 11h41), que gera o vídeo no PC deles com o Minimax H3, sem HeyGen nem Muse: serve se um dia houver um PC com placa de vídeo.
+- **O Claude ligado no GeeLark pela API** (o Baran, 27 e 28/12): serve quando as 5 contas precisarem postar sozinhas.
+- **A opção AITags do GeeLark** (o Guilherme Ferreira, 29/12 12h22): o rótulo de IA no agendamento.
+- **O meunumerovirtual.com** (o Rodrigo Augusto) e o SMSBEAR (a Mari, 30/12): número para SMS, se for criar Insta; ninguém confirmou se seguram a conta.
+- **O short.io** (o Gabriel & Mari): encurtador; outros alunos perderam clique com encurtador.
+- **As músicas The Recovery e Stargazing** (o Lucas Guitel e o Murilo Miranda, 29/12): só se um viral copiado usar.
+
 ## Dos testes nossos
 
 - **O Krea, para dar cara de foto de verdade a uma imagem** (28/12/2026 ~01h30; a dica do th; os 2 testes no G2 da `FILA`): serve quando uma imagem da Nora sair com pele lisa, de plástico; numa imagem que já é boa, ele apaga as sardas e o tricô. **Os ajustes do 2º teste, o melhor:** Enhancer, modelo Krea Enhance, 2x, sem prompt, AI Strength 3%, Resemblance 70%, Clarity 0%, Sharpness no mínimo, Match Color ligado; 12 unidades por uso. Depois, comparar com a de antes pelas sardas, pela íris e pela roupa.

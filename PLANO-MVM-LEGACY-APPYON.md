@@ -2557,3 +2557,13 @@ Tudo no canal gravações do Discord. As aulas antes da 10 estão desatualizadas
 - **O acesso ao GS Focus Hub:** o story marca e segue o gstalves, o mvmcreators e o appyon.io (a Ju Santos, 25/12 16h46).
 
 **Discord lido até (51ª leitura, 26/12/2026 09h32):** as Páginas caindo, os resultados do briza, o Veo contra o Omni e o Hub Boss IA. O detalhe no `COMUNIDADE-E-ESTRATEGIA.md`, 26/12/2026 ~11h08.
+
+### Da 52ª leitura (26 a 30/12/2026; registrada em 02/01/2027)
+- **Números e resultados (funil não dito):** a Belle, o 1º mês com 102 vendas, 12.126 cliques e 862 checkouts (1 venda a cada 8,5 checkouts); o Baran, R$ 59.713,39 em novembro e dezembro; o Felipe Peres, 9 vendas em 29/12.
+- **Copy:** medo traz clique e quem não compra; desejo e futuro bom qualificam (o Caio1094, de 12 a 14 checkouts por venda para 4 a 5, pela aula do Iorhan de 30/10).
+- **Regras e riscos:** o Messenger que pede identidade se resolve no app Messenger de um iPhone ou pondo o Brasil nos países da Página; operadora e antivírus nos EUA barram o site da Appyon.
+- **Produção de vídeo:** no GS Focus Hub (a 1.0.51), a fala de uma cena se edita no fim do prompt do clipe, na aba Produção.
+- **Estrutura de contas:** no agendamento do GeeLark, a opção AITags marca o rótulo de IA.
+- **Aulas e links:** o sprint da Risely, 04/01/2027 às 20h: https://discord.com/events/1295051181344952427/1399428867281784893
+
+**Discord lido até (52ª leitura, 30/12/2026 12h19):** o checkout e a copy de medo, a Belle, as Páginas caindo e o link que não abre. O detalhe no `COMUNIDADE-E-ESTRATEGIA.md`, 02/01/2027 ~9h37.
