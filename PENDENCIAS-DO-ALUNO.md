@@ -10,7 +10,7 @@ Responda pelo número ou pelo nome do item.
 3. **O texto e o print do iPhone dentro do ticket da Appyon** (o link que não abre): o texto está no `MATERIAIS-LINK-NAO-ABRE/LEIA.md`. E quantos "yes" você respondeu sozinho, se lembrar.
 4. **A DM da Belle:** o texto foi entregue às ~9h37 (o `CONTATOS`); quando ela responder, me manda a conversa.
 5. **O story do Insta:** o do perfume venceu em 01/01, 23h50, e você só falou do Face (o novo vence em 03/01, 00h09). O de Gêmeos sobe nas 2 com o vídeo.
-6. **Depois do Gêmeos:** a escova de canela (o m11). Não perguntar antes.
+6. **Depois do Gêmeos:** a escova de canela (o m11); ele quis os 2 (02/01/2027 ~10h03). Eu preparo a copy, a imagem e os campos.
 
 ## Os outros de antes
 1. **A mensagem ao Ricardo Santana** (oferecida em 01/01/2027 ~23h40, espera o ok dele; 02/01/2027 ~0h09): o que ele escreve na DM automática antes do link, porque o texto dele "melhorou absurdamente" (21/10) e ele não mostrou. A última da conversa é do aluno, de 20/12 15h39 (as contas do Muse duram 30 dias?), sem resposta na colagem de 21/12. Não citar o post de 21/10 (o 2q).
