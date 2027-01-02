@@ -2175,6 +2175,22 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O clique é bom, a venda por view é que não:** ~9 cliques por mil views (o limão ~11, as letras ~4, a loteria ~2,4) e 1 venda a cada ~46 mil views, contra 1 a cada ~21 a 28 mil nos dias fortes de dezembro.
 - **A sugestão (ideia minha, sem fonte; espera o ok dele):** trocar o fixado do perfume no Face, que promete "what you do right after is here" (o mesmo CTA sem nome), por um que diga o que o link entrega: "The perfume only opens the way. Pick your 3 cards and see what 2027 is holding for you, and what's been blocking you ✨ 👉 LINK". Pelo app (no notebook o da loteria deu erro).
 
+## ★ 02/01/2027 ~9h20, os Insights do perfume no Face com ~33 h 30: 95,8% dos EUA; nem o país nem a idade explicam a venda (02/01/2027 ~9h21; 2 prints, `2027-01-02-09h20-perfume-face-insights-…`)
+- **Os números:** 232.611 views, 205.082 pessoas, 13.629 reações, 9.376 comentários, 896 compartilhamentos, 3.760 seguidores; 59,9% passam dos 3 s, 23,3% chegam aos 20 s, 10,8% a 1 min; média de 25 s (20%); a maior queda aos 0:03. 97,7% de não seguidores; Sugestões 94,2%, compartilhamento de link 5,2%.
+- **A curva (`ler_curva.py`; 8, 15, 100 e 117 s lidos do gráfico):** 46% aos 8 s, 36% aos 15 s, ~7% no CTA. **Forma: BOA;** o conserto é replicar.
+- **O público:** EUA **95,8%** (eram 60,6% com ~12 h 40), Reino Unido 1,3%, Canadá 1,2%, Austrália 0,8%, Irlanda 0,2%. Idade: 55-64 33,6%, 65+ 32,1%, 45-54 21,1%, 35-44 9,8%, 25-34 3,0%, 18-24 0,4% (45+ 86,8%).
+
+| | EUA | 65+ | Vendas em checkouts, no dia dele |
+|---|---|---|---|
+| Limão com as letras (26/12) | 77% e 65% | 27% e 41% | 7 em 35 (6 dos EUA, pelo valor) |
+| Letras espelhado (28/12) | 34% | 36% | 4 em 11 |
+| Loteria (30/12) | 45% | 22% | 4 em 10 |
+| **Perfume (01 e 02/01/2027)** | **96%** | **32%** | **5 em 81** |
+- **A idade sai da lista:** o 65+ do perfume (32%) está no meio dos outros, e as letras espelhado, com 36%, fecharam 4 em 11.
+- **O país também:** em 26/12 o público já era quase todo dos EUA e fechou 7 em 35. Sobram a copy (o CTA sem nome) e o bolso (2 de 5 pela metade, 5 pessoas sem dinheiro na caixa, o começo de janeiro).
+- **Está freando (pelo gráfico):** ~31 mil views por hora das 22h às 2h50, ~13 mil até as 5h50, ~5 a 6 mil até as 8h50. Corrige a entrada das ~9h10, que dava só a média (~15,5 mil). As letras espelhado voltaram a subir das 8h às 12h daqui, com os EUA acordando.
+- **★ 02/01/2027 ~9h20, o fixado do perfume no Face TROCADO** (ele: "troquei o fixado do perfume"): o texto que diz o que o link entrega. **A régua:** antes, 81 checkouts e 5 vendas (fora o teste dele), 1 checkout a cada ~26 cliques; comparar só o que vier depois das 09h13 (2.082 cliques, 82 checkouts, 5 vendas no Tracker dos 2 dias). O fixado não se separa da DM no Tracker (o mesmo link).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
