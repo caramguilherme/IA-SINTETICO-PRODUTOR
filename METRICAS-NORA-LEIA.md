@@ -2021,6 +2021,16 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Os países são os melhores dos 3:** EUA 46,7% e os 4 de língua inglesa com 70%.
 - **A caixa do topo:** no Face, 31% aos 3 s contra 36% da original. No Insta, 28%, e falta a original para comparar: **os Insights do nora104 no Insta (o de 1.290) dizem se a caixa atrapalha.** Por enquanto, sem ganho nas 2 redes.
 
+## 01/01/2027 ~21h27, a loteria original no Insta, e a resposta da caixa do topo (01/01/2027 ~21h28; 5 prints e a curva em texto; a pasta de 01/01)
+| Insta | Views | 3 s | 8 s | 15 s | Média | Curtidas | Envios | Salvos | Visitas ao perfil | EUA | 45+ |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Loteria, sem a caixa (~3 dias)** | 1.290 | 27% | 15% | 9% | 8 s | 54 | 22 | 28 | 10 | 43,2% | 33% |
+| Loteria espelhada, com a caixa (~44 h) | 1.426 | 28% | 13% | 8% | 6 s | 36 | 9 | 12 | 2 | 46,7% | 42% |
+- **A caixa do topo não muda o começo no Insta:** 28% com ela, 27% sem. No Face, 31% contra 36%, com só 398 views. **Não ajuda em nenhuma das 2; fica como já era:** só quando o viral copiado tem.
+- **A original fez as pessoas agirem mais:** por mil views, ~2,6 vezes os envios e os salvos (17 × 6 e 22 × 8) e ~5 vezes as visitas ao perfil (7,8 × 1,4). Pode ser a caixa, o espelho ou a repetição da mesma fala; não dá para separar.
+- **O que perde gente é a 1ª frase:** 3 em cada 4 pulam nas 2 versões ("You're gonna win the lottery"). No Face ela também teve o pior começo dos 4 fortes (36%) e fez 69 mil: começo ruim não impediu de estourar lá.
+- **Países:** EUA, Canadá, Reino Unido e Austrália, 72%. A Índia fora dos 5 primeiros nos 3 vídeos lidos hoje.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
