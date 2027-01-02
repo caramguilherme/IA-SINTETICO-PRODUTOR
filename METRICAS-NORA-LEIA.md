@@ -2126,6 +2126,22 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **As 2 vendas pela metade (ele, 02/01/2027):** as 17 primeiras foram todas de preço cheio; 2 das 4 do perfume, não. A cobrança pela metade só entra quando o cartão não passa nos US$ 19: é gente sem dinheiro. Por acaso seria ~3%. Na noite de 01/01, 2 pessoas responderam à DM que estavam sem dinheiro (o `DM-AUTOMATICA-FACE.md`, 10a-2 e 10a-4).
 - **O que não dá para separar ainda:** a copy, o começo de janeiro (a carteira vazia depois do Natal; em 29/10 o Herick já via vendas de US$ 7 no fim do mês) e o funil, que mudou (a V1.36, nova em 01/01/2027). **O Gêmeos responde:** mesmo dia, mesmo funil, mesma DM, outra copy. Por isso a "222" não muda hoje. Comparar com ~30 a 40 checkouts dele.
 
+## ★ 02/01/2027 07h49, a 22ª venda e a lista das 5 do perfume (02/01/2027 ~7h51; 7 prints, `MATERIAIS-PRINTS-METRICAS-02-01/2027-01-02-07h49-…` e `07h50-…`)
+| | Hora | Comissão | Preço |
+|---|---|---|---|
+| 18ª | 01/01/2027 23h14 | R$ 40,46 | metade |
+| 19ª | 02/01/2027 02h07 | R$ 77,65 | cheio |
+| 20ª | 02/01/2027 05h52 | R$ 40,46 | metade |
+| 21ª | 02/01/2027 06h12 | R$ 77,65 | cheio |
+| 22ª | 02/01/2027 07h44 | R$ 77,65 | cheio |
+- **As 5: R$ 313,87 (US$ 54,90), todas dos Estados Unidos.** O total da Nora: 22 vendas e 1 renovação, R$ 1.631,10.
+- **O Tracker de 01 e 02/01/2027 às 07h49:** 1.989 cliques, 1.927 visualizações, 75 checkouts, 5 vendas. Só 02/01: 1.405, 1.369, 60 e 4.
+- **O perfume agora:** 5 em 74 (fora o teste dele), 1 a cada ~15; 1 a cada 398 cliques. Pela média dos tops (1 a cada 10), 5 ou menos acontece ~24% das vezes: **contra os tops, ainda pode ser azar; contra os vídeos fortes de dezembro (15 em 56), não** (menos de 1 em 400). Melhorou do 1 a cada 18 das 07h23.
+- **O país sai da lista de suspeitos para quem compra:** 5 de 5 dos EUA. A idade segue em aberto.
+- **O clique caiu:** +28 em 26 min (~65 por hora), contra ~185 por hora na madrugada. São 5h49 em Nova York; as letras espelhado subiram das 8h às 12h daqui.
+- **O GMV do prêmio foi a US$ 714,38** (faltam US$ 4.285,62; 14%): +US$ 121,90 desde ~0h10. As 4 vendas novas somam US$ 66,90 (3 × 19 + 9,90); **os outros US$ 55,00 devem ser upsell de quem comprou** (dedução: o GMV conta front, upsell e recorrência, e não houve renovação). O upsell não paga comissão, mas conta para os AirPods.
+- **Erro meu:** às ~0h10 o GMV mudou e eu não pus no Hub (ficou em 582,58); corrigido em 02/01/2027 ~7h51.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
