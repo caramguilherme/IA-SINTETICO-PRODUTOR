@@ -381,3 +381,8 @@ O aluno, 01/01/2027: "eu não quero que você escolha o vídeo com mais visualiz
 > **Até 5 pontos é empate:** entre copies, ganha a que está em mais contas, depois em mais vídeos; dentro da mesma copy, o vídeo de mais views.
 
 O que mudou: no empate, primeiro ganha a copy cujo CTA dá nome a algo que o funil entrega (o aluno, 02/01/2027: "sim, pode usar o desempate").
+
+## 3.9 e 3.1b, a cópia 100% (valeu até 02/01/2027 ~9h48)
+> a data do viral vira a data do dia do post, nas 2 redes (…), e é só isso que muda na fala
+
+O que mudou: a frase do CTA também muda, só quando ela não diz o nome do que a pessoa encontra no story (a 3.1b g; o aluno, 02/01/2027: "Deixa como regra", à pergunta "Deixo isso como regra pras próximas cópias?").

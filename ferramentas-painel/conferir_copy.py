@@ -10,7 +10,9 @@ Confere, na cópia 100% de um vídeo minerado (a 3.1b e a 2.6 suspensa):
 3. o tamanho dos takes: nenhum take vazio nem acima de --max-palavras (25, a 3.3, desde 24/12/2026) nem de 8,5 s de fala estimada (o ritmo do dividir_takes.py);
 4. (24/12/2026, a trava 6 das 6; pela nota de conjunto desde 01/01/2027) a copy é uma das 4 primeiras da mineração (o MAIS-REPETIDAS.json,
    do `mineracao/mais_repetidas.py`), do vídeo escolhido, e a mineração é de até 2 dias antes do post (a 13.3b e a 1.6).
-   Só por ordem do aluno: --fora-da-lista "<o que ele disse>".
+   Só por ordem do aluno: --fora-da-lista "<o que ele disse>";
+5. (02/01/2027, a 3.1b g; o aluno: "Deixa como regra") o CTA diz o nome do que a pessoa encontra no story, e o funil entrega isso:
+   --cta "<o trecho do CTA na copy> => <o trecho da VSL ou do briefing do funil>". O viral não dá nome: trocar só essa frase (--troca).
 Passou: grava `CONFERIDO.json` na pasta, com a impressão dos takes; o hook do commit (`trava_copy_commit.py`) barra os
 takes de uma pasta de 22/12 em diante sem ela ou com ela velha.
 
@@ -149,8 +151,33 @@ def da_lista(viral, bloco, post):
     return erros, {'lugar': lugar, 'contas': len(c['contas']), 'videos': len(c['videos']), 'conta': c['conta'], 'views': c['views']}
 
 
+VAGO = (r"\bsecond part\b", r"\b(some|one (last|more)|the (next|last|final)) ?(thing|step)\b", r"\bwhat (comes|you do|happens) (next|right after|after)\b", r"\bthe rest\b")
+
+
+def cta_no_funil(cta, fala):
+    """os erros do --cta: o trecho está no fim da copy, diz o nome de uma coisa, e essa coisa está no funil de hoje (o FUNIL do mais_repetidas.py)"""
+    if '=>' not in cta:
+        return ['falta dizer o que o CTA promete no story e onde o funil entrega isso (a 3.1b g): --cta "<o trecho do CTA na copy> => <o trecho do funil>". Se o CTA do viral não dá nome, trocar só essa frase, com o --troca']
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mineracao'))
+    import mais_repetidas as M
+    de, func = (x.strip() for x in cta.split('=>', 1))
+    f, d, erros = M.so_palavras(fala), M.so_palavras(de), []
+    i = f.rfind(d) if len(d.split()) >= 3 else -1
+    if i < 0:
+        erros.append(f'--cta: "{de}" não está na copy, igual (3 palavras ou mais)')
+    elif i < len(f) * .6:
+        erros.append(f'--cta: "{de}" não está no fim da copy: é a frase do CTA que conta')
+    if m := next((m for p in VAGO if (m := re.search(p, de, re.I))), None):
+        erros.append(f'--cta: "{m.group(0)}" não diz o que é (o CTA do perfume: 5 vendas em 83 checkouts): dar nome ao que a pessoa encontra no story')
+    vsl = M.so_palavras(' '.join(open(os.path.join(M.RAIZ, x), encoding='utf-8').read() for x in M.FUNIL))
+    if len(M.so_palavras(func).split()) < 2 or M.so_palavras(func) not in vsl:
+        erros.append(f'--cta: "{func}" não está na VSL nem no briefing do funil')
+    return erros
+
+
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument('--cta', default='', help='"<o trecho do CTA na copy> => <o trecho do funil>" (a 3.1b g)')
     ap.add_argument('--fora-da-lista', default='', help='só por ordem do aluno: o que ele disse')
     ap.add_argument('pasta')
     ap.add_argument('--viral', required=True)
@@ -224,6 +251,9 @@ def main():
         erros += e4
     if repete:
         print(f'a copy se repetiu em {repete["contas"]} conta(s) e {repete["videos"]} vídeo(s); a {repete["lugar"]}ª da lista; copiada da {repete["conta"]}')
+    # 5. o CTA com nome
+    if post >= datetime.date(2027, 1, 2):
+        erros += cta_no_funil(a.cta, fala)
     # 3. os takes
     liberadas = []
     for n, t in enumerate(takes, 1):
@@ -245,7 +275,7 @@ def main():
         return 1
     sha = hashlib.sha1(takes_txt.encode('utf-8')).hexdigest()
     json.dump({'takes_sha1': sha, 'quando': agora().strftime('%d/%m/%Y %Hh%M'), 'viral': a.viral, 'bloco': a.bloco,
-               'postagem': a.postagem, 'trocas': trocas, 'manter': a.manter, 'repete': repete, 'fora_da_lista': a.fora_da_lista, 'max_palavras': a.max_palavras},
+               'postagem': a.postagem, 'cta': a.cta, 'trocas': trocas, 'manter': a.manter, 'repete': repete, 'fora_da_lista': a.fora_da_lista, 'max_palavras': a.max_palavras},
               open(os.path.join(a.pasta, 'CONFERIDO.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('\npassou: a fala igual à do viral (só as datas e as trocas declaradas), as datas certas e os takes no '
           'tamanho. CONFERIDO.json gravado.')
