@@ -2056,7 +2056,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Em 01/01 a Página ficou suspensa das ~11h28 às ~12h50,** sem a DM automática; quanto isso tirou, não dá para medir.
 - **O total segue em 17 vendas.**
 
-## ★★ 01/01/2027 ~21h36, O PERFUME ESTOUROU NO FACE: de 341 para 12.731 views em ~9 h (01/01/2027 ~21h36; a Biblioteca, na pasta de 01/01)
+## ★★ 01/01/2027 ~21h36, O PERFUME ESTOUROU NO FACE: de ~3 mil para 12.731 views em ~50 min (01/01/2027 ~21h36; a Biblioteca, na pasta de 01/01)
 | Face | Na mesma idade (~20 a 24 h) | O que virou |
 |---|---|---|
 | **Perfume (nora106)** | **12.731 com ~21 h 45** | subindo |
@@ -2064,7 +2064,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 | Loteria | 58.921 com ~17 h 20; 67.233 com ~28 h | 69.612 |
 | Limão | 72.940 com ~26 h | 79.679 |
 | Letras (nora101) | 526 com ~29 h; 85.687 com ~45 h | 96.691 (31/12) |
-- **A subida é de agora:** eram 341 às 12h30. 168 comentários e 42 seguidores. Os visualizadores (2.753), as impressões (5.222) e as views de 3 s (2.894) são de uma base menor que as views: o Face atualiza as views primeiro, como no espelhado em 28/12. A % dos 3 s não sai deste print.
+- **A subida é de agora (o aluno, 01/01/2027 ~21h37: "tava com 400 views a tarde / cheguei em casa umas 20h45, tava com 3k / e agora ta em 12k ja"):** 341 às 12h30, ~400 à tarde, ~3 mil às ~20h45 e 12.731 às 21h36: ~11 mil por hora e acelerando. É começo de noite nos EUA (18h45 em Nova York às 20h45 daqui). As letras espelhado, no começo da subida, foram de 18.561 (9h20) a 56.417 (11h21), ~19 mil por hora. 168 comentários e 42 seguidores. Os visualizadores (2.753), as impressões (5.222) e as views de 3 s (2.894) são de uma base menor que as views: o Face atualiza as views primeiro, como no espelhado em 28/12. A % dos 3 s não sai deste print.
 - **Ele só voltou a ser sugerido às ~12h50, quando a Página saiu da suspensão.** As views vieram depois disso; se foi por isso, não dá para provar. Sem o conserto, a DM automática também estaria parada nos 168 comentários.
 - **Erro meu às ~21h35:** disse que hoje nenhum vídeo estourou; eu só tinha o Face das 12h30.
 - **O que olhar:** os comentários novos recebendo a DM; o Tracker de hoje à meia-noite e o de amanhã cedo; a próxima Biblioteca, às 23h50 (as 24 h).
