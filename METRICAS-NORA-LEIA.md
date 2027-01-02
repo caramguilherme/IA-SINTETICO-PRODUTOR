@@ -2007,7 +2007,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 | Letras (nora101, ~29 h) | 2.154 | 55% | 41% | 23% | 21 s | 24,5% | 63% |
 | Limão (nora102, ~10 h) | 118 | 49% | 20% (9 s) | 6% | 5 s | 31,4% | 40% |
 - **A forma (`ler_curva.py`):** BODY no começo, "passa do hook e despenca entre 3 e 8 s"; o conserto dela: a frase dos 3 aos 8 s tem de prender de novo, sem pedido nem enrolação ali.
-- **Onde perde, e a minha leitura (2 casos, sem prova):** é aos 4,0 s (medido no vídeo) que a imagem passa do pé para a Nora sentada, num clarão. O limão também perdeu metade na troca do hook para a fala. As letras não trocam de cena e perderam só 1 em cada 4 no mesmo trecho. **O que testa:** o Gêmeos, que fica na mesma cena do começo ao fim: se os 8 s passarem de ~35%, a troca de cena pesa no Insta.
+- **[PERDEU FORÇA em 01/01/2027 ~21h30: a loteria não troca de cena e também perde metade entre 3 e 8 s; ver a tabela dos 5, abaixo]** **Onde perde, e a minha leitura (2 casos, sem prova):** é aos 4,0 s (medido no vídeo) que a imagem passa do pé para a Nora sentada, num clarão. O limão também perdeu metade na troca do hook para a fala. As letras não trocam de cena e perderam só 1 em cada 4 no mesmo trecho. **O que testa:** o Gêmeos, que fica na mesma cena do começo ao fim: se os 8 s passarem de ~35%, a troca de cena pesa no Insta.
 - **O público é mais novo que o do Face:** 45+ 31% no Insta contra 77% no Face. Os países são bons (EUA, Canadá, Austrália e Reino Unido, 57%; a Índia fora dos 5 primeiros).
 - **O ritmo:** ~300 nas primeiras horas e devagar depois; o dobro do reel típico (~180). 8 curtidas, 4 comentários, 2 salvos, 1 envio, 1 seguidor.
 
@@ -2030,6 +2030,20 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A original fez as pessoas agirem mais:** por mil views, ~2,6 vezes os envios e os salvos (17 × 6 e 22 × 8) e ~5 vezes as visitas ao perfil (7,8 × 1,4). Pode ser a caixa, o espelho ou a repetição da mesma fala; não dá para separar.
 - **O que perde gente é a 1ª frase:** 3 em cada 4 pulam nas 2 versões ("You're gonna win the lottery"). No Face ela também teve o pior começo dos 4 fortes (36%) e fez 69 mil: começo ruim não impediu de estourar lá.
 - **Países:** EUA, Canadá, Reino Unido e Austrália, 72%. A Índia fora dos 5 primeiros nos 3 vídeos lidos hoje.
+
+## ★ 01/01/2027 ~21h30, as letras espelhado no Insta, e os 5 sem hook mudo lado a lado (01/01/2027 ~21h30; 5 prints e a curva em texto; a pasta de 01/01)
+| Insta | Views | 3 s | 8 s | 15 s | Dos que passam dos 3 s, ficam aos 8 s | Média | Seguidores | Comentários | EUA | 45+ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Letras (nora101) | 2.166 | 55% | 41% | 23% | 75% | 21 s | 6 | 14 | 24,5% | 63% |
+| **Letras espelhado (~5 dias)** | 1.478 | 49% | 39% | 22% | 80% | 18 s | 14 | 30 | 45,9% | 58% |
+| Loteria espelhada | 1.426 | 28% | 13% | 8% | 46% | 6 s | 3 | 1 | 46,7% | 42% |
+| Loteria | 1.290 | 27% | 15% | 9% | 56% | 8 s | 1 | 6 | 43,2% | 33% |
+| Perfume (~21 h 30) | 385 | 53% | 25% | 14% | 47% | 10 s | 1 | 4 | 32,7% | 31% |
+- **A copy das letras é a que prende no Insta, nas 2 vezes:** de cada 10 que passam do começo, 8 ainda estão aos 8 s; nas outras, ~5. A pessoa espera a letra dela (leitura minha). Também é a que traz seguidor, comentário e o público de 45+.
+- **Corrige o que eu disse às ~21h24 sobre a troca de cena:** a loteria fica na mesma cena e perdeu quase tanto quanto o perfume. Então a troca não explica sozinha; o que muda é a fala dos 3 aos 8 s.
+- **O espelhado trouxe mais gente que o original com menos views:** 14 seguidores × 6, 30 comentários × 14, e os EUA em 46% × 25%.
+- **No Insta, tudo acontece no 1º dia:** os 4 com mais de 3 dias fizeram quase tudo nas primeiras 24 h e pararam. Lá não há 2ª subida como a das letras no Face.
+- **O que o Gêmeos testa:** se chamar o signo prende como chamar a letra. A régua: aos 8 s, 75% ou mais dos que passaram dos 3 s.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.

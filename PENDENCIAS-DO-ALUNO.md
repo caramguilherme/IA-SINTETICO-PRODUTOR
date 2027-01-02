@@ -10,7 +10,7 @@ Responda pelo número ou pelo nome do item.
 0b. **A 1ª tela do quiz depois da virada (01/01/2027 ~12h58):** abrir o link FACE e ver se ainda aparece a contagem de dias até o Ano-Novo ("A new cycle begins in … days").
 1. ~~A loteria espelhada.~~ Lida em 01/01/2027, 12h30: 398 views no Face, parada.
 2. ~~O Tracker de 30/12, o dia inteiro.~~ Chegou (31/12/2026 01h13), com a Biblioteca e os Insights da loteria.
-3. **O Insta:** o perfume e as 2 loterias chegaram (01/01/2027 ~21h28). Faltam as letras espelhado; e o Tracker de 31/12 e de 01/01/2027.
+3. ~~O Insta.~~ Os 4 vídeos chegaram (01/01/2027 ~21h30). **Falta o Tracker de 31/12 e de 01/01/2027.**
 4. **O fixado da loteria no Face:** trocar pelo app, quando der (no notebook deu erro). O texto está no `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md`. Não cobrar.
 5. **As 3 automações do Face:** ver um comentário novo com "claim", "accept", "thank" ou "hope" receber a mensagem sozinho.
 6. **A 52ª leitura do Discord:** o prompt está entregue; faltam os .md, o .zip e o resumo.
