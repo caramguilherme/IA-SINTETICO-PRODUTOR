@@ -4,6 +4,9 @@
 
 **★ 28/12/2026 ~00h39, a Página passou a mostrar também para a Europa (o tier 2):** conferir se as automações "222" e "money" seguem na lista do Business Suite, agora e em 1 ou 2 dias. A Juliana Kli (06/11 e uma vez entre 14 e 17/12) e a Teffynha (16/10) contam que as opções da automação sumiram com a Europa nos países e voltaram de 2 dias a alguns dias depois de tirar. **A aula de 03/12 diz o contrário** (0:37:49: liberar todos os países para as opções aparecerem). Se sumirem: tirar os da Europa e esperar.
 
+
+**★ A conversa de uma pessoa que ele manda é respondida antes de qualquer outro trabalho (01/01/2027 ~23h13; ele cobrou 2 vezes em 01/01: "cade a sugestao de msg pra ela?"):** o texto em inglês num bloco, a tradução embaixo; só depois eu sigo com o resto. Com trava (a 8 do `trava_resposta.py`; 12 checagens). Print sem texto ela não enxerga: esse depende de mim.
+
 ## O caminho
 A Página da Nora → Meta Business Suite → Caixa de entrada → Automações → Criar automação → "Comentar para enviar mensagem".
 

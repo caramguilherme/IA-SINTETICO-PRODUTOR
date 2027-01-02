@@ -49,4 +49,5 @@ Every take: she is standing in the same small dim bathroom as in the first image
 - **A tela:** "11:11" à esquerda e "222" à direita, brancos e pequenos, a partir de ~6,3 s (no "Keep your mouth shut"); a seta vermelha de borda branca embaixo à esquerda no "So tap my profile picture"; sem caixa no topo; a legenda fixa do aluno.
 - **A ordem das cenas:** voltar à do `TAKES-GS-FOCUS-HUB.txt`.
 - **★ DECISÃO DELE (01/01/2027 ~21h46, à pergunta "hoje à noite ou amanhã?"): "Gêmeos sai hoje".** As datas ficam como estão (até ~2h de Brasília ainda é 1º de janeiro em Nova York). Os 25 takes e a foto reenviados; a música esticada para 2:45 e o pedido da edição escritos, esperando o vídeo.
-- **A voz, com mais atenção (01/01/2027 ~22h04):** no perfume, 1 pessoa comentou que ouviu vozes diferentes. Medir o tom de cada um dos 25 takes e levar todos ao mesmo antes de montar (o `tom.py` do perfume, 195 Hz).
+- **A voz, com mais atenção (01/01/2027 ~22h04):** no perfume, 1 pessoa comentou que ouviu vozes diferentes. Medir o tom de cada um dos 25 takes e levar todos ao mesmo antes de montar (o `igualar_voz.py`, 195 Hz).
+- **O passo a passo da edição e o pedido, prontos para qualquer conta (01/01/2027 ~23h13):** `EDICAO-PASSO-A-PASSO.md` e `pedido-nora107.json`.

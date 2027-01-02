@@ -841,3 +841,7 @@ Fora da numeração do nora. Peças com o nome do teste: `faceNN-IMG`, `faceNN-C
 - **A conferência:** o QA passou; a fala inteira igual à copy (só "gonna" no lugar de "going to", dito assim por ela); as 15 emendas e a tira olhadas. **Pelos meus olhos, não por medida:** a mesma pessoa, a boca com o som e a legenda fora do rosto.
 - **Os textos e o story:** `copy-ia/2026-12-31-perfume-no-pe/POSTAGEM-E-STORY.md` e `story-3112-perfume.jpg`.
 - **POSTADO em 31/12/2026 às 23h50, Insta e Face, com o story** (o aluno: "postei video e story insta e face / 23h50").
+
+## nora107 (em produção, 01/01/2027 ~23h13): a família no céu para Gêmeos, a cópia 100% do @richardhaletarot (m01 de 31/12)
+- **Pronto:** a copy (25 takes), a foto da Nora no banheiro (`imagem-nora.webp`, a camisa aberta aceita por ele), o story, os textos do post, o pedido e o passo a passo da edição, em `copy-ia/2027-01-01-familia-gemeos/`.
+- **Falta:** ele rodar no app (o Muse, 7 contas) e mandar o vídeo pelo Drive.

@@ -11,14 +11,15 @@
 ## ★ A PÁGINA DE HOJE (feita em 23/12/2026 ~10h47; o aluno: "Aprovo tudo como sugeriu")
 **Esta página é o quadro que vale.** Tudo o que está abaixo dela é o banco de ideias e o histórico, sem nada apagado. Ideia que muda de situação muda aqui no mesmo turno. As letras se repetem no arquivo; por isso cada uma leva a data.
 
-**O que roda hoje:** a cópia 100% da mineração (só virais de até 48 h exatas, desde 26/12/2026), com as datas trocadas e o CTA do viral. A Nora voltou a postar em 25/12; a copy nova sai de uma mineração nova (a última é de 26/12/2026).
+**O que roda hoje:** a cópia 100% da mineração (só virais de até 48 h exatas, desde 26/12/2026), com as datas trocadas e o CTA do viral. A Nora voltou a postar em 25/12; a copy nova sai da mineração mais nova (a de 31/12/2026, que vale até 02/01/2027). **A ordem, pela nota de conjunto:** o perfume (feito, o nora106), a família no céu para Gêmeos (o nora107, em produção) e, depois, **a copy do limão com a escova de canela (o m11, a @marlowe.reed1, 74,4)**: é a copy que mais vendeu na Nora (7 vendas em 26/12).
 
 **Desde 23/12/2026 ~20h30, nenhum teste até a Nora começar a vender (a 13.3b do `REGRAS-DA-NORA.md`; o aluno: "para não fazer nenhum teste no começo, até validar e começar a vender").** Todo dia, as 4 primeiras copies da mineração pela nota de conjunto (desde 01/01/2027), 100% iguais (copy, roupa e cenário). Tudo o que é teste nesta página espera. Ficam o que é só jeito de fazer: o V1 e o H1 (o hook copiado quadro a quadro), o cenário pelo prompt do Felps, a edição (E1 a E3) e a legenda (L1). O H2 (o hook só com ASMR) entra agora só quando o próprio viral for assim.
 
 ### 1. No ar, esperando os números
 | O quê | O que olhar |
 |---|---|
-| nora104 (29/12, 21h06, Insta e Face): a loteria sem o hook mudo | as 24 h, em 30/12, 21h06; o Insta |
+| nora106 (31/12, 23h50, Insta e Face): o perfume no pé, com o pé nos 4 primeiros segundos | estourou no Face à noite (12.731 às 21h36 de 01/01/2027); as 24 h, às 23h50 de 01/01/2027; as vendas: 0 em ~10 checkouts até as 23h05 |
+| nora104 (29/12, 21h06, Insta e Face): a loteria sem o hook mudo | lido: 69.612 no Face, 1.290 no Insta; 4 vendas no dia seguinte. Sai daqui na próxima limpeza |
 | nora102-espelhado (28/12, 19h35): o limão só espelhado | 525 views no Face em ~43 h; falta o Insta |
 | D1b (28/12 ~00h39): a Página aberta ao tier 1 e ao tier 2 | **01/01/2027: os de depois vieram no Face com 60% (limão espelhado), 45% (loteria) e 61% (perfume) de EUA, e 1 venda a cada 136 cliques; pela regra de volta (abaixo de ~50%), só a loteria. Fica como está até ele mexer** |
 | A mensagem "222" nova (30/12 ~10h) e as 30 palavras das automações (30/12 ~11h58) | os cliques a cada 100 comentários (~25 ou mais, fica) |

@@ -1,0 +1,54 @@
+{
+ "nome": "nora107",
+ "o_que_e": "a família no céu para Gêmeos (m01 de 31/12, @richardhaletarot), cópia 100%, só as 6 frases de data trocadas; a tela do viral: 11:11 à esquerda e 222 à direita de ~6,3 s ao fim, a seta de figurinha no CTA, sem caixa no topo",
+ "entradas": [
+  "<TRABALHO>/app-na-ordem.mp4"
+ ],
+ "antes_do_editor": "os 25 takes recortados do vídeo do app e postos na ordem do TAKES-GS-FOCUS-HUB.txt (no app foram 1, 24, 25, 20, 21, 19, 18, 22, 11, 12, 10, 8, 16, 17, 15, 5, 7, 2, 14, 23, 4, 3, 9, 6, 13)",
+ "copy": "copy-ia/2027-01-01-familia-gemeos/TAKES-GS-FOCUS-HUB.txt",
+ "preset": "nora",
+ "mudar": {
+  "seta": {
+   "x": 0.12,
+   "de": 0.712,
+   "ate": 0.79,
+   "cor": "#F5081E",
+   "borda": "#FFFFFF",
+   "pula": {
+    "cada": 0.6,
+    "altura": 0.012
+   }
+  }
+ },
+ "numeros": [
+  {
+   "t": "11:11",
+   "x": 0.14,
+   "y": 0.27,
+   "ini": 6.3,
+   "fim": 999,
+   "tamanho": 54
+  },
+  {
+   "t": "222",
+   "x": 0.89,
+   "y": 0.37,
+   "ini": 6.3,
+   "fim": 999,
+   "tamanho": 54
+  }
+ ],
+ "cta_frase": "tap my profile picture",
+ "sons": [
+  {
+   "arquivo": "galeria-mineracao/2026-12-31/2026-12-31-m01-riser-3,2s.m4a",
+   "pico_em": 5.66,
+   "db": 0,
+   "na_frase": "por baixo da fala, no gancho, de 3,2 a 5,7 s"
+  }
+ ],
+ "sons_de": "os do viral (o m01 no ONDE-ENTRAM-OS-SONS.md de 31/12)",
+ "musica": "<TRABALHO>/musica03-165.wav",
+ "musica_de": "a 11-musica-03.mp3 (MUSICA 03), a mesma do viral (71 coincidências no que_musica.py), esticada para 2:45",
+ "saida": "<TRABALHO>/final"
+}
