@@ -541,6 +541,15 @@ What you already saw in your reading is yours to keep, and if one day you want t
 I hope 2027 brings you lighter days. Take good care of yourself 💜
 (O aluno, 30/12/2026 ~14h27: "falar que ta com oferta especial, convencer ela a comprar". Não entregue: ela disse que não tem dinheiro, e não há oferta que a gente possa prometer. O que existe é o downsell do próprio funil: no cartão que não passa no valor cheio, ele cobra a metade (o `COMUNIDADE`, "Venda de US$ 7 = downsell": relatos de alunos, com a explicação do Gustavo repassada por um deles); quem decide é a página, não a mensagem. O preço não entra, pela 2.2.)
 
+**10a-2. Conta que está no negativo, só recebe daqui a semanas e acha que a vida vai seguir "bloqueada" ("Christmas made my wallet empty… I guess I'll have to continue my blocked life"; sugerida em 01/01/2027 ~22h32, sem link e sem oferta):** tira a culpa e o medo; não marca a data do pagamento para vender.
+You didn't waste my time at all, [nome] 💜 I'm so glad you wrote to me.
+
+Please don't worry about the reading. Take care of yourself first, that always comes first.
+
+And your life is not blocked. An empty wallet after Christmas says nothing about what is meant for you.
+
+Happy New Year 🥰 I hope 2027 is gentle and kind to you ✨
+
 **10b. Elogia a aparência da Nora ou fala com ela como se fosse uma mulher de verdade (sugerida em 27/12/2026 ~21h48, sem link; a decisão do link é do aluno):**
 Thank you, [nome], that's very kind of you 💜
 This page is here for the readings, and I truly wish you a lighter year. Take good care of yourself ✨
