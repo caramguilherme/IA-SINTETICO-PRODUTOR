@@ -11,6 +11,8 @@ de cada resposta. Barra a mensagem final (o que vem depois da última ferramenta
 5. (24/12/2026, a 9.8) ela aprova uma imagem da Nora sem a conferência dos 10 pontos (conferir_imagem.py), aprovada nos últimos 30 minutos.
 6. (24/12/2026, a 3.1b f) ela leva uma Ideia visual de um viral copiado sem o vídeo inteiro assistido (assistir_viral.py, o ASSISTIDO.json).
 7. (25/12/2026, a 9.9) ela leva um prompt de imagem da Nora na cópia sem uma das partes do que deu certo (conferir_prompt_imagem.py).
+8. (01/01/2027; o aluno, 2 vezes: "cade a sugestao de msg pra ela?") ele colou a conversa de uma pessoa do Face, ou pediu o que responder, e a resposta
+   sai sem o texto pronto. Vê também a mensagem que ele manda no meio do trabalho. A conversa que chega só em print, sem texto, ela não enxerga.
 O que ela NÃO garante: que eu entendi o que a busca achou.
 Teste: python3 -I ferramentas-painel/testes/testar_seis_travas.py
 """
@@ -67,6 +69,37 @@ def turno(caminho):
         if achou or n >= tam:
             return dele, '\n'.join(final), cmds
         n *= 4
+
+
+PESSOA = re.compile(r'responding to a user comment|respondendo a um comentario de usuario|facebook created this chat|o facebook criou (este|esse) (chat|bate)|'
+                    r'\b(oq|o que|o q) (eu )?respond|sugest\w+ de (msg|mensagem|resposta)|\bqual (eh |e |é )?a (msg|mensagem)\b')
+SEM_TEXTO = re.compile(r'nao precisa (de resposta|responder)|nao respond(e|a|er)\b|deixa sem resposta')
+
+
+def pessoa_sem_texto(caminho):
+    """Os pedidos de resposta a uma pessoa do Face ainda sem o texto pronto (um bloco para copiar) nem o "não precisa responder"."""
+    tam = os.path.getsize(caminho); pend = []
+    with open(caminho, 'rb') as f:
+        f.seek(max(0, tam - (16 << 20))); ls = f.read().decode('utf-8', 'ignore').split('\n')
+    for l in ls:
+        if '"user"' not in l[:3000] and '"assistant"' not in l[:3000] and '"queued_command"' not in l:
+            continue
+        try:
+            e = json.loads(l)
+        except ValueError:
+            continue
+        m, a = e.get('message') or {}, e.get('attachment') or {}
+        c, papel = m.get('content'), m.get('role')
+        if a.get('type') == 'queued_command' and a.get('humanTurn'):
+            c, papel = a.get('prompt'), 'user'
+        if e.get('isMeta') or e.get('isCompactSummary') or e.get('isSidechain') or not c:
+            continue
+        t = c if isinstance(c, str) else '\n'.join(b.get('text', '') for b in c if isinstance(b, dict) and b.get('type') == 'text')
+        if papel == 'user' and 'This session is being continued' not in t[:300] and PESSOA.search(norm(re.sub(r'<system-reminder>.*?</system-reminder>', '', t, flags=re.S))):
+            pend.append(re.sub(r'\s+', ' ', t)[:60])
+        elif papel == 'assistant' and ('```' in t or SEM_TEXTO.search(norm(t))):
+            pend = []
+    return pend
 
 
 def limpa(t):
@@ -158,6 +191,9 @@ def conferir(dados):
         for b in re.findall(r'```\w*\n(.*?)```', final, re.S):
             if f := cp.falta(b):
                 erros.append('O PROMPT DA IMAGEM (a 9.9): ' + '; '.join(f) + '. O modelo está na skill prompt-nano-banana (referencias/cenario-pela-referencia-felps.md).')
+    for x in pessoa_sem_texto(caminho):
+        erros.append(f'O TEXTO PARA A PESSOA: ele mandou "{x}" e ainda não recebeu a resposta pronta. Dê o texto num bloco para copiar, com a tradução (o '
+                     'DM-AUTOMATICA-FACE.md), ou escreva que não precisa responder e por quê.')
     falta = faltam_contar(final)
     if falta:
         erros.append('FALTA CONTAR AO ALUNO: ' + '; '.join(f'{i["chave"]} ({i["o_que"][:90]})' for i in falta[:15]) + '. Ponha cada um na mensagem final, também o '

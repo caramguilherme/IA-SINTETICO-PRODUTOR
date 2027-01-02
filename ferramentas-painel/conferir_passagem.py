@@ -35,9 +35,13 @@ if __name__ == '__main__':
     git = lambda *a: subprocess.run(['git', *a], cwd=R, capture_output=True, text=True).stdout.strip()
     js = max(glob.glob(os.path.expanduser('~/.claude/projects/*/*.jsonl')), key=os.path.getmtime); vis = set(); U = []; A = []
     for l in open(js, encoding='utf-8', errors='ignore'):
-        if '"role":"user"' not in l[:3000] and '"role":"assistant"' not in l[:3000] or '"tool_result"' in l[:3000]: continue
+        fila = '"queued_command"' in l   # a mensagem que o aluno manda enquanto eu trabalho (01/01/2027: 15 delas não eram vistas)
+        if not fila and ('"role":"user"' not in l[:3000] and '"role":"assistant"' not in l[:3000] or '"tool_result"' in l[:3000]): continue
         try: d = json.loads(l)
         except ValueError: continue
+        a = d.get('attachment') or {}
+        if a.get('type') == 'queued_command' and a.get('humanTurn'): d['message'] = {'role': 'user', 'content': a.get('prompt')}
+        elif fila and 'message' not in d: continue
         ts = d.get('timestamp', '')[:16]
         if d.get('isSidechain') or d.get('isMeta') or d.get('isCompactSummary') or ts < o.desde: continue
         m = d.get('message', {}); c = m.get('content'); t = c if isinstance(c, str) else '\n'.join(x.get('text', '') for x in (c or []) if isinstance(x, dict) and x.get('type') == 'text')
