@@ -2097,6 +2097,21 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O que olhar de manhã:** a Biblioteca e o Tracker; os Insights do perfume (os países e a curva).
 - **A semana inteira, de 26/12/2026 a 02/01/2027 ~0h10:** 17 vendas em 80 checkouts, 1 a cada 4,7 (ele, 02/01/2027 ~0h16: "queria vender a cada 4/5 checkout"): mesmo com o perfume em 1 a cada ~16, a média já é essa.
 
+## ★ 02/01/2027 07h23, o Tracker da madrugada: 3 vendas novas, 21 no total (02/01/2027 ~7h29; o print, `MATERIAIS-PRINTS-METRICAS-02-01/2027-01-02-07h23-tracker-0101-a-0201.jpg`, com 01 e 02/01 somados)
+| | 01/01/2027 | 02/01/2027 até 07h23 | Os 2 dias |
+|---|---|---|---|
+| Cliques | 584 | 1.377 | 1.961 |
+| Visualizações | 558 | 1.342 | 1.900 |
+| Checkouts | 15 | 58 | 73 |
+| Vendas | 1 | 3 | 4 |
+- **02/01/2027 já é o dia de mais cliques e de mais checkouts da Nora** (o recorde era 26/12: 1.193 e 35), às 07h23.
+- **Da 0h10 às 07h23:** +1.339 cliques (~185 por hora), +56 checkouts, +3 vendas.
+- **Chegar no checkout melhorou:** 1 a cada 24 cliques na madrugada; era 1 a cada ~35 até ali (os tops, 19).
+- **Fechar a venda piorou:** 4 em 72 checkouts (fora o teste dele), 1 a cada 18, 5,6%. Pela média dos tops (1 a cada 10), 4 ou menos acontece ~14% das vezes: dentro do que eles têm (de 7 a 18), na ponta ruim. **Pela taxa da própria Nora de 26 a 31/12 (16 em 63, 1 a cada 4), não acontece:** o perfume fecha menos que os outros vídeos dela.
+- **1 venda a cada 490 cliques;** os tops, 202 (de 109 a 590).
+- **A causa, ainda sem prova.** O que a turma aponta quando há checkout e pouca venda: o público (a idade e os países; o Vinicius B, o ℌ𝔢𝔫𝔯𝔦𝔮𝔲𝔢 e o Gustavo, sprint 1, 0:09:14), a copy que não casa com a promessa do funil (o Allan, o Vinicius B) e o cartão sem limite (a 18ª venda foi pela metade). **O que separa as 3:** a aba Vendas (a hora, o valor e o país de cada uma) e os Insights do perfume (os países e a idade).
+- **A semana, de 26/12/2026 até 02/01/2027 07h23:** 20 vendas em 136 checkouts, 1 a cada 6,8.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
