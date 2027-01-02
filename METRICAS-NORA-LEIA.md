@@ -2115,7 +2115,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 ## ★ 02/01/2027 ~7h39, o perfume é congruente com o funil? No assunto sim, no CTA não (o aluno: "Oq fala no video do perfume? E oq fala no funil? São congruentes?… 4 vendas em 73, e 2 delas por 50% do valor. Nunca teve venda assim")
 | Vídeo | O que o CTA diz que está no story | O que o funil entrega | Fecha |
 |---|---|---|---|
-| Limão e letras (26/12) | "the exact anchor you need"; "the exact frequency aligner" | o presente 3, The Energy Anchor (17:44); "raise your vibration", "the right frequency" (12:3x) | 7 em 35 |
+| Limão e letras (26/12) | "the exact anchor you need"; "the exact frequency aligner" | o presente 3, The Energy Anchor (17:44); "raise your vibration", "the right frequency" (entre 11:28 e 13:45) | 7 em 35 |
 | Letras espelhado (28/12) | "the exact frequency aligner" | igual | 4 em 11 |
 | Loteria (30/12) | "a cleansing ritual" | o presente 1, o banho de limpeza (16:36) | 4 em 10 |
 | **Perfume (01 e 02/01/2027)** | **"there's something you have to do right after"**, sem dizer o quê | 3 cartas de 2027, um vídeo de ~16 min e a semente de US$ 19; nada de perfume nem do passo seguinte | **4 em 72** |
