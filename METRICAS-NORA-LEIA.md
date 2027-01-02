@@ -2142,6 +2142,12 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O GMV do prêmio foi a US$ 714,38** (faltam US$ 4.285,62; 14%): +US$ 121,90 desde ~0h10. As 4 vendas novas somam US$ 66,90 (3 × 19 + 9,90); **os outros US$ 55,00 devem ser upsell de quem comprou** (dedução: o GMV conta front, upsell e recorrência, e não houve renovação). O upsell não paga comissão, mas conta para os AirPods.
 - **Erro meu:** às ~0h10 o GMV mudou e eu não pus no Hub (ficou em 582,58); corrigido em 02/01/2027 ~7h51.
 
+## ★ 02/01/2027 ~8h19, muito checkout e pouca venda: o que a turma já provou (o assunto 20, a pedido do aluno)
+- **O caso igual ao nosso, com o conserto:** o Caio Brandão, 1 venda em 40 checkouts; trocou a copy depois da aula 5 do sprint (a congruência) e fez 5 em 37 no dia seguinte, com menos cliques (o aviso do Gustavo, 05/12 20h34). O Caio1094 foi de 1 a cada 14 para 1 a cada 5 em 3 meses, "MUDANÇA DE COPY E POSICIONAMENTO".
+- **O Copy Hub (23/11; `MATERIAIS-COPY-HUB-23-11/LEIA.md`, a seção 1):** o perfil que vendia 7% dos checkouts ameaçava, empilhava promessa e fechava com "a segunda parte da mensagem"; o de 27% prometia uma coisa concreta, sem ameaça. É no Love Reading.
+- **O perfume tem os 3 traços do perfil ruim** (a ameaça, a promessa empilhada, o CTA sem nome). **Mas as letras e o limão também ameaçam, e fecharam 1 a cada 4:** o que separa os nossos é o CTA.
+- **★ O Gêmeos fecha com "the second part of this sign is waiting for you there", o CTA do perfil ruim. Erro meu às ~7h39 e às ~7h43:** eu disse que ele batia com o funil pelo take 24 ("finding out what's blocking you") e não pesei o take 25. **A proposta, espera o ok dele:** trocar só a frase do take 25 por uma que diga o que ela encontra; poucos chegam ao CTA, então as views não mudam.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

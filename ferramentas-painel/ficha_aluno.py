@@ -80,13 +80,16 @@ ASSUNTOS = [
     # 31/12/2026 ~16h14 (o ok do aluno: "Pode"): dos nossos 3 espelhados, só 1 foi bem. Só a fala dela nas DMs, sem "?"; fica fora o espelhar a voz
     # (o FusionVoice, o Baran), o print espelhado e o avatar que repete o movimento.
     ('19. o que fazem depois que um vídeo estoura (postam igual, espelham, trocam o gancho, a roupa ou o corpo, regravam? em quantos dias? quantas vezes até parar? vendeu de novo?)', r'^(?!.*(\bvoz\b|iphone|\btela\b|moviment|gesto|fusion|clon)).*((replic|repost|espelh|repit|repet|regrav|refaz|refac)\w*.{0,70}(video|copy|gancho|hook|roda|pega|valid|(deu|dado) (bom|certo)|da (bom|certo)|viraliz|estour|bomb|roupa|cenario)|(video|copy|gancho|hook|valid\w*|(deu|dado) (bom|certo)|da (bom|certo)|viraliz\w*|estour\w*|bomb\w*).{0,70}(replic|repost|espelh|repit|repet|regrav|refac)|(estour|bomb|deu bom|da bom)\w*.{0,60}(troc(o|a|ar|ei|ando|amos)|mud(a|ar|ei|ando|amos))\b)'),
+    # 02/01/2027 (o aluno: "um dos assuntos prioritarios novo… é sobre essas metricas, cliques, checkouts, etc / entender melhor pq da tanto checkout e
+    # pouca venda"): só a fala dela nas DMs, sem "?"; conta a taxa dita com número ou o porquê, e não o checkout solto ("nenhum checkout ainda").
+    ('20. as métricas: cliques, checkouts e vendas (vende a cada quantos checkouts e quantos cliques? quando deu muito checkout e pouca venda, o que era: a copy, o público, o pagamento? o que mudou, e para quanto foi?)', r'\d+ ?checkouts?.{0,60}\bvend\w*|\bvend\w*.{0,60}\d+ ?checkouts?|checkouts?.{0,80}(publico|idade|copy|congru|qualific|curios|pagament|cartao|velh|60\+)|a cada \d+ ?(cliques?|checkouts?)|\d+ ?cliques?.{0,60}\bvendas?\b|\d+ ?%.{0,30}(checkout|convers)'),
 ]
 
 # A prioridade (21/12/2026; o aluno: "o foco é vender / é montar um bom hook visual / saber como fazem (se mineram e copia
 # 100%, ou se mudam algumas coisas) / o nosso foco é os videos terem views, e pra isso, o video precisa ser congruente, o
 # hook chamar atençao, os cenarios, o formato, etc"): só estes entram na cobrança da volta (o 2h1 do conferir_volta.py);
 # os outros vão quando cabem no que a pessoa contou, e o 10 (as datas) só se ela tocar no assunto.
-PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.', '15.', '16.', '17.', '18.', '9.', '9b.', '19.')  # o 4 e o 14 desde 22/12/2026; o 9 e o 9b desde 25/12/2026; o 15 desde 26/12/2026; o 16 e o 17 desde 27/12/2026; o 18 desde 30/12/2026; o 19 desde 31/12/2026. A ordem de agora entre os ★: o foco.py
+PRIORIDADE = ('12.', '6.', '7.', '13.', '2n.', '4.', '14.', '15.', '16.', '17.', '18.', '9.', '9b.', '19.', '20.')  # o 4 e o 14 desde 22/12/2026; o 9 e o 9b desde 25/12/2026; o 15 desde 26/12/2026; o 16 e o 17 desde 27/12/2026; o 18 desde 30/12/2026; o 19 desde 31/12/2026; o 20 desde 02/01/2027. A ordem de agora entre os ★: o foco.py
 
 
 def tabela_legenda(com, nomes):
@@ -376,7 +379,7 @@ def main():
             marcados.update(re.findall(r'2n|9b|\d{1,2}', grupo))
     leg = tabela_legenda(com, nomes); ini_4 = len(out)
     for nome_a, pad in ASSUNTOS:
-        so_dm = nome_a.startswith(('4.', '14.', '15.', '16.', '17.', '18.', '19.', '9.', '9b.'))
+        so_dm = nome_a.startswith(('4.', '14.', '15.', '16.', '17.', '18.', '19.', '20.', '9.', '9b.'))
         base = linhas_dm if so_dm else linhas
         n = sum(1 for l in base if re.search(pad, l) and not (so_dm and '?' in l))
         if not n and nome_a.split('.', 1)[0] in marcados:
@@ -398,7 +401,7 @@ def main():
             P(f'  → JÁ FALOU DISSO NO DISCORD OU NO GRUPO ({len(fora)}): ' + ' | '.join(fora[-4:]))
     # 31/12/2026 ~16h14: o foco de agora, na ordem, em cima da lista (o foco.py; o 2h10 do CONTATOS)
     falta_foco = foco.faltando(out[ini_4:])
-    out.insert(ini_4, '**O FOCO AGORA, na ordem (perguntar destes primeiro, um por volta), o que falta com esta pessoa:** ' + ('; '.join(f'{p}º, {n}' for p, n in falta_foco) or 'nada, os 5 já tocados: ler o que ela disse antes de voltar neles') + '.\n')
+    out.insert(ini_4, '**O FOCO AGORA, na ordem (perguntar destes primeiro, um por volta), o que falta com esta pessoa:** ' + ('; '.join(f'{p}º, {n}' for p, n in falta_foco) or 'nada, os 6 já tocados: ler o que ela disse antes de voltar neles') + '.\n')
     ja_m, falta_m = foco.macetes(linhas)
     if ja_m or falta_m:
         out.insert(ini_4 + 1, '**O AVATAR 3 com esta pessoa (ela fala do HeyGen: esta pergunta vem primeiro, o 2h10):** já tocou em: ' + ('; '.join(ja_m) or 'nada') + '. **Falta:** ' + ('; '.join(falta_m) or 'nada: ler as falas dela e aprofundar') + '.\n')

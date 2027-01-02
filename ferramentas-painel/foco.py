@@ -2,16 +2,18 @@
 """O foco das voltas aos alunos (31/12/2026 ~16h14; o aluno, à pergunta "Posso deixar esses 5 no topo da lista, com o assunto novo?": "Pode").
 Os 12 ★ de 19 eram prioridade demais: nas 15 voltas de 30/12, o comentário fixado, o que menos sabemos, não foi perguntado nenhuma vez.
 Aqui fica a ordem de agora; a ficha_aluno.py mostra o que falta nela e o conferir_volta.py para a volta que só pergunta de fora do foco.
+Em 02/01/2027 entraram as métricas, em 1º (o aluno: "um dos assuntos prioritarios novo").
 Mudou o foco (só com o ok do aluno): trocar aqui, no 2h10 do CONTATOS e no topo do "O QUE FALTA, POR ASSUNTO" do COMUNIDADE."""
 import re
 
 # (posição, os números do assunto na ficha, o nome curto, a pista na pergunta que NÓS fazemos)
 FOCO = [
-    (1, ('15', '17'), 'a Página de pé, mesmo com a DM ligada', r'\bcai(u|ram|r)?\b|\bderrub\w*|\bsuspen\w*|restri[cç]\w*|de pe\b|so de adm|outro perfil|\bmotivo\b|recomendac\w*|status da pagina|\bpagina\b.{0,40}(perfil pessoal|voltou|segue)|rotulo|automa\w*|\bdms?\b.{0,40}(ligad|muda|igual|por dia)'),
-    (2, ('19',), 'o que fazem depois que um vídeo estoura', r'\brepet\w*|\brepit\w*|\breplic\w*|\brepost\w*|\bespelh\w*|\bregrav\w*|(viraliz|estour|bomb|deu bom|da bom|deu certo|foi bem)\w*.{0,70}(faz|posta|troca|muda|depois|dps|dnv|de novo|msm|mesm)|msm (gancho|copy|video)|mesm[ao] (gancho|copy|video)'),
-    (3, ('16',), 'o Avatar 3 do HeyGen', r'heygen|avatar ?(3|4|5|6|iii|iv)\b|\bno (3|4)\b'),
-    (4, ('9b',), 'o texto do comentário fixado', r'fixad|fixa\b|fixar'),
-    (5, ('18',), 'os países da Página', r'\btiers?\b|\bpais(es)?\b|mundo todo|aberta (pra|para) todos'),
+    (1, ('20',), 'as métricas: por que tanto checkout e pouca venda', r'\bcheckouts?\b|\bcliques?\b.{0,60}(vend|checkout)|\bvend\w*.{0,60}\bcliques?\b|\bconver(te|tia|teu|ter|sao)\b'),  # 02/01/2027, o pedido do aluno
+    (2, ('15', '17'), 'a Página de pé, mesmo com a DM ligada', r'\bcai(u|ram|r)?\b|\bderrub\w*|\bsuspen\w*|restri[cç]\w*|de pe\b|so de adm|outro perfil|\bmotivo\b|recomendac\w*|status da pagina|\bpagina\b.{0,40}(perfil pessoal|voltou|segue)|rotulo|automa\w*|\bdms?\b.{0,40}(ligad|muda|igual|por dia)'),
+    (3, ('19',), 'o que fazem depois que um vídeo estoura', r'\brepet\w*|\brepit\w*|\breplic\w*|\brepost\w*|\bespelh\w*|\bregrav\w*|(viraliz|estour|bomb|deu bom|da bom|deu certo|foi bem)\w*.{0,70}(faz|posta|troca|muda|depois|dps|dnv|de novo|msm|mesm)|msm (gancho|copy|video)|mesm[ao] (gancho|copy|video)'),
+    (4, ('16',), 'o Avatar 3 do HeyGen', r'heygen|avatar ?(3|4|5|6|iii|iv)\b|\bno (3|4)\b'),
+    (5, ('9b',), 'o texto do comentário fixado', r'fixad|fixa\b|fixar'),
+    (6, ('18',), 'os países da Página', r'\btiers?\b|\bpais(es)?\b|mundo todo|aberta (pra|para) todos'),
 ]
 # Os macetes do Avatar 3 (31/12/2026 ~16h21; o aluno: "pra escalar vou precisar usar ele, e ai a qualidade tem que ser ok, entao temos que aprender os
 # macetes. Se corta em 30s, se faz o video todo, prompts, etc"). O "já tocou" do 16 não basta: com quem usa o HeyGen, a ficha diz quais ela já contou.
@@ -27,7 +29,7 @@ NUMEROS = tuple(n for _, ns, _, _ in FOCO for n in ns)
 
 
 def posicao(num):
-    """A posição do assunto no foco (1 a 5), ou None."""
+    """A posição do assunto no foco (1 a 6), ou None."""
     return next((p for p, ns, _, _ in FOCO if num in ns), None)
 
 
