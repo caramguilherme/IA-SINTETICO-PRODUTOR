@@ -10,7 +10,7 @@ O aluno usa uma conta do Claude até o limite acabar e passa para outra, sempre 
 4. **O próximo passo, um por um:**
    a. **O vídeo de Gêmeos (o nora107), "Gêmeos sai hoje" (01/01/2027 ~21h46).** Os takes, a foto e os campos do app já estão com ele. Quando o vídeo chegar pelo Drive: o `copy-ia/2027-01-01-familia-gemeos/EDICAO-PASSO-A-PASSO.md`, do 1 ao 10. **As datas da fala valem até ~2h de Brasília de 02/01/2027**; passou disso sem gerar, trocar antes (o passo está lá).
    b. **O story do perfume vence às 23h50 de 01/01/2027:** ele repõe (o de Gêmeos sobe junto com o vídeo).
-   c. **Os números:** a Biblioteca do Face e o Tracker perto das 23h50 (as 24 h do perfume) e de manhã. Anotar na planilha, no Hub e no dashboard no mesmo turno.
+   c. **Os números:** as 24 h do perfume chegaram (02/01/2027 ~0h10: 91.639 views, 584 cliques no dia 01/01); faltam a Biblioteca e o Tracker de manhã. Anotar na planilha, no Hub e no dashboard no mesmo turno.
    d. **As pessoas do Face que ele colar:** a resposta pronta antes de qualquer outro trabalho, com a tradução (o `DM-AUTOMATICA-FACE.md`; com trava).
    e. **O vídeo depois:** a copy do limão com a escova de canela (o m11 de 31/12, 74,4 na nota), só depois de ele aceitar; a mineração vale até 02/01/2027.
 5. **As 4 avatares novas** (com a Nora, 5): o plano dele era aquecer até 03/01/2027 e postar em todas em 04/01. Falta ele dizer quais.
