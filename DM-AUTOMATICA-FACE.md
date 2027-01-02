@@ -531,6 +531,15 @@ You pick 3 cards, and a video explains what they say about your year 👇
 LINK
 Watch it to the end, the most important part comes last ✨
 
+**9d-2. Já recebeu a DM e mandou uma palavra solta, que não dá para entender ("See"; sugerida em 01/01/2027 ~22h49):** pode ser "vi", "quero ver" ou um toque sem querer; pergunta se abriu e serve aos 3.
+Hi [nome] 💜 Did your 2027 message open for you?
+
+You pick 3 cards, answer a few easy questions, and a video explains what they say about your year 👇
+
+LINK
+
+It's free to watch, and the paid reading at the end is totally optional ✨
+
 **9e. Já fez a leitura e diz que bateu com a vida dela (sugerida em 30/12/2026 ~14h14; o caso: a DM automática da "money" de segunda, 28/12, 09h49, respondida em 30/12 às 13h24, "This hit home on so many levels of my life in the reading"; não dá para saber se comprou):**
 [nome], thank you so much for telling me this 💜
 Which part hit home the most for you?
