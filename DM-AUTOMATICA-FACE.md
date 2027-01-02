@@ -592,6 +592,15 @@ I wish you a beautiful 2027 ✨
 - **O conserto (o caso igual, o Tomas, 21/12 10h36 a 11h00: suspensa, mas ele entrava e mexia normal):** Recomendação da Página → Status da Página → clicar na suspensão → "Corrigir" (o Bruno Freitas); ~4 min depois, "as nossas tecnologias cometeram um erro ao suspender a tua Página"; se a tela seguir dizendo suspensa, F5. Depois, conferir se as 3 automações seguem ligadas.
 - Se a caixa dela voltar a abrir, vai a 9b-3 sem o link (ela já abriu).
 
+**10g. Achou grosseiro o "keep your mouth shut" do vídeo ("I don't want anybody to tell me to keep my mouth shut. I think it's rude"; sugerida em 01/01/2027 ~22h34):** dá razão e pede desculpa, sem justificar a frase; o link já está na mensagem de cima e não se repete. 1ª reclamação da frase que temos; ela é do viral e está em vídeos que estouraram, então a copy não muda por isso.
+You're right, [nome], and I'm sorry 💜 I never meant to be rude to you.
+
+Thank you for telling me so kindly.
+
+Your 2027 message is still there, just above, if you ever feel like opening it. And if not, that's perfectly okay too.
+
+I wish you a beautiful year ✨
+
 **11. Fala em morrer ou em não querer viver (sem link, sem venda; é a mais urgente):**
 I saw your comment, and I'm really glad you wrote it. I'm so sorry you're in this much pain.
 If you are in danger right now, please call 911 (999 in the UK, 000 in Australia, 111 in New Zealand).
