@@ -2045,6 +2045,17 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **No Insta, tudo acontece no 1º dia:** os 4 com mais de 3 dias fizeram quase tudo nas primeiras 24 h e pararam. Lá não há 2ª subida como a das letras no Face.
 - **O que o Gêmeos testa:** se chamar o signo prende como chamar a letra. A régua: aos 8 s, 75% ou mais dos que passaram dos 3 s.
 
+## ★ 01/01/2027 21h33, o Tracker de 31/12 e de 01/01: 111 cliques, 4 checkouts e 0 vendas nos 2 dias (01/01/2027 ~21h35; 4 prints, com 29 e 30/12 iguais ao que já estava anotado)
+| | Sáb. 26 | Dom. 27 | Seg. 28 | Ter. 29 | Qua. 30 | Qui. 31 | Sex. 01/01 (até 21h33) | Os 7 dias |
+|---|---|---|---|---|---|---|---|---|
+| Cliques | 1.193 | 143 | 419 | 64 | 241 | 46 | 65 | 2.171 |
+| Checkouts | 35 | 2 | 11 | 4 | 10 | 1 | 3 | 66 |
+| Vendas | 7 | 1 | 4 | 0 | 4 | 0 | 0 | 16 |
+- **A venda segue o vídeo que estoura no Face:** 15 das 16 saíram nos 3 dias com um vídeo no alto (26, o limão e as letras; 28, as letras espelhado; 30, a loteria). Em 31/12 e em 01/01 nenhum estourou, e os cliques caíram para ~55 por dia.
+- **O funil não piorou:** 1 venda a cada 136 cliques e a cada 4,1 checkouts nos 7 dias. 0 venda em 111 cliques acontece ~44% das vezes, e em 4 checkouts, ~33%. Falta clique.
+- **Em 01/01 a Página ficou suspensa das ~11h28 às ~12h50,** sem a DM automática; quanto isso tirou, não dá para medir.
+- **O total segue em 17 vendas.**
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.

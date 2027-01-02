@@ -20,7 +20,7 @@
 |---|---|
 | nora104 (29/12, 21h06, Insta e Face): a loteria sem o hook mudo | as 24 h, em 30/12, 21h06; o Insta |
 | nora102-espelhado (28/12, 19h35): o limão só espelhado | 525 views no Face em ~43 h; falta o Insta |
-| D1b (28/12 ~00h39): a Página aberta ao tier 1 e ao tier 2 | a % dos EUA e os cliques por venda; decidir em 01/01/2027 |
+| D1b (28/12 ~00h39): a Página aberta ao tier 1 e ao tier 2 | **01/01/2027: os de depois vieram no Face com 60% (limão espelhado), 45% (loteria) e 61% (perfume) de EUA, e 1 venda a cada 136 cliques; pela regra de volta (abaixo de ~50%), só a loteria. Fica como está até ele mexer** |
 | A mensagem "222" nova (30/12 ~10h) e as 30 palavras das automações (30/12 ~11h58) | os cliques a cada 100 comentários (~25 ou mais, fica) |
 | C2 (11/12): #usreels e #godblessamerica na legenda do Insta | a % dos EUA e da Índia, contra o aq09 (9,3% e 39,3%) e o aq04 (18,6% e 41,6%) |
 | C1 (11/12): bloquear aos poucos, à mão, as contas da Índia que curtem ou seguem | a mesma % |
