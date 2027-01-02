@@ -2973,3 +2973,4 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **A hora não separa:** de 15h a 19h, mediana de 180; de 19h a 22h, 172; de 22h a 0h, 161; de 0h a 4h, 141; de 8h a 15h, 137.
 - **2 que quase não saíram:** o nora88 (7 views, 30/11 23h49) e o nora93 (11, 10/12 23h56). O aq04, postado às 23h49 de 09/12, fez 798: a hora não explica.
 - **O que o visitante não vê:** a retenção, os países, os salvos, as visitas ao perfil.
+- **02/01/2027 ~9h10, o que a caixa do Face diz do "muito checkout e pouca venda" do perfume:** em 52 conversas, 5 pessoas viram o vídeo até a parte paga e escreveram que não têm dinheiro (1 delas: "I want to do it but I don't have any money on my card"); nenhuma reclamou do preço ser caro nem da leitura. Com 2 das 5 vendas pela metade, a falta de saldo é a explicação com mais prova até aqui. É de quem escreveu, não de todo mundo; o Gêmeos, no mesmo funil, compara.

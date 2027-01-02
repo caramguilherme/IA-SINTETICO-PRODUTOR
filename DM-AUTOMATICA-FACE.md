@@ -705,3 +705,10 @@ Please don't stay alone with this. Is there someone who can be with you right no
 - **"Same thing happened every time":** perguntar onde para: 1. a página não abre; 2. o vídeo não roda; 3. pede pagamento no fim.
 - **Reparou na voz mudando:** You have a good ear, [nome] 😊 That video was put together from many short clips, so the sound changes a little between them. Thank you for noticing, I'll make the next one smoother. (e o convite)
 - **Perguntou do lenço da cabeça:** explicar em 4 passos (o meio na nuca, as pontas na testa, uma torcida, prender atrás) e voltar para a mensagem dela.
+- **★ A caixa terminada (02/01/2027 ~9h10, ele: "terminamos as msgs nao lidas"): 52 conversas coladas.** 14 não conseguiram abrir; 6 sem dinheiro (5 já na parte paga); 1 "Seed planted"; 1 pediu para parar; 1 "No thank you"; 1 cobrou a bênção que o vídeo prometeu; 1 se recuperando de um acidente grave. Falta o total dos "yes" que ele respondeu sozinho.
+- **"I didn't get my blessing like you said in video":** não prometer dia nem dinheiro: I can't promise an exact day or how a blessing will arrive. Sometimes it's small and quiet at first, and I never want you to feel you did something wrong. (e o convite, perguntando se a página abriu)
+- **"I believe", "I claim it", "I receive" ou só o nome, sem DM nossa:** a do comentário solto, começando por "I love that, [nome] ✨". **"Myself", "Sent", "Shared", com a nossa mensagem azul em cima:** pular.
+- **"It showed up for everyone! Lol" e outras brincadeiras:** rir junto e convidar: Haha, you got me, [nome] 😄 It did get around! But the 3 cards you pick are up to you.
+- **Contou o que quer ("A car $$$"):** repetir o desejo dela, sem prometer, e apontar o link de cima.
+- **Contou um acidente, uma doença ou um luto:** só carinho, sem link e sem leitura; o link só se a pessoa pedir.
+- **"No thank you":** Happy New Year to you too, [nome] 💜 Thank you for your kindness. I wish you a beautiful 2027 ✨
