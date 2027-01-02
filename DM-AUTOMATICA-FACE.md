@@ -440,6 +440,15 @@ If it doesn't open, copy the link and paste it in Chrome or Safari.
 
 (Entregue de novo em 31/12/2026 ~01h36: o comentário era só "Like", na loteria, à 0h56 de 31/12; o Face abriu a conversa sozinho e a automática não foi, porque "like" não está nas 30 palavras. O texto: "Hi [nome] 💜 I saw your comment ✨", a 2ª parte da "blessing" e o link. Se "like" aparecer mais vezes, contar antes de trocar uma palavra.)
 
+**5c. Recebeu por engano o texto 1 (o da página que não abre) sem ter reclamado de nada, e estranhou ("Really"; tinha comentado "I'm ready"; sugerida em 01/01/2027 ~22h51):** volta ao que a pessoa disse e explica o que é.
+Really, [nome] 💜 You said you're ready, and so is your 2027 message!
+
+It should open just fine on your phone. Tap the link, pick 3 cards, and a video explains what they say about your year 👇
+
+LINK
+
+It's free to watch, and the paid reading at the end is totally optional ✨
+
 **6. Agradeceu:**
 You're so welcome, [nome] 💜
 Here it is again, in case you haven't opened it yet 👇
