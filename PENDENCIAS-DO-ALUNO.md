@@ -7,8 +7,7 @@ Responda pelo número ou pelo nome do item.
 ## ★ HOJE, 01/01/2027, à noite
 00. **O vídeo de Gêmeos (o nora107), para postar hoje à noite (01/01/2027 ~21h46, "Gêmeos sai hoje"):** rodar no app e mandar o vídeo pelo Drive.
 0. **★ O perfume no pé estourou no Face (12.731 views em 01/01/2027 ~21h36):** ver se os comentários novos recebem a DM; a Biblioteca e o Tracker às 23h50 de 01/01/2027 (as 24 h) e de manhã. O story vence às 23h50 de 01/01/2027: pôr outro no lugar.
-0b. **★ O ticket na Appyon (01/01/2027 ~23h06):** 348 cliques, 11 checkouts e 0 vendas em 01/01, com o funil conferido inteiro; perguntar se os pagamentos estão sendo aprovados. O texto está na conversa das 23h. Me contar o que responderem.
-0c. **Perguntar no grupo se alguém vendeu no Manifestation depois das 20h** (ninguém respondeu ainda).
+0b. ~~O ticket na Appyon.~~ Não precisa: vendeu às 23h14 de 01/01/2027, a cobrança passa.
 4. **O fixado da loteria no Face:** trocar pelo app, quando der (no notebook deu erro). O texto está no `copy-ia/2026-12-27-loteria-hook-do-limao/POSTAGEM-E-STORY.md`. Não cobrar.
 5. **As 3 automações do Face:** ver um comentário novo com "claim", "accept", "thank" ou "hope" receber a mensagem sozinho.
 6. **A 52ª leitura do Discord:** o prompt está entregue; faltam os .md, o .zip e o resumo.
