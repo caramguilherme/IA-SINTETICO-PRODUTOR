@@ -7,7 +7,7 @@ Responda pelo número ou pelo nome do item.
 ## ★ HOJE, 31/12/2026
 00. **O vídeo de Gêmeos (o nora107), para postar hoje à noite (01/01/2027 ~21h46, "Gêmeos sai hoje"):** rodar no app e mandar o vídeo pelo Drive.
 0. **★ O perfume no pé estourou no Face (12.731 views em 01/01/2027 ~21h36):** ver se os comentários novos recebem a DM; a Biblioteca e o Tracker às 23h50 de 01/01/2027 (as 24 h) e de manhã. O story vence às 23h50 de 01/01/2027: pôr outro no lugar.
-0b. **O funil conferido inteiro (01/01/2027 ~22h41): o link, o quiz, o vídeo e a tela do cartão funcionam.** Se passar de ~25 checkouts sem venda, ticket na Appyon perguntando se os pagamentos estão sendo aprovados.
+0b. **★ O ticket na Appyon (01/01/2027 ~23h06):** 348 cliques, 11 checkouts e 0 vendas em 01/01, com o funil conferido inteiro; perguntar se os pagamentos estão sendo aprovados. O texto está na conversa das 23h. Me contar o que responderem.
 1. ~~A loteria espelhada.~~ Lida em 01/01/2027, 12h30: 398 views no Face, parada.
 2. ~~O Tracker de 30/12, o dia inteiro.~~ Chegou (31/12/2026 01h13), com a Biblioteca e os Insights da loteria.
 3. ~~O Insta e o Tracker.~~ Chegaram (01/01/2027 ~21h35).
