@@ -2095,6 +2095,7 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **A venda de US$ 7,08 foi mesmo pela metade:** o GMV subiu de US$ 582,58 para US$ 592,48, US$ 9,90 a mais. Era conta minha; agora está provado.
 - **Os outros pegaram carona:** a loteria espelhada +337 em ~2 h 30 (445 a 782), o limão espelhado +100, o nora103 +67.
 - **O que olhar de manhã:** a Biblioteca e o Tracker; os Insights do perfume (os países e a curva).
+- **A semana inteira, de 26/12/2026 a 02/01/2027 ~0h10:** 17 vendas em 80 checkouts, 1 a cada 4,7 (ele, 02/01/2027 ~0h16: "queria vender a cada 4/5 checkout"): mesmo com o perfume em 1 a cada ~16, a média já é essa.
 
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
