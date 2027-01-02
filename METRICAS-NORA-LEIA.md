@@ -2148,6 +2148,23 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **O perfume tem os 3 traços do perfil ruim** (a ameaça, a promessa empilhada, o CTA sem nome). **Mas as letras e o limão também ameaçam, e fecharam 1 a cada 4:** o que separa os nossos é o CTA.
 - **★ O Gêmeos fecha com "the second part of this sign is waiting for you there", o CTA do perfil ruim. Erro meu às ~7h39 e às ~7h43:** eu disse que ele batia com o funil pelo take 24 ("finding out what's blocking you") e não pesei o take 25. **Trocada por ordem dele (02/01/2027 ~8h22, "troca a frase"):** só a frase do take 25, por "your reading is there, and it shows what's been blocking you"; poucos chegam ao CTA, então as views não mudam.
 
+- **02/01/2027 ~9h10, o que a caixa do Face diz do "muito checkout e pouca venda" do perfume:** em 52 conversas, 5 pessoas viram o vídeo até a parte paga e escreveram que não têm dinheiro (1 delas: "I want to do it but I don't have any money on my card"); nenhuma reclamou do preço ser caro nem da leitura. Com 2 das 5 vendas pela metade, a falta de saldo é a explicação com mais prova até aqui. É de quem escreveu, não de todo mundo; o Gêmeos, no mesmo funil, compara.
+
+## ★★ 02/01/2027 ~9h10, O PERFUME PASSA DE 231 MIL: o maior vídeo da Nora, o dobro do recorde (02/01/2027 ~9h11; 2 prints, `MATERIAIS-PRINTS-METRICAS-02-01/2027-01-02-09h10-face-biblioteca-1.png` e `-2.png`)
+| No Face | Views | Comentários | Seguidores | Passam dos 3 s | Ficam 1 min | Seguidores por mil views |
+|---|---|---|---|---|---|---|
+| **Perfume (~33 h 20)** | **231.153** | **9.185 (4,0%)** | **3.752** | **59,4%** | 10,7% | **16,2** |
+| Letras espelhado | 108.191 | 1.842 (1,7%) | 617 | 49,3% | 7,6% | 5,7 |
+| Letras | 97.108 | 1.173 (1,2%) | 497 | 49,5% | 6,6% | 5,1 |
+| Limão | 79.909 | 2.908 (3,6%) | 716 | 64,5% | 15,5% | 9,0 |
+| Loteria | 70.166 | 1.284 (1,8%) | 870 | 35,4% | 9,7% | 12,4 |
+- **O ritmo:** de 91.639 (~0h10) a 231.153 (~9h10), +139.514 em 9 h, ~15,5 mil por hora na média, metade dos ~31 mil por hora da meia-noite. Segue subindo.
+- **Os comentários que o Face não mostrava chegaram:** de 168 para 9.185. Sozinho, tem mais comentários que todos os outros vídeos do Face na planilha juntos (7.692).
+- **Os 3 s subiram** de 48,4% (~12 h 40) para 59,4%.
+- **Ele puxa os outros:** os 13 posts antigos da tela também subiram de madrugada (o nora98, de 69 para 201; o aq04, de 71 para 207; o nora93, de 79 para 177), e a loteria espelhada dobrou, de 782 para 1.591. É gente entrando na Página.
+- **O story do perfume no Face** (00h09): 720 views, 593 pessoas.
+- **Falta o Tracker desta hora:** o último é o das 07h49 (1.989 cliques, 75 checkouts, 5 vendas), e não dá para dividir por estas views.
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
@@ -2973,4 +2990,3 @@ O aluno: "vou te mandar o aq01, aq02 e nora91" (os prints do Insta e os Insights
 - **A hora não separa:** de 15h a 19h, mediana de 180; de 19h a 22h, 172; de 22h a 0h, 161; de 0h a 4h, 141; de 8h a 15h, 137.
 - **2 que quase não saíram:** o nora88 (7 views, 30/11 23h49) e o nora93 (11, 10/12 23h56). O aq04, postado às 23h49 de 09/12, fez 798: a hora não explica.
 - **O que o visitante não vê:** a retenção, os países, os salvos, as visitas ao perfil.
-- **02/01/2027 ~9h10, o que a caixa do Face diz do "muito checkout e pouca venda" do perfume:** em 52 conversas, 5 pessoas viram o vídeo até a parte paga e escreveram que não têm dinheiro (1 delas: "I want to do it but I don't have any money on my card"); nenhuma reclamou do preço ser caro nem da leitura. Com 2 das 5 vendas pela metade, a falta de saldo é a explicação com mais prova até aqui. É de quem escreveu, não de todo mundo; o Gêmeos, no mesmo funil, compara.
