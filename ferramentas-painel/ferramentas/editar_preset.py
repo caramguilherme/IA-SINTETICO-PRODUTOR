@@ -21,6 +21,7 @@ pedido.json:
  "cta_frase": "so open my stories",            onde a seta entra; sem ela, o achar_cta.py; "seta": false para não ter
  "som_do_hook": true (ou "estalo" = só o estalo dele, quando as subidas vêm do viral; "estalo_mais": 5 = o estalo 5 dB acima do aprovado em 24/12),                              os 3 sons do aluno no hook (24/12/2026, a 12.4a): os 2 risers subindo o hook inteiro e o estalo no fim dele
  "sons": [...], "sons_de": "…",                iguais aos do editar_video.py (regra 12.4b), ou "sem_sons": "<motivo>"
+    a voz: cada entrada precisa do <video>.voz.json do voz_unica.py (uma voz só em todas as cenas), ou "sem_voz_unica": "<motivo>"
  "musica": "…/musica.mp3",                     ou "sem_musica": "<motivo>"; "musica_ini": 18 = começar a música no segundo 18 dela (a que demora a entrar); "musica_db": -12 = o volume da música, no lugar dos -15 de sempre
  "cortar": true, "palavra_certa": [{"era": "2222", "fica": "222", "ini": 100.28}], a legenda da palavra que um "cortes_a_mao" mudou
  "saida": "<pasta>"
@@ -276,6 +277,9 @@ def main():
     EV.checar_sons_sempre(dict(P, saida=final))
     ent = P['entradas'] if len(P['entradas']) == 1 else sorted(P['entradas'], key=ordem)
     if x := [e for e in ent if 'hook' in os.path.basename(e).lower()]: sys.exit(f'{os.path.basename(x[0])}: o hook mudo vai em "hook", não em "entradas" (ali ele perderia o som baixo e iria para o fim)')
+    if not P.get('sem_voz_unica'):  # 02/01/2027: a voz mudando de cena para cena no perfume ("nao pode acontecer isso")
+        import voz_unica
+        if f := voz_unica.trava(ent): sys.exit('TRAVA DA VOZ: ' + '; '.join(f) + '. Ou "sem_voz_unica": "<motivo e quem aceitou>"')
     copy = [l.strip() for l in open(P['copy'], encoding='utf-8') if l.strip()]
     # 1 e 2: os takes, a transcrição por palavra e a comparação com a copy
     keep, ws, ruins, base_t = [], [], [], 0.0
