@@ -2192,6 +2192,20 @@ De 1.398 views, ~40 pessoas chegaram ao "tap my profile picture": **2 visitas ao
 - **Está freando (pelo gráfico):** ~31 mil views por hora das 22h às 2h50, ~13 mil até as 5h50, ~5 a 6 mil até as 8h50. Corrige a entrada das ~9h10, que dava só a média (~15,5 mil). As letras espelhado voltaram a subir das 8h às 12h daqui, com os EUA acordando.
 - **★ 02/01/2027 ~9h20, o fixado do perfume no Face TROCADO** (ele: "troquei o fixado do perfume"): o texto que diz o que o link entrega. **A régua:** antes, 81 checkouts e 5 vendas (fora o teste dele), 1 checkout a cada ~26 cliques; comparar só o que vier depois das 09h13 (2.082 cliques, 82 checkouts, 5 vendas no Tracker dos 2 dias). O fixado não se separa da DM no Tracker (o mesmo link).
 
+## ★★ 02/01/2027 ~9h40, A META DELE: 1 venda a cada 120 a 140 cliques e ~20% de venda em cima do checkout (2 prints, `MATERIAIS-PRINTS-METRICAS-02-01/2027-01-02-09h39-painel-…`; ele: "eu quero essas metricas / uma venda a cada 120/140 cliques / uns 20% de vendas em cima do checkout / numeros bons, e nao o que vem acontecendo de ontem pra hj")
+| | Dezembro inteiro | 01 e 02/01/2027 (até ~09h39) | A meta | Os tops (12 painéis) |
+|---|---|---|---|---|
+| Cliques | 2.126 | 2.128 | | |
+| Checkouts | 63 | 84 | | |
+| Vendas | 16 | 5 | | |
+| 1 venda a cada (cliques) | 133 | 426 | 120 a 140 | 202 (109 a 590) |
+| Venda em cima do checkout | 25% | 6% | 20% | 10% (5,5% a 14%) |
+| 1 checkout a cada (cliques) | 34 | 26 | | 19 |
+- **Com os mesmos cliques, faltaram 11 vendas** (2.128 ÷ 133 = 16, e saíram 5), ~US$ 148 de comissão (a média de dezembro, US$ 13,44). Dezembro: US$ 216,26, com 1 renovação de US$ 1,29.
+- **A meta é alta:** 20% é o dobro dos tops. Dezembro foi 25% com 63 checkouts só; a taxa de verdade pode estar entre ~16% e ~37%.
+- **O que separa, nos dados da Nora:** os 4 vídeos que venderam em dezembro dão nome a uma coisa no story ("manifestation anchor", "frequency aligner", "cleansing ritual"); o perfume, não. **O medo sozinho não separa:** as letras ameaçam tanto quanto o perfume ("final warning", "huge mistake") e fecharam 4 em 11.
+- **A régua para o próximo vídeo, aos 25 checkouts:** 5 vendas ou mais, está na meta (a 6%, aconteceria ~2% das vezes); 2 ou menos, é como o perfume (a 20%, ~10%).
+
 ## Modelo para o aluno mandar as métricas em texto (29/10/2026)
 **Países no CSV em inglês e com ponto** ("India 58.4%", "United States 4.0%"): o dashboard procura "India" para a coluna da Índia.
 Pedido do aluno: mandar em texto em vez de print. Um bloco por vídeo e rede, com a hora da leitura.
