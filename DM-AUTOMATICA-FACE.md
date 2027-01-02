@@ -577,6 +577,13 @@ And your life is not blocked. An empty wallet after Christmas says nothing about
 
 Happy New Year 🥰 I hope 2027 is gentle and kind to you ✨
 
+**10a-4. Não é de internet e não tem dinheiro para leitura ("sorry im not in to inertament, and don't have money to pay for readings"; sugerida em 01/01/2027 ~22h50, sem link):**
+No need to be sorry at all, [nome] 💜
+
+You don't have to pay for anything, and you don't have to open anything either.
+
+Thank you for your comment and for being so honest with me. I wish you good health and a peaceful 2027 ✨
+
 **10b. Elogia a aparência da Nora ou fala com ela como se fosse uma mulher de verdade (sugerida em 27/12/2026 ~21h48, sem link; a decisão do link é do aluno):**
 Thank you, [nome], that's very kind of you 💜
 This page is here for the readings, and I truly wish you a lighter year. Take good care of yourself ✨
